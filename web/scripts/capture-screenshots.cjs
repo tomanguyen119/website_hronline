@@ -53,6 +53,11 @@ async function selectByLabel(p, label, value) {
   try { await p.locator(`select[aria-label="${label}"]`).first().selectOption(String(value), { timeout: 4000 }); await settle(p); return true; }
   catch { console.warn('   ! cannot select', label, value); return false; }
 }
+// HrOnline 2.0 (Apple UI): period pickers are <input type="month"> instead of <select>.
+async function setMonth(p, mm = '11/2026') {
+  try { const t = p.locator('main input[aria-label*="tháng/năm"]:visible').first(); await t.click({ timeout: 4000 }); await t.fill(mm); await t.press('Enter'); await settle(p, 2000); return true; }
+  catch { console.warn('   ! cannot set month', mm); return false; }
+}
 async function selectContaining(p, optionText, value) {
   const sel = p.locator('select', { has: p.locator('option', { hasText: optionText }) }).first();
   try { await sel.selectOption(value ?? { label: optionText }, { timeout: 4000 }); await settle(p); return true; } catch { console.warn('   ! cannot select option', optionText); return false; }
@@ -107,7 +112,7 @@ const S = {
     async (p) => { await click(p, p.locator('button[title="Vừa màn hình"]'), { wait: 1000 }); }],
   // ---------------------------------------------------------------- payroll
   payrollOverview: ['/luong', 'Tiền lương', 'Tổng quan tiền lương', 'Quỹ lương theo tháng, cơ cấu thu nhập, bảo hiểm, thuế và trạng thái các bảng lương.',
-    async (p) => { await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }); }],
+    async (p) => { if (!(await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }))) await setMonth(p); }],
   payrollList: ['/luong/bang-luong', 'Tiền lương', 'Danh sách bảng lương', 'Bảng lương theo kỳ: tính, kiểm tra, chốt, phát hành phiếu lương, đánh dấu đã chi.'],
   payrollSheet: [`/luong/bang-luong/${RUN}`, 'Tiền lương', 'Bảng lương chi tiết', 'Bảng lương tháng với công, tăng ca, phụ cấp, thưởng, BHXH, thuế TNCN và thực lĩnh từng người.'],
   payrollConfig: ['/cau-hinh/luong', 'Tiền lương', 'Cấu hình công thức lương', 'Mẫu bảng lương và công thức kiểu Excel cho từng cột, có kiểm tra và phiên bản.',
@@ -118,11 +123,11 @@ const S = {
   payslip: ['/luong/cua-toi', 'Tiền lương', 'Phiếu lương cá nhân', 'Nhân viên xem phiếu lương, xác nhận hoặc phản hồi ngay trên hệ thống.',
     async (p) => { await click(p, 'Bảng lương tháng 11/2026', { exact: true, wait: 1500 }); }],
   payrollReport: ['/luong/bao-cao', 'Tiền lương', 'Báo cáo tiền lương', 'Báo cáo quỹ lương theo đơn vị, so sánh các kỳ, chi phí doanh nghiệp.',
-    async (p) => { await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }); }],
+    async (p) => { if (!(await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }))) await setMonth(p); }],
   payrollAudit: ['/luong/kiem-toan', 'Tiền lương', 'Nhật ký kiểm toán bảng lương', 'Mọi thao tác trên bảng lương: tính, sửa ô, chốt, phát hành, xác nhận – có lý do và người thực hiện.'],
   // ---------------------------------------------------------------- insurance
   insuranceOverview: ['/bao-hiem', 'Bảo hiểm', 'Tổng quan bảo hiểm', 'Số người tham gia, số phải đóng, hồ sơ kê khai đang xử lý và gợi ý báo tăng / giảm / điều chỉnh.',
-    async (p) => { await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }); }],
+    async (p) => { if (!(await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }))) await setMonth(p); }],
   insuranceRecords: ['/bao-hiem/ho-so', 'Bảo hiểm', 'Hồ sơ bảo hiểm', 'Hồ sơ BHXH, BHYT, BHTN của người lao động: mã số, mức đóng, quỹ tham gia, tình trạng sổ.'],
   insuranceDeclaration: ['/bao-hiem/ke-khai', 'Bảo hiểm', 'Kê khai bảo hiểm', 'Đợt kê khai báo tăng, báo giảm, điều chỉnh, chế độ: kiểm tra, xuất file nộp qua iVAN, ghi nhận kết quả.',
     async (p) => { await click(p, 'TẤT CẢ', { exact: true }) || await click(p, 'Tất cả', { exact: true }); }],
@@ -142,7 +147,7 @@ const S = {
   mobileTimesheet: ['/bang-cong-cua-toi', 'Ứng dụng di động', 'Bảng công cá nhân trên điện thoại', 'Nhân viên xem công từng ngày, giờ vào / ra, đi trễ, phép, tăng ca trong tháng.', async (p) => { await click(p, p.locator(':text("Tháng trước"):visible'), { wait: 1200 }); }, 'live', { mobile: true, extra: 'mobile/hronline-mobile-timesheet' }],
   mobileOvertime: ['/don-tu/tang-ca', 'Ứng dụng di động', 'Đơn tăng ca trên điện thoại', 'Đăng ký và theo dõi đơn tăng ca, trạng thái duyệt từng cấp.', null, 'live', { mobile: true, extra: 'mobile/hronline-mobile-overtime' }],
   mobileApprovalDetail: ['/viec-can-duyet', 'Ứng dụng di động', 'Tiến trình duyệt trên điện thoại', 'Xem chi tiết phiếu, các bước đã duyệt kèm ý kiến và duyệt / từ chối ngay trên điện thoại.',
-    async (p) => { await click(p, p.locator(':text("pnp261200306"):visible'), { wait: 1500 }); }, 'live', { mobile: true, extra: 'mobile/hronline-mobile-approval-detail' }],
+    async (p) => { const t = p.locator('button', { hasText: 'pnp261200306' }).first(); try { await t.waitFor({ timeout: 10000 }); await t.scrollIntoViewIfNeeded(); } catch {} await click(p, t, { wait: 1500 }); }, 'live', { mobile: true, extra: 'mobile/hronline-mobile-approval-detail' }],
   mobileProfile: ['/ca-nhan/ho-so', 'Ứng dụng di động', 'Hồ sơ cá nhân trên điện thoại', 'Nhân viên xem và đề nghị cập nhật hồ sơ, hợp đồng, người phụ thuộc trên điện thoại.', null, 'live', { mobile: true, extra: 'mobile/hronline-mobile-profile' }],
   mobileNotifications: ['/thong-bao-cua-toi', 'Ứng dụng di động', 'Thông báo trên điện thoại', 'Thông báo duyệt đơn, phiếu lương, nhắc việc, hợp đồng sắp hết hạn theo thời gian thực.', null, 'live', { mobile: true, extra: 'mobile/hronline-mobile-notifications' }],
   // ---------------------------------------------------------------- dashboard (last)
