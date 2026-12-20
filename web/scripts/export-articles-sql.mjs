@@ -11,7 +11,12 @@ import { loadArticles, validate } from './validate-articles.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.resolve(root, '../api/database/seed/articles.sql');
 
-const { errors } = validate();
+// ALLOW_PENDING=1: interim load while the 100-article batch is still being written – tolerates only links to articles
+// that do not exist yet and images that are not rendered yet. Re-run without it for the final load.
+const pending = /related ".*" does not exist|no Open Graph image|has no rendered image/;
+const { errors: allErrors } = validate();
+const errors = process.env.ALLOW_PENDING ? allErrors.filter(e => !pending.test(e)) : allErrors;
+if (process.env.ALLOW_PENDING && allErrors.length > errors.length) console.warn(`ALLOW_PENDING: ignoring ${allErrors.length - errors.length} pending link/image errors`);
 if (errors.length) { for (const e of errors) console.error(`ERROR ${e}`); process.exit(1); }
 
 const shotFiles = Object.fromEntries([...fs.readFileSync(path.join(root, 'src/content/shots.ts'), 'utf8').matchAll(/(\w+): '([\w-]+\/hronline-[\w-]+)'/g)].map(m => [m[1], m[2]]));
@@ -48,7 +53,7 @@ const sql = [
   "IF OBJECT_ID('web.Article','U') IS NULL THROW 50001, 'web.Article does not exist: start the API once so migration 0002_articles.sql runs.', 1;",
   'GO',
   'BEGIN TRANSACTION;',
-  'CREATE TABLE #src (ArticleKey VARCHAR(100) NOT NULL, Locale CHAR(2) NOT NULL, Slug VARCHAR(200) NOT NULL, Title NVARCHAR(250) NOT NULL, Description NVARCHAR(500) NOT NULL, Category NVARCHAR(100) NOT NULL, Author NVARCHAR(100) NOT NULL, CoverImage VARCHAR(300) NOT NULL, Modules VARCHAR(300) NOT NULL, RelatedKeys VARCHAR(1000) NOT NULL, ReadingMinutes SMALLINT NOT NULL, WordCount INT NOT NULL, BodyJson NVARCHAR(MAX) NOT NULL, FaqJson NVARCHAR(MAX) NOT NULL, ContentHash CHAR(64) NOT NULL, PublishedOn DATE NOT NULL, UpdatedOn DATE NULL);',
+  'CREATE TABLE #src (ArticleKey VARCHAR(100) COLLATE DATABASE_DEFAULT NOT NULL, Locale CHAR(2) COLLATE DATABASE_DEFAULT NOT NULL, Slug VARCHAR(200) COLLATE DATABASE_DEFAULT NOT NULL, Title NVARCHAR(250) COLLATE DATABASE_DEFAULT NOT NULL, Description NVARCHAR(500) COLLATE DATABASE_DEFAULT NOT NULL, Category NVARCHAR(100) COLLATE DATABASE_DEFAULT NOT NULL, Author NVARCHAR(100) COLLATE DATABASE_DEFAULT NOT NULL, CoverImage VARCHAR(300) COLLATE DATABASE_DEFAULT NOT NULL, Modules VARCHAR(300) COLLATE DATABASE_DEFAULT NOT NULL, RelatedKeys VARCHAR(1000) COLLATE DATABASE_DEFAULT NOT NULL, ReadingMinutes SMALLINT NOT NULL, WordCount INT NOT NULL, BodyJson NVARCHAR(MAX) COLLATE DATABASE_DEFAULT NOT NULL, FaqJson NVARCHAR(MAX) COLLATE DATABASE_DEFAULT NOT NULL, ContentHash CHAR(64) COLLATE DATABASE_DEFAULT NOT NULL, PublishedOn DATE NOT NULL, UpdatedOn DATE NULL);',
   ...rows.map(r => `INSERT INTO #src (${cols.join(', ')}) VALUES (${cols.map(c => lit(c, r[c])).join(', ')});`),
   `MERGE web.Article AS t
 USING #src AS s ON t.ArticleKey = s.ArticleKey AND t.Locale = s.Locale
