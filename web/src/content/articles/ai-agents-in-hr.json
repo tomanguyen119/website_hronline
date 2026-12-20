@@ -1,0 +1,505 @@
+{
+  "key": "ai-agents-in-hr",
+  "published": "2026-12-17",
+  "cover": "aiAgents",
+  "modules": [
+    "ai"
+  ],
+  "related": [
+    "ai-automation-hr",
+    "responsible-ai-in-hr",
+    "ai-attendance-payroll-anomalies",
+    "hr-chatbot",
+    "no-code-hr-automation"
+  ],
+  "vi": {
+    "slug": "ai-agent-trong-quan-tri-nhan-su-la-gi",
+    "title": "AI Agent trong quản trị nhân sự là gì? Cách hoạt động và giới hạn",
+    "description": "AI Agent trong quản trị nhân sự là gì, khác chatbot và tự động hoá ra sao, các chế độ vận hành, việc nên và không nên giao cho agent, cách triển khai an toàn.",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "AI Agent trong quản trị nhân sự là phần mềm có thể tự đọc dữ liệu, phát hiện vấn đề và đề xuất hành động trong một mảng nghiệp vụ cụ thể như chấm công, hợp đồng hay tuyển dụng, thay vì chỉ trả lời khi được hỏi. Khái niệm “agentic AI” đang được nhắc đến nhiều, kèm theo cả kỳ vọng quá mức lẫn lo ngại. Với phòng nhân sự, câu hỏi quan trọng không phải là AI làm được bao nhiêu việc, mà là nên để AI làm đến đâu và ai chịu trách nhiệm cuối cùng. Bài viết giải thích AI Agent hoạt động thế nào, khác gì chatbot và tự động hoá quy tắc, các mức tự chủ, việc nên và không nên giao, cùng cách triển khai an toàn."
+      },
+      {
+        "type": "h2",
+        "text": "AI Agent khác chatbot và tự động hoá như thế nào"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "compare",
+          "kind": "matrix",
+          "title": "Chatbot, tự động hoá quy tắc và AI Agent",
+          "caption": "Ba loại công cụ bổ sung cho nhau; ranh giới trong sản phẩm thực tế có thể không tuyệt đối.",
+          "alt": "Bảng so sánh: chatbot được kích hoạt khi người hỏi và trả lời câu hỏi; tự động hoá quy tắc chạy theo sự kiện hoặc lịch và làm đúng việc đã cấu hình; AI Agent chạy theo lịch hoặc khi gọi, phân tích cả một mảng và đề xuất hành động.",
+          "corner": "Loại",
+          "columns": [
+            "Khi nào chạy",
+            "Làm gì",
+            "Phạm vi"
+          ],
+          "rows": [
+            {
+              "label": "Chatbot",
+              "cells": [
+                "Khi người dùng hỏi",
+                "Trả lời, giải thích",
+                "Một câu hỏi"
+              ]
+            },
+            {
+              "label": "Tự động hoá quy tắc",
+              "cells": [
+                "Sự kiện hoặc lịch",
+                "Đúng việc đã cấu hình",
+                "Một quy tắc"
+              ]
+            },
+            {
+              "label": "AI Agent",
+              "cells": [
+                "Theo lịch hoặc khi gọi",
+                "Phân tích, đề xuất",
+                "Một mảng nghiệp vụ"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Tự động hoá quy tắc làm chính xác điều con người đã viết sẵn: khi hợp đồng còn 30 ngày thì nhắc. AI Agent nhìn rộng hơn một quy tắc: nó rà toàn bộ dữ liệu chấm công tuần qua, gom các vấn đề như thiếu giờ vào, vắng không đơn, làm ngày lễ chưa có đơn làm thêm, rồi lập kế hoạch nên nhắc ai, báo cho quản lý nào. Chatbot thì chờ người hỏi. Trong thực tế, một hệ thống tốt kết hợp cả ba."
+      },
+      {
+        "type": "h2",
+        "text": "Một AI Agent nhân sự làm việc như thế nào"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "loop",
+          "kind": "flow",
+          "title": "Vòng làm việc của một AI Agent nhân sự",
+          "caption": "Bước phê duyệt của con người là điểm kiểm soát then chốt trước mọi hành động có tác động.",
+          "alt": "Sơ đồ sáu bước: kích hoạt theo lịch hoặc khi gọi; đọc dữ liệu trong phạm vi được phép; phát hiện vấn đề; lập đề xuất hành động; người có thẩm quyền duyệt; thực hiện và ghi nhật ký.",
+          "steps": [
+            {
+              "label": "Kích hoạt",
+              "detail": "Theo lịch hoặc khi được gọi"
+            },
+            {
+              "label": "Đọc dữ liệu",
+              "detail": "Chỉ trong phạm vi được phép"
+            },
+            {
+              "label": "Phát hiện",
+              "detail": "Vấn đề, rủi ro, ngoại lệ"
+            },
+            {
+              "label": "Đề xuất",
+              "detail": "Hành động trong danh mục cố định"
+            },
+            {
+              "label": "Người duyệt",
+              "detail": "Người có thẩm quyền quyết định"
+            },
+            {
+              "label": "Thực hiện, ghi log",
+              "detail": "Kiểm tra lại kết quả"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ba yếu tố quyết định một agent có an toàn hay không. Thứ nhất là phạm vi dữ liệu: agent chỉ nên thấy những gì người phụ trách nó được thấy. Thứ hai là danh mục hành động: agent chỉ được chọn trong một số hành động cố định, không được tự “sáng tạo” hành động mới. Thứ ba là phê duyệt: hành động có tác động phải chờ con người duyệt, và mọi bước được ghi nhật ký để truy vết."
+      },
+      {
+        "type": "h2",
+        "text": "Các mức tự chủ: doanh nghiệp quyết định agent được làm đến đâu"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "modes",
+          "kind": "stack",
+          "title": "Bốn mức tự chủ của AI Agent",
+          "caption": "Nên bắt đầu ở mức thấp nhất có ích và chỉ nâng mức khi đã tin vào chất lượng phát hiện.",
+          "alt": "Sơ đồ bốn tầng mức tự chủ: tắt là agent không chạy; hỗ trợ là phân tích và báo cáo; bán tự động là tạo đề xuất chờ duyệt; tự động là chỉ tự gửi nhắc việc nội bộ rủi ro thấp.",
+          "layers": [
+            {
+              "label": "Tự động",
+              "detail": "Chỉ tự gửi nhắc nội bộ rủi ro thấp"
+            },
+            {
+              "label": "Bán tự động",
+              "detail": "Tạo đề xuất, chờ người duyệt"
+            },
+            {
+              "label": "Hỗ trợ",
+              "detail": "Phân tích, báo cáo cho người phụ trách"
+            },
+            {
+              "label": "Tắt",
+              "detail": "Agent không chạy"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ngay cả ở mức cao nhất, một agent có trách nhiệm cũng không nên tự quyết những việc gây hậu quả pháp lý hoặc tài chính. Gửi một lời nhắc “bạn còn thiếu giờ ra ngày thứ Ba” là rủi ro thấp. Duyệt đơn, sửa bảng lương, chấm dứt hợp đồng là việc của con người có thẩm quyền."
+      },
+      {
+        "type": "h2",
+        "text": "Việc nên và không nên giao cho AI Agent"
+      },
+      {
+        "type": "h3",
+        "text": "Nên giao"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Rà soát dữ liệu chấm công, phát hiện thiếu giờ vào ra, vắng không đơn, làm ngày lễ chưa có đơn làm thêm.",
+          "Kiểm tra bảng lương nháp: lương thực nhận âm, thiếu tài khoản ngân hàng, biến động bất thường so với kỳ trước.",
+          "Theo dõi hợp đồng, thử việc sắp hết hạn và hồ sơ còn thiếu giấy tờ.",
+          "Phát hiện tiến độ tuyển dụng chậm, khoá học quá hạn, KPI chưa cập nhật.",
+          "Tổng hợp tình hình chung cho giám đốc nhân sự từ số liệu tổng hợp."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Không nên giao"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Duyệt hoặc từ chối đơn từ, ứng viên, kết quả đánh giá.",
+          "Ký văn bản, hợp đồng, quyết định.",
+          "Chi trả, chuyển tiền, chốt bảng lương.",
+          "Sửa mức lương, phụ cấp, điều khoản hợp đồng.",
+          "Xoá dữ liệu hoặc gửi dữ liệu ra ngoài doanh nghiệp."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ranh giới này không chỉ là thận trọng kỹ thuật. Bộ luật Lao động 2019 quy định quyền và nghĩa vụ giữa người sử dụng lao động và người lao động; các quyết định như kỷ luật, chấm dứt hợp đồng phải theo trình tự và do người có thẩm quyền ký. Luật Trí tuệ nhân tạo (134/2025/QH15), có hiệu lực từ 01/03/2026, đặt ra nguyên tắc về trách nhiệm và sự giám sát của con người đối với hệ thống AI. Doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành khi xây dựng quy chế dùng AI nội bộ."
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò của người phụ trách agent"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi agent nên có một người phụ trách cụ thể, thường là chuyên viên hoặc trưởng nhóm của mảng nghiệp vụ tương ứng: người phụ trách C&B cho agent lương, người phụ trách tuyển dụng cho agent tuyển dụng. Người này chịu trách nhiệm chọn chế độ vận hành, xem báo cáo sau mỗi lần chạy, duyệt hoặc từ chối đề xuất và đánh dấu những phát hiện không đúng. Họ cũng là người đầu tiên nhận ra khi agent bắt đầu đưa ra nhiều phát hiện sai, dấu hiệu dữ liệu nguồn hoặc cấu hình đang có vấn đề. Khi người phụ trách nghỉ việc hoặc chuyển công tác, việc bàn giao agent cần được làm như bàn giao một công việc thật, vì agent chạy bằng quyền của chính người phụ trách."
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu cá nhân khi dùng AI Agent"
+      },
+      {
+        "type": "p",
+        "text": "Agent đọc dữ liệu nhân sự, nên việc dùng agent là hoạt động xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP. Nguyên tắc tối thiểu hoá dữ liệu áp dụng: phần phát hiện vấn đề có thể chạy bằng quy tắc ngay trong hệ thống, không cần gửi dữ liệu cho mô hình ngôn ngữ bên ngoài; khi cần AI viết báo cáo bằng ngôn ngữ tự nhiên, chỉ nên gửi số liệu tổng hợp, không gửi tên hay mức lương của từng người. Thông báo gửi cho nhân viên cũng nên tránh chứa số tiền."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai AI Agent an toàn"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chọn một mảng có dữ liệu sạch và vấn đề lặp lại, ví dụ chấm công.",
+          "Bật ở chế độ hỗ trợ trong hai đến bốn tuần, so sánh phát hiện của agent với kiểm tra thủ công.",
+          "Điều chỉnh, đánh dấu “bỏ qua” các phát hiện không đúng để agent không nhắc lại khi dữ liệu không đổi.",
+          "Chuyển sang bán tự động, quy định rõ ai duyệt đề xuất và trong bao lâu.",
+          "Chỉ bật tự động cho nhắc việc nội bộ rủi ro thấp; giữ nút dừng khẩn cấp và rà soát nhật ký định kỳ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một doanh nghiệp 600 nhân viên bật agent chấm công ở chế độ hỗ trợ. Tuần đầu, agent phát hiện 140 trường hợp, HR xác nhận 118 trường hợp đúng, còn lại do lịch ca chưa cập nhật. Sau khi sửa dữ liệu ca, số phát hiện sai giảm rõ rệt, doanh nghiệp chuyển sang bán tự động để agent đề xuất nhắc nhân viên, quản lý duyệt trước khi gửi."
+      },
+      {
+        "type": "h2",
+        "text": "AI Agent trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline có 14 AI Agent chia 5 nhóm: điều phối; hồ sơ và hợp đồng; công, phép và lương; bảo hiểm và thuế; tài năng và tri thức. Agent mới mặc định ở chế độ Tắt; doanh nghiệp chọn Hỗ trợ, Bán tự động hoặc Tự động cho từng agent, và việc nâng chế độ, đổi người phụ trách hay mở lại sau dừng khẩn cấp đều phải xác thực lại. Danh mục hành động cố định gồm nhắc nhân viên, báo quản lý và tạo công việc; tạo công việc luôn chờ duyệt, ở chế độ Tự động chỉ nhắc việc nội bộ rủi ro thấp được gửi thẳng. Không agent nào duyệt, ký, trả tiền, sửa lương hay hợp đồng, xoá dữ liệu hoặc gửi ra ngoài. Agent chạy bằng quyền và phạm vi dữ liệu của người phụ trách. Phần phát hiện chạy bằng quy tắc; báo cáo bằng ngôn ngữ tự nhiên dùng khoá AI của chính doanh nghiệp qua AI Gateway và chỉ gửi số liệu tổng hợp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "AI Agent có thay thế được nhân viên nhân sự không?",
+        "a": "Không. Agent giảm thời gian rà soát và nhắc việc, nhưng phán đoán, giao tiếp với người lao động và các quyết định có hậu quả pháp lý vẫn là việc của con người."
+      },
+      {
+        "q": "AI Agent có tự duyệt đơn nghỉ phép hay sửa lương không?",
+        "a": "Một agent được thiết kế có trách nhiệm không nên làm vậy. Agent chỉ phát hiện và đề xuất; duyệt, ký, chi trả, sửa lương và hợp đồng phải do người có thẩm quyền thực hiện."
+      },
+      {
+        "q": "Dùng AI Agent có phải gửi dữ liệu nhân viên ra nước ngoài không?",
+        "a": "Không nhất thiết. Phát hiện vấn đề có thể chạy bằng quy tắc trong hệ thống; khi cần mô hình ngôn ngữ, nên chỉ gửi số liệu tổng hợp và chọn nhà cung cấp hoặc máy chủ phù hợp với chính sách dữ liệu."
+      },
+      {
+        "q": "Nên bắt đầu với AI Agent từ mảng nào?",
+        "a": "Mảng có dữ liệu có cấu trúc, vấn đề lặp lại và dễ kiểm chứng như chấm công, hồ sơ thiếu giấy tờ hoặc hợp đồng sắp hết hạn."
+      },
+      {
+        "q": "Làm sao kiểm soát khi agent chạy sai?",
+        "a": "Giữ chế độ thấp khi mới bật, yêu cầu duyệt trước khi hành động, rà soát nhật ký từng lần chạy và có nút dừng khẩn cấp cho toàn công ty."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-agents-in-hr",
+    "title": "AI Agents in HR: What They Are, How They Work, Their Limits",
+    "description": "What AI agents in HR are, how they differ from chatbots and rule automation, autonomy modes, what to delegate and what not to, and how to roll them out safely.",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "AI agents in HR are software that can read data, detect issues and propose actions within a specific HR area such as attendance, contracts or recruitment, rather than only answering when asked. Agentic AI is much discussed, with both inflated expectations and real concerns. For HR the key question is not how much AI can do, but how far it should be allowed to go and who is ultimately accountable. This guide explains how AI agents work, how they differ from chatbots and rule automation, levels of autonomy, what to delegate and what not to, and how to deploy them safely."
+      },
+      {
+        "type": "h2",
+        "text": "How AI agents differ from chatbots and automation"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "compare",
+          "kind": "matrix",
+          "title": "Chatbots, rule automation and AI agents",
+          "caption": "The three complement each other; in real products the boundaries may not be absolute.",
+          "alt": "Comparison table: a chatbot runs when a user asks and answers questions; rule automation runs on events or schedules and does exactly what is configured; an AI agent runs on schedule or on demand, analyses a whole area and proposes actions.",
+          "corner": "Type",
+          "columns": [
+            "When it runs",
+            "What it does",
+            "Scope"
+          ],
+          "rows": [
+            {
+              "label": "Chatbot",
+              "cells": [
+                "When a user asks",
+                "Answers, explains",
+                "One question"
+              ]
+            },
+            {
+              "label": "Rule automation",
+              "cells": [
+                "Event or schedule",
+                "Exactly as configured",
+                "One rule"
+              ]
+            },
+            {
+              "label": "AI agent",
+              "cells": [
+                "Scheduled or on demand",
+                "Analyses, proposes",
+                "One HR area"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Rule automation does exactly what a person wrote: remind when a contract has 30 days left. An AI agent looks wider than one rule: it reviews all of last week's attendance, groups issues such as missing clock-ins, absences without a request and holiday work without an overtime form, then plans whom to remind and which manager to inform. A chatbot waits to be asked. A good system combines all three."
+      },
+      {
+        "type": "h2",
+        "text": "How an HR AI agent works"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "loop",
+          "kind": "flow",
+          "title": "The working loop of an HR AI agent",
+          "caption": "Human approval is the key control point before any action with impact.",
+          "alt": "Six-step diagram: triggered on schedule or on demand; reads data within permitted scope; detects issues; drafts action proposals; an authorised person approves; executes and logs.",
+          "steps": [
+            {
+              "label": "Trigger",
+              "detail": "Scheduled or on demand"
+            },
+            {
+              "label": "Read data",
+              "detail": "Only within permitted scope"
+            },
+            {
+              "label": "Detect",
+              "detail": "Issues, risks, exceptions"
+            },
+            {
+              "label": "Propose",
+              "detail": "Actions from a fixed list"
+            },
+            {
+              "label": "Human approves",
+              "detail": "Authorised person decides"
+            },
+            {
+              "label": "Execute, log",
+              "detail": "Verify the result"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "p",
+        "text": "Three factors determine whether an agent is safe. First, data scope: the agent should see only what its owner may see. Second, the action catalogue: it may only choose from a fixed set of actions, never invent new ones. Third, approval: impactful actions wait for a human, and every step is logged for traceability."
+      },
+      {
+        "type": "h2",
+        "text": "Autonomy levels: the company decides how far an agent goes"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "modes",
+          "kind": "stack",
+          "title": "Four autonomy levels for AI agents",
+          "caption": "Start at the lowest useful level and raise it only once you trust detection quality.",
+          "alt": "Four-layer diagram of autonomy: off, the agent does not run; assist, analyses and reports; semi-automatic, creates proposals awaiting approval; automatic, sends only low-risk internal reminders on its own.",
+          "layers": [
+            {
+              "label": "Automatic",
+              "detail": "Only low-risk internal reminders"
+            },
+            {
+              "label": "Semi-automatic",
+              "detail": "Proposals await approval"
+            },
+            {
+              "label": "Assist",
+              "detail": "Analyse, report to the owner"
+            },
+            {
+              "label": "Off",
+              "detail": "The agent does not run"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Even at the highest level, a responsible agent should not decide anything with legal or financial consequences. Sending a reminder that you are missing a clock-out on Tuesday is low risk. Approving requests, changing payroll or terminating contracts is work for authorised people."
+      },
+      {
+        "type": "h2",
+        "text": "What to delegate to AI agents and what not to"
+      },
+      {
+        "type": "h3",
+        "text": "Delegate"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Reviewing attendance for missing clock-ins and outs, absences without requests, holiday work without overtime forms.",
+          "Checking draft payroll: negative net pay, missing bank accounts, unusual changes versus last period.",
+          "Tracking expiring contracts and probations and incomplete employee files.",
+          "Spotting slow hiring, overdue courses and KPIs not updated.",
+          "Summarising the overall picture for the HR director from aggregate figures."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Do not delegate"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Approving or rejecting requests, candidates or review results.",
+          "Signing documents, contracts or decisions.",
+          "Paying, transferring money or closing payroll.",
+          "Changing salaries, allowances or contract terms.",
+          "Deleting data or sending data outside the company."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This boundary is more than technical caution. The Labour Code 2019 sets out rights and obligations between employer and employee; decisions such as discipline or termination must follow procedure and be signed by an authorised person. The Law on Artificial Intelligence (134/2025/QH15), effective 1 March 2026, sets principles on accountability and human oversight of AI systems. Check current implementing guidance when drafting internal AI policies."
+      },
+      {
+        "type": "h2",
+        "text": "The role of the agent owner"
+      },
+      {
+        "type": "p",
+        "text": "Each agent should have a named owner, usually a specialist or team lead in the relevant area: the C&B lead for the payroll agent, the recruitment lead for the recruitment agent. The owner chooses the operating mode, reads the report after each run, approves or rejects proposals and marks incorrect findings. They are also the first to notice when the agent starts producing many false findings, a sign that source data or configuration has a problem. When the owner leaves or changes role, hand the agent over like real work, because the agent runs with its owner's permissions."
+      },
+      {
+        "type": "h2",
+        "text": "Personal data when using AI agents"
+      },
+      {
+        "type": "p",
+        "text": "Agents read HR data, so using them is personal data processing under the Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP. Data minimisation applies: issue detection can run on rules inside the system without sending data to an external language model; when AI writes a natural-language report, send only aggregates, not individual names or salaries. Notifications to employees should also avoid amounts."
+      },
+      {
+        "type": "h2",
+        "text": "A safe rollout roadmap"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Pick an area with clean data and recurring issues, such as attendance.",
+          "Run in assist mode for two to four weeks and compare the agent's findings with manual checks.",
+          "Tune, and mark incorrect findings as dismissed so the agent does not repeat them while data is unchanged.",
+          "Move to semi-automatic, defining who approves proposals and how quickly.",
+          "Enable automatic only for low-risk internal reminders; keep the emergency stop and review logs regularly."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 600-employee company runs the attendance agent in assist mode. In week one it flags 140 cases; HR confirms 118, the rest caused by outdated shift schedules. After fixing shift data, false findings fall sharply and the company moves to semi-automatic, so the agent proposes reminders and managers approve them before sending."
+      },
+      {
+        "type": "h2",
+        "text": "AI agents in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline has 14 AI agents in five groups: orchestration; records and contracts; time, leave and pay; insurance and tax; talent and knowledge. New agents are Off by default; the company chooses Assist, Semi-automatic or Automatic per agent, and raising a mode, changing the owner or resuming after an emergency stop requires re-authentication. The fixed action catalogue is remind employee, notify manager and create task; task creation always waits for approval, and in Automatic mode only low-risk internal reminders are sent directly. No agent approves, signs, pays, changes salaries or contracts, deletes data or sends anything outside. Agents run with their owner's permissions and data scope. Detection is rule-based; natural-language reports use the company's own AI key via the AI Gateway and send aggregates only."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can AI agents replace HR staff?",
+        "a": "No. Agents cut review and chasing time, but judgement, communication with employees and decisions with legal consequences remain human work."
+      },
+      {
+        "q": "Do AI agents approve leave or change salaries on their own?",
+        "a": "A responsibly designed agent should not. Agents detect and propose; approving, signing, paying and changing pay or contracts must be done by authorised people."
+      },
+      {
+        "q": "Does using AI agents mean sending employee data abroad?",
+        "a": "Not necessarily. Detection can run on rules inside the system; when a language model is needed, send only aggregates and choose a provider or server that fits your data policy."
+      },
+      {
+        "q": "Where should we start with AI agents?",
+        "a": "With structured, recurring, easily verified issues such as attendance, incomplete employee files or expiring contracts."
+      },
+      {
+        "q": "How do we stay in control if an agent misbehaves?",
+        "a": "Keep low modes at first, require approval before action, review each run's log and keep a company-wide emergency stop."
+      }
+    ]
+  }
+}

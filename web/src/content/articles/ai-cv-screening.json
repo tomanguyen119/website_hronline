@@ -1,0 +1,468 @@
+{
+  "key": "ai-cv-screening",
+  "published": "2026-12-18",
+  "cover": "candidates",
+  "modules": [
+    "ai",
+    "recruitment"
+  ],
+  "related": [
+    "recruitment-software-ats",
+    "responsible-ai-in-hr",
+    "ai-agents-in-hr",
+    "hr-chatbot",
+    "ai-automation-hr"
+  ],
+  "vi": {
+    "slug": "ai-sang-loc-cv-loi-ich-va-rui-ro",
+    "title": "AI sàng lọc CV: lợi ích, rủi ro và cách dùng đúng luật",
+    "description": "AI sàng lọc CV giúp đọc hồ sơ nhanh hơn nhưng có rủi ro thiên lệch và lộ dữ liệu. Bài viết phân tích lợi ích, rủi ro, yêu cầu pháp lý và quy trình dùng an toàn.",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "AI sàng lọc CV là việc dùng mô hình trí tuệ nhân tạo để đọc hồ sơ ứng viên, trích xuất kinh nghiệm, kỹ năng, học vấn và so sánh với yêu cầu của vị trí tuyển dụng. Với những vị trí nhận hàng trăm hồ sơ, AI giúp nhà tuyển dụng tiết kiệm nhiều giờ đọc CV và chuẩn hoá thông tin. Nhưng AI cũng có thể lặp lại thiên lệch có sẵn trong dữ liệu, loại nhầm ứng viên tốt và đặt doanh nghiệp vào rủi ro pháp lý về phân biệt đối xử và bảo vệ dữ liệu cá nhân. Bài viết phân tích lợi ích, rủi ro, khung pháp lý tại Việt Nam và quy trình để dùng AI sàng lọc CV một cách có trách nhiệm."
+      },
+      {
+        "type": "h2",
+        "text": "AI sàng lọc CV làm được gì"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pipeline",
+          "kind": "flow",
+          "title": "Quy trình sàng lọc CV có AI hỗ trợ",
+          "caption": "AI chỉ đọc và gợi ý; quyết định chuyển bước hay loại ứng viên luôn thuộc về người tuyển dụng.",
+          "alt": "Sơ đồ năm bước: nhận CV từ trang tuyển dụng và email; loại bỏ thông tin nhạy cảm như giới tính, tuổi, ảnh; AI đọc và trích xuất thông tin; AI gợi ý mức phù hợp theo tiêu chí có trọng số; người tuyển dụng xem và quyết định.",
+          "steps": [
+            {
+              "label": "Nhận CV",
+              "detail": "Trang tuyển dụng, email, nguồn ngoài"
+            },
+            {
+              "label": "Ẩn thông tin nhạy cảm",
+              "detail": "Giới tính, tuổi, ảnh, tôn giáo..."
+            },
+            {
+              "label": "AI đọc, trích xuất",
+              "detail": "Kinh nghiệm, kỹ năng, học vấn"
+            },
+            {
+              "label": "Gợi ý mức phù hợp",
+              "detail": "Theo tiêu chí có trọng số"
+            },
+            {
+              "label": "Người quyết định",
+              "detail": "Xem lý do, chuyển bước hoặc không"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trích xuất thông tin từ CV nhiều định dạng thành dữ liệu có cấu trúc: kinh nghiệm, kỹ năng, bằng cấp, chứng chỉ.",
+          "So sánh với tiêu chí của vị trí theo trọng số do nhà tuyển dụng đặt, kèm giải thích vì sao phù hợp hoặc chưa.",
+          "Tóm tắt hồ sơ dài thành vài dòng để người tuyển dụng đọc nhanh.",
+          "Gợi ý câu hỏi phỏng vấn để làm rõ những điểm còn thiếu trong CV.",
+          "Soạn nháp mô tả công việc, email mời phỏng vấn để người tuyển dụng chỉnh sửa."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích thực tế của AI trong sàng lọc hồ sơ"
+      },
+      {
+        "type": "p",
+        "text": "Lợi ích lớn nhất là thời gian. Ví dụ minh hoạ với số liệu giả định: một chuyên viên tuyển dụng đọc kỹ một CV mất khoảng 3–5 phút; với 300 hồ sơ cho một vị trí, đó là 15–25 giờ. Nếu AI trích xuất và tóm tắt trước, người tuyển dụng có thể dành thời gian cho những hồ sơ cần đọc kỹ và cho phỏng vấn. Lợi ích thứ hai là tính nhất quán: cùng một bộ tiêu chí được áp dụng cho mọi hồ sơ, thay vì phụ thuộc vào việc người đọc mệt hay tỉnh lúc cuối ngày. Lợi ích thứ ba là trải nghiệm ứng viên: phản hồi nhanh hơn giúp doanh nghiệp không mất ứng viên tốt vào tay đối thủ."
+      },
+      {
+        "type": "h2",
+        "text": "Rủi ro khi dùng AI sàng lọc CV"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "risks",
+          "kind": "matrix",
+          "title": "Rủi ro chính và biện pháp kiểm soát",
+          "caption": "Mỗi rủi ro cần có biện pháp cụ thể trước khi đưa AI vào quy trình tuyển dụng thật.",
+          "alt": "Bảng bốn rủi ro và biện pháp: thiên lệch, kiểm soát bằng ẩn thông tin nhạy cảm và rà soát; loại nhầm, không để AI tự loại; lộ dữ liệu, chọn máy chủ AI phù hợp; thiếu minh bạch, yêu cầu lý do.",
+          "corner": "Rủi ro",
+          "columns": [
+            "Biểu hiện",
+            "Biện pháp"
+          ],
+          "rows": [
+            {
+              "label": "Thiên lệch",
+              "cells": [
+                "Ưu tiên một nhóm người",
+                "Ẩn thông tin nhạy cảm, rà soát"
+              ]
+            },
+            {
+              "label": "Loại nhầm",
+              "cells": [
+                "Bỏ sót ứng viên tốt",
+                "AI không tự loại ứng viên"
+              ]
+            },
+            {
+              "label": "Lộ dữ liệu",
+              "cells": [
+                "CV gửi tới bên thứ ba",
+                "Chọn máy chủ AI phù hợp"
+              ]
+            },
+            {
+              "label": "Thiếu minh bạch",
+              "cells": [
+                "Không rõ vì sao điểm thấp",
+                "Yêu cầu lý do cho mỗi gợi ý"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Thiên lệch và phân biệt đối xử"
+      },
+      {
+        "type": "p",
+        "text": "Mô hình AI học từ dữ liệu lớn, trong đó có cả định kiến xã hội. Nếu CV có ảnh, tuổi, giới tính, tình trạng hôn nhân, AI có thể vô tình “học” rằng một nhóm người phù hợp hơn với một vị trí. Ngay cả khi đã ẩn các trường này, các tín hiệu gián tiếp như tên trường, khoảng trống trong quá trình làm việc do nghỉ sinh con vẫn có thể dẫn đến kết quả thiên lệch. Bộ luật Lao động 2019 nghiêm cấm phân biệt đối xử trong lao động, và tuyển dụng là khâu đầu tiên cần tuân thủ nguyên tắc này."
+      },
+      {
+        "type": "h3",
+        "text": "Loại nhầm ứng viên tốt"
+      },
+      {
+        "type": "p",
+        "text": "Ứng viên chuyển ngành, ứng viên viết CV không theo khuôn mẫu, hoặc dùng từ ngữ khác với mô tả công việc dễ bị chấm thấp. Nếu để AI tự loại hồ sơ dưới một ngưỡng điểm, doanh nghiệp có thể bỏ lỡ chính những người có tiềm năng nhất mà không bao giờ biết."
+      },
+      {
+        "type": "h3",
+        "text": "Lộ dữ liệu cá nhân ứng viên"
+      },
+      {
+        "type": "p",
+        "text": "CV chứa nhiều dữ liệu cá nhân. Gửi CV tới một dịch vụ AI công cộng mà không kiểm soát có thể khiến dữ liệu được lưu trữ, xử lý ở nơi doanh nghiệp không biết. Đây là rủi ro pháp lý trực tiếp theo quy định bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "type": "h2",
+        "text": "Khung pháp lý cần lưu ý tại Việt Nam"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019: nghiêm cấm phân biệt đối xử vì giới tính, dân tộc, tôn giáo, tình trạng hôn nhân, mang thai và các lý do khác; người lao động có quyền được đối xử bình đẳng.",
+          "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP, hiệu lực từ 01/01/2026: dữ liệu ứng viên không trúng tuyển phải được xoá, trừ khi có thoả thuận khác; xử lý phải đúng mục đích đã thông báo.",
+          "Luật Trí tuệ nhân tạo (134/2025/QH15), hiệu lực từ 01/03/2026: đặt nguyên tắc về minh bạch, trách nhiệm và sự giám sát của con người đối với hệ thống AI."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Các văn bản hướng dẫn chi tiết về AI vẫn đang được ban hành, do đó doanh nghiệp nên đối chiếu văn bản hiện hành, đặc biệt về việc phân loại mức rủi ro của hệ thống AI dùng trong tuyển dụng và nghĩa vụ thông báo cho ứng viên."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình dùng AI sàng lọc CV có trách nhiệm"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Thông báo cho ứng viên trong tin tuyển dụng hoặc thông báo xử lý dữ liệu rằng hồ sơ có thể được AI hỗ trợ đọc, và mục đích xử lý.",
+          "Ẩn thông tin nhạy cảm trước khi gửi hồ sơ cho AI: giới tính, tuổi, hôn nhân, tôn giáo, dân tộc, sức khoẻ, ảnh.",
+          "Chọn nơi xử lý AI phù hợp với chính sách dữ liệu, ưu tiên máy chủ trong nước hoặc tự vận hành.",
+          "Xây tiêu chí phù hợp từ yêu cầu công việc thực sự, có trọng số, không dùng tiêu chí đại diện cho đặc điểm cá nhân.",
+          "Không cho AI tự loại hoặc tự duyệt ứng viên; người tuyển dụng xem lý do và quyết định.",
+          "Định kỳ rà soát kết quả: tỷ lệ qua vòng của các nhóm ứng viên có chênh lệch bất thường không.",
+          "Xoá dữ liệu ứng viên không trúng tuyển theo chính sách, trừ khi ứng viên đồng ý lưu cho cơ hội sau."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Đo chất lượng gợi ý của AI"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi dựa vào AI, hãy chạy thử song song trong một hai đợt tuyển: người tuyển dụng vẫn đọc toàn bộ hồ sơ như cũ, sau đó so sánh với gợi ý của AI. Những hồ sơ người đánh giá cao nhưng AI chấm thấp là nơi cần xem kỹ nhất, vì chúng cho thấy tiêu chí hoặc cách diễn đạt trong mô tả công việc đang làm AI hiểu sai. Sau khi tuyển, theo dõi kết quả thử việc của những người được chọn để kiểm tra tiêu chí có thực sự dự báo được hiệu quả công việc hay không."
+      },
+      {
+        "type": "h2",
+        "text": "Câu hỏi nên đặt cho nhà cung cấp công cụ AI tuyển dụng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "CV được gửi tới máy chủ nào, có được dùng để huấn luyện mô hình không?",
+          "Những trường thông tin nào được ẩn trước khi gửi cho AI?",
+          "AI có giải thích vì sao một hồ sơ được chấm cao hay thấp không?",
+          "Công cụ có cho phép AI tự loại ứng viên không, và có tắt được không?",
+          "Có nhật ký ai đã xem, ai đã quyết định với từng hồ sơ không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "AI hỗ trợ tuyển dụng trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trong phân hệ Tuyển dụng của HROnline, AI có thể đọc CV, chấm mức phù hợp theo trọng số do nhà tuyển dụng đặt và soạn nháp JD, email, câu hỏi phỏng vấn; mọi kết quả đều chờ người duyệt. AI không tự loại hay tự duyệt ứng viên. Hồ sơ chỉ được gửi tới kết nối AI được đánh dấu là máy chủ trong nước hoặc tự vận hành, và trước khi gửi đã bỏ giới tính, tuổi, tình trạng hôn nhân, tôn giáo, dân tộc, sức khoẻ và ảnh. AI chạy bằng khoá của chính doanh nghiệp qua AI Gateway. Agent Tuyển dụng theo dõi tiến độ vị trí và chiến dịch, và danh sách việc nó tạo ra không dùng tên ứng viên."
+      }
+    ],
+    "faq": [
+      {
+        "q": "AI sàng lọc CV có hợp pháp tại Việt Nam không?",
+        "a": "Có thể dùng, nhưng phải tuân thủ quy định chống phân biệt đối xử của Bộ luật Lao động, Luật Bảo vệ dữ liệu cá nhân và Luật Trí tuệ nhân tạo. Doanh nghiệp nên đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Có nên để AI tự loại các CV điểm thấp?",
+        "a": "Không nên. AI có thể loại nhầm ứng viên chuyển ngành hoặc viết CV khác khuôn mẫu. AI chỉ nên gợi ý và giải thích, người tuyển dụng quyết định."
+      },
+      {
+        "q": "Làm sao giảm thiên lệch khi dùng AI đọc CV?",
+        "a": "Ẩn thông tin nhạy cảm trước khi gửi cho AI, xây tiêu chí từ yêu cầu công việc thực, yêu cầu AI giải thích và định kỳ so sánh tỷ lệ qua vòng giữa các nhóm ứng viên."
+      },
+      {
+        "q": "Có cần thông báo cho ứng viên rằng hồ sơ được AI đọc không?",
+        "a": "Nên thông báo trong thông báo xử lý dữ liệu, nêu mục đích và cách xử lý. Đây là thực hành minh bạch và phù hợp với tinh thần luật bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "q": "Dữ liệu ứng viên không trúng tuyển phải xử lý thế nào?",
+        "a": "Theo Luật Bảo vệ dữ liệu cá nhân 2025, dữ liệu này phải được xoá trừ khi có thoả thuận khác, ví dụ ứng viên đồng ý lưu hồ sơ cho cơ hội sau."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-cv-screening",
+    "title": "AI CV Screening: Benefits, Risks and Lawful Use",
+    "description": "AI CV screening speeds up reading applications but carries bias and data risks. This guide covers the benefits, risks, legal requirements and a safe process.",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "AI CV screening uses artificial intelligence models to read applications, extract experience, skills and education and compare them with the role's requirements. For roles that attract hundreds of applications, AI saves recruiters many hours and standardises information. But AI can also repeat existing biases in data, reject strong candidates by mistake and expose the company to legal risk on discrimination and personal data protection. This guide covers the benefits, the risks, the Vietnamese legal framework and a process for using AI CV screening responsibly."
+      },
+      {
+        "type": "h2",
+        "text": "What AI CV screening can do"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pipeline",
+          "kind": "flow",
+          "title": "AI-assisted CV screening process",
+          "caption": "AI only reads and suggests; moving a candidate forward or not is always the recruiter's decision.",
+          "alt": "Five-step diagram: receive CVs from the careers page and email; remove sensitive information such as gender, age, photo; AI reads and extracts information; AI suggests fit against weighted criteria; the recruiter reviews and decides.",
+          "steps": [
+            {
+              "label": "Receive CVs",
+              "detail": "Careers page, email, external sources"
+            },
+            {
+              "label": "Hide sensitive data",
+              "detail": "Gender, age, photo, religion..."
+            },
+            {
+              "label": "AI reads, extracts",
+              "detail": "Experience, skills, education"
+            },
+            {
+              "label": "Suggest fit",
+              "detail": "Against weighted criteria"
+            },
+            {
+              "label": "Human decides",
+              "detail": "Reviews reasons, moves on or not"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Extract information from CVs in many formats into structured data: experience, skills, degrees, certificates.",
+          "Compare against role criteria weighted by the recruiter, with an explanation of fit or gaps.",
+          "Summarise long CVs into a few lines for quick reading.",
+          "Suggest interview questions to clarify gaps in the CV.",
+          "Draft job descriptions and interview invitations for the recruiter to edit."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Practical benefits of AI in screening"
+      },
+      {
+        "type": "p",
+        "text": "The biggest benefit is time. Illustrative example with hypothetical figures: a recruiter needs about three to five minutes to read a CV carefully; 300 applications for one role means 15 to 25 hours. If AI extracts and summarises first, the recruiter can focus on CVs that need careful reading and on interviews. The second benefit is consistency: the same criteria apply to every application, rather than depending on whether the reader is tired at the end of the day. The third is candidate experience: faster responses keep strong candidates from going to competitors."
+      },
+      {
+        "type": "h2",
+        "text": "Risks of AI CV screening"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "risks",
+          "kind": "matrix",
+          "title": "Main risks and controls",
+          "caption": "Each risk needs a specific control before AI is used in live recruitment.",
+          "alt": "Table of four risks and controls: bias, hide sensitive data and review outcomes; false rejection, AI never rejects; data exposure, choose suitable AI servers; opacity, require reasons.",
+          "corner": "Risk",
+          "columns": [
+            "Symptom",
+            "Control"
+          ],
+          "rows": [
+            {
+              "label": "Bias",
+              "cells": [
+                "Favours one group",
+                "Hide sensitive data, review"
+              ]
+            },
+            {
+              "label": "False rejection",
+              "cells": [
+                "Misses good candidates",
+                "AI never rejects on its own"
+              ]
+            },
+            {
+              "label": "Data exposure",
+              "cells": [
+                "CVs sent to third parties",
+                "Choose suitable AI servers"
+              ]
+            },
+            {
+              "label": "Opacity",
+              "cells": [
+                "Unclear why score is low",
+                "Require a reason per suggestion"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Bias and discrimination"
+      },
+      {
+        "type": "p",
+        "text": "AI models learn from large datasets that include social prejudice. If CVs include photos, age, gender or marital status, AI may effectively learn that one group suits a role better. Even with those fields hidden, indirect signals such as school names or career gaps due to maternity leave can still bias results. The Labour Code 2019 prohibits discrimination in employment, and recruitment is the first stage where this applies."
+      },
+      {
+        "type": "h3",
+        "text": "Rejecting strong candidates"
+      },
+      {
+        "type": "p",
+        "text": "Career changers, candidates with unconventional CVs or different wording from the job description are easily scored low. If AI automatically rejects everything below a threshold, the company may lose its most promising candidates without ever knowing."
+      },
+      {
+        "type": "h3",
+        "text": "Exposure of candidate data"
+      },
+      {
+        "type": "p",
+        "text": "CVs contain a lot of personal data. Sending them to a public AI service without control may mean data is stored and processed somewhere the company does not know. That is a direct legal risk under personal data protection rules."
+      },
+      {
+        "type": "h2",
+        "text": "Vietnamese legal framework"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019: prohibits discrimination on grounds of gender, ethnicity, religion, marital status, pregnancy and other grounds; workers have the right to equal treatment.",
+          "Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026: data of unsuccessful candidates must be deleted unless otherwise agreed; processing must match the notified purpose.",
+          "Law on Artificial Intelligence (134/2025/QH15), effective 1 March 2026: sets principles of transparency, accountability and human oversight for AI systems."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Detailed AI implementing rules are still being issued, so check current regulations, particularly on risk classification of AI systems used in recruitment and duties to inform candidates."
+      },
+      {
+        "type": "h2",
+        "text": "A responsible AI CV screening process"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Tell candidates in the job ad or privacy notice that AI may help read applications, and why.",
+          "Hide sensitive data before sending to AI: gender, age, marital status, religion, ethnicity, health, photo.",
+          "Choose an AI processing location that fits your data policy, preferably domestic or self-hosted servers.",
+          "Build weighted criteria from genuine job requirements, avoiding proxies for personal characteristics.",
+          "Never let AI reject or approve candidates; the recruiter reviews reasons and decides.",
+          "Review outcomes regularly: do pass rates differ unusually between candidate groups?",
+          "Delete unsuccessful candidates' data per policy unless they agree to be kept for future roles."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Measuring the quality of AI suggestions"
+      },
+      {
+        "type": "p",
+        "text": "Before relying on AI, run it in parallel for one or two hiring rounds: recruiters still read every application, then compare with the AI's suggestions. CVs that people rate highly but AI scores low deserve the closest look, because they reveal criteria or job description wording the AI misreads. After hiring, track probation outcomes of the people selected to check whether the criteria actually predict job performance."
+      },
+      {
+        "type": "h2",
+        "text": "Questions to ask an AI recruitment vendor"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which servers receive CVs, and are they used to train models?",
+          "Which fields are hidden before sending to AI?",
+          "Does the AI explain why a CV scored high or low?",
+          "Can the tool reject candidates automatically, and can that be switched off?",
+          "Is there a log of who viewed and who decided on each application?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "AI-assisted recruitment in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline's Recruitment module, AI can read CVs, score fit against recruiter-set weights and draft job descriptions, emails and interview questions; every result awaits human approval. AI never rejects or approves candidates on its own. Applications are sent only to AI connections marked as domestic or self-hosted servers, with gender, age, marital status, religion, ethnicity, health and photo removed first. AI runs on the company's own key via the AI Gateway. The Recruitment agent tracks roles and campaigns, and the task lists it creates do not use candidate names."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is AI CV screening legal in Vietnam?",
+        "a": "It can be used, but must comply with the Labour Code's anti-discrimination rules, the Personal Data Protection Law and the Law on Artificial Intelligence. Check current regulations."
+      },
+      {
+        "q": "Should AI automatically reject low-scoring CVs?",
+        "a": "No. AI may wrongly reject career changers or unconventional CVs. It should only suggest and explain; the recruiter decides."
+      },
+      {
+        "q": "How can we reduce bias when AI reads CVs?",
+        "a": "Hide sensitive data before sending to AI, build criteria from genuine job requirements, require explanations and regularly compare pass rates across candidate groups."
+      },
+      {
+        "q": "Should candidates be told AI reads their applications?",
+        "a": "Yes, in the privacy notice, stating purpose and processing. It is good transparency practice and in the spirit of data protection law."
+      },
+      {
+        "q": "What happens to unsuccessful candidates' data?",
+        "a": "Under the Personal Data Protection Law 2025, it must be deleted unless otherwise agreed, for example if the candidate consents to being kept for future roles."
+      }
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "key": "ai-attendance-payroll-anomalies",
+  "published": "2026-12-19",
+  "cover": "payrollAudit",
+  "modules": [
+    "ai",
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "ai-agents-in-hr",
+    "responsible-ai-in-hr",
+    "hr-analytics-dashboard",
+    "payroll-automation-benefits",
+    "payroll-software-guide"
+  ],
+  "vi": {
+    "slug": "ai-phat-hien-bat-thuong-cham-cong-va-bang-luong",
+    "title": "AI phát hiện bất thường chấm công và bảng lương trước kỳ chốt",
+    "description": "AI phát hiện bất thường chấm công và bảng lương: các loại lỗi thường gặp, quy tắc kiểm tra, ngưỡng cảnh báo, vai trò con người và cách triển khai trước kỳ chốt.",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "AI phát hiện bất thường chấm công và bảng lương là ứng dụng thực tế và ít rủi ro nhất của AI trong nhân sự: thay vì để chuyên viên C&B dò từng dòng trong hàng nghìn bản ghi trước ngày chốt, hệ thống tự rà soát và chỉ ra những chỗ đáng ngờ. Một lỗi nhỏ như thiếu giờ ra, quên duyệt đơn làm thêm hay công thức phụ cấp sai có thể dẫn đến trả thiếu lương, trả thừa, khiếu nại và mất niềm tin của người lao động. Bài viết phân tích các loại bất thường thường gặp, cách kết hợp quy tắc nghiệp vụ với AI, ngưỡng cảnh báo hợp lý và vai trò không thể thay thế của con người trong quyết định cuối cùng."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao cần phát hiện bất thường trước khi chốt công và lương"
+      },
+      {
+        "type": "p",
+        "text": "Sửa lỗi trước khi chốt rẻ hơn rất nhiều so với sửa sau khi đã chi trả. Khi bảng lương đã chuyển khoản, việc truy thu tiền trả thừa vừa khó về quan hệ lao động, vừa phải tuân thủ các quy định về khấu trừ lương của Bộ luật Lao động 2019. Trả thiếu thì ảnh hưởng trực tiếp đến quyền lợi người lao động, có thể kéo theo sai lệch về bảo hiểm xã hội và thuế thu nhập cá nhân. Rà soát thủ công thường chỉ kiểm tra được một mẫu nhỏ, trong khi hệ thống có thể kiểm tra toàn bộ bản ghi mỗi ngày."
+      },
+      {
+        "type": "p",
+        "text": "Một lợi ích ít được nhắc đến là thay đổi nhịp làm việc của phòng tiền lương. Khi lỗi được phát hiện rải đều trong tháng, nhân viên bổ sung đơn ngay khi còn nhớ, quản lý duyệt khi sự việc còn mới, và những ngày trước kỳ chốt không còn là cuộc chạy đua làm thêm giờ của bộ phận C&B. Dữ liệu sạch hơn cũng giúp báo cáo chi phí nhân sự, báo cáo làm thêm giờ và hồ sơ bảo hiểm chính xác hơn, vì tất cả đều lấy từ cùng một nguồn chấm công và lương đã được rà soát."
+      },
+      {
+        "type": "h2",
+        "text": "Các loại bất thường trong chấm công"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "attendance",
+          "kind": "matrix",
+          "title": "Bất thường chấm công thường gặp",
+          "caption": "Phần lớn bất thường có quy tắc rõ ràng; phát hiện sớm trong tuần giúp nhân viên bổ sung đơn kịp kỳ chốt.",
+          "alt": "Bảng bốn loại bất thường chấm công: thiếu giờ vào hoặc ra, xử lý bằng nhắc tạo đơn bổ sung công; vắng không có đơn, báo quản lý; có giờ quét nhưng không có lịch, kiểm tra lịch ca; làm ngày nghỉ chưa có phiếu tăng ca, nhắc tạo phiếu.",
+          "corner": "Bất thường",
+          "columns": [
+            "Nguyên nhân hay gặp",
+            "Xử lý gợi ý"
+          ],
+          "rows": [
+            {
+              "label": "Thiếu giờ vào hoặc ra",
+              "cells": [
+                "Quên quét, máy lỗi",
+                "Nhắc tạo đơn bổ sung công"
+              ]
+            },
+            {
+              "label": "Vắng không có đơn",
+              "cells": [
+                "Nghỉ đột xuất",
+                "Báo quản lý trực tiếp"
+              ]
+            },
+            {
+              "label": "Có quét, không có lịch",
+              "cells": [
+                "Lịch ca chưa cập nhật",
+                "Kiểm tra lịch ca"
+              ]
+            },
+            {
+              "label": "Làm ngày nghỉ, chưa có phiếu",
+              "cells": [
+                "Quên tạo phiếu tăng ca",
+                "Nhắc tạo phiếu tăng ca"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ngoài các lỗi dữ liệu trên, còn có những dấu hiệu cần chú ý hơn: giờ làm thêm của một người tiến gần giới hạn luật định, chấm công từ vị trí GPS bất thường, nhiều người quét cùng một thiết bị trong vài giây, hoặc một đơn vị có quá nhiều người nghỉ cùng ngày. Bộ luật Lao động 2019 giới hạn làm thêm không quá 40 giờ mỗi tháng và 200 giờ mỗi năm, hoặc 300 giờ mỗi năm với một số ngành nghề theo quy định; doanh nghiệp nên đối chiếu Nghị định 145/2020/NĐ-CP và văn bản hiện hành để xác định trường hợp áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Các loại bất thường trong bảng lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dòng lỗi công thức hoặc thiếu dữ liệu đầu vào như hệ số, ngày công.",
+          "Thực lĩnh âm do khấu trừ vượt thu nhập trong kỳ.",
+          "Nhân viên chưa có tài khoản ngân hàng hoặc thông tin tài khoản không hợp lệ.",
+          "Tổng thu nhập biến động lớn so với kỳ trước mà không có lý do rõ như thay đổi hợp đồng, thưởng.",
+          "Mức đóng bảo hiểm xã hội thấp hơn lương tối thiểu vùng áp dụng.",
+          "Phản ánh phiếu lương của nhân viên chưa được trả lời sau nhiều ngày."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với kiểm tra lương tối thiểu, cần dùng đúng mức theo kỳ: năm 2026 áp dụng Nghị định 293/2025/NĐ-CP với mức vùng I đến IV lần lượt 5,31 triệu, 4,73 triệu, 4,14 triệu và 3,70 triệu đồng/tháng; từ 01/01/2027 áp dụng Nghị định 399/2026/NĐ-CP với mức 5,70 triệu, 5,08 triệu, 4,45 triệu và 4,04 triệu đồng/tháng. Quy tắc kiểm tra phải đổi tham số đúng ngày hiệu lực, nếu không sẽ báo sai hàng loạt hoặc bỏ sót."
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc nghiệp vụ hay AI: nên dùng gì để phát hiện"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "layers",
+          "kind": "stack",
+          "title": "Ba lớp phát hiện bất thường",
+          "caption": "Lớp quy tắc nên là nền tảng; lớp mô hình ngôn ngữ chỉ giúp trình bày, không thay thế kiểm tra.",
+          "alt": "Sơ đồ ba tầng: dưới cùng là quy tắc nghiệp vụ như thiếu giờ quét, thực lĩnh âm; giữa là ngưỡng thống kê như biến động trên mức so với kỳ trước; trên cùng là AI viết tóm tắt bằng ngôn ngữ tự nhiên từ số liệu tổng hợp.",
+          "layers": [
+            {
+              "label": "Tóm tắt bằng AI",
+              "detail": "Viết báo cáo từ số liệu tổng hợp"
+            },
+            {
+              "label": "Ngưỡng thống kê",
+              "detail": "Biến động lớn so với kỳ trước"
+            },
+            {
+              "label": "Quy tắc nghiệp vụ",
+              "detail": "Thiếu quét, thực lĩnh âm, thiếu tài khoản"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Nhiều người nghĩ “AI phát hiện bất thường” nghĩa là một mô hình học máy phức tạp. Thực tế, phần lớn lỗi chấm công và lương có định nghĩa rõ ràng và nên được phát hiện bằng quy tắc nghiệp vụ: kết quả giải thích được, lặp lại được, không cần gửi dữ liệu ra ngoài. Ngưỡng thống kê như “thu nhập thay đổi trên 30% so với kỳ trước” bắt được các trường hợp đáng xem lại. Mô hình ngôn ngữ lớn phù hợp ở lớp trên cùng: viết bản tóm tắt dễ đọc cho người phụ trách, với điều kiện chỉ nhận số liệu tổng hợp, không nhận tên hay mức lương của từng người."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình xử lý bất thường có con người kiểm soát"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "process",
+          "kind": "flow",
+          "title": "Từ phát hiện đến chốt lương",
+          "caption": "Hệ thống phát hiện và nhắc; sửa dữ liệu, duyệt và chốt luôn do người có thẩm quyền.",
+          "alt": "Sơ đồ năm bước: hệ thống rà soát hằng ngày; tạo danh sách bất thường theo mức ưu tiên; nhắc nhân viên bổ sung đơn hoặc báo người phụ trách; con người kiểm tra và sửa dữ liệu; chốt công và lương theo quy trình duyệt.",
+          "steps": [
+            {
+              "label": "Rà soát hằng ngày",
+              "detail": "Toàn bộ bản ghi kỳ hiện tại"
+            },
+            {
+              "label": "Danh sách ưu tiên",
+              "detail": "Nhóm theo người, đơn vị"
+            },
+            {
+              "label": "Nhắc, báo",
+              "detail": "Nhân viên, quản lý, C&B"
+            },
+            {
+              "label": "Người kiểm tra, sửa",
+              "detail": "Bổ sung đơn, sửa công thức"
+            },
+            {
+              "label": "Chốt theo quy trình",
+              "detail": "Duyệt thông thường"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một chuỗi bán lẻ 900 nhân viên chạy rà soát chấm công mỗi sáng. Tuần đầu tháng, hệ thống phát hiện 12 ngày công thiếu giờ ra ở một cửa hàng, nhóm theo từng nhân viên và gửi nhắc bổ sung công. Nhân viên tạo đơn trên điện thoại, quản lý duyệt, bảng công tự cập nhật. Trước ngày chốt lương, rà soát bảng lương nháp phát hiện 3 dòng lỗi công thức và 1 nhân viên có thu nhập tăng hơn 30%. Chuyên viên C&B kiểm tra, sửa công thức và xác nhận khoản thưởng phát sinh là hợp lệ trước khi chốt."
+      },
+      {
+        "type": "h2",
+        "text": "Ngưỡng cảnh báo và tránh “mệt mỏi vì cảnh báo”"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bắt đầu với ít quy tắc, độ chính xác cao; thêm quy tắc khi đội ngũ đã quen xử lý.",
+          "Nhóm cảnh báo theo nhân viên và đơn vị thay vì gửi từng dòng riêng lẻ.",
+          "Cho phép đánh dấu “bỏ qua” có lý do, và chỉ nhắc lại khi dữ liệu thay đổi.",
+          "Điều chỉnh ngưỡng theo đặc thù: ngành có thưởng doanh số biến động mạnh cần ngưỡng khác.",
+          "Theo dõi tỷ lệ cảnh báo đúng; nếu quá thấp, rà soát lại dữ liệu nguồn như lịch ca."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảo mật dữ liệu lương khi dùng AI"
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu lương và chấm công là dữ liệu cá nhân, một phần nhạy cảm như vị trí GPS. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP yêu cầu xử lý tối thiểu và có biện pháp bảo vệ. Thông báo gửi cho nhân viên và quản lý không nên chứa số tiền; báo cáo do AI viết chỉ nên dựa trên số liệu tổng hợp. Hệ thống phát hiện phải chạy với quyền của người phụ trách, không được thấy rộng hơn."
+      },
+      {
+        "type": "h2",
+        "text": "Phát hiện bất thường chấm công và lương trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline có Agent Chấm công rà dữ liệu 7 ngày gần nhất để tìm ngày có ca thiếu giờ vào hoặc ra, vắng không đơn, có giờ quét nhưng không có lịch và làm ngày nghỉ chưa có phiếu tăng ca; agent đề xuất nhắc nhân viên tạo đơn bổ sung và báo quản lý. Agent Lương & C&B rà bảng lương nháp trước khi chốt để tìm dòng lỗi công thức, thực lĩnh âm, thiếu tài khoản ngân hàng, tổng thu nhập thay đổi trên 30% so với kỳ trước và phản ánh phiếu lương chưa trả lời quá 3 ngày; thông báo không chứa số tiền. Agent không đổi công thức, không tính lại, không chốt và không chi lương. Agent mới mặc định ở chế độ Tắt; phần phát hiện chạy bằng quy tắc, không cần khoá AI."
+      }
+    ],
+    "faq": [
+      {
+        "q": "AI có tự sửa bảng lương khi phát hiện lỗi không?",
+        "a": "Không nên. Hệ thống chỉ phát hiện và báo; sửa công thức, tính lại, chốt và chi lương phải do người phụ trách tiền lương thực hiện theo quy trình duyệt."
+      },
+      {
+        "q": "Có cần mô hình AI phức tạp để phát hiện lỗi chấm công không?",
+        "a": "Thường không. Phần lớn lỗi chấm công và lương có định nghĩa rõ, nên dùng quy tắc nghiệp vụ; AI ngôn ngữ chỉ hỗ trợ viết tóm tắt từ số liệu tổng hợp."
+      },
+      {
+        "q": "Ngưỡng biến động thu nhập bao nhiêu là hợp lý?",
+        "a": "Tuỳ đặc thù doanh nghiệp. Một ngưỡng như 30% so với kỳ trước là điểm khởi đầu; ngành có thưởng doanh số biến động mạnh có thể cần ngưỡng khác."
+      },
+      {
+        "q": "Nên rà soát chấm công bao lâu một lần?",
+        "a": "Nên rà hằng ngày hoặc vài lần mỗi tuần để nhân viên kịp bổ sung đơn trước kỳ chốt, thay vì dồn đến cuối tháng."
+      },
+      {
+        "q": "Kiểm tra lương tối thiểu vùng cần lưu ý gì?",
+        "a": "Dùng đúng mức theo kỳ: năm 2026 theo Nghị định 293/2025/NĐ-CP, từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP, và cập nhật tham số đúng ngày hiệu lực."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-attendance-payroll-anomalies",
+    "title": "AI Anomaly Detection for Attendance and Payroll Before Closing",
+    "description": "AI anomaly detection for attendance and payroll: common errors, checking rules, alert thresholds, the human role and how to deploy it before each closing.",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "AI anomaly detection for attendance and payroll is one of the most practical and lowest-risk uses of AI in HR: instead of payroll staff combing through thousands of records before closing, the system reviews them and points out what looks wrong. A small error such as a missing clock-out, an unapproved overtime form or a wrong allowance formula can mean underpayment, overpayment, complaints and lost trust. This guide covers common anomalies, how to combine business rules with AI, sensible alert thresholds and the irreplaceable role of people in final decisions."
+      },
+      {
+        "type": "h2",
+        "text": "Why detect anomalies before closing time and payroll"
+      },
+      {
+        "type": "p",
+        "text": "Fixing errors before closing is far cheaper than after payment. Once salaries are transferred, recovering overpayments is awkward for employee relations and must follow the Labour Code 2019 rules on deductions. Underpayment directly harms workers and can distort social insurance and personal income tax. Manual reviews usually check only a small sample, while a system can check every record every day."
+      },
+      {
+        "type": "p",
+        "text": "A less discussed benefit is the change in the payroll team's rhythm. When errors surface throughout the month, employees submit corrections while they still remember, managers approve while the facts are fresh, and the days before closing stop being an overtime race for C&B. Cleaner data also makes people cost reports, overtime reports and insurance filings more accurate, since they all draw on the same reviewed attendance and payroll source."
+      },
+      {
+        "type": "h2",
+        "text": "Attendance anomalies"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "attendance",
+          "kind": "matrix",
+          "title": "Common attendance anomalies",
+          "caption": "Most anomalies have clear rules; detecting them early in the week lets staff submit requests before closing.",
+          "alt": "Table of four attendance anomalies: missing clock-in or out, remind to request a correction; absence without request, notify manager; punches without a schedule, check shifts; holiday work without overtime form, remind to submit one.",
+          "corner": "Anomaly",
+          "columns": [
+            "Typical cause",
+            "Suggested handling"
+          ],
+          "rows": [
+            {
+              "label": "Missing clock-in or out",
+              "cells": [
+                "Forgot, device error",
+                "Remind to request correction"
+              ]
+            },
+            {
+              "label": "Absent without request",
+              "cells": [
+                "Unplanned absence",
+                "Notify line manager"
+              ]
+            },
+            {
+              "label": "Punches, no schedule",
+              "cells": [
+                "Shift not updated",
+                "Check the roster"
+              ]
+            },
+            {
+              "label": "Holiday work, no form",
+              "cells": [
+                "Forgot overtime form",
+                "Remind to submit form"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Beyond these data errors, watch for signals such as someone's overtime approaching the legal limit, clock-ins from unusual GPS locations, many people punching on one device within seconds, or a unit with too many people off on the same day. The Labour Code 2019 caps overtime at 40 hours a month and 200 hours a year, or 300 hours a year for certain sectors; check Decree 145/2020/ND-CP and current regulations for which cases apply."
+      },
+      {
+        "type": "h2",
+        "text": "Payroll anomalies"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Rows with formula errors or missing inputs such as coefficients or working days.",
+          "Negative net pay because deductions exceed earnings for the period.",
+          "Employees without a bank account or with invalid account details.",
+          "Large changes in gross pay versus last period without a clear reason such as a contract change or bonus.",
+          "Social insurance contribution base below the applicable regional minimum wage.",
+          "Employee payslip queries left unanswered for several days."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Minimum wage checks must use the right rates per period: in 2026, Decree 293/2025/ND-CP sets regions I to IV at VND 5.31, 4.73, 4.14 and 3.70 million a month; from 1 January 2027, Decree 399/2026/ND-CP sets VND 5.70, 5.08, 4.45 and 4.04 million. Rules must switch parameters on the effective date, or they will either raise mass false alerts or miss real ones."
+      },
+      {
+        "type": "h2",
+        "text": "Business rules or AI: what should do the detecting"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "layers",
+          "kind": "stack",
+          "title": "Three layers of anomaly detection",
+          "caption": "Rules are the foundation; the language model layer only helps present results, it does not replace checks.",
+          "alt": "Three-layer diagram: business rules at the base such as missing punches and negative net pay; statistical thresholds in the middle such as large change versus last period; AI at the top writing natural-language summaries from aggregates.",
+          "layers": [
+            {
+              "label": "AI summary",
+              "detail": "Report written from aggregates"
+            },
+            {
+              "label": "Statistical thresholds",
+              "detail": "Large change versus last period"
+            },
+            {
+              "label": "Business rules",
+              "detail": "Missing punch, negative net, no account"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Many people assume AI anomaly detection means a complex machine learning model. In practice most attendance and payroll errors are clearly defined and should be caught by business rules: explainable, repeatable and with no need to send data outside. Statistical thresholds such as gross pay changing more than 30% versus last period catch cases worth a second look. Large language models fit the top layer: writing a readable summary for the owner, provided they receive only aggregates, never individual names or salaries."
+      },
+      {
+        "type": "h2",
+        "text": "A human-controlled anomaly process"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "process",
+          "kind": "flow",
+          "title": "From detection to payroll closing",
+          "caption": "The system detects and reminds; correcting data, approving and closing are always done by authorised people.",
+          "alt": "Five-step diagram: the system reviews daily; builds a prioritised anomaly list; reminds employees or notifies owners; people check and correct data; time and payroll close through normal approval.",
+          "steps": [
+            {
+              "label": "Daily review",
+              "detail": "All current-period records"
+            },
+            {
+              "label": "Priority list",
+              "detail": "Grouped by person and unit"
+            },
+            {
+              "label": "Remind, notify",
+              "detail": "Employees, managers, C&B"
+            },
+            {
+              "label": "People check, fix",
+              "detail": "Requests, formula fixes"
+            },
+            {
+              "label": "Close per process",
+              "detail": "Normal approval"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 900-employee retail chain runs the attendance review every morning. Early in the month it finds 12 working days with missing clock-outs at one store, groups them by employee and sends correction reminders. Staff submit requests on their phones, managers approve and the timesheet updates. Before payroll closing, the draft payroll review finds three formula errors and one employee whose pay rose by more than 30%. The C&B specialist fixes the formulas and confirms the extra bonus is valid before closing."
+      },
+      {
+        "type": "h2",
+        "text": "Alert thresholds and avoiding alert fatigue"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Start with few, high-precision rules; add more as the team gets used to handling them.",
+          "Group alerts by employee and unit rather than sending each row separately.",
+          "Allow dismissing with a reason, and only re-alert when the data changes.",
+          "Tune thresholds to context: sectors with volatile sales bonuses need different thresholds.",
+          "Track the share of correct alerts; if it is low, review source data such as rosters."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Protecting pay data when using AI"
+      },
+      {
+        "type": "p",
+        "text": "Pay and attendance data are personal data, some of it sensitive such as GPS location. The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP require minimal processing with safeguards. Notifications to employees and managers should not contain amounts; AI-written reports should rely only on aggregates. Detection must run with the owner's permissions and never see more."
+      },
+      {
+        "type": "h2",
+        "text": "Attendance and payroll anomaly detection in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's Attendance agent reviews the last seven days for scheduled days missing a clock-in or out, absences without a request, punches without a schedule and holiday work without an overtime form; it proposes reminders to submit corrections and notifies managers. The Payroll & C&B agent reviews draft payroll before closing for formula errors, negative net pay, missing bank accounts, gross pay changing more than 30% versus last period and payslip queries unanswered for more than three days; its notifications contain no amounts. The agent never changes formulas, recalculates, closes or pays. New agents are Off by default; detection is rule-based and needs no AI key."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does AI fix payroll errors automatically?",
+        "a": "It should not. The system detects and reports; fixing formulas, recalculating, closing and paying must be done by the payroll owner through the approval process."
+      },
+      {
+        "q": "Do we need a complex AI model to catch attendance errors?",
+        "a": "Usually not. Most attendance and payroll errors are clearly defined and suit business rules; language AI only helps write summaries from aggregates."
+      },
+      {
+        "q": "What pay change threshold is sensible?",
+        "a": "It depends on the business. A threshold such as 30% versus last period is a starting point; sectors with volatile sales bonuses may need another."
+      },
+      {
+        "q": "How often should attendance be reviewed?",
+        "a": "Daily or several times a week, so employees can submit corrections before closing instead of everything piling up at month end."
+      },
+      {
+        "q": "What should minimum wage checks watch out for?",
+        "a": "Use the right rates per period: Decree 293/2025/ND-CP for 2026 and Decree 399/2026/ND-CP from 1 January 2027, switching parameters on the effective date."
+      }
+    ]
+  }
+}

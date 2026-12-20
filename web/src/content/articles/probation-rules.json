@@ -1,157 +1,509 @@
 {
-  "key": "probation-rules",
-  "published": "2026-11-15",
-  "cover": "contracts",
-  "modules": ["core-hr"],
-  "related": ["probation-evaluation-template", "employment-contract-types", "employee-onboarding-30-60-90", "offer-letter-guide", "ten-percent-withholding"],
-  "vi": {
-    "slug": "thoi-gian-thu-viec-va-luong-thu-viec-theo-luat",
-    "title": "Thời gian thử việc và lương thử việc theo luật: hướng dẫn 2026",
-    "description": "Thời gian thử việc và lương thử việc theo Bộ luật Lao động 2019: mức tối đa 180/60/30/6 ngày, lương tối thiểu 85%, BHXH, thuế TNCN và quy trình kết thúc thử việc.",
-    "category": "labor-law",
-    "author": "Đội ngũ HROnline",
-    "readingMinutes": 9,
-    "body": [
-      { "type": "p", "text": "Thời gian thử việc và lương thử việc theo luật là hai điểm doanh nghiệp hay làm sai nhất khi tuyển người mới: thử việc quá dài, thử việc hai lần cho cùng một vị trí, trả lương thử việc 70%, hoặc kết thúc thử việc mà không thông báo kết quả. Những sai sót này dễ dẫn đến tranh chấp và bị xử phạt. Bài viết tổng hợp quy định tại Điều 24–27 Bộ luật Lao động 2019 (Luật số 45/2019/QH14), cách xử lý bảo hiểm xã hội, thuế thu nhập cá nhân trong thời gian thử việc, kèm ví dụ tính lương và quy trình đánh giá giúp HR áp dụng đúng và nhất quán." },
-      { "type": "h2", "text": "Hình thức thỏa thuận thử việc" },
-      { "type": "p", "text": "Theo Điều 24 Bộ luật Lao động 2019, người sử dụng lao động và người lao động có thể thỏa thuận nội dung thử việc ghi trong hợp đồng lao động, hoặc thỏa thuận về thử việc bằng việc giao kết hợp đồng thử việc riêng. Nội dung chủ yếu của hợp đồng thử việc gồm thông tin các bên, công việc, địa điểm, thời gian thử việc, mức lương, thời giờ làm việc, trang bị bảo hộ và các nội dung cần thiết khác." },
-      { "type": "ul", "items": [
-        "Không áp dụng thử việc với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng.",
-        "Chỉ được thử việc một lần đối với một công việc; muốn thử việc lại cho cùng vị trí là trái luật.",
-        "Thử việc ghi trong hợp đồng lao động giúp đơn giản hóa thủ tục, vì khi đạt yêu cầu hai bên tiếp tục thực hiện hợp đồng đã ký.",
-        "Hợp đồng thử việc riêng phù hợp khi doanh nghiệp muốn đánh giá trước khi quyết định loại và thời hạn hợp đồng chính thức."
-      ] },
-      { "type": "h2", "text": "Thời gian thử việc tối đa theo luật" },
-      { "type": "p", "text": "Điều 25 Bộ luật Lao động 2019 quy định thời gian thử việc căn cứ vào tính chất và mức độ phức tạp của công việc, chỉ được thử việc một lần và không quá các mức sau:" },
-      { "type": "figure", "figure": { "id": "probation-limits", "kind": "matrix", "title": "Thời gian thử việc tối đa theo Điều 25 Bộ luật Lao động 2019", "caption": "Thời gian thử việc do hai bên thỏa thuận nhưng không vượt mức tối đa; chỉ được thử việc một lần cho một công việc.", "alt": "Bảng thời gian thử việc tối đa: người quản lý doanh nghiệp 180 ngày; công việc cần trình độ cao đẳng trở lên 60 ngày; trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ 30 ngày; công việc khác 6 ngày làm việc.", "corner": "Nhóm công việc", "columns": ["Tối đa", "Ví dụ vị trí"], "rows": [ { "label": "Người quản lý doanh nghiệp", "cells": ["180 ngày", "Giám đốc, kế toán trưởng"] }, { "label": "Trình độ cao đẳng trở lên", "cells": ["60 ngày", "Kỹ sư, chuyên viên"] }, { "label": "Trung cấp, CN kỹ thuật", "cells": ["30 ngày", "Kỹ thuật viên, nhân viên"] }, { "label": "Công việc khác", "cells": ["6 ngày làm việc", "Lao động phổ thông"] } ] } },
-      { "type": "p", "text": "Nhóm 180 ngày áp dụng cho công việc của người quản lý doanh nghiệp theo Luật Doanh nghiệp và Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. Trưởng phòng, quản lý cửa hàng thường không thuộc nhóm này mà thuộc nhóm 60 hoặc 30 ngày tùy yêu cầu trình độ. Đây là điểm nhiều doanh nghiệp áp dụng sai khi đặt thời gian thử việc 3–6 tháng cho mọi cấp quản lý." },
-      { "type": "h2", "text": "Lương thử việc tối thiểu 85%" },
-      { "type": "p", "text": "Theo Điều 26, tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó. Mức lương của công việc là mức lương ghi trong thang bảng lương, hợp đồng lao động dự kiến hoặc thư mời làm việc; trong mọi trường hợp không được thấp hơn lương tối thiểu vùng (vùng I 5.310.000 đồng/tháng năm 2026 theo Nghị định 293/2025/NĐ-CP và 5.700.000 đồng/tháng từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP)." },
-      { "type": "h3", "text": "Ví dụ tính lương thử việc" },
-      { "type": "ul", "items": [
-        "Giả định: vị trí chuyên viên kế toán, lương chính thức 20.000.000 đồng/tháng, thời gian thử việc 60 ngày.",
-        "Lương thử việc tối thiểu: 20.000.000 × 85% = 17.000.000 đồng/tháng.",
-        "Nếu thử việc kết thúc giữa tháng, lương tháng đó tính theo ngày công: phần ngày thử việc theo mức 17 triệu, phần ngày chính thức theo mức 20 triệu.",
-        "Phụ cấp, làm thêm giờ trong thời gian thử việc vẫn tính theo quy định; tiền làm thêm giờ tính trên tiền lương thử việc thực trả."
-      ] },
-      { "type": "p", "text": "Ví dụ chỉ mang tính minh họa. Doanh nghiệp có thể trả 100% lương ngay từ thời gian thử việc như một cách thu hút ứng viên; điều luật chỉ đặt ra mức sàn." },
-      { "type": "h2", "text": "BHXH và thuế TNCN trong thời gian thử việc" },
-      { "type": "p", "text": "Về bảo hiểm xã hội, nếu nội dung thử việc nằm trong hợp đồng lao động có thời hạn từ đủ 01 tháng trở lên, thời gian thử việc thuộc thời hạn hợp đồng nên thường phát sinh nghĩa vụ đóng BHXH, BHYT, BHTN theo Luật BHXH 2024 và Luật Việc làm 2025. Với hợp đồng thử việc riêng, cách xác định nghĩa vụ đóng cần đối chiếu văn bản hướng dẫn hiện hành và hướng dẫn của cơ quan BHXH nơi đăng ký." },
-      { "type": "p", "text": "Về thuế thu nhập cá nhân, thu nhập thử việc theo hợp đồng lao động được tính thuế theo biểu lũy tiến từng phần như tiền lương thông thường. Nếu ký hợp đồng thử việc riêng (không phải hợp đồng lao động) hoặc hợp đồng dưới 3 tháng, từ 01/7/2026 doanh nghiệp khấu trừ 10% với khoản chi từ 5 triệu đồng/lần trở lên theo Nghị định 253/2026/NĐ-CP; người chỉ có một nguồn thu nhập và dự kiến tổng thu nhập năm chưa đến mức phải nộp thuế có thể làm cam kết theo mẫu để tạm chưa khấu trừ." },
-      { "type": "h2", "text": "Kết thúc thử việc: thông báo và xử lý kết quả" },
-      { "type": "figure", "figure": { "id": "probation-flow", "kind": "flow", "title": "Quy trình kết thúc thử việc", "caption": "Trình tự tham khảo; nên đánh giá dựa trên mục tiêu đã giao từ ngày đầu và lưu biên bản.", "alt": "Sơ đồ năm bước: giao mục tiêu thử việc, đánh giá giữa kỳ, đánh giá cuối kỳ, thông báo kết quả, ký hợp đồng hoặc chấm dứt.", "steps": [ { "label": "Giao mục tiêu", "detail": "Ngày đầu, bằng văn bản" }, { "label": "Đánh giá giữa kỳ", "detail": "Phản hồi và hỗ trợ" }, { "label": "Đánh giá cuối kỳ", "detail": "Quản lý trực tiếp, HR" }, { "label": "Thông báo kết quả", "detail": "Khi kết thúc thời gian thử việc" }, { "label": "Ký HĐLĐ hoặc chấm dứt", "detail": "Theo Điều 27" } ], "highlight": 3 } },
-      { "type": "p", "text": "Điều 27 Bộ luật Lao động 2019 quy định khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động. Nếu đạt yêu cầu: với thử việc ghi trong hợp đồng lao động thì tiếp tục thực hiện hợp đồng đã giao kết; với hợp đồng thử việc riêng thì hai bên giao kết hợp đồng lao động. Nếu không đạt yêu cầu thì chấm dứt hợp đồng lao động đã giao kết hoặc hợp đồng thử việc." },
-      { "type": "p", "text": "Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường. Dù vậy, doanh nghiệp nên có căn cứ đánh giá rõ ràng để tránh khiếu nại và giữ uy tín tuyển dụng." },
-      { "type": "h2", "text": "Những sai lầm phổ biến về thử việc" },
-      { "type": "ul", "items": [
-        "Đặt thời gian thử việc 2–3 tháng cho vị trí chỉ yêu cầu trình độ trung cấp hoặc lao động phổ thông.",
-        "Thử việc lần hai cho cùng vị trí khi người lao động chưa đạt yêu cầu.",
-        "Trả lương thử việc dưới 85% hoặc thấp hơn lương tối thiểu vùng.",
-        "Để người lao động tiếp tục làm việc sau khi hết thời gian thử việc mà không thông báo kết quả, không ký hợp đồng.",
-        "Áp dụng thử việc cho hợp đồng dưới 1 tháng hoặc cho người đã làm cùng công việc trước đó.",
-        "Không có mục tiêu thử việc bằng văn bản, nên khi đánh giá không đạt không có căn cứ giải thích."
-      ] },
-      { "type": "h2", "text": "Checklist thử việc cho phòng nhân sự" },
-      { "type": "ol", "items": [
-        "Xác định nhóm công việc và thời gian thử việc tối đa trước khi gửi thư mời.",
-        "Ghi rõ hình thức thử việc, thời gian, mức lương thử việc và mức lương chính thức.",
-        "Giao mục tiêu, tiêu chí đánh giá ngay ngày đầu; lên lịch đánh giá giữa kỳ.",
-        "Đặt nhắc việc trước ngày kết thúc thử việc ít nhất 5–7 ngày làm việc.",
-        "Thông báo kết quả bằng văn bản; ký hợp đồng hoặc phụ lục kịp thời.",
-        "Cập nhật lương chính thức vào bảng lương và mức đóng bảo hiểm từ đúng ngày."
-      ] },
-      { "type": "h2", "text": "HROnline hỗ trợ quản lý thử việc" },
-      { "type": "p", "text": "HrOnline 2.0 quản lý hợp đồng lao động, phụ lục và hợp đồng thử việc trên hồ sơ nhân viên, theo dõi hợp đồng sắp hết hạn trong 30 ngày để HR kịp đánh giá và ký tiếp. Checklist hội nhập tự lập cho nhân viên mới, để HR, quản lý, CNTT và người mới đánh dấu việc của mình; khóa học hội nhập được giao tự động theo ngày vào làm. Bảng lương đọc đúng hợp đồng và phụ lục đang hiệu lực, nên mức lương thử việc và chính thức được áp đúng ngày." },
-      { "type": "h2", "text": "Nguồn tham khảo" },
-      { "type": "ul", "items": [
-        "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 24–27.",
-        "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15); Luật Việc làm 2025 (Luật số 74/2025/QH15).",
-        "Nghị định 293/2025/NĐ-CP và Nghị định 399/2026/NĐ-CP về lương tối thiểu vùng.",
-        "Luật Thuế TNCN số 109/2025/QH15; Nghị định 253/2026/NĐ-CP."
-      ] }
-    ],
-    "faq": [
-      { "q": "Thời gian thử việc tối đa là bao lâu?", "a": "Theo Điều 25 Bộ luật Lao động 2019: không quá 180 ngày với người quản lý doanh nghiệp, 60 ngày với công việc cần trình độ cao đẳng trở lên, 30 ngày với trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ và 6 ngày làm việc với công việc khác." },
-      { "q": "Lương thử việc tối thiểu bao nhiêu phần trăm?", "a": "Ít nhất bằng 85% mức lương của công việc đó theo Điều 26, và không thấp hơn lương tối thiểu vùng." },
-      { "q": "Có được thử việc hai lần không?", "a": "Không. Bộ luật Lao động 2019 chỉ cho phép thử việc một lần đối với một công việc." },
-      { "q": "Trong thời gian thử việc có phải đóng BHXH không?", "a": "Nếu thử việc được ghi trong hợp đồng lao động từ đủ 1 tháng trở lên, thời gian thử việc thường phải đóng BHXH, BHYT, BHTN. Với hợp đồng thử việc riêng, cần đối chiếu hướng dẫn hiện hành của cơ quan BHXH." },
-      { "q": "Hết thử việc mà công ty không thông báo kết quả thì sao?", "a": "Điều 27 yêu cầu người sử dụng lao động thông báo kết quả khi kết thúc thử việc. Nếu người lao động vẫn tiếp tục làm việc mà không có thông báo, quan hệ thực tế dễ bị xem là đã tiếp tục hợp đồng lao động; doanh nghiệp nên tránh để xảy ra." },
-      { "q": "Nghỉ ngang trong thời gian thử việc có phải bồi thường không?", "a": "Không. Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng mà không cần báo trước và không phải bồi thường." }
+ "key": "probation-rules",
+ "published": "2026-11-15",
+ "cover": "contracts",
+ "modules": [
+  "core-hr"
+ ],
+ "related": [
+  "probation-evaluation-template",
+  "employment-contract-types",
+  "employee-onboarding-30-60-90",
+  "offer-letter-guide",
+  "ten-percent-withholding"
+ ],
+ "vi": {
+  "slug": "thoi-gian-thu-viec-va-luong-thu-viec-theo-luat",
+  "title": "Thời gian thử việc và lương thử việc theo luật: hướng dẫn 2026",
+  "description": "Thời gian thử việc và lương thử việc theo Bộ luật Lao động 2019: tối đa 180/60/30/6 ngày, lương ít nhất 85%, BHXH, thuế TNCN và cách kết thúc thử việc.",
+  "category": "labor-law",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 9,
+  "body": [
+   {
+    "type": "p",
+    "text": "Thời gian thử việc và lương thử việc theo luật là hai điểm doanh nghiệp hay làm sai nhất khi tuyển người mới: thử việc quá dài, thử việc hai lần cho cùng một vị trí, trả lương thử việc 70%, hoặc kết thúc thử việc mà không thông báo kết quả. Những sai sót này dễ dẫn đến tranh chấp và bị xử phạt. Bài viết tổng hợp quy định tại Điều 24–27 Bộ luật Lao động 2019 (Luật số 45/2019/QH14), cách xử lý bảo hiểm xã hội, thuế thu nhập cá nhân trong thời gian thử việc, kèm ví dụ tính lương và quy trình đánh giá giúp HR áp dụng đúng và nhất quán."
+   },
+   {
+    "type": "h2",
+    "text": "Hình thức thỏa thuận thử việc"
+   },
+   {
+    "type": "p",
+    "text": "Theo Điều 24 Bộ luật Lao động 2019, người sử dụng lao động và người lao động có thể thỏa thuận nội dung thử việc ghi trong hợp đồng lao động, hoặc thỏa thuận về thử việc bằng việc giao kết hợp đồng thử việc riêng. Nội dung chủ yếu của hợp đồng thử việc gồm thông tin các bên, công việc, địa điểm, thời gian thử việc, mức lương, thời giờ làm việc, trang bị bảo hộ và các nội dung cần thiết khác."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Không áp dụng thử việc với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng.",
+     "Chỉ được thử việc một lần đối với một công việc; muốn thử việc lại cho cùng vị trí là trái luật.",
+     "Thử việc ghi trong hợp đồng lao động giúp đơn giản hóa thủ tục, vì khi đạt yêu cầu hai bên tiếp tục thực hiện hợp đồng đã ký.",
+     "Hợp đồng thử việc riêng phù hợp khi doanh nghiệp muốn đánh giá trước khi quyết định loại và thời hạn hợp đồng chính thức."
     ]
-  },
-  "en": {
-    "slug": "probation-rules",
-    "title": "Probation rules in Vietnam 2026: maximum periods and probation pay",
-    "description": "Vietnam probation rules under the 2019 Labour Code: maximum 180/60/30/6 days, at least 85% pay, social insurance, PIT and how to close the probation period correctly.",
-    "category": "labor-law",
-    "author": "HROnline Team",
-    "readingMinutes": 8,
-    "body": [
-      { "type": "p", "text": "Probation length and probation pay are where employers most often go wrong when hiring: probation that is too long, a second probation for the same role, 70% probation pay, or a probation period that ends without any result being communicated. These mistakes lead to disputes and penalties. This article summarises Articles 24–27 of the 2019 Labour Code (No. 45/2019/QH14), how social insurance and personal income tax apply during probation, a pay example and an evaluation process that helps HR apply the rules consistently." },
-      { "type": "h2", "text": "How probation is agreed" },
-      { "type": "p", "text": "Under Article 24, the parties may include probation terms in the labour contract or sign a separate probation contract. A probation contract covers the parties, job, workplace, probation period, pay, working hours, protective equipment and other necessary terms." },
-      { "type": "ul", "items": [
-        "No probation for labour contracts shorter than one month.",
-        "Only one probation per job; a second probation for the same role is unlawful.",
-        "Probation within the labour contract is simpler: if the employee passes, the signed contract simply continues.",
-        "A separate probation contract suits employers that want to assess first before deciding the type and term of the permanent contract."
-      ] },
-      { "type": "h2", "text": "Maximum probation periods" },
-      { "type": "p", "text": "Article 25 bases probation length on the nature and complexity of the job, allows only one probation and sets these maximums:" },
-      { "type": "figure", "figure": { "id": "probation-limits", "kind": "matrix", "title": "Maximum probation periods under Article 25 of the 2019 Labour Code", "caption": "The parties agree the period, but it may not exceed the maximum; only one probation is allowed per job.", "alt": "Table of maximum probation periods: enterprise managers 180 days; jobs requiring college degree or higher 60 days; intermediate, technical workers and professional staff 30 days; other jobs 6 working days.", "corner": "Job group", "columns": ["Maximum", "Example roles"], "rows": [ { "label": "Enterprise managers", "cells": ["180 days", "Director, chief accountant"] }, { "label": "College degree or higher", "cells": ["60 days", "Engineer, specialist"] }, { "label": "Intermediate, technical", "cells": ["30 days", "Technician, staff"] }, { "label": "Other jobs", "cells": ["6 working days", "Unskilled worker"] } ] } },
-      { "type": "p", "text": "The 180-day group covers enterprise managers as defined by the Law on Enterprises and the law on state capital in enterprises. Department heads or store managers usually fall in the 60- or 30-day groups depending on qualifications – a point many employers get wrong when they set three to six months' probation for every manager." },
-      { "type": "h2", "text": "Probation pay of at least 85%" },
-      { "type": "p", "text": "Under Article 26, probation pay is agreed by the parties but must be at least 85% of the pay for that job. The job's pay is the amount in the salary scale, the intended labour contract or the offer letter, and in no case below the regional minimum wage (Region I VND 5,310,000 a month in 2026 under Decree 293/2025/ND-CP and VND 5,700,000 from 1 January 2027 under Decree 399/2026/ND-CP)." },
-      { "type": "h3", "text": "Probation pay example" },
-      { "type": "ul", "items": [
-        "Assumption: accounting specialist, permanent salary VND 20,000,000 a month, 60-day probation.",
-        "Minimum probation pay: 20,000,000 × 85% = VND 17,000,000 a month.",
-        "If probation ends mid-month, pay that month pro rata: probation days at 17 million, permanent days at 20 million.",
-        "Allowances and overtime still apply during probation; overtime is calculated on the probation pay actually paid."
-      ] },
-      { "type": "p", "text": "The example is illustrative. Employers may pay 100% from day one to attract candidates; the law only sets a floor." },
-      { "type": "h2", "text": "Social insurance and PIT during probation" },
-      { "type": "p", "text": "For social insurance, if probation is part of a labour contract of one month or more, the probation period falls within the contract term and contributions to social, health and unemployment insurance usually apply under the 2024 Social Insurance Law and the 2025 Employment Law. For a separate probation contract, check current guidance and your social insurance office." },
-      { "type": "p", "text": "For personal income tax, probation pay under a labour contract is taxed on the progressive schedule like normal salary. Under a separate probation contract (not a labour contract) or a contract under three months, from 1 July 2026 employers withhold 10% on payments of VND 5 million or more per payment under Decree 253/2026/ND-CP; an employee with a single income source expecting annual income below the taxable level may submit a commitment form to defer withholding." },
-      { "type": "h2", "text": "Ending probation: notifying and acting on the result" },
-      { "type": "figure", "figure": { "id": "probation-flow", "kind": "flow", "title": "Closing the probation period", "caption": "Reference sequence; evaluate against goals set on day one and keep written records.", "alt": "Five-step flow: set probation goals, mid-point review, final review, notify the result, sign the contract or terminate.", "steps": [ { "label": "Set goals", "detail": "Day one, in writing" }, { "label": "Mid-point review", "detail": "Feedback and support" }, { "label": "Final review", "detail": "Line manager and HR" }, { "label": "Notify result", "detail": "When probation ends" }, { "label": "Sign or terminate", "detail": "Under Article 27" } ], "highlight": 3 } },
-      { "type": "p", "text": "Article 27 requires the employer to notify the probation result when the period ends. If the employee passes, a labour contract that included probation simply continues, while a separate probation contract leads to signing a labour contract. If not, the labour contract or probation contract is terminated." },
-      { "type": "p", "text": "During probation either party may cancel without notice or compensation. Even so, clear evaluation evidence avoids complaints and protects the employer brand." },
-      { "type": "h2", "text": "Common probation mistakes" },
-      { "type": "ul", "items": [
-        "Setting two to three months' probation for intermediate-level or unskilled roles.",
-        "A second probation for the same role when the employee has not met expectations.",
-        "Paying below 85% or below the regional minimum wage.",
-        "Letting the employee keep working after probation without a result or a contract.",
-        "Applying probation to contracts under one month or to someone who has already done the same job.",
-        "No written probation goals, leaving no basis to explain a fail decision."
-      ] },
-      { "type": "h2", "text": "HR probation checklist" },
-      { "type": "ol", "items": [
-        "Classify the job and maximum probation before sending the offer.",
-        "State the probation format, period, probation pay and permanent pay.",
-        "Set goals and criteria on day one and schedule a mid-point review.",
-        "Set a reminder at least five to seven working days before probation ends.",
-        "Notify the result in writing and sign the contract or annex promptly.",
-        "Update payroll and the insurance base to the permanent salary from the correct date."
-      ] },
-      { "type": "h2", "text": "How HROnline supports probation management" },
-      { "type": "p", "text": "HrOnline 2.0 manages labour contracts, annexes and probation contracts on the employee record and lists contracts expiring within 30 days so HR can evaluate and renew in time. An onboarding checklist is created automatically for each new hire so HR, the manager, IT and the new employee tick off their tasks, and onboarding courses are assigned by start date. Payroll reads the contract and annex in force, so probation and permanent pay apply on the right dates." },
-      { "type": "h2", "text": "References" },
-      { "type": "ul", "items": [
-        "2019 Labour Code (No. 45/2019/QH14), Articles 24–27.",
-        "2024 Law on Social Insurance (No. 41/2024/QH15); 2025 Employment Law (No. 74/2025/QH15).",
-        "Decrees 293/2025/ND-CP and 399/2026/ND-CP on regional minimum wages.",
-        "Personal Income Tax Law No. 109/2025/QH15; Decree 253/2026/ND-CP."
-      ] }
-    ],
-    "faq": [
-      { "q": "What is the maximum probation period in Vietnam?", "a": "Under Article 25 of the 2019 Labour Code: up to 180 days for enterprise managers, 60 days for jobs requiring a college degree or higher, 30 days for intermediate, technical and professional staff, and 6 working days for other jobs." },
-      { "q": "What is the minimum probation pay?", "a": "At least 85% of the pay for that job under Article 26, and never below the regional minimum wage." },
-      { "q": "Can an employee be put on probation twice?", "a": "No. The 2019 Labour Code allows only one probation per job." },
-      { "q": "Is social insurance due during probation?", "a": "If probation is part of a labour contract of one month or more, social, health and unemployment insurance usually apply. For a separate probation contract, check current guidance from the social insurance office." },
-      { "q": "What if the employer does not notify the probation result?", "a": "Article 27 requires notification when probation ends. If the employee keeps working without it, the relationship is likely to be treated as a continuing labour contract, so avoid this situation." },
-      { "q": "Must an employee compensate the employer for quitting during probation?", "a": "No. During probation either party may cancel without notice or compensation." }
+   },
+   {
+    "type": "h2",
+    "text": "Thời gian thử việc tối đa theo luật"
+   },
+   {
+    "type": "p",
+    "text": "Điều 25 Bộ luật Lao động 2019 quy định thời gian thử việc căn cứ vào tính chất và mức độ phức tạp của công việc, chỉ được thử việc một lần và không quá các mức sau:"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "probation-limits",
+     "kind": "matrix",
+     "title": "Thời gian thử việc tối đa theo Điều 25 Bộ luật Lao động 2019",
+     "caption": "Thời gian thử việc do hai bên thỏa thuận nhưng không vượt mức tối đa; chỉ được thử việc một lần cho một công việc.",
+     "alt": "Bảng thời gian thử việc tối đa: người quản lý doanh nghiệp 180 ngày; công việc cần trình độ cao đẳng trở lên 60 ngày; trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ 30 ngày; công việc khác 6 ngày làm việc.",
+     "corner": "Nhóm công việc",
+     "columns": [
+      "Tối đa",
+      "Ví dụ vị trí"
+     ],
+     "rows": [
+      {
+       "label": "Người quản lý doanh nghiệp",
+       "cells": [
+        "180 ngày",
+        "Giám đốc, kế toán trưởng"
+       ]
+      },
+      {
+       "label": "Trình độ cao đẳng trở lên",
+       "cells": [
+        "60 ngày",
+        "Kỹ sư, chuyên viên"
+       ]
+      },
+      {
+       "label": "Trung cấp, CN kỹ thuật",
+       "cells": [
+        "30 ngày",
+        "Kỹ thuật viên, nhân viên"
+       ]
+      },
+      {
+       "label": "Công việc khác",
+       "cells": [
+        "6 ngày làm việc",
+        "Lao động phổ thông"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Nhóm 180 ngày áp dụng cho công việc của người quản lý doanh nghiệp theo Luật Doanh nghiệp và Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. Trưởng phòng, quản lý cửa hàng thường không thuộc nhóm này mà thuộc nhóm 60 hoặc 30 ngày tùy yêu cầu trình độ. Đây là điểm nhiều doanh nghiệp áp dụng sai khi đặt thời gian thử việc 3–6 tháng cho mọi cấp quản lý."
+   },
+   {
+    "type": "h2",
+    "text": "Lương thử việc tối thiểu 85%"
+   },
+   {
+    "type": "p",
+    "text": "Theo Điều 26, tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó. Mức lương của công việc là mức lương ghi trong thang bảng lương, hợp đồng lao động dự kiến hoặc thư mời làm việc; trong mọi trường hợp không được thấp hơn lương tối thiểu vùng (vùng I 5.310.000 đồng/tháng năm 2026 theo Nghị định 293/2025/NĐ-CP và 5.700.000 đồng/tháng từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP)."
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ tính lương thử việc"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Giả định: vị trí chuyên viên kế toán, lương chính thức 20.000.000 đồng/tháng, thời gian thử việc 60 ngày.",
+     "Lương thử việc tối thiểu: 20.000.000 × 85% = 17.000.000 đồng/tháng.",
+     "Nếu thử việc kết thúc giữa tháng, lương tháng đó tính theo ngày công: phần ngày thử việc theo mức 17 triệu, phần ngày chính thức theo mức 20 triệu.",
+     "Phụ cấp, làm thêm giờ trong thời gian thử việc vẫn tính theo quy định; tiền làm thêm giờ tính trên tiền lương thử việc thực trả."
     ]
-  }
+   },
+   {
+    "type": "p",
+    "text": "Ví dụ chỉ mang tính minh họa. Doanh nghiệp có thể trả 100% lương ngay từ thời gian thử việc như một cách thu hút ứng viên; điều luật chỉ đặt ra mức sàn."
+   },
+   {
+    "type": "h2",
+    "text": "BHXH và thuế TNCN trong thời gian thử việc"
+   },
+   {
+    "type": "p",
+    "text": "Về bảo hiểm xã hội, nếu nội dung thử việc nằm trong hợp đồng lao động có thời hạn từ đủ 01 tháng trở lên, thời gian thử việc thuộc thời hạn hợp đồng nên thường phát sinh nghĩa vụ đóng BHXH, BHYT, BHTN theo Luật BHXH 2024 và Luật Việc làm 2025. Với hợp đồng thử việc riêng, cách xác định nghĩa vụ đóng cần đối chiếu văn bản hướng dẫn hiện hành và hướng dẫn của cơ quan BHXH nơi đăng ký."
+   },
+   {
+    "type": "p",
+    "text": "Về thuế thu nhập cá nhân, thu nhập thử việc theo hợp đồng lao động được tính thuế theo biểu lũy tiến từng phần như tiền lương thông thường. Nếu ký hợp đồng thử việc riêng (không phải hợp đồng lao động) hoặc hợp đồng dưới 3 tháng, từ 01/7/2026 doanh nghiệp khấu trừ 10% với khoản chi từ 5 triệu đồng/lần trở lên theo Nghị định 253/2026/NĐ-CP; người chỉ có một nguồn thu nhập và dự kiến tổng thu nhập năm chưa đến mức phải nộp thuế có thể làm cam kết theo mẫu để tạm chưa khấu trừ."
+   },
+   {
+    "type": "h2",
+    "text": "Kết thúc thử việc: thông báo và xử lý kết quả"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "probation-flow",
+     "kind": "flow",
+     "title": "Quy trình kết thúc thử việc",
+     "caption": "Trình tự tham khảo; nên đánh giá dựa trên mục tiêu đã giao từ ngày đầu và lưu biên bản.",
+     "alt": "Sơ đồ năm bước: giao mục tiêu thử việc, đánh giá giữa kỳ, đánh giá cuối kỳ, thông báo kết quả, ký hợp đồng hoặc chấm dứt.",
+     "steps": [
+      {
+       "label": "Giao mục tiêu",
+       "detail": "Ngày đầu, bằng văn bản"
+      },
+      {
+       "label": "Đánh giá giữa kỳ",
+       "detail": "Phản hồi và hỗ trợ"
+      },
+      {
+       "label": "Đánh giá cuối kỳ",
+       "detail": "Quản lý trực tiếp, HR"
+      },
+      {
+       "label": "Thông báo kết quả",
+       "detail": "Khi kết thúc thời gian thử việc"
+      },
+      {
+       "label": "Ký HĐLĐ hoặc chấm dứt",
+       "detail": "Theo Điều 27"
+      }
+     ],
+     "highlight": 3
+    }
+   },
+   {
+    "type": "p",
+    "text": "Điều 27 Bộ luật Lao động 2019 quy định khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động. Nếu đạt yêu cầu: với thử việc ghi trong hợp đồng lao động thì tiếp tục thực hiện hợp đồng đã giao kết; với hợp đồng thử việc riêng thì hai bên giao kết hợp đồng lao động. Nếu không đạt yêu cầu thì chấm dứt hợp đồng lao động đã giao kết hoặc hợp đồng thử việc."
+   },
+   {
+    "type": "p",
+    "text": "Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường. Dù vậy, doanh nghiệp nên có căn cứ đánh giá rõ ràng để tránh khiếu nại và giữ uy tín tuyển dụng."
+   },
+   {
+    "type": "h2",
+    "text": "Những sai lầm phổ biến về thử việc"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Đặt thời gian thử việc 2–3 tháng cho vị trí chỉ yêu cầu trình độ trung cấp hoặc lao động phổ thông.",
+     "Thử việc lần hai cho cùng vị trí khi người lao động chưa đạt yêu cầu.",
+     "Trả lương thử việc dưới 85% hoặc thấp hơn lương tối thiểu vùng.",
+     "Để người lao động tiếp tục làm việc sau khi hết thời gian thử việc mà không thông báo kết quả, không ký hợp đồng.",
+     "Áp dụng thử việc cho hợp đồng dưới 1 tháng hoặc cho người đã làm cùng công việc trước đó.",
+     "Không có mục tiêu thử việc bằng văn bản, nên khi đánh giá không đạt không có căn cứ giải thích."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Checklist thử việc cho phòng nhân sự"
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Xác định nhóm công việc và thời gian thử việc tối đa trước khi gửi thư mời.",
+     "Ghi rõ hình thức thử việc, thời gian, mức lương thử việc và mức lương chính thức.",
+     "Giao mục tiêu, tiêu chí đánh giá ngay ngày đầu; lên lịch đánh giá giữa kỳ.",
+     "Đặt nhắc việc trước ngày kết thúc thử việc ít nhất 5–7 ngày làm việc.",
+     "Thông báo kết quả bằng văn bản; ký hợp đồng hoặc phụ lục kịp thời.",
+     "Cập nhật lương chính thức vào bảng lương và mức đóng bảo hiểm từ đúng ngày."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "HROnline hỗ trợ quản lý thử việc"
+   },
+   {
+    "type": "p",
+    "text": "HrOnline 2.0 quản lý hợp đồng lao động, phụ lục và hợp đồng thử việc trên hồ sơ nhân viên, theo dõi hợp đồng sắp hết hạn trong 30 ngày để HR kịp đánh giá và ký tiếp. Checklist hội nhập tự lập cho nhân viên mới, để HR, quản lý, CNTT và người mới đánh dấu việc của mình; khóa học hội nhập được giao tự động theo ngày vào làm. Bảng lương đọc đúng hợp đồng và phụ lục đang hiệu lực, nên mức lương thử việc và chính thức được áp đúng ngày."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 24–27.",
+     "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15); Luật Việc làm 2025 (Luật số 74/2025/QH15).",
+     "Nghị định 293/2025/NĐ-CP và Nghị định 399/2026/NĐ-CP về lương tối thiểu vùng.",
+     "Luật Thuế TNCN số 109/2025/QH15; Nghị định 253/2026/NĐ-CP."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Thời gian thử việc tối đa là bao lâu?",
+    "a": "Theo Điều 25 Bộ luật Lao động 2019: không quá 180 ngày với người quản lý doanh nghiệp, 60 ngày với công việc cần trình độ cao đẳng trở lên, 30 ngày với trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ và 6 ngày làm việc với công việc khác."
+   },
+   {
+    "q": "Lương thử việc tối thiểu bao nhiêu phần trăm?",
+    "a": "Ít nhất bằng 85% mức lương của công việc đó theo Điều 26, và không thấp hơn lương tối thiểu vùng."
+   },
+   {
+    "q": "Có được thử việc hai lần không?",
+    "a": "Không. Bộ luật Lao động 2019 chỉ cho phép thử việc một lần đối với một công việc."
+   },
+   {
+    "q": "Trong thời gian thử việc có phải đóng BHXH không?",
+    "a": "Nếu thử việc được ghi trong hợp đồng lao động từ đủ 1 tháng trở lên, thời gian thử việc thường phải đóng BHXH, BHYT, BHTN. Với hợp đồng thử việc riêng, cần đối chiếu hướng dẫn hiện hành của cơ quan BHXH."
+   },
+   {
+    "q": "Hết thử việc mà công ty không thông báo kết quả thì sao?",
+    "a": "Điều 27 yêu cầu người sử dụng lao động thông báo kết quả khi kết thúc thử việc. Nếu người lao động vẫn tiếp tục làm việc mà không có thông báo, quan hệ thực tế dễ bị xem là đã tiếp tục hợp đồng lao động; doanh nghiệp nên tránh để xảy ra."
+   },
+   {
+    "q": "Nghỉ ngang trong thời gian thử việc có phải bồi thường không?",
+    "a": "Không. Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng mà không cần báo trước và không phải bồi thường."
+   }
+  ]
+ },
+ "en": {
+  "slug": "probation-rules",
+  "title": "Probation rules in Vietnam 2026: maximum periods and probation pay",
+  "description": "Vietnam probation rules under the 2019 Labour Code: maximum 180/60/30/6 days, at least 85% pay, social insurance, PIT and closing probation correctly.",
+  "category": "labor-law",
+  "author": "HROnline Team",
+  "readingMinutes": 8,
+  "body": [
+   {
+    "type": "p",
+    "text": "Probation length and probation pay are where employers most often go wrong when hiring: probation that is too long, a second probation for the same role, 70% probation pay, or a probation period that ends without any result being communicated. These mistakes lead to disputes and penalties. This article summarises Articles 24–27 of the 2019 Labour Code (No. 45/2019/QH14), how social insurance and personal income tax apply during probation, a pay example and an evaluation process that helps HR apply the rules consistently."
+   },
+   {
+    "type": "h2",
+    "text": "How probation is agreed"
+   },
+   {
+    "type": "p",
+    "text": "Under Article 24, the parties may include probation terms in the labour contract or sign a separate probation contract. A probation contract covers the parties, job, workplace, probation period, pay, working hours, protective equipment and other necessary terms."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "No probation for labour contracts shorter than one month.",
+     "Only one probation per job; a second probation for the same role is unlawful.",
+     "Probation within the labour contract is simpler: if the employee passes, the signed contract simply continues.",
+     "A separate probation contract suits employers that want to assess first before deciding the type and term of the permanent contract."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Maximum probation periods"
+   },
+   {
+    "type": "p",
+    "text": "Article 25 bases probation length on the nature and complexity of the job, allows only one probation and sets these maximums:"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "probation-limits",
+     "kind": "matrix",
+     "title": "Maximum probation periods under Article 25 of the 2019 Labour Code",
+     "caption": "The parties agree the period, but it may not exceed the maximum; only one probation is allowed per job.",
+     "alt": "Table of maximum probation periods: enterprise managers 180 days; jobs requiring college degree or higher 60 days; intermediate, technical workers and professional staff 30 days; other jobs 6 working days.",
+     "corner": "Job group",
+     "columns": [
+      "Maximum",
+      "Example roles"
+     ],
+     "rows": [
+      {
+       "label": "Enterprise managers",
+       "cells": [
+        "180 days",
+        "Director, chief accountant"
+       ]
+      },
+      {
+       "label": "College degree or higher",
+       "cells": [
+        "60 days",
+        "Engineer, specialist"
+       ]
+      },
+      {
+       "label": "Intermediate, technical",
+       "cells": [
+        "30 days",
+        "Technician, staff"
+       ]
+      },
+      {
+       "label": "Other jobs",
+       "cells": [
+        "6 working days",
+        "Unskilled worker"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The 180-day group covers enterprise managers as defined by the Law on Enterprises and the law on state capital in enterprises. Department heads or store managers usually fall in the 60- or 30-day groups depending on qualifications – a point many employers get wrong when they set three to six months' probation for every manager."
+   },
+   {
+    "type": "h2",
+    "text": "Probation pay of at least 85%"
+   },
+   {
+    "type": "p",
+    "text": "Under Article 26, probation pay is agreed by the parties but must be at least 85% of the pay for that job. The job's pay is the amount in the salary scale, the intended labour contract or the offer letter, and in no case below the regional minimum wage (Region I VND 5,310,000 a month in 2026 under Decree 293/2025/ND-CP and VND 5,700,000 from 1 January 2027 under Decree 399/2026/ND-CP)."
+   },
+   {
+    "type": "h3",
+    "text": "Probation pay example"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Assumption: accounting specialist, permanent salary VND 20,000,000 a month, 60-day probation.",
+     "Minimum probation pay: 20,000,000 × 85% = VND 17,000,000 a month.",
+     "If probation ends mid-month, pay that month pro rata: probation days at 17 million, permanent days at 20 million.",
+     "Allowances and overtime still apply during probation; overtime is calculated on the probation pay actually paid."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The example is illustrative. Employers may pay 100% from day one to attract candidates; the law only sets a floor."
+   },
+   {
+    "type": "h2",
+    "text": "Social insurance and PIT during probation"
+   },
+   {
+    "type": "p",
+    "text": "For social insurance, if probation is part of a labour contract of one month or more, the probation period falls within the contract term and contributions to social, health and unemployment insurance usually apply under the 2024 Social Insurance Law and the 2025 Employment Law. For a separate probation contract, check current guidance and your social insurance office."
+   },
+   {
+    "type": "p",
+    "text": "For personal income tax, probation pay under a labour contract is taxed on the progressive schedule like normal salary. Under a separate probation contract (not a labour contract) or a contract under three months, from 1 July 2026 employers withhold 10% on payments of VND 5 million or more per payment under Decree 253/2026/ND-CP; an employee with a single income source expecting annual income below the taxable level may submit a commitment form to defer withholding."
+   },
+   {
+    "type": "h2",
+    "text": "Ending probation: notifying and acting on the result"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "probation-flow",
+     "kind": "flow",
+     "title": "Closing the probation period",
+     "caption": "Reference sequence; evaluate against goals set on day one and keep written records.",
+     "alt": "Five-step flow: set probation goals, mid-point review, final review, notify the result, sign the contract or terminate.",
+     "steps": [
+      {
+       "label": "Set goals",
+       "detail": "Day one, in writing"
+      },
+      {
+       "label": "Mid-point review",
+       "detail": "Feedback and support"
+      },
+      {
+       "label": "Final review",
+       "detail": "Line manager and HR"
+      },
+      {
+       "label": "Notify result",
+       "detail": "When probation ends"
+      },
+      {
+       "label": "Sign or terminate",
+       "detail": "Under Article 27"
+      }
+     ],
+     "highlight": 3
+    }
+   },
+   {
+    "type": "p",
+    "text": "Article 27 requires the employer to notify the probation result when the period ends. If the employee passes, a labour contract that included probation simply continues, while a separate probation contract leads to signing a labour contract. If not, the labour contract or probation contract is terminated."
+   },
+   {
+    "type": "p",
+    "text": "During probation either party may cancel without notice or compensation. Even so, clear evaluation evidence avoids complaints and protects the employer brand."
+   },
+   {
+    "type": "h2",
+    "text": "Common probation mistakes"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Setting two to three months' probation for intermediate-level or unskilled roles.",
+     "A second probation for the same role when the employee has not met expectations.",
+     "Paying below 85% or below the regional minimum wage.",
+     "Letting the employee keep working after probation without a result or a contract.",
+     "Applying probation to contracts under one month or to someone who has already done the same job.",
+     "No written probation goals, leaving no basis to explain a fail decision."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "HR probation checklist"
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Classify the job and maximum probation before sending the offer.",
+     "State the probation format, period, probation pay and permanent pay.",
+     "Set goals and criteria on day one and schedule a mid-point review.",
+     "Set a reminder at least five to seven working days before probation ends.",
+     "Notify the result in writing and sign the contract or annex promptly.",
+     "Update payroll and the insurance base to the permanent salary from the correct date."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "How HROnline supports probation management"
+   },
+   {
+    "type": "p",
+    "text": "HrOnline 2.0 manages labour contracts, annexes and probation contracts on the employee record and lists contracts expiring within 30 days so HR can evaluate and renew in time. An onboarding checklist is created automatically for each new hire so HR, the manager, IT and the new employee tick off their tasks, and onboarding courses are assigned by start date. Payroll reads the contract and annex in force, so probation and permanent pay apply on the right dates."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2019 Labour Code (No. 45/2019/QH14), Articles 24–27.",
+     "2024 Law on Social Insurance (No. 41/2024/QH15); 2025 Employment Law (No. 74/2025/QH15).",
+     "Decrees 293/2025/ND-CP and 399/2026/ND-CP on regional minimum wages.",
+     "Personal Income Tax Law No. 109/2025/QH15; Decree 253/2026/ND-CP."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the maximum probation period in Vietnam?",
+    "a": "Under Article 25 of the 2019 Labour Code: up to 180 days for enterprise managers, 60 days for jobs requiring a college degree or higher, 30 days for intermediate, technical and professional staff, and 6 working days for other jobs."
+   },
+   {
+    "q": "What is the minimum probation pay?",
+    "a": "At least 85% of the pay for that job under Article 26, and never below the regional minimum wage."
+   },
+   {
+    "q": "Can an employee be put on probation twice?",
+    "a": "No. The 2019 Labour Code allows only one probation per job."
+   },
+   {
+    "q": "Is social insurance due during probation?",
+    "a": "If probation is part of a labour contract of one month or more, social, health and unemployment insurance usually apply. For a separate probation contract, check current guidance from the social insurance office."
+   },
+   {
+    "q": "What if the employer does not notify the probation result?",
+    "a": "Article 27 requires notification when probation ends. If the employee keeps working without it, the relationship is likely to be treated as a continuing labour contract, so avoid this situation."
+   },
+   {
+    "q": "Must an employee compensate the employer for quitting during probation?",
+    "a": "No. During probation either party may cancel without notice or compensation."
+   }
+  ]
+ }
 }

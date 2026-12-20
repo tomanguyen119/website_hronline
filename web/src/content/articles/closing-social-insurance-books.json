@@ -1,151 +1,484 @@
 {
-  "key": "closing-social-insurance-books",
-  "published": "2026-11-13",
-  "cover": "insuranceRecords",
-  "modules": ["insurance-tax", "core-hr"],
-  "related": ["employee-offboarding", "insurance-enrollment-changes", "unemployment-insurance", "severance-and-job-loss-allowance", "monthly-social-insurance-reconciliation"],
-  "vi": {
-    "slug": "chot-so-bhxh-khi-nhan-vien-nghi-viec",
-    "title": "Chốt sổ BHXH khi nhân viên nghỉ việc: thời hạn, hồ sơ, quy trình",
-    "description": "Chốt sổ BHXH khi nhân viên nghỉ việc theo Bộ luật Lao động 2019 và Luật BHXH 2024: thời hạn 14 ngày làm việc, quy tắc tháng nghỉ, báo giảm và các lỗi hay gặp.",
-    "category": "social-insurance",
-    "author": "Đội ngũ HROnline",
-    "readingMinutes": 9,
-    "body": [
-      { "type": "p", "text": "Chốt sổ BHXH khi nhân viên nghỉ việc là cách gọi quen thuộc của việc người sử dụng lao động hoàn tất xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp cho người lao động khi chấm dứt hợp đồng. Đây là thủ tục quyết định người lao động có kịp nộp hồ sơ hưởng trợ cấp thất nghiệp, có tiếp tục được cộng nối thời gian đóng ở công ty mới hay không. Chậm chốt sổ cũng là một trong những nguyên nhân khiếu nại thường gặp nhất. Bài viết trình bày căn cứ pháp lý, thời hạn, quy tắc xác định tháng cuối cùng phải đóng, quy trình sáu bước và các tình huống đặc biệt như doanh nghiệp còn nợ bảo hiểm." },
-      { "type": "h2", "text": "Căn cứ pháp lý và thời hạn chốt sổ BHXH" },
-      { "type": "p", "text": "Điều 48 Bộ luật Lao động 2019 (Luật số 45/2019/QH14) quy định trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản liên quan đến quyền lợi của mỗi bên. Thời hạn có thể kéo dài nhưng không quá 30 ngày trong một số trường hợp: người sử dụng lao động không phải là cá nhân chấm dứt hoạt động; thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế; chia, tách, hợp nhất, sáp nhập, chuyển nhượng; thiên tai, hỏa hoạn, dịch bệnh nguy hiểm." },
-      { "type": "p", "text": "Cùng điều luật, người sử dụng lao động có trách nhiệm hoàn thành thủ tục xác nhận thời gian đóng BHXH, BHTN và trả lại cùng với bản chính giấy tờ khác nếu đã giữ của người lao động. Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15, hiệu lực 01/7/2025) tiếp tục quy định trách nhiệm phối hợp của người sử dụng lao động với cơ quan BHXH trong việc xác nhận thời gian đóng. Hiện nay sổ BHXH được quản lý chủ yếu trên dữ liệu điện tử; người lao động tra cứu quá trình đóng qua ứng dụng của BHXH Việt Nam, nhưng trách nhiệm hoàn tất thủ tục vẫn thuộc doanh nghiệp." },
-      { "type": "h2", "text": "Xác định tháng cuối cùng phải đóng" },
-      { "type": "p", "text": "Trước khi báo giảm, HR cần xác định tháng nghỉ việc có phải đóng bảo hiểm hay không. Theo quy định hướng dẫn BHXH bắt buộc, người lao động không làm việc và không hưởng tiền lương từ 14 ngày làm việc trở lên trong tháng thì không đóng BHXH tháng đó. Áp dụng vào tháng nghỉ việc: nếu người lao động làm việc và hưởng lương từ 14 ngày làm việc trở lên thì vẫn đóng cho tháng đó; ngược lại thì báo giảm từ chính tháng đó." },
-      { "type": "figure", "figure": { "id": "last-month-rule", "kind": "matrix", "title": "Ví dụ xác định tháng báo giảm khi nghỉ việc tháng 11/2026", "caption": "Ví dụ giả định, doanh nghiệp làm việc từ thứ Hai đến thứ Sáu; ngày công thực tế tùy lịch làm việc của từng doanh nghiệp.", "alt": "Bảng hai trường hợp: nghỉ ngày 20/11/2026 có 15 ngày làm việc, vẫn đóng tháng 11 và báo giảm từ tháng 12; nghỉ ngày 13/11/2026 có 10 ngày làm việc, không đóng tháng 11 và báo giảm từ tháng 11.", "corner": "Trường hợp", "columns": ["Ngày làm việc cuối", "Ngày làm việc có lương", "Báo giảm từ"], "rows": [ { "label": "Nhân viên A", "cells": ["20/11/2026", "15 ngày", "Tháng 12/2026"] }, { "label": "Nhân viên B", "cells": ["13/11/2026", "10 ngày", "Tháng 11/2026"] } ] } },
-      { "type": "p", "text": "Lưu ý ngày nghỉ phép năm có hưởng lương vẫn được tính là ngày hưởng lương. Nếu nhân viên dùng hết phép tồn trong những ngày cuối, cần cộng các ngày này vào số ngày hưởng lương khi xác định tháng phải đóng." },
-      { "type": "h2", "text": "Quy trình chốt sổ BHXH 6 bước" },
-      { "type": "figure", "figure": { "id": "closing-flow", "kind": "flow", "title": "Quy trình xác nhận thời gian đóng khi nghỉ việc", "caption": "Trình tự tham khảo cho phòng nhân sự; biểu mẫu áp dụng theo quy trình thu hiện hành của BHXH Việt Nam.", "alt": "Sơ đồ sáu bước: quyết định chấm dứt hợp đồng, xác định tháng cuối phải đóng, báo giảm, nộp đủ tiền bảo hiểm, đề nghị xác nhận thời gian đóng, bàn giao cho người lao động.", "steps": [ { "label": "Quyết định chấm dứt", "detail": "Ngày nghỉ, lý do chấm dứt" }, { "label": "Tháng cuối phải đóng", "detail": "Quy tắc 14 ngày làm việc" }, { "label": "Báo giảm", "detail": "Danh sách điều chỉnh qua giao dịch điện tử" }, { "label": "Nộp đủ tiền", "detail": "Kể cả tiền chậm đóng nếu có" }, { "label": "Xác nhận thời gian đóng", "detail": "Đề nghị cơ quan BHXH xác nhận" }, { "label": "Bàn giao", "detail": "Trong 14 ngày làm việc" } ], "highlight": 4 } },
-      { "type": "ol", "items": [
-        "Ban hành quyết định chấm dứt hợp đồng hoặc thôi việc, ghi rõ ngày chấm dứt và căn cứ. Lý do chấm dứt ảnh hưởng đến quyền hưởng trợ cấp thất nghiệp, nên phải ghi chính xác.",
-        "Xác định tháng cuối cùng phải đóng theo quy tắc 14 ngày làm việc, kiểm tra các khoản phép tồn, tiền lương còn lại.",
-        "Lập danh sách điều chỉnh để báo giảm theo mẫu hiện hành (từ 01/5/2026 là quy trình thu ban hành kèm Quyết định 366/QĐ-BHXH), nộp qua giao dịch điện tử với cơ quan BHXH.",
-        "Bảo đảm đã nộp đủ tiền BHXH, BHYT, BHTN đến tháng nghỉ việc, gồm cả tiền lãi chậm đóng nếu có. Theo Luật BHXH 2024, thời hạn đóng hằng tháng chậm nhất là ngày cuối cùng của tháng tiếp theo; chậm đóng bị tính lãi 0,03%/ngày.",
-        "Đề nghị cơ quan BHXH xác nhận thời gian đóng; theo dõi kết quả trả về.",
-        "Bàn giao cho người lao động kết quả xác nhận, quyết định chấm dứt hợp đồng và các giấy tờ đã giữ, có biên bản hoặc xác nhận đã nhận."
-      ] },
-      { "type": "h3", "text": "Giấy tờ người lao động cần nhận khi nghỉ việc" },
-      { "type": "ul", "items": [
-        "Quyết định chấm dứt hợp đồng hoặc thông báo chấm dứt, hoặc văn bản thỏa thuận chấm dứt.",
-        "Kết quả xác nhận thời gian đóng BHXH, BHTN (sổ hoặc tờ xác nhận quá trình đóng).",
-        "Bản chính văn bằng, giấy tờ cá nhân nếu doanh nghiệp đang giữ (lưu ý Bộ luật Lao động 2019 không cho phép giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ).",
-        "Chứng từ khấu trừ thuế TNCN nếu người lao động yêu cầu, phục vụ quyết toán thuế.",
-        "Bản sao các tài liệu liên quan đến quá trình làm việc nếu người lao động có yêu cầu; chi phí sao, gửi do người sử dụng lao động trả."
-      ] },
-      { "type": "h2", "text": "Các tình huống đặc biệt" },
-      { "type": "h3", "text": "Doanh nghiệp còn nợ tiền bảo hiểm" },
-      { "type": "p", "text": "Khi doanh nghiệp chậm đóng, thời gian đóng của người lao động chỉ được ghi nhận tương ứng với số tiền đã nộp, khiến người lao động không đủ căn cứ để hưởng chế độ. Luật BHXH 2024 phân biệt rõ hành vi chậm đóng và trốn đóng, đồng thời quy định trách nhiệm bồi thường nếu việc không đóng hoặc đóng không đầy đủ gây thiệt hại cho người lao động. Doanh nghiệp cần ưu tiên nộp đủ trước khi đề nghị xác nhận; nghị định xử phạt hiện hành là Nghị định 283/2026/NĐ-CP, có hiệu lực từ 10/9/2026." },
-      { "type": "h3", "text": "Nhân viên nghỉ ngang, không bàn giao" },
-      { "type": "p", "text": "Kể cả khi người lao động đơn phương chấm dứt hợp đồng trái pháp luật, doanh nghiệp vẫn phải hoàn tất xác nhận thời gian đóng. Các khoản bồi thường, nếu có, được giải quyết theo quy định riêng và không được dùng việc giữ sổ để gây sức ép." },
-      { "type": "h3", "text": "Nhân viên đang nghỉ thai sản hoặc ốm dài ngày" },
-      { "type": "p", "text": "Trường hợp chấm dứt hợp đồng khi người lao động đang hưởng chế độ, HR cần kiểm tra tình trạng tạm dừng đóng, các hồ sơ chế độ đang giải quyết và lưu ý những trường hợp Bộ luật Lao động không cho phép đơn phương chấm dứt, ví dụ lao động nữ đang nghỉ thai sản." },
-      { "type": "h2", "text": "Chốt sổ và trợ cấp thất nghiệp" },
-      { "type": "p", "text": "Từ 01/01/2026, bảo hiểm thất nghiệp thực hiện theo Luật Việc làm 2025 (Luật số 74/2025/QH15). Người lao động cần kết quả xác nhận thời gian đóng BHTN và quyết định chấm dứt hợp đồng để nộp hồ sơ hưởng trợ cấp thất nghiệp trong thời hạn luật định. Nếu doanh nghiệp chậm, người lao động có thể lỡ thời hạn này. Trợ cấp thất nghiệp hằng tháng bằng 60% bình quân tiền lương đóng BHTN, tối đa 5 lần lương tối thiểu vùng; người lao động nghỉ việc trái pháp luật hoặc đủ điều kiện hưởng lương hưu không được hưởng." },
-      { "type": "h2", "text": "Checklist cho phòng nhân sự" },
-      { "type": "ul", "items": [
-        "Đã có quyết định chấm dứt với ngày và lý do chính xác.",
-        "Đã xác định tháng cuối phải đóng, tính cả ngày phép có lương.",
-        "Đã báo giảm đúng tháng, không để phát sinh nợ tháng sau.",
-        "Đã đối chiếu số đã nộp với thông báo kết quả đóng, không còn nợ.",
-        "Đã đề nghị xác nhận và theo dõi kết quả trước ngày thứ 14 làm việc.",
-        "Đã bàn giao giấy tờ có ký nhận; lưu bản chụp trong hồ sơ nhân sự.",
-        "Đã khóa tài khoản hệ thống và xử lý dữ liệu cá nhân theo chính sách lưu trữ."
-      ] },
-      { "type": "h2", "text": "HROnline hỗ trợ chốt sổ BHXH như thế nào" },
-      { "type": "p", "text": "Trên HrOnline 2.0, quyết định thôi việc có danh sách công việc bàn giao và nối sang phân hệ Bảo hiểm để báo giảm. Hệ thống gợi ý trường hợp nghỉ việc chưa báo giảm, lập hồ sơ kê khai theo đợt và tách ba mốc theo dõi: iVAN tiếp nhận, BHXH tiếp nhận, BHXH giải quyết, giúp HR biết hồ sơ đang ở đâu. Quá trình đóng theo tháng ghi rõ phải đóng, đã kê khai, truy thu, điều chỉnh để đối chiếu trước khi đề nghị xác nhận." },
-      { "type": "h2", "text": "Nguồn tham khảo" },
-      { "type": "ul", "items": [
-        "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 48.",
-        "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15); Nghị định 158/2025/NĐ-CP.",
-        "Luật Việc làm 2025 (Luật số 74/2025/QH15).",
-        "Quyết định 366/QĐ-BHXH năm 2026 về quy trình thu.",
-        "Nghị định 283/2026/NĐ-CP về xử phạt vi phạm hành chính lĩnh vực lao động, BHXH."
-      ] }
-    ],
-    "faq": [
-      { "q": "Công ty phải chốt sổ BHXH trong bao lâu khi nhân viên nghỉ việc?", "a": "Theo Điều 48 Bộ luật Lao động 2019, doanh nghiệp hoàn thành thủ tục xác nhận thời gian đóng BHXH, BHTN và thanh toán các khoản trong 14 ngày làm việc kể từ ngày chấm dứt hợp đồng; một số trường hợp đặc biệt được kéo dài nhưng không quá 30 ngày." },
-      { "q": "Nghỉ việc giữa tháng có phải đóng BHXH tháng đó không?", "a": "Nếu trong tháng người lao động làm việc và hưởng lương từ 14 ngày làm việc trở lên thì vẫn đóng cho tháng đó; nếu không làm việc và không hưởng lương từ 14 ngày làm việc trở lên thì không đóng và báo giảm từ tháng đó." },
-      { "q": "Công ty nợ BHXH thì có chốt sổ được không?", "a": "Thời gian đóng chỉ được xác nhận tương ứng với số tiền đã nộp. Doanh nghiệp phải nộp đủ, kể cả lãi chậm đóng, để người lao động được ghi nhận đầy đủ; nếu gây thiệt hại, doanh nghiệp có thể phải bồi thường theo Luật BHXH 2024." },
-      { "q": "Nhân viên nghỉ ngang công ty có được giữ sổ BHXH không?", "a": "Không. Doanh nghiệp vẫn phải hoàn tất xác nhận thời gian đóng và trả giấy tờ; các khoản bồi thường do nghỉ trái luật được giải quyết riêng." },
-      { "q": "Chưa chốt sổ có ảnh hưởng trợ cấp thất nghiệp không?", "a": "Có. Người lao động cần kết quả xác nhận thời gian đóng BHTN để nộp hồ sơ hưởng trợ cấp thất nghiệp trong thời hạn theo Luật Việc làm 2025, nên doanh nghiệp chậm có thể khiến họ lỡ hạn." }
+ "key": "closing-social-insurance-books",
+ "published": "2026-11-13",
+ "cover": "insuranceRecords",
+ "modules": [
+  "insurance-tax",
+  "core-hr"
+ ],
+ "related": [
+  "employee-offboarding",
+  "insurance-enrollment-changes",
+  "unemployment-insurance",
+  "severance-and-job-loss-allowance",
+  "monthly-social-insurance-reconciliation"
+ ],
+ "vi": {
+  "slug": "chot-so-bhxh-khi-nhan-vien-nghi-viec",
+  "title": "Chốt sổ BHXH khi nhân viên nghỉ việc: thời hạn, hồ sơ, quy trình",
+  "description": "Chốt sổ BHXH khi nhân viên nghỉ việc theo Bộ luật Lao động 2019 và Luật BHXH 2024: thời hạn 14 ngày làm việc, quy tắc tháng nghỉ, báo giảm và các lỗi hay gặp.",
+  "category": "social-insurance",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 9,
+  "body": [
+   {
+    "type": "p",
+    "text": "Chốt sổ BHXH khi nhân viên nghỉ việc là cách gọi quen thuộc của việc người sử dụng lao động hoàn tất xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp cho người lao động khi chấm dứt hợp đồng. Đây là thủ tục quyết định người lao động có kịp nộp hồ sơ hưởng trợ cấp thất nghiệp, có tiếp tục được cộng nối thời gian đóng ở công ty mới hay không. Chậm chốt sổ cũng là một trong những nguyên nhân khiếu nại thường gặp nhất. Bài viết trình bày căn cứ pháp lý, thời hạn, quy tắc xác định tháng cuối cùng phải đóng, quy trình sáu bước và các tình huống đặc biệt như doanh nghiệp còn nợ bảo hiểm."
+   },
+   {
+    "type": "h2",
+    "text": "Căn cứ pháp lý và thời hạn chốt sổ BHXH"
+   },
+   {
+    "type": "p",
+    "text": "Điều 48 Bộ luật Lao động 2019 (Luật số 45/2019/QH14) quy định trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản liên quan đến quyền lợi của mỗi bên. Thời hạn có thể kéo dài nhưng không quá 30 ngày trong một số trường hợp: người sử dụng lao động không phải là cá nhân chấm dứt hoạt động; thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế; chia, tách, hợp nhất, sáp nhập, chuyển nhượng; thiên tai, hỏa hoạn, dịch bệnh nguy hiểm."
+   },
+   {
+    "type": "p",
+    "text": "Cùng điều luật, người sử dụng lao động có trách nhiệm hoàn thành thủ tục xác nhận thời gian đóng BHXH, BHTN và trả lại cùng với bản chính giấy tờ khác nếu đã giữ của người lao động. Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15, hiệu lực 01/7/2025) tiếp tục quy định trách nhiệm phối hợp của người sử dụng lao động với cơ quan BHXH trong việc xác nhận thời gian đóng. Hiện nay sổ BHXH được quản lý chủ yếu trên dữ liệu điện tử; người lao động tra cứu quá trình đóng qua ứng dụng của BHXH Việt Nam, nhưng trách nhiệm hoàn tất thủ tục vẫn thuộc doanh nghiệp."
+   },
+   {
+    "type": "h2",
+    "text": "Xác định tháng cuối cùng phải đóng"
+   },
+   {
+    "type": "p",
+    "text": "Trước khi báo giảm, HR cần xác định tháng nghỉ việc có phải đóng bảo hiểm hay không. Theo quy định hướng dẫn BHXH bắt buộc, người lao động không làm việc và không hưởng tiền lương từ 14 ngày làm việc trở lên trong tháng thì không đóng BHXH tháng đó. Áp dụng vào tháng nghỉ việc: nếu người lao động làm việc và hưởng lương từ 14 ngày làm việc trở lên thì vẫn đóng cho tháng đó; ngược lại thì báo giảm từ chính tháng đó."
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "last-month-rule",
+     "kind": "matrix",
+     "title": "Ví dụ xác định tháng báo giảm khi nghỉ việc tháng 11/2026",
+     "caption": "Ví dụ giả định, doanh nghiệp làm việc từ thứ Hai đến thứ Sáu; ngày công thực tế tùy lịch làm việc của từng doanh nghiệp.",
+     "alt": "Bảng hai trường hợp: nghỉ ngày 20/11/2026 có 15 ngày làm việc, vẫn đóng tháng 11 và báo giảm từ tháng 12; nghỉ ngày 13/11/2026 có 10 ngày làm việc, không đóng tháng 11 và báo giảm từ tháng 11.",
+     "corner": "Trường hợp",
+     "columns": [
+      "Ngày làm việc cuối",
+      "Ngày làm việc có lương",
+      "Báo giảm từ"
+     ],
+     "rows": [
+      {
+       "label": "Nhân viên A",
+       "cells": [
+        "20/11/2026",
+        "15 ngày",
+        "Tháng 12/2026"
+       ]
+      },
+      {
+       "label": "Nhân viên B",
+       "cells": [
+        "13/11/2026",
+        "10 ngày",
+        "Tháng 11/2026"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Lưu ý ngày nghỉ phép năm có hưởng lương vẫn được tính là ngày hưởng lương. Nếu nhân viên dùng hết phép tồn trong những ngày cuối, cần cộng các ngày này vào số ngày hưởng lương khi xác định tháng phải đóng."
+   },
+   {
+    "type": "h2",
+    "text": "Quy trình chốt sổ BHXH 6 bước"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "closing-flow",
+     "kind": "flow",
+     "title": "Quy trình xác nhận thời gian đóng khi nghỉ việc",
+     "caption": "Trình tự tham khảo cho phòng nhân sự; biểu mẫu áp dụng theo quy trình thu hiện hành của BHXH Việt Nam.",
+     "alt": "Sơ đồ sáu bước: quyết định chấm dứt hợp đồng, xác định tháng cuối phải đóng, báo giảm, nộp đủ tiền bảo hiểm, đề nghị xác nhận thời gian đóng, bàn giao cho người lao động.",
+     "steps": [
+      {
+       "label": "Quyết định chấm dứt",
+       "detail": "Ngày nghỉ, lý do chấm dứt"
+      },
+      {
+       "label": "Tháng cuối phải đóng",
+       "detail": "Quy tắc 14 ngày làm việc"
+      },
+      {
+       "label": "Báo giảm",
+       "detail": "Danh sách điều chỉnh qua giao dịch điện tử"
+      },
+      {
+       "label": "Nộp đủ tiền",
+       "detail": "Kể cả tiền chậm đóng nếu có"
+      },
+      {
+       "label": "Xác nhận thời gian đóng",
+       "detail": "Đề nghị cơ quan BHXH xác nhận"
+      },
+      {
+       "label": "Bàn giao",
+       "detail": "Trong 14 ngày làm việc"
+      }
+     ],
+     "highlight": 4
+    }
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Ban hành quyết định chấm dứt hợp đồng hoặc thôi việc, ghi rõ ngày chấm dứt và căn cứ. Lý do chấm dứt ảnh hưởng đến quyền hưởng trợ cấp thất nghiệp, nên phải ghi chính xác.",
+     "Xác định tháng cuối cùng phải đóng theo quy tắc 14 ngày làm việc, kiểm tra các khoản phép tồn, tiền lương còn lại.",
+     "Lập danh sách điều chỉnh để báo giảm theo mẫu hiện hành (từ 01/5/2026 là quy trình thu ban hành kèm Quyết định 366/QĐ-BHXH), nộp qua giao dịch điện tử với cơ quan BHXH.",
+     "Bảo đảm đã nộp đủ tiền BHXH, BHYT, BHTN đến tháng nghỉ việc, gồm cả tiền lãi chậm đóng nếu có. Theo Luật BHXH 2024, thời hạn đóng hằng tháng chậm nhất là ngày cuối cùng của tháng tiếp theo; chậm đóng bị tính lãi 0,03%/ngày.",
+     "Đề nghị cơ quan BHXH xác nhận thời gian đóng; theo dõi kết quả trả về.",
+     "Bàn giao cho người lao động kết quả xác nhận, quyết định chấm dứt hợp đồng và các giấy tờ đã giữ, có biên bản hoặc xác nhận đã nhận."
     ]
-  },
-  "en": {
-    "slug": "closing-social-insurance-books",
-    "title": "Closing social insurance books when an employee leaves: deadlines and steps",
-    "description": "Closing social insurance books under the 2019 Labour Code and 2024 Social Insurance Law: the 14-working-day deadline, last-month rule, de-registration and errors.",
-    "category": "social-insurance",
-    "author": "HROnline Team",
-    "readingMinutes": 8,
-    "body": [
-      { "type": "p", "text": "Closing social insurance books is the common term for the employer completing confirmation of an employee's social and unemployment insurance contribution period when the labour contract ends. It determines whether the employee can claim unemployment benefit in time and carry the contribution record to a new employer. Late closing is one of the most frequent sources of employee complaints. This article covers the legal basis, the deadline, how to decide the last month of contribution, a six-step process and special cases such as an employer in arrears." },
-      { "type": "h2", "text": "Legal basis and deadline for closing social insurance books" },
-      { "type": "p", "text": "Article 48 of the 2019 Labour Code (No. 45/2019/QH14) requires both parties to settle all amounts within 14 working days of the contract ending. This may be extended, but not beyond 30 days, in specific cases: an employer that is not an individual ceasing operations; restructuring, technological change or economic reasons; division, separation, consolidation, merger or transfer; natural disasters, fire or dangerous epidemics." },
-      { "type": "p", "text": "The same article requires the employer to complete confirmation of the social and unemployment insurance period and return it, together with any original documents it holds. The 2024 Law on Social Insurance (No. 41/2024/QH15, effective 1 July 2025) keeps the employer's duty to work with the social insurance office on this confirmation. Social insurance books are now largely electronic and employees can view their record in the Vietnam Social Security app, but completing the procedure remains the employer's responsibility." },
-      { "type": "h2", "text": "Deciding the last month of contribution" },
-      { "type": "p", "text": "Before de-registering, HR must decide whether contributions are due for the month of departure. Under the guidance on compulsory social insurance, an employee who does not work and is not paid for 14 working days or more in a month does not contribute for that month. Applied to the leaving month: if the employee worked and was paid for 14 working days or more, contribute for that month; otherwise de-register from that month." },
-      { "type": "figure", "figure": { "id": "last-month-rule", "kind": "matrix", "title": "Example: de-registration month for departures in November 2026", "caption": "Hypothetical example for a Monday-to-Friday employer; actual working days depend on each company's schedule.", "alt": "Two cases: leaving on 20 November 2026 with 15 paid working days, contribute for November and de-register from December; leaving on 13 November 2026 with 10 paid working days, no November contribution and de-register from November.", "corner": "Case", "columns": ["Last working day", "Paid working days", "De-register from"], "rows": [ { "label": "Employee A", "cells": ["20 Nov 2026", "15 days", "December 2026"] }, { "label": "Employee B", "cells": ["13 Nov 2026", "10 days", "November 2026"] } ] } },
-      { "type": "p", "text": "Paid annual leave counts as paid days. If an employee uses remaining leave in the final days, include those days when deciding the last month." },
-      { "type": "h2", "text": "A six-step closing process" },
-      { "type": "figure", "figure": { "id": "closing-flow", "kind": "flow", "title": "Confirming the contribution period on departure", "caption": "Reference sequence for HR; forms follow Vietnam Social Security's current collection procedure.", "alt": "Six-step flow: termination decision, decide last contribution month, de-register, pay all contributions, request confirmation of the contribution period, hand over to the employee.", "steps": [ { "label": "Termination decision", "detail": "End date and reason" }, { "label": "Last contribution month", "detail": "The 14-working-day rule" }, { "label": "De-register", "detail": "Adjustment list filed electronically" }, { "label": "Pay in full", "detail": "Including late-payment interest" }, { "label": "Confirm the period", "detail": "Request from the social insurance office" }, { "label": "Hand over", "detail": "Within 14 working days" } ], "highlight": 4 } },
-      { "type": "ol", "items": [
-        "Issue the termination or resignation decision with the exact end date and legal basis. The reason affects unemployment benefit entitlement, so it must be accurate.",
-        "Decide the last month of contribution under the 14-working-day rule and check remaining leave and outstanding pay.",
-        "File the adjustment list to de-register using current forms (from 1 May 2026, the collection procedure issued with Decision 366/QD-BHXH) through electronic filing.",
-        "Make sure social, health and unemployment insurance are paid up to the leaving month, including late-payment interest. Under the 2024 Law the monthly deadline is the last day of the following month; late payment accrues interest of 0.03% a day.",
-        "Request confirmation of the contribution period and track the response.",
-        "Hand the employee the confirmation, the termination decision and any documents held, with a signed receipt."
-      ] },
-      { "type": "h3", "text": "Documents the employee should receive" },
-      { "type": "ul", "items": [
-        "The termination decision, termination notice or mutual termination agreement.",
-        "Confirmation of the social and unemployment insurance period (book or statement of contribution history).",
-        "Original certificates or personal documents if held (the 2019 Labour Code prohibits keeping originals of identity papers, degrees and certificates).",
-        "A PIT withholding certificate on request, for tax finalisation.",
-        "Copies of documents about the employment on request, at the employer's cost."
-      ] },
-      { "type": "h2", "text": "Special cases" },
-      { "type": "h3", "text": "The employer owes contributions" },
-      { "type": "p", "text": "When contributions are late, the employee's record only reflects what has been paid, leaving them short of the basis for benefits. The 2024 Law distinguishes late payment from evasion and makes employers liable for damage caused by non-payment or underpayment. Pay in full before requesting confirmation; the current penalty decree is Decree 283/2026/ND-CP, effective 10 September 2026." },
-      { "type": "h3", "text": "An employee walks out without handover" },
-      { "type": "p", "text": "Even if the employee terminated unlawfully, the employer must still complete the confirmation. Any compensation is handled separately, and withholding the record must not be used as leverage." },
-      { "type": "h3", "text": "An employee on maternity or long-term sick leave" },
-      { "type": "p", "text": "If the contract ends while the employee is receiving benefits, check suspended contributions and pending claims, and remember the cases in which the Labour Code prohibits unilateral termination, such as a female employee on maternity leave." },
-      { "type": "h2", "text": "Closing the books and unemployment benefit" },
-      { "type": "p", "text": "From 1 January 2026 unemployment insurance follows the 2025 Employment Law (No. 74/2025/QH15). Employees need the confirmation of their unemployment insurance period and the termination decision to claim benefit within the statutory window, so employer delays can cost them the claim. Monthly benefit is 60% of average insured pay, capped at five times the regional minimum wage; employees who quit unlawfully or qualify for a pension are not eligible." },
-      { "type": "h2", "text": "HR checklist" },
-      { "type": "ul", "items": [
-        "Termination decision issued with the correct date and reason.",
-        "Last contribution month decided, including paid leave days.",
-        "De-registered in the right month, with no carry-over debt.",
-        "Payments reconciled with the contribution statement; nothing outstanding.",
-        "Confirmation requested and tracked before the 14th working day.",
-        "Documents handed over with a signed receipt; copies kept on file.",
-        "System access closed and personal data handled under the retention policy."
-      ] },
-      { "type": "h2", "text": "How HROnline supports closing social insurance books" },
-      { "type": "p", "text": "In HrOnline 2.0 a termination decision carries a handover list and links to the Insurance module for de-registration. The system flags leavers not yet de-registered, prepares filing batches and tracks three milestones – received by iVAN, received by social insurance, resolved by social insurance – so HR always knows where a file stands. The monthly contribution history shows amounts due, declared, back-paid and adjusted for reconciliation before confirmation is requested." },
-      { "type": "h2", "text": "References" },
-      { "type": "ul", "items": [
-        "2019 Labour Code (No. 45/2019/QH14), Article 48.",
-        "2024 Law on Social Insurance (No. 41/2024/QH15); Decree 158/2025/ND-CP.",
-        "2025 Employment Law (No. 74/2025/QH15).",
-        "Decision 366/QD-BHXH (2026) on the collection procedure.",
-        "Decree 283/2026/ND-CP on administrative penalties in labour and social insurance."
-      ] }
-    ],
-    "faq": [
-      { "q": "How long does an employer have to close social insurance books?", "a": "Under Article 48 of the 2019 Labour Code, the employer must confirm the social and unemployment insurance period and settle all amounts within 14 working days of termination, extendable to no more than 30 days in specific cases." },
-      { "q": "Is social insurance due for the month an employee leaves mid-month?", "a": "If the employee worked and was paid for 14 working days or more in that month, contributions are due; if they did not work and were not paid for 14 working days or more, no contribution is due and de-registration starts that month." },
-      { "q": "Can the books be closed if the employer owes contributions?", "a": "The period is only confirmed to the extent paid. The employer must pay in full, including interest, for the record to be complete, and may be liable for damage under the 2024 Social Insurance Law." },
-      { "q": "Can an employer hold the record if the employee quits without notice?", "a": "No. The employer must still confirm the contribution period and return documents; compensation for unlawful termination is settled separately." },
-      { "q": "Does late closing affect unemployment benefit?", "a": "Yes. The employee needs the confirmed unemployment insurance period to claim benefit within the window set by the 2025 Employment Law, so employer delays can make them miss it." }
+   },
+   {
+    "type": "h3",
+    "text": "Giấy tờ người lao động cần nhận khi nghỉ việc"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Quyết định chấm dứt hợp đồng hoặc thông báo chấm dứt, hoặc văn bản thỏa thuận chấm dứt.",
+     "Kết quả xác nhận thời gian đóng BHXH, BHTN (sổ hoặc tờ xác nhận quá trình đóng).",
+     "Bản chính văn bằng, giấy tờ cá nhân nếu doanh nghiệp đang giữ (lưu ý Bộ luật Lao động 2019 không cho phép giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ).",
+     "Chứng từ khấu trừ thuế TNCN nếu người lao động yêu cầu, phục vụ quyết toán thuế.",
+     "Bản sao các tài liệu liên quan đến quá trình làm việc nếu người lao động có yêu cầu; chi phí sao, gửi do người sử dụng lao động trả."
     ]
-  }
+   },
+   {
+    "type": "h2",
+    "text": "Các tình huống đặc biệt"
+   },
+   {
+    "type": "h3",
+    "text": "Doanh nghiệp còn nợ tiền bảo hiểm"
+   },
+   {
+    "type": "p",
+    "text": "Khi doanh nghiệp chậm đóng, thời gian đóng của người lao động chỉ được ghi nhận tương ứng với số tiền đã nộp, khiến người lao động không đủ căn cứ để hưởng chế độ. Luật BHXH 2024 phân biệt rõ hành vi chậm đóng và trốn đóng, đồng thời quy định trách nhiệm bồi thường nếu việc không đóng hoặc đóng không đầy đủ gây thiệt hại cho người lao động. Doanh nghiệp cần ưu tiên nộp đủ trước khi đề nghị xác nhận; nghị định xử phạt hiện hành là Nghị định 283/2026/NĐ-CP, có hiệu lực từ 10/9/2026."
+   },
+   {
+    "type": "h3",
+    "text": "Nhân viên nghỉ ngang, không bàn giao"
+   },
+   {
+    "type": "p",
+    "text": "Kể cả khi người lao động đơn phương chấm dứt hợp đồng trái pháp luật, doanh nghiệp vẫn phải hoàn tất xác nhận thời gian đóng. Các khoản bồi thường, nếu có, được giải quyết theo quy định riêng và không được dùng việc giữ sổ để gây sức ép."
+   },
+   {
+    "type": "h3",
+    "text": "Nhân viên đang nghỉ thai sản hoặc ốm dài ngày"
+   },
+   {
+    "type": "p",
+    "text": "Trường hợp chấm dứt hợp đồng khi người lao động đang hưởng chế độ, HR cần kiểm tra tình trạng tạm dừng đóng, các hồ sơ chế độ đang giải quyết và lưu ý những trường hợp Bộ luật Lao động không cho phép đơn phương chấm dứt, ví dụ lao động nữ đang nghỉ thai sản."
+   },
+   {
+    "type": "h2",
+    "text": "Chốt sổ và trợ cấp thất nghiệp"
+   },
+   {
+    "type": "p",
+    "text": "Từ 01/01/2026, bảo hiểm thất nghiệp thực hiện theo Luật Việc làm 2025 (Luật số 74/2025/QH15). Người lao động cần kết quả xác nhận thời gian đóng BHTN và quyết định chấm dứt hợp đồng để nộp hồ sơ hưởng trợ cấp thất nghiệp trong thời hạn luật định. Nếu doanh nghiệp chậm, người lao động có thể lỡ thời hạn này. Trợ cấp thất nghiệp hằng tháng bằng 60% bình quân tiền lương đóng BHTN, tối đa 5 lần lương tối thiểu vùng; người lao động nghỉ việc trái pháp luật hoặc đủ điều kiện hưởng lương hưu không được hưởng."
+   },
+   {
+    "type": "h2",
+    "text": "Checklist cho phòng nhân sự"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Đã có quyết định chấm dứt với ngày và lý do chính xác.",
+     "Đã xác định tháng cuối phải đóng, tính cả ngày phép có lương.",
+     "Đã báo giảm đúng tháng, không để phát sinh nợ tháng sau.",
+     "Đã đối chiếu số đã nộp với thông báo kết quả đóng, không còn nợ.",
+     "Đã đề nghị xác nhận và theo dõi kết quả trước ngày thứ 14 làm việc.",
+     "Đã bàn giao giấy tờ có ký nhận; lưu bản chụp trong hồ sơ nhân sự.",
+     "Đã khóa tài khoản hệ thống và xử lý dữ liệu cá nhân theo chính sách lưu trữ."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "HROnline hỗ trợ chốt sổ BHXH như thế nào"
+   },
+   {
+    "type": "p",
+    "text": "Trên HrOnline 2.0, quyết định thôi việc có danh sách công việc bàn giao và nối sang phân hệ Bảo hiểm để báo giảm. Hệ thống gợi ý trường hợp nghỉ việc chưa báo giảm, lập hồ sơ kê khai theo đợt và tách ba mốc theo dõi: iVAN tiếp nhận, BHXH tiếp nhận, BHXH giải quyết, giúp HR biết hồ sơ đang ở đâu. Quá trình đóng theo tháng ghi rõ phải đóng, đã kê khai, truy thu, điều chỉnh để đối chiếu trước khi đề nghị xác nhận."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 48.",
+     "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15); Nghị định 158/2025/NĐ-CP.",
+     "Luật Việc làm 2025 (Luật số 74/2025/QH15).",
+     "Quyết định 366/QĐ-BHXH năm 2026 về quy trình thu.",
+     "Nghị định 283/2026/NĐ-CP về xử phạt vi phạm hành chính lĩnh vực lao động, BHXH."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Công ty phải chốt sổ BHXH trong bao lâu khi nhân viên nghỉ việc?",
+    "a": "Theo Điều 48 Bộ luật Lao động 2019, doanh nghiệp hoàn thành thủ tục xác nhận thời gian đóng BHXH, BHTN và thanh toán các khoản trong 14 ngày làm việc kể từ ngày chấm dứt hợp đồng; một số trường hợp đặc biệt được kéo dài nhưng không quá 30 ngày."
+   },
+   {
+    "q": "Nghỉ việc giữa tháng có phải đóng BHXH tháng đó không?",
+    "a": "Nếu trong tháng người lao động làm việc và hưởng lương từ 14 ngày làm việc trở lên thì vẫn đóng cho tháng đó; nếu không làm việc và không hưởng lương từ 14 ngày làm việc trở lên thì không đóng và báo giảm từ tháng đó."
+   },
+   {
+    "q": "Công ty nợ BHXH thì có chốt sổ được không?",
+    "a": "Thời gian đóng chỉ được xác nhận tương ứng với số tiền đã nộp. Doanh nghiệp phải nộp đủ, kể cả lãi chậm đóng, để người lao động được ghi nhận đầy đủ; nếu gây thiệt hại, doanh nghiệp có thể phải bồi thường theo Luật BHXH 2024."
+   },
+   {
+    "q": "Nhân viên nghỉ ngang công ty có được giữ sổ BHXH không?",
+    "a": "Không. Doanh nghiệp vẫn phải hoàn tất xác nhận thời gian đóng và trả giấy tờ; các khoản bồi thường do nghỉ trái luật được giải quyết riêng."
+   },
+   {
+    "q": "Chưa chốt sổ có ảnh hưởng trợ cấp thất nghiệp không?",
+    "a": "Có. Người lao động cần kết quả xác nhận thời gian đóng BHTN để nộp hồ sơ hưởng trợ cấp thất nghiệp trong thời hạn theo Luật Việc làm 2025, nên doanh nghiệp chậm có thể khiến họ lỡ hạn."
+   }
+  ]
+ },
+ "en": {
+  "slug": "closing-social-insurance-books",
+  "title": "Closing social insurance books when an employee leaves in Vietnam",
+  "description": "Closing social insurance books under the 2019 Labour Code and 2024 Social Insurance Law: the 14-working-day deadline, last-month rule, de-registration and errors.",
+  "category": "social-insurance",
+  "author": "HROnline Team",
+  "readingMinutes": 8,
+  "body": [
+   {
+    "type": "p",
+    "text": "Closing social insurance books is the common term for the employer completing confirmation of an employee's social and unemployment insurance contribution period when the labour contract ends. It determines whether the employee can claim unemployment benefit in time and carry the contribution record to a new employer. Late closing is one of the most frequent sources of employee complaints. This article covers the legal basis, the deadline, how to decide the last month of contribution, a six-step process and special cases such as an employer in arrears."
+   },
+   {
+    "type": "h2",
+    "text": "Legal basis and deadline for closing social insurance books"
+   },
+   {
+    "type": "p",
+    "text": "Article 48 of the 2019 Labour Code (No. 45/2019/QH14) requires both parties to settle all amounts within 14 working days of the contract ending. This may be extended, but not beyond 30 days, in specific cases: an employer that is not an individual ceasing operations; restructuring, technological change or economic reasons; division, separation, consolidation, merger or transfer; natural disasters, fire or dangerous epidemics."
+   },
+   {
+    "type": "p",
+    "text": "The same article requires the employer to complete confirmation of the social and unemployment insurance period and return it, together with any original documents it holds. The 2024 Law on Social Insurance (No. 41/2024/QH15, effective 1 July 2025) keeps the employer's duty to work with the social insurance office on this confirmation. Social insurance books are now largely electronic and employees can view their record in the Vietnam Social Security app, but completing the procedure remains the employer's responsibility."
+   },
+   {
+    "type": "h2",
+    "text": "Deciding the last month of contribution"
+   },
+   {
+    "type": "p",
+    "text": "Before de-registering, HR must decide whether contributions are due for the month of departure. Under the guidance on compulsory social insurance, an employee who does not work and is not paid for 14 working days or more in a month does not contribute for that month. Applied to the leaving month: if the employee worked and was paid for 14 working days or more, contribute for that month; otherwise de-register from that month."
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "last-month-rule",
+     "kind": "matrix",
+     "title": "Example: de-registration month for departures in November 2026",
+     "caption": "Hypothetical example for a Monday-to-Friday employer; actual working days depend on each company's schedule.",
+     "alt": "Two cases: leaving on 20 November 2026 with 15 paid working days, contribute for November and de-register from December; leaving on 13 November 2026 with 10 paid working days, no November contribution and de-register from November.",
+     "corner": "Case",
+     "columns": [
+      "Last working day",
+      "Paid working days",
+      "De-register from"
+     ],
+     "rows": [
+      {
+       "label": "Employee A",
+       "cells": [
+        "20 Nov 2026",
+        "15 days",
+        "December 2026"
+       ]
+      },
+      {
+       "label": "Employee B",
+       "cells": [
+        "13 Nov 2026",
+        "10 days",
+        "November 2026"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Paid annual leave counts as paid days. If an employee uses remaining leave in the final days, include those days when deciding the last month."
+   },
+   {
+    "type": "h2",
+    "text": "A six-step closing process"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "closing-flow",
+     "kind": "flow",
+     "title": "Confirming the contribution period on departure",
+     "caption": "Reference sequence for HR; forms follow Vietnam Social Security's current collection procedure.",
+     "alt": "Six-step flow: termination decision, decide last contribution month, de-register, pay all contributions, request confirmation of the contribution period, hand over to the employee.",
+     "steps": [
+      {
+       "label": "Termination decision",
+       "detail": "End date and reason"
+      },
+      {
+       "label": "Last contribution month",
+       "detail": "The 14-working-day rule"
+      },
+      {
+       "label": "De-register",
+       "detail": "Adjustment list filed electronically"
+      },
+      {
+       "label": "Pay in full",
+       "detail": "Including late-payment interest"
+      },
+      {
+       "label": "Confirm the period",
+       "detail": "Request from the social insurance office"
+      },
+      {
+       "label": "Hand over",
+       "detail": "Within 14 working days"
+      }
+     ],
+     "highlight": 4
+    }
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Issue the termination or resignation decision with the exact end date and legal basis. The reason affects unemployment benefit entitlement, so it must be accurate.",
+     "Decide the last month of contribution under the 14-working-day rule and check remaining leave and outstanding pay.",
+     "File the adjustment list to de-register using current forms (from 1 May 2026, the collection procedure issued with Decision 366/QD-BHXH) through electronic filing.",
+     "Make sure social, health and unemployment insurance are paid up to the leaving month, including late-payment interest. Under the 2024 Law the monthly deadline is the last day of the following month; late payment accrues interest of 0.03% a day.",
+     "Request confirmation of the contribution period and track the response.",
+     "Hand the employee the confirmation, the termination decision and any documents held, with a signed receipt."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Documents the employee should receive"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "The termination decision, termination notice or mutual termination agreement.",
+     "Confirmation of the social and unemployment insurance period (book or statement of contribution history).",
+     "Original certificates or personal documents if held (the 2019 Labour Code prohibits keeping originals of identity papers, degrees and certificates).",
+     "A PIT withholding certificate on request, for tax finalisation.",
+     "Copies of documents about the employment on request, at the employer's cost."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Special cases"
+   },
+   {
+    "type": "h3",
+    "text": "The employer owes contributions"
+   },
+   {
+    "type": "p",
+    "text": "When contributions are late, the employee's record only reflects what has been paid, leaving them short of the basis for benefits. The 2024 Law distinguishes late payment from evasion and makes employers liable for damage caused by non-payment or underpayment. Pay in full before requesting confirmation; the current penalty decree is Decree 283/2026/ND-CP, effective 10 September 2026."
+   },
+   {
+    "type": "h3",
+    "text": "An employee walks out without handover"
+   },
+   {
+    "type": "p",
+    "text": "Even if the employee terminated unlawfully, the employer must still complete the confirmation. Any compensation is handled separately, and withholding the record must not be used as leverage."
+   },
+   {
+    "type": "h3",
+    "text": "An employee on maternity or long-term sick leave"
+   },
+   {
+    "type": "p",
+    "text": "If the contract ends while the employee is receiving benefits, check suspended contributions and pending claims, and remember the cases in which the Labour Code prohibits unilateral termination, such as a female employee on maternity leave."
+   },
+   {
+    "type": "h2",
+    "text": "Closing the books and unemployment benefit"
+   },
+   {
+    "type": "p",
+    "text": "From 1 January 2026 unemployment insurance follows the 2025 Employment Law (No. 74/2025/QH15). Employees need the confirmation of their unemployment insurance period and the termination decision to claim benefit within the statutory window, so employer delays can cost them the claim. Monthly benefit is 60% of average insured pay, capped at five times the regional minimum wage; employees who quit unlawfully or qualify for a pension are not eligible."
+   },
+   {
+    "type": "h2",
+    "text": "HR checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Termination decision issued with the correct date and reason.",
+     "Last contribution month decided, including paid leave days.",
+     "De-registered in the right month, with no carry-over debt.",
+     "Payments reconciled with the contribution statement; nothing outstanding.",
+     "Confirmation requested and tracked before the 14th working day.",
+     "Documents handed over with a signed receipt; copies kept on file.",
+     "System access closed and personal data handled under the retention policy."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "How HROnline supports closing social insurance books"
+   },
+   {
+    "type": "p",
+    "text": "In HrOnline 2.0 a termination decision carries a handover list and links to the Insurance module for de-registration. The system flags leavers not yet de-registered, prepares filing batches and tracks three milestones – received by iVAN, received by social insurance, resolved by social insurance – so HR always knows where a file stands. The monthly contribution history shows amounts due, declared, back-paid and adjusted for reconciliation before confirmation is requested."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2019 Labour Code (No. 45/2019/QH14), Article 48.",
+     "2024 Law on Social Insurance (No. 41/2024/QH15); Decree 158/2025/ND-CP.",
+     "2025 Employment Law (No. 74/2025/QH15).",
+     "Decision 366/QD-BHXH (2026) on the collection procedure.",
+     "Decree 283/2026/ND-CP on administrative penalties in labour and social insurance."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does an employer have to close social insurance books?",
+    "a": "Under Article 48 of the 2019 Labour Code, the employer must confirm the social and unemployment insurance period and settle all amounts within 14 working days of termination, extendable to no more than 30 days in specific cases."
+   },
+   {
+    "q": "Is social insurance due for the month an employee leaves mid-month?",
+    "a": "If the employee worked and was paid for 14 working days or more in that month, contributions are due; if they did not work and were not paid for 14 working days or more, no contribution is due and de-registration starts that month."
+   },
+   {
+    "q": "Can the books be closed if the employer owes contributions?",
+    "a": "The period is only confirmed to the extent paid. The employer must pay in full, including interest, for the record to be complete, and may be liable for damage under the 2024 Social Insurance Law."
+   },
+   {
+    "q": "Can an employer hold the record if the employee quits without notice?",
+    "a": "No. The employer must still confirm the contribution period and return documents; compensation for unlawful termination is settled separately."
+   },
+   {
+    "q": "Does late closing affect unemployment benefit?",
+    "a": "Yes. The employee needs the confirmed unemployment insurance period to claim benefit within the window set by the 2025 Employment Law, so employer delays can make them miss it."
+   }
+  ]
+ }
 }

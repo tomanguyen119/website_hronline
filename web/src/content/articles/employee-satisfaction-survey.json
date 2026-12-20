@@ -1,0 +1,504 @@
+{
+ "key": "employee-satisfaction-survey",
+ "published": "2026-11-24",
+ "cover": "announcements",
+ "modules": [
+  "comms",
+  "analytics"
+ ],
+ "related": [
+  "employee-engagement-models",
+  "employee-turnover-rate",
+  "internal-communications-process",
+  "employee-recognition-program",
+  "healthy-organizational-culture"
+ ],
+ "vi": {
+  "slug": "khao-sat-muc-do-hai-long-nhan-vien",
+  "title": "Khảo sát mức độ hài lòng nhân viên: cách thiết kế và triển khai",
+  "description": "Khảo sát mức độ hài lòng nhân viên: chọn chủ đề, mẫu câu hỏi, thang đo, chỉ số eNPS, cách bảo đảm ẩn danh, phân tích kết quả và biến phản hồi thành hành động.",
+  "category": "hr",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 9,
+  "body": [
+   {
+    "type": "p",
+    "text": "Khảo sát mức độ hài lòng nhân viên là công cụ đơn giản nhưng hiệu quả để doanh nghiệp hiểu đội ngũ đang nghĩ gì về công việc, quản lý, đãi ngộ và văn hóa. Một cuộc khảo sát tốt giúp phát hiện sớm vấn đề trước khi chúng biến thành làn sóng nghỉ việc. Ngược lại, khảo sát làm qua loa, không ẩn danh thật sự hoặc không có hành động sau đó sẽ khiến nhân viên mất niềm tin và lần sau không ai trả lời thật. Bài viết hướng dẫn quy trình khảo sát từ thiết kế câu hỏi, triển khai, phân tích đến hành động."
+   },
+   {
+    "type": "h2",
+    "text": "Mục tiêu của khảo sát hài lòng nhân viên"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Đo lường mức độ hài lòng và gắn kết theo thời gian, theo phòng ban, theo quản lý.",
+     "Xác định yếu tố ảnh hưởng nhiều nhất đến ý định ở lại hoặc rời đi.",
+     "Đánh giá hiệu quả các chính sách mới như chế độ làm việc linh hoạt, phúc lợi, khen thưởng.",
+     "Tạo kênh để nhân viên lên tiếng một cách an toàn.",
+     "Cung cấp dữ liệu cho kế hoạch nhân sự và ngân sách năm sau."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Các nhóm chủ đề nên có trong khảo sát"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "survey-themes",
+     "kind": "tree",
+     "title": "Nhóm chủ đề khảo sát hài lòng",
+     "caption": "Khung tham khảo; mỗi nhóm nên có 3 đến 5 câu hỏi để khảo sát không quá dài.",
+     "alt": "Sơ đồ cây chủ đề khảo sát gồm ba nhánh: công việc gồm khối lượng, sự rõ ràng, công cụ; con người gồm quản lý trực tiếp, đồng nghiệp, giao tiếp nội bộ; phát triển và đãi ngộ gồm lương thưởng, cơ hội học tập, ghi nhận.",
+     "root": "Khảo sát hài lòng",
+     "children": [
+      {
+       "label": "Công việc",
+       "leaves": [
+        "Khối lượng công việc",
+        "Mục tiêu rõ ràng",
+        "Công cụ, điều kiện"
+       ]
+      },
+      {
+       "label": "Con người",
+       "leaves": [
+        "Quản lý trực tiếp",
+        "Đồng nghiệp, hợp tác",
+        "Giao tiếp nội bộ"
+       ]
+      },
+      {
+       "label": "Phát triển và đãi ngộ",
+       "leaves": [
+        "Lương, thưởng, phúc lợi",
+        "Cơ hội học tập",
+        "Ghi nhận"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Mẫu câu hỏi khảo sát và thang đo"
+   },
+   {
+    "type": "p",
+    "text": "Thang Likert 5 mức (Hoàn toàn không đồng ý đến Hoàn toàn đồng ý) dễ hiểu và dễ so sánh. Câu hỏi nên viết dạng khẳng định, ngắn, mỗi câu chỉ một ý. Một số câu mẫu:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Tôi hiểu rõ mục tiêu công việc của mình trong quý này.",
+     "Quản lý trực tiếp cho tôi phản hồi hữu ích ít nhất mỗi tháng.",
+     "Khối lượng công việc của tôi hợp lý trong phần lớn thời gian.",
+     "Tôi được trả lương công bằng so với đóng góp của mình.",
+     "Tôi có cơ hội học hỏi và phát triển kỹ năng mới tại công ty.",
+     "Đóng góp của tôi được ghi nhận kịp thời.",
+     "Tôi tin rằng ý kiến trong khảo sát này sẽ được lắng nghe và hành động."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Thêm 2 đến 3 câu hỏi mở như \"Điều gì công ty nên bắt đầu làm?\", \"Điều gì nên dừng lại?\" để thu thập ý tưởng cụ thể. Tổng số câu nên ở mức 15 đến 25 để hoàn thành trong khoảng 10 phút."
+   },
+   {
+    "type": "h3",
+    "text": "Chỉ số eNPS"
+   },
+   {
+    "type": "p",
+    "text": "eNPS (Employee Net Promoter Score) hỏi một câu: \"Trên thang 0 đến 10, bạn có sẵn lòng giới thiệu công ty là nơi đáng làm việc cho bạn bè không?\". Người chấm 9 đến 10 là người ủng hộ, 7 đến 8 là trung lập, 0 đến 6 là người không ủng hộ. eNPS = % người ủng hộ trừ % người không ủng hộ, nằm trong khoảng từ -100 đến 100."
+   },
+   {
+    "type": "p",
+    "text": "Ví dụ: 200 người trả lời, 70 người chấm 9 đến 10 (35%), 80 người chấm 7 đến 8 (40%), 50 người chấm 0 đến 6 (25%). eNPS = 35 - 25 = 10. Chỉ số dương cho thấy người ủng hộ nhiều hơn người không ủng hộ; quan trọng hơn là xu hướng qua các kỳ và khác biệt giữa các nhóm."
+   },
+   {
+    "type": "h2",
+    "text": "Quy trình triển khai khảo sát"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "survey-flow",
+     "kind": "flow",
+     "title": "Quy trình khảo sát hài lòng nhân viên",
+     "caption": "Chu trình tham khảo; nên lặp lại hằng năm kèm các khảo sát nhanh theo quý.",
+     "alt": "Sơ đồ sáu bước: xác định mục tiêu; thiết kế câu hỏi; truyền thông và cam kết ẩn danh; triển khai trong 1 đến 2 tuần; phân tích theo nhóm; công bố kết quả và kế hoạch hành động.",
+     "steps": [
+      {
+       "label": "Xác định mục tiêu",
+       "detail": "Vấn đề cần hiểu, nhóm cần so sánh"
+      },
+      {
+       "label": "Thiết kế câu hỏi",
+       "detail": "15 đến 25 câu, có câu mở"
+      },
+      {
+       "label": "Truyền thông",
+       "detail": "Cam kết ẩn danh, mục đích"
+      },
+      {
+       "label": "Triển khai",
+       "detail": "1 đến 2 tuần, nhắc nhở"
+      },
+      {
+       "label": "Phân tích",
+       "detail": "Theo phòng ban, thâm niên"
+      },
+      {
+       "label": "Hành động",
+       "detail": "Công bố kết quả và kế hoạch"
+      }
+     ]
+    }
+   },
+   {
+    "type": "h3",
+    "text": "Khảo sát nhanh theo quý"
+   },
+   {
+    "type": "p",
+    "text": "Bên cạnh khảo sát đầy đủ hằng năm, khảo sát nhanh (pulse survey) với 5 đến 10 câu giúp theo dõi xu hướng mà không gây mệt mỏi. Nên giữ cố định 3 đến 4 câu cốt lõi như eNPS, ghi nhận và quản lý trực tiếp để so sánh qua các quý, còn lại thay đổi theo chủ đề đang quan tâm, ví dụ sau khi áp dụng chính sách làm việc từ xa hoặc thay đổi ca làm. Thời điểm gửi cũng quan trọng: tránh tuần chốt lương, mùa cao điểm sản xuất hoặc ngay sau khi công bố thưởng, vì kết quả dễ bị lệch theo cảm xúc nhất thời. Với lao động sản xuất không dùng máy tính, khảo sát qua điện thoại di động hoặc ki-ốt tại nhà máy giúp tăng tỷ lệ phản hồi."
+   },
+   {
+    "type": "h2",
+    "text": "Bảo đảm ẩn danh và bảo vệ dữ liệu"
+   },
+   {
+    "type": "p",
+    "text": "Ẩn danh là điều kiện để nhân viên trả lời thật. Không chỉ không lưu tên, doanh nghiệp còn phải tránh trường hợp nhóm quá nhỏ khiến có thể đoán được người trả lời, ví dụ phòng chỉ có 2 người. Nguyên tắc phổ biến là không hiển thị kết quả của nhóm dưới một ngưỡng số người tối thiểu. Câu hỏi về thông tin nhân khẩu học như độ tuổi, thâm niên nên chia khoảng rộng."
+   },
+   {
+    "type": "p",
+    "text": "Nếu khảo sát có thu thập dữ liệu cá nhân, doanh nghiệp cần thông báo mục đích và thời gian lưu trữ theo Luật Bảo vệ dữ liệu cá nhân 2025 (Luật số 91/2025/QH15). Không nên hỏi thông tin nhạy cảm như sức khỏe, tôn giáo nếu không thật sự cần thiết."
+   },
+   {
+    "type": "h2",
+    "text": "Phân tích kết quả và biến phản hồi thành hành động"
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Tính tỷ lệ phản hồi; dưới khoảng một nửa thì cần thận trọng khi kết luận.",
+     "Xem điểm trung bình và tỷ lệ đồng ý cho từng câu, so sánh với kỳ trước.",
+     "Phân nhóm theo phòng ban, quản lý, thâm niên để tìm điểm nóng.",
+     "Đọc và gom nhóm câu trả lời mở theo chủ đề.",
+     "Chọn 2 đến 3 vấn đề ưu tiên, giao người chịu trách nhiệm và thời hạn.",
+     "Công bố kết quả tổng hợp và kế hoạch hành động cho toàn công ty trong vòng một tháng.",
+     "Khảo sát nhanh sau 3 tháng để kiểm tra thay đổi."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ minh họa"
+   },
+   {
+    "type": "p",
+    "text": "Một công ty phân phối 250 người khảo sát và nhận 190 phản hồi. Điểm thấp nhất là câu về ghi nhận đóng góp, đặc biệt ở đội giao hàng. Câu trả lời mở cho thấy nhân viên chỉ được khen khi có sự cố được xử lý, không ai ghi nhận công việc hằng ngày ổn định. Công ty triển khai chương trình ghi nhận đồng nghiệp hằng tuần và khen thưởng nhỏ theo tháng. Khảo sát nhanh 3 tháng sau cho thấy tỷ lệ đồng ý ở câu ghi nhận tăng rõ ở đội giao hàng."
+   },
+   {
+    "type": "h2",
+    "text": "Những sai lầm thường gặp"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Khảo sát quá dài, nhiều câu trùng ý khiến người trả lời bỏ ngang.",
+     "Quản lý trực tiếp gửi và thu phiếu, làm mất cảm giác an toàn.",
+     "Chỉ báo cáo điểm trung bình toàn công ty, bỏ qua khác biệt giữa các nhóm.",
+     "Không công bố kết quả, không có hành động, làm giảm tỷ lệ tham gia lần sau.",
+     "Truy tìm người viết câu trả lời tiêu cực."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "HROnline hỗ trợ khảo sát nhân viên"
+   },
+   {
+    "type": "p",
+    "text": "Trên HrOnline 2.0, phân hệ Truyền thông nội bộ cho phép tạo khảo sát với chế độ ẩn danh, gửi cho toàn công ty hoặc từng nhóm, và gửi thông báo có xác nhận đã đọc để truyền thông trước và sau khảo sát. Báo cáo động và bảng điều khiển giúp đặt kết quả khảo sát cạnh tỷ lệ nghỉ việc theo phòng ban; phân hệ Khen thưởng hỗ trợ ghi nhận, đề cử và tích điểm khi doanh nghiệp triển khai hành động cải thiện."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Thang đo Likert và chỉ số eNPS theo thông lệ quản trị nhân sự phổ biến.",
+     "Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bao lâu nên khảo sát hài lòng nhân viên một lần?",
+    "a": "Khảo sát đầy đủ mỗi năm một lần, kèm khảo sát nhanh 5 đến 10 câu mỗi quý để theo dõi xu hướng."
+   },
+   {
+    "q": "Khảo sát nên có bao nhiêu câu hỏi?",
+    "a": "Khoảng 15 đến 25 câu, trong đó 2 đến 3 câu hỏi mở, để hoàn thành trong khoảng 10 phút."
+   },
+   {
+    "q": "eNPS tính thế nào?",
+    "a": "Lấy tỷ lệ người chấm 9 đến 10 trừ tỷ lệ người chấm 0 đến 6 trên thang 0 đến 10; kết quả nằm từ -100 đến 100."
+   },
+   {
+    "q": "Làm sao để nhân viên tin khảo sát là ẩn danh?",
+    "a": "Dùng công cụ không lưu danh tính, không hiển thị kết quả nhóm quá nhỏ, để HR hoặc bên thứ ba quản lý thay vì quản lý trực tiếp."
+   },
+   {
+    "q": "Sau khảo sát cần làm gì?",
+    "a": "Công bố kết quả tổng hợp, chọn 2 đến 3 vấn đề ưu tiên, giao trách nhiệm và thời hạn, rồi khảo sát lại để kiểm tra thay đổi."
+   }
+  ]
+ },
+ "en": {
+  "slug": "employee-satisfaction-survey",
+  "title": "Employee satisfaction survey: how to design and run one",
+  "description": "Employee satisfaction surveys: choosing themes, sample questions, rating scales, eNPS, protecting anonymity, analysing results and turning feedback into action.",
+  "category": "hr",
+  "author": "HROnline Team",
+  "readingMinutes": 8,
+  "body": [
+   {
+    "type": "p",
+    "text": "An employee satisfaction survey is a simple but powerful way to understand what staff think about their work, managers, pay and culture. A good survey spots problems before they become a wave of resignations. A careless one, without real anonymity or follow-up, erodes trust so nobody answers honestly next time. This article walks through the survey process from question design and rollout to analysis and action."
+   },
+   {
+    "type": "h2",
+    "text": "Goals of an employee satisfaction survey"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Measure satisfaction and engagement over time, by department and by manager.",
+     "Identify the factors that most influence intent to stay or leave.",
+     "Assess new policies such as flexible work, benefits or rewards.",
+     "Give employees a safe channel to speak up.",
+     "Feed data into next year's HR plan and budget."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Themes to include"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "survey-themes",
+     "kind": "tree",
+     "title": "Satisfaction survey themes",
+     "caption": "Indicative framework; 3 to 5 questions per theme keeps the survey short.",
+     "alt": "Tree of survey themes with three branches: work covers workload, clarity and tools; people covers line manager, colleagues and internal communication; growth and rewards covers pay, learning and recognition.",
+     "root": "Satisfaction survey",
+     "children": [
+      {
+       "label": "Work",
+       "leaves": [
+        "Workload",
+        "Clear goals",
+        "Tools and conditions"
+       ]
+      },
+      {
+       "label": "People",
+       "leaves": [
+        "Line manager",
+        "Colleagues, collaboration",
+        "Internal communication"
+       ]
+      },
+      {
+       "label": "Growth and rewards",
+       "leaves": [
+        "Pay, bonus, benefits",
+        "Learning opportunities",
+        "Recognition"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Sample questions and rating scales"
+   },
+   {
+    "type": "p",
+    "text": "A 5-point Likert scale (Strongly disagree to Strongly agree) is easy to understand and compare. Questions should be short statements with one idea each. Examples:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "I clearly understand my goals this quarter.",
+     "My line manager gives me useful feedback at least monthly.",
+     "My workload is reasonable most of the time.",
+     "I am paid fairly for my contribution.",
+     "I have opportunities to learn and develop new skills here.",
+     "My contributions are recognised promptly.",
+     "I believe feedback in this survey will be heard and acted on."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Add 2 or 3 open questions such as \"What should the company start doing?\" and \"What should it stop?\" to gather specific ideas. Aim for 15 to 25 questions, about 10 minutes to complete."
+   },
+   {
+    "type": "h3",
+    "text": "eNPS"
+   },
+   {
+    "type": "p",
+    "text": "eNPS (Employee Net Promoter Score) asks one question: \"On a scale of 0 to 10, how likely are you to recommend this company as a place to work?\" Scores of 9 to 10 are promoters, 7 to 8 passives and 0 to 6 detractors. eNPS = % promoters minus % detractors, ranging from -100 to 100."
+   },
+   {
+    "type": "p",
+    "text": "Example: of 200 respondents, 70 score 9 to 10 (35%), 80 score 7 to 8 (40%) and 50 score 0 to 6 (25%). eNPS = 35 - 25 = 10. A positive score means more promoters than detractors; the trend over time and gaps between groups matter more."
+   },
+   {
+    "type": "h2",
+    "text": "Running the survey"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "survey-flow",
+     "kind": "flow",
+     "title": "Employee satisfaction survey process",
+     "caption": "Indicative cycle; repeat annually with quick quarterly pulse surveys.",
+     "alt": "Six-step flow: set goals; design questions; communicate and promise anonymity; run for 1 to 2 weeks; analyse by group; publish results and an action plan.",
+     "steps": [
+      {
+       "label": "Set goals",
+       "detail": "Issues to understand, groups to compare"
+      },
+      {
+       "label": "Design questions",
+       "detail": "15 to 25, including open ones"
+      },
+      {
+       "label": "Communicate",
+       "detail": "Anonymity promise and purpose"
+      },
+      {
+       "label": "Run",
+       "detail": "1 to 2 weeks with reminders"
+      },
+      {
+       "label": "Analyse",
+       "detail": "By department and tenure"
+      },
+      {
+       "label": "Act",
+       "detail": "Publish results and plan"
+      }
+     ]
+    }
+   },
+   {
+    "type": "h3",
+    "text": "Quarterly pulse surveys"
+   },
+   {
+    "type": "p",
+    "text": "Alongside the annual survey, 5 to 10-question pulse surveys track trends without fatigue. Keep 3 or 4 core questions fixed, such as eNPS, recognition and line management, to compare quarters, and rotate the rest around current topics, for example after introducing remote work or new shifts. Timing matters: avoid payroll closing week, production peaks or right after bonus announcements, when results skew with short-term feelings. For factory workers without computers, mobile or kiosk surveys raise response rates."
+   },
+   {
+    "type": "h2",
+    "text": "Protecting anonymity and data"
+   },
+   {
+    "type": "p",
+    "text": "Anonymity is what makes honest answers possible. Beyond not storing names, avoid groups so small that respondents can be identified, such as a two-person team. A common rule is not to show results for groups below a minimum size. Demographic questions such as age or tenure should use broad bands."
+   },
+   {
+    "type": "p",
+    "text": "If a survey collects personal data, state its purpose and retention period under the 2025 Personal Data Protection Law (No. 91/2025/QH15). Avoid sensitive topics such as health or religion unless truly necessary."
+   },
+   {
+    "type": "h2",
+    "text": "Analysing results and acting on feedback"
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Calculate the response rate; below about half, draw conclusions with care.",
+     "Review averages and agreement rates per question against the last survey.",
+     "Segment by department, manager and tenure to find hot spots.",
+     "Read and group open answers by theme.",
+     "Pick 2 or 3 priorities with owners and deadlines.",
+     "Share summary results and the action plan company-wide within a month.",
+     "Run a pulse survey after 3 months to check progress."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Illustrative example"
+   },
+   {
+    "type": "p",
+    "text": "A 250-person distributor received 190 responses. The lowest score was on recognition, especially in the delivery team. Open answers showed staff were praised only when they fixed incidents, never for steady daily work. The company launched weekly peer recognition and small monthly rewards. A pulse survey 3 months later showed clearly higher agreement on recognition in the delivery team."
+   },
+   {
+    "type": "h2",
+    "text": "Common mistakes"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Surveys that are too long with overlapping questions, so people drop out.",
+     "Line managers distributing and collecting forms, undermining safety.",
+     "Reporting only the company-wide average and missing group differences.",
+     "Publishing no results and taking no action, lowering future participation.",
+     "Trying to identify who wrote negative comments."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "How HROnline supports employee surveys"
+   },
+   {
+    "type": "p",
+    "text": "In HrOnline 2.0, the internal communications module lets you build surveys with anonymous mode, send them to the whole company or specific groups, and publish announcements with read confirmation before and after the survey. Dynamic reports and dashboards place survey results next to turnover by department, and the Rewards module supports recognition, nominations and points when you roll out improvements."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Likert scale and eNPS based on common HR practice.",
+     "Law on Personal Data Protection (No. 91/2025/QH15)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should employee satisfaction be surveyed?",
+    "a": "A full survey once a year, plus 5 to 10-question pulse surveys each quarter to track trends."
+   },
+   {
+    "q": "How many questions should a survey have?",
+    "a": "About 15 to 25, including 2 or 3 open questions, taking around 10 minutes."
+   },
+   {
+    "q": "How is eNPS calculated?",
+    "a": "The share scoring 9 to 10 minus the share scoring 0 to 6 on a 0 to 10 scale; the result ranges from -100 to 100."
+   },
+   {
+    "q": "How can employees trust the survey is anonymous?",
+    "a": "Use a tool that stores no identity, hide results for very small groups and let HR or a third party run it rather than line managers."
+   },
+   {
+    "q": "What should happen after the survey?",
+    "a": "Share summary results, pick 2 or 3 priorities with owners and deadlines, then resurvey to check progress."
+   }
+  ]
+ }
+}
