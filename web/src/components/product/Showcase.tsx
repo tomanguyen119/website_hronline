@@ -1,12 +1,11 @@
 import { useEffect, useId, useState, type KeyboardEvent, type ReactNode } from 'react';
-import { BarChart3, Check, Clock3, CornerDownRight, GitBranch, Inbox, Laptop, MessageSquareText, Smartphone, UserRound } from 'lucide-react';
+import { BarChart3, Check, Clock3, GitBranch, Inbox, Laptop, Smartphone } from 'lucide-react';
 import { shotSrc, type ShotId } from '../../content/shots';
 import type { SolutionKey } from '../../i18n/routes';
 import { useLocale } from '../../i18n/context';
 import { useLightbox } from '../Shot';
 import { ProductShot, ShotProvenance } from './ProductShot';
 import { Heading } from './blocks';
-import { useCopy } from './copy';
 
 /*
  * Showcases for the product pages: desktop + phone pairs, the approval workflow end to end, and reports / analytics.
@@ -26,15 +25,32 @@ type Copy = {
 };
 type PairKey = 'attendance' | 'requests' | 'workflow' | 'payroll' | 'analytics';
 
-/** Desktop screen + matching phone screen per module (only modules where a real mobile capture exists). */
-export const devicePairs: Record<PairKey, { desktop: ShotId; mobile: ShotId }> = {
-  attendance: { desktop: 'timesheet', mobile: 'mobileCheckin' },
-  requests: { desktop: 'leaveRequests', mobile: 'mobileLeave' },
-  workflow: { desktop: 'approvalInbox', mobile: 'mobileApprovals' },
-  payroll: { desktop: 'payslip', mobile: 'mobilePayslip' },
-  analytics: { desktop: 'hrDashboard', mobile: 'mobileHome' },
+type Pair = { desktop: ShotId; mobile: ShotId };
+/** Desktop screen + matching phone screen per module (only modules where real captures exist). First pair is the main one. */
+export const devicePairs: Record<PairKey, Pair[]> = {
+  attendance: [{ desktop: 'timesheet', mobile: 'mobileTimesheet' }, { desktop: 'gpsAttendance', mobile: 'mobileCheckin' }],
+  requests: [{ desktop: 'leaveRequests', mobile: 'mobileLeave' }, { desktop: 'overtimeRequests', mobile: 'mobileOvertime' }],
+  workflow: [{ desktop: 'approvalDetail', mobile: 'mobileApprovalDetail' }, { desktop: 'approvalInbox', mobile: 'mobileApprovals' }],
+  payroll: [{ desktop: 'payslip', mobile: 'mobilePayslip' }],
+  analytics: [{ desktop: 'home', mobile: 'mobileHome' }],
 };
 export const pairFor = (k: SolutionKey) => (k in devicePairs ? devicePairs[k as PairKey] : undefined);
+
+/** Captions for screens whose caption is not in the content dictionaries yet. */
+const extraCaps: Record<'vi' | 'en', Partial<Record<ShotId, string>>> = {
+  vi: {
+    approvalDetail: 'Chi tiết phiếu – thông tin đơn, dòng thời gian duyệt nhiều bước, ý kiến từng người duyệt.',
+    mobileApprovalDetail: 'Duyệt trên điện thoại – xem chi tiết, dòng thời gian, duyệt / không duyệt / trả lại.',
+    mobileTimesheet: 'Bảng công của tôi trên điện thoại – xem từng ngày, bổ sung công, nghỉ phép.',
+    mobileOvertime: 'Tăng ca trên điện thoại – tạo phiếu, theo dõi trạng thái duyệt.',
+  },
+  en: {
+    approvalDetail: 'Request detail – request data, multi-step approval timeline, each approver’s comment.',
+    mobileApprovalDetail: 'Approve on the phone – detail, timeline, approve / reject / return.',
+    mobileTimesheet: 'My timesheet on the phone – day by day, corrections, leave.',
+    mobileOvertime: 'Overtime on the phone – create requests, track approval status.',
+  },
+};
 
 const vi: Copy = {
   desktop: 'Trên máy tính', phone: 'Trên điện thoại',
@@ -42,11 +58,11 @@ const vi: Copy = {
   devicesTitle: 'Một hệ thống, hai màn hình – dữ liệu là một',
   devicesLead: 'HR và quản lý làm việc trên máy tính; nhân viên chấm công, gửi đơn, xem phiếu lương, quản lý duyệt phiếu ngay trên điện thoại. Cùng dữ liệu, cùng phân quyền.',
   pairs: {
-    attendance: { title: 'Chấm công GPS', text: 'Nhân viên chấm công vào / ra trên điện thoại; HR theo dõi bảng công tổng hợp trên máy tính.' },
-    requests: { title: 'Đơn nghỉ phép', text: 'Gửi đơn trên điện thoại, theo dõi trạng thái; HR quản lý toàn bộ đơn từ trên máy tính.' },
-    workflow: { title: 'Duyệt phiếu', text: 'Quản lý duyệt từng phiếu hoặc nhiều phiếu một lần – trên máy tính hay điện thoại đều được.' },
+    attendance: { title: 'Bảng công & chấm công', text: 'Nhân viên chấm công GPS và xem bảng công của mình trên điện thoại; HR theo dõi bảng công tổng hợp trên máy tính.' },
+    requests: { title: 'Đơn nghỉ phép & tăng ca', text: 'Gửi đơn nghỉ phép, tăng ca trên điện thoại, theo dõi trạng thái; HR quản lý toàn bộ đơn từ trên máy tính.' },
+    workflow: { title: 'Duyệt phiếu', text: 'Mở phiếu thấy ngay dòng thời gian duyệt và ý kiến từng bước; duyệt, không duyệt hoặc trả lại – trên máy tính hay điện thoại.' },
     payroll: { title: 'Phiếu lương', text: 'Nhân viên xem phiếu lương của mình trên điện thoại sau khi bảng lương được duyệt và công bố.' },
-    analytics: { title: 'Tổng quan', text: 'Dashboard nhân sự trên máy tính; trang chủ di động với lối tắt hồ sơ, bảng công, phiếu lương.' },
+    analytics: { title: 'Tổng quan', text: 'Trang chủ trên máy tính và trên điện thoại: lối tắt, việc cần làm, thông báo mới.' },
   },
   apEyebrow: 'Quy trình duyệt',
   apTitle: 'Từ sơ đồ quy trình đến phiếu được duyệt – có vết từng bước',
@@ -87,11 +103,11 @@ const en: Copy = {
   devicesTitle: 'One system, two screens – one set of data',
   devicesLead: 'HR and managers work on desktop; employees clock in, submit requests and view payslips, and managers approve, right on their phones. Same data, same permissions.',
   pairs: {
-    attendance: { title: 'GPS attendance', text: 'Employees clock in / out on the phone; HR follows the consolidated timesheet on desktop.' },
-    requests: { title: 'Leave requests', text: 'Submit and track requests on the phone; HR manages every request on desktop.' },
-    workflow: { title: 'Approvals', text: 'Managers approve one item or many at once – on desktop or on the phone.' },
+    attendance: { title: 'Timesheet & clock-in', text: 'Employees clock in by GPS and see their own timesheet on the phone; HR follows the consolidated timesheet on desktop.' },
+    requests: { title: 'Leave & overtime', text: 'Submit and track leave and overtime requests on the phone; HR manages every request on desktop.' },
+    workflow: { title: 'Approvals', text: 'Open a request to see its approval timeline and every comment; approve, reject or return – on desktop or on the phone.' },
     payroll: { title: 'Payslips', text: 'Employees see their own payslip on the phone once payroll is approved and published.' },
-    analytics: { title: 'Overview', text: 'HR dashboard on desktop; mobile home with shortcuts to profile, timesheet and payslip.' },
+    analytics: { title: 'Overview', text: 'Home on desktop and on the phone: shortcuts, to-dos, new notifications.' },
   },
   apEyebrow: 'Approval workflows',
   apTitle: 'From workflow diagram to approved request – with a trail at every step',
@@ -144,10 +160,10 @@ export const useShowcaseCopy = () => (useLocale().locale === 'vi' ? vi : en);
 
 /** Browser frame with a phone overlapping its lower right corner (desktop); stacked with overlap on small screens. */
 export function DevicePair({ desktop, mobile, dark = false, priority = false, caption = true }: { desktop: ShotId; mobile: ShotId; dark?: boolean; priority?: boolean; caption?: boolean }) {
-  const { c } = useLocale();
+  const { c, locale } = useLocale();
   const s = useShowcaseCopy();
   const { openAt, node } = useLightbox([desktop, mobile]);
-  const cap = (id: ShotId) => c.shots[id]?.caption ?? '';
+  const cap = (id: ShotId) => c.shots[id]?.caption || extraCaps[locale][id] || '';
   const tag = `inline-flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-[0.12em] ${dark ? 'text-accent-300' : 'text-accent-700'}`;
   return (
     <figure>
@@ -220,7 +236,7 @@ export function DeviceShowcase({ keys = ['attendance', 'requests', 'workflow', '
         <Heading id="h-devices" eyebrow={s.devicesEyebrow} title={s.devicesTitle} lead={s.devicesLead} />
         <Tabs items={items} label={s.devicesEyebrow} render={it => (
           <div className="grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-12">
-            <DevicePair {...devicePairs[it.k]} caption={false} />
+            <DevicePair {...devicePairs[it.k][0]} caption={false} />
             <div>
               <h3 className="font-display text-[20px] font-bold text-ink">{it.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{it.text}</p>
@@ -247,7 +263,7 @@ export function ApprovalShowcase({ tone = 'canvas', embedded = false }: { tone?:
           const Icon = stepIcons[i];
           const visual = i === 0
             ? <><ProductShot id="workflowDesigner" soft onOpen={() => designer.openAt(0)} sizes="(min-width: 1024px) 720px, 100vw" />{designer.node}</>
-            : i === 1 ? <DevicePair {...devicePairs.workflow} caption={false} /> : <ApprovalTimeline />;
+            : <DevicePair {...devicePairs.workflow[i === 1 ? 1 : 0]} caption={false} />;
           return (
             <li key={st.title} className={`grid items-center gap-8 ${embedded ? '2xl:grid-cols-[320px_minmax(0,1fr)]' : `lg:gap-14 ${i % 2 ? 'lg:grid-cols-[minmax(0,1fr)_340px]' : 'lg:grid-cols-[340px_minmax(0,1fr)]'}`}`}>
               <div className={!embedded && i % 2 ? 'lg:order-2' : ''}>
@@ -274,46 +290,6 @@ export function ApprovalShowcase({ tone = 'canvas', embedded = false }: { tone?:
     <section aria-labelledby="h-approval" className={`py-16 sm:py-24 ${tone === 'canvas' ? 'bg-canvas' : 'bg-white'}`}>
       <div className="mx-auto max-w-site px-5 sm:px-8">{body}</div>
     </section>
-  );
-}
-
-/** Illustrative approval timeline (clearly labelled as a diagram, not a screenshot). */
-export function ApprovalTimeline() {
-  const s = useShowcaseCopy();
-  const t = useCopy();
-  const dot = { done: 'bg-accent-600 text-white', wait: 'bg-amber-500 text-white', next: 'bg-white text-slate-400 ring-2 ring-slate-300', end: 'bg-brand text-white' } as const;
-  const chip = { done: 'bg-accent-50 text-accent-800 ring-accent-600/20', wait: 'bg-amber-50 text-amber-800 ring-amber-600/25', next: 'bg-slate-50 text-slate-600 ring-slate-300', end: 'bg-brand-50 text-brand-700 ring-brand/20' } as const;
-  return (
-    <figure className="mx-auto w-full max-w-[560px] rounded-2xl bg-white p-5 shadow-shot ring-1 ring-slate-900/[0.08] sm:p-7">
-      <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4">
-        <div>
-          <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-ink-soft">{s.tl.sub}</p>
-          <p className="mt-1 font-display text-[18px] font-bold text-ink">{s.tl.title}</p>
-        </div>
-        <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11.5px] font-semibold text-slate-600 ring-1 ring-slate-200">{t.illustrative}</span>
-      </div>
-      <ol className="mt-5">
-        {s.tl.steps.map((st, i) => {
-          const last = i === s.tl.steps.length - 1;
-          const Icon = st.state === 'end' ? CornerDownRight : st.state === 'wait' ? Clock3 : st.state === 'done' ? Check : UserRound;
-          return (
-            <li key={st.what} className="relative flex gap-4 pb-5 last:pb-0">
-              {!last && <span className={`absolute left-[15px] top-8 h-[calc(100%-2rem)] w-0.5 ${st.state === 'done' ? 'bg-accent-600/40' : 'bg-slate-200 [background-image:repeating-linear-gradient(180deg,transparent_0_4px,#fff_4px_8px)]'}`} aria-hidden="true" />}
-              <span className={`relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full ${dot[st.state]}`} aria-hidden="true"><Icon className="h-4 w-4" /></span>
-              <div className="min-w-0 flex-1 pt-0.5">
-                <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-                  <p className="text-[14.5px] font-semibold text-ink">{st.what}</p>
-                  <span className={`rounded-full px-2 py-0.5 text-[11.5px] font-semibold ring-1 ring-inset ${chip[st.state]}`}>{s.tl.states[st.state]}</span>
-                </div>
-                <p className="mt-0.5 text-[13.5px] text-ink-muted">{st.who}</p>
-                {st.note && <p className="mt-1.5 inline-flex items-center gap-1.5 rounded-md bg-canvas px-2 py-1 text-[12.5px] text-ink-muted"><MessageSquareText className="h-3.5 w-3.5" aria-hidden="true" />{st.note}</p>}
-              </div>
-            </li>
-          );
-        })}
-      </ol>
-      <figcaption className="mt-5 border-t border-slate-200 pt-4 text-[12.5px] leading-relaxed text-ink-soft">{s.tl.legend}</figcaption>
-    </figure>
   );
 }
 
@@ -355,16 +331,20 @@ export function AnalyticsShowcase({ dark = false }: { dark?: boolean }) {
   );
 }
 
-/** Module-page section: the desktop + phone pair for this module. */
+/** Module-page section: the desktop + phone pair(s) for this module (tabs when there are several). */
 export function ModuleDevices({ k }: { k: SolutionKey }) {
+  const { c, locale } = useLocale();
   const s = useShowcaseCopy();
-  const pair = pairFor(k);
-  if (!pair) return null;
+  const pairs = pairFor(k);
+  if (!pairs) return null;
   const txt = s.pairs[k as PairKey];
+  const items = pairs.map(p => ({ ...p, title: (c.shots[p.mobile]?.caption || extraCaps[locale][p.mobile] || '').split(/\s[–-]\s/)[0].replace(/\s+(trên điện thoại|on (the|a) phone)$/i, ''), text: '' }));
   return (
     <>
       <Heading id="h-devices" eyebrow={s.devicesEyebrow} title={txt.title} lead={txt.text} />
-      <DevicePair {...pair} />
+      {items.length > 1
+        ? <Tabs items={items} label={txt.title} render={p => <DevicePair desktop={p.desktop} mobile={p.mobile} />} />
+        : <DevicePair {...pairs[0]} />}
       <ShotProvenance className="mt-5" />
     </>
   );

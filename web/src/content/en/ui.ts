@@ -116,6 +116,7 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   attendanceCorrection: { alt: 'Attendance correction request', caption: 'Attendance correction – explain a missed punch; the timesheet updates after approval.' },
   businessTrip: { alt: 'Business trip request with dates and location', caption: 'Business trips – dates, destination, counted as working days.' },
   approvalInbox: { alt: 'Approval inbox with items waiting for me', caption: 'Approval inbox – waiting for me, handled by me, sent by me; bulk approval.' },
+  approvalDetail: { alt: 'Leave request detail with a multi-step approval timeline', caption: 'Request detail – step-by-step approval timeline with approvers, comments and deadlines.' },
   workflowDesigner: { alt: 'Drag-and-drop approval workflow designer with steps and conditions', caption: 'Workflow designer – drag-and-drop steps, conditions and notifications; validated before activation.' },
   workflowList: { alt: 'Approval workflows by subject', caption: 'Approval workflows – one active workflow per subject.' },
   payrollOverview: { alt: 'Payroll overview with periods and status', caption: 'Payroll overview – periods, calculation, lock, payslips and payment status.' },
@@ -206,4 +207,9 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   mobileLeave: { alt: 'Leave request on a phone', caption: 'Leave request on mobile – balance, submit for approval.' },
   mobilePayslip: { alt: 'Payslip on a phone', caption: 'Payslip on mobile – view, confirm, query.' },
   mobileApprovals: { alt: 'Approvals on a phone', caption: 'Mobile approvals – managers approve on the go.' },
+  mobileApprovalDetail: { alt: 'Approval detail on a phone', caption: 'Approval detail on mobile – see every step and approve on the spot.' },
+  mobileTimesheet: { alt: 'Monthly timesheet on a phone', caption: 'Personal timesheet on mobile – every day of the month.' },
+  mobileOvertime: { alt: 'Overtime request on a phone', caption: 'Overtime requests on mobile.' },
+  mobileProfile: { alt: 'Employee profile on a phone', caption: 'Personal profile on mobile.' },
+  mobileNotifications: { alt: 'Notifications on a phone', caption: 'Task, approval and payslip notifications on mobile.' },
 };

@@ -1,0 +1,411 @@
+{
+  "key": "pit-for-foreigners",
+  "published": "2026-11-08",
+  "cover": "employeeProfile",
+  "modules": [
+    "insurance-tax"
+  ],
+  "related": [
+    "foreign-worker-work-permits",
+    "social-insurance-for-foreigners",
+    "progressive-pit-rates",
+    "pit-finalization",
+    "pit-on-salary"
+  ],
+  "vi": {
+    "slug": "thue-tncn-cho-nguoi-nuoc-ngoai-lam-viec-tai-viet-nam",
+    "title": "Thuế TNCN cho người nước ngoài làm việc tại Việt Nam năm 2026",
+    "description": "Thuế TNCN cho người nước ngoài: cách xác định cư trú 183 ngày, biểu lũy tiến và thuế suất 20%, lương net, phúc lợi, bảo hiểm và quyết toán khi về nước.",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Thuế TNCN cho người nước ngoài làm việc tại Việt Nam được tính theo cùng Luật Thuế TNCN như lao động Việt Nam, nhưng kết quả có thể chênh lệch rất lớn tùy người đó là cá nhân cư trú hay không cư trú. Cùng mức lương 100 triệu đồng/tháng, một chuyên gia cư trú có thể nộp khoảng 14 triệu đồng, còn người không cư trú nộp 20 triệu đồng. Bài viết giúp HR và kế toán xác định tình trạng cư trú, áp dụng đúng cách tính năm 2026, xử lý hợp đồng lương net, các khoản phúc lợi đặc thù và thủ tục khi chuyên gia rời Việt Nam."
+      },
+      {
+        "type": "p",
+        "text": "Căn cứ chính gồm Luật Thuế TNCN số 109/2025/QH15, Nghị quyết 110/2025/UBTVQH15 về mức giảm trừ gia cảnh, Nghị định 253/2026/NĐ-CP và Thông tư 87/2026/TT-BTC hướng dẫn luật mới. Một số tiêu chí chi tiết được kế thừa từ quy định cũ; ở những điểm chưa chắc chắn, bài viết ghi rõ để doanh nghiệp đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Xác định cá nhân cư trú hay không cư trú"
+      },
+      {
+        "type": "p",
+        "text": "Tình trạng cư trú quyết định toàn bộ cách tính thuế, nên phải xác định ngay khi người lao động bắt đầu làm việc và rà soát lại trong năm. Theo tiêu chí đã áp dụng lâu nay và tiếp tục được dùng trong khung pháp lý mới (đối chiếu văn bản hiện hành), cá nhân là cư trú nếu đáp ứng một trong các điều kiện:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có mặt tại Việt Nam từ 183 ngày trở lên trong năm dương lịch hoặc trong 12 tháng liên tục kể từ ngày đầu tiên có mặt; ngày đến và ngày đi được tính chung là một ngày.",
+          "Có nơi ở thường xuyên tại Việt Nam, như đăng ký thường trú hoặc có nhà thuê để ở theo hợp đồng thuê có thời hạn đủ dài trong năm tính thuế.",
+          "Cá nhân không đáp ứng các điều kiện trên là cá nhân không cư trú, trừ khi chứng minh được là đối tượng cư trú của quốc gia khác theo hiệp định thuế để được áp dụng quy định hiệp định."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "residency-tree",
+          "kind": "tree",
+          "title": "Phân loại cư trú và cách tính thuế",
+          "caption": "Tình trạng cư trú quyết định biểu thuế, giảm trừ và phạm vi thu nhập; cần rà soát khi số ngày có mặt thay đổi.",
+          "alt": "Sơ đồ cây: cá nhân cư trú tính theo biểu lũy tiến 5 bậc, được giảm trừ gia cảnh, chịu thuế trên thu nhập toàn cầu; cá nhân không cư trú chịu thuế suất 20% trên thu nhập phát sinh tại Việt Nam, không giảm trừ.",
+          "root": "Người nước ngoài có thu nhập",
+          "children": [
+            {
+              "label": "Cư trú (từ 183 ngày)",
+              "children": [
+                "Biểu lũy tiến 5 bậc",
+                "Giảm trừ 15,5 triệu/tháng"
+              ]
+            },
+            {
+              "label": "Không cư trú",
+              "children": [
+                "Thuế suất 20%",
+                "Không giảm trừ gia cảnh"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính thuế TNCN cho người nước ngoài năm 2026"
+      },
+      {
+        "type": "h3",
+        "text": "Cá nhân cư trú"
+      },
+      {
+        "type": "p",
+        "text": "Người nước ngoài cư trú được tính như lao động Việt Nam: thu nhập tính thuế bằng thu nhập chịu thuế trừ bảo hiểm bắt buộc, giảm trừ bản thân 15,5 triệu đồng/tháng và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc đăng ký hợp lệ, sau đó áp biểu lũy tiến 5 bậc 5%, 10%, 20%, 30%, 35% với các ngưỡng 10, 30, 60 và 100 triệu đồng/tháng. Phạm vi thu nhập là thu nhập toàn cầu, kể cả phần lương do công ty mẹ ở nước ngoài trả; phần này cá nhân phải tự kê khai nếu doanh nghiệp tại Việt Nam không chi trả."
+      },
+      {
+        "type": "h3",
+        "text": "Cá nhân không cư trú"
+      },
+      {
+        "type": "p",
+        "text": "Người không cư trú chịu thuế trên thu nhập từ tiền lương, tiền công phát sinh tại Việt Nam với thuế suất toàn phần 20%, không phân biệt nơi trả thu nhập và không được giảm trừ gia cảnh. Đây là mức đang áp dụng theo hướng dẫn hiện hành; doanh nghiệp đối chiếu Luật 109/2025/QH15 và văn bản hướng dẫn khi lập chính sách điều chuyển nhân sự ngắn hạn."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ giả định: cư trú và không cư trú"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định 1: chuyên gia A làm việc tại Việt Nam cả năm 2026 theo hợp đồng lao động 2 năm, lương gross 100 triệu đồng/tháng, không đăng ký người phụ thuộc, tham gia BHXH và BHYT bắt buộc. Từ 01/07/2026, mức trần đóng BHXH, BHYT là 50,6 triệu đồng (20 lần lương cơ sở 2,53 triệu đồng). Người nước ngoài không tham gia bảo hiểm thất nghiệp, nên tỷ lệ người lao động đóng là 8% BHXH và 1,5% BHYT, tổng 9,5%, tương đương 4.807.000 đồng."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thu nhập tính thuế: 100 − 4,807 − 15,5 = 79,693 triệu đồng.",
+          "Áp công thức rút gọn bậc 4: 30% × 79,693 − 9,5 = 14,4079 triệu đồng.",
+          "Thuế khấu trừ tháng: 14.407.900 đồng; lương net khoảng 80,785 triệu đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định 2: chuyên gia B được công ty mẹ cử sang hỗ trợ dự án 4 tháng, có mặt tại Việt Nam 120 ngày trong năm, nhận 100 triệu đồng/tháng cho công việc tại Việt Nam. B là cá nhân không cư trú, thuế 20% × 100 = 20 triệu đồng/tháng. Nếu B ở lại quá 183 ngày, tình trạng chuyển thành cư trú và thuế được tính lại theo biểu lũy tiến cho cả năm."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "foreign-compare",
+          "kind": "bars",
+          "title": "Thuế tháng trên cùng mức lương 100 triệu đồng",
+          "caption": "So sánh thuế khấu trừ tháng của người cư trú và không cư trú trong ví dụ, sau ngày 01/07/2026.",
+          "alt": "Biểu đồ cột: cá nhân cư trú nộp khoảng 14,4 triệu đồng mỗi tháng; cá nhân không cư trú nộp 20 triệu đồng mỗi tháng trên cùng mức lương 100 triệu đồng.",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "Cư trú, không NPT",
+              "value": 14.4,
+              "tone": "base"
+            },
+            {
+              "label": "Không cư trú",
+              "value": 20,
+              "tone": "accent"
+            }
+          ],
+          "note": "Ví dụ giả định, lương gross 100 triệu đồng/tháng"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Hợp đồng lương net và các khoản phúc lợi đặc thù"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều chuyên gia ký hợp đồng lương net, doanh nghiệp chịu toàn bộ thuế và bảo hiểm phần người lao động. Khi đó khoản thuế doanh nghiệp nộp thay là thu nhập chịu thuế, nên phải quy đổi net sang gross trước khi tính; tính thẳng trên lương net sẽ làm thiếu thuế. Bảng lương nên lưu cả hai giá trị để đối chiếu với hợp đồng."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiền thuê nhà doanh nghiệp trả thay: tính vào thu nhập chịu thuế theo quy định giới hạn tại văn bản hướng dẫn; đối chiếu Thông tư 87/2026/TT-BTC về cách xác định.",
+          "Học phí cho con, vé máy bay về phép hằng năm: là các khoản có hướng dẫn riêng cho người nước ngoài; chỉ loại trừ khi đáp ứng điều kiện và có chứng từ.",
+          "Phụ cấp chênh lệch giá sinh hoạt, khoản thưởng ký hợp đồng: thường là thu nhập chịu thuế.",
+          "Bảo hiểm sức khỏe tư nhân do doanh nghiệp mua cho cá nhân: cần xem cách ghi nhận theo hướng dẫn hiện hành."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảo hiểm, mã số thuế và giấy phép lao động"
+      },
+      {
+        "type": "p",
+        "text": "Người nước ngoài có giấy phép lao động và hợp đồng lao động từ 12 tháng trở lên thuộc diện tham gia BHXH bắt buộc theo Luật BHXH 41/2024/QH15 và Nghị định 158/2025/NĐ-CP. Người sử dụng lao động đóng 3% quỹ ốm đau thai sản, 0,5% quỹ tai nạn lao động, 14% hưu trí tử tuất và 3% BHYT; người lao động đóng 8% và 1,5%. Từ 01/01/2026, theo Luật Việc làm 74/2025/QH15, người nước ngoài không thuộc diện bảo hiểm thất nghiệp. Các trường hợp di chuyển nội bộ doanh nghiệp hoặc đã đủ tuổi nghỉ hưu có thể được loại trừ, cần đối chiếu từng trường hợp."
+      },
+      {
+        "type": "p",
+        "text": "Người nước ngoài thường chưa có số định danh cá nhân Việt Nam, nên doanh nghiệp đăng ký mã số thuế qua tổ chức chi trả dựa trên hộ chiếu. Ngày bắt đầu làm việc, thời hạn giấy phép lao động và ngày xuất nhập cảnh nên được lưu trong hồ sơ để vừa theo dõi cư trú, vừa nhắc gia hạn giấy phép."
+      },
+      {
+        "type": "h2",
+        "text": "Quyết toán, hiệp định thuế và khi rời Việt Nam"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Năm tính thuế đầu tiên của người cư trú có thể xác định theo 12 tháng liên tục kể từ ngày đến; cuối năm có thể ủy quyền doanh nghiệp quyết toán nếu đáp ứng điều kiện, hạn tổ chức nộp kỳ 2026 là 31/03/2027, cá nhân tự quyết toán là 30/04/2027.",
+          "Người có thu nhập từ nước ngoài hoặc từ nhiều nơi thường phải tự quyết toán.",
+          "Khi chấm dứt hợp đồng và rời Việt Nam, cá nhân quyết toán thuế trước khi xuất cảnh; doanh nghiệp hỗ trợ cung cấp chứng từ khấu trừ và có thể được ủy quyền theo quy định.",
+          "Hiệp định tránh đánh thuế hai lần giữa Việt Nam và nước của chuyên gia có thể miễn thuế cho một số trường hợp công tác ngắn hạn; muốn áp dụng phải làm thủ tục và có giấy chứng nhận cư trú của nước kia."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp khi tính thuế cho chuyên gia"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Không theo dõi số ngày có mặt, áp nhầm thuế 20% cho người đã cư trú hoặc ngược lại.",
+          "Bỏ sót phần lương do công ty mẹ chi ở nước ngoài.",
+          "Tính thuế trên lương net mà không quy đổi gross.",
+          "Vẫn khấu trừ bảo hiểm thất nghiệp cho người nước ngoài từ năm 2026.",
+          "Không chuẩn bị chứng từ khi chuyên gia về nước, dẫn đến quyết toán chậm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ quản lý thuế cho lao động nước ngoài"
+      },
+      {
+        "type": "p",
+        "text": "Hồ sơ thuế trên HROnline phân loại cư trú và loại hợp đồng cho từng cá nhân, tính lũy tiến cộng dồn với người cư trú và khấu trừ 20% với người không cư trú, có giải thích từng bước. Hồ sơ bảo hiểm kế thừa hồ sơ nhân sự nên tỷ lệ đóng theo đối tượng được áp dụng nhất quán. Tham số thuế và bảo hiểm là dữ liệu có ngày hiệu lực; doanh nghiệp vẫn cần tự xác định tình trạng cư trú và đối chiếu văn bản hiện hành cho các khoản phúc lợi đặc thù."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Người nước ngoài ở Việt Nam bao nhiêu ngày thì là cư trú?",
+        "a": "Theo tiêu chí đang áp dụng, từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục kể từ ngày đến, hoặc có nơi ở thường xuyên tại Việt Nam. Doanh nghiệp nên đối chiếu văn bản hướng dẫn Luật 109/2025/QH15."
+      },
+      {
+        "q": "Người không cư trú có được giảm trừ gia cảnh không?",
+        "a": "Không. Người không cư trú chịu thuế suất toàn phần trên thu nhập từ tiền lương, tiền công phát sinh tại Việt Nam và không được giảm trừ gia cảnh."
+      },
+      {
+        "q": "Người nước ngoài có phải đóng bảo hiểm thất nghiệp không?",
+        "a": "Từ 01/01/2026, theo Luật Việc làm 74/2025/QH15, người nước ngoài không thuộc diện tham gia bảo hiểm thất nghiệp. BHXH và BHYT bắt buộc vẫn áp dụng khi đủ điều kiện."
+      },
+      {
+        "q": "Lương do công ty mẹ trả ở nước ngoài có tính thuế tại Việt Nam không?",
+        "a": "Với cá nhân cư trú, thu nhập toàn cầu đều chịu thuế tại Việt Nam, kể cả phần do công ty mẹ trả. Cá nhân tự kê khai phần không qua doanh nghiệp tại Việt Nam."
+      },
+      {
+        "q": "Hợp đồng lương net tính thuế thế nào?",
+        "a": "Quy đổi lương net sang gross, coi khoản thuế và bảo hiểm doanh nghiệp nộp thay là thu nhập, rồi tính thuế trên gross. Tính thẳng trên net sẽ thiếu thuế."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pit-for-foreigners",
+    "title": "PIT for foreigners working in Vietnam: 2026 guide for employers",
+    "description": "PIT for foreigners in Vietnam: the 183-day residency test, progressive bands versus the 20% rate, net contracts, benefits, insurance and departure filing.",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "PIT for foreigners in Vietnam follows the same PIT Law as for local staff, but the outcome depends heavily on whether the person is tax resident. On the same VND 100 million monthly salary, a resident expatriate might pay about VND 14 million a month and a non-resident VND 20 million. This guide helps HR and finance determine residency, apply the 2026 rules, handle net-salary contracts and expatriate benefits, and manage departure."
+      },
+      {
+        "type": "p",
+        "text": "Key sources are the PIT Law No. 109/2025/QH15, Resolution 110/2025/UBTVQH15 on family deductions, Decree 253/2026/ND-CP and Circular 87/2026/TT-BTC. Some detailed criteria carry over from earlier rules; where something is uncertain, this article says so."
+      },
+      {
+        "type": "h2",
+        "text": "Resident or non-resident?"
+      },
+      {
+        "type": "p",
+        "text": "Residency drives the whole calculation, so decide it at the start of the assignment and review it during the year. Under the long-standing criteria that continue in the new framework (check the current texts), an individual is resident if:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "they are present in Vietnam for 183 days or more in a calendar year or in 12 consecutive months from arrival, counting arrival and departure as one day; or",
+          "they have a habitual residence in Vietnam, such as permanent registration or a lease long enough within the tax year.",
+          "Others are non-resident, unless a tax treaty treats them as resident of another country for treaty purposes."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "residency-tree",
+          "kind": "tree",
+          "title": "Residency and how tax is calculated",
+          "caption": "Residency sets the rate table, deductions and income scope; review it when days of presence change.",
+          "alt": "Tree: residents use the five-band progressive scale, get family deductions and are taxed on worldwide income; non-residents pay 20% on Vietnam-sourced income with no deductions.",
+          "root": "Foreign national with income",
+          "children": [
+            {
+              "label": "Resident (183+ days)",
+              "children": [
+                "Five-band progressive scale",
+                "VND 15.5m relief a month"
+              ]
+            },
+            {
+              "label": "Non-resident",
+              "children": [
+                "Flat 20% rate",
+                "No family deductions"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "How PIT for foreigners is calculated in 2026"
+      },
+      {
+        "type": "p",
+        "text": "Residents are taxed like Vietnamese employees: taxable income minus compulsory insurance, the VND 15.5 million personal relief and VND 6.2 million per registered dependant, then the five bands of 5% to 35% with monthly thresholds of VND 10, 30, 60 and 100 million. Worldwide income is in scope, including salary paid by a foreign parent, which the individual must declare if the local entity does not pay it."
+      },
+      {
+        "type": "p",
+        "text": "Non-residents pay a flat 20% on Vietnam-sourced employment income, wherever it is paid, with no family deductions. This is the rate under current guidance; check Law 109/2025/QH15 and its guidance when designing short-term assignment policies."
+      },
+      {
+        "type": "h2",
+        "text": "Hypothetical examples"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example 1: expatriate A works in Vietnam all of 2026 on a two-year contract at a gross VND 100 million a month, no dependants, with compulsory social and health insurance. From 1 July 2026 the insurance ceiling is VND 50.6 million. Foreigners are outside unemployment insurance, so the employee rate is 9.5%, or VND 4,807,000."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Assessable income: 100 − 4.807 − 15.5 = VND 79.693 million.",
+          "Band 4 formula: 30% × 79.693 − 9.5 = VND 14.4079 million.",
+          "Monthly tax VND 14,407,900; net pay about VND 80.785 million."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example 2: expert B is seconded for a four-month project, present 120 days, paid VND 100 million a month for work in Vietnam. B is non-resident: 20% × 100 = VND 20 million a month. If B stays beyond 183 days, B becomes resident and the year is recalculated on the progressive scale."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "foreign-compare",
+          "kind": "bars",
+          "title": "Monthly tax on the same VND 100 million salary",
+          "caption": "Monthly withholding for a resident and a non-resident in the example, after 1 July 2026.",
+          "alt": "Bar chart: a resident pays about VND 14.4 million a month; a non-resident pays VND 20 million a month on the same VND 100 million salary.",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "Resident, no dependants",
+              "value": 14.4,
+              "tone": "base"
+            },
+            {
+              "label": "Non-resident",
+              "value": 20,
+              "tone": "accent"
+            }
+          ],
+          "note": "Hypothetical, gross VND 100m a month"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Net-salary contracts and expatriate benefits"
+      },
+      {
+        "type": "p",
+        "text": "Many expatriates are on net contracts. Tax and insurance the employer pays on their behalf are themselves taxable, so gross up before calculating; taxing the net figure understates the liability."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Employer-paid housing is taxable within the limits set by current guidance; check Circular 87/2026/TT-BTC.",
+          "School fees for children and annual home-leave airfare have specific rules for foreigners; exclude them only when conditions and documents are met.",
+          "Cost-of-living allowances and signing bonuses are generally taxable.",
+          "Private health cover bought for the individual needs review against current guidance."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Insurance, tax codes and work permits"
+      },
+      {
+        "type": "p",
+        "text": "Foreigners with a work permit and a labour contract of 12 months or more join compulsory social insurance under Law 41/2024/QH15 and Decree 158/2025/ND-CP. Employers pay 3% sickness and maternity, 0.5% occupational accident, 14% pension and 3% health insurance; employees pay 8% and 1.5%. From 1 January 2026 foreigners are outside unemployment insurance under Employment Law 74/2025/QH15. Intra-company transferees and people past retirement age may be excluded. Foreigners usually register a tax code through the employer using their passport; keep arrival dates and permit expiry in the file."
+      },
+      {
+        "type": "h2",
+        "text": "Finalization, treaties and departure"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "A resident's first tax year may run 12 months from arrival; employer finalization for 2026 is due 31 March 2027 and individual filing 30 April 2027.",
+          "People with foreign-sourced income or several payers usually file themselves.",
+          "On leaving Vietnam, the individual finalizes before departure, with the employer providing withholding certificates.",
+          "A double tax treaty may exempt some short assignments, subject to filing and a certificate of residence."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Getting it right in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline tax profiles record residency and contract type, apply cumulative progressive withholding to residents and 20% to non-residents, and explain each step. Insurance records inherit HR data, so contribution rates by category stay consistent. Tax and insurance parameters are dated data; residency decisions and expatriate benefit treatment remain the employer's call."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many days make a foreigner tax resident?",
+        "a": "Under current criteria, 183 days or more in a calendar year or 12 consecutive months from arrival, or a habitual residence in Vietnam. Check the guidance under Law 109/2025/QH15."
+      },
+      {
+        "q": "Do non-residents get family deductions?",
+        "a": "No. They pay the flat rate on Vietnam-sourced employment income with no family deductions."
+      },
+      {
+        "q": "Do foreigners pay unemployment insurance?",
+        "a": "From 1 January 2026, no. Compulsory social and health insurance still apply when conditions are met."
+      },
+      {
+        "q": "Is salary paid abroad by the parent company taxable?",
+        "a": "For residents, yes: worldwide income is taxable in Vietnam. The individual declares the part not paid locally."
+      },
+      {
+        "q": "How is a net-salary contract taxed?",
+        "a": "Gross up the net salary, treating employer-paid tax and insurance as income, then calculate tax on the gross figure."
+      }
+    ]
+  }
+}

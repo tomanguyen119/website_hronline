@@ -16,7 +16,7 @@ import { ShotCarousel } from '../components/product/ShotCarousel';
 import { ChipNav, SideNav, type NavItem } from '../components/product/InPageNav';
 import { FeatureGroupCard, Heading, StatusLegend, Stepper, statusCounts } from '../components/product/blocks';
 import { ModuleCard } from '../components/product/ModuleCard';
-import { AnalyticsShowcase, ApprovalShowcase, DeviceShowcase, ModuleDevices, pairFor, useShowcaseCopy } from '../components/product/Showcase';
+import { AnalyticsShowcase, ApprovalShowcase, DevicePair, DeviceShowcase, ModuleDevices, pairFor, useShowcaseCopy } from '../components/product/Showcase';
 
 /** /san-pham – product overview. */
 export function Product({ page }: { page: PageDef }) {
@@ -179,6 +179,7 @@ export function Solution({ page }: { page: PageDef }) {
   const sc = useShowcaseCopy();
   const approval = s.key === 'workflow';
   const devices = !approval && !!pairFor(s.key);
+  const heroPair = approval ? pairFor(s.key)?.[0] : undefined;
 
   const nav: NavItem[] = [
     { id: 'features', label: u.features },
@@ -197,7 +198,9 @@ export function Solution({ page }: { page: PageDef }) {
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<SolutionIcon k={s.key} className="h-3.5 w-3.5" />}>{s.product}<span className="mx-1.5 text-ink-soft" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={<><ProductShot id={s.shots[0]} priority onOpen={() => hero.openAt(0)} /><ShotProvenance className="mt-4" />{hero.node}</>}
+        aside={heroPair
+          ? <><DevicePair {...heroPair} priority caption={false} /><ShotProvenance className="mt-4" /></>
+          : <><ProductShot id={s.shots[0]} priority onOpen={() => hero.openAt(0)} /><ShotProvenance className="mt-4" />{hero.node}</>}
         below={
           <ul className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-slate-200 ring-1 ring-slate-200 sm:grid-cols-3 lg:mt-16">
             {s.highlights.map((hl, i) => (
