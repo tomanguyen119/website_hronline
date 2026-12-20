@@ -9,7 +9,7 @@
 # ASP.NET Core 8 Hosting Bundle, SQL Server Express (instance SQLEXPRESS).
 # This file is ASCII only on purpose (Windows PowerShell 5.1 reads BOM-less files as ANSI).
 param(
-    [string]$SiteHost = 'www.hronline.vn',
+    [string]$SiteHost = 'hronline.vn',
     [string]$Root = 'C:\hronline',
     [string]$SqlInstance = '.\SQLEXPRESS',
     [string]$SqlServiceAccount,
@@ -66,8 +66,8 @@ try {
     & robocopy.exe (Join-Path $pkg 'website') $siteDir /MIR /NFL /NDL /NJH /NJS /NP | Out-Null
     if ($LASTEXITCODE -ge 8) { throw "copying the website failed (robocopy $LASTEXITCODE)" }
     $wc = Join-Path $siteDir 'web.config'
-    if ($SiteHost -ne 'www.hronline.vn') {
-        [IO.File]::WriteAllText($wc, [IO.File]::ReadAllText($wc, [Text.Encoding]::UTF8).Replace('www.hronline.vn', $SiteHost), (New-Object Text.UTF8Encoding $false))
+    if ($SiteHost -ne 'hronline.vn') {
+        [IO.File]::WriteAllText($wc, [IO.File]::ReadAllText($wc, [Text.Encoding]::UTF8).Replace('hronline.vn', $SiteHost), (New-Object Text.UTF8Encoding $false))
     }
     foreach ($f in 'index.html', 'vi\index.html', 'en\index.html', '404.html', 'admin\index.html', 'sitemap.xml', 'web.config') {
         if (-not (Test-Path (Join-Path $siteDir $f))) { throw "package is incomplete: website\$f is missing" }

@@ -21,6 +21,7 @@ PUBLISH_DATE=$date npm run build
 PUBLISH_DATE=$date npm run articles:sql
 cp -r dist "$stage/website"
 cp "$repo/deploy/windows/web.config" "$stage/website/web.config"
+cp "$repo/deploy/windows/redirects.config" "$stage/website/redirects.config"
 cp "$repo/api/database/seed/articles.sql" "$stage/data/articles.sql"
 
 # Lead API, framework-dependent for Windows x64 (the SDK also writes the IIS web.config for ASP.NET Core Module V2)

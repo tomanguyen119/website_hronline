@@ -63,7 +63,7 @@ Script tự làm các việc sau:
   - bật IIS;
   - chép website vào C:\hronline\site\<phiên bản>;
   - chép API vào C:\hronline\api\current;
-  - tạo site "hronline-web" (www.hronline.vn và hronline.vn, cổng 80);
+  - tạo site "hronline-web" (hronline.vn và hronline.vn, cổng 80);
   - tạo site "hronline-api" (chỉ nội bộ 127.0.0.1:5090);
   - tạo cơ sở dữ liệu HrOnlineWebsite;
   - đặt lịch sao lưu hằng ngày lúc 02:15 vào C:\hronline\backup.
@@ -87,15 +87,15 @@ BƯỚC 5. Bật HTTPS (miễn phí, tự gia hạn)
 Tải win-acme (bản x64 "pluggable"), giải nén, chạy wacs.exe bằng quyền Administrator:
   - chọn N;
   - chọn site hronline-web;
-  - giữ cả hai tên www.hronline.vn và hronline.vn;
+  - giữ cả hai tên hronline.vn và hronline.vn;
   - nhập email quản trị để nhận cảnh báo hết hạn.
-Xong: mở https://www.hronline.vn
+Xong: mở https://hronline.vn
 
 
 BƯỚC 6. Bật email báo khách hàng mới (khi có tài khoản SMTP)
 ------------------------------------------------------------
 Chưa làm bước này thì website vẫn nhận và lưu thông tin khách hàng.
-Xem tại https://www.hronline.vn/admin
+Xem tại https://hronline.vn/admin
 
 Để bật email báo:
   1. Mở bằng Notepad (Run as administrator): C:\hronline\secrets\appsettings.Production.json

@@ -5,7 +5,7 @@ namespace HrOnlineWeb.Api.Email;
 public sealed record LeadEmailData(string Code, string Type, string FullName, string? CompanyName, string? JobTitle, string? Phone, string? Email,
     string? Industry, string? CompanySize, string? ActiveProjects, string? Modules, string? Requirements, string? ContactTime, string? PreferredDate,
     string Locale, string? SourcePage, string? UtmSource, string? UtmCampaign, DateTime CreatedAtUtc,
-    string? Package = null, string? LegalEntities = null, string? LeadSource = null, string? Resource = null);
+    string? Package = null, string? LegalEntities = null, string? LeadSource = null, string? Resource = null, string? Branches = null, string? Deployment = null);
 
 /// <summary>Plain, inline-styled HTML e-mails. Every user-supplied value is HTML-encoded.</summary>
 public static class EmailTemplates
@@ -36,8 +36,8 @@ public static class EmailTemplates
     {
         var rows = new (string, string?)[]
         {
-            ("Mã lead", d.Code), ("Loại", d.Type), ("Gói quan tâm", d.Package), ("Số pháp nhân", d.LegalEntities), ("Nguồn lead", d.LeadSource), ("Tài liệu", d.Resource), ("Họ tên", d.FullName), ("Doanh nghiệp", d.CompanyName), ("Chức vụ", d.JobTitle),
-            ("Điện thoại", d.Phone), ("Email", d.Email), ("Ngành nghề", d.Industry), ("Quy mô", d.CompanySize), ("Số dự án", d.ActiveProjects),
+            ("Mã lead", d.Code), ("Loại", d.Type), ("Gói quan tâm", d.Package), ("Hình thức triển khai", d.Deployment), ("Số chi nhánh", d.Branches), ("Số pháp nhân", d.LegalEntities), ("Nguồn lead", d.LeadSource), ("Tài liệu", d.Resource), ("Họ tên", d.FullName), ("Doanh nghiệp", d.CompanyName), ("Chức vụ", d.JobTitle),
+            ("Điện thoại", d.Phone), ("Email", d.Email), ("Ngành nghề", d.Industry), ("Quy mô nhân sự", d.CompanySize),
             ("Phân hệ", d.Modules), ("Thời gian liên hệ", d.ContactTime), ("Ngày demo mong muốn", d.PreferredDate), ("Nhu cầu", d.Requirements),
             ("Ngôn ngữ", d.Locale), ("Trang gửi", d.SourcePage), ("UTM source", d.UtmSource), ("UTM campaign", d.UtmCampaign), ("Thời điểm (UTC)", d.CreatedAtUtc.ToString("yyyy-MM-dd HH:mm")),
         };

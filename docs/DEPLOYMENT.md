@@ -1,4 +1,4 @@
-# Hướng dẫn triển khai website lên www.hronline.vn (production)
+# Hướng dẫn triển khai website lên hronline.vn (production)
 
 > Hiện chưa triển khai production. Các bước dưới đây do người có quyền quản trị máy chủ, tên miền và email của
 > công ty thực hiện. Website (và API nhận form) chạy **tách riêng** khỏi ứng dụng HROnline ERP. Không dùng chung
@@ -212,7 +212,7 @@ Tại trang quản lý DNS của `hronline.vn`:
 
 - **Không** sửa bản ghi MX, TXT (SPF, DKIM) hay bất kỳ tên miền con nào đang dùng cho ERP hoặc email.
 - Nếu `hronline.vn` đang trỏ tới một website cũ, nên hạ TTL xuống 300 giây một ngày trước khi đổi.
-- Kiểm tra: `dig +short hronline.vn www.hronline.vn` phải ra IP máy chủ. Thời gian cập nhật có thể vài phút đến vài giờ.
+- Kiểm tra: `dig +short hronline.vn hronline.vn` phải ra IP máy chủ. Thời gian cập nhật có thể vài phút đến vài giờ.
 
 ## Bước 10. Chứng chỉ HTTPS và nginx
 
@@ -220,11 +220,11 @@ Khi DNS đã trỏ đúng, tạo cấu hình tạm chỉ phục vụ xác minh L
 
 ```bash
 sudo rm -f /etc/nginx/sites-enabled/default
-printf 'server { listen 80; server_name hronline.vn www.hronline.vn;\n  location /.well-known/acme-challenge/ { root /var/www/letsencrypt; }\n  location / { return 404; } }\n' \
+printf 'server { listen 80; server_name hronline.vn hronline.vn;\n  location /.well-known/acme-challenge/ { root /var/www/letsencrypt; }\n  location / { return 404; } }\n' \
   | sudo tee /etc/nginx/sites-available/acme-only.conf
 sudo ln -sf /etc/nginx/sites-available/acme-only.conf /etc/nginx/sites-enabled/ && sudo nginx -t && sudo systemctl reload nginx
 
-sudo certbot certonly --webroot -w /var/www/letsencrypt -d hronline.vn -d www.hronline.vn \
+sudo certbot certonly --webroot -w /var/www/letsencrypt -d hronline.vn -d hronline.vn \
   --email <email quản trị thật> --agree-tos --no-eff-email
 ```
 
@@ -233,6 +233,8 @@ Bật cấu hình chính thức:
 ```bash
 cd /srv/hronline/repo/deploy/nginx
 sudo cp hronline-security-headers.conf /etc/nginx/snippets/
+sudo cp hronline-redirects.conf /etc/nginx/snippets/          # 301/410 cho URL cũ (sinh từ docs/seo-redirect-map.csv)
+sudo cp hronline-redirects-map.conf /etc/nginx/conf.d/        # map $uri → URL mới (nằm trong khối http{})
 sudo cp hronline.vn.conf /etc/nginx/sites-available/
 sudo rm /etc/nginx/sites-enabled/acme-only.conf
 sudo ln -sf /etc/nginx/sites-available/hronline.vn.conf /etc/nginx/sites-enabled/
@@ -252,26 +254,26 @@ sudo certbot renew --dry-run
 ## Bước 11. Kiểm tra sau triển khai
 
 ```bash
-curl -sI http://hronline.vn/vi | grep -i location            # → https://www.hronline.vn/vi
-curl -sI https://hronline.vn/vi | grep -i location           # → https://www.hronline.vn/vi
-curl -sI https://www.hronline.vn/vi | head -1                # HTTP/2 200
-curl -s  https://www.hronline.vn/api/health                  # {"status":"ok"}
-curl -sI https://www.hronline.vn/api/admin/leads | head -1   # 401
-curl -sI https://www.hronline.vn/admin | grep -ciE "content-security|x-frame|strict-transport"   # 3
-curl -s  https://www.hronline.vn/en/khong-co | grep -o '<html lang="en"'                         # trang 404 tiếng Anh
+curl -sI http://hronline.vn/vi | grep -i location            # → https://hronline.vn/vi
+curl -sI https://hronline.vn/vi | grep -i location           # → https://hronline.vn/vi
+curl -sI https://hronline.vn/vi | head -1                # HTTP/2 200
+curl -s  https://hronline.vn/api/health                  # {"status":"ok"}
+curl -sI https://hronline.vn/api/admin/leads | head -1   # 401
+curl -sI https://hronline.vn/admin | grep -ciE "content-security|x-frame|strict-transport"   # 3
+curl -s  https://hronline.vn/en/khong-co | grep -o '<html lang="en"'                         # trang 404 tiếng Anh
 ```
 
 Trên trình duyệt:
-1. Mở `https://www.hronline.vn`, chuyển ngôn ngữ VI/EN, mở menu trên điện thoại.
+1. Mở `https://hronline.vn`, chuyển ngôn ngữ VI/EN, mở menu trên điện thoại.
 2. Gửi **một** form thử, ghi rõ "TEST" trong nội dung, rồi kiểm tra email thông báo.
-3. Đăng nhập `https://www.hronline.vn/admin` và xem lead vừa gửi.
+3. Đăng nhập `https://hronline.vn/admin` và xem lead vừa gửi.
 
 Trang quản trị chưa có nút xóa lead, nên lead thử sẽ ở lại; nội dung "TEST" giúp nhận ra nó.
 
 Kiểm tra tự động từ máy của lập trình viên (đã cài Node và Playwright). Chỉ chạy các bộ chỉ đọc, không tạo lead:
 
 ```bash
-cd web && BASE=https://www.hronline.vn ONLY=pages,i18n,a11y,responsive,performance node e2e/run-all.mjs
+cd web && BASE=https://hronline.vn ONLY=pages,i18n,a11y,responsive,performance node e2e/run-all.mjs
 ```
 
 ## Bước 12. Bật lịch tự động (đăng bài, sao lưu)
@@ -293,7 +295,7 @@ sudo systemctl start hronline-backup && ls -l /srv/hronline/sql/mssql/backup
 ## Bước 13. Google Search Console
 
 1. Thêm property dạng **Domain** `hronline.vn` và xác minh bằng bản ghi TXT trong DNS.
-2. Gửi sitemap `https://www.hronline.vn/sitemap.xml`.
+2. Gửi sitemap `https://hronline.vn/sitemap.xml`.
 3. Dùng "Kiểm tra URL" cho trang chủ và vài trang giải pháp.
 4. Khi bài hẹn giờ lên, sitemap tự cập nhật; Google sẽ đọc lại sitemap.
 
