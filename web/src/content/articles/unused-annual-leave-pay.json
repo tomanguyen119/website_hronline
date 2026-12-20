@@ -1,0 +1,466 @@
+{
+  "key": "unused-annual-leave-pay",
+  "published": "2026-11-02",
+  "cover": "annualLeave",
+  "modules": [
+    "payroll",
+    "requests"
+  ],
+  "related": [
+    "annual-leave-rules-2026",
+    "employee-offboarding",
+    "pit-exempt-income",
+    "severance-and-job-loss-allowance",
+    "leave-and-business-trip-requests"
+  ],
+  "vi": {
+    "slug": "cach-tinh-luong-ngay-nghi-phep-nam-chua-nghi",
+    "title": "Cách tính lương ngày nghỉ phép năm chưa nghỉ khi thôi việc",
+    "description": "Cách tính tiền lương cho ngày nghỉ phép năm chưa nghỉ khi thôi việc, mất việc theo Điều 113 Bộ luật Lao động 2019: căn cứ lương, công thức, thuế TNCN và ví dụ.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cách tính lương ngày nghỉ phép năm chưa nghỉ là việc bộ phận nhân sự gặp hầu như mỗi tháng khi có người thôi việc. Sai sót thường đến từ ba chỗ: tính số ngày phép được hưởng theo tỷ lệ chưa đúng, lấy sai mức lương làm căn cứ, hoặc nhầm lẫn giữa nghĩa vụ trả tiền phép khi chấm dứt hợp đồng với chính sách “quy đổi phép thành tiền” khi người lao động vẫn đang làm việc. Bài viết hệ thống hóa quy định của Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP, kèm công thức và ví dụ cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào doanh nghiệp phải trả tiền ngày phép chưa nghỉ?"
+      },
+      {
+        "type": "p",
+        "text": "Khoản 3 Điều 113 Bộ luật Lao động 2019 quy định: trường hợp do thôi việc, bị mất việc làm mà chưa nghỉ hằng năm hoặc chưa nghỉ hết số ngày nghỉ hằng năm thì được người sử dụng lao động thanh toán tiền lương cho những ngày chưa nghỉ. Như vậy nghĩa vụ trả tiền phát sinh khi quan hệ lao động chấm dứt, bất kể lý do là hết hạn hợp đồng, người lao động xin nghỉ, bị cho thôi việc hay doanh nghiệp tái cơ cấu."
+      },
+      {
+        "type": "p",
+        "text": "Khi người lao động vẫn đang làm việc, luật không bắt buộc trả tiền cho ngày phép còn dư cuối năm. Doanh nghiệp có thể tự quy định cho chuyển phép sang năm sau, quy đổi thành tiền, hoặc hủy phép nếu người lao động không nghỉ dù đã được bố trí. Người lao động cũng có thể thỏa thuận nghỉ hằng năm thành nhiều lần hoặc nghỉ gộp tối đa 3 năm một lần (khoản 4 Điều 113). Mọi lựa chọn phải được ghi rõ trong nội quy hoặc quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Xác định số ngày phép được hưởng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Làm đủ 12 tháng: 12 ngày làm việc với điều kiện bình thường; 14 ngày với người chưa thành niên, người khuyết tật, người làm nghề nặng nhọc, độc hại, nguy hiểm; 16 ngày với người làm nghề đặc biệt nặng nhọc, độc hại, nguy hiểm.",
+          "Cứ đủ 5 năm làm việc cho một người sử dụng lao động được tăng thêm 1 ngày (Điều 114).",
+          "Làm chưa đủ 12 tháng: số ngày phép tính theo tỷ lệ tương ứng với số tháng làm việc (khoản 2 Điều 113). Nghị định 145/2020/NĐ-CP hướng dẫn cách làm tròn: tổng số ngày làm việc và ngày nghỉ có hưởng lương trong tháng chiếm tỷ lệ từ 50% số ngày làm việc bình thường trở lên thì tính là 1 tháng.",
+          "Trừ đi số ngày phép đã nghỉ, kể cả ngày phép ứng trước nếu quy chế cho phép."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Xác định tiền lương làm căn cứ"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 67 Nghị định 145/2020/NĐ-CP, tiền lương làm căn cứ trả cho những ngày chưa nghỉ hằng năm là tiền lương theo hợp đồng lao động của tháng trước liền kề tháng người lao động thôi việc, bị mất việc làm. Tiền lương này chia cho số ngày làm việc bình thường theo quy định của doanh nghiệp của tháng trước liền kề để ra tiền lương một ngày. Tiền lương theo hợp đồng gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác ghi trong hợp đồng; không gồm thưởng, tiền làm thêm giờ, tiền ăn ca."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "leave-flow",
+          "kind": "flow",
+          "title": "Bốn bước tính tiền phép năm chưa nghỉ",
+          "caption": "Quy trình áp dụng khi người lao động thôi việc hoặc mất việc làm theo khoản 3 Điều 113 Bộ luật Lao động 2019.",
+          "alt": "Sơ đồ bốn bước: tính ngày phép được hưởng theo tỷ lệ, trừ ngày đã nghỉ, lấy lương hợp đồng tháng trước liền kề chia công chuẩn, nhân với số ngày chưa nghỉ.",
+          "steps": [
+            {
+              "label": "Tính phép được hưởng",
+              "detail": "Theo tháng làm việc và thâm niên"
+            },
+            {
+              "label": "Trừ ngày đã nghỉ",
+              "detail": "Gồm phép ứng trước nếu có"
+            },
+            {
+              "label": "Lấy lương một ngày",
+              "detail": "Lương HĐ tháng liền kề chia công chuẩn"
+            },
+            {
+              "label": "Nhân số ngày chưa nghỉ",
+              "detail": "Thanh toán trong 14 ngày làm việc"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Công thức và ví dụ cách tính lương ngày nghỉ phép năm chưa nghỉ"
+      },
+      {
+        "type": "p",
+        "text": "Công thức: Tiền phép chưa nghỉ = (Tiền lương theo hợp đồng tháng trước liền kề : Số ngày làm việc bình thường của tháng đó) × Số ngày phép chưa nghỉ."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: nhân viên A vào làm từ 01/01/2026, nghỉ việc từ ngày 16/09/2026, điều kiện làm việc bình thường, chưa đủ 5 năm thâm niên. Lương hợp đồng tháng 8/2026 là 12.000.000 đồng gồm lương chức danh 11.000.000 đồng và phụ cấp trách nhiệm 1.000.000 đồng. Doanh nghiệp quy định tháng 8 có 26 ngày làm việc bình thường. Nhân viên này đã nghỉ 4 ngày phép trong năm."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Số tháng làm việc tính phép: từ tháng 1 đến tháng 8 đủ 8 tháng; tháng 9 làm đến ngày 15, nếu số ngày làm việc đạt từ 50% ngày làm việc bình thường của tháng thì tính thêm 1 tháng, tổng 9 tháng.",
+          "Phép được hưởng: 12 × 9 : 12 = 9 ngày.",
+          "Phép chưa nghỉ: 9 − 4 = 5 ngày.",
+          "Lương một ngày: 12.000.000 : 26 = 461.538 đồng.",
+          "Tiền phép chưa nghỉ: 461.538 × 5 = 2.307.690 đồng (làm tròn theo quy chế)."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "leave-example",
+          "kind": "matrix",
+          "title": "Bảng tính tiền phép chưa nghỉ trong ví dụ",
+          "caption": "Số liệu giả định; tháng làm việc tính theo nguyên tắc từ 50% ngày làm việc bình thường trở lên thì tính đủ tháng.",
+          "alt": "Bảng gồm các dòng: tháng làm việc 9, phép được hưởng 9 ngày, đã nghỉ 4 ngày, chưa nghỉ 5 ngày, lương một ngày 461.538 đồng, thành tiền 2.307.690 đồng.",
+          "corner": "Chỉ tiêu",
+          "columns": [
+            "Giá trị",
+            "Căn cứ"
+          ],
+          "rows": [
+            {
+              "label": "Tháng làm việc",
+              "cells": [
+                "9 tháng",
+                "Từ 1/2026 đến 9/2026"
+              ]
+            },
+            {
+              "label": "Phép được hưởng",
+              "cells": [
+                "9 ngày",
+                "12 × 9 : 12"
+              ]
+            },
+            {
+              "label": "Phép chưa nghỉ",
+              "cells": [
+                "5 ngày",
+                "9 − 4 ngày đã nghỉ"
+              ]
+            },
+            {
+              "label": "Lương một ngày",
+              "cells": [
+                "461.538 đồng",
+                "12.000.000 : 26"
+              ]
+            },
+            {
+              "label": "Tiền phép chưa nghỉ",
+              "cells": [
+                "2.307.690 đồng",
+                "461.538 × 5"
+              ]
+            }
+          ],
+          "note": "Ví dụ giả định"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Thời hạn thanh toán và hồ sơ"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 48 Bộ luật Lao động 2019, trong 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản liên quan, trong đó có tiền phép chưa nghỉ; một số trường hợp đặc biệt được kéo dài nhưng không quá 30 ngày. Doanh nghiệp nên lập bảng quyết toán khi thôi việc, có chữ ký xác nhận của người lao động, ghi rõ số ngày phép được hưởng, đã nghỉ, chưa nghỉ và số tiền."
+      },
+      {
+        "type": "h2",
+        "text": "Thuế TNCN và bảo hiểm đối với tiền phép chưa nghỉ"
+      },
+      {
+        "type": "p",
+        "text": "Về bảo hiểm, tiền trả cho ngày phép chưa nghỉ không thuộc tiền lương làm căn cứ đóng BHXH, BHYT, BHTN. Về thuế, Luật Thuế thu nhập cá nhân số 109/2025/QH15 bổ sung tiền lương, tiền công trả cho những ngày không nghỉ phép theo quy định của pháp luật vào nhóm thu nhập được miễn thuế, áp dụng cho thu nhập từ tiền lương, tiền công từ kỳ tính thuế 2026 và được hướng dẫn tại Nghị định 253/2026/NĐ-CP. Khoản doanh nghiệp trả vượt quy định, ví dụ quy đổi phép thưởng thêm theo chính sách riêng, cần xem xét riêng. Doanh nghiệp nên đối chiếu văn bản hiện hành và ghi khoản này thành dòng riêng trên phiếu lương thôi việc."
+      },
+      {
+        "type": "h2",
+        "text": "Các tình huống đặc biệt"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người lao động nghỉ phép ứng trước nhiều hơn số được hưởng khi nghỉ việc: việc thu hồi phải theo thỏa thuận và quy chế; không tự ý khấu trừ vượt giới hạn tại Điều 102.",
+          "Người bị sa thải vẫn được thanh toán tiền phép chưa nghỉ, vì luật không loại trừ trường hợp này.",
+          "Thời gian nghỉ thai sản, nghỉ ốm trong giới hạn luật định, thời gian nghỉ việc riêng có hưởng lương được tính là thời gian làm việc để tính phép (Điều 65 Nghị định 145/2020/NĐ-CP).",
+          "Người làm việc chưa đủ 1 tháng có thể không phát sinh ngày phép theo cách làm tròn của doanh nghiệp; cần thống nhất nguyên tắc trong quy chế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Danh sách kiểm tra cho HR khi có người nghỉ việc"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chốt số ngày phép được hưởng, đã nghỉ và ứng trước đến ngày làm việc cuối cùng.",
+          "Lấy đúng lương hợp đồng tháng liền kề, kể cả khi vừa điều chỉnh lương.",
+          "Tách tiền phép chưa nghỉ thành dòng riêng, đánh dấu không đóng bảo hiểm.",
+          "Thanh toán đúng hạn 14 ngày làm việc và lưu bảng quyết toán có xác nhận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ quản lý phép và quyết toán thôi việc"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 theo dõi quỹ phép năm của từng nhân viên theo chính sách doanh nghiệp, cập nhật tự động khi đơn nghỉ phép được duyệt trên web hoặc điện thoại. Khi lập quy trình thôi việc, HR xem ngay số phép còn lại; khoản tiền phép chưa nghỉ có thể ghi nhận bằng phiếu khoản phát sinh vào kỳ lương cuối với từ khóa riêng, cấu hình chịu thuế hay không chịu thuế và không đóng bảo hiểm, để phiếu lương thôi việc rõ ràng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nghỉ việc có được trả tiền ngày phép chưa nghỉ không?",
+        "a": "Có. Khoản 3 Điều 113 Bộ luật Lao động 2019 yêu cầu người sử dụng lao động thanh toán tiền lương cho những ngày phép chưa nghỉ khi người lao động thôi việc hoặc mất việc làm, kể cả bị sa thải."
+      },
+      {
+        "q": "Tiền phép chưa nghỉ tính theo lương nào?",
+        "a": "Theo tiền lương trong hợp đồng lao động của tháng trước liền kề tháng thôi việc, chia cho số ngày làm việc bình thường của tháng đó (Điều 67 Nghị định 145/2020/NĐ-CP)."
+      },
+      {
+        "q": "Đang làm việc mà còn phép dư cuối năm có được quy đổi thành tiền?",
+        "a": "Luật không bắt buộc. Doanh nghiệp có thể cho chuyển phép, quy đổi tiền hoặc hủy phép theo quy chế đã công bố."
+      },
+      {
+        "q": "Tiền phép chưa nghỉ có phải nộp thuế TNCN không?",
+        "a": "Từ kỳ tính thuế 2026, tiền lương trả cho ngày không nghỉ phép theo quy định pháp luật thuộc thu nhập miễn thuế theo Luật Thuế TNCN số 109/2025/QH15. Doanh nghiệp nên đối chiếu hướng dẫn hiện hành với khoản trả vượt quy định."
+      },
+      {
+        "q": "Làm 6 tháng thì được bao nhiêu ngày phép?",
+        "a": "Với điều kiện bình thường, 12 × 6 : 12 = 6 ngày, trừ đi số ngày đã nghỉ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "unused-annual-leave-pay",
+    "title": "Unused annual leave pay in Vietnam when employment ends",
+    "description": "How to pay for unused annual leave when an employee resigns or loses their job in Vietnam: Article 113, the wage base, the formula, PIT treatment and an example.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Unused annual leave pay comes up almost every month when someone leaves. Errors usually come from prorating entitlement wrongly, using the wrong wage base, or confusing the statutory payout on termination with a voluntary cash-out policy for current staff. This guide sets out the rules in the 2019 Labour Code and Decree 145/2020/ND-CP with a formula and an example."
+      },
+      {
+        "type": "h2",
+        "text": "When must unused leave be paid?"
+      },
+      {
+        "type": "p",
+        "text": "Article 113(3) of the 2019 Labour Code requires the employer to pay for untaken annual leave when an employee resigns or loses their job, whatever the reason: contract expiry, resignation, dismissal or restructuring."
+      },
+      {
+        "type": "p",
+        "text": "While employment continues, the law does not require cash payment for leftover leave. Employers may allow carry-over, cash-out or forfeiture by policy, and employees may agree to split leave or combine up to three years under Article 113(4). Whatever applies must be written into the work rules or policy."
+      },
+      {
+        "type": "p",
+        "text": "In practice, most disputes arise not from the formula but from missing records: leave balances kept in personal spreadsheets, approvals given by chat message, or advance leave granted informally. When the employee leaves, HR cannot prove how many days were taken. A single, approved leave record per employee, updated whenever a request is approved, avoids most of these arguments and makes the final settlement quick to check."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Determine the entitlement"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Full 12 months: 12 working days in normal conditions, 14 for minors, people with disabilities and arduous or hazardous work, 16 for especially arduous or hazardous work.",
+          "One extra day for every 5 years with the same employer (Article 114).",
+          "Less than 12 months: prorated by months worked (Article 113(2)); under Decree 145/2020/ND-CP a month counts if working and paid leave days reach 50% of normal working days.",
+          "Subtract leave already taken, including advance leave if allowed."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Determine the wage base"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 67 of Decree 145/2020/ND-CP, the base is the contractual wage of the month immediately before the month of termination, divided by that month's normal working days. The contractual wage includes the job or title wage, wage allowances and other supplements in the contract, but not bonuses, overtime or meal allowances."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "leave-flow",
+          "kind": "flow",
+          "title": "Four steps to calculate unused leave pay",
+          "caption": "Applies when employment ends under Article 113(3) of the 2019 Labour Code.",
+          "alt": "Four-step flow: prorate entitlement, subtract leave taken, take the previous month's contractual wage divided by standard days, multiply by untaken days.",
+          "steps": [
+            {
+              "label": "Prorate entitlement",
+              "detail": "By months worked and seniority"
+            },
+            {
+              "label": "Subtract leave taken",
+              "detail": "Including any advance leave"
+            },
+            {
+              "label": "Derive the daily wage",
+              "detail": "Previous month's wage / standard days"
+            },
+            {
+              "label": "Multiply by untaken days",
+              "detail": "Pay within 14 working days"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Formula and worked example"
+      },
+      {
+        "type": "p",
+        "text": "Unused leave pay = (contractual wage of the previous month / normal working days of that month) × untaken days."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: an employee joined on 1 January 2026 and left on 16 September 2026, in normal conditions with under 5 years' service. The August contractual wage was VND 12,000,000 (title wage 11,000,000 and responsibility allowance 1,000,000), August had 26 normal working days and 4 leave days were taken."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Months counted: January to August, plus September if working days reached 50% of normal days, giving 9.",
+          "Entitlement: 12 × 9 / 12 = 9 days.",
+          "Untaken: 9 − 4 = 5 days.",
+          "Daily wage: 12,000,000 / 26 = VND 461,538.",
+          "Unused leave pay: 461,538 × 5 = VND 2,307,690, rounded per policy."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "leave-example",
+          "kind": "matrix",
+          "title": "Unused leave pay in the example",
+          "caption": "Hypothetical figures; a month counts when working days reach at least 50% of normal working days.",
+          "alt": "Table: 9 months worked, 9 days entitlement, 4 taken, 5 untaken, daily wage VND 461,538, total VND 2,307,690.",
+          "corner": "Item",
+          "columns": [
+            "Value",
+            "Basis"
+          ],
+          "rows": [
+            {
+              "label": "Months worked",
+              "cells": [
+                "9 months",
+                "January to September 2026"
+              ]
+            },
+            {
+              "label": "Entitlement",
+              "cells": [
+                "9 days",
+                "12 × 9 / 12"
+              ]
+            },
+            {
+              "label": "Untaken leave",
+              "cells": [
+                "5 days",
+                "9 − 4 days taken"
+              ]
+            },
+            {
+              "label": "Daily wage",
+              "cells": [
+                "VND 461,538",
+                "12,000,000 / 26"
+              ]
+            },
+            {
+              "label": "Unused leave pay",
+              "cells": [
+                "VND 2,307,690",
+                "461,538 × 5"
+              ]
+            }
+          ],
+          "note": "Hypothetical example"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Payment deadline and records"
+      },
+      {
+        "type": "p",
+        "text": "Article 48 requires final settlement, including unused leave, within 14 working days of termination, extendable to 30 days in special cases. Prepare a signed settlement sheet showing entitlement, leave taken, untaken days and the amount."
+      },
+      {
+        "type": "h2",
+        "text": "PIT and insurance"
+      },
+      {
+        "type": "p",
+        "text": "Unused leave pay is not insurable. For PIT, Law 109/2025/QH15 adds pay for untaken leave in line with the law to exempt income from the 2026 tax year, as guided by Decree 253/2026/ND-CP. Amounts paid above the statutory entitlement under a company policy should be assessed separately; check the current regulation and show the item on its own line."
+      },
+      {
+        "type": "h2",
+        "text": "Special cases"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Advance leave exceeding entitlement: recover only by agreement and within the Article 102 deduction limits.",
+          "Dismissed employees still receive unused leave pay.",
+          "Maternity leave, sick leave within statutory limits and paid personal leave count as working time for leave entitlement (Article 65 of Decree 145/2020/ND-CP).",
+          "Set a clear rounding rule for very short employment."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HR checklist for leavers"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Fix entitlement, leave taken and advance leave up to the last working day.",
+          "Use the correct contractual wage of the previous month, even after a recent change.",
+          "Show unused leave pay as a separate, non-insurable line.",
+          "Pay within 14 working days and keep the signed settlement."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline helps"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 tracks each employee's annual leave balance under company policy and updates it automatically when leave requests are approved on web or mobile. During offboarding HR sees the remaining balance at once, and unused leave pay can be recorded as a payroll adjustment in the final period with its own item, configured for tax treatment and excluded from insurance."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is unused leave paid when an employee leaves?",
+        "a": "Yes. Article 113(3) of the 2019 Labour Code requires payment for untaken leave on resignation or job loss, including dismissal."
+      },
+      {
+        "q": "Which wage is used?",
+        "a": "The contractual wage of the month before termination divided by that month's normal working days (Article 67 of Decree 145/2020/ND-CP)."
+      },
+      {
+        "q": "Must leftover leave be cashed out for current staff?",
+        "a": "No. Employers may allow carry-over, cash-out or forfeiture under a published policy."
+      },
+      {
+        "q": "Is unused leave pay subject to PIT?",
+        "a": "From the 2026 tax year, pay for untaken leave in line with the law is exempt under PIT Law 109/2025/QH15. Check the current guidance for amounts above the statutory entitlement."
+      },
+      {
+        "q": "How much leave does a six-month employee get?",
+        "a": "In normal conditions, 12 × 6 / 12 = 6 days, minus leave already taken."
+      }
+    ]
+  }
+}

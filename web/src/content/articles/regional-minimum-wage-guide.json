@@ -1,0 +1,489 @@
+{
+  "key": "regional-minimum-wage-guide",
+  "published": "2026-11-03",
+  "cover": "payrollConfig",
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "labor-law-2026-15-changes",
+    "salary-scale-design",
+    "insurable-salary-components",
+    "piece-rate-pay-calculation",
+    "social-insurance-contribution-rates"
+  ],
+  "vi": {
+    "slug": "luong-toi-thieu-vung-va-cach-ap-dung-trong-doanh-nghiep",
+    "title": "Lương tối thiểu vùng 2026, 2027 và cách áp dụng trong doanh nghiệp",
+    "description": "Lương tối thiểu vùng 2026 theo Nghị định 293/2025 và mức mới từ 01/01/2027 theo Nghị định 399/2026; cách xác định vùng, áp dụng cho lương, thử việc và BHXH.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Lương tối thiểu vùng là mức sàn mà mọi doanh nghiệp sử dụng lao động theo hợp đồng phải tuân thủ, đồng thời là căn cứ trực tiếp cho mức lương đóng bảo hiểm thấp nhất và trần đóng bảo hiểm thất nghiệp. Năm 2026 doanh nghiệp đang áp dụng mức theo Nghị định 293/2025/NĐ-CP, và Chính phủ đã ban hành Nghị định 399/2026/NĐ-CP nâng mức lương tối thiểu vùng từ ngày 01/01/2027. Bài viết tổng hợp cả hai mức, cách xác định doanh nghiệp thuộc vùng nào và danh sách việc cần làm trước kỳ lương tháng 1/2027."
+      },
+      {
+        "type": "h2",
+        "text": "Mức lương tối thiểu vùng 2026 và từ 01/01/2027"
+      },
+      {
+        "type": "p",
+        "text": "Mức hiện hành áp dụng từ 01/01/2026 đến hết 31/12/2026 theo Nghị định 293/2025/NĐ-CP. Từ 01/01/2027, Nghị định 399/2026/NĐ-CP (ký ngày 02/11/2026) thay thế Nghị định 293/2025/NĐ-CP, với mức tăng bình quân khoảng 7,8%. Bảng dưới đây đặt hai mức cạnh nhau để doanh nghiệp so sánh."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "min-wage-table",
+          "kind": "matrix",
+          "title": "Lương tối thiểu vùng năm 2026 và từ 01/01/2027",
+          "caption": "Mức tháng và mức giờ theo Nghị định 293/2025/NĐ-CP (năm 2026) và Nghị định 399/2026/NĐ-CP (từ 01/01/2027); đơn vị đồng.",
+          "alt": "Bảng so sánh lương tối thiểu vùng: vùng I 5.310.000 lên 5.700.000 đồng/tháng, vùng II 4.730.000 lên 5.080.000, vùng III 4.140.000 lên 4.450.000, vùng IV 3.700.000 lên 4.040.000; mức giờ tương ứng.",
+          "corner": "Vùng",
+          "columns": [
+            "Tháng 2026",
+            "Giờ 2026",
+            "Tháng từ 1/2027",
+            "Giờ từ 1/2027"
+          ],
+          "rows": [
+            {
+              "label": "Vùng I",
+              "cells": [
+                "5.310.000",
+                "25.500",
+                "5.700.000",
+                "27.400"
+              ]
+            },
+            {
+              "label": "Vùng II",
+              "cells": [
+                "4.730.000",
+                "22.700",
+                "5.080.000",
+                "24.400"
+              ]
+            },
+            {
+              "label": "Vùng III",
+              "cells": [
+                "4.140.000",
+                "20.000",
+                "4.450.000",
+                "21.400"
+              ]
+            },
+            {
+              "label": "Vùng IV",
+              "cells": [
+                "3.700.000",
+                "17.800",
+                "4.040.000",
+                "19.400"
+              ]
+            }
+          ],
+          "note": "Đối chiếu văn bản hiện hành trước khi áp dụng"
+        }
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "min-wage-bars",
+          "kind": "bars",
+          "title": "Mức tăng lương tối thiểu tháng từ 01/01/2027",
+          "caption": "Chênh lệch giữa mức tháng từ 01/01/2027 và mức năm 2026 theo từng vùng.",
+          "alt": "Biểu đồ cột mức tăng: vùng I tăng 390 nghìn đồng, vùng II 350 nghìn, vùng III 310 nghìn, vùng IV 340 nghìn đồng mỗi tháng.",
+          "unit": "nghìn đồng/tháng",
+          "items": [
+            {
+              "label": "Vùng I",
+              "value": 390,
+              "tone": "accent"
+            },
+            {
+              "label": "Vùng II",
+              "value": 350,
+              "tone": "base"
+            },
+            {
+              "label": "Vùng III",
+              "value": 310,
+              "tone": "base"
+            },
+            {
+              "label": "Vùng IV",
+              "value": 340,
+              "tone": "base"
+            }
+          ],
+          "note": "Tính từ mức trong hai nghị định"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Xác định doanh nghiệp thuộc vùng nào"
+      },
+      {
+        "type": "p",
+        "text": "Vùng được xác định theo địa bàn nơi người sử dụng lao động hoạt động, không theo nơi đặt trụ sở hay nơi cư trú của người lao động. Danh mục địa bàn được ban hành kèm theo nghị định dưới dạng phụ lục theo đơn vị hành chính cấp xã sau sắp xếp. Một số nguyên tắc cần nhớ:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Doanh nghiệp có chi nhánh, văn phòng, nhà máy ở nhiều địa bàn: mỗi đơn vị áp dụng mức của địa bàn nơi đơn vị đó hoạt động.",
+          "Doanh nghiệp hoạt động trong khu công nghiệp, khu chế xuất nằm trên nhiều địa bàn có mức khác nhau: áp dụng mức của địa bàn có mức cao nhất.",
+          "Địa bàn có thay đổi tên hoặc chia tách, sáp nhập: tạm thời áp dụng mức của địa bàn trước khi thay đổi cho đến khi có quy định mới, theo nguyên tắc trong nghị định.",
+          "Người lao động làm việc lưu động hoặc tại công trường: thường áp dụng theo nơi doanh nghiệp tổ chức quản lý, sử dụng lao động; doanh nghiệp nên quy định rõ trong quy chế lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lương tối thiểu vùng áp dụng cho những khoản nào?"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 91 Bộ luật Lao động 2019 và các nghị định về lương tối thiểu, mức lương tối thiểu là mức thấp nhất trả cho người lao động làm công việc giản đơn nhất trong điều kiện lao động bình thường. Doanh nghiệp so sánh như sau:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người hưởng lương tháng: mức lương theo công việc hoặc chức danh (chưa gồm phụ cấp, thưởng, làm thêm giờ) không thấp hơn mức lương tối thiểu tháng.",
+          "Người hưởng lương giờ: mức lương theo giờ không thấp hơn mức lương tối thiểu giờ.",
+          "Người hưởng lương tuần, ngày, sản phẩm, khoán: mức lương quy đổi theo tháng hoặc theo giờ khi làm đủ thời giờ làm việc bình thường và hoàn thành định mức không thấp hơn mức tối thiểu.",
+          "Lương thử việc: ít nhất bằng 85% mức lương của công việc đó (Điều 26 Bộ luật Lao động 2019); mức lương của công việc vẫn phải đạt sàn tối thiểu vùng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Quy định trước đây yêu cầu người đã qua học nghề phải được trả cao hơn ít nhất 7% so với mức tối thiểu đã không còn từ năm 2022. Tuy vậy, nếu hợp đồng, thỏa ước lao động tập thể hoặc quy chế của doanh nghiệp đang có các chế độ cao hơn, doanh nghiệp không được tự ý xóa bỏ hoặc cắt giảm khi điều chỉnh lương tối thiểu."
+      },
+      {
+        "type": "h2",
+        "text": "Ảnh hưởng đến bảo hiểm xã hội và bảo hiểm thất nghiệp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiền lương tháng đóng BHXH bắt buộc của người lao động theo hợp đồng không thấp hơn mức lương tối thiểu vùng tại nơi làm việc (Luật BHXH 2024, Luật số 41/2024/QH15).",
+          "Trần tiền lương đóng BHTN bằng 20 lần lương tối thiểu vùng theo Luật Việc làm 2025 (Luật số 74/2025/QH15): vùng I năm 2026 là 106.200.000 đồng, từ 01/01/2027 là 114.000.000 đồng.",
+          "Mức trợ cấp thất nghiệp hằng tháng tối đa không quá 5 lần lương tối thiểu vùng, nên mức trần trợ cấp cũng tăng từ năm 2027.",
+          "Trần đóng BHXH, BHYT vẫn tính theo 20 lần lương cơ sở (2.530.000 đồng từ 01/07/2026), không phụ thuộc lương tối thiểu vùng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ rà soát cho kỳ lương tháng 1/2027"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một doanh nghiệp bán lẻ có cửa hàng tại vùng II, nhân viên bán hàng có mức lương chức danh 4.900.000 đồng cộng phụ cấp chuyên cần 500.000 đồng, lương đóng BHXH bằng lương chức danh."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Năm 2026: 4.900.000 đồng cao hơn mức vùng II 4.730.000 đồng, hợp lệ.",
+          "Từ 01/01/2027: mức vùng II là 5.080.000 đồng, nên lương chức danh 4.900.000 đồng thấp hơn 180.000 đồng.",
+          "Doanh nghiệp không thể dùng phụ cấp chuyên cần để bù vì sàn so sánh với mức lương theo công việc, chức danh.",
+          "Cần ký phụ lục nâng lương chức danh lên ít nhất 5.080.000 đồng, đồng thời điều chỉnh lương đóng BHXH từ tháng 1/2027.",
+          "Nhân viên thử việc vị trí này phải nhận ít nhất 85% × 5.080.000 = 4.318.000 đồng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Danh sách việc cần làm trước 01/01/2027"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Đối chiếu địa bàn của từng chi nhánh, cửa hàng, nhà máy với phụ lục của Nghị định 399/2026/NĐ-CP.",
+          "Lọc danh sách người có mức lương theo công việc, chức danh thấp hơn mức mới của vùng tương ứng.",
+          "Rà soát thang lương, bảng lương: bậc thấp nhất phải từ mức mới trở lên; điều chỉnh các bậc trên nếu muốn giữ khoảng cách.",
+          "Ký phụ lục hợp đồng lao động hoặc thông báo điều chỉnh lương, lưu bằng chứng.",
+          "Báo điều chỉnh mức đóng BHXH với cơ quan BHXH cho người bị ảnh hưởng.",
+          "Cập nhật tham số lương tối thiểu vùng có ngày hiệu lực 01/01/2027 trong hệ thống tính lương.",
+          "Rà các hợp đồng, quy chế dẫn chiếu “bằng lương tối thiểu vùng” để biết khoản nào tự động tăng theo."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngoài các bước trên, doanh nghiệp nên chuẩn bị thông báo cho người lao động về việc điều chỉnh lương, nêu rõ căn cứ là Nghị định 399/2026/NĐ-CP và thời điểm áp dụng từ kỳ lương tháng 1/2027. Với doanh nghiệp có quỹ lương lớn ở các vị trí sát sàn, mức tăng bình quân khoảng 7,8% cũng kéo theo tăng chi phí bảo hiểm phần doanh nghiệp đóng và kinh phí công đoàn, nên cần cập nhật ngân sách nhân sự năm 2027 ngay từ quý IV."
+      },
+      {
+        "type": "h2",
+        "text": "Rủi ro khi trả thấp hơn lương tối thiểu vùng"
+      },
+      {
+        "type": "p",
+        "text": "Trả lương thấp hơn mức tối thiểu là hành vi bị xử phạt vi phạm hành chính theo nghị định xử phạt trong lĩnh vực lao động, bảo hiểm xã hội hiện hành (Nghị định 283/2026/NĐ-CP, hiệu lực từ 10/09/2026, thay thế Nghị định 12/2022/NĐ-CP); doanh nghiệp còn phải trả đủ phần chênh lệch kèm tiền lãi cho người lao động và truy đóng bảo hiểm trên mức đúng. Mức phạt cụ thể tùy số người vi phạm; doanh nghiệp nên đối chiếu trực tiếp văn bản."
+      },
+      {
+        "type": "h2",
+        "text": "HROnline quản lý lương tối thiểu vùng thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Trong HrOnline 2.0, lương tối thiểu vùng là tham số pháp lý có ngày hiệu lực, căn cứ văn bản và trạng thái đã xác minh hay chờ xác minh. Bảng lương tự lấy mức đang hiệu lực theo kỳ, nên kỳ tháng 12/2026 và tháng 1/2027 dùng đúng hai mức khác nhau. Doanh nghiệp có thể viết công thức so sánh lương chức danh, lương đóng bảo hiểm với mức sàn để phát hiện trường hợp thấp hơn, rồi điều chỉnh lương qua màn hình điều chỉnh lương có lịch sử."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lương tối thiểu vùng năm 2026 là bao nhiêu?",
+        "a": "Theo Nghị định 293/2025/NĐ-CP: vùng I 5.310.000 đồng, vùng II 4.730.000 đồng, vùng III 4.140.000 đồng, vùng IV 3.700.000 đồng mỗi tháng."
+      },
+      {
+        "q": "Lương tối thiểu vùng năm 2027 có tăng không?",
+        "a": "Có. Nghị định 399/2026/NĐ-CP quy định từ 01/01/2027: vùng I 5.700.000 đồng, vùng II 5.080.000 đồng, vùng III 4.450.000 đồng, vùng IV 4.040.000 đồng mỗi tháng."
+      },
+      {
+        "q": "Phụ cấp có được tính vào lương tối thiểu vùng không?",
+        "a": "Không. Doanh nghiệp so sánh mức lương theo công việc hoặc chức danh với lương tối thiểu vùng; phụ cấp, thưởng và tiền làm thêm giờ không dùng để bù phần thiếu."
+      },
+      {
+        "q": "Doanh nghiệp có nhiều chi nhánh áp dụng mức nào?",
+        "a": "Mỗi đơn vị áp dụng mức của địa bàn nơi đơn vị đó hoạt động theo phụ lục danh mục địa bàn kèm nghị định."
+      },
+      {
+        "q": "Lương thử việc có được thấp hơn lương tối thiểu vùng không?",
+        "a": "Lương thử việc ít nhất bằng 85% mức lương của công việc, và mức lương của công việc phải đạt sàn tối thiểu vùng. Doanh nghiệp nên đối chiếu văn bản hiện hành cho từng trường hợp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "regional-minimum-wage-guide",
+    "title": "Vietnam regional minimum wage 2026 and 2027: a guide for employers",
+    "description": "Vietnam's regional minimum wage for 2026 under Decree 293/2025 and the new rates from 1 January 2027 under Decree 399/2026, and how they apply to pay and insurance.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "The regional minimum wage is the floor every employer with contracted staff must respect, and it directly sets the lowest insurable salary and the unemployment insurance ceiling. In 2026 employers apply the rates in Decree 293/2025/ND-CP, and the Government has issued Decree 399/2026/ND-CP raising them from 1 January 2027. This guide covers both sets of rates, how to identify your region and what to do before the January 2027 payroll."
+      },
+      {
+        "type": "h2",
+        "text": "Rates for 2026 and from 1 January 2027"
+      },
+      {
+        "type": "p",
+        "text": "The current rates apply from 1 January to 31 December 2026 under Decree 293/2025/ND-CP. From 1 January 2027, Decree 399/2026/ND-CP (signed on 2 November 2026) replaces it, with an average rise of about 7.8%."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "min-wage-table",
+          "kind": "matrix",
+          "title": "Regional minimum wage in 2026 and from 1 January 2027",
+          "caption": "Monthly and hourly rates under Decree 293/2025/ND-CP (2026) and Decree 399/2026/ND-CP (from 1 January 2027), in VND.",
+          "alt": "Comparison table: Region I from 5,310,000 to 5,700,000 VND a month, Region II 4,730,000 to 5,080,000, Region III 4,140,000 to 4,450,000, Region IV 3,700,000 to 4,040,000, with hourly rates.",
+          "corner": "Region",
+          "columns": [
+            "Monthly 2026",
+            "Hourly 2026",
+            "Monthly from 2027",
+            "Hourly from 2027"
+          ],
+          "rows": [
+            {
+              "label": "Region I",
+              "cells": [
+                "5,310,000",
+                "25,500",
+                "5,700,000",
+                "27,400"
+              ]
+            },
+            {
+              "label": "Region II",
+              "cells": [
+                "4,730,000",
+                "22,700",
+                "5,080,000",
+                "24,400"
+              ]
+            },
+            {
+              "label": "Region III",
+              "cells": [
+                "4,140,000",
+                "20,000",
+                "4,450,000",
+                "21,400"
+              ]
+            },
+            {
+              "label": "Region IV",
+              "cells": [
+                "3,700,000",
+                "17,800",
+                "4,040,000",
+                "19,400"
+              ]
+            }
+          ],
+          "note": "Check the current regulation before applying"
+        }
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "min-wage-bars",
+          "kind": "bars",
+          "title": "Monthly minimum wage increase from 1 January 2027",
+          "caption": "Difference between the monthly rate from 1 January 2027 and the 2026 rate, by region.",
+          "alt": "Bar chart of increases: Region I VND 390 thousand, Region II 350 thousand, Region III 310 thousand, Region IV 340 thousand a month.",
+          "unit": "VND thousand/month",
+          "items": [
+            {
+              "label": "Region I",
+              "value": 390,
+              "tone": "accent"
+            },
+            {
+              "label": "Region II",
+              "value": 350,
+              "tone": "base"
+            },
+            {
+              "label": "Region III",
+              "value": 310,
+              "tone": "base"
+            },
+            {
+              "label": "Region IV",
+              "value": 340,
+              "tone": "base"
+            }
+          ],
+          "note": "Calculated from the two decrees"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Identifying your region"
+      },
+      {
+        "type": "p",
+        "text": "The region follows the location where the employer operates, not the head office or the employee's residence. The list of localities is an appendix to the decree, organised by commune-level administrative unit."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Branches, offices or plants in different localities each apply their own local rate.",
+          "Industrial or export processing zones spanning localities with different rates apply the highest rate.",
+          "Renamed, split or merged localities keep their previous rate until new rules apply.",
+          "Mobile or site-based staff usually follow the unit that manages them; state this in the pay regulation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What the minimum wage applies to"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Monthly-paid staff: the job or title wage, excluding allowances, bonuses and overtime, may not be below the monthly minimum.",
+          "Hourly-paid staff: the hourly wage may not be below the hourly minimum.",
+          "Weekly, daily, piece-rate and lump-sum pay: the monthly or hourly equivalent for full normal hours and met norms may not be below the minimum.",
+          "Probation: at least 85% of the job wage (Article 26 of the 2019 Labour Code), and the job wage itself must meet the floor."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The former 7% premium for trained workers no longer applies since 2022, but more favourable terms already in contracts, collective agreements or policies cannot be removed when the minimum changes."
+      },
+      {
+        "type": "h2",
+        "text": "Impact on social and unemployment insurance"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The insurable salary of contracted employees may not be below the regional minimum (Social Insurance Law 41/2024/QH15).",
+          "The unemployment insurance ceiling is 20 times the regional minimum under the Employment Law 74/2025/QH15: VND 106,200,000 for Region I in 2026 and VND 114,000,000 from 1 January 2027.",
+          "Monthly unemployment benefit is capped at 5 times the regional minimum, so the cap rises in 2027.",
+          "The social and health insurance ceiling remains 20 times the base salary (VND 2,530,000 from 1 July 2026)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example review for January 2027"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a retailer with a store in Region II pays sales staff a title wage of VND 4,900,000 plus a VND 500,000 attendance allowance, insured on the title wage."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "2026: VND 4,900,000 exceeds the Region II rate of VND 4,730,000.",
+          "From 1 January 2027: the rate is VND 5,080,000, so the title wage is VND 180,000 short.",
+          "The attendance allowance cannot fill the gap because the comparison uses the job or title wage.",
+          "Sign a contract annex raising the title wage to at least VND 5,080,000 and adjust the insurable salary from January 2027.",
+          "Probationers in this role must receive at least 85% × 5,080,000 = VND 4,318,000."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before 1 January 2027"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Map every branch, store and plant to the appendix of Decree 399/2026/ND-CP.",
+          "List employees whose job or title wage is below the new rate.",
+          "Review salary scales so the lowest step meets the new floor.",
+          "Sign contract annexes or pay change notices and keep evidence.",
+          "Report insurable salary changes to the social insurance agency.",
+          "Update the dated minimum wage parameter in the payroll system.",
+          "Find policies that reference the minimum wage and will rise automatically."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Also notify employees of the adjustment, citing Decree 399/2026/ND-CP and the January 2027 payroll as the start date. Where many roles sit close to the floor, the average 7.8% rise also increases employer insurance contributions and the trade union levy, so update the 2027 people-cost budget during the fourth quarter."
+      },
+      {
+        "type": "h2",
+        "text": "Risks of paying below the minimum"
+      },
+      {
+        "type": "p",
+        "text": "Paying below the minimum wage is an administrative violation under the current labour and social insurance penalty decree (Decree 283/2026/ND-CP, effective 10 September 2026, replacing Decree 12/2022/ND-CP). The employer must also pay the shortfall with interest and back-pay insurance on the correct base. Fines depend on the number of affected employees; check the decree directly."
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline manages the minimum wage"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0 the regional minimum wage is a legal parameter with an effective date, legal basis and a verified or pending status. Payroll picks the rate in force for each period, so December 2026 and January 2027 use different rates automatically. Companies can write formulas comparing title wages and insurable salaries with the floor to flag shortfalls, then adjust pay through the salary adjustment screen with full history."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the regional minimum wage in 2026?",
+        "a": "Under Decree 293/2025/ND-CP: Region I VND 5,310,000, Region II VND 4,730,000, Region III VND 4,140,000 and Region IV VND 3,700,000 a month."
+      },
+      {
+        "q": "Will the minimum wage rise in 2027?",
+        "a": "Yes. Decree 399/2026/ND-CP sets, from 1 January 2027, Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 a month."
+      },
+      {
+        "q": "Do allowances count towards the minimum wage?",
+        "a": "No. The job or title wage is compared with the minimum; allowances, bonuses and overtime cannot make up a shortfall."
+      },
+      {
+        "q": "Which rate applies to multi-site companies?",
+        "a": "Each unit applies the rate of the locality where it operates, according to the appendix to the decree."
+      },
+      {
+        "q": "Can probation pay be below the minimum wage?",
+        "a": "Probation pay must be at least 85% of the job wage, and the job wage must meet the regional minimum. Check the current regulation for specific cases."
+      }
+    ]
+  }
+}

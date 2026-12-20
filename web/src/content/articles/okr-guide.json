@@ -1,0 +1,559 @@
+{
+  "key": "okr-guide",
+  "published": "2026-12-09",
+  "cover": "okrMap",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "okr-implementation-mistakes",
+    "kpi-guide",
+    "kpi-management-process",
+    "balanced-scorecard-hr",
+    "linking-performance-and-pay"
+  ],
+  "vi": {
+    "slug": "okr-la-gi-huong-dan-trien-khai",
+    "title": "OKR là gì? Hướng dẫn triển khai OKR từng bước kèm ví dụ",
+    "description": "OKR là gì, khác KPI ra sao và triển khai thế nào cho đúng? Cách viết Objective, Key Result, chu kỳ check-in, cách chấm điểm và lộ trình 90 ngày đầu tiên.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "OKR là gì? OKR (Objectives and Key Results – mục tiêu và kết quả then chốt) là phương pháp quản trị mục tiêu giúp cả tổ chức tập trung vào một số ít ưu tiên quan trọng, đo tiến độ bằng kết quả cụ thể và minh bạch mục tiêu giữa các cấp. Phương pháp này được phát triển tại Intel, sau đó phổ biến rộng rãi nhờ các công ty công nghệ. Tại Việt Nam, nhiều doanh nghiệp đã thử OKR nhưng bỏ dở sau một hai quý vì viết sai mục tiêu, nhầm với KPI hoặc thiếu nhịp check-in. Bài hướng dẫn triển khai này đi từ khái niệm, cách viết Objective và Key Result, chu kỳ vận hành, cách chấm điểm đến lộ trình 90 ngày đầu."
+      },
+      {
+        "type": "h2",
+        "text": "OKR là gì: Objective và Key Result"
+      },
+      {
+        "type": "p",
+        "text": "Objective là điều bạn muốn đạt được, được viết ngắn gọn, định tính, truyền cảm hứng và có thời hạn, thường là một quý. Key Result là cách bạn biết mình đã đạt Objective, phải đo lường được, có giá trị xuất phát và giá trị mục tiêu. Mỗi Objective thường có 2–4 Key Result; mỗi cấp chỉ nên có 3–5 Objective mỗi chu kỳ để giữ sự tập trung."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Objective tốt: Trở thành lựa chọn số một của khách hàng doanh nghiệp tại khu vực phía Nam trong quý I.",
+          "Key Result 1: Tăng số khách hàng doanh nghiệp mới từ 12 lên 25.",
+          "Key Result 2: Nâng điểm hài lòng khách hàng (CSAT) từ 78% lên 88%.",
+          "Key Result 3: Rút thời gian phản hồi báo giá từ 3 ngày xuống 1 ngày làm việc."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý Key Result là kết quả, không phải đầu việc. Tổ chức 10 buổi hội thảo là một sáng kiến (initiative); thu được 40 khách hàng tiềm năng đủ điều kiện từ hội thảo mới là Key Result."
+      },
+      {
+        "type": "h2",
+        "text": "OKR khác KPI như thế nào?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "okr-vs-kpi",
+          "kind": "compare",
+          "title": "OKR và KPI: khác nhau ở mục đích",
+          "caption": "Hai công cụ bổ trợ nhau: KPI đo sức khoẻ vận hành, OKR dẫn dắt thay đổi.",
+          "alt": "So sánh OKR và KPI: OKR hướng tới thay đổi, mục tiêu thách thức, chu kỳ quý, minh bạch toàn công ty, không gắn trực tiếp lương thưởng; KPI đo vận hành ổn định, mục tiêu khả thi, chu kỳ tháng hoặc năm, thường gắn với đánh giá và thưởng.",
+          "left": {
+            "title": "OKR",
+            "items": [
+              "Dẫn dắt thay đổi, ưu tiên mới",
+              "Mục tiêu thách thức, đạt 70% là tốt",
+              "Chu kỳ quý, check-in hằng tuần",
+              "Minh bạch toàn công ty",
+              "Không nên gắn trực tiếp với thưởng"
+            ]
+          },
+          "right": {
+            "title": "KPI",
+            "items": [
+              "Đo sức khoẻ vận hành thường xuyên",
+              "Mục tiêu khả thi, kỳ vọng đạt 100%",
+              "Chu kỳ tháng, quý, năm",
+              "Theo phòng ban, cá nhân",
+              "Thường dùng cho đánh giá và thưởng"
+            ]
+          }
+        }
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp không cần chọn một trong hai. Mô hình phổ biến là dùng KPI cho các chỉ số vận hành ổn định như doanh thu, chi phí, chất lượng, và dùng OKR cho vài ưu tiên chiến lược cần bứt phá trong quý. Một KPI đang xấu đi cũng có thể trở thành Key Result của quý sau."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ OKR cho từng phòng ban"
+      },
+      {
+        "type": "p",
+        "text": "Các ví dụ dưới đây dùng số liệu giả định để minh hoạ cách một Objective cấp công ty, chẳng hạn nâng cao trải nghiệm khách hàng và hiệu quả vận hành, được phòng ban chuyển thành OKR của riêng mình."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "dept-examples",
+          "kind": "matrix",
+          "title": "Ví dụ OKR theo phòng ban (giả định)",
+          "caption": "Mỗi phòng ban chọn một Objective liên kết với ưu tiên của công ty; số liệu chỉ để minh hoạ.",
+          "alt": "Bảng ví dụ OKR của bốn phòng ban: kinh doanh tăng khách hàng doanh nghiệp, chăm sóc khách hàng giảm thời gian xử lý, nhân sự rút ngắn thời gian tuyển, tài chính đóng sổ nhanh hơn, mỗi dòng có một Key Result tiêu biểu.",
+          "corner": "Phòng ban",
+          "columns": [
+            "Objective",
+            "Key Result tiêu biểu"
+          ],
+          "rows": [
+            {
+              "label": "Kinh doanh",
+              "cells": [
+                "Thắng thị trường doanh nghiệp",
+                "Khách hàng mới 12 → 25"
+              ]
+            },
+            {
+              "label": "Chăm sóc khách hàng",
+              "cells": [
+                "Hỗ trợ nhanh và chu đáo",
+                "Thời gian xử lý 48h → 24h"
+              ]
+            },
+            {
+              "label": "Nhân sự",
+              "cells": [
+                "Tuyển đúng người, đúng lúc",
+                "Thời gian tuyển 45 → 30 ngày"
+              ]
+            },
+            {
+              "label": "Tài chính",
+              "cells": [
+                "Số liệu quản trị kịp thời",
+                "Đóng sổ tháng 10 → 5 ngày"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Cách viết Key Result đo được"
+      },
+      {
+        "type": "p",
+        "text": "Một Key Result tốt trả lời được ba câu hỏi: đo cái gì, từ mức nào và đến mức nào. Hãy kiểm tra từng Key Result bằng các câu hỏi sau trước khi công bố."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có con số hoặc mốc kiểm chứng được vào cuối quý không, hay chỉ là mô tả chung chung như cải thiện, tăng cường?",
+          "Có giá trị xuất phát rõ ràng để so sánh không?",
+          "Người phụ trách có thể tác động trực tiếp đến kết quả không?",
+          "Nếu đạt tất cả Key Result, Objective có thực sự đạt được không?",
+          "Có Key Result nào khuyến khích hành vi sai, ví dụ chỉ đếm số cuộc gọi mà bỏ qua chất lượng?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Hướng dẫn triển khai OKR trong 6 bước"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ban giám đốc chốt 3–5 Objective cấp công ty cho quý, bám vào chiến lược năm.",
+          "Các phòng ban đề xuất OKR của mình, liên kết với Objective cấp công ty; khoảng 60% OKR nên đến từ dưới lên thay vì giao áp đặt.",
+          "Họp liên kết (alignment) để phát hiện mục tiêu chồng chéo, phụ thuộc giữa phòng ban và thiếu người phụ trách.",
+          "Công bố OKR cho toàn công ty; mỗi Key Result có đúng một người phụ trách.",
+          "Check-in hằng tuần: cập nhật tiến độ, mức tự tin đạt được và vướng mắc; quản lý gỡ vướng ngay trong tuần.",
+          "Cuối quý chấm điểm, tổng kết bài học và lập OKR cho quý tiếp theo."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chu kỳ vận hành và nhịp check-in"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "okr-cycle",
+          "kind": "flow",
+          "title": "Một chu kỳ OKR theo quý",
+          "caption": "Check-in hằng tuần là phần quyết định OKR sống hay chết; nên ngắn, đều và tập trung vào vướng mắc.",
+          "alt": "Sơ đồ chu kỳ OKR quý: lập và liên kết OKR trong hai tuần đầu, check-in hằng tuần, rà soát giữa quý, chấm điểm và tổng kết cuối quý.",
+          "steps": [
+            {
+              "label": "Lập OKR",
+              "detail": "Hai tuần trước khi bắt đầu quý"
+            },
+            {
+              "label": "Liên kết, công bố",
+              "detail": "Xử lý chồng chéo, phụ thuộc"
+            },
+            {
+              "label": "Check-in hằng tuần",
+              "detail": "Tiến độ, mức tự tin, vướng mắc"
+            },
+            {
+              "label": "Rà soát giữa quý",
+              "detail": "Điều chỉnh có lý do, có duyệt"
+            },
+            {
+              "label": "Chấm điểm, tổng kết",
+              "detail": "Bài học cho quý sau"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Cách chấm điểm Key Result"
+      },
+      {
+        "type": "p",
+        "text": "Thang điểm 0 đến 1 được dùng phổ biến. Với OKR thách thức, đạt 0,6–0,7 được xem là thành công; liên tục đạt 1,0 cho thấy mục tiêu đặt quá an toàn. Điểm của Objective thường là trung bình các Key Result, có thể có trọng số."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ: Key Result tăng khách hàng mới từ 12 lên 25. Cuối quý đạt 21 khách hàng. Điểm = (21 − 12) ÷ (25 − 12) = 9 ÷ 13 ≈ 0,69. Key Result CSAT từ 78% lên 88%, đạt 86%: điểm = 8 ÷ 10 = 0,8. Key Result thời gian phản hồi từ 3 ngày xuống 1 ngày, đạt 1,5 ngày: điểm = 1,5 ÷ 2 = 0,75. Điểm Objective trung bình ≈ 0,75, một quý thành công."
+      },
+      {
+        "type": "h3",
+        "text": "OKR cam kết và OKR thách thức"
+      },
+      {
+        "type": "p",
+        "text": "Nên phân biệt rõ hai loại OKR ngay từ khi lập. OKR cam kết là những việc bắt buộc phải hoàn thành, như đưa hệ thống chấm công mới vào vận hành trước kỳ lương tháng 3; kỳ vọng là đạt 100%, nếu không đạt phải giải thích nguyên nhân. OKR thách thức là mục tiêu tham vọng, đạt khoảng 70% đã là kết quả tốt. Đánh dấu loại OKR giúp ban giám đốc đọc điểm cuối quý đúng ý nghĩa, tránh trách phạt người dám đặt mục tiêu cao."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình 90 ngày đầu triển khai OKR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tháng 1: đào tạo ban giám đốc và quản lý cấp trung về OKR; chạy thử ở cấp công ty và 2–3 phòng ban chủ động.",
+          "Tháng 2: duy trì check-in hằng tuần, ghi nhận vướng mắc về cách viết Key Result, điều chỉnh mẫu và hướng dẫn.",
+          "Tháng 3: chấm điểm quý đầu, tổ chức buổi rút kinh nghiệm, quyết định mở rộng cho toàn công ty từ quý sau.",
+          "Không gắn điểm OKR với thưởng trong quý đầu, để mọi người dám đặt mục tiêu thách thức."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý để OKR không trở thành KPI đổi tên"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đừng đưa toàn bộ công việc thường ngày vào OKR; OKR là những gì cần thay đổi.",
+          "Đừng giao OKR từ trên xuống 100%; người làm phải được tham gia đặt mục tiêu.",
+          "Đừng bỏ check-in khi bận; đó là lúc check-in cần nhất.",
+          "Đừng trừ lương vì OKR không đạt; hãy đánh giá hiệu suất bằng nhiều nguồn, trong đó OKR chỉ là một tham chiếu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Triển khai OKR trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Đánh giá hiệu suất của HROnline hỗ trợ OKR theo chu kỳ quý hoặc năm, Objective phân tầng 4 cấp với phân rã, liên kết và chặn vòng lặp. Key Result có 5 loại: tăng, giảm, ngưỡng, mốc và định tính có người xác nhận; có thể liên kết KPI sang Key Result với các chế độ đồng bộ. Người phụ trách check-in, hệ thống đưa ra cảnh báo, yêu cầu thay đổi mục tiêu phải qua duyệt, và có bản đồ mục tiêu để cả công ty nhìn thấy sự liên kết. Khi doanh nghiệp bật Agent OKR, agent nhắc check-in Key Result lâu chưa cập nhật và báo mục tiêu thiếu người phụ trách; agent không sửa mục tiêu và không cập nhật tiến độ thay người phụ trách."
+      }
+    ],
+    "faq": [
+      {
+        "q": "OKR có phù hợp với doanh nghiệp nhỏ không?",
+        "a": "Có. Doanh nghiệp nhỏ thường triển khai OKR nhanh hơn vì ít tầng quản lý. Hãy bắt đầu với 2–3 Objective cấp công ty và OKR cho từng nhóm, chưa cần đến cấp cá nhân."
+      },
+      {
+        "q": "Mỗi người nên có bao nhiêu OKR?",
+        "a": "Thường không quá 3 Objective, mỗi Objective 2–4 Key Result. Nhiều hơn dễ khiến OKR thành danh sách việc và mất tập trung."
+      },
+      {
+        "q": "Có nên dùng OKR để tính thưởng không?",
+        "a": "Không nên gắn trực tiếp, vì sẽ khiến mọi người đặt mục tiêu an toàn. Có thể dùng OKR làm một tham chiếu trong đánh giá hiệu suất bên cạnh KPI và năng lực."
+      },
+      {
+        "q": "Đạt bao nhiêu phần trăm OKR là tốt?",
+        "a": "Với OKR thách thức, đạt khoảng 60–70% được xem là thành công. Với OKR cam kết, như hoàn thành dự án bắt buộc, kỳ vọng là đạt 100%."
+      },
+      {
+        "q": "Check-in OKR nên làm thế nào?",
+        "a": "Mỗi tuần, người phụ trách cập nhật tiến độ, mức tự tin đạt được và vướng mắc trong vài phút; quản lý dành buổi họp ngắn để gỡ vướng, không biến check-in thành buổi báo cáo dài."
+      }
+    ]
+  },
+  "en": {
+    "slug": "okr-guide",
+    "title": "OKR Guide: What OKRs Are and How to Implement Them",
+    "description": "What are OKRs, how do they differ from KPIs and how do you implement them well? Writing objectives and key results, weekly check-ins, scoring and a 90-day rollout.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "OKRs (Objectives and Key Results) are a goal-management method that helps the whole organisation focus on a few important priorities, track progress through concrete results and make goals transparent across levels. The method was developed at Intel and later spread widely through technology companies. Many Vietnamese companies have tried OKRs and dropped them after a quarter or two because they wrote poor objectives, confused OKRs with KPIs or lacked a check-in rhythm. This guide covers the concept, how to write objectives and key results, the operating cycle, scoring and a 90-day rollout plan."
+      },
+      {
+        "type": "h2",
+        "text": "What are OKRs: objectives and key results"
+      },
+      {
+        "type": "p",
+        "text": "An objective is what you want to achieve: short, qualitative, inspiring and time-bound, usually to one quarter. A key result is how you know you achieved it: measurable, with a starting value and a target value. Each objective usually has two to four key results, and each level should have only three to five objectives per cycle to stay focused."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Good objective: become the first choice of business customers in the southern region in Q1.",
+          "Key result 1: grow new business customers from 12 to 25.",
+          "Key result 2: raise customer satisfaction (CSAT) from 78% to 88%.",
+          "Key result 3: cut quote response time from 3 working days to 1."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Remember that a key result is an outcome, not a task. Running ten seminars is an initiative; generating 40 qualified leads from them is a key result."
+      },
+      {
+        "type": "h2",
+        "text": "How OKRs differ from KPIs"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "okr-vs-kpi",
+          "kind": "compare",
+          "title": "OKRs and KPIs serve different purposes",
+          "caption": "The two complement each other: KPIs monitor operational health, OKRs drive change.",
+          "alt": "Comparison of OKRs and KPIs: OKRs drive change with stretch goals, quarterly cycles, company-wide transparency and no direct pay link; KPIs monitor steady operations with achievable targets and are often tied to reviews and bonuses.",
+          "left": {
+            "title": "OKR",
+            "items": [
+              "Drives change and new priorities",
+              "Stretch goals, 70% is good",
+              "Quarterly, weekly check-ins",
+              "Transparent company-wide",
+              "Best not tied directly to bonus"
+            ]
+          },
+          "right": {
+            "title": "KPI",
+            "items": [
+              "Monitors ongoing operational health",
+              "Achievable, 100% expected",
+              "Monthly, quarterly, annual",
+              "By department or individual",
+              "Often used for reviews and bonus"
+            ]
+          }
+        }
+      },
+      {
+        "type": "p",
+        "text": "You do not have to choose. A common model uses KPIs for stable operational measures such as revenue, cost and quality, and OKRs for a few strategic priorities that need a step change this quarter. A KPI that is deteriorating can become next quarter's key result."
+      },
+      {
+        "type": "h2",
+        "text": "OKR examples by department"
+      },
+      {
+        "type": "p",
+        "text": "The examples below use hypothetical figures to show how a company objective, such as improving customer experience and operational efficiency, becomes department-level OKRs."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "dept-examples",
+          "kind": "matrix",
+          "title": "OKR examples by department (hypothetical)",
+          "caption": "Each department picks one objective linked to company priorities; figures are illustrative only.",
+          "alt": "Table of OKR examples for four departments: sales growing business customers, customer service cutting resolution time, HR shortening time to hire and finance closing the books faster, each with one representative key result.",
+          "corner": "Department",
+          "columns": [
+            "Objective",
+            "Sample key result"
+          ],
+          "rows": [
+            {
+              "label": "Sales",
+              "cells": [
+                "Win the business segment",
+                "New customers 12 → 25"
+              ]
+            },
+            {
+              "label": "Customer service",
+              "cells": [
+                "Fast, caring support",
+                "Resolution time 48h → 24h"
+              ]
+            },
+            {
+              "label": "HR",
+              "cells": [
+                "Right people, right time",
+                "Time to hire 45 → 30 days"
+              ]
+            },
+            {
+              "label": "Finance",
+              "cells": [
+                "Timely management numbers",
+                "Month-end close 10 → 5 days"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Writing measurable key results"
+      },
+      {
+        "type": "p",
+        "text": "A good key result answers three questions: what is measured, from what level and to what level. Test each one with these questions before publishing."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Is there a number or milestone verifiable at quarter end, or just vague words like improve or strengthen?",
+          "Is there a clear starting value to compare against?",
+          "Can the owner directly influence the result?",
+          "If all key results are achieved, is the objective really achieved?",
+          "Could any key result encourage the wrong behaviour, such as counting calls while ignoring quality?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Implementing OKRs in six steps"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Leadership agrees three to five company objectives for the quarter, anchored in the annual strategy.",
+          "Departments propose their OKRs, linked to company objectives; around 60% should come bottom-up rather than be imposed.",
+          "Hold an alignment session to spot overlaps, cross-team dependencies and missing owners.",
+          "Publish OKRs company-wide; every key result has exactly one owner.",
+          "Check in weekly: update progress, confidence and blockers; managers remove blockers within the week.",
+          "Score at quarter end, capture lessons and set the next quarter's OKRs."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Operating cycle and check-in rhythm"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "okr-cycle",
+          "kind": "flow",
+          "title": "A quarterly OKR cycle",
+          "caption": "Weekly check-ins decide whether OKRs live or die; keep them short, regular and focused on blockers.",
+          "alt": "Quarterly OKR cycle: set and align OKRs in the first two weeks, weekly check-ins, mid-quarter review, scoring and retrospective at quarter end.",
+          "steps": [
+            {
+              "label": "Set OKRs",
+              "detail": "Two weeks before the quarter starts"
+            },
+            {
+              "label": "Align and publish",
+              "detail": "Resolve overlaps and dependencies"
+            },
+            {
+              "label": "Weekly check-ins",
+              "detail": "Progress, confidence, blockers"
+            },
+            {
+              "label": "Mid-quarter review",
+              "detail": "Changes need a reason and approval"
+            },
+            {
+              "label": "Score and reflect",
+              "detail": "Lessons for next quarter"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Scoring key results"
+      },
+      {
+        "type": "p",
+        "text": "A 0 to 1 scale is common. For stretch OKRs, 0.6–0.7 counts as success; consistently scoring 1.0 means goals are too safe. An objective's score is usually the average of its key results, optionally weighted."
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example: the key result grow new customers from 12 to 25 ends the quarter at 21. Score = (21 − 12) ÷ (25 − 12) = 9 ÷ 13 ≈ 0.69. CSAT from 78% to 88% reaches 86%: score = 8 ÷ 10 = 0.8. Response time from 3 days to 1 reaches 1.5 days: score = 1.5 ÷ 2 = 0.75. The objective averages about 0.75, a successful quarter."
+      },
+      {
+        "type": "h3",
+        "text": "Committed versus aspirational OKRs"
+      },
+      {
+        "type": "p",
+        "text": "Distinguish two types from the start. Committed OKRs are must-dos, such as launching the new timekeeping system before the March payroll; 100% is expected and any shortfall needs an explanation. Aspirational OKRs are ambitious, and around 70% is a good result. Labelling the type helps leadership read quarter-end scores correctly and avoid penalising people who aim high."
+      },
+      {
+        "type": "h2",
+        "text": "Your first 90 days with OKRs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Month 1: train leaders and middle managers; pilot at company level and in two or three willing departments.",
+          "Month 2: keep weekly check-ins, note difficulties in writing key results, refine templates and guidance.",
+          "Month 3: score the first quarter, run a retrospective and decide whether to roll out company-wide next quarter.",
+          "Do not tie OKR scores to bonuses in the first quarter, so people feel safe setting stretch goals."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Keeping OKRs from becoming renamed KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Do not put all business-as-usual work into OKRs; OKRs are about what needs to change.",
+          "Do not cascade OKRs 100% top-down; the people doing the work must help set the goals.",
+          "Do not skip check-ins when busy; that is when they matter most.",
+          "Do not cut pay for missed OKRs; assess performance from several sources, with OKRs as one reference."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Running OKRs in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's Performance module supports quarterly or annual OKR cycles with objectives cascaded across four levels, including decomposition, linking and loop prevention. Key results come in five types: increase, decrease, threshold, milestone and qualitative with a named confirmer; KPIs can be linked to key results with several sync modes. Owners check in, the system raises alerts, goal changes go through approval and a goal map shows how everything connects. If the company switches on the OKR Agent, it reminds owners about stale key results and flags objectives without an owner; it never edits objectives or updates progress on anyone's behalf."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are OKRs suitable for small businesses?",
+        "a": "Yes. Small companies often adopt OKRs faster because there are fewer management layers. Start with two or three company objectives and team OKRs, without individual OKRs yet."
+      },
+      {
+        "q": "How many OKRs should each person have?",
+        "a": "Usually no more than three objectives with two to four key results each. More than that turns OKRs into a task list."
+      },
+      {
+        "q": "Should OKRs drive bonuses?",
+        "a": "Not directly, because people will set safe goals. Use OKRs as one reference in performance reviews alongside KPIs and competencies."
+      },
+      {
+        "q": "What OKR score is good?",
+        "a": "For stretch OKRs, around 60–70% is a success. For committed OKRs, such as delivering a mandatory project, 100% is expected."
+      },
+      {
+        "q": "How should OKR check-ins work?",
+        "a": "Each week, owners spend a few minutes updating progress, confidence and blockers; managers hold a short meeting to remove blockers rather than a long status report."
+      }
+    ]
+  }
+}

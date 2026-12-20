@@ -19,7 +19,7 @@ const manifestPath = path.join(root, 'src/content/article-figures.json');
 const only = process.argv[2];
 fs.mkdirSync(outDir, { recursive: true });
 
-const server = await createServer({ root, configFile: path.join(root, 'vite.config.ts'), server: { port: 5199, strictPort: true }, logLevel: 'error' });
+const server = await createServer({ root, configFile: path.join(root, 'vite.config.ts'), server: { port: 5199, strictPort: true, hmr: false, watch: null }, logLevel: 'error' });
 await server.listen();
 const browser = await chromium.launch();
 const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};

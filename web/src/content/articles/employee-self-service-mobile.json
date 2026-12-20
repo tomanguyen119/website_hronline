@@ -1,0 +1,544 @@
+{
+  "key": "employee-self-service-mobile",
+  "published": "2026-12-15",
+  "cover": "mobileHome",
+  "modules": [
+    "mobile",
+    "requests"
+  ],
+  "related": [
+    "leave-and-business-trip-requests",
+    "electronic-payslips",
+    "gps-attendance",
+    "digital-approval-workflows",
+    "remote-work-attendance"
+  ],
+  "vi": {
+    "slug": "ung-dung-nhan-su-tren-di-dong-ess",
+    "title": "Ứng dụng nhân sự trên di động (ESS): tính năng cần có và lợi ích",
+    "description": "Ứng dụng nhân sự trên di động ESS giúp nhân viên tự chấm công, xin nghỉ, xem lương, quản lý duyệt đơn mọi lúc. Tính năng cần có, bảo mật, lộ trình triển khai.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ứng dụng nhân sự trên di động theo mô hình ESS (Employee Self-Service – nhân viên tự phục vụ) cho phép người lao động tự thực hiện các thao tác nhân sự thường ngày trên điện thoại: chấm công, xem lịch ca, tạo đơn nghỉ phép, tăng ca, xem phiếu lương, cập nhật hồ sơ. Đi kèm là MSS (Manager Self-Service), nơi quản lý duyệt đơn và theo dõi đội nhóm ngay khi nhận thông báo. Với doanh nghiệp có nhiều lao động tuyến đầu ở cửa hàng, nhà máy, công trường – những người hiếm khi ngồi trước máy tính – ESS di động gần như là điều kiện để số hoá nhân sự thành công. Bài viết trình bày các tính năng cần có, lợi ích đo được, yêu cầu bảo mật và lộ trình triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "ESS là gì và vì sao cần ứng dụng trên di động?"
+      },
+      {
+        "type": "p",
+        "text": "Trong mô hình truyền thống, mọi thông tin nhân sự đi qua phòng nhân sự: muốn biết còn bao nhiêu ngày phép, nhân viên hỏi HR; muốn xin nghỉ, điền đơn giấy, chờ quản lý ký, nộp lại cho HR nhập vào bảng công. ESS đảo ngược quy trình này: nhân viên tự tra cứu và tự tạo yêu cầu, hệ thống kiểm tra điều kiện, chuyển đến người duyệt và cập nhật dữ liệu tự động. Phòng nhân sự chuyển từ người nhập liệu sang người thiết kế quy trình và xử lý ngoại lệ."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "before-after",
+          "kind": "compare",
+          "title": "Xin nghỉ phép: quy trình giấy và ESS di động",
+          "caption": "Ví dụ một đơn nghỉ phép; thời gian thực tế phụ thuộc quy trình duyệt của từng doanh nghiệp.",
+          "alt": "So sánh quy trình xin nghỉ phép bằng giấy gồm hỏi số ngày phép, điền đơn, chờ ký, nộp HR, nhập bảng công, mất vài ngày; với ESS di động gồm xem số dư, tạo đơn, quản lý duyệt trên điện thoại, bảng công tự cập nhật trong ngày.",
+          "left": {
+            "title": "Quy trình giấy",
+            "items": [
+              "Hỏi HR còn bao nhiêu ngày phép",
+              "Điền đơn, chờ quản lý ký",
+              "Nộp đơn cho HR",
+              "HR nhập tay vào bảng công",
+              "Mất 2–5 ngày, dễ thất lạc"
+            ]
+          },
+          "right": {
+            "title": "ESS di động",
+            "items": [
+              "Xem số dư phép trên điện thoại",
+              "Tạo đơn, hệ thống kiểm tra điều kiện",
+              "Quản lý duyệt khi nhận thông báo",
+              "Bảng công tự cập nhật",
+              "Hoàn tất trong ngày, có lịch sử"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Tính năng cần có của ứng dụng nhân sự trên di động"
+      },
+      {
+        "type": "h3",
+        "text": "Dành cho nhân viên (ESS)"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chấm công: check in, check out bằng GPS hoặc WiFi, xem bảng công của mình, phản ánh khi công sai.",
+          "Lịch làm việc: xem ca hôm nay, tuần này, đăng ký ca, đổi ca với đồng nghiệp theo quy định.",
+          "Đơn từ: nghỉ phép, tăng ca, bổ sung công, công tác; xem số dư phép trước khi gửi và theo dõi trạng thái duyệt.",
+          "Phiếu lương: xem phiếu lương có bảo mật, xác nhận đã nhận hoặc phản ánh khi có thắc mắc.",
+          "Hồ sơ cá nhân: cập nhật thông tin liên hệ, ngân hàng, người phụ thuộc và gửi duyệt.",
+          "Học tập và truyền thông: khoá học bắt buộc, bảng tin, thông báo cần xác nhận đã đọc, ghi nhận đồng nghiệp."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Dành cho quản lý (MSS)"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Duyệt đơn và phiếu ngay trên điện thoại, xem lịch sử duyệt và lý do.",
+          "Xem danh sách nhân viên trong phạm vi quản lý: ai đi làm hôm nay, ai nghỉ, ai chưa chấm công.",
+          "Nhận cảnh báo cần xử lý như đơn chờ duyệt lâu, nhân viên vắng không đơn."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "day-flow",
+          "kind": "flow",
+          "title": "Một ngày làm việc của nhân viên trên ứng dụng",
+          "caption": "Các thao tác thường dùng nhất nên nằm trên màn hình chính, chạm một lần là thực hiện được.",
+          "alt": "Sơ đồ năm bước trong ngày: check in GPS đầu ca, xem lịch và việc cần làm, gửi hoặc duyệt đơn, xem bảng tin và học bài, check out cuối ca.",
+          "steps": [
+            {
+              "label": "Check in",
+              "detail": "GPS hoặc WiFi, đầu ca"
+            },
+            {
+              "label": "Xem lịch, việc",
+              "detail": "Ca hôm nay, việc được giao"
+            },
+            {
+              "label": "Gửi, duyệt đơn",
+              "detail": "Nghỉ phép, tăng ca, bổ sung công"
+            },
+            {
+              "label": "Bảng tin, học bài",
+              "detail": "Thông báo, khoá học ngắn"
+            },
+            {
+              "label": "Check out",
+              "detail": "Cuối ca, xem tổng giờ công"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích đo được của ESS di động"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một chuỗi bán lẻ 800 nhân viên, mỗi tháng phát sinh khoảng 1.100 đơn nghỉ phép, tăng ca và bổ sung công. Với quy trình giấy, mỗi đơn mất trung bình 12 phút công của HR để nhận, kiểm tra và nhập liệu, tương đương 220 giờ mỗi tháng. Ngoài ra, HR nhận khoảng 300 câu hỏi về số ngày phép và phiếu lương mỗi tháng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-hours",
+          "kind": "bars",
+          "title": "Giờ công HR xử lý đơn từ và câu hỏi mỗi tháng (giả định)",
+          "caption": "Sau khi triển khai ESS, HR chủ yếu xử lý ngoại lệ; số liệu chỉ để minh hoạ cách đo.",
+          "alt": "Biểu đồ cột giờ công HR mỗi tháng: xử lý đơn từ giảm từ 220 giờ xuống 40 giờ, trả lời câu hỏi giảm từ 50 giờ xuống 15 giờ sau khi triển khai ESS.",
+          "note": "Ví dụ giả định",
+          "unit": "giờ/tháng",
+          "items": [
+            {
+              "label": "Đơn từ – trước",
+              "value": 220,
+              "tone": "muted"
+            },
+            {
+              "label": "Đơn từ – sau",
+              "value": 40,
+              "tone": "accent"
+            },
+            {
+              "label": "Câu hỏi – trước",
+              "value": 50,
+              "tone": "muted"
+            },
+            {
+              "label": "Câu hỏi – sau",
+              "value": 15,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giảm thời gian HR cho nhập liệu và trả lời câu hỏi lặp lại.",
+          "Bảng công chính xác hơn vì đơn được kiểm tra số dư, trùng ngày, kỳ đã chốt ngay khi tạo.",
+          "Rút ngắn thời gian duyệt, quản lý không phải có mặt tại văn phòng.",
+          "Nhân viên minh bạch thông tin về công, phép, lương, giảm khiếu nại cuối tháng.",
+          "Có dữ liệu lịch sử đầy đủ cho kiểm tra, thanh tra."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu bảo mật với ứng dụng nhân sự di động"
+      },
+      {
+        "type": "p",
+        "text": "Ứng dụng nhân sự chứa dữ liệu nhạy cảm: lương, số CCCD, tài khoản ngân hàng, vị trí GPS. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026 đặt ra yêu cầu cao hơn về xử lý dữ liệu đúng mục đích và có biện pháp bảo vệ phù hợp. Khi đánh giá giải pháp, hãy kiểm tra:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phân quyền theo phạm vi: nhân viên chỉ xem dữ liệu của mình, quản lý chỉ xem đội nhóm.",
+          "Lớp bảo vệ riêng cho phiếu lương, như mật khẩu xem phiếu lương.",
+          "Thu thập vị trí chỉ khi chấm công, có thông báo rõ mục đích, không theo dõi liên tục.",
+          "Che một phần thông tin nhạy cảm như số CCCD, tài khoản ngân hàng.",
+          "Phiên đăng nhập có thời hạn, đăng xuất từ xa khi mất điện thoại, nhật ký truy cập."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thiết kế trải nghiệm cho lao động tuyến đầu"
+      },
+      {
+        "type": "p",
+        "text": "Ứng dụng nhân sự di động thành công hay thất bại thường không nằm ở số lượng tính năng mà ở việc người dùng ít quen công nghệ có dùng được hay không. Một số nguyên tắc thiết kế nên yêu cầu nhà cung cấp đáp ứng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ba đến năm thao tác dùng nhiều nhất nằm ngay màn hình chính: chấm công, xem ca, tạo đơn, xem phiếu lương.",
+          "Nút bấm đủ lớn, chữ dễ đọc, không bắt cuộn ngang trên màn hình điện thoại phổ thông.",
+          "Thông báo lỗi bằng ngôn ngữ dễ hiểu, nói rõ cần làm gì, ví dụ số dư phép không đủ, bạn còn 1,5 ngày.",
+          "Hoạt động ổn định khi mạng chập chờn, tải nhanh trên điện thoại cấu hình thấp.",
+          "Hỗ trợ nhiều ngôn ngữ nếu doanh nghiệp có lao động nước ngoài."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trước khi chọn giải pháp, hãy mời vài nhân viên tuyến đầu thực sự thử thao tác tạo một đơn nghỉ phép và xem phiếu lương mà không cần hướng dẫn. Thời gian họ hoàn thành và những chỗ họ lúng túng là thước đo trung thực nhất về trải nghiệm."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai ESS di động"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chuẩn hoá dữ liệu nền: hồ sơ, ca làm việc, quy định phép, luồng duyệt phải đúng trước khi mở cho nhân viên.",
+          "Thí điểm tại một hoặc hai đơn vị trong 4–6 tuần, thu thập phản hồi về thao tác và quy trình.",
+          "Hướng dẫn ngắn bằng video hoặc tại chỗ; chỉ định người hỗ trợ ở mỗi cửa hàng, phân xưởng.",
+          "Mở rộng theo từng đợt, ngừng nhận đơn giấy sau một mốc thời gian rõ ràng.",
+          "Theo dõi tỷ lệ kích hoạt tài khoản, tỷ lệ đơn tạo trên ứng dụng và thời gian duyệt trung bình."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khi triển khai"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mở ứng dụng khi dữ liệu phép, ca chưa đúng, nhân viên thấy số sai và mất niềm tin ngay từ đầu.",
+          "Giữ song song đơn giấy quá lâu, quản lý không có động lực duyệt trên ứng dụng.",
+          "Thiết kế quá nhiều chức năng trên màn hình chính, lao động tuyến đầu khó dùng.",
+          "Không tính đến điện thoại cấu hình thấp, màn hình nhỏ hoặc mạng yếu tại nơi làm việc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ứng dụng di động của HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline có giao diện di động chạy trên trình duyệt điện thoại và trong ứng dụng HrOnline. Nhân viên chấm công GPS ngay trang chủ, xem bảng công và phản ánh công; tạo đơn nghỉ phép, tăng ca, bổ sung công, công tác; xem phiếu lương có mật khẩu, xác nhận hoặc phản ánh; xem lịch làm việc, nộp ca, đổi ca; học trực tuyến, xem bảng tin và tài sản của tôi. Quản lý duyệt đơn và phiếu, xem dòng thời gian duyệt và hồ sơ nhân viên trong phạm vi. Giao diện thiết kế cho màn hình 360–430px, vùng bấm từ 44px; có thể đăng nhập máy tính bằng mã QR quét từ điện thoại. Thông báo đẩy hoạt động khi doanh nghiệp bật FCM; FaceID, vân tay và cờ thiết bị root khi chấm công cần phiên bản ứng dụng mới; chấm công offline nằm trong lộ trình phát triển."
+      }
+    ],
+    "faq": [
+      {
+        "q": "ESS và MSS khác nhau thế nào?",
+        "a": "ESS (Employee Self-Service) là phần nhân viên tự tra cứu và tạo yêu cầu; MSS (Manager Self-Service) là phần quản lý duyệt yêu cầu và theo dõi đội nhóm. Hai phần thường nằm trong cùng một ứng dụng, hiển thị theo quyền."
+      },
+      {
+        "q": "Có cần cài ứng dụng riêng để dùng ESS không?",
+        "a": "Tuỳ giải pháp. Nhiều hệ thống cho phép dùng ngay trên trình duyệt điện thoại; ứng dụng cài đặt thường cần cho các chức năng thiết bị như chấm công GPS có kiểm tra thiết bị hoặc thông báo đẩy."
+      },
+      {
+        "q": "Chấm công GPS trên điện thoại có hợp pháp không?",
+        "a": "Doanh nghiệp được tổ chức chấm công bằng nhiều phương thức, nhưng việc thu thập vị trí là xử lý dữ liệu cá nhân, cần thông báo mục đích, chỉ thu thập khi chấm công và tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025."
+      },
+      {
+        "q": "Nhân viên không có điện thoại thông minh thì sao?",
+        "a": "Duy trì kênh thay thế như máy chấm công, kiosk dùng chung hoặc để quản lý tạo đơn thay. Tỷ lệ này ngày càng nhỏ nhưng cần được tính trong quy trình."
+      },
+      {
+        "q": "Bao lâu thì triển khai xong ESS di động?",
+        "a": "Với doanh nghiệp vài trăm nhân viên đã có dữ liệu nền chuẩn, thí điểm 4–6 tuần và mở rộng trong 1–2 tháng là phổ biến. Thời gian phụ thuộc nhiều vào chất lượng dữ liệu và mức độ ủng hộ của quản lý."
+      }
+    ]
+  },
+  "en": {
+    "slug": "employee-self-service-mobile",
+    "title": "Mobile Employee Self-Service (ESS): Features and Benefits",
+    "description": "A mobile employee self-service app lets staff clock in, request leave and view payslips while managers approve on the go. Key features, security and rollout.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "A mobile employee self-service (ESS) app lets employees handle everyday HR tasks on their phone: clocking in, checking shifts, requesting leave or overtime, viewing payslips and updating their records. Alongside it, manager self-service (MSS) lets managers approve requests and monitor their team as soon as a notification arrives. For companies with many frontline workers in stores, factories and sites, people who rarely sit at a computer, mobile ESS is almost a prerequisite for successful HR digitalisation. This guide covers must-have features, measurable benefits, security requirements and a rollout plan."
+      },
+      {
+        "type": "h2",
+        "text": "What ESS is and why it must be mobile"
+      },
+      {
+        "type": "p",
+        "text": "In the traditional model, all HR information passes through the HR team: to know their leave balance, employees ask HR; to request leave, they fill in a paper form, wait for a signature and hand it to HR to key into the timesheet. ESS reverses this: employees look things up and submit requests themselves, the system checks the rules, routes the request and updates the data automatically. HR moves from data entry to process design and exception handling."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "before-after",
+          "kind": "compare",
+          "title": "Requesting leave: paper versus mobile ESS",
+          "caption": "One leave request as an example; actual time depends on each company's approval flow.",
+          "alt": "Comparison of a paper leave process taking several days, from asking HR for the balance to manual timesheet entry, with mobile ESS, where the employee checks the balance, submits, the manager approves and the timesheet updates the same day.",
+          "left": {
+            "title": "Paper process",
+            "items": [
+              "Ask HR for the leave balance",
+              "Fill in a form, wait for signature",
+              "Hand the form to HR",
+              "HR keys it into the timesheet",
+              "Two to five days, easily lost"
+            ]
+          },
+          "right": {
+            "title": "Mobile ESS",
+            "items": [
+              "Check the balance on the phone",
+              "Submit; the system checks rules",
+              "Manager approves on notification",
+              "Timesheet updates automatically",
+              "Same day, with full history"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Must-have features of a mobile HR app"
+      },
+      {
+        "type": "h3",
+        "text": "For employees (ESS)"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Attendance: clock in and out by GPS or Wi-Fi, view your timesheet and query errors.",
+          "Schedules: see today's and this week's shifts, bid for shifts and swap with colleagues within the rules.",
+          "Requests: leave, overtime, attendance corrections and business trips, with the balance shown before submitting and live approval status.",
+          "Payslips: secure payslip viewing with confirm-or-query.",
+          "Personal records: update contact, bank and dependant details and submit for approval.",
+          "Learning and communications: mandatory courses, newsfeed, announcements needing read confirmation and peer recognition."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "For managers (MSS)"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Approve requests and forms on the phone, with approval history and reasons.",
+          "See the team in scope: who is in today, who is on leave, who has not clocked in.",
+          "Receive alerts that need action, such as long-pending requests or unexplained absences."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "day-flow",
+          "kind": "flow",
+          "title": "An employee's working day in the app",
+          "caption": "The most-used actions belong on the home screen, one tap away.",
+          "alt": "Five-step working day: clock in by GPS at shift start, view schedule and tasks, submit or approve requests, read the newsfeed and take a lesson, clock out at shift end.",
+          "steps": [
+            {
+              "label": "Clock in",
+              "detail": "GPS or Wi-Fi at shift start"
+            },
+            {
+              "label": "Schedule, tasks",
+              "detail": "Today's shift and assigned work"
+            },
+            {
+              "label": "Submit, approve",
+              "detail": "Leave, overtime, corrections"
+            },
+            {
+              "label": "News, learning",
+              "detail": "Announcements, short courses"
+            },
+            {
+              "label": "Clock out",
+              "detail": "End of shift, total hours"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Measurable benefits of mobile ESS"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: an 800-employee retail chain handles about 1,100 leave, overtime and correction requests a month. On paper, each takes about 12 minutes of HR time to receive, check and key in, or 220 hours a month. HR also fields around 300 questions a month about leave balances and payslips."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-hours",
+          "kind": "bars",
+          "title": "Monthly HR hours on requests and queries (hypothetical)",
+          "caption": "After ESS, HR mainly handles exceptions; figures only illustrate how to measure.",
+          "alt": "Bar chart of monthly HR hours: request processing falls from 220 to 40 hours and answering queries from 50 to 15 hours after ESS rollout.",
+          "note": "Hypothetical example",
+          "unit": "hours/month",
+          "items": [
+            {
+              "label": "Requests – before",
+              "value": 220,
+              "tone": "muted"
+            },
+            {
+              "label": "Requests – after",
+              "value": 40,
+              "tone": "accent"
+            },
+            {
+              "label": "Queries – before",
+              "value": 50,
+              "tone": "muted"
+            },
+            {
+              "label": "Queries – after",
+              "value": 15,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Less HR time on data entry and repetitive questions.",
+          "More accurate timesheets because balances, overlaps and closed periods are checked at submission.",
+          "Faster approvals without managers needing to be in the office.",
+          "Transparent time, leave and pay information for employees, reducing month-end disputes.",
+          "Complete history for audits and inspections."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Security requirements for mobile HR apps"
+      },
+      {
+        "type": "p",
+        "text": "HR apps hold sensitive data: salaries, ID numbers, bank accounts and GPS locations. The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, raise the bar for purpose-bound processing and appropriate safeguards. When evaluating a solution, check:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scope-based permissions: employees see only their own data, managers only their team.",
+          "Extra protection for payslips, such as a separate payslip password.",
+          "Location collected only at clock-in, with a clear purpose notice and no continuous tracking.",
+          "Partial masking of sensitive data such as ID and bank account numbers.",
+          "Session time-outs, remote logout for lost phones and access logs."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Designing for frontline workers"
+      },
+      {
+        "type": "p",
+        "text": "Mobile HR apps succeed or fail less on feature count than on whether people less familiar with technology can use them. Ask vendors to meet these design principles:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The three to five most-used actions sit on the home screen: clock in, view shift, submit a request, view payslip.",
+          "Large tap targets, readable text and no horizontal scrolling on mainstream phones.",
+          "Plain-language error messages that say what to do, such as insufficient leave balance, you have 1.5 days left.",
+          "Stable performance on patchy networks and fast loading on low-end phones.",
+          "Multiple languages where the company employs foreign staff."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Before choosing a solution, ask a few frontline employees to submit a leave request and view a payslip without guidance. How long they take and where they hesitate is the most honest measure of the experience."
+      },
+      {
+        "type": "h2",
+        "text": "Rolling out mobile ESS"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Clean the master data first: records, shifts, leave rules and approval flows must be right before opening to staff.",
+          "Pilot in one or two units for four to six weeks and collect feedback on usability and process.",
+          "Provide short video or on-site training, with a go-to helper in each store or workshop.",
+          "Roll out in waves and stop accepting paper forms after a clear cut-off date.",
+          "Track account activation, the share of requests made in the app and average approval time."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common rollout mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Launching with wrong leave or shift data, so employees see errors and lose trust from day one.",
+          "Running paper forms in parallel for too long, so managers have no reason to approve in the app.",
+          "Cramming too many functions onto the home screen, making it hard for frontline staff.",
+          "Ignoring low-end phones, small screens or weak connectivity at work sites."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The HROnline mobile experience"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's mobile interface runs in the phone browser and in the HrOnline app. Employees clock in by GPS from the home screen, view and query their timesheet; submit leave, overtime, correction and business-trip requests; view password-protected payslips and confirm or query them; check schedules, bid for and swap shifts; take online courses, read the newsfeed and see their assigned assets. Managers approve requests and forms, view the approval timeline and see employee records within scope. The interface is designed for 360–430px screens with tap targets of at least 44px, and users can log in on a desktop by scanning a QR code with a signed-in phone. Push notifications work when the company enables FCM; FaceID, fingerprint and rooted-device flags at clock-in need the updated app; offline clock-in is on the roadmap."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between ESS and MSS?",
+        "a": "ESS (employee self-service) is where employees look up information and submit requests; MSS (manager self-service) is where managers approve requests and monitor their team. They usually live in one app, shown according to permissions."
+      },
+      {
+        "q": "Do employees need to install an app?",
+        "a": "It depends on the solution. Many systems work in the phone browser; an installed app is typically needed for device features such as GPS clock-in with device checks or push notifications."
+      },
+      {
+        "q": "Is GPS clock-in on phones lawful?",
+        "a": "Employers may use various timekeeping methods, but collecting location is personal data processing: state the purpose, collect only at clock-in and comply with the Personal Data Protection Law 2025."
+      },
+      {
+        "q": "What about employees without smartphones?",
+        "a": "Keep alternatives such as time clocks, shared kiosks or managers submitting on their behalf. The share is shrinking but must be covered in the process."
+      },
+      {
+        "q": "How long does a mobile ESS rollout take?",
+        "a": "For a few hundred employees with clean master data, a four-to-six-week pilot and one to two months of rollout are typical. Data quality and manager support matter most."
+      }
+    ]
+  }
+}

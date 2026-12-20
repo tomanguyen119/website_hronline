@@ -1,0 +1,501 @@
+{
+  "key": "recruitment-metrics",
+  "published": "2026-12-01",
+  "cover": "recruitmentOverview",
+  "modules": [
+    "recruitment",
+    "analytics"
+  ],
+  "related": [
+    "standard-recruitment-process",
+    "recruitment-sources",
+    "reducing-early-turnover",
+    "hr-analytics-dashboard",
+    "employee-turnover-rate"
+  ],
+  "vi": {
+    "slug": "chi-so-do-luong-hieu-qua-tuyen-dung",
+    "title": "Chỉ số đo lường hiệu quả tuyển dụng: 10 chỉ số và cách tính",
+    "description": "10 chỉ số đo lường hiệu quả tuyển dụng: thời gian tuyển, chi phí mỗi lượt tuyển, chuyển đổi phễu, tỷ lệ nhận offer, chất lượng tuyển, kèm công thức và ví dụ.",
+    "category": "recruitment",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chỉ số đo lường hiệu quả tuyển dụng giúp phòng nhân sự trả lời những câu hỏi mà ban giám đốc luôn đặt ra: tuyển một người mất bao lâu, tốn bao nhiêu, kênh nào hiệu quả, và người được tuyển có thực sự làm tốt không. Không có số liệu, mọi cuộc thảo luận về tuyển dụng đều dựa trên cảm nhận: quản lý than tuyển chậm, nhân sự cho rằng tiêu chí quá cao, còn ngân sách quảng cáo vẫn chi đều cho mọi kênh. Bài viết giới thiệu 10 chỉ số quan trọng, công thức tính, ví dụ minh họa với số liệu giả định và cách xây dựng bảng theo dõi tuyển dụng hằng tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Ba nhóm chỉ số tuyển dụng"
+      },
+      {
+        "type": "p",
+        "text": "Các chỉ số tuyển dụng nên được nhìn theo ba nhóm, tương ứng với ba câu hỏi: nhanh không, tốn kém không, và có tuyển đúng người không. Tập trung vào một nhóm mà bỏ qua nhóm khác dễ dẫn đến quyết định sai, ví dụ tuyển rất nhanh nhưng người mới nghỉ việc sau một tháng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "metric-tree",
+          "kind": "tree",
+          "title": "Ba nhóm chỉ số đo hiệu quả tuyển dụng",
+          "caption": "Tốc độ, chi phí và chất lượng cần được theo dõi cùng nhau; cải thiện một nhóm bằng cách hy sinh nhóm khác không phải là hiệu quả thật.",
+          "alt": "Sơ đồ cây chỉ số tuyển dụng: nhóm tốc độ gồm thời gian tuyển và thời gian lấp đầy; nhóm chi phí gồm chi phí mỗi lượt tuyển và hiệu quả kênh; nhóm chất lượng gồm tỷ lệ qua thử việc, nghỉ việc 90 ngày, mức hài lòng của quản lý.",
+          "root": "Hiệu quả tuyển dụng",
+          "children": [
+            {
+              "label": "Tốc độ",
+              "children": [
+                "Thời gian tuyển",
+                "Thời gian lấp đầy",
+                "Tỷ lệ chuyển đổi phễu"
+              ]
+            },
+            {
+              "label": "Chi phí",
+              "children": [
+                "Chi phí mỗi lượt tuyển",
+                "Hiệu quả theo kênh",
+                "Tỷ lệ nhận offer"
+              ]
+            },
+            {
+              "label": "Chất lượng",
+              "children": [
+                "Tỷ lệ qua thử việc",
+                "Nghỉ việc trong 90 ngày",
+                "Hài lòng của quản lý"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "10 chỉ số đo lường hiệu quả tuyển dụng"
+      },
+      {
+        "type": "h3",
+        "text": "1. Thời gian tuyển (time to hire)"
+      },
+      {
+        "type": "p",
+        "text": "Số ngày từ khi ứng viên được ghi nhận vào quy trình đến khi chấp nhận offer. Chỉ số này phản ánh tốc độ xử lý của đội tuyển dụng và quản lý. Thời gian dài thường do chờ lịch phỏng vấn hoặc chờ duyệt offer."
+      },
+      {
+        "type": "h3",
+        "text": "2. Thời gian lấp đầy vị trí (time to fill)"
+      },
+      {
+        "type": "p",
+        "text": "Số ngày từ khi đề xuất tuyển dụng được duyệt đến khi ứng viên chấp nhận offer. Chỉ số này quan trọng với bộ phận có nhu cầu vì phản ánh thời gian vị trí bị trống."
+      },
+      {
+        "type": "h3",
+        "text": "3. Tỷ lệ chuyển đổi qua các vòng"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ ứng viên đi tiếp từ vòng này sang vòng sau: hồ sơ sang sàng lọc đạt, sàng lọc sang phỏng vấn, phỏng vấn sang offer. Tỷ lệ bất thường ở vòng nào cho biết vấn đề nằm ở đó."
+      },
+      {
+        "type": "h3",
+        "text": "4. Chi phí mỗi lượt tuyển (cost per hire)"
+      },
+      {
+        "type": "p",
+        "text": "Tổng chi phí tuyển dụng trong kỳ chia số người được tuyển. Chi phí gồm chi phí bên ngoài như quảng cáo, phí đơn vị cung ứng, sự kiện, thưởng giới thiệu và chi phí nội bộ như thời gian của đội tuyển dụng, công cụ."
+      },
+      {
+        "type": "h3",
+        "text": "5. Hiệu quả theo kênh tuyển dụng"
+      },
+      {
+        "type": "p",
+        "text": "Số người được tuyển và tỷ lệ qua thử việc theo từng kênh, kèm chi phí mỗi lượt tuyển của kênh đó. Kênh mang nhiều hồ sơ chưa chắc là kênh tốt nhất."
+      },
+      {
+        "type": "h3",
+        "text": "6. Tỷ lệ chấp nhận offer"
+      },
+      {
+        "type": "p",
+        "text": "Số offer được chấp nhận chia tổng số offer đã gửi. Tỷ lệ thấp thường do mức lương chưa cạnh tranh, quy trình kéo dài hoặc trải nghiệm ứng viên kém."
+      },
+      {
+        "type": "h3",
+        "text": "7. Tỷ lệ qua thử việc"
+      },
+      {
+        "type": "p",
+        "text": "Số người hoàn thành thử việc đạt chia số người bắt đầu thử việc trong kỳ."
+      },
+      {
+        "type": "h3",
+        "text": "8. Tỷ lệ nghỉ việc trong 90 ngày"
+      },
+      {
+        "type": "p",
+        "text": "Số người mới nghỉ việc trong 90 ngày đầu chia số người mới vào làm. Đây là chỉ số chất lượng quan trọng nhất cho các vị trí tuyển số lượng lớn."
+      },
+      {
+        "type": "h3",
+        "text": "9. Mức hài lòng của quản lý tuyển dụng"
+      },
+      {
+        "type": "p",
+        "text": "Khảo sát ngắn với quản lý sau 90 ngày: người mới có đáp ứng kỳ vọng không, quy trình có thuận lợi không."
+      },
+      {
+        "type": "h3",
+        "text": "10. Trải nghiệm ứng viên"
+      },
+      {
+        "type": "p",
+        "text": "Khảo sát ứng viên sau phỏng vấn, kể cả người không trúng tuyển, về sự rõ ràng, tốc độ phản hồi và thái độ của người phỏng vấn."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính chỉ số cho một quý"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: trong quý, doanh nghiệp tuyển được 20 người cho khối văn phòng. Tổng chi phí bên ngoài là 120 triệu đồng, chi phí nội bộ ước tính 60 triệu đồng. Chi phí mỗi lượt tuyển là 180 triệu chia 20, bằng 9 triệu đồng. Doanh nghiệp gửi 25 offer, 20 offer được chấp nhận, tỷ lệ chấp nhận là 80%. Thời gian lấp đầy trung bình là 34 ngày. Sau 90 ngày, 2 người nghỉ việc, tỷ lệ nghỉ việc 90 ngày là 10%; 17 trong 18 người còn lại qua thử việc."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "funnel-bars",
+          "kind": "bars",
+          "title": "Phễu tuyển dụng khối văn phòng trong một quý",
+          "caption": "Tỷ lệ từ hồ sơ sang sàng lọc đạt chỉ khoảng 20%, cho thấy tin tuyển dụng có thể chưa mô tả đủ rõ yêu cầu bắt buộc.",
+          "alt": "Biểu đồ phễu tuyển dụng: 900 hồ sơ, 180 hồ sơ đạt sàng lọc, 75 ứng viên được phỏng vấn, 25 offer, 20 người nhận việc.",
+          "unit": "ứng viên",
+          "note": "Ví dụ giả định",
+          "items": [
+            {
+              "label": "Hồ sơ nhận được",
+              "value": 900,
+              "tone": "muted"
+            },
+            {
+              "label": "Đạt sàng lọc",
+              "value": 180,
+              "tone": "base"
+            },
+            {
+              "label": "Được phỏng vấn",
+              "value": 75,
+              "tone": "base"
+            },
+            {
+              "label": "Nhận offer",
+              "value": 25,
+              "tone": "base"
+            },
+            {
+              "label": "Nhận việc",
+              "value": 20,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Từ phễu trên, nhân sự nhận thấy tỷ lệ hồ sơ đạt sàng lọc thấp. Sau khi viết lại phần yêu cầu bắt buộc trong tin tuyển dụng và thêm câu hỏi sàng lọc trên đơn ứng tuyển, số hồ sơ quý sau giảm nhưng tỷ lệ đạt tăng lên, giúp tiết kiệm thời gian sàng lọc."
+      },
+      {
+        "type": "h2",
+        "text": "Xây dựng bảng theo dõi tuyển dụng"
+      },
+      {
+        "type": "p",
+        "text": "Một bảng theo dõi tốt không cần quá nhiều chỉ số. Gợi ý cách làm:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chọn 5 đến 6 chỉ số phù hợp mục tiêu năm, ví dụ ưu tiên tốc độ cho mảng bán lẻ mở rộng, ưu tiên chất lượng cho khối công nghệ.",
+          "Thống nhất định nghĩa: mốc bắt đầu, mốc kết thúc của thời gian tuyển; những khoản nào tính vào chi phí.",
+          "Ghi nhận dữ liệu tại nguồn: nguồn hồ sơ, ngày chuyển vòng, lý do loại, lý do từ chối offer.",
+          "Xem theo tháng, phân tích theo vị trí, phòng ban, kênh, người tuyển dụng.",
+          "Đặt ngưỡng cảnh báo và hành động, ví dụ vị trí mở quá 45 ngày phải họp rà soát tiêu chí."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Diễn giải chỉ số đúng cách"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "So sánh theo nhóm vị trí tương đồng, không so vị trí công nhân với vị trí quản lý cấp cao.",
+          "Đọc chỉ số theo cặp: thời gian tuyển giảm nhưng nghỉ việc 90 ngày tăng là dấu hiệu sàng lọc lỏng.",
+          "Chi phí mỗi lượt tuyển thấp chưa chắc tốt nếu chất lượng tuyển kém.",
+          "Chú ý mẫu số nhỏ: một quý chỉ tuyển 3 người thì tỷ lệ phần trăm dao động rất mạnh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Gắn chỉ số tuyển dụng với mục tiêu kinh doanh"
+      },
+      {
+        "type": "p",
+        "text": "Chỉ số chỉ có ý nghĩa khi trả lời được câu hỏi của doanh nghiệp. Với chuỗi bán lẻ đang mở thêm cửa hàng, câu hỏi là có đủ người đúng ngày khai trương hay không, nên thời gian lấp đầy và tỷ lệ nghỉ việc 90 ngày là ưu tiên. Với doanh nghiệp công nghệ, một kỹ sư tuyển sai có thể làm chậm cả dự án, nên tỷ lệ qua thử việc và mức hài lòng của quản lý quan trọng hơn chi phí. Khi báo cáo cho ban giám đốc, hãy quy đổi chỉ số thành tác động kinh doanh, ví dụ mỗi ngày vị trí bán hàng bị trống tương ứng doanh thu bị bỏ lỡ bao nhiêu, thay vì chỉ trình bày bảng số liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ đo số hồ sơ nhận được, không đo kết quả tuyển.",
+          "Không ghi nguồn hồ sơ, không biết kênh nào hiệu quả.",
+          "Bỏ qua chi phí nội bộ khi tính chi phí tuyển dụng.",
+          "Không theo dõi người mới sau khi nhận việc nên không đo được chất lượng tuyển.",
+          "Thu thập quá nhiều chỉ số mà không có hành động cải tiến."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đo hiệu quả tuyển dụng trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 ghi nhận nguồn của từng hồ sơ, ngày chuyển bước trên Kanban ứng viên, thời hạn xử lý từng bước, lý do loại và phản hồi offer. Chiến dịch tuyển dụng có chỉ tiêu, tiến độ, ngân sách và chi phí theo nguồn. Phân hệ cung cấp báo cáo hiệu quả kênh, người tuyển dụng, phễu tuyển dụng và chất lượng tuyển; dữ liệu có thể kết hợp với báo cáo nhân sự trong trung tâm báo cáo và bảng điều khiển để theo dõi tỷ lệ nghỉ việc sớm."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Time to hire và time to fill khác nhau thế nào?",
+        "a": "Time to hire tính từ khi ứng viên vào quy trình đến khi nhận offer; time to fill tính từ khi đề xuất tuyển dụng được duyệt đến khi ứng viên nhận offer."
+      },
+      {
+        "q": "Chi phí mỗi lượt tuyển gồm những khoản nào?",
+        "a": "Gồm chi phí bên ngoài như quảng cáo, phí đơn vị cung ứng, sự kiện, thưởng giới thiệu và chi phí nội bộ như thời gian nhân sự, công cụ. Chia tổng cho số người được tuyển."
+      },
+      {
+        "q": "Chỉ số nào quan trọng nhất?",
+        "a": "Tùy mục tiêu, nhưng nên luôn có ít nhất một chỉ số chất lượng như tỷ lệ nghỉ việc trong 90 ngày hoặc tỷ lệ qua thử việc."
+      },
+      {
+        "q": "Tỷ lệ chấp nhận offer bao nhiêu là tốt?",
+        "a": "Không có chuẩn chung; nhiều doanh nghiệp đặt mục tiêu từ 80% trở lên. Tỷ lệ thấp cần xem lại lương, tốc độ và trải nghiệm ứng viên."
+      },
+      {
+        "q": "Bao lâu nên xem lại chỉ số tuyển dụng?",
+        "a": "Theo dõi hằng tháng và phân tích sâu theo quý để điều chỉnh kênh, ngân sách và quy trình."
+      }
+    ]
+  },
+  "en": {
+    "slug": "recruitment-metrics",
+    "title": "Recruitment metrics: 10 KPIs to measure hiring effectiveness",
+    "description": "10 recruitment metrics: time to hire, time to fill, cost per hire, funnel conversion, offer acceptance and quality of hire, with formulas and worked examples.",
+    "category": "recruitment",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Recruitment metrics answer the questions leadership always asks: how long does a hire take, what does it cost, which channels work and do new hires actually perform? Without data, every recruitment discussion runs on perception: managers complain hiring is slow, HR says criteria are too high and ad budgets are spread evenly across channels. This guide covers 10 key metrics, formulas, a worked example and a monthly tracking dashboard."
+      },
+      {
+        "type": "h2",
+        "text": "Three groups of recruitment metrics"
+      },
+      {
+        "type": "p",
+        "text": "Look at metrics in three groups answering three questions: is it fast, is it affordable, are we hiring the right people? Optimising one at the expense of another, such as hiring fast but losing people within a month, is not real efficiency."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "metric-tree",
+          "kind": "tree",
+          "title": "Three groups of recruitment metrics",
+          "caption": "Speed, cost and quality must be tracked together; improving one by sacrificing another is not real effectiveness.",
+          "alt": "Tree of recruitment metrics: speed includes time to hire, time to fill and funnel conversion; cost includes cost per hire, channel effectiveness and offer acceptance; quality includes probation pass rate, 90-day turnover and manager satisfaction.",
+          "root": "Hiring effectiveness",
+          "children": [
+            {
+              "label": "Speed",
+              "children": [
+                "Time to hire",
+                "Time to fill",
+                "Funnel conversion"
+              ]
+            },
+            {
+              "label": "Cost",
+              "children": [
+                "Cost per hire",
+                "Channel effectiveness",
+                "Offer acceptance rate"
+              ]
+            },
+            {
+              "label": "Quality",
+              "children": [
+                "Probation pass rate",
+                "90-day turnover",
+                "Manager satisfaction"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "10 recruitment metrics"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Time to hire: days from a candidate entering the process to accepting the offer; reflects how quickly recruiters and managers act.",
+          "Time to fill: days from approval of the hiring request to offer acceptance; shows how long the role stays empty.",
+          "Stage conversion rates: share moving from application to screened, screened to interview and interview to offer; an unusual rate shows where the problem is.",
+          "Cost per hire: total external costs (ads, agency fees, events, referral bonuses) plus internal costs (recruiter time, tools), divided by hires.",
+          "Channel effectiveness: hires and probation pass rate per channel with its cost per hire; the channel with the most CVs is not always the best.",
+          "Offer acceptance rate: accepted offers divided by offers made; low rates point to pay, slow processes or poor candidate experience.",
+          "Probation pass rate: hires who pass probation divided by those who started it.",
+          "90-day turnover: new hires leaving within 90 days divided by new hires; the key quality measure for volume hiring.",
+          "Hiring manager satisfaction: a short survey after 90 days on fit and process.",
+          "Candidate experience: a post-interview survey, including rejected candidates, on clarity, speed and interviewer conduct."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: one quarter"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a company hires 20 office staff in a quarter. External costs are VND 120 million and internal costs about VND 60 million, so cost per hire is 180 ÷ 20 = VND 9 million. Of 25 offers, 20 are accepted, an 80% acceptance rate. Average time to fill is 34 days. After 90 days 2 have left, a 10% 90-day turnover, and 17 of the remaining 18 pass probation."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "funnel-bars",
+          "kind": "bars",
+          "title": "Office hiring funnel for one quarter",
+          "caption": "Only about 20% of applications pass screening, suggesting the ad does not state must-have requirements clearly enough.",
+          "alt": "Hiring funnel: 900 applications, 180 pass screening, 75 interviewed, 25 offers, 20 hires.",
+          "unit": "candidates",
+          "note": "Hypothetical example",
+          "items": [
+            {
+              "label": "Applications",
+              "value": 900,
+              "tone": "muted"
+            },
+            {
+              "label": "Passed screening",
+              "value": 180,
+              "tone": "base"
+            },
+            {
+              "label": "Interviewed",
+              "value": 75,
+              "tone": "base"
+            },
+            {
+              "label": "Offers",
+              "value": 25,
+              "tone": "base"
+            },
+            {
+              "label": "Hires",
+              "value": 20,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Seeing the low screening rate, HR rewrote the must-haves in the ad and added screening questions to the application form. The next quarter brought fewer applications but a higher pass rate, saving screening time."
+      },
+      {
+        "type": "h2",
+        "text": "Building a recruitment dashboard"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Pick 5 to 6 metrics aligned with annual goals, such as speed for retail expansion or quality for technology roles.",
+          "Agree definitions: start and end points for time metrics and which costs count.",
+          "Capture data at source: application source, stage dates, rejection and offer-decline reasons.",
+          "Review monthly by role, department, channel and recruiter.",
+          "Set alert thresholds with actions, such as reviewing criteria for any role open more than 45 days."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Interpreting metrics well"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Compare similar role groups, not shop-floor roles with senior management.",
+          "Read metrics in pairs: shorter time to hire with higher 90-day turnover signals loose screening.",
+          "Low cost per hire is not good if quality is poor.",
+          "Beware small samples: with 3 hires a quarter, percentages swing wildly."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Linking metrics to business goals"
+      },
+      {
+        "type": "p",
+        "text": "Metrics matter only when they answer a business question. A retail chain opening stores needs people in place by opening day, so time to fill and 90-day turnover come first. In technology, one wrong engineering hire can delay a project, so probation pass rate and manager satisfaction outweigh cost. When reporting to leadership, translate metrics into business impact, for example the sales lost for each day a sales role stays empty, rather than presenting tables alone."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring only application volume.",
+          "Not recording sources.",
+          "Ignoring internal costs.",
+          "Not tracking new hires after they start.",
+          "Collecting many metrics with no improvement actions."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Measuring recruitment in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 records each application's source, stage dates on the candidate Kanban, stage deadlines, rejection reasons and offer responses. Campaigns carry targets, progress, budgets and cost by source. The module provides reports on channel and recruiter effectiveness, the hiring funnel and quality of hire, and data can be combined with HR reports in the report centre and dashboards to track early turnover."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between time to hire and time to fill?",
+        "a": "Time to hire runs from a candidate entering the process to accepting; time to fill runs from request approval to acceptance."
+      },
+      {
+        "q": "What goes into cost per hire?",
+        "a": "External costs such as ads, agency fees, events and referral bonuses plus internal costs such as recruiter time and tools, divided by hires."
+      },
+      {
+        "q": "Which metric matters most?",
+        "a": "It depends on goals, but always include at least one quality metric such as 90-day turnover or probation pass rate."
+      },
+      {
+        "q": "What is a good offer acceptance rate?",
+        "a": "There is no universal benchmark; many companies target 80% or more. Low rates call for a look at pay, speed and candidate experience."
+      },
+      {
+        "q": "How often should recruitment metrics be reviewed?",
+        "a": "Monthly tracking with a deeper quarterly analysis to adjust channels, budgets and process."
+      }
+    ]
+  }
+}

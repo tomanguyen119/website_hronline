@@ -1,0 +1,599 @@
+{
+  "key": "hr-department-kpi",
+  "published": "2026-12-10",
+  "cover": "kpiLibrary",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "balanced-scorecard-hr",
+    "kpi-examples-by-department",
+    "recruitment-metrics",
+    "employee-turnover-rate",
+    "hr-analytics-dashboard"
+  ],
+  "vi": {
+    "slug": "kpi-cho-phong-nhan-su",
+    "title": "KPI cho phòng nhân sự: 20 chỉ số, công thức và cách đặt mục tiêu",
+    "description": "Bộ KPI cho phòng nhân sự theo 5 mảng: tuyển dụng, C&B, đào tạo, gắn kết và tuân thủ. Công thức tính, nguồn dữ liệu, ví dụ phân bổ KPI cho từng vị trí trong phòng.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "KPI cho phòng nhân sự giúp ban giám đốc nhìn thấy đóng góp của HR bằng con số thay vì cảm nhận, và giúp chính phòng nhân sự biết mình đang làm tốt ở đâu, cần cải thiện ở đâu. Khó khăn thường gặp là chọn chỉ số: hoặc quá chung chung như hoàn thành tốt công tác tuyển dụng, hoặc quá nhiều chỉ số không ai theo dõi nổi. Bài viết tổng hợp 20 KPI phổ biến chia theo 5 mảng nghiệp vụ, kèm công thức, nguồn dữ liệu, cách đặt chỉ tiêu và ví dụ phân bổ cho từng vị trí trong phòng nhân sự."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc chọn KPI cho phòng nhân sự"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gắn với mục tiêu kinh doanh: nếu công ty đang mở rộng, KPI tuyển dụng quan trọng hơn; nếu đang tối ưu chi phí, KPI về chi phí nhân sự và năng suất được ưu tiên.",
+          "Cân bằng giữa hiệu quả (làm nhanh, rẻ) và chất lượng (làm đúng, làm tốt).",
+          "Có dữ liệu đo được tự động hoặc ít nhất là đều đặn, không phụ thuộc ước lượng cuối kỳ.",
+          "Mỗi vị trí trong phòng chỉ 4–7 KPI, có trọng số rõ ràng.",
+          "Có cả chỉ số kết quả và chỉ số quá trình, để phát hiện vấn đề sớm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "20 KPI cho phòng nhân sự theo 5 mảng"
+      },
+      {
+        "type": "h3",
+        "text": "1. Tuyển dụng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thời gian tuyển dụng (time to hire): số ngày từ khi duyệt yêu cầu tuyển đến khi ứng viên nhận offer.",
+          "Tỷ lệ hoàn thành kế hoạch tuyển = Số người đã tuyển ÷ Số người theo kế hoạch × 100%.",
+          "Chi phí tuyển dụng bình quân = Tổng chi phí tuyển dụng ÷ Số người được tuyển.",
+          "Tỷ lệ chấp nhận offer = Số offer được chấp nhận ÷ Số offer đã gửi × 100%.",
+          "Tỷ lệ nghỉ việc trong 90 ngày đầu, phản ánh chất lượng tuyển và hội nhập."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Tiền lương, phúc lợi (C&B)"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ bảng lương chính xác = Số phiếu lương không phải điều chỉnh ÷ Tổng số phiếu lương × 100%.",
+          "Tỷ lệ trả lương đúng hạn theo kỳ đã công bố.",
+          "Tỷ lệ báo tăng, báo giảm bảo hiểm đúng hạn trong tháng phát sinh.",
+          "Chi phí nhân sự trên doanh thu = Tổng chi phí nhân sự ÷ Doanh thu × 100%.",
+          "Thời gian trả lời phản ánh phiếu lương của nhân viên."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Đào tạo và phát triển"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ hoàn thành khoá học bắt buộc đúng hạn.",
+          "Số giờ đào tạo bình quân mỗi nhân viên trong năm.",
+          "Tỷ lệ vị trí quản lý được lấp bằng nguồn nội bộ."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Gắn kết và giữ chân"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ nghỉ việc tự nguyện = Số người nghỉ tự nguyện trong kỳ ÷ Quân số bình quân trong kỳ × 100%.",
+          "Điểm gắn kết hoặc chỉ số eNPS từ khảo sát định kỳ.",
+          "Tỷ lệ vắng mặt không kế hoạch = Số ngày vắng không kế hoạch ÷ Tổng ngày công kế hoạch × 100%.",
+          "Tỷ lệ tham gia khảo sát nhân viên."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Tuân thủ và vận hành"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ nhân viên có hợp đồng lao động còn hiệu lực, không có trường hợp làm việc khi hợp đồng đã hết hạn.",
+          "Tỷ lệ hồ sơ nhân sự đầy đủ thông tin bắt buộc.",
+          "Số vi phạm, tranh chấp lao động hoặc khiếu nại bị cơ quan nhà nước xử lý trong năm."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kpi-areas",
+          "kind": "tree",
+          "title": "Năm mảng KPI của phòng nhân sự",
+          "caption": "Chọn 2–4 KPI ưu tiên ở mỗi mảng tuỳ chiến lược năm; không cần dùng hết 20 chỉ số.",
+          "alt": "Sơ đồ cây năm mảng KPI phòng nhân sự: tuyển dụng, tiền lương phúc lợi, đào tạo phát triển, gắn kết giữ chân, tuân thủ vận hành, mỗi mảng có các chỉ số tiêu biểu.",
+          "root": "KPI phòng nhân sự",
+          "children": [
+            {
+              "label": "Tuyển dụng",
+              "children": [
+                "Thời gian tuyển",
+                "Chi phí/người",
+                "Chấp nhận offer"
+              ]
+            },
+            {
+              "label": "Tiền lương, phúc lợi",
+              "children": [
+                "Lương chính xác",
+                "Đúng hạn",
+                "Báo tăng giảm BHXH"
+              ]
+            },
+            {
+              "label": "Đào tạo, phát triển",
+              "children": [
+                "Hoàn thành khoá bắt buộc",
+                "Giờ học bình quân"
+              ]
+            },
+            {
+              "label": "Gắn kết, giữ chân",
+              "children": [
+                "Nghỉ việc tự nguyện",
+                "eNPS",
+                "Vắng mặt"
+              ]
+            },
+            {
+              "label": "Tuân thủ, vận hành",
+              "children": [
+                "Hợp đồng hiệu lực",
+                "Hồ sơ đầy đủ"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính KPI cho phòng nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định của một doanh nghiệp sản xuất trong quý III: quân số đầu quý 480 người, cuối quý 500 người, quân số bình quân 490 người. Trong quý có 27 người nghỉ việc tự nguyện. Tỷ lệ nghỉ việc tự nguyện quý = 27 ÷ 490 × 100% ≈ 5,5%. Nếu muốn so sánh với chỉ tiêu năm, có thể ước tính quy năm khoảng 22%."
+      },
+      {
+        "type": "p",
+        "text": "Cũng trong quý, phòng nhân sự gửi 40 offer, 34 offer được chấp nhận: tỷ lệ chấp nhận offer = 34 ÷ 40 = 85%. Tổng chi phí tuyển dụng gồm phí đăng tin, phí giới thiệu và chi phí phỏng vấn là 102 triệu đồng cho 34 người: chi phí bình quân 3 triệu đồng mỗi người. Trong 1.470 phiếu lương ba tháng, có 9 phiếu phải điều chỉnh: tỷ lệ chính xác ≈ 99,4%."
+      },
+      {
+        "type": "h2",
+        "text": "Phân bổ KPI cho từng vị trí trong phòng nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "role-kpi",
+          "kind": "matrix",
+          "title": "Ví dụ phân bổ KPI theo vị trí",
+          "caption": "Trọng số và chỉ tiêu là minh hoạ; mỗi vị trí nên có 4–7 KPI, tổng trọng số 100%.",
+          "alt": "Bảng phân bổ KPI theo bốn vị trí: trưởng phòng nhân sự với tỷ lệ nghỉ việc tự nguyện; chuyên viên tuyển dụng với thời gian tuyển; chuyên viên C&B với độ chính xác bảng lương; chuyên viên đào tạo với tỷ lệ hoàn thành khoá bắt buộc.",
+          "corner": "Vị trí",
+          "columns": [
+            "KPI chính",
+            "Trọng số",
+            "Chỉ tiêu minh hoạ"
+          ],
+          "rows": [
+            {
+              "label": "Trưởng phòng nhân sự",
+              "cells": [
+                "Nghỉ việc tự nguyện",
+                "30%",
+                "Dưới 15%/năm"
+              ]
+            },
+            {
+              "label": "Chuyên viên tuyển dụng",
+              "cells": [
+                "Thời gian tuyển",
+                "35%",
+                "Dưới 30 ngày"
+              ]
+            },
+            {
+              "label": "Chuyên viên C&B",
+              "cells": [
+                "Lương chính xác",
+                "40%",
+                "Từ 99,5%"
+              ]
+            },
+            {
+              "label": "Chuyên viên đào tạo",
+              "cells": [
+                "Hoàn thành khoá bắt buộc",
+                "35%",
+                "Từ 95%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cách đặt chỉ tiêu KPI cho phòng nhân sự"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lấy số liệu nền của 12 tháng gần nhất; nếu chưa có, đo 1–2 quý trước khi đặt chỉ tiêu.",
+          "Đối chiếu với mục tiêu kinh doanh năm: kế hoạch mở rộng bao nhiêu người, ngân sách nhân sự bao nhiêu.",
+          "Đặt chỉ tiêu cải thiện vừa phải so với số liệu nền, có mức sàn và mức vượt.",
+          "Thống nhất định nghĩa: nghỉ việc tự nguyện có tính người nghỉ trong thử việc không, chi phí tuyển dụng gồm những khoản nào.",
+          "Rà soát hằng quý; điều chỉnh khi kế hoạch kinh doanh thay đổi lớn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Báo cáo KPI nhân sự cho ban giám đốc"
+      },
+      {
+        "type": "p",
+        "text": "KPI chỉ có giá trị khi được trình bày đúng cách. Ban giám đốc không cần đọc 20 chỉ số mỗi tháng; họ cần một trang tóm tắt cho biết điều gì đang tốt, điều gì đang xấu đi và phòng nhân sự đề xuất làm gì. Một báo cáo KPI nhân sự hằng tháng hiệu quả thường có cấu trúc như sau."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Năm đến bảy chỉ số trọng tâm, mỗi chỉ số kèm giá trị kỳ này, kỳ trước, cùng kỳ năm trước và chỉ tiêu, tô màu theo ngưỡng.",
+          "Hai đến ba điểm nổi bật cần chú ý, ví dụ tỷ lệ nghỉ việc ở một nhà máy tăng gấp đôi trong quý.",
+          "Phân tích nguyên nhân ngắn gọn dựa trên dữ liệu: nghỉ việc tập trung ở nhóm nào, thâm niên bao lâu, lý do phỏng vấn nghỉ việc.",
+          "Đề xuất hành động cụ thể, người phụ trách và thời hạn.",
+          "Phụ lục chi tiết cho người cần xem sâu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hãy giữ định nghĩa chỉ số ổn định giữa các kỳ. Nếu thay đổi cách tính, chẳng hạn chuyển từ quân số cuối kỳ sang quân số bình quân, phải ghi chú rõ và tính lại số liệu kỳ trước để so sánh công bằng."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý khi áp dụng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tránh KPI khuyến khích hành vi sai: chỉ đo thời gian tuyển nhanh có thể khiến tuyển sai người. Hãy đi kèm tỷ lệ nghỉ việc 90 ngày.",
+          "Tỷ lệ nghỉ việc phụ thuộc nhiều vào quản lý trực tiếp và chính sách lương; không nên giao toàn bộ trách nhiệm cho HR.",
+          "Số liệu phải lấy từ hệ thống chung, không để mỗi người tự tổng hợp bằng Excel với cách tính khác nhau."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Theo dõi KPI phòng nhân sự trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline có thư viện KPI có phiên bản và bộ KPI theo chức danh, phù hợp để thiết lập KPI riêng cho từng vị trí trong phòng nhân sự với 7 cách tính điểm. Phần lớn dữ liệu đầu vào đã nằm sẵn trong hệ thống: quân số và biến động trong Hồ sơ nhân sự, offer và thời gian xử lý trong Tuyển dụng, bảng lương và phản ánh phiếu lương trong Tính lương, tỷ lệ hoàn thành khoá học trong Đào tạo. Dashboard quản trị nhân sự hiển thị quân số, biến động, tỷ lệ nghỉ việc và cơ cấu; báo cáo động cho phép HR tự dựng chỉ số riêng mà không cần lập trình."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phòng nhân sự nên có bao nhiêu KPI?",
+        "a": "Ở cấp phòng khoảng 8–12 chỉ số trọng tâm; mỗi vị trí trong phòng 4–7 KPI có trọng số. Nhiều hơn sẽ khó theo dõi và mất tập trung."
+      },
+      {
+        "q": "Công thức tính tỷ lệ nghỉ việc chuẩn là gì?",
+        "a": "Tỷ lệ nghỉ việc = Số người nghỉ việc trong kỳ ÷ Quân số bình quân trong kỳ × 100%. Quân số bình quân thường lấy trung bình đầu kỳ và cuối kỳ, hoặc trung bình các tháng."
+      },
+      {
+        "q": "KPI của trưởng phòng nhân sự khác gì chuyên viên?",
+        "a": "Trưởng phòng chịu KPI kết quả tổng thể như nghỉ việc, chi phí nhân sự, mức hài lòng của quản lý; chuyên viên chịu KPI nghiệp vụ cụ thể như thời gian tuyển, độ chính xác bảng lương."
+      },
+      {
+        "q": "Có nên giao KPI tỷ lệ nghỉ việc cho phòng nhân sự?",
+        "a": "Có thể giao ở mức chia sẻ trách nhiệm, vì nghỉ việc còn phụ thuộc quản lý trực tiếp, lương thưởng và môi trường làm việc. Nên giao đồng thời cho quản lý các phòng ban."
+      },
+      {
+        "q": "Lấy số liệu KPI nhân sự từ đâu?",
+        "a": "Từ hệ thống quản trị nhân sự: hồ sơ, tuyển dụng, chấm công, tính lương, đào tạo và khảo sát. Tránh tổng hợp thủ công bằng nhiều file Excel với cách tính khác nhau."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-department-kpi",
+    "title": "HR Department KPIs: 20 Metrics, Formulas and Targets",
+    "description": "A set of HR department KPIs across five areas: hiring, C&B, training, engagement and compliance. Formulas, data sources and sample KPIs for each role in the HR team.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "HR department KPIs let leadership see HR's contribution in numbers rather than impressions, and help the HR team know where it is doing well and where it must improve. The hard part is choosing metrics: they are either too vague, such as recruitment work completed well, or so numerous that nobody tracks them. This guide lists 20 common KPIs across five areas, with formulas, data sources, target-setting tips and a sample allocation to each role in the HR team."
+      },
+      {
+        "type": "h2",
+        "text": "Principles for choosing HR KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tie them to business goals: when the company is expanding, hiring KPIs matter more; when cutting costs, people-cost and productivity KPIs come first.",
+          "Balance efficiency (fast, cheap) with quality (right, good).",
+          "Use data that is captured automatically or at least regularly, not estimated at period end.",
+          "Give each role in the team only four to seven weighted KPIs.",
+          "Include both outcome and process measures to catch problems early."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "20 HR KPIs across five areas"
+      },
+      {
+        "type": "h3",
+        "text": "1. Recruitment"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Time to hire: days from approval of the hiring request to offer acceptance.",
+          "Hiring plan completion = People hired ÷ Planned hires × 100%.",
+          "Cost per hire = Total recruitment cost ÷ Number of hires.",
+          "Offer acceptance rate = Offers accepted ÷ Offers made × 100%.",
+          "90-day attrition, reflecting the quality of hiring and onboarding."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Compensation and benefits"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Payroll accuracy = Payslips needing no correction ÷ Total payslips × 100%.",
+          "On-time payment rate against published pay dates.",
+          "Share of social insurance enrolments and exits filed on time in the month they occur.",
+          "People cost to revenue = Total people cost ÷ Revenue × 100%.",
+          "Response time to employee payslip queries."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Training and development"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "On-time completion of mandatory courses.",
+          "Average training hours per employee per year.",
+          "Share of management roles filled internally."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Engagement and retention"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Voluntary turnover = Voluntary leavers in the period ÷ Average headcount × 100%.",
+          "Engagement score or eNPS from regular surveys.",
+          "Unplanned absence rate = Unplanned absence days ÷ Planned working days × 100%.",
+          "Survey participation rate."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Compliance and operations"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Share of employees with a valid employment contract, with nobody working on an expired one.",
+          "Share of employee records with all mandatory fields complete.",
+          "Number of violations, labour disputes or complaints sanctioned by authorities in the year."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kpi-areas",
+          "kind": "tree",
+          "title": "Five areas of HR department KPIs",
+          "caption": "Pick two to four priority KPIs per area according to the year's strategy; you do not need all 20.",
+          "alt": "Tree of five HR KPI areas: recruitment, compensation and benefits, training and development, engagement and retention, compliance and operations, each with representative measures.",
+          "root": "HR department KPIs",
+          "children": [
+            {
+              "label": "Recruitment",
+              "children": [
+                "Time to hire",
+                "Cost per hire",
+                "Offer acceptance"
+              ]
+            },
+            {
+              "label": "Comp and benefits",
+              "children": [
+                "Payroll accuracy",
+                "On-time pay",
+                "Insurance filings"
+              ]
+            },
+            {
+              "label": "Training, development",
+              "children": [
+                "Mandatory completion",
+                "Hours per person"
+              ]
+            },
+            {
+              "label": "Engagement, retention",
+              "children": [
+                "Voluntary turnover",
+                "eNPS",
+                "Absence"
+              ]
+            },
+            {
+              "label": "Compliance, operations",
+              "children": [
+                "Valid contracts",
+                "Complete records"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Worked HR KPI examples"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures for a manufacturer in Q3: headcount 480 at the start and 500 at the end, an average of 490. During the quarter 27 people resigned. Quarterly voluntary turnover = 27 ÷ 490 × 100% ≈ 5.5%, or roughly 22% annualised for comparison with the annual target."
+      },
+      {
+        "type": "p",
+        "text": "In the same quarter HR made 40 offers and 34 were accepted: an 85% acceptance rate. Total recruitment cost, including job ads, referral fees and interview costs, was VND 102 million for 34 hires: VND 3 million per hire. Of 1,470 payslips over three months, 9 needed correction: about 99.4% accuracy."
+      },
+      {
+        "type": "h2",
+        "text": "Allocating KPIs to roles in the HR team"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "role-kpi",
+          "kind": "matrix",
+          "title": "Sample KPI allocation by role",
+          "caption": "Weights and targets are illustrative; each role should have four to seven KPIs totalling 100%.",
+          "alt": "KPI allocation for four roles: HR manager with voluntary turnover, recruiter with time to hire, C&B specialist with payroll accuracy and training specialist with mandatory course completion.",
+          "corner": "Role",
+          "columns": [
+            "Main KPI",
+            "Weight",
+            "Illustrative target"
+          ],
+          "rows": [
+            {
+              "label": "HR manager",
+              "cells": [
+                "Voluntary turnover",
+                "30%",
+                "Under 15%/year"
+              ]
+            },
+            {
+              "label": "Recruiter",
+              "cells": [
+                "Time to hire",
+                "35%",
+                "Under 30 days"
+              ]
+            },
+            {
+              "label": "C&B specialist",
+              "cells": [
+                "Payroll accuracy",
+                "40%",
+                "99.5% or higher"
+              ]
+            },
+            {
+              "label": "Training specialist",
+              "cells": [
+                "Mandatory completion",
+                "35%",
+                "95% or higher"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Setting HR KPI targets"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Use the last 12 months as a baseline; if none exists, measure for one or two quarters before setting targets.",
+          "Align with the annual business plan: how many people to add and what the people budget is.",
+          "Set a moderate improvement on the baseline, with a floor and a stretch level.",
+          "Agree definitions: does voluntary turnover include probation leavers, and what counts as recruitment cost?",
+          "Review quarterly and adjust when the business plan changes significantly."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Reporting HR KPIs to leadership"
+      },
+      {
+        "type": "p",
+        "text": "KPIs only add value when presented well. Leadership does not need 20 measures every month; they need one page showing what is going well, what is deteriorating and what HR proposes. An effective monthly HR KPI report usually looks like this."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Five to seven core measures, each with this period, last period, the same period last year and the target, colour-coded by threshold.",
+          "Two or three highlights needing attention, such as turnover doubling at one plant during the quarter.",
+          "A brief data-based root-cause analysis: which groups are leaving, at what tenure and for which exit-interview reasons.",
+          "Specific actions with owners and deadlines.",
+          "A detailed appendix for those who want to dig deeper."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep metric definitions stable between periods. If you change a formula, for example from closing headcount to average headcount, note it clearly and restate prior periods so comparisons remain fair."
+      },
+      {
+        "type": "h2",
+        "text": "Points to watch"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Avoid KPIs that reward the wrong behaviour: measuring speed of hiring alone can lead to bad hires, so pair it with 90-day attrition.",
+          "Turnover depends heavily on line managers and pay policy; do not make HR solely accountable.",
+          "Take data from a shared system, not from individual spreadsheets with different formulas."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tracking HR KPIs in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline provides a versioned KPI library and KPI sets by job title, so each HR role can have its own KPIs with seven scoring methods. Most input data already lives in the system: headcount and movements in Core HR, offers and processing times in Recruitment, payroll and payslip queries in Payroll, and course completion in Training. The HR dashboard shows headcount, movements, turnover and structure, while dynamic reports let HR build additional measures without programming."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many KPIs should an HR department have?",
+        "a": "About 8–12 core measures at department level, and four to seven weighted KPIs for each role. More becomes hard to track."
+      },
+      {
+        "q": "What is the standard turnover formula?",
+        "a": "Turnover = Leavers in the period ÷ Average headcount in the period × 100%. Average headcount is usually the mean of opening and closing headcount, or of monthly headcount."
+      },
+      {
+        "q": "How do the HR manager's KPIs differ from specialists'?",
+        "a": "The manager owns overall outcomes such as turnover, people cost and manager satisfaction; specialists own operational KPIs such as time to hire or payroll accuracy."
+      },
+      {
+        "q": "Should HR own the turnover KPI?",
+        "a": "As a shared responsibility, since turnover also depends on line managers, pay and the work environment. Give it to department managers as well."
+      },
+      {
+        "q": "Where should HR KPI data come from?",
+        "a": "From the HR system: records, recruitment, timekeeping, payroll, training and surveys. Avoid manual consolidation of spreadsheets with differing formulas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "key": "overtime-pay-calculation",
+  "published": "2026-11-01",
+  "cover": "overtimeRequests",
+  "modules": ["payroll", "attendance"],
+  "related": ["night-shift-pay-calculation", "overtime-limits-management", "public-holidays-paid-leave", "gross-to-net-salary", "pit-exempt-income"],
+  "vi": {
+    "slug": "cach-tinh-luong-lam-them-gio-ngay-le-tet",
+    "title": "Cách tính lương làm thêm giờ ngày lễ, Tết và ngày nghỉ 2026",
+    "description": "Cách tính lương làm thêm giờ ngày thường, ngày nghỉ hằng tuần, ngày lễ Tết và ban đêm theo Bộ luật Lao động 2019, kèm công thức, ví dụ số và lưu ý thuế TNCN.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      { "type": "p", "text": "Cách tính lương làm thêm giờ ngày lễ, Tết là một trong những câu hỏi gây tranh luận nhiều nhất mỗi dịp nghỉ dài: người lao động nhận 300% hay 400%, làm ban đêm thì cộng thêm bao nhiêu, ngày nghỉ bù có tính như ngày lễ không. Sai một hệ số nhỏ có thể khiến doanh nghiệp trả thiếu cho hàng trăm người, dẫn đến khiếu nại và bị xử phạt. Bài viết này hệ thống lại quy định tại Bộ luật Lao động 2019 (Luật số 45/2019/QH14) và Nghị định 145/2020/NĐ-CP, đưa ra công thức cho từng trường hợp và các ví dụ minh họa có số liệu cụ thể." },
+      { "type": "h2", "text": "Căn cứ pháp lý và nguyên tắc chung" },
+      { "type": "p", "text": "Điều 98 Bộ luật Lao động 2019 quy định người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm. Mức tối thiểu được xác định theo loại ngày làm thêm, không phải theo lý do làm thêm. Nghị định 145/2020/NĐ-CP (Điều 55 đến Điều 57) hướng dẫn chi tiết cách xác định tiền lương giờ và công thức tính. Doanh nghiệp có quyền trả cao hơn mức luật định nếu ghi trong quy chế lương hoặc thỏa ước lao động tập thể, nhưng không được trả thấp hơn." },
+      { "type": "ul", "items": [
+        "Làm thêm vào ngày làm việc bình thường: ít nhất 150% tiền lương giờ.",
+        "Làm thêm vào ngày nghỉ hằng tuần: ít nhất 200%.",
+        "Làm thêm vào ngày nghỉ lễ, Tết, ngày nghỉ có hưởng lương: ít nhất 300%, chưa kể tiền lương của ngày lễ, Tết, ngày nghỉ có hưởng lương đối với người hưởng lương theo ngày.",
+        "Làm việc vào ban đêm (từ 22 giờ đến 6 giờ sáng hôm sau): được trả thêm ít nhất 30% tiền lương của công việc làm vào ban ngày.",
+        "Làm thêm giờ vào ban đêm: ngoài hai khoản trên, được trả thêm 20% tiền lương tính theo đơn giá hoặc tiền lương của công việc làm vào ban ngày."
+      ] },
+      { "type": "h2", "text": "Bước 1: Xác định tiền lương giờ làm căn cứ" },
+      { "type": "p", "text": "Mọi phép tính làm thêm giờ đều bắt đầu từ tiền lương giờ thực trả. Với người hưởng lương tháng, tiền lương giờ bằng tiền lương tháng chia cho số ngày làm việc bình thường trong tháng theo quy định của doanh nghiệp, rồi chia tiếp cho số giờ làm việc bình thường trong ngày. Tiền lương tháng ở đây gồm mức lương theo công việc hoặc chức danh và phụ cấp lương; không gồm tiền làm thêm giờ, tiền thưởng, tiền ăn giữa ca và các khoản phúc lợi không gắn với thời giờ làm việc." },
+      { "type": "p", "text": "Số ngày làm việc bình thường do doanh nghiệp quy định trong nội quy hoặc quy chế lương, phổ biến là 22, 24 hoặc 26 ngày. Doanh nghiệp nên dùng một con số cố định và ghi rõ trong văn bản, tránh mỗi tháng chia theo số ngày thực tế khác nhau vì sẽ làm đơn giá giờ dao động và khó giải thích với người lao động." },
+      { "type": "h3", "text": "Người hưởng lương theo sản phẩm hoặc lương khoán" },
+      { "type": "p", "text": "Với người hưởng lương sản phẩm, làm thêm ngoài giờ được trả theo đơn giá sản phẩm của giờ làm việc bình thường nhân với các mức 150%, 200% hoặc 300% tương ứng. Vì vậy hệ thống chấm công phải ghi nhận được sản lượng làm trong giờ và ngoài giờ riêng biệt; nếu chỉ có tổng sản lượng cả ngày, doanh nghiệp sẽ không chứng minh được đã trả đúng." },
+      { "type": "h2", "text": "Bảng hệ số lương làm thêm giờ theo từng trường hợp" },
+      { "type": "figure", "figure": { "id": "ot-rates", "kind": "matrix", "title": "Mức tối thiểu tiền lương làm thêm giờ", "caption": "Tỷ lệ tối thiểu tính trên tiền lương giờ thực trả theo Điều 98 Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP; doanh nghiệp có thể trả cao hơn.", "alt": "Bảng so sánh mức tối thiểu tiền lương làm thêm giờ ban ngày và ban đêm cho ngày thường, ngày nghỉ hằng tuần và ngày lễ Tết: 150%, 200%, 300% ban ngày; 200 hoặc 210%, 270%, 390% ban đêm.", "corner": "Loại ngày", "columns": ["Làm thêm ban ngày", "Làm thêm ban đêm"], "rows": [
+        { "label": "Ngày thường", "cells": ["150%", "200% hoặc 210%"] },
+        { "label": "Nghỉ hằng tuần", "cells": ["200%", "270%"] },
+        { "label": "Lễ, Tết, nghỉ có lương", "cells": ["300% (chưa gồm lương ngày lễ)", "390% (chưa gồm lương ngày lễ)"] }
+      ], "note": "Ngày thường ban đêm: 200% nếu ban ngày không làm thêm, 210% nếu có." } },
+      { "type": "p", "text": "Con số 200% hay 210% của làm thêm ban đêm ngày thường phụ thuộc vào việc người lao động có làm thêm giờ vào ban ngày trước đó hay không. Nếu không, khoản 20% cộng thêm tính trên tiền lương giờ ngày thường (100%), nên tổng là 150% + 30% + 20% = 200%. Nếu ban ngày đã làm thêm, khoản 20% tính trên đơn giá làm thêm ban ngày (150%), tổng là 150% + 30% + 30% = 210%. Tương tự, ngày nghỉ hằng tuần là 200% + 30% + 40% = 270% và ngày lễ là 300% + 30% + 60% = 390%." },
+      { "type": "h2", "text": "Cách tính lương làm thêm giờ ngày lễ, Tết: 300% hay 400%?" },
+      { "type": "p", "text": "Đây là điểm hay nhầm nhất. Với người hưởng lương tháng, tiền lương ngày lễ, Tết đã nằm sẵn trong lương tháng vì ngày lễ là ngày nghỉ có hưởng lương. Khi đi làm ngày lễ, họ nhận thêm ít nhất 300% tiền lương của số giờ làm. Do đó tổng thu nhập của ngày đó tương đương 400% so với một ngày thường, nhưng trên bảng lương chỉ cần thể hiện khoản làm thêm 300%; không cộng thêm 100% lần nữa. Với người hưởng lương theo ngày hoặc theo giờ, doanh nghiệp phải trả cả tiền lương ngày lễ (100%) và tiền làm thêm (ít nhất 300%)." },
+      { "type": "p", "text": "Ngày nghỉ bù khi ngày lễ trùng ngày nghỉ hằng tuần cũng là ngày nghỉ có hưởng lương, nên làm việc vào ngày nghỉ bù được tính ít nhất 300%. Ngày nghỉ hằng tuần bị hoán đổi theo thông báo của doanh nghiệp thì phải xác định lại theo lịch đã công bố: ngày được hoán thành ngày làm việc thì tính như ngày thường." },
+      { "type": "h2", "text": "Ví dụ minh họa có số liệu" },
+      { "type": "p", "text": "Ví dụ giả định: nhân viên kho hưởng lương tháng 13.000.000 đồng (lương chức danh và phụ cấp lương), doanh nghiệp quy định 26 ngày công chuẩn, 8 giờ mỗi ngày. Tiền lương giờ = 13.000.000 : 26 : 8 = 62.500 đồng." },
+      { "type": "ol", "items": [
+        "Làm thêm 2 giờ buổi tối ngày thứ Tư (trước 22 giờ): 62.500 × 150% × 2 = 187.500 đồng.",
+        "Làm 8 giờ vào Chủ nhật là ngày nghỉ hằng tuần: 62.500 × 200% × 8 = 1.000.000 đồng.",
+        "Làm 8 giờ ban ngày vào ngày Quốc khánh: 62.500 × 300% × 8 = 1.500.000 đồng, cộng vào lương tháng đã có sẵn tiền lương ngày lễ.",
+        "Làm thêm 2 giờ từ 22 giờ đến 24 giờ ngày thường, ban ngày không làm thêm: 62.500 × 200% × 2 = 250.000 đồng.",
+        "Tổng tiền làm thêm trong tháng: 187.500 + 1.000.000 + 1.500.000 + 250.000 = 2.937.500 đồng."
+      ] },
+      { "type": "figure", "figure": { "id": "ot-example", "kind": "bars", "title": "Tiền làm thêm theo từng loại trong ví dụ", "caption": "Tiền lương giờ 62.500 đồng; số tiền tính theo mức tối thiểu cho từng khoảng làm thêm trong tháng.", "alt": "Biểu đồ cột: làm thêm ngày thường 187.500 đồng, Chủ nhật 1.000.000 đồng, ngày lễ 1.500.000 đồng, ban đêm 250.000 đồng.", "unit": "nghìn đồng", "items": [
+        { "label": "Ngày thường 2 giờ", "value": 187.5, "tone": "muted" },
+        { "label": "Chủ nhật 8 giờ", "value": 1000, "tone": "base" },
+        { "label": "Ngày lễ 8 giờ", "value": 1500, "tone": "accent" },
+        { "label": "Ban đêm 2 giờ", "value": 250, "tone": "muted" }
+      ], "note": "Ví dụ giả định" } },
+      { "type": "h2", "text": "Giới hạn giờ làm thêm và điều kiện hợp pháp" },
+      { "type": "p", "text": "Trả đủ tiền chưa đủ để làm thêm giờ hợp pháp. Theo Điều 107 Bộ luật Lao động 2019, doanh nghiệp phải được người lao động đồng ý, số giờ làm thêm không quá 50% số giờ làm việc bình thường trong một ngày, không quá 40 giờ trong một tháng và không quá 200 giờ trong một năm; một số ngành nghề, công việc được làm đến 300 giờ một năm và phải thông báo với cơ quan quản lý lao động tại địa phương. Sau mỗi đợt làm thêm nhiều ngày liên tục, người lao động phải được bố trí nghỉ bù cho số thời gian không được nghỉ." },
+      { "type": "ul", "items": [
+        "Lưu văn bản đồng ý hoặc đơn đăng ký làm thêm giờ có phê duyệt của quản lý.",
+        "Theo dõi lũy kế giờ làm thêm theo tháng và năm cho từng người, cảnh báo trước khi chạm ngưỡng.",
+        "Tách giờ làm thêm ban ngày và ban đêm ngay từ dữ liệu chấm công.",
+        "Không quy đổi giờ làm thêm thành nghỉ bù nếu người lao động không đồng ý; nghỉ bù không thay thế được tiền làm thêm."
+      ] },
+      { "type": "h2", "text": "Thuế TNCN và bảo hiểm đối với tiền làm thêm giờ" },
+      { "type": "p", "text": "Tiền lương làm thêm giờ không thuộc tiền lương làm căn cứ đóng BHXH, BHYT, BHTN, vì đây không phải khoản trả thường xuyên, ổn định theo Điều 31 Luật BHXH 2024 (Luật số 41/2024/QH15). Về thuế, Luật Thuế thu nhập cá nhân số 109/2025/QH15 và Nghị định 253/2026/NĐ-CP mở rộng ưu đãi: tiền lương làm việc ban đêm, làm thêm giờ được trả theo quy định của pháp luật thuộc thu nhập được miễn thuế, áp dụng cho thu nhập từ tiền lương, tiền công từ kỳ tính thuế 2026. Phần doanh nghiệp tự trả vượt mức pháp luật lao động quy định vẫn tính vào thu nhập chịu thuế. Do các hướng dẫn chi tiết còn được diễn giải khác nhau về cách tách phần miễn thuế, doanh nghiệp nên đối chiếu văn bản hiện hành và lưu bảng kê làm thêm giờ để chứng minh khi quyết toán." },
+      { "type": "h2", "text": "Những lỗi thường gặp khi tính lương làm thêm giờ" },
+      { "type": "ul", "items": [
+        "Lấy lương đóng bảo hiểm thay vì tiền lương thực trả để tính đơn giá giờ.",
+        "Cộng thêm 100% lương ngày lễ cho người hưởng lương tháng, dẫn đến trả trùng.",
+        "Không cộng 30% làm đêm và 20% làm thêm ban đêm cho ca kéo dài sau 22 giờ.",
+        "Coi ngày nghỉ bù lễ là ngày nghỉ hằng tuần và chỉ trả 200%.",
+        "Để tổng giờ làm thêm vượt 40 giờ một tháng mà không có cảnh báo."
+      ] },
+      { "type": "h2", "text": "HROnline hỗ trợ tính lương làm thêm giờ ra sao" },
+      { "type": "p", "text": "Trên HrOnline 2.0, nhân viên tạo đơn tăng ca trên điện thoại, quản lý duyệt theo quy trình; giờ làm thêm đã duyệt được đối chiếu với dữ liệu chấm công và đưa vào bảng công. Bảng lương tính tăng ca theo loại và hệ số do doanh nghiệp cấu hình, có thể tách riêng phần chênh lệch hoặc phần được miễn thuế TNCN thành cột riêng. Lịch nghỉ lễ được khai báo trong phân hệ chấm công, nên giờ làm vào ngày lễ được phân loại đúng mà không cần nhập tay." },
+      { "type": "h2", "text": "Căn cứ pháp lý" },
+      { "type": "ul", "items": [
+        "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 98, 106, 107, 112.",
+        "Nghị định 145/2020/NĐ-CP, Điều 55 đến Điều 57.",
+        "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15), Điều 31.",
+        "Luật Thuế thu nhập cá nhân số 109/2025/QH15 và Nghị định 253/2026/NĐ-CP."
+      ] }
+    ],
+    "faq": [
+      { "q": "Đi làm ngày lễ được trả 300% hay 400% lương?", "a": "Người hưởng lương tháng nhận thêm ít nhất 300% tiền lương của giờ làm vào ngày lễ, cộng với tiền lương ngày lễ vốn đã có trong lương tháng, nên tổng tương đương 400%. Người hưởng lương ngày phải được trả cả 100% lương ngày lễ và ít nhất 300% tiền làm thêm." },
+      { "q": "Làm thêm giờ ban đêm ngày thường được tính bao nhiêu phần trăm?", "a": "Ít nhất 200% nếu ban ngày không làm thêm (150% + 30% + 20%), và 210% nếu ban ngày đã làm thêm (150% + 30% + 20% × 150%)." },
+      { "q": "Tiền lương giờ để tính làm thêm lấy theo lương nào?", "a": "Theo tiền lương thực trả của công việc đang làm, gồm mức lương và phụ cấp lương, chia cho số ngày làm việc bình thường doanh nghiệp quy định và số giờ làm việc trong ngày. Không dùng mức lương đóng bảo hiểm nếu thấp hơn lương thực trả." },
+      { "q": "Một tháng được làm thêm tối đa bao nhiêu giờ?", "a": "Không quá 40 giờ một tháng, không quá 50% số giờ làm việc bình thường trong ngày và không quá 200 giờ một năm; một số ngành nghề được đến 300 giờ một năm theo Điều 107 Bộ luật Lao động 2019." },
+      { "q": "Tiền làm thêm giờ có phải đóng BHXH và nộp thuế TNCN không?", "a": "Không tính đóng BHXH. Về thuế, từ kỳ tính thuế 2026, tiền lương làm thêm giờ, làm đêm trả theo quy định pháp luật được miễn thuế TNCN; phần trả vượt mức quy định vẫn chịu thuế. Doanh nghiệp nên đối chiếu hướng dẫn hiện hành khi xác định phần miễn." }
+    ]
+  },
+  "en": {
+    "slug": "overtime-pay-calculation",
+    "title": "Overtime pay calculation in Vietnam: holidays, rest days and nights",
+    "description": "How to calculate overtime pay in Vietnam for normal days, weekly rest days, public holidays and night work under the 2019 Labour Code, with formulas and examples.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      { "type": "p", "text": "Overtime pay calculation is one of the most disputed payroll topics in Vietnam every holiday season: is holiday work paid at 300% or 400%, how much extra applies at night, and does a substitute day off count as a holiday? A small mistake in one multiplier can underpay hundreds of employees and trigger complaints and penalties. This guide summarises the rules in the 2019 Labour Code (Law 45/2019/QH14) and Decree 145/2020/ND-CP, gives a formula for each case and works through numerical examples." },
+      { "type": "h2", "text": "Legal basis and general principles" },
+      { "type": "p", "text": "Article 98 of the 2019 Labour Code requires overtime to be paid on the unit wage or the actual wage of the job being performed. The minimum rate depends on the type of day, not on the reason for the overtime. Decree 145/2020/ND-CP (Articles 55 to 57) explains how to derive the hourly wage and apply the formulas. Employers may pay more through their pay regulation or collective agreement, never less." },
+      { "type": "ul", "items": [
+        "Overtime on a normal working day: at least 150% of the hourly wage.",
+        "Overtime on a weekly rest day: at least 200%.",
+        "Overtime on a public holiday, Tet or other paid day off: at least 300%, excluding the holiday pay itself for daily-paid staff.",
+        "Night work (10 pm to 6 am): at least 30% on top of the daytime wage.",
+        "Night overtime: a further 20% of the daytime wage of that day on top of the two items above."
+      ] },
+      { "type": "h2", "text": "Step 1: Determine the hourly wage" },
+      { "type": "p", "text": "Every overtime calculation starts from the actual hourly wage. For monthly-paid staff it equals the monthly wage divided by the number of normal working days set by the employer, then by the normal daily hours. The monthly wage includes the job or title wage and wage allowances, but not overtime, bonuses, meal allowances or benefits unrelated to working time." },
+      { "type": "p", "text": "The number of normal working days is set in the work rules or pay regulation, commonly 22, 24 or 26. Use a fixed figure written into policy rather than the actual days in each month, which makes the hourly rate fluctuate and is hard to explain." },
+      { "type": "h3", "text": "Piece-rate and lump-sum workers" },
+      { "type": "p", "text": "For piece-rate workers, overtime output is paid at the normal piece rate multiplied by 150%, 200% or 300%. Timekeeping must therefore record output inside and outside normal hours separately; a single daily total cannot prove correct payment." },
+      { "type": "h2", "text": "Overtime rates by case" },
+      { "type": "figure", "figure": { "id": "ot-rates", "kind": "matrix", "title": "Minimum overtime pay rates", "caption": "Minimum rates on the actual hourly wage under Article 98 of the 2019 Labour Code and Decree 145/2020/ND-CP; employers may pay more.", "alt": "Table of minimum overtime rates by day type for daytime and night overtime: 150%, 200% and 300% by day; 200 or 210%, 270% and 390% at night.", "corner": "Day type", "columns": ["Daytime overtime", "Night overtime"], "rows": [
+        { "label": "Normal day", "cells": ["150%", "200% or 210%"] },
+        { "label": "Weekly rest day", "cells": ["200%", "270%"] },
+        { "label": "Holiday, paid day off", "cells": ["300% (plus holiday pay)", "390% (plus holiday pay)"] }
+      ], "note": "Normal-day night overtime: 200% without prior daytime overtime, 210% with it." } },
+      { "type": "p", "text": "Whether normal-day night overtime is 200% or 210% depends on whether the employee already worked daytime overtime. If not, the extra 20% is based on the normal hourly wage, giving 150% + 30% + 20% = 200%. If so, it is based on the daytime overtime rate, giving 150% + 30% + 30% = 210%. The same logic gives 270% on rest days and 390% on holidays." },
+      { "type": "h2", "text": "Holiday overtime: 300% or 400%?" },
+      { "type": "p", "text": "Monthly-paid employees already receive holiday pay within their monthly salary, because public holidays are paid days off. Working on the holiday adds at least 300% of the hours worked, so total pay for that day equals 400% of a normal day, but the payslip only shows the 300% overtime line. Daily or hourly-paid employees must receive both the 100% holiday pay and at least 300% overtime. Substitute days off for holidays that fall on a weekly rest day are also paid days off and attract at least 300%." },
+      { "type": "h2", "text": "Worked example" },
+      { "type": "p", "text": "Hypothetical example: a warehouse employee earns VND 13,000,000 a month (title wage and wage allowances), with 26 standard days of 8 hours. Hourly wage = 13,000,000 / 26 / 8 = VND 62,500." },
+      { "type": "ol", "items": [
+        "2 hours on a Wednesday evening before 10 pm: 62,500 × 150% × 2 = VND 187,500.",
+        "8 hours on Sunday, the weekly rest day: 62,500 × 200% × 8 = VND 1,000,000.",
+        "8 daytime hours on National Day: 62,500 × 300% × 8 = VND 1,500,000, on top of the holiday pay already in the monthly salary.",
+        "2 hours from 10 pm to midnight on a normal day with no daytime overtime: 62,500 × 200% × 2 = VND 250,000.",
+        "Total overtime for the month: VND 2,937,500."
+      ] },
+      { "type": "figure", "figure": { "id": "ot-example", "kind": "bars", "title": "Overtime pay by type in the example", "caption": "Hourly wage VND 62,500; amounts at the statutory minimum for each overtime block in the month.", "alt": "Bar chart: normal-day overtime VND 187,500, Sunday VND 1,000,000, public holiday VND 1,500,000, night VND 250,000.", "unit": "VND thousand", "items": [
+        { "label": "Normal day 2 h", "value": 187.5, "tone": "muted" },
+        { "label": "Sunday 8 h", "value": 1000, "tone": "base" },
+        { "label": "Holiday 8 h", "value": 1500, "tone": "accent" },
+        { "label": "Night 2 h", "value": 250, "tone": "muted" }
+      ], "note": "Hypothetical example" } },
+      { "type": "h2", "text": "Overtime limits and lawful conditions" },
+      { "type": "p", "text": "Under Article 107, overtime requires the employee's consent and may not exceed 50% of normal daily hours, 40 hours a month or 200 hours a year; certain sectors may reach 300 hours a year with notice to the local labour authority. Employees must receive compensatory rest after extended overtime periods." },
+      { "type": "ul", "items": [
+        "Keep written consent or approved overtime requests.",
+        "Track cumulative monthly and annual overtime per person and warn before limits are reached.",
+        "Separate daytime and night overtime in the attendance data.",
+        "Do not replace overtime pay with time off unless the employee agrees."
+      ] },
+      { "type": "h2", "text": "PIT and insurance treatment" },
+      { "type": "p", "text": "Overtime pay is not part of the insurable salary under Article 31 of the 2024 Social Insurance Law (Law 41/2024/QH15). For tax, the new Personal Income Tax Law 109/2025/QH15 and Decree 253/2026/ND-CP treat night-work and overtime pay paid in line with the law as exempt income from the 2026 tax year; amounts paid above the statutory rates remain taxable. Interpretations of how to split the exempt part still vary, so check the current regulation and keep overtime records for the annual finalisation." },
+      { "type": "h2", "text": "Common mistakes" },
+      { "type": "ul", "items": [
+        "Using the insurable salary instead of the actual wage to derive the hourly rate.",
+        "Adding another 100% holiday pay for monthly-paid staff.",
+        "Missing the 30% night premium and the 20% night-overtime premium after 10 pm.",
+        "Treating a substitute holiday as a weekly rest day at 200%.",
+        "Letting overtime exceed 40 hours a month without a warning."
+      ] },
+      { "type": "h2", "text": "How HROnline supports overtime pay" },
+      { "type": "p", "text": "In HrOnline 2.0, employees submit overtime requests on their phones and managers approve them through the workflow; approved hours are matched against attendance data in the timesheet. Payroll calculates overtime by type and multiplier as configured by the company and can show the exempt or premium portion in a separate column. Public holidays are set up in the attendance module, so holiday hours are classified automatically." },
+      { "type": "h2", "text": "Legal references" },
+      { "type": "ul", "items": [
+        "2019 Labour Code (Law 45/2019/QH14), Articles 98, 106, 107 and 112.",
+        "Decree 145/2020/ND-CP, Articles 55 to 57.",
+        "2024 Social Insurance Law (Law 41/2024/QH15), Article 31.",
+        "Personal Income Tax Law 109/2025/QH15 and Decree 253/2026/ND-CP."
+      ] }
+    ],
+    "faq": [
+      { "q": "Is holiday work paid at 300% or 400%?", "a": "Monthly-paid staff receive at least 300% for hours worked on the holiday plus the holiday pay already included in their salary, so the total equals 400%. Daily-paid staff must receive both 100% holiday pay and at least 300% overtime." },
+      { "q": "What is the rate for night overtime on a normal day?", "a": "At least 200% without prior daytime overtime (150% + 30% + 20%) and 210% if daytime overtime was worked (150% + 30% + 20% × 150%)." },
+      { "q": "Which wage is used for the hourly rate?", "a": "The actual wage of the job, including wage allowances, divided by the employer's normal working days and daily hours. Do not use a lower insurable salary." },
+      { "q": "What is the monthly overtime cap?", "a": "40 hours a month, 50% of normal daily hours and 200 hours a year, or 300 hours a year in certain sectors under Article 107 of the 2019 Labour Code." },
+      { "q": "Is overtime pay subject to social insurance and PIT?", "a": "It is not insurable. From the 2026 tax year, overtime and night-work pay at statutory rates is PIT-exempt while amounts above those rates remain taxable; check the current guidance when splitting the exempt part." }
+    ]
+  }
+}

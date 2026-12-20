@@ -3,8 +3,15 @@
   "published": "2026-04-27",
   "updated": "2026-12-20",
   "cover": "payslip",
-  "modules": ["payroll", "insurance-tax"],
-  "related": ["social-insurance-penalties", "labor-law-2026-15-changes", "pay-and-bonus-problems"],
+  "modules": [
+    "payroll",
+    "insurance-tax"
+  ],
+  "related": [
+    "social-insurance-penalties",
+    "labor-law-2026-15-changes",
+    "pay-and-bonus-problems"
+  ],
   "vi": {
     "slug": "cach-tinh-luong-gross-sang-net-2026-cong-thuc-chi-tiet--vi-du-thuc-te",
     "title": "Cách tính lương Gross sang Net 2026: công thức và ví dụ thực tế",
@@ -13,88 +20,496 @@
     "author": "Đội ngũ HROnline",
     "readingMinutes": 11,
     "body": [
-      { "type": "p", "text": "Năm 2026 có nhiều thay đổi ảnh hưởng trực tiếp đến số tiền người lao động thực nhận: giảm trừ gia cảnh tăng lên 15,5 triệu đồng/tháng, biểu thuế thu nhập cá nhân rút gọn còn 5 bậc, lương tối thiểu vùng tăng từ 01/01/2026 và lương cơ sở tăng từ 01/07/2026 làm thay đổi mức trần đóng bảo hiểm. Bài viết trình bày công thức chuyển lương Gross sang Net, các tham số áp dụng trong năm 2026 và ba ví dụ tính chi tiết để bộ phận nhân sự, kế toán và người lao động tự kiểm tra." },
-      { "type": "h2", "text": "Lương Gross và lương Net là gì?" },
-      { "type": "p", "text": "Lương Gross là tổng thu nhập trước khi trừ bảo hiểm bắt buộc và thuế thu nhập cá nhân (TNCN). Lương Net là số tiền người lao động thực nhận sau khi đã trừ các khoản đó. Khi thỏa thuận lương, hai bên nên ghi rõ mức lương là Gross hay Net trong hợp đồng hoặc thư mời làm việc để tránh hiểu nhầm, đặc biệt khi chính sách thuế, bảo hiểm thay đổi." },
-      { "type": "h2", "text": "Công thức tổng quát" },
-      { "type": "ol", "items": [ "Lương Net = Lương Gross − Bảo hiểm bắt buộc phần người lao động − Thuế TNCN.", "Bảo hiểm bắt buộc phần người lao động = 8% BHXH + 1,5% BHYT + 1% BHTN, tính trên tiền lương làm căn cứ đóng (có mức trần).", "Thu nhập chịu thuế = Tổng thu nhập − Các khoản thu nhập được miễn thuế (nếu có).", "Thu nhập tính thuế = Thu nhập chịu thuế − Bảo hiểm bắt buộc − Giảm trừ gia cảnh − Các khoản giảm trừ khác (nếu có).", "Thuế TNCN = Thu nhập tính thuế × Thuế suất theo biểu lũy tiến từng phần." ] },
-      { "type": "h2", "text": "Tham số bảo hiểm áp dụng năm 2026" },
-      { "type": "ul", "items": [ "Người lao động đóng 10,5%: BHXH 8%, BHYT 1,5%, BHTN 1%.", "Người sử dụng lao động đóng 21,5%: BHXH 17,5% (gồm 0,5% quỹ tai nạn lao động, bệnh nghề nghiệp), BHYT 3%, BHTN 1%. Ngoài ra là kinh phí công đoàn 2% theo Luật Công đoàn.", "Trần BHXH, BHYT: 20 lần lương cơ sở. Lương cơ sở là 2.340.000 đồng đến hết 30/06/2026 (trần 46.800.000 đồng) và 2.530.000 đồng từ 01/07/2026 theo Nghị định 161/2026/NĐ-CP (trần 50.600.000 đồng).", "Trần BHTN: 20 lần lương tối thiểu vùng theo Luật Việc làm 2025; với vùng I năm 2026 là 20 × 5.310.000 = 106.200.000 đồng.", "Sàn: tiền lương đóng bảo hiểm không thấp hơn lương tối thiểu vùng (vùng I 5.310.000, vùng II 4.730.000, vùng III 4.140.000, vùng IV 3.700.000 đồng/tháng theo Nghị định 293/2025/NĐ-CP)." ] },
-      { "type": "p", "text": "Tỷ lệ trên áp dụng cho người lao động Việt Nam tham gia đầy đủ các chế độ. Lao động nước ngoài và một số trường hợp đặc thù có tỷ lệ khác; doanh nghiệp đủ điều kiện có thể được áp dụng mức đóng quỹ tai nạn lao động thấp hơn – cần đối chiếu văn bản hiện hành." },
-      { "type": "h2", "text": "Giảm trừ gia cảnh và biểu thuế TNCN 2026" },
-      { "type": "p", "text": "Theo Nghị quyết 110/2025/UBTVQH15, từ kỳ tính thuế năm 2026, mức giảm trừ cho bản thân người nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm) và cho mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Luật Thuế thu nhập cá nhân số 109/2025/QH15 rút gọn biểu thuế lũy tiến từng phần còn 5 bậc, áp dụng cho thu nhập từ tiền lương, tiền công từ kỳ tính thuế năm 2026." },
-      { "type": "figure", "figure": { "id": "pit-brackets", "kind": "matrix", "title": "Biểu thuế TNCN lũy tiến 5 bậc (theo tháng)", "caption": "Biểu thuế áp dụng cho thu nhập từ tiền lương, tiền công của cá nhân cư trú từ kỳ tính thuế 2026; đối chiếu văn bản hiện hành.", "alt": "Bảng biểu thuế thu nhập cá nhân 5 bậc theo tháng: đến 10 triệu 5%, trên 10 đến 30 triệu 10%, trên 30 đến 60 triệu 20%, trên 60 đến 100 triệu 30%, trên 100 triệu 35%, kèm công thức rút gọn.", "corner": "Bậc", "columns": [ "Thu nhập tính thuế/tháng", "Thuế suất", "Công thức rút gọn" ], "rows": [ { "label": "1", "cells": [ "Đến 10 triệu", "5%", "5% × TNTT" ] }, { "label": "2", "cells": [ "Trên 10 đến 30 triệu", "10%", "10% × TNTT − 0,5 triệu" ] }, { "label": "3", "cells": [ "Trên 30 đến 60 triệu", "20%", "20% × TNTT − 3,5 triệu" ] }, { "label": "4", "cells": [ "Trên 60 đến 100 triệu", "30%", "30% × TNTT − 9,5 triệu" ] }, { "label": "5", "cells": [ "Trên 100 triệu", "35%", "35% × TNTT − 14,5 triệu" ] } ] } },
-      { "type": "h2", "text": "Ví dụ 1: Lương Gross 15 triệu, không có người phụ thuộc" },
-      { "type": "p", "text": "Giả định: người lao động cư trú, làm việc tại vùng I, lương đóng bảo hiểm bằng lương Gross, không có khoản thu nhập miễn thuế." },
-      { "type": "ul", "items": [ "Bảo hiểm: 15.000.000 × 10,5% = 1.575.000 đồng.", "Thu nhập tính thuế: 15.000.000 − 1.575.000 − 15.500.000 < 0, nên bằng 0.", "Thuế TNCN: 0 đồng.", "Lương Net: 15.000.000 − 1.575.000 = 13.425.000 đồng." ] },
-      { "type": "h2", "text": "Ví dụ 2: Lương Gross 30 triệu, 1 người phụ thuộc" },
-      { "type": "p", "text": "Giả định như ví dụ 1, có một con nhỏ đã đăng ký người phụ thuộc." },
-      { "type": "ul", "items": [ "Bảo hiểm: 30.000.000 × 10,5% = 3.150.000 đồng (dưới mức trần).", "Giảm trừ gia cảnh: 15.500.000 + 6.200.000 = 21.700.000 đồng.", "Thu nhập tính thuế: 30.000.000 − 3.150.000 − 21.700.000 = 5.150.000 đồng.", "Thuế TNCN (bậc 1): 5.150.000 × 5% = 257.500 đồng.", "Lương Net: 30.000.000 − 3.150.000 − 257.500 = 26.592.500 đồng." ] },
-      { "type": "p", "text": "Chi phí của doanh nghiệp cho người này: 30.000.000 + 21,5% × 30.000.000 (6.450.000) + kinh phí công đoàn 2% (600.000) = 37.050.000 đồng/tháng." },
-      { "type": "h2", "text": "Ví dụ 3: Lương Gross 60 triệu, vượt trần BHXH" },
-      { "type": "p", "text": "Giả định: kỳ lương sau 01/07/2026, vùng I, không có người phụ thuộc, lương đóng bảo hiểm theo thỏa thuận là 60 triệu đồng." },
-      { "type": "ul", "items": [ "BHXH 8% tính trên trần 50.600.000: 4.048.000 đồng.", "BHYT 1,5% tính trên trần 50.600.000: 759.000 đồng.", "BHTN 1% tính trên 60.000.000 (dưới trần BHTN): 600.000 đồng.", "Tổng bảo hiểm: 5.407.000 đồng.", "Thu nhập tính thuế: 60.000.000 − 5.407.000 − 15.500.000 = 39.093.000 đồng.", "Thuế TNCN (bậc 3): 39.093.000 × 20% − 3.500.000 = 4.318.600 đồng.", "Lương Net: 60.000.000 − 5.407.000 − 4.318.600 = 50.274.400 đồng." ] },
-      { "type": "p", "text": "Nếu cùng mức lương nhưng là kỳ lương trước 01/07/2026, trần BHXH, BHYT là 46.800.000 đồng nên tiền bảo hiểm người lao động đóng thấp hơn (3.744.000 + 702.000 + 600.000 = 5.046.000 đồng), kéo theo thuế và lương Net thay đổi. Đây là lý do bảng lương phải dùng tham số theo ngày hiệu lực." },
-      { "type": "h2", "text": "Chuyển ngược từ Net sang Gross" },
-      { "type": "p", "text": "Khi cam kết lương Net, doanh nghiệp phải tự gánh phần bảo hiểm và thuế, nên cần quy đổi ngược để biết lương Gross. Cách làm: xác định bậc thuế dự kiến, giải phương trình Net = Gross − bảo hiểm(Gross) − thuế(Gross), rồi kiểm tra lại bậc. Ví dụ với Net 26.592.500 đồng, một người phụ thuộc, lương dưới trần: Gross tương ứng là 30.000.000 đồng như ví dụ 2. Vì công thức có nhiều điểm gãy (trần bảo hiểm, bậc thuế), nên dùng công cụ tính tự động thay vì tính tay." },
-      { "type": "h2", "text": "Những lỗi thường gặp" },
-      { "type": "ul", "items": [ "Vẫn dùng mức giảm trừ 11 triệu và 4,4 triệu cho kỳ lương năm 2026.", "Áp dụng trần BHXH 46,8 triệu cho kỳ lương từ tháng 7/2026.", "Tính BHTN theo trần BHXH thay vì trần riêng theo lương tối thiểu vùng.", "Giảm trừ người phụ thuộc chưa đăng ký hoặc một người phụ thuộc được hai người cùng khai.", "Không ghi rõ lương Gross hay Net trong hợp đồng, dẫn đến tranh chấp khi chính sách thay đổi." ] },
-      { "type": "h2", "text": "HROnline tính Gross – Net như thế nào" },
-      { "type": "p", "text": "Trong HrOnline 2.0, tham số thuế TNCN, bảo hiểm và lương tối thiểu vùng được quản lý theo ngày hiệu lực, nên cùng một bảng lương có thể áp dụng đúng mức trần trước và sau 01/07/2026. Giảm trừ gia cảnh lấy từ danh sách người phụ thuộc trên hồ sơ, có cảnh báo khai trùng. Phân hệ Thuế TNCN tính lũy tiến cộng dồn khi chi trả nhiều lần trong tháng, và nhân viên xem phiếu lương chi tiết từng khoản trên ứng dụng." },
-      { "type": "h2", "text": "Nguồn tham khảo" },
-      { "type": "ul", "items": [ "Luật Thuế thu nhập cá nhân số 109/2025/QH15.", "Nghị quyết 110/2025/UBTVQH15 về điều chỉnh mức giảm trừ gia cảnh.", "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15).", "Luật Việc làm 2025 (Luật số 74/2025/QH15).", "Nghị định 293/2025/NĐ-CP về lương tối thiểu vùng; Nghị định 161/2026/NĐ-CP về lương cơ sở.", "Luật Công đoàn 2024." ] }
+      {
+        "type": "p",
+        "text": "Năm 2026 có nhiều thay đổi ảnh hưởng trực tiếp đến số tiền người lao động thực nhận: giảm trừ gia cảnh tăng lên 15,5 triệu đồng/tháng, biểu thuế thu nhập cá nhân rút gọn còn 5 bậc, lương tối thiểu vùng tăng từ 01/01/2026 và lương cơ sở tăng từ 01/07/2026 làm thay đổi mức trần đóng bảo hiểm. Bài viết trình bày công thức chuyển lương Gross sang Net, các tham số áp dụng trong năm 2026 và ba ví dụ tính chi tiết để bộ phận nhân sự, kế toán và người lao động tự kiểm tra."
+      },
+      {
+        "type": "h2",
+        "text": "Lương Gross và lương Net là gì?"
+      },
+      {
+        "type": "p",
+        "text": "Lương Gross là tổng thu nhập trước khi trừ bảo hiểm bắt buộc và thuế thu nhập cá nhân (TNCN). Lương Net là số tiền người lao động thực nhận sau khi đã trừ các khoản đó. Khi thỏa thuận lương, hai bên nên ghi rõ mức lương là Gross hay Net trong hợp đồng hoặc thư mời làm việc để tránh hiểu nhầm, đặc biệt khi chính sách thuế, bảo hiểm thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Công thức tổng quát"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lương Net = Lương Gross − Bảo hiểm bắt buộc phần người lao động − Thuế TNCN.",
+          "Bảo hiểm bắt buộc phần người lao động = 8% BHXH + 1,5% BHYT + 1% BHTN, tính trên tiền lương làm căn cứ đóng (có mức trần).",
+          "Thu nhập chịu thuế = Tổng thu nhập − Các khoản thu nhập được miễn thuế (nếu có).",
+          "Thu nhập tính thuế = Thu nhập chịu thuế − Bảo hiểm bắt buộc − Giảm trừ gia cảnh − Các khoản giảm trừ khác (nếu có).",
+          "Thuế TNCN = Thu nhập tính thuế × Thuế suất theo biểu lũy tiến từng phần."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tham số bảo hiểm áp dụng năm 2026"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người lao động đóng 10,5%: BHXH 8%, BHYT 1,5%, BHTN 1%.",
+          "Người sử dụng lao động đóng 21,5%: BHXH 17,5% (gồm 0,5% quỹ tai nạn lao động, bệnh nghề nghiệp), BHYT 3%, BHTN 1%. Ngoài ra là kinh phí công đoàn 2% theo Luật Công đoàn.",
+          "Trần BHXH, BHYT: 20 lần lương cơ sở. Lương cơ sở là 2.340.000 đồng đến hết 30/06/2026 (trần 46.800.000 đồng) và 2.530.000 đồng từ 01/07/2026 theo Nghị định 161/2026/NĐ-CP (trần 50.600.000 đồng).",
+          "Trần BHTN: 20 lần lương tối thiểu vùng theo Luật Việc làm 2025; với vùng I năm 2026 là 20 × 5.310.000 = 106.200.000 đồng.",
+          "Sàn: tiền lương đóng bảo hiểm không thấp hơn lương tối thiểu vùng (vùng I 5.310.000, vùng II 4.730.000, vùng III 4.140.000, vùng IV 3.700.000 đồng/tháng theo Nghị định 293/2025/NĐ-CP)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ trên áp dụng cho người lao động Việt Nam tham gia đầy đủ các chế độ. Lao động nước ngoài và một số trường hợp đặc thù có tỷ lệ khác; doanh nghiệp đủ điều kiện có thể được áp dụng mức đóng quỹ tai nạn lao động thấp hơn – cần đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Giảm trừ gia cảnh và biểu thuế TNCN 2026"
+      },
+      {
+        "type": "p",
+        "text": "Theo Nghị quyết 110/2025/UBTVQH15, từ kỳ tính thuế năm 2026, mức giảm trừ cho bản thân người nộp thuế là 15,5 triệu đồng/tháng (186 triệu đồng/năm) và cho mỗi người phụ thuộc là 6,2 triệu đồng/tháng. Luật Thuế thu nhập cá nhân số 109/2025/QH15 rút gọn biểu thuế lũy tiến từng phần còn 5 bậc, áp dụng cho thu nhập từ tiền lương, tiền công từ kỳ tính thuế năm 2026."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pit-brackets",
+          "kind": "matrix",
+          "title": "Biểu thuế TNCN lũy tiến 5 bậc (theo tháng)",
+          "caption": "Biểu thuế áp dụng cho thu nhập từ tiền lương, tiền công của cá nhân cư trú từ kỳ tính thuế 2026; đối chiếu văn bản hiện hành.",
+          "alt": "Bảng biểu thuế thu nhập cá nhân 5 bậc theo tháng: đến 10 triệu 5%, trên 10 đến 30 triệu 10%, trên 30 đến 60 triệu 20%, trên 60 đến 100 triệu 30%, trên 100 triệu 35%, kèm công thức rút gọn.",
+          "corner": "Bậc",
+          "columns": [
+            "Thu nhập tính thuế/tháng",
+            "Thuế suất",
+            "Công thức rút gọn"
+          ],
+          "rows": [
+            {
+              "label": "1",
+              "cells": [
+                "Đến 10 triệu",
+                "5%",
+                "5% × TNTT"
+              ]
+            },
+            {
+              "label": "2",
+              "cells": [
+                "Trên 10 đến 30 triệu",
+                "10%",
+                "10% × TNTT − 0,5 triệu"
+              ]
+            },
+            {
+              "label": "3",
+              "cells": [
+                "Trên 30 đến 60 triệu",
+                "20%",
+                "20% × TNTT − 3,5 triệu"
+              ]
+            },
+            {
+              "label": "4",
+              "cells": [
+                "Trên 60 đến 100 triệu",
+                "30%",
+                "30% × TNTT − 9,5 triệu"
+              ]
+            },
+            {
+              "label": "5",
+              "cells": [
+                "Trên 100 triệu",
+                "35%",
+                "35% × TNTT − 14,5 triệu"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 1: Lương Gross 15 triệu, không có người phụ thuộc"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: người lao động cư trú, làm việc tại vùng I, lương đóng bảo hiểm bằng lương Gross, không có khoản thu nhập miễn thuế."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảo hiểm: 15.000.000 × 10,5% = 1.575.000 đồng.",
+          "Thu nhập tính thuế: 15.000.000 − 1.575.000 − 15.500.000 < 0, nên bằng 0.",
+          "Thuế TNCN: 0 đồng.",
+          "Lương Net: 15.000.000 − 1.575.000 = 13.425.000 đồng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 2: Lương Gross 30 triệu, 1 người phụ thuộc"
+      },
+      {
+        "type": "p",
+        "text": "Giả định như ví dụ 1, có một con nhỏ đã đăng ký người phụ thuộc."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảo hiểm: 30.000.000 × 10,5% = 3.150.000 đồng (dưới mức trần).",
+          "Giảm trừ gia cảnh: 15.500.000 + 6.200.000 = 21.700.000 đồng.",
+          "Thu nhập tính thuế: 30.000.000 − 3.150.000 − 21.700.000 = 5.150.000 đồng.",
+          "Thuế TNCN (bậc 1): 5.150.000 × 5% = 257.500 đồng.",
+          "Lương Net: 30.000.000 − 3.150.000 − 257.500 = 26.592.500 đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chi phí của doanh nghiệp cho người này: 30.000.000 + 21,5% × 30.000.000 (6.450.000) + kinh phí công đoàn 2% (600.000) = 37.050.000 đồng/tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 3: Lương Gross 60 triệu, vượt trần BHXH"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: kỳ lương sau 01/07/2026, vùng I, không có người phụ thuộc, lương đóng bảo hiểm theo thỏa thuận là 60 triệu đồng."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "BHXH 8% tính trên trần 50.600.000: 4.048.000 đồng.",
+          "BHYT 1,5% tính trên trần 50.600.000: 759.000 đồng.",
+          "BHTN 1% tính trên 60.000.000 (dưới trần BHTN): 600.000 đồng.",
+          "Tổng bảo hiểm: 5.407.000 đồng.",
+          "Thu nhập tính thuế: 60.000.000 − 5.407.000 − 15.500.000 = 39.093.000 đồng.",
+          "Thuế TNCN (bậc 3): 39.093.000 × 20% − 3.500.000 = 4.318.600 đồng.",
+          "Lương Net: 60.000.000 − 5.407.000 − 4.318.600 = 50.274.400 đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu cùng mức lương nhưng là kỳ lương trước 01/07/2026, trần BHXH, BHYT là 46.800.000 đồng nên tiền bảo hiểm người lao động đóng thấp hơn (3.744.000 + 702.000 + 600.000 = 5.046.000 đồng), kéo theo thuế và lương Net thay đổi. Đây là lý do bảng lương phải dùng tham số theo ngày hiệu lực."
+      },
+      {
+        "type": "h2",
+        "text": "Chuyển ngược từ Net sang Gross"
+      },
+      {
+        "type": "p",
+        "text": "Khi cam kết lương Net, doanh nghiệp phải tự gánh phần bảo hiểm và thuế, nên cần quy đổi ngược để biết lương Gross. Cách làm: xác định bậc thuế dự kiến, giải phương trình Net = Gross − bảo hiểm(Gross) − thuế(Gross), rồi kiểm tra lại bậc. Ví dụ với Net 26.592.500 đồng, một người phụ thuộc, lương dưới trần: Gross tương ứng là 30.000.000 đồng như ví dụ 2. Vì công thức có nhiều điểm gãy (trần bảo hiểm, bậc thuế), nên dùng công cụ tính tự động thay vì tính tay."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Vẫn dùng mức giảm trừ 11 triệu và 4,4 triệu cho kỳ lương năm 2026.",
+          "Áp dụng trần BHXH 46,8 triệu cho kỳ lương từ tháng 7/2026.",
+          "Tính BHTN theo trần BHXH thay vì trần riêng theo lương tối thiểu vùng.",
+          "Giảm trừ người phụ thuộc chưa đăng ký hoặc một người phụ thuộc được hai người cùng khai.",
+          "Không ghi rõ lương Gross hay Net trong hợp đồng, dẫn đến tranh chấp khi chính sách thay đổi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline tính Gross – Net như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Trong HrOnline 2.0, tham số thuế TNCN, bảo hiểm và lương tối thiểu vùng được quản lý theo ngày hiệu lực, nên cùng một bảng lương có thể áp dụng đúng mức trần trước và sau 01/07/2026. Giảm trừ gia cảnh lấy từ danh sách người phụ thuộc trên hồ sơ, có cảnh báo khai trùng. Phân hệ Thuế TNCN tính lũy tiến cộng dồn khi chi trả nhiều lần trong tháng, và nhân viên xem phiếu lương chi tiết từng khoản trên ứng dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Luật Thuế thu nhập cá nhân số 109/2025/QH15.",
+          "Nghị quyết 110/2025/UBTVQH15 về điều chỉnh mức giảm trừ gia cảnh.",
+          "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15).",
+          "Luật Việc làm 2025 (Luật số 74/2025/QH15).",
+          "Nghị định 293/2025/NĐ-CP về lương tối thiểu vùng; Nghị định 161/2026/NĐ-CP về lương cơ sở.",
+          "Luật Công đoàn 2024."
+        ]
+      }
     ],
     "faq": [
-      { "q": "Lương Gross bao nhiêu thì bắt đầu phải nộp thuế TNCN năm 2026?", "a": "Với người không có người phụ thuộc, lương đóng bảo hiểm bằng lương Gross, thu nhập tính thuế dương khi Gross vượt khoảng 17,32 triệu đồng/tháng (15,5 triệu chia cho 89,5%). Mỗi người phụ thuộc nâng ngưỡng này thêm 6,2 triệu đồng." },
-      { "q": "Mức giảm trừ gia cảnh năm 2026 là bao nhiêu?", "a": "15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc theo Nghị quyết 110/2025/UBTVQH15, áp dụng từ kỳ tính thuế năm 2026." },
-      { "q": "Mức đóng BHXH tối đa năm 2026 là bao nhiêu?", "a": "Tiền lương đóng BHXH, BHYT tối đa bằng 20 lần lương cơ sở: 46,8 triệu đồng đến 30/06/2026 và 50,6 triệu đồng từ 01/07/2026. BHTN có trần riêng bằng 20 lần lương tối thiểu vùng." },
-      { "q": "Quyết toán thuế năm 2025 có dùng mức giảm trừ mới không?", "a": "Không. Mức 15,5 triệu và 6,2 triệu áp dụng từ kỳ tính thuế 2026; quyết toán năm 2025 vẫn dùng mức giảm trừ và biểu thuế áp dụng cho năm 2025." }
+      {
+        "q": "Lương Gross bao nhiêu thì bắt đầu phải nộp thuế TNCN năm 2026?",
+        "a": "Với người không có người phụ thuộc, lương đóng bảo hiểm bằng lương Gross, thu nhập tính thuế dương khi Gross vượt khoảng 17,32 triệu đồng/tháng (15,5 triệu chia cho 89,5%). Mỗi người phụ thuộc nâng ngưỡng này thêm 6,2 triệu đồng."
+      },
+      {
+        "q": "Mức giảm trừ gia cảnh năm 2026 là bao nhiêu?",
+        "a": "15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc theo Nghị quyết 110/2025/UBTVQH15, áp dụng từ kỳ tính thuế năm 2026."
+      },
+      {
+        "q": "Mức đóng BHXH tối đa năm 2026 là bao nhiêu?",
+        "a": "Tiền lương đóng BHXH, BHYT tối đa bằng 20 lần lương cơ sở: 46,8 triệu đồng đến 30/06/2026 và 50,6 triệu đồng từ 01/07/2026. BHTN có trần riêng bằng 20 lần lương tối thiểu vùng."
+      },
+      {
+        "q": "Quyết toán thuế năm 2025 có dùng mức giảm trừ mới không?",
+        "a": "Không. Mức 15,5 triệu và 6,2 triệu áp dụng từ kỳ tính thuế 2026; quyết toán năm 2025 vẫn dùng mức giảm trừ và biểu thuế áp dụng cho năm 2025."
+      }
     ]
   },
   "en": {
     "slug": "gross-to-net-salary",
     "title": "Gross to net salary in Vietnam 2026: formula and worked examples",
-    "description": "How to convert gross to net salary in 2026: insurance rates and caps, VND 15.5 million personal relief, the five-bracket PIT schedule and three step-by-step examples.",
+    "description": "Converting gross to net salary in 2026: insurance rates and caps, the VND 15.5 million personal relief, the five-bracket PIT schedule and three examples.",
     "category": "payroll",
     "author": "HROnline Team",
     "readingMinutes": 10,
     "body": [
-      { "type": "p", "text": "Several changes in 2026 directly affect take-home pay: personal relief rises to VND 15.5 million a month, the personal income tax (PIT) schedule is reduced to five brackets, regional minimum wages rose on 1 January 2026, and the base salary increase on 1 July 2026 changed the insurance ceiling. This article sets out the gross-to-net formula, the 2026 parameters and three detailed examples so HR, payroll and employees can check the numbers." },
-      { "type": "h2", "text": "Gross and net salary" },
-      { "type": "p", "text": "Gross salary is total income before compulsory insurance and PIT. Net salary is what the employee actually receives after those deductions. Contracts and offer letters should state clearly whether pay is gross or net, especially when tax and insurance rules change." },
-      { "type": "h2", "text": "The formula" },
-      { "type": "ol", "items": [ "Net = Gross − employee insurance − PIT.", "Employee insurance = 8% social insurance + 1.5% health insurance + 1% unemployment insurance, on the contribution base (subject to caps).", "Taxable income = total income − exempt income (if any).", "Assessable income = taxable income − insurance − family relief − other deductions (if any).", "PIT = assessable income × rates of the progressive schedule." ] },
-      { "type": "h2", "text": "2026 insurance parameters" },
-      { "type": "ul", "items": [ "Employee pays 10.5%: social insurance 8%, health 1.5%, unemployment 1%.", "Employer pays 21.5%: social insurance 17.5% (including 0.5% occupational accident and disease fund), health 3%, unemployment 1%, plus a 2% trade union fee under the Trade Union Law.", "Social and health insurance cap: 20 times the base salary – VND 2,340,000 until 30 June 2026 (cap VND 46.8 million) and VND 2,530,000 from 1 July 2026 under Decree 161/2026/ND-CP (cap VND 50.6 million).", "Unemployment insurance cap: 20 times the regional minimum wage under the 2025 Employment Law; for Region I in 2026, 20 × 5,310,000 = VND 106.2 million.", "Floor: the contribution base may not be below the regional minimum wage (Region I VND 5,310,000, II 4,730,000, III 4,140,000, IV 3,700,000 per month under Decree 293/2025/ND-CP)." ] },
-      { "type": "p", "text": "These rates apply to Vietnamese employees covered by all schemes. Foreign employees and certain cases differ, and eligible employers may pay a lower occupational accident rate – check current regulations." },
-      { "type": "h2", "text": "Family relief and the 2026 PIT schedule" },
-      { "type": "p", "text": "Under Resolution 110/2025/UBTVQH15, from tax year 2026 personal relief is VND 15.5 million a month (VND 186 million a year) and each dependant adds VND 6.2 million a month. PIT Law No. 109/2025/QH15 reduces the progressive schedule to five brackets for employment income from tax year 2026." },
-      { "type": "figure", "figure": { "id": "pit-brackets", "kind": "matrix", "title": "Five-bracket PIT schedule (monthly)", "caption": "Schedule for employment income of tax residents from tax year 2026; check current regulations.", "alt": "Monthly five-bracket PIT table: up to VND 10 million 5%, 10–30 million 10%, 30–60 million 20%, 60–100 million 30%, above 100 million 35%, with quick formulas.", "corner": "Bracket", "columns": [ "Assessable income/month", "Rate", "Quick formula" ], "rows": [ { "label": "1", "cells": [ "Up to VND 10m", "5%", "5% × AI" ] }, { "label": "2", "cells": [ "Over 10m to 30m", "10%", "10% × AI − 0.5m" ] }, { "label": "3", "cells": [ "Over 30m to 60m", "20%", "20% × AI − 3.5m" ] }, { "label": "4", "cells": [ "Over 60m to 100m", "30%", "30% × AI − 9.5m" ] }, { "label": "5", "cells": [ "Over 100m", "35%", "35% × AI − 14.5m" ] } ] } },
-      { "type": "h2", "text": "Example 1: gross VND 15 million, no dependants" },
-      { "type": "p", "text": "Assumptions: tax resident, Region I, insurance base equals gross, no exempt income." },
-      { "type": "ul", "items": [ "Insurance: 15,000,000 × 10.5% = 1,575,000.", "Assessable income: 15,000,000 − 1,575,000 − 15,500,000 < 0, so zero.", "PIT: 0.", "Net: 15,000,000 − 1,575,000 = VND 13,425,000." ] },
-      { "type": "h2", "text": "Example 2: gross VND 30 million, one dependant" },
-      { "type": "p", "text": "Same assumptions, with one registered child dependant." },
-      { "type": "ul", "items": [ "Insurance: 30,000,000 × 10.5% = 3,150,000 (below the cap).", "Family relief: 15,500,000 + 6,200,000 = 21,700,000.", "Assessable income: 30,000,000 − 3,150,000 − 21,700,000 = 5,150,000.", "PIT (bracket 1): 5,150,000 × 5% = 257,500.", "Net: 30,000,000 − 3,150,000 − 257,500 = VND 26,592,500." ] },
-      { "type": "p", "text": "Employer cost: 30,000,000 + 21.5% (6,450,000) + 2% trade union fee (600,000) = VND 37,050,000 a month." },
-      { "type": "h2", "text": "Example 3: gross VND 60 million, above the insurance cap" },
-      { "type": "p", "text": "Assumptions: pay period after 1 July 2026, Region I, no dependants, agreed insurance base VND 60 million." },
-      { "type": "ul", "items": [ "Social insurance 8% on the 50,600,000 cap: 4,048,000.", "Health insurance 1.5% on 50,600,000: 759,000.", "Unemployment insurance 1% on 60,000,000 (below its cap): 600,000.", "Total insurance: 5,407,000.", "Assessable income: 60,000,000 − 5,407,000 − 15,500,000 = 39,093,000.", "PIT (bracket 3): 39,093,000 × 20% − 3,500,000 = 4,318,600.", "Net: 60,000,000 − 5,407,000 − 4,318,600 = VND 50,274,400." ] },
-      { "type": "p", "text": "For the same salary in a pay period before 1 July 2026, the cap is VND 46.8 million, so employee insurance is lower (3,744,000 + 702,000 + 600,000 = 5,046,000) and tax and net pay change accordingly. Payroll must therefore use parameters by effective date." },
-      { "type": "h2", "text": "Converting net back to gross" },
-      { "type": "p", "text": "When a net salary is promised, the employer bears insurance and tax and must gross up. Estimate the bracket, solve Net = Gross − insurance(Gross) − tax(Gross), then check the bracket. For net VND 26,592,500 with one dependant and pay below the cap, gross is VND 30,000,000 as in Example 2. Because of caps and brackets, use an automated calculator rather than manual work." },
-      { "type": "h2", "text": "Common mistakes" },
-      { "type": "ul", "items": [ "Using the old VND 11 million and 4.4 million relief for 2026 pay periods.", "Applying the VND 46.8 million cap from July 2026 onwards.", "Capping unemployment insurance at the social insurance ceiling instead of its own minimum-wage-based cap.", "Claiming unregistered dependants or the same dependant twice.", "Not stating gross or net in the contract, leading to disputes when rules change." ] },
-      { "type": "h2", "text": "How HROnline calculates gross to net" },
-      { "type": "p", "text": "In HrOnline 2.0, PIT, insurance and minimum wage parameters carry effective dates, so one payroll can apply the right caps before and after 1 July 2026. Family relief comes from the dependants on the employee record, with duplicate-claim warnings. The PIT module applies cumulative progressive tax when income is paid several times a month, and employees see an itemised payslip in the app." },
-      { "type": "h2", "text": "References" },
-      { "type": "ul", "items": [ "Personal Income Tax Law No. 109/2025/QH15.", "Resolution 110/2025/UBTVQH15 on family relief.", "2024 Law on Social Insurance (No. 41/2024/QH15).", "2025 Employment Law (No. 74/2025/QH15).", "Decree 293/2025/ND-CP on regional minimum wages; Decree 161/2026/ND-CP on the base salary.", "2024 Trade Union Law." ] }
+      {
+        "type": "p",
+        "text": "Several changes in 2026 directly affect take-home pay: personal relief rises to VND 15.5 million a month, the personal income tax (PIT) schedule is reduced to five brackets, regional minimum wages rose on 1 January 2026, and the base salary increase on 1 July 2026 changed the insurance ceiling. This article sets out the gross-to-net formula, the 2026 parameters and three detailed examples so HR, payroll and employees can check the numbers."
+      },
+      {
+        "type": "h2",
+        "text": "Gross and net salary"
+      },
+      {
+        "type": "p",
+        "text": "Gross salary is total income before compulsory insurance and PIT. Net salary is what the employee actually receives after those deductions. Contracts and offer letters should state clearly whether pay is gross or net, especially when tax and insurance rules change."
+      },
+      {
+        "type": "h2",
+        "text": "The formula"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Net = Gross − employee insurance − PIT.",
+          "Employee insurance = 8% social insurance + 1.5% health insurance + 1% unemployment insurance, on the contribution base (subject to caps).",
+          "Taxable income = total income − exempt income (if any).",
+          "Assessable income = taxable income − insurance − family relief − other deductions (if any).",
+          "PIT = assessable income × rates of the progressive schedule."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "2026 insurance parameters"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Employee pays 10.5%: social insurance 8%, health 1.5%, unemployment 1%.",
+          "Employer pays 21.5%: social insurance 17.5% (including 0.5% occupational accident and disease fund), health 3%, unemployment 1%, plus a 2% trade union fee under the Trade Union Law.",
+          "Social and health insurance cap: 20 times the base salary – VND 2,340,000 until 30 June 2026 (cap VND 46.8 million) and VND 2,530,000 from 1 July 2026 under Decree 161/2026/ND-CP (cap VND 50.6 million).",
+          "Unemployment insurance cap: 20 times the regional minimum wage under the 2025 Employment Law; for Region I in 2026, 20 × 5,310,000 = VND 106.2 million.",
+          "Floor: the contribution base may not be below the regional minimum wage (Region I VND 5,310,000, II 4,730,000, III 4,140,000, IV 3,700,000 per month under Decree 293/2025/ND-CP)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
+      },
+      {
+        "type": "p",
+        "text": "These rates apply to Vietnamese employees covered by all schemes. Foreign employees and certain cases differ, and eligible employers may pay a lower occupational accident rate – check current regulations."
+      },
+      {
+        "type": "h2",
+        "text": "Family relief and the 2026 PIT schedule"
+      },
+      {
+        "type": "p",
+        "text": "Under Resolution 110/2025/UBTVQH15, from tax year 2026 personal relief is VND 15.5 million a month (VND 186 million a year) and each dependant adds VND 6.2 million a month. PIT Law No. 109/2025/QH15 reduces the progressive schedule to five brackets for employment income from tax year 2026."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pit-brackets",
+          "kind": "matrix",
+          "title": "Five-bracket PIT schedule (monthly)",
+          "caption": "Schedule for employment income of tax residents from tax year 2026; check current regulations.",
+          "alt": "Monthly five-bracket PIT table: up to VND 10 million 5%, 10–30 million 10%, 30–60 million 20%, 60–100 million 30%, above 100 million 35%, with quick formulas.",
+          "corner": "Bracket",
+          "columns": [
+            "Assessable income/month",
+            "Rate",
+            "Quick formula"
+          ],
+          "rows": [
+            {
+              "label": "1",
+              "cells": [
+                "Up to VND 10m",
+                "5%",
+                "5% × AI"
+              ]
+            },
+            {
+              "label": "2",
+              "cells": [
+                "Over 10m to 30m",
+                "10%",
+                "10% × AI − 0.5m"
+              ]
+            },
+            {
+              "label": "3",
+              "cells": [
+                "Over 30m to 60m",
+                "20%",
+                "20% × AI − 3.5m"
+              ]
+            },
+            {
+              "label": "4",
+              "cells": [
+                "Over 60m to 100m",
+                "30%",
+                "30% × AI − 9.5m"
+              ]
+            },
+            {
+              "label": "5",
+              "cells": [
+                "Over 100m",
+                "35%",
+                "35% × AI − 14.5m"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example 1: gross VND 15 million, no dependants"
+      },
+      {
+        "type": "p",
+        "text": "Assumptions: tax resident, Region I, insurance base equals gross, no exempt income."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Insurance: 15,000,000 × 10.5% = 1,575,000.",
+          "Assessable income: 15,000,000 − 1,575,000 − 15,500,000 < 0, so zero.",
+          "PIT: 0.",
+          "Net: 15,000,000 − 1,575,000 = VND 13,425,000."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example 2: gross VND 30 million, one dependant"
+      },
+      {
+        "type": "p",
+        "text": "Same assumptions, with one registered child dependant."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Insurance: 30,000,000 × 10.5% = 3,150,000 (below the cap).",
+          "Family relief: 15,500,000 + 6,200,000 = 21,700,000.",
+          "Assessable income: 30,000,000 − 3,150,000 − 21,700,000 = 5,150,000.",
+          "PIT (bracket 1): 5,150,000 × 5% = 257,500.",
+          "Net: 30,000,000 − 3,150,000 − 257,500 = VND 26,592,500."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Employer cost: 30,000,000 + 21.5% (6,450,000) + 2% trade union fee (600,000) = VND 37,050,000 a month."
+      },
+      {
+        "type": "h2",
+        "text": "Example 3: gross VND 60 million, above the insurance cap"
+      },
+      {
+        "type": "p",
+        "text": "Assumptions: pay period after 1 July 2026, Region I, no dependants, agreed insurance base VND 60 million."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Social insurance 8% on the 50,600,000 cap: 4,048,000.",
+          "Health insurance 1.5% on 50,600,000: 759,000.",
+          "Unemployment insurance 1% on 60,000,000 (below its cap): 600,000.",
+          "Total insurance: 5,407,000.",
+          "Assessable income: 60,000,000 − 5,407,000 − 15,500,000 = 39,093,000.",
+          "PIT (bracket 3): 39,093,000 × 20% − 3,500,000 = 4,318,600.",
+          "Net: 60,000,000 − 5,407,000 − 4,318,600 = VND 50,274,400."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the same salary in a pay period before 1 July 2026, the cap is VND 46.8 million, so employee insurance is lower (3,744,000 + 702,000 + 600,000 = 5,046,000) and tax and net pay change accordingly. Payroll must therefore use parameters by effective date."
+      },
+      {
+        "type": "h2",
+        "text": "Converting net back to gross"
+      },
+      {
+        "type": "p",
+        "text": "When a net salary is promised, the employer bears insurance and tax and must gross up. Estimate the bracket, solve Net = Gross − insurance(Gross) − tax(Gross), then check the bracket. For net VND 26,592,500 with one dependant and pay below the cap, gross is VND 30,000,000 as in Example 2. Because of caps and brackets, use an automated calculator rather than manual work."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Using the old VND 11 million and 4.4 million relief for 2026 pay periods.",
+          "Applying the VND 46.8 million cap from July 2026 onwards.",
+          "Capping unemployment insurance at the social insurance ceiling instead of its own minimum-wage-based cap.",
+          "Claiming unregistered dependants or the same dependant twice.",
+          "Not stating gross or net in the contract, leading to disputes when rules change."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline calculates gross to net"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0, PIT, insurance and minimum wage parameters carry effective dates, so one payroll can apply the right caps before and after 1 July 2026. Family relief comes from the dependants on the employee record, with duplicate-claim warnings. The PIT module applies cumulative progressive tax when income is paid several times a month, and employees see an itemised payslip in the app."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Personal Income Tax Law No. 109/2025/QH15.",
+          "Resolution 110/2025/UBTVQH15 on family relief.",
+          "2024 Law on Social Insurance (No. 41/2024/QH15).",
+          "2025 Employment Law (No. 74/2025/QH15).",
+          "Decree 293/2025/ND-CP on regional minimum wages; Decree 161/2026/ND-CP on the base salary.",
+          "2024 Trade Union Law."
+        ]
+      }
     ],
     "faq": [
-      { "q": "At what gross salary does PIT start in 2026?", "a": "For someone without dependants whose insurance base equals gross pay, assessable income becomes positive above roughly VND 17.32 million a month (15.5 million divided by 89.5%). Each dependant raises the threshold by VND 6.2 million." },
-      { "q": "What is family relief in 2026?", "a": "VND 15.5 million a month for the taxpayer and VND 6.2 million for each dependant under Resolution 110/2025/UBTVQH15, from tax year 2026." },
-      { "q": "What is the maximum insurance base in 2026?", "a": "Social and health insurance are capped at 20 times the base salary: VND 46.8 million until 30 June 2026 and VND 50.6 million from 1 July 2026. Unemployment insurance has its own cap of 20 times the regional minimum wage." },
-      { "q": "Does the 2025 tax finalisation use the new relief?", "a": "No. The new amounts apply from tax year 2026; 2025 finalisation uses the relief and schedule applicable to 2025." }
+      {
+        "q": "At what gross salary does PIT start in 2026?",
+        "a": "For someone without dependants whose insurance base equals gross pay, assessable income becomes positive above roughly VND 17.32 million a month (15.5 million divided by 89.5%). Each dependant raises the threshold by VND 6.2 million."
+      },
+      {
+        "q": "What is family relief in 2026?",
+        "a": "VND 15.5 million a month for the taxpayer and VND 6.2 million for each dependant under Resolution 110/2025/UBTVQH15, from tax year 2026."
+      },
+      {
+        "q": "What is the maximum insurance base in 2026?",
+        "a": "Social and health insurance are capped at 20 times the base salary: VND 46.8 million until 30 June 2026 and VND 50.6 million from 1 July 2026. Unemployment insurance has its own cap of 20 times the regional minimum wage."
+      },
+      {
+        "q": "Does the 2025 tax finalisation use the new relief?",
+        "a": "No. The new amounts apply from tax year 2026; 2025 finalisation uses the relief and schedule applicable to 2025."
+      }
     ]
   }
 }

@@ -201,35 +201,6 @@
         "text": "Giả định ứng viên C được hai người chấm theo mẫu trên. Người chấm 1 (trưởng phòng kinh doanh): 4, 4, 3, 4, 4 → 4×0,2 + 4×0,25 + 3×0,25 + 4×0,15 + 4×0,15 = 0,8 + 1,0 + 0,75 + 0,6 + 0,6 = 3,75. Người chấm 2 (chuyên viên tuyển dụng): 3, 4, 5, 4, 4 → 0,6 + 1,0 + 1,25 + 0,6 + 0,6 = 4,05. Điểm trung bình = (3,75 + 4,05) / 2 = 3,9. Tiêu chí “Giao tiếp, thuyết phục” lệch 2 điểm (3 và 5), hội đồng cần thảo luận: người chấm 1 thấy ứng viên nói nhiều nhưng chưa lắng nghe nhu cầu khách trong phần đóng vai."
       },
       {
-        "type": "figure",
-        "figure": {
-          "id": "result-bars",
-          "kind": "bars",
-          "title": "Điểm tổng của từng người chấm và điểm trung bình",
-          "caption": "Giả định hai người chấm theo mẫu phiếu trên. Ngưỡng đề xuất tuyển của doanh nghiệp giả định là 3,5 điểm.",
-          "alt": "Biểu đồ cột ví dụ giả định: người chấm 1 cho 3,75 điểm, người chấm 2 cho 4,05 điểm, điểm trung bình 3,9 trên thang 5.",
-          "note": "Ví dụ giả định",
-          "unit": "điểm (thang 5)",
-          "items": [
-            {
-              "label": "Người chấm 1",
-              "value": 3.75,
-              "tone": "muted"
-            },
-            {
-              "label": "Người chấm 2",
-              "value": 4.05,
-              "tone": "muted"
-            },
-            {
-              "label": "Trung bình",
-              "value": 3.9,
-              "tone": "accent"
-            }
-          ]
-        }
-      },
-      {
         "type": "h2",
         "text": "Quy tắc ra quyết định nên thống nhất trước"
       },
@@ -492,35 +463,6 @@
       {
         "type": "p",
         "text": "Candidate C is scored by two interviewers using the template. Interviewer 1 (sales manager): 4, 4, 3, 4, 4 → 0.8 + 1.0 + 0.75 + 0.6 + 0.6 = 3.75. Interviewer 2 (recruiter): 3, 4, 5, 4, 4 → 0.6 + 1.0 + 1.25 + 0.6 + 0.6 = 4.05. Average = (3.75 + 4.05) / 2 = 3.9. “Communication, persuasion” differs by 2 points (3 vs 5), so the panel discusses it: interviewer 1 felt the candidate talked a lot but did not listen to the client's needs in the role-play."
-      },
-      {
-        "type": "figure",
-        "figure": {
-          "id": "result-bars",
-          "kind": "bars",
-          "title": "Each interviewer's total and the average score",
-          "caption": "Assumption: two interviewers using the template above; the company's hire threshold is assumed to be 3.5.",
-          "alt": "Hypothetical bar chart: interviewer 1 gives 3.75, interviewer 2 gives 4.05, average 3.9 out of 5.",
-          "note": "Hypothetical example",
-          "unit": "score (out of 5)",
-          "items": [
-            {
-              "label": "Interviewer 1",
-              "value": 3.75,
-              "tone": "muted"
-            },
-            {
-              "label": "Interviewer 2",
-              "value": 4.05,
-              "tone": "muted"
-            },
-            {
-              "label": "Average",
-              "value": 3.9,
-              "tone": "accent"
-            }
-          ]
-        }
       },
       {
         "type": "h2",

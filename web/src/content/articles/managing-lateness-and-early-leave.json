@@ -1,0 +1,438 @@
+{
+  "key": "managing-lateness-and-early-leave",
+  "published": "2026-11-25",
+  "cover": "attendanceCorrection",
+  "modules": [
+    "attendance",
+    "requests"
+  ],
+  "related": [
+    "working-hours-and-rest-rules",
+    "labor-discipline-procedure",
+    "work-rules-registration",
+    "attendance-fraud-prevention",
+    "monthly-timesheet-reconciliation"
+  ],
+  "vi": {
+    "slug": "quan-ly-di-muon-ve-som-hieu-qua",
+    "title": "Quản lý đi muộn về sớm hiệu quả, đúng luật và giữ được người",
+    "description": "Quản lý đi muộn về sớm hiệu quả: đặt phút cho phép, chỉ trừ giờ không làm việc, không phạt tiền trái luật, kỷ luật theo nội quy và dùng dữ liệu phòng ngừa.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quản lý đi muộn về sớm là bài toán quen thuộc của mọi phòng nhân sự. Vài phút trễ mỗi ngày nhân lên hàng trăm người sẽ thành hàng nghìn giờ làm việc bị mất mỗi tháng, chưa kể ảnh hưởng tới ca liền kề và tinh thần đồng nghiệp đến đúng giờ. Nhưng xử lý sai cách, chẳng hạn phạt tiền, trừ lương gấp nhiều lần thời gian đi muộn, lại khiến doanh nghiệp vi phạm Bộ luật Lao động và mất người giỏi. Bài viết hướng dẫn cách xây dựng quy định, đo lường, xử lý và phòng ngừa đi muộn về sớm một cách công bằng, minh bạch và đúng pháp luật."
+      },
+      {
+        "type": "h2",
+        "text": "Quy định pháp luật về xử lý đi muộn về sớm"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 (số 45/2019/QH14) không có điều khoản riêng về đi muộn, về sớm. Đây là vấn đề kỷ luật lao động, doanh nghiệp tự quy định trong nội quy lao động. Một số nguyên tắc cần nắm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiền lương trả theo thời gian làm việc thực tế theo thỏa thuận. Doanh nghiệp được không trả lương cho khoảng thời gian người lao động thực sự không làm việc, nếu quy chế lương quy định rõ cách tính.",
+          "Điều 127 Bộ luật Lao động 2019 cấm dùng hình thức phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động. Vì vậy, quy định kiểu đi muộn 10 phút trừ nửa ngày công hoặc phạt 50.000 đồng mỗi lần có rủi ro bị coi là phạt tiền trái luật.",
+          "Hành vi đi muộn, về sớm nhiều lần chỉ bị xử lý kỷ luật khi đã được quy định trong nội quy lao động, và phải theo trình tự xử lý kỷ luật tại Điều 122 Bộ luật Lao động 2019 cùng Nghị định 145/2020/NĐ-CP.",
+          "Với doanh nghiệp sử dụng từ 10 người lao động trở lên, nội quy phải bằng văn bản và đăng ký với cơ quan quản lý lao động cấp tỉnh."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Quy định chi tiết và mức xử phạt hành chính có thể thay đổi, doanh nghiệp nên đối chiếu văn bản hiện hành trước khi ban hành quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Xây dựng quy chế đi muộn về sớm rõ ràng"
+      },
+      {
+        "type": "p",
+        "text": "Một quy chế tốt trả lời được ba câu hỏi: thế nào là đi muộn, bị tính thời gian như thế nào và khi nào chuyển sang xử lý kỷ luật. Các nội dung nên có:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Giờ vào ca, giờ ra ca của từng loại ca, kể cả ca gãy và ca qua đêm.",
+          "Số phút cho phép, ví dụ 5 phút, không tính đi muộn nhưng vẫn ghi nhận để theo dõi.",
+          "Cách làm tròn thời gian đi muộn, ví dụ theo block 15 phút hoặc theo phút thực tế, áp dụng thống nhất.",
+          "Các trường hợp được miễn: có đơn đi muộn được duyệt trước, đi công tác, sự cố máy chấm công đã xác minh, chế độ của lao động nữ nuôi con nhỏ.",
+          "Ngưỡng cảnh báo và ngưỡng kỷ luật, ví dụ đi muộn quá 4 lần trong tháng không có lý do.",
+          "Thời hạn giải trình và người duyệt giải trình."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Trừ lương đúng giờ thực làm thay vì phạt tiền"
+      },
+      {
+        "type": "p",
+        "text": "Cách an toàn là chỉ không trả lương cho thời gian thực tế không làm việc, tính theo đơn giá giờ của người lao động. Không cộng thêm khoản phạt, không trừ lương vượt quá thời gian vắng mặt."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: người lao động có lương 9.360.000 đồng mỗi tháng, 26 ngày công, 8 giờ mỗi ngày. Đơn giá một giờ bằng 9.360.000 chia 208, tức 45.000 đồng. Trong tháng, người này đi muộn 3 lần, tổng 45 phút, không có đơn. Phần lương không được trả là 0,75 giờ nhân 45.000, bằng 33.750 đồng. Nếu doanh nghiệp quy định mỗi lần đi muộn trừ nửa ngày công, số tiền bị trừ sẽ là 3 nhân 180.000, bằng 540.000 đồng, gấp 16 lần thời gian thực vắng mặt và có nguy cơ bị coi là cắt lương thay kỷ luật."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "deduct-compare",
+          "kind": "compare",
+          "title": "Trừ theo giờ thực vắng so với trừ cố định",
+          "caption": "Trừ đúng thời gian không làm việc là cách tính minh bạch; trừ cố định vượt thời gian vắng mặt dễ bị coi là phạt tiền.",
+          "alt": "So sánh hai cách: trừ theo giờ thực vắng 45 phút được 33.750 đồng, minh bạch, đúng luật; trừ nửa ngày công mỗi lần được 540.000 đồng, có rủi ro vi phạm Điều 127.",
+          "left": {
+            "title": "Trừ theo giờ thực vắng",
+            "items": [
+              "45 phút × 45.000 đ/giờ = 33.750 đ",
+              "Tương ứng thời gian không làm việc",
+              "Dễ giải thích cho người lao động",
+              "Phù hợp nguyên tắc trả lương theo công"
+            ]
+          },
+          "right": {
+            "title": "Trừ cố định nửa ngày mỗi lần",
+            "items": [
+              "3 lần × 180.000 đ = 540.000 đ",
+              "Gấp nhiều lần thời gian vắng mặt",
+              "Dễ bị coi là phạt tiền, cắt lương",
+              "Gây bức xúc, tăng nghỉ việc"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Phân loại nguyên nhân trước khi xử lý"
+      },
+      {
+        "type": "p",
+        "text": "Không phải mọi trường hợp đi muộn đều giống nhau. Dữ liệu chấm công giúp tách nhóm để có cách xử lý phù hợp:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đi muộn do cá nhân, lặp lại nhiều lần: trao đổi trực tiếp, nhắc nhở, rồi mới đến kỷ luật theo nội quy.",
+          "Đi muộn tập trung ở một ca, một cổng: thường do tắc đường, xe đưa đón trễ hoặc thiếu máy chấm công, cần giải quyết từ phía tổ chức.",
+          "Về sớm có lý do chính đáng: con ốm, việc gia đình, cần quy trình đơn xin về sớm nhanh gọn trên điện thoại.",
+          "Quên chấm công: không phải đi muộn, xử lý bằng đơn bổ sung công có người xác nhận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dùng dữ liệu để phòng ngừa thay vì chỉ xử lý"
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo đi muộn về sớm hằng tuần giúp quản lý trực tiếp phát hiện xu hướng sớm. Nên theo dõi số lượt, tổng phút, tỷ lệ người có ít nhất một lần đi muộn và phân bố theo ca, theo bộ phận."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "late-flow",
+          "kind": "flow",
+          "title": "Quy trình xử lý một lượt đi muộn",
+          "caption": "Mỗi lượt đi muộn được hệ thống phát hiện, người lao động có cơ hội giải trình trước khi tính vào bảng công và trước khi xét đến kỷ luật.",
+          "alt": "Quy trình: máy chấm công ghi giờ vào, so với giờ ca và phút cho phép, người lao động gửi giải trình, quản lý duyệt hoặc không duyệt, bảng công tính thời gian không làm việc, vượt ngưỡng thì chuyển xử lý theo nội quy.",
+          "highlight": 2,
+          "steps": [
+            {
+              "label": "Ghi giờ vào",
+              "detail": "Máy chấm công, GPS, Wi-Fi"
+            },
+            {
+              "label": "So với ca",
+              "detail": "Trừ phút cho phép"
+            },
+            {
+              "label": "Giải trình",
+              "detail": "Gửi đơn trên điện thoại"
+            },
+            {
+              "label": "Quản lý duyệt",
+              "detail": "Chấp nhận hoặc từ chối"
+            },
+            {
+              "label": "Bảng công",
+              "detail": "Tính thời gian không làm việc"
+            },
+            {
+              "label": "Vượt ngưỡng",
+              "detail": "Xử lý theo nội quy lao động"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Một số biện pháp phòng ngừa hiệu quả:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gửi lịch ca sớm, nhắc giờ vào ca trên điện thoại trước 15 đến 30 phút.",
+          "Cho phép giờ làm linh hoạt với khối văn phòng, ví dụ vào trong khung 8 giờ đến 9 giờ và làm đủ 8 giờ.",
+          "Rà soát lại lộ trình xe đưa đón, số máy chấm công ở cổng giờ cao điểm.",
+          "Ghi nhận và khen thưởng bộ phận đúng giờ, không chỉ tập trung vào xử lý vi phạm."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Quản lý trực tiếp đóng vai trò quyết định. Một cuộc trao đổi ngắn, riêng tư ngay sau lần đi muộn thứ hai thường hiệu quả hơn nhiều so với một biên bản cuối tháng. Hãy hỏi nguyên nhân, cùng người lao động tìm giải pháp như đổi ca, đổi tuyến xe hoặc điều chỉnh giờ vào, và ghi lại cam kết. Khi người lao động thấy doanh nghiệp quan tâm đến hoàn cảnh của mình, tỷ lệ đi muộn lặp lại thường giảm rõ rệt."
+      },
+      {
+        "type": "h2",
+        "text": "Trình tự khi phải xử lý kỷ luật"
+      },
+      {
+        "type": "p",
+        "text": "Khi đi muộn kéo dài, sau khi đã nhắc nhở mà không cải thiện, doanh nghiệp có thể xử lý kỷ luật nếu nội quy có quy định. Hình thức phổ biến là khiển trách, sau đó kéo dài thời hạn nâng lương. Sa thải chỉ áp dụng trong các trường hợp luật định, chẳng hạn tự ý bỏ việc 5 ngày cộng dồn trong 30 ngày hoặc 20 ngày cộng dồn trong 365 ngày mà không có lý do chính đáng, nên không áp dụng cho đi muộn thông thường. Trình tự cần có thông báo họp, sự tham gia của tổ chức đại diện người lao động tại cơ sở nếu người lao động là thành viên, biên bản và quyết định đúng thời hiệu."
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý đi muộn về sớm trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HrOnline 2.0, mỗi ca được cấu hình giờ vào, giờ ra, số phút cho phép và mức tính đi trễ, về sớm. Bảng công chi tiết hiển thị giờ quét, số phút đi muộn và ký hiệu đơn của từng ngày; danh sách lỗi dữ liệu liệt kê thiếu giờ quét và vắng không có đơn. Người lao động gửi đơn bổ sung công hoặc giải trình trên điện thoại, quản lý duyệt theo quy trình, kết quả tự vào bảng công. Nhân viên cũng xem được bảng công của mình và gửi phản ánh từng ngày."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Đi muộn có bị trừ lương không?",
+        "a": "Doanh nghiệp được không trả lương cho thời gian người lao động thực tế không làm việc nếu quy chế lương quy định rõ. Không được trừ vượt thời gian vắng mặt như một hình thức phạt tiền."
+      },
+      {
+        "q": "Phạt tiền nhân viên đi muộn có đúng luật không?",
+        "a": "Không. Điều 127 Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay cho xử lý kỷ luật lao động. Doanh nghiệp nên dùng nhắc nhở và các hình thức kỷ luật quy định trong nội quy."
+      },
+      {
+        "q": "Có được sa thải nhân viên hay đi muộn không?",
+        "a": "Đi muộn thông thường không thuộc các trường hợp sa thải theo Điều 125 Bộ luật Lao động 2019. Doanh nghiệp có thể khiển trách hoặc kéo dài thời hạn nâng lương nếu nội quy có quy định và làm đúng trình tự."
+      },
+      {
+        "q": "Nên đặt bao nhiêu phút cho phép đi muộn?",
+        "a": "Nhiều doanh nghiệp đặt 5 đến 10 phút. Quan trọng là áp dụng thống nhất, ghi rõ trong quy chế và vẫn ghi nhận số phút để theo dõi xu hướng."
+      },
+      {
+        "q": "Quên chấm công có tính là đi muộn không?",
+        "a": "Không nên tính. Người lao động gửi đơn bổ sung công, quản lý xác nhận giờ đến thực tế; nội quy có thể giới hạn số lần bổ sung mỗi tháng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "managing-lateness-and-early-leave",
+    "title": "Managing lateness and early leave fairly and lawfully",
+    "description": "How to manage lateness and early leave: grace periods, deducting only time not worked, avoiding unlawful fines, lawful discipline and using data to prevent it.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Managing lateness and early leave is a familiar challenge. A few minutes late each day across hundreds of employees adds up to thousands of lost hours a month, not to mention the impact on the next shift and on colleagues who arrive on time. Handled badly, through fines or deductions far larger than the time missed, it puts the employer in breach of the Labour Code and drives good people away. This guide covers policy, measurement, handling and prevention."
+      },
+      {
+        "type": "h2",
+        "text": "What Vietnamese law says about lateness"
+      },
+      {
+        "type": "p",
+        "text": "The Labour Code 2019 (No. 45/2019/QH14) has no article specifically on lateness; it is a discipline matter set out in the company's work rules. Key principles:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pay follows actual working time as agreed. An employer may withhold pay for time genuinely not worked if the pay policy defines the method.",
+          "Article 127 prohibits fines or wage cuts in place of labour discipline, so rules such as \"10 minutes late costs half a day\" or a fixed fine per incident risk being treated as unlawful fines.",
+          "Repeated lateness can be disciplined only if the work rules provide for it, following the procedure in Article 122 and Decree 145/2020/ND-CP.",
+          "Employers with 10 or more employees must have written work rules registered with the provincial labour authority."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Details and administrative penalties may change; check the current regulation before issuing a policy."
+      },
+      {
+        "type": "h2",
+        "text": "Writing a clear lateness policy"
+      },
+      {
+        "type": "p",
+        "text": "A good policy answers what counts as late, how the time is counted and when discipline starts. Include:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Start and end times for each shift type, including split and overnight shifts.",
+          "A grace period, for example 5 minutes, still recorded for monitoring.",
+          "A single rounding rule, by 15-minute block or actual minutes.",
+          "Exemptions: pre-approved late arrival, business trips, verified device faults, statutory entitlements for mothers of young children.",
+          "Warning and discipline thresholds, for example more than 4 unexplained late arrivals a month.",
+          "Deadlines and approvers for explanations."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Deduct time not worked instead of fining"
+      },
+      {
+        "type": "p",
+        "text": "The safe approach is to withhold pay only for time actually not worked, at the employee's hourly rate, with no added penalty."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: monthly pay of VND 9,360,000 for 26 days of 8 hours gives an hourly rate of VND 45,000. The employee is late 3 times, 45 minutes in total, without an approved request. The pay withheld is 0.75 hours × 45,000 = VND 33,750. A rule of \"half a day per late arrival\" would deduct 3 × 180,000 = VND 540,000, sixteen times the time missed, and risks being an unlawful wage cut."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "deduct-compare",
+          "kind": "compare",
+          "title": "Deducting actual time vs fixed deductions",
+          "caption": "Deducting only the time not worked is transparent; fixed deductions beyond the time missed are easily treated as fines.",
+          "alt": "Comparison: deducting 45 minutes at actual rate gives VND 33,750, transparent and lawful; deducting half a day per incident gives VND 540,000, risking a breach of Article 127.",
+          "left": {
+            "title": "Actual time not worked",
+            "items": [
+              "45 min × VND 45,000/hour = VND 33,750",
+              "Matches time not worked",
+              "Easy to explain",
+              "Consistent with pay-for-work principle"
+            ]
+          },
+          "right": {
+            "title": "Fixed half day per incident",
+            "items": [
+              "3 × VND 180,000 = VND 540,000",
+              "Many times the time missed",
+              "Likely seen as a fine or wage cut",
+              "Resentment and higher turnover"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Classify causes before acting"
+      },
+      {
+        "type": "p",
+        "text": "Attendance data lets you separate cases:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Repeated personal lateness: a conversation and reminder before any discipline.",
+          "Lateness concentrated on one shift or gate: usually traffic, late shuttle buses or too few time clocks, an organisational fix.",
+          "Leaving early for valid reasons such as a sick child: provide a quick mobile request.",
+          "Forgotten check-ins: not lateness; use a correction request confirmed by the manager."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Use data to prevent, not just punish"
+      },
+      {
+        "type": "p",
+        "text": "Weekly lateness reports help line managers spot trends early. Track incidents, total minutes, the share of employees late at least once and the distribution by shift and team."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "late-flow",
+          "kind": "flow",
+          "title": "Handling one late arrival",
+          "caption": "The system detects each late arrival and the employee can explain before it reaches the timesheet or discipline.",
+          "alt": "Process: time clock records arrival, compared with shift and grace period, employee submits explanation, manager approves or rejects, timesheet counts time not worked, repeated cases go to work-rule discipline.",
+          "highlight": 2,
+          "steps": [
+            {
+              "label": "Record arrival",
+              "detail": "Time clock, GPS, Wi-Fi"
+            },
+            {
+              "label": "Compare with shift",
+              "detail": "Apply grace period"
+            },
+            {
+              "label": "Explanation",
+              "detail": "Submitted on mobile"
+            },
+            {
+              "label": "Manager review",
+              "detail": "Accept or reject"
+            },
+            {
+              "label": "Timesheet",
+              "detail": "Counts time not worked"
+            },
+            {
+              "label": "Threshold exceeded",
+              "detail": "Handled under work rules"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Effective prevention measures:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Publish rosters early and send reminders 15 to 30 minutes before shift start.",
+          "Offer flexible start windows to office staff, such as 8:00 to 9:00 for an 8-hour day.",
+          "Review shuttle routes and the number of time clocks at peak gates.",
+          "Recognise punctual teams rather than focusing only on breaches."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Line managers make the difference. A short private conversation after the second late arrival works far better than a report at month end: ask about the cause, agree a fix such as a shift or route change, and note the commitment."
+      },
+      {
+        "type": "h2",
+        "text": "When discipline is needed"
+      },
+      {
+        "type": "p",
+        "text": "If lateness persists after reminders, discipline is possible where the work rules provide for it. Common forms are a reprimand followed by extending the pay-rise period. Dismissal applies only in statutory cases, such as 5 cumulative days of unexcused absence in 30 days or 20 in 365 days, so ordinary lateness does not qualify. The procedure requires notice of a meeting, participation of the grassroots employee representative where the employee is a member, minutes and a decision within the limitation period."
+      },
+      {
+        "type": "h2",
+        "text": "Managing lateness in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0 each shift defines start and end times, grace minutes and lateness and early-leave settings. The daily timesheet shows scans, minutes late and request codes; a data-issue list flags missing scans and absences without requests. Employees submit corrections or explanations on mobile, managers approve through the workflow and results flow into the timesheet. Employees can view their own timesheet and raise a query for any day."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can pay be deducted for lateness?",
+        "a": "An employer may withhold pay for time actually not worked if the pay policy defines it. It may not deduct more than the time missed as a form of fine."
+      },
+      {
+        "q": "Is fining late employees lawful?",
+        "a": "No. Article 127 of the Labour Code 2019 prohibits fines and wage cuts in place of discipline. Use reminders and the disciplinary forms in the work rules."
+      },
+      {
+        "q": "Can an employer dismiss someone for being late?",
+        "a": "Ordinary lateness is not a dismissal ground under Article 125. A reprimand or extended pay-rise period is possible if the work rules allow and the procedure is followed."
+      },
+      {
+        "q": "How long should the grace period be?",
+        "a": "Many companies use 5 to 10 minutes. Apply it consistently, write it into the policy and still record the minutes."
+      },
+      {
+        "q": "Does a forgotten check-in count as late?",
+        "a": "It should not. The employee files a correction request confirmed by the manager; the work rules may cap corrections per month."
+      }
+    ]
+  }
+}

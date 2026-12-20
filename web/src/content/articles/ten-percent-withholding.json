@@ -1,0 +1,454 @@
+{
+  "key": "ten-percent-withholding",
+  "published": "2026-11-07",
+  "cover": "pitDeclaration",
+  "modules": [
+    "insurance-tax",
+    "payroll"
+  ],
+  "related": [
+    "pit-commitment-form-08",
+    "progressive-pit-rates",
+    "electronic-pit-withholding-certificates",
+    "labor-outsourcing-and-seasonal-contracts",
+    "pit-finalization"
+  ],
+  "vi": {
+    "slug": "khau-tru-thue-10-phan-tram-lao-dong-thoi-vu",
+    "title": "Khấu trừ thuế 10% lao động thời vụ: ngưỡng 5 triệu từ 01/07/2026",
+    "description": "Khấu trừ thuế TNCN 10% với lao động thời vụ, cộng tác viên: đối tượng, ngưỡng 5 triệu đồng/lần theo Nghị định 253/2026, cách tính, kê khai, chứng từ và quyết toán.",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Khấu trừ thuế 10% lao động thời vụ là nghĩa vụ của doanh nghiệp khi chi trả tiền công, thù lao cho người không ký hợp đồng lao động hoặc ký hợp đồng dưới 3 tháng: cộng tác viên, người làm theo vụ việc, giảng viên thỉnh giảng, người mẫu, lao động mùa vụ ngắn ngày. Từ 01/07/2026, Nghị định 253/2026/NĐ-CP hướng dẫn Luật Thuế TNCN số 109/2025/QH15 đã nâng ngưỡng khấu trừ từ 2 triệu đồng lên 5 triệu đồng mỗi lần chi trả. Bài viết giải thích ai thuộc diện khấu trừ, cách tính, những tình huống dễ sai và cách kê khai, quyết toán."
+      },
+      {
+        "type": "h2",
+        "text": "Ai thuộc diện khấu trừ thuế 10%?"
+      },
+      {
+        "type": "p",
+        "text": "Tổ chức, cá nhân trả tiền công, tiền thù lao, tiền chi khác cho cá nhân cư trú không ký hợp đồng lao động hoặc ký hợp đồng lao động dưới 3 tháng có tổng mức trả thu nhập từ 5 triệu đồng/lần trở lên thì phải khấu trừ 10% trên thu nhập trước khi trả. Cần phân biệt rõ ba nhóm:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "who-tree",
+          "kind": "tree",
+          "title": "Phân loại cách khấu trừ thuế theo loại quan hệ",
+          "caption": "Cách khấu trừ phụ thuộc vào tình trạng cư trú và loại, thời hạn hợp đồng; ngưỡng 5 triệu đồng áp dụng cho khoản chi từ 01/07/2026.",
+          "alt": "Sơ đồ cây: cá nhân cư trú có hợp đồng từ 3 tháng trở lên khấu trừ theo biểu lũy tiến; cá nhân cư trú không hợp đồng hoặc dưới 3 tháng khấu trừ 10% khi chi từ 5 triệu đồng mỗi lần; cá nhân không cư trú khấu trừ 20%.",
+          "root": "Cá nhân nhận thu nhập",
+          "children": [
+            {
+              "label": "Cư trú, HĐLĐ từ 3 tháng",
+              "children": [
+                "Biểu lũy tiến 5 bậc",
+                "Được giảm trừ gia cảnh"
+              ]
+            },
+            {
+              "label": "Cư trú, không HĐ hoặc dưới 3 tháng",
+              "children": [
+                "Khấu trừ 10%",
+                "Khi chi từ 5 triệu/lần",
+                "Có thể cam kết 08/CK-TNCN"
+              ]
+            },
+            {
+              "label": "Không cư trú",
+              "children": [
+                "Thuế suất toàn phần 20%",
+                "Không giảm trừ gia cảnh"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cá nhân cư trú có hợp đồng lao động từ 3 tháng trở lên: khấu trừ theo biểu lũy tiến từng phần, kể cả khi nghỉ việc giữa chừng.",
+          "Cá nhân cư trú không ký hợp đồng lao động hoặc hợp đồng dưới 3 tháng (bao gồm hợp đồng dịch vụ, hợp đồng cộng tác): khấu trừ 10% khi khoản chi từ 5 triệu đồng/lần trở lên.",
+          "Cá nhân không cư trú: khấu trừ theo thuế suất toàn phần 20% trên thu nhập từ tiền lương, tiền công phát sinh tại Việt Nam, không phụ thuộc ngưỡng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ngưỡng 5 triệu đồng: áp dụng từ khi nào?"
+      },
+      {
+        "type": "p",
+        "text": "Trước đây, theo Thông tư 111/2013/TT-BTC, ngưỡng khấu trừ là 2 triệu đồng/lần. Nghị định 253/2026/NĐ-CP (ban hành ngày 30/06/2026, hiệu lực từ 01/07/2026) nâng ngưỡng lên 5 triệu đồng/lần. Phần lớn các phân tích cho rằng ngưỡng mới áp dụng cho khoản chi trả từ ngày 01/07/2026; khoản chi trước ngày này vẫn theo ngưỡng 2 triệu đồng. Một số ý kiến khác diễn giải theo kỳ tính thuế 2026, vì vậy doanh nghiệp nên đối chiếu văn bản và hướng dẫn của cơ quan thuế quản lý nếu có khoản chi phát sinh trong nửa đầu năm."
+      },
+      {
+        "type": "p",
+        "text": "Với khoản chi dưới 5 triệu đồng/lần, doanh nghiệp không bắt buộc khấu trừ, nhưng vẫn có thể khấu trừ khi cá nhân đề nghị để thuận tiện cho việc quyết toán sau này. Dù có khấu trừ hay không, khoản chi vẫn phải được kê khai trên tờ khai khấu trừ của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính và ví dụ khấu trừ thuế 10% lao động thời vụ"
+      },
+      {
+        "type": "p",
+        "text": "Công thức: Thuế khấu trừ = Tổng thu nhập trả mỗi lần × 10%. Thu nhập ở đây là tổng số tiền chi trả trước khi khấu trừ, không trừ giảm trừ gia cảnh hay chi phí. Ví dụ giả định trong tháng 10/2026:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "wht-examples",
+          "kind": "matrix",
+          "title": "Ví dụ khấu trừ 10% cho các khoản chi từ 01/07/2026",
+          "caption": "Số liệu giả định; ngưỡng 5 triệu đồng tính trên tổng mức trả mỗi lần theo Nghị định 253/2026/NĐ-CP.",
+          "alt": "Bảng bốn trường hợp: giảng viên thỉnh giảng 8 triệu khấu trừ 800 nghìn; cộng tác viên 4,5 triệu không bắt buộc khấu trừ; người mẫu 5 triệu khấu trừ 500 nghìn; lao động mùa vụ hợp đồng 2 tháng 6 triệu khấu trừ 600 nghìn.",
+          "corner": "Đối tượng",
+          "columns": [
+            "Số tiền/lần",
+            "Khấu trừ",
+            "Thực trả"
+          ],
+          "rows": [
+            {
+              "label": "Giảng viên thỉnh giảng",
+              "cells": [
+                "8.000.000",
+                "800.000",
+                "7.200.000"
+              ]
+            },
+            {
+              "label": "Cộng tác viên viết bài",
+              "cells": [
+                "4.500.000",
+                "0 (dưới ngưỡng)",
+                "4.500.000"
+              ]
+            },
+            {
+              "label": "Người mẫu chụp ảnh",
+              "cells": [
+                "5.000.000",
+                "500.000",
+                "4.500.000"
+              ]
+            },
+            {
+              "label": "Lao động HĐ 2 tháng",
+              "cells": [
+                "6.000.000",
+                "600.000",
+                "5.400.000"
+              ]
+            }
+          ],
+          "note": "Ví dụ giả định, đơn vị đồng"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý trường hợp đúng bằng 5 triệu đồng: quy định dùng cụm “từ 5 triệu đồng/lần trở lên” nên khoản chi 5.000.000 đồng vẫn phải khấu trừ."
+      },
+      {
+        "type": "h2",
+        "text": "Những tình huống dễ sai"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chia nhỏ khoản chi để né ngưỡng: một công việc, một hợp đồng nhưng tách thành nhiều lần chi dưới 5 triệu đồng có thể bị cơ quan thuế xác định lại là một lần chi và truy thu.",
+          "Hợp đồng thử việc riêng dưới 3 tháng: theo hướng dẫn trước đây, thu nhập thời gian thử việc ký hợp đồng thử việc riêng thuộc diện khấu trừ 10%; nếu thử việc nằm trong hợp đồng lao động từ 3 tháng trở lên thì khấu trừ theo biểu lũy tiến. Doanh nghiệp nên đối chiếu hướng dẫn hiện hành.",
+          "Khoản chi sau khi đã chấm dứt hợp đồng lao động (thưởng, hoa hồng trả sau ngày nghỉ việc): có thể thuộc diện khấu trừ 10% theo hướng dẫn tại Nghị định 253/2026/NĐ-CP; cần xác định đúng bản chất khoản chi.",
+          "Hợp đồng nhiều tháng nhưng ghi là “hợp đồng dịch vụ” cho người thực chất làm việc như nhân viên: rủi ro bị xác định là quan hệ lao động, phát sinh nghĩa vụ BHXH và khấu trừ theo biểu lũy tiến.",
+          "Không thu thập số định danh cá nhân của người nhận: gây khó khăn khi kê khai, cấp chứng từ và khi cá nhân quyết toán."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cũng cần phân biệt người nhận là cá nhân với hộ, cá nhân kinh doanh đã đăng ký. Khi doanh nghiệp thuê dịch vụ của hộ kinh doanh có đăng ký thuế và nhận hóa đơn, nghĩa vụ thuế thuộc về bên kinh doanh theo quy định về thuế đối với hộ, cá nhân kinh doanh; doanh nghiệp không khấu trừ 10% như với thu nhập từ tiền công. Ngược lại, chi cho cá nhân không đăng ký kinh doanh theo hợp đồng dịch vụ, hợp đồng cộng tác thì áp dụng quy tắc khấu trừ trong bài này. Việc xác định đúng ngay từ khâu ký hợp đồng giúp tránh kê khai sai loại thu nhập."
+      },
+      {
+        "type": "h2",
+        "text": "Bản cam kết 08/CK-TNCN"
+      },
+      {
+        "type": "p",
+        "text": "Cá nhân cư trú chỉ có thu nhập thuộc diện khấu trừ 10% và ước tính tổng thu nhập chịu thuế sau khi trừ gia cảnh chưa đến mức phải nộp thuế (với người không có người phụ thuộc, tổng thu nhập năm 2026 không quá 186 triệu đồng) có thể làm bản cam kết theo mẫu 08/CK-TNCN gửi tổ chức trả thu nhập để tạm thời không bị khấu trừ. Chi tiết điều kiện và cách lập được trình bày trong bài riêng về mẫu cam kết 08."
+      },
+      {
+        "type": "h2",
+        "text": "Kê khai, chứng từ và quyết toán"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Thu thập thông tin người nhận: họ tên, số định danh cá nhân (dùng thay mã số thuế từ 01/07/2025), địa chỉ, hợp đồng hoặc biên bản nghiệm thu.",
+          "Khấu trừ khi chi trả và ghi nhận trên bảng kê chi.",
+          "Kê khai trên tờ khai khấu trừ thuế TNCN theo tháng hoặc quý cùng kỳ với tiền lương; nộp tiền thuế đã khấu trừ đúng hạn.",
+          "Cấp chứng từ khấu trừ thuế TNCN điện tử cho cá nhân khi được yêu cầu hoặc theo quy định.",
+          "Cuối năm, đưa các khoản chi vào bảng kê của hồ sơ quyết toán thuế của tổ chức trả thu nhập; hạn quyết toán kỳ tính thuế 2026 chậm nhất 31/03/2027.",
+          "Cá nhân bị khấu trừ có thể tự quyết toán để được hoàn thuế nếu tổng thu nhập cả năm chưa đến mức chịu thuế theo biểu lũy tiến; hạn chậm nhất 30/04/2027."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ hoàn thuế khi quyết toán"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một sinh viên tốt nghiệp làm cộng tác viên cho ba doanh nghiệp trong năm 2026, tổng thu nhập 120 triệu đồng, đã bị khấu trừ 10% tổng cộng 9 triệu đồng, không có thu nhập nào khác và không có người phụ thuộc. Khi tự quyết toán, thu nhập tính thuế = 120 − 186 < 0, nên thuế phải nộp bằng 0 và cá nhân được hoàn 9 triệu đồng. Nếu ngay từ đầu cá nhân này đủ điều kiện và làm bản cam kết với từng doanh nghiệp, họ đã không bị giữ lại số tiền này trong năm."
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ khấu trừ 10%"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Thuế TNCN của HrOnline 2.0 quản lý hồ sơ thuế của cả nhân viên và cá nhân ngoài doanh nghiệp, phân loại cư trú, loại hợp đồng và cảnh báo thiếu, sai hoặc trùng mã số thuế. Mỗi đợt chi trả được tính khấu trừ 10% hoặc 20% theo đối tượng với ngưỡng là tham số có ngày hiệu lực, có giải thích từng bước. Doanh nghiệp lập tờ khai 05/KK-TNCN theo tháng hoặc quý, chứng từ khấu trừ và quyết toán năm từ cùng nguồn số liệu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ngưỡng khấu trừ thuế 10% năm 2026 là bao nhiêu?",
+        "a": "Từ 01/07/2026, khấu trừ 10% khi tổng mức trả từ 5 triệu đồng/lần trở lên theo Nghị định 253/2026/NĐ-CP; trước đó là 2 triệu đồng/lần. Doanh nghiệp nên đối chiếu hướng dẫn với khoản chi nửa đầu năm."
+      },
+      {
+        "q": "Chi đúng 5 triệu đồng có phải khấu trừ không?",
+        "a": "Có. Quy định áp dụng cho khoản chi từ 5 triệu đồng/lần trở lên."
+      },
+      {
+        "q": "Lao động ký hợp đồng 2 tháng khấu trừ thuế thế nào?",
+        "a": "Hợp đồng dưới 3 tháng thuộc diện khấu trừ 10% khi mỗi lần chi từ 5 triệu đồng trở lên, trừ khi cá nhân đủ điều kiện và nộp bản cam kết 08/CK-TNCN."
+      },
+      {
+        "q": "Có được chia nhỏ khoản chi để không phải khấu trừ không?",
+        "a": "Không nên. Chia nhỏ một khoản chi cho cùng công việc để né ngưỡng có thể bị cơ quan thuế xác định lại và truy thu."
+      },
+      {
+        "q": "Bị khấu trừ 10% có được hoàn thuế không?",
+        "a": "Được, nếu cá nhân tự quyết toán và tổng thu nhập cả năm sau giảm trừ chưa đến mức chịu thuế hoặc số thuế phải nộp thấp hơn số đã bị khấu trừ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ten-percent-withholding",
+    "title": "10% PIT withholding in Vietnam: VND 5 million threshold from July 2026",
+    "description": "10% PIT withholding for casual workers and freelancers in Vietnam: who it covers, the VND 5 million threshold under Decree 253/2026, calculation, filing and refunds.",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ten percent PIT withholding applies when a business pays fees or wages to individuals without a labour contract or with one shorter than three months: freelancers, project workers, visiting lecturers, models and short seasonal staff. From 1 July 2026, Decree 253/2026/ND-CP, guiding PIT Law 109/2025/QH15, raised the threshold from VND 2 million to VND 5 million per payment. This article explains who is covered, how to calculate it, common pitfalls, and filing and finalisation."
+      },
+      {
+        "type": "h2",
+        "text": "Who is subject to 10% withholding?"
+      },
+      {
+        "type": "p",
+        "text": "Payers must withhold 10% before paying a resident individual without a labour contract, or with one under three months, when a payment totals VND 5 million or more. Three groups must be distinguished:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "who-tree",
+          "kind": "tree",
+          "title": "Withholding method by relationship type",
+          "caption": "The method depends on tax residence and contract type and length; the VND 5 million threshold applies to payments from 1 July 2026.",
+          "alt": "Tree: residents with contracts of three months or more use the progressive schedule; residents without a contract or under three months have 10% withheld on payments of VND 5 million or more; non-residents are taxed at 20%.",
+          "root": "Individual receiving income",
+          "children": [
+            {
+              "label": "Resident, contract 3 months+",
+              "children": [
+                "Five-bracket schedule",
+                "Family deductions apply"
+              ]
+            },
+            {
+              "label": "Resident, none or under 3 months",
+              "children": [
+                "10% withholding",
+                "Payments of VND 5m or more",
+                "Form 08/CK-TNCN possible"
+              ]
+            },
+            {
+              "label": "Non-resident",
+              "children": [
+                "Flat 20% rate",
+                "No family deductions"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Residents with labour contracts of three months or more: progressive schedule, even if they leave early.",
+          "Residents without a labour contract or with one under three months, including service or collaboration contracts: 10% on payments of VND 5 million or more.",
+          "Non-residents: a flat 20% on Vietnam-source employment income, regardless of amount."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When does the VND 5 million threshold apply?"
+      },
+      {
+        "type": "p",
+        "text": "The previous threshold under Circular 111/2013/TT-BTC was VND 2 million. Decree 253/2026/ND-CP (issued 30 June 2026, effective 1 July 2026) raised it to VND 5 million. Most commentators apply it to payments made from 1 July 2026, with earlier payments following the VND 2 million rule; some read it by the 2026 tax year, so check with your tax office for first-half payments."
+      },
+      {
+        "type": "p",
+        "text": "Withholding on payments under VND 5 million is not mandatory but may be applied at the individual's request. Either way, the payment must be reported on the employer's withholding return."
+      },
+      {
+        "type": "h2",
+        "text": "Calculation and examples"
+      },
+      {
+        "type": "p",
+        "text": "Tax withheld = total payment × 10%, with no family deductions or expenses. Hypothetical examples in October 2026:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "wht-examples",
+          "kind": "matrix",
+          "title": "10% withholding on payments from 1 July 2026",
+          "caption": "Hypothetical figures; the VND 5 million threshold applies to the total of each payment under Decree 253/2026/ND-CP.",
+          "alt": "Table of four cases: visiting lecturer 8 million, 800 thousand withheld; freelance writer 4.5 million, no mandatory withholding; model 5 million, 500 thousand withheld; two-month worker 6 million, 600 thousand withheld.",
+          "corner": "Payee",
+          "columns": [
+            "Payment",
+            "Withheld",
+            "Net paid"
+          ],
+          "rows": [
+            {
+              "label": "Visiting lecturer",
+              "cells": [
+                "8,000,000",
+                "800,000",
+                "7,200,000"
+              ]
+            },
+            {
+              "label": "Freelance writer",
+              "cells": [
+                "4,500,000",
+                "0 (below threshold)",
+                "4,500,000"
+              ]
+            },
+            {
+              "label": "Photo model",
+              "cells": [
+                "5,000,000",
+                "500,000",
+                "4,500,000"
+              ]
+            },
+            {
+              "label": "Two-month contract",
+              "cells": [
+                "6,000,000",
+                "600,000",
+                "5,400,000"
+              ]
+            }
+          ],
+          "note": "Hypothetical example, VND"
+        }
+      },
+      {
+        "type": "p",
+        "text": "A payment of exactly VND 5,000,000 is covered, because the rule applies from VND 5 million upwards."
+      },
+      {
+        "type": "h2",
+        "text": "Common pitfalls"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Splitting one job into several payments below the threshold may be re-characterised and taxed.",
+          "Separate probation contracts under three months were treated as 10% withholding under earlier guidance, while probation within a contract of three months or more follows the progressive schedule; check current guidance.",
+          "Payments after a labour contract ends, such as late bonuses or commission, may be subject to 10% under Decree 253/2026/ND-CP.",
+          "Long service contracts for people who in practice work as employees risk being reclassified as employment, with insurance and progressive tax.",
+          "Not collecting the personal identification number complicates filing and certificates."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Distinguish individuals from registered household businesses. When a company buys services from a registered household business that issues invoices, the tax obligation sits with that business under the rules for household and individual businesses, and the company does not withhold 10%. Payments to unregistered individuals under service or collaboration contracts follow the withholding rules above. Getting this right at contract stage avoids reporting the wrong income type."
+      },
+      {
+        "type": "h2",
+        "text": "Commitment form 08/CK-TNCN"
+      },
+      {
+        "type": "p",
+        "text": "Residents whose only income is subject to 10% withholding and whose estimated annual income after family deductions is below the taxable level (for someone without dependants, total 2026 income not above VND 186 million) may give the payer a 08/CK-TNCN commitment to avoid withholding."
+      },
+      {
+        "type": "h2",
+        "text": "Filing, certificates and finalisation"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Collect the payee's name, personal identification number (used as the tax code since 1 July 2025), address and contract or acceptance record.",
+          "Withhold at payment and record it on the payment list.",
+          "Report on the monthly or quarterly PIT withholding return and remit on time.",
+          "Issue an electronic PIT withholding certificate when requested or required.",
+          "Include payments in the employer's annual finalisation, due by 31 March 2027 for 2026.",
+          "Individuals may finalise themselves by 30 April 2027 to reclaim excess tax."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Refund example"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a graduate freelances for three companies in 2026, earning VND 120 million with VND 9 million withheld, no other income and no dependants. On finalisation, assessable income is 120 − 186 < 0, so tax due is zero and the full VND 9 million is refunded. Had they qualified and filed commitments, the money would not have been held back."
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline helps"
+      },
+      {
+        "type": "p",
+        "text": "The HrOnline 2.0 PIT module manages tax profiles for employees and external individuals, classifies residence and contract type and flags missing, invalid or duplicate tax codes. Each payment run applies 10% or 20% withholding by payee type, with the threshold stored as a dated parameter and a step-by-step explanation. Companies prepare 05/KK-TNCN returns, withholding certificates and annual finalisation from the same data."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the 10% withholding threshold in 2026?",
+        "a": "From 1 July 2026, 10% applies to payments of VND 5 million or more under Decree 253/2026/ND-CP, up from VND 2 million. Check guidance for first-half payments."
+      },
+      {
+        "q": "Is a payment of exactly VND 5 million covered?",
+        "a": "Yes. The rule covers payments of VND 5 million or more."
+      },
+      {
+        "q": "How is a two-month contract worker taxed?",
+        "a": "Contracts under three months attract 10% on payments of VND 5 million or more, unless the individual qualifies and files a 08/CK-TNCN commitment."
+      },
+      {
+        "q": "Can payments be split to avoid withholding?",
+        "a": "Splitting one job's payment to stay below the threshold may be re-characterised by the tax authority."
+      },
+      {
+        "q": "Can withheld tax be refunded?",
+        "a": "Yes, through self-finalisation if annual income after deductions is below the taxable level or tax due is less than tax withheld."
+      }
+    ]
+  }
+}

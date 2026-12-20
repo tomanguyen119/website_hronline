@@ -44,3 +44,7 @@ capturing them now; files appear in `web/public/images/product/...` progressivel
 | A4 product content | `content/{vi,en}/solutions.ts, industries.ts, agents.ts, agentDetails.ts, stories.ts` (+ `agentCard.ts` if needed) |
 | A5/A6/A7 articles | `web/src/content/articles/<key>.json` for their rows of `docs/article-plan.tsv` only |
 | Lead | routes.ts, shots.ts, validate/export scripts, api/, deploy/, docs/, SEO redirect map, SQL load |
+
+## Confirmed by the owner (2026-12-20)
+- "5.000+ doanh nghiệp" (5,000+ businesses) is correct and may be used.
+- Branding "Powered by xFlow AI" is wanted (hero + footer).

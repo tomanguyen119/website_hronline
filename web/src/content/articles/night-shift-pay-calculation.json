@@ -1,0 +1,157 @@
+{
+  "key": "night-shift-pay-calculation",
+  "published": "2026-11-01",
+  "cover": "shiftSetup",
+  "modules": ["payroll", "shifts"],
+  "related": ["overtime-pay-calculation", "working-hours-and-rest-rules", "employee-shift-scheduling", "hrm-manufacturing-shifts"],
+  "vi": {
+    "slug": "cach-tinh-luong-lam-ca-dem",
+    "title": "Cách tính lương làm ca đêm: phụ cấp 30%, ca gối ngày và ví dụ",
+    "description": "Cách tính lương làm ca đêm theo Bộ luật Lao động 2019: giờ làm đêm từ 22 giờ, mức trả thêm 30%, ca gối sang ngày nghỉ, làm thêm ban đêm, thuế TNCN và ví dụ số.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      { "type": "p", "text": "Cách tính lương làm ca đêm tưởng đơn giản, chỉ là cộng thêm 30%, nhưng trên thực tế bộ phận tiền lương ở nhà máy, bệnh viện, kho vận hay chuỗi bán lẻ thường gặp nhiều tình huống khó: ca bắt đầu từ 18 giờ thì phần nào là giờ đêm, ca gối từ thứ Bảy sang Chủ nhật tính thế nào, phụ cấp ca đêm cố định có thay được tiền làm đêm không. Bài viết tổng hợp quy định của Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP, kèm công thức, ví dụ và danh sách kiểm tra để doanh nghiệp trả lương ca đêm đúng và nhất quán." },
+      { "type": "h2", "text": "Giờ làm việc ban đêm được tính từ khi nào?" },
+      { "type": "p", "text": "Điều 106 Bộ luật Lao động 2019 quy định giờ làm việc ban đêm được tính từ 22 giờ đến 6 giờ sáng ngày hôm sau, áp dụng thống nhất trên cả nước. Tên ca trong nội quy (ca 3, ca tối, ca khuya) không quyết định quyền lợi; chỉ những giờ thực tế rơi vào khung 22 giờ đến 6 giờ mới được trả thêm tiền làm đêm. Ví dụ ca từ 18 giờ đến 2 giờ sáng chỉ có 4 giờ làm đêm, còn 4 giờ đầu là giờ làm việc ban ngày bình thường." },
+      { "type": "h2", "text": "Công thức cách tính lương làm ca đêm" },
+      { "type": "p", "text": "Theo khoản 2 Điều 98 Bộ luật Lao động 2019 và Điều 56 Nghị định 145/2020/NĐ-CP, người lao động làm việc vào ban đêm được trả thêm ít nhất 30% tiền lương tính theo đơn giá tiền lương hoặc tiền lương thực trả của ngày làm việc bình thường. Công thức cho người hưởng lương theo thời gian:" },
+      { "type": "ul", "items": [
+        "Tiền lương làm việc ban đêm = Tiền lương giờ thực trả × (100% + ít nhất 30%) × Số giờ làm việc ban đêm.",
+        "Nếu tiền lương tháng đã trả cho toàn bộ giờ làm việc bình thường (kể cả giờ đêm), phần phải trả thêm chỉ là: Tiền lương giờ × 30% × Số giờ làm đêm.",
+        "Tiền lương giờ = Tiền lương tháng : Số ngày làm việc bình thường doanh nghiệp quy định : Số giờ làm việc bình thường trong ngày.",
+        "Người hưởng lương sản phẩm: đơn giá sản phẩm làm vào ban đêm cao hơn ít nhất 30% so với đơn giá làm vào ban ngày."
+      ] },
+      { "type": "p", "text": "Mức 30% là mức sàn. Nhiều doanh nghiệp sản xuất trả 35% hoặc 40% để thu hút lao động ca 3; khi đó mức cao hơn phải được ghi trong quy chế lương hoặc thỏa ước lao động tập thể để áp dụng nhất quán và làm căn cứ chứng minh với cơ quan thuế, thanh tra." },
+      { "type": "h2", "text": "Làm thêm giờ vào ban đêm" },
+      { "type": "p", "text": "Khi ca đêm là giờ làm thêm, người lao động được hưởng đồng thời ba khoản: tiền làm thêm giờ (150%, 200% hoặc 300% tùy loại ngày), tiền làm đêm 30% và thêm 20% tính trên tiền lương ban ngày của ngày đó theo khoản 3 Điều 98. Kết quả tối thiểu thường dùng: 200% hoặc 210% với ngày thường, 270% với ngày nghỉ hằng tuần và 390% với ngày lễ, Tết. Chi tiết cách ra các con số này được trình bày trong bài về cách tính lương làm thêm giờ." },
+      { "type": "figure", "figure": { "id": "night-flow", "kind": "flow", "title": "Quy trình phân loại giờ của một ca đêm", "caption": "Mỗi giờ trong ca được xác định lần lượt theo khung giờ, loại ngày và tính chất làm thêm trước khi áp hệ số.", "alt": "Sơ đồ năm bước: tách giờ theo khung 22 giờ đến 6 giờ, xác định loại ngày theo lịch, xác định giờ làm thêm, áp hệ số tối thiểu, đối chiếu quy chế doanh nghiệp.", "steps": [
+        { "label": "Tách giờ trong khung 22h–6h", "detail": "Giờ ngoài khung là giờ ngày" },
+        { "label": "Xác định loại ngày", "detail": "Ngày thường, nghỉ tuần, lễ Tết theo lịch" },
+        { "label": "Xác định giờ làm thêm", "detail": "Vượt giờ chuẩn của ca hoặc ngoài lịch" },
+        { "label": "Áp hệ số tối thiểu", "detail": "130%, 200–210%, 270%, 390%" },
+        { "label": "Đối chiếu quy chế", "detail": "Áp mức cao hơn nếu doanh nghiệp quy định" }
+      ], "highlight": 1 } },
+      { "type": "h2", "text": "Ca gối ngày: ca đêm chuyển sang ngày nghỉ hoặc ngày lễ" },
+      { "type": "p", "text": "Ca 22 giờ thứ Bảy đến 6 giờ Chủ nhật là tình huống phổ biến. Pháp luật tính tiền lương theo giờ làm việc thực tế, nên 2 giờ từ 22 giờ đến 24 giờ thuộc ngày thứ Bảy, còn 6 giờ từ 0 giờ đến 6 giờ thuộc ngày Chủ nhật. Nếu Chủ nhật là ngày nghỉ hằng tuần theo lịch của người lao động và ca này không nằm trong lịch làm việc, 6 giờ đó là làm thêm vào ngày nghỉ hằng tuần ban đêm. Tương tự, ca đêm chạm sang ngày lễ thì các giờ từ 0 giờ ngày lễ được tính theo mức ngày lễ." },
+      { "type": "p", "text": "Một số doanh nghiệp quy định toàn bộ ca thuộc về ngày bắt đầu ca để đơn giản hóa. Cách này chỉ chấp nhận được nếu kết quả không thấp hơn cách tính theo giờ thực tế. Khi xếp ca, doanh nghiệp nên xác định rõ ngày nghỉ hằng tuần của từng nhóm ca, vì với lao động làm ca xoay vòng, ngày nghỉ hằng tuần có thể không phải Chủ nhật." },
+      { "type": "h2", "text": "Ví dụ minh họa cách tính lương ca đêm" },
+      { "type": "p", "text": "Ví dụ giả định: công nhân hưởng lương tháng 7.800.000 đồng gồm lương chức danh và phụ cấp lương, công chuẩn 26 ngày, 8 giờ mỗi ngày. Tiền lương giờ = 7.800.000 : 26 : 8 = 37.500 đồng. Trong tháng, người này làm 18 ca từ 22 giờ đến 6 giờ theo lịch (nghỉ giữa ca 45 phút tính vào giờ làm), 2 ca từ 14 giờ đến 22 giờ và 1 ca đêm làm thêm vào Chủ nhật là ngày nghỉ hằng tuần." },
+      { "type": "ol", "items": [
+        "Giờ làm đêm trong lịch: 18 ca × 8 giờ = 144 giờ. Tiền trả thêm: 37.500 × 30% × 144 = 1.620.000 đồng.",
+        "Hai ca chiều kết thúc lúc 22 giờ: không có giờ làm đêm, không phát sinh khoản trả thêm.",
+        "Ca đêm làm thêm Chủ nhật 8 giờ, ban ngày không làm thêm: 37.500 × 270% × 8 = 810.000 đồng.",
+        "Tổng thu nhập trước bảo hiểm và thuế: 7.800.000 + 1.620.000 + 810.000 = 10.230.000 đồng."
+      ] },
+      { "type": "figure", "figure": { "id": "night-example", "kind": "matrix", "title": "Bảng tính lương ca đêm trong ví dụ", "caption": "Tiền lương giờ 37.500 đồng; mức tối thiểu theo Bộ luật Lao động 2019, số liệu giả định.", "alt": "Bảng gồm ba dòng: giờ làm đêm trong lịch 144 giờ trả thêm 30% được 1.620.000 đồng; ca chiều không phát sinh; làm thêm ban đêm Chủ nhật 8 giờ 270% được 810.000 đồng.", "corner": "Khoản", "columns": ["Số giờ", "Mức áp dụng", "Thành tiền (đồng)"], "rows": [
+        { "label": "Làm đêm trong lịch", "cells": ["144", "Thêm 30%", "1.620.000"] },
+        { "label": "Ca chiều đến 22 giờ", "cells": ["0 giờ đêm", "Không phát sinh", "0"] },
+        { "label": "Làm thêm đêm Chủ nhật", "cells": ["8", "270%", "810.000"] }
+      ], "note": "Ví dụ giả định" } },
+      { "type": "h2", "text": "Phụ cấp ca đêm cố định có thay được tiền làm đêm?" },
+      { "type": "p", "text": "Nhiều doanh nghiệp trả một khoản phụ cấp ca đêm cố định theo ca, ví dụ 50.000 đồng mỗi ca. Cách này hợp lệ khi số tiền không thấp hơn 30% tiền lương của số giờ làm đêm thực tế trong ca. Với ví dụ trên, 8 giờ đêm cần ít nhất 37.500 × 30% × 8 = 90.000 đồng mỗi ca, nên phụ cấp 50.000 đồng là trả thiếu. Khi tăng lương, doanh nghiệp phải rà lại phụ cấp cố định vì đơn giá giờ tăng theo." },
+      { "type": "h2", "text": "Nghỉ giữa ca và những giới hạn khi bố trí ca đêm" },
+      { "type": "ul", "items": [
+        "Người làm việc ban đêm được nghỉ giữa giờ ít nhất 45 phút liên tục; với ca liên tục từ 6 giờ trở lên, thời gian nghỉ giữa giờ được tính vào giờ làm việc (Điều 109).",
+        "Người làm theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác (Điều 110).",
+        "Không bố trí lao động nữ mang thai từ tháng thứ 7 (hoặc tháng thứ 6 nếu làm việc ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo) làm việc ban đêm, và các trường hợp hạn chế khác theo Điều 137.",
+        "Người chưa thành niên chỉ được làm việc ban đêm trong một số nghề, công việc theo quy định riêng.",
+        "Ca đêm làm thêm vẫn tính vào giới hạn 40 giờ làm thêm mỗi tháng."
+      ] },
+      { "type": "h2", "text": "Thuế TNCN và bảo hiểm đối với tiền làm đêm" },
+      { "type": "p", "text": "Theo Luật Thuế thu nhập cá nhân số 109/2025/QH15 và Nghị định 253/2026/NĐ-CP, tiền lương làm việc ban đêm, làm thêm giờ trả theo quy định của pháp luật thuộc thu nhập được miễn thuế từ kỳ tính thuế 2026; phần doanh nghiệp tự trả cao hơn mức luật định vẫn chịu thuế. Doanh nghiệp nên tách riêng khoản làm đêm trên bảng lương và đối chiếu hướng dẫn hiện hành khi xác định phần miễn. Về bảo hiểm, khoản trả thêm biến động theo số giờ làm đêm thực tế thường không đưa vào tiền lương đóng BHXH; nếu trả thành phụ cấp cố định hằng tháng ghi trong hợp đồng, cần xem xét như phụ cấp lương theo Điều 31 Luật BHXH 2024." },
+      { "type": "h2", "text": "Danh sách kiểm tra trước khi chốt lương ca đêm" },
+      { "type": "ol", "items": [
+        "Đối chiếu lịch ca đã công bố với giờ chấm vào, chấm ra thực tế.",
+        "Tách giờ trong khung 22 giờ đến 6 giờ cho từng ca, kể cả ca gối ngày.",
+        "Kiểm tra ngày nghỉ hằng tuần riêng của từng nhóm ca xoay vòng.",
+        "So sánh phụ cấp ca đêm cố định với mức 30% tối thiểu sau mỗi lần điều chỉnh lương.",
+        "Kiểm tra đối tượng hạn chế làm đêm trong danh sách xếp ca."
+      ] },
+      { "type": "h2", "text": "HROnline hỗ trợ trả lương ca đêm" },
+      { "type": "p", "text": "Trong HrOnline 2.0, doanh nghiệp khai báo ca làm việc với giờ bắt đầu, giờ kết thúc, ca qua đêm và thời gian nghỉ; lịch làm được xếp theo nhóm và nhân viên có thể nộp ca, đổi ca trên điện thoại. Bảng công tổng hợp từ dữ liệu chấm công theo ca đã xếp, sau đó bảng lương lấy công đã chốt để tính phụ cấp, tăng ca theo loại và hệ số mà doanh nghiệp cấu hình bằng công thức. Nhờ vậy cùng một quy tắc được áp dụng cho mọi người thay vì mỗi tổ tính một kiểu." }
+    ],
+    "faq": [
+      { "q": "Làm ca đêm được cộng thêm bao nhiêu phần trăm lương?", "a": "Ít nhất 30% tiền lương của giờ làm việc ban ngày bình thường cho mỗi giờ làm trong khung 22 giờ đến 6 giờ, theo khoản 2 Điều 98 Bộ luật Lao động 2019. Doanh nghiệp có thể quy định mức cao hơn." },
+      { "q": "Ca từ 18 giờ đến 2 giờ sáng có được tính toàn bộ là ca đêm?", "a": "Không. Chỉ 4 giờ từ 22 giờ đến 2 giờ là giờ làm đêm được trả thêm; 4 giờ đầu là giờ làm việc ban ngày bình thường." },
+      { "q": "Ca đêm từ thứ Bảy sang Chủ nhật tính thế nào?", "a": "Tính theo giờ thực tế: giờ trước 0 giờ thuộc thứ Bảy, giờ sau 0 giờ thuộc Chủ nhật. Nếu Chủ nhật là ngày nghỉ hằng tuần và ca nằm ngoài lịch làm, các giờ đó là làm thêm ban đêm ngày nghỉ, tối thiểu 270%." },
+      { "q": "Tiền làm ca đêm có phải nộp thuế TNCN không?", "a": "Từ kỳ tính thuế 2026, tiền lương làm việc ban đêm trả theo quy định pháp luật được miễn thuế TNCN theo Luật Thuế TNCN số 109/2025/QH15; phần trả vượt mức quy định vẫn chịu thuế. Doanh nghiệp nên đối chiếu hướng dẫn hiện hành." },
+      { "q": "Phụ cấp ca đêm 50.000 đồng mỗi ca có đúng luật không?", "a": "Chỉ đúng nếu không thấp hơn 30% tiền lương của số giờ làm đêm thực tế trong ca. Với lương giờ 37.500 đồng và 8 giờ đêm, mức tối thiểu là 90.000 đồng mỗi ca." }
+    ]
+  },
+  "en": {
+    "slug": "night-shift-pay-calculation",
+    "title": "Night shift pay calculation in Vietnam: the 30% premium explained",
+    "description": "How to calculate night shift pay in Vietnam: night hours from 10 pm, the 30% minimum premium, shifts crossing into rest days, night overtime, PIT and a worked example.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      { "type": "p", "text": "Night shift pay calculation looks simple, just add 30%, yet payroll teams in factories, hospitals, warehouses and retail chains face tricky cases: which hours of a 6 pm shift count as night work, how to pay a shift that runs from Saturday into Sunday, and whether a fixed night allowance can replace the premium. This guide summarises the 2019 Labour Code and Decree 145/2020/ND-CP with formulas, an example and a checklist." },
+      { "type": "h2", "text": "When do night hours start?" },
+      { "type": "p", "text": "Article 106 of the 2019 Labour Code defines night work as 10 pm to 6 am the next morning, nationwide. Shift names such as third shift or late shift do not determine entitlement; only hours actually worked inside that window attract the night premium. A shift from 6 pm to 2 am therefore contains only 4 night hours." },
+      { "type": "h2", "text": "The night pay formula" },
+      { "type": "p", "text": "Under Article 98(2) of the Labour Code and Article 56 of Decree 145/2020/ND-CP, night work is paid at least 30% more than the normal daytime wage. For time-based pay:" },
+      { "type": "ul", "items": [
+        "Night pay = hourly wage × (100% + at least 30%) × night hours.",
+        "If the monthly salary already covers all normal hours, the extra amount is hourly wage × 30% × night hours.",
+        "Hourly wage = monthly wage / the employer's normal working days / normal daily hours.",
+        "Piece-rate workers: the night piece rate must be at least 30% above the daytime rate."
+      ] },
+      { "type": "p", "text": "30% is a floor. Many manufacturers pay 35% or 40% to attract third-shift staff; any higher rate should be written into the pay regulation or collective agreement so it is applied consistently." },
+      { "type": "h2", "text": "Night overtime" },
+      { "type": "p", "text": "When night hours are also overtime, three amounts apply together: the overtime rate (150%, 200% or 300%), the 30% night premium and a further 20% of that day's daytime wage under Article 98(3). The usual minimums are 200% or 210% on normal days, 270% on weekly rest days and 390% on public holidays." },
+      { "type": "figure", "figure": { "id": "night-flow", "kind": "flow", "title": "Classifying the hours of a night shift", "caption": "Each hour of a shift is classified by time window, type of day and overtime status before applying a rate.", "alt": "Five-step flow: split hours inside 10 pm to 6 am, identify the day type from the calendar, identify overtime hours, apply minimum rates, check the company's pay regulation.", "steps": [
+        { "label": "Split 10 pm–6 am hours", "detail": "Other hours are daytime hours" },
+        { "label": "Identify the day type", "detail": "Normal, weekly rest, public holiday" },
+        { "label": "Identify overtime hours", "detail": "Beyond the shift or outside the roster" },
+        { "label": "Apply minimum rates", "detail": "130%, 200–210%, 270%, 390%" },
+        { "label": "Check company policy", "detail": "Use higher rates where set" }
+      ], "highlight": 1 } },
+      { "type": "h2", "text": "Shifts that cross into a rest day or holiday" },
+      { "type": "p", "text": "Pay follows the hours actually worked: in a 10 pm Saturday to 6 am Sunday shift, 2 hours belong to Saturday and 6 hours to Sunday. If Sunday is the employee's weekly rest day and the shift was outside the roster, those 6 hours are rest-day night overtime. Hours after midnight on a public holiday are paid at holiday rates. Assigning the whole shift to its start date is acceptable only if the result is never lower." },
+      { "type": "h2", "text": "Worked example" },
+      { "type": "p", "text": "Hypothetical example: a worker earns VND 7,800,000 a month, 26 standard days of 8 hours, so the hourly wage is VND 37,500. In the month they work 18 rostered 10 pm–6 am shifts (the 45-minute break counts as working time), 2 afternoon shifts ending at 10 pm and one unrostered night shift on Sunday, their weekly rest day." },
+      { "type": "ol", "items": [
+        "Rostered night hours: 144. Premium: 37,500 × 30% × 144 = VND 1,620,000.",
+        "Afternoon shifts ending at 10 pm: no night hours.",
+        "Sunday night overtime, 8 hours, no prior daytime overtime: 37,500 × 270% × 8 = VND 810,000.",
+        "Gross pay before insurance and tax: VND 10,230,000."
+      ] },
+      { "type": "figure", "figure": { "id": "night-example", "kind": "matrix", "title": "Night shift pay in the example", "caption": "Hourly wage VND 37,500; statutory minimum rates under the 2019 Labour Code, hypothetical figures.", "alt": "Table: 144 rostered night hours at plus 30% gives VND 1,620,000; afternoon shifts give nothing; 8 hours of Sunday night overtime at 270% gives VND 810,000.", "corner": "Item", "columns": ["Hours", "Rate", "Amount (VND)"], "rows": [
+        { "label": "Rostered night work", "cells": ["144", "Plus 30%", "1,620,000"] },
+        { "label": "Afternoon to 10 pm", "cells": ["0 night hours", "None", "0"] },
+        { "label": "Sunday night overtime", "cells": ["8", "270%", "810,000"] }
+      ], "note": "Hypothetical example" } },
+      { "type": "h2", "text": "Can a fixed night allowance replace the premium?" },
+      { "type": "p", "text": "A fixed allowance per shift is lawful only if it is not lower than 30% of the pay for the actual night hours. In the example, 8 night hours require at least VND 90,000 per shift, so a VND 50,000 allowance underpays. Review fixed allowances after every pay rise." },
+      { "type": "h2", "text": "Breaks and restrictions on night work" },
+      { "type": "ul", "items": [
+        "Night workers get at least 45 consecutive minutes of break; for continuous shifts of 6 hours or more the break counts as working time (Article 109).",
+        "Shift workers must rest at least 12 hours before changing shifts (Article 110).",
+        "Pregnant employees from the seventh month (sixth in remote areas) may not be assigned night work, among other restrictions in Article 137.",
+        "Night overtime still counts towards the 40-hour monthly overtime cap."
+      ] },
+      { "type": "h2", "text": "PIT and insurance" },
+      { "type": "p", "text": "Under PIT Law 109/2025/QH15 and Decree 253/2026/ND-CP, night-work and overtime pay at statutory rates is exempt from the 2026 tax year, while amounts above those rates are taxable; check the current guidance. A variable night premium is usually not part of the insurable salary, but a fixed monthly allowance written into the contract may be treated as a wage allowance under Article 31 of the 2024 Social Insurance Law." },
+      { "type": "h2", "text": "Checklist before closing night-shift payroll" },
+      { "type": "ol", "items": [
+        "Match the published roster with actual clock-in and clock-out data.",
+        "Split 10 pm–6 am hours for every shift, including those crossing midnight.",
+        "Check each rotating group's weekly rest day.",
+        "Compare fixed night allowances with the 30% minimum after pay changes.",
+        "Check restricted groups in the roster."
+      ] },
+      { "type": "h2", "text": "How HROnline helps" },
+      { "type": "p", "text": "In HrOnline 2.0, companies define shifts with start and end times, overnight flags and breaks; rosters are built by group and employees can bid for or swap shifts on their phones. The timesheet is compiled from attendance against the roster, and payroll uses the closed timesheet to calculate allowances and overtime by type and multiplier through configurable formulas, so the same rules apply to everyone." }
+    ],
+    "faq": [
+      { "q": "How much extra is night work paid?", "a": "At least 30% of the normal daytime wage for each hour worked between 10 pm and 6 am under Article 98(2) of the 2019 Labour Code." },
+      { "q": "Is a 6 pm to 2 am shift a full night shift?", "a": "No. Only the 4 hours from 10 pm to 2 am attract the night premium." },
+      { "q": "How is a Saturday-to-Sunday night shift paid?", "a": "By actual hours: hours before midnight belong to Saturday, hours after to Sunday. If Sunday is the rest day and the shift was not rostered, those hours are rest-day night overtime at a minimum of 270%." },
+      { "q": "Is night pay subject to PIT?", "a": "From the 2026 tax year, night-work pay at statutory rates is PIT-exempt under Law 109/2025/QH15; amounts above statutory rates remain taxable. Check the current guidance." },
+      { "q": "Is a VND 50,000 night allowance per shift lawful?", "a": "Only if it is at least 30% of the pay for the actual night hours. With a VND 37,500 hourly wage and 8 night hours, the minimum is VND 90,000 per shift." }
+    ]
+  }
+}

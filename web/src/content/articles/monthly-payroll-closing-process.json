@@ -1,0 +1,497 @@
+{
+  "key": "monthly-payroll-closing-process",
+  "published": "2026-11-05",
+  "cover": "payrollSheet",
+  "modules": [
+    "payroll",
+    "attendance",
+    "workflow"
+  ],
+  "related": [
+    "monthly-timesheet-reconciliation",
+    "attendance-payroll-integration",
+    "electronic-payslips",
+    "salary-arrears-and-recovery",
+    "payroll-automation-benefits"
+  ],
+  "vi": {
+    "slug": "quy-trinh-chot-cong-va-tinh-luong-hang-thang",
+    "title": "Quy trình chốt công và tính lương hằng tháng: 8 bước chuẩn",
+    "description": "Quy trình chốt công và tính lương hằng tháng gồm 8 bước, lịch mốc thời gian, phân vai, kiểm tra trước khi chốt, hạn nộp BHXH, thuế TNCN và mẫu checklist cho HR.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quy trình chốt công và tính lương hằng tháng quyết định việc người lao động nhận lương đúng, đủ và đúng hạn. Ở nhiều doanh nghiệp, kỳ lương là chuỗi ngày làm thêm của phòng nhân sự: chờ quản lý xác nhận công, nhận quyết định tăng lương phút chót, sửa đi sửa lại tệp tính, rồi vẫn có người thắc mắc sau khi nhận phiếu lương. Bài viết đề xuất quy trình 8 bước với mốc thời gian, phân vai rõ ràng và các điểm kiểm tra, giúp kỳ lương trở nên lặp lại được và kiểm soát được."
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu pháp lý chi phối lịch lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người hưởng lương tháng được trả tháng một lần hoặc nửa tháng một lần; thời điểm trả lương do hai bên thỏa thuận và phải được ấn định vào một thời điểm có tính chu kỳ (Điều 97 Bộ luật Lao động 2019).",
+          "Mỗi lần trả lương phải thông báo bảng kê trả lương cho người lao động (khoản 3 Điều 95).",
+          "Trả lương chậm phải tuân thủ giới hạn và nghĩa vụ đền bù tại Điều 97.",
+          "BHXH, BHYT, BHTN đóng hằng tháng; hạn nộp chậm nhất là ngày cuối cùng của tháng tiếp theo tháng đóng theo Luật BHXH 2024 (Luật số 41/2024/QH15).",
+          "Thuế TNCN khấu trừ được khai theo tháng hoặc quý tùy doanh nghiệp; hạn nộp tờ khai tháng là ngày 20 của tháng tiếp theo, tờ khai quý là ngày cuối cùng của tháng đầu quý tiếp theo."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chốt công và tính lương hằng tháng 8 bước"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "closing-flow",
+          "kind": "flow",
+          "title": "Quy trình chốt công và tính lương",
+          "caption": "Sáu giai đoạn chính của một kỳ lương; bước chốt lương là điểm kiểm soát quan trọng nhất, sau đó mọi điều chỉnh chuyển sang kỳ sau.",
+          "alt": "Sơ đồ sáu bước: khóa dữ liệu đầu vào, chốt bảng công, ghi nhận khoản phát sinh, tính và kiểm tra, chốt lương có duyệt, gửi phiếu và chi trả.",
+          "steps": [
+            {
+              "label": "Khóa dữ liệu đầu vào",
+              "detail": "Hạn chót quyết định, đơn từ"
+            },
+            {
+              "label": "Chốt bảng công",
+              "detail": "Quản lý xác nhận, khóa công"
+            },
+            {
+              "label": "Ghi nhận phát sinh",
+              "detail": "Phụ cấp, thưởng, truy lĩnh, khấu trừ"
+            },
+            {
+              "label": "Tính và kiểm tra",
+              "detail": "So kỳ trước, lỗi, ngoại lệ"
+            },
+            {
+              "label": "Chốt lương có duyệt",
+              "detail": "Khóa số liệu, ghi nhật ký"
+            },
+            {
+              "label": "Gửi phiếu, chi trả",
+              "detail": "Phiếu điện tử, tệp ngân hàng"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Khóa dữ liệu đầu vào (ngày 25 tháng hiện tại): mọi quyết định tăng lương, điều chuyển, nghỉ việc, phụ cấp mới phải được duyệt trước mốc này; quyết định đến sau xử lý ở kỳ sau bằng truy lĩnh.",
+          "Rà soát đơn từ và chấm công (ngày 26–28): xử lý đơn nghỉ phép, tăng ca, bổ sung công còn chờ duyệt; đối chiếu dữ liệu máy chấm công, GPS với lịch ca.",
+          "Chốt bảng công (ngày cuối tháng đến ngày 2 tháng sau): quản lý trực tiếp xác nhận công của bộ phận, nhân viên xem bảng công của mình và phản ánh trong thời hạn; sau đó khóa bảng công.",
+          "Ghi nhận khoản phát sinh (ngày 2–3): phụ cấp theo ngày công, thưởng đã duyệt, sản lượng, tạm ứng, truy lĩnh, truy thu, khấu trừ.",
+          "Tính lương và kiểm tra (ngày 3–5): chạy bảng lương, xử lý cảnh báo lỗi công thức, nhân viên nằm trong hai bảng lương, thực lĩnh âm, biến động lớn so với kỳ trước.",
+          "Phê duyệt và chốt lương (ngày 5–6): trưởng bộ phận lương, kế toán trưởng hoặc giám đốc phê duyệt theo phân cấp; sau khi chốt, số liệu bị khóa.",
+          "Gửi phiếu lương và chi trả (ngày 7–10): gửi phiếu lương điện tử, lập đề nghị chi, xuất tệp chuyển khoản; ghi nhận trạng thái đã chi.",
+          "Kê khai và lưu hồ sơ (trước hạn luật định): đối chiếu số đóng bảo hiểm, lập tờ khai thuế TNCN kỳ, lưu bảng lương đã chốt và nhật ký phê duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao kỳ lương hay bị trễ và cách khắc phục"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn kỳ lương trễ hạn không phải do khâu tính toán mà do dữ liệu đầu vào đến muộn hoặc thiếu nhất quán. Khi quản lý chưa duyệt đơn nghỉ phép, chưa xác nhận công, hoặc phòng ban gửi bảng thưởng qua tin nhắn vào sát ngày chốt, chuyên viên lương buộc phải chờ hoặc nhập tay, và rủi ro sai sót tăng lên. Một kỳ lương ổn định cần ba điều kiện: mốc thời gian cố định được ban lãnh đạo ủng hộ, một nguồn dữ liệu duy nhất cho công và khoản phát sinh, và nguyên tắc rõ ràng cho những gì đến sau hạn."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quản lý duyệt đơn chậm: bật nhắc việc tự động, quy định duyệt trong 2 ngày làm việc, cho phép người duyệt thay thế khi vắng mặt.",
+          "Bảng thưởng, hoa hồng gửi muộn: thống nhất mẫu nhập liệu và hạn chót với bộ phận kinh doanh; khoản đến sau hạn chuyển sang kỳ sau.",
+          "Dữ liệu máy chấm công thiếu: kiểm tra đồng bộ hằng ngày thay vì cuối tháng.",
+          "Công thức nằm trong tệp cá nhân: chuẩn hóa cấu trúc lương trên hệ thống có phiên bản.",
+          "Một người phụ trách toàn bộ: phân vai và có người dự phòng biết quy trình."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ lịch mẫu cho doanh nghiệp trả lương vào ngày 10 hằng tháng: ngày 25 khóa quyết định nhân sự; ngày 28 nhắc quản lý duyệt hết đơn từ; ngày 1 chốt công và mở cửa sổ phản ánh hai ngày; ngày 3 khóa công; ngày 4 nhận đủ khoản phát sinh; ngày 5 tính và rà soát; ngày 6 phê duyệt chốt; ngày 8 gửi phiếu lương; ngày 9 chuyển tệp ngân hàng; ngày 10 người lao động nhận lương."
+      },
+      {
+        "type": "h2",
+        "text": "Phân vai trong kỳ lương"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "raci",
+          "kind": "matrix",
+          "title": "Phân vai chính trong một kỳ lương",
+          "caption": "Ví dụ phân vai theo mô hình thực hiện, phê duyệt, được hỏi ý kiến; doanh nghiệp điều chỉnh theo cơ cấu của mình.",
+          "alt": "Bảng phân vai cho năm hoạt động giữa nhân viên, quản lý trực tiếp, chuyên viên lương và người phê duyệt: nhân viên xác nhận công và phiếu lương, quản lý duyệt công, chuyên viên tính lương, người phê duyệt chốt lương.",
+          "corner": "Hoạt động",
+          "columns": [
+            "Nhân viên",
+            "Quản lý trực tiếp",
+            "Chuyên viên lương",
+            "Người phê duyệt"
+          ],
+          "rows": [
+            {
+              "label": "Đơn từ, chấm công",
+              "cells": [
+                "Tạo, bổ sung",
+                "Duyệt",
+                "Theo dõi",
+                "—"
+              ]
+            },
+            {
+              "label": "Chốt bảng công",
+              "cells": [
+                "Xem, phản ánh",
+                "Xác nhận",
+                "Khóa công",
+                "—"
+              ]
+            },
+            {
+              "label": "Khoản phát sinh",
+              "cells": [
+                "—",
+                "Đề xuất",
+                "Ghi nhận",
+                "Duyệt khoản lớn"
+              ]
+            },
+            {
+              "label": "Tính, chốt lương",
+              "cells": [
+                "—",
+                "—",
+                "Tính, kiểm tra",
+                "Phê duyệt chốt"
+              ]
+            },
+            {
+              "label": "Phiếu lương, chi trả",
+              "cells": [
+                "Xác nhận, phản ánh",
+                "—",
+                "Gửi, trả lời",
+                "Duyệt đề nghị chi"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Danh sách kiểm tra trước khi chốt lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số người trong bảng lương khớp với số người đang làm việc và người nghỉ việc trong kỳ.",
+          "Người mới vào, nghỉ việc, đổi lương giữa kỳ được tách công đúng ngày.",
+          "Không ai có thực lĩnh âm hoặc bằng 0 mà không có lý do.",
+          "Biến động tổng lương từng bộ phận so với kỳ trước vượt ngưỡng (ví dụ 10%) đều có giải thích.",
+          "Tham số thuế, bảo hiểm, lương tối thiểu vùng là bản có hiệu lực trong kỳ (lưu ý trần BHXH 50,6 triệu đồng từ 01/07/2026 theo lương cơ sở 2.530.000 đồng).",
+          "Giờ làm thêm lũy kế không vượt 40 giờ/tháng; trường hợp vượt đã được xử lý.",
+          "Người phụ thuộc chỉ tính cho người đã đăng ký và đủ điều kiện, không khai trùng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc sau khi chốt lương"
+      },
+      {
+        "type": "p",
+        "text": "Bảng lương đã chốt là căn cứ chi trả, kê khai thuế và đối chiếu bảo hiểm, nên không được sửa trực tiếp. Nếu phát hiện sai sót trước khi chi, việc mở chốt phải có lý do, người có thẩm quyền xác thực lại và được ghi nhật ký; nếu đã lập đề nghị chi hoặc đã chi, sai sót được điều chỉnh bằng phiếu truy lĩnh, truy thu ở kỳ sau. Nguyên tắc này giúp số liệu kế toán, thuế và bảo hiểm luôn khớp với số đã trả."
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số đo hiệu quả kỳ lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số ngày từ khi chốt công đến khi chi lương.",
+          "Tỷ lệ phiếu lương có phản ánh và thời gian xử lý trung bình.",
+          "Số phiếu truy lĩnh, truy thu mỗi kỳ theo nguyên nhân.",
+          "Số lần mở chốt bảng lương.",
+          "Tỷ lệ chi lương đúng ngày cam kết."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline vận hành kỳ lương ra sao"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 nối liền chuỗi trên: đơn từ được duyệt theo quy trình, bảng công được chốt và khóa, bảng lương đọc công đã chốt cùng hợp đồng, phụ lục có hiệu lực và khoản phát sinh trong kỳ. Bảng lương đi qua các trạng thái nháp, đã tính, đã chốt (có thể qua phê duyệt), đã gửi phiếu và đã chi; mở chốt bắt buộc lý do, xác thực lại và bị chặn khi đã có đề nghị chi. Hệ thống cảnh báo nhân viên nằm trong hai bảng lương cùng kỳ, thực lĩnh âm, và báo cáo so sánh kỳ giúp phát hiện biến động theo ngưỡng phần trăm. Đề nghị chi có duyệt và xuất tệp chuyển khoản Excel; kết nối trực tiếp ngân hàng đang ở lộ trình."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nên chốt công vào ngày nào trong tháng?",
+        "a": "Phổ biến là ngày cuối tháng hoặc trong 1–2 ngày đầu tháng sau, sau khi quản lý xác nhận và nhân viên có thời gian phản ánh. Quan trọng là cố định mốc và công bố trong quy chế."
+      },
+      {
+        "q": "Hạn nộp tiền BHXH hằng tháng là khi nào?",
+        "a": "Chậm nhất là ngày cuối cùng của tháng tiếp theo tháng đóng theo Luật BHXH 2024; doanh nghiệp nên nộp sớm hơn để tránh bị coi là chậm đóng."
+      },
+      {
+        "q": "Hạn nộp tờ khai thuế TNCN khấu trừ là khi nào?",
+        "a": "Khai theo tháng: ngày 20 của tháng tiếp theo; khai theo quý: ngày cuối cùng của tháng đầu quý tiếp theo."
+      },
+      {
+        "q": "Phát hiện sai sau khi chốt lương thì làm gì?",
+        "a": "Nếu chưa chi, mở chốt có lý do và phê duyệt; nếu đã chi, ghi nhận truy lĩnh hoặc truy thu ở kỳ sau thay vì sửa bảng đã chốt."
+      },
+      {
+        "q": "Ai nên phê duyệt chốt lương?",
+        "a": "Tùy phân cấp: thường là trưởng bộ phận lương hoặc kế toán trưởng, với các khoản lớn cần giám đốc phê duyệt. Người tính lương không nên tự phê duyệt."
+      }
+    ]
+  },
+  "en": {
+    "slug": "monthly-payroll-closing-process",
+    "title": "Monthly payroll closing process in Vietnam: 8 standard steps",
+    "description": "An 8-step monthly attendance and payroll closing process for Vietnam: timeline, roles, pre-close checks, insurance and PIT deadlines and a checklist for HR teams.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "The monthly payroll closing process determines whether employees are paid correctly and on time. In many companies payday means late nights for HR: waiting for managers to confirm attendance, receiving pay decisions at the last minute, reworking spreadsheets and still fielding questions after payslips go out. This article proposes an 8-step process with a timeline, clear roles and checkpoints so each pay cycle becomes repeatable and controlled."
+      },
+      {
+        "type": "h2",
+        "text": "Legal requirements shaping the calendar"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Monthly-paid staff are paid once or twice a month on a fixed, periodic date agreed by the parties (Article 97 of the 2019 Labour Code).",
+          "Each payment requires a pay statement (Article 95(3)).",
+          "Late payment is subject to the limits and compensation in Article 97.",
+          "Social, health and unemployment insurance are paid monthly, no later than the last day of the following month under Social Insurance Law 41/2024/QH15.",
+          "PIT withholding returns are monthly or quarterly: the 20th of the following month, or the last day of the first month of the next quarter."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The 8-step monthly payroll closing process"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "closing-flow",
+          "kind": "flow",
+          "title": "Attendance and payroll closing",
+          "caption": "Six main stages of a pay cycle; closing payroll is the key control point, after which corrections move to the next period.",
+          "alt": "Six-step flow: lock inputs, close the timesheet, record adjustments, calculate and review, close payroll with approval, send payslips and pay.",
+          "steps": [
+            {
+              "label": "Lock inputs",
+              "detail": "Cut-off for decisions and requests"
+            },
+            {
+              "label": "Close the timesheet",
+              "detail": "Manager confirmation, lock"
+            },
+            {
+              "label": "Record adjustments",
+              "detail": "Allowances, bonuses, arrears"
+            },
+            {
+              "label": "Calculate and review",
+              "detail": "Compare periods, errors, exceptions"
+            },
+            {
+              "label": "Close with approval",
+              "detail": "Lock figures, log actions"
+            },
+            {
+              "label": "Payslips and payment",
+              "detail": "E-payslips, bank file"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lock inputs (25th): pay rises, transfers, leavers and new allowances must be approved by this date; later decisions become arrears next period.",
+          "Review requests and attendance (26th–28th): clear pending leave, overtime and correction requests; reconcile clock and GPS data with rosters.",
+          "Close the timesheet (month end to the 2nd): managers confirm, employees review their own timesheet within a set window, then it is locked.",
+          "Record adjustments (2nd–3rd): day-based allowances, approved bonuses, output, advances, arrears, recovery and deductions.",
+          "Calculate and review (3rd–5th): run payroll and clear warnings on formulas, duplicate payrolls, negative net pay and large variances.",
+          "Approve and close (5th–6th): approval by the payroll lead, chief accountant or director per authority; figures are then locked.",
+          "Send payslips and pay (7th–10th): send electronic payslips, raise the payment request, export the bank file and mark as paid.",
+          "Declare and archive (before statutory deadlines): reconcile insurance, prepare the PIT return and archive the closed payroll and approval log."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why pay cycles run late and how to fix it"
+      },
+      {
+        "type": "p",
+        "text": "Most late pay cycles are caused not by calculation but by late or inconsistent inputs. When managers have not approved leave or confirmed attendance, or departments send bonus sheets by chat just before the cut-off, payroll must wait or key data by hand and errors rise. A stable cycle needs fixed dates backed by leadership, one source of truth for attendance and adjustments, and a clear rule for anything arriving late."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Slow approvals: automatic reminders, a two-day approval rule and delegates for absent approvers.",
+          "Late bonus or commission sheets: a standard input template and a cut-off agreed with sales; late items move to the next period.",
+          "Missing clock data: check synchronisation daily, not at month end.",
+          "Formulas in personal files: standardise the pay structure in a versioned system.",
+          "A single person doing everything: split roles and keep a trained backup."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sample calendar for payday on the 10th: lock HR decisions on the 25th, remind managers on the 28th, close attendance on the 1st with a two-day query window, lock it on the 3rd, collect adjustments on the 4th, calculate on the 5th, approve on the 6th, send payslips on the 8th, transfer the bank file on the 9th and pay on the 10th."
+      },
+      {
+        "type": "h2",
+        "text": "Roles in the pay cycle"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "raci",
+          "kind": "matrix",
+          "title": "Main roles in a pay cycle",
+          "caption": "An example split of doing, approving and consulting; adapt it to your structure.",
+          "alt": "Role table for five activities across employee, line manager, payroll specialist and approver: employees confirm attendance and payslips, managers approve attendance, payroll calculates, approvers close payroll.",
+          "corner": "Activity",
+          "columns": [
+            "Employee",
+            "Line manager",
+            "Payroll specialist",
+            "Approver"
+          ],
+          "rows": [
+            {
+              "label": "Requests, attendance",
+              "cells": [
+                "Create, correct",
+                "Approve",
+                "Monitor",
+                "—"
+              ]
+            },
+            {
+              "label": "Timesheet closing",
+              "cells": [
+                "Review, query",
+                "Confirm",
+                "Lock",
+                "—"
+              ]
+            },
+            {
+              "label": "Adjustments",
+              "cells": [
+                "—",
+                "Propose",
+                "Record",
+                "Approve large items"
+              ]
+            },
+            {
+              "label": "Calculate, close",
+              "cells": [
+                "—",
+                "—",
+                "Calculate, review",
+                "Approve close"
+              ]
+            },
+            {
+              "label": "Payslips, payment",
+              "cells": [
+                "Confirm, query",
+                "—",
+                "Send, answer",
+                "Approve payment"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Pre-close checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Headcount matches active staff and period leavers.",
+          "Joiners, leavers and mid-period pay changes are split on the right dates.",
+          "No unexplained negative or zero net pay.",
+          "Department variances above a threshold (for example 10%) are explained.",
+          "Tax, insurance and minimum wage parameters are those in force, including the VND 50.6 million insurance ceiling from 1 July 2026 based on the VND 2,530,000 base salary.",
+          "Cumulative overtime stays within 40 hours a month.",
+          "Dependants are counted only when registered, eligible and not duplicated."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rules after closing"
+      },
+      {
+        "type": "p",
+        "text": "A closed payroll is the basis for payment, tax returns and insurance reconciliation and must not be edited. Errors found before payment require a reasoned, re-authenticated and logged reopening; after a payment request or payment, they are corrected through arrears or recovery entries next period. This keeps accounting, tax and insurance figures aligned with what was paid."
+      },
+      {
+        "type": "h2",
+        "text": "Metrics for the pay cycle"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Days from timesheet close to payment.",
+          "Share of payslips queried and average resolution time.",
+          "Arrears and recovery entries per period by cause.",
+          "Number of payroll reopenings.",
+          "On-time payment rate."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline runs the cycle"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 connects the chain: requests are approved by workflow, timesheets are closed and locked, and payroll reads closed attendance with contracts, annexes and adjustments in force. Payroll moves through draft, calculated, closed (optionally with approval), payslips sent and paid; reopening requires a reason and re-authentication and is blocked once a payment request exists. The system warns about employees in two payrolls for the same period and negative net pay, and period comparison reports flag variances by percentage. Payment requests are approved and exported as Excel bank files; direct bank integration is on the roadmap."
+      }
+    ],
+    "faq": [
+      {
+        "q": "When should attendance be closed?",
+        "a": "Usually at month end or within the first two days of the next month, after manager confirmation and an employee review window. Fix the date in policy."
+      },
+      {
+        "q": "When are monthly insurance contributions due?",
+        "a": "No later than the last day of the following month under the 2024 Social Insurance Law; paying earlier avoids late-contribution findings."
+      },
+      {
+        "q": "When are PIT withholding returns due?",
+        "a": "Monthly filers by the 20th of the next month; quarterly filers by the last day of the first month of the next quarter."
+      },
+      {
+        "q": "What if an error is found after closing?",
+        "a": "Before payment, reopen with a reason and approval; after payment, record arrears or recovery next period rather than editing the closed payroll."
+      },
+      {
+        "q": "Who should approve the payroll close?",
+        "a": "Typically the payroll lead or chief accountant, with the director for large items. The person who calculates payroll should not approve it."
+      }
+    ]
+  }
+}

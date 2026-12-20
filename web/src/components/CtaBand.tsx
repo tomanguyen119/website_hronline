@@ -9,7 +9,7 @@ import { CallbackForm } from './CallbackForm';
 export function CtaBand({ title, text }: { title?: string; text?: string }) {
   const { c, path } = useLocale();
   const { phone, email } = site.contact;
-  const chip = 'inline-flex items-center gap-2 text-[15px] font-medium text-white/80 hover:text-white';
+  const chip = 'inline-flex min-h-[44px] items-center gap-2 text-[15px] font-medium text-white/80 hover:text-white';
   return (
     <section className="relative overflow-hidden bg-navy py-16 text-white sm:py-20" aria-labelledby="cta-band-title">
       <div className="pointer-events-none absolute inset-0 bg-grid-dark" aria-hidden="true" />

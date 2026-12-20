@@ -1,0 +1,442 @@
+{
+  "key": "electronic-payslips",
+  "published": "2026-11-03",
+  "cover": "payslip",
+  "modules": [
+    "payroll",
+    "mobile"
+  ],
+  "related": [
+    "employee-self-service-mobile",
+    "monthly-payroll-closing-process",
+    "employee-personal-data-protection",
+    "payroll-software-guide",
+    "pay-transparency-conflict"
+  ],
+  "vi": {
+    "slug": "phieu-luong-dien-tu-quy-dinh-va-cach-trien-khai",
+    "title": "Phiếu lương điện tử: quy định pháp lý và cách triển khai an toàn",
+    "description": "Phiếu lương điện tử có hợp pháp không, nội dung bắt buộc theo Điều 95 Bộ luật Lao động, yêu cầu bảo vệ dữ liệu cá nhân và 7 bước triển khai cho doanh nghiệp.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Phiếu lương điện tử đang thay thế phiếu giấy in và phát tay ở hầu hết doanh nghiệp có từ vài chục nhân viên trở lên. Thay vì in hàng trăm phiếu, cắt, gấp và phát cho từng người, bộ phận nhân sự gửi phiếu qua ứng dụng hoặc cổng thông tin nhân viên ngay khi chốt lương. Tuy nhiên, chuyển sang phiếu lương điện tử không chỉ là chuyện công nghệ: doanh nghiệp vẫn phải bảo đảm nội dung theo Bộ luật Lao động, bảo mật dữ liệu cá nhân và có cơ chế để người lao động xác nhận, phản hồi. Bài viết tổng hợp quy định và hướng dẫn triển khai từng bước."
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu lương điện tử có hợp pháp không?"
+      },
+      {
+        "type": "p",
+        "text": "Khoản 3 Điều 95 Bộ luật Lao động 2019 quy định mỗi lần trả lương, người sử dụng lao động phải thông báo bảng kê trả lương cho người lao động, trong đó ghi rõ tiền lương, tiền lương làm thêm giờ, tiền lương làm việc vào ban đêm, nội dung và số tiền bị khấu trừ (nếu có). Luật không bắt buộc bảng kê phải ở dạng giấy. Luật Giao dịch điện tử số 20/2023/QH15 (hiệu lực từ 01/07/2024) thừa nhận giá trị pháp lý của thông điệp dữ liệu, nên bảng kê gửi qua phần mềm, ứng dụng hay thư điện tử nội bộ đều đáp ứng yêu cầu “thông báo”, miễn là người lao động thực sự tiếp cận được và doanh nghiệp lưu được bằng chứng đã gửi."
+      },
+      {
+        "type": "h2",
+        "text": "Nội dung tối thiểu của phiếu lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Kỳ lương, họ tên, mã nhân viên, đơn vị, chức danh.",
+          "Mức lương theo hợp đồng, số ngày công chuẩn và công thực tế, ngày nghỉ có lương.",
+          "Tiền lương làm thêm giờ, làm việc ban đêm, tách theo loại.",
+          "Phụ cấp, thưởng, các khoản thu nhập khác trong kỳ.",
+          "Các khoản khấu trừ: BHXH, BHYT, BHTN phần người lao động, thuế TNCN, đoàn phí (nếu có), tạm ứng, khoản khấu trừ khác kèm nội dung.",
+          "Số tiền thực lĩnh, hình thức và ngày chi trả.",
+          "Đầu mối giải đáp và thời hạn phản hồi nếu có thắc mắc."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp nên hiển thị thêm phần giải thích thuế TNCN: tổng thu nhập chịu thuế, các khoản giảm trừ (bảo hiểm, giảm trừ bản thân 15,5 triệu đồng/tháng, số người phụ thuộc), thu nhập tính thuế và số thuế. Phần lớn thắc mắc về lương thực chất là thắc mắc về thuế và bảo hiểm."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "paper-vs-digital",
+          "kind": "compare",
+          "title": "Phiếu lương giấy và phiếu lương điện tử",
+          "caption": "So sánh các khía cạnh vận hành và kiểm soát khi doanh nghiệp chuyển từ phiếu giấy sang phiếu lương điện tử.",
+          "alt": "So sánh hai cột: phiếu giấy tốn in ấn, dễ lộ thông tin, khó chứng minh đã nhận, phản hồi qua lời nói; phiếu điện tử gửi ngay khi chốt, có mật khẩu, lưu nhật ký xem, phản ánh trên hệ thống.",
+          "left": {
+            "title": "Phiếu giấy",
+            "items": [
+              "In, cắt, phát tay mỗi kỳ",
+              "Dễ bị người khác xem hoặc thất lạc",
+              "Khó chứng minh người lao động đã nhận",
+              "Thắc mắc qua lời nói, không lưu vết",
+              "Tra cứu kỳ cũ phải lục hồ sơ"
+            ]
+          },
+          "right": {
+            "title": "Phiếu lương điện tử",
+            "items": [
+              "Gửi ngay khi chốt lương",
+              "Mật khẩu riêng, phân quyền xem",
+              "Lưu nhật ký gửi, xem, xác nhận",
+              "Phản ánh từng khoản ngay trên hệ thống",
+              "Xem lại mọi kỳ trên điện thoại"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Yêu cầu bảo vệ dữ liệu cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Thông tin lương, tài khoản ngân hàng, số người phụ thuộc là dữ liệu cá nhân. Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026, cùng Nghị định 356/2025/NĐ-CP, đặt ra nghĩa vụ xử lý dữ liệu đúng mục đích, có biện pháp bảo vệ phù hợp và giới hạn người được truy cập. Với phiếu lương điện tử, các điểm cần lưu ý:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ chính người lao động và người có thẩm quyền được xem phiếu; phân quyền theo phạm vi đơn vị.",
+          "Bảo vệ bằng đăng nhập và lớp mật khẩu xem lương riêng nếu thiết bị dùng chung.",
+          "Không gửi số tiền trong nội dung thông báo đẩy, tin nhắn hay tiêu đề thư.",
+          "Không gửi phiếu lương dạng tệp đính kèm không mã hóa qua thư điện tử cá nhân hoặc ứng dụng chat công cộng.",
+          "Lưu nhật ký ai đã xem, tải, in phiếu lương; thông báo cho người lao động về mục đích xử lý dữ liệu lương.",
+          "Xác định thời hạn lưu trữ và cách xử lý khi người lao động nghỉ việc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "7 bước triển khai phiếu lương điện tử"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "rollout",
+          "kind": "flow",
+          "title": "Lộ trình triển khai phiếu lương điện tử",
+          "caption": "Các bước chính từ chuẩn hóa mẫu phiếu đến vận hành chính thức; chạy song song phiếu giấy một đến hai kỳ để đối chiếu.",
+          "alt": "Sơ đồ sáu bước: chuẩn hóa mẫu phiếu, rà soát dữ liệu nhân viên, cấu hình quyền và mật khẩu, thông báo và hướng dẫn, chạy song song, vận hành và xử lý phản ánh.",
+          "steps": [
+            {
+              "label": "Chuẩn hóa mẫu phiếu",
+              "detail": "Đủ nội dung theo Điều 95"
+            },
+            {
+              "label": "Rà soát dữ liệu",
+              "detail": "Tài khoản đăng nhập, thông tin liên hệ"
+            },
+            {
+              "label": "Cấu hình bảo mật",
+              "detail": "Phân quyền, mật khẩu xem lương"
+            },
+            {
+              "label": "Thông báo, hướng dẫn",
+              "detail": "Mục đích xử lý dữ liệu, cách xem"
+            },
+            {
+              "label": "Chạy song song",
+              "detail": "Một đến hai kỳ với phiếu giấy"
+            },
+            {
+              "label": "Vận hành chính thức",
+              "detail": "Theo dõi xác nhận và phản ánh"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chuẩn hóa mẫu phiếu cho từng nhóm đối tượng (văn phòng, sản xuất, bán hàng), bảo đảm đủ các nội dung bắt buộc và có phần giải thích thuế, bảo hiểm.",
+          "Rà soát dữ liệu: mỗi nhân viên có tài khoản đăng nhập, số điện thoại hoặc thư điện tử công việc đúng; xử lý trường hợp không có điện thoại thông minh.",
+          "Cấu hình bảo mật: phân quyền xem lương theo vai trò, bật mật khẩu xem lương riêng, quy định thời gian tự đăng xuất.",
+          "Ban hành thông báo về việc chuyển sang phiếu lương điện tử, nêu mục đích xử lý dữ liệu, kênh hỗ trợ; bổ sung vào quy chế lương.",
+          "Hướng dẫn nhân viên cài đặt, đăng nhập, xem và phản ánh; chuẩn bị tài liệu ngắn bằng hình ảnh.",
+          "Chạy song song phiếu giấy và phiếu điện tử một đến hai kỳ, đo tỷ lệ nhân viên đã xem.",
+          "Vận hành chính thức, theo dõi tỷ lệ xác nhận, thời gian xử lý phản ánh và cải tiến mẫu phiếu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý phản ánh và xác nhận phiếu lương"
+      },
+      {
+        "type": "p",
+        "text": "Giá trị lớn nhất của phiếu lương điện tử là vòng phản hồi. Khi người lao động bấm “xác nhận” hoặc gửi phản ánh trên đúng dòng thu nhập, khấu trừ còn thắc mắc, bộ phận lương có bằng chứng, có ngữ cảnh và trả lời được ngay. Doanh nghiệp nên quy định thời hạn phản ánh (ví dụ 5 ngày làm việc kể từ ngày gửi phiếu), thời hạn trả lời và cách điều chỉnh: sai sót được xử lý bằng khoản truy lĩnh hoặc truy thu ở kỳ sau, không sửa trực tiếp vào bảng lương đã chốt."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu trữ phiếu lương và chứng minh khi có tranh chấp"
+      },
+      {
+        "type": "p",
+        "text": "Khi có tranh chấp về tiền lương, doanh nghiệp phải chứng minh đã trả đúng và đã thông báo bảng kê cho người lao động. Phiếu lương điện tử chỉ phát huy giá trị chứng cứ nếu hệ thống lưu được dữ liệu gốc của kỳ lương đã chốt, thời điểm gửi, thời điểm người lao động mở xem hoặc xác nhận, và lịch sử mọi lần mở chốt, sửa số liệu. Thời hạn lưu trữ hồ sơ tiền lương nên được xác định cùng chính sách lưu trữ hồ sơ kế toán và hồ sơ nhân sự của doanh nghiệp; khi hết thời hạn, dữ liệu cần được xóa hoặc ẩn danh theo nguyên tắc của Luật Bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Không cho phép sửa trực tiếp phiếu lương đã gửi; mọi điều chỉnh đi qua kỳ sau.",
+          "Lưu bản tổng hợp bảng lương đã chốt có chữ ký phê duyệt hoặc dấu thời gian phê duyệt.",
+          "Cho phép người lao động đã nghỉ việc yêu cầu bản sao phiếu lương trong thời hạn quy định của doanh nghiệp.",
+          "Định kỳ kiểm tra quyền truy cập, thu hồi quyền của người đã chuyển vị trí."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những sai lầm khi chuyển sang phiếu lương điện tử"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gửi bảng tính lương cả phòng cho từng người vì lọc sai dữ liệu.",
+          "Hiển thị số tiền trong thông báo trên màn hình khóa điện thoại.",
+          "Phiếu chỉ có số thực lĩnh, không có chi tiết khấu trừ như Điều 95 yêu cầu.",
+          "Không có kênh phản ánh chính thức nên thắc mắc chuyển sang nhóm chat chung.",
+          "Bỏ qua nhóm lao động không dùng điện thoại thông minh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu lương điện tử trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trong HrOnline 2.0, phiếu lương được tạo từ bảng lương đã chốt và gửi đến từng nhân viên; thông báo chỉ báo có phiếu mới, không kèm số tiền. Nhân viên xem phiếu trên web hoặc điện thoại, có thể đặt mật khẩu xem lương riêng, bấm xác nhận hoặc phản ánh từng khoản và nhận trả lời ngay trên hệ thống. Doanh nghiệp cũng có thể in phiếu theo mẫu Word riêng, gộp nhiều người trong một tệp cho nhóm cần phiếu giấy. Mọi thao tác gửi, mở chốt và sửa ô đều được ghi nhật ký kiểm toán."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp có được thay phiếu lương giấy bằng phiếu lương điện tử không?",
+        "a": "Được. Điều 95 Bộ luật Lao động 2019 chỉ yêu cầu thông báo bảng kê trả lương mỗi lần trả lương, không bắt buộc dạng giấy; Luật Giao dịch điện tử 2023 công nhận giá trị pháp lý của thông điệp dữ liệu."
+      },
+      {
+        "q": "Phiếu lương bắt buộc phải có những nội dung gì?",
+        "a": "Tối thiểu gồm tiền lương, tiền làm thêm giờ, tiền làm việc ban đêm, nội dung và số tiền bị khấu trừ (nếu có) theo khoản 3 Điều 95 Bộ luật Lao động 2019."
+      },
+      {
+        "q": "Gửi phiếu lương qua ứng dụng chat có an toàn không?",
+        "a": "Không nên. Dữ liệu lương là dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025; nên dùng hệ thống có phân quyền, đăng nhập và lưu nhật ký truy cập."
+      },
+      {
+        "q": "Nhân viên không có điện thoại thông minh thì xử lý thế nào?",
+        "a": "Có thể cho xem trên máy tính tại nơi làm việc hoặc in phiếu giấy riêng cho nhóm này; doanh nghiệp nên ghi rõ phương án trong quy chế."
+      },
+      {
+        "q": "Phát hiện sai trên phiếu lương đã gửi thì điều chỉnh ra sao?",
+        "a": "Nên ghi nhận khoản truy lĩnh hoặc truy thu vào kỳ lương tiếp theo kèm giải thích, thay vì sửa trực tiếp bảng lương đã chốt."
+      }
+    ]
+  },
+  "en": {
+    "slug": "electronic-payslips",
+    "title": "Electronic payslips in Vietnam: legal rules and a safe rollout",
+    "description": "Are electronic payslips lawful in Vietnam? Mandatory content under Article 95 of the Labour Code, personal data protection duties and seven steps to roll them out.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Electronic payslips are replacing printed slips in most Vietnamese companies with more than a few dozen staff. Instead of printing, cutting and handing out hundreds of slips, HR sends them through an app or employee portal as soon as payroll is closed. The switch is not only a technology change: content must still meet the Labour Code, personal data must be protected and employees need a way to confirm or query their pay."
+      },
+      {
+        "type": "h2",
+        "text": "Are electronic payslips lawful?"
+      },
+      {
+        "type": "p",
+        "text": "Article 95(3) of the 2019 Labour Code requires employers to give employees a pay statement each time wages are paid, showing wages, overtime pay, night-work pay and the nature and amount of any deductions. The law does not require paper. The Law on Electronic Transactions 20/2023/QH15 (effective 1 July 2024) recognises data messages, so statements delivered through software or an app satisfy the duty to notify, provided employees can actually access them and the employer keeps proof of delivery."
+      },
+      {
+        "type": "h2",
+        "text": "Minimum payslip content"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pay period, name, employee ID, unit and title.",
+          "Contractual wage, standard and actual working days, paid leave.",
+          "Overtime and night-work pay by type.",
+          "Allowances, bonuses and other income.",
+          "Deductions: employee social, health and unemployment insurance, PIT, union dues where applicable, advances and other deductions with descriptions.",
+          "Net pay, payment method and date.",
+          "A contact point and deadline for queries."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Add a PIT breakdown: taxable income, deductions (insurance, the VND 15.5 million personal relief, dependants), assessable income and tax. Most pay queries are really tax and insurance queries."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "paper-vs-digital",
+          "kind": "compare",
+          "title": "Paper payslips versus electronic payslips",
+          "caption": "Operational and control differences when moving from paper to electronic payslips.",
+          "alt": "Two-column comparison: paper slips are costly, easily exposed, hard to prove receipt and queried verbally; electronic slips are sent at closing, password protected, logged and queried in the system.",
+          "left": {
+            "title": "Paper payslips",
+            "items": [
+              "Printed and handed out each period",
+              "Easily seen by others or lost",
+              "Hard to prove receipt",
+              "Queries made verbally, no trail",
+              "Old periods require digging through files"
+            ]
+          },
+          "right": {
+            "title": "Electronic payslips",
+            "items": [
+              "Sent as soon as payroll closes",
+              "Personal password and access rights",
+              "Logs of sending, viewing and confirming",
+              "Line-by-line queries in the system",
+              "Every period viewable on a phone"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Personal data protection"
+      },
+      {
+        "type": "p",
+        "text": "Pay, bank details and dependants are personal data. The Personal Data Protection Law 91/2025/QH15, effective 1 January 2026 with Decree 356/2025/ND-CP, requires purpose limitation, appropriate safeguards and restricted access."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Only the employee and authorised staff may view a payslip, scoped by unit.",
+          "Use login plus a separate payslip password on shared devices.",
+          "Never show amounts in push notifications, messages or email subjects.",
+          "Do not send unencrypted attachments to personal email or public chat apps.",
+          "Log who viewed, downloaded or printed payslips and inform employees of the processing purpose.",
+          "Set retention periods and rules for leavers."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Seven steps to roll out electronic payslips"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "rollout",
+          "kind": "flow",
+          "title": "Electronic payslip rollout",
+          "caption": "Main steps from standardising the template to go-live; run paper in parallel for one or two periods.",
+          "alt": "Six-step flow: standardise the template, review employee data, configure access and passwords, notify and train, run in parallel, go live and handle queries.",
+          "steps": [
+            {
+              "label": "Standardise the template",
+              "detail": "Full Article 95 content"
+            },
+            {
+              "label": "Review employee data",
+              "detail": "Logins and contact details"
+            },
+            {
+              "label": "Configure security",
+              "detail": "Access rights, payslip password"
+            },
+            {
+              "label": "Notify and train",
+              "detail": "Processing purpose, how to view"
+            },
+            {
+              "label": "Run in parallel",
+              "detail": "One or two periods with paper"
+            },
+            {
+              "label": "Go live",
+              "detail": "Track confirmations and queries"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Standardise templates per group (office, production, sales) with all mandatory content and tax and insurance explanations.",
+          "Check every employee has a login and correct work contact details; plan for staff without smartphones.",
+          "Configure role-based access, a payslip password and automatic logout.",
+          "Issue a notice on the switch, the processing purpose and support channels, and update the pay regulation.",
+          "Train employees with a short visual guide.",
+          "Run paper and electronic slips in parallel for one or two periods and measure view rates.",
+          "Go live and track confirmation rates and query resolution times."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Confirmations and queries"
+      },
+      {
+        "type": "p",
+        "text": "The biggest benefit is the feedback loop. When employees confirm or query a specific line, payroll has evidence and context. Set a query window (for example 5 working days), a response deadline and a correction method: errors are fixed through arrears or recovery entries in the next period, not by editing a closed payroll."
+      },
+      {
+        "type": "h2",
+        "text": "Retention and evidence in disputes"
+      },
+      {
+        "type": "p",
+        "text": "In a pay dispute the employer must show it paid correctly and provided the pay statement. Electronic payslips only serve as evidence if the system keeps the closed payroll data, the time each slip was sent, opened or confirmed, and the history of every reopening or edit. Align payroll retention with accounting and HR record policies, and delete or anonymise data when the period expires in line with the personal data protection law."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Never edit a sent payslip; correct through the next period.",
+          "Keep the closed payroll summary with an approval signature or timestamp.",
+          "Let former employees request copies within the company's retention period.",
+          "Review access rights regularly and revoke them after role changes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sending a whole department's sheet to each person after a filtering error.",
+          "Showing amounts on the lock screen.",
+          "Showing only net pay without the deductions Article 95 requires.",
+          "No official query channel, so questions end up in group chats.",
+          "Forgetting staff without smartphones."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Electronic payslips in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0, payslips are generated from the closed payroll and sent to each employee; notifications say only that a payslip is available, without amounts. Employees view payslips on web or mobile, can set a separate payslip password, confirm or query individual lines and get answers in the system. Companies can also print payslips from their own Word template, several per file, for staff who need paper. Sending, reopening and cell edits are all audit-logged."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can electronic payslips replace paper ones?",
+        "a": "Yes. Article 95 of the 2019 Labour Code requires a pay statement each pay period but not paper, and the 2023 Law on Electronic Transactions recognises data messages."
+      },
+      {
+        "q": "What must a payslip contain?",
+        "a": "At least wages, overtime pay, night-work pay and the nature and amount of any deductions under Article 95(3)."
+      },
+      {
+        "q": "Is sending payslips through chat apps safe?",
+        "a": "No. Pay data is personal data under the 2025 Personal Data Protection Law; use a system with access control, login and access logs."
+      },
+      {
+        "q": "What about employees without smartphones?",
+        "a": "Offer viewing on a workplace computer or print paper slips for that group, and state the arrangement in the pay regulation."
+      },
+      {
+        "q": "How should errors on a sent payslip be corrected?",
+        "a": "Record an arrears or recovery entry in the next period with an explanation rather than editing a closed payroll."
+      }
+    ]
+  }
+}

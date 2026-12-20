@@ -1,0 +1,442 @@
+{
+  "key": "sales-commission-policy",
+  "published": "2026-11-06",
+  "cover": "kpiResults",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "sales-kpi",
+    "sales-team-process-kpi",
+    "linking-performance-and-pay",
+    "pay-regulation",
+    "pit-on-bonuses-and-benefits"
+  ],
+  "vi": {
+    "slug": "chinh-sach-hoa-hong-cho-nhan-vien-kinh-doanh",
+    "title": "Chính sách hoa hồng cho nhân viên kinh doanh: mô hình và ví dụ",
+    "description": "Cách xây dựng chính sách hoa hồng cho nhân viên kinh doanh: tỷ lệ lương cứng và biến đổi, hoa hồng bậc thang, thu hồi, thời điểm chi, thuế TNCN, BHXH và ví dụ tính.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chính sách hoa hồng cho nhân viên kinh doanh là đòn bẩy mạnh nhất để thúc đẩy doanh số, nhưng cũng là nguồn tranh chấp lớn nhất giữa đội bán hàng với kế toán và nhân sự. Hoa hồng tính trên doanh số ký hay doanh thu đã thu tiền, khách hàng trả hàng thì sao, nhân viên nghỉ việc có được hoa hồng của hợp đồng đã ký, và khoản này có phải đóng BHXH không là những câu hỏi doanh nghiệp phải trả lời ngay trong văn bản chính sách. Bài viết trình bày các mô hình hoa hồng phổ biến, yêu cầu pháp lý và ví dụ tính cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Hoa hồng là một phần của tiền lương"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 90 Bộ luật Lao động 2019, tiền lương là số tiền người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác. Hoa hồng gắn với kết quả bán hàng của nhân viên kinh doanh thuộc nhóm khoản bổ sung này. Do đó cách tính, điều kiện và thời điểm chi phải được ghi rõ trong hợp đồng lao động hoặc quy chế lương thưởng đã công bố; doanh nghiệp không thể tự ý thay đổi bất lợi cho người lao động đối với giao dịch đã hoàn thành."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mức lương theo công việc (lương cứng) phải không thấp hơn lương tối thiểu vùng; hoa hồng không được dùng để bù phần thiếu.",
+          "Hoa hồng phải được trả đúng hạn theo kỳ đã thỏa thuận; chậm trả có thể bị coi là vi phạm nghĩa vụ trả lương.",
+          "Phiếu lương cần thể hiện riêng khoản hoa hồng và cách tính để người lao động kiểm tra."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các mô hình hoa hồng phổ biến"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hoa hồng tỷ lệ cố định: một tỷ lệ trên doanh thu hoặc lợi nhuận gộp, dễ hiểu nhưng không khuyến khích vượt mục tiêu.",
+          "Hoa hồng bậc thang lũy tiến: tỷ lệ tăng dần theo từng khoảng doanh số, phần doanh số nằm trong khoảng nào hưởng tỷ lệ khoảng đó.",
+          "Hoa hồng theo mức hoàn thành chỉ tiêu: dưới 70% không có, 70–100% hưởng tỷ lệ thấp, trên 100% hưởng tỷ lệ cao.",
+          "Hoa hồng theo lợi nhuận gộp: khuyến khích bán đúng giá, hạn chế chiết khấu quá mức.",
+          "Hoa hồng nhóm: chia theo đóng góp khi giao dịch có nhiều người tham gia (tiền bán, chăm sóc, kỹ thuật)."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pay-mix",
+          "kind": "compare",
+          "title": "Lương cứng cao và hoa hồng cao: chọn cơ cấu nào?",
+          "caption": "So sánh hai cơ cấu thu nhập cho đội kinh doanh; doanh nghiệp chọn theo chu kỳ bán hàng và mức độ kiểm soát của nhân viên đối với kết quả.",
+          "alt": "So sánh hai cột: lương cứng cao hoa hồng thấp phù hợp chu kỳ bán dài, sản phẩm phức tạp, thu nhập ổn định; lương cứng thấp hoa hồng cao phù hợp chu kỳ ngắn, động lực mạnh nhưng biến động và dễ chạy theo số lượng.",
+          "left": {
+            "title": "Lương cứng cao, hoa hồng thấp",
+            "items": [
+              "Chu kỳ bán hàng dài, sản phẩm phức tạp",
+              "Thu nhập ổn định, giữ người tốt",
+              "Phù hợp bán hàng tư vấn, khách hàng lớn",
+              "Rủi ro: động lực vượt chỉ tiêu yếu"
+            ]
+          },
+          "right": {
+            "title": "Lương cứng thấp, hoa hồng cao",
+            "items": [
+              "Chu kỳ ngắn, giao dịch nhiều",
+              "Động lực mạnh, chi phí theo kết quả",
+              "Phù hợp bán lẻ, bán hàng qua điện thoại",
+              "Rủi ro: thu nhập biến động, chạy theo số lượng"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Những điều khoản bắt buộc phải có trong chính sách hoa hồng"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Căn cứ tính: doanh số ký, doanh thu xuất hóa đơn hay doanh thu đã thu tiền; trước hay sau chiết khấu, thuế giá trị gia tăng.",
+          "Bảng tỷ lệ và ngưỡng: các bậc doanh số, tỷ lệ, mức trần nếu có.",
+          "Kỳ tính và kỳ chi: tính theo tháng hay quý; chi cùng kỳ lương nào.",
+          "Phân bổ khi nhiều người cùng tham gia một giao dịch.",
+          "Thu hồi hoa hồng (clawback): khách hàng trả hàng, hủy hợp đồng, nợ quá hạn không thu được trong thời hạn nhất định.",
+          "Xử lý khi nghỉ việc: giao dịch đã ký nhưng chưa thu tiền có được hưởng không, trong thời hạn nào.",
+          "Quy trình đối soát và khiếu nại: nhân viên xem chi tiết từng giao dịch, thời hạn phản ánh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính hoa hồng bậc thang"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: doanh nghiệp phân phối thiết bị áp dụng hoa hồng bậc thang trên doanh thu đã thu tiền trong tháng: đến 200 triệu đồng hưởng 2%; trên 200 đến 400 triệu hưởng 3%; trên 400 triệu hưởng 5%. Nhân viên A thu về 450 triệu đồng trong tháng 10/2026."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phần đến 200 triệu: 200.000.000 × 2% = 4.000.000 đồng.",
+          "Phần từ 200 đến 400 triệu: 200.000.000 × 3% = 6.000.000 đồng.",
+          "Phần trên 400 triệu: 50.000.000 × 5% = 2.500.000 đồng.",
+          "Tổng hoa hồng: 12.500.000 đồng, tương đương tỷ lệ bình quân khoảng 2,78%."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tier-bars",
+          "kind": "bars",
+          "title": "Hoa hồng theo từng bậc doanh thu",
+          "caption": "Doanh thu đã thu tiền 450 triệu đồng chia vào ba bậc với tỷ lệ 2%, 3% và 5%.",
+          "alt": "Biểu đồ cột: bậc đến 200 triệu được 4 triệu đồng, bậc 200 đến 400 triệu được 6 triệu đồng, bậc trên 400 triệu được 2,5 triệu đồng.",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "Đến 200 triệu, 2%",
+              "value": 4,
+              "tone": "muted"
+            },
+            {
+              "label": "200–400 triệu, 3%",
+              "value": 6,
+              "tone": "base"
+            },
+            {
+              "label": "Trên 400 triệu, 5%",
+              "value": 2.5,
+              "tone": "accent"
+            }
+          ],
+          "note": "Ví dụ giả định"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý cách tính lũy tiến theo phần khác với cách “toàn bộ doanh số hưởng tỷ lệ của bậc cao nhất đạt được”. Với cách sau, 450 triệu × 5% = 22,5 triệu đồng, chênh lệch rất lớn ở sát ngưỡng và dễ khiến nhân viên dồn hoặc dời giao dịch giữa các tháng. Chính sách phải ghi rõ cách nào được áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình vận hành hoa hồng hằng tháng"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ngày làm việc đầu tiên của tháng: bộ phận kinh doanh hoặc kế toán xuất danh sách giao dịch đủ điều kiện (đã thu tiền, đã giao hàng) theo từng nhân viên.",
+          "Trong hai ngày: nhân viên kinh doanh đối soát danh sách, phản ánh giao dịch thiếu hoặc phân bổ sai.",
+          "Quản lý kinh doanh xác nhận bảng hoa hồng, xử lý các trường hợp chia hoa hồng nhóm.",
+          "Bộ phận lương ghi nhận hoa hồng vào kỳ lương, đối chiếu tổng với số liệu kế toán.",
+          "Áp dụng thu hồi cho giao dịch trả hàng, hủy hoặc quá hạn thanh toán theo chính sách.",
+          "Gửi phiếu lương có chi tiết hoa hồng, nhận phản ánh trong thời hạn quy định."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ thu hồi giả định: tháng 10 nhân viên A được tính hoa hồng 3% trên một đơn hàng 100 triệu đồng thuộc bậc 2, tức 3.000.000 đồng. Tháng 11 khách hàng trả lại một nửa lô hàng; theo chính sách, doanh nghiệp thu hồi 1.500.000 đồng bằng cách trừ vào hoa hồng tháng 11 và ghi rõ trên phiếu lương. Khoản thu hồi chỉ trừ vào hoa hồng phát sinh, không trừ vào lương cứng, nhờ đó tránh tranh cãi về giới hạn khấu trừ tiền lương."
+      },
+      {
+        "type": "h2",
+        "text": "Thuế TNCN và BHXH đối với hoa hồng"
+      },
+      {
+        "type": "p",
+        "text": "Hoa hồng trả cho người lao động có hợp đồng lao động là thu nhập từ tiền lương, tiền công, được cộng vào thu nhập của tháng chi trả và khấu trừ theo biểu lũy tiến 5 bậc của Luật Thuế TNCN số 109/2025/QH15, sau giảm trừ gia cảnh 15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc. Hoa hồng trả cho cộng tác viên không ký hợp đồng lao động hoặc hợp đồng dưới 3 tháng thì khấu trừ 10% nếu mỗi lần chi từ 5 triệu đồng trở lên (theo Nghị định 253/2026/NĐ-CP, từ 01/07/2026)."
+      },
+      {
+        "type": "p",
+        "text": "Về BHXH, Điều 31 Luật BHXH 2024 tính đóng trên mức lương, phụ cấp lương và các khoản bổ sung xác định được mức tiền cụ thể cùng với mức lương, trả thường xuyên, ổn định. Hoa hồng biến động theo doanh số thực tế thường không xác định trước được mức tiền nên không thuộc khoản phải đóng; nhưng nếu doanh nghiệp trả một khoản “hoa hồng cố định” hằng tháng ghi sẵn trong hợp đồng, khoản đó có thể bị coi là khoản bổ sung phải đóng. Doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi thiết kế hoa hồng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tính trên doanh số ký nhưng không có điều khoản thu hồi khi khách hủy hoặc không thanh toán.",
+          "Thay đổi tỷ lệ giữa kỳ mà không thông báo trước, áp dụng hồi tố cho giao dịch đã chốt.",
+          "Không có quy định cho người nghỉ việc, dẫn đến tranh chấp về các hợp đồng đã ký.",
+          "Tính toán thủ công trên bảng tính, khó đối soát với dữ liệu bán hàng.",
+          "Hạ lương cứng dưới mức tối thiểu vùng, kỳ vọng hoa hồng bù vào."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ chi hoa hồng"
+      },
+      {
+        "type": "p",
+        "text": "Trong HrOnline 2.0, doanh nghiệp tính hoa hồng bằng công thức bảng lương kiểu Excel (IF, IFS, SUMIF…), với số liệu doanh thu nhập từ tệp thành phiếu khoản phát sinh nháp rồi phê duyệt trước khi vào kỳ lương. Thưởng KPI đã duyệt trong phân hệ Đánh giá hiệu suất cũng được chuyển sang bảng lương. Việc lấy hoa hồng bậc thang trực tiếp từ hệ thống bán hàng hiện đang ở lộ trình phát triển. Nhân viên xem chi tiết hoa hồng trên phiếu lương điện tử và phản ánh ngay trên từng dòng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hoa hồng có phải là tiền lương không?",
+        "a": "Có. Hoa hồng gắn với kết quả công việc là khoản bổ sung trong tiền lương theo Điều 90 Bộ luật Lao động 2019, nên phải được thỏa thuận rõ và trả đúng hạn."
+      },
+      {
+        "q": "Hoa hồng có phải đóng BHXH không?",
+        "a": "Hoa hồng biến động theo doanh số thường không thuộc tiền lương đóng BHXH vì không xác định trước được mức tiền; khoản hoa hồng cố định hằng tháng ghi trong hợp đồng có thể phải đóng. Doanh nghiệp nên đối chiếu hướng dẫn hiện hành."
+      },
+      {
+        "q": "Hoa hồng cho cộng tác viên khấu trừ thuế thế nào?",
+        "a": "Với cá nhân không ký hợp đồng lao động hoặc hợp đồng dưới 3 tháng, khấu trừ 10% khi chi từ 5 triệu đồng/lần trở lên theo Nghị định 253/2026/NĐ-CP từ 01/07/2026."
+      },
+      {
+        "q": "Nhân viên nghỉ việc có được hoa hồng của hợp đồng đã ký không?",
+        "a": "Tùy chính sách. Doanh nghiệp nên quy định rõ điều kiện và thời hạn, ví dụ được hưởng nếu khách hàng thanh toán trong 60 ngày kể từ ngày nghỉ việc."
+      },
+      {
+        "q": "Hoa hồng bậc thang tính lũy tiến hay tính toàn bộ?",
+        "a": "Cả hai đều được nếu ghi rõ. Cách lũy tiến theo phần giảm chênh lệch lớn quanh ngưỡng và hạn chế việc dồn, dời giao dịch."
+      }
+    ]
+  },
+  "en": {
+    "slug": "sales-commission-policy",
+    "title": "Sales commission policy in Vietnam: models, rules and examples",
+    "description": "How to design a sales commission policy in Vietnam: base and variable mix, tiered commission, clawbacks, payout timing, PIT, social insurance and a worked example.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "A sales commission policy is the strongest lever for revenue and the biggest source of disputes between sales, finance and HR. Is commission based on bookings or cash collected, what happens on returns, do leavers keep commission on signed deals, and is it insurable? A policy must answer all of these in writing. This article covers common models, legal requirements and a worked example."
+      },
+      {
+        "type": "h2",
+        "text": "Commission is part of wages"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 90 of the 2019 Labour Code, wages comprise the job or title wage, wage allowances and other supplements. Commission tied to sales results is one of those supplements, so its calculation, conditions and timing must be set out in the employment contract or a published pay regulation, and cannot be changed to the employee's detriment for completed transactions."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The base wage must meet the regional minimum; commission cannot fill a shortfall.",
+          "Commission must be paid on the agreed schedule; late payment may breach wage obligations.",
+          "Payslips should show commission and how it was calculated."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common commission models"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Flat rate on revenue or gross profit: simple but weak at driving over-achievement.",
+          "Tiered progressive rates: each band of sales earns its own rate.",
+          "Attainment-based: nothing below 70% of quota, a lower rate to 100%, a higher rate above.",
+          "Gross-profit-based: encourages selling at the right price.",
+          "Team commission: split by contribution when several people work on a deal."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pay-mix",
+          "kind": "compare",
+          "title": "High base or high commission?",
+          "caption": "Two pay mixes for sales teams; choose according to sales cycle and how much the salesperson controls the outcome.",
+          "alt": "Two-column comparison: high base and low commission suits long cycles and complex products with stable income; low base and high commission suits short cycles with strong motivation but volatile pay and volume chasing.",
+          "left": {
+            "title": "High base, low commission",
+            "items": [
+              "Long cycles, complex products",
+              "Stable income, better retention",
+              "Consultative and key-account selling",
+              "Risk: weak push beyond quota"
+            ]
+          },
+          "right": {
+            "title": "Low base, high commission",
+            "items": [
+              "Short cycles, many transactions",
+              "Strong motivation, pay for results",
+              "Retail and telesales",
+              "Risk: volatile pay, volume chasing"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Clauses every commission policy needs"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Basis: bookings, invoiced or collected revenue; before or after discounts and VAT.",
+          "Rate table and thresholds, including any cap.",
+          "Calculation and payout periods.",
+          "Splits when several people share a deal.",
+          "Clawback for returns, cancellations and unpaid invoices within a set period.",
+          "Treatment of leavers for signed but uncollected deals.",
+          "Reconciliation and dispute process with transaction-level detail."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tiered commission example"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: an equipment distributor pays tiered commission on monthly collected revenue: 2% up to VND 200 million, 3% from 200 to 400 million and 5% above 400 million. Salesperson A collects VND 450 million in October 2026."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "First VND 200 million at 2%: VND 4,000,000.",
+          "Next VND 200 million at 3%: VND 6,000,000.",
+          "Remaining VND 50 million at 5%: VND 2,500,000.",
+          "Total commission: VND 12,500,000, an effective rate of about 2.78%."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tier-bars",
+          "kind": "bars",
+          "title": "Commission by revenue tier",
+          "caption": "VND 450 million of collected revenue split across three tiers at 2%, 3% and 5%.",
+          "alt": "Bar chart: up to 200 million earns VND 4 million, 200 to 400 million earns VND 6 million, above 400 million earns VND 2.5 million.",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "Up to 200m, 2%",
+              "value": 4,
+              "tone": "muted"
+            },
+            {
+              "label": "200–400m, 3%",
+              "value": 6,
+              "tone": "base"
+            },
+            {
+              "label": "Above 400m, 5%",
+              "value": 2.5,
+              "tone": "accent"
+            }
+          ],
+          "note": "Hypothetical example"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Progressive banding differs from paying the whole amount at the highest tier reached, which would give 450 million × 5% = VND 22.5 million and create large jumps around thresholds that encourage shifting deals between months. State clearly which method applies."
+      },
+      {
+        "type": "h2",
+        "text": "Running commission each month"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "First working day: sales operations or finance exports eligible transactions (collected, delivered) by salesperson.",
+          "Within two days: salespeople reconcile the list and flag missing or misallocated deals.",
+          "Sales managers confirm the commission sheet and resolve team splits.",
+          "Payroll records commission and reconciles totals with accounting.",
+          "Clawbacks are applied for returns, cancellations and overdue invoices.",
+          "Payslips show commission detail and queries are handled within the set window."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical clawback: in October salesperson A earned 3% on a VND 100 million order in tier 2, or VND 3,000,000. In November the customer returns half the goods, so VND 1,500,000 is recovered from November commission and shown on the payslip. Recovering only from commission, not from base pay, avoids disputes over wage deduction limits."
+      },
+      {
+        "type": "h2",
+        "text": "PIT and social insurance"
+      },
+      {
+        "type": "p",
+        "text": "Commission paid to employees is employment income added to the month paid and taxed on the five-bracket schedule of PIT Law 109/2025/QH15 after family deductions of VND 15.5 million for the taxpayer and VND 6.2 million per dependant. Commission paid to collaborators without a labour contract or with one under three months is subject to 10% withholding when a payment is VND 5 million or more under Decree 253/2026/ND-CP from 1 July 2026."
+      },
+      {
+        "type": "p",
+        "text": "Article 31 of the 2024 Social Insurance Law includes supplements with a specific amount set alongside the wage and paid regularly. Commission that varies with actual sales usually cannot be determined in advance and is not insurable, but a fixed monthly commission written into the contract may be. Check the current guidance."
+      },
+      {
+        "type": "h2",
+        "text": "Common design mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Paying on bookings without clawback for cancellations or non-payment.",
+          "Changing rates mid-period or retroactively without notice.",
+          "No rule for leavers, leading to disputes over signed deals.",
+          "Manual spreadsheets that cannot be reconciled with sales data.",
+          "Setting the base below the minimum wage and relying on commission."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports commission"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0, commission is calculated with Excel-style payroll formulas (IF, IFS, SUMIF and more), with revenue data imported as draft payroll adjustments and approved before entering the period. Approved KPI bonuses from the performance module also flow into payroll. Pulling tiered commission directly from a sales system is on the roadmap. Employees see commission details on their electronic payslip and can query any line."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is commission part of wages?",
+        "a": "Yes. Performance-linked commission is a supplement within wages under Article 90 of the 2019 Labour Code and must be agreed clearly and paid on time."
+      },
+      {
+        "q": "Is commission insurable?",
+        "a": "Variable commission usually is not, because the amount cannot be fixed in advance; a fixed monthly commission in the contract may be. Check the current guidance."
+      },
+      {
+        "q": "How is tax withheld on collaborator commission?",
+        "a": "For individuals without a labour contract or with one under three months, withhold 10% on payments of VND 5 million or more under Decree 253/2026/ND-CP from 1 July 2026."
+      },
+      {
+        "q": "Do leavers keep commission on signed deals?",
+        "a": "It depends on the policy; set conditions and time limits, for example if the customer pays within 60 days of departure."
+      },
+      {
+        "q": "Should tiers be progressive or applied to the whole amount?",
+        "a": "Either works if stated clearly. Progressive banding reduces threshold jumps and deal shifting."
+      }
+    ]
+  }
+}

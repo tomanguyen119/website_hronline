@@ -1,0 +1,490 @@
+{
+  "key": "employee-shift-scheduling",
+  "published": "2026-11-26",
+  "cover": "roster",
+  "modules": [
+    "shifts",
+    "attendance"
+  ],
+  "related": [
+    "working-hours-and-rest-rules",
+    "overtime-limits-management",
+    "hrm-manufacturing-shifts",
+    "hrm-retail-part-time",
+    "hrm-fnb"
+  ],
+  "vi": {
+    "slug": "xep-ca-lam-viec-cho-nhan-vien-cach-lam-hieu-qua",
+    "title": "Xếp ca làm việc cho nhân viên: cách làm hiệu quả, đủ người, đúng luật",
+    "description": "Cách xếp ca làm việc cho nhân viên hiệu quả: chọn mô hình ca, tính định mức người, lập lịch tuần, đổi ca có duyệt, tuân thủ giờ nghỉ và công bố lịch đúng hạn.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Xếp ca làm việc cho nhân viên là công việc lặp lại mỗi tuần ở nhà hàng, chuỗi bán lẻ, nhà máy, bệnh viện, kho vận và trung tâm chăm sóc khách hàng. Lịch ca tốt giúp mỗi ca có đủ người với đúng kỹ năng, chi phí tăng ca được kiểm soát và người lao động biết lịch sớm để sắp xếp cuộc sống. Lịch ca tồi dẫn tới thiếu người giờ cao điểm, thừa người giờ thấp điểm, tăng ca vượt giới hạn và nghỉ việc. Bài viết hướng dẫn cách xếp ca từng bước, các mô hình ca phổ biến, cách tính định mức và những quy định pháp luật cần kiểm tra trước khi công bố lịch."
+      },
+      {
+        "type": "h2",
+        "text": "Các mô hình ca làm việc phổ biến"
+      },
+      {
+        "type": "p",
+        "text": "Chọn đúng mô hình ca giúp việc xếp lịch hằng tuần đơn giản hơn nhiều. Mỗi ngành có đặc thù riêng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ca cố định: mỗi người làm cùng một ca, ví dụ ca hành chính 8 giờ đến 17 giờ. Đơn giản, phù hợp văn phòng và bộ phận hỗ trợ.",
+          "Ca xoay vòng: hai hoặc ba ca luân phiên theo tuần, phổ biến ở nhà máy chạy liên tục. Cần chú ý nghỉ chuyển ca khi đổi ca.",
+          "Ca gãy: một ngày chia làm hai đoạn, ví dụ 10 giờ đến 14 giờ và 17 giờ đến 21 giờ, phổ biến ở nhà hàng theo giờ cao điểm.",
+          "Ca linh hoạt theo nhu cầu: số người mỗi ca thay đổi theo lưu lượng khách, phổ biến ở bán lẻ và F&B dùng nhiều lao động bán thời gian.",
+          "Ca dài 12 giờ: ít lần giao ca hơn nhưng phải kiểm soát chặt tổng giờ làm và giờ nghỉ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Xếp ca làm việc theo 6 bước"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "roster-flow",
+          "kind": "flow",
+          "title": "Sáu bước xếp ca làm việc hằng tuần",
+          "caption": "Lịch chỉ có hiệu lực sau khi quản lý xác nhận và công bố; mọi thay đổi sau đó đi qua yêu cầu đổi ca có duyệt.",
+          "alt": "Quy trình xếp ca: thiết lập ca và định mức, thu nhận nguyện vọng nộp ca, xếp lịch nháp, kiểm tra cảnh báo giờ làm, xác nhận và công bố, xử lý đổi ca có duyệt.",
+          "highlight": 3,
+          "steps": [
+            {
+              "label": "Ca và định mức",
+              "detail": "Số người cần cho mỗi ca"
+            },
+            {
+              "label": "Nộp ca",
+              "detail": "Nhân viên đăng ký khung rảnh"
+            },
+            {
+              "label": "Lịch nháp",
+              "detail": "Phân người vào từng ca"
+            },
+            {
+              "label": "Kiểm tra",
+              "detail": "Giờ nghỉ, giờ tuần, phép"
+            },
+            {
+              "label": "Công bố",
+              "detail": "Gửi thông báo cho nhân viên"
+            },
+            {
+              "label": "Đổi ca",
+              "detail": "Đồng nghiệp đồng ý, quản lý duyệt"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Bước 1: Thiết lập ca và định mức người"
+      },
+      {
+        "type": "p",
+        "text": "Liệt kê các ca với giờ vào, giờ ra, thời gian nghỉ, rồi xác định định mức: mỗi ca, mỗi ngày trong tuần cần bao nhiêu người, thuộc chức danh nào. Định mức nên dựa trên dữ liệu thực tế như doanh thu theo giờ, số đơn hàng, sản lượng kế hoạch hoặc số giường bệnh."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 2: Thu nhận nguyện vọng"
+      },
+      {
+        "type": "p",
+        "text": "Với lao động bán thời gian, mở đợt nộp ca để nhân viên đăng ký khung giờ có thể làm. Cách này giảm đáng kể việc đổi ca phút chót và tăng sự hài lòng."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 3: Xếp lịch nháp"
+      },
+      {
+        "type": "p",
+        "text": "Phân người vào ca dựa trên định mức, kỹ năng, nguyện vọng và số giờ hợp đồng. Ưu tiên giữ nguyên nhóm làm việc ổn định để dễ giao ca và kèm cặp."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 4: Kiểm tra trước khi công bố"
+      },
+      {
+        "type": "p",
+        "text": "Đây là bước hay bị bỏ qua nhất. Cần kiểm tra trùng ca, người đang nghỉ phép, khoảng nghỉ giữa hai ca, tổng giờ trong ngày, trong tuần và ca thiếu hoặc thừa người so với định mức."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 5: Công bố lịch"
+      },
+      {
+        "type": "p",
+        "text": "Công bố lịch sớm, tối thiểu trước một tuần nếu có thể, và gửi thông báo cho từng người. Khi lịch đã công bố bị thay đổi, chỉ báo cho người bị ảnh hưởng."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 6: Quản lý đổi ca"
+      },
+      {
+        "type": "p",
+        "text": "Cho phép nhân viên đổi ca hoặc nhường ca với nhau khi được đồng nghiệp đồng ý và quản lý duyệt, để vẫn kiểm soát được định mức, kỹ năng và giờ làm."
+      },
+      {
+        "type": "h2",
+        "text": "Tính định mức người cho từng ca"
+      },
+      {
+        "type": "p",
+        "text": "Định mức là cầu nối giữa nhu cầu kinh doanh và lịch ca. Cách tính đơn giản cho bán lẻ và F&B: lấy lưu lượng khách hoặc đơn hàng dự kiến trong khung giờ chia cho năng suất trung bình của một nhân viên."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một cửa hàng dự kiến 120 lượt khách từ 18 giờ đến 21 giờ, mỗi nhân viên phục vụ tốt khoảng 15 lượt mỗi giờ, tức 45 lượt trong 3 giờ. Ca tối cần 120 chia 45, làm tròn lên 3 người, cộng 1 thu ngân, tổng 4 người. Khung 14 giờ đến 17 giờ chỉ có 40 lượt khách, cần 1 người phục vụ cộng 1 thu ngân. Nếu xếp đều 4 người cả ngày, cửa hàng sẽ trả lương cho khoảng 6 giờ công nhàn rỗi mỗi buổi chiều."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "staffing-bars",
+          "kind": "bars",
+          "title": "Định mức người theo khung giờ của một cửa hàng",
+          "caption": "Định mức tính từ lưu lượng khách dự kiến chia năng suất phục vụ, cộng vị trí thu ngân cố định.",
+          "alt": "Biểu đồ cột số người cần theo khung giờ: 8 đến 11 giờ 2 người, 11 đến 14 giờ 4 người, 14 đến 17 giờ 2 người, 18 đến 21 giờ 4 người.",
+          "unit": "người",
+          "note": "Ví dụ giả định",
+          "items": [
+            {
+              "label": "8 giờ đến 11 giờ",
+              "value": 2,
+              "tone": "muted"
+            },
+            {
+              "label": "11 giờ đến 14 giờ",
+              "value": 4,
+              "tone": "accent"
+            },
+            {
+              "label": "14 giờ đến 17 giờ",
+              "value": 2,
+              "tone": "muted"
+            },
+            {
+              "label": "18 giờ đến 21 giờ",
+              "value": 4,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy định pháp luật cần kiểm tra khi xếp ca"
+      },
+      {
+        "type": "p",
+        "text": "Lịch ca phải tuân thủ Bộ luật Lao động 2019 (số 45/2019/QH14) và Nghị định 145/2020/NĐ-CP. Những điểm cần kiểm tra:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giờ làm bình thường không quá 8 giờ một ngày, hoặc 10 giờ nếu quy định theo tuần, và không quá 48 giờ một tuần (Điều 105).",
+          "Nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác (Điều 110).",
+          "Ít nhất 24 giờ nghỉ liên tục mỗi tuần, hoặc bình quân 4 ngày mỗi tháng nếu không thể nghỉ hằng tuần (Điều 111).",
+          "Nghỉ giữa giờ ít nhất 30 phút, ca đêm ít nhất 45 phút với ca từ 6 giờ trở lên (Điều 109).",
+          "Giờ vượt ca là làm thêm giờ, cần người lao động đồng ý và nằm trong giới hạn 40 giờ một tháng theo Điều 107.",
+          "Lao động nữ mang thai từ tháng thứ 7, hoặc từ tháng thứ 6 nếu làm việc ở vùng sâu, vùng xa, nuôi con dưới 12 tháng, không bị bố trí làm đêm, làm thêm giờ, đi công tác xa theo Điều 137, trừ khi người lao động đồng ý trong một số trường hợp.",
+          "Người chưa thành niên có giới hạn giờ làm riêng theo Điều 146."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi xếp ca"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xếp lịch trên Excel rồi gửi ảnh qua nhóm chat, không ai biết bản nào là bản mới nhất.",
+          "Không có định mức, quản lý xếp theo cảm tính hoặc theo người dễ gọi nhất.",
+          "Đổi ca miệng giữa nhân viên, bảng công cuối tháng không khớp lịch.",
+          "Liên tục xếp một số người vào ca khó, gây bất bình và nghỉ việc.",
+          "Không kiểm tra giờ nghỉ chuyển ca và giờ làm tuần, bị phát hiện khi thanh tra."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường chất lượng lịch ca"
+      },
+      {
+        "type": "p",
+        "text": "Sau mỗi tháng, hãy xem lại một số chỉ số: tỷ lệ ca thiếu người so với định mức, số giờ tăng ca phát sinh ngoài kế hoạch, số lần đổi ca sau khi công bố, số ngày công bố lịch trước khi bắt đầu tuần và mức độ chênh lệch số ca đêm, ca cuối tuần giữa các nhân viên. Những chỉ số này giúp quản lý điều chỉnh định mức và phân bổ công bằng hơn ở các kỳ sau."
+      },
+      {
+        "type": "h2",
+        "text": "Xếp ca làm việc trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 hỗ trợ thiết lập ca với nhiều khung giờ trong ngày cho ca gãy, ca qua đêm, chu kỳ theo ngày, tuần hoặc tháng, cùng ca định mức theo cơ sở, chức danh và từng thứ trong tuần. Quản lý xếp lịch theo phòng ban hoặc theo ca, thấy số người có ca so với định mức, sao chép lịch tuần không ghi đè, nhập từ Excel, rồi xác nhận và công bố. Hệ thống kiểm tra trùng giờ, kỳ công đã chốt và cảnh báo hoặc chặn theo cấu hình về giờ nghỉ giữa hai ca, giờ làm trong ngày và trong tuần. Nhân viên nộp ca, đổi ca, nhường ca và xem lịch trên điện thoại. Tính năng tự động xếp lịch tối ưu theo nhu cầu hiện đang ở lộ trình phát triển."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nên công bố lịch ca trước bao lâu?",
+        "a": "Nên công bố trước ít nhất một tuần để người lao động sắp xếp cá nhân. Doanh nghiệp có thể ghi thời hạn công bố lịch trong nội quy hoặc quy chế xếp ca."
+      },
+      {
+        "q": "Nhân viên tự đổi ca với nhau có được không?",
+        "a": "Được, nếu có quy trình: đồng nghiệp đồng ý, quản lý duyệt để bảo đảm định mức, kỹ năng và giờ làm, rồi lịch mới mới có hiệu lực và vào bảng công."
+      },
+      {
+        "q": "Xếp ca 12 tiếng có đúng luật không?",
+        "a": "Ca 12 tiếng gồm giờ làm bình thường và làm thêm giờ, phải được người lao động đồng ý, có đủ thời gian nghỉ và nằm trong giới hạn làm thêm theo Nghị định 145/2020/NĐ-CP."
+      },
+      {
+        "q": "Làm sao xếp ca công bằng?",
+        "a": "Theo dõi số ca đêm, ca cuối tuần, ca lễ của từng người và luân phiên định kỳ; công khai nguyên tắc xếp ca để nhân viên hiểu."
+      },
+      {
+        "q": "Định mức người mỗi ca tính thế nào?",
+        "a": "Lấy khối lượng công việc dự kiến trong khung giờ, như lượt khách, đơn hàng, sản lượng, chia cho năng suất trung bình một người, cộng các vị trí cố định."
+      }
+    ]
+  },
+  "en": {
+    "slug": "employee-shift-scheduling",
+    "title": "Employee shift scheduling: staff every shift and stay compliant",
+    "description": "How to schedule employee shifts well: choose shift patterns, set staffing levels, build weekly rosters, approve swaps, respect rest rules and publish on time.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Employee shift scheduling is a weekly task in restaurants, retail chains, factories, hospitals, warehouses and contact centres. A good roster puts enough people with the right skills on every shift, keeps overtime costs under control and tells employees their schedule early. A poor one leaves peaks understaffed, quiet hours overstaffed, overtime over the limits and people heading for the door. This guide walks through the steps, common patterns, staffing levels and legal checks before publishing."
+      },
+      {
+        "type": "h2",
+        "text": "Common shift patterns"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Fixed shifts: everyone works the same hours, such as 08:00 to 17:00. Simple, suits offices.",
+          "Rotating shifts: two or three shifts rotating weekly, common in continuous manufacturing. Watch rest between shifts.",
+          "Split shifts: two blocks in a day, for example 10:00–14:00 and 17:00–21:00, common in restaurants.",
+          "Demand-based shifts: headcount varies with traffic, common in retail and F&B with many part-timers.",
+          "12-hour shifts: fewer handovers but tight control of total hours and rest."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Scheduling shifts in six steps"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "roster-flow",
+          "kind": "flow",
+          "title": "Six steps to a weekly roster",
+          "caption": "The roster takes effect only once the manager confirms and publishes it; later changes go through approved swap requests.",
+          "alt": "Scheduling process: set up shifts and staffing levels, collect availability, draft the roster, check hour and rest warnings, confirm and publish, handle approved swaps.",
+          "highlight": 3,
+          "steps": [
+            {
+              "label": "Shifts and levels",
+              "detail": "Headcount needed per shift"
+            },
+            {
+              "label": "Availability",
+              "detail": "Employees submit free slots"
+            },
+            {
+              "label": "Draft roster",
+              "detail": "Assign people to shifts"
+            },
+            {
+              "label": "Checks",
+              "detail": "Rest, weekly hours, leave"
+            },
+            {
+              "label": "Publish",
+              "detail": "Notify employees"
+            },
+            {
+              "label": "Swaps",
+              "detail": "Colleague agrees, manager approves"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "1. Set up shifts and staffing levels"
+      },
+      {
+        "type": "p",
+        "text": "List shifts with start, end and break times, then set how many people of which roles each shift needs on each weekday, based on data such as hourly sales, orders, planned output or occupied beds."
+      },
+      {
+        "type": "h3",
+        "text": "2. Collect availability"
+      },
+      {
+        "type": "p",
+        "text": "For part-timers, open an availability window. This greatly reduces last-minute changes."
+      },
+      {
+        "type": "h3",
+        "text": "3. Draft the roster"
+      },
+      {
+        "type": "p",
+        "text": "Assign people by staffing level, skills, availability and contracted hours, keeping stable teams together where possible."
+      },
+      {
+        "type": "h3",
+        "text": "4. Check before publishing"
+      },
+      {
+        "type": "p",
+        "text": "The most skipped step: check overlaps, people on leave, rest between shifts, daily and weekly hours and shifts below or above the staffing level."
+      },
+      {
+        "type": "h3",
+        "text": "5. Publish"
+      },
+      {
+        "type": "p",
+        "text": "Publish early, ideally a week ahead, and notify each person. When a published roster changes, notify only those affected."
+      },
+      {
+        "type": "h3",
+        "text": "6. Manage swaps"
+      },
+      {
+        "type": "p",
+        "text": "Let employees swap or give away shifts when a colleague agrees and the manager approves, so staffing, skills and hours stay under control."
+      },
+      {
+        "type": "h2",
+        "text": "Calculating staffing levels"
+      },
+      {
+        "type": "p",
+        "text": "Staffing levels connect business demand to the roster. For retail and F&B, divide expected traffic in a time window by average productivity per person."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a store expects 120 customers between 18:00 and 21:00; one employee serves about 15 an hour, or 45 in three hours. The evening needs 3 servers plus 1 cashier. Between 14:00 and 17:00 only 40 customers are expected, so 1 server plus 1 cashier suffices. Rostering 4 people all day would pay for about 6 idle hours every afternoon."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "staffing-bars",
+          "kind": "bars",
+          "title": "Staffing level by time window for one store",
+          "caption": "Levels derived from expected traffic divided by service productivity, plus a fixed cashier position.",
+          "alt": "Bar chart of staff needed: 08:00–11:00 two, 11:00–14:00 four, 14:00–17:00 two, 18:00–21:00 four.",
+          "unit": "people",
+          "note": "Hypothetical example",
+          "items": [
+            {
+              "label": "08:00–11:00",
+              "value": 2,
+              "tone": "muted"
+            },
+            {
+              "label": "11:00–14:00",
+              "value": 4,
+              "tone": "accent"
+            },
+            {
+              "label": "14:00–17:00",
+              "value": 2,
+              "tone": "muted"
+            },
+            {
+              "label": "18:00–21:00",
+              "value": 4,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Legal checks when scheduling shifts"
+      },
+      {
+        "type": "p",
+        "text": "Rosters must comply with the Labour Code 2019 (No. 45/2019/QH14) and Decree 145/2020/ND-CP:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Normal hours of at most 8 a day, or 10 on a weekly basis, and 48 a week (Article 105).",
+          "At least 12 hours off before changing shifts (Article 110).",
+          "At least 24 consecutive hours off each week, or an average of 4 days a month (Article 111).",
+          "Breaks of at least 30 minutes, 45 at night, for shifts of 6 hours or more (Article 109).",
+          "Time beyond the shift is overtime, needing consent and within 40 hours a month (Article 107).",
+          "Pregnant employees from the 7th month (6th in remote areas) and mothers of children under 12 months may not be assigned night work, overtime or long-distance trips under Article 137, except with consent in certain cases.",
+          "Minors have separate hour limits under Article 146."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common scheduling mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Building rosters in Excel and posting screenshots in chat groups.",
+          "No staffing levels, so managers schedule by gut feel.",
+          "Verbal swaps that leave the timesheet out of line with the roster.",
+          "Always giving the hardest shifts to the same people.",
+          "Not checking rest between shifts and weekly hours until an inspection."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Measuring roster quality"
+      },
+      {
+        "type": "p",
+        "text": "Each month, review understaffed shifts versus levels, unplanned overtime hours, swaps after publication, lead time for publishing and how evenly night and weekend shifts are spread. These figures help refine staffing levels and fairness."
+      },
+      {
+        "type": "h2",
+        "text": "Shift scheduling in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 supports shifts with several time blocks per day for split shifts, overnight shifts, daily, weekly or monthly cycles and staffing levels by site, role and weekday. Managers roster by department or by shift, see headcount against levels, copy weeks without overwriting, import from Excel, then confirm and publish. The system checks overlaps and closed periods and warns or blocks, as configured, on rest between shifts and daily and weekly hours. Employees submit availability, swap or give away shifts and view rosters on mobile. Automatic demand-based schedule optimisation is on the roadmap."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How far ahead should rosters be published?",
+        "a": "At least a week ahead where possible. Companies can set the publication lead time in their work rules or scheduling policy."
+      },
+      {
+        "q": "Can employees swap shifts themselves?",
+        "a": "Yes, with a process: the colleague agrees and the manager approves, so staffing, skills and hours are protected before the change takes effect."
+      },
+      {
+        "q": "Are 12-hour shifts lawful?",
+        "a": "A 12-hour shift includes normal hours and overtime, so it needs consent, adequate breaks and must stay within the overtime caps of Decree 145/2020."
+      },
+      {
+        "q": "How do we keep scheduling fair?",
+        "a": "Track night, weekend and holiday shifts per person, rotate them and publish the scheduling principles."
+      },
+      {
+        "q": "How are staffing levels calculated?",
+        "a": "Divide the expected workload in a time window, such as customers, orders or output, by average productivity per person, then add fixed positions."
+      }
+    ]
+  }
+}

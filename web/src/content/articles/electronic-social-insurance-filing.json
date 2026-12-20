@@ -1,0 +1,143 @@
+{
+  "key": "electronic-social-insurance-filing",
+  "published": "2026-11-14",
+  "cover": "insuranceDeclaration",
+  "modules": ["insurance-tax", "documents"],
+  "related": ["insurance-enrollment-changes", "monthly-social-insurance-reconciliation", "closing-social-insurance-books", "digital-signatures-in-hr", "social-insurance-penalties"],
+  "vi": {
+    "slug": "ho-so-ke-khai-bhxh-dien-tu",
+    "title": "Hồ sơ kê khai BHXH điện tử: quy trình, biểu mẫu và kiểm soát lỗi",
+    "description": "Hướng dẫn hồ sơ kê khai BHXH điện tử cho doanh nghiệp năm 2026: điều kiện giao dịch, biểu mẫu theo Quyết định 366/QĐ-BHXH, quy trình nộp và cách tránh bị trả hồ sơ.",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      { "type": "p", "text": "Hồ sơ kê khai BHXH điện tử đã trở thành cách làm mặc định của doanh nghiệp khi báo tăng, báo giảm, điều chỉnh mức đóng hay đề nghị giải quyết chế độ cho người lao động. Tuy vậy, nhiều phòng nhân sự vẫn gặp tình trạng hồ sơ bị trả do sai thông tin nhân thân, nhầm tháng, thiếu chữ ký số hoặc nộp trùng. Năm 2026 có thêm thay đổi về quy trình: từ 01/5/2026, BHXH Việt Nam áp dụng quy trình thu ban hành kèm Quyết định 366/QĐ-BHXH ngày 29/4/2026, thay thế Quyết định 595/QĐ-BHXH năm 2017. Bài viết giải thích điều kiện để giao dịch điện tử, các loại hồ sơ thường gặp, quy trình nộp và bộ kiểm soát lỗi trước khi ký số." },
+      { "type": "h2", "text": "Điều kiện để kê khai BHXH điện tử" },
+      { "type": "p", "text": "Giao dịch điện tử trong lĩnh vực BHXH dựa trên Luật Giao dịch điện tử 2023 (Luật số 20/2023/QH15) và các quy định của BHXH Việt Nam. Về thực tế, doanh nghiệp cần chuẩn bị:" },
+      { "type": "ul", "items": [
+        "Chữ ký số của tổ chức còn hiệu lực, do tổ chức cung cấp dịch vụ chứng thực chữ ký số cấp.",
+        "Đăng ký giao dịch điện tử với cơ quan BHXH, thông qua nhà cung cấp dịch vụ I-VAN hoặc cổng giao dịch điện tử của BHXH Việt Nam, Cổng Dịch vụ công quốc gia.",
+        "Phần mềm kê khai: phần mềm của nhà cung cấp I-VAN hoặc công cụ do BHXH Việt Nam cung cấp.",
+        "Người phụ trách được phân quyền rõ: ai lập, ai kiểm tra, ai giữ chữ ký số và ký nộp.",
+        "Dữ liệu nhân sự sạch: họ tên, ngày sinh, số định danh cá nhân khớp với Cơ sở dữ liệu quốc gia về dân cư; mã số BHXH; tiền lương, phụ cấp đóng bảo hiểm."
+      ] },
+      { "type": "h2", "text": "Các loại hồ sơ kê khai BHXH điện tử thường gặp" },
+      { "type": "figure", "figure": { "id": "filing-types", "kind": "matrix", "title": "Nghiệp vụ kê khai thường gặp và thành phần chính", "caption": "Tham khảo theo quy trình thu hiện hành (Quyết định 366/QĐ-BHXH từ 01/5/2026); thành phần cụ thể đối chiếu văn bản hiện hành.", "alt": "Bảng bốn nghiệp vụ: báo tăng lao động mới cần tờ khai tham gia và danh sách điều chỉnh; báo giảm khi nghỉ việc cần danh sách điều chỉnh; điều chỉnh mức đóng cần danh sách điều chỉnh; thay đổi thông tin cá nhân cần tờ khai điều chỉnh và giấy tờ chứng minh.", "corner": "Nghiệp vụ", "columns": ["Khi nào", "Thành phần chính"], "rows": [ { "label": "Báo tăng", "cells": ["Nhân viên mới, đi làm lại", "TK1-TS (nếu cần), D02-LT"] }, { "label": "Báo giảm", "cells": ["Nghỉ việc, nghỉ không lương dài", "D02-LT"] }, { "label": "Điều chỉnh mức đóng", "cells": ["Tăng, giảm lương, phụ cấp", "D02-LT"] }, { "label": "Điều chỉnh thông tin", "cells": ["Sai họ tên, ngày sinh", "TK1-TS, giấy tờ chứng minh"] }, { "label": "Chế độ ốm đau, thai sản", "cells": ["Có chứng từ y tế", "Danh sách đề nghị và chứng từ"] } ] } },
+      { "type": "p", "text": "Mẫu D02-LT là danh sách tham gia, điều chỉnh đóng BHXH, BHYT, BHTN do đơn vị lập; mẫu TK1-TS là tờ khai tham gia, điều chỉnh thông tin BHXH, BHYT dùng cho người lao động chưa có mã số BHXH hoặc cần điều chỉnh thông tin. Đơn vị tham gia lần đầu hoặc thay đổi thông tin đơn vị sử dụng thêm tờ khai của đơn vị. Tên và cấu trúc mẫu có thể được cập nhật, vì vậy HR nên dùng đúng phiên bản theo quy trình thu đang hiệu lực." },
+      { "type": "h2", "text": "Quy trình nộp hồ sơ kê khai điện tử" },
+      { "type": "figure", "figure": { "id": "efiling-flow", "kind": "flow", "title": "Vòng đời một hồ sơ kê khai BHXH điện tử", "caption": "Trình tự tham khảo; tách riêng các mốc tiếp nhận và giải quyết để không nộp lại khi chưa rõ kết quả.", "alt": "Sơ đồ sáu bước: lập hồ sơ từ dữ liệu nhân sự, kiểm tra lỗi, ký số, nộp qua I-VAN hoặc cổng, cơ quan BHXH tiếp nhận, nhận kết quả giải quyết và cập nhật hồ sơ.", "steps": [ { "label": "Lập hồ sơ", "detail": "Từ biến động nhân sự trong kỳ" }, { "label": "Kiểm tra lỗi", "detail": "Nhân thân, tháng, mức đóng" }, { "label": "Ký số", "detail": "Người được ủy quyền" }, { "label": "Nộp", "detail": "Qua I-VAN hoặc cổng giao dịch" }, { "label": "Tiếp nhận", "detail": "Lưu thông báo tiếp nhận" }, { "label": "Kết quả", "detail": "Cập nhật mã số, thẻ, quá trình" } ], "highlight": 1 } },
+      { "type": "ol", "items": [
+        "Tổng hợp biến động trong kỳ: nhân viên mới, nghỉ việc, nghỉ không lương, nghỉ thai sản, thay đổi lương, phụ cấp.",
+        "Lập hồ sơ theo từng nghiệp vụ, ghi đúng tháng bắt đầu hoặc kết thúc tham gia; không gộp nghiệp vụ của các tháng khác nhau một cách tùy tiện.",
+        "Đối chiếu với bảng lương đã chốt để mức đóng khớp tiền lương làm căn cứ đóng, kiểm tra sàn theo lương tối thiểu vùng và trần theo lương cơ sở.",
+        "Người kiểm tra rà soát danh sách trước khi ký số; người lập không nên đồng thời là người ký.",
+        "Nộp hồ sơ, lưu thông báo tiếp nhận và mã hồ sơ. Không nộp lại chỉ vì chưa thấy kết quả, vì dễ phát sinh trùng.",
+        "Khi có kết quả, cập nhật mã số BHXH, thông tin thẻ BHYT, quá trình tham gia vào hồ sơ nhân sự và thông báo cho người lao động."
+      ] },
+      { "type": "h3", "text": "Phân biệt ba mốc trạng thái" },
+      { "type": "p", "text": "Một hồ sơ điện tử thường đi qua ba mốc khác nhau: nhà cung cấp I-VAN tiếp nhận, cơ quan BHXH tiếp nhận, cơ quan BHXH giải quyết xong. Việc I-VAN báo nhận thành công chưa có nghĩa cơ quan BHXH đã chấp nhận hồ sơ. HR nên theo dõi từng mốc riêng và chỉ lập hồ sơ bổ sung khi có thông báo từ chối hoặc yêu cầu điều chỉnh." },
+      { "type": "h2", "text": "Bộ kiểm soát lỗi trước khi ký số" },
+      { "type": "ul", "items": [
+        "Họ tên, ngày sinh, giới tính, số định danh cá nhân trùng khớp giấy tờ tùy thân và dữ liệu dân cư.",
+        "Mỗi người chỉ có một mã số BHXH; tra cứu trước khi đề nghị cấp mới cho người đã từng tham gia.",
+        "Tháng báo tăng, báo giảm đúng quy tắc: người lao động không làm việc và không hưởng lương từ 14 ngày làm việc trở lên trong tháng thì không đóng tháng đó.",
+        "Tiền lương đóng gồm mức lương, phụ cấp lương và khoản bổ sung trả thường xuyên; không thấp hơn lương tối thiểu vùng (vùng I 5.310.000 đồng năm 2026; 5.700.000 đồng từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP).",
+        "Trần BHXH, BHYT 20 lần lương cơ sở: 46,8 triệu đồng đến 30/6/2026, 50,6 triệu đồng từ 01/7/2026; trần BHTN 20 lần lương tối thiểu vùng theo Luật Việc làm 2025.",
+        "Người nước ngoài không bị gán BHTN; người đủ tuổi nghỉ hưu, người hưởng lương hưu được xử lý theo đúng đối tượng.",
+        "Không còn hồ sơ cùng nghiệp vụ đang chờ kết quả cho cùng người, cùng tháng."
+      ] },
+      { "type": "h2", "text": "Thời hạn và rủi ro khi kê khai chậm" },
+      { "type": "p", "text": "Doanh nghiệp phải đăng ký tham gia cho người lao động trong thời hạn luật định kể từ ngày giao kết hợp đồng. Theo Luật BHXH 2024 (Luật số 41/2024/QH15), hạn đóng hằng tháng chậm nhất là ngày cuối cùng của tháng tiếp theo; chậm đóng bị tính lãi 0,03%/ngày trên số tiền chậm đóng. Luật cũng phân biệt chậm đóng và trốn đóng, kèm các biện pháp xử lý; mức phạt hành chính áp dụng theo Nghị định 283/2026/NĐ-CP từ 10/9/2026, trong đó tổ chức bị phạt gấp hai lần cá nhân. Kê khai đúng hạn còn bảo vệ người lao động: hồ sơ ốm đau, thai sản chỉ được giải quyết khi quá trình tham gia đã được ghi nhận." },
+      { "type": "h3", "text": "Ví dụ minh họa: tháng có nhiều biến động" },
+      { "type": "p", "text": "Giả định một công ty 200 người, trong tháng 12/2026 có 8 người mới vào làm, 5 người nghỉ việc, 12 người được tăng lương từ tháng 12 và 2 người nghỉ thai sản. HR nên tách thành bốn nhóm nghiệp vụ, đối chiếu với bảng lương tháng 12 đã chốt, rồi ký số một lần sau khi kiểm tra. Nếu 1 trong 8 người mới đã từng làm ở công ty khác, cần dùng mã số BHXH cũ thay vì đề nghị cấp mới." },
+      { "type": "h2", "text": "Lưu trữ và bảo mật hồ sơ kê khai" },
+      { "type": "p", "text": "Hồ sơ kê khai chứa nhiều dữ liệu cá nhân, một số thuộc nhóm nhạy cảm như thông tin sức khỏe trong hồ sơ chế độ. Luật Bảo vệ dữ liệu cá nhân 2025 (Luật số 91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026 yêu cầu doanh nghiệp giới hạn người được truy cập, lưu vết và có thời hạn lưu trữ rõ ràng. Không gửi file kê khai qua email cá nhân hoặc ứng dụng nhắn tin." },
+      { "type": "h2", "text": "HROnline hỗ trợ kê khai BHXH điện tử" },
+      { "type": "p", "text": "HrOnline 2.0 lập hồ sơ kê khai theo đợt cho các nghiệp vụ báo tăng, giảm, tạm dừng, tiếp tục, điều chỉnh, truy thu và chế độ, với gợi ý từ biến động nhân sự như người mới chưa tham gia, nghỉ việc chưa báo giảm, lương khác mức đóng. Cách mặc định là xuất file để nộp trên phần mềm I-VAN hoặc cổng chính thức, sau đó nhập lại kết quả; hệ thống tách ba mốc trạng thái và không tự gửi lại khi chưa rõ kết quả. File đã ký số bằng thiết bị hoặc dịch vụ bên ngoài được tải lên và kiểm tra trùng. Kết nối trực tiếp với nhà cung cấp I-VAN thuộc lộ trình phát triển." },
+      { "type": "h2", "text": "Nguồn tham khảo" },
+      { "type": "ul", "items": [
+        "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15).",
+        "Luật Giao dịch điện tử 2023 (Luật số 20/2023/QH15).",
+        "Quyết định 366/QĐ-BHXH ngày 29/4/2026 của BHXH Việt Nam, áp dụng từ 01/5/2026.",
+        "Luật Việc làm 2025 (Luật số 74/2025/QH15); Nghị định 293/2025/NĐ-CP và Nghị định 399/2026/NĐ-CP; Nghị định 161/2026/NĐ-CP.",
+        "Luật Bảo vệ dữ liệu cá nhân 2025; Nghị định 356/2025/NĐ-CP; Nghị định 283/2026/NĐ-CP."
+      ] }
+    ],
+    "faq": [
+      { "q": "Doanh nghiệp có bắt buộc kê khai BHXH điện tử không?", "a": "Giao dịch điện tử là phương thức chủ yếu cơ quan BHXH đang áp dụng với đơn vị sử dụng lao động; doanh nghiệp cần chữ ký số và đăng ký giao dịch điện tử. Các trường hợp còn được nộp giấy cần đối chiếu hướng dẫn của cơ quan BHXH nơi đăng ký." },
+      { "q": "Mẫu D02-LT và TK1-TS khác nhau thế nào?", "a": "D02-LT là danh sách tham gia, điều chỉnh đóng do đơn vị lập cho nhiều người; TK1-TS là tờ khai của từng người lao động khi chưa có mã số BHXH hoặc cần điều chỉnh thông tin. Từ 01/5/2026 dùng theo quy trình kèm Quyết định 366/QĐ-BHXH." },
+      { "q": "Đã nộp qua I-VAN thành công nhưng chưa có kết quả thì làm gì?", "a": "Thông báo của I-VAN chỉ xác nhận đã nhận file. Hãy theo dõi mốc cơ quan BHXH tiếp nhận và giải quyết, không nộp lại cùng nghiệp vụ để tránh trùng; chỉ bổ sung khi có thông báo từ chối hoặc yêu cầu điều chỉnh." },
+      { "q": "Vì sao hồ sơ kê khai BHXH hay bị trả lại?", "a": "Nguyên nhân phổ biến là thông tin nhân thân không khớp dữ liệu dân cư, đề nghị cấp mã mới cho người đã có mã, sai tháng tham gia, mức đóng thấp hơn lương tối thiểu vùng hoặc thiếu chứng từ cho hồ sơ chế độ." },
+      { "q": "Chậm kê khai BHXH bị xử lý thế nào?", "a": "Số tiền chậm đóng bị tính lãi 0,03%/ngày theo Luật BHXH 2024 và có thể bị xử phạt hành chính theo Nghị định 283/2026/NĐ-CP; hành vi kéo dài có thể bị xác định là trốn đóng." }
+    ]
+  },
+  "en": {
+    "slug": "electronic-social-insurance-filing",
+    "title": "Electronic social insurance filing in Vietnam: process, forms and checks",
+    "description": "Electronic social insurance filing for employers in 2026: e-transaction requirements, forms under Decision 366/QD-BHXH, the filing process and how to avoid rejections.",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      { "type": "p", "text": "Electronic social insurance filing is now the default way employers enrol and de-register employees, adjust contributions and claim benefits. Yet many HR teams still see files rejected because of identity mismatches, wrong months, missing digital signatures or duplicate submissions. The procedure also changed in 2026: from 1 May 2026, Vietnam Social Security applies the collection procedure issued with Decision 366/QD-BHXH of 29 April 2026, replacing Decision 595/QD-BHXH of 2017. This article explains the e-transaction requirements, common filing types, the submission process and a pre-signing error checklist." },
+      { "type": "h2", "text": "Requirements for electronic social insurance filing" },
+      { "type": "p", "text": "Electronic transactions in social insurance rest on the 2023 Law on Electronic Transactions (No. 20/2023/QH15) and Vietnam Social Security rules. In practice an employer needs:" },
+      { "type": "ul", "items": [
+        "A valid organisational digital signature from a licensed certification service provider.",
+        "Registration for electronic transactions with the social insurance office, through an I-VAN service provider or the Vietnam Social Security e-transaction portal or the National Public Service Portal.",
+        "Filing software: the I-VAN provider's application or the tool supplied by Vietnam Social Security.",
+        "Clear roles: who prepares, who checks, who holds the digital signature and submits.",
+        "Clean HR data: names, dates of birth and personal identification numbers matching the National Population Database; social insurance numbers; insured salary and allowances."
+      ] },
+      { "type": "h2", "text": "Common electronic social insurance filings" },
+      { "type": "figure", "figure": { "id": "filing-types", "kind": "matrix", "title": "Common filings and their main components", "caption": "Reference based on the current collection procedure (Decision 366/QD-BHXH from 1 May 2026); check current regulations for exact components.", "alt": "Table of filings: enrolment of new hires needs an enrolment form and adjustment list; de-registration on leaving needs an adjustment list; contribution changes need an adjustment list; personal data corrections need a correction form and evidence.", "corner": "Filing", "columns": ["When", "Main components"], "rows": [ { "label": "Enrolment", "cells": ["New hire, return to work", "TK1-TS if needed, D02-LT"] }, { "label": "De-registration", "cells": ["Leaving, long unpaid leave", "D02-LT"] }, { "label": "Contribution change", "cells": ["Pay or allowance change", "D02-LT"] }, { "label": "Data correction", "cells": ["Wrong name or birth date", "TK1-TS, supporting papers"] }, { "label": "Sickness, maternity", "cells": ["Medical documents held", "Claim list and documents"] } ] } },
+      { "type": "p", "text": "Form D02-LT is the employer's list of enrolments and contribution adjustments; TK1-TS is the individual declaration used when an employee has no social insurance number or needs data corrected. Employers registering for the first time or changing company details also file an employer declaration. Form names and structures may be updated, so always use the version in the current collection procedure." },
+      { "type": "h2", "text": "The electronic filing process" },
+      { "type": "figure", "figure": { "id": "efiling-flow", "kind": "flow", "title": "Life cycle of an electronic social insurance filing", "caption": "Reference sequence; track receipt and resolution separately so files are not resubmitted before the outcome is known.", "alt": "Six-step flow: prepare the file from HR changes, check errors, sign digitally, submit via I-VAN or the portal, receipt by the social insurance office, receive the result and update records.", "steps": [ { "label": "Prepare", "detail": "From HR changes in the period" }, { "label": "Check errors", "detail": "Identity, month, contribution base" }, { "label": "Sign digitally", "detail": "Authorised signatory" }, { "label": "Submit", "detail": "Via I-VAN or the portal" }, { "label": "Receipt", "detail": "Keep the acknowledgement" }, { "label": "Result", "detail": "Update numbers, cards, history" } ], "highlight": 1 } },
+      { "type": "ol", "items": [
+        "Collect the period's changes: new hires, leavers, unpaid leave, maternity leave, pay and allowance changes.",
+        "Prepare a file for each transaction type with the correct start or end month; do not mix different months casually.",
+        "Reconcile with the closed payroll so the contribution base matches insured pay, and check the minimum-wage floor and base-salary cap.",
+        "Have a reviewer check the list before signing; the preparer should not also be the signatory.",
+        "Submit, keep the acknowledgement and file reference. Do not resubmit simply because no result has arrived, as this creates duplicates.",
+        "When the result arrives, update social insurance numbers, health card details and participation history in the employee record and inform the employee."
+      ] },
+      { "type": "h3", "text": "Three separate status milestones" },
+      { "type": "p", "text": "An electronic file usually passes three milestones: received by the I-VAN provider, received by the social insurance office, and resolved by the social insurance office. A successful I-VAN receipt does not mean the office has accepted the file. Track each milestone and only file a supplement after a rejection or a request for correction." },
+      { "type": "h2", "text": "Pre-signing error checklist" },
+      { "type": "ul", "items": [
+        "Name, date of birth, gender and personal identification number match identity papers and population data.",
+        "Each person has only one social insurance number; check before requesting a new one for someone previously insured.",
+        "Enrolment and de-registration months follow the rule: an employee who does not work and is not paid for 14 working days or more in a month does not contribute for that month.",
+        "The contribution base includes salary, salary allowances and regular supplements, and is not below the regional minimum wage (Region I VND 5,310,000 in 2026; VND 5,700,000 from 1 January 2027 under Decree 399/2026/ND-CP).",
+        "Social and health insurance cap of 20 times the base salary: VND 46.8 million until 30 June 2026 and VND 50.6 million from 1 July 2026; unemployment insurance cap of 20 times the regional minimum wage under the 2025 Employment Law.",
+        "No unemployment insurance assigned to foreigners; retirees and pension recipients classified correctly.",
+        "No pending file of the same type for the same person and month."
+      ] },
+      { "type": "h2", "text": "Deadlines and the risk of late filing" },
+      { "type": "p", "text": "Employers must enrol employees within the statutory period after signing the contract. Under the 2024 Law on Social Insurance (No. 41/2024/QH15), monthly contributions are due by the last day of the following month, and late payment accrues interest of 0.03% a day. The law also distinguishes late payment from evasion; administrative fines apply under Decree 283/2026/ND-CP from 10 September 2026, with organisations fined twice the amount for individuals. Timely filing also protects employees: sickness and maternity claims can only be resolved once participation is on record." },
+      { "type": "h3", "text": "Illustrative example: a busy month" },
+      { "type": "p", "text": "Assume a 200-person company where, in December 2026, eight people join, five leave, twelve receive a pay rise from December and two start maternity leave. HR should split these into four transaction groups, reconcile them with the closed December payroll and sign once after review. If one of the eight new hires was insured at a previous employer, use the existing social insurance number rather than requesting a new one." },
+      { "type": "h2", "text": "Retention and security of filings" },
+      { "type": "p", "text": "Filings contain extensive personal data, some of it sensitive, such as health information in benefit claims. The 2025 Personal Data Protection Law (No. 91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, require employers to limit access, keep audit trails and set clear retention periods. Never send filing files through personal email or messaging apps." },
+      { "type": "h2", "text": "How HROnline supports electronic filing" },
+      { "type": "p", "text": "HrOnline 2.0 prepares filing batches for enrolment, de-registration, suspension, resumption, adjustment, back payment and benefit claims, with suggestions from HR changes such as new hires not yet enrolled, leavers not yet de-registered and pay that differs from the contribution base. By default it exports files for submission in I-VAN software or the official portal, after which results are imported back; three status milestones are tracked separately and nothing is resubmitted automatically. Files signed with an external device or service are uploaded and checked for duplicates. A direct I-VAN connection is on the roadmap." },
+      { "type": "h2", "text": "References" },
+      { "type": "ul", "items": [
+        "2024 Law on Social Insurance (No. 41/2024/QH15).",
+        "2023 Law on Electronic Transactions (No. 20/2023/QH15).",
+        "Decision 366/QD-BHXH of 29 April 2026 of Vietnam Social Security, applied from 1 May 2026.",
+        "2025 Employment Law (No. 74/2025/QH15); Decrees 293/2025/ND-CP and 399/2026/ND-CP; Decree 161/2026/ND-CP.",
+        "2025 Personal Data Protection Law; Decree 356/2025/ND-CP; Decree 283/2026/ND-CP."
+      ] }
+    ],
+    "faq": [
+      { "q": "Is electronic social insurance filing mandatory?", "a": "Electronic transactions are the main channel social insurance offices use with employers, which need a digital signature and e-transaction registration. Check with your social insurance office for any cases where paper filing is still accepted." },
+      { "q": "What is the difference between D02-LT and TK1-TS?", "a": "D02-LT is the employer's list of enrolments and adjustments covering many employees; TK1-TS is an individual declaration for someone without a social insurance number or needing data corrected. From 1 May 2026 they follow the procedure issued with Decision 366/QD-BHXH." },
+      { "q": "The I-VAN submission succeeded but there is no result. What now?", "a": "An I-VAN receipt only confirms the file was received. Track receipt and resolution by the social insurance office and do not resubmit the same transaction; file a supplement only after a rejection or correction request." },
+      { "q": "Why are social insurance filings rejected?", "a": "Common reasons are identity data that does not match population records, requesting a new number for someone already insured, wrong participation months, a base below the regional minimum wage, or missing documents for benefit claims." },
+      { "q": "What happens if social insurance is filed late?", "a": "Late contributions accrue interest of 0.03% a day under the 2024 Social Insurance Law and may be fined under Decree 283/2026/ND-CP; prolonged non-payment may be treated as evasion." }
+    ]
+  }
+}

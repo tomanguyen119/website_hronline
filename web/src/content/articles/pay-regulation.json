@@ -3,8 +3,14 @@
   "published": "2026-05-22",
   "updated": "2026-12-20",
   "cover": "payrollConfig",
-  "modules": ["payroll"],
-  "related": ["3p-pay-implementation", "hr-role-in-compensation", "manual-payroll-mistakes"],
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "3p-pay-implementation",
+    "hr-role-in-compensation",
+    "manual-payroll-mistakes"
+  ],
   "vi": {
     "slug": "quy-che-tien-luong-thuong-phu-cap-moi-nhat-trong-doanh-nghiep",
     "title": "Quy chế tiền lương, thưởng, phụ cấp trong doanh nghiệp mới nhất",
@@ -13,95 +19,223 @@
     "author": "Đội ngũ HROnline",
     "readingMinutes": 11,
     "body": [
-      {"type": "p", "text": "Quy chế tiền lương là văn bản nội bộ trả lời những câu hỏi mà người lao động quan tâm nhất: lương của tôi gồm những khoản nào, được tính ra sao, trả khi nào, khi nào được tăng, được thưởng gì và bị khấu trừ trong trường hợp nào. Một quy chế rõ ràng giúp doanh nghiệp trả lương nhất quán, giảm khiếu nại, làm căn cứ khi thanh tra lao động, thuế, bảo hiểm và khi xảy ra tranh chấp. Bài viết này đưa ra bố cục mẫu của quy chế tiền lương, thưởng, phụ cấp, các nguyên tắc bắt buộc theo Bộ luật Lao động 2019, những điểm cần đối chiếu với quy định bảo hiểm xã hội và thuế thu nhập cá nhân năm 2026, cùng quy trình ban hành."},
-      {"type": "h2", "text": "Căn cứ pháp lý chính"},
-      {"type": "ul", "items": [
-        "Bộ luật Lao động 2019, Chương VI về tiền lương: Điều 90 (tiền lương), Điều 93 (thang lương, bảng lương, định mức lao động), Điều 94 (nguyên tắc trả lương), Điều 95 (trả lương, bảng kê), Điều 96 (hình thức trả lương), Điều 97 (kỳ hạn trả lương), Điều 98 (làm thêm giờ, ban đêm), Điều 102 (khấu trừ tiền lương), Điều 104 (thưởng).",
-        "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động.",
-        "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu, áp dụng từ 1/1/2026.",
-        "Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15, hiệu lực 1/7/2025) về tiền lương làm căn cứ đóng bảo hiểm xã hội.",
-        "Pháp luật thuế thu nhập cá nhân hiện hành về thu nhập chịu thuế, các khoản được miễn, giảm trừ gia cảnh."
-      ]},
-      {"type": "h2", "text": "Bố cục mẫu của quy chế tiền lương, thưởng, phụ cấp"},
-      {"type": "figure", "figure": {
-        "id": "regulation-outline",
-        "kind": "tree",
-        "title": "Bố cục gợi ý của quy chế tiền lương",
-        "caption": "Quy chế nên đi từ nguyên tắc chung đến từng khoản thu nhập, rồi đến quy trình chi trả và giải quyết thắc mắc.",
-        "alt": "Sơ đồ cây bố cục quy chế tiền lương: quy định chung, cấu trúc thu nhập, cách tính và chi trả, tổ chức thực hiện.",
-        "root": "Quy chế tiền lương",
-        "children": [
-          {"label": "Quy định chung", "children": ["Phạm vi, đối tượng", "Nguyên tắc, căn cứ", "Giải thích từ ngữ"]},
-          {"label": "Cấu trúc thu nhập", "children": ["Lương theo thang bảng", "Phụ cấp, trợ cấp", "Thưởng, phúc lợi"]},
-          {"label": "Tính và chi trả", "children": ["Công thức, ngày công", "Làm thêm, ban đêm", "Kỳ trả, khấu trừ"]},
-          {"label": "Tổ chức thực hiện", "children": ["Xét tăng lương", "Thắc mắc, khiếu nại", "Hiệu lực, sửa đổi"]}
+      {
+        "type": "p",
+        "text": "Quy chế tiền lương là văn bản nội bộ trả lời những câu hỏi mà người lao động quan tâm nhất: lương của tôi gồm những khoản nào, được tính ra sao, trả khi nào, khi nào được tăng, được thưởng gì và bị khấu trừ trong trường hợp nào. Một quy chế rõ ràng giúp doanh nghiệp trả lương nhất quán, giảm khiếu nại, làm căn cứ khi thanh tra lao động, thuế, bảo hiểm và khi xảy ra tranh chấp. Bài viết này đưa ra bố cục mẫu của quy chế tiền lương, thưởng, phụ cấp, các nguyên tắc bắt buộc theo Bộ luật Lao động 2019, những điểm cần đối chiếu với quy định bảo hiểm xã hội và thuế thu nhập cá nhân năm 2026, cùng quy trình ban hành."
+      },
+      {
+        "type": "h2",
+        "text": "Căn cứ pháp lý chính"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019, Chương VI về tiền lương: Điều 90 (tiền lương), Điều 93 (thang lương, bảng lương, định mức lao động), Điều 94 (nguyên tắc trả lương), Điều 95 (trả lương, bảng kê), Điều 96 (hình thức trả lương), Điều 97 (kỳ hạn trả lương), Điều 98 (làm thêm giờ, ban đêm), Điều 102 (khấu trừ tiền lương), Điều 104 (thưởng).",
+          "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động.",
+          "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu, áp dụng từ 1/1/2026.",
+          "Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15, hiệu lực 1/7/2025) về tiền lương làm căn cứ đóng bảo hiểm xã hội.",
+          "Pháp luật thuế thu nhập cá nhân hiện hành về thu nhập chịu thuế, các khoản được miễn, giảm trừ gia cảnh."
         ]
-      }},
-      {"type": "ol", "items": [
-        "Quy định chung: phạm vi áp dụng (pháp nhân, chi nhánh), đối tượng (chính thức, thử việc, thời vụ, cộng tác viên nếu có quy định riêng), mục đích, căn cứ pháp lý, giải thích từ ngữ.",
-        "Nguyên tắc trả lương: trả theo vị trí, năng lực, kết quả; bình đẳng, không phân biệt giới tính với công việc có giá trị như nhau (Điều 90); bảo mật thông tin lương.",
-        "Cấu trúc thu nhập: lương cơ bản theo thang bảng lương; các khoản phụ cấp lương (chức vụ, trách nhiệm, độc hại, thâm niên, khu vực…); các khoản hỗ trợ (ăn ca, đi lại, điện thoại, nhà ở); lương hiệu suất; thưởng; phúc lợi.",
-        "Cách tính lương: công thức theo thời gian (tháng, ngày, giờ), theo sản phẩm, theo khoán; cách tính ngày công chuẩn; cách tính khi vào làm, nghỉ việc giữa tháng, nghỉ không lương.",
-        "Làm thêm giờ, làm ban đêm, làm ngày nghỉ, ngày lễ: hệ số theo Điều 98.",
-        "Thời hạn và hình thức trả lương: ngày trả, tiền mặt hoặc chuyển khoản, phiếu lương.",
-        "Khấu trừ: các khoản được khấu trừ, mức tối đa, thủ tục thông báo.",
-        "Xét tăng lương, chuyển bậc: định kỳ, điều kiện, quy trình đề xuất – duyệt.",
-        "Thưởng: thưởng tháng, quý, năm, thưởng dự án, thưởng sáng kiến; tiêu chí, nguồn quỹ (thường quy định trong quy chế thưởng riêng).",
-        "Giải quyết thắc mắc, khiếu nại về lương; điều khoản thi hành, hiệu lực, sửa đổi."
-      ]},
-      {"type": "h2", "text": "Nguyên tắc bắt buộc khi trả lương"},
-      {"type": "ul", "items": [
-        "Lương theo công việc hoặc chức danh trả cho người làm đủ thời giờ làm việc bình thường, hoàn thành định mức không được thấp hơn mức lương tối thiểu vùng. Từ 1/1/2026: vùng I 5.310.000 đồng, vùng II 4.730.000 đồng, vùng III 4.140.000 đồng, vùng IV 3.700.000 đồng mỗi tháng (Nghị định 293/2025/NĐ-CP).",
-        "Trả trực tiếp, đầy đủ, đúng hạn cho người lao động (Điều 94); mỗi lần trả phải kèm bảng kê ghi rõ tiền lương, làm thêm giờ, ban đêm, nội dung và số tiền bị khấu trừ (Điều 95).",
-        "Kỳ hạn: người hưởng lương tháng được trả tháng một lần hoặc nửa tháng một lần; nếu vì lý do bất khả kháng phải trả chậm thì không quá 30 ngày, và chậm từ 15 ngày trở lên phải đền bù theo lãi suất huy động tiền gửi kỳ hạn 1 tháng (Điều 97).",
-        "Khấu trừ chỉ để bồi thường thiệt hại làm hư hỏng dụng cụ, thiết bị, tài sản theo Điều 129; người lao động được biết lý do; tổng khấu trừ hằng tháng không quá 30% tiền lương thực trả sau khi trừ các khoản bảo hiểm và thuế (Điều 102).",
-        "Không được phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động (Điều 127)."
-      ]},
-      {"type": "h2", "text": "Phụ cấp, hỗ trợ: tác động đến bảo hiểm và thuế"},
-      {"type": "p", "text": "Cách đặt tên và cách trả từng khoản ảnh hưởng trực tiếp đến tiền lương đóng bảo hiểm xã hội và thu nhập chịu thuế. Theo Luật Bảo hiểm xã hội 2024, tiền lương tháng đóng bảo hiểm xã hội bắt buộc gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên, ổn định trong mỗi kỳ trả lương. Một số khoản phúc lợi, hỗ trợ theo quy định không tính vào tiền lương đóng bảo hiểm. Về thuế, một số khoản như tiền ăn giữa ca, phụ cấp theo quy định của pháp luật, trang phục, công tác phí theo chế độ có thể được miễn hoặc không tính vào thu nhập chịu thuế trong giới hạn nhất định."},
-      {"type": "p", "text": "Lời khuyên thực tế: liệt kê từng khoản trong quy chế kèm ba cột “có đóng bảo hiểm không”, “có chịu thuế TNCN không”, “điều kiện được hưởng”, và rà soát lại với kế toán, tư vấn thuế mỗi khi văn bản hướng dẫn thay đổi. Đừng biến lương cơ bản thành một con số rất thấp và dồn phần lớn vào “hỗ trợ” để né bảo hiểm – đây là rủi ro truy thu và xử phạt phổ biến."},
-      {"type": "h3", "text": "Ví dụ cấu trúc lương một chuyên viên"},
-      {"type": "p", "text": "Giả định: lương theo chức danh 12.000.000 đồng, phụ cấp trách nhiệm 1.000.000 đồng, hỗ trợ ăn ca 730.000 đồng, hỗ trợ điện thoại theo hóa đơn tối đa 300.000 đồng, thưởng hiệu suất theo quý. Quy chế cần ghi rõ: lương chức danh và phụ cấp trách nhiệm là khoản trả thường xuyên, tính vào tiền lương đóng bảo hiểm; hỗ trợ ăn ca và điện thoại là khoản hỗ trợ có điều kiện, xác định nghĩa vụ bảo hiểm và thuế theo văn bản hướng dẫn hiện hành; thưởng quý chi theo quy chế thưởng. Các con số trong ví dụ chỉ mang tính minh họa."},
-      {"type": "h2", "text": "Thưởng: tách thành quy chế riêng"},
-      {"type": "p", "text": "Điều 104 Bộ luật Lao động 2019 quy định thưởng là số tiền hoặc tài sản hoặc hình thức khác người sử dụng lao động thưởng căn cứ kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có). Nhiều doanh nghiệp tách quy chế thưởng thành văn bản riêng để linh hoạt điều chỉnh theo kết quả kinh doanh mà không phải sửa quy chế lương."},
-      {"type": "h2", "text": "Quy trình ban hành quy chế"},
-      {"type": "figure", "figure": {
-        "id": "regulation-process",
-        "kind": "flow",
-        "title": "Quy trình xây dựng và ban hành quy chế tiền lương",
-        "caption": "Tham khảo ý kiến tổ chức đại diện và công bố công khai là hai bước hay bị bỏ qua nhưng có ý nghĩa pháp lý.",
-        "alt": "Quy trình ban hành quy chế tiền lương: rà soát hiện trạng, soạn dự thảo, tham khảo ý kiến tổ chức đại diện người lao động, ban hành và công bố, cấu hình vào hệ thống tính lương.",
-        "steps": [
-          {"label": "Rà soát hiện trạng", "detail": "Hợp đồng, bảng lương, khoản chi"},
-          {"label": "Soạn dự thảo", "detail": "Nhân sự, kế toán, pháp chế"},
-          {"label": "Tham khảo ý kiến", "detail": "Tổ chức đại diện người lao động"},
-          {"label": "Ban hành, công bố", "detail": "Công khai tại nơi làm việc"},
-          {"label": "Cấu hình hệ thống", "detail": "Từ khóa, công thức, mẫu bảng lương"}
-        ],
-        "highlight": 2
-      }},
-      {"type": "h2", "text": "Lỗi thường gặp trong quy chế tiền lương"},
-      {"type": "ul", "items": [
-        "Sao chép quy chế mẫu nhưng không khớp với thực tế chi trả, khiến quy chế trở thành bằng chứng bất lợi khi tranh chấp.",
-        "Quy định phạt tiền đi trễ, quên chấm công trừ thẳng vào lương.",
-        "Không quy định cách tính khi vào làm, nghỉ việc giữa tháng.",
-        "Không cập nhật lương tối thiểu vùng mới, để bậc thấp nhất thấp hơn mức quy định.",
-        "Quy chế ghi một đằng, công thức trong file Excel tính một nẻo."
-      ]},
-      {"type": "h2", "text": "HROnline giúp quy chế lương được thực thi nhất quán"},
-      {"type": "p", "text": "Trên HrOnline 2.0, mỗi khoản trong quy chế được khai báo thành từ khóa lương có đánh dấu chịu thuế TNCN và đóng bảo hiểm; mẫu bảng lương dùng công thức kiểu Excel (SUM, IF, IFS, SUMIF theo nhóm chịu thuế, đóng bảo hiểm) và có thể có nhiều mẫu cho văn phòng, sản xuất. Phụ cấp cố định có ngày hiệu lực và cách tính nguyên tháng, theo ngày hiệu lực hoặc theo ngày công; khoản phát sinh (thưởng, kỷ luật có tiền, tạm ứng, truy lĩnh, truy thu…) đi qua phiếu. Tham số thuế, bảo hiểm, lương tối thiểu vùng có ngày hiệu lực; sửa ô lương phải có lý do và lưu lịch sử; mẫu bảng lương có phiên bản “áp dụng từ tháng” và nhật ký sửa công thức. Nội dung quy chế do doanh nghiệp quyết định; hệ thống giúp tính đúng như quy chế đã viết."},
-      {"type": "h2", "text": "Nguồn tham khảo"},
-      {"type": "ul", "items": [
-        "Bộ luật Lao động 2019, Chương VI (Điều 90–104), Điều 127, Điều 129.",
-        "Nghị định 145/2020/NĐ-CP; Nghị định 293/2025/NĐ-CP về mức lương tối thiểu từ 1/1/2026.",
-        "Luật Bảo hiểm xã hội 2024, số 41/2024/QH15; pháp luật thuế thu nhập cá nhân hiện hành. Đối chiếu văn bản hiện hành trước khi áp dụng."
-      ]}
+      },
+      {
+        "type": "p",
+        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Bố cục mẫu của quy chế tiền lương, thưởng, phụ cấp"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "regulation-outline",
+          "kind": "tree",
+          "title": "Bố cục gợi ý của quy chế tiền lương",
+          "caption": "Quy chế nên đi từ nguyên tắc chung đến từng khoản thu nhập, rồi đến quy trình chi trả và giải quyết thắc mắc.",
+          "alt": "Sơ đồ cây bố cục quy chế tiền lương: quy định chung, cấu trúc thu nhập, cách tính và chi trả, tổ chức thực hiện.",
+          "root": "Quy chế tiền lương",
+          "children": [
+            {
+              "label": "Quy định chung",
+              "children": [
+                "Phạm vi, đối tượng",
+                "Nguyên tắc, căn cứ",
+                "Giải thích từ ngữ"
+              ]
+            },
+            {
+              "label": "Cấu trúc thu nhập",
+              "children": [
+                "Lương theo thang bảng",
+                "Phụ cấp, trợ cấp",
+                "Thưởng, phúc lợi"
+              ]
+            },
+            {
+              "label": "Tính và chi trả",
+              "children": [
+                "Công thức, ngày công",
+                "Làm thêm, ban đêm",
+                "Kỳ trả, khấu trừ"
+              ]
+            },
+            {
+              "label": "Tổ chức thực hiện",
+              "children": [
+                "Xét tăng lương",
+                "Thắc mắc, khiếu nại",
+                "Hiệu lực, sửa đổi"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Quy định chung: phạm vi áp dụng (pháp nhân, chi nhánh), đối tượng (chính thức, thử việc, thời vụ, cộng tác viên nếu có quy định riêng), mục đích, căn cứ pháp lý, giải thích từ ngữ.",
+          "Nguyên tắc trả lương: trả theo vị trí, năng lực, kết quả; bình đẳng, không phân biệt giới tính với công việc có giá trị như nhau (Điều 90); bảo mật thông tin lương.",
+          "Cấu trúc thu nhập: lương cơ bản theo thang bảng lương; các khoản phụ cấp lương (chức vụ, trách nhiệm, độc hại, thâm niên, khu vực…); các khoản hỗ trợ (ăn ca, đi lại, điện thoại, nhà ở); lương hiệu suất; thưởng; phúc lợi.",
+          "Cách tính lương: công thức theo thời gian (tháng, ngày, giờ), theo sản phẩm, theo khoán; cách tính ngày công chuẩn; cách tính khi vào làm, nghỉ việc giữa tháng, nghỉ không lương.",
+          "Làm thêm giờ, làm ban đêm, làm ngày nghỉ, ngày lễ: hệ số theo Điều 98.",
+          "Thời hạn và hình thức trả lương: ngày trả, tiền mặt hoặc chuyển khoản, phiếu lương.",
+          "Khấu trừ: các khoản được khấu trừ, mức tối đa, thủ tục thông báo.",
+          "Xét tăng lương, chuyển bậc: định kỳ, điều kiện, quy trình đề xuất – duyệt.",
+          "Thưởng: thưởng tháng, quý, năm, thưởng dự án, thưởng sáng kiến; tiêu chí, nguồn quỹ (thường quy định trong quy chế thưởng riêng).",
+          "Giải quyết thắc mắc, khiếu nại về lương; điều khoản thi hành, hiệu lực, sửa đổi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc bắt buộc khi trả lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương theo công việc hoặc chức danh trả cho người làm đủ thời giờ làm việc bình thường, hoàn thành định mức không được thấp hơn mức lương tối thiểu vùng. Từ 1/1/2026: vùng I 5.310.000 đồng, vùng II 4.730.000 đồng, vùng III 4.140.000 đồng, vùng IV 3.700.000 đồng mỗi tháng (Nghị định 293/2025/NĐ-CP).",
+          "Trả trực tiếp, đầy đủ, đúng hạn cho người lao động (Điều 94); mỗi lần trả phải kèm bảng kê ghi rõ tiền lương, làm thêm giờ, ban đêm, nội dung và số tiền bị khấu trừ (Điều 95).",
+          "Kỳ hạn: người hưởng lương tháng được trả tháng một lần hoặc nửa tháng một lần; nếu vì lý do bất khả kháng phải trả chậm thì không quá 30 ngày, và chậm từ 15 ngày trở lên phải đền bù theo lãi suất huy động tiền gửi kỳ hạn 1 tháng (Điều 97).",
+          "Khấu trừ chỉ để bồi thường thiệt hại làm hư hỏng dụng cụ, thiết bị, tài sản theo Điều 129; người lao động được biết lý do; tổng khấu trừ hằng tháng không quá 30% tiền lương thực trả sau khi trừ các khoản bảo hiểm và thuế (Điều 102).",
+          "Không được phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động (Điều 127)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phụ cấp, hỗ trợ: tác động đến bảo hiểm và thuế"
+      },
+      {
+        "type": "p",
+        "text": "Cách đặt tên và cách trả từng khoản ảnh hưởng trực tiếp đến tiền lương đóng bảo hiểm xã hội và thu nhập chịu thuế. Theo Luật Bảo hiểm xã hội 2024, tiền lương tháng đóng bảo hiểm xã hội bắt buộc gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên, ổn định trong mỗi kỳ trả lương. Một số khoản phúc lợi, hỗ trợ theo quy định không tính vào tiền lương đóng bảo hiểm. Về thuế, một số khoản như tiền ăn giữa ca, phụ cấp theo quy định của pháp luật, trang phục, công tác phí theo chế độ có thể được miễn hoặc không tính vào thu nhập chịu thuế trong giới hạn nhất định."
+      },
+      {
+        "type": "p",
+        "text": "Lời khuyên thực tế: liệt kê từng khoản trong quy chế kèm ba cột “có đóng bảo hiểm không”, “có chịu thuế TNCN không”, “điều kiện được hưởng”, và rà soát lại với kế toán, tư vấn thuế mỗi khi văn bản hướng dẫn thay đổi. Đừng biến lương cơ bản thành một con số rất thấp và dồn phần lớn vào “hỗ trợ” để né bảo hiểm – đây là rủi ro truy thu và xử phạt phổ biến."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ cấu trúc lương một chuyên viên"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: lương theo chức danh 12.000.000 đồng, phụ cấp trách nhiệm 1.000.000 đồng, hỗ trợ ăn ca 730.000 đồng, hỗ trợ điện thoại theo hóa đơn tối đa 300.000 đồng, thưởng hiệu suất theo quý. Quy chế cần ghi rõ: lương chức danh và phụ cấp trách nhiệm là khoản trả thường xuyên, tính vào tiền lương đóng bảo hiểm; hỗ trợ ăn ca và điện thoại là khoản hỗ trợ có điều kiện, xác định nghĩa vụ bảo hiểm và thuế theo văn bản hướng dẫn hiện hành; thưởng quý chi theo quy chế thưởng. Các con số trong ví dụ chỉ mang tính minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Thưởng: tách thành quy chế riêng"
+      },
+      {
+        "type": "p",
+        "text": "Điều 104 Bộ luật Lao động 2019 quy định thưởng là số tiền hoặc tài sản hoặc hình thức khác người sử dụng lao động thưởng căn cứ kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có). Nhiều doanh nghiệp tách quy chế thưởng thành văn bản riêng để linh hoạt điều chỉnh theo kết quả kinh doanh mà không phải sửa quy chế lương."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình ban hành quy chế"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "regulation-process",
+          "kind": "flow",
+          "title": "Quy trình xây dựng và ban hành quy chế tiền lương",
+          "caption": "Tham khảo ý kiến tổ chức đại diện và công bố công khai là hai bước hay bị bỏ qua nhưng có ý nghĩa pháp lý.",
+          "alt": "Quy trình ban hành quy chế tiền lương: rà soát hiện trạng, soạn dự thảo, tham khảo ý kiến tổ chức đại diện người lao động, ban hành và công bố, cấu hình vào hệ thống tính lương.",
+          "steps": [
+            {
+              "label": "Rà soát hiện trạng",
+              "detail": "Hợp đồng, bảng lương, khoản chi"
+            },
+            {
+              "label": "Soạn dự thảo",
+              "detail": "Nhân sự, kế toán, pháp chế"
+            },
+            {
+              "label": "Tham khảo ý kiến",
+              "detail": "Tổ chức đại diện người lao động"
+            },
+            {
+              "label": "Ban hành, công bố",
+              "detail": "Công khai tại nơi làm việc"
+            },
+            {
+              "label": "Cấu hình hệ thống",
+              "detail": "Từ khóa, công thức, mẫu bảng lương"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp trong quy chế tiền lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sao chép quy chế mẫu nhưng không khớp với thực tế chi trả, khiến quy chế trở thành bằng chứng bất lợi khi tranh chấp.",
+          "Quy định phạt tiền đi trễ, quên chấm công trừ thẳng vào lương.",
+          "Không quy định cách tính khi vào làm, nghỉ việc giữa tháng.",
+          "Không cập nhật lương tối thiểu vùng mới, để bậc thấp nhất thấp hơn mức quy định.",
+          "Quy chế ghi một đằng, công thức trong file Excel tính một nẻo."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline giúp quy chế lương được thực thi nhất quán"
+      },
+      {
+        "type": "p",
+        "text": "Trên HrOnline 2.0, mỗi khoản trong quy chế được khai báo thành từ khóa lương có đánh dấu chịu thuế TNCN và đóng bảo hiểm; mẫu bảng lương dùng công thức kiểu Excel (SUM, IF, IFS, SUMIF theo nhóm chịu thuế, đóng bảo hiểm) và có thể có nhiều mẫu cho văn phòng, sản xuất. Phụ cấp cố định có ngày hiệu lực và cách tính nguyên tháng, theo ngày hiệu lực hoặc theo ngày công; khoản phát sinh (thưởng, kỷ luật có tiền, tạm ứng, truy lĩnh, truy thu…) đi qua phiếu. Tham số thuế, bảo hiểm, lương tối thiểu vùng có ngày hiệu lực; sửa ô lương phải có lý do và lưu lịch sử; mẫu bảng lương có phiên bản “áp dụng từ tháng” và nhật ký sửa công thức. Nội dung quy chế do doanh nghiệp quyết định; hệ thống giúp tính đúng như quy chế đã viết."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019, Chương VI (Điều 90–104), Điều 127, Điều 129.",
+          "Nghị định 145/2020/NĐ-CP; Nghị định 293/2025/NĐ-CP về mức lương tối thiểu từ 1/1/2026.",
+          "Luật Bảo hiểm xã hội 2024, số 41/2024/QH15; pháp luật thuế thu nhập cá nhân hiện hành. Đối chiếu văn bản hiện hành trước khi áp dụng."
+        ]
+      }
     ],
     "faq": [
-      {"q": "Doanh nghiệp có bắt buộc phải có quy chế tiền lương không?", "a": "Bộ luật Lao động 2019 bắt buộc xây dựng thang lương, bảng lương, định mức lao động và công bố công khai; quy chế thưởng do người sử dụng lao động quyết định và công bố. Quy chế tiền lương tổng hợp là thực tiễn tốt, đồng thời thường được cơ quan thuế xem xét khi xác định chi phí được trừ."},
-      {"q": "Công ty có được trừ lương khi nhân viên đi trễ không?", "a": "Không được phạt tiền, cắt lương thay cho xử lý kỷ luật lao động. Doanh nghiệp chỉ trả lương cho thời gian làm việc thực tế theo thỏa thuận, còn hành vi vi phạm nội quy phải xử lý theo hình thức kỷ luật quy định tại Điều 124."},
-      {"q": "Mức khấu trừ lương tối đa mỗi tháng là bao nhiêu?", "a": "Theo Điều 102 Bộ luật Lao động 2019, mức khấu trừ hằng tháng không quá 30% tiền lương thực trả của người lao động sau khi trích nộp bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và thuế thu nhập cá nhân."},
-      {"q": "Trả lương chậm có bị phạt không?", "a": "Trả chậm chỉ được phép vì lý do bất khả kháng và không quá 30 ngày; nếu chậm từ 15 ngày trở lên, doanh nghiệp phải đền bù cho người lao động một khoản tiền ít nhất bằng tiền lãi của số tiền trả chậm theo lãi suất huy động tiền gửi kỳ hạn 1 tháng. Ngoài ra còn có thể bị xử phạt hành chính."}
+      {
+        "q": "Doanh nghiệp có bắt buộc phải có quy chế tiền lương không?",
+        "a": "Bộ luật Lao động 2019 bắt buộc xây dựng thang lương, bảng lương, định mức lao động và công bố công khai; quy chế thưởng do người sử dụng lao động quyết định và công bố. Quy chế tiền lương tổng hợp là thực tiễn tốt, đồng thời thường được cơ quan thuế xem xét khi xác định chi phí được trừ."
+      },
+      {
+        "q": "Công ty có được trừ lương khi nhân viên đi trễ không?",
+        "a": "Không được phạt tiền, cắt lương thay cho xử lý kỷ luật lao động. Doanh nghiệp chỉ trả lương cho thời gian làm việc thực tế theo thỏa thuận, còn hành vi vi phạm nội quy phải xử lý theo hình thức kỷ luật quy định tại Điều 124."
+      },
+      {
+        "q": "Mức khấu trừ lương tối đa mỗi tháng là bao nhiêu?",
+        "a": "Theo Điều 102 Bộ luật Lao động 2019, mức khấu trừ hằng tháng không quá 30% tiền lương thực trả của người lao động sau khi trích nộp bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và thuế thu nhập cá nhân."
+      },
+      {
+        "q": "Trả lương chậm có bị phạt không?",
+        "a": "Trả chậm chỉ được phép vì lý do bất khả kháng và không quá 30 ngày; nếu chậm từ 15 ngày trở lên, doanh nghiệp phải đền bù cho người lao động một khoản tiền ít nhất bằng tiền lãi của số tiền trả chậm theo lãi suất huy động tiền gửi kỳ hạn 1 tháng. Ngoài ra còn có thể bị xử phạt hành chính."
+      }
     ]
   },
   "en": {
@@ -112,95 +246,223 @@
     "author": "HROnline Team",
     "readingMinutes": 10,
     "body": [
-      {"type": "p", "text": "A pay policy answers the questions employees care about most: what makes up my pay, how is it calculated, when is it paid, when will it rise, what bonuses can I earn and when can deductions be made. A clear policy helps the company pay consistently, reduces complaints and provides a basis during labour, tax and insurance inspections and disputes. This article gives a model structure for a pay, bonus and allowance policy, the mandatory principles of the 2019 Labour Code, what to check against 2026 social insurance and personal income tax rules, and the adoption process."},
-      {"type": "h2", "text": "Main legal basis"},
-      {"type": "ul", "items": [
-        "Labour Code 2019, Chapter VI on wages: Article 90 (wages), 93 (pay scales, pay tables, labour norms), 94 (pay principles), 95 (payment and pay statements), 96 (payment methods), 97 (pay periods), 98 (overtime and night work), 102 (deductions), 104 (bonuses).",
-        "Decree 145/2020/ND-CP guiding the Labour Code.",
-        "Decree 293/2025/ND-CP on minimum wages, effective 1 January 2026.",
-        "Social Insurance Law 2024 (No. 41/2024/QH15, effective 1 July 2025) on the contribution base.",
-        "Current personal income tax rules on taxable income, exemptions and family deductions."
-      ]},
-      {"type": "h2", "text": "A model structure for the policy"},
-      {"type": "figure", "figure": {
-        "id": "regulation-outline",
-        "kind": "tree",
-        "title": "Suggested structure of a pay policy",
-        "caption": "Move from general principles to each income component, then to payment and query handling.",
-        "alt": "Tree diagram of a pay policy structure: general provisions, income structure, calculation and payment, implementation.",
-        "root": "Pay policy",
-        "children": [
-          {"label": "General provisions", "children": ["Scope and coverage", "Principles and basis", "Definitions"]},
-          {"label": "Income structure", "children": ["Pay per scale", "Allowances", "Bonuses and benefits"]},
-          {"label": "Calculation, payment", "children": ["Formulas, working days", "Overtime, night work", "Pay dates, deductions"]},
-          {"label": "Implementation", "children": ["Pay reviews", "Queries, complaints", "Validity, amendments"]}
+      {
+        "type": "p",
+        "text": "A pay policy answers the questions employees care about most: what makes up my pay, how is it calculated, when is it paid, when will it rise, what bonuses can I earn and when can deductions be made. A clear policy helps the company pay consistently, reduces complaints and provides a basis during labour, tax and insurance inspections and disputes. This article gives a model structure for a pay, bonus and allowance policy, the mandatory principles of the 2019 Labour Code, what to check against 2026 social insurance and personal income tax rules, and the adoption process."
+      },
+      {
+        "type": "h2",
+        "text": "Main legal basis"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019, Chapter VI on wages: Article 90 (wages), 93 (pay scales, pay tables, labour norms), 94 (pay principles), 95 (payment and pay statements), 96 (payment methods), 97 (pay periods), 98 (overtime and night work), 102 (deductions), 104 (bonuses).",
+          "Decree 145/2020/ND-CP guiding the Labour Code.",
+          "Decree 293/2025/ND-CP on minimum wages, effective 1 January 2026.",
+          "Social Insurance Law 2024 (No. 41/2024/QH15, effective 1 July 2025) on the contribution base.",
+          "Current personal income tax rules on taxable income, exemptions and family deductions."
         ]
-      }},
-      {"type": "ol", "items": [
-        "General provisions: scope (legal entities, branches), coverage (permanent, probation, seasonal, contractors if separately governed), purpose, legal basis and definitions.",
-        "Pay principles: pay by position, competence and results; equal pay for work of equal value regardless of gender (Article 90); confidentiality.",
-        "Income structure: base pay per pay scale; pay allowances (position, responsibility, hazard, seniority, region…); support payments (meals, travel, phone, housing); performance pay; bonuses; benefits.",
-        "Calculation: time-based (monthly, daily, hourly), piece-rate and lump-sum formulas; standard working days; joiners, leavers and unpaid leave mid-month.",
-        "Overtime, night work, rest-day and holiday work: rates under Article 98.",
-        "Pay dates and method: payment day, cash or bank transfer, payslips.",
-        "Deductions: what may be deducted, the cap and notification procedure.",
-        "Pay reviews and step changes: frequency, conditions, proposal and approval process.",
-        "Bonuses: monthly, quarterly, annual, project and innovation bonuses; criteria and funding (often in a separate bonus policy).",
-        "Pay queries and complaints; implementation, validity and amendments."
-      ]},
-      {"type": "h2", "text": "Mandatory pay principles"},
-      {"type": "ul", "items": [
-        "Pay for full normal hours and meeting the norm must not fall below the regional minimum wage. From 1 January 2026: VND 5,310,000 (Region I), 4,730,000 (Region II), 4,140,000 (Region III), 3,700,000 (Region IV) per month (Decree 293/2025/ND-CP).",
-        "Pay directly, in full and on time (Article 94); each payment comes with a statement showing pay, overtime, night work and any deductions (Article 95).",
-        "Pay periods: monthly-paid staff are paid monthly or twice a month; delays due to force majeure may not exceed 30 days, and delays of 15 days or more require compensation at the one-month deposit interest rate (Article 97).",
-        "Deductions are only for compensating damage to tools, equipment or property under Article 129; the employee must be told why; monthly deductions may not exceed 30% of net pay after insurance and tax (Article 102).",
-        "Fines or pay cuts must not replace labour discipline (Article 127)."
-      ]},
-      {"type": "h2", "text": "Allowances and support: insurance and tax impact"},
-      {"type": "p", "text": "How each item is named and paid directly affects the social insurance base and taxable income. Under the 2024 Social Insurance Law, the monthly contribution base includes pay for the job or title, pay allowances and other supplements agreed to be paid regularly and stably every pay period. Certain benefits and support payments specified by regulation are excluded. For tax, items such as mid-shift meals, statutory allowances, uniforms and business-travel expenses per policy may be exempt or excluded from taxable income within limits."},
-      {"type": "p", "text": "Practical advice: list each item in the policy with three columns – subject to social insurance, subject to personal income tax, eligibility conditions – and review them with accounting and tax advisers whenever guidance changes. Do not set a very low base salary and push most pay into “support” to avoid insurance; this is a common cause of back-payment and penalties."},
-      {"type": "h3", "text": "Example pay structure for a specialist"},
-      {"type": "p", "text": "Assume title pay of VND 12,000,000, a responsibility allowance of 1,000,000, a meal allowance of 730,000, phone support against invoices up to 300,000 and a quarterly performance bonus. The policy should state that title pay and the responsibility allowance are regular items included in the insurance base; meal and phone support are conditional, with insurance and tax treatment determined by current guidance; and the quarterly bonus is paid under the bonus policy. Figures are illustrative only."},
-      {"type": "h2", "text": "Bonuses: keep a separate policy"},
-      {"type": "p", "text": "Article 104 of the 2019 Labour Code defines a bonus as money, property or another form the employer awards based on business results and job performance; the bonus policy is decided by the employer and published at the workplace after consulting the employee representative organisation, if any. Many companies keep a separate bonus policy so it can be adjusted to results without amending the pay policy."},
-      {"type": "h2", "text": "Adoption process"},
-      {"type": "figure", "figure": {
-        "id": "regulation-process",
-        "kind": "flow",
-        "title": "Drafting and adopting a pay policy",
-        "caption": "Consulting the employee representative and publishing the policy are often skipped but carry legal weight.",
-        "alt": "Pay policy adoption process: review current practice, draft, consult the employee representative organisation, issue and publish, configure in the payroll system.",
-        "steps": [
-          {"label": "Review current state", "detail": "Contracts, payroll, payments"},
-          {"label": "Draft", "detail": "HR, accounting, legal"},
-          {"label": "Consult", "detail": "Employee representative body"},
-          {"label": "Issue and publish", "detail": "At the workplace"},
-          {"label": "Configure the system", "detail": "Pay codes, formulas, templates"}
-        ],
-        "highlight": 2
-      }},
-      {"type": "h2", "text": "Common mistakes in pay policies"},
-      {"type": "ul", "items": [
-        "Copying a template that does not match actual practice, turning the policy into evidence against you in a dispute.",
-        "Fining lateness or missed punches directly from pay.",
-        "No rules for joiners and leavers mid-month.",
-        "Not updating for the new regional minimum, leaving the lowest step below the legal floor.",
-        "The policy says one thing and the Excel formula does another."
-      ]},
-      {"type": "h2", "text": "How HROnline keeps pay policy applied consistently"},
-      {"type": "p", "text": "In HrOnline 2.0 each item in the policy becomes a pay code flagged as taxable and insurable; payroll templates use Excel-style formulas (SUM, IF, IFS, SUMIF by taxable or insurable flag) and you can have several templates for office and production staff. Fixed allowances have effective dates and can be paid in full, prorated by effective days or by working days; ad-hoc items (bonuses, monetary discipline, advances, back pay, recoveries) go through vouchers. Tax, insurance and minimum-wage parameters have effective dates; manual cell edits require a reason and keep history; payroll templates are versioned “from month” with a formula change log. The policy content is the company's decision; the system calculates exactly as written."},
-      {"type": "h2", "text": "References"},
-      {"type": "ul", "items": [
-        "Labour Code 2019, Chapter VI (Articles 90–104), Articles 127 and 129.",
-        "Decree 145/2020/ND-CP; Decree 293/2025/ND-CP on minimum wages from 1 January 2026.",
-        "Social Insurance Law 2024, No. 41/2024/QH15; current personal income tax legislation. Check current texts before applying."
-      ]}
+      },
+      {
+        "type": "p",
+        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
+      },
+      {
+        "type": "h2",
+        "text": "A model structure for the policy"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "regulation-outline",
+          "kind": "tree",
+          "title": "Suggested structure of a pay policy",
+          "caption": "Move from general principles to each income component, then to payment and query handling.",
+          "alt": "Tree diagram of a pay policy structure: general provisions, income structure, calculation and payment, implementation.",
+          "root": "Pay policy",
+          "children": [
+            {
+              "label": "General provisions",
+              "children": [
+                "Scope and coverage",
+                "Principles and basis",
+                "Definitions"
+              ]
+            },
+            {
+              "label": "Income structure",
+              "children": [
+                "Pay per scale",
+                "Allowances",
+                "Bonuses and benefits"
+              ]
+            },
+            {
+              "label": "Calculation, payment",
+              "children": [
+                "Formulas, working days",
+                "Overtime, night work",
+                "Pay dates, deductions"
+              ]
+            },
+            {
+              "label": "Implementation",
+              "children": [
+                "Pay reviews",
+                "Queries, complaints",
+                "Validity, amendments"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "General provisions: scope (legal entities, branches), coverage (permanent, probation, seasonal, contractors if separately governed), purpose, legal basis and definitions.",
+          "Pay principles: pay by position, competence and results; equal pay for work of equal value regardless of gender (Article 90); confidentiality.",
+          "Income structure: base pay per pay scale; pay allowances (position, responsibility, hazard, seniority, region…); support payments (meals, travel, phone, housing); performance pay; bonuses; benefits.",
+          "Calculation: time-based (monthly, daily, hourly), piece-rate and lump-sum formulas; standard working days; joiners, leavers and unpaid leave mid-month.",
+          "Overtime, night work, rest-day and holiday work: rates under Article 98.",
+          "Pay dates and method: payment day, cash or bank transfer, payslips.",
+          "Deductions: what may be deducted, the cap and notification procedure.",
+          "Pay reviews and step changes: frequency, conditions, proposal and approval process.",
+          "Bonuses: monthly, quarterly, annual, project and innovation bonuses; criteria and funding (often in a separate bonus policy).",
+          "Pay queries and complaints; implementation, validity and amendments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mandatory pay principles"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pay for full normal hours and meeting the norm must not fall below the regional minimum wage. From 1 January 2026: VND 5,310,000 (Region I), 4,730,000 (Region II), 4,140,000 (Region III), 3,700,000 (Region IV) per month (Decree 293/2025/ND-CP).",
+          "Pay directly, in full and on time (Article 94); each payment comes with a statement showing pay, overtime, night work and any deductions (Article 95).",
+          "Pay periods: monthly-paid staff are paid monthly or twice a month; delays due to force majeure may not exceed 30 days, and delays of 15 days or more require compensation at the one-month deposit interest rate (Article 97).",
+          "Deductions are only for compensating damage to tools, equipment or property under Article 129; the employee must be told why; monthly deductions may not exceed 30% of net pay after insurance and tax (Article 102).",
+          "Fines or pay cuts must not replace labour discipline (Article 127)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Allowances and support: insurance and tax impact"
+      },
+      {
+        "type": "p",
+        "text": "How each item is named and paid directly affects the social insurance base and taxable income. Under the 2024 Social Insurance Law, the monthly contribution base includes pay for the job or title, pay allowances and other supplements agreed to be paid regularly and stably every pay period. Certain benefits and support payments specified by regulation are excluded. For tax, items such as mid-shift meals, statutory allowances, uniforms and business-travel expenses per policy may be exempt or excluded from taxable income within limits."
+      },
+      {
+        "type": "p",
+        "text": "Practical advice: list each item in the policy with three columns – subject to social insurance, subject to personal income tax, eligibility conditions – and review them with accounting and tax advisers whenever guidance changes. Do not set a very low base salary and push most pay into “support” to avoid insurance; this is a common cause of back-payment and penalties."
+      },
+      {
+        "type": "h3",
+        "text": "Example pay structure for a specialist"
+      },
+      {
+        "type": "p",
+        "text": "Assume title pay of VND 12,000,000, a responsibility allowance of 1,000,000, a meal allowance of 730,000, phone support against invoices up to 300,000 and a quarterly performance bonus. The policy should state that title pay and the responsibility allowance are regular items included in the insurance base; meal and phone support are conditional, with insurance and tax treatment determined by current guidance; and the quarterly bonus is paid under the bonus policy. Figures are illustrative only."
+      },
+      {
+        "type": "h2",
+        "text": "Bonuses: keep a separate policy"
+      },
+      {
+        "type": "p",
+        "text": "Article 104 of the 2019 Labour Code defines a bonus as money, property or another form the employer awards based on business results and job performance; the bonus policy is decided by the employer and published at the workplace after consulting the employee representative organisation, if any. Many companies keep a separate bonus policy so it can be adjusted to results without amending the pay policy."
+      },
+      {
+        "type": "h2",
+        "text": "Adoption process"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "regulation-process",
+          "kind": "flow",
+          "title": "Drafting and adopting a pay policy",
+          "caption": "Consulting the employee representative and publishing the policy are often skipped but carry legal weight.",
+          "alt": "Pay policy adoption process: review current practice, draft, consult the employee representative organisation, issue and publish, configure in the payroll system.",
+          "steps": [
+            {
+              "label": "Review current state",
+              "detail": "Contracts, payroll, payments"
+            },
+            {
+              "label": "Draft",
+              "detail": "HR, accounting, legal"
+            },
+            {
+              "label": "Consult",
+              "detail": "Employee representative body"
+            },
+            {
+              "label": "Issue and publish",
+              "detail": "At the workplace"
+            },
+            {
+              "label": "Configure the system",
+              "detail": "Pay codes, formulas, templates"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes in pay policies"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying a template that does not match actual practice, turning the policy into evidence against you in a dispute.",
+          "Fining lateness or missed punches directly from pay.",
+          "No rules for joiners and leavers mid-month.",
+          "Not updating for the new regional minimum, leaving the lowest step below the legal floor.",
+          "The policy says one thing and the Excel formula does another."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline keeps pay policy applied consistently"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0 each item in the policy becomes a pay code flagged as taxable and insurable; payroll templates use Excel-style formulas (SUM, IF, IFS, SUMIF by taxable or insurable flag) and you can have several templates for office and production staff. Fixed allowances have effective dates and can be paid in full, prorated by effective days or by working days; ad-hoc items (bonuses, monetary discipline, advances, back pay, recoveries) go through vouchers. Tax, insurance and minimum-wage parameters have effective dates; manual cell edits require a reason and keep history; payroll templates are versioned “from month” with a formula change log. The policy content is the company's decision; the system calculates exactly as written."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019, Chapter VI (Articles 90–104), Articles 127 and 129.",
+          "Decree 145/2020/ND-CP; Decree 293/2025/ND-CP on minimum wages from 1 January 2026.",
+          "Social Insurance Law 2024, No. 41/2024/QH15; current personal income tax legislation. Check current texts before applying."
+        ]
+      }
     ],
     "faq": [
-      {"q": "Is a pay policy mandatory?", "a": "The 2019 Labour Code requires pay scales, pay tables and labour norms to be built and published, and the bonus policy is decided and published by the employer. A consolidated pay policy is good practice and is often reviewed by tax authorities when assessing deductible expenses."},
-      {"q": "Can the company deduct pay for lateness?", "a": "Fines and pay cuts cannot replace labour discipline. The company pays for time actually worked as agreed; breaches of internal rules must be handled through the disciplinary measures in Article 124."},
-      {"q": "What is the maximum monthly deduction?", "a": "Under Article 102 of the 2019 Labour Code, monthly deductions may not exceed 30% of the employee's net pay after social, health and unemployment insurance and personal income tax."},
-      {"q": "Is there a penalty for paying late?", "a": "Late payment is only allowed for force majeure and for no more than 30 days; if 15 days or more late, the employer must compensate at least the interest on the late amount at the one-month deposit rate. Administrative penalties may also apply."}
+      {
+        "q": "Is a pay policy mandatory?",
+        "a": "The 2019 Labour Code requires pay scales, pay tables and labour norms to be built and published, and the bonus policy is decided and published by the employer. A consolidated pay policy is good practice and is often reviewed by tax authorities when assessing deductible expenses."
+      },
+      {
+        "q": "Can the company deduct pay for lateness?",
+        "a": "Fines and pay cuts cannot replace labour discipline. The company pays for time actually worked as agreed; breaches of internal rules must be handled through the disciplinary measures in Article 124."
+      },
+      {
+        "q": "What is the maximum monthly deduction?",
+        "a": "Under Article 102 of the 2019 Labour Code, monthly deductions may not exceed 30% of the employee's net pay after social, health and unemployment insurance and personal income tax."
+      },
+      {
+        "q": "Is there a penalty for paying late?",
+        "a": "Late payment is only allowed for force majeure and for no more than 30 days; if 15 days or more late, the employer must compensate at least the interest on the late amount at the one-month deposit rate. Administrative penalties may also apply."
+      }
     ]
   }
 }
