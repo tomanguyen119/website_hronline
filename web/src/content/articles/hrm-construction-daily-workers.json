@@ -1,0 +1,186 @@
+{
+  "key": "hrm-construction-daily-workers",
+  "published": "2026-04-16",
+  "updated": "2026-12-20",
+  "cover": "payrollSheet",
+  "modules": ["attendance", "payroll"],
+  "related": ["construction-hr-management", "gps-attendance", "hrm-manufacturing-shifts"],
+  "vi": {
+    "slug": "phan-mem-quan-ly-nhan-su-cho-cong-ty-xay-dung-cong-trinh-cong-nhat",
+    "title": "Quản lý nhân sự công ty xây dựng: công trình và lao động công nhật",
+    "description": "Cách quản lý công nhân công nhật, tổ đội tại nhiều công trình: chấm công tại công trường, điều động, lương ngày, tăng ca, bảo hiểm và hợp đồng đúng luật.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {"type": "p", "text": "Một nhà thầu cỡ vừa có thể cùng lúc thi công 4–6 công trình, mỗi công trình vài chục đến vài trăm công nhân. Bên cạnh kỹ sư, chỉ huy trưởng làm việc theo hợp đồng dài hạn, phần lớn lực lượng là thợ hồ, thợ sắt, thợ cốp pha, phụ hồ làm theo ngày, theo đợt, theo tổ đội. Công nhân đến rồi đi theo tiến độ, được điều từ công trình này sang công trình khác, lương tính theo ngày công và chi trả theo tuần hoặc nửa tháng. Bài viết này đi qua cách quản lý lao động công nhật trong doanh nghiệp xây dựng: chấm công tại công trường, điều động, tính lương ngày, tăng ca, hợp đồng và bảo hiểm, cùng tiêu chí chọn phần mềm phù hợp."},
+      {"type": "h2", "text": "Năm bài toán nhân sự đặc thù của ngành xây dựng"},
+      {"type": "ol", "items": [
+        "Lao động biến động theo tiến độ: giai đoạn móng, kết cấu cần đông thợ; giai đoạn hoàn thiện cần ít người hơn nhưng nhiều tay nghề khác nhau.",
+        "Nhiều công trình, nhiều địa bàn: mỗi công trình có chỉ huy trưởng, thủ kho, cán bộ an toàn riêng; mức lương tối thiểu vùng có thể khác nhau theo nơi thi công.",
+        "Chấm công khó kiểm soát: công trường không có văn phòng cố định, sổ chấm công giấy do tổ trưởng giữ, dễ khai khống ngày công.",
+        "Điều động liên tục: công nhân làm buổi sáng ở công trình A, buổi chiều sang công trình B; chi phí nhân công phải phân bổ đúng công trình để tính giá thành.",
+        "Rủi ro pháp lý và an toàn: lao động không hợp đồng, không bảo hiểm, chưa huấn luyện an toàn mà đã làm việc trên cao."
+      ]},
+      {"type": "h2", "text": "Chấm công tại công trường: từ sổ giấy đến dữ liệu đáng tin"},
+      {"type": "p", "text": "Sổ chấm công giấy là điểm yếu lớn nhất. Một vài ngày công khai khống mỗi tổ, nhân với hàng chục tổ và hàng chục kỳ lương, có thể thành khoản thất thoát đáng kể. Các phương án phổ biến:"},
+      {"type": "ul", "items": [
+        "Máy chấm công khuôn mặt hoặc vân tay đặt tại cổng công trường, dữ liệu đẩy về hệ thống qua mạng di động.",
+        "Chấm công GPS trên điện thoại của tổ trưởng hoặc từng công nhân, giới hạn trong bán kính công trường và có ảnh chụp.",
+        "Bảng chấm công theo tổ do tổ trưởng lập hằng ngày, cán bộ kỹ thuật xác nhận trên hệ thống, không chờ đến cuối kỳ."
+      ]},
+      {"type": "p", "text": "Dù chọn cách nào, hãy gắn mỗi lượt chấm với công trình. Khi công nhân chuyển công trình trong ngày, dữ liệu phải thể hiện được nửa ngày ở A, nửa ngày ở B để chi phí nhân công được phân bổ đúng."},
+      {"type": "figure", "figure": {
+        "id": "site-attendance",
+        "kind": "flow",
+        "title": "Luồng chấm công và trả lương công nhật theo công trình",
+        "caption": "Ngày công được xác nhận hằng ngày tại công trình, nên đến kỳ lương chỉ còn đối chiếu ngoại lệ thay vì đếm lại sổ.",
+        "alt": "Quy trình quản lý công nhật xây dựng: điều động công nhân về công trình, chấm công tại cổng hoặc GPS, tổ trưởng và kỹ thuật xác nhận ngày công, chốt công theo tuần, tính lương ngày và phân bổ chi phí theo công trình.",
+        "steps": [
+          {"label": "Điều động về công trình", "detail": "Quyết định hoặc phân ca theo công trình"},
+          {"label": "Chấm công tại công trường", "detail": "Máy tại cổng hoặc GPS có ảnh"},
+          {"label": "Xác nhận hằng ngày", "detail": "Tổ trưởng, cán bộ kỹ thuật"},
+          {"label": "Chốt công theo kỳ", "detail": "Tuần, nửa tháng hoặc tháng"},
+          {"label": "Lương và phân bổ", "detail": "Theo ngày công, theo công trình"}
+        ],
+        "highlight": 2
+      }},
+      {"type": "h2", "text": "Tính lương công nhật: đơn giá, tăng ca và ví dụ"},
+      {"type": "p", "text": "Lương công nhật thường được thỏa thuận theo ngày công 8 giờ, khác nhau theo tay nghề (thợ chính, thợ phụ, lao động phổ thông). Ví dụ giả định cho một tổ cốp pha trong 15 ngày:"},
+      {"type": "ul", "items": [
+        "Thợ chính: đơn giá 550.000 đồng/ngày, 14 ngày công = 7.700.000 đồng.",
+        "Thợ phụ: đơn giá 380.000 đồng/ngày, 13 ngày công = 4.940.000 đồng.",
+        "Tăng ca đổ bê tông buổi tối 3 giờ vào ngày thường: đơn giá giờ của thợ chính 550.000 : 8 = 68.750 đồng, nhân 150% theo Điều 98 Bộ luật Lao động 2019 = 103.125 đồng/giờ, tức khoảng 309.000 đồng cho 3 giờ.",
+        "Nếu ca tăng kéo dài sau 22 giờ, phần giờ làm ban đêm được trả thêm theo quy định về làm việc ban đêm và làm thêm giờ vào ban đêm."
+      ]},
+      {"type": "p", "text": "Đơn giá ngày quy đổi theo tháng không được thấp hơn mức lương tối thiểu vùng của nơi người lao động làm việc. Từ 1/1/2026, Nghị định 293/2025/NĐ-CP quy định mức tháng từ 3.700.000 đồng (vùng IV) đến 5.310.000 đồng (vùng I). Trên thực tế đơn giá thợ xây thường cao hơn nhiều, nhưng vẫn cần kiểm tra với lao động phổ thông, học việc."},
+      {"type": "h3", "text": "Giới hạn tăng ca trong mùa cao điểm"},
+      {"type": "p", "text": "Đổ bê tông, chạy tiến độ bàn giao thường dẫn đến tăng ca liên tục. Bộ luật Lao động 2019 (Điều 107) giới hạn làm thêm không quá 50% số giờ làm việc bình thường trong ngày, không quá 40 giờ trong tháng và 200 giờ trong năm; một số trường hợp được làm đến 300 giờ theo Nghị định 145/2020/NĐ-CP, trong đó có công việc phải giải quyết gấp không thể trì hoãn do tính chất thời vụ, thời điểm của nguyên liệu, sản phẩm hoặc yếu tố khách quan không dự liệu trước – doanh nghiệp cần đối chiếu điều kiện và thực hiện thông báo theo quy định. Phần mềm nên cộng dồn giờ tăng ca của mỗi người trên mọi công trình, không chỉ trong một công trình."},
+      {"type": "h2", "text": "Điều động nhân sự giữa các công trình"},
+      {"type": "ul", "items": [
+        "Lập kế hoạch nhân lực theo tiến độ: số thợ cần theo tuần cho từng công trình và từng tay nghề.",
+        "Điều động có ghi nhận: ngày đi, ngày đến, công trình nhận; với kỹ sư, cán bộ quản lý nên có quyết định điều động.",
+        "Bàn giao công cụ, bảo hộ lao động khi chuyển công trình.",
+        "Cập nhật ngay vào hệ thống để chấm công và chi phí nhân công đi theo công trình mới."
+      ]},
+      {"type": "h2", "text": "Hợp đồng, bảo hiểm và an toàn lao động"},
+      {"type": "ul", "items": [
+        "Hợp đồng: theo Điều 14 Bộ luật Lao động 2019, hợp đồng lao động phải giao kết bằng văn bản; hai bên chỉ được giao kết bằng lời nói với hợp đồng có thời hạn dưới 1 tháng (trừ một số trường hợp luật quy định). Công nhân làm từ 1 tháng trở lên cần hợp đồng bằng văn bản.",
+        "Bảo hiểm: người lao động làm việc theo hợp đồng lao động từ đủ 1 tháng trở lên thuộc diện tham gia bảo hiểm xã hội bắt buộc theo Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15, hiệu lực 1/7/2025).",
+        "Tổ đội, cai thầu: nếu doanh nghiệp ký với tổ trưởng để tổ trưởng thuê thợ, doanh nghiệp vẫn cần kiểm soát danh sách người làm việc thực tế trên công trường, vì trách nhiệm an toàn và các nghĩa vụ liên quan có thể quay về nhà thầu.",
+        "An toàn: người làm công việc có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động (làm việc trên cao, vận hành máy) phải được huấn luyện và có thẻ an toàn theo Luật An toàn, vệ sinh lao động 2015 và văn bản hướng dẫn. Lưu chứng nhận trong hồ sơ để kiểm tra trước khi xếp việc."
+      ]},
+      {"type": "h2", "text": "Sai lầm thường gặp"},
+      {"type": "ul", "items": [
+        "Trả lương theo sổ của tổ trưởng mà không có xác nhận độc lập của cán bộ kỹ thuật.",
+        "Không tách chi phí nhân công theo công trình, dẫn đến giá thành công trình sai lệch.",
+        "Để công nhân làm nhiều tháng không hợp đồng văn bản, không bảo hiểm.",
+        "Không theo dõi tổng giờ tăng ca khi công nhân làm ở nhiều công trình.",
+        "Trả lương tiền mặt không có chứng từ, khó chứng minh khi có tranh chấp."
+      ]},
+      {"type": "h2", "text": "HROnline hỗ trợ doanh nghiệp xây dựng như thế nào"},
+      {"type": "p", "text": "HrOnline 2.0 hỗ trợ chấm công GPS theo điểm chấm công và bán kính riêng cho từng công trình, ảnh bắt buộc, thiết bị đã duyệt, cùng máy chấm công tự đẩy dữ liệu hoặc nhập file từ máy; dữ liệu chưa khớp mã được giữ lại để khớp sau. Quyết định điều chuyển có duyệt và có ngày hiệu lực, tự ghi quá trình công tác. Bảng công tính theo lịch, giờ quét và đơn đã duyệt; chốt công chụp lại số liệu nên kỳ đã chốt không thay đổi. Bảng lương động cho phép đơn giá ngày, đơn giá giờ theo chức danh, cấp bậc, phòng ban, công thức tăng ca theo hệ số loại tăng ca, và tách dòng theo nơi làm khi một người làm nhiều nơi. Hồ sơ nhân viên lưu chứng chỉ, chứng nhận huấn luyện; hợp đồng có danh sách sắp hết hạn."},
+      {"type": "h2", "text": "Nguồn tham khảo"},
+      {"type": "ul", "items": [
+        "Bộ luật Lao động 2019: Điều 14 (hình thức hợp đồng lao động), Điều 98 (tiền lương làm thêm giờ, làm việc ban đêm), Điều 107 (làm thêm giờ).",
+        "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động; Luật An toàn, vệ sinh lao động 2015.",
+        "Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15); Nghị định 293/2025/NĐ-CP về mức lương tối thiểu từ 1/1/2026. Đối chiếu văn bản hiện hành trước khi áp dụng."
+      ]}
+    ],
+    "faq": [
+      {"q": "Công nhân công nhật làm 2–3 tuần có cần ký hợp đồng lao động không?", "a": "Với hợp đồng có thời hạn dưới 1 tháng, Bộ luật Lao động 2019 cho phép giao kết bằng lời nói trừ một số trường hợp đặc biệt. Tuy nhiên, doanh nghiệp vẫn nên có văn bản hoặc ít nhất danh sách xác nhận để làm căn cứ trả lương và quản lý an toàn."},
+      {"q": "Công nhật có phải đóng bảo hiểm xã hội không?", "a": "Người lao động làm việc theo hợp đồng lao động từ đủ 1 tháng trở lên thuộc diện bảo hiểm xã hội bắt buộc theo Luật Bảo hiểm xã hội 2024. Công nhân làm liên tục nhiều tháng dưới danh nghĩa công nhật vẫn có thể thuộc diện này."},
+      {"q": "Tính tiền tăng ca cho thợ hưởng lương ngày thế nào?", "a": "Quy đổi đơn giá ngày ra đơn giá giờ (thường chia cho 8 giờ), rồi nhân ít nhất 150% với ngày thường, 200% với ngày nghỉ hằng tuần và 300% với ngày lễ, Tết theo Điều 98 Bộ luật Lao động 2019."},
+      {"q": "Làm sao phân bổ chi phí nhân công khi công nhân làm ở nhiều công trình?", "a": "Gắn mỗi lượt chấm công hoặc mỗi ngày công với công trình cụ thể, rồi tổng hợp chi phí theo công trình trong kỳ; với người làm hai nơi trong ngày, ghi nhận theo nửa ngày hoặc theo giờ."}
+    ]
+  },
+  "en": {
+    "slug": "hrm-construction-daily-workers",
+    "title": "HR for construction firms: sites and day-rate workers",
+    "description": "Managing day-rate workers and crews across construction sites: on-site attendance, transfers, daily pay, overtime, insurance and compliant labour contracts.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {"type": "p", "text": "A mid-sized contractor may run four to six sites at once, each with tens to hundreds of workers. Alongside engineers and site managers on long-term contracts, most of the workforce are masons, steel fixers, formwork carpenters and labourers paid by the day, hired by phase or by crew. Workers come and go with progress, move between sites, and are paid by working day weekly or fortnightly. This article covers how to manage day-rate labour in construction: on-site attendance, transfers, daily pay, overtime, contracts and insurance, and how to choose suitable software."},
+      {"type": "h2", "text": "Five HR challenges specific to construction"},
+      {"type": "ol", "items": [
+        "Headcount follows progress: foundations and structure need many workers; finishing needs fewer people with more varied trades.",
+        "Many sites and locations: each site has its own manager, storekeeper and safety officer; regional minimum wages can differ by site.",
+        "Attendance is hard to control: no fixed office, paper registers kept by crew leaders, easy to inflate days.",
+        "Constant transfers: a worker may be on site A in the morning and site B in the afternoon; labour cost must be allocated to the right site for costing.",
+        "Legal and safety risk: workers without contracts, without insurance, or working at height before safety training."
+      ]},
+      {"type": "h2", "text": "Site attendance: from paper registers to trustworthy data"},
+      {"type": "p", "text": "The paper register is the weakest link. A few inflated days per crew, multiplied by dozens of crews and pay periods, adds up to significant leakage. Common options:"},
+      {"type": "ul", "items": [
+        "Face or fingerprint clocks at the site gate, pushing data over mobile networks.",
+        "GPS clock-in on the crew leader's or each worker's phone, limited to the site radius with a photo.",
+        "A daily crew attendance sheet prepared by the crew leader and confirmed in the system by the site engineer, not at period end."
+      ]},
+      {"type": "p", "text": "Whichever you choose, tie every punch to a site. When a worker changes site during the day, the data must show half a day at A and half at B so labour cost is allocated correctly."},
+      {"type": "figure", "figure": {
+        "id": "site-attendance",
+        "kind": "flow",
+        "title": "Attendance and pay flow for day-rate workers by site",
+        "caption": "Working days are confirmed daily on site, so payroll only reconciles exceptions instead of recounting registers.",
+        "alt": "Day-rate construction labour flow: assign workers to a site, clock in at the gate or by GPS, crew leader and engineer confirm days daily, close attendance per period, calculate daily pay and allocate cost by site.",
+        "steps": [
+          {"label": "Assign to site", "detail": "Transfer decision or site roster"},
+          {"label": "Clock in on site", "detail": "Gate clock or GPS with photo"},
+          {"label": "Confirm daily", "detail": "Crew leader and site engineer"},
+          {"label": "Close the period", "detail": "Weekly, fortnightly or monthly"},
+          {"label": "Pay and allocate", "detail": "By day worked and by site"}
+        ],
+        "highlight": 2
+      }},
+      {"type": "h2", "text": "Calculating day-rate pay: rates, overtime and an example"},
+      {"type": "p", "text": "Day rates are usually agreed per 8-hour day and vary by skill (lead tradesman, assistant, general labourer). A hypothetical formwork crew over 15 days:"},
+      {"type": "ul", "items": [
+        "Lead carpenter: VND 550,000 per day, 14 days = VND 7,700,000.",
+        "Assistant: VND 380,000 per day, 13 days = VND 4,940,000.",
+        "Three hours of evening overtime for a concrete pour on a normal day: hourly rate 550,000 ÷ 8 = VND 68,750, times 150% under Article 98 of the 2019 Labour Code = VND 103,125 per hour, about VND 309,000 for three hours.",
+        "If overtime runs past 10 p.m., the night hours attract the additional night-work and night-overtime premiums."
+      ]},
+      {"type": "p", "text": "A day rate converted to a monthly figure must not fall below the regional minimum wage where the employee works. From 1 January 2026, Decree 293/2025/ND-CP sets monthly minimums from VND 3,700,000 (Region IV) to VND 5,310,000 (Region I). Trade rates are usually far higher, but check general labourers and apprentices."},
+      {"type": "h3", "text": "Overtime limits at peak periods"},
+      {"type": "p", "text": "Concrete pours and handover deadlines often mean continuous overtime. Article 107 of the 2019 Labour Code caps overtime at 50% of normal daily hours, 40 hours a month and 200 hours a year; some cases may go up to 300 hours under Decree 145/2020/ND-CP, including urgent work that cannot be postponed due to seasonality, materials or unforeseen external factors – check the conditions and file the required notification. Software should add up each person's overtime across all sites, not just one."},
+      {"type": "h2", "text": "Transferring people between sites"},
+      {"type": "ul", "items": [
+        "Plan labour against the schedule: workers needed per week for each site and trade.",
+        "Record transfers: departure date, arrival date, receiving site; engineers and managers should have a formal transfer decision.",
+        "Hand over tools and personal protective equipment when moving sites.",
+        "Update the system immediately so attendance and labour cost follow the new site."
+      ]},
+      {"type": "h2", "text": "Contracts, insurance and safety"},
+      {"type": "ul", "items": [
+        "Contracts: under Article 14 of the 2019 Labour Code, labour contracts must be in writing; only contracts shorter than one month may be oral (with some statutory exceptions). Workers engaged for a month or more need a written contract.",
+        "Insurance: employees under labour contracts of one month or more are covered by compulsory social insurance under the 2024 Social Insurance Law (No. 41/2024/QH15, effective 1 July 2025).",
+        "Crews and labour brokers: if you contract a crew leader who hires the workers, still control the list of people actually working on site, because safety and related obligations can fall back on the contractor.",
+        "Safety: people doing work with strict safety requirements (working at height, operating machinery) must be trained and certified under the 2015 Law on Occupational Safety and Hygiene and its guidance. Keep certificates in the record and check before assigning work."
+      ]},
+      {"type": "h2", "text": "Common mistakes"},
+      {"type": "ul", "items": [
+        "Paying from the crew leader's register without independent confirmation by the site engineer.",
+        "Not splitting labour cost by site, distorting project costs.",
+        "Letting workers work for months without a written contract or insurance.",
+        "Not tracking total overtime when workers move between sites.",
+        "Paying cash without records, which is hard to defend in a dispute."
+      ]},
+      {"type": "h2", "text": "How HROnline supports construction companies"},
+      {"type": "p", "text": "HrOnline 2.0 supports GPS attendance with a check-in point and radius per site, mandatory photos and approved devices, as well as time clocks that push data or file imports; punches with unknown codes are held for matching later. Transfer decisions go through approval with an effective date and update career history automatically. Timesheets are calculated from schedules, punches and approved requests; closing attendance snapshots the figures so closed periods do not change. The formula-driven payroll supports day and hourly rates by title, grade or department, overtime formulas using configurable overtime-type multipliers, and splits lines by work location when someone works at several places. Staff records hold certificates and training records; contracts have an expiring-soon list."},
+      {"type": "h2", "text": "References"},
+      {"type": "ul", "items": [
+        "Labour Code 2019: Article 14 (form of labour contracts), Article 98 (overtime and night pay), Article 107 (overtime).",
+        "Decree 145/2020/ND-CP guiding the Labour Code; Law on Occupational Safety and Hygiene 2015.",
+        "Social Insurance Law 2024 (No. 41/2024/QH15); Decree 293/2025/ND-CP on minimum wages from 1 January 2026. Check current texts before applying."
+      ]}
+    ],
+    "faq": [
+      {"q": "Does a day-rate worker engaged for 2–3 weeks need a labour contract?", "a": "For contracts shorter than one month, the 2019 Labour Code allows oral agreements except in certain cases. Still, keep a written record or at least a confirmed list as the basis for pay and safety management."},
+      {"q": "Do day-rate workers pay social insurance?", "a": "Employees under labour contracts of one month or more are covered by compulsory social insurance under the 2024 Social Insurance Law. Workers who are in practice engaged for many consecutive months can fall into this group."},
+      {"q": "How is overtime calculated for workers paid by the day?", "a": "Convert the day rate to an hourly rate (usually dividing by 8), then apply at least 150% on normal days, 200% on weekly rest days and 300% on public holidays under Article 98 of the 2019 Labour Code."},
+      {"q": "How do I allocate labour cost when workers move between sites?", "a": "Tie every punch or working day to a specific site and total cost per site for the period; for someone on two sites in a day, record by half-day or by hour."}
+    ]
+  }
+}

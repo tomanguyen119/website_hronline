@@ -1,0 +1,544 @@
+{
+  "key": "training-management-software",
+  "published": "2026-05-31",
+  "updated": "2026-12-20",
+  "cover": "elearningHome",
+  "modules": [
+    "training"
+  ],
+  "related": [
+    "hr-digital-skills",
+    "managing-gen-z",
+    "employee-records-software"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-dao-tao-nhan-vien",
+    "title": "Phần mềm quản lý đào tạo nhân viên: chức năng và cách triển khai",
+    "description": "Phần mềm quản lý đào tạo nhân viên (LMS) gồm chức năng gì, cách xây lộ trình đào tạo theo chức danh, đo hiệu quả đào tạo, ví dụ tính chi phí và lỗi thường gặp.",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Đào tạo nhân viên là khoản đầu tư mà nhiều doanh nghiệp khó chứng minh hiệu quả. Phòng nhân sự tổ chức hàng chục lớp mỗi năm, nhưng khi ban giám đốc hỏi “ai đã học gì, học xong có làm tốt hơn không, chi phí mỗi người bao nhiêu?”, câu trả lời nằm rải rác trong danh sách điểm danh giấy, file Excel và nhóm chat. Với doanh nghiệp nhiều chi nhánh, cửa hàng hoặc làm theo ca, việc tập trung nhân viên vào một lớp học còn khó và tốn kém hơn."
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm quản lý đào tạo nhân viên – thường gọi là LMS (Learning Management System) hay E-learning – giúp số hóa toàn bộ vòng đời đào tạo: xác định nhu cầu, giao khóa học, học trực tuyến hoặc trực tiếp, kiểm tra, cấp chứng nhận và báo cáo. Bài viết hướng dẫn chức năng cần có, cách xây lộ trình đào tạo và cách đo hiệu quả."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào doanh nghiệp cần phần mềm quản lý đào tạo?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có nhiều nhân viên mới mỗi tháng cần hội nhập theo cùng một chuẩn.",
+          "Có chi nhánh, cửa hàng, nhà máy ở nhiều địa điểm, khó tổ chức lớp tập trung.",
+          "Có đào tạo bắt buộc theo quy định: an toàn vệ sinh lao động, phòng cháy chữa cháy, an toàn thực phẩm, quy trình chất lượng.",
+          "Cần chứng minh nhân viên đã được đào tạo khi kiểm tra, đánh giá chứng nhận hoặc giải quyết sự cố.",
+          "Muốn gắn đào tạo với đánh giá năng lực, KPI và lộ trình thăng tiến."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chức năng cần có của phần mềm quản lý đào tạo"
+      },
+      {
+        "type": "h3",
+        "text": "Thư viện khóa học"
+      },
+      {
+        "type": "p",
+        "text": "Khóa học gồm nhiều bài học: video, tài liệu, bài giảng ngắn, kèm câu hỏi kiểm tra. Hỗ trợ cả khóa học trực tuyến và lớp học trực tiếp (có lịch, địa điểm, điểm danh)."
+      },
+      {
+        "type": "h3",
+        "text": "Ngân hàng câu hỏi và kỳ thi"
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi phân loại theo chủ đề, độ khó; đề thi rút ngẫu nhiên; chấm tự động; giới hạn số lần thi, thời gian làm bài, điểm đạt."
+      },
+      {
+        "type": "h3",
+        "text": "Lộ trình đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Tập hợp các khóa học theo thứ tự cho một nhóm đối tượng – nhân viên mới, theo chức danh, cấp bậc, cửa hàng. Khi nhân viên thuộc nhóm đó, hệ thống tự giao lộ trình."
+      },
+      {
+        "type": "h3",
+        "text": "Giao khóa học và nhắc nhở"
+      },
+      {
+        "type": "p",
+        "text": "Giao theo phòng ban, chức danh, cá nhân; đặt hạn hoàn thành; nhắc tự động khi sắp hết hạn; báo quản lý khi nhân viên trễ hạn."
+      },
+      {
+        "type": "h3",
+        "text": "Chứng nhận và hồ sơ đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Cấp chứng nhận khi hoàn thành, có thời hạn hiệu lực với khóa bắt buộc định kỳ. Kết quả đào tạo hiện trong hồ sơ nhân viên."
+      },
+      {
+        "type": "h3",
+        "text": "Tạo động lực học"
+      },
+      {
+        "type": "p",
+        "text": "Điểm thưởng khi hoàn thành bài học, khóa học đúng hạn, đạt điểm tối đa; bảng xếp hạng; đổi điểm lấy quà. Cơ chế này đặc biệt hiệu quả với nhân viên trẻ."
+      },
+      {
+        "type": "h3",
+        "text": "Báo cáo"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ hoàn thành theo phòng ban, kết quả thi, số giờ học, chi phí, khóa học được đánh giá cao hay thấp."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "lms-cycle",
+          "kind": "flow",
+          "title": "Vòng đời đào tạo trên phần mềm quản lý đào tạo",
+          "caption": "Đào tạo hiệu quả bắt đầu từ nhu cầu (khoảng trống năng lực, nhân viên mới, quy định) và kết thúc bằng đo lường để điều chỉnh khóa học.",
+          "alt": "Sơ đồ vòng đời đào tạo trên phần mềm: xác định nhu cầu, xây khóa học và lộ trình, giao và nhắc nhở, học và kiểm tra, cấp chứng nhận, báo cáo và đánh giá hiệu quả.",
+          "steps": [
+            {
+              "label": "Xác định nhu cầu",
+              "detail": "Năng lực, nhân viên mới, quy định"
+            },
+            {
+              "label": "Xây khóa, lộ trình",
+              "detail": "Bài học, câu hỏi, thứ tự học"
+            },
+            {
+              "label": "Giao và nhắc",
+              "detail": "Theo chức danh, hạn hoàn thành"
+            },
+            {
+              "label": "Học và kiểm tra",
+              "detail": "Trực tuyến, lớp trực tiếp, thi"
+            },
+            {
+              "label": "Chứng nhận",
+              "detail": "Có hiệu lực, lưu hồ sơ"
+            },
+            {
+              "label": "Đo hiệu quả",
+              "detail": "Hoàn thành, kết quả công việc"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cách xây lộ trình đào tạo theo chức danh"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ lộ trình cho nhân viên bán hàng mới tại chuỗi bán lẻ:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Tuần 1: Văn hóa và nội quy công ty, an toàn lao động, quy trình mở – đóng ca (bắt buộc, có bài kiểm tra).",
+          "Tuần 2: Kiến thức sản phẩm nhóm chủ lực, quy trình thanh toán, xử lý đổi trả.",
+          "Tuần 3–4: Kỹ năng tư vấn và chăm sóc khách hàng, tình huống thực tế.",
+          "Cuối tháng 2: Kỳ thi đánh giá thử việc, kết quả là một căn cứ để ký hợp đồng chính thức."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc: bài học ngắn 5–10 phút, học theo thứ tự (chưa xong bài trước thì chưa mở bài sau với nội dung bắt buộc), mỗi chặng có kiểm tra."
+      },
+      {
+        "type": "h2",
+        "text": "Đo hiệu quả đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Mô hình bốn cấp độ của Kirkpatrick là khung tham khảo phổ biến:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirkpatrick",
+          "kind": "stack",
+          "title": "Bốn cấp độ đánh giá hiệu quả đào tạo",
+          "caption": "Phần lớn doanh nghiệp dừng ở cấp 1–2. Dữ liệu từ phần mềm nhân sự giúp đo được cấp 3–4 khi liên kết với KPI và đánh giá năng lực.",
+          "alt": "Sơ đồ bốn cấp độ đánh giá đào tạo theo Kirkpatrick: phản ứng của học viên, kết quả học tập, thay đổi hành vi trong công việc, kết quả kinh doanh.",
+          "layers": [
+            {
+              "label": "4. Kết quả",
+              "detail": "Doanh số, lỗi, năng suất thay đổi"
+            },
+            {
+              "label": "3. Hành vi",
+              "detail": "Áp dụng vào công việc sau 1–3 tháng"
+            },
+            {
+              "label": "2. Học tập",
+              "detail": "Điểm kiểm tra, tỷ lệ đạt"
+            },
+            {
+              "label": "1. Phản ứng",
+              "detail": "Mức độ hài lòng với khóa học"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính chi phí đào tạo hội nhập"
+      },
+      {
+        "type": "p",
+        "text": "Giả định mỗi năm tuyển 200 nhân viên bán hàng. Đào tạo tập trung truyền thống: 2 ngày tại văn phòng, chi phí giảng viên nội bộ, phòng học, đi lại khoảng 800.000 đồng mỗi người, tổng 160 triệu đồng, chưa kể 2 ngày nhân viên không làm việc tại cửa hàng. Chuyển 70% nội dung lý thuyết sang học trực tuyến, chỉ giữ nửa ngày thực hành tại cửa hàng gần nhất: chi phí trực tiếp ước tính còn khoảng 250.000 đồng mỗi người, tổng 50 triệu đồng mỗi năm, cộng chi phí xây nội dung ban đầu. Con số cụ thể tùy doanh nghiệp; điều quan trọng là có dữ liệu để so sánh."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "onboarding-cost",
+          "kind": "bars",
+          "title": "Chi phí trực tiếp đào tạo hội nhập mỗi năm",
+          "caption": "Giả định 200 nhân viên mới/năm; tập trung 800.000 đồng/người, kết hợp trực tuyến 250.000 đồng/người. Chưa tính chi phí xây nội dung ban đầu.",
+          "alt": "Biểu đồ cột ví dụ giả định so sánh chi phí đào tạo hội nhập: đào tạo tập trung 160 triệu đồng, kết hợp trực tuyến 50 triệu đồng mỗi năm.",
+          "note": "Ví dụ giả định",
+          "unit": "triệu đồng/năm",
+          "items": [
+            {
+              "label": "Đào tạo tập trung",
+              "value": 160,
+              "tone": "muted"
+            },
+            {
+              "label": "Kết hợp trực tuyến",
+              "value": 50,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình triển khai phần mềm quản lý đào tạo"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Khảo sát nhu cầu: danh sách khóa bắt buộc, khóa theo chức danh, tài liệu hiện có.",
+          "Chọn 2–3 lộ trình ưu tiên, thường là hội nhập nhân viên mới và đào tạo bắt buộc.",
+          "Số hóa nội dung: chia nhỏ bài giảng, quay video ngắn, soạn câu hỏi kiểm tra.",
+          "Cấu hình tự giao lộ trình theo chức danh, cấp bậc, cửa hàng.",
+          "Chạy thử với một nhóm, thu phản hồi, chỉnh nội dung.",
+          "Mở rộng, đặt chỉ số hoàn thành cho quản lý trực tiếp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chọn phần mềm quản lý đào tạo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhân viên học được trên điện thoại, kể cả nhân viên cửa hàng, nhà máy không ngồi máy tính?",
+          "Lộ trình có tự giao khi nhân viên mới vào làm hoặc đổi chức danh không?",
+          "Có quản lý cả lớp học trực tiếp (lịch, điểm danh) lẫn khóa trực tuyến?",
+          "Kết quả đào tạo có nằm trong hồ sơ nhân viên và dùng được cho đánh giá năng lực, thăng tiến?",
+          "Báo cáo có lọc theo phòng ban, chi nhánh, quản lý trực tiếp không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đưa nguyên bài giảng 2 giờ lên hệ thống, nhân viên bỏ dở giữa chừng.",
+          "Chỉ đo số giờ học, không đo kết quả công việc sau đào tạo.",
+          "Không gắn trách nhiệm cho quản lý trực tiếp, nhân viên không có thời gian học.",
+          "Câu hỏi kiểm tra quá dễ hoặc lặp lại, không phản ánh hiểu biết thật.",
+          "Không cập nhật nội dung khi quy trình, sản phẩm thay đổi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân hệ Đào tạo trong HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Đào tạo / E-learning của HrOnline 2.0 gồm khóa học và bài học, ngân hàng câu hỏi, kỳ thi, lộ trình đào tạo theo chức danh, cấp bậc, cửa hàng có tự giao và học theo thứ tự, hội nhập nhân viên mới, chứng nhận, điểm cộng tự động khi học và đổi quà, cùng báo cáo đào tạo. Kế hoạch phát triển cá nhân (IDP) từ phân hệ đánh giá năng lực có thể ghi danh vào khóa học, giúp nối khoảng trống năng lực với hoạt động đào tạo."
+      }
+    ],
+    "faq": [
+      {
+        "q": "LMS là gì?",
+        "a": "LMS (Learning Management System) là phần mềm quản lý đào tạo, cho phép tạo khóa học, giao cho nhân viên, theo dõi tiến độ, tổ chức kiểm tra, cấp chứng nhận và báo cáo kết quả."
+      },
+      {
+        "q": "Học trực tuyến có thay thế được đào tạo trực tiếp không?",
+        "a": "Phù hợp với kiến thức, quy trình, nội quy. Kỹ năng thực hành và kỹ năng mềm vẫn cần thực hành trực tiếp; mô hình kết hợp thường hiệu quả nhất."
+      },
+      {
+        "q": "Làm sao để nhân viên chịu học?",
+        "a": "Bài học ngắn, học được trên điện thoại, gắn với công việc thực tế, có điểm thưởng và ghi nhận, và quản lý trực tiếp dành thời gian cho nhân viên học."
+      },
+      {
+        "q": "Có nên gắn kết quả đào tạo với ký hợp đồng chính thức?",
+        "a": "Có thể dùng làm một căn cứ trong đánh giá thử việc, nhưng cần thông báo trước tiêu chí cho nhân viên và kết hợp với đánh giá công việc thực tế."
+      }
+    ]
+  },
+  "en": {
+    "slug": "training-management-software",
+    "title": "Employee training management software: features and rollout",
+    "description": "What training management software (LMS) does, how to build learning paths by job title, measure training effectiveness, estimate cost and avoid common mistakes.",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "Training is an investment many companies struggle to justify. HR runs dozens of sessions a year, but when executives ask “who learned what, did they perform better afterwards and what did it cost per person?”, the answer is scattered across paper attendance sheets, spreadsheets and chat groups. For multi-site or shift-based businesses, bringing people into one classroom is even harder and costlier."
+      },
+      {
+        "type": "p",
+        "text": "Training management software – a learning management system (LMS) or e-learning platform – digitises the whole training lifecycle: identifying needs, assigning courses, online or classroom learning, testing, certification and reporting. This guide covers the features you need, how to build learning paths and how to measure results."
+      },
+      {
+        "type": "h2",
+        "text": "When do you need training software?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Many new hires each month who must be onboarded to the same standard.",
+          "Branches, stores or plants in many locations, making central classes difficult.",
+          "Mandatory training: occupational safety, fire prevention, food safety, quality procedures.",
+          "A need to prove training during inspections, certification audits or incident investigations.",
+          "A wish to link training with competency assessment, KPIs and career paths."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Features to look for"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Course library: courses made of lessons – video, documents, short modules with quizzes – plus classroom sessions with schedules, venues and attendance.",
+          "Question bank and exams: questions by topic and difficulty, randomised papers, automatic marking, attempt and time limits, pass marks.",
+          "Learning paths: ordered sets of courses for a group – new hires, a job title, grade or store – assigned automatically when someone joins that group.",
+          "Assignment and reminders: assign by department, title or person; set deadlines; remind automatically; alert managers about overdue learners.",
+          "Certificates and training records: certificates on completion, with validity periods for recurring mandatory training, visible in the employee file.",
+          "Motivation: points for completing lessons and courses on time or scoring full marks, leaderboards and rewards – especially effective with younger staff.",
+          "Reports: completion by department, exam results, learning hours, cost and course ratings."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "lms-cycle",
+          "kind": "flow",
+          "title": "The training lifecycle in an LMS",
+          "caption": "Effective training starts from a need (competency gaps, new hires, regulation) and ends with measurement used to improve courses.",
+          "alt": "Training lifecycle in software: identify needs, build courses and paths, assign and remind, learn and test, certify, measure effectiveness.",
+          "steps": [
+            {
+              "label": "Identify needs",
+              "detail": "Competencies, new hires, regulation"
+            },
+            {
+              "label": "Build courses, paths",
+              "detail": "Lessons, questions, sequence"
+            },
+            {
+              "label": "Assign and remind",
+              "detail": "By job title, with deadlines"
+            },
+            {
+              "label": "Learn and test",
+              "detail": "Online, classroom, exams"
+            },
+            {
+              "label": "Certify",
+              "detail": "Validity, stored in the file"
+            },
+            {
+              "label": "Measure impact",
+              "detail": "Completion, job performance"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Building a learning path by job title"
+      },
+      {
+        "type": "p",
+        "text": "Example for new retail sales associates:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Week 1: company culture and rules, workplace safety, store opening and closing procedures (mandatory, with a quiz).",
+          "Week 2: core product knowledge, checkout, returns handling.",
+          "Weeks 3–4: advisory selling and customer care with real scenarios.",
+          "End of month 2: a probation exam, used as one input to the decision on a permanent contract."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Principles: 5–10 minute lessons, sequential unlocking for mandatory content, and a check at each stage."
+      },
+      {
+        "type": "h2",
+        "text": "Measuring training effectiveness"
+      },
+      {
+        "type": "p",
+        "text": "Kirkpatrick's four-level model is a common reference framework."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirkpatrick",
+          "kind": "stack",
+          "title": "Four levels of training evaluation",
+          "caption": "Most companies stop at levels 1–2. HR data linked to KPIs and competency reviews makes levels 3–4 measurable.",
+          "alt": "Kirkpatrick's four levels of training evaluation: learner reaction, learning results, behaviour change on the job and business results.",
+          "layers": [
+            {
+              "label": "4. Results",
+              "detail": "Sales, errors, productivity change"
+            },
+            {
+              "label": "3. Behaviour",
+              "detail": "Applied on the job after 1–3 months"
+            },
+            {
+              "label": "2. Learning",
+              "detail": "Test scores, pass rate"
+            },
+            {
+              "label": "1. Reaction",
+              "detail": "Satisfaction with the course"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Example: onboarding cost"
+      },
+      {
+        "type": "p",
+        "text": "Assume 200 new sales associates a year. Traditional classroom onboarding – two days at head office with an internal trainer, room and travel – costs about VND 800,000 per person, VND 160 million a year, plus two days away from the store. Moving 70% of the theory online and keeping half a day of practice at the nearest store cuts direct cost to an estimated VND 250,000 per person, about VND 50 million a year, plus the initial content build. Actual figures vary; what matters is having data to compare."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "onboarding-cost",
+          "kind": "bars",
+          "title": "Annual direct cost of onboarding training",
+          "caption": "Assumption: 200 new hires a year; classroom VND 800,000 per person, blended VND 250,000 per person. Initial content build excluded.",
+          "alt": "Hypothetical bar chart comparing annual onboarding training cost: classroom VND 160 million, blended online VND 50 million.",
+          "note": "Hypothetical example",
+          "unit": "VND million/year",
+          "items": [
+            {
+              "label": "Classroom",
+              "value": 160,
+              "tone": "muted"
+            },
+            {
+              "label": "Blended online",
+              "value": 50,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Rollout steps"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Survey needs: mandatory courses, role-based courses, existing materials.",
+          "Pick 2–3 priority paths – usually onboarding and mandatory training.",
+          "Digitise content: split lectures, record short videos, write quiz questions.",
+          "Configure automatic path assignment by title, grade and store.",
+          "Pilot with one group, collect feedback, refine.",
+          "Scale up and give line managers completion targets."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for choosing training software"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Can staff learn on their phones, including store and factory workers without computers?",
+          "Are paths assigned automatically when someone joins or changes job title?",
+          "Does it manage classroom sessions (schedules, attendance) as well as online courses?",
+          "Do training results appear in the employee file and feed competency reviews and promotion?",
+          "Can reports be filtered by department, branch and line manager?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Uploading a two-hour lecture as is, so learners drop out.",
+          "Measuring hours only, not job performance after training.",
+          "No accountability for line managers, so staff have no time to learn.",
+          "Quizzes that are too easy or repetitive.",
+          "Not updating content when processes or products change."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Training in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0's Training / E-learning module includes courses and lessons, a question bank, exams, learning paths by job title, grade and store with automatic assignment and sequential learning, new-hire onboarding, certificates, automatic learning points with a reward store, and training reports. Individual development plans from the competency module can enrol employees in courses, linking competency gaps to training."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an LMS?",
+        "a": "A learning management system lets you create courses, assign them, track progress, run tests, issue certificates and report results."
+      },
+      {
+        "q": "Can online learning replace classroom training?",
+        "a": "It suits knowledge, procedures and rules. Practical and soft skills still need hands-on practice; blended learning usually works best."
+      },
+      {
+        "q": "How do we get employees to actually learn?",
+        "a": "Short mobile lessons tied to real work, points and recognition, and line managers who make time for learning."
+      },
+      {
+        "q": "Should training results affect permanent contracts?",
+        "a": "They can be one input to the probation review, provided criteria are communicated in advance and combined with assessment of actual work."
+      }
+    ]
+  }
+}

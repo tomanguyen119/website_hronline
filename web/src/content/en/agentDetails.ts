@@ -1,284 +1,282 @@
-// Detail content for each AI agent page (/en/solutions/ai/ai-agents/<slug>). Mirrors ../vi/agentDetails.ts.
 import type { AgentCode } from '../../i18n/routes';
-import type { AgentDetail, AgentDetailLabels } from '../vi/agentDetails';
+import type { AgentDetail } from '../types';
 
-export const agentDetailLabels: AgentDetailLabels = {
-  breadcrumb: 'AI agents',
-  who: 'Who receives the result',
-  reads: 'Data the agent may read',
-  result: 'What you get after each run',
-  example: 'Illustrative example',
-  exampleNote: 'An illustrative scenario with sample data, not customer data.',
-  guardTitle: 'Hard limits of this agent',
-  guardLead: 'These limits live in the agent configuration and the system’s permissions – they do not depend on the AI “behaving”.',
-  guards: [
-    'Installed as a DRAFT – it does not run until an administrator reviews and activates it',
-    'Runs under its own system identity with a read-only role, limited to the assigned scope',
-    'Can only call the tools on its own list; steps and tool calls per run are capped',
-    'Every run is logged: triggering event, tools called, tokens, cost; an emergency stop is available',
-  ],
-  levelTitle: 'Default autonomy level',
-  levelNote: 'Only an administrator can change the autonomy level, with a reason; every change is logged.',
-  providersTitle: 'Runs on the AI model your company chooses',
-  related: 'Part of module',
-  sameGroup: 'Agents in the same group',
-  allAgents: 'See all 13 AI agents',
-  metaSuffix: 'An AI agent in HROnline – installable template, least privilege, people decide.',
-  more: 'See details',
-};
-
+/** English edition of the 14 AI agent details. Same structure as ../vi/agentDetails.ts. Examples use illustrative data. */
 export const agentDetails: Record<AgentCode, AgentDetail> = {
-  UNIFIED_INTELLIGENCE_AGENT: {
-    summary: 'When a project’s risk rises, the executive summary agent reads the project’s 360° view and answers one question: “what is going on with this project, and what should we do first?” – every finding states its source and date.',
-    who: 'Executives, project directors.',
-    reads: [
-      'Project overview: schedule, cost, cash flow, contract risk, site issues, benchmarks',
-      'Portfolio risk picture',
-      'Views from the installed specialist agents (cost, field, cash flow, contract, BIM, benchmark) – each runs under its own permissions',
+  'hr.master': {
+    summary: 'Summarises the people situation for leadership: turnover, hot-spot units, agent backlogs and proposals left waiting too long for approval.',
+    who: 'The HR director / the agent’s designated owner',
+    reads: ['Headcount and monthly turnover', 'Leavers by department and early leavers', 'Run history and proposals of the other 13 agents'],
+    checks: [
+      'Monthly turnover above the threshold (5% by default)',
+      'Units with high turnover (units of 10 people or more)',
+      'Share of early leavers above the threshold (30% by default)',
+      'Agent findings open for over 7 days, proposals pending for over 3 days, failed agent runs',
     ],
-    result: [
-      'A summary per area, each point labelled ACTUAL, PLAN, FORECAST or ASSESSMENT',
-      'Source and date of every figure',
-      '1–3 recommended actions for the person in charge',
-    ],
+    proposes: ['Notify managers of units with unusual movements', 'Remind approvers of overdue pending proposals'],
+    result: ['A daily summary ranked by priority', 'Optional: a natural-language summary written by AI from aggregate figures, without employee names'],
     example: [
-      'A sample project moves to high risk',
-      'The agent reads the overview and sees cost over budget plus a pending contract event',
-      'It asks the contract agent about the notice deadline',
-      'The project director receives a summary with 2 actions for the week',
+      'Illustrative data: this month two departments saw leavers double compared with last month.',
+      'The AI HR Director records a "high unit turnover" finding and 5 Contract agent proposals pending for over 3 days.',
+      'The agent proposes notifying both department heads and reminding the approver.',
+      'The HR director reviews the morning summary and approves the notifications to send.',
     ],
-    related: 'reporting',
+    shot: 'aiCenter',
+    faq: [
+      { q: 'Does the AI HR Director replace the HR director?', a: 'No. The agent only consolidates signals and sends reminders; every people decision is still made by a person.' },
+      { q: 'Does AI receive the list of leavers?', a: 'No. When AI reports are enabled, the model receives only aggregate figures, never names or employee IDs.' },
+    ],
   },
-  PROFIT_PROTECTION_AGENT: {
-    summary: 'When a medium or high cost anomaly is detected, the profit protection agent explains why it matters, estimates the impact on expected profit and suggests what to check.',
-    who: 'Project directors, project cost controllers.',
-    reads: [
-      'The project’s cost anomaly alerts',
-      'Project profit picture: budget, actual cost, estimate at completion',
+
+  'hr.profile': {
+    summary: 'Reviews employee records daily: missing mandatory data, expiring documents, duplicate national IDs and overdue probation outcomes.',
+    who: 'HR and the employee’s line manager',
+    reads: ['Records of active employees', 'Identity documents and expiry dates', 'Probation end dates'],
+    checks: [
+      'Records missing mandatory fields',
+      'Documents expired or expiring within 60 days',
+      'Two records sharing the same national ID number',
+      'Probation past its end date without an outcome',
     ],
-    result: [
-      'A short explanation of why the alert matters',
-      'Estimated impact on expected profit – always labelled as an estimate',
-      '1–3 concrete checks for the person in charge',
-    ],
+    proposes: ['Remind employees to complete data or documents', 'Notify the line manager of overdue probation'],
+    result: ['Records to fix, grouped by issue type', 'Reminder proposals awaiting approval (or sent directly in Automatic mode)'],
     example: [
-      'Steel cost on one work item exceeds the usual range',
-      'The agent compares it with the project budget and forecast',
-      'The owner is advised to check received quantities and the steel purchase contract price',
+      'Illustrative data: the Recruitment agent signals 3 new starters.',
+      'The Records agent runs next and finds 2 of them without bank account or ID issue date.',
+      'The agent proposes reminding each employee to complete the data on My Profile.',
+      'HR approves; the employees are notified, update their data and submit it for approval.',
     ],
-    related: 'cost',
+    shot: 'aiProposals',
   },
-  FIELD_AGENT: {
-    summary: 'Whenever a new site issue is recorded, the field agent assesses its priority and flags related open items on the project – so the site team misses nothing.',
-    who: 'Project directors, site managers.',
-    reads: [
-      'Details of the newly recorded site issue',
-      'The project’s site situation: open issues / NCRs, diaries, photos',
+
+  'hr.contract': {
+    summary: 'Tracks labour contracts: expiring soon, expired while still working, missing contracts, drafts past their start date and overlapping contracts.',
+    who: 'HR and line managers',
+    reads: ['Contracts and annexes in force', 'Employment status', 'Contracts still in draft'],
+    checks: [
+      'Contracts expiring in the next 30 days',
+      'Contracts expired for over 7 days while the employee is still working',
+      'Active employees with no contract',
+      'Draft contracts past their start date; overlapping contracts',
     ],
-    result: [
-      'Suggested priority: low / medium / high',
-      'Related open issues and NCRs',
-      'Missing diary entries or photos, things to check',
-    ],
+    proposes: ['Notify the line manager to decide on renewal or termination'],
+    result: ['Contracts to act on, sorted by expiry date', 'Signals passed to the Timesheet and Social insurance agents'],
     example: [
-      'An engineer records a crack in a level-3 masonry wall',
-      'The agent sees an open NCR in the same area and no photos in that day’s diary',
-      'The site manager is notified; the agent recommends a qualified inspection – it never concludes on structural safety',
+      'Illustrative data: 4 fixed-term contracts expire next month.',
+      'The Contract agent creates 4 proposals to notify the line managers.',
+      'One contract expired 10 days ago but the employee is still clocking in – the agent marks it high priority.',
+      'HR approves the notifications and prepares a renewal annex through the normal approval workflow.',
     ],
-    related: 'construction',
+    faq: [
+      { q: 'Does the agent renew contracts automatically?', a: 'No. The agent never creates, edits or signs contracts; it only notifies the people responsible.' },
+      { q: 'Can the 30-day threshold be changed?', a: 'Yes. The warning period and grace period are agent parameters configured by the administrator.' },
+    ],
   },
-  DIGITAL_TWIN_AGENT: {
-    summary: 'When an IFC model version finishes processing, the BIM agent checks model health and compares it with schedule, cost and quantities in the ERP.',
-    who: 'BIM team, project directors, estimators.',
-    reads: [
-      'Processing warnings and broken element-to-ERP links',
-      '4D progress: delayed items and critical-path items (based only on confirmed site data)',
-      '5D cost: cost variance by model',
-      'Model quantities versus the BOQ',
+
+  'att.timesheet': {
+    summary: 'Reviews the last 7 days of attendance: missing punches, absence without leave, punches without a schedule, work on days off without overtime.',
+    who: 'Employees, line managers and the timekeeping team',
+    reads: ['Published schedules', 'GPS, WiFi and time clock punches', 'Approved leave, business trip and overtime requests'],
+    checks: [
+      'Scheduled days missing a clock-in or clock-out',
+      'Absence without a request',
+      'Punches with no schedule',
+      'Work on a day off without an overtime request',
     ],
-    result: [
-      'Number of warnings and broken links, with re-link suggestions',
-      'Delayed items and delayed critical items',
-      'Cost variance, quantity lines that differ from the BOQ, and next actions',
-    ],
+    proposes: ['Remind employees to submit a punch correction or leave request', 'Notify managers of absence without leave'],
+    result: ['Data errors to resolve before the period closes', 'Reminder proposals per employee'],
     example: [
-      'A new model version is uploaded after a design change',
-      'The agent finds 12 elements no longer linked to a WBS item',
-      'The BIM team receives the list with suggestions – a person decides how to re-link',
+      'Illustrative data: last week one store had 12 days missing a clock-out.',
+      'The Timesheet agent groups them by employee and proposes punch-correction reminders.',
+      'In Automatic mode the reminders go out immediately, as low-risk internal actions.',
+      'Employees submit corrections on their phones; the manager approves; the timesheet updates.',
     ],
-    related: 'project',
+    shot: 'timesheet',
   },
-  BENCHMARK_AGENT: {
-    summary: 'When the benchmark data set is recalculated, the benchmark agent shows which projects risk overrunning cost compared with similar projects and which perform best – with sample sizes as evidence.',
-    who: 'Executives, planning & engineering.',
-    reads: [
-      'Cost risk against benchmark for projects under construction',
-      'Rankings by cost / m², labour man-days / m², first-pass inspection rate',
-      'A project’s position and its highest cost items',
-      'Good-quality suppliers',
+
+  'att.leave': {
+    summary: 'Tracks leave: requests pending too long, requests whose start date has arrived unapproved, negative balances and units with too many people off at once.',
+    who: 'Approvers, unit managers and HR',
+    reads: ['Leave requests and approval status', 'Annual leave balances', 'Unit headcount and leave over the next 14 days'],
+    checks: [
+      'Requests pending for over 2 days',
+      'Requests whose start date has arrived without approval',
+      'Employees with a negative leave balance',
+      'Units with 30% or more of staff off on the same day (units of 4 or more)',
     ],
-    result: [
-      'Projects at risk of exceeding the benchmark, with sample size, median and percentiles',
-      'Best projects and those below benchmark productivity',
-      'Indicators without enough samples are stated plainly instead of guessed',
-    ],
+    proposes: ['Remind approvers to act', 'Notify managers of understaffed days'],
+    result: ['Urgent requests to handle', 'Warnings for days a unit risks being understaffed'],
     example: [
-      'The benchmark set is recalculated at month end',
-      'The agent finds a factory project whose cost / m² is above the 75th percentile of the same type and size',
-      'Executives receive the highest cost items to review',
+      'Illustrative data: ahead of a public holiday, 5 of 12 people in one department requested the same day off.',
+      'The Leave agent detects over 30% of the unit absent and 2 requests pending for 3 days.',
+      'The agent proposes notifying the department head and reminding the approver.',
+      'The department head reorganises the schedule before approving.',
     ],
-    related: 'reporting',
   },
-  SUSTAINABILITY_AGENT: {
-    summary: 'When emissions are calculated, the carbon agent summarises emissions by scope, source, project, material and equipment – and always says how complete the data is.',
-    who: 'Executives, ESG / environment team.',
-    reads: [
-      'Emissions dashboard by scope, source, project, material and equipment',
-      'Unusual fuel / electricity consumption',
-      'Sources of configured emission factors',
-      'Alternative material options (when asked)',
+
+  'pay.payroll': {
+    summary: 'Reviews draft payroll before closing: line errors, negative net pay, missing bank details, large pay changes and unanswered payslip feedback.',
+    who: 'The payroll (C&B) team',
+    reads: ['Draft payroll for the current and previous period', 'Employee bank details', 'Payslip feedback from employees'],
+    checks: [
+      'Lines with formula or data errors',
+      'Negative net pay',
+      'Employees without a bank account',
+      'Gross pay changing by more than 30% from the previous period',
+      'Payslip feedback unanswered for over 3 days',
     ],
-    result: [
-      'Total emissions (tCO2e), by scope, and the largest sources',
-      'Share of records calculated, verified, estimated; missing factors',
-      'Anomalies, savings ideas and assumptions',
-    ],
+    proposes: ['Notify the payroll owner of lines to review', 'Remind them to answer payslip feedback'],
+    result: ['Payroll lines to check before closing', 'Notifications contain no amounts'],
     example: [
-      'Monthly fuel data for site machinery is converted to emissions',
-      'The agent sees unusually high diesel use on one excavator and 8 material records without a factor',
-      'The ESG team receives the list to add factors – the agent never invents a factor',
+      'Illustrative data: the monthly draft payroll has 3 formula errors and 1 employee whose pay rose by more than 30%.',
+      'The Payroll & C&B agent proposes notifying the payroll owner, with no amounts in the message.',
+      'The payroll owner opens the payroll, fixes the formula and checks the one-off bonus.',
+      'Once clean, the payroll is closed through the normal approval workflow.',
     ],
-    related: 'carbon',
+    shot: 'payrollAudit',
+    faq: [
+      { q: 'Does the agent edit or recalculate payroll?', a: 'No. The agent never changes formulas, recalculates, closes or pays; it only flags lines to check.' },
+      { q: 'Are pay amounts sent in notifications or to AI?', a: 'No. Agent notifications contain no amounts, and AI reports receive aggregate figures only.' },
+    ],
   },
-  TENDER_AGENT: {
-    summary: 'As a tender deadline approaches, the bidding agent reviews the bid: which requirements are still unconfirmed, which mandatory ones are unmet, what must be done before the deadline – and it never sees prices.',
-    who: 'Sales & bidding team.',
-    reads: [
-      'Tender brief: requirements extracted from the tender documents and the bid checklist',
-      'Bid / No-Bid assessment',
-      'BOQ check (when the tender has a BOQ)',
+
+  'ins.insurance': {
+    summary: 'Suggests social insurance actions from HR changes: new hires, leavers, pay changes, maternity, returns, unpaid and sick leave, missing insurance numbers.',
+    who: 'The social insurance team',
+    reads: ['The month’s HR changes', 'Insurance participation history', 'Unpaid, sick and maternity leave'],
+    checks: [
+      'New hires not enrolled; leavers not terminated',
+      'Pay changes differing from the contribution base',
+      'Maternity leave and return from maternity leave',
+      'Long unpaid leave, sick leave; employees without a social insurance number',
     ],
-    result: [
-      'Deadline and number of requirements awaiting confirmation',
-      'Mandatory requirements not met or not assessed, missing categories – each with page number and quote',
-      'A to-do list before the submission deadline',
-    ],
+    proposes: ['No actions – reports only, so the owner can prepare declarations'],
+    result: ['Actions to prepare this month, by type', 'Signals from the Contract agent merged into the same period'],
     example: [
-      'A tender is 5 days from its deadline',
-      'The agent finds 3 unconfirmed capability requirements and a missing bid bond in the checklist',
-      'The bidding team gets a to-do list; the bid decision and price remain with authorised people',
+      'Illustrative data: this month there are 6 new hires, 2 leavers and 1 pay adjustment.',
+      'The Social insurance agent lists 6 enrolments, 2 terminations and 1 contribution adjustment to prepare.',
+      'The owner opens the Insurance module, selects the suggestions and prepares a declaration batch.',
     ],
-    related: 'bidding',
+    shot: 'insuranceDeclaration',
   },
-  CONTRACT_AGENT: {
-    summary: 'When a contract event is recorded, the contract agent reads the confirmed clauses, states notice deadlines and risks – and may propose a DRAFT claim for an authorised person to review.',
-    who: 'Contracts team, project directors, legal.',
-    reads: [
-      'Contract brief and CONFIRMED clauses (clauses read by AI but not confirmed are never used)',
-      'The newly recorded contract event',
+
+  'tax.pit': {
+    summary: 'Reviews personal income tax data: missing or invalid tax codes and IDs, dependant issues, returns due or overdue and unverified tax policies.',
+    who: 'Payroll / tax accounting',
+    reads: ['Tax profiles and dependants', 'Filing calendar and return status', 'Tax policies in use'],
+    checks: [
+      'Missing or invalid tax codes, missing national IDs',
+      'Dependants with missing information or duplicate claims',
+      'Returns due within 10 days, overdue or needing attention',
+      'Tax policies still marked unverified',
     ],
-    result: [
-      'Clause basis with verbatim quotes and page numbers',
-      'Notice deadline (if any) and days remaining; conflicts between clauses',
-      'A proposal to draft a claim when there is a basis – awaiting approval',
-    ],
+    proposes: ['Remind employees to provide tax codes or dependant data', 'Notify the owner of upcoming return deadlines'],
+    result: ['Tax profiles to complete', 'Filing deadline reminders by period'],
     example: [
-      'Event recorded: the employer handed over the site 10 days late',
-      'The agent finds the confirmed site-handover clause and a 14-day notice period',
-      'The contracts team receives a DRAFT extension-of-time claim proposal; the agent recommends legal review',
+      'Illustrative data: the quarterly return is due in 8 days and 4 employees have no tax code.',
+      'The PIT agent proposes reminding the 4 employees and notifying the owner of the deadline.',
+      'It also warns that the deduction table in use is unverified, so accountants check it against current regulations.',
     ],
-    related: 'contracts',
   },
-  MATERIAL_AGENT: {
-    summary: 'Step one of the replenishment workflow: the materials agent finds items below minimum stock in the assigned warehouse / project and proposes quantities to buy.',
-    who: 'Storekeepers, materials team; the result goes to the budget agent.',
-    reads: [
-      'Items below minimum stock by warehouse / project',
-      'Material master data (code, unit)',
+
+  'rec.recruitment': {
+    summary: 'Tracks hiring: overdue or slow positions, applications past their SLA, interviews without results, expiring offers and intake errors.',
+    who: 'The recruitment team and hiring managers',
+    reads: ['Positions and campaigns', 'Candidate status at each stage', 'Interviews, offers and the intake log'],
+    checks: [
+      'Positions past their deadline or progressing slowly',
+      'Applications past the SLA of their current stage',
+      'Interviews held without a result',
+      'Offers expiring within 2 days or expired; errors receiving applications by email / feed',
     ],
-    result: [
-      'Short items with proposed purchase quantity and unit',
-      'An empty list when nothing is short – the workflow stops',
-    ],
+    proposes: ['Remind recruiters to process applications', 'Notify managers of slow positions'],
+    result: ['Recruitment items to act on – without candidate names', 'A signal to the Records agent when someone starts'],
     example: [
-      'PCB40 cement in the site store drops below minimum',
-      'The agent proposes the quantity needed to reach the reorder level',
-      'The result is passed to the budget agent',
+      'Illustrative data: a sales position is 2 weeks past its deadline and 9 applications have not been reviewed within the SLA.',
+      'The Recruitment agent proposes reminding the recruiter and notifying the hiring manager.',
+      'The recruiter screens on the Kanban and schedules interviews.',
     ],
-    related: 'materials',
+    shot: 'recruitmentPipeline',
   },
-  FINANCE_AGENT: {
-    summary: 'Step two of the replenishment workflow: the budget agent estimates the purchase value and checks whether the project still has budget.',
-    who: 'Project accountants; the result goes to the procurement agent.',
-    reads: [
-      'Project budget and cost incurred',
-      'Latest purchase price of each material',
-    ],
-    result: [
-      'Estimated purchase value and remaining budget',
-      'Within budget or not – when data is insufficient the answer defaults to NO, so a person must approve',
-    ],
+
+  'el.training': {
+    summary: 'Tracks training: overdue mandatory courses, courses due within 3 days and learners inactive for 14 days.',
+    who: 'Assigned learners and their line managers',
+    reads: ['Enrolments and due dates', 'Learning progress', 'Learners’ last activity'],
+    checks: ['Enrolments past their due date', 'Courses due within 3 days', 'Learners inactive for 14 days'],
+    proposes: ['Remind employees to complete courses', 'Notify managers of overdue learners'],
+    result: ['Learners to remind, by course', 'A signal to the KPI agent in the agent chain'],
     example: [
-      'Receives the cement and steel shortage list from the materials agent',
-      'Estimates the value at latest prices and compares it with remaining budget',
-      'An “over budget” result forces the purchase request to wait for approval',
+      'Illustrative data: a mandatory safety course is due in 3 days and 15 people have not finished.',
+      'The Training agent proposes reminding the 15 people; in Automatic mode the reminders go out immediately.',
+      'After the deadline, the remaining learners are reported to their line managers.',
     ],
-    related: 'cost',
+    shot: 'trainingReport',
   },
-  PROCUREMENT_AGENT: {
-    summary: 'Step three of the replenishment workflow: the procurement agent creates ONE DRAFT purchase request for the short items – always awaiting confirmation, never submitted or ordered.',
-    who: 'Procurement team.',
-    reads: [
-      'Open purchase requests of the project (to avoid duplicates)',
-      'Latest material prices to estimate unit prices',
-    ],
-    result: [
-      'One DRAFT purchase request with quantities and estimated unit prices',
-      'Items skipped because an open request already exists',
-    ],
+
+  'kpi.scorecard': {
+    summary: 'Tracks the KPI period: items at risk, missing actuals, and late assignment, self-review or manager review.',
+    who: 'Employees, line managers and the performance team',
+    reads: ['Current-period KPI scorecards', 'Actuals entered', 'Review period milestones'],
+    checks: ['Items at risk of missing target', 'Items without actuals', 'Late assignment, late self-review, late manager review'],
+    proposes: ['Remind employees to enter actuals or complete their self-review', 'Remind managers to complete reviews'],
+    result: ['Scorecards to act on, by milestone', 'A signal to the OKR agent'],
     example: [
-      'The shortage list and budget check are ready',
-      'Steel already has an open request, so the agent drafts a request for cement only',
-      'Procurement reviews, edits and submits it through the normal approval flow',
+      'Illustrative data: self-review is due in 5 days and 20 scorecards have no actuals.',
+      'The KPI agent proposes reminding employees to enter actuals.',
+      'After the self-review milestone, it reminds managers who have not yet reviewed.',
     ],
-    related: 'procurement',
+    shot: 'kpiScorecard',
+    faq: [{ q: 'Does the KPI agent score or rate people?', a: 'No. The agent never scores, rates or approves; it only reminds people of milestones and items needing attention.' }],
   },
-  SUPPLIER_AGENT: {
-    summary: 'When a purchase request is submitted, the supplier agent compares estimated unit prices with price history and registered suppliers – and speaks up only when there is a concrete finding.',
-    who: 'Requesters, procurement team.',
-    reads: [
-      'The submitted purchase request',
-      'Price history and registered suppliers of each material',
-    ],
-    result: [
-      'Findings per material (e.g. price above history, no registered supplier)',
-      'A notification to the requester when there is a finding',
-    ],
+
+  'okr.objective': {
+    summary: 'Tracks OKRs: key results at risk or not updated, objectives without an owner, and late objectives or initiatives.',
+    who: 'Objective owners and managers',
+    reads: ['Objectives and key results of the cycle', 'Check-in history', 'Initiatives and due dates'],
+    checks: ['KRs at risk', 'KRs without a recent check-in', 'Objectives without an owner', 'Late objectives or initiatives'],
+    proposes: ['Remind owners to check in', 'Notify managers of late or ownerless objectives'],
+    result: ['Objectives needing attention this cycle'],
     example: [
-      'A purchase request for sand is submitted',
-      'The agent sees the estimated price is clearly above the last 3 purchases',
-      'The requester is notified to double-check before approval',
+      'Illustrative data: mid-quarter, 6 KRs have had no check-in for 3 weeks.',
+      'The OKR agent proposes reminding the owners to update progress.',
+      'A department objective with no owner is reported to the department head.',
     ],
-    related: 'procurement',
+    shot: 'okrCheckin',
   },
-  FINANCING_AGENT: {
-    summary: 'When the cash flow forecast shows a shortfall, the cash flow agent tells you when, how much and why – and suggests a payment priority. It never touches money.',
-    who: 'CFOs, chief accountants.',
-    reads: [
-      '90-day weekly cash flow forecast',
-      'Working capital: overdue receivables, tied-up capital',
-      'Payables, to suggest a priority order',
+
+  'wrk.hrtask': {
+    summary: 'Turns agent findings that need follow-up into owned tasks, and tracks overdue tasks and tasks whose source has already been resolved.',
+    who: 'HR and task assignees',
+    reads: ['Open agent findings', 'HR tasks proposed by agents', 'The status of each task’s source'],
+    checks: [
+      'Findings open for over 3 days that need a task',
+      'Overdue HR tasks',
+      'Tasks whose source has been resolved or no longer exists',
     ],
-    result: [
-      'First shortfall date, funding gap and its drivers',
-      'Overdue receivables to chase, payments that could be deferred',
-      'Figures separated into ACTUAL / CONFIRMED / FORECAST, plus data gaps',
-    ],
+    proposes: ['Create tasks (up to 20 per run) – always awaiting approval, even in Automatic mode', 'Remind assignees of overdue tasks'],
+    result: ['Owned tasks with due dates in the Tasks module', 'Tasks that can be closed'],
     example: [
-      'The forecast shows a shortfall in week 6 due to a large subcontractor payment',
-      'The agent points to 2 overdue receivables from the employer',
-      'The CFO is advised to chase collections and defer low-priority payments – people still decide',
+      'Illustrative data: 8 contract and records findings have been open for 4 days without action.',
+      'The HR tasks agent proposes creating 8 tasks for the responsible HR specialist.',
+      'HR approves; the tasks appear in "My tasks" with due dates.',
+      'When the contract is renewed, the agent reports that the related task can be closed.',
     ],
-    related: 'finance',
+    shot: 'tasks',
+  },
+
+  'dms.knowledge': {
+    summary: 'Tracks documents and correspondence: expiring documents, retention due, overdue incoming correspondence, expiring commercial contracts and due obligations.',
+    who: 'Owners of correspondence, documents and contracts',
+    reads: ['Documents with expiry dates', 'Retention periods', 'Incoming correspondence, commercial contracts and obligations'],
+    checks: ['Documents about to expire', 'Documents due for retention review / destruction', 'Incoming correspondence past its handling deadline', 'Commercial contracts expiring; obligations due or overdue'],
+    proposes: ['Remind handlers of overdue correspondence', 'Notify contract owners of due obligations'],
+    result: ['Documents, correspondence and contracts needing attention'],
+    example: [
+      'Illustrative data: 2 incoming letters are past their handling deadline and an office lease expires in 30 days.',
+      'The Documents & knowledge agent reminds the assigned handlers.',
+      'The contract owner is notified to prepare the renewal.',
+    ],
+    shot: 'documents',
   },
 };

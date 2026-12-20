@@ -1,0 +1,200 @@
+{
+  "key": "hrm-healthcare",
+  "published": "2026-03-11",
+  "updated": "2026-12-20",
+  "cover": "shiftSetup",
+  "modules": ["shifts", "core-hr"],
+  "related": ["hrm-manufacturing-shifts", "attendance-methods", "annual-leave-rules-2026"],
+  "vi": {
+    "slug": "phan-mem-hrm-cho-nganh-y-te-quan-ly-ca-truc-ho-so-nhan-vien",
+    "title": "Phần mềm HRM cho ngành y tế: quản lý ca trực và hồ sơ nhân viên",
+    "description": "Hướng dẫn quản lý nhân sự bệnh viện, phòng khám: xếp ca trực 24/7, nghỉ bù sau trực, chứng chỉ hành nghề, đào tạo liên tục, tăng ca và hồ sơ nhân viên y tế.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {"type": "p", "text": "Bệnh viện và phòng khám là nơi không bao giờ “đóng cửa”. Khoa cấp cứu, hồi sức, sản, nhi phải có người 24 giờ mỗi ngày, 7 ngày mỗi tuần; trong khi khối khám ngoại trú, cận lâm sàng và hành chính lại làm theo giờ hành chính. Cùng một tổ chức nhưng tồn tại nhiều chế độ làm việc khác nhau, cộng với yêu cầu nghiêm ngặt về chứng chỉ hành nghề, đào tạo liên tục và an toàn người bệnh. Bài viết này phân tích các bài toán nhân sự đặc thù của ngành y tế tư nhân và cơ sở y tế có quan hệ lao động theo hợp đồng, cách tổ chức ca trực hợp lý và những tính năng cần có ở phần mềm quản lý nhân sự cho cơ sở y tế."},
+      {"type": "h2", "text": "Năm bài toán nhân sự đặc thù của ngành y tế"},
+      {"type": "ol", "items": [
+        "Ca trực liên tục 24/7: ca 8 giờ ba kíp, ca 12 giờ hai kíp, trực 24 giờ rồi nghỉ bù; lịch phải bảo đảm mỗi khoa luôn đủ số bác sĩ, điều dưỡng có đúng chuyên môn.",
+        "Chứng chỉ, giấy phép có thời hạn: giấy phép hành nghề, chứng chỉ chuyên khoa, chứng nhận đào tạo an toàn bức xạ, kiểm soát nhiễm khuẩn… nếu hết hạn mà vẫn được xếp trực là rủi ro pháp lý cho cả cá nhân và cơ sở.",
+        "Đào tạo liên tục bắt buộc: Luật Khám bệnh, chữa bệnh 2023 yêu cầu người hành nghề cập nhật kiến thức y khoa liên tục; cơ sở cần theo dõi số giờ, chứng nhận của từng người.",
+        "Thiếu hụt và quá tải nhân lực: điều dưỡng, kỹ thuật viên thường phải tăng ca, trực thay; nếu không kiểm soát, giờ làm vượt giới hạn và nguy cơ kiệt sức tăng cao.",
+        "Hồ sơ nhân viên nhiều lớp thông tin: văn bằng, chứng chỉ, phạm vi hoạt động chuyên môn, quá trình công tác, khen thưởng, kỷ luật, tiêm chủng, khám sức khỏe định kỳ."
+      ]},
+      {"type": "p", "text": "Khi những thông tin này nằm rải rác trong file Excel của từng khoa, hồ sơ giấy của phòng tổ chức và sổ trực, ban giám đốc rất khó trả lời các câu hỏi đơn giản như: đêm nay khoa cấp cứu có đủ bác sĩ có chứng chỉ phù hợp không, có ai sắp hết hạn giấy phép trong ba tháng tới không, điều dưỡng nào đã trực quá nhiều trong tháng."},
+      {"type": "h2", "text": "Tổ chức ca trực: các mô hình phổ biến"},
+      {"type": "p", "text": "Không có mô hình ca nào phù hợp cho mọi khoa. Mỗi mô hình có ưu nhược điểm riêng:"},
+      {"type": "figure", "figure": {
+        "id": "shift-models",
+        "kind": "matrix",
+        "title": "So sánh ba mô hình ca trực thường gặp",
+        "caption": "Ca 12 giờ giảm số lần bàn giao nhưng dễ gây mệt mỏi; trực 24 giờ cần nghỉ bù và kiểm soát chặt giờ làm trong tháng.",
+        "alt": "Bảng so sánh mô hình ca 8 giờ ba kíp, ca 12 giờ hai kíp và trực 24 giờ theo số lần bàn giao mỗi ngày, mức độ mệt mỏi, yêu cầu nghỉ bù và khoa thường áp dụng.",
+        "corner": "Tiêu chí",
+        "columns": ["Ca 8 giờ, 3 kíp", "Ca 12 giờ, 2 kíp", "Trực 24 giờ"],
+        "rows": [
+          {"label": "Bàn giao mỗi ngày", "cells": ["3 lần", "2 lần", "1 lần"]},
+          {"label": "Mức độ mệt mỏi", "cells": ["Thấp", "Trung bình", "Cao"]},
+          {"label": "Nghỉ bù sau ca", "cells": ["Theo lịch tuần", "Nghỉ 1–2 ngày", "Bắt buộc nghỉ bù"]},
+          {"label": "Thường dùng ở", "cells": ["Nội trú, điều dưỡng", "Hồi sức, cấp cứu", "Bác sĩ trực lãnh đạo"]}
+        ]
+      }},
+      {"type": "p", "text": "Dù chọn mô hình nào, cần tuân thủ các nguyên tắc về thời giờ làm việc và nghỉ ngơi của Bộ luật Lao động 2019 đối với người lao động làm việc theo hợp đồng: thời gian nghỉ giữa giờ khi làm ca đêm, nghỉ chuyển ca ít nhất 12 giờ trước khi chuyển sang ca khác (Điều 110), nghỉ hằng tuần ít nhất 24 giờ liên tục, bình quân không ít hơn 4 ngày mỗi tháng nếu không thể nghỉ hằng tuần (Điều 111). Đơn vị sự nghiệp công lập còn áp dụng các quy định riêng về chế độ trực và phụ cấp trực, cần đối chiếu văn bản hiện hành."},
+      {"type": "h3", "text": "Quy trình xếp lịch trực theo tháng"},
+      {"type": "ol", "items": [
+        "Xác định định mức tối thiểu theo khoa và theo khung giờ: số bác sĩ, điều dưỡng, kỹ thuật viên; yêu cầu chuyên môn (ví dụ ít nhất một bác sĩ có chứng chỉ hồi sức trong mỗi ca đêm).",
+        "Thu thập nguyện vọng và lịch nghỉ phép đã duyệt trước khi xếp, tránh xếp trực vào ngày người lao động đã được duyệt nghỉ.",
+        "Xếp lịch nháp, kiểm tra: không trùng ca, đủ thời gian nghỉ giữa hai ca, không vượt giờ làm tuần, chứng chỉ còn hiệu lực.",
+        "Trưởng khoa rà soát, công bố lịch chính thức; mọi thay đổi sau công bố (đổi trực, trực thay) phải có người đồng ý và người duyệt.",
+        "Cuối kỳ, chốt công trực, giờ làm thêm và số ngày nghỉ bù để tính lương, phụ cấp."
+      ]},
+      {"type": "h2", "text": "Tăng ca, trực thay và nghỉ bù"},
+      {"type": "p", "text": "Trong y tế, tăng ca thường phát sinh đột xuất: ca cấp cứu kéo dài, đồng nghiệp ốm, số bệnh nhân tăng đột biến. Với người lao động theo hợp đồng, giờ làm thêm vẫn chịu giới hạn của Điều 107 Bộ luật Lao động 2019 (không quá 40 giờ trong tháng; tổng năm không quá 200 giờ, trừ các trường hợp được làm đến 300 giờ theo Nghị định 145/2020/NĐ-CP) và phải có sự đồng ý của người lao động. Riêng trường hợp phải làm thêm để khắc phục thiên tai, dịch bệnh hoặc bảo vệ tính mạng con người, người sử dụng lao động có quyền yêu cầu làm thêm vào bất kỳ ngày nào và người lao động không được từ chối (Điều 108)."},
+      {"type": "p", "text": "Khuyến nghị thực tế: ghi nhận mọi lần trực thay, tăng ca bằng đơn trên hệ thống ngay trong ca, ghi rõ hình thức nghỉ bù hay tính lương; theo dõi lũy kế giờ làm thêm của từng người theo tháng và theo năm; đặt ngưỡng cảnh báo sớm (ví dụ khi đạt 80% giới hạn) để trưởng khoa điều chỉnh lịch."},
+      {"type": "h2", "text": "Hồ sơ nhân viên y tế và quản lý chứng chỉ"},
+      {"type": "p", "text": "Hồ sơ nhân sự y tế không chỉ là thông tin cá nhân và hợp đồng. Một hồ sơ đầy đủ nên có:"},
+      {"type": "ul", "items": [
+        "Văn bằng chuyên môn, chứng chỉ chuyên khoa, giấy phép hành nghề kèm số hiệu, cơ quan cấp, ngày cấp, ngày hết hạn và phạm vi hoạt động chuyên môn.",
+        "Chứng nhận đào tạo liên tục, số giờ đã hoàn thành trong chu kỳ.",
+        "Quá trình công tác: khoa, chức danh, các lần điều chuyển, quyết định bổ nhiệm.",
+        "Khen thưởng, kỷ luật, sự cố chuyên môn đã ghi nhận.",
+        "Khám sức khỏe định kỳ, tiêm chủng theo yêu cầu của vị trí."
+      ]},
+      {"type": "p", "text": "Điều quan trọng nhất là cảnh báo trước khi hết hạn. Một quy tắc đơn giản: nhắc người lao động và phòng tổ chức trước 90 ngày, nhắc lại trước 30 ngày, và đánh dấu “không đủ điều kiện xếp vào vị trí yêu cầu chứng chỉ” nếu đã quá hạn mà chưa cập nhật."},
+      {"type": "figure", "figure": {
+        "id": "licence-alerts",
+        "kind": "flow",
+        "title": "Vòng đời quản lý chứng chỉ hành nghề",
+        "caption": "Chứng chỉ được nhập một lần vào hồ sơ, hệ thống nhắc theo mốc và trưởng khoa biết ai chưa đủ điều kiện xếp trực.",
+        "alt": "Quy trình quản lý chứng chỉ nhân viên y tế: nhập chứng chỉ vào hồ sơ, nhắc trước 90 ngày, nhắc lại trước 30 ngày, cập nhật bản mới, kiểm tra khi xếp lịch trực.",
+        "steps": [
+          {"label": "Nhập vào hồ sơ", "detail": "Số hiệu, ngày cấp, ngày hết hạn"},
+          {"label": "Nhắc trước 90 ngày", "detail": "Gửi người lao động và phòng tổ chức"},
+          {"label": "Nhắc lại trước 30 ngày", "detail": "Báo thêm trưởng khoa"},
+          {"label": "Cập nhật bản mới", "detail": "Đính kèm bản scan, duyệt hồ sơ"},
+          {"label": "Đối chiếu khi xếp trực", "detail": "Vị trí yêu cầu chứng chỉ phù hợp"}
+        ]
+      }},
+      {"type": "h2", "text": "Ví dụ: khoa hồi sức 30 điều dưỡng"},
+      {"type": "p", "text": "Giả định: khoa hồi sức cần tối thiểu 6 điều dưỡng ca ngày và 5 điều dưỡng ca đêm, áp dụng ca 12 giờ (7–19 giờ và 19–7 giờ). Mỗi ngày cần 11 lượt ca, tức khoảng 330 lượt ca mỗi tháng 30 ngày. Với 30 điều dưỡng, mỗi người trung bình 11 ca 12 giờ, tương đương 132 giờ một tháng, chưa tính nghỉ phép. Khi có 3 người nghỉ phép cùng tháng, số ca của những người còn lại tăng lên khoảng 12–13 ca, và nếu không có cảnh báo, một vài người có thể bị xếp liên tục ca đêm hoặc vượt giờ làm tuần. Đây chính là lý do cần kiểm tra tự động ở bước xếp lịch thay vì phát hiện ở bước tính lương."},
+      {"type": "h2", "text": "Sai lầm phổ biến khi chọn phần mềm HRM cho y tế"},
+      {"type": "ul", "items": [
+        "Chọn phần mềm chỉ có ca hành chính, không xử lý được ca qua đêm và ca 24 giờ gắn đúng về ngày bắt đầu.",
+        "Không có chỗ lưu chứng chỉ có ngày hết hạn và không có nhắc hạn tự động.",
+        "Phân quyền dữ liệu lỏng lẻo: trưởng khoa xem được lương của khoa khác, hoặc nhân viên xem được hồ sơ sức khỏe của đồng nghiệp.",
+        "Không chạy thử với lịch thật của một khoa trước khi triển khai toàn viện."
+      ]},
+      {"type": "h2", "text": "HROnline hỗ trợ cơ sở y tế như thế nào"},
+      {"type": "p", "text": "HrOnline 2.0 cho phép thiết lập nhiều loại ca (ca qua đêm, ca gãy, chu kỳ ngày chẵn lẻ, theo tuần, theo tháng), phân ca cố định và xếp lịch từng ngày theo khoa, kiểm tra trùng giờ, giờ nghỉ giữa ca, giờ ngày và giờ tuần với chế độ cảnh báo hoặc chặn, cảnh báo khi xếp vào ngày đã được duyệt nghỉ phép, rồi công bố lịch kèm thông báo. Đơn tăng ca ghi hình thức nghỉ bù hoặc tính lương và có giới hạn giờ theo tháng, năm; phép bù tăng ca được theo dõi trong bảng phép năm. Hồ sơ nhân viên có mục văn bằng, chứng chỉ, quá trình công tác, thành tích – vi phạm; phân quyền theo phạm vi dữ liệu (toàn quyền, quản lý, cá nhân) và có nhật ký xem dữ liệu nhạy cảm. Nhắc hạn chứng chỉ có thể dựng bằng Automation Center với các quy tắc nhắc theo mốc ngày."},
+      {"type": "h2", "text": "Nguồn tham khảo"},
+      {"type": "ul", "items": [
+        "Bộ luật Lao động 2019: Điều 107 (làm thêm giờ), Điều 108 (làm thêm giờ trong trường hợp đặc biệt), Điều 109–111 (nghỉ trong giờ làm việc, nghỉ chuyển ca, nghỉ hằng tuần).",
+        "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động về điều kiện lao động và quan hệ lao động.",
+        "Luật Khám bệnh, chữa bệnh 2023 (số 15/2023/QH15) về giấy phép hành nghề và cập nhật kiến thức y khoa liên tục. Đối chiếu văn bản hiện hành trước khi áp dụng."
+      ]}
+    ],
+    "faq": [
+      {"q": "Điều dưỡng trực đêm được nghỉ bao lâu trước ca tiếp theo?", "a": "Theo Điều 110 Bộ luật Lao động 2019, người lao động làm việc theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác. Nhiều cơ sở quy định thêm nghỉ bù sau ca trực 24 giờ trong nội quy hoặc quy chế."},
+      {"q": "Bệnh viện có được yêu cầu nhân viên làm thêm giờ vượt giới hạn không?", "a": "Chỉ trong các trường hợp đặc biệt theo Điều 108 Bộ luật Lao động 2019, như khắc phục hậu quả thiên tai, dịch bệnh hoặc bảo vệ tính mạng con người. Ngoài các trường hợp này, làm thêm giờ phải có sự đồng ý của người lao động và trong giới hạn của Điều 107."},
+      {"q": "Nên quản lý chứng chỉ hành nghề trên Excel hay phần mềm?", "a": "Excel có thể dùng khi quy mô nhỏ, nhưng rủi ro là không ai nhận được cảnh báo khi chứng chỉ sắp hết hạn. Phần mềm nhân sự lưu chứng chỉ trong hồ sơ, nhắc theo mốc ngày và giúp người xếp lịch biết ai chưa đủ điều kiện."},
+      {"q": "Phần mềm HRM có thay thế hệ thống quản lý bệnh viện (HIS) không?", "a": "Không. HIS quản lý người bệnh, chỉ định, viện phí; phần mềm HRM quản lý con người làm việc tại cơ sở: hồ sơ, ca trực, chấm công, lương, đào tạo. Hai hệ thống bổ sung cho nhau."}
+    ]
+  },
+  "en": {
+    "slug": "hrm-healthcare",
+    "title": "HRM software for healthcare: on-call rosters and staff records",
+    "description": "How hospitals and clinics manage people: 24/7 duty rosters, rest after night duty, practising licences, continuing education, overtime and clinical staff records.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {"type": "p", "text": "Hospitals and clinics never close. Emergency, intensive care, obstetrics and paediatrics need staff 24 hours a day, seven days a week, while outpatient, diagnostics and administration work office hours. One organisation runs several working regimes at once, on top of strict requirements for practising licences, continuing education and patient safety. This article looks at the HR challenges of private healthcare providers and facilities employing staff under labour contracts, how to organise duty rosters, and which capabilities HR software for healthcare needs."},
+      {"type": "h2", "text": "Five HR challenges specific to healthcare"},
+      {"type": "ol", "items": [
+        "Continuous 24/7 duty: three 8-hour shifts, two 12-hour shifts, or 24-hour duty followed by compensatory rest; every ward must always have enough doctors and nurses with the right skills.",
+        "Licences and certificates expire: practising licences, specialty certificates, radiation safety or infection control training; rostering someone whose licence has lapsed exposes both the individual and the facility.",
+        "Mandatory continuing education: the 2023 Law on Medical Examination and Treatment requires practitioners to keep their medical knowledge up to date, so facilities must track hours and certificates per person.",
+        "Staff shortages and overload: nurses and technicians frequently work overtime or cover for colleagues; without control, hours exceed legal limits and burnout rises.",
+        "Multi-layered staff records: qualifications, certificates, scope of practice, career history, awards, discipline, vaccinations and periodic health checks."
+      ]},
+      {"type": "p", "text": "When this information sits in ward spreadsheets, paper files in the HR office and duty logbooks, management struggles to answer simple questions: does the emergency department have enough suitably certified doctors tonight, whose licence expires in the next three months, which nurse has done too many night shifts this month?"},
+      {"type": "h2", "text": "Organising duty: common shift models"},
+      {"type": "p", "text": "No single model fits every ward. Each has trade-offs:"},
+      {"type": "figure", "figure": {
+        "id": "shift-models",
+        "kind": "matrix",
+        "title": "Three common duty models compared",
+        "caption": "12-hour shifts reduce handovers but increase fatigue; 24-hour duty needs compensatory rest and tight monthly hour control.",
+        "alt": "Comparison of 8-hour three-shift, 12-hour two-shift and 24-hour duty models by daily handovers, fatigue level, rest after duty and typical wards.",
+        "corner": "Criterion",
+        "columns": ["8-hour, 3 shifts", "12-hour, 2 shifts", "24-hour duty"],
+        "rows": [
+          {"label": "Handovers per day", "cells": ["3", "2", "1"]},
+          {"label": "Fatigue level", "cells": ["Low", "Medium", "High"]},
+          {"label": "Rest after duty", "cells": ["Weekly schedule", "1–2 days off", "Mandatory rest"]},
+          {"label": "Typical use", "cells": ["Inpatient nursing", "ICU, emergency", "Senior on-call doctor"]}
+        ]
+      }},
+      {"type": "p", "text": "Whatever the model, staff employed under labour contracts are covered by the working-time and rest rules of the 2019 Labour Code: breaks during night shifts, at least 12 hours of rest before changing to another shift (Article 110), and weekly rest of at least 24 consecutive hours, or an average of at least four days a month where weekly rest is not possible (Article 111). Public service units also apply separate rules on duty regimes and duty allowances; check the current regulations."},
+      {"type": "h3", "text": "A monthly rostering process"},
+      {"type": "ol", "items": [
+        "Define minimum staffing per ward and time slot – doctors, nurses, technicians – and skill requirements (for example at least one doctor certified in critical care on every night shift).",
+        "Collect preferences and approved leave before rostering, so nobody is scheduled on an approved day off.",
+        "Draft the roster and check for overlaps, enough rest between shifts, weekly hour limits and valid certificates.",
+        "The head of ward reviews and publishes the official roster; any later change (swaps, cover) needs the colleague's agreement and an approver.",
+        "At period end, close duty hours, overtime and compensatory days off for pay and allowances."
+      ]},
+      {"type": "h2", "text": "Overtime, cover and compensatory rest"},
+      {"type": "p", "text": "In healthcare, overtime is often unplanned: a long emergency case, a sick colleague, a sudden surge in patients. For contract employees, overtime remains subject to Article 107 of the 2019 Labour Code (no more than 40 hours a month and 200 hours a year, except where Decree 145/2020/ND-CP allows up to 300 hours) and requires the employee's consent. Only in special cases – responding to natural disasters, epidemics or protecting human life – may the employer require overtime on any day without the employee being able to refuse (Article 108)."},
+      {"type": "p", "text": "In practice: record every cover or overtime shift as a request in the system during the shift, stating whether it is compensated with time off or pay; track each person's cumulative overtime by month and year; and set early warnings (for example at 80% of the limit) so the head of ward can adjust the roster."},
+      {"type": "h2", "text": "Clinical staff records and licence management"},
+      {"type": "p", "text": "Healthcare staff records go beyond personal details and contracts. A complete record should include:"},
+      {"type": "ul", "items": [
+        "Professional degrees, specialty certificates and practising licences with number, issuing body, issue date, expiry date and scope of practice.",
+        "Continuing education certificates and hours completed in the current cycle.",
+        "Career history: ward, title, transfers and appointment decisions.",
+        "Awards, discipline and recorded clinical incidents.",
+        "Periodic health checks and vaccinations required for the role."
+      ]},
+      {"type": "p", "text": "The key is warning before expiry. A simple rule: remind the employee and HR 90 days ahead, again 30 days ahead, and flag the person as not eligible for roles that require the certificate once it has lapsed without renewal."},
+      {"type": "figure", "figure": {
+        "id": "licence-alerts",
+        "kind": "flow",
+        "title": "Practising licence lifecycle",
+        "caption": "Certificates are entered once in the staff record, reminders fire at set milestones and heads of ward see who is not yet eligible for duty.",
+        "alt": "Licence management flow for healthcare staff: record the certificate, remind 90 days before expiry, remind again at 30 days, upload the renewed certificate, check eligibility when rostering.",
+        "steps": [
+          {"label": "Record in profile", "detail": "Number, issue and expiry dates"},
+          {"label": "Remind at 90 days", "detail": "Employee and HR office"},
+          {"label": "Remind at 30 days", "detail": "Also notify head of ward"},
+          {"label": "Upload renewal", "detail": "Attach scan, approve change"},
+          {"label": "Check at rostering", "detail": "Roles needing that certificate"}
+        ]
+      }},
+      {"type": "h2", "text": "Example: an ICU with 30 nurses"},
+      {"type": "p", "text": "Assume an intensive care unit needs at least six nurses on the day shift and five at night, on 12-hour shifts (7 a.m.–7 p.m. and 7 p.m.–7 a.m.). That is 11 shifts a day, about 330 shifts in a 30-day month. With 30 nurses, each works on average 11 twelve-hour shifts, or 132 hours a month before leave. If three nurses take leave in the same month, the others rise to 12–13 shifts each, and without warnings some may be rostered on consecutive nights or exceed weekly hours. That is why checks belong at rostering time, not at payroll."},
+      {"type": "h2", "text": "Common mistakes when choosing HRM software for healthcare"},
+      {"type": "ul", "items": [
+        "Choosing software that only handles office hours and cannot assign overnight and 24-hour shifts to the day they start.",
+        "No place to store certificates with expiry dates and no automatic reminders.",
+        "Loose data permissions: heads of ward can see another ward's pay, or staff can see colleagues' health records.",
+        "Skipping a pilot with one ward's real roster before rolling out hospital-wide."
+      ]},
+      {"type": "h2", "text": "How HROnline supports healthcare providers"},
+      {"type": "p", "text": "HrOnline 2.0 supports many shift types (overnight, split, odd/even-day, weekly and monthly cycles), fixed assignments and day-by-day rostering per ward, checks for overlaps, rest between shifts and daily or weekly hours in warn or block mode, warns when someone is rostered on approved leave, and publishes rosters with notifications. Overtime requests record compensation as time off or pay with monthly and yearly limits, and compensatory leave is tracked in the annual leave table. Staff records hold qualifications, certificates, career history, awards and discipline; data access is scoped (full, manager, self) and views of sensitive data are logged. Certificate expiry reminders can be built in the Automation Center with date-based rules."},
+      {"type": "h2", "text": "References"},
+      {"type": "ul", "items": [
+        "Labour Code 2019: Article 107 (overtime), Article 108 (overtime in special cases), Articles 109–111 (breaks, rest between shifts, weekly rest).",
+        "Decree 145/2020/ND-CP guiding the Labour Code on working conditions and labour relations.",
+        "Law on Medical Examination and Treatment 2023 (No. 15/2023/QH15) on practising licences and continuing medical education. Check the current text before applying."
+      ]}
+    ],
+    "faq": [
+      {"q": "How much rest must a nurse have after a night shift before the next one?", "a": "Under Article 110 of the 2019 Labour Code, shift workers are entitled to at least 12 hours of rest before changing to another shift. Many facilities add compensatory rest after 24-hour duty in their internal rules."},
+      {"q": "Can a hospital require overtime beyond the legal limits?", "a": "Only in the special cases of Article 108 of the 2019 Labour Code, such as responding to natural disasters, epidemics or protecting human life. Otherwise overtime needs the employee's consent and must stay within Article 107 limits."},
+      {"q": "Should practising licences be tracked in Excel or HR software?", "a": "Excel can work for small teams, but nobody gets warned when a licence is about to expire. HR software keeps certificates in the staff record, sends milestone reminders and shows rostering staff who is not yet eligible."},
+      {"q": "Does HRM software replace a hospital information system (HIS)?", "a": "No. A HIS manages patients, orders and billing; HRM software manages the people who work there: records, duty rosters, attendance, pay and training. The two complement each other."}
+    ]
+  }
+}

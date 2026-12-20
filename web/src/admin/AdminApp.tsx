@@ -45,9 +45,9 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
     try { setD(await api<LeadDetail>(`/api/admin/leads/${id}/activities`, { method: 'POST', body: JSON.stringify({ type, note }) })); setNote(''); } catch { setErr('Không lưu được hoạt động.'); }
   };
   const rows: [string, unknown][] = [
-    ['Loại yêu cầu', typeLabel(String(L.type))], ['Điểm ưu tiên', `${L.score ?? 0}/100 (${PRIORITIES.find(x => x[0] === priorityOf(Number(L.score)))?.[1]})`], ['Tài liệu', L.resource], ['Gói quan tâm', L.package], ['Số pháp nhân', L.legalEntities], ['Nguồn lead', L.leadSource === 'PRICING_PAGE' ? 'Pricing Page' : L.leadSource],
+    ['Loại yêu cầu', typeLabel(String(L.type))], ['Điểm ưu tiên', `${L.score ?? 0}/100 (${PRIORITIES.find(x => x[0] === priorityOf(Number(L.score)))?.[1]})`], ['Tài liệu', L.resource], ['Gói quan tâm', L.package], ['Triển khai', L.deployment], ['Số chi nhánh', L.branches], ['Nguồn lead', L.leadSource === 'PRICING_PAGE' ? 'Pricing Page' : L.leadSource],
     ['Doanh nghiệp', L.companyName], ['Chức vụ', L.jobTitle], ['Điện thoại', L.phone], ['Email', L.email], ['Ngành', L.industry], ['Quy mô', L.companySize],
-    ['Số dự án', L.activeProjects], ['Phân hệ', L.modules], ['Liên hệ lúc', L.contactTime], ['Ngày demo', L.preferredDate], ['Ngôn ngữ', L.locale],
+    ['Phân hệ', L.modules], ['Liên hệ lúc', L.contactTime], ['Ngày demo', L.preferredDate], ['Ngôn ngữ', L.locale],
     ['Trang gửi', L.sourcePage], ['Landing page', L.landingPage], ['Referrer', L.referrer], ['UTM', [L.utmSource, L.utmMedium, L.utmCampaign, L.utmTerm, L.utmContent].filter(Boolean).join(' / ')],
     ['Đồng ý', `${L.consentVersion} · ${fmt(L.consentAt as string)}`], ['Tạo lúc', fmt(L.createdAt)],
   ];

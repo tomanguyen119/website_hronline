@@ -1,0 +1,531 @@
+{
+  "key": "year-end-kpi-evaluation",
+  "published": "2026-07-15",
+  "updated": "2026-12-20",
+  "cover": "kpiScorecard",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "year-end-performance-review",
+    "kpi-management-process",
+    "sales-kpi"
+  ],
+  "vi": {
+    "slug": "lam-sao-de-danh-gia-kpi-cuoi-nam-cho-nhan-vien-chinh-xac-nhat",
+    "title": "Đánh giá KPI cuối năm cho nhân viên thế nào để chính xác nhất?",
+    "description": "Cách đánh giá KPI cuối năm chính xác: chốt dữ liệu, chọn cách tính điểm, xử lý đổi mục tiêu, chuyển phòng, thiếu dữ liệu, quy đổi xếp loại và ví dụ tính.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuối năm, câu hỏi phòng nhân sự nhận nhiều nhất từ nhân viên không phải “tôi được bao nhiêu điểm” mà là “điểm này tính thế nào?”. Đánh giá KPI cuối năm thiếu chính xác thường không do công thức sai, mà do những tình huống thực tế không được quy định trước: mục tiêu thay đổi giữa năm, nhân viên chuyển phòng, số liệu tháng 12 chưa có, một chỉ tiêu vượt 300% kéo điểm tổng lên bất thường, hay quản lý chấm lại sau khi nhân viên đã tự đánh giá."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết đi qua từng điểm dễ sai khi đánh giá KPI cuối năm và cách xử lý, kèm ví dụ tính điểm tổng hợp cho một nhân viên có chuyển phòng giữa năm."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Chốt dữ liệu trước khi chấm điểm"
+      },
+      {
+        "type": "p",
+        "text": "Điểm KPI chỉ chính xác bằng dữ liệu đầu vào. Trước khi mở kỳ chấm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác định ngày chốt số liệu cho từng nguồn: doanh số theo kế toán, sản lượng theo kho, tỷ lệ lỗi theo bộ phận chất lượng.",
+          "Thống nhất cách xử lý dữ liệu đến muộn (ví dụ doanh thu tháng 12 ghi nhận sau ngày chốt) – tính vào năm nay hay chuyển sang kỳ sau.",
+          "Đối chiếu số liệu cấp cá nhân với tổng của phòng ban, phát hiện trùng hoặc thiếu.",
+          "Công khai số liệu cho nhân viên kiểm tra trước khi tính điểm, cho phép phản ánh trong thời hạn ngắn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Chọn đúng cách tính điểm cho từng loại KPI"
+      },
+      {
+        "type": "p",
+        "text": "Không phải KPI nào cũng tính theo tỷ lệ thực tế / chỉ tiêu. Một hệ thống chính xác dùng nhiều cách tính:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scoring-methods",
+          "kind": "matrix",
+          "title": "Các cách tính điểm KPI thường dùng",
+          "caption": "Cách tính phải được ghi trong thẻ KPI từ đầu năm; đổi cách tính khi đã có kết quả là nguyên nhân phổ biến của khiếu nại.",
+          "alt": "Bảng năm cách tính điểm KPI: tỷ lệ tuyến tính, đảo ngược, theo ngưỡng bậc thang, đạt hoặc không đạt, theo mốc, kèm ví dụ áp dụng và lưu ý.",
+          "corner": "Cách tính",
+          "columns": [
+            "Công thức",
+            "Ví dụ KPI",
+            "Lưu ý"
+          ],
+          "rows": [
+            {
+              "label": "Tuyến tính",
+              "cells": [
+                "Thực tế / chỉ tiêu",
+                "Doanh số, sản lượng",
+                "Đặt trần, sàn"
+              ]
+            },
+            {
+              "label": "Đảo ngược",
+              "cells": [
+                "Chỉ tiêu / thực tế",
+                "Chi phí, tỷ lệ lỗi",
+                "Trần khi gần 0"
+              ]
+            },
+            {
+              "label": "Bậc thang",
+              "cells": [
+                "Theo khoảng ngưỡng",
+                "Mức hài lòng",
+                "Ngưỡng rõ ràng"
+              ]
+            },
+            {
+              "label": "Đạt / không đạt",
+              "cells": [
+                "100% hoặc 0%",
+                "Tuân thủ an toàn",
+                "Định nghĩa đạt"
+              ]
+            },
+            {
+              "label": "Theo mốc",
+              "cells": [
+                "% mốc hoàn thành",
+                "Dự án, triển khai",
+                "Bằng chứng mốc"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Trần và sàn điểm"
+      },
+      {
+        "type": "p",
+        "text": "Trần (ví dụ 120%) ngăn một chỉ tiêu vượt bất thường bù cho các chỉ tiêu khác. Sàn (ví dụ dưới 50% tính 0 điểm) thể hiện mức tối thiểu chấp nhận được. Cả hai cần công bố đầu năm."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 3: Xử lý các tình huống đặc biệt"
+      },
+      {
+        "type": "h3",
+        "text": "Mục tiêu thay đổi giữa năm"
+      },
+      {
+        "type": "p",
+        "text": "Khi chiến lược thay đổi (mở thêm sản phẩm, cắt giảm thị trường), mục tiêu có thể được điều chỉnh. Nguyên tắc: điều chỉnh phải có lý do, được duyệt, ghi lại ngày hiệu lực, và kết quả cuối năm tính theo từng giai đoạn với mục tiêu tương ứng."
+      },
+      {
+        "type": "h3",
+        "text": "Nhân viên chuyển phòng hoặc đổi chức danh"
+      },
+      {
+        "type": "p",
+        "text": "Tách thành các giai đoạn, mỗi giai đoạn dùng bộ KPI và người đánh giá của vị trí lúc đó, sau đó gộp theo tỷ lệ thời gian."
+      },
+      {
+        "type": "h3",
+        "text": "Thiếu dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Không tự coi là 0 điểm. Các phương án: chờ bổ sung dữ liệu, loại chỉ tiêu đó khỏi kỳ và chia lại trọng số (khi quy tắc đã được duyệt trước), hoặc dùng đánh giá của quản lý có bằng chứng."
+      },
+      {
+        "type": "h3",
+        "text": "Nghỉ thai sản, nghỉ ốm dài ngày"
+      },
+      {
+        "type": "p",
+        "text": "Quy định trước cách tính: đánh giá theo thời gian làm việc thực tế hoặc không xếp loại năm đó, tránh để quyền lợi hợp pháp làm giảm điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 4: Đánh giá nhiều cấp mà không ghi đè"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên tự đánh giá, quản lý trực tiếp đánh giá, cấp trên duyệt. Mỗi điểm được lưu riêng; khi điểm quản lý lệch lớn so với tự đánh giá (ví dụ trên 15 điểm), cần ghi lý do. Việc giữ lại điểm tự đánh giá giúp phát hiện khoảng cách nhận thức và là dữ liệu cho buổi phản hồi."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 5: Quy đổi sang xếp loại"
+      },
+      {
+        "type": "p",
+        "text": "Thang xếp loại phải được chốt từ khi mở kỳ. Ví dụ: từ 110% trở lên – Xuất sắc; 95% đến dưới 110% – Tốt; 80% đến dưới 95% – Đạt; 60% đến dưới 80% – Cần cải thiện; dưới 60% – Không đạt. Nếu giữa năm thay đổi thang, kỳ đang chạy vẫn dùng thang cũ."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: nhân viên chuyển phòng giữa năm"
+      },
+      {
+        "type": "p",
+        "text": "Giả định chị H làm chuyên viên kinh doanh từ tháng 1 đến hết tháng 4 (4 tháng), sau đó chuyển sang chăm sóc khách hàng từ tháng 5 đến tháng 12 (8 tháng)."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giai đoạn 1 (kinh doanh): doanh số đạt 90% (trọng số 70%), khách hàng mới đạt 110% (trọng số 30%). Điểm = 90 × 0,7 + 110 × 0,3 = 63 + 33 = 96.",
+          "Giai đoạn 2 (chăm sóc khách hàng): tỷ lệ đúng hạn đạt 100% (trọng số 50%), điểm hài lòng đạt 94% (trọng số 50%). Điểm = 50 + 47 = 97.",
+          "Điểm năm theo tỷ lệ thời gian = 96 × 4/12 + 97 × 8/12 = 32 + 64,67 = 96,67 → xếp loại Tốt theo thang trên."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu chỉ lấy KPI của vị trí hiện tại cho cả năm, chị H sẽ bị đánh giá thiếu bốn tháng đóng góp ở phòng kinh doanh; nếu lấy bộ KPI kinh doanh cho cả năm thì vô lý với công việc tám tháng sau."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "split-period",
+          "kind": "bars",
+          "title": "Điểm KPI theo giai đoạn và điểm năm",
+          "caption": "Giả định: 4 tháng ở phòng kinh doanh đạt 96 điểm, 8 tháng ở chăm sóc khách hàng đạt 97 điểm; điểm năm tính theo tỷ lệ thời gian.",
+          "alt": "Biểu đồ cột ví dụ giả định: điểm KPI giai đoạn kinh doanh 96, giai đoạn chăm sóc khách hàng 97, điểm năm 96,67.",
+          "note": "Ví dụ giả định",
+          "unit": "điểm (%)",
+          "items": [
+            {
+              "label": "Giai đoạn 1 – 4 tháng",
+              "value": 96,
+              "tone": "muted"
+            },
+            {
+              "label": "Giai đoạn 2 – 8 tháng",
+              "value": 97,
+              "tone": "muted"
+            },
+            {
+              "label": "Điểm năm",
+              "value": 96.67,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Bước 6: Công bố, khiếu nại và khóa kỳ"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi duyệt, công bố kết quả cho từng nhân viên kèm chi tiết từng chỉ tiêu. Cho phép khiếu nại trong thời hạn (ví dụ 5 ngày làm việc), người xử lý độc lập với người chấm. Sau khi xử lý khiếu nại, khóa kỳ; mọi điều chỉnh sau đó phải qua phiếu điều chỉnh có phê duyệt và lưu lịch sử."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist đánh giá KPI cuối năm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã chốt nguồn và ngày chốt dữ liệu cho mọi chỉ tiêu chưa?",
+          "Mỗi KPI đã có cách tính, trần, sàn được công bố chưa?",
+          "Các thay đổi mục tiêu trong năm đã có lý do và ngày hiệu lực chưa?",
+          "Nhân viên chuyển phòng đã được tách giai đoạn chưa?",
+          "Chỉ tiêu thiếu dữ liệu đã xử lý theo quy tắc, không tự tính 0 chưa?",
+          "Thang xếp loại có giữ nguyên như lúc mở kỳ không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tính điểm trên file Excel mỗi phòng một mẫu, công thức khác nhau.",
+          "Quản lý sửa trực tiếp điểm tự đánh giá của nhân viên.",
+          "Không đặt trần, một chỉ tiêu 250% kéo điểm tổng lên mức xuất sắc.",
+          "Điều chỉnh điểm sau khi công bố mà không có phê duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đánh giá KPI cuối năm trên HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Đánh giá KPI của HrOnline 2.0 có thẻ KPI theo chức danh, 7 cách tính điểm có chạy thử, trần và sàn, thiếu dữ liệu không tự tính 0; đổi mục tiêu giữa kỳ có lịch sử; tách giai đoạn khi chuyển phòng hoặc đổi chức danh; đánh giá nhiều cấp không ghi đè điểm tự đánh giá; xếp loại theo thang chụp lúc mở kỳ; công bố, khiếu nại, khóa kỳ và phiếu điều chỉnh có phê duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có nên đặt trần điểm cho KPI không?",
+        "a": "Nên. Trần (thường 110–150% tùy chính sách) ngăn một chỉ tiêu vượt bất thường bù hoàn toàn cho chỉ tiêu khác và giảm động cơ “dồn” kết quả vào một chỉ tiêu."
+      },
+      {
+        "q": "Nhân viên chuyển phòng giữa năm thì ai đánh giá?",
+        "a": "Mỗi giai đoạn do quản lý của vị trí lúc đó đánh giá với bộ KPI tương ứng; điểm năm gộp theo tỷ lệ thời gian."
+      },
+      {
+        "q": "Thiếu dữ liệu một chỉ tiêu thì xử lý thế nào?",
+        "a": "Không coi là 0. Chờ bổ sung, hoặc loại chỉ tiêu và chia lại trọng số nếu quy tắc đã được duyệt, hoặc dùng đánh giá có bằng chứng."
+      },
+      {
+        "q": "Sau khi công bố có được sửa điểm không?",
+        "a": "Chỉ qua quy trình khiếu nại hoặc phiếu điều chỉnh có phê duyệt, lưu lịch sử thay đổi và lý do."
+      }
+    ]
+  },
+  "en": {
+    "slug": "year-end-kpi-evaluation",
+    "title": "How to evaluate year-end KPIs accurately",
+    "description": "Accurate year-end KPI evaluation: closing data, choosing scoring methods, handling goal changes, transfers and missing data, rating conversion and a worked example.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "At year end, employees rarely ask “what is my score?” – they ask “how was it calculated?”. Inaccurate KPI evaluations seldom come from wrong formulas; they come from real situations nobody defined in advance: targets changed mid-year, transfers between departments, December data not yet available, a 300% overachievement inflating the total, or managers rescoring after the employee's self-assessment."
+      },
+      {
+        "type": "p",
+        "text": "This article walks through each pitfall and how to handle it, with a worked example for an employee who changed departments mid-year."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Close the data before scoring"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Set a cut-off date for each source: revenue from accounting, output from the warehouse, defect rates from quality.",
+          "Agree how late data (e.g. December revenue booked after cut-off) is treated – this year or next.",
+          "Reconcile individual figures with department totals to catch duplicates or gaps.",
+          "Publish the data for employees to check before scoring, with a short window for queries."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Use the right scoring method for each KPI"
+      },
+      {
+        "type": "p",
+        "text": "Not every KPI is actual / target. An accurate system uses several methods."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scoring-methods",
+          "kind": "matrix",
+          "title": "Common KPI scoring methods",
+          "caption": "Record the method on the KPI card at the start of the year; changing it after results are known is a frequent cause of appeals.",
+          "alt": "Five KPI scoring methods – linear, inverse, step thresholds, pass/fail and milestones – with examples and caveats.",
+          "corner": "Method",
+          "columns": [
+            "Formula",
+            "Example KPI",
+            "Caveat"
+          ],
+          "rows": [
+            {
+              "label": "Linear",
+              "cells": [
+                "Actual / target",
+                "Revenue, output",
+                "Set cap and floor"
+              ]
+            },
+            {
+              "label": "Inverse",
+              "cells": [
+                "Target / actual",
+                "Cost, error rate",
+                "Cap near zero"
+              ]
+            },
+            {
+              "label": "Step thresholds",
+              "cells": [
+                "Score by band",
+                "Satisfaction",
+                "Clear thresholds"
+              ]
+            },
+            {
+              "label": "Pass / fail",
+              "cells": [
+                "100% or 0%",
+                "Safety compliance",
+                "Define “pass”"
+              ]
+            },
+            {
+              "label": "Milestones",
+              "cells": [
+                "% milestones done",
+                "Projects, rollouts",
+                "Evidence per milestone"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Caps and floors"
+      },
+      {
+        "type": "p",
+        "text": "A cap (e.g. 120%) stops one exceptional KPI from compensating for others; a floor (e.g. below 50% scores zero) expresses the minimum acceptable level. Publish both at the start of the year."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Handle special cases"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mid-year goal changes: when strategy shifts, goals may be adjusted – with a reason, approval and an effective date – and the year is scored by period against the matching goals.",
+          "Transfers and title changes: split the year into periods, each using the KPI set and reviewer of the role at the time, then combine by time share.",
+          "Missing data: never default to zero. Wait for the data, drop the KPI and reweight (only if that rule was approved in advance), or use an evidence-based manager assessment.",
+          "Maternity or long sick leave: define in advance whether to assess actual working time or not rate that year, so lawful entitlements do not reduce scores."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Multi-level review without overwriting"
+      },
+      {
+        "type": "p",
+        "text": "The employee self-assesses, the line manager assesses and a senior manager approves. Each score is stored separately; when the manager's score differs markedly (e.g. by more than 15 points), a reason is required. Keeping the self-score reveals perception gaps and feeds the feedback conversation."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: Convert to ratings"
+      },
+      {
+        "type": "p",
+        "text": "Fix the rating scale when the cycle opens, for example: 110% and above – outstanding; 95% to under 110% – good; 80% to under 95% – meets; 60% to under 80% – needs improvement; below 60% – unsatisfactory. If the scale changes mid-year, the running cycle keeps the old one."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a mid-year transfer"
+      },
+      {
+        "type": "p",
+        "text": "Ms H worked as a sales executive from January to April (4 months), then in customer service from May to December (8 months)."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Period 1 (sales): revenue 90% (weight 70%), new customers 110% (30%). Score = 63 + 33 = 96.",
+          "Period 2 (customer service): on-time rate 100% (50%), satisfaction 94% (50%). Score = 50 + 47 = 97.",
+          "Annual score by time share = 96 × 4/12 + 97 × 8/12 = 32 + 64.67 = 96.67 → “good” on the scale above."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Using only her current KPIs would ignore four months of sales work; using sales KPIs for the whole year would make no sense for the last eight months."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "split-period",
+          "kind": "bars",
+          "title": "KPI scores by period and for the year",
+          "caption": "Assumption: 4 months in sales scoring 96, 8 months in customer service scoring 97; the annual score is weighted by time.",
+          "alt": "Hypothetical bar chart: sales period score 96, customer service period score 97, annual score 96.67.",
+          "note": "Hypothetical example",
+          "unit": "score (%)",
+          "items": [
+            {
+              "label": "Period 1 – 4 months",
+              "value": 96,
+              "tone": "muted"
+            },
+            {
+              "label": "Period 2 – 8 months",
+              "value": 97,
+              "tone": "muted"
+            },
+            {
+              "label": "Annual score",
+              "value": 96.67,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Step 6: Publish, appeal and lock"
+      },
+      {
+        "type": "p",
+        "text": "After approval, publish each employee's result with KPI-level detail. Allow appeals within a set window (e.g. five working days), handled by someone independent of the rater. Then lock the period; any later change requires an approved adjustment slip with history."
+      },
+      {
+        "type": "h2",
+        "text": "Year-end KPI checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Are sources and cut-off dates fixed for every KPI?",
+          "Does each KPI have a published method, cap and floor?",
+          "Do all goal changes have reasons and effective dates?",
+          "Are transferred employees split into periods?",
+          "Has missing data been handled by rule rather than scored as zero?",
+          "Is the rating scale the one captured when the cycle opened?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each department scoring in its own spreadsheet with different formulas.",
+          "Managers editing employees' self-assessment scores directly.",
+          "No cap, so one KPI at 250% lifts the total to outstanding.",
+          "Changing scores after publication without approval."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Year-end KPIs in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0's KPI module offers KPI cards by job title, seven scoring methods with test runs, caps and floors, and never scores missing data as zero; mid-period goal changes are logged; periods are split on transfers or title changes; multi-level reviews never overwrite self-assessments; ratings use the scale captured at cycle opening; and publishing, appeals, period locking and approved adjustment slips are built in."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should KPI scores be capped?",
+        "a": "Yes. A cap – typically 110–150% depending on policy – stops one exceptional KPI from fully offsetting others and discourages concentrating effort on a single metric."
+      },
+      {
+        "q": "Who evaluates an employee who transferred mid-year?",
+        "a": "Each period is assessed by the manager of the role at that time using the matching KPI set; the annual score combines periods by time share."
+      },
+      {
+        "q": "What if data for a KPI is missing?",
+        "a": "Do not score it as zero. Wait for the data, drop and reweight if that rule was pre-approved, or use an evidence-based assessment."
+      },
+      {
+        "q": "Can scores change after publication?",
+        "a": "Only through the appeal process or an approved adjustment slip, with the change and reason recorded."
+      }
+    ]
+  }
+}

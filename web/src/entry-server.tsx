@@ -17,7 +17,7 @@ import * as Company from './pages/Company';
 import * as LeadForm from './pages/LeadForm';
 import * as Thanks from './pages/Thanks';
 import * as Pricing from './pages/Pricing';
-import * as Compare from './pages/Compare';
+import * as Customers from './pages/Customers';
 import * as Resources from './pages/Resources';
 import * as Technology from './pages/Technology';
 import * as Agents from './pages/Agents';
@@ -26,7 +26,7 @@ import en from './content/en';
 
 registerContent('vi', vi);
 registerContent('en', en);
-registerPageModules({ Home, Solutions, Industries, Insights, Company, LeadForm, Thanks, Pricing, Compare, Resources, Technology, Agents });
+registerPageModules({ Home, Solutions, Industries, Insights, Company, LeadForm, Thanks, Pricing, Customers, Resources, Technology, Agents });
 
 // The prerender has every article body available synchronously (the browser loads them per article).
 registerArticleBodies(Object.values(import.meta.glob<ArticleRecord>('./content/articles/*.json', { eager: true, import: 'default' })));

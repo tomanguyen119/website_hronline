@@ -1,0 +1,503 @@
+{
+  "key": "salary-survey",
+  "published": "2026-07-13",
+  "updated": "2026-12-20",
+  "cover": "dynamicReport",
+  "modules": [
+    "payroll",
+    "analytics"
+  ],
+  "related": [
+    "pay-competitiveness-internal-equity",
+    "salary-increase-strategy",
+    "3p-salary-structure"
+  ],
+  "vi": {
+    "slug": "khao-sat-luong-tai-sao-va-lam-the-nao-de-hieu-qua",
+    "title": "Khảo sát lương: tại sao cần và làm thế nào để hiệu quả?",
+    "description": "Khảo sát lương giúp định vị thu nhập so với thị trường. Cách chọn nguồn dữ liệu, so khớp vị trí, đọc P25–P50–P75, tránh sai lệch và áp dụng vào dải lương.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Khi một nhân viên giỏi nghỉ việc vì “bên kia trả cao hơn 30%”, câu hỏi đầu tiên của ban giám đốc thường là: chúng ta đang trả thấp hay người đó được trả quá cao? Không có dữ liệu thị trường, mọi câu trả lời chỉ là cảm tính. Khảo sát lương là công cụ giúp doanh nghiệp biết vị trí của mình so với thị trường lao động, từ đó quyết định chính sách lương có cơ sở. Bài viết giải thích vì sao cần khảo sát lương, các nguồn dữ liệu, quy trình thực hiện bảy bước và những sai lầm khiến dữ liệu khảo sát trở nên vô dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao doanh nghiệp cần khảo sát lương?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tuyển dụng: đưa ra mức offer đủ hấp dẫn mà không trả thừa.",
+          "Giữ chân: phát hiện nhóm vị trí đang bị trả thấp hơn thị trường trước khi nhân viên tự phát hiện.",
+          "Xây dựng dải lương: điểm giữa của mỗi ngạch được đặt theo dữ liệu thị trường và chính sách định vị.",
+          "Lập ngân sách: dự báo mức tăng lương cần thiết cho năm tới.",
+          "Đàm phán: có căn cứ khi nhân viên đề nghị tăng lương, khi ứng viên thương lượng offer."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các nguồn dữ liệu lương thị trường"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "survey-sources",
+          "kind": "matrix",
+          "title": "So sánh các nguồn dữ liệu lương",
+          "caption": "Mỗi nguồn có ưu điểm và hạn chế riêng; nên kết hợp ít nhất hai nguồn cho vị trí quan trọng.",
+          "alt": "Bảng so sánh các nguồn dữ liệu lương: khảo sát của đơn vị tư vấn, báo cáo thị trường công khai, khảo sát tự thực hiện, dữ liệu tuyển dụng nội bộ, theo độ tin cậy, chi phí và mức chi tiết.",
+          "corner": "Nguồn",
+          "columns": [
+            "Độ tin cậy",
+            "Chi phí",
+            "Mức chi tiết"
+          ],
+          "rows": [
+            {
+              "label": "Khảo sát của đơn vị tư vấn",
+              "cells": [
+                "Cao nếu mẫu đủ lớn",
+                "Cao",
+                "Theo ngạch, ngành, vùng"
+              ]
+            },
+            {
+              "label": "Báo cáo thị trường công khai",
+              "cells": [
+                "Trung bình",
+                "Thấp",
+                "Khoảng lương chung"
+              ]
+            },
+            {
+              "label": "Khảo sát tự thực hiện",
+              "cells": [
+                "Tùy phương pháp",
+                "Trung bình",
+                "Đúng vị trí cần"
+              ]
+            },
+            {
+              "label": "Dữ liệu tuyển dụng nội bộ",
+              "cells": [
+                "Cao, mẫu nhỏ",
+                "Gần như bằng 0",
+                "Mức offer, kỳ vọng"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu tuyển dụng nội bộ thường bị bỏ quên: mức lương kỳ vọng của ứng viên, mức offer bị từ chối, lý do từ chối. Nếu được ghi nhận có hệ thống, đây là nguồn phản ánh thị trường rất sát với chính doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình khảo sát lương 7 bước"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Xác định mục tiêu: khảo sát để xây dựng lại dải lương, chuẩn bị ngân sách tăng lương hay giải quyết vấn đề tuyển dụng một nhóm vị trí?",
+          "Chọn vị trí chuẩn (benchmark): những vị trí phổ biến, dễ so sánh, đại diện cho mỗi ngạch – ví dụ kế toán tổng hợp, nhân viên kinh doanh B2B, kỹ sư phần mềm, trưởng ca sản xuất.",
+          "Xác định thị trường so sánh: cùng ngành, cùng khu vực, cùng quy mô, hay các doanh nghiệp đang cạnh tranh nhân lực trực tiếp với mình.",
+          "So khớp vị trí theo nội dung công việc, không theo chức danh: “trưởng phòng” ở doanh nghiệp 50 người khác “trưởng phòng” ở tập đoàn 5.000 người.",
+          "Thu thập và làm sạch dữ liệu: thống nhất Gross hay Net, theo tháng hay năm, có tính thưởng hay không, thời điểm dữ liệu.",
+          "Phân tích theo phân vị: P25, P50 (trung vị), P75 cho từng vị trí; so sánh với lương hiện tại của doanh nghiệp.",
+          "Ra quyết định và theo dõi: điều chỉnh dải lương, ngân sách, chính sách offer; lặp lại khảo sát hằng năm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đọc kết quả khảo sát: P25, P50, P75 nghĩa là gì?"
+      },
+      {
+        "type": "p",
+        "text": "Phân vị cho biết vị trí của một mức lương trong phân bố. P50 (trung vị) là mức mà một nửa số người trong mẫu được trả thấp hơn, một nửa cao hơn – ít bị ảnh hưởng bởi vài giá trị cực đoan so với trung bình cộng. P25 là mức mà 25% mẫu thấp hơn; P75 là mức mà 75% mẫu thấp hơn."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "survey-percentiles",
+          "kind": "bars",
+          "title": "Lương thị trường vị trí kế toán tổng hợp (triệu đồng/tháng)",
+          "caption": "Ví dụ giả định: so sánh lương hiện tại của doanh nghiệp với các phân vị thị trường cho thấy doanh nghiệp đang trả gần P25.",
+          "alt": "Biểu đồ cột ví dụ giả định lương thị trường vị trí kế toán tổng hợp: P25 khoảng 14 triệu, P50 khoảng 17 triệu, P75 khoảng 21 triệu, lương hiện tại của doanh nghiệp khoảng 14,5 triệu đồng mỗi tháng.",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "P25 thị trường",
+              "value": 14,
+              "tone": "muted"
+            },
+            {
+              "label": "P50 thị trường",
+              "value": 17,
+              "tone": "base"
+            },
+            {
+              "label": "P75 thị trường",
+              "value": 21,
+              "tone": "muted"
+            },
+            {
+              "label": "Doanh nghiệp",
+              "value": 14.5,
+              "tone": "accent"
+            }
+          ],
+          "note": "Ví dụ giả định"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Trong ví dụ, nếu chính sách là trả ngang trung vị thị trường cho vị trí này, doanh nghiệp đang thấp hơn khoảng 15%. Trước khi kết luận cần tăng lương, hãy kiểm tra: dữ liệu khảo sát có cùng định nghĩa Gross, cùng khu vực không; các khoản phụ cấp, thưởng của doanh nghiệp có được tính vào không; nhân viên hiện tại có kinh nghiệm thấp hơn mức trung bình của mẫu không."
+      },
+      {
+        "type": "h2",
+        "text": "Tự thực hiện khảo sát lương: lưu ý quan trọng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảo mật và ẩn danh: chỉ công bố kết quả tổng hợp, không công bố dữ liệu của từng doanh nghiệp tham gia; nhóm có quá ít mẫu không nên công bố.",
+          "Kích thước mẫu: kết quả từ năm, bảy người tham gia cho một vị trí rất dễ sai lệch.",
+          "Thống nhất định nghĩa: lương cơ bản, tổng thu nhập cố định, tổng thu nhập gồm thưởng.",
+          "Tôn trọng dữ liệu cá nhân: nếu khảo sát cá nhân, cần tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025 – thông báo mục đích, có sự đồng ý, không thu thập thông tin không cần thiết.",
+          "Không trao đổi thông tin lương nhằm thỏa thuận ấn định mức lương giữa các doanh nghiệp – khảo sát chỉ để tham khảo."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Áp dụng kết quả khảo sát vào hệ thống lương"
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu khảo sát chỉ có giá trị khi được chuyển thành quyết định. Với mỗi ngạch, đặt điểm giữa dải lương theo chính sách định vị (ví dụ P50, hoặc P75 cho nhóm then chốt); tính compa-ratio của từng nhân viên; ưu tiên điều chỉnh cho người hiệu suất tốt đang thấp trong dải; cập nhật mức offer chuẩn cho tuyển dụng. Mức thấp nhất của hệ thống vẫn phải tuân thủ lương tối thiểu vùng theo Nghị định 293/2025/NĐ-CP, và thang bảng lương sau điều chỉnh cần được công bố theo Điều 93 Bộ luật Lao động 2019."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi dùng dữ liệu khảo sát"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dữ liệu được thu thập trong vòng 12 tháng gần nhất; nếu cũ hơn, đã điều chỉnh theo mức tăng lương thị trường dự kiến.",
+          "Mẫu so sánh cùng ngành, cùng khu vực và quy mô doanh nghiệp tương đương.",
+          "Vị trí được đối chiếu theo nội dung công việc, không chỉ theo tên chức danh.",
+          "Đã phân biệt rõ lương cơ bản, tổng thu nhập cố định và tổng thu nhập gồm thưởng.",
+          "Mỗi vị trí có đủ số mẫu để kết quả có ý nghĩa; vị trí ít mẫu được đánh dấu tham khảo.",
+          "Kết quả được trình bày theo dải (P25–P75), không chỉ một con số trung bình.",
+          "Ban lãnh đạo đã thống nhất chính sách định vị trước khi xem số liệu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: khảo sát năm trước cho thấy trung vị lương chuyên viên kế toán là 15 triệu đồng/tháng, thời điểm thu thập là tháng 6. Nếu doanh nghiệp áp dụng kết quả cho kỳ điều chỉnh tháng 1 năm sau và giả định thị trường tăng khoảng 6% mỗi năm, mức tham chiếu sau điều chỉnh khoảng 15 × (1 + 6% × 7/12) ≈ 15,5 triệu đồng. Kỹ thuật “làm già dữ liệu” này giúp tránh so sánh với mức lương đã lỗi thời."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "So khớp theo chức danh thay vì nội dung công việc.",
+          "Trộn dữ liệu Gross và Net, có thưởng và không thưởng.",
+          "Dùng dữ liệu cũ hơn 12–18 tháng trong thị trường biến động.",
+          "Chỉ khảo sát khi có người nghỉ việc, không làm định kỳ.",
+          "Có dữ liệu nhưng không gắn với ngân sách và quy trình tăng lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ phân tích lương ra sao"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 không cung cấp dữ liệu lương thị trường, nhưng giúp doanh nghiệp có dữ liệu nội bộ sạch để so sánh. Báo cáo động cho phép HR tự tạo bảng lương theo chức danh, ngạch, phòng ban, rồi đưa thêm cột so sánh với điểm giữa dải để tính compa-ratio, không cần viết truy vấn. Báo cáo tiền lương che số tiền của nhóm dưới ba người với người không có quyền xem chi tiết. Phân hệ Tuyển dụng lưu mức lương kỳ vọng và offer của ứng viên (chỉ người có quyền xem lương mới thấy), trở thành nguồn dữ liệu thị trường nội bộ quý giá."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019 (Điều 93).",
+          "Nghị định 293/2025/NĐ-CP về lương tối thiểu vùng.",
+          "Luật Bảo vệ dữ liệu cá nhân 2025 (Luật số 91/2025/QH15)."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bao lâu nên khảo sát lương một lần?",
+        "a": "Ít nhất mỗi năm một lần, trước chu kỳ xét tăng lương. Với nhóm vị trí khan hiếm, thị trường biến động nhanh, nên cập nhật thường xuyên hơn."
+      },
+      {
+        "q": "Nên định vị lương ở P50 hay P75?",
+        "a": "Phổ biến là P50 cho đa số vị trí và P75 cho nhóm then chốt, khó tuyển. Lựa chọn phụ thuộc chiến lược nhân sự và khả năng tài chính."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có cần khảo sát lương không?",
+        "a": "Có, nhưng có thể đơn giản: kết hợp báo cáo thị trường công khai với dữ liệu kỳ vọng và offer của ứng viên mà doanh nghiệp đã ghi nhận."
+      },
+      {
+        "q": "So khớp vị trí khi khảo sát lương thế nào cho đúng?",
+        "a": "So khớp theo nội dung công việc, phạm vi trách nhiệm và yêu cầu kinh nghiệm, không dựa vào chức danh, vì cùng một chức danh có thể rất khác nhau giữa các doanh nghiệp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "salary-survey",
+    "title": "Salary surveys: why you need them and how to use them well",
+    "description": "Salary surveys show where your pay stands against the market. How to choose data sources, match jobs, read P25–P50–P75, avoid distortions and apply results to pay bands.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "When a strong employee leaves because “they pay 30% more”, leadership's first question is whether the company underpays or that person was overpaid. Without market data, any answer is a guess. Salary surveys show where you stand in the labour market so pay decisions have a basis. This article explains why surveys matter, the main data sources, a seven-step process and the mistakes that make survey data useless."
+      },
+      {
+        "type": "h2",
+        "text": "Why companies need salary surveys"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hiring: make offers attractive enough without overpaying.",
+          "Retention: spot underpaid role families before employees do.",
+          "Pay bands: set each grade's midpoint from market data and your positioning policy.",
+          "Budgeting: forecast the increases needed next year.",
+          "Negotiation: have evidence when employees ask for raises or candidates negotiate offers."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sources of market pay data"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "survey-sources",
+          "kind": "matrix",
+          "title": "Comparing pay data sources",
+          "caption": "Each source has strengths and limits; combine at least two for important roles.",
+          "alt": "Table comparing pay data sources – consultancy surveys, public market reports, self-run surveys and internal recruitment data – by reliability, cost and detail.",
+          "corner": "Source",
+          "columns": [
+            "Reliability",
+            "Cost",
+            "Detail"
+          ],
+          "rows": [
+            {
+              "label": "Consultancy survey",
+              "cells": [
+                "High with a large sample",
+                "High",
+                "By grade, industry, region"
+              ]
+            },
+            {
+              "label": "Public market report",
+              "cells": [
+                "Medium",
+                "Low",
+                "General ranges"
+              ]
+            },
+            {
+              "label": "Self-run survey",
+              "cells": [
+                "Depends on method",
+                "Medium",
+                "Exactly the roles you need"
+              ]
+            },
+            {
+              "label": "Internal hiring data",
+              "cells": [
+                "High, small sample",
+                "Almost zero",
+                "Offers and expectations"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Internal hiring data is often overlooked: candidates' expected pay, declined offers and reasons for declining. Captured systematically, it reflects the market as it applies to your own company."
+      },
+      {
+        "type": "h2",
+        "text": "A seven-step survey process"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Set the purpose: rebuilding bands, preparing the raise budget or solving a hiring problem for one role family?",
+          "Choose benchmark roles: common, comparable roles representing each grade – general accountant, B2B sales executive, software engineer, production shift leader.",
+          "Define the comparison market: same industry, region and size, or direct competitors for talent.",
+          "Match by job content, not title: a “manager” in a 50-person firm differs from one in a 5,000-person group.",
+          "Collect and clean data: gross or net, monthly or annual, with or without bonus, and data date.",
+          "Analyse by percentile: P25, P50 (median) and P75 for each role, compared with your current pay.",
+          "Decide and follow up: adjust bands, budgets and offer guidelines; repeat annually."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Reading results: what P25, P50 and P75 mean"
+      },
+      {
+        "type": "p",
+        "text": "Percentiles show where a pay level sits in the distribution. P50, the median, is the level with half the sample below and half above – less affected by outliers than the mean. P25 has a quarter of the sample below; P75 has three quarters below."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "survey-percentiles",
+          "kind": "bars",
+          "title": "Market pay for a general accountant (VND million/month)",
+          "caption": "Hypothetical example: comparing current pay with market percentiles shows the company pays near P25.",
+          "alt": "Hypothetical bar chart of market pay for a general accountant: P25 about 14 million, P50 about 17 million, P75 about 21 million, company pay about 14.5 million VND a month.",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "Market P25",
+              "value": 14,
+              "tone": "muted"
+            },
+            {
+              "label": "Market P50",
+              "value": 17,
+              "tone": "base"
+            },
+            {
+              "label": "Market P75",
+              "value": 21,
+              "tone": "muted"
+            },
+            {
+              "label": "Company",
+              "value": 14.5,
+              "tone": "accent"
+            }
+          ],
+          "note": "Hypothetical example"
+        }
+      },
+      {
+        "type": "p",
+        "text": "If the policy is to pay at the median for this role, the company is about 15% behind. Before concluding that raises are needed, check whether the survey uses the same gross definition and region, whether your allowances and bonuses are counted, and whether your employees have less experience than the sample average."
+      },
+      {
+        "type": "h2",
+        "text": "Running your own survey"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Confidentiality: publish only aggregated results, never individual company data; suppress groups with too few data points.",
+          "Sample size: results from five to seven participants per role are easily distorted.",
+          "Consistent definitions: base salary, fixed cash, total cash including bonus.",
+          "Personal data: individual surveys must comply with the 2025 Personal Data Protection Law – state the purpose, obtain consent, collect nothing unnecessary.",
+          "No pay-fixing: exchanging pay information to agree salary levels between employers is not the purpose; surveys are for reference only."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Applying results to your pay system"
+      },
+      {
+        "type": "p",
+        "text": "Survey data only matters when it becomes decisions. For each grade, set the band midpoint by your positioning (P50, or P75 for critical roles), calculate each employee's compa-ratio, prioritise high performers low in the band and update standard offers. The lowest level must still meet regional minimum wages under Decree 293/2025/ND-CP, and revised scales must be published under Article 93 of the 2019 Labour Code."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before using survey data"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Data was collected within the last 12 months; older data has been aged by expected market movement.",
+          "The comparison sample matches your industry, region and company size.",
+          "Roles are matched on job content, not just titles.",
+          "Base pay, total fixed cash and total cash including bonus are clearly distinguished.",
+          "Each role has enough data points to be meaningful; thin samples are flagged as indicative only.",
+          "Results are shown as ranges (P25–P75), not a single average.",
+          "Leadership has agreed the positioning policy before looking at the numbers."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: last year's survey shows a median of VND 15 million a month for an accounting specialist, collected in June. If you apply it to a January pay review and assume the market moves about 6% a year, the aged reference is roughly 15 × (1 + 6% × 7/12) ≈ VND 15.5 million. This “data ageing” step avoids benchmarking against outdated pay levels."
+      },
+      {
+        "type": "p",
+        "text": "Also agree in advance how often each benchmark will be refreshed. Fast-moving roles such as data, technology or sales leadership may need yearly checks, while stable support roles can be reviewed every two years. Recording the source, date and sample size next to each benchmark makes later reviews and audits much easier."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Matching by title instead of job content.",
+          "Mixing gross and net, or with and without bonus.",
+          "Using data older than 12–18 months in a volatile market.",
+          "Surveying only after resignations, never routinely.",
+          "Having data but not linking it to budgets and the raise process."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports pay analysis"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 does not provide market pay data, but it gives you clean internal data to compare against. Dynamic reports let HR build pay tables by title, grade and department and add a comparison with band midpoints to calculate compa-ratios without writing queries. Payroll reports mask amounts for groups under three people for users without detailed-amount rights. The Recruitment module stores candidates' expected pay and offers, visible only to users with pay-viewing rights, becoming a valuable internal market data source."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "2019 Labour Code (Article 93).",
+          "Decree 293/2025/ND-CP on regional minimum wages.",
+          "2025 Personal Data Protection Law (No. 91/2025/QH15)."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often should we run salary surveys?",
+        "a": "At least once a year before the pay review; more often for scarce roles in fast-moving markets."
+      },
+      {
+        "q": "Should we pay at P50 or P75?",
+        "a": "Commonly P50 for most roles and P75 for critical, hard-to-fill roles, depending on strategy and budget."
+      },
+      {
+        "q": "Do small companies need salary surveys?",
+        "a": "Yes, but simply: combine public market reports with the candidate expectations and offers you already record."
+      },
+      {
+        "q": "How should jobs be matched?",
+        "a": "By job content, scope and experience required, not by title, because the same title can differ widely between companies."
+      }
+    ]
+  }
+}

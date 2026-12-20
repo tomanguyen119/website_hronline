@@ -1,10 +1,13 @@
-import type { AgentIcon } from '../content/vi/agents';
-import { BrandGlyph } from './brandGlyphs';
+import type { LucideIcon } from 'lucide-react';
+import {
+  BookOpenCheck, BrainCircuit, CalendarMinus, ClipboardList, Crosshair, FileSignature, Gauge, IdCard, Library,
+  ReceiptText, ShieldCheck, TimerReset, UserPlus, Wallet,
+} from 'lucide-react';
+import type { AgentIcon } from '../content/types';
 
-/** One brand glyph per AI agent (menu, agent pages). Lives outside pages/Agents.tsx so the header does not pull that page in. */
-type GlyphIcon = (p: { className?: string; 'aria-hidden'?: boolean | 'true' | 'false' }) => JSX.Element;
-const glyph = (n: AgentIcon): GlyphIcon => function AgentGlyph({ className }) { return <BrandGlyph name={n} className={className} />; };
-export const agentIcons: Record<AgentIcon, GlyphIcon> = {
-  intel: glyph('intel'), profit: glyph('profit'), field: glyph('field'), bim: glyph('bim'), benchmark: glyph('benchmark'), carbon: glyph('carbon'), tender: glyph('tender'),
-  contract: glyph('contract'), material: glyph('material'), budget: glyph('budget'), purchase: glyph('purchase'), supplier: glyph('supplier'), cash: glyph('cash'),
+/** One line icon per AI agent (menu, agent pages). Lives outside pages/Agents.tsx so the header does not pull that page in. */
+export const agentIcons: Record<AgentIcon, LucideIcon> = {
+  director: BrainCircuit, profile: IdCard, contract: FileSignature, clock: TimerReset, leave: CalendarMinus, payroll: Wallet,
+  insurance: ShieldCheck, tax: ReceiptText, recruit: UserPlus, training: BookOpenCheck, kpi: Gauge, okr: Crosshair, task: ClipboardList,
+  knowledge: Library,
 };

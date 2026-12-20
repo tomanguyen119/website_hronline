@@ -26,6 +26,11 @@ const fontCss = ['@fontsource-variable/inter/index.css', '@fontsource-variable/m
     return fs.readFileSync(p, 'utf8').split('/*').filter(b => /latin|vietnamese/.test(b)).map(b => '/*' + b)
       .join('').replace(/url\(\.\/files\/([^)]+)\)/g, (_, n) => `url(data:font/woff2;base64,${fs.readFileSync(path.join(path.dirname(p), 'files', n)).toString('base64')})`);
   }).join('\n');
+// Category keys → display names, read from the localized pages content (insights.categories).
+const catNames = Object.fromEntries(['vi', 'en'].map(l => {
+  const src = fs.readFileSync(path.join(root, `src/content/${l}/pages.ts`), 'utf8');
+  return [l, Object.fromEntries([...src.matchAll(/'?([a-z-]+)'?: \{ name: '([^']+)'/g)].map(m => [m[1], m[2]]))];
+}));
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
 
 const dir = path.join(root, 'src/content/articles');
@@ -48,19 +53,19 @@ try {
       const size = len > 95 ? 40 : len > 70 ? 46 : 52;
       await page.setContent(`<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><style>${fontCss}
         * { margin: 0; box-sizing: border-box; }
-        body { width: 1200px; height: 630px; overflow: hidden; background: #082653; font-family: 'Inter Variable', sans-serif; color: #fff; position: relative; }
-        .glow { position: absolute; left: -160px; bottom: -220px; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle, rgba(255,138,0,.35), transparent 65%); }
+        body { width: 1200px; height: 630px; overflow: hidden; background: #0B1B33; font-family: 'Inter Variable', sans-serif; color: #fff; position: relative; }
+        .glow { position: absolute; left: -160px; bottom: -220px; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle, rgba(44,196,180,.28), transparent 65%); }
         .left { position: absolute; left: 64px; top: 56px; bottom: 56px; width: 600px; display: flex; flex-direction: column; }
         .logo { height: 46px; width: auto; align-self: flex-start; }
-        .cat { margin-top: auto; color: #FF8A00; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 19px; }
+        .cat { margin-top: auto; color: #2CC4B4; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 19px; }
         h1 { font-family: 'Manrope Variable', sans-serif; font-weight: 800; font-size: ${size}px; line-height: 1.14; margin-top: 14px; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
         .site { margin-top: 26px; font-size: 19px; color: rgba(255,255,255,.75); }
         .shot { position: absolute; left: 712px; top: 70px; width: 760px; border-radius: 14px; box-shadow: 0 30px 60px rgba(0,0,0,.45); border: 6px solid rgba(255,255,255,.12); }
-        .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: linear-gradient(90deg, #0B3D91, #FF8A00); }
+        .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: linear-gradient(90deg, #286CB4, #2CC4B4); }
       </style></head><body><div class="glow"></div>
         <img class="shot" src="${dataUri(shotPath, 'image/webp')}" alt="">
         <div class="left"><img class="logo" src="${logo}" alt="HROnline">
-          <p class="cat">${esc(t.category)}</p><h1>${esc(t.title)}</h1><p class="site">www.hronline.vn · ${locale === 'vi' ? 'Kiến thức' : 'Insights'}</p></div>
+          <p class="cat">${esc(catNames[locale][t.category ?? a.category] ?? t.category ?? a.category ?? '')}</p><h1>${esc(t.title)}</h1><p class="site">hronline.vn · ${locale === 'vi' ? 'Kiến thức' : 'Insights'}</p></div>
         <div class="bar"></div></body></html>`, { waitUntil: 'load' });
       await page.evaluate(() => document.fonts.ready);
       await page.screenshot({ path: out, type: 'jpeg', quality: 80 });

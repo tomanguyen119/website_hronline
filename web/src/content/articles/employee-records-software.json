@@ -1,0 +1,454 @@
+{
+  "key": "employee-records-software",
+  "published": "2026-03-20",
+  "updated": "2026-12-20",
+  "cover": "employeeProfile",
+  "modules": [
+    "core-hr",
+    "documents"
+  ],
+  "related": [
+    "org-chart-software",
+    "hr-excel-vs-software",
+    "choosing-hr-software"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-ho-so-nhan-su",
+    "title": "Phần mềm quản lý hồ sơ nhân sự: chức năng cần có và cách triển khai",
+    "description": "Hồ sơ nhân sự điện tử gồm những gì, chức năng phần mềm quản lý hồ sơ nhân sự cần có, cách chuyển dữ liệu từ Excel, phân quyền và bảo vệ dữ liệu cá nhân.",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Hồ sơ nhân sự là nền móng của mọi nghiệp vụ nhân sự: chấm công, tính lương, bảo hiểm, thuế thu nhập cá nhân, đánh giá và đào tạo đều đọc dữ liệu từ đây. Khi hồ sơ nằm rải rác trong tủ giấy, nhiều file Excel và hộp thư cá nhân, doanh nghiệp gặp những lỗi quen thuộc: hợp đồng hết hạn không ai nhắc, mã số thuế sai khiến kê khai bị trả về, số tài khoản cũ làm chuyển lương thất bại, và mỗi lần thanh tra lao động lại mất cả tuần gom giấy tờ."
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm quản lý hồ sơ nhân sự giải quyết bài toán này bằng cách đưa toàn bộ thông tin người lao động về một nơi, có lịch sử thay đổi và phân quyền rõ ràng. Bài viết hướng dẫn những gì cần số hóa, chức năng cần có và lộ trình triển khai thực tế."
+      },
+      {
+        "type": "h2",
+        "text": "Hồ sơ nhân sự điện tử gồm những gì?"
+      },
+      {
+        "type": "p",
+        "text": "Một hồ sơ đầy đủ thường chia thành năm nhóm dữ liệu:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thông tin cá nhân: họ tên, ngày sinh, giới tính, số định danh cá nhân hoặc căn cước, hộ chiếu (với người nước ngoài), địa chỉ, liên hệ khẩn cấp.",
+          "Thông tin công việc: mã nhân viên, phòng ban, chức danh, chức vụ, cấp bậc, nơi làm việc, pháp nhân, quản lý trực tiếp, kiêm nhiệm.",
+          "Hợp đồng và quyết định: hợp đồng lao động, phụ lục, quyết định bổ nhiệm, điều chuyển, điều chỉnh lương, khen thưởng, kỷ luật, thôi việc.",
+          "Thông tin tài chính – pháp lý: số tài khoản ngân hàng, mã số thuế, người phụ thuộc, số sổ BHXH.",
+          "Hồ sơ năng lực: bằng cấp, chứng chỉ, quá trình học tập, kinh nghiệm, kết quả đào tạo nội bộ."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "record-layers",
+          "kind": "stack",
+          "title": "Năm lớp dữ liệu của hồ sơ nhân sự điện tử",
+          "caption": "Lớp dưới là thông tin định danh ổn định; lớp trên thay đổi thường xuyên và cần lịch sử, quy trình duyệt khi cập nhật.",
+          "alt": "Sơ đồ năm lớp dữ liệu hồ sơ nhân sự: thông tin cá nhân, công việc, hợp đồng và quyết định, tài chính pháp lý, năng lực và đào tạo.",
+          "layers": [
+            {
+              "label": "Năng lực, đào tạo",
+              "detail": "Bằng cấp, chứng chỉ, kết quả học tập"
+            },
+            {
+              "label": "Tài chính – pháp lý",
+              "detail": "Tài khoản, MST, người phụ thuộc, sổ BHXH"
+            },
+            {
+              "label": "Hợp đồng, quyết định",
+              "detail": "HĐLĐ, phụ lục, điều chuyển, khen thưởng"
+            },
+            {
+              "label": "Công việc",
+              "detail": "Phòng ban, chức danh, quản lý, pháp nhân"
+            },
+            {
+              "label": "Thông tin cá nhân",
+              "detail": "Định danh, liên hệ, liên hệ khẩn cấp"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Chức năng cần có của phần mềm quản lý hồ sơ nhân sự"
+      },
+      {
+        "type": "h3",
+        "text": "Lưu trữ và tra cứu"
+      },
+      {
+        "type": "p",
+        "text": "Danh sách nhân viên lọc được theo phòng ban (kể cả phòng con), chức danh, loại hợp đồng, trạng thái làm việc; chọn cột hiển thị, xuất file. Chức năng lọc “chưa có hợp đồng”, “chưa có mã số thuế” giúp phát hiện hồ sơ thiếu ngay."
+      },
+      {
+        "type": "h3",
+        "text": "Quá trình công tác tự ghi"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi lần đổi phòng ban, chức danh hay pháp nhân, hệ thống phải tự ghi một dòng lịch sử. Đây là căn cứ khi xác nhận thâm niên, giải quyết tranh chấp hoặc tính phép năm."
+      },
+      {
+        "type": "h3",
+        "text": "Quản lý hợp đồng và cảnh báo hết hạn"
+      },
+      {
+        "type": "p",
+        "text": "Danh sách hợp đồng sắp hết hạn trong 30 ngày, phụ lục gắn đúng hợp đồng gốc, in hợp đồng hàng loạt theo mẫu Word của công ty."
+      },
+      {
+        "type": "h3",
+        "text": "Đính kèm giấy tờ"
+      },
+      {
+        "type": "p",
+        "text": "Lưu bản scan bằng cấp, căn cước, hợp đồng đã ký ngay trong hồ sơ, có giới hạn định dạng và dung lượng, xem qua đường dẫn có thời hạn thay vì gửi file qua email."
+      },
+      {
+        "type": "h3",
+        "text": "Nhân viên tự cập nhật có duyệt"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên sửa thông tin cá nhân (địa chỉ, tài khoản, người phụ thuộc) trên cổng tự phục vụ, nhân sự duyệt trước khi vào hồ sơ chính thức. Cách làm này giảm việc nhập liệu mà vẫn kiểm soát được chất lượng dữ liệu."
+      },
+      {
+        "type": "h3",
+        "text": "Phân quyền theo phạm vi dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Nhân sự tổng có toàn quyền; quản lý chỉ xem nhân viên thuộc phòng mình; nhân viên chỉ xem hồ sơ của chính mình. Thông tin lương và tài khoản ngân hàng cần quyền riêng."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai 6 bước"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chuẩn hóa danh mục: phòng ban, chức danh, chức vụ, cấp bậc, nơi làm việc, loại hợp đồng. Danh mục lộn xộn là nguyên nhân số một khiến báo cáo sai.",
+          "Thống nhất mã nhân viên và quy tắc đặt mã cho người mới.",
+          "Làm sạch dữ liệu Excel hiện có: bỏ dòng trùng, chuẩn định dạng ngày, giữ số 0 đầu của số điện thoại, số tài khoản.",
+          "Nhập thử một phòng ban, kiểm tra lỗi, rồi mới nhập toàn bộ.",
+          "Đính kèm giấy tờ ưu tiên: hợp đồng đang hiệu lực, căn cước, bằng cấp bắt buộc theo vị trí.",
+          "Mở cổng tự cập nhật cho nhân viên và giao trách nhiệm duyệt."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "records-rollout",
+          "kind": "flow",
+          "title": "Lộ trình số hóa hồ sơ nhân sự",
+          "caption": "Nhập thử một phòng ban trước khi nhập toàn bộ giúp phát hiện lỗi danh mục và định dạng sớm, tránh phải sửa hàng nghìn dòng.",
+          "alt": "Sơ đồ sáu bước số hóa hồ sơ nhân sự: chuẩn hóa danh mục, thống nhất mã nhân viên, làm sạch Excel, nhập thử, đính kèm giấy tờ, mở cổng tự cập nhật.",
+          "steps": [
+            {
+              "label": "Chuẩn hóa danh mục"
+            },
+            {
+              "label": "Thống nhất mã NV"
+            },
+            {
+              "label": "Làm sạch Excel"
+            },
+            {
+              "label": "Nhập thử 1 phòng"
+            },
+            {
+              "label": "Đính kèm giấy tờ"
+            },
+            {
+              "label": "Mở tự cập nhật"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: ước tính thời gian tiết kiệm"
+      },
+      {
+        "type": "p",
+        "text": "Giả định doanh nghiệp 300 nhân viên, mỗi tháng có khoảng 40 yêu cầu cập nhật thông tin (đổi địa chỉ, tài khoản, thêm người phụ thuộc). Nếu mỗi yêu cầu bằng giấy mất 15 phút cho nhân sự (nhận, kiểm tra, nhập, lưu), tổng là 600 phút, tức 10 giờ mỗi tháng. Khi nhân viên tự nhập và nhân sự chỉ duyệt khoảng 3 phút mỗi yêu cầu, thời gian còn 120 phút, tiết kiệm khoảng 8 giờ mỗi tháng – chưa tính thời gian tìm hồ sơ khi thanh tra hay khi lập báo cáo."
+      },
+      {
+        "type": "h2",
+        "text": "Câu hỏi nên đặt khi đánh giá phần mềm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hệ thống có cho thêm trường thông tin riêng của doanh nghiệp mà không cần lập trình không?",
+          "Nhập Excel có kiểm tra lỗi trước, báo rõ dòng nào sai và vì sao không?",
+          "Có ghi lịch sử thay đổi theo từng trường và từng người sửa không?",
+          "Hồ sơ có dùng chung cho chấm công, tính lương, bảo hiểm, thuế hay phải nhập lại ở mỗi phân hệ?",
+          "Có thể xuất hồ sơ đầy đủ của một nhân viên theo mẫu của công ty không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảo mật và tuân thủ"
+      },
+      {
+        "type": "p",
+        "text": "Hồ sơ nhân sự chứa nhiều dữ liệu cá nhân, trong đó có dữ liệu nhạy cảm. Doanh nghiệp cần đối chiếu Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, Luật Bảo vệ dữ liệu cá nhân và các văn bản hướng dẫn hiện hành. Một số nguyên tắc thực hành:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ thu thập dữ liệu cần cho mục đích quản lý lao động đã thông báo.",
+          "Phân quyền tối thiểu, ghi nhật ký ai đã xem, sửa, xuất dữ liệu.",
+          "Không gửi file danh sách nhân viên qua email hay ứng dụng chat cá nhân.",
+          "Có quy định thời hạn lưu trữ hồ sơ sau khi nhân viên nghỉ việc và cách hủy an toàn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhập dữ liệu khi danh mục chưa chuẩn, dẫn đến một phòng ban có ba cách viết tên.",
+          "Cho quá nhiều người quyền sửa hồ sơ, không biết ai đã đổi số tài khoản.",
+          "Chỉ số hóa thông tin, bỏ quên giấy tờ đính kèm, khi cần vẫn phải lục tủ.",
+          "Không cập nhật quá trình công tác, đến khi tính thâm niên mới phát hiện thiếu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HrOnline 2.0 hỗ trợ gì?"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Nhân sự của HrOnline 2.0 có danh sách hồ sơ với bộ lọc hồ sơ thiếu hợp đồng, thiếu mã số thuế; quá trình công tác tự ghi khi đổi phòng ban, chức danh; hợp đồng có cảnh báo sắp hết hạn và in theo mẫu Word; nhập Excel có kiểm tra thử và tải file dòng lỗi; nhân viên tự cập nhật hồ sơ qua duyệt; phân quyền theo phạm vi dữ liệu và trang nhân viên 360° tổng hợp thông tin theo quyền."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hồ sơ nhân sự điện tử có thay thế được hồ sơ giấy không?",
+        "a": "Phần lớn thông tin quản lý có thể số hóa hoàn toàn. Với giấy tờ có chữ ký, doanh nghiệp cần đối chiếu quy định hiện hành về giao dịch điện tử và hợp đồng lao động điện tử để quyết định bản nào cần lưu giấy."
+      },
+      {
+        "q": "Nên nhập dữ liệu cũ bằng cách nào?",
+        "a": "Chuẩn hóa danh mục trước, dùng file mẫu nhập Excel của phần mềm, nhập thử một phòng ban, sửa lỗi rồi mới nhập toàn bộ."
+      },
+      {
+        "q": "Ai nên có quyền xem thông tin lương trong hồ sơ?",
+        "a": "Chỉ những người có nhu cầu nghiệp vụ như bộ phận tiền lương và lãnh đạo được phân quyền. Quản lý trực tiếp thường chỉ cần xem thông tin công việc."
+      },
+      {
+        "q": "Nhân viên có được tự sửa hồ sơ của mình không?",
+        "a": "Nên cho phép với thông tin cá nhân, nhưng thay đổi cần được nhân sự duyệt trước khi vào hồ sơ chính thức."
+      }
+    ]
+  },
+  "en": {
+    "slug": "employee-records-software",
+    "title": "Employee records software: key features and how to implement it",
+    "description": "What a digital employee file contains, the features employee records software needs, how to migrate from Excel, set access rights and protect personal data.",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "Employee records are the foundation of every HR process: attendance, payroll, social insurance, personal income tax, performance and training all read from them. When records live in paper cabinets, scattered spreadsheets and personal inboxes, the same problems recur: contracts expire unnoticed, wrong tax codes cause rejected filings, outdated bank details break salary transfers, and every labour inspection means a week of collecting documents."
+      },
+      {
+        "type": "p",
+        "text": "Employee records software solves this by bringing all workforce information into one place, with change history and clear access rights. This guide covers what to digitise, which features matter and a practical rollout plan."
+      },
+      {
+        "type": "h2",
+        "text": "What does a digital employee file contain?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Personal data: name, date of birth, gender, national ID or passport for foreign staff, address, emergency contact.",
+          "Job data: employee code, department, job title, position, grade, work location, legal entity, line manager, concurrent roles.",
+          "Contracts and decisions: labour contracts and annexes, appointment, transfer, salary-adjustment, reward, disciplinary and termination decisions.",
+          "Financial and legal data: bank account, tax code, dependants, social insurance book number.",
+          "Competence records: degrees, certificates, education, experience, internal training results."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "record-layers",
+          "kind": "stack",
+          "title": "Five layers of a digital employee file",
+          "caption": "The bottom layer is stable identity data; upper layers change often and need history and approval when updated.",
+          "alt": "Five layers of employee record data: personal information, job, contracts and decisions, financial and legal data, competence and training.",
+          "layers": [
+            {
+              "label": "Competence, training",
+              "detail": "Degrees, certificates, learning results"
+            },
+            {
+              "label": "Financial and legal",
+              "detail": "Bank, tax code, dependants, SI book"
+            },
+            {
+              "label": "Contracts, decisions",
+              "detail": "Contracts, annexes, transfers, rewards"
+            },
+            {
+              "label": "Job",
+              "detail": "Department, title, manager, legal entity"
+            },
+            {
+              "label": "Personal data",
+              "detail": "Identity, contact, emergency contact"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Features to look for"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Storage and search: filter employees by department (including sub-units), title, contract type and status; choose columns; export. Filters such as “no contract” or “no tax code” expose gaps immediately.",
+          "Automatic job history: every change of department, title or legal entity should write a history line – the evidence for seniority, disputes and leave entitlement.",
+          "Contract management: contracts expiring within 30 days, annexes linked to the original contract, batch printing from the company's Word templates.",
+          "Attachments: scans of degrees, IDs and signed contracts stored in the file, with file-type and size limits, viewed through time-limited links instead of email.",
+          "Employee self-service with approval: staff update personal details, bank accounts and dependants; HR approves before changes reach the official record.",
+          "Data-scope permissions: HR sees everyone, managers see their unit, employees see themselves; salary and bank data need separate rights."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A six-step rollout"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Standardise master data: departments, titles, positions, grades, locations, contract types. Messy master data is the top cause of wrong reports.",
+          "Agree employee codes and a numbering rule for new hires.",
+          "Clean existing spreadsheets: remove duplicates, normalise dates, keep leading zeros in phone and account numbers.",
+          "Import one department as a pilot, fix errors, then import everyone.",
+          "Attach priority documents: active contracts, IDs, mandatory qualifications.",
+          "Open self-service and assign approvers."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "records-rollout",
+          "kind": "flow",
+          "title": "Digitising employee records",
+          "caption": "Piloting one department before the full import surfaces master-data and format errors early, instead of fixing thousands of rows later.",
+          "alt": "Six-step flow for digitising employee records: standardise master data, agree employee codes, clean spreadsheets, pilot import, attach documents, open self-service.",
+          "steps": [
+            {
+              "label": "Standardise master data"
+            },
+            {
+              "label": "Agree employee codes"
+            },
+            {
+              "label": "Clean spreadsheets"
+            },
+            {
+              "label": "Pilot one department"
+            },
+            {
+              "label": "Attach documents"
+            },
+            {
+              "label": "Open self-service"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: estimating time saved"
+      },
+      {
+        "type": "p",
+        "text": "Assume 300 employees and about 40 update requests a month (address, bank account, new dependant). At 15 minutes of HR time per paper request, that is 600 minutes – 10 hours a month. If employees enter changes themselves and HR spends about 3 minutes approving each, the total falls to 120 minutes, saving roughly 8 hours a month before counting time spent finding files for inspections or reports."
+      },
+      {
+        "type": "h2",
+        "text": "Questions to ask when evaluating software"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Can we add company-specific fields without programming?",
+          "Does the Excel import validate first and explain which rows failed and why?",
+          "Is there a change history per field and per user?",
+          "Is the same record shared by attendance, payroll, insurance and tax, or must data be re-entered in each module?",
+          "Can we export a complete employee profile using our own template?",
+          "Can permissions restrict salary and bank details separately from job information?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Security and compliance"
+      },
+      {
+        "type": "p",
+        "text": "Employee files hold personal and sometimes sensitive data. Check Decree 13/2023/ND-CP on personal data protection, the Personal Data Protection Law and current guidance. Good practice: collect only what the notified HR purposes require; apply least-privilege access and log who viewed, changed or exported data; never send staff lists via email or personal chat apps; define retention periods after termination and secure disposal."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Importing before master data is clean, leaving one department spelled three ways.",
+          "Giving too many people edit rights, so nobody knows who changed a bank account.",
+          "Digitising fields but not documents, so cabinets still need searching.",
+          "Not maintaining job history, discovered only when seniority must be calculated."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HrOnline 2.0 helps"
+      },
+      {
+        "type": "p",
+        "text": "The HR module of HrOnline 2.0 offers an employee list with filters for missing contracts and tax codes, automatic job history on department or title changes, contract expiry alerts and Word-template printing, Excel import with a dry-run check and a downloadable error file, employee self-service updates with approval, data-scope permissions and an Employee 360° page assembled according to each user's rights."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can digital records replace paper files?",
+        "a": "Most management information can be fully digital. For signed documents, check current rules on electronic transactions and electronic labour contracts to decide what must also be kept on paper."
+      },
+      {
+        "q": "How should we migrate legacy data?",
+        "a": "Standardise master data first, use the software's Excel import template, pilot one department, fix errors, then import everyone."
+      },
+      {
+        "q": "Who should see salary data in employee files?",
+        "a": "Only people with a business need, such as payroll and authorised executives. Line managers usually only need job information."
+      },
+      {
+        "q": "Should employees edit their own records?",
+        "a": "Yes for personal details, but changes should be approved by HR before reaching the official record."
+      }
+    ]
+  }
+}

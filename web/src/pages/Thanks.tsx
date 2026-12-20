@@ -13,7 +13,7 @@ export function Thanks() {
   const [quote, setQuote] = useState(false);
   useEffect(() => { try { setCode(sessionStorage.getItem(LEAD_CODE_KEY)); setQuote(sessionStorage.getItem(LEAD_TYPE_KEY) === 'QUOTE'); } catch { /* ignore */ } }, []);
   return (
-    <section className="bg-gradient-to-b from-brand-50 to-white py-20">
+    <section className="bg-canvas py-20">
       <Container className="max-w-3xl text-center">
         <CheckCircle2 className="mx-auto h-16 w-16 text-emerald-600" aria-hidden="true" />
         <h1 className="mt-6 font-display text-3xl font-extrabold leading-tight text-ink sm:text-[40px]">{quote ? c.pricing.quote.thanksTitle : t.title}</h1>

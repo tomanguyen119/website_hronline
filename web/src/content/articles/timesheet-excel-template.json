@@ -1,0 +1,544 @@
+{
+  "key": "timesheet-excel-template",
+  "published": "2026-08-17",
+  "updated": "2026-12-20",
+  "cover": "timesheet",
+  "modules": [
+    "attendance"
+  ],
+  "related": [
+    "hybrid-work-performance",
+    "gross-to-net-salary",
+    "hr-compliance"
+  ],
+  "vi": {
+    "slug": "mau-bang-cham-cong-excel-mien-phi-2026-download-ngay",
+    "title": "Mẫu bảng chấm công Excel 2026: cách tự xây dựng từng bước",
+    "description": "Hướng dẫn tự tạo bảng chấm công Excel 2026: cấu trúc cột, ký hiệu, công thức đếm ngày công, giờ làm thêm, kiểm tra lỗi và khi nào nên chuyển sang phần mềm.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Bảng chấm công Excel vẫn là công cụ quen thuộc của nhiều doanh nghiệp nhỏ: miễn phí, linh hoạt và ai cũng biết dùng. Nhưng một file tải về từ mạng thường không khớp với ca làm, quy định nghỉ phép hay cách tính lương của doanh nghiệp, và dễ sai khi nhiều người cùng chỉnh sửa. Thay vì tải một mẫu có sẵn, bài viết này hướng dẫn bạn tự xây dựng bảng chấm công Excel phù hợp cho năm 2026: cấu trúc, hệ ký hiệu, công thức tính ngày công, giờ làm thêm, cách khóa và kiểm tra dữ liệu, cùng những dấu hiệu cho thấy đã đến lúc chuyển sang phần mềm."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng chấm công cần thể hiện những gì?"
+      },
+      {
+        "type": "p",
+        "text": "Bảng chấm công là căn cứ tính lương, làm thêm giờ, nghỉ phép và là bằng chứng khi có tranh chấp hoặc thanh tra. Một bảng chấm công tốt cần trả lời được: mỗi người làm việc bao nhiêu ngày, giờ trong kỳ; nghỉ loại gì (phép năm, nghỉ lễ, nghỉ không lương, ốm đau); làm thêm bao nhiêu giờ và vào loại ngày nào; ai xác nhận và khi nào."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thông tin chung: tên doanh nghiệp, bộ phận, tháng, ngày công chuẩn của tháng.",
+          "Thông tin nhân viên: mã, họ tên, chức danh, ca làm việc áp dụng.",
+          "Lưới ngày: mỗi cột là một ngày trong tháng, đánh dấu thứ và ngày nghỉ hằng tuần, ngày lễ.",
+          "Khu vực tổng hợp: ngày công thực tế, nghỉ có lương, nghỉ không lương, giờ làm thêm theo loại ngày.",
+          "Khu vực xác nhận: người lập, trưởng bộ phận, nhân sự."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "6 bước tự xây dựng bảng chấm công Excel"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "timesheet-build",
+          "kind": "flow",
+          "title": "Quy trình xây dựng bảng chấm công Excel",
+          "caption": "Thiết lập một lần cho cả năm, mỗi tháng chỉ cần sao chép sheet và cập nhật dữ liệu.",
+          "alt": "Sáu bước: thiết lập tham số, tạo danh sách nhân viên, dựng lưới ngày tự động, định nghĩa ký hiệu, viết công thức tổng hợp, khóa và kiểm tra.",
+          "steps": [
+            {
+              "label": "Thiết lập tham số",
+              "detail": "Tháng, năm, ngày lễ, ngày nghỉ tuần"
+            },
+            {
+              "label": "Danh sách nhân viên",
+              "detail": "Mã, họ tên, bộ phận, ca"
+            },
+            {
+              "label": "Lưới ngày tự động",
+              "detail": "Ngày và thứ đổi theo tháng"
+            },
+            {
+              "label": "Hệ ký hiệu",
+              "detail": "Danh mục ký hiệu và quy đổi công"
+            },
+            {
+              "label": "Công thức tổng hợp",
+              "detail": "Đếm công, nghỉ, giờ làm thêm"
+            },
+            {
+              "label": "Khóa và kiểm tra",
+              "detail": "Chặn nhập sai, bảo vệ công thức"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Bước 1: Sheet tham số"
+      },
+      {
+        "type": "p",
+        "text": "Tạo một sheet riêng chứa tháng, năm đang chấm, danh sách ngày lễ trong năm và quy định ngày nghỉ hằng tuần (ví dụ chỉ Chủ nhật, hoặc chiều thứ Bảy và Chủ nhật). Ngày công chuẩn của tháng có thể tính bằng hàm NETWORKDAYS.INTL với tham số ngày nghỉ tuần và danh sách ngày lễ. Danh sách ngày lễ cần cập nhật theo thông báo chính thức mỗi năm."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 2: Danh sách nhân viên"
+      },
+      {
+        "type": "p",
+        "text": "Lấy từ một sheet danh sách chung có mã nhân viên duy nhất. Dùng mã làm khóa để tra cứu chức danh, bộ phận, ca bằng hàm XLOOKUP hoặc VLOOKUP, tránh gõ tay tên ở nhiều nơi."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 3: Lưới ngày tự động"
+      },
+      {
+        "type": "p",
+        "text": "Ô ngày đầu tiên là DATE(năm, tháng, 1), các ô sau cộng thêm 1; dòng thứ dùng hàm TEXT để hiển thị thứ. Với tháng có 28–30 ngày, dùng IF để ẩn các cột vượt quá cuối tháng. Định dạng có điều kiện để tô màu ngày nghỉ tuần và ngày lễ, giúp người chấm dễ nhận diện."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 4: Hệ ký hiệu chấm công"
+      },
+      {
+        "type": "p",
+        "text": "Tạo bảng danh mục ký hiệu với giá trị quy đổi công. Dùng Data Validation dạng danh sách để người chấm chỉ chọn được ký hiệu hợp lệ."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "timesheet-codes",
+          "kind": "matrix",
+          "title": "Ví dụ danh mục ký hiệu chấm công",
+          "caption": "Ví dụ gợi ý; doanh nghiệp điều chỉnh theo nội quy, quy chế lương của mình.",
+          "alt": "Bảng ví dụ ký hiệu chấm công: X làm cả ngày, N nửa ngày, P nghỉ phép năm, L nghỉ lễ, KL nghỉ không lương, Ô nghỉ ốm, với cột quy đổi công và tính lương.",
+          "corner": "Ký hiệu",
+          "columns": [
+            "Ý nghĩa",
+            "Quy đổi công",
+            "Có lương"
+          ],
+          "rows": [
+            {
+              "label": "X",
+              "cells": [
+                "Làm việc cả ngày",
+                "1",
+                "Có"
+              ]
+            },
+            {
+              "label": "N",
+              "cells": [
+                "Làm nửa ngày",
+                "0,5",
+                "Có"
+              ]
+            },
+            {
+              "label": "P",
+              "cells": [
+                "Nghỉ phép năm",
+                "1",
+                "Có"
+              ]
+            },
+            {
+              "label": "L",
+              "cells": [
+                "Nghỉ lễ, Tết",
+                "1",
+                "Có"
+              ]
+            },
+            {
+              "label": "KL",
+              "cells": [
+                "Nghỉ không lương",
+                "0",
+                "Không"
+              ]
+            },
+            {
+              "label": "Ô",
+              "cells": [
+                "Nghỉ ốm (BHXH trả)",
+                "0",
+                "Không, BHXH chi"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Bước 5: Công thức tổng hợp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ngày công thực tế: COUNTIF(dải ngày, \"X\") + COUNTIF(dải ngày, \"N\") × 0,5.",
+          "Nghỉ phép năm đã dùng: COUNTIF(dải ngày, \"P\"), cộng dồn sang sheet theo dõi phép năm.",
+          "Ngày công tính lương: ngày công thực tế + nghỉ phép + nghỉ lễ.",
+          "Giờ làm thêm: nên ghi ở lưới riêng theo giờ, tách ngày thường, ngày nghỉ tuần, ngày lễ, vì mỗi loại có hệ số khác nhau.",
+          "Kiểm tra giới hạn: cảnh báo bằng định dạng có điều kiện nếu tổng giờ làm thêm tháng vượt 40 giờ."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Bước 6: Khóa, bảo vệ và kiểm tra"
+      },
+      {
+        "type": "p",
+        "text": "Khóa các ô công thức, chỉ mở vùng nhập ký hiệu. Thêm cột kiểm tra: tổng ngày công + nghỉ phải bằng số ngày làm việc trong tháng của người đó; nếu lệch, tô đỏ. Sau khi chốt, lưu một bản PDF có xác nhận của trưởng bộ phận để làm bằng chứng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính nhanh"
+      },
+      {
+        "type": "p",
+        "text": "Giả định tháng có 26 ngày công chuẩn (nghỉ Chủ nhật). Anh Nam có 22 ký hiệu X, 2 ký hiệu N, 1 ký hiệu P và 1 ký hiệu KL. Ngày công thực tế = 22 + 2 × 0,5 = 23; ngày công tính lương = 23 + 1 = 24. Nếu lương tháng 13 triệu đồng và quy chế tính theo ngày công chuẩn, lương theo ngày công = 13.000.000 × 24 / 26 = 12.000.000 đồng. Ngoài ra anh làm thêm 6 giờ ngày thường; với lương giờ = 13.000.000 / 26 / 8 = 62.500 đồng, tiền làm thêm ít nhất 62.500 × 150% × 6 = 562.500 đồng. Đây là ví dụ giả định; cách tính lương ngày phụ thuộc quy chế của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp lý khi chấm công"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thời giờ làm việc bình thường không quá 8 giờ/ngày và 48 giờ/tuần (Điều 105 Bộ luật Lao động 2019).",
+          "Làm thêm giờ không quá 40 giờ/tháng và 200 giờ/năm (300 giờ với một số ngành, nghề) theo Điều 107; cần có sự đồng ý của người lao động.",
+          "Tiền làm thêm ít nhất 150% ngày thường, 200% ngày nghỉ hằng tuần, 300% ngày lễ, Tết (Điều 98).",
+          "Dữ liệu chấm công, đặc biệt chấm công bằng khuôn mặt, vân tay, là dữ liệu cá nhân, cần tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025 về mục đích và phân quyền.",
+          "Đối chiếu văn bản hiện hành về ngày nghỉ lễ, Tết của năm trước khi dựng lịch."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp với bảng chấm công Excel"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gõ tay ký hiệu tự do (x, X, “1”, “có”) khiến COUNTIF đếm sai.",
+          "Sao chép sheet tháng trước nhưng quên cập nhật ngày lễ và số ngày trong tháng.",
+          "Nhiều người cùng sửa file qua email, không biết bản nào là bản cuối.",
+          "Không lưu lý do sửa công, khó giải thích khi nhân viên khiếu nại.",
+          "Không đối chiếu đơn nghỉ phép, đơn làm thêm đã duyệt với ký hiệu trên bảng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào nên chuyển từ Excel sang phần mềm?"
+      },
+      {
+        "type": "p",
+        "text": "Excel phù hợp khi doanh nghiệp dưới vài chục người, một ca cố định và một người phụ trách. Khi có nhiều ca, nhiều chi nhánh, làm việc từ xa, hoặc mất vài ngày mỗi tháng chỉ để gom và sửa bảng công, chi phí thời gian và rủi ro sai sót đã lớn hơn chi phí phần mềm. HrOnline 2.0 có phân hệ chấm công với chấm công GPS trên điện thoại (bán kính, WiFi/IP, thiết bị đã duyệt, ảnh, FaceID của app), nhập hoặc import dữ liệu chấm công, thiết lập ca, xếp lịch và công bố lịch; đơn nghỉ, bổ sung công, tăng ca được duyệt theo quy trình và tự phản ánh vào bảng công; bảng công có cột công thức, danh sách lỗi dữ liệu, chốt công theo kỳ, và nhân viên tự xem, phản ánh bảng công của mình."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019 (Điều 98, 105, 107).",
+          "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có mẫu bảng chấm công Excel chuẩn theo quy định không?",
+        "a": "Pháp luật không bắt buộc một mẫu cố định cho doanh nghiệp. Bảng chấm công cần phản ánh đúng thời giờ làm việc, nghỉ, làm thêm và có xác nhận để làm căn cứ tính lương."
+      },
+      {
+        "q": "Công thức nào đếm ngày công trong Excel?",
+        "a": "Dùng COUNTIF để đếm từng ký hiệu trong dải ngày, nhân với hệ số quy đổi (ví dụ nửa ngày là 0,5). NETWORKDAYS.INTL giúp tính ngày công chuẩn của tháng."
+      },
+      {
+        "q": "Giờ làm thêm tối đa mỗi tháng là bao nhiêu?",
+        "a": "Theo Điều 107 Bộ luật Lao động 2019, không quá 40 giờ/tháng và 200 giờ/năm, một số ngành, nghề được đến 300 giờ/năm."
+      },
+      {
+        "q": "Khi nào nên dùng phần mềm chấm công?",
+        "a": "Khi có nhiều ca, nhiều địa điểm, làm việc từ xa hoặc việc tổng hợp bảng công tốn nhiều ngày mỗi tháng và thường xuyên sai sót."
+      }
+    ]
+  },
+  "en": {
+    "slug": "timesheet-excel-template",
+    "title": "Excel timesheet template for 2026: build your own step by step",
+    "description": "How to build a 2026 Excel timesheet: column layout, attendance codes, formulas for workdays and overtime, error checks, and when to move to software.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Excel timesheets remain common in small companies: free, flexible and familiar. But a file downloaded from the internet rarely matches your shifts, leave rules or pay calculation, and it breaks easily when several people edit it. Rather than downloading a template, this article shows how to build an Excel timesheet that fits your company in 2026: structure, attendance codes, formulas for workdays and overtime, locking and checks, and the signs that it is time to move to software."
+      },
+      {
+        "type": "h2",
+        "text": "What a timesheet must show"
+      },
+      {
+        "type": "p",
+        "text": "A timesheet is the basis for pay, overtime and leave, and evidence in disputes or inspections. It should answer: how many days and hours each person worked; what type of absence (annual leave, public holiday, unpaid leave, sickness); how much overtime and on what kind of day; and who confirmed it and when."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Header: company, department, month and standard working days.",
+          "Employee details: ID, name, title and applicable shift.",
+          "Day grid: one column per day, marking weekdays, weekly rest days and holidays.",
+          "Summary area: actual workdays, paid leave, unpaid leave and overtime by day type.",
+          "Sign-off area: preparer, line manager and HR."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Six steps to build an Excel timesheet"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "timesheet-build",
+          "kind": "flow",
+          "title": "Building an Excel timesheet",
+          "caption": "Set it up once for the year; each month, copy the sheet and update the data.",
+          "alt": "Six steps: set parameters, create the employee list, build an automatic day grid, define codes, write summary formulas, lock and check.",
+          "steps": [
+            {
+              "label": "Set parameters",
+              "detail": "Month, year, holidays, rest days"
+            },
+            {
+              "label": "Employee list",
+              "detail": "ID, name, department, shift"
+            },
+            {
+              "label": "Automatic day grid",
+              "detail": "Dates and weekdays follow the month"
+            },
+            {
+              "label": "Attendance codes",
+              "detail": "Code list and workday values"
+            },
+            {
+              "label": "Summary formulas",
+              "detail": "Count workdays, leave, overtime"
+            },
+            {
+              "label": "Lock and check",
+              "detail": "Block invalid input, protect formulas"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Step 1: Parameters sheet"
+      },
+      {
+        "type": "p",
+        "text": "Create a separate sheet with the month and year, the year's public holidays and your weekly rest pattern (for example Sunday only, or Saturday afternoon and Sunday). Standard workdays can be calculated with NETWORKDAYS.INTL using the rest-day pattern and holiday list. Update the holiday list from the official announcement each year."
+      },
+      {
+        "type": "h3",
+        "text": "Step 2: Employee list"
+      },
+      {
+        "type": "p",
+        "text": "Pull from a master list with unique employee IDs. Use the ID as the key to look up title, department and shift with XLOOKUP or VLOOKUP, rather than typing names in several places."
+      },
+      {
+        "type": "h3",
+        "text": "Step 3: Automatic day grid"
+      },
+      {
+        "type": "p",
+        "text": "The first date cell is DATE(year, month, 1) and each following cell adds 1; a weekday row uses TEXT to display the day name. For months of 28–30 days, use IF to blank columns beyond month end. Conditional formatting highlights rest days and holidays."
+      },
+      {
+        "type": "h3",
+        "text": "Step 4: Attendance codes"
+      },
+      {
+        "type": "p",
+        "text": "Create a code list with workday values and use list-type Data Validation so people can only pick valid codes."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "timesheet-codes",
+          "kind": "matrix",
+          "title": "Example attendance code list",
+          "caption": "A suggested example; adapt it to your work rules and pay policy.",
+          "alt": "Example attendance codes: X full day, N half day, P annual leave, L public holiday, KL unpaid leave, Ô sick leave, with workday value and paid columns.",
+          "corner": "Code",
+          "columns": [
+            "Meaning",
+            "Workday value",
+            "Paid"
+          ],
+          "rows": [
+            {
+              "label": "X",
+              "cells": [
+                "Full day worked",
+                "1",
+                "Yes"
+              ]
+            },
+            {
+              "label": "N",
+              "cells": [
+                "Half day worked",
+                "0.5",
+                "Yes"
+              ]
+            },
+            {
+              "label": "P",
+              "cells": [
+                "Annual leave",
+                "1",
+                "Yes"
+              ]
+            },
+            {
+              "label": "L",
+              "cells": [
+                "Public holiday",
+                "1",
+                "Yes"
+              ]
+            },
+            {
+              "label": "KL",
+              "cells": [
+                "Unpaid leave",
+                "0",
+                "No"
+              ]
+            },
+            {
+              "label": "Ô",
+              "cells": [
+                "Sick leave (insurance)",
+                "0",
+                "No, insurance pays"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Step 5: Summary formulas"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Actual workdays: COUNTIF(day range, \"X\") + COUNTIF(day range, \"N\") × 0.5.",
+          "Annual leave used: COUNTIF(day range, \"P\"), carried to a leave-balance sheet.",
+          "Paid workdays: actual workdays + annual leave + public holidays.",
+          "Overtime: record hours in a separate grid split by normal days, rest days and holidays, since each has a different rate.",
+          "Limit check: conditional formatting warns when monthly overtime exceeds 40 hours."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Step 6: Lock, protect and check"
+      },
+      {
+        "type": "p",
+        "text": "Lock formula cells and open only the code entry area. Add a check column: workdays plus absences must equal the person's working days in the month; highlight mismatches in red. After closing the month, save a PDF signed off by the line manager as evidence."
+      },
+      {
+        "type": "h2",
+        "text": "A quick worked example"
+      },
+      {
+        "type": "p",
+        "text": "Assume a month with 26 standard workdays (Sundays off). Nam has 22 X codes, 2 N codes, 1 P and 1 KL. Actual workdays = 22 + 2 × 0.5 = 23; paid workdays = 23 + 1 = 24. With monthly pay of VND 13 million calculated on standard workdays, pay = 13,000,000 × 24 / 26 = VND 12,000,000. He also worked 6 overtime hours on normal days; with an hourly rate of 13,000,000 / 26 / 8 = VND 62,500, overtime pay is at least 62,500 × 150% × 6 = VND 562,500. This is hypothetical; daily-rate rules depend on your pay policy."
+      },
+      {
+        "type": "h2",
+        "text": "Legal notes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Normal working time may not exceed 8 hours a day and 48 hours a week (Article 105 of the 2019 Labour Code).",
+          "Overtime may not exceed 40 hours a month and 200 hours a year (300 in certain sectors) under Article 107, and requires the employee's consent.",
+          "Overtime pay is at least 150% on normal days, 200% on weekly rest days and 300% on public holidays (Article 98).",
+          "Attendance data, especially face or fingerprint data, is personal data subject to the 2025 Personal Data Protection Law on purpose and access.",
+          "Check the year's official public holiday schedule before building the calendar."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common Excel timesheet mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Free-typed codes (x, X, “1”, “yes”) that COUNTIF miscounts.",
+          "Copying last month's sheet without updating holidays and month length.",
+          "Several people editing via email with no clear final version.",
+          "No record of why entries were changed, making complaints hard to answer.",
+          "Not matching approved leave and overtime requests against the codes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to move from Excel to software"
+      },
+      {
+        "type": "p",
+        "text": "Excel works for a few dozen people on one fixed shift with one owner. With multiple shifts or sites, remote work, or days spent each month collecting and fixing timesheets, the time cost and error risk outweigh the cost of software. HrOnline 2.0's attendance module offers GPS check-in on mobile (radius, WiFi/IP, approved devices, photo, the app's FaceID), manual entry or import of attendance data, shift setup, scheduling and schedule publishing; leave, attendance-correction and overtime requests follow approval workflows and flow into the timesheet; the timesheet has formula columns, a data-error list and period closing, and employees can view and query their own timesheet."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "2019 Labour Code (Articles 98, 105, 107).",
+          "Personal Data Protection Law No. 91/2025/QH15."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is there an official Excel timesheet template?",
+        "a": "The law does not require a fixed template for businesses. A timesheet must accurately reflect working time, absences and overtime and be confirmed so it can support payroll."
+      },
+      {
+        "q": "Which Excel formula counts workdays?",
+        "a": "Use COUNTIF to count each code in the day range and multiply by its value (for example 0.5 for a half day). NETWORKDAYS.INTL calculates standard workdays in a month."
+      },
+      {
+        "q": "What is the monthly overtime limit?",
+        "a": "Under Article 107 of the 2019 Labour Code, no more than 40 hours a month and 200 hours a year, or up to 300 hours in certain sectors."
+      },
+      {
+        "q": "When should we use attendance software?",
+        "a": "When you have multiple shifts or sites, remote work, or compiling timesheets takes days each month and errors are frequent."
+      }
+    ]
+  }
+}

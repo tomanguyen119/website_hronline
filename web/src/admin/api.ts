@@ -30,7 +30,7 @@ export const statusLabel = (s: string) => STATUSES.find(x => x[0] === s)?.[1] ??
 
 export const TYPES: [string, string][] = [['CONSULTATION', 'Tư vấn'], ['DEMO', 'Demo'], ['QUOTE', 'Báo giá'], ['CALLBACK', 'Gọi lại'], ['RESOURCE', 'Tải tài liệu']];
 export const typeLabel = (t: string) => TYPES.find(x => x[0] === t)?.[1] ?? t;
-export const PACKAGES = ['STANDARD', 'PROFESSIONAL', 'ENTERPRISE', 'CORPORATE'];
+export const PACKAGES = ['STARTER', 'BUSINESS', 'PROFESSIONAL', 'ENTERPRISE', 'ONPREM_STANDARD', 'ONPREM_PROFESSIONAL', 'ONPREM_ENTERPRISE', 'ONPREM_CUSTOM', 'UNSURE'];
 /** Same thresholds as AdminEndpoints.ScoreSql. */
 export const priorityOf = (score = 0) => (score >= 50 ? 'HIGH' : score >= 25 ? 'MEDIUM' : 'LOW');
 export const PRIORITIES: [string, string][] = [['HIGH', 'Ưu tiên cao'], ['MEDIUM', 'Trung bình'], ['LOW', 'Thấp']];

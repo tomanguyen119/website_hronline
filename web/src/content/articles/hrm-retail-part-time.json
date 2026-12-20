@@ -1,0 +1,224 @@
+{
+  "key": "hrm-retail-part-time",
+  "published": "2026-03-20",
+  "updated": "2026-12-20",
+  "cover": "timesheet",
+  "modules": ["shifts", "attendance"],
+  "related": ["hrm-fnb", "attendance-methods", "attendance-payroll-integration"],
+  "vi": {
+    "slug": "phan-mem-nhan-su-cho-chuoi-ban-le-quan-ly-ca-lam--nhan-vien-part-time",
+    "title": "Phần mềm nhân sự cho chuỗi bán lẻ: quản lý ca làm, nhân viên part-time",
+    "description": "Cách chuỗi bán lẻ quản lý ca làm và nhân viên part-time: đăng ký ca, đổi ca, chấm công nhiều cửa hàng, lương giờ, bảo hiểm xã hội và lao động chưa thành niên.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {"type": "p", "text": "Một chuỗi cửa hàng tiện lợi, thời trang hay trà sữa có thể có vài chục điểm bán, mỗi điểm 8–20 nhân viên, trong đó phần lớn là sinh viên làm bán thời gian. Lịch học thay đổi theo học kỳ, nhân viên xin đổi ca liên tục, có người làm cùng lúc ở hai cửa hàng, có người chỉ làm cuối tuần. Quản lý vùng thì cần biết mỗi ngày cửa hàng nào thiếu người, cửa hàng nào thừa giờ công. Đây là lý do chuỗi bán lẻ cần một cách quản lý ca làm và nhân viên part-time có hệ thống, thay vì dựa vào nhóm chat và file Excel của từng cửa hàng trưởng."},
+      {"type": "h2", "text": "Vì sao chuỗi bán lẻ cần quản lý nhân sự chuyên biệt"},
+      {"type": "ul", "items": [
+        "Nhiều điểm bán phân tán: mỗi cửa hàng có giờ mở cửa, lưu lượng khách và định mức nhân sự khác nhau.",
+        "Lực lượng bán thời gian lớn: lịch rảnh của từng người khác nhau và thay đổi thường xuyên.",
+        "Xoay vòng nhân viên giữa các cửa hàng: hỗ trợ khai trương, thay người nghỉ, mùa cao điểm.",
+        "Tuyển dụng và nghỉ việc liên tục: hồ sơ, hợp đồng, tài khoản, đồng phục, công cụ phải được cấp và thu hồi đúng hạn.",
+        "Áp lực chi phí: biên lợi nhuận bán lẻ mỏng, mỗi giờ công thừa đều ảnh hưởng trực tiếp đến lợi nhuận cửa hàng."
+      ]},
+      {"type": "h2", "text": "Quy trình đăng ký ca và xếp lịch cho nhân viên part-time"},
+      {"type": "p", "text": "Thay vì cửa hàng trưởng hỏi từng người qua tin nhắn, nhiều chuỗi chuyển sang mô hình “mở đợt đăng ký ca”. Quy trình gợi ý:"},
+      {"type": "figure", "figure": {
+        "id": "shift-signup",
+        "kind": "flow",
+        "title": "Quy trình đăng ký ca và công bố lịch hằng tuần",
+        "caption": "Nhân viên đăng ký ca trong đợt mở, cửa hàng trưởng cân đối theo định mức, lịch chỉ có hiệu lực sau khi công bố.",
+        "alt": "Quy trình xếp lịch nhân viên part-time chuỗi bán lẻ: mở đợt đăng ký ca, nhân viên nộp ca mong muốn, cửa hàng trưởng xếp lịch theo định mức, kiểm tra giờ làm, công bố lịch, đổi ca có duyệt.",
+        "steps": [
+          {"label": "Mở đợt đăng ký", "detail": "Ví dụ thứ Tư đến thứ Sáu tuần trước"},
+          {"label": "Nhân viên nộp ca", "detail": "Chọn ca theo lịch rảnh"},
+          {"label": "Xếp theo định mức", "detail": "Số người mỗi ca, mỗi vị trí"},
+          {"label": "Kiểm tra, công bố", "detail": "Trùng giờ, giờ tuần, nghỉ giữa ca"},
+          {"label": "Đổi ca có duyệt", "detail": "Đồng nghiệp đồng ý, quản lý duyệt"}
+        ],
+        "highlight": 3
+      }},
+      {"type": "ol", "items": [
+        "Xác định định mức nhân sự theo ca cho từng cửa hàng (ví dụ ca sáng 2 thu ngân, 1 kho; ca tối 3 thu ngân, 1 bảo vệ), điều chỉnh theo ngày trong tuần và mùa vụ.",
+        "Mở đợt đăng ký ca cho tuần hoặc nửa tháng kế tiếp, có hạn chót rõ ràng.",
+        "Cửa hàng trưởng xếp lịch dựa trên đăng ký, ưu tiên phủ đủ định mức; ca còn trống được đề xuất cho nhân viên cửa hàng lân cận.",
+        "Hệ thống kiểm tra trùng giờ (đặc biệt người làm hai cửa hàng), tổng giờ tuần và thời gian nghỉ giữa hai ca trước khi công bố.",
+        "Sau khi công bố, mọi đổi ca, nhường ca phải có đồng nghiệp nhận ca đồng ý và quản lý duyệt; lịch chính thức được cập nhật và người liên quan được báo."
+      ]},
+      {"type": "h3", "text": "Ví dụ tính định mức cho một cửa hàng tiện lợi"},
+      {"type": "p", "text": "Giả định cửa hàng mở 6–23 giờ (17 giờ mỗi ngày), cần 2 người mọi lúc và 3 người trong khung 17–21 giờ. Tổng giờ công cần mỗi ngày là 17 × 2 + 4 × 1 = 38 giờ, tức 266 giờ mỗi tuần. Nếu nhân viên part-time làm trung bình 20 giờ một tuần và nhân viên toàn thời gian 48 giờ, cửa hàng có 2 người toàn thời gian (96 giờ) sẽ cần thêm khoảng 170 giờ, tương đương 8–9 nhân viên part-time, cộng dự phòng 1–2 người cho nghỉ đột xuất."},
+      {"type": "h2", "text": "Chấm công nhiều cửa hàng và chống gian lận"},
+      {"type": "p", "text": "Với nhân viên di chuyển giữa nhiều điểm bán, chấm công phải ghi nhận được “ai, ở đâu, lúc nào”. Các cách phổ biến:"},
+      {"type": "ul", "items": [
+        "Máy chấm công vân tay hoặc khuôn mặt đặt tại từng cửa hàng, dữ liệu đẩy về hệ thống trung tâm theo mã chấm công.",
+        "Chấm công trên điện thoại kèm vị trí trong bán kính cửa hàng, kết nối Wifi cửa hàng, thiết bị đã đăng ký và ảnh chụp.",
+        "Đối chiếu với lịch đã công bố: chấm công ở cửa hàng không có ca, hoặc chấm vào quá sớm so với ca, cần được đánh dấu để xem xét."
+      ]},
+      {"type": "p", "text": "Quy tắc tính công nên được thống nhất cho toàn chuỗi: mấy phút trễ thì được bỏ qua, chấm vào sớm có được tính công không, quên chấm ra thì xử lý ra sao. Khi quy tắc nằm trong hệ thống thay vì trong đầu từng cửa hàng trưởng, tranh cãi về giờ công giảm đáng kể."},
+      {"type": "h2", "text": "Những vấn đề pháp lý khi sử dụng lao động part-time"},
+      {"type": "ul", "items": [
+        "Hợp đồng lao động: làm việc không trọn thời gian là hình thức được Bộ luật Lao động 2019 công nhận (Điều 32); người lao động part-time vẫn được hưởng lương, bình đẳng về quyền và nghĩa vụ với người làm toàn thời gian. Doanh nghiệp cần giao kết hợp đồng lao động phù hợp.",
+        "Lương tối thiểu giờ: từ 1/1/2026, Nghị định 293/2025/NĐ-CP quy định mức lương tối thiểu giờ là 25.500 đồng (vùng I), 22.700 đồng (vùng II), 20.000 đồng (vùng III), 17.800 đồng (vùng IV). Cửa hàng ở các vùng khác nhau phải áp đơn giá đúng vùng.",
+        "Bảo hiểm xã hội: Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15, hiệu lực 1/7/2025) bổ sung người lao động làm việc không trọn thời gian có tiền lương trong tháng bằng hoặc cao hơn tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc thấp nhất vào diện tham gia bắt buộc. Cần kiểm tra thu nhập từng tháng của từng người.",
+        "Lao động chưa thành niên: người từ đủ 15 đến dưới 18 tuổi làm việc không quá 8 giờ một ngày và 40 giờ một tuần, và chỉ được làm thêm giờ, làm ban đêm trong một số nghề theo danh mục (Bộ luật Lao động 2019, Điều 143–147). Lịch ca cần chặn các trường hợp vi phạm.",
+        "Thuế TNCN: với thu nhập từ hợp đồng lao động, doanh nghiệp khấu trừ theo biểu lũy tiến; với cá nhân không ký hợp đồng lao động hoặc hợp đồng dưới 3 tháng, áp dụng khấu trừ 10% khi chi trả từ ngưỡng theo quy định. Đối chiếu văn bản thuế hiện hành."
+      ]},
+      {"type": "h2", "text": "Tính lương part-time chính xác"},
+      {"type": "p", "text": "Lương part-time thường là đơn giá giờ nhân số giờ thực tế, cộng phụ cấp ca tối, ca lễ, thưởng doanh số cửa hàng. Các điểm hay sai:"},
+      {"type": "ul", "items": [
+        "Đơn giá khác nhau theo vùng, theo chức danh (thu ngân, kho, trưởng ca) nhưng file lương dùng một đơn giá chung.",
+        "Người làm ở hai cửa hàng bị trả lương ở hai nơi, không gộp để tính thuế, bảo hiểm.",
+        "Giờ làm trong ngày lễ, Tết không được nhân hệ số, hoặc giờ làm ban đêm từ 22 giờ không được cộng phụ trội.",
+        "Người nghỉ việc giữa kỳ không được quyết toán đủ giờ công đã làm."
+      ]},
+      {"type": "figure", "figure": {
+        "id": "part-time-cost",
+        "kind": "bars",
+        "title": "Giờ công theo kế hoạch và thực tế tại ba cửa hàng",
+        "caption": "Cửa hàng 3 vượt kế hoạch gần 15% vì nhân viên chấm vào sớm và ra muộn không theo ca, chỉ lộ ra khi đối chiếu với lịch đã công bố.",
+        "alt": "Biểu đồ cột ví dụ giả định so sánh giờ công tuần theo kế hoạch và thực tế: cửa hàng 1 kế hoạch 266 thực tế 270, cửa hàng 2 kế hoạch 240 thực tế 238, cửa hàng 3 kế hoạch 250 thực tế 287.",
+        "note": "Ví dụ giả định",
+        "unit": "giờ/tuần",
+        "items": [
+          {"label": "CH1 kế hoạch", "value": 266, "tone": "muted"},
+          {"label": "CH1 thực tế", "value": 270},
+          {"label": "CH2 kế hoạch", "value": 240, "tone": "muted"},
+          {"label": "CH2 thực tế", "value": 238},
+          {"label": "CH3 kế hoạch", "value": 250, "tone": "muted"},
+          {"label": "CH3 thực tế", "value": 287, "tone": "accent"}
+        ]
+      }},
+      {"type": "h2", "text": "Lộ trình triển khai cho chuỗi bán lẻ"},
+      {"type": "ol", "items": [
+        "Chuẩn hóa danh mục: cửa hàng, vùng lương tối thiểu, chức danh, ca chuẩn, quy tắc tính công.",
+        "Nhập hồ sơ nhân viên và hợp đồng từ Excel, gán mã chấm công cho từng người.",
+        "Thí điểm 2–3 cửa hàng trong một kỳ công: xếp lịch, chấm công, chốt công, tính lương song song với cách cũ.",
+        "Đào tạo cửa hàng trưởng trên điện thoại; hướng dẫn nhân viên xem lịch, chấm công, gửi đơn.",
+        "Mở rộng theo vùng, theo dõi các chỉ số: tỷ lệ ca thiếu người, giờ công vượt kế hoạch, số đơn bổ sung công."
+      ]},
+      {"type": "h2", "text": "HROnline hỗ trợ chuỗi bán lẻ như thế nào"},
+      {"type": "p", "text": "HrOnline 2.0 có xếp lịch theo phòng ban, cửa hàng hoặc theo ca, theo tuần hoặc theo tháng công, với định mức số người mỗi ca; nhân viên nộp ca trong các đợt mở và xem “Lịch làm việc của tôi” trên điện thoại. Gói bổ sung cho chuỗi bán lẻ có đổi ca, nhường ca với đồng nghiệp đồng ý và quản lý duyệt, từ khóa cửa hàng và hình thức làm việc trong công thức lương, giờ ca đêm theo khung cấu hình. Chấm công qua máy chấm công tự đẩy dữ liệu hoặc nhập file từ máy, hoặc chấm GPS có bán kính, Wifi, thiết bị, ảnh. Bảng công tổng hợp từ lịch đã công bố và đơn đã duyệt; bảng lương dùng đơn giá giờ theo chức danh, cấp bậc, phòng ban và tách dòng khi nhân viên làm nhiều nơi."},
+      {"type": "h2", "text": "Nguồn tham khảo"},
+      {"type": "ul", "items": [
+        "Bộ luật Lao động 2019: Điều 32 (làm việc không trọn thời gian), Điều 143–147 (lao động chưa thành niên), Điều 98 (tiền lương làm thêm, làm ban đêm).",
+        "Luật Bảo hiểm xã hội 2024, số 41/2024/QH15, hiệu lực từ 1/7/2025.",
+        "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu, áp dụng từ 1/1/2026. Đối chiếu văn bản hiện hành trước khi áp dụng."
+      ]}
+    ],
+    "faq": [
+      {"q": "Nhân viên part-time có phải đóng bảo hiểm xã hội không?", "a": "Từ 1/7/2025, Luật Bảo hiểm xã hội 2024 đưa người lao động làm việc không trọn thời gian có tiền lương trong tháng bằng hoặc cao hơn tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc thấp nhất vào diện tham gia bắt buộc. Doanh nghiệp cần xét thu nhập từng tháng của từng người."},
+      {"q": "Đơn giá giờ thấp nhất được trả cho nhân viên part-time năm 2026 là bao nhiêu?", "a": "Theo Nghị định 293/2025/NĐ-CP, từ 1/1/2026 mức lương tối thiểu giờ là 25.500 đồng ở vùng I, 22.700 đồng ở vùng II, 20.000 đồng ở vùng III và 17.800 đồng ở vùng IV. Vùng xác định theo địa bàn nơi người lao động làm việc."},
+      {"q": "Nhân viên làm ở hai cửa hàng của cùng công ty thì tính lương thế nào?", "a": "Giờ công nên được ghi nhận riêng theo từng cửa hàng để phân bổ chi phí, nhưng lương, thuế TNCN và bảo hiểm được tổng hợp trên một người lao động trong cùng một kỳ lương."},
+      {"q": "Học sinh 16–17 tuổi có được làm ca tối ở cửa hàng không?", "a": "Người từ đủ 15 đến dưới 18 tuổi chỉ được làm thêm giờ, làm việc ban đêm trong một số nghề, công việc theo danh mục của pháp luật và không quá 8 giờ một ngày, 40 giờ một tuần. Doanh nghiệp nên kiểm tra danh mục trước khi xếp ca tối."}
+    ]
+  },
+  "en": {
+    "slug": "hrm-retail-part-time",
+    "title": "HR software for retail chains: shift scheduling and part-time staff",
+    "description": "How retail chains manage shifts and part-timers: shift sign-up, swaps, multi-store attendance, hourly pay, social insurance and rules for young workers.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {"type": "p", "text": "A convenience, fashion or bubble-tea chain may run dozens of outlets with 8–20 staff each, most of them students working part time. Class timetables change every semester, staff ask to swap shifts constantly, some work at two stores at once, others only on weekends. Area managers need to know every day which stores are short-staffed and which are over-using hours. That is why retail chains need a systematic way to manage shifts and part-timers instead of relying on chat groups and each store manager's spreadsheet."},
+      {"type": "h2", "text": "Why retail chains need specialised people management"},
+      {"type": "ul", "items": [
+        "Many dispersed outlets: each has its own opening hours, footfall and staffing standard.",
+        "A large part-time workforce: everyone's availability differs and changes often.",
+        "Staff rotating between stores: supporting openings, covering absences, peak seasons.",
+        "Constant hiring and leaving: records, contracts, accounts, uniforms and tools must be issued and recovered on time.",
+        "Cost pressure: retail margins are thin and every surplus hour hits store profit directly."
+      ]},
+      {"type": "h2", "text": "Shift sign-up and scheduling for part-timers"},
+      {"type": "p", "text": "Instead of store managers messaging each person, many chains move to open sign-up periods. A suggested process:"},
+      {"type": "figure", "figure": {
+        "id": "shift-signup",
+        "kind": "flow",
+        "title": "Weekly shift sign-up and publishing",
+        "caption": "Staff sign up during an open period, the store manager balances against the staffing standard, and the schedule only takes effect once published.",
+        "alt": "Retail part-time scheduling flow: open a sign-up period, staff submit preferred shifts, store manager schedules to the staffing standard, hours are checked, schedule is published, swaps need approval.",
+        "steps": [
+          {"label": "Open sign-up", "detail": "For example Wednesday to Friday before"},
+          {"label": "Staff submit shifts", "detail": "Based on their availability"},
+          {"label": "Fill to standard", "detail": "Headcount per shift and role"},
+          {"label": "Check and publish", "detail": "Overlaps, weekly hours, rest"},
+          {"label": "Approved swaps", "detail": "Colleague agrees, manager approves"}
+        ],
+        "highlight": 3
+      }},
+      {"type": "ol", "items": [
+        "Define staffing per shift for each store (for example two cashiers and one stock clerk in the morning; three cashiers and one guard in the evening), adjusted by weekday and season.",
+        "Open sign-up for the next week or fortnight with a clear deadline.",
+        "The store manager builds the schedule from sign-ups, covering the standard first; open shifts are offered to staff at nearby stores.",
+        "The system checks overlaps (especially for people working at two stores), weekly hours and rest between shifts before publishing.",
+        "After publishing, any swap or hand-over needs the receiving colleague's agreement and manager approval; the official schedule updates and the people affected are notified."
+      ]},
+      {"type": "h3", "text": "Worked example for a convenience store"},
+      {"type": "p", "text": "Assume a store opens 6 a.m.–11 p.m. (17 hours a day), needs two people at all times and three between 5 and 9 p.m. Daily required hours are 17 × 2 + 4 × 1 = 38, or 266 hours a week. If part-timers average 20 hours a week and full-timers 48, a store with two full-timers (96 hours) needs about 170 more hours, roughly 8–9 part-timers plus one or two in reserve for unplanned absence."},
+      {"type": "h2", "text": "Multi-store attendance and fraud control"},
+      {"type": "p", "text": "For staff moving between outlets, attendance must capture who, where and when. Common methods:"},
+      {"type": "ul", "items": [
+        "Fingerprint or face time clocks in each store, pushing data to the central system by attendance code.",
+        "Mobile clock-in with location inside the store radius, store Wi-Fi, registered devices and a photo.",
+        "Matching against the published schedule: punches at a store with no shift, or far earlier than the shift, are flagged for review."
+      ]},
+      {"type": "p", "text": "Attendance rules should be the same across the chain: how many minutes late are tolerated, whether early arrival counts, how a missed clock-out is handled. When rules live in the system rather than in each store manager's head, disputes over hours fall sharply."},
+      {"type": "h2", "text": "Legal points when employing part-timers"},
+      {"type": "ul", "items": [
+        "Labour contracts: part-time work is recognised by the 2019 Labour Code (Article 32); part-timers are paid and have equal rights and obligations with full-timers. Companies should sign an appropriate labour contract.",
+        "Hourly minimum wage: from 1 January 2026, Decree 293/2025/ND-CP sets hourly minimums of VND 25,500 (Region I), 22,700 (Region II), 20,000 (Region III) and 17,800 (Region IV). Stores in different regions must use the correct rate.",
+        "Social insurance: the 2024 Social Insurance Law (No. 41/2024/QH15, effective 1 July 2025) brings part-time employees whose monthly wage is at or above the lowest compulsory contribution base into compulsory coverage. Check each person's monthly earnings.",
+        "Young workers: those aged 15 to under 18 may work no more than 8 hours a day and 40 hours a week, and may only do overtime or night work in certain listed occupations (2019 Labour Code, Articles 143–147). Schedules should block violations.",
+        "Personal income tax: income under labour contracts is withheld on the progressive schedule; for individuals without a labour contract or with contracts under three months, 10% withholding applies above the statutory threshold. Check current tax rules."
+      ]},
+      {"type": "h2", "text": "Paying part-timers accurately"},
+      {"type": "p", "text": "Part-time pay is usually an hourly rate times actual hours, plus evening or holiday premiums and store sales bonuses. Frequent errors:"},
+      {"type": "ul", "items": [
+        "Rates differ by region and role (cashier, stock, shift lead) but the payroll file uses a single rate.",
+        "Someone working at two stores is paid separately by each, without combining for tax and insurance.",
+        "Holiday hours are not multiplied, or night hours after 10 p.m. do not receive the premium.",
+        "Leavers mid-period are not paid for all the hours they worked."
+      ]},
+      {"type": "figure", "figure": {
+        "id": "part-time-cost",
+        "kind": "bars",
+        "title": "Planned versus actual hours at three stores",
+        "caption": "Store 3 exceeds plan by almost 15% because staff clock in early and out late outside their shifts, which only shows up against the published schedule.",
+        "alt": "Hypothetical bar chart comparing planned and actual weekly hours: store 1 planned 266 actual 270, store 2 planned 240 actual 238, store 3 planned 250 actual 287.",
+        "note": "Hypothetical example",
+        "unit": "hours/week",
+        "items": [
+          {"label": "Store 1 plan", "value": 266, "tone": "muted"},
+          {"label": "Store 1 actual", "value": 270},
+          {"label": "Store 2 plan", "value": 240, "tone": "muted"},
+          {"label": "Store 2 actual", "value": 238},
+          {"label": "Store 3 plan", "value": 250, "tone": "muted"},
+          {"label": "Store 3 actual", "value": 287, "tone": "accent"}
+        ]
+      }},
+      {"type": "h2", "text": "A roll-out roadmap for retail chains"},
+      {"type": "ol", "items": [
+        "Standardise master data: stores, minimum-wage regions, roles, standard shifts and attendance rules.",
+        "Import employee records and contracts from Excel and assign an attendance code to each person.",
+        "Pilot two or three stores for one period: schedule, clock in, close attendance and run payroll in parallel with the old way.",
+        "Train store managers on mobile; show staff how to view schedules, clock in and submit requests.",
+        "Expand region by region and track understaffed shifts, hours over plan and the number of attendance corrections."
+      ]},
+      {"type": "h2", "text": "How HROnline supports retail chains"},
+      {"type": "p", "text": "HrOnline 2.0 schedules by department, store or shift, weekly or by pay period, with headcount targets per shift; staff submit shift preferences during open periods and see My schedule on their phones. The retail add-on adds shift swaps and hand-overs with colleague consent and manager approval, store and work-type keywords in pay formulas, and night hours based on a configured window. Attendance comes from time clocks that push data or file imports, or GPS clock-in with radius, Wi-Fi, device and photo checks. Timesheets are built from the published schedule and approved requests; payroll uses hourly rates by title, grade or department and splits lines when someone works at several locations."},
+      {"type": "h2", "text": "References"},
+      {"type": "ul", "items": [
+        "Labour Code 2019: Article 32 (part-time work), Articles 143–147 (minor workers), Article 98 (overtime and night pay).",
+        "Social Insurance Law 2024, No. 41/2024/QH15, effective 1 July 2025.",
+        "Decree 293/2025/ND-CP on minimum wages, effective 1 January 2026. Check the current text before applying."
+      ]}
+    ],
+    "faq": [
+      {"q": "Do part-time staff have to pay social insurance?", "a": "From 1 July 2025, the 2024 Social Insurance Law brings part-time employees whose monthly wage is at or above the lowest compulsory contribution base into compulsory coverage. Employers need to check each person's earnings every month."},
+      {"q": "What is the lowest hourly rate for part-timers in 2026?", "a": "Under Decree 293/2025/ND-CP, from 1 January 2026 the hourly minimum is VND 25,500 in Region I, 22,700 in Region II, 20,000 in Region III and 17,800 in Region IV, based on where the employee works."},
+      {"q": "How is pay handled for someone working at two stores of the same company?", "a": "Record hours separately per store for cost allocation, but consolidate pay, personal income tax and insurance for the one employee in the same payroll period."},
+      {"q": "Can a 16- or 17-year-old work evening shifts in a store?", "a": "Workers aged 15 to under 18 may only do overtime or night work in certain listed occupations and no more than 8 hours a day and 40 hours a week. Check the official list before scheduling evening shifts."}
+    ]
+  }
+}

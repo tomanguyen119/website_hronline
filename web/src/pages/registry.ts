@@ -14,7 +14,7 @@ const loaders = {
   LeadForm: () => import('./LeadForm'),
   Thanks: () => import('./Thanks'),
   Pricing: () => import('./Pricing'),
-  Compare: () => import('./Compare'),
+  Customers: () => import('./Customers'),
   Resources: () => import('./Resources'),
   Technology: () => import('./Technology'),
   Agents: () => import('./Agents'),
@@ -23,10 +23,10 @@ export type PageModuleName = keyof typeof loaders;
 type Modules = { [K in PageModuleName]: Awaited<ReturnType<(typeof loaders)[K]>> };
 
 const byKind: Record<PageKind, PageModuleName> = {
-  home: 'Home', solutions: 'Solutions', solution: 'Solutions', industries: 'Industries', industry: 'Industries',
-  platform: 'Company', about: 'Company', privacy: 'Company', consultation: 'LeadForm', demo: 'LeadForm', quote: 'LeadForm',
-  thanks: 'Thanks', pricing: 'Pricing', compare: 'Compare', resources: 'Resources', security: 'Technology', architecture: 'Technology',
-  agents: 'Agents', agent: 'Agents', insights: 'Insights', article: 'Insights',
+  home: 'Home', product: 'Solutions', features: 'Solutions', solutions: 'Solutions', solution: 'Solutions', industries: 'Industries', industry: 'Industries',
+  about: 'Company', privacy: 'Company', consultation: 'LeadForm', demo: 'LeadForm', quote: 'LeadForm',
+  thanks: 'Thanks', pricing: 'Pricing', customers: 'Customers', story: 'Customers', resources: 'Resources', security: 'Technology', architecture: 'Technology',
+  agents: 'Agents', 'ai-hrm': 'Agents', agent: 'Agents', insights: 'Insights', category: 'Insights', article: 'Insights',
 };
 /** No route matched: the 404 page lives in Company. */
 export const pageModuleFor = (kind?: PageKind): PageModuleName => (kind ? byKind[kind] : 'Company');

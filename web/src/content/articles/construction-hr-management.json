@@ -1,0 +1,389 @@
+{
+  "key": "construction-hr-management",
+  "published": "2026-05-13",
+  "updated": "2026-12-20",
+  "cover": "employees",
+  "modules": [
+    "core-hr",
+    "attendance"
+  ],
+  "related": [
+    "hrm-construction-daily-workers",
+    "gps-attendance",
+    "what-is-hr-software"
+  ],
+  "vi": {
+    "slug": "quan-ly-nhan-su-nganh-xay-dung",
+    "title": "Quản lý nhân sự ngành xây dựng: khó khăn và giải pháp thực tế",
+    "description": "Đặc thù và khó khăn khi quản lý nhân sự doanh nghiệp xây dựng: văn phòng và công trường, điều động, chứng chỉ, an toàn, chấm công phân tán, kèm giải pháp số.",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Doanh nghiệp xây dựng vận hành như nhiều “công ty nhỏ” chạy song song: mỗi công trình có ban chỉ huy, đội thi công, kho, an toàn, kế toán công trường riêng, trong khi văn phòng chính lo hồ sơ, hợp đồng, lương, bảo hiểm và kế hoạch nhân lực chung. Nhân sự di chuyển liên tục theo tiến độ, nhiều người làm việc xa văn phòng hàng tháng trời. Bài viết này tổng hợp đặc thù của ngành, những khó khăn thường gặp trong quản lý nhân sự xây dựng và các giải pháp thực tế, từ quy trình đến công cụ số."
+      },
+      {
+        "type": "h2",
+        "text": "Đặc thù nhân sự của ngành xây dựng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hai khối khác biệt: khối văn phòng (kỹ thuật, dự toán, đấu thầu, tài chính, nhân sự) làm giờ hành chính; khối công trường làm theo tiến độ, có tăng ca, làm ngày nghỉ.",
+          "Nhân sự gắn với dự án: chỉ huy trưởng, kỹ sư giám sát, cán bộ an toàn được bổ nhiệm theo từng công trình và có thể được điều động khi dự án kết thúc.",
+          "Tỷ trọng lao động thời vụ, công nhật, tổ đội lớn, biến động theo giai đoạn thi công.",
+          "Yêu cầu chứng chỉ: chứng chỉ hành nghề hoạt động xây dựng, chỉ huy trưởng, giám sát, an toàn lao động, vận hành thiết bị nâng – thường được yêu cầu khi lập hồ sơ dự thầu và khi thi công.",
+          "Rủi ro an toàn cao: làm việc trên cao, điện, máy móc nặng; tai nạn kéo theo trách nhiệm pháp lý và gián đoạn tiến độ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những khó khăn thường gặp"
+      },
+      {
+        "type": "h3",
+        "text": "Dữ liệu phân tán theo công trình"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi công trình giữ danh sách nhân sự, sổ chấm công, bảng tạm ứng riêng; văn phòng nhận lại bằng email, ảnh chụp, có khi chậm vài tuần. Khi cần biết tổng số người đang làm việc, ai đang ở công trình nào, hay chi phí nhân công thực tế của một dự án, phòng nhân sự phải gọi điện hỏi từng nơi."
+      },
+      {
+        "type": "h3",
+        "text": "Điều động không có dấu vết"
+      },
+      {
+        "type": "p",
+        "text": "Kỹ sư được điều sang công trình khác bằng một cuộc gọi; hồ sơ không ghi quá trình công tác, phụ cấp công trường vẫn trả theo nơi cũ, chi phí nhân sự vẫn tính vào dự án cũ."
+      },
+      {
+        "type": "h3",
+        "text": "Chứng chỉ hết hạn mà không ai biết"
+      },
+      {
+        "type": "p",
+        "text": "Hồ sơ dự thầu yêu cầu danh sách nhân sự chủ chốt kèm chứng chỉ còn hiệu lực. Nếu chứng chỉ lưu rải rác, đến lúc cần mới phát hiện đã hết hạn, doanh nghiệp có thể mất cơ hội dự thầu hoặc bị nhắc nhở khi kiểm tra công trường."
+      },
+      {
+        "type": "h3",
+        "text": "Chấm công và tạm ứng thiếu kiểm soát"
+      },
+      {
+        "type": "p",
+        "text": "Sổ chấm công giấy dễ khai khống; tạm ứng lương cho công nhân bằng tiền mặt tại công trường không được ghi nhận kịp, đến kỳ lương bị trừ thiếu hoặc trừ trùng."
+      },
+      {
+        "type": "h2",
+        "text": "Giải pháp: chuẩn hóa quy trình trước, công cụ sau"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "construction-hr-tree",
+          "kind": "tree",
+          "title": "Bốn nhóm việc nhân sự cần chuẩn hóa ở doanh nghiệp xây dựng",
+          "caption": "Mỗi nhóm có chủ sở hữu rõ ràng ở văn phòng và đầu mối tại công trường, dữ liệu đi về một nơi.",
+          "alt": "Sơ đồ cây bốn nhóm việc nhân sự ngành xây dựng: hồ sơ và chứng chỉ, điều động và quá trình công tác, chấm công và tạm ứng, an toàn và đào tạo.",
+          "root": "Nhân sự xây dựng",
+          "children": [
+            {
+              "label": "Hồ sơ, chứng chỉ",
+              "children": [
+                "Hồ sơ một nơi duy nhất",
+                "Ngày hết hạn chứng chỉ",
+                "Nhắc trước khi hết hạn"
+              ]
+            },
+            {
+              "label": "Điều động",
+              "children": [
+                "Quyết định có ngày hiệu lực",
+                "Quá trình công tác tự ghi",
+                "Phụ cấp theo nơi làm"
+              ]
+            },
+            {
+              "label": "Chấm công, tạm ứng",
+              "children": [
+                "Chấm tại công trường",
+                "Xác nhận hằng ngày",
+                "Tạm ứng có phiếu"
+              ]
+            },
+            {
+              "label": "An toàn, đào tạo",
+              "children": [
+                "Huấn luyện trước khi làm",
+                "Lưu chứng nhận",
+                "Ghi nhận sự cố"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Một hồ sơ nhân sự duy nhất cho mỗi người, kể cả công nhân thời vụ: thông tin cá nhân, hợp đồng, chứng chỉ, huấn luyện an toàn, quá trình công tác.",
+          "Điều động bằng quyết định có ngày hiệu lực, có người duyệt; khi đến ngày, hồ sơ tự cập nhật công trình, chức danh và phụ cấp.",
+          "Chấm công tại công trường bằng máy chấm công hoặc điện thoại có giới hạn vị trí; ngày công được xác nhận hằng ngày.",
+          "Tạm ứng lương tại công trường đi qua phiếu, được trừ tự động vào kỳ lương.",
+          "Danh sách chứng chỉ sắp hết hạn được rà soát hằng tháng; danh sách nhân sự chủ chốt cho hồ sơ dự thầu được xuất từ hệ thống.",
+          "Báo cáo nhân sự theo công trình: số người, cơ cấu tay nghề, chi phí nhân công, giờ tăng ca, sự cố an toàn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: chi phí của việc điều động “miệng”"
+      },
+      {
+        "type": "p",
+        "text": "Giả định một kỹ sư lương 20 triệu đồng/tháng, phụ cấp công trường 3 triệu đồng/tháng, được điều từ công trình A sang B vào ngày 1/6 nhưng hồ sơ chỉ được cập nhật vào ngày 1/9. Trong ba tháng, khoảng 69 triệu đồng chi phí lương và phụ cấp bị ghi nhận vào công trình A thay vì B. Báo cáo giá thành của cả hai dự án đều sai, và nếu phụ cấp công trường B khác A, người lao động còn bị trả sai phụ cấp. Một quyết định điều động có ngày hiệu lực, được áp dụng đúng ngày, loại bỏ toàn bộ sai lệch này."
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số nhân sự nên theo dõi trong doanh nghiệp xây dựng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số lao động theo công trình và theo tay nghề so với kế hoạch nhân lực.",
+          "Chi phí nhân công thực tế so với dự toán của từng dự án.",
+          "Giờ tăng ca lũy kế theo người và theo công trình.",
+          "Tỷ lệ nghỉ việc của kỹ sư, chỉ huy trưởng – nhóm khó tuyển nhất.",
+          "Số chứng chỉ sắp hết hạn trong 90 ngày, số người chưa huấn luyện an toàn.",
+          "Số sự cố, tai nạn lao động và số ngày công bị mất."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp lý khi quản lý nhân sự công trường"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hợp đồng lao động bằng văn bản với người làm từ 1 tháng trở lên (Điều 14 Bộ luật Lao động 2019).",
+          "Bảo hiểm xã hội bắt buộc theo Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15, hiệu lực 1/7/2025), bao gồm bảo hiểm tai nạn lao động, bệnh nghề nghiệp.",
+          "Huấn luyện an toàn, vệ sinh lao động và trang bị phương tiện bảo vệ cá nhân theo Luật An toàn, vệ sinh lao động 2015.",
+          "Giới hạn làm thêm giờ theo Điều 107 Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP.",
+          "Điều kiện năng lực của cá nhân hoạt động xây dựng theo pháp luật về xây dựng; đối chiếu văn bản hiện hành."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ doanh nghiệp xây dựng như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 quản lý hồ sơ nhân sự với tab giấy tờ, học tập, chứng chỉ, kinh nghiệm và quá trình công tác tự ghi khi đổi phòng ban, chức danh; quyết định điều chuyển có quy trình duyệt và tự áp dụng vào hồ sơ đúng ngày hiệu lực. Hợp đồng có danh sách sắp hết hạn trong 30 ngày, in theo mẫu Word của công ty. Chấm công GPS theo điểm chấm công từng công trình hoặc máy chấm công tự đẩy dữ liệu; khoản tạm ứng được ghi bằng phiếu khoản phát sinh và đưa vào bảng lương. Báo cáo nhân sự có bộ lọc theo phòng ban, pháp nhân, xem chi tiết đến bản ghi nguồn; nhắc hạn chứng chỉ có thể dựng bằng Automation Center."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp xây dựng nên tổ chức phòng nhân sự thế nào khi có nhiều công trình?",
+        "a": "Phòng nhân sự ở văn phòng giữ chính sách, hồ sơ, hợp đồng, lương, bảo hiểm; mỗi công trình có một đầu mối (thường là thư ký hoặc kế toán công trường) chịu trách nhiệm chấm công, tạm ứng, báo tăng giảm người. Dữ liệu nên nhập trực tiếp vào một hệ thống chung."
+      },
+      {
+        "q": "Làm sao quản lý chứng chỉ của kỹ sư, chỉ huy trưởng hiệu quả?",
+        "a": "Lưu chứng chỉ trong hồ sơ nhân viên kèm số hiệu và ngày hết hạn, nhắc tự động trước 90 và 30 ngày, và rà soát danh sách sắp hết hạn trước mỗi đợt lập hồ sơ dự thầu."
+      },
+      {
+        "q": "Điều động kỹ sư sang công trình khác có cần quyết định bằng văn bản không?",
+        "a": "Nên có. Quyết định điều động có ngày hiệu lực giúp cập nhật đúng quá trình công tác, phụ cấp và phân bổ chi phí; nếu điều chuyển sang công việc khác so với hợp đồng thì phải tuân thủ Điều 29 Bộ luật Lao động 2019."
+      },
+      {
+        "q": "Phần mềm nhân sự có quản lý được tổ đội thuê ngoài không?",
+        "a": "Có thể quản lý danh sách người làm việc thực tế, chấm công và huấn luyện an toàn của họ; việc thanh toán cho tổ đội theo hợp đồng giao khoán thường được xử lý ở phân hệ tài chính hoặc kế toán."
+      }
+    ]
+  },
+  "en": {
+    "slug": "construction-hr-management",
+    "title": "HR management in construction: challenges and practical solutions",
+    "description": "What makes HR in construction companies hard – head office versus sites, transfers, certificates, safety, dispersed attendance – and practical ways to fix it.",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "A construction company runs like several small companies in parallel: each site has its own management team, crews, store, safety officer and site accountant, while head office handles records, contracts, pay, insurance and overall workforce planning. People move constantly with progress, and many work far from the office for months. This article summarises the sector's specifics, common HR difficulties and practical solutions, from processes to digital tools."
+      },
+      {
+        "type": "h2",
+        "text": "What is specific about construction HR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Two different worlds: office functions (engineering, estimating, tendering, finance, HR) work office hours; site teams work to schedule with overtime and weekend work.",
+          "Project-based staffing: site managers, supervising engineers and safety officers are appointed per project and transferred when it ends.",
+          "A large share of seasonal, day-rate and crew labour that varies by construction phase.",
+          "Certification requirements: construction practice certificates, site manager, supervision, safety and lifting-equipment certificates are often required for tenders and on site.",
+          "High safety risk: work at height, electricity and heavy machinery; accidents bring legal liability and delays."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common difficulties"
+      },
+      {
+        "type": "h3",
+        "text": "Data scattered across sites"
+      },
+      {
+        "type": "p",
+        "text": "Each site keeps its own staff list, attendance register and advances sheet; head office receives them by email or photo, sometimes weeks late. To know the total headcount, who is on which site or a project's real labour cost, HR has to call each site."
+      },
+      {
+        "type": "h3",
+        "text": "Transfers without a trail"
+      },
+      {
+        "type": "p",
+        "text": "An engineer is moved to another site by a phone call; the record shows no career history, the site allowance is still paid at the old rate and the cost still lands on the old project."
+      },
+      {
+        "type": "h3",
+        "text": "Certificates expire unnoticed"
+      },
+      {
+        "type": "p",
+        "text": "Tenders require key personnel lists with valid certificates. If certificates are stored in many places and found to have lapsed only when needed, the company can miss a tender or be cited during a site inspection."
+      },
+      {
+        "type": "h3",
+        "text": "Uncontrolled attendance and advances"
+      },
+      {
+        "type": "p",
+        "text": "Paper registers are easy to inflate; cash advances to workers on site are not recorded in time, so payroll deducts too little or twice."
+      },
+      {
+        "type": "h2",
+        "text": "Solutions: standardise the process first, then the tool"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "construction-hr-tree",
+          "kind": "tree",
+          "title": "Four HR areas to standardise in construction",
+          "caption": "Each area has a clear owner at head office and a contact on site, with data flowing to one place.",
+          "alt": "Tree diagram of four construction HR areas: records and certificates, transfers and career history, attendance and advances, safety and training.",
+          "root": "Construction HR",
+          "children": [
+            {
+              "label": "Records, certificates",
+              "children": [
+                "One record per person",
+                "Certificate expiry dates",
+                "Reminders before expiry"
+              ]
+            },
+            {
+              "label": "Transfers",
+              "children": [
+                "Decision with effective date",
+                "Career history auto-logged",
+                "Allowance by location"
+              ]
+            },
+            {
+              "label": "Attendance, advances",
+              "children": [
+                "Clock in on site",
+                "Confirm daily",
+                "Advances via forms"
+              ]
+            },
+            {
+              "label": "Safety, training",
+              "children": [
+                "Train before work starts",
+                "Keep certificates",
+                "Record incidents"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "One HR record per person, including seasonal workers: personal data, contract, certificates, safety training and career history.",
+          "Transfers by decision with an effective date and an approver; on that date the record updates site, title and allowances.",
+          "Site attendance by time clock or location-restricted mobile clock-in, with days confirmed daily.",
+          "Site pay advances go through a form and are deducted automatically in payroll.",
+          "Review expiring certificates monthly; export key personnel lists for tenders from the system.",
+          "HR reporting by site: headcount, skill mix, labour cost, overtime hours and safety incidents."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: the cost of verbal transfers"
+      },
+      {
+        "type": "p",
+        "text": "Assume an engineer earning VND 20 million a month plus a VND 3 million site allowance moves from site A to site B on 1 June, but the record is only updated on 1 September. Over three months about VND 69 million of pay and allowances is booked to site A instead of B. Both projects' cost reports are wrong, and if site B's allowance differs, the employee is paid the wrong allowance too. A transfer decision applied on its effective date removes all of this."
+      },
+      {
+        "type": "h2",
+        "text": "HR metrics to track in construction"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Headcount by site and trade against the workforce plan.",
+          "Actual labour cost versus estimate for each project.",
+          "Cumulative overtime by person and by site.",
+          "Turnover among engineers and site managers, the hardest group to hire.",
+          "Certificates expiring within 90 days and people without safety training.",
+          "Incidents, accidents and lost working days."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Legal points for site workforces"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Written labour contracts for anyone working one month or more (Article 14 of the 2019 Labour Code).",
+          "Compulsory social insurance under the 2024 Social Insurance Law (No. 41/2024/QH15, effective 1 July 2025), including occupational accident and disease insurance.",
+          "Occupational safety training and personal protective equipment under the 2015 Law on Occupational Safety and Hygiene.",
+          "Overtime limits under Article 107 of the 2019 Labour Code and Decree 145/2020/ND-CP.",
+          "Competence requirements for individuals in construction activities under construction law; check current texts."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports construction companies"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 manages employee records with documents, education, certificates and experience, and logs career history automatically when department or title changes; transfer decisions go through approval and are applied to the record on the effective date. Contracts have a 30-day expiring list and print from the company's Word templates. GPS attendance uses a check-in point per site, or time clocks push data; advances are recorded as payroll adjustment vouchers and flow into payroll. HR reports filter by department and legal entity and drill down to source records; certificate reminders can be built in the Automation Center."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How should a construction company organise HR across many sites?",
+        "a": "Head-office HR owns policy, records, contracts, pay and insurance; each site has a contact (often the site secretary or accountant) responsible for attendance, advances and reporting joiners and leavers. Data should go straight into one shared system."
+      },
+      {
+        "q": "How can we manage engineers' and site managers' certificates effectively?",
+        "a": "Store certificates in the employee record with number and expiry date, send automatic reminders at 90 and 30 days, and review the expiring list before each tender."
+      },
+      {
+        "q": "Does transferring an engineer to another site need a written decision?",
+        "a": "It should. A decision with an effective date keeps career history, allowances and cost allocation correct; if the transfer changes the job agreed in the contract, Article 29 of the 2019 Labour Code applies."
+      },
+      {
+        "q": "Can HR software manage subcontracted crews?",
+        "a": "It can manage the list of people actually working, their attendance and safety training; payment to crews under piece-work contracts is usually handled in finance or accounting."
+      }
+    ]
+  }
+}

@@ -1,4 +1,5 @@
-// Production-like static server for dist/ (clean URLs, 404 page, security headers, /api proxy).
+// Production-like static server for dist/ (clean URLs, legacy .html pages, case-insensitive fallback like the old IIS site,
+// 404 page, security headers, /api proxy).
 // Usage: node scripts/serve.mjs [--port 4173] ; API_URL=http://localhost:5090
 import http from 'node:http';
 import fs from 'node:fs';
@@ -65,5 +66,25 @@ function handle(req, res) {
     if (!f.startsWith(root)) break;
     if (fs.existsSync(f) && fs.statSync(f).isFile()) return send(req, res, 200, f, c.startsWith('/admin') ? { 'X-Robots-Tag': 'noindex, nofollow' } : {});
   }
-  send(req, res, 404, path.join(root, rel.startsWith('/en') ? 'en/404.html' : '404.html'));
+  // IIS matched URLs case-insensitively (/chuyen-doi-so and /Chuyen-doi-so were the same page): fall back the same way.
+  for (const c of candidates) {
+    const hit = lowerIndex().get(path.normalize(c).replace(/\\/g, '/').toLowerCase());
+    if (hit) return send(req, res, 200, path.join(root, hit));
+  }
+  send(req, res, 404, path.join(root, /^\/en(\/|$)/.test(rel) ? 'en/404.html' : '404.html'));
+}
+
+let lower;
+/** Lower-cased "/path/file" → real relative path of every file in dist/ (built once). */
+function lowerIndex() {
+  if (lower) return lower;
+  lower = new Map();
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const f = path.join(dir, e.name);
+      if (e.isDirectory()) walk(f);
+      else { const r = '/' + path.relative(root, f).split(path.sep).join('/'); lower.set(r.toLowerCase(), r.slice(1)); }
+    }
+  })(root);
+  return lower;
 }

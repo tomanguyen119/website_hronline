@@ -1,0 +1,435 @@
+{
+  "key": "digital-approval-workflows",
+  "published": "2026-04-20",
+  "updated": "2026-12-20",
+  "cover": "workflowDesigner",
+  "modules": [
+    "workflow",
+    "esign"
+  ],
+  "related": [
+    "electronic-contract-benefits",
+    "technology-reshaping-hr",
+    "hr-compliance"
+  ],
+  "vi": {
+    "slug": "cach-so-hoa-quy-trinh-phe-duyet-cham-dut-ky-nguyen-chay-theo-sep-de-ky-giay",
+    "title": "Số hóa quy trình phê duyệt: chấm dứt cảnh chạy theo sếp ký giấy",
+    "description": "Số hóa phê duyệt nghỉ phép, tăng ca, đề xuất, hợp đồng: thiết kế bước duyệt, điều kiện, ủy quyền, thời hạn xử lý và chữ ký điện tử. Kèm ví dụ, checklist.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Đơn nghỉ phép nằm trên bàn trưởng phòng ba ngày vì anh ấy đi công tác. Đề xuất tuyển dụng phải qua bốn chữ ký, mỗi chữ ký là một lần cầm giấy đi tìm người. Cuối tháng, phòng nhân sự không biết đơn tăng ca nào đã duyệt để tính lương. Đây là thực tế của nhiều doanh nghiệp vẫn phê duyệt bằng giấy hoặc qua tin nhắn rời rạc. Bài viết hướng dẫn cách số hóa quy trình phê duyệt một cách bài bản – từ chọn quy trình nào làm trước, thiết kế bước duyệt, đến kiểm soát và đo lường."
+      },
+      {
+        "type": "h2",
+        "text": "Chi phí thật của phê duyệt bằng giấy"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chậm: mỗi bước duyệt phụ thuộc vào việc người duyệt có mặt ở văn phòng.",
+          "Mất dấu: không biết hồ sơ đang nằm ở đâu, ai đang giữ, bao lâu rồi.",
+          "Sai dữ liệu: đơn đã duyệt phải nhập lại vào bảng công, bảng lương, dễ sót và sai.",
+          "Thiếu bằng chứng: khi có tranh chấp, khó chứng minh ai duyệt, lúc nào, với ý kiến gì.",
+          "Duyệt qua tin nhắn: nhanh nhưng không có cấu trúc, không truy vết, không gắn với dữ liệu nghiệp vụ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nên số hóa quy trình nào trước?"
+      },
+      {
+        "type": "p",
+        "text": "Ưu tiên quy trình có số lượng lớn, lặp lại và ảnh hưởng trực tiếp đến dữ liệu công – lương. Thứ tự gợi ý:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Đơn từ chấm công: nghỉ phép, tăng ca, bổ sung công, công tác – số lượng lớn nhất và liên quan trực tiếp đến lương.",
+          "Đề xuất nhân sự: đề xuất tuyển dụng, đề xuất tiếp nhận (offer), điều chuyển, thôi việc.",
+          "Điều chỉnh lương, khen thưởng, kỷ luật – cần nhiều cấp duyệt và kiểm soát chặt.",
+          "Văn bản cần ký: hợp đồng, phụ lục, quyết định – kết hợp phê duyệt với chữ ký điện tử.",
+          "Quy trình hành chính: đề nghị mua sắm, cấp phát tài sản, đặt xe, phòng họp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thiết kế một quy trình phê duyệt số"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "approval-flow",
+          "kind": "flow",
+          "title": "Luồng phê duyệt đơn tăng ca có điều kiện",
+          "caption": "Ví dụ quy trình có điều kiện: đơn vượt ngưỡng giờ mới cần thêm cấp giám đốc, giúp giảm tải cho lãnh đạo.",
+          "alt": "Sơ đồ luồng phê duyệt đơn tăng ca: nhân viên gửi đơn, trưởng nhóm duyệt, kiểm tra điều kiện số giờ, giám đốc duyệt nếu vượt ngưỡng, dữ liệu tự chuyển vào bảng công.",
+          "steps": [
+            {
+              "label": "Gửi đơn",
+              "detail": "Nhân viên tạo trên điện thoại"
+            },
+            {
+              "label": "Trưởng nhóm",
+              "detail": "Duyệt hoặc trả lại kèm ý kiến"
+            },
+            {
+              "label": "Điều kiện",
+              "detail": "Vượt 20 giờ/tháng?"
+            },
+            {
+              "label": "Giám đốc",
+              "detail": "Chỉ khi vượt ngưỡng"
+            },
+            {
+              "label": "Vào bảng công",
+              "detail": "Tự động, không nhập lại"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h3",
+        "text": "1. Xác định bước và người duyệt theo vai trò"
+      },
+      {
+        "type": "p",
+        "text": "Thay vì gắn tên người cụ thể, hãy gắn vai trò: quản lý trực tiếp, trưởng phòng, giám đốc khối, nhân sự. Khi nhân sự thay đổi, quy trình không phải sửa."
+      },
+      {
+        "type": "h3",
+        "text": "2. Dùng điều kiện để tránh duyệt thừa"
+      },
+      {
+        "type": "p",
+        "text": "Không phải đơn nào cũng cần lên giám đốc. Điều kiện điển hình: số ngày nghỉ lớn hơn 3, giá trị đề nghị vượt ngưỡng, điều chuyển khác pháp nhân, thâm niên dưới mức nhất định. Quy trình có điều kiện giúp lãnh đạo chỉ nhận những gì thực sự cần quyết định."
+      },
+      {
+        "type": "h3",
+        "text": "3. Quy định thời hạn xử lý và nhắc nhở"
+      },
+      {
+        "type": "p",
+        "text": "Đặt thời hạn cho từng bước (ví dụ 24 giờ làm việc) và nhắc tự động khi gần hết hạn. Đo thời gian xử lý trung bình của từng người duyệt để cải tiến."
+      },
+      {
+        "type": "h3",
+        "text": "4. Ủy quyền và người thay thế"
+      },
+      {
+        "type": "p",
+        "text": "Khi người duyệt nghỉ phép hoặc đi công tác, cần cơ chế ủy quyền có thời hạn và ghi rõ trong nhật ký, tránh tình trạng đơn bị treo."
+      },
+      {
+        "type": "h3",
+        "text": "5. Cho phép trả lại, yêu cầu bổ sung, thu hồi"
+      },
+      {
+        "type": "p",
+        "text": "Ngoài duyệt và từ chối, người duyệt nên có lựa chọn trả lại để bổ sung thông tin. Người gửi có thể thu hồi đơn khi chưa được xử lý. Trong lúc chờ duyệt, nội dung đơn nên được khóa để không ai sửa sau khi đã gửi."
+      },
+      {
+        "type": "h2",
+        "text": "Kết hợp phê duyệt với chữ ký điện tử"
+      },
+      {
+        "type": "p",
+        "text": "Phê duyệt nội bộ và ký văn bản là hai việc khác nhau. Phê duyệt xác nhận đồng ý về mặt quản trị; ký văn bản tạo ra tài liệu có giá trị pháp lý. Với hợp đồng lao động, quyết định, phụ lục lương, luồng hợp lý là: soạn – phê duyệt nội bộ – phát hành yêu cầu ký điện tử cho người có thẩm quyền và người lao động – lưu bản đã ký vào hồ sơ. Khung pháp lý cho giao dịch và chữ ký điện tử là Luật Giao dịch điện tử 2023; riêng hợp đồng lao động điện tử áp dụng Nghị định 337/2025/NĐ-CP."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai 30 ngày"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Tuần 1: liệt kê quy trình hiện có, người duyệt, điều kiện, thời gian xử lý thực tế; chọn 2–3 quy trình ưu tiên.",
+          "Tuần 2: cấu hình quy trình trên hệ thống, chạy thử với một phòng ban.",
+          "Tuần 3: đào tạo ngắn cho người duyệt, đặc biệt là duyệt trên điện thoại; công bố quy chế phê duyệt điện tử.",
+          "Tuần 4: áp dụng toàn công ty, ngừng nhận đơn giấy cho các quy trình đã số hóa, đo thời gian xử lý."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy chế phê duyệt điện tử nên có gì?"
+      },
+      {
+        "type": "p",
+        "text": "Số hóa không chỉ là cài phần mềm. Doanh nghiệp nên ban hành một quy chế ngắn gọn để mọi người hiểu phê duyệt trên hệ thống có giá trị như chữ ký tay trong nội bộ. Quy chế thường gồm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh mục quy trình áp dụng phê duyệt điện tử và thời điểm ngừng nhận bản giấy.",
+          "Thẩm quyền duyệt theo loại đề nghị và ngưỡng giá trị.",
+          "Thời hạn xử lý của từng bước và cách xử lý khi quá hạn.",
+          "Quy tắc ủy quyền: ai được ủy quyền, trong bao lâu, phạm vi nào.",
+          "Trách nhiệm bảo mật tài khoản: không chia sẻ mật khẩu, không nhờ người khác duyệt hộ.",
+          "Nơi lưu trữ, thời hạn lưu và quyền tra cứu lịch sử phê duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường hiệu quả sau khi số hóa"
+      },
+      {
+        "type": "p",
+        "text": "Sau 2–3 tháng vận hành, hãy so sánh với số liệu trước khi số hóa để chứng minh hiệu quả và tìm điểm cần cải tiến: thời gian xử lý trung bình mỗi loại đơn, tỷ lệ đơn quá hạn, số bước duyệt trung bình, tỷ lệ đơn bị trả lại vì thiếu thông tin và số lỗi dữ liệu công – lương phát sinh từ đơn từ. Ví dụ giả định: thời gian duyệt đơn nghỉ phép giảm từ 2,5 ngày xuống dưới 1 ngày, số lần điều chỉnh bảng công cuối tháng giảm rõ rệt vì dữ liệu đơn đã duyệt được đưa thẳng vào hệ thống."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số hóa nguyên trạng quy trình giấy bảy bước thay vì rút gọn trước.",
+          "Vẫn nhận song song đơn giấy, khiến dữ liệu không đầy đủ.",
+          "Không có cơ chế ủy quyền nên đơn bị treo khi người duyệt vắng.",
+          "Phê duyệt xong nhưng dữ liệu không tự chảy vào bảng công, bảng lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ số hóa phê duyệt như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có màn thiết kế quy trình duyệt kéo thả với các nút bước duyệt, điều kiện, gửi thông báo, gửi email, đã duyệt và không duyệt; điều kiện dùng được các trường nghiệp vụ như số ngày nghỉ, pháp nhân, thâm niên. Khối duyệt nhúng ngay trong từng phiếu cho phép gửi duyệt, duyệt, không duyệt kèm ý kiến, trả lại yêu cầu bổ sung, thu hồi và xem dòng thời gian; phiếu chờ duyệt bị khóa sửa. Người duyệt xử lý trên ứng dụng điện thoại, đơn tăng ca, nghỉ phép đã duyệt đi thẳng vào bảng công, và văn bản cần ký được chuyển sang HROnline Sign."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phê duyệt điện tử có giá trị pháp lý không?",
+        "a": "Phê duyệt nội bộ là quyết định quản trị theo quy chế của doanh nghiệp; nhật ký điện tử ghi người duyệt và thời điểm là bằng chứng tốt. Với văn bản cần ký như hợp đồng, nên dùng chữ ký điện tử hoặc chữ ký số theo Luật Giao dịch điện tử 2023."
+      },
+      {
+        "q": "Nên bắt đầu số hóa quy trình nào?",
+        "a": "Nên bắt đầu với đơn nghỉ phép, tăng ca, bổ sung công vì số lượng lớn và ảnh hưởng trực tiếp đến lương, sau đó đến đề xuất nhân sự và điều chỉnh lương."
+      },
+      {
+        "q": "Người duyệt đi công tác thì sao?",
+        "a": "Dùng duyệt trên điện thoại và cơ chế ủy quyền có thời hạn, được ghi nhật ký, để đơn không bị treo."
+      },
+      {
+        "q": "Bao lâu thì triển khai được?",
+        "a": "Với 2–3 quy trình ưu tiên, nhiều doanh nghiệp có thể triển khai trong khoảng một tháng nếu đã có dữ liệu tổ chức và người dùng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "digital-approval-workflows",
+    "title": "Digitising approvals: no more chasing managers for signatures",
+    "description": "How to digitise approvals for leave, overtime, requests and contracts: approval steps, conditions, delegation, deadlines and e-signatures, with an example and checklist.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "A leave request sits on a manager's desk for three days because he is travelling. A hiring request needs four signatures, each meaning a walk around the office. At month-end HR cannot tell which overtime requests were approved for payroll. That is daily life for companies still approving on paper or through scattered chat messages. This guide shows how to digitise approvals properly – which processes to start with, how to design steps, and how to control and measure them."
+      },
+      {
+        "type": "h2",
+        "text": "The real cost of paper approvals"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Slow: each step depends on the approver being in the office.",
+          "Lost: nobody knows where a request is, who holds it or for how long.",
+          "Wrong data: approved forms are re-keyed into timesheets and payroll, creating omissions and errors.",
+          "No evidence: in a dispute it is hard to prove who approved what, when and with which comment.",
+          "Chat approvals: fast but unstructured, untraceable and disconnected from business data."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which processes to digitise first"
+      },
+      {
+        "type": "p",
+        "text": "Prioritise high-volume, repetitive processes that affect attendance and pay. A suggested order:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Attendance requests: leave, overtime, attendance corrections, business trips – the highest volume and directly tied to pay.",
+          "People requests: hiring requests, offers, transfers, resignations.",
+          "Salary adjustments, rewards and discipline – multi-level and tightly controlled.",
+          "Documents to sign: contracts, annexes, decisions – approval combined with e-signature.",
+          "Administrative processes: purchase requests, asset allocation, vehicle and meeting-room booking."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Designing a digital approval workflow"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "approval-flow",
+          "kind": "flow",
+          "title": "Conditional overtime approval flow",
+          "caption": "A conditional workflow: only requests above a threshold go to the director, reducing load on leadership.",
+          "alt": "Overtime approval flow: employee submits, team lead approves, hours threshold check, director approves only above the threshold, data flows automatically into the timesheet.",
+          "steps": [
+            {
+              "label": "Submit",
+              "detail": "Employee creates it on mobile"
+            },
+            {
+              "label": "Team lead",
+              "detail": "Approve or return with comment"
+            },
+            {
+              "label": "Condition",
+              "detail": "Over 20 hours this month?"
+            },
+            {
+              "label": "Director",
+              "detail": "Only above the threshold"
+            },
+            {
+              "label": "Timesheet",
+              "detail": "Automatic, no re-keying"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h3",
+        "text": "1. Define steps and approvers by role"
+      },
+      {
+        "type": "p",
+        "text": "Assign roles – line manager, department head, division director, HR – rather than named people, so workflows survive staff changes."
+      },
+      {
+        "type": "h3",
+        "text": "2. Use conditions to avoid unnecessary approvals"
+      },
+      {
+        "type": "p",
+        "text": "Not every request needs the director. Typical conditions: more than three days of leave, value above a threshold, transfers across legal entities, tenure below a set level. Conditional workflows send leaders only what truly needs their decision."
+      },
+      {
+        "type": "h3",
+        "text": "3. Set deadlines and reminders"
+      },
+      {
+        "type": "p",
+        "text": "Give each step a deadline (for example 24 working hours) with automatic reminders, and measure each approver's average handling time."
+      },
+      {
+        "type": "h3",
+        "text": "4. Delegation and substitutes"
+      },
+      {
+        "type": "p",
+        "text": "When approvers are on leave or travelling, time-limited, logged delegation keeps requests moving."
+      },
+      {
+        "type": "h3",
+        "text": "5. Allow return, request for information and recall"
+      },
+      {
+        "type": "p",
+        "text": "Beyond approve and reject, approvers should be able to return a request for more information, and submitters should be able to recall it before action. While pending, the request should be locked so nobody edits it after submission."
+      },
+      {
+        "type": "h2",
+        "text": "Combining approval with e-signature"
+      },
+      {
+        "type": "p",
+        "text": "Internal approval and document signing are different. Approval confirms a management decision; signing creates a legally valid document. For contracts, decisions and salary annexes the sensible flow is: draft – internal approval – e-signature request to the authorised signatory and employee – store the signed copy in the record. The 2023 Law on Electronic Transactions governs e-transactions and signatures; electronic labour contracts follow Decree 337/2025/ND-CP."
+      },
+      {
+        "type": "h2",
+        "text": "A 30-day rollout"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Week 1: list current processes, approvers, conditions and real handling times; choose two or three priorities.",
+          "Week 2: configure them in the system and pilot with one department.",
+          "Week 3: brief approvers, especially on mobile approval; publish the e-approval policy.",
+          "Week 4: go company-wide, stop accepting paper for digitised processes and measure handling time."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What an e-approval policy should cover"
+      },
+      {
+        "type": "p",
+        "text": "Digitisation is more than installing software. Publish a short policy so everyone understands that approval in the system carries the same internal weight as a handwritten signature. It usually covers:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which processes use e-approval and when paper stops being accepted.",
+          "Approval authority by request type and value threshold.",
+          "Handling deadlines per step and what happens when they lapse.",
+          "Delegation rules: who may delegate, for how long and for what scope.",
+          "Account security: no shared passwords, no approving on someone else's behalf.",
+          "Where approval history is stored, for how long and who can view it."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Measuring the impact"
+      },
+      {
+        "type": "p",
+        "text": "After two or three months, compare with pre-digitisation data to prove value and find improvements: average handling time per request type, overdue rate, average number of steps, share of requests returned for missing information, and attendance or payroll errors caused by requests. Hypothetical example: leave approval time falls from 2.5 days to under one day, and month-end timesheet corrections drop sharply because approved data flows straight into the system."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Digitising a seven-step paper process as is instead of simplifying first.",
+          "Still accepting paper in parallel, leaving data incomplete.",
+          "No delegation, so requests stall when approvers are away.",
+          "Approved data not flowing automatically into timesheets and payroll."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports digital approvals"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 provides a drag-and-drop workflow designer with approval step, condition, notification, email, approved and rejected nodes; conditions can use business fields such as leave days, legal entity or tenure. An approval panel embedded in every form lets users submit, approve, reject with comments, return for more information, recall and view the timeline; pending forms are locked. Approvers act on the mobile app, approved overtime and leave flow straight into the timesheet, and documents that need signing move to HROnline Sign."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are electronic approvals legally valid?",
+        "a": "Internal approval is a management decision under company policy, and an electronic log of approver and time is good evidence. Documents that must be signed, such as contracts, should use electronic or digital signatures under the 2023 Law on Electronic Transactions."
+      },
+      {
+        "q": "Which process should we digitise first?",
+        "a": "Leave, overtime and attendance corrections, because of their volume and direct effect on pay, followed by people requests and salary adjustments."
+      },
+      {
+        "q": "What if the approver is travelling?",
+        "a": "Use mobile approval and time-limited, logged delegation so requests do not stall."
+      },
+      {
+        "q": "How long does implementation take?",
+        "a": "For two or three priority processes, many companies go live in about a month if organisation and user data are ready."
+      }
+    ]
+  }
+}

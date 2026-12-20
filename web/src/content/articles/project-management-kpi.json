@@ -1,0 +1,540 @@
+{
+  "key": "project-management-kpi",
+  "published": "2026-08-11",
+  "updated": "2026-12-20",
+  "cover": "projects",
+  "modules": [
+    "performance",
+    "tasks"
+  ],
+  "related": [
+    "task-management-software",
+    "kpi-management-process",
+    "manufacturing-kpi"
+  ],
+  "vi": {
+    "slug": "kpi-quan-ly-du-an",
+    "title": "KPI quản lý dự án: chỉ số tiến độ, chi phí, chất lượng và nhân sự",
+    "description": "Bộ KPI quản lý dự án theo 6 nhóm, cách tính SPI và CPI theo giá trị thu được, KPI cho quản lý dự án và thành viên, ví dụ tính toán và lỗi thường gặp.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một dự án có thể “đúng tiến độ” trong báo cáo cho đến tuần cuối cùng rồi bất ngờ chậm hai tháng. Nguyên nhân thường không phải do thiếu cố gắng, mà do dự án được theo dõi bằng cảm nhận – “đã xong khoảng 80%” – thay vì bằng chỉ số. KPI quản lý dự án giúp ban lãnh đạo nhìn thấy sớm dấu hiệu chậm tiến độ, vượt ngân sách, chất lượng không đạt hay thành viên quá tải, khi vẫn còn thời gian điều chỉnh."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết giới thiệu bộ KPI quản lý dự án theo sáu nhóm, cách tính hai chỉ số cốt lõi SPI và CPI bằng phương pháp giá trị thu được, cách đặt KPI cho quản lý dự án và thành viên, kèm ví dụ tính và những lỗi thường gặp."
+      },
+      {
+        "type": "h2",
+        "text": "Sáu nhóm KPI quản lý dự án"
+      },
+      {
+        "type": "h3",
+        "text": "1. Tiến độ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ số hiệu suất tiến độ (SPI).",
+          "Tỷ lệ mốc quan trọng đạt đúng hạn.",
+          "Số ngày chậm so với kế hoạch cơ sở trên đường găng."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "2. Chi phí"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ số hiệu suất chi phí (CPI).",
+          "Chênh lệch chi phí so với ngân sách đã duyệt.",
+          "Dự báo chi phí hoàn thành (EAC)."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "3. Phạm vi"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số yêu cầu thay đổi phạm vi và tỷ lệ được phê duyệt.",
+          "Tỷ lệ hạng mục bàn giao đúng phạm vi đã thống nhất."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Chất lượng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ đầu ra được nghiệm thu ngay lần đầu.",
+          "Số lỗi phát hiện sau bàn giao.",
+          "Mức hài lòng của khách hàng hoặc chủ đầu tư."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Rủi ro và vấn đề"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số rủi ro mức cao đang mở và tỷ lệ có kế hoạch ứng phó.",
+          "Thời gian trung bình xử lý vướng mắc."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "6. Nguồn lực và con người"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mức sử dụng nguồn lực so với kế hoạch.",
+          "Số thành viên quá tải kéo dài.",
+          "Tỷ lệ thay đổi nhân sự chủ chốt trong dự án."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pm-kpi",
+          "kind": "tree",
+          "title": "Sáu nhóm KPI quản lý dự án",
+          "caption": "Rủi ro và nguồn lực được gộp một nhánh. Tiến độ và chi phí đo bằng SPI, CPI; các nhóm còn lại giúp giải thích vì sao SPI, CPI thay đổi.",
+          "alt": "Sơ đồ cây sáu nhóm KPI quản lý dự án: tiến độ, chi phí, phạm vi, chất lượng, rủi ro và nguồn lực, mỗi nhóm có chỉ số ví dụ.",
+          "root": "KPI dự án",
+          "children": [
+            {
+              "label": "Tiến độ",
+              "children": [
+                "SPI",
+                "Mốc đúng hạn"
+              ]
+            },
+            {
+              "label": "Chi phí",
+              "children": [
+                "CPI",
+                "Dự báo EAC"
+              ]
+            },
+            {
+              "label": "Phạm vi",
+              "children": [
+                "Yêu cầu thay đổi"
+              ]
+            },
+            {
+              "label": "Chất lượng",
+              "children": [
+                "Nghiệm thu lần đầu",
+                "Lỗi sau bàn giao"
+              ]
+            },
+            {
+              "label": "Rủi ro, nguồn lực",
+              "children": [
+                "Rủi ro cao đang mở",
+                "Thành viên quá tải"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính SPI và CPI theo giá trị thu được"
+      },
+      {
+        "type": "p",
+        "text": "Phương pháp giá trị thu được (Earned Value) dùng ba đại lượng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "PV (giá trị kế hoạch): ngân sách của phần việc lẽ ra phải xong đến thời điểm đo.",
+          "EV (giá trị thu được): ngân sách của phần việc thực tế đã xong.",
+          "AC (chi phí thực tế): số tiền thực tế đã chi cho phần việc đã xong."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Từ đó: SPI = EV / PV và CPI = EV / AC. Chỉ số bằng 1 là đúng kế hoạch, nhỏ hơn 1 là chậm tiến độ hoặc vượt chi phí."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính"
+      },
+      {
+        "type": "p",
+        "text": "Giả định dự án triển khai hệ thống có ngân sách hoàn thành (BAC) 1 tỷ đồng, kéo dài 6 tháng. Cuối tháng thứ 3: theo kế hoạch lẽ ra đã xong khối lượng trị giá 400 triệu đồng (PV); thực tế đã xong khối lượng trị giá 360 triệu đồng (EV); đã chi 420 triệu đồng (AC)."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "SPI = 360 / 400 = 0,90 → dự án chậm khoảng 10% so với kế hoạch.",
+          "CPI = 360 / 420 ≈ 0,86 → mỗi đồng chi ra chỉ tạo ra khoảng 0,86 đồng giá trị.",
+          "Dự báo chi phí hoàn thành nếu hiệu suất chi phí không đổi: EAC = BAC / CPI = 1.000 / 0,857 ≈ 1.167 triệu đồng, tức vượt khoảng 167 triệu đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phát hiện ở tháng thứ 3 cho phép quản lý dự án đề xuất giải pháp – điều chỉnh phạm vi, bổ sung nhân lực có kinh nghiệm, đàm phán lại tiến độ – thay vì báo cáo vượt ngân sách ở tháng cuối."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "evm",
+          "kind": "bars",
+          "title": "PV, EV và AC tại cuối tháng thứ 3",
+          "caption": "Giả định ngân sách 1 tỷ đồng, 6 tháng. EV thấp hơn PV (chậm tiến độ) và thấp hơn AC (vượt chi phí): SPI 0,90, CPI ≈ 0,86.",
+          "alt": "Biểu đồ cột ví dụ giả định giá trị thu được: giá trị kế hoạch 400 triệu đồng, giá trị thu được 360 triệu đồng, chi phí thực tế 420 triệu đồng.",
+          "note": "Ví dụ giả định",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "PV – kế hoạch",
+              "value": 400,
+              "tone": "muted"
+            },
+            {
+              "label": "EV – thu được",
+              "value": 360,
+              "tone": "accent"
+            },
+            {
+              "label": "AC – thực chi",
+              "value": 420,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý: EV chỉ chính xác khi cách tính “đã xong” được thống nhất. Cách đơn giản và an toàn là quy tắc 0/100 (chỉ tính khi hạng mục được nghiệm thu) hoặc 50/50 (tính 50% khi bắt đầu, 50% khi nghiệm thu) cho các hạng mục nhỏ. Hạng mục lớn nên chia nhỏ thành các gói có tiêu chí nghiệm thu riêng để EV phản ánh đúng thực tế."
+      },
+      {
+        "type": "h2",
+        "text": "KPI cho quản lý dự án và thành viên"
+      },
+      {
+        "type": "h3",
+        "text": "Quản lý dự án"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "SPI và CPI tại các mốc chính (không chỉ cuối dự án).",
+          "Tỷ lệ mốc đạt đúng hạn.",
+          "Mức hài lòng của chủ đầu tư hoặc phòng ban sử dụng.",
+          "Chất lượng quản trị: báo cáo đúng hạn, rủi ro được cập nhật, biên bản họp đầy đủ."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Thành viên dự án"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ công việc hoàn thành đúng hạn.",
+          "Tỷ lệ đầu ra được nghiệm thu không phải làm lại.",
+          "Độ chính xác ước lượng công việc (thời gian thực tế so với ước lượng).",
+          "Phản hồi của quản lý dự án và đồng nghiệp về phối hợp."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với nhân viên tham gia nhiều dự án song song, điểm KPI dự án nên được tổng hợp theo tỷ trọng thời gian tham gia, và quản lý dự án là một người đánh giá bên cạnh quản lý trực tiếp."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình áp dụng KPI dự án"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lập kế hoạch cơ sở: phạm vi, tiến độ, ngân sách theo hạng mục, được phê duyệt trước khi bắt đầu.",
+          "Thống nhất định nghĩa “hoàn thành” và tiêu chí nghiệm thu cho từng hạng mục.",
+          "Cập nhật tiến độ và chi phí định kỳ (hằng tuần hoặc hai tuần).",
+          "Tính SPI, CPI, xem xét rủi ro và vướng mắc trong họp dự án.",
+          "Kiểm soát thay đổi: mọi thay đổi phạm vi đi qua yêu cầu thay đổi có duyệt, cập nhật kế hoạch cơ sở.",
+          "Đánh giá cuối dự án: so với kế hoạch, bài học kinh nghiệm, đánh giá thành viên."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Báo cáo phần trăm hoàn thành theo cảm nhận, không gắn với nghiệm thu.",
+          "Thay đổi phạm vi bằng lời nói, không cập nhật kế hoạch, cuối dự án không biết vì sao vượt.",
+          "Chỉ đánh giá quản lý dự án bằng việc có xong đúng hạn hay không, bỏ qua chất lượng và con người.",
+          "Không theo dõi tải công việc, thành viên chủ chốt quá tải rồi nghỉ việc giữa dự án.",
+          "Đánh giá thành viên dự án mà không lấy ý kiến quản lý dự án."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Theo dõi dự án trên HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Công việc & dự án của HrOnline 2.0 quản lý dự án theo giai đoạn, mốc, rủi ro, vướng mắc và thành viên, có mẫu dự án; công việc có phụ thuộc và đề xuất dời lịch, xem theo danh sách, Kanban, Gantt, lịch và Workload (tính cả ca làm, nghỉ phép); quy trình có SLA; cùng dashboard và báo cáo xuất Excel, PDF. Kết quả có thể làm nguồn dữ liệu cho phân hệ Đánh giá KPI với kỳ đánh giá theo dự án."
+      }
+    ],
+    "faq": [
+      {
+        "q": "SPI và CPI là gì?",
+        "a": "SPI (chỉ số hiệu suất tiến độ) = giá trị thu được / giá trị kế hoạch; CPI (chỉ số hiệu suất chi phí) = giá trị thu được / chi phí thực tế. Nhỏ hơn 1 nghĩa là chậm tiến độ hoặc vượt chi phí."
+      },
+      {
+        "q": "Dự án nhỏ có cần tính giá trị thu được không?",
+        "a": "Không bắt buộc. Dự án nhỏ có thể dùng tỷ lệ mốc đạt đúng hạn và chênh lệch chi phí. Giá trị thu được hữu ích với dự án có ngân sách và thời gian đủ lớn."
+      },
+      {
+        "q": "Làm sao đánh giá nhân viên tham gia nhiều dự án?",
+        "a": "Tổng hợp điểm từng dự án theo tỷ trọng thời gian tham gia, lấy ý kiến quản lý dự án và quản lý trực tiếp."
+      },
+      {
+        "q": "Bao lâu nên cập nhật KPI dự án?",
+        "a": "Thường hằng tuần hoặc hai tuần một lần, gắn với họp dự án, để kịp phát hiện chênh lệch."
+      }
+    ]
+  },
+  "en": {
+    "slug": "project-management-kpi",
+    "title": "Project management KPIs: schedule, cost, quality and people",
+    "description": "Project management KPIs in six groups, how to calculate SPI and CPI with earned value, KPIs for project managers and team members, a worked example and pitfalls.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "A project can report “on schedule” until the final week and then suddenly slip by two months. The cause is rarely lack of effort; it is tracking by feel – “about 80% done” – instead of by indicators. Project management KPIs show leaders early signs of delay, overspend, quality issues or overloaded team members while there is still time to act."
+      },
+      {
+        "type": "p",
+        "text": "This article presents project KPIs in six groups, explains the two core earned-value indicators SPI and CPI, shows how to set KPIs for project managers and team members, and gives a worked example and common mistakes."
+      },
+      {
+        "type": "h2",
+        "text": "Six groups of project KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Schedule: schedule performance index (SPI), share of milestones met on time, days of slippage on the critical path.",
+          "Cost: cost performance index (CPI), variance against the approved budget, estimate at completion (EAC).",
+          "Scope: number of change requests and approval rate; share of deliverables within agreed scope.",
+          "Quality: first-time acceptance rate, defects found after handover, client or sponsor satisfaction.",
+          "Risks and issues: open high risks and share with response plans; average time to resolve issues.",
+          "Resources and people: resource utilisation against plan, members overloaded for long periods, turnover of key project staff."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pm-kpi",
+          "kind": "tree",
+          "title": "Six groups of project KPIs",
+          "caption": "Risk and resources share one branch. Schedule and cost are measured by SPI and CPI; the other groups help explain why those indices move.",
+          "alt": "Tree of six project KPI groups: schedule, cost, scope, quality, risk and resources, each with example indicators.",
+          "root": "Project KPIs",
+          "children": [
+            {
+              "label": "Schedule",
+              "children": [
+                "SPI",
+                "Milestones on time"
+              ]
+            },
+            {
+              "label": "Cost",
+              "children": [
+                "CPI",
+                "EAC forecast"
+              ]
+            },
+            {
+              "label": "Scope",
+              "children": [
+                "Change requests"
+              ]
+            },
+            {
+              "label": "Quality",
+              "children": [
+                "First-time acceptance",
+                "Post-handover defects"
+              ]
+            },
+            {
+              "label": "Risk, resources",
+              "children": [
+                "Open high risks",
+                "Overloaded members"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Calculating SPI and CPI with earned value"
+      },
+      {
+        "type": "p",
+        "text": "Earned value uses three quantities:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "PV (planned value): the budget of work scheduled to be complete by the measurement date.",
+          "EV (earned value): the budget of work actually completed.",
+          "AC (actual cost): what was actually spent on the completed work."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then SPI = EV / PV and CPI = EV / AC. A value of 1 is on plan; below 1 means behind schedule or over budget."
+      },
+      {
+        "type": "h3",
+        "text": "Worked example"
+      },
+      {
+        "type": "p",
+        "text": "Assume a system implementation with a budget at completion (BAC) of VND 1 billion over six months. At the end of month 3, work worth VND 400 million should be complete (PV); work worth VND 360 million is complete (EV); VND 420 million has been spent (AC)."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "SPI = 360 / 400 = 0.90 → about 10% behind schedule.",
+          "CPI = 360 / 420 ≈ 0.86 → each dong spent delivers about 0.86 dong of value.",
+          "If cost performance stays the same, EAC = BAC / CPI = 1,000 / 0.857 ≈ VND 1,167 million, an overrun of about VND 167 million."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Spotting this in month 3 lets the project manager propose options – adjust scope, add experienced people, renegotiate the schedule – instead of reporting an overrun in the final month."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "evm",
+          "kind": "bars",
+          "title": "PV, EV and AC at the end of month 3",
+          "caption": "Assumption: VND 1 billion budget over six months. EV is below PV (behind schedule) and below AC (over budget): SPI 0.90, CPI ≈ 0.86.",
+          "alt": "Hypothetical earned-value bar chart: planned value VND 400 million, earned value VND 360 million, actual cost VND 420 million.",
+          "note": "Hypothetical example",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "PV – planned",
+              "value": 400,
+              "tone": "muted"
+            },
+            {
+              "label": "EV – earned",
+              "value": 360,
+              "tone": "accent"
+            },
+            {
+              "label": "AC – actual cost",
+              "value": 420,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "EV is only accurate when “done” is clearly defined. For small work packages, the 0/100 rule (credit only on acceptance) or the 50/50 rule (half at start, half at acceptance) is simple and safe."
+      },
+      {
+        "type": "h2",
+        "text": "KPIs for project managers and team members"
+      },
+      {
+        "type": "p",
+        "text": "Project managers: SPI and CPI at key milestones (not just at the end), milestones met on time, sponsor or user satisfaction, and governance quality – timely reports, updated risk logs, complete meeting minutes."
+      },
+      {
+        "type": "p",
+        "text": "Team members: on-time task completion, deliverables accepted without rework, estimation accuracy (actual versus estimated effort) and feedback from the project manager and peers on collaboration."
+      },
+      {
+        "type": "p",
+        "text": "For people on several projects at once, combine project scores by share of time, with the project manager as a reviewer alongside the line manager."
+      },
+      {
+        "type": "h2",
+        "text": "Applying project KPIs"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Set a baseline: scope, schedule and budget by work package, approved before kick-off.",
+          "Agree the definition of done and acceptance criteria for each package.",
+          "Update progress and cost weekly or fortnightly.",
+          "Calculate SPI and CPI and review risks and issues in project meetings.",
+          "Control change: every scope change goes through an approved change request and updates the baseline.",
+          "Close out: compare with plan, capture lessons learned and assess team members."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Reporting percent complete by feel rather than acceptance.",
+          "Verbal scope changes without plan updates, so nobody knows why the project overran.",
+          "Judging project managers only on finishing on time, ignoring quality and people.",
+          "Not tracking workload, so key members burn out and leave mid-project.",
+          "Assessing project members without the project manager's input."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tracking projects in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0's Tasks & Projects module manages projects by phase, milestone, risk, issue and member, with project templates; tasks support dependencies and rescheduling proposals, with list, Kanban, Gantt, calendar and Workload views (accounting for shifts and leave); processes carry SLAs; and dashboards and reports export to Excel and PDF. Results can feed the KPI module, which supports project-based review periods."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are SPI and CPI?",
+        "a": "SPI (schedule performance index) = earned value / planned value; CPI (cost performance index) = earned value / actual cost. Below 1 means behind schedule or over budget."
+      },
+      {
+        "q": "Do small projects need earned value?",
+        "a": "Not necessarily. Small projects can use milestones met on time and cost variance; earned value pays off on projects with meaningful budgets and durations."
+      },
+      {
+        "q": "How do we assess people on several projects?",
+        "a": "Combine project scores by share of time and gather input from both project managers and the line manager."
+      },
+      {
+        "q": "How often should project KPIs be updated?",
+        "a": "Usually weekly or fortnightly, alongside project meetings, so variances are caught early."
+      }
+    ]
+  }
+}

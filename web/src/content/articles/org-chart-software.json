@@ -1,0 +1,454 @@
+{
+  "key": "org-chart-software",
+  "published": "2026-03-29",
+  "updated": "2026-12-20",
+  "cover": "orgChart",
+  "modules": [
+    "core-hr"
+  ],
+  "related": [
+    "employee-records-software",
+    "hr-digital-transformation",
+    "choosing-hr-software"
+  ],
+  "vi": {
+    "slug": "phan-mem-ve-so-do-nhan-su",
+    "title": "Phần mềm vẽ sơ đồ nhân sự: cách xây sơ đồ tổ chức luôn cập nhật",
+    "description": "So sánh vẽ sơ đồ nhân sự bằng công cụ đồ họa và phần mềm nhân sự, các mô hình sơ đồ tổ chức phổ biến, quy trình 5 bước và lỗi thường gặp khi cập nhật.",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Sơ đồ nhân sự (sơ đồ tổ chức) cho biết doanh nghiệp được chia thành những đơn vị nào, ai báo cáo cho ai và mỗi bộ phận có bao nhiêu người. Đây là tài liệu đầu tiên mà nhân viên mới, nhà đầu tư hay đoàn kiểm tra muốn xem. Vấn đề là ở nhiều doanh nghiệp, sơ đồ được vẽ một lần bằng PowerPoint hay công cụ đồ họa, rồi nhanh chóng lỗi thời sau vài đợt tuyển dụng, điều chuyển và nghỉ việc."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết so sánh hai cách làm – vẽ thủ công và sinh sơ đồ từ dữ liệu nhân sự – giới thiệu các mô hình tổ chức phổ biến và quy trình xây dựng sơ đồ luôn đúng với thực tế."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao sơ đồ nhân sự hay bị lỗi thời?"
+      },
+      {
+        "type": "p",
+        "text": "Sơ đồ vẽ tay là một bản sao tĩnh của dữ liệu. Mỗi khi có quyết định bổ nhiệm, điều chuyển hay thôi việc, phòng nhân sự phải nhớ sửa thêm ở file sơ đồ. Với doanh nghiệp 200 người, tỷ lệ biến động 20% mỗi năm nghĩa là khoảng 40 người nghỉ, cộng thêm tuyển mới và điều chuyển nội bộ – hàng chục lần cần sửa sơ đồ mỗi năm. Chỉ cần bỏ sót vài lần, sơ đồ đã không còn đáng tin."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "draw-vs-data",
+          "kind": "compare",
+          "title": "Vẽ sơ đồ thủ công và sinh sơ đồ từ dữ liệu nhân sự",
+          "caption": "Công cụ đồ họa phù hợp cho bản trình bày một lần; sơ đồ sinh từ dữ liệu phù hợp để vận hành hằng ngày.",
+          "alt": "So sánh hai cách làm sơ đồ nhân sự: vẽ thủ công bằng công cụ đồ họa và sinh tự động từ dữ liệu phòng ban, nhân viên trong phần mềm nhân sự.",
+          "left": {
+            "title": "Vẽ thủ công",
+            "items": [
+              "Đẹp, tùy biến tự do",
+              "Phải sửa tay mỗi lần thay đổi",
+              "Không biết số người thực tế",
+              "Dễ lệch với hồ sơ nhân sự"
+            ]
+          },
+          "right": {
+            "title": "Sinh từ dữ liệu",
+            "items": [
+              "Cập nhật theo hồ sơ, quyết định",
+              "Đếm nhân viên tự động",
+              "Bấm vào người để xem hồ sơ",
+              "Phân quyền theo phạm vi xem"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Các mô hình sơ đồ tổ chức phổ biến"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Theo chức năng: các khối kinh doanh, sản xuất, tài chính, nhân sự… Phù hợp doanh nghiệp vừa và nhỏ, một ngành nghề.",
+          "Theo khu vực hoặc chi nhánh: mỗi vùng, mỗi cửa hàng là một đơn vị. Phổ biến ở bán lẻ, F&B, phân phối.",
+          "Theo sản phẩm hoặc dự án: mỗi dòng sản phẩm, dự án có đội riêng. Thường gặp ở công ty công nghệ, xây dựng.",
+          "Ma trận: nhân viên vừa thuộc phòng chức năng vừa thuộc dự án. Cần thể hiện cả quan hệ báo cáo chính và kiêm nhiệm.",
+          "Nhiều pháp nhân: tập đoàn có công ty mẹ, công ty con; sơ đồ cần lọc được theo từng pháp nhân."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình 5 bước xây sơ đồ nhân sự luôn cập nhật"
+      },
+      {
+        "type": "h3",
+        "text": "Bước 1: Chuẩn hóa cây phòng ban"
+      },
+      {
+        "type": "p",
+        "text": "Liệt kê toàn bộ đơn vị, mã đơn vị và đơn vị cha. Nguyên tắc: mỗi đơn vị chỉ có một cha, không tạo vòng lặp, tên thống nhất. Đây cũng là cây dùng cho phân quyền và báo cáo."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 2: Xác định trưởng đơn vị"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi đơn vị cần có người phụ trách. Dữ liệu này còn được dùng cho quy trình duyệt, ví dụ đơn nghỉ phép gửi tới trưởng phòng gần nhất."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 3: Gắn nhân viên vào đơn vị và chức danh"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi hồ sơ nhân viên có phòng ban, chức danh, quản lý trực tiếp. Người kiêm nhiệm cần ghi rõ vị trí chính và vị trí kiêm nhiệm."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 4: Liên kết với quyết định nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Bổ nhiệm, điều chuyển, thôi việc đi qua quyết định có hiệu lực theo ngày. Khi quyết định có hiệu lực, hồ sơ tự cập nhật và sơ đồ đổi theo – không cần ai nhớ sửa."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 5: Công bố theo quyền"
+      },
+      {
+        "type": "p",
+        "text": "Lãnh đạo xem toàn bộ, quản lý xem nhánh của mình, nhân viên xem danh bạ và quan hệ báo cáo. Sơ đồ in hoặc xuất ra chỉ dùng cho mục đích trình bày tại một thời điểm."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "org-steps",
+          "kind": "flow",
+          "title": "Năm bước để sơ đồ tổ chức tự cập nhật",
+          "caption": "Mấu chốt là bước 4: thay đổi tổ chức đi qua quyết định nhân sự có ngày hiệu lực, nên sơ đồ luôn khớp với hồ sơ.",
+          "alt": "Sơ đồ năm bước xây sơ đồ nhân sự: chuẩn hóa cây phòng ban, xác định trưởng đơn vị, gắn nhân viên, liên kết quyết định nhân sự, công bố theo quyền.",
+          "steps": [
+            {
+              "label": "Chuẩn hóa cây phòng ban"
+            },
+            {
+              "label": "Xác định trưởng đơn vị"
+            },
+            {
+              "label": "Gắn nhân viên, chức danh"
+            },
+            {
+              "label": "Liên kết quyết định"
+            },
+            {
+              "label": "Công bố theo quyền"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: tái cấu trúc một khối kinh doanh"
+      },
+      {
+        "type": "p",
+        "text": "Giả định khối Kinh doanh 60 người có ba phòng theo sản phẩm. Ban giám đốc quyết định chuyển sang mô hình theo khu vực: Bắc, Trung, Nam, hiệu lực từ ngày 1 của quý sau. Nếu vẽ tay, nhân sự phải sửa sơ đồ, sửa 60 hồ sơ và thông báo lại tuyến duyệt. Nếu làm trên phần mềm: tạo ba phòng mới dưới khối Kinh doanh, lập quyết định điều chuyển hàng loạt cho 60 người với cùng ngày hiệu lực, gửi duyệt. Đến ngày hiệu lực, hồ sơ, quá trình công tác, sơ đồ và tuyến duyệt theo trưởng phòng đều đổi cùng lúc; ba phòng cũ được đóng khi không còn nhân viên."
+      },
+      {
+        "type": "h2",
+        "text": "Sơ đồ nhân sự còn dùng để làm gì?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phân tích định biên: so sánh số người thực tế với định biên từng đơn vị.",
+          "Phát hiện “nút thắt”: một quản lý có quá nhiều cấp dưới trực tiếp hoặc ngược lại, quá nhiều tầng quản lý.",
+          "Lập kế hoạch kế nhiệm cho các vị trí quản lý chủ chốt.",
+          "Hội nhập nhân viên mới: biết ai làm gì, liên hệ ai."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân quyền xem sơ đồ: ai thấy gì?"
+      },
+      {
+        "type": "p",
+        "text": "Sơ đồ nhân sự sinh từ dữ liệu có lợi thế là áp dụng được cùng quy tắc phân quyền với hồ sơ. Một cách phân chia thường dùng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ban giám đốc và nhân sự tổng: toàn bộ sơ đồ, số lượng nhân viên, vị trí trống so với định biên.",
+          "Trưởng khối, trưởng phòng: nhánh của mình và các đơn vị con, danh sách nhân viên trong nhánh.",
+          "Nhân viên: cây đơn vị, trưởng đơn vị và thông tin liên hệ công việc của đồng nghiệp; không xem ngày sinh, địa chỉ hay lương."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi cần gửi sơ đồ cho đối tác hoặc nhà đầu tư, chỉ xuất cấp đơn vị và trưởng đơn vị, ghi rõ ngày chốt dữ liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số nên theo dõi từ sơ đồ"
+      },
+      {
+        "type": "p",
+        "text": "Một vài chỉ số đơn giản giúp ban lãnh đạo đánh giá cấu trúc tổ chức:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tầm kiểm soát: số nhân viên báo cáo trực tiếp cho mỗi quản lý. Quá thấp gây tốn chi phí quản lý; quá cao khiến quản lý không kịp kèm cặp.",
+          "Số tầng quản lý từ tổng giám đốc tới nhân viên tuyến đầu.",
+          "Tỷ lệ vị trí quản lý đang trống hoặc do người kiêm nhiệm.",
+          "Chênh lệch giữa số người thực tế và định biên theo đơn vị."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng sơ đồ đồ họa làm nguồn dữ liệu chính, trong khi hồ sơ nhân sự lại ghi khác.",
+          "Cây phòng ban có đơn vị trùng tên hoặc đơn vị “tạm” không bao giờ đóng.",
+          "Sửa trực tiếp phòng ban trên hồ sơ mà không có quyết định, mất dấu lịch sử.",
+          "Công khai toàn bộ sơ đồ kèm thông tin cá nhân cho mọi người, vượt quá nhu cầu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sơ đồ tổ chức trong HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có màn Sơ đồ tổ chức dựng từ cây phòng ban: chọn gốc, tìm phòng và mở đúng nhánh, thu gọn, phóng to, bật “Hiển thị nhân viên” để tải danh sách từng phòng khi cần và bấm vào người để mở hồ sơ. Cây phòng ban đếm nhân viên kể cả phòng con, chặn chọn phòng con làm cha; quyết định điều chuyển có duyệt tự cập nhật hồ sơ khi tới ngày hiệu lực."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nên vẽ sơ đồ nhân sự bằng công cụ nào?",
+        "a": "Để trình bày một lần, công cụ đồ họa là đủ. Để vận hành, nên dùng sơ đồ sinh từ dữ liệu phòng ban và hồ sơ nhân viên trong phần mềm nhân sự để không phải sửa tay."
+      },
+      {
+        "q": "Sơ đồ tổ chức có cần thể hiện tên từng nhân viên không?",
+        "a": "Không bắt buộc. Nhiều doanh nghiệp chỉ hiển thị đơn vị và trưởng đơn vị, cho phép mở danh sách nhân viên khi người xem có quyền."
+      },
+      {
+        "q": "Làm sao thể hiện nhân viên kiêm nhiệm?",
+        "a": "Ghi một vị trí chính và các vị trí kiêm nhiệm trong hồ sơ; sơ đồ hiển thị người đó ở vị trí chính và có thể liệt kê vị trí kiêm nhiệm trong chi tiết."
+      },
+      {
+        "q": "Bao lâu nên rà soát cơ cấu tổ chức?",
+        "a": "Thường mỗi năm một lần cùng kế hoạch nhân sự, hoặc khi có thay đổi chiến lược, mở chi nhánh, sáp nhập."
+      }
+    ]
+  },
+  "en": {
+    "slug": "org-chart-software",
+    "title": "Org chart software: building an org chart that stays up to date",
+    "description": "Drawing org charts by hand versus generating them from HR data, common organisational structures, a five-step process and mistakes that keep charts outdated.",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "An org chart shows which units a company is divided into, who reports to whom and how many people each unit has. It is the first document new hires, investors and inspectors ask for. Yet in many companies it is drawn once in PowerPoint or a diagramming tool and becomes outdated after a few rounds of hiring, transfers and resignations."
+      },
+      {
+        "type": "p",
+        "text": "This article compares drawing charts by hand with generating them from HR data, outlines common structures and describes a process that keeps the chart accurate."
+      },
+      {
+        "type": "h2",
+        "text": "Why org charts go stale"
+      },
+      {
+        "type": "p",
+        "text": "A hand-drawn chart is a static copy of data. Every appointment, transfer or termination means HR must remember to edit the chart file too. In a 200-person company with 20% annual turnover, around 40 people leave each year, plus new hires and internal moves – dozens of edits a year. Miss a few and the chart can no longer be trusted."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "draw-vs-data",
+          "kind": "compare",
+          "title": "Hand-drawn versus data-driven org charts",
+          "caption": "Diagramming tools suit one-off presentations; charts generated from HR data suit day-to-day operations.",
+          "alt": "Comparison of two ways to build an org chart: drawing manually in a diagramming tool versus generating it from department and employee data in HR software.",
+          "left": {
+            "title": "Hand-drawn",
+            "items": [
+              "Attractive, freely styled",
+              "Manual edit after every change",
+              "No live headcount",
+              "Drifts from HR records"
+            ]
+          },
+          "right": {
+            "title": "Generated from data",
+            "items": [
+              "Follows records and decisions",
+              "Automatic headcount",
+              "Click a person to open the file",
+              "Visibility by permission"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Common organisational structures"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Functional: sales, operations, finance, HR. Suits small and mid-sized single-industry firms.",
+          "Geographic or branch-based: each region or store is a unit. Common in retail, F&B and distribution.",
+          "Product or project-based: each product line or project has its own team, typical in technology and construction.",
+          "Matrix: people belong to a functional department and a project; the chart must show primary reporting lines and concurrent roles.",
+          "Multi-entity: groups with parent and subsidiaries need charts filterable by legal entity."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Five steps to a self-updating org chart"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Standardise the department tree: list every unit, its code and parent. One parent per unit, no loops, consistent names. The same tree drives permissions and reports.",
+          "Name a head for each unit. This data also drives approval routing – for example, leave requests going to the nearest department head.",
+          "Assign every employee a unit, title and line manager, recording primary and concurrent positions separately.",
+          "Link changes to HR decisions: appointments, transfers and terminations go through decisions with effective dates; when a decision takes effect, the record updates and the chart follows – nobody has to remember.",
+          "Publish by permission: executives see everything, managers their branch, employees the directory and reporting lines. Exports are snapshots for presentations only."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "org-steps",
+          "kind": "flow",
+          "title": "Five steps to a self-updating org chart",
+          "caption": "The key is step 4: organisational changes go through HR decisions with effective dates, so the chart always matches the records.",
+          "alt": "Five-step flow: standardise department tree, name unit heads, assign employees and titles, link to HR decisions, publish by permission.",
+          "steps": [
+            {
+              "label": "Standardise unit tree"
+            },
+            {
+              "label": "Name unit heads"
+            },
+            {
+              "label": "Assign people, titles"
+            },
+            {
+              "label": "Link to HR decisions"
+            },
+            {
+              "label": "Publish by permission"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: restructuring a sales division"
+      },
+      {
+        "type": "p",
+        "text": "Assume a 60-person sales division organised by product into three departments. Management moves to a regional model – North, Central, South – from the first day of next quarter. By hand, HR must redraw the chart, edit 60 records and re-announce approval routes. In software, HR creates three new departments under Sales, raises a bulk transfer decision for the 60 people with one effective date and submits it for approval. On that date, records, job history, the chart and manager-based approval routes all change together; the old departments are closed once empty."
+      },
+      {
+        "type": "h2",
+        "text": "What else is the chart used for?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Headcount analysis: comparing actual staff with the approved headcount of each unit.",
+          "Spotting bottlenecks: a manager with too many direct reports, or too many management layers.",
+          "Succession planning for key management positions.",
+          "Onboarding: helping new hires see who does what and whom to contact."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chart permissions: who sees what?"
+      },
+      {
+        "type": "p",
+        "text": "A chart generated from data can follow the same permission rules as employee records. A common split:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Executives and central HR: the full chart, headcount and vacancies against approved headcount.",
+          "Division and department heads: their own branch and sub-units, with staff lists.",
+          "Employees: the unit tree, unit heads and colleagues' work contact details – not birthdays, addresses or pay."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When sending a chart to partners or investors, export unit and head level only, stating the data cut-off date."
+      },
+      {
+        "type": "h2",
+        "text": "Metrics to track from the chart"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Span of control: direct reports per manager. Too low inflates management cost; too high leaves no time for coaching.",
+          "Number of management layers from CEO to front line.",
+          "Share of management positions vacant or held concurrently.",
+          "Gap between actual headcount and approved headcount by unit."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Using the diagram as the master source while HR records say something else.",
+          "Duplicate unit names or “temporary” units never closed.",
+          "Editing departments directly on records without a decision, losing history.",
+          "Publishing the full chart with personal details to everyone."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Org charts in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 has an Org Chart screen built from the department tree: choose the root, search for a unit and open its branch, collapse, zoom, switch on “Show employees” to load each unit's staff on demand, and click a person to open their file. The department tree counts employees including sub-units and blocks invalid parent choices; approved transfer decisions update records automatically on their effective date."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which tool should we use to draw an org chart?",
+        "a": "For a one-off presentation a diagramming tool is fine. For operations, generate the chart from department and employee data in your HR system so it never needs manual edits."
+      },
+      {
+        "q": "Should the chart show every employee's name?",
+        "a": "Not necessarily. Many companies show units and heads only, letting authorised viewers expand the staff list."
+      },
+      {
+        "q": "How do we show concurrent roles?",
+        "a": "Record one primary position and the concurrent positions; the chart shows the person in the primary position and lists the others in the details."
+      },
+      {
+        "q": "How often should the structure be reviewed?",
+        "a": "Usually once a year with workforce planning, or when strategy changes, branches open or entities merge."
+      }
+    ]
+  }
+}

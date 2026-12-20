@@ -1,4 +1,8 @@
-// Renders every route to static HTML (dist/<path>/index.html), plus 404.html, sitemap.xml and robots.txt.
+// Renders every route to static HTML, plus 404.html, sitemap.xml and robots.txt.
+// File layout keeps the old hronline.vn URLs servable by any static server (IIS / nginx, see scripts/serve.mjs):
+//   /                         → dist/index.html
+//   /tinh-nang-cham-cong.html → dist/tinh-nang-cham-cong.html   (legacy module pages keep their .html name)
+//   /Chuyen-doi-so            → dist/Chuyen-doi-so/index.html  (exact case kept; the servers fall back case-insensitively)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -58,7 +62,7 @@ function pageChunks(name) {
 }
 fs.rmSync(path.join(dist, '.vite'), { recursive: true, force: true });
 if (!textChunk('vi', 'core') || !textChunk('en', 'core')) throw new Error('content chunks not found in dist/assets (vite.config.ts manualChunks)');
-const siteUrl = (process.env.VITE_SITE_URL || 'https://www.hronline.vn').replace(/\/$/, '');
+const siteUrl = (process.env.VITE_SITE_URL || 'https://hronline.vn').replace(/\/$/, '');
 
 const partialErrors = [];
 function write(url, file) {
@@ -74,9 +78,17 @@ function write(url, file) {
   fs.writeFileSync(target, out);
 }
 
+/** URL path → file under dist/. */
+export const fileFor = url => (url === '/' ? 'index.html' : /\.html$/i.test(url) ? url.slice(1) : path.join(url.slice(1), 'index.html'));
 let n = 0;
-for (const p of pages) for (const l of locales) { write(p.paths[l], path.join(p.paths[l].slice(1), 'index.html')); n++; }
-write('/', 'index.html'); n++;
+const written = new Map();
+for (const p of pages) for (const l of locales) {
+  const file = fileFor(p.paths[l]);
+  const key = file.toLowerCase();
+  if (written.has(key)) throw new Error(`${p.paths[l]} and ${written.get(key)} map to the same file ${file}`);
+  written.set(key, p.paths[l]);
+  write(p.paths[l], file); n++;
+}
 write('/vi/404', '404.html');
 write('/en/404', 'en/404.html'); n += 2;
 
@@ -87,10 +99,10 @@ if (partialErrors.length) {
 
 const today = new Date().toISOString().slice(0, 10);
 const urls = pages.filter(p => !p.noindex).flatMap(p => locales.map(l => {
-  const alts = locales.map(a => `    <xhtml:link rel="alternate" hreflang="${a}" href="${siteUrl}${p.paths[a]}"/>`).join('\n');
+  const alts = locales.map(a => `    <xhtml:link rel="alternate" hreflang="${a === 'vi' ? 'vi-VN' : 'en'}" href="${siteUrl}${p.paths[a]}"/>`).join('\n');
   return `  <url>\n    <loc>${siteUrl}${p.paths[l]}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}${p.paths.vi}"/>\n  </url>`;
 }));
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nDisallow: /vi/cam-on\nDisallow: /en/thank-you\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
+fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nDisallow: /cam-on\nDisallow: /en/thank-you\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
 fs.rmSync(path.join(root, 'dist-ssr'), { recursive: true, force: true });
 console.log(`prerendered ${n} pages, sitemap with ${urls.length} URLs`);

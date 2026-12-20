@@ -2,14 +2,14 @@ import type { LegalContent, LegalSection } from '../vi/legal';
 
 export const legal: LegalContent = {
   metaTitle: 'Privacy and personal data protection policy | HROnline',
-  metaDescription: 'How HROnline / xFlow AI collects, uses, stores and protects the personal data you provide through hronline.vn, in line with Vietnam Decree 13/2023/ND-CP.',
+  metaDescription: 'How HROnline (SoftOne) collects, uses, stores and protects the personal data you provide through hronline.vn, in line with Vietnam Decree 13/2023/ND-CP.',
   title: 'Privacy and personal data protection policy',
   updatedLabel: 'Version',
-  intro: 'This policy explains how xFlow AI – the developer of HROnline – processes the personal data you provide when using this website, in line with Vietnam Decree 13/2023/ND-CP on personal data protection and related Vietnamese law.',
+  intro: 'This policy explains how SoftOne Software Technology Solutions JSC – the provider of HROnline – processes the personal data you provide when using this website, in line with Vietnam Decree 13/2023/ND-CP on personal data protection and related Vietnamese law.',
   sections: [
-    { title: '1. Data controller and processor', paragraphs: ['xFlow Technology Company Limited (xFlow AI) – tax code 0319263941, head office: No. 19, Street 32, Rio Vista Urban Area, Phuoc Long Ward, Ho Chi Minh City – develops and provides HROnline and is the controller and processor of personal data collected through this website.'] },
+    { title: '1. Data controller and processor', paragraphs: ['SoftOne Software Technology Solutions JSC (SoftOne) – head office: 8th floor, Pearl Plaza, 561A Dien Bien Phu, Ward 25, Binh Thanh District, Ho Chi Minh City – provides HROnline and is the controller and processor of personal data collected through this website.', 'This website does not collect the HR data held inside customers’ HROnline software. Data in the software is processed under the service contract between SoftOne and the customer company.'] },
     { title: '2. Data we collect', items: [
-      'Data you enter in the consultation / demo / quote forms: full name, company, job title, phone, email, industry, company size, number of projects, number of legal entities, package of interest, modules of interest, requirements and preferred contact time.',
+      'Data you enter in the consultation / demo / quote forms: full name, company, job title, phone, email, industry, company size, number of branches, deployment model (SaaS / On-Premise), package of interest, modules of interest, requirements and preferred contact time.',
       '“Call me back” form: only your name and phone number.',
       'Resource download form: full name, work email, company name and the resource you chose.',
       'Answers in the package suggestion tool (pricing page) are processed only in your browser and are not sent to our server, unless you go on to submit the quote form.',
@@ -21,7 +21,7 @@ export const legal: LegalContent = {
       'Contacting you, arranging a demo and answering your request.',
       'Sending a confirmation email that your request was received (when you give an email) and providing the resource you asked to download.',
       'Calling you back when you use “Call me back”.',
-      'Managing the consultation internally (status, owner, contact history, and a priority computed automatically from the request type, package, company size, legal entities and projects you state – never used for decisions with legal effect on you).',
+      'Managing the consultation internally (status, owner, contact history, and a priority computed automatically from the request type, package, company size and deployment model you state – never used for decisions with legal effect on you).',
       'Measuring marketing channel performance in aggregate.',
       'Preventing spam and form abuse.',
     ], paragraphs: ['We do not sell, rent or share your personal data with third parties for marketing.'] },

@@ -6,7 +6,20 @@
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body { @apply bg-white font-sans text-ink antialiased; text-rendering: optimizeLegibility; }
   h1, h2, h3 { text-wrap: balance; }
-  :focus-visible { outline: 2px solid #FF8A00; outline-offset: 2px; }
+  :focus-visible { outline: 2px solid #00A498; outline-offset: 2px; }
   summary::-webkit-details-marker { display: none; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+}
+
+@layer components {
+  /* Subtle engineering grid used behind heroes (no gradient blobs). */
+  .bg-grid { background-image: linear-gradient(to right, rgba(40,108,180,.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(40,108,180,.07) 1px, transparent 1px); background-size: 48px 48px; }
+  .bg-grid-dark { background-image: linear-gradient(to right, rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 48px 48px; }
+  .shot-ph { background: linear-gradient(135deg, #EEF3F9, #F7F9FC); }
+}
+
+@layer utilities {
+  .float-slow { animation: float-y 7s ease-in-out infinite; }
+  .float-slower { animation: float-y 9s ease-in-out infinite; animation-delay: -3s; }
+  @keyframes float-y { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 }

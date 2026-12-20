@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { CalendarDays, Clock, UserRound } from 'lucide-react';
-import { articleKeys, type ArticleKey, type PageDef } from '../i18n/routes';
+import { Link } from 'react-router-dom';
+import { articleKeys, categoryKeys, type ArticleKey, type CategoryKey, type PageDef } from '../i18n/routes';
 import { formatDate, useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import type { ArticleBlock } from '../content/types';
@@ -21,11 +22,11 @@ function ArticleCta({ module, articleKey }: { module: SolutionKey; articleKey: s
   const { c, path } = useLocale();
   const t = c.ui.articleCta;
   return (
-    <aside className="mt-12 rounded-2xl bg-navy p-6 text-white sm:p-8" data-testid="article-cta" aria-label={t.eyebrow}>
-      <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-accent">{t.eyebrow}</p>
+    <aside className="mt-12 rounded-xl bg-navy p-6 text-white sm:p-8" data-testid="article-cta" aria-label={t.eyebrow}>
+      <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-300">{t.eyebrow}</p>
       <p className="mt-2 font-display text-xl font-bold leading-snug">{t.text.replace('{module}', c.solutions[module].name)}</p>
       <div className="mt-5 flex flex-wrap gap-3">
-        <LinkButton to={path(`solution:${module}`)} variant="accent" event="click_article_cta" arrow>{t.module}</LinkButton>
+        <LinkButton to={path(`solution:${module}`)} variant="light" event="click_article_cta" arrow>{t.module}</LinkButton>
         <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="white" event="click_demo">{t.demo}</LinkButton>
         <LinkButton to={path('quote')} variant="white" event="click_quote">{t.quote}</LinkButton>
       </div>
@@ -36,15 +37,16 @@ function ArticleCta({ module, articleKey }: { module: SolutionKey; articleKey: s
 const PAGE_SIZE = 12;
 
 export function InsightsIndex({ page }: { page: PageDef }) {
-  const { c, locale } = useLocale();
+  const { c, locale, path } = useLocale();
   const p = c.pages.insights;
   const u = c.ui.article;
-  const [cat, setCat] = useState<string | null>(null);
+  const cat = page.kind === 'category' ? (page.param as CategoryKey) : null;
   const [shown, setShown] = useState(PAGE_SIZE);
   const focusFrom = useRef<number | null>(null);
   const listRef = useRef<HTMLUListElement>(null);
-  const list = articleKeys.filter(k => !cat || c.articles[k].category === cat);
-  const pick = (x: string | null) => { setCat(x); setShown(PAGE_SIZE); };
+  const keys = articleKeys.filter(k => c.articles[k]);
+  const list = keys.filter(k => !cat || c.articles[k].category === cat);
+  useEffect(() => setShown(PAGE_SIZE), [cat]);
   // After "show more", move focus to the first newly revealed card so keyboard and screen-reader users continue from there.
   useEffect(() => {
     if (focusFrom.current === null) return;
@@ -52,29 +54,34 @@ export function InsightsIndex({ page }: { page: PageDef }) {
     focusFrom.current = null;
   }, [shown]);
   const more = () => { focusFrom.current = shown; setShown(n => n + PAGE_SIZE); };
-  const count = (x: string) => articleKeys.filter(k => c.articles[k].category === x).length;
+  const count = (x: CategoryKey) => keys.filter(k => c.articles[k].category === x).length;
+  const chip = (on: boolean) => `inline-flex rounded-full px-3.5 py-1.5 text-[14px] font-semibold ring-1 transition ${on ? 'bg-brand text-white ring-brand' : 'bg-white text-ink ring-slate-200 hover:text-brand hover:ring-brand/40'}`;
+  const meta = cat ? p.categories[cat] : null;
   return (
     <>
-      <PageHero trail={trailFor(page, locale)} eyebrow={p.eyebrow} title={p.title} lead={p.lead} />
+      <PageHero trail={trailFor(page, locale)} eyebrow={meta ? p.eyebrow : p.eyebrow} title={meta ? meta.name : p.title} lead={meta ? meta.desc : p.lead} />
       <Section tone="canvas" className="!pt-12">
-        <div className="mb-8" role="group" aria-label={c.ui.article.categories}>
-          <div className="flex flex-wrap gap-2">
-            <button type="button" aria-pressed={cat === null} onClick={() => pick(null)} className={`rounded-full px-4 py-2 text-sm font-semibold ${cat === null ? 'bg-brand text-white' : 'bg-white text-ink ring-1 ring-slate-200'}`}>{c.ui.cta.allArticles} ({articleKeys.length})</button>
-            {p.categories.map(x => (
-              <button key={x} type="button" aria-pressed={cat === x} disabled={count(x) === 0} onClick={() => pick(x)}
-                className={`rounded-full px-4 py-2 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-50 ${cat === x ? 'bg-brand text-white' : 'bg-white text-ink ring-1 ring-slate-200'}`}>{x} ({count(x)})</button>
+        <nav className="mb-8" aria-label={u.categories}>
+          <ul className="flex flex-wrap gap-2">
+            <li><Link to={path('insights')} aria-current={!cat ? 'page' : undefined} className={chip(!cat)}>{p.allTopics} ({keys.length})</Link></li>
+            {categoryKeys.map(x => (
+              <li key={x}><Link to={path(`category:${x}`)} aria-current={cat === x ? 'page' : undefined} className={chip(cat === x)}>{p.categories[x].name} ({count(x)})</Link></li>
             ))}
-          </div>
-        </div>
-        {/* Every card stays in the prerendered HTML (crawlable links); cards past the limit are only hidden. */}
-        <ul ref={listRef} id="article-list" className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{list.map((k, i) => <li key={k} hidden={i >= shown}><ArticleCard k={k} /></li>)}</ul>
-        <div className="mt-10 flex flex-col items-center gap-3">
-          <p className="text-sm text-ink-muted" aria-live="polite" data-testid="article-count">{u.showing.replace('{n}', String(Math.min(shown, list.length))).replace('{total}', String(list.length))}</p>
-          {shown < list.length && (
-            <button type="button" onClick={more} aria-controls="article-list" data-testid="article-more"
-              className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-brand ring-1 ring-slate-300 transition hover:ring-brand">{u.more} ({Math.min(PAGE_SIZE, list.length - shown)})</button>
-          )}
-        </div>
+          </ul>
+        </nav>
+        {list.length === 0 ? <p className="rounded-xl bg-white p-8 text-center text-ink-muted ring-1 ring-slate-200">{u.empty}</p> : (
+          <>
+            {/* Every card stays in the prerendered HTML (crawlable links); cards past the limit are only hidden. */}
+            <ul ref={listRef} id="article-list" className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{list.map((k, i) => <li key={k} hidden={i >= shown}><ArticleCard k={k} /></li>)}</ul>
+            <div className="mt-10 flex flex-col items-center gap-3">
+              <p className="text-sm text-ink-muted" aria-live="polite" data-testid="article-count">{u.showing.replace('{n}', String(Math.min(shown, list.length))).replace('{total}', String(list.length))}</p>
+              {shown < list.length && (
+                <button type="button" onClick={more} aria-controls="article-list" data-testid="article-more"
+                  className="rounded-lg bg-white px-6 py-3 text-sm font-semibold text-brand ring-1 ring-slate-300 transition hover:ring-brand">{u.more} ({Math.min(PAGE_SIZE, list.length - shown)})</button>
+              )}
+            </div>
+          </>
+        )}
       </Section>
       <CtaBand />
     </>
@@ -114,10 +121,10 @@ export function Article({ page }: { page: PageDef }) {
   return (
     <>
       <article>
-        <header className="bg-gradient-to-b from-brand-50 to-white pb-10 pt-8 sm:pt-10">
+        <header className="border-b border-slate-200 bg-canvas pb-10 pt-8 sm:pt-10">
           <Container className="max-w-[860px]">
             <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-            <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-700">{a.category}</p>
+            <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-700">{c.pages.insights.categories[a.category as CategoryKey]?.name ?? a.category}</p>
             <h1 className="mt-3 font-display text-[30px] font-extrabold leading-[1.18] tracking-tight text-ink sm:text-[42px]">{a.title}</h1>
             <p className="mt-5 text-lg leading-relaxed text-ink-muted">{a.description}</p>
             <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-muted">
@@ -137,7 +144,7 @@ export function Article({ page }: { page: PageDef }) {
           {body && body.faq.length > 0 && (
             <section aria-labelledby="h-faq" className="mt-14">
               <h2 id="h-faq" className="font-display text-2xl font-bold text-ink sm:text-[28px]">{u.faq}</h2>
-              <dl className="mt-6 divide-y divide-slate-200 rounded-2xl bg-canvas px-6 ring-1 ring-slate-200">
+              <dl className="mt-6 divide-y divide-slate-200 rounded-xl bg-canvas px-6 ring-1 ring-slate-200">
                 {body.faq.map(f => (
                   <div key={f.q} className="py-5">
                     <dt className="font-display text-lg font-semibold text-ink">{f.q}</dt>
@@ -149,14 +156,18 @@ export function Article({ page }: { page: PageDef }) {
           )}
         </Container>
       </article>
-      <Section tone="canvas" labelledBy="h-modules">
-        <SectionHead title={u.modules} id="h-modules" />
-        <ul className="grid gap-6 md:grid-cols-3">{a.modules.map(k => <li key={k}><SolutionCard k={k} /></li>)}</ul>
-      </Section>
-      <Section labelledBy="h-related">
-        <SectionHead title={u.related} id="h-related" />
-        <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{a.related.filter(k => k in c.articles).slice(0, 3).map(k => <li key={k}><ArticleCard k={k} /></li>)}</ul>
-      </Section>
+      {a.modules.length > 0 && (
+        <Section tone="canvas" labelledBy="h-modules">
+          <SectionHead title={u.modules} id="h-modules" />
+          <ul className="grid gap-6 md:grid-cols-3">{a.modules.map(k => <li key={k}><SolutionCard k={k} /></li>)}</ul>
+        </Section>
+      )}
+      {a.related.some(k => k in c.articles) && (
+        <Section labelledBy="h-related">
+          <SectionHead title={u.related} id="h-related" />
+          <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{a.related.filter(k => k in c.articles).slice(0, 3).map(k => <li key={k}><ArticleCard k={k} /></li>)}</ul>
+        </Section>
+      )}
       <CtaBand />
     </>
   );

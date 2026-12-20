@@ -1,4 +1,4 @@
-# Hướng dẫn triển khai www.hronline.vn trên Windows Server 2016 (IIS)
+# Hướng dẫn triển khai hronline.vn trên Windows Server 2016 (IIS)
 
 > Hiện chưa triển khai production. Người thực hiện phải có quyền quản trị máy chủ Windows, DNS và email của công ty.
 > Website và API nhận form chạy **tách riêng** khỏi HROnline ERP:
@@ -181,7 +181,7 @@ notepad C:\hronline\shared\web.env.production
 ```
 
 **`hronline.config.json`** (cấu hình cho các script). Giá trị mặc định đã đúng cho máy chủ riêng:
-- `SiteHost`: `www.hronline.vn`.
+- `SiteHost`: `hronline.vn`.
 - `SqlConnection`: `.\SQLEXPRESS`, đăng nhập Windows.
 - `BackupKeepDays`: 14.
 - `OffsiteDir`: để trống hoặc đặt một thư mục mạng (ví dụ `\\nas\backup\hronline-web`) để mỗi bản sao lưu được chép thêm sang đó.
@@ -212,7 +212,7 @@ Script này chạy lại nhiều lần vẫn an toàn. Nó làm các việc sau:
    - IIS chỉ đọc `releases`.
 3. Tạo hai app pool `hronline-web` và `hronline-api` (No Managed Code). App pool API luôn chạy (AlwaysRunning, không tự tắt
    khi rảnh) để hàng đợi email hoạt động.
-4. Tạo site `hronline-web` (cổng 80, tên miền `www.hronline.vn` và `hronline.vn`) và site `hronline-api` **chỉ nghe 127.0.0.1:5090**.
+4. Tạo site `hronline-web` (cổng 80, tên miền `hronline.vn` và `hronline.vn`) và site `hronline-api` **chỉ nghe 127.0.0.1:5090**.
 5. Bật proxy của ARR, cho phép biến `HTTP_X_FORWARDED_PROTO`, và mở firewall cho HTTP/HTTPS.
 6. Tạo CSDL `HrOnlineWebsite`. Cấp quyền `db_owner` **chỉ trên CSDL này** cho:
    - `IIS APPPOOL\hronline-api` (Lead API);
@@ -270,7 +270,7 @@ Mất khoảng 1–3 phút. Script làm các việc:
 Nếu build lỗi, site giữ nguyên bản cũ. Log: `C:\hronline\logs\publish-<ngày>.log`.
 
 `web.config` (trong `deploy/windows/`) đảm nhận các phần mà nginx làm ở bản Linux:
-- chuyển `http://` và `hronline.vn` sang `https://www.hronline.vn`, bỏ dấu `/` cuối URL;
+- chuyển `http://` và `hronline.vn` sang `https://hronline.vn`, bỏ dấu `/` cuối URL;
 - chuyển `/api/*` tới Lead API;
 - trang 404 tiếng Việt / tiếng Anh;
 - header bảo mật (CSP, HSTS, X-Frame-Options…), bỏ `X-Powered-By`;
@@ -287,7 +287,7 @@ Nếu build lỗi, site giữ nguyên bản cũ. Log: `C:\hronline\logs\publish-
 
 - **Không** sửa bản ghi MX, TXT (SPF, DKIM) hay tên miền con đang dùng cho ERP hoặc email.
 - Nếu `hronline.vn` đang trỏ tới website cũ, hạ TTL xuống 300 giây một ngày trước khi đổi.
-- Kiểm tra: `Resolve-DnsName www.hronline.vn` và `Resolve-DnsName hronline.vn` phải ra IP máy chủ.
+- Kiểm tra: `Resolve-DnsName hronline.vn` và `Resolve-DnsName hronline.vn` phải ra IP máy chủ.
 
 ## Bước 10. Chứng chỉ HTTPS
 
@@ -299,7 +299,7 @@ C:\tools\win-acme\wacs.exe
 
 Trong menu của win-acme:
 1. Chọn **N** (Create certificate, default settings).
-2. Chọn site **hronline-web**, giữ cả hai tên `www.hronline.vn` và `hronline.vn`.
+2. Chọn site **hronline-web**, giữ cả hai tên `hronline.vn` và `hronline.vn`.
 3. Nhập email quản trị thật để nhận cảnh báo hết hạn, đồng ý điều khoản.
 
 win-acme tự thêm binding HTTPS (cổng 443, có SNI) cho cả hai tên và tạo tác vụ gia hạn tự động trong Task Scheduler.
@@ -317,26 +317,26 @@ rằng ERP, SQL Server, máy in, phần mềm kế toán… vẫn kết nối đ
 Từ một máy bất kỳ (PowerShell 5.1 trở lên có sẵn `curl.exe`):
 
 ```powershell
-curl.exe -sI http://hronline.vn/vi | findstr /i location            # → https://www.hronline.vn/vi
-curl.exe -sI https://hronline.vn/vi | findstr /i location           # → https://www.hronline.vn/vi
-curl.exe -sI https://www.hronline.vn/vi | findstr /i "HTTP/"        # 200
-curl.exe -s  https://www.hronline.vn/api/health                     # {"status":"ok"}
-curl.exe -sI https://www.hronline.vn/api/admin/leads | findstr /i "HTTP/"   # 401
-curl.exe -sI https://www.hronline.vn/admin | findstr /i "content-security x-frame strict-transport x-robots"
-curl.exe -s  https://www.hronline.vn/en/khong-co | findstr /c:"<html lang=\"en\""   # trang 404 tiếng Anh
+curl.exe -sI http://hronline.vn/vi | findstr /i location            # → https://hronline.vn/vi
+curl.exe -sI https://hronline.vn/vi | findstr /i location           # → https://hronline.vn/vi
+curl.exe -sI https://hronline.vn/vi | findstr /i "HTTP/"        # 200
+curl.exe -s  https://hronline.vn/api/health                     # {"status":"ok"}
+curl.exe -sI https://hronline.vn/api/admin/leads | findstr /i "HTTP/"   # 401
+curl.exe -sI https://hronline.vn/admin | findstr /i "content-security x-frame strict-transport x-robots"
+curl.exe -s  https://hronline.vn/en/khong-co | findstr /c:"<html lang=\"en\""   # trang 404 tiếng Anh
 ```
 
 Trên trình duyệt:
-1. Mở `https://www.hronline.vn`, chuyển ngôn ngữ VI/EN, mở menu trên điện thoại.
+1. Mở `https://hronline.vn`, chuyển ngôn ngữ VI/EN, mở menu trên điện thoại.
 2. Gửi **một** form thử, ghi rõ "TEST" trong nội dung, rồi kiểm tra email thông báo.
-3. Đăng nhập `https://www.hronline.vn/admin` và xem lead vừa gửi.
+3. Đăng nhập `https://hronline.vn/admin` và xem lead vừa gửi.
 
 Trang quản trị chưa có nút xóa lead, nên lead thử sẽ ở lại; chữ "TEST" giúp nhận ra nó.
 
 Kiểm tra tự động từ máy của lập trình viên (đã cài Node và Playwright). Chỉ chạy các bộ chỉ đọc, không tạo lead:
 
 ```bash
-cd web && BASE=https://www.hronline.vn ONLY=pages,i18n,a11y,responsive,performance node e2e/run-all.mjs
+cd web && BASE=https://hronline.vn ONLY=pages,i18n,a11y,responsive,performance node e2e/run-all.mjs
 ```
 
 ## Bước 12. Lịch tự động và sao lưu
@@ -370,7 +370,7 @@ Get-Content C:\hronline\logs\publish-*.log -Tail 20
 ## Bước 13. Google Search Console
 
 1. Thêm property dạng **Domain** `hronline.vn`, xác minh bằng bản ghi TXT trong DNS.
-2. Gửi sitemap `https://www.hronline.vn/sitemap.xml`.
+2. Gửi sitemap `https://hronline.vn/sitemap.xml`.
 3. Dùng "Kiểm tra URL" cho trang chủ và vài trang giải pháp.
 
 Xem thêm `docs/GOOGLE_BUSINESS_PROFILE_AND_BACKLINKS.md`.
@@ -432,7 +432,7 @@ Khôi phục thật, khi CSDL hỏng:
 Nên tránh. Nếu buộc phải dùng chung:
 - Website chạy ở **site IIS và app pool riêng**; script chỉ tạo và sửa `hronline-web`, `hronline-api`, không đụng site khác.
 - Binding:
-  - site `hronline-web` chỉ nhận tên miền `www.hronline.vn` và `hronline.vn`;
+  - site `hronline-web` chỉ nhận tên miền `hronline.vn` và `hronline.vn`;
   - binding HTTPS dùng SNI, nên không tranh chấp với chứng chỉ của ERP;
   - nếu ERP đang có binding không tên miền ở cổng 80/443 ("All Unassigned"), binding đó vẫn nhận các tên miền khác như cũ.
 - Lead API chỉ nghe `127.0.0.1:5090`. Kiểm tra cổng 5090 chưa bị chương trình khác dùng: `netstat -ano | findstr :5090`.

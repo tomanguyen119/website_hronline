@@ -1,27 +1,19 @@
-import { BrandGlyph, type GlyphName } from './brandGlyphs';
+import type { LucideIcon } from 'lucide-react';
+import {
+  Award, BarChart3, Bot, CalendarCheck2, CalendarDays, Clock, FileSignature, FileText, FolderOpen, GitBranch, GraduationCap, Landmark,
+  ListChecks, MessagesSquare, NotebookPen, Package, Smartphone, Target, UserSearch, Users, UsersRound, Wallet, Wand2,
+} from 'lucide-react';
 import type { SolutionKey } from '../i18n/routes';
 
-/**
- * Module icons taken from the official HROnline brand board ("Biểu tượng phân hệ").
- * The board has 10 module icons; the website has 21 solutions:
- *  - bidding uses the board's "Thầu phụ & Nhà thầu" icon (estimation keeps "Dự toán & Đấu thầu"),
- *  - finance uses "Kiểm soát Ngân sách",
- *  - ai, work (task management), assets, quality, bim, documents, subcontracts, approvals, accounting, portals and carbon have no board icon: they use website-drawn two-tone glyphs in the same
- *    navy + orange outline style (see brandGlyphs.tsx).
- */
-const brandIcons: Partial<Record<SolutionKey, string>> = {
-  project: 'project', estimation: 'estimation', procurement: 'procurement', construction: 'construction',
-  cost: 'cost', finance: 'finance', contracts: 'contracts', materials: 'materials', bidding: 'bidding', reporting: 'reporting',
-};
-
-const glyphFor: Partial<Record<SolutionKey, GlyphName>> = {
-  work: 'work', assets: 'assets', ai: 'ai', quality: 'quality', bim: 'bim', approvals: 'approvals', accounting: 'accounting', portals: 'portals', carbon: 'carbon', subcontracts: 'subcontracts', documents: 'documents',
+/** One line icon per module (menus, cards, module pages). */
+export const solutionIcons: Record<SolutionKey, LucideIcon> = {
+  'core-hr': Users, attendance: Clock, shifts: CalendarCheck2, requests: FileText, payroll: Wallet, 'insurance-tax': Landmark,
+  recruitment: UserSearch, training: GraduationCap, performance: Target, rewards: Award, workflow: GitBranch, documents: FolderOpen,
+  esign: FileSignature, assets: Package, tasks: ListChecks, 'work-reports': NotebookPen, teams: UsersRound, comms: MessagesSquare,
+  calendar: CalendarDays, analytics: BarChart3, nocode: Wand2, mobile: Smartphone, ai: Bot,
 };
 
 export function SolutionIcon({ k, className = 'h-6 w-6' }: { k: SolutionKey; className?: string }) {
-  const file = brandIcons[k];
-  if (file) {
-    return <img src={`/images/branding/modules/${file}.webp`} width={48} height={48} alt="" aria-hidden="true" loading="lazy" decoding="async" className={`object-contain ${className}`} />;
-  }
-  return <BrandGlyph name={glyphFor[k] ?? 'ai'} className={className} />;
+  const I = solutionIcons[k];
+  return <I className={className} strokeWidth={1.75} aria-hidden="true" />;
 }

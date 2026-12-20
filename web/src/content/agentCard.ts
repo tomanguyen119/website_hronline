@@ -1,5 +1,5 @@
 import type { AgentCode } from '../i18n/routes';
-import type { AgentCard, AgentsContent } from './vi/agents';
+import type { AgentCard, AgentsContent } from './types';
 
 /**
  * Looks up an agent card by its code in a locale's agents content. Kept out of content/vi/agents.ts so that importing it
