@@ -1,0 +1,526 @@
+{
+  "key": "overtime-limits-management",
+  "published": "2026-11-27",
+  "cover": "overtimeRequests",
+  "modules": [
+    "attendance",
+    "shifts",
+    "requests"
+  ],
+  "related": [
+    "overtime-pay-calculation",
+    "working-hours-and-rest-rules",
+    "employee-shift-scheduling",
+    "night-shift-pay-calculation",
+    "hrm-manufacturing-shifts"
+  ],
+  "vi": {
+    "slug": "quan-ly-tang-ca-gioi-han-gio-lam-them",
+    "title": "Quản lý tăng ca: giới hạn giờ làm thêm và cách kiểm soát đúng luật",
+    "description": "Giới hạn giờ làm thêm theo Bộ luật Lao động 2019: 40 giờ mỗi tháng, 200 hoặc 300 giờ mỗi năm, điều kiện đồng ý, thông báo, tiền lương và cách quản lý tăng ca.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quản lý tăng ca là một trong những việc khó nhất của nhân sự ở doanh nghiệp sản xuất, logistics và bán lẻ mùa cao điểm. Đơn hàng dồn dập khiến quản lý muốn tăng giờ, người lao động muốn có thêm thu nhập, nhưng Bộ luật Lao động đặt giới hạn giờ làm thêm rất rõ. Vượt giới hạn có thể bị xử phạt khi thanh tra, gây tai nạn lao động do mệt mỏi và làm chi phí lương tăng nhanh. Bài viết giải thích các mức giới hạn, điều kiện tổ chức làm thêm, cách tính tiền lương và quy trình kiểm soát tăng ca theo ngày, tháng, năm."
+      },
+      {
+        "type": "h2",
+        "text": "Giới hạn giờ làm thêm theo quy định hiện hành"
+      },
+      {
+        "type": "p",
+        "text": "Điều 107 Bộ luật Lao động 2019 (số 45/2019/QH14) và Điều 60 Nghị định 145/2020/NĐ-CP quy định số giờ làm thêm tối đa như sau:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Theo ngày: không quá 50% số giờ làm việc bình thường trong 1 ngày. Nếu doanh nghiệp quy định thời giờ làm việc theo tuần thì tổng số giờ làm việc bình thường và giờ làm thêm không quá 12 giờ trong 1 ngày. Làm thêm vào ngày nghỉ hằng tuần, lễ tết thì tổng số giờ làm thêm không quá 12 giờ trong 1 ngày.",
+          "Theo tháng: không quá 40 giờ.",
+          "Theo năm: không quá 200 giờ, trừ một số ngành nghề, công việc được làm thêm tối đa 300 giờ trong 1 năm."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Các mức này áp dụng song song: người lao động thuộc ngành được làm 300 giờ mỗi năm vẫn không được vượt 40 giờ trong một tháng. Năm tính giờ làm thêm là năm dương lịch, từ 1/1 đến 31/12."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ot-caps",
+          "kind": "matrix",
+          "title": "Các giới hạn giờ làm thêm cần kiểm soát",
+          "caption": "Ba giới hạn ngày, tháng, năm áp dụng đồng thời; vượt bất kỳ mức nào đều là vi phạm. Doanh nghiệp nên đối chiếu văn bản hiện hành.",
+          "alt": "Bảng giới hạn làm thêm: theo ngày tối đa 50% giờ bình thường hoặc tổng 12 giờ; theo tháng 40 giờ; theo năm 200 giờ hoặc 300 giờ với ngành được phép.",
+          "corner": "Kỳ",
+          "columns": [
+            "Giới hạn",
+            "Ghi chú"
+          ],
+          "rows": [
+            {
+              "label": "Ngày",
+              "cells": [
+                "50% giờ làm bình thường",
+                "Theo tuần: tổng tối đa 12 giờ"
+              ]
+            },
+            {
+              "label": "Ngày nghỉ, lễ tết",
+              "cells": [
+                "Tối đa 12 giờ",
+                "Trong 1 ngày"
+              ]
+            },
+            {
+              "label": "Tháng",
+              "cells": [
+                "40 giờ",
+                "Áp dụng cả ngành 300 giờ"
+              ]
+            },
+            {
+              "label": "Năm",
+              "cells": [
+                "200 giờ",
+                "Năm dương lịch"
+              ]
+            },
+            {
+              "label": "Năm, ngành được phép",
+              "cells": [
+                "300 giờ",
+                "Phải thông báo cơ quan lao động"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào được làm thêm đến 300 giờ một năm"
+      },
+      {
+        "type": "p",
+        "text": "Khoản 3 Điều 107 và Điều 61, 62 Nghị định 145/2020/NĐ-CP cho phép làm thêm từ trên 200 giờ đến 300 giờ trong một năm với một số ngành nghề, công việc, trong đó có:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sản xuất, gia công xuất khẩu hàng dệt, may, da, giày, điện, điện tử, chế biến nông, lâm, diêm nghiệp, thủy sản.",
+          "Sản xuất, cung cấp điện, viễn thông, lọc dầu, cấp thoát nước.",
+          "Công việc đòi hỏi lao động có trình độ chuyên môn, kỹ thuật cao mà thị trường lao động không cung ứng đầy đủ, kịp thời.",
+          "Công việc cấp bách, không thể trì hoãn do tính chất thời vụ, thời điểm của nguyên liệu, sản phẩm hoặc do yếu tố khách quan không dự liệu trước."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi tổ chức làm thêm trên 200 giờ, doanh nghiệp phải thông báo bằng văn bản cho cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh (hiện là Sở Nội vụ) theo mẫu quy định, không muộn hơn 15 ngày kể từ ngày bắt đầu thực hiện làm thêm từ trên 200 giờ."
+      },
+      {
+        "type": "h2",
+        "text": "Điều kiện tổ chức làm thêm giờ"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 107 Bộ luật Lao động 2019, doanh nghiệp chỉ được sử dụng người lao động làm thêm giờ khi:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Phải được sự đồng ý của người lao động. Nghị định 145/2020/NĐ-CP hướng dẫn nội dung đồng ý gồm thời gian làm thêm, địa điểm làm thêm và công việc làm thêm.",
+          "Bảo đảm số giờ làm thêm không vượt các giới hạn ngày, tháng, năm nêu trên.",
+          "Bố trí cho người lao động nghỉ bù cho số thời gian đã không được nghỉ nếu làm thêm nhiều ngày liên tục trong tháng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Các trường hợp đặc biệt theo Điều 108, như thực hiện lệnh động viên, huy động bảo đảm quốc phòng, an ninh hoặc bảo vệ tính mạng con người, tài sản trong phòng ngừa, khắc phục hậu quả thiên tai, hỏa hoạn, dịch bệnh, thì người lao động không được từ chối và không bị giới hạn số giờ. Lao động nữ mang thai từ tháng thứ 7, nuôi con dưới 12 tháng, người chưa thành niên và người khuyết tật có các hạn chế riêng về làm thêm giờ."
+      },
+      {
+        "type": "h2",
+        "text": "Tiền lương làm thêm giờ"
+      },
+      {
+        "type": "p",
+        "text": "Điều 98 Bộ luật Lao động 2019 quy định người lao động làm thêm được trả lương ít nhất bằng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "150% vào ngày thường.",
+          "200% vào ngày nghỉ hằng tuần.",
+          "300% vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương, chưa kể tiền lương của ngày lễ, tết đó với người hưởng lương ngày.",
+          "Làm thêm vào ban đêm được trả thêm 20% tiền lương tính theo đơn giá của công việc làm vào ban ngày, ngoài mức làm đêm ít nhất 30%."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: công nhân có đơn giá 30.000 đồng mỗi giờ, trong tháng làm thêm 20 giờ ngày thường và 8 giờ chủ nhật. Tiền làm thêm là 20 nhân 30.000 nhân 150%, bằng 900.000 đồng, cộng 8 nhân 30.000 nhân 200%, bằng 480.000 đồng, tổng 1.380.000 đồng. Về thuế thu nhập cá nhân, Luật Thuế thu nhập cá nhân số 109/2025/QH15 miễn thuế đối với tiền lương làm thêm giờ, làm việc ban đêm từ kỳ tính thuế 2026; tuy nhiên các nguồn hướng dẫn chưa thống nhất miễn toàn bộ khoản tiền hay chỉ phần trả cao hơn lương giờ bình thường, doanh nghiệp nên đối chiếu văn bản hiện hành trước khi kê khai."
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm soát tăng ca theo tháng và năm"
+      },
+      {
+        "type": "p",
+        "text": "Vấn đề phổ biến nhất không phải là không biết giới hạn mà là không theo dõi được giờ làm thêm lũy kế. Tổ trưởng chỉ nhìn tuần hiện tại, trong khi một số người đã gần chạm trần tháng từ tuần thứ ba."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một xưởng may giao tăng ca 2 giờ mỗi ngày làm việc trong mùa cao điểm. Với 26 ngày làm việc, mỗi người sẽ có 52 giờ làm thêm, vượt trần 40 giờ của tháng. Để đúng luật, xưởng chỉ có thể tăng ca 2 giờ trong tối đa 20 ngày, hoặc giảm xuống khoảng 1,5 giờ mỗi ngày, hoặc tuyển thêm lao động thời vụ. Nếu duy trì 40 giờ mỗi tháng liên tục, sau 5 tháng người lao động đã chạm 200 giờ, và chỉ ngành được phép mới có thể tiếp tục đến 300 giờ."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ot-cumulative",
+          "kind": "bars",
+          "title": "Giờ làm thêm lũy kế khi duy trì 40 giờ mỗi tháng",
+          "caption": "Với 40 giờ mỗi tháng, trần 200 giờ đạt sau 5 tháng; ngành được phép làm đến 300 giờ chạm trần sau 7,5 tháng.",
+          "alt": "Biểu đồ cột giờ làm thêm lũy kế: tháng 2 là 80 giờ, tháng 4 là 160, tháng 5 là 200 chạm trần thông thường, tháng 7 là 280, tháng 8 vượt 300.",
+          "unit": "giờ",
+          "note": "Ví dụ giả định",
+          "items": [
+            {
+              "label": "Tháng 2",
+              "value": 80,
+              "tone": "base"
+            },
+            {
+              "label": "Tháng 4",
+              "value": 160,
+              "tone": "base"
+            },
+            {
+              "label": "Tháng 5",
+              "value": 200,
+              "tone": "accent"
+            },
+            {
+              "label": "Tháng 7",
+              "value": 280,
+              "tone": "muted"
+            },
+            {
+              "label": "Tháng 8",
+              "value": 320,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình quản lý tăng ca hiệu quả"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lập kế hoạch tăng ca theo đơn hàng hoặc mùa vụ, ước tính số giờ cần và đối chiếu với giờ lũy kế của từng người.",
+          "Lấy sự đồng ý của người lao động qua phiếu đăng ký tăng ca, ghi rõ thời gian, địa điểm, công việc.",
+          "Duyệt phiếu tăng ca trước khi làm, không duyệt bù sau khi đã làm trừ trường hợp khẩn cấp được quy định.",
+          "Đối chiếu giờ làm thêm được duyệt với giờ chấm công thực tế; chỉ tính phần thực làm và được duyệt.",
+          "Cảnh báo khi người lao động đạt 80% trần tháng hoặc năm, chặn đăng ký vượt trần.",
+          "Nếu vượt 200 giờ trong ngành được phép, gửi thông báo cho cơ quan lao động trong thời hạn.",
+          "Cho chọn tính lương hoặc nghỉ bù theo thỏa thuận và theo dõi phép bù."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giao tăng ca bằng thông báo chung, không có sự đồng ý của từng người.",
+          "Chỉ theo dõi giờ làm thêm trên bảng lương, không thấy lũy kế trong năm.",
+          "Ghi tăng ca dưới dạng thưởng hoặc phụ cấp để né giới hạn giờ.",
+          "Không cộng giờ làm thêm vào ngày nghỉ, ngày lễ vào tổng giới hạn.",
+          "Không đối chiếu giờ đăng ký với giờ chấm công thực tế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý tăng ca trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HrOnline 2.0, người lao động hoặc quản lý tạo đơn tăng ca trên điện thoại, chọn loại tăng ca có hệ số và hình thức tính lương hoặc nghỉ bù. Hệ thống kiểm tra giới hạn giờ tăng ca tháng và năm theo cấu hình, trùng thời gian và kỳ công đã chốt trước khi gửi duyệt. Giờ tăng ca được tính theo giờ chấm công thực tế, có bảng công tăng ca riêng; danh sách lỗi dữ liệu cảnh báo trường hợp chấm công vào ngày nghỉ chưa có phiếu tăng ca. Giờ tăng ca chọn nghỉ bù được quy đổi sang ngày phép bù."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Một tháng được làm thêm tối đa bao nhiêu giờ?",
+        "a": "Không quá 40 giờ một tháng theo Điều 107 Bộ luật Lao động 2019, kể cả với ngành được làm thêm đến 300 giờ mỗi năm."
+      },
+      {
+        "q": "Làm thêm 300 giờ một năm áp dụng cho ai?",
+        "a": "Cho các ngành nghề, công việc liệt kê tại Điều 107 và Nghị định 145/2020/NĐ-CP như dệt may, da giày, điện tử, chế biến nông lâm thủy sản, điện, viễn thông, cấp thoát nước, và phải thông báo cho cơ quan lao động cấp tỉnh."
+      },
+      {
+        "q": "Người lao động có quyền từ chối làm thêm giờ không?",
+        "a": "Có. Làm thêm giờ cần sự đồng ý của người lao động, trừ các trường hợp đặc biệt tại Điều 108 như thiên tai, hỏa hoạn, dịch bệnh, bảo vệ tính mạng con người."
+      },
+      {
+        "q": "Tiền lương làm thêm giờ có bị tính thuế TNCN không?",
+        "a": "Luật Thuế thu nhập cá nhân số 109/2025/QH15 miễn thuế với tiền lương làm thêm giờ, làm đêm từ kỳ tính thuế 2026, nhưng phạm vi miễn toàn bộ hay chỉ phần chênh lệch còn có cách hiểu khác nhau. Doanh nghiệp nên đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Năm tính giờ làm thêm bắt đầu từ khi nào?",
+        "a": "Tính theo năm dương lịch, từ ngày 1/1 đến ngày 31/12. Doanh nghiệp nên theo dõi lũy kế từng người theo năm này."
+      }
+    ]
+  },
+  "en": {
+    "slug": "overtime-limits-management",
+    "title": "Overtime limits in Vietnam: how to manage overtime lawfully",
+    "description": "Vietnam's overtime limits under the Labour Code 2019: 40 hours a month, 200 or 300 hours a year, consent, notification, overtime pay and practical controls.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Managing overtime is one of the hardest HR tasks in manufacturing, logistics and retail peak seasons. Orders pile up, managers want more hours, employees want extra income, but the Labour Code sets clear overtime limits. Exceeding them risks penalties at inspection, fatigue-related accidents and fast-rising payroll costs. This guide explains the limits, conditions, overtime pay and how to control overtime by day, month and year."
+      },
+      {
+        "type": "h2",
+        "text": "Current overtime limits"
+      },
+      {
+        "type": "p",
+        "text": "Article 107 of the Labour Code 2019 (No. 45/2019/QH14) and Article 60 of Decree 145/2020/ND-CP set these caps:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Daily: no more than 50% of normal daily hours. Where hours are set weekly, normal plus overtime hours may not exceed 12 a day. Overtime on weekly rest days or public holidays may not exceed 12 hours a day.",
+          "Monthly: no more than 40 hours.",
+          "Yearly: no more than 200 hours, or 300 hours in certain sectors and jobs."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The caps apply together: an employee in a 300-hour sector still may not exceed 40 hours in a month. The overtime year is the calendar year."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ot-caps",
+          "kind": "matrix",
+          "title": "Overtime caps to monitor",
+          "caption": "Daily, monthly and yearly caps apply together; exceeding any one is a breach. Check the current regulation.",
+          "alt": "Overtime caps: daily 50% of normal hours or 12 hours total; monthly 40 hours; yearly 200 hours, or 300 in permitted sectors.",
+          "corner": "Period",
+          "columns": [
+            "Cap",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "Day",
+              "cells": [
+                "50% of normal hours",
+                "Weekly basis: 12 h total"
+              ]
+            },
+            {
+              "label": "Rest day, holiday",
+              "cells": [
+                "Up to 12 hours",
+                "Per day"
+              ]
+            },
+            {
+              "label": "Month",
+              "cells": [
+                "40 hours",
+                "Also for 300-hour sectors"
+              ]
+            },
+            {
+              "label": "Year",
+              "cells": [
+                "200 hours",
+                "Calendar year"
+              ]
+            },
+            {
+              "label": "Year, permitted sectors",
+              "cells": [
+                "300 hours",
+                "Notify labour authority"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "When up to 300 hours a year is allowed"
+      },
+      {
+        "type": "p",
+        "text": "Article 107(3) and Articles 61–62 of Decree 145/2020 permit more than 200 and up to 300 hours a year for certain sectors and jobs, including:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Export manufacturing and processing of textiles, garments, leather, footwear, electrical and electronic goods, and agricultural, forestry, salt and seafood processing.",
+          "Power generation and supply, telecommunications, oil refining, water supply and drainage.",
+          "Work requiring highly qualified staff the labour market cannot supply in time.",
+          "Urgent work that cannot be delayed because of seasonality, raw-material timing or unforeseen events."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Employers must notify the provincial labour authority (currently the Department of Home Affairs) in writing on the prescribed form no later than 15 days after starting overtime beyond 200 hours."
+      },
+      {
+        "type": "h2",
+        "text": "Conditions for overtime"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 107, overtime is permitted only when:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "The employee consents. Decree 145/2020 specifies that consent covers the time, place and work involved.",
+          "Daily, monthly and yearly caps are respected.",
+          "Employees who work overtime on many consecutive days receive compensatory rest for the rest they missed."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In the special cases of Article 108, such as mobilisation orders, national defence or protecting lives and property during natural disasters, fires or epidemics, employees may not refuse and the caps do not apply. Pregnant employees from the 7th month, mothers of children under 12 months, minors and employees with disabilities have specific restrictions."
+      },
+      {
+        "type": "h2",
+        "text": "Overtime pay"
+      },
+      {
+        "type": "p",
+        "text": "Article 98 sets minimum overtime pay at 150% on normal days, 200% on weekly rest days and 300% on public holidays and paid leave days (excluding the holiday pay itself for daily-paid staff). Night overtime earns an extra 20% of the daytime rate, on top of the night premium of at least 30%."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a worker earns VND 30,000 an hour and works 20 overtime hours on normal days and 8 on Sunday. Overtime pay is 20 × 30,000 × 150% = VND 900,000 plus 8 × 30,000 × 200% = VND 480,000, a total of VND 1,380,000. The PIT Law No. 109/2025/QH15 exempts overtime and night-work pay from tax year 2026, but guidance differs on whether the whole amount or only the premium above the normal rate is exempt; check the current regulation before declaring."
+      },
+      {
+        "type": "h2",
+        "text": "Controlling cumulative monthly and yearly overtime"
+      },
+      {
+        "type": "p",
+        "text": "The most common problem is not ignorance of the caps but failing to track cumulative hours. Supervisors look at the current week while some workers have already reached the monthly cap by week three."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a garment workshop assigns 2 hours of overtime every working day in peak season. Over 26 working days each worker would log 52 hours, above the 40-hour monthly cap. To comply, the workshop can use 2-hour overtime on at most 20 days, reduce to about 1.5 hours a day, or hire seasonal workers. At 40 hours a month, a worker reaches 200 hours after 5 months; only permitted sectors may continue to 300."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ot-cumulative",
+          "kind": "bars",
+          "title": "Cumulative overtime at 40 hours a month",
+          "caption": "At 40 hours a month the 200-hour cap is reached after 5 months; permitted sectors reach 300 hours after 7.5 months.",
+          "alt": "Bar chart of cumulative overtime: month 2 80 hours, month 4 160, month 5 200 reaching the standard cap, month 7 280, month 8 above 300.",
+          "unit": "hours",
+          "note": "Hypothetical example",
+          "items": [
+            {
+              "label": "Month 2",
+              "value": 80,
+              "tone": "base"
+            },
+            {
+              "label": "Month 4",
+              "value": 160,
+              "tone": "base"
+            },
+            {
+              "label": "Month 5",
+              "value": 200,
+              "tone": "accent"
+            },
+            {
+              "label": "Month 7",
+              "value": 280,
+              "tone": "muted"
+            },
+            {
+              "label": "Month 8",
+              "value": 320,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "An effective overtime process"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Plan overtime from orders or seasonality and compare required hours with each person's cumulative total.",
+          "Obtain consent through an overtime request stating time, place and work.",
+          "Approve before the work, not retrospectively except in defined emergencies.",
+          "Reconcile approved overtime with actual clock data and pay only what was worked and approved.",
+          "Warn at 80% of the monthly or yearly cap and block requests beyond it.",
+          "In permitted sectors, notify the labour authority on time when exceeding 200 hours.",
+          "Let employees choose pay or time off in lieu as agreed, and track the balance."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Announcing overtime to everyone without individual consent.",
+          "Tracking overtime only on the payslip, with no yearly cumulative view.",
+          "Recording overtime as a bonus or allowance to sidestep the caps.",
+          "Leaving rest-day and holiday overtime out of the cap.",
+          "Not reconciling requested hours with clock data."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Overtime management in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0, employees or managers submit overtime requests on mobile, choosing an overtime type with its rate and either pay or time off in lieu. Before submission, the system checks the configured monthly and yearly overtime limits, overlaps and closed periods. Overtime is calculated from actual clock data with a dedicated overtime timesheet, and the data-issue list flags work on rest days without an overtime request. Overtime taken as time off is converted into compensatory leave."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the monthly overtime limit?",
+        "a": "40 hours a month under Article 107 of the Labour Code 2019, including for sectors allowed 300 hours a year."
+      },
+      {
+        "q": "Who may work up to 300 hours of overtime a year?",
+        "a": "Sectors and jobs listed in Article 107 and Decree 145/2020, such as textiles, footwear, electronics, food processing, power, telecoms and water, subject to notifying the provincial labour authority."
+      },
+      {
+        "q": "Can employees refuse overtime?",
+        "a": "Yes. Overtime needs consent, except in the special cases of Article 108 such as disasters, fires, epidemics or protecting lives."
+      },
+      {
+        "q": "Is overtime pay subject to personal income tax?",
+        "a": "The PIT Law No. 109/2025/QH15 exempts overtime and night pay from tax year 2026, but sources differ on whether the whole amount or only the premium is exempt. Check the current regulation."
+      },
+      {
+        "q": "When does the overtime year start?",
+        "a": "It follows the calendar year, from 1 January to 31 December. Track each person's cumulative total on that basis."
+      }
+    ]
+  }
+}

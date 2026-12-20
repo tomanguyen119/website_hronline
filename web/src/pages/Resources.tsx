@@ -11,6 +11,7 @@ import { track } from '../lib/analytics';
 import { PageHero } from '../components/PageHero';
 import { Section } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
+import { LogoMark } from '../components/Logo';
 
 export const resourceKeys = ['hr-digital-checklist', 'payroll-compliance-checklist'] as const;
 export type ResourceKey = (typeof resourceKeys)[number];
@@ -106,15 +107,28 @@ export function Resources({ page }: { page: PageDef }) {
       <PageHero trail={trailFor(page, locale)} eyebrow={p.eyebrow} title={p.title} lead={p.lead} />
       <Section labelledBy="h-resources">
         <h2 id="h-resources" className="sr-only">{p.title}</h2>
-        <div className="grid gap-8 lg:grid-cols-2">
+        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10">
           {resourceKeys.map(k => {
             const r = p.items[k];
             const open = unlocked.includes(k);
             return (
-              <article key={k} className="flex flex-col rounded-xl bg-white p-6 shadow-card ring-1 ring-slate-200" data-testid={`resource-${k}`}>
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50"><FileText className="h-6 w-6 text-brand" aria-hidden="true" /></span>
-                <h3 className="mt-4 font-display text-xl font-bold leading-snug text-ink">{r.title}</h3>
-                <p className="mt-1 text-[13px] font-semibold uppercase tracking-wider text-ink-soft">{t.pages}</p>
+              <article key={k} className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-slate-200" data-testid={`resource-${k}`}>
+                {/* Cover: the PDF's real title and chapters, drawn as a document page. */}
+                <div className="relative flex h-48 items-end justify-center overflow-hidden border-b border-slate-200 bg-canvas sm:h-56" aria-hidden="true">
+                  <div className="pointer-events-none absolute inset-0 bg-grid [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+                  <div className="relative w-[78%] max-w-[360px] translate-y-3 rounded-t-xl bg-white px-5 pb-6 pt-5 shadow-shot ring-1 ring-slate-200 transition-transform duration-500 motion-safe:group-hover:translate-y-1">
+                    <div className="flex items-center justify-between">
+                      <LogoMark className="h-6 w-6" />
+                      <span className="rounded bg-accent-50 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-accent-700">PDF</span>
+                    </div>
+                    <p className="mt-3 line-clamp-2 font-display text-[14px] font-extrabold leading-snug text-navy">{r.title}</p>
+                    <div className="mt-2 h-0.5 w-10 rounded bg-accent" />
+                    <ul className="mt-3 space-y-1.5">{r.sections.slice(0, 4).map((x, i) => <li key={x.title} className="flex items-center gap-2 text-[10.5px] text-ink-muted"><span className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-sm bg-brand-50 text-[8px] font-bold text-brand">{i + 1}</span><span className="truncate">{x.title.replace(/^\d+\.\s*/, '')}</span></li>)}</ul>
+                  </div>
+                </div>
+                <div className="flex flex-1 flex-col p-6 sm:p-7">
+                <p className="flex items-center gap-2 text-[12.5px] font-semibold uppercase tracking-wider text-ink-soft"><FileText className="h-4 w-4 text-brand" aria-hidden="true" />{t.pages}</p>
+                <h3 className="mt-2 font-display text-[21px] font-bold leading-snug text-ink">{r.title}</h3>
                 <p className="mt-3 text-[15px] leading-relaxed text-ink-muted">{r.summary}</p>
                 <ul className="mt-4 grid gap-1.5 text-[14px] text-ink sm:grid-cols-2">
                   {r.sections.map(s => <li key={s.title} className="flex gap-2"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600" aria-hidden="true" />{s.title}</li>)}
@@ -129,6 +143,7 @@ export function Resources({ page }: { page: PageDef }) {
                       </a>
                     </div>
                   ) : <GateForm resource={k} onDone={() => unlock(k)} />}
+                </div>
                 </div>
               </article>
             );

@@ -32,7 +32,7 @@ const ready = Promise.all([
   loadPage(current?.kind),
 ]);
 void ready.finally(() => {
-  if (root.hasChildNodes()) hydrateRoot(root, app);
+  if (root.firstElementChild) hydrateRoot(root, app);
   else createRoot(root).render(app);
   performance.mark('hronline:hydrated'); // measured by e2e/run-all.mjs (performance suite)
 });

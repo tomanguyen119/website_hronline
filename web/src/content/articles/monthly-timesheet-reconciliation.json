@@ -1,0 +1,458 @@
+{
+  "key": "monthly-timesheet-reconciliation",
+  "published": "2026-11-29",
+  "cover": "timesheet",
+  "modules": [
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "attendance-payroll-integration",
+    "timesheet-excel-template",
+    "monthly-payroll-closing-process",
+    "leave-and-business-trip-requests",
+    "attendance-fraud-prevention"
+  ],
+  "vi": {
+    "slug": "bang-cong-tong-hop-cuoi-thang-cach-lap-va-doi-soat",
+    "title": "Bảng công tổng hợp cuối tháng: cách lập, đối soát và chốt công",
+    "description": "Cách lập bảng công tổng hợp cuối tháng: cấu trúc cột, nguồn dữ liệu, đối soát 7 bước, xử lý thiếu giờ quét, vắng không đơn và chốt công trước khi tính lương.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Bảng công tổng hợp cuối tháng là đầu vào quan trọng nhất của bảng lương. Một ô công sai có thể kéo theo sai lương, sai tăng ca, sai phép năm và sai số ngày đóng bảo hiểm xã hội. Ở nhiều doanh nghiệp, tuần cuối tháng của phòng nhân sự là chuỗi ngày dò từng dòng Excel, gọi điện hỏi quản lý về những ngày thiếu giờ quét và giải thích cho người lao động vì sao bị trừ công. Bài viết hướng dẫn cách lập bảng công tổng hợp, các nguồn dữ liệu cần đối soát, quy trình đối soát và chốt công theo từng bước, cùng ví dụ minh họa và các lỗi thường gặp."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng công tổng hợp gồm những gì?"
+      },
+      {
+        "type": "p",
+        "text": "Bảng công tổng hợp là bảng một dòng cho mỗi người lao động, tổng hợp kết quả của cả kỳ công từ bảng công chi tiết theo ngày. Các nhóm cột thường có:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thông tin nhận diện: mã nhân viên, họ tên, phòng ban, chức danh, loại hợp đồng.",
+          "Công chuẩn của kỳ: số ngày làm việc theo lịch, phụ thuộc chế độ làm việc của từng nhóm.",
+          "Công thực tế: số ngày, số giờ làm việc hưởng lương.",
+          "Nghỉ có lương: phép năm, nghỉ lễ tết, nghỉ việc riêng có lương, nghỉ bù.",
+          "Nghỉ không lương và nghỉ hưởng bảo hiểm xã hội: ốm đau, thai sản, con ốm.",
+          "Đi muộn, về sớm: số lần, tổng phút.",
+          "Làm thêm giờ: theo ngày thường, ngày nghỉ hằng tuần, ngày lễ, ban đêm.",
+          "Giờ làm ban đêm, ca đêm, phụ cấp ca nếu có.",
+          "Phép năm: được hưởng, đã nghỉ, còn lại."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bảng công chi tiết theo ngày là căn cứ, bảng tổng hợp là kết quả. Mọi con số trên bảng tổng hợp phải truy được về giờ quét, lịch ca và đơn đã duyệt của từng ngày."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn dữ liệu cần đối soát"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ts-sources",
+          "kind": "flow",
+          "title": "Dữ liệu chảy vào bảng công tổng hợp",
+          "caption": "Bảng công chỉ đúng khi cả bốn nguồn dữ liệu đều đầy đủ và khớp nhau trước ngày chốt công.",
+          "alt": "Sơ đồ dòng dữ liệu: lịch ca đã công bố, giờ quét từ máy chấm công và điện thoại, đơn từ đã duyệt và lịch nghỉ lễ cùng đi vào bảng công chi tiết theo ngày, sau đó tổng hợp thành bảng công tháng và chuyển sang bảng lương sau khi chốt.",
+          "highlight": 4,
+          "steps": [
+            {
+              "label": "Lịch ca đã công bố",
+              "detail": "Giờ vào ra chuẩn mỗi ngày"
+            },
+            {
+              "label": "Giờ quét",
+              "detail": "Máy chấm công, GPS, Wi-Fi"
+            },
+            {
+              "label": "Đơn từ đã duyệt",
+              "detail": "Nghỉ, tăng ca, công tác"
+            },
+            {
+              "label": "Ngày lễ, làm bù",
+              "detail": "Theo đối tượng"
+            },
+            {
+              "label": "Bảng công chi tiết",
+              "detail": "Kết quả từng ngày"
+            },
+            {
+              "label": "Chốt, chuyển lương",
+              "detail": "Số liệu cố định"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Mỗi nguồn có rủi ro riêng: lịch ca sửa miệng không cập nhật, máy chấm công mất kết nối vài ngày, đơn được duyệt sau ngày chốt, hoặc lịch làm bù ngày lễ khai báo sai đối tượng. Đối soát là việc kiểm tra các nguồn này khớp nhau trước khi khóa số liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình đối soát và chốt công 7 bước"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Khóa thời hạn nộp đơn: thông báo hạn cuối gửi đơn nghỉ, bổ sung công, tăng ca của kỳ, ví dụ 2 ngày trước ngày chốt.",
+          "Kiểm tra dữ liệu máy: đảm bảo mọi máy chấm công đã đồng bộ đủ, không còn mã chấm công chưa khớp nhân viên.",
+          "Xử lý danh sách lỗi dữ liệu: thiếu giờ vào hoặc giờ ra, vắng không có đơn, chấm công vào ngày nghỉ chưa có phiếu tăng ca, đơn trùng ngày.",
+          "Đối chiếu tăng ca: giờ tăng ca được duyệt so với giờ chấm ra thực tế; kiểm tra giới hạn giờ làm thêm tháng và lũy kế năm.",
+          "Gửi bảng công cho người lao động tự kiểm tra và phản ánh trong thời hạn, ví dụ 2 ngày.",
+          "Quản lý trực tiếp xác nhận bảng công của bộ phận.",
+          "Chốt công: khóa số liệu kỳ, chuyển sang bảng lương. Mọi điều chỉnh sau đó phải mở chốt có phê duyệt và lưu lịch sử."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ts-checklist",
+          "kind": "matrix",
+          "title": "Danh sách lỗi dữ liệu và cách xử lý",
+          "caption": "Mỗi loại lỗi có người chịu trách nhiệm và hướng xử lý rõ ràng giúp rút ngắn thời gian chốt công.",
+          "alt": "Bảng lỗi dữ liệu: thiếu giờ quét do nhân viên gửi đơn bổ sung công; vắng không đơn do quản lý xác minh; chấm công ngày nghỉ do quản lý lập phiếu tăng ca; mã chấm công chưa khớp do nhân sự ghép mã; đơn trùng ngày do nhân sự hủy đơn thừa.",
+          "corner": "Lỗi",
+          "columns": [
+            "Người xử lý",
+            "Cách xử lý"
+          ],
+          "rows": [
+            {
+              "label": "Thiếu giờ vào hoặc ra",
+              "cells": [
+                "Nhân viên",
+                "Gửi đơn bổ sung công"
+              ]
+            },
+            {
+              "label": "Vắng không có đơn",
+              "cells": [
+                "Quản lý trực tiếp",
+                "Xác minh, bổ sung đơn"
+              ]
+            },
+            {
+              "label": "Chấm công ngày nghỉ",
+              "cells": [
+                "Quản lý trực tiếp",
+                "Lập phiếu tăng ca nếu có"
+              ]
+            },
+            {
+              "label": "Mã chấm công chưa khớp",
+              "cells": [
+                "Nhân sự",
+                "Ghép mã, tính lại"
+              ]
+            },
+            {
+              "label": "Đơn trùng thời gian",
+              "cells": [
+                "Nhân sự",
+                "Hủy đơn thừa"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ đối soát một bộ phận"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: bộ phận kho có 40 người, kỳ công 26 ngày. Trước khi chốt, danh sách lỗi dữ liệu có 37 dòng: 21 lượt thiếu giờ ra do máy ở cửa sau mất mạng hai buổi tối, 9 ngày vắng không đơn, 5 ngày chấm công Chủ nhật chưa có phiếu tăng ca và 2 đơn nghỉ trùng ngày. Nhân sự xác nhận sự cố máy với bộ phận kỹ thuật và cho nhập bổ sung 21 giờ ra theo nhật ký bảo vệ có quản lý xác nhận. Trong 9 ngày vắng, 6 ngày là nghỉ ốm chưa gửi đơn, 3 ngày là nghỉ không lý do. Quản lý lập phiếu tăng ca cho 5 ngày Chủ nhật. Hai đơn trùng được hủy một. Sau hai ngày, danh sách lỗi về 0 và bảng công được chốt đúng hạn."
+      },
+      {
+        "type": "h2",
+        "text": "Công chuẩn và cách tính ngày công hưởng lương"
+      },
+      {
+        "type": "p",
+        "text": "Công chuẩn là số ngày làm việc trong kỳ theo lịch của từng nhóm, ví dụ 26 ngày với người làm 6 ngày mỗi tuần, 22 hoặc 23 ngày với người làm 5 ngày. Doanh nghiệp cần thống nhất trong quy chế lương cách tính lương theo công: lấy lương tháng chia công chuẩn của tháng đó nhân công thực tế, hoặc chia một số cố định. Hai cách cho kết quả khác nhau ở tháng có 31 ngày hoặc có nhiều ngày lễ, vì vậy phải ghi rõ và áp dụng nhất quán. Ngày nghỉ lễ tết hưởng nguyên lương theo Điều 112 Bộ luật Lao động 2019 được tính là ngày công hưởng lương; từ 1/3/2027 Luật số 52/2026/QH16 bổ sung ngày 27/7 và 24/11, doanh nghiệp nên đối chiếu văn bản hiện hành khi khai báo lịch nghỉ năm 2027."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu trữ và minh bạch với người lao động"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 yêu cầu khi trả lương, người sử dụng lao động phải thông báo bảng kê trả lương cho người lao động, trong đó ghi rõ tiền lương, tiền lương làm thêm giờ, tiền lương làm việc vào ban đêm, nội dung và số tiền bị khấu trừ nếu có (Điều 95). Bảng công là căn cứ của các khoản này, nên cần lưu trữ cùng hồ sơ lương. Cho người lao động xem bảng công chi tiết của mình trước khi chốt là cách hiệu quả nhất để giảm khiếu nại sau khi nhận lương. Ngoài ra, nên lưu lại phiên bản bảng công đã chốt của từng kỳ cùng nhật ký mở chốt, ai sửa, sửa gì, lúc nào. Khi có tranh chấp về tiền lương hoặc khi thanh tra lao động yêu cầu, doanh nghiệp có thể trình bày được căn cứ của từng con số thay vì chỉ có một file Excel cuối cùng không rõ nguồn gốc."
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khi lập bảng công tổng hợp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sửa trực tiếp số liệu trên bảng tổng hợp mà không sửa nguồn, tháng sau sai lặp lại.",
+          "Không khóa số liệu, bảng công bị sửa sau khi đã tính lương.",
+          "Công thức Excel bị kéo lệch dòng, cột phép năm cộng nhầm.",
+          "Không phân biệt nghỉ có lương, không lương, hưởng bảo hiểm xã hội.",
+          "Không gửi bảng công cho người lao động kiểm tra trước khi chốt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lập và chốt bảng công trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 tính bảng công trực tiếp từ lịch làm việc đã công bố, giờ chấm GPS, Wi-Fi, máy chấm công, đơn đã duyệt và ngày lễ. Bảng tổng hợp công có cột động và công thức tự cấu hình như IF, MIN, MAX, ROUND, SUM, nhóm theo phòng ban; bảng công chi tiết từng ngày cho phép bấm xem ca, giờ quét và đơn liên quan. Danh sách lỗi dữ liệu liệt kê thiếu giờ quét, vắng không đơn, chấm công ngày nghỉ chưa có phiếu tăng ca. Nhân viên xem bảng công của mình và phản ánh từng ngày. Doanh nghiệp chốt công toàn công ty hoặc từng phòng ban, mở chốt có lịch sử; kiểm toán bảng công ghi lại mọi lần sửa, và bảng lương đọc đúng số liệu đã chốt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bảng công tổng hợp khác bảng công chi tiết thế nào?",
+        "a": "Bảng chi tiết ghi kết quả từng ngày của từng người; bảng tổng hợp cộng dồn cả kỳ thành một dòng mỗi người để chuyển sang tính lương."
+      },
+      {
+        "q": "Nên chốt công vào ngày nào?",
+        "a": "Thường từ 2 đến 5 ngày sau khi kết thúc kỳ công, đủ thời gian xử lý lỗi và để người lao động kiểm tra, nhưng vẫn kịp ngày trả lương theo quy chế."
+      },
+      {
+        "q": "Sau khi chốt công phát hiện sai thì làm sao?",
+        "a": "Mở chốt có phê duyệt, sửa tại nguồn dữ liệu như đơn hoặc giờ quét, tính lại và chốt lại. Nếu đã trả lương, điều chỉnh truy lĩnh hoặc truy thu ở kỳ sau."
+      },
+      {
+        "q": "Công chuẩn tháng tính thế nào?",
+        "a": "Là số ngày làm việc trong kỳ theo lịch của từng nhóm. Doanh nghiệp quy định trong quy chế lương cách chia theo công chuẩn thực tế hay một số cố định và áp dụng nhất quán."
+      },
+      {
+        "q": "Người lao động có được xem bảng công không?",
+        "a": "Nên cho xem trước khi chốt. Điều 95 Bộ luật Lao động 2019 yêu cầu thông báo bảng kê trả lương, và bảng công là căn cứ của bảng kê đó."
+      }
+    ]
+  },
+  "en": {
+    "slug": "monthly-timesheet-reconciliation",
+    "title": "Monthly timesheet reconciliation: build, check and close",
+    "description": "How to build and reconcile the monthly timesheet: column structure, data sources, a 7-step reconciliation, fixing missing scans and closing before payroll.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "The monthly timesheet is payroll's most important input. One wrong cell can mean wrong pay, overtime, annual leave and social insurance days. In many companies the last week of the month is spent combing Excel rows, calling managers about missing scans and explaining deductions to employees. This guide covers building the summary timesheet, the data sources to reconcile, a step-by-step reconciliation and closing process, a worked example and common mistakes."
+      },
+      {
+        "type": "h2",
+        "text": "What a summary timesheet contains"
+      },
+      {
+        "type": "p",
+        "text": "One row per employee summarising the period from the daily timesheet:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Identification: employee ID, name, department, role, contract type.",
+          "Standard workdays for the period, by working pattern.",
+          "Actual paid days and hours.",
+          "Paid absences: annual leave, public holidays, paid personal leave, time off in lieu.",
+          "Unpaid and insurance-funded absences: sickness, maternity, child sickness.",
+          "Lateness and early leave: incidents and minutes.",
+          "Overtime by normal day, rest day, holiday and night.",
+          "Night hours, night shifts and shift allowances.",
+          "Annual leave entitled, taken and remaining."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The daily timesheet is the evidence and the summary is the result; every summary figure must trace back to scans, rosters and approved requests."
+      },
+      {
+        "type": "h2",
+        "text": "Data sources to reconcile"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ts-sources",
+          "kind": "flow",
+          "title": "Data flowing into the summary timesheet",
+          "caption": "The timesheet is only right when all four sources are complete and consistent before the closing date.",
+          "alt": "Data flow: published roster, scans from time clocks and phones, approved requests and public holidays feed the daily timesheet, which is summarised monthly and sent to payroll after closing.",
+          "highlight": 4,
+          "steps": [
+            {
+              "label": "Published roster",
+              "detail": "Standard times each day"
+            },
+            {
+              "label": "Scans",
+              "detail": "Time clocks, GPS, Wi-Fi"
+            },
+            {
+              "label": "Approved requests",
+              "detail": "Leave, overtime, trips"
+            },
+            {
+              "label": "Holidays, make-up days",
+              "detail": "By employee group"
+            },
+            {
+              "label": "Daily timesheet",
+              "detail": "Result for each day"
+            },
+            {
+              "label": "Close, to payroll",
+              "detail": "Figures frozen"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Each source has its own risk: verbal roster changes, devices offline for days, requests approved after closing, or make-up days set for the wrong group. Reconciliation checks they agree before locking."
+      },
+      {
+        "type": "h2",
+        "text": "A 7-step reconciliation and closing process"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Set a request cut-off, for example 2 days before closing.",
+          "Confirm all time clocks have synced and no attendance codes are unmatched.",
+          "Clear the data-issue list: missing in or out scans, absences without requests, work on rest days without overtime requests, overlapping requests.",
+          "Reconcile approved overtime with actual check-outs and check monthly and yearly caps.",
+          "Send timesheets to employees to review and query within a set time, for example 2 days.",
+          "Line managers confirm their team's timesheet.",
+          "Close the period and pass it to payroll. Later changes require an approved reopen with history."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ts-checklist",
+          "kind": "matrix",
+          "title": "Data issues and how to resolve them",
+          "caption": "Clear ownership and a fix for each issue type shorten the closing cycle.",
+          "alt": "Issue table: missing scans resolved by employee correction requests; absence without request verified by the manager; work on rest day gets an overtime request; unmatched codes mapped by HR; overlapping requests cancelled by HR.",
+          "corner": "Issue",
+          "columns": [
+            "Owner",
+            "Resolution"
+          ],
+          "rows": [
+            {
+              "label": "Missing in or out scan",
+              "cells": [
+                "Employee",
+                "Correction request"
+              ]
+            },
+            {
+              "label": "Absence without request",
+              "cells": [
+                "Line manager",
+                "Verify, add request"
+              ]
+            },
+            {
+              "label": "Work on rest day",
+              "cells": [
+                "Line manager",
+                "Overtime request if due"
+              ]
+            },
+            {
+              "label": "Unmatched code",
+              "cells": [
+                "HR",
+                "Map code, recalculate"
+              ]
+            },
+            {
+              "label": "Overlapping requests",
+              "cells": [
+                "HR",
+                "Cancel the duplicate"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: reconciling one team"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a 40-person warehouse team, 26-day period. Before closing there are 37 issues: 21 missing check-outs because the back-door device lost network for two evenings, 9 absences without requests, 5 Sunday check-ins without overtime requests and 2 overlapping leave requests. HR confirms the outage with IT and enters the 21 check-outs from the security log with manager confirmation. Of the 9 absences, 6 were sick days without requests and 3 unexcused. The manager files overtime for the 5 Sundays and one duplicate request is cancelled. Within two days the list is empty and the period closes on time."
+      },
+      {
+        "type": "h2",
+        "text": "Standard workdays and paid days"
+      },
+      {
+        "type": "p",
+        "text": "Standard workdays are the working days in the period for each group, such as 26 for a six-day week or 22–23 for a five-day week. The pay policy must state whether monthly pay is divided by that month's standard days or a fixed number; results differ in 31-day months or months with many holidays. Paid public holidays under Article 112 count as paid days; from 1 March 2027 Law No. 52/2026/QH16 adds 27 July and 24 November, so check the current regulation when loading the 2027 calendar."
+      },
+      {
+        "type": "h2",
+        "text": "Records and transparency"
+      },
+      {
+        "type": "p",
+        "text": "Article 95 of the Labour Code 2019 requires employers to give employees a pay statement showing wages, overtime, night-work pay and any deductions. The timesheet underpins these items and should be kept with payroll records. Letting employees review their daily timesheet before closing is the most effective way to reduce payslip complaints."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Editing the summary instead of the source, so errors recur.",
+          "Not locking figures, so timesheets change after payroll.",
+          "Excel formulas dragged out of line.",
+          "No distinction between paid, unpaid and insurance-funded absence.",
+          "Not letting employees check before closing."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Building and closing timesheets in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 calculates timesheets directly from published rosters, GPS, Wi-Fi and time-clock scans, approved requests and holidays. The summary timesheet has dynamic columns with configurable formulas such as IF, MIN, MAX, ROUND and SUM, grouped by department; the daily view links each cell to its shift, scans and requests. A data-issue list flags missing scans, absences without requests and rest-day work without overtime requests. Employees view their own timesheet and query any day. Companies close the whole company or by department, reopen with history, the audit log records every edit, and payroll reads the closed figures."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How does the summary timesheet differ from the daily one?",
+        "a": "The daily timesheet records each day per person; the summary totals the period into one row per person for payroll."
+      },
+      {
+        "q": "When should the timesheet be closed?",
+        "a": "Typically 2 to 5 days after the period ends, leaving time to fix issues and for employee review while meeting the pay date."
+      },
+      {
+        "q": "What if errors are found after closing?",
+        "a": "Reopen with approval, fix at the source, recalculate and close again. If wages were paid, adjust in the next period."
+      },
+      {
+        "q": "How are standard workdays calculated?",
+        "a": "They are the period's working days per group's calendar. The pay policy states whether to divide by actual standard days or a fixed number, applied consistently."
+      },
+      {
+        "q": "Should employees see their timesheet?",
+        "a": "Yes, before closing. Article 95 requires a pay statement, and the timesheet is its basis."
+      }
+    ]
+  }
+}

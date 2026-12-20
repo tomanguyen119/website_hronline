@@ -11,7 +11,7 @@ export function Diagram({ spec, locale }: { spec: FigureSpec; locale: 'vi' | 'en
       <div className="flex items-start justify-between gap-6">
         <h2 className="font-display text-[26px] font-extrabold leading-tight tracking-tight text-navy">{spec.title}</h2>
         <span className="mt-1 shrink-0 rounded-full bg-white px-3 py-1 text-[12px] font-bold tracking-wide text-brand ring-1 ring-brand-100">
-          Con<span className="text-accent">Base</span>
+          HR<span className="text-accent">ONLINE</span>
         </span>
       </div>
       <div className="mt-2 h-1 w-16 rounded bg-accent" />

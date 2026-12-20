@@ -1,0 +1,601 @@
+{
+  "key": "customer-service-kpi",
+  "published": "2026-12-11",
+  "cover": "kpiOverview",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "kpi-examples-by-department",
+    "sales-kpi",
+    "accounting-staff-kpi",
+    "kpi-guide",
+    "360-degree-feedback"
+  ],
+  "vi": {
+    "slug": "kpi-cho-nhan-vien-cham-soc-khach-hang",
+    "title": "KPI cho nhân viên chăm sóc khách hàng: chỉ số, công thức, ví dụ",
+    "description": "KPI cho nhân viên chăm sóc khách hàng: CSAT, FCR, thời gian phản hồi, AHT, điểm chất lượng. Công thức, trọng số mẫu, ví dụ chấm điểm và cách tránh KPI phản tác dụng.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "KPI cho nhân viên chăm sóc khách hàng quyết định trực tiếp cách đội ngũ đối xử với khách hàng. Giao chỉ tiêu xử lý thật nhiều cuộc gọi, nhân viên sẽ cố kết thúc cuộc gọi nhanh dù vấn đề chưa được giải quyết. Giao chỉ tiêu điểm hài lòng cao, nhân viên có thể né những ca khó. Vì vậy bộ KPI chăm sóc khách hàng cần cân bằng giữa tốc độ, chất lượng giải quyết và trải nghiệm. Bài viết trình bày các chỉ số phổ biến, công thức, trọng số tham khảo cho từng vị trí, ví dụ chấm điểm và những lưu ý để KPI không phản tác dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Ba trụ cột của KPI chăm sóc khách hàng"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "three-pillars",
+          "kind": "tree",
+          "title": "Ba trụ cột KPI chăm sóc khách hàng",
+          "caption": "Một bộ KPI tốt có chỉ số ở cả ba trụ cột, không dồn trọng số vào tốc độ.",
+          "alt": "Sơ đồ cây ba trụ cột KPI chăm sóc khách hàng: trải nghiệm với CSAT, NPS và CES; hiệu quả giải quyết với FCR, tỷ lệ mở lại và tỷ lệ chuyển cấp; tốc độ với thời gian phản hồi đầu tiên, thời gian xử lý trung bình và tỷ lệ đúng cam kết dịch vụ.",
+          "root": "KPI chăm sóc khách hàng",
+          "children": [
+            {
+              "label": "Trải nghiệm",
+              "children": [
+                "CSAT",
+                "NPS",
+                "CES"
+              ]
+            },
+            {
+              "label": "Hiệu quả giải quyết",
+              "children": [
+                "FCR",
+                "Tỷ lệ mở lại",
+                "Tỷ lệ chuyển cấp"
+              ]
+            },
+            {
+              "label": "Tốc độ",
+              "children": [
+                "Phản hồi đầu tiên",
+                "AHT",
+                "Đúng cam kết SLA"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Các chỉ số KPI cho nhân viên chăm sóc khách hàng và công thức"
+      },
+      {
+        "type": "h3",
+        "text": "Nhóm trải nghiệm khách hàng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "CSAT (Customer Satisfaction) = Số phản hồi hài lòng (4–5 trên thang 5) ÷ Tổng số phản hồi khảo sát × 100%.",
+          "NPS (Net Promoter Score) = % khách hàng giới thiệu (9–10 điểm) − % khách hàng phản đối (0–6 điểm). Thường đo ở cấp công ty hoặc đội nhóm, ít dùng cho cá nhân.",
+          "CES (Customer Effort Score): mức độ dễ dàng để khách hàng được giải quyết vấn đề, đo bằng câu hỏi ngắn sau mỗi yêu cầu."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Nhóm hiệu quả giải quyết"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "FCR (First Contact Resolution) = Số yêu cầu giải quyết ngay lần liên hệ đầu ÷ Tổng số yêu cầu × 100%.",
+          "Tỷ lệ yêu cầu bị mở lại trong 7 ngày sau khi đóng.",
+          "Tỷ lệ chuyển cấp (escalation) lên tuyến hai hoặc bộ phận chuyên môn.",
+          "Điểm chất lượng (QA score) do giám sát chấm theo phiếu đánh giá mẫu cuộc gọi, tin nhắn."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Nhóm tốc độ và năng suất"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thời gian phản hồi đầu tiên (FRT): từ khi khách gửi yêu cầu đến khi có phản hồi đầu tiên từ nhân viên.",
+          "Thời gian xử lý trung bình (AHT) = (Thời gian nói chuyện + thời gian giữ máy + thời gian xử lý sau cuộc gọi) ÷ Số cuộc gọi.",
+          "Tỷ lệ yêu cầu xử lý đúng cam kết dịch vụ (SLA), ví dụ phản hồi email trong 4 giờ làm việc.",
+          "Tỷ lệ tuân thủ lịch trực (adherence): thời gian thực sự sẵn sàng so với lịch được xếp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Trọng số tham khảo theo vị trí"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "weights",
+          "kind": "matrix",
+          "title": "Trọng số KPI tham khảo theo vị trí",
+          "caption": "Trọng số minh hoạ; doanh nghiệp điều chỉnh theo kênh hỗ trợ và chiến lược dịch vụ.",
+          "alt": "Bảng trọng số KPI tham khảo cho ba vị trí: tổng đài viên tuyến một, chuyên viên tuyến hai và trưởng nhóm chăm sóc khách hàng, phân bổ giữa trải nghiệm, hiệu quả giải quyết, tốc độ và phát triển đội nhóm.",
+          "corner": "Vị trí",
+          "columns": [
+            "Trải nghiệm",
+            "Giải quyết",
+            "Tốc độ",
+            "Đội nhóm"
+          ],
+          "rows": [
+            {
+              "label": "Tổng đài viên tuyến một",
+              "cells": [
+                "35%",
+                "35%",
+                "30%",
+                "–"
+              ]
+            },
+            {
+              "label": "Chuyên viên tuyến hai",
+              "cells": [
+                "30%",
+                "50%",
+                "20%",
+                "–"
+              ]
+            },
+            {
+              "label": "Trưởng nhóm",
+              "cells": [
+                "30%",
+                "25%",
+                "20%",
+                "25%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Trưởng nhóm chăm sóc khách hàng nên có thêm nhóm KPI về đội ngũ: tỷ lệ nghỉ việc của nhóm, tỷ lệ nhân viên mới đạt chuẩn chất lượng sau thời gian hội nhập, số buổi kèm cặp, phản hồi thực hiện mỗi tháng. Đây là những yếu tố quyết định chất lượng dịch vụ bền vững, không chỉ kết quả của một tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ chấm điểm KPI tháng cho tổng đài viên"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định. Trong tháng, một tổng đài viên tuyến một xử lý 820 cuộc gọi. Có 260 khách hàng trả lời khảo sát, trong đó 229 phản hồi hài lòng: CSAT = 229 ÷ 260 ≈ 88%. Có 590 cuộc gọi được giải quyết ngay lần đầu: FCR = 590 ÷ 820 ≈ 72%. Thời gian xử lý trung bình là 5 phút 40 giây so với chuẩn 6 phút. Điểm chất lượng do giám sát chấm trên 10 cuộc gọi mẫu là 86/100."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "agent-score",
+          "kind": "matrix",
+          "title": "Phiếu KPI tháng của tổng đài viên (giả định)",
+          "caption": "Điểm từng KPI = thực tế ÷ chỉ tiêu, trần 120%; với AHT dùng chỉ tiêu ÷ thực tế vì càng thấp càng tốt.",
+          "alt": "Phiếu KPI tổng đài viên: CSAT chỉ tiêu 85% đạt 88%; FCR chỉ tiêu 70% đạt 72%; AHT chỉ tiêu 6 phút đạt 5 phút 40 giây; điểm chất lượng chỉ tiêu 85 đạt 86; tổng điểm khoảng 103.",
+          "corner": "KPI",
+          "columns": [
+            "Trọng số",
+            "Chỉ tiêu",
+            "Thực tế",
+            "Quy đổi"
+          ],
+          "rows": [
+            {
+              "label": "CSAT",
+              "cells": [
+                "35%",
+                "85%",
+                "88%",
+                "36,2"
+              ]
+            },
+            {
+              "label": "FCR",
+              "cells": [
+                "25%",
+                "70%",
+                "72%",
+                "25,7"
+              ]
+            },
+            {
+              "label": "AHT",
+              "cells": [
+                "15%",
+                "6 phút",
+                "5 phút 40 giây",
+                "15,9"
+              ]
+            },
+            {
+              "label": "Điểm chất lượng",
+              "cells": [
+                "25%",
+                "85",
+                "86",
+                "25,3"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Tổng điểm khoảng 103, vượt nhẹ chỉ tiêu. Cách chấm này thưởng cho kết quả tốt ở nhiều chỉ số cùng lúc; nếu nhân viên rút ngắn AHT bằng cách cắt cuộc gọi sớm, FCR và CSAT sẽ giảm và kéo tổng điểm xuống."
+      },
+      {
+        "type": "h2",
+        "text": "KPI phản tác dụng và cách phòng tránh"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ đo số cuộc gọi hoặc AHT: nhân viên cắt cuộc gọi, khách phải gọi lại nhiều lần. Luôn đi kèm FCR và tỷ lệ mở lại.",
+          "CSAT dựa trên quá ít phản hồi: một vài khách hàng khó tính làm điểm dao động mạnh. Đặt số phản hồi tối thiểu, dưới ngưỡng thì dùng điểm nhóm.",
+          "Phạt nhân viên vì lỗi hệ thống hoặc chính sách: khách không hài lòng vì sản phẩm lỗi chứ không phải vì thái độ tư vấn. Gắn nhãn nguyên nhân khi khảo sát để loại trừ.",
+          "Không minh bạch cách chấm QA: nhân viên cần biết phiếu chấm gồm những tiêu chí gì và được nghe lại cuộc gọi bị chấm.",
+          "Thay đổi chỉ tiêu liên tục giữa tháng, nhân viên không còn tin vào hệ thống."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các bước xây dựng KPI cho bộ phận chăm sóc khách hàng"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Xác định cam kết dịch vụ với khách hàng: kênh hỗ trợ nào, giờ hoạt động, thời gian phản hồi và thời gian giải quyết mục tiêu cho từng loại yêu cầu.",
+          "Kiểm tra nguồn dữ liệu: hệ thống tổng đài, phần mềm quản lý yêu cầu, công cụ khảo sát có ghi nhận đủ thông tin theo từng nhân viên hay chưa.",
+          "Thu thập số liệu nền ít nhất 3 tháng để biết mức hiện tại của CSAT, FCR, AHT theo từng kênh.",
+          "Chọn 4–6 KPI cho mỗi vị trí, cân bằng ba trụ cột, thống nhất định nghĩa như thế nào là giải quyết ngay lần đầu.",
+          "Xây dựng phiếu chấm chất lượng với tiêu chí rõ ràng: chào hỏi, xác minh thông tin, hiểu đúng vấn đề, giải pháp chính xác, tuân thủ quy trình, kết thúc chuyên nghiệp.",
+          "Chạy thử một tháng, thu thập phản hồi của nhân viên, điều chỉnh rồi áp dụng chính thức."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với đội ngũ hỗ trợ đa kênh gồm điện thoại, email, chat và mạng xã hội, chỉ tiêu tốc độ nên đặt riêng cho từng kênh vì kỳ vọng của khách hàng khác nhau: khách gọi điện mong được trả lời ngay, khách gửi email chấp nhận chờ vài giờ. Gộp chung một chỉ tiêu thời gian phản hồi cho mọi kênh sẽ khiến số liệu khó hiểu và chấm điểm thiếu công bằng."
+      },
+      {
+        "type": "p",
+        "text": "Cuối cùng, hãy chia sẻ bảng KPI hằng ngày hoặc hằng tuần cho chính nhân viên. Khi tổng đài viên tự thấy CSAT và FCR của mình so với nhóm, họ chủ động điều chỉnh cách làm việc mà không cần chờ đến buổi đánh giá cuối tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Gắn KPI chăm sóc khách hàng với đào tạo và ghi nhận"
+      },
+      {
+        "type": "p",
+        "text": "KPI chăm sóc khách hàng nên là điểm khởi đầu cho cải thiện chứ không chỉ để xếp loại. Khi điểm chất lượng của một nhân viên thấp ở tiêu chí xử lý khiếu nại, giám sát giao khoá học ngắn và nghe lại cuộc gọi cùng nhân viên. Khi một nhân viên nhận nhiều lời khen của khách hàng, hãy ghi nhận công khai trên bảng tin nội bộ. Cách làm này giữ động lực tốt hơn nhiều so với chỉ thưởng phạt theo điểm số cuối tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý KPI chăm sóc khách hàng trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline cho phép thiết lập bộ KPI theo chức danh tổng đài viên, chuyên viên, trưởng nhóm từ thư viện KPI có phiên bản, kỳ đánh giá theo tháng hoặc quý, với 7 cách tính điểm bao gồm chỉ số càng thấp càng tốt như AHT, có trần và sàn. Số liệu thực tế từ hệ thống tổng đài hoặc phần mềm hỗ trợ khách hàng được cập nhật vào kỳ đánh giá; thiếu dữ liệu không bị tự tính là 0. Quản lý đánh giá, xếp loại, duyệt và công bố; nhân viên có thể khiếu nại kết quả. Thưởng hiệu suất sau khi duyệt được chuyển sang bảng lương thành phiếu nháp. Phân hệ Ghi nhận & khen thưởng giúp vinh danh nhân viên được khách hàng khen ngợi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI quan trọng nhất của nhân viên chăm sóc khách hàng là gì?",
+        "a": "Không có một chỉ số duy nhất. Thường CSAT và FCR được đặt trọng số cao nhất vì phản ánh trải nghiệm và khả năng giải quyết vấn đề; các chỉ số tốc độ như AHT dùng để cân bằng."
+      },
+      {
+        "q": "CSAT bao nhiêu là tốt?",
+        "a": "Tuỳ ngành và kênh hỗ trợ. Hãy dùng số liệu nền của chính doanh nghiệp trong 6–12 tháng để đặt chỉ tiêu, thay vì so với con số chung của thị trường."
+      },
+      {
+        "q": "Có nên dùng NPS làm KPI cá nhân?",
+        "a": "Thường không, vì NPS phản ánh toàn bộ trải nghiệm với sản phẩm và thương hiệu. NPS phù hợp làm KPI của đội nhóm hoặc trưởng bộ phận."
+      },
+      {
+        "q": "Làm sao tránh nhân viên cắt cuộc gọi để giảm AHT?",
+        "a": "Đặt trọng số AHT thấp, luôn đi kèm FCR và tỷ lệ mở lại, đồng thời giám sát chấm điểm chất lượng trên mẫu cuộc gọi."
+      },
+      {
+        "q": "KPI chăm sóc khách hàng nên đánh giá theo tháng hay quý?",
+        "a": "Theo dõi hằng tuần, chấm điểm hằng tháng, và tổng hợp theo quý để xét thưởng nhằm giảm ảnh hưởng của biến động ngắn hạn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "customer-service-kpi",
+    "title": "Customer Service KPIs: Metrics, Formulas and Examples",
+    "description": "Customer service KPIs such as CSAT, FCR, first response time, AHT and quality scores: formulas, sample weights, a scoring example and how to avoid KPIs that backfire.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Customer service KPIs directly shape how your team treats customers. Target a high number of calls and agents will rush to end calls even when the problem is unsolved. Target a high satisfaction score and agents may avoid difficult cases. A customer service KPI set must therefore balance speed, resolution quality and experience. This guide covers common metrics, formulas, reference weights by role, a scoring example and how to keep KPIs from backfiring."
+      },
+      {
+        "type": "h2",
+        "text": "Three pillars of customer service KPIs"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "three-pillars",
+          "kind": "tree",
+          "title": "Three pillars of customer service KPIs",
+          "caption": "A good KPI set covers all three pillars rather than loading the weight onto speed.",
+          "alt": "Tree of three customer service KPI pillars: experience with CSAT, NPS and CES; resolution with FCR, reopen rate and escalation rate; speed with first response time, average handle time and SLA compliance.",
+          "root": "Customer service KPIs",
+          "children": [
+            {
+              "label": "Experience",
+              "children": [
+                "CSAT",
+                "NPS",
+                "CES"
+              ]
+            },
+            {
+              "label": "Resolution",
+              "children": [
+                "FCR",
+                "Reopen rate",
+                "Escalation rate"
+              ]
+            },
+            {
+              "label": "Speed",
+              "children": [
+                "First response",
+                "AHT",
+                "SLA compliance"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Customer service KPIs and formulas"
+      },
+      {
+        "type": "h3",
+        "text": "Customer experience"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "CSAT (Customer Satisfaction) = Satisfied responses (4–5 on a 5-point scale) ÷ Total survey responses × 100%.",
+          "NPS (Net Promoter Score) = % promoters (9–10) − % detractors (0–6). Usually measured at company or team level, rarely for individuals.",
+          "CES (Customer Effort Score): how easy it was to get the issue resolved, asked in a short post-contact question."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Resolution effectiveness"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "FCR (First Contact Resolution) = Requests resolved on first contact ÷ Total requests × 100%.",
+          "Share of tickets reopened within seven days of closure.",
+          "Escalation rate to second line or specialist teams.",
+          "Quality (QA) score from supervisors reviewing sample calls and messages against a scorecard."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Speed and productivity"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "First response time (FRT): from the customer's request to the agent's first reply.",
+          "Average handle time (AHT) = (Talk time + hold time + after-call work) ÷ Number of calls.",
+          "SLA compliance, for example replying to emails within four working hours.",
+          "Schedule adherence: time actually available versus the scheduled shift."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Reference weights by role"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "weights",
+          "kind": "matrix",
+          "title": "Reference KPI weights by role",
+          "caption": "Illustrative weights; adjust to your support channels and service strategy.",
+          "alt": "Reference KPI weights for three roles: first-line agent, second-line specialist and customer service team lead, split across experience, resolution, speed and team development.",
+          "corner": "Role",
+          "columns": [
+            "Experience",
+            "Resolution",
+            "Speed",
+            "Team"
+          ],
+          "rows": [
+            {
+              "label": "First-line agent",
+              "cells": [
+                "35%",
+                "35%",
+                "30%",
+                "–"
+              ]
+            },
+            {
+              "label": "Second-line specialist",
+              "cells": [
+                "30%",
+                "50%",
+                "20%",
+                "–"
+              ]
+            },
+            {
+              "label": "Team lead",
+              "cells": [
+                "30%",
+                "25%",
+                "20%",
+                "25%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Team leads should also carry team KPIs: team turnover, the share of new agents reaching quality standards after onboarding, and coaching sessions and feedback delivered each month. These drive sustainable service quality, not just one month's results."
+      },
+      {
+        "type": "h2",
+        "text": "Scoring example for an agent"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures. In one month a first-line agent handles 820 calls. Of 260 survey responses, 229 are satisfied: CSAT = 229 ÷ 260 ≈ 88%. 590 calls are resolved on first contact: FCR = 590 ÷ 820 ≈ 72%. AHT is 5 minutes 40 seconds against a 6-minute standard. The supervisor's quality score on ten sample calls is 86/100."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "agent-score",
+          "kind": "matrix",
+          "title": "Monthly KPI sheet for an agent (hypothetical)",
+          "caption": "KPI score = actual ÷ target, capped at 120%; AHT uses target ÷ actual because lower is better.",
+          "alt": "Agent KPI sheet: CSAT target 85% actual 88%; FCR target 70% actual 72%; AHT target 6 minutes actual 5 minutes 40 seconds; quality score target 85 actual 86; total about 103.",
+          "corner": "KPI",
+          "columns": [
+            "Weight",
+            "Target",
+            "Actual",
+            "Weighted"
+          ],
+          "rows": [
+            {
+              "label": "CSAT",
+              "cells": [
+                "35%",
+                "85%",
+                "88%",
+                "36.2"
+              ]
+            },
+            {
+              "label": "FCR",
+              "cells": [
+                "25%",
+                "70%",
+                "72%",
+                "25.7"
+              ]
+            },
+            {
+              "label": "AHT",
+              "cells": [
+                "15%",
+                "6 min",
+                "5 min 40 s",
+                "15.9"
+              ]
+            },
+            {
+              "label": "Quality score",
+              "cells": [
+                "25%",
+                "85",
+                "86",
+                "25.3"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The total is about 103, slightly above target. This method rewards strong results across several measures at once; an agent who cuts AHT by ending calls early will see FCR and CSAT fall and drag the total down."
+      },
+      {
+        "type": "h2",
+        "text": "KPIs that backfire and how to prevent them"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring only call volume or AHT: agents cut calls and customers call back repeatedly. Always pair with FCR and reopen rate.",
+          "CSAT from too few responses: a few demanding customers swing the score. Set a minimum response count and use team scores below it.",
+          "Penalising agents for system or policy failures: customers are unhappy with a faulty product, not the agent's attitude. Tag root causes in surveys to exclude them.",
+          "Opaque QA scoring: agents should know the scorecard criteria and be able to listen to scored calls.",
+          "Changing targets mid-month, which destroys trust in the system."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Steps to build customer service KPIs"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Define your service commitments: which channels, opening hours, and target response and resolution times for each request type.",
+          "Check data sources: whether your contact-centre system, ticketing tool and survey tool capture enough detail per agent.",
+          "Collect at least three months of baseline data for CSAT, FCR and AHT by channel.",
+          "Choose four to six KPIs per role, balanced across the three pillars, and agree definitions such as what counts as resolved on first contact.",
+          "Build a quality scorecard with clear criteria: greeting, identity checks, understanding the issue, accurate solution, process compliance and a professional close.",
+          "Pilot for a month, gather agent feedback, adjust and then go live."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For omnichannel teams covering phone, email, chat and social media, set speed targets per channel because expectations differ: callers expect an immediate answer, email senders accept waiting a few hours. A single response-time target across channels makes the data confusing and scoring unfair."
+      },
+      {
+        "type": "p",
+        "text": "Finally, share KPI dashboards daily or weekly with the agents themselves. When agents see their own CSAT and FCR against the team, they adjust how they work without waiting for the month-end review."
+      },
+      {
+        "type": "h2",
+        "text": "Linking KPIs to training and recognition"
+      },
+      {
+        "type": "p",
+        "text": "Customer service KPIs should start improvement, not just rank people. When an agent scores low on complaint handling, the supervisor assigns a short course and reviews calls together. When an agent receives many customer compliments, recognise them publicly on the internal newsfeed. This sustains motivation far better than month-end rewards and penalties alone."
+      },
+      {
+        "type": "h2",
+        "text": "Managing customer service KPIs in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline lets you set up KPI sets by job title for agents, specialists and team leads from a versioned KPI library, with monthly or quarterly periods and seven scoring methods, including lower-is-better measures such as AHT, with caps and floors. Actuals from your contact-centre or helpdesk system are entered into the review period; missing data is never scored as zero. Managers review, rate, approve and publish results, and employees can appeal. Approved performance bonuses flow into payroll as draft entries. The Recognition & Rewards module helps celebrate agents praised by customers."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the most important customer service KPI?",
+        "a": "There is no single one. CSAT and FCR usually carry the highest weight because they reflect experience and resolution; speed measures such as AHT provide balance."
+      },
+      {
+        "q": "What is a good CSAT score?",
+        "a": "It depends on industry and channel. Use your own 6–12-month baseline to set targets rather than generic market figures."
+      },
+      {
+        "q": "Should NPS be an individual KPI?",
+        "a": "Usually not, because NPS reflects the whole product and brand experience. It suits team or department-head KPIs."
+      },
+      {
+        "q": "How do we stop agents cutting calls to lower AHT?",
+        "a": "Keep AHT's weight low, pair it with FCR and reopen rate, and have supervisors score quality on sample calls."
+      },
+      {
+        "q": "Should customer service KPIs be reviewed monthly or quarterly?",
+        "a": "Track weekly, score monthly and aggregate quarterly for bonuses to reduce short-term volatility."
+      }
+    ]
+  }
+}

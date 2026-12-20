@@ -1,72 +1,102 @@
-import { ArrowDown, ArrowLeftRight, ArrowRight, Bot, Building2, Check, ChevronDown, Database, DatabaseBackup, Eye, Fingerprint, FlaskConical, Info, KeyRound, Layers, ListChecks, Lock, LockKeyhole, MonitorSmartphone, Radar, ScrollText, ServerCog, ShieldCheck, type LucideIcon } from 'lucide-react';
+import type { ReactNode } from 'react';
+import { ArrowDown, ArrowLeftRight, ArrowRight, Bot, Building2, Check, ChevronDown, Cloud, Database, DatabaseBackup, Eye, Fingerprint, FlaskConical, Info, KeyRound, Layers, ListChecks, Lock, LockKeyhole, MonitorSmartphone, Radar, ScrollText, Server, ServerCog, ShieldCheck, type LucideIcon } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { PageHero } from '../components/PageHero';
 import { CtaBand } from '../components/CtaBand';
-import { FaqList, LinkButton, Section, SectionHead } from '../components/ui';
-import { Gallery } from '../components/Shot';
+import { Container, FaqList, LinkButton } from '../components/ui';
 import type { ArchIcon, LayerIcon } from '../content/vi/tech';
+import { useCopy } from '../components/product/copy';
+import { Kicker, ProductHero } from '../components/product/Hero';
+import { ShotCarousel } from '../components/product/ShotCarousel';
+import { ChipNav, type NavItem } from '../components/product/InPageNav';
+import { Heading } from '../components/product/blocks';
+import { LayerRings, ScopeNest, TenancyDiagram } from '../components/product/techViz';
 
 const layerIcons: Record<LayerIcon, LucideIcon> = {
   identity: Fingerprint, access: Lock, workflow: ListChecks, data: ShieldCheck, app: Layers, monitor: Radar, ai: Bot, ops: ServerCog,
 };
 
+const band = 'scroll-mt-[124px] py-16 sm:py-24';
+function Band({ id, labelledBy, tone = 'white', children }: { id: string; labelledBy: string; tone?: 'white' | 'canvas' | 'navy'; children: ReactNode }) {
+  const bg = tone === 'canvas' ? 'bg-canvas' : tone === 'navy' ? 'relative overflow-hidden bg-navy text-white' : 'bg-white';
+  return (
+    <section id={id} aria-labelledby={labelledBy} className={`${band} ${bg}`}>
+      {tone === 'navy' && <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" aria-hidden="true" />}
+      <Container className="relative">{children}</Container>
+    </section>
+  );
+}
+
+function Notes({ title, items, id }: { title: string; items: string[]; id?: string }) {
+  return (
+    <div className="h-full rounded-2xl border border-amber-200/80 bg-gradient-to-br from-amber-50/80 to-white p-6 sm:p-8">
+      <h2 id={id} className="flex items-center gap-3 font-display text-[22px] font-bold text-ink"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-amber-700 ring-1 ring-amber-200"><Info className="h-5 w-5" aria-hidden="true" /></span>{title}</h2>
+      <ul className="mt-6 space-y-3">{items.map(n => <li key={n} className="flex gap-3 text-[15px] leading-[1.65] text-ink"><span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" aria-hidden="true" />{n}</li>)}</ul>
+    </div>
+  );
+}
+
 export function Security({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
+  const t = useCopy();
   const s = c.security;
+  const vi = locale === 'vi';
+  const nav: NavItem[] = [
+    { id: 'principles', label: s.principlesTitle },
+    { id: 'layers', label: s.layersEyebrow },
+    { id: 'tenancy', label: vi ? 'Cách ly dữ liệu' : 'Tenant isolation' },
+    { id: 'verify', label: s.verifyTitle },
+    { id: 'limits', label: vi ? 'Hạn chế & trách nhiệm' : 'Limits & responsibilities' },
+    { id: 'faq', label: s.faqTitle },
+  ];
   return (
     <>
-      <PageHero dark trail={trailFor(page, locale)} eyebrow={s.eyebrow} title={s.title} lead={s.lead}
-        aside={
-          <ol className="space-y-2" aria-label={s.layersTitle} data-testid="security-layers-summary">
-            {s.layers.map((l, i) => {
-              const Icon = layerIcons[l.icon];
-              return (
-                <li key={l.title} style={{ marginInline: `${(s.layers.length - 1 - i) * 0.6}rem` }}>
-                  <a href={`#layer-${i + 1}`} className="flex items-center gap-3 rounded-lg bg-white/[0.06] px-4 py-3 ring-1 ring-white/10 transition hover:bg-white/10">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent/15"><Icon className="h-5 w-5 text-accent-300" aria-hidden="true" /></span>
-                    <span className="text-[15px] font-semibold text-white">{l.title}</span>
-                    <span className="ml-auto text-xs font-semibold text-white/50">{String(i + 1).padStart(2, '0')}</span>
-                  </a>
-                </li>
-              );
-            })}
-          </ol>
-        }>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <LinkButton to={`${path('consultation')}?source=security`} variant="light" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
-          <LinkButton to={path('architecture')} variant="white">{s.architectureLink}</LinkButton>
+      <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark icon={<ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />}>{s.eyebrow}</Kicker>}
+        title={s.title} lead={s.lead} wideAside={false}
+        aside={<div data-testid="security-layers-summary"><LayerRings layers={s.layers} label={s.layersTitle} /></div>}>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <LinkButton to={`${path('consultation')}?source=security`} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={path('architecture')} variant="white" size="lg">{s.architectureLink}</LinkButton>
         </div>
-      </PageHero>
+        <p className="mt-6 flex items-start gap-2 text-[13.5px] leading-relaxed text-white/55"><Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{s.verifyNote}</p>
+      </ProductHero>
 
-      <Section labelledBy="h-sec-principles">
-        <SectionHead title={s.principlesTitle} id="h-sec-principles" />
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {s.principles.map(p => <li key={p.title} className="rounded-xl border border-slate-200 p-6"><h3 className="font-display text-[17px] font-bold text-ink">{p.title}</h3><p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{p.text}</p></li>)}
-        </ul>
-      </Section>
+      <ChipNav items={nav} always />
 
-      <Section tone="canvas" labelledBy="h-sec-layers">
-        <SectionHead eyebrow={s.layersEyebrow} title={s.layersTitle} lead={s.layersLead} id="h-sec-layers" />
-        <ol className="grid gap-6 lg:grid-cols-2" data-testid="security-layers">
+      <Band id="principles" labelledBy="h-sec-principles">
+        <Heading id="h-sec-principles" title={s.principlesTitle} />
+        <ol className="grid gap-px overflow-hidden rounded-2xl bg-slate-200 ring-1 ring-slate-200 sm:grid-cols-2 lg:grid-cols-4">
+          {s.principles.map((p, i) => (
+            <li key={p.title} className="bg-white p-6 sm:p-7">
+              <span className="font-display text-[28px] font-extrabold leading-none text-brand-200">{String(i + 1).padStart(2, '0')}</span>
+              <h3 className="mt-4 font-display text-[17.5px] font-bold text-ink">{p.title}</h3>
+              <p className="mt-2 text-[15px] leading-[1.65] text-ink-muted">{p.text}</p>
+            </li>
+          ))}
+        </ol>
+      </Band>
+
+      <Band id="layers" labelledBy="h-sec-layers" tone="canvas">
+        <Heading id="h-sec-layers" eyebrow={s.layersEyebrow} title={s.layersTitle} lead={s.layersLead} />
+        <ol className="grid gap-4 lg:grid-cols-2" data-testid="security-layers">
           {s.layers.map((l, i) => {
             const Icon = layerIcons[l.icon];
             return (
-              <li key={l.title} id={`layer-${i + 1}`} className="scroll-mt-24 rounded-xl bg-white p-6 shadow-card ring-1 ring-slate-200">
+              <li key={l.title} id={`layer-${i + 1}`} className="scroll-mt-[140px] rounded-2xl bg-white p-6 ring-1 ring-slate-200 sm:p-7">
                 <div className="flex items-start gap-4">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand text-white"><Icon className="h-6 w-6" aria-hidden="true" /></span>
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-accent-700">{String(i + 1).padStart(2, '0')}</p>
-                    <h3 className="font-display text-lg font-bold text-ink">{l.title}</h3>
-                    <p className="mt-1 text-[15px] text-ink-muted">{l.summary}</p>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-navy text-accent-300"><Icon className="h-[22px] w-[22px]" aria-hidden="true" /></span>
+                  <div className="min-w-0">
+                    <p className="text-[12.5px] text-ink-soft">{t.layer} <span className="font-mono">{String(i + 1).padStart(2, '0')}</span></p>
+                    <h3 className="font-display text-[18px] font-bold leading-snug text-ink">{l.title}</h3>
+                    <p className="mt-1 text-[14.5px] text-ink-muted">{l.summary}</p>
                   </div>
                 </div>
-                <p className="mt-4 flex gap-2.5 rounded-xl bg-brand-50 p-4 text-[15.5px] font-medium leading-relaxed text-ink"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />{l.plain}</p>
-                <details className="group mt-4" data-testid="security-tech-details">
-                  <summary className="cursor-pointer list-none text-sm font-semibold text-brand marker:hidden"><span className="inline-flex items-center gap-1.5"><ChevronDown className="h-4 w-4 transition group-open:rotate-180" aria-hidden="true" />{s.techDetails}</span></summary>
-                  <ul className="mt-3 space-y-2.5">
+                <p className="mt-5 flex gap-2.5 rounded-xl bg-accent-50/70 p-4 text-[15px] font-medium leading-relaxed text-ink ring-1 ring-accent-600/10"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-accent-700" aria-hidden="true" />{l.plain}</p>
+                <details className="group mt-3" data-testid="security-tech-details">
+                  <summary className="flex min-h-[44px] cursor-pointer list-none items-center gap-1.5 text-[14px] font-semibold text-brand"><ChevronDown className="h-4 w-4 transition group-open:rotate-180" aria-hidden="true" />{s.techDetails}</summary>
+                  <ul className="mt-1 space-y-2.5 border-t border-slate-100 pt-4">
                     {l.items.map(it => <li key={it} className="flex gap-2.5 text-[14.5px] leading-relaxed text-ink-muted"><Check className="mt-1 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{it}</li>)}
                   </ul>
                 </details>
@@ -74,42 +104,52 @@ export function Security({ page }: { page: PageDef }) {
             );
           })}
         </ol>
-      </Section>
+      </Band>
 
-      <Section tone="canvas" labelledBy="h-sec-shots">
-        <SectionHead title={c.ui.solution.gallery} lead={c.ui.solution.galleryNote} id="h-sec-shots" />
-        <Gallery ids={s.shots} />
-      </Section>
+      <Band id="tenancy" labelledBy="h-sec-tenancy">
+        <Heading id="h-sec-tenancy" title={t.tenancyTitle} lead={t.tenancyLead} />
+        <TenancyDiagram />
+        <div className="mt-12 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-center lg:gap-14">
+          <div>
+            <h3 className="font-display text-[22px] font-bold text-ink sm:text-[26px]">{t.scopeLadder}</h3>
+            <p className="mt-3 max-w-[56ch] text-[16px] leading-[1.65] text-ink-muted">{s.principles[2].text}</p>
+            <p className="mt-3 max-w-[56ch] text-[15px] leading-[1.65] text-ink-muted">{s.principles[0].text}</p>
+          </div>
+          <ScopeNest />
+        </div>
+      </Band>
 
-      <Section tone="navy" labelledBy="h-sec-verify">
-        <SectionHead title={s.verifyTitle} lead={s.verifyLead} id="h-sec-verify" light />
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {s.verifyStats.map(x => <li key={x.label} className="rounded-xl bg-white/5 p-6 ring-1 ring-white/15"><p className="font-display text-4xl font-bold text-accent-300">{x.value}</p><p className="mt-2 text-[15px] leading-relaxed text-white/80">{x.label}</p></li>)}
+      <Band id="verify" labelledBy="h-sec-verify" tone="navy">
+        <Heading id="h-sec-verify" title={s.verifyTitle} lead={s.verifyLead} light />
+        <ul className="grid gap-px overflow-hidden rounded-2xl bg-white/10 ring-1 ring-white/10 sm:grid-cols-2 lg:grid-cols-4">
+          {s.verifyStats.map(x => <li key={x.label} className="bg-navy p-6 sm:p-7"><p className="font-display text-[40px] font-extrabold leading-none text-accent-300">{x.value}</p><p className="mt-3 text-[14.5px] leading-relaxed text-white/75">{x.label}</p></li>)}
         </ul>
-        <ul className="mt-10 grid gap-3 lg:grid-cols-2">
+        <ul className="mt-10 grid gap-x-10 gap-y-3 lg:grid-cols-2">
           {s.verifyItems.map(x => <li key={x} className="flex gap-2.5 text-[15.5px] leading-relaxed text-white/85"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{x}</li>)}
         </ul>
-        <p className="mt-8 flex gap-2 text-sm leading-relaxed text-white/70"><Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{s.verifyNote}</p>
-      </Section>
+        <p className="mt-10 flex max-w-[80ch] gap-3 rounded-xl bg-white/[0.05] p-4 text-[14.5px] leading-relaxed text-white/80 ring-1 ring-white/15"><Info className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />{s.verifyNote}</p>
+      </Band>
 
-      <Section labelledBy="h-sec-open">
-        <div className="grid gap-12 lg:grid-cols-2">
-          <div>
-            <h2 id="h-sec-open" className="font-display text-2xl font-bold text-ink">{s.openTitle}</h2>
-            <ul className="mt-5 space-y-3">{s.open.map(n => <li key={n} className="flex gap-2.5 rounded-xl bg-amber-50 p-4 text-[15px] leading-relaxed text-ink ring-1 ring-amber-200"><Info className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden="true" />{n}</li>)}</ul>
-          </div>
-          <div>
-            <h2 className="font-display text-2xl font-bold text-ink">{s.sharedTitle}</h2>
-            <p className="mt-3 text-[15.5px] leading-relaxed text-ink-muted">{s.sharedLead}</p>
-            <ul className="mt-5 space-y-3">{s.shared.map(n => <li key={n} className="flex gap-2.5 text-[15.5px] text-ink"><ServerCog className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />{n}</li>)}</ul>
-            <p className="mt-6"><Link to={path('privacy')} className="font-semibold text-brand underline-offset-4 hover:underline">{s.privacyLink}</Link></p>
+      <Band id="limits" labelledBy="h-sec-open">
+        <div className="grid gap-6 lg:grid-cols-2">
+          <Notes title={s.openTitle} items={s.open} id="h-sec-open" />
+          <div className="h-full rounded-2xl bg-canvas p-6 ring-1 ring-slate-200 sm:p-8">
+            <h2 className="flex items-center gap-3 font-display text-[22px] font-bold text-ink"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-brand ring-1 ring-slate-200"><Server className="h-5 w-5" aria-hidden="true" /></span>{s.sharedTitle}</h2>
+            <p className="mt-4 max-w-[65ch] text-[15px] leading-relaxed text-ink-muted">{s.sharedLead}</p>
+            <ul className="mt-5 space-y-3">{s.shared.map(n => <li key={n} className="flex gap-3 text-[15px] leading-relaxed text-ink"><ServerCog className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />{n}</li>)}</ul>
+            <p className="mt-6"><Link to={path('privacy')} className="inline-flex min-h-[44px] items-center gap-1.5 text-[15px] font-semibold text-brand underline-offset-4 hover:underline">{s.privacyLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></p>
           </div>
         </div>
-      </Section>
+      </Band>
 
-      <Section tone="canvas" labelledBy="h-sec-faq">
-        <FaqList title={s.faqTitle} faq={s.faq} id="h-sec-faq" />
-      </Section>
+      <Band id="gallery" labelledBy="h-sec-shots" tone="canvas">
+        <Heading id="h-sec-shots" title={c.ui.solution.gallery} lead={c.ui.solution.galleryNote} center />
+        <div className="mx-auto max-w-[1040px]"><ShotCarousel ids={s.shots} /></div>
+      </Band>
+
+      <Band id="faq" labelledBy="h-sec-faq">
+        <div className="mx-auto max-w-3xl"><FaqList title={s.faqTitle} faq={s.faq} id="h-sec-faq" /></div>
+      </Band>
       <CtaBand />
     </>
   );
@@ -120,96 +160,157 @@ const archIcons: Record<ArchIcon, LucideIcon> = {
   backup: DatabaseBackup, test: FlaskConical, home: Building2, eye: Eye, key: KeyRound, ai: Bot,
 };
 
+/** Hero figure: the layered stack, drawn from the stack table (interface → server → database, two deployment bases, AI gateway). */
+function StackFigure() {
+  const { c } = useLocale();
+  const st = c.architecture.stack;
+  const icons = [MonitorSmartphone, ServerCog, Database];
+  return (
+    <figure aria-label={c.architecture.stackTitle} className="relative hidden rounded-3xl bg-white/70 p-4 shadow-card ring-1 ring-slate-200 backdrop-blur sm:block lg:p-5">
+      <div className="grid grid-cols-[minmax(0,1fr)_76px] gap-3">
+        <div className="space-y-2">
+          {st.slice(0, 3).map((x, i) => { const I = icons[i]; return (
+            <div key={x.label} className={`flex items-center gap-3 rounded-xl px-4 py-3.5 ring-1 ${i === 2 ? 'bg-navy text-white ring-navy' : 'bg-white ring-slate-200'}`}>
+              <I className={`h-5 w-5 shrink-0 ${i === 2 ? 'text-accent-300' : 'text-brand'}`} aria-hidden="true" />
+              <div className="min-w-0"><p className={`text-[11.5px] font-semibold uppercase tracking-wider ${i === 2 ? 'text-white/50' : 'text-ink-soft'}`}>{x.label}</p><p className="truncate text-[14px] font-semibold">{x.items.split(/[–,;]/)[0].trim()}</p></div>
+            </div>
+          ); })}
+          <div className="grid grid-cols-2 gap-2 pt-1">
+            {st.slice(3, 5).map((x, i) => (
+              <div key={x.label} className="flex items-center gap-2 rounded-xl border border-dashed border-brand-300 bg-brand-50/60 px-3 py-3">
+                {i === 0 ? <Cloud className="h-4 w-4 shrink-0 text-brand" aria-hidden="true" /> : <Server className="h-4 w-4 shrink-0 text-brand" aria-hidden="true" />}
+                <span className="text-[13.5px] font-bold text-ink">{x.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="flex flex-col items-center justify-center gap-2 rounded-xl bg-accent-50 px-2 py-4 text-center ring-1 ring-accent-600/15">
+          <Bot className="h-5 w-5 text-accent-700" aria-hidden="true" />
+          <span className="text-[12px] font-bold leading-tight text-accent-800">AI Gateway</span>
+        </div>
+      </div>
+    </figure>
+  );
+}
+
 export function Architecture({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
+  const t = useCopy();
   const a = c.architecture;
+  const deploy = c.pages.product.deploy;
+  const vi = locale === 'vi';
+  const nav: NavItem[] = [
+    { id: 'diagram', label: vi ? 'Sơ đồ' : 'Diagram' },
+    { id: 'deploy', label: vi ? 'Triển khai' : 'Deployment' },
+    { id: 'assurances', label: a.assurancesTitle },
+    { id: 'stack', label: a.stackTitle },
+    { id: 'faq', label: a.faqTitle },
+  ];
   return (
     <>
-      <PageHero trail={trailFor(page, locale)} eyebrow={a.eyebrow} title={a.title} lead={a.lead}>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <LinkButton to={`${path('demo')}?source=architecture`} variant="primary" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('security')} variant="outline">{a.securityLink}</LinkButton>
+      <ProductHero trail={trailFor(page, locale)} kicker={<Kicker icon={<Layers className="h-3.5 w-3.5" aria-hidden="true" />}>{a.eyebrow}</Kicker>} title={a.title} lead={a.lead} wideAside={false}
+        aside={<StackFigure />}
+        below={
+          <div className="mt-12 lg:mt-14">
+            <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-slate-200 ring-1 ring-slate-200 lg:grid-cols-4">
+              {a.numbers.map(x => <div key={x.label} className="bg-white p-5 sm:p-6"><dt className="sr-only">{x.label}</dt><dd><span className="block font-display text-[34px] font-extrabold leading-none text-ink sm:text-[40px]">{x.value}</span><span className="mt-2 block text-[14px] leading-snug text-ink-muted">{x.label}</span></dd></div>)}
+            </dl>
+            <p className="mt-3 text-[12.5px] text-ink-soft">{a.numbersNote}</p>
+          </div>
+        }>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <LinkButton to={`${path('demo')}?source=architecture`} size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={path('security')} variant="outline" size="lg">{a.securityLink}</LinkButton>
         </div>
-      </PageHero>
+      </ProductHero>
 
-      <Section labelledBy="h-arch-diagram">
-        <SectionHead title={a.diagramTitle} lead={a.diagramLead} id="h-arch-diagram" />
-        <figure aria-label={a.diagramAria} data-testid="arch-diagram" className="rounded-xl border-2 border-dashed border-brand-200 bg-brand-50/50 p-4 sm:p-8">
-          <ol className="grid gap-3 lg:grid-cols-4 lg:gap-0">
-            {a.blocks.map((b, i) => {
-              const Icon = archIcons[b.icon];
-              const last = i === a.blocks.length - 1;
-              return (
-                <li key={b.title} data-testid="arch-block" className="flex flex-col items-center lg:flex-row lg:items-stretch">
-                  <div className={`flex w-full flex-1 flex-col rounded-xl p-5 shadow-card ring-1 ${last ? 'bg-navy text-white ring-navy' : 'bg-white ring-slate-200'}`}>
-                    <div className="flex items-center gap-3">
-                      <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl ${last ? 'bg-white/10' : 'bg-brand-50'}`}><Icon className={`h-7 w-7 ${last ? 'text-accent' : 'text-brand'}`} aria-hidden="true" /></span>
-                      <span className={`font-display text-sm font-bold ${last ? 'text-white/70' : 'text-ink-soft'}`}>{b.step}</span>
+      <ChipNav items={nav} always />
+
+      <Band id="diagram" labelledBy="h-arch-diagram">
+        <Heading id="h-arch-diagram" title={a.diagramTitle} lead={a.diagramLead} />
+        <figure aria-label={a.diagramAria} data-testid="arch-diagram" className="relative rounded-3xl bg-canvas p-3 ring-1 ring-slate-200 sm:p-6">
+          <div className="rounded-2xl border border-dashed border-accent-600/40 bg-white/60 p-3 sm:p-6">
+            <p className="mb-4 flex items-center gap-2 text-[12.5px] font-bold uppercase tracking-[0.12em] text-accent-800"><ShieldCheck className="h-4 w-4" aria-hidden="true" />{a.shieldTitle}</p>
+            <ol className="grid lg:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr]">
+              {a.blocks.map((b, i) => {
+                const Icon = archIcons[b.icon];
+                const last = i === a.blocks.length - 1;
+                return (
+                  <li key={b.title} data-testid="arch-block" className="contents">
+                    <div className={`flex flex-col rounded-2xl p-5 ring-1 ${last ? 'bg-navy text-white ring-navy' : 'bg-white ring-slate-200'}`}>
+                      <div className="flex items-center justify-between">
+                        <span className={`flex h-11 w-11 items-center justify-center rounded-xl ${last ? 'bg-white/10 text-accent-300' : 'bg-brand-50 text-brand'}`}><Icon className="h-[22px] w-[22px]" aria-hidden="true" /></span>
+                        <span className={`font-mono text-[12px] ${last ? 'text-white/50' : 'text-ink-soft'}`}>{String(b.step).padStart(2, '0')}</span>
+                      </div>
+                      <h3 className={`mt-4 font-display text-[17.5px] font-bold ${last ? 'text-white' : 'text-ink'}`}>{b.title}</h3>
+                      <p className={`mt-1.5 flex-1 text-[14.5px] leading-[1.6] ${last ? 'text-white/80' : 'text-ink-muted'}`}>{b.text}</p>
+                      <p className={`mt-4 border-t pt-3 font-mono text-[11.5px] ${last ? 'border-white/10 text-accent-300' : 'border-slate-100 text-brand'}`}>{b.tech}</p>
                     </div>
-                    <h3 className={`mt-3 font-display text-lg font-bold ${last ? 'text-white' : 'text-ink'}`}>{b.title}</h3>
-                    <p className={`mt-1.5 flex-1 text-[15px] leading-relaxed ${last ? 'text-white/85' : 'text-ink-muted'}`}>{b.text}</p>
-                    <p className={`mt-3 text-xs font-semibold uppercase tracking-wide ${last ? 'text-accent' : 'text-brand'}`}>{b.tech}</p>
-                  </div>
-                  {!last && <><ArrowDown className="my-1 h-5 w-5 text-brand lg:hidden" aria-hidden="true" /><ArrowRight className="mx-1 hidden h-5 w-5 shrink-0 self-center text-brand lg:block" aria-hidden="true" /></>}
-                </li>
-              );
-            })}
-          </ol>
-          <div className="mt-6 rounded-xl bg-white p-5 ring-1 ring-brand-100">
-            <p className="flex items-center gap-2 font-display text-[16px] font-bold text-ink"><ShieldCheck className="h-5 w-5 text-accent-700" aria-hidden="true" />{a.shieldTitle}</p>
-            <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {a.shield.map(x => { const Icon = archIcons[x.icon]; return <li key={x.text} className="flex gap-2.5 text-[14.5px] leading-relaxed text-ink"><Icon className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />{x.text}</li>; })}
+                    {!last && <div className="flex items-center justify-center py-2 text-brand-300 lg:px-2 lg:py-0" aria-hidden="true"><ArrowDown className="h-5 w-5 lg:hidden" /><ArrowRight className="hidden h-5 w-5 lg:block" /></div>}
+                  </li>
+                );
+              })}
+            </ol>
+            <ul className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              {a.shield.map(x => { const Icon = archIcons[x.icon]; return <li key={x.text} className="flex gap-2.5 rounded-xl bg-accent-50/70 px-4 py-3 text-[14px] leading-snug text-ink ring-1 ring-accent-600/10"><Icon className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />{x.text}</li>; })}
             </ul>
           </div>
-          <div className="mt-4">
-            <p className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-ink-soft"><ArrowLeftRight className="h-4 w-4" aria-hidden="true" />{a.connectTitle}</p>
-            <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-              {a.connects.map(x => <li key={x.title} className="rounded-xl bg-white px-4 py-3 ring-1 ring-slate-200"><p className="text-[14.5px] font-semibold text-ink">{x.title}</p><p className="text-[13.5px] text-ink-muted">{x.text}</p></li>)}
+          <div className="mt-4 px-1 sm:mt-6">
+            <p className="mb-3 flex items-center gap-2 text-[12.5px] font-bold uppercase tracking-[0.12em] text-ink-soft"><ArrowLeftRight className="h-4 w-4" aria-hidden="true" />{a.connectTitle}</p>
+            <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+              {a.connects.map(x => <li key={x.title} className="rounded-xl bg-white px-4 py-3 ring-1 ring-slate-200"><p className="text-[14px] font-semibold leading-snug text-ink">{x.title}</p><p className="mt-0.5 text-[13px] leading-snug text-ink-muted">{x.text}</p></li>)}
             </ul>
           </div>
         </figure>
-      </Section>
+      </Band>
 
-      <Section tone="canvas" labelledBy="h-arch-assure">
-        <SectionHead title={a.assurancesTitle} lead={a.assurancesLead} id="h-arch-assure" />
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-testid="arch-assurances">
+      <Band id="deploy" labelledBy="h-arch-deploy" tone="canvas">
+        <Heading id="h-arch-deploy" title={t.deployTitle} lead={t.deployLead} />
+        <div className="grid gap-5 md:grid-cols-2">
+          {deploy.map((d, i) => (
+            <div key={d.title} className={`relative overflow-hidden rounded-2xl p-7 ring-1 sm:p-8 ${i === 0 ? 'bg-white ring-slate-200' : 'bg-navy text-white ring-navy'}`}>
+              <span className={`flex h-12 w-12 items-center justify-center rounded-xl ${i === 0 ? 'bg-brand-50 text-brand' : 'bg-white/10 text-accent-300'}`}>{i === 0 ? <Cloud className="h-6 w-6" aria-hidden="true" /> : <Server className="h-6 w-6" aria-hidden="true" />}</span>
+              <h3 className="mt-5 font-display text-[22px] font-bold">{d.title}</h3>
+              <p className={`mt-2 max-w-[52ch] text-[15.5px] leading-[1.65] ${i === 0 ? 'text-ink-muted' : 'text-white/75'}`}>{d.text}</p>
+            </div>
+          ))}
+        </div>
+      </Band>
+
+      <Band id="assurances" labelledBy="h-arch-assure">
+        <Heading id="h-arch-assure" title={a.assurancesTitle} lead={a.assurancesLead} />
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-testid="arch-assurances">
           {a.assurances.map(x => { const Icon = archIcons[x.icon]; return (
-            <li key={x.title} className="rounded-xl bg-white p-6 shadow-card ring-1 ring-slate-200">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand text-white"><Icon className="h-6 w-6" aria-hidden="true" /></span>
-              <h3 className="mt-4 font-display text-lg font-bold text-ink">{x.title}</h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{x.text}</p>
+            <li key={x.title} className="rounded-2xl bg-white p-6 ring-1 ring-slate-200 sm:p-7">
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand"><Icon className="h-[22px] w-[22px]" aria-hidden="true" /></span>
+              <h3 className="mt-4 font-display text-[17.5px] font-bold text-ink">{x.title}</h3>
+              <p className="mt-2 text-[15px] leading-[1.65] text-ink-muted">{x.text}</p>
             </li>
           ); })}
         </ul>
-      </Section>
+        <p className="mt-8"><Link to={path('security')} className="inline-flex min-h-[44px] items-center gap-1.5 text-[15px] font-semibold text-brand underline-offset-4 hover:underline">{a.securityLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></p>
+      </Band>
 
-      <Section tone="navy" labelledBy="h-arch-numbers">
-        <SectionHead title={a.numbersTitle} lead={a.numbersNote} id="h-arch-numbers" light />
-        <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {a.numbers.map(x => <li key={x.label}><p className="font-display text-4xl font-bold text-accent-300">{x.value}</p><p className="mt-1 text-[15px] leading-snug text-white/80">{x.label}</p></li>)}
-        </ul>
-      </Section>
-
-      <Section tone="canvas" labelledBy="h-arch-shots">
-        <SectionHead title={c.ui.solution.gallery} lead={c.ui.solution.galleryNote} id="h-arch-shots" />
-        <Gallery ids={a.shots} />
-      </Section>
-
-      <Section labelledBy="h-arch-stack">
-        <div className="grid gap-12 lg:grid-cols-2">
+      <Band id="stack" labelledBy="h-arch-stack" tone="canvas">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-14">
           <div>
-            <h2 id="h-arch-stack" className="font-display text-2xl font-bold text-ink">{a.stackTitle}</h2>
-            <p className="mt-3 text-[15.5px] leading-relaxed text-ink-muted">{a.stackLead}</p>
-            <dl className="mt-5 divide-y divide-slate-200 rounded-xl border border-slate-200">
-              {a.stack.map(x => <div key={x.label} className="grid gap-1 p-4 sm:grid-cols-[180px_1fr]"><dt className="text-sm font-semibold text-ink-soft">{x.label}</dt><dd className="text-[15px] text-ink">{x.items}</dd></div>)}
+            <Heading id="h-arch-stack" title={a.stackTitle} lead={a.stackLead} />
+            <dl className="divide-y divide-slate-200 overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+              {a.stack.map(x => <div key={x.label} className="grid gap-1 px-5 py-4 sm:grid-cols-[170px_1fr] sm:gap-4"><dt className="text-[13.5px] font-semibold text-ink-soft">{x.label}</dt><dd className="text-[15px] leading-relaxed text-ink">{x.items}</dd></div>)}
             </dl>
-            <h2 className="mt-10 font-display text-2xl font-bold text-ink">{a.notesTitle}</h2>
-            <ul className="mt-4 space-y-3">{a.notes.map(n => <li key={n} className="flex gap-2.5 rounded-xl bg-amber-50 p-4 text-[15px] leading-relaxed text-ink ring-1 ring-amber-200"><Info className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden="true" />{n}</li>)}</ul>
-            <p className="mt-6"><Link to={path('security')} className="inline-flex items-center gap-1.5 font-semibold text-brand underline-offset-4 hover:underline">{a.securityLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></p>
           </div>
-          <FaqList title={a.faqTitle} faq={a.faq} id="h-arch-faq" />
+          <div className="lg:pt-[120px]"><Notes title={a.notesTitle} items={a.notes} /></div>
         </div>
-      </Section>
+      </Band>
+
+      <Band id="gallery" labelledBy="h-arch-shots">
+        <Heading id="h-arch-shots" title={c.ui.solution.gallery} lead={c.ui.solution.galleryNote} center />
+        <div className="mx-auto max-w-[1040px]"><ShotCarousel ids={a.shots} /></div>
+      </Band>
+
+      <Band id="faq" labelledBy="h-arch-faq" tone="canvas">
+        <div className="mx-auto max-w-3xl"><FaqList title={a.faqTitle} faq={a.faq} id="h-arch-faq" /></div>
+      </Band>
       <CtaBand />
     </>
   );

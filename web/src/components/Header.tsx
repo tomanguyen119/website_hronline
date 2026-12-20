@@ -146,7 +146,7 @@ export function Header() {
         </nav>
 
         <div className="hidden shrink-0 items-center gap-1.5 lg:flex">
-          {langLink}
+          <span className="hidden xl:inline-flex">{langLink}</span>
           {site.appUrl && <a href={site.appUrl} className="hidden px-2 text-[14px] font-medium text-ink-muted hover:text-brand xl:inline" rel="noopener">{n.signIn}</a>}
           <LinkButton to={path('demo')} variant="outline" size="sm" event="click_demo" className="hidden whitespace-nowrap xl:inline-flex">{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('consultation')} variant="primary" size="sm" event="click_consultation" className="whitespace-nowrap">{c.ui.cta.consult}</LinkButton>

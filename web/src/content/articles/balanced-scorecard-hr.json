@@ -1,0 +1,564 @@
+{
+  "key": "balanced-scorecard-hr",
+  "published": "2026-12-10",
+  "cover": "kpiScorecard",
+  "modules": [
+    "performance",
+    "analytics"
+  ],
+  "related": [
+    "hr-department-kpi",
+    "kpi-guide",
+    "okr-guide",
+    "hr-analytics-dashboard",
+    "kpi-management-process"
+  ],
+  "vi": {
+    "slug": "bsc-the-diem-can-bang-trong-quan-tri-nhan-su",
+    "title": "BSC – thẻ điểm cân bằng trong quản trị nhân sự: cách áp dụng",
+    "description": "BSC thẻ điểm cân bằng là gì và áp dụng vào quản trị nhân sự ra sao? Bốn khía cạnh, bản đồ chiến lược, ví dụ thẻ điểm cho phòng nhân sự và các bước triển khai.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "BSC – thẻ điểm cân bằng (Balanced Scorecard) là khung quản trị chiến lược do Robert Kaplan và David Norton giới thiệu đầu thập niên 1990, giúp doanh nghiệp chuyển chiến lược thành mục tiêu và chỉ số đo lường trên bốn khía cạnh: tài chính, khách hàng, quy trình nội bộ, học hỏi và phát triển. Trong quản trị nhân sự, BSC được dùng theo hai cách: phân bổ thẻ điểm công ty xuống phòng ban và cá nhân để xây dựng KPI, và xây dựng thẻ điểm riêng cho chính phòng nhân sự (HR Scorecard). Bài viết giải thích bốn khía cạnh, cách lập bản đồ chiến lược, ví dụ thẻ điểm cho phòng nhân sự và các bước triển khai thực tế."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn khía cạnh của thẻ điểm cân bằng"
+      },
+      {
+        "type": "p",
+        "text": "Điểm cốt lõi của BSC là sự cân bằng: không chỉ nhìn vào kết quả tài chính đã xảy ra (chỉ số trễ), mà còn theo dõi các yếu tố tạo ra kết quả trong tương lai (chỉ số dẫn dắt) như năng lực con người, chất lượng quy trình và sự hài lòng của khách hàng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "four-perspectives",
+          "kind": "stack",
+          "title": "Bốn khía cạnh BSC, từ nền tảng đến kết quả",
+          "caption": "Khía cạnh học hỏi và phát triển – nơi nhân sự đóng vai trò chính – là nền móng cho ba khía cạnh phía trên.",
+          "alt": "Sơ đồ bốn tầng của thẻ điểm cân bằng: dưới cùng là học hỏi và phát triển, tiếp theo là quy trình nội bộ, rồi khách hàng, trên cùng là tài chính.",
+          "layers": [
+            {
+              "label": "Tài chính",
+              "detail": "Doanh thu, lợi nhuận, chi phí, hiệu quả vốn"
+            },
+            {
+              "label": "Khách hàng",
+              "detail": "Hài lòng, giữ chân, thị phần"
+            },
+            {
+              "label": "Quy trình nội bộ",
+              "detail": "Chất lượng, tốc độ, tuân thủ"
+            },
+            {
+              "label": "Học hỏi và phát triển",
+              "detail": "Năng lực, gắn kết, hệ thống thông tin"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tài chính: để thành công về tài chính, chúng ta cần thể hiện gì với cổ đông?",
+          "Khách hàng: để đạt mục tiêu tài chính, khách hàng cần nhìn thấy gì ở chúng ta?",
+          "Quy trình nội bộ: để làm hài lòng khách hàng, chúng ta phải xuất sắc ở quy trình nào?",
+          "Học hỏi và phát triển: để quy trình xuất sắc, con người, hệ thống và văn hoá cần thay đổi ra sao?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bản đồ chiến lược: nối mục tiêu nhân sự với kết quả kinh doanh"
+      },
+      {
+        "type": "p",
+        "text": "Bản đồ chiến lược (strategy map) thể hiện quan hệ nhân quả giữa các mục tiêu trên bốn khía cạnh. Đây là công cụ giúp HR chứng minh đóng góp của mình: thay vì nói đào tạo là quan trọng, HR chỉ ra chuỗi tác động từ năng lực đến quy trình, khách hàng và doanh thu."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "strategy-map",
+          "kind": "flow",
+          "title": "Ví dụ chuỗi nhân quả trong bản đồ chiến lược",
+          "caption": "Ví dụ của một chuỗi bán lẻ; mỗi mắt xích có ít nhất một chỉ số đo lường.",
+          "alt": "Chuỗi bốn bước: nâng năng lực tư vấn của nhân viên cửa hàng, giảm thời gian xử lý đơn và đổi trả, tăng mức hài lòng và tỷ lệ khách quay lại, tăng doanh thu trên mỗi cửa hàng.",
+          "steps": [
+            {
+              "label": "Năng lực tư vấn",
+              "detail": "Tỷ lệ đạt chứng nhận sản phẩm"
+            },
+            {
+              "label": "Quy trình bán hàng",
+              "detail": "Thời gian xử lý đơn, đổi trả"
+            },
+            {
+              "label": "Khách hàng hài lòng",
+              "detail": "Điểm hài lòng, khách quay lại"
+            },
+            {
+              "label": "Doanh thu cửa hàng",
+              "detail": "Doanh thu trên mỗi cửa hàng"
+            }
+          ],
+          "highlight": 0
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Áp dụng BSC trong quản trị nhân sự theo hai cách"
+      },
+      {
+        "type": "h3",
+        "text": "Cách 1: Phân bổ thẻ điểm công ty thành KPI phòng ban và cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Từ thẻ điểm cấp công ty, mỗi phòng ban xác định mục tiêu và chỉ số của mình trên cả bốn khía cạnh, sau đó phân bổ tiếp xuống cá nhân. Không phải mọi cá nhân đều có chỉ số ở đủ bốn khía cạnh; nhân viên kho có thể chủ yếu ở quy trình nội bộ, trong khi trưởng phòng kinh doanh có cả tài chính và khách hàng. Điều quan trọng là mỗi KPI cá nhân truy ngược được về một mục tiêu cấp công ty."
+      },
+      {
+        "type": "h3",
+        "text": "Cách 2: Thẻ điểm riêng cho phòng nhân sự (HR Scorecard)"
+      },
+      {
+        "type": "p",
+        "text": "Phòng nhân sự cũng có khách hàng (ban giám đốc, quản lý, nhân viên), quy trình (tuyển dụng, tính lương, đào tạo) và chi phí. Thẻ điểm nhân sự giúp đo hiệu quả của chính bộ phận này bằng ngôn ngữ mà ban giám đốc quen thuộc."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-scorecard",
+          "kind": "matrix",
+          "title": "Ví dụ thẻ điểm cho phòng nhân sự",
+          "caption": "Chỉ tiêu mang tính minh hoạ; mỗi doanh nghiệp đặt theo chiến lược và số liệu nền của mình.",
+          "alt": "Bảng thẻ điểm nhân sự bốn khía cạnh: tài chính với chi phí nhân sự trên doanh thu; khách hàng với mức hài lòng của quản lý; quy trình với thời gian tuyển và lỗi bảng lương; học hỏi với giờ đào tạo và tỷ lệ nghỉ việc tự nguyện.",
+          "corner": "Khía cạnh",
+          "columns": [
+            "Mục tiêu",
+            "Chỉ số",
+            "Chỉ tiêu minh hoạ"
+          ],
+          "rows": [
+            {
+              "label": "Tài chính",
+              "cells": [
+                "Kiểm soát chi phí nhân sự",
+                "Chi phí nhân sự/doanh thu",
+                "Không vượt ngân sách"
+              ]
+            },
+            {
+              "label": "Khách hàng",
+              "cells": [
+                "Quản lý hài lòng",
+                "Điểm hài lòng tuyển dụng",
+                "Từ 4/5 trở lên"
+              ]
+            },
+            {
+              "label": "Quy trình nội bộ",
+              "cells": [
+                "Tuyển nhanh, lương đúng",
+                "Thời gian tuyển; lỗi lương",
+                "Dưới 35 ngày; 0 lỗi"
+              ]
+            },
+            {
+              "label": "Học hỏi, phát triển",
+              "cells": [
+                "Giữ chân, phát triển",
+                "Nghỉ việc tự nguyện; giờ học",
+                "Dưới 12%/năm; 24 giờ"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Chọn chỉ số dẫn dắt và chỉ số trễ cho thẻ điểm nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Sai lầm phổ biến khi HR lập thẻ điểm là chỉ đưa vào các chỉ số trễ như tỷ lệ nghỉ việc năm hay chi phí nhân sự, vốn chỉ biết được khi mọi chuyện đã xảy ra. Một thẻ điểm hữu ích cần thêm các chỉ số dẫn dắt, giúp quản lý can thiệp sớm trước khi kết quả xấu đi."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "lead-lag",
+          "kind": "compare",
+          "title": "Chỉ số dẫn dắt và chỉ số trễ trong nhân sự",
+          "caption": "Mỗi chỉ số trễ quan trọng nên có ít nhất một chỉ số dẫn dắt đi kèm để cảnh báo sớm.",
+          "alt": "So sánh chỉ số dẫn dắt như tỷ lệ hoàn thành hội nhập, điểm gắn kết, tỷ lệ check-in mục tiêu, giờ đào tạo với chỉ số trễ như tỷ lệ nghỉ việc, năng suất bình quân, chi phí tuyển dụng và tỷ lệ lấp vị trí nội bộ.",
+          "left": {
+            "title": "Chỉ số dẫn dắt",
+            "items": [
+              "Tỷ lệ hoàn thành hội nhập đúng hạn",
+              "Điểm khảo sát gắn kết theo quý",
+              "Tỷ lệ check-in mục tiêu hằng tuần",
+              "Giờ đào tạo bình quân mỗi người"
+            ]
+          },
+          "right": {
+            "title": "Chỉ số trễ",
+            "items": [
+              "Tỷ lệ nghỉ việc tự nguyện năm",
+              "Doanh thu bình quân mỗi nhân viên",
+              "Chi phí tuyển dụng mỗi người",
+              "Tỷ lệ vị trí quản lý lấp nội bộ"
+            ]
+          }
+        }
+      },
+      {
+        "type": "p",
+        "text": "Khi chọn chỉ số, hãy kiểm tra ba điều: dữ liệu có sẵn và tin cậy hay không, ai chịu trách nhiệm cải thiện chỉ số, và chỉ số có thể bị làm đẹp mà không cải thiện thực chất hay không. Ví dụ, chỉ đo số giờ đào tạo có thể khiến phòng ban tổ chức nhiều buổi học hình thức; nên kết hợp với điểm kiểm tra sau khoá học hoặc đánh giá áp dụng vào công việc."
+      },
+      {
+        "type": "p",
+        "text": "Tần suất theo dõi cũng khác nhau: chỉ số dẫn dắt nên xem hằng tháng, thậm chí hằng tuần; chỉ số trễ xem theo quý và năm. Một dashboard tốt đặt hai loại chỉ số cạnh nhau để ban giám đốc thấy được cả kết quả lẫn xu hướng."
+      },
+      {
+        "type": "h2",
+        "text": "Các bước triển khai BSC cho doanh nghiệp vừa và nhỏ"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Làm rõ chiến lược 3–5 năm và mục tiêu năm: ban giám đốc phải trả lời được doanh nghiệp cạnh tranh bằng gì.",
+          "Lập bản đồ chiến lược với 10–15 mục tiêu trên bốn khía cạnh, có mũi tên nhân quả.",
+          "Chọn 1–2 chỉ số cho mỗi mục tiêu, cân bằng giữa chỉ số trễ và chỉ số dẫn dắt; xác định nguồn dữ liệu và người phụ trách.",
+          "Đặt chỉ tiêu dựa trên số liệu nền của năm trước, không đặt theo cảm tính.",
+          "Xác định sáng kiến (dự án, chương trình) để đạt mục tiêu và phân bổ ngân sách.",
+          "Phân bổ xuống phòng ban, cá nhân thành KPI; thống nhất trọng số.",
+          "Theo dõi hằng tháng trên dashboard, rà soát hằng quý và điều chỉnh khi chiến lược thay đổi."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một doanh nghiệp phân phối 300 nhân viên đặt mục tiêu giảm tỷ lệ nghỉ việc của nhân viên kinh doanh từ 28% xuống 20% trong năm, vì mỗi nhân viên nghỉ việc khiến doanh nghiệp mất trung bình hai tháng doanh số của địa bàn trong thời gian tuyển và đào tạo người thay thế. Trong thẻ điểm, mục tiêu này nằm ở khía cạnh học hỏi và phát triển, liên kết với mục tiêu giữ chân khách hàng ở khía cạnh khách hàng và doanh thu ở khía cạnh tài chính. Sáng kiến đi kèm gồm chương trình hội nhập 4 tuần và lộ trình thăng tiến rõ ràng."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi áp dụng BSC"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chiến lược chưa rõ đã vội chọn chỉ số; BSC chỉ làm rõ chiến lược, không thay thế việc xây dựng chiến lược.",
+          "Quá nhiều chỉ số: hàng chục KPI mỗi phòng khiến không ai tập trung.",
+          "Chỉ có chỉ số tài chính được theo dõi nghiêm túc, ba khía cạnh còn lại làm cho có.",
+          "Không có dữ liệu tin cậy để đo, chỉ số được nhập tay cuối kỳ theo ước lượng.",
+          "Không rà soát định kỳ, thẻ điểm lỗi thời khi thị trường thay đổi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ triển khai thẻ điểm cân bằng"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, phân hệ Đánh giá hiệu suất có thư viện KPI có phiên bản, bộ KPI theo chức danh và mục tiêu phân tầng 4 cấp, giúp phân bổ thẻ điểm công ty xuống phòng ban và cá nhân. Hệ thống hỗ trợ 7 cách tính điểm, trần và sàn, lịch sử thay đổi mục tiêu giữa kỳ; thiếu dữ liệu không tự tính là 0. Với thẻ điểm phòng nhân sự, phân hệ Báo cáo & phân tích cung cấp dashboard quân số, biến động, tỷ lệ nghỉ việc, cơ cấu, cùng báo cáo động và dashboard kéo thả để theo dõi các chỉ số còn lại. Mặc định báo cáo chỉ tính số liệu đã chốt, đã duyệt và bấm vào số để xem bản ghi nguồn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "BSC khác KPI như thế nào?",
+        "a": "BSC là khung chiến lược sắp xếp mục tiêu theo bốn khía cạnh và quan hệ nhân quả; KPI là chỉ số đo lường từng mục tiêu. Có thể hiểu KPI là thành phần nằm bên trong thẻ điểm cân bằng."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có nên dùng BSC không?",
+        "a": "Có thể, ở dạng gọn: 8–12 mục tiêu cấp công ty, mỗi mục tiêu một chỉ số, theo dõi hằng tháng. Không cần phân bổ đến từng cá nhân ngay năm đầu."
+      },
+      {
+        "q": "Phòng nhân sự đóng góp vào khía cạnh nào của BSC?",
+        "a": "Chủ yếu là học hỏi và phát triển: năng lực, gắn kết, giữ chân nhân tài, văn hoá. Ngoài ra HR có thẻ điểm riêng với đủ bốn khía cạnh để đo hiệu quả của chính phòng nhân sự."
+      },
+      {
+        "q": "Mỗi khía cạnh nên có bao nhiêu chỉ số?",
+        "a": "Thường 2–5 chỉ số cho mỗi khía cạnh ở cấp công ty, tổng cộng khoảng 15–20 chỉ số. Ít hơn thì thiếu bức tranh, nhiều hơn thì mất tập trung."
+      },
+      {
+        "q": "BSC và OKR có dùng cùng nhau được không?",
+        "a": "Được. BSC giữ khung chiến lược và chỉ số theo dõi dài hạn; OKR dùng cho vài ưu tiên cần bứt phá trong từng quý."
+      }
+    ]
+  },
+  "en": {
+    "slug": "balanced-scorecard-hr",
+    "title": "Balanced Scorecard in HR: How to Apply BSC in Practice",
+    "description": "What is the balanced scorecard and how does it apply to HR? The four perspectives, strategy maps, a sample HR scorecard and practical steps to implement BSC.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "The balanced scorecard (BSC), introduced by Robert Kaplan and David Norton in the early 1990s, is a strategic management framework that turns strategy into objectives and measures across four perspectives: financial, customer, internal process, and learning and growth. In HR it is used in two ways: cascading the company scorecard to departments and individuals to build KPIs, and building a scorecard for the HR function itself (an HR scorecard). This guide explains the four perspectives, strategy maps, a sample HR scorecard and practical implementation steps."
+      },
+      {
+        "type": "h2",
+        "text": "The four perspectives of the balanced scorecard"
+      },
+      {
+        "type": "p",
+        "text": "The core idea is balance: looking beyond financial results that have already happened (lagging indicators) to the drivers of future results (leading indicators), such as people capability, process quality and customer satisfaction."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "four-perspectives",
+          "kind": "stack",
+          "title": "The four BSC perspectives, from foundation to results",
+          "caption": "Learning and growth, where HR plays the leading role, is the foundation for the three perspectives above it.",
+          "alt": "Four-layer diagram of the balanced scorecard: learning and growth at the base, then internal process, then customer, with financial at the top.",
+          "layers": [
+            {
+              "label": "Financial",
+              "detail": "Revenue, profit, cost, return on capital"
+            },
+            {
+              "label": "Customer",
+              "detail": "Satisfaction, retention, market share"
+            },
+            {
+              "label": "Internal process",
+              "detail": "Quality, speed, compliance"
+            },
+            {
+              "label": "Learning and growth",
+              "detail": "Capability, engagement, information systems"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Financial: to succeed financially, how should we appear to shareholders?",
+          "Customer: to achieve our financial goals, how should customers see us?",
+          "Internal process: to satisfy customers, which processes must we excel at?",
+          "Learning and growth: to excel at those processes, how must people, systems and culture change?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Strategy maps: linking HR goals to business results"
+      },
+      {
+        "type": "p",
+        "text": "A strategy map shows cause-and-effect links between objectives across the four perspectives. It helps HR demonstrate its contribution: rather than claiming training matters, HR shows the chain from capability to process, customers and revenue."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "strategy-map",
+          "kind": "flow",
+          "title": "A cause-and-effect chain in a strategy map",
+          "caption": "A retail chain example; every link has at least one measure.",
+          "alt": "Four-step chain: improve store staff advisory skills, cut order and returns handling time, raise satisfaction and repeat visits, increase revenue per store.",
+          "steps": [
+            {
+              "label": "Advisory skills",
+              "detail": "Share certified on products"
+            },
+            {
+              "label": "Sales process",
+              "detail": "Order and returns handling time"
+            },
+            {
+              "label": "Satisfied customers",
+              "detail": "Satisfaction score, repeat visits"
+            },
+            {
+              "label": "Store revenue",
+              "detail": "Revenue per store"
+            }
+          ],
+          "highlight": 0
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Two ways to apply BSC in HR"
+      },
+      {
+        "type": "h3",
+        "text": "Approach 1: Cascade the company scorecard into KPIs"
+      },
+      {
+        "type": "p",
+        "text": "From the company scorecard, each department defines its objectives and measures across the four perspectives, then cascades them to individuals. Not every individual needs measures in all four; a warehouse clerk may sit mainly in internal process, while a sales manager covers financial and customer. What matters is that every individual KPI traces back to a company objective."
+      },
+      {
+        "type": "h3",
+        "text": "Approach 2: A scorecard for the HR function"
+      },
+      {
+        "type": "p",
+        "text": "HR also has customers (leadership, managers, employees), processes (recruitment, payroll, training) and costs. An HR scorecard measures the function's own effectiveness in language leadership already understands."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-scorecard",
+          "kind": "matrix",
+          "title": "A sample HR department scorecard",
+          "caption": "Targets are illustrative; each company sets them from its own strategy and baseline data.",
+          "alt": "HR scorecard across four perspectives: financial with people cost to revenue; customer with manager satisfaction with hiring; process with time to hire and error-free payroll; learning with training hours and voluntary turnover.",
+          "corner": "Perspective",
+          "columns": [
+            "Objective",
+            "Measure",
+            "Illustrative target"
+          ],
+          "rows": [
+            {
+              "label": "Financial",
+              "cells": [
+                "Control people costs",
+                "People cost / revenue",
+                "Within budget"
+              ]
+            },
+            {
+              "label": "Customer",
+              "cells": [
+                "Satisfied managers",
+                "Hiring satisfaction score",
+                "4/5 or higher"
+              ]
+            },
+            {
+              "label": "Internal process",
+              "cells": [
+                "Fast hiring, right pay",
+                "Time to hire; pay errors",
+                "Under 35 days; zero"
+              ]
+            },
+            {
+              "label": "Learning and growth",
+              "cells": [
+                "Retain and develop",
+                "Voluntary exits; hours",
+                "Under 12%/yr; 24 h"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Choosing leading and lagging HR measures"
+      },
+      {
+        "type": "p",
+        "text": "A common mistake in HR scorecards is including only lagging measures such as annual turnover or people cost, which are known only after the fact. A useful scorecard adds leading measures so managers can intervene before results deteriorate."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "lead-lag",
+          "kind": "compare",
+          "title": "Leading and lagging HR measures",
+          "caption": "Every important lagging measure should be paired with at least one leading measure as an early warning.",
+          "alt": "Comparison of leading measures such as on-time orientation completion, engagement scores, weekly goal check-ins and training hours with lagging measures such as turnover, revenue per employee, cost per hire and internal fill rate.",
+          "left": {
+            "title": "Leading measures",
+            "items": [
+              "On-time orientation completion",
+              "Quarterly engagement score",
+              "Weekly goal check-in rate",
+              "Average training hours per person"
+            ]
+          },
+          "right": {
+            "title": "Lagging measures",
+            "items": [
+              "Annual voluntary turnover",
+              "Revenue per employee",
+              "Cost per hire",
+              "Management roles filled internally"
+            ]
+          }
+        }
+      },
+      {
+        "type": "p",
+        "text": "When choosing measures, check three things: whether the data exists and is reliable, who owns improving the measure, and whether it can be gamed without real improvement. Counting training hours alone, for instance, may lead to box-ticking sessions; pair it with post-course test scores or on-the-job application reviews."
+      },
+      {
+        "type": "p",
+        "text": "Tracking frequency also differs: leading measures should be reviewed monthly or even weekly; lagging measures quarterly and annually. A good dashboard shows both side by side so leadership sees results and trends together."
+      },
+      {
+        "type": "h2",
+        "text": "Implementing BSC in small and mid-sized companies"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Clarify the 3–5-year strategy and annual goals: leadership must be able to say how the company competes.",
+          "Draw a strategy map with 10–15 objectives across the four perspectives and causal arrows.",
+          "Choose one or two measures per objective, balancing lagging and leading indicators; define data sources and owners.",
+          "Set targets from last year's baseline, not gut feel.",
+          "Define initiatives (projects, programmes) to reach the objectives and allocate budget.",
+          "Cascade to departments and individuals as KPIs; agree weightings.",
+          "Track monthly on a dashboard, review quarterly and adjust when strategy changes."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 300-person distributor aims to cut sales staff turnover from 28% to 20% in a year, because each departure costs on average two months of territory sales while a replacement is hired and trained. On the scorecard, this objective sits in learning and growth, linked to customer retention in the customer perspective and revenue in the financial perspective. Supporting initiatives include a 4-week orientation programme and clear career paths."
+      },
+      {
+        "type": "h2",
+        "text": "Common BSC mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Picking measures before the strategy is clear; BSC clarifies strategy, it does not replace strategy work.",
+          "Too many measures: dozens of KPIs per department means nobody focuses.",
+          "Only financial measures are taken seriously; the other three are box-ticking.",
+          "No reliable data, so measures are typed in at period end from estimates.",
+          "No regular review, so the scorecard goes stale as the market changes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports a balanced scorecard"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, the Performance module offers a versioned KPI library, KPI sets by job title and goals cascaded across four levels, so a company scorecard can be cascaded to departments and individuals. It supports seven scoring methods, caps and floors and a history of mid-period target changes; missing data is never scored as zero. For the HR scorecard, the Reports & Analytics module provides dashboards for headcount, movements, turnover and structure, plus dynamic reports and drag-and-drop dashboards for the remaining measures. By default reports only count closed and approved data, and you can click a figure to see the source records."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is BSC different from KPIs?",
+        "a": "BSC is a strategic framework that organises objectives into four perspectives with causal links; KPIs measure each objective. KPIs are components inside a balanced scorecard."
+      },
+      {
+        "q": "Should small businesses use a balanced scorecard?",
+        "a": "They can, in a lean form: 8–12 company objectives with one measure each, tracked monthly. There is no need to cascade to every individual in year one."
+      },
+      {
+        "q": "Which BSC perspective does HR contribute to?",
+        "a": "Mainly learning and growth: capability, engagement, retention and culture. HR also has its own scorecard covering all four perspectives to measure the function."
+      },
+      {
+        "q": "How many measures per perspective?",
+        "a": "Usually two to five per perspective at company level, around 15–20 in total. Fewer misses the picture; more loses focus."
+      },
+      {
+        "q": "Can BSC and OKRs be used together?",
+        "a": "Yes. BSC holds the strategic framework and long-term measures; OKRs drive a few breakthrough priorities each quarter."
+      }
+    ]
+  }
+}

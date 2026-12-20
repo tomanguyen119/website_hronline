@@ -1,0 +1,524 @@
+{
+  "key": "attendance-fraud-prevention",
+  "published": "2026-11-28",
+  "cover": "attendanceAudit",
+  "modules": [
+    "attendance",
+    "mobile"
+  ],
+  "related": [
+    "gps-attendance",
+    "fingerprint-and-face-time-clocks",
+    "managing-lateness-and-early-leave",
+    "labor-discipline-procedure",
+    "ai-attendance-payroll-anomalies"
+  ],
+  "vi": {
+    "slug": "gian-lan-cham-cong-va-cach-phong-tranh",
+    "title": "Gian lận chấm công: các hình thức phổ biến và cách phòng tránh",
+    "description": "Gian lận chấm công gồm chấm hộ, giả lập GPS, sửa giờ, khai khống tăng ca. Cách phát hiện bằng dữ liệu, các lớp kiểm soát, xử lý theo nội quy và lỗi cần tránh.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Gian lận chấm công là chi phí ẩn mà nhiều doanh nghiệp không nhận ra cho đến khi đối chiếu kỹ. Một người chấm hộ đồng nghiệp đi muộn 30 phút mỗi tuần nghe có vẻ nhỏ, nhưng ở quy mô vài trăm người, cộng thêm tăng ca khai khống và bổ sung công không có căn cứ, khoản lương trả cho thời gian không làm việc có thể lên đến vài phần trăm quỹ lương. Nghiêm trọng hơn, gian lận làm mất công bằng với những người làm việc nghiêm túc. Bài viết tổng hợp các hình thức gian lận phổ biến, dấu hiệu nhận biết, các lớp kiểm soát kỹ thuật và quy trình, cùng cách xử lý đúng pháp luật."
+      },
+      {
+        "type": "h2",
+        "text": "Các hình thức gian lận chấm công phổ biến"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "fraud-tree",
+          "kind": "tree",
+          "title": "Bản đồ các hình thức gian lận chấm công",
+          "caption": "Gian lận có thể xảy ra ở thiết bị, ở dữ liệu và ở quy trình duyệt; kiểm soát cần bao phủ cả ba nhóm.",
+          "alt": "Sơ đồ cây gian lận chấm công gồm bốn nhánh: tại máy chấm công, trên điện thoại, trong dữ liệu bảng công và trong đơn từ, mỗi nhánh liệt kê các hình thức cụ thể.",
+          "root": "Gian lận chấm công",
+          "children": [
+            {
+              "label": "Tại máy chấm công",
+              "children": [
+                "Chấm hộ bằng thẻ, mã PIN",
+                "Vân tay giả",
+                "Ảnh in trước camera"
+              ]
+            },
+            {
+              "label": "Trên điện thoại",
+              "children": [
+                "Giả lập vị trí GPS",
+                "Một máy chấm nhiều người",
+                "Chỉnh giờ điện thoại"
+              ]
+            },
+            {
+              "label": "Trong bảng công",
+              "children": [
+                "Sửa giờ quét thủ công",
+                "Thêm công không căn cứ"
+              ]
+            },
+            {
+              "label": "Trong đơn từ",
+              "children": [
+                "Khai khống tăng ca",
+                "Lạm dụng bổ sung công",
+                "Đơn công tác không có thật"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Chấm công hộ"
+      },
+      {
+        "type": "p",
+        "text": "Đây là hình thức phổ biến nhất ở nơi dùng thẻ từ, mã PIN hoặc máy vân tay đời cũ: người đến sớm chấm giúp người đến muộn. Với chấm công trên điện thoại, chấm hộ xảy ra khi một người mang nhiều điện thoại hoặc đăng nhập tài khoản của người khác."
+      },
+      {
+        "type": "h3",
+        "text": "Giả lập vị trí và chỉnh giờ"
+      },
+      {
+        "type": "p",
+        "text": "Ứng dụng giả lập vị trí cho phép bấm chấm công từ nhà như đang ở văn phòng. Một số ứng dụng chấm công lấy giờ từ điện thoại, nên người dùng chỉ cần chỉnh đồng hồ là có giờ vào đẹp."
+      },
+      {
+        "type": "h3",
+        "text": "Sửa dữ liệu bảng công"
+      },
+      {
+        "type": "p",
+        "text": "Người có quyền nhập liệu sửa giờ quét, thêm ngày công, hoặc xóa lượt đi muộn cho người quen. Rủi ro cao nhất khi bảng công làm trên Excel và không có nhật ký thay đổi."
+      },
+      {
+        "type": "h3",
+        "text": "Khai khống tăng ca và lạm dụng đơn từ"
+      },
+      {
+        "type": "p",
+        "text": "Tăng ca được duyệt theo kế hoạch nhưng người lao động không thực sự ở lại, đơn bổ sung công được gửi hằng tuần với lý do quên chấm, hoặc đơn công tác cho những ngày không làm việc."
+      },
+      {
+        "type": "h2",
+        "text": "Dấu hiệu nhận biết từ dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Gian lận hiếm khi lộ ra qua một lượt chấm, nhưng thường để lại dấu vết khi nhìn theo chuỗi thời gian. Các dấu hiệu cần chú ý:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhiều người chấm công trên cùng một thiết bị trong vài giây hoặc vài phút liên tiếp.",
+          "Giờ chấm của một người luôn sát giờ vào ca đến từng phút trong nhiều tuần.",
+          "Vị trí chấm công nhảy xa bất thường trong thời gian ngắn, hoặc trùng hoàn toàn tọa độ qua nhiều ngày.",
+          "Ảnh chụp khi chấm công giống nhau qua nhiều ngày.",
+          "Số đơn bổ sung công của một người cao gấp nhiều lần trung bình bộ phận.",
+          "Giờ tăng ca được duyệt nhưng không có giờ chấm ra tương ứng.",
+          "Bảng công bị sửa thủ công nhiều lần sau khi đã có dữ liệu máy."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các lớp kiểm soát chống gian lận"
+      },
+      {
+        "type": "p",
+        "text": "Không có biện pháp nào tuyệt đối. Cách hiệu quả là kết hợp nhiều lớp để chi phí gian lận cao hơn lợi ích."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "fraud-layers",
+          "kind": "stack",
+          "title": "Năm lớp kiểm soát gian lận chấm công",
+          "caption": "Mỗi lớp chặn một nhóm hành vi; lớp nhật ký và kiểm toán giúp phát hiện những gì lọt qua các lớp trước.",
+          "alt": "Năm lớp kiểm soát xếp chồng: sinh trắc học và thiết bị, vị trí và mạng, giờ máy chủ và ảnh, quy trình duyệt, nhật ký và kiểm toán bảng công.",
+          "layers": [
+            {
+              "label": "Sinh trắc học, thiết bị",
+              "detail": "Khuôn mặt chống ảnh giả, mỗi người một thiết bị"
+            },
+            {
+              "label": "Vị trí và mạng",
+              "detail": "Bán kính GPS, phát hiện giả lập, Wi-Fi hoặc IP"
+            },
+            {
+              "label": "Giờ máy chủ, ảnh",
+              "detail": "Không tin giờ điện thoại, phát hiện ảnh dùng lại"
+            },
+            {
+              "label": "Quy trình duyệt",
+              "detail": "Tăng ca duyệt trước, giới hạn đơn bổ sung"
+            },
+            {
+              "label": "Nhật ký, kiểm toán",
+              "detail": "Ghi mọi lần sửa, chốt, mở chốt"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Kiểm soát kỹ thuật"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng máy khuôn mặt có chống ảnh giả ở cổng đông người thay cho thẻ từ hoặc mã PIN.",
+          "Chấm công trên điện thoại chỉ từ thiết bị đã đăng ký và được duyệt; đổi máy phải duyệt lại.",
+          "Chặn một thiết bị chấm cho nhiều người trong thời gian ngắn.",
+          "Lấy giờ theo máy chủ, không dùng giờ điện thoại.",
+          "Phát hiện vị trí giả lập, vị trí cũ được dùng lại và di chuyển phi lý.",
+          "Bắt buộc chụp ảnh ở những địa điểm rủi ro cao và phát hiện ảnh dùng lại."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Kiểm soát quy trình"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tăng ca phải được duyệt trước và đối chiếu với giờ chấm ra thực tế.",
+          "Giới hạn số lần bổ sung công mỗi tháng, bắt buộc nêu lý do và người xác nhận.",
+          "Tách quyền: người nhập liệu không tự duyệt, không tự chốt công.",
+          "Lưu nhật ký mọi lần sửa giờ quét, chốt và mở chốt bảng công.",
+          "Kiểm tra ngẫu nhiên tại chỗ một số ca mỗi tháng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ ước tính thiệt hại"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một nhà máy 600 công nhân, đơn giá bình quân 30.000 đồng mỗi giờ. Sau khi chuyển từ thẻ từ sang máy khuôn mặt, doanh nghiệp phát hiện khoảng 5% công nhân từng được chấm hộ, mỗi người trung bình 2 giờ mỗi tháng. Thiệt hại ước tính là 30 người nhân 2 giờ nhân 30.000 đồng, khoảng 1,8 triệu đồng mỗi tháng chỉ riêng chấm hộ. Cộng thêm tăng ca khai khống được phát hiện khi đối chiếu giờ chấm ra, con số thực tế có thể cao hơn nhiều. Quan trọng hơn chi phí là tác động tới sự công bằng trong tập thể."
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý gian lận đúng pháp luật"
+      },
+      {
+        "type": "p",
+        "text": "Khi phát hiện gian lận, doanh nghiệp cần xử lý theo nội quy lao động và trình tự kỷ luật tại Bộ luật Lao động 2019 (số 45/2019/QH14):"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Thu thập chứng cứ: dữ liệu máy, ảnh, nhật ký thiết bị, lời khai.",
+          "Đối chiếu với nội quy: hành vi gian lận chấm công phải được quy định trong nội quy lao động đã ban hành, đăng ký nếu thuộc diện phải đăng ký.",
+          "Tổ chức họp xử lý kỷ luật theo Điều 122 và Nghị định 145/2020/NĐ-CP, có sự tham gia của tổ chức đại diện người lao động tại cơ sở nếu người lao động là thành viên.",
+          "Áp dụng hình thức phù hợp: khiển trách, kéo dài thời hạn nâng lương, cách chức. Sa thải chỉ áp dụng trong các trường hợp tại Điều 125, chẳng hạn tái phạm trong thời gian chưa xóa kỷ luật kéo dài thời hạn nâng lương hoặc cách chức.",
+          "Không phạt tiền, không cắt lương thay cho xử lý kỷ luật theo Điều 127."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phần lương đã trả cho thời gian không làm việc có thể được thỏa thuận hoàn trả; trường hợp khấu trừ lương để bồi thường thiệt hại phải theo Điều 102 và 129, mức khấu trừ hằng tháng không quá 30% tiền lương thực trả sau khi trích nộp bảo hiểm và thuế. Doanh nghiệp nên đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm khi chống gian lận"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quá tin vào một biện pháp kỹ thuật và bỏ qua kiểm tra quy trình.",
+          "Áp kiểm soát nặng nề lên tất cả mọi người, làm người trung thực cảm thấy bị nghi ngờ.",
+          "Xử lý theo cảm tính, không có chứng cứ và không đúng trình tự, dẫn đến thua kiện.",
+          "Thu thập dữ liệu vị trí, ảnh nhiều hơn mức cần thiết và không thông báo mục đích."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phòng chống gian lận chấm công trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 chống gian lận ở cả thiết bị và dữ liệu: phát hiện vị trí giả lập và máy root do ứng dụng báo về, chặn một máy chấm cho nhiều người, chỉ dùng thiết bị đã duyệt, bắt buộc ảnh và phát hiện ảnh dùng lại, vị trí cũ, di chuyển phi lý; giờ chấm là giờ máy chủ. Mọi lần chấm, kể cả bị chặn, được lưu kèm điểm rủi ro. Kiểm toán bảng công ghi lại giờ quét nhập tay, chốt và mở chốt, sửa giá trị ở chế độ chỉ đọc. Đơn tăng ca và bổ sung công có giới hạn số lần, kiểm tra trùng và đi qua quy trình duyệt. Hiện ứng dụng chưa tích hợp các dịch vụ xác thực toàn vẹn thiết bị của hệ điều hành."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chấm công hộ có bị sa thải không?",
+        "a": "Chỉ khi thuộc các trường hợp tại Điều 125 Bộ luật Lao động 2019, ví dụ tái phạm khi chưa được xóa kỷ luật kéo dài thời hạn nâng lương. Lần đầu thường xử lý bằng khiển trách hoặc kéo dài thời hạn nâng lương theo nội quy."
+      },
+      {
+        "q": "Có phát hiện được ứng dụng giả lập vị trí không?",
+        "a": "Phần lớn trường hợp có, nếu ứng dụng chấm công kiểm tra vị trí giả và kết hợp thêm Wi-Fi, ảnh, thiết bị đăng ký. Không có biện pháp nào tuyệt đối nên cần nhiều lớp."
+      },
+      {
+        "q": "Có được phạt tiền người gian lận chấm công không?",
+        "a": "Không. Điều 127 cấm phạt tiền, cắt lương thay cho xử lý kỷ luật. Doanh nghiệp xử lý kỷ luật theo nội quy và có thể thỏa thuận hoàn trả phần lương trả cho thời gian không làm việc."
+      },
+      {
+        "q": "Làm sao phát hiện tăng ca khai khống?",
+        "a": "Đối chiếu giờ tăng ca được duyệt với giờ chấm ra thực tế, chỉ tính phần thực làm và được duyệt, và rà soát người có giờ tăng ca cao bất thường."
+      },
+      {
+        "q": "Dùng máy khuôn mặt có chống được hoàn toàn chấm hộ không?",
+        "a": "Giảm đáng kể nhưng không tuyệt đối. Nên chọn máy có chống ảnh giả, kiểm tra ngẫu nhiên và kết hợp kiểm soát quy trình."
+      }
+    ]
+  },
+  "en": {
+    "slug": "attendance-fraud-prevention",
+    "title": "Attendance fraud prevention: common schemes and controls",
+    "description": "Attendance fraud includes buddy punching, GPS spoofing, edited times and padded overtime. How to detect it in data, layer controls and handle it lawfully.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Attendance fraud is a hidden cost many companies only notice when they reconcile carefully. One person clocking in for a colleague who is 30 minutes late each week seems minor, but across hundreds of employees, plus padded overtime and unsupported corrections, pay for time not worked can reach a few percent of payroll. Worse, it is unfair to those who work honestly. This guide covers common schemes, warning signs, technical and process controls and lawful handling."
+      },
+      {
+        "type": "h2",
+        "text": "Common forms of attendance fraud"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "fraud-tree",
+          "kind": "tree",
+          "title": "Map of attendance fraud schemes",
+          "caption": "Fraud can happen at the device, in the data and in approvals; controls must cover all three.",
+          "alt": "Tree of attendance fraud with four branches: at the time clock, on the phone, in timesheet data and in requests, each listing specific schemes.",
+          "root": "Attendance fraud",
+          "children": [
+            {
+              "label": "At the time clock",
+              "children": [
+                "Buddy punching with cards, PINs",
+                "Fake fingerprints",
+                "Printed photos at camera"
+              ]
+            },
+            {
+              "label": "On the phone",
+              "children": [
+                "GPS spoofing",
+                "One phone for many people",
+                "Changed phone clock"
+              ]
+            },
+            {
+              "label": "In the timesheet",
+              "children": [
+                "Manual scan edits",
+                "Unsupported workdays"
+              ]
+            },
+            {
+              "label": "In requests",
+              "children": [
+                "Padded overtime",
+                "Correction abuse",
+                "Fake business trips"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Buddy punching"
+      },
+      {
+        "type": "p",
+        "text": "The most common scheme where cards, PINs or older fingerprint readers are used: an early arrival clocks in for a late one. With mobile attendance it happens when one person carries several phones or logs in as someone else."
+      },
+      {
+        "type": "h3",
+        "text": "Location spoofing and clock changes"
+      },
+      {
+        "type": "p",
+        "text": "Mock-location apps let people check in from home as if at the office. Apps that take the time from the phone can be fooled by changing the device clock."
+      },
+      {
+        "type": "h3",
+        "text": "Editing timesheet data"
+      },
+      {
+        "type": "p",
+        "text": "Someone with data-entry rights edits scans, adds days or removes late arrivals for friends. The risk is highest when timesheets live in Excel with no change log."
+      },
+      {
+        "type": "h3",
+        "text": "Padded overtime and request abuse"
+      },
+      {
+        "type": "p",
+        "text": "Overtime approved in the plan but not worked, weekly \"forgot to clock in\" corrections, or business-trip requests for days not worked."
+      },
+      {
+        "type": "h2",
+        "text": "Warning signs in the data"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Several people clocking in on the same device within seconds or minutes.",
+          "One person's arrival exactly at shift start, to the minute, for weeks.",
+          "Locations jumping implausibly far in a short time, or identical coordinates across many days.",
+          "The same photo across many days.",
+          "Corrections far above the team average.",
+          "Approved overtime with no matching check-out.",
+          "Repeated manual edits after device data exists."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Layered controls"
+      },
+      {
+        "type": "p",
+        "text": "No single control is absolute; layering them makes fraud cost more than it gains."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "fraud-layers",
+          "kind": "stack",
+          "title": "Five layers of attendance fraud control",
+          "caption": "Each layer blocks a group of behaviours; the log and audit layer catches what slips through.",
+          "alt": "Five stacked control layers: biometrics and devices, location and network, server time and photos, approval process, timesheet log and audit.",
+          "layers": [
+            {
+              "label": "Biometrics, devices",
+              "detail": "Anti-spoof face, one device per person"
+            },
+            {
+              "label": "Location and network",
+              "detail": "GPS radius, mock detection, Wi-Fi or IP"
+            },
+            {
+              "label": "Server time, photos",
+              "detail": "Ignore phone time, detect reused photos"
+            },
+            {
+              "label": "Approval process",
+              "detail": "Pre-approved overtime, capped corrections"
+            },
+            {
+              "label": "Log and audit",
+              "detail": "Record every edit, close and reopen"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Technical controls"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Use anti-spoofing face terminals at busy gates instead of cards or PINs.",
+          "Allow mobile check-in only from registered, approved devices.",
+          "Block one device checking in many people in a short time.",
+          "Use server time, not phone time.",
+          "Detect mock locations, reused locations and implausible movement.",
+          "Require photos at high-risk sites and detect reused photos."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Process controls"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Approve overtime in advance and reconcile with actual check-out.",
+          "Cap corrections per month with a reason and a confirmer.",
+          "Separate duties: data entry staff cannot approve or close.",
+          "Log every scan edit, close and reopen.",
+          "Run random on-site checks each month."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Estimating the cost"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a 600-worker plant with an average rate of VND 30,000 an hour switches from cards to face terminals and finds about 5% of workers had been buddy-punched for about 2 hours a month. That is 30 × 2 × 30,000, about VND 1.8 million a month from buddy punching alone; padded overtime found by reconciling check-outs adds more. The bigger cost is to fairness."
+      },
+      {
+        "type": "h2",
+        "text": "Handling fraud lawfully"
+      },
+      {
+        "type": "p",
+        "text": "Handle fraud under the work rules and the disciplinary procedure of the Labour Code 2019 (No. 45/2019/QH14):"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Gather evidence: device data, photos, device logs, statements.",
+          "Confirm the behaviour is defined in issued (and, where required, registered) work rules.",
+          "Hold a disciplinary meeting under Article 122 and Decree 145/2020/ND-CP, with the grassroots employee representative where the employee is a member.",
+          "Apply a proportionate form: reprimand, extended pay-rise period or demotion. Dismissal applies only in Article 125 cases, such as reoffending before an earlier extended pay-rise or demotion sanction is cleared.",
+          "Do not fine or cut wages in place of discipline (Article 127)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pay for time not worked can be recovered by agreement; deductions to compensate damage must follow Articles 102 and 129 and may not exceed 30% of monthly net pay after insurance and tax. Check the current regulation."
+      },
+      {
+        "type": "h2",
+        "text": "Mistakes to avoid"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Relying on one technical control and ignoring process checks.",
+          "Heavy controls on everyone that make honest staff feel suspected.",
+          "Acting on suspicion without evidence or proper procedure, and losing disputes.",
+          "Collecting more location or photo data than needed without stating the purpose."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Preventing attendance fraud in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 tackles fraud at both device and data level: mock-location and rooted-device flags reported by the app, blocking one device for many people, approved devices only, mandatory photos with reuse detection, reused locations and implausible movement, and server time. Every check-in, even blocked ones, is stored with a risk score. The timesheet audit log records manual scans, closes, reopens and value edits in read-only form. Overtime and correction requests are capped, checked for overlaps and routed through approval. The app does not yet integrate operating-system device-integrity attestation services."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is buddy punching grounds for dismissal?",
+        "a": "Only in Article 125 cases, such as reoffending before an earlier extended pay-rise sanction is cleared. A first offence is usually a reprimand or extended pay-rise period under the work rules."
+      },
+      {
+        "q": "Can GPS spoofing apps be detected?",
+        "a": "In most cases, if the attendance app checks for mock locations and combines Wi-Fi, photos and registered devices. No measure is absolute, so layer them."
+      },
+      {
+        "q": "Can we fine employees for attendance fraud?",
+        "a": "No. Article 127 prohibits fines and wage cuts in place of discipline. Discipline under the work rules and agree repayment of pay for time not worked."
+      },
+      {
+        "q": "How do we detect padded overtime?",
+        "a": "Reconcile approved overtime with actual check-out times, pay only what was worked and approved, and review unusually high overtime."
+      },
+      {
+        "q": "Do face terminals eliminate buddy punching?",
+        "a": "They reduce it greatly but not completely. Choose anti-spoofing models, run spot checks and add process controls."
+      }
+    ]
+  }
+}

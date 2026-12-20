@@ -1,0 +1,476 @@
+{
+  "key": "remote-work-attendance",
+  "published": "2026-11-27",
+  "cover": "mobileCheckin",
+  "modules": [
+    "attendance",
+    "mobile"
+  ],
+  "related": [
+    "remote-employee-management",
+    "hybrid-work-performance",
+    "gps-attendance",
+    "employee-personal-data-protection",
+    "attendance-fraud-prevention"
+  ],
+  "vi": {
+    "slug": "cham-cong-cho-nhan-vien-lam-viec-tai-nha",
+    "title": "Chấm công cho nhân viên làm việc tại nhà: minh bạch và đúng luật",
+    "description": "Chấm công cho nhân viên làm việc tại nhà: thỏa thuận địa điểm, cách ghi nhận giờ làm, đo theo kết quả, xử lý tăng ca, bảo vệ dữ liệu cá nhân và quy chế mẫu.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chấm công cho nhân viên làm việc tại nhà là câu hỏi mà nhiều doanh nghiệp vẫn chưa có câu trả lời thống nhất kể từ khi làm việc từ xa và làm việc kết hợp trở nên phổ biến. Không có máy chấm công ở cổng, quản lý không nhìn thấy nhân viên, còn người lao động lo bị theo dõi quá mức. Nếu chỉ dựa vào lời nhắn chào buổi sáng trong nhóm chat, bảng công cuối tháng sẽ thiếu căn cứ khi có tranh chấp. Bài viết hướng dẫn cách thiết kế chính sách, chọn phương thức ghi nhận giờ làm phù hợp, kết hợp đo lường theo kết quả và tuân thủ quy định về thời giờ làm việc cũng như dữ liệu cá nhân."
+      },
+      {
+        "type": "h2",
+        "text": "Cơ sở pháp lý khi cho nhân viên làm việc tại nhà"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 (số 45/2019/QH14) chưa có chương riêng về làm việc từ xa, nhưng các quy định chung vẫn áp dụng đầy đủ:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Địa điểm làm việc là nội dung của hợp đồng lao động theo Điều 21. Nếu chuyển sang làm việc tại nhà lâu dài, hai bên nên ký phụ lục hợp đồng hoặc văn bản thỏa thuận ghi rõ địa điểm, thời gian áp dụng.",
+          "Quy định về thời giờ làm việc, nghỉ ngơi, làm thêm giờ tại Điều 105 đến 111 vẫn áp dụng. Làm việc tại nhà không có nghĩa là có thể yêu cầu trực tuyến liên tục ngoài giờ.",
+          "Doanh nghiệp vẫn có nghĩa vụ về an toàn, vệ sinh lao động trong phạm vi phù hợp với nơi làm việc.",
+          "Việc thu thập vị trí, ảnh, dữ liệu thiết bị để chấm công phải tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025 (số 91/2025/QH15, hiệu lực từ 1/1/2026) và Nghị định 356/2025/NĐ-CP."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp nên đối chiếu văn bản hiện hành, đặc biệt khi quy định về làm việc từ xa được bổ sung trong các lần sửa đổi luật."
+      },
+      {
+        "type": "h2",
+        "text": "Ba cách ghi nhận giờ làm khi làm việc tại nhà"
+      },
+      {
+        "type": "p",
+        "text": "Không có một cách đúng cho mọi vị trí. Hãy chọn theo tính chất công việc và mức độ cần đồng bộ thời gian với đồng đội, khách hàng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "remote-methods",
+          "kind": "matrix",
+          "title": "So sánh các cách chấm công khi làm việc tại nhà",
+          "caption": "Nhiều doanh nghiệp kết hợp chấm công vào ra với báo cáo công việc hằng ngày để vừa có căn cứ giờ làm vừa thấy kết quả.",
+          "alt": "Bảng so sánh ba cách chấm công tại nhà: chấm vào ra trên ứng dụng phù hợp vị trí cần giờ cố định; báo cáo công việc phù hợp vị trí tự chủ; đo theo kết quả phù hợp vị trí có đầu ra rõ.",
+          "corner": "Cách làm",
+          "columns": [
+            "Phù hợp với",
+            "Lưu ý"
+          ],
+          "rows": [
+            {
+              "label": "Chấm vào ra trên ứng dụng",
+              "cells": [
+                "Hỗ trợ khách hàng, trực ca",
+                "Đăng ký địa điểm nhà"
+              ]
+            },
+            {
+              "label": "Báo cáo công việc hằng ngày",
+              "cells": [
+                "Văn phòng, chuyên viên",
+                "Ngắn gọn, có hạn nộp"
+              ]
+            },
+            {
+              "label": "Đo theo kết quả, KPI",
+              "cells": [
+                "Lập trình, thiết kế, bán hàng",
+                "Cần mục tiêu rõ ràng"
+              ]
+            },
+            {
+              "label": "Theo dõi màn hình liên tục",
+              "cells": [
+                "Hiếm khi cần thiết",
+                "Rủi ro dữ liệu cá nhân"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Chấm công vào ra trên ứng dụng"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên bấm vào ca và ra ca trên điện thoại hoặc máy tính. Doanh nghiệp có thể đăng ký địa chỉ nhà làm một địa điểm làm việc với bán kính phù hợp, hoặc ghi nhận theo mạng Wi-Fi, dải IP đã khai báo. Cách này phù hợp vị trí cần có mặt đúng giờ như chăm sóc khách hàng, trực hệ thống, hỗ trợ kỹ thuật."
+      },
+      {
+        "type": "h3",
+        "text": "Báo cáo công việc hằng ngày hoặc hằng tuần"
+      },
+      {
+        "type": "p",
+        "text": "Thay vì chỉ ghi giờ, nhân viên gửi báo cáo ngắn: đã làm gì, kết quả, vướng mắc, kế hoạch tiếp theo. Báo cáo kết hợp với lịch họp trực tuyến tạo thành căn cứ ghi nhận ngày công."
+      },
+      {
+        "type": "h3",
+        "text": "Đo theo kết quả"
+      },
+      {
+        "type": "p",
+        "text": "Với vị trí có đầu ra rõ ràng như lập trình, thiết kế, viết nội dung, bán hàng, đo theo kết quả công việc và KPI thường công bằng hơn đếm giờ. Tuy vậy, doanh nghiệp vẫn cần ghi nhận ngày công để tính lương, bảo hiểm và phép năm."
+      },
+      {
+        "type": "h2",
+        "text": "Xây dựng quy chế làm việc tại nhà"
+      },
+      {
+        "type": "p",
+        "text": "Một quy chế rõ ràng giúp tránh tranh cãi. Nội dung tối thiểu nên có:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Đối tượng và điều kiện được làm việc tại nhà, số ngày mỗi tuần, cách đăng ký và người duyệt.",
+          "Khung giờ làm việc cốt lõi bắt buộc trực tuyến, ví dụ 9 giờ đến 11 giờ 30 và 14 giờ đến 16 giờ.",
+          "Phương thức chấm công: ứng dụng, địa điểm đăng ký, Wi-Fi hoặc IP, báo cáo công việc.",
+          "Cách xử lý khi mất mạng, mất điện, thiết bị hỏng: gửi đơn bổ sung công kèm lý do.",
+          "Quy định làm thêm giờ: phải đăng ký và được duyệt trước, nằm trong giới hạn luật định.",
+          "Dữ liệu thu thập, mục đích, thời gian lưu trữ, người được xem; cam kết không theo dõi ngoài giờ làm việc.",
+          "Trang thiết bị, chi phí internet, điện và bảo mật thông tin."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình một ngày làm việc tại nhà"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "remote-day",
+          "kind": "flow",
+          "title": "Một ngày làm việc tại nhà được ghi nhận thế nào",
+          "caption": "Đơn đăng ký làm việc tại nhà được duyệt trước, giờ vào ra và báo cáo cuối ngày tạo thành căn cứ ghi công.",
+          "alt": "Quy trình: gửi đơn làm việc tại nhà, quản lý duyệt, chấm vào ca trên ứng dụng tại địa điểm đã đăng ký, làm việc trong khung giờ cốt lõi, gửi báo cáo cuối ngày, chấm ra ca, bảng công ghi nhận.",
+          "steps": [
+            {
+              "label": "Đăng ký làm tại nhà",
+              "detail": "Đơn được quản lý duyệt trước"
+            },
+            {
+              "label": "Chấm vào ca",
+              "detail": "Ứng dụng, địa điểm hoặc Wi-Fi"
+            },
+            {
+              "label": "Khung giờ cốt lõi",
+              "detail": "Họp, phản hồi đồng đội"
+            },
+            {
+              "label": "Báo cáo cuối ngày",
+              "detail": "Kết quả và kế hoạch"
+            },
+            {
+              "label": "Chấm ra, ghi công",
+              "detail": "Tự vào bảng công"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ áp dụng cho một phòng kinh doanh hỗn hợp"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: phòng 20 người, mỗi người được làm tại nhà tối đa 2 ngày mỗi tuần. Nhân viên đăng ký trước thứ Sáu tuần trước, trưởng phòng duyệt sao cho mỗi ngày có ít nhất 12 người ở văn phòng. Ngày làm tại nhà, nhân viên chấm công trên ứng dụng tại địa chỉ đã đăng ký và gửi báo cáo công việc trước 17 giờ 30. Sau ba tháng, phòng ghi nhận tỷ lệ báo cáo đúng hạn khoảng 95%, số đơn bổ sung công giảm dần sau tháng đầu, và không phát sinh tranh chấp về ngày công."
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý tăng ca và giờ ngoài khung khi làm tại nhà"
+      },
+      {
+        "type": "p",
+        "text": "Ranh giới giữa công việc và đời sống dễ bị xóa nhòa khi làm việc tại nhà. Tin nhắn công việc lúc 22 giờ, cuộc họp với đối tác nước ngoài buổi tối đều có thể trở thành làm thêm giờ nếu được yêu cầu. Doanh nghiệp nên quy định rõ: làm thêm phải có đơn được duyệt, tính theo giờ thực tế có căn cứ, trả lương theo Điều 98 Bộ luật Lao động 2019 hoặc nghỉ bù theo thỏa thuận. Đồng thời, khuyến khích quản lý không giao việc ngoài giờ trừ khi thực sự cần."
+      },
+      {
+        "type": "p",
+        "text": "Với đội ngũ làm việc với khách hàng ở múi giờ khác, có thể thiết kế ca lệch, ví dụ 11 giờ đến 20 giờ, thay vì tính tăng ca mỗi tối. Ca lệch phải được thông báo trước, ghi trong lịch làm việc và vẫn tuân thủ giờ làm bình thường, nghỉ giữa giờ, nghỉ hằng tuần. Cách này giúp giảm chi phí tăng ca mà người lao động vẫn có thời gian nghỉ ngơi rõ ràng, tránh tình trạng làm việc kéo dài không được ghi nhận."
+      },
+      {
+        "type": "h2",
+        "text": "Những điều không nên làm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Yêu cầu bật camera cả ngày hoặc cài phần mềm chụp màn hình liên tục mà không có căn cứ và sự đồng ý rõ ràng.",
+          "Lấy vị trí liên tục ngoài thời điểm chấm công.",
+          "Coi trạng thái trực tuyến trên ứng dụng chat là bằng chứng làm việc.",
+          "Áp dụng cùng một cách đo cho mọi vị trí.",
+          "Không có quy trình khi sự cố kỹ thuật làm nhân viên không chấm được công."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công làm việc tại nhà trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Ứng dụng di động HrOnline 2.0 cho phép chấm công GPS theo bán kính địa điểm, kiểm tra Wi-Fi hoặc dải IP, ghi nhận theo giờ máy chủ và chỉ dùng thiết bị đã đăng ký. Nhân viên gửi đơn bổ sung công, đơn tăng ca và các đơn khác trên điện thoại, quản lý duyệt theo quy trình và kết quả tự vào bảng công. Doanh nghiệp có thể kết hợp với báo cáo công việc ngày, tuần và quản lý công việc để theo dõi kết quả, hoặc tạo biểu mẫu đăng ký làm việc tại nhà bằng công cụ No-code."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nhân viên làm việc tại nhà có phải chấm công không?",
+        "a": "Doanh nghiệp vẫn cần căn cứ ghi nhận ngày công để tính lương, bảo hiểm và phép. Cách ghi nhận do doanh nghiệp quy định trong quy chế, có thể là chấm công trên ứng dụng, báo cáo công việc hoặc kết hợp."
+      },
+      {
+        "q": "Có được theo dõi màn hình nhân viên làm việc tại nhà không?",
+        "a": "Đây là hình thức thu thập dữ liệu cá nhân xâm phạm cao, cần căn cứ, mục đích rõ ràng và tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025. Đa số trường hợp, chấm công và báo cáo kết quả là đủ."
+      },
+      {
+        "q": "Làm việc tại nhà ngoài giờ có được tính tăng ca không?",
+        "a": "Nếu doanh nghiệp yêu cầu và người lao động đồng ý làm ngoài giờ, đó là làm thêm giờ và phải trả lương hoặc cho nghỉ bù theo quy định."
+      },
+      {
+        "q": "Có cần ký phụ lục hợp đồng khi chuyển sang làm tại nhà không?",
+        "a": "Nếu làm việc tại nhà lâu dài làm thay đổi địa điểm làm việc đã ghi trong hợp đồng, nên ký phụ lục hoặc văn bản thỏa thuận. Làm tại nhà ngắn ngày theo quy chế thì chỉ cần đơn được duyệt."
+      },
+      {
+        "q": "Mất mạng không chấm công được thì sao?",
+        "a": "Nhân viên gửi đơn bổ sung công kèm lý do, quản lý xác nhận dựa trên báo cáo công việc hoặc trao đổi trong ngày."
+      }
+    ]
+  },
+  "en": {
+    "slug": "remote-work-attendance",
+    "title": "Remote work attendance: tracking time fairly and lawfully",
+    "description": "Tracking attendance for employees working from home: agreements, check-in options, output-based measures, overtime, personal data rules and a policy checklist.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Remote work attendance is still an open question for many companies since remote and hybrid work became common. There is no gate time clock, managers cannot see employees, and employees worry about excessive monitoring. If attendance rests on a \"good morning\" message in a chat group, the month-end timesheet has no basis in a dispute. This guide covers policy design, check-in options, output-based measurement and compliance with working-hour and personal data rules."
+      },
+      {
+        "type": "h2",
+        "text": "The legal basis for working from home"
+      },
+      {
+        "type": "p",
+        "text": "The Labour Code 2019 (No. 45/2019/QH14) has no dedicated chapter on remote work, but the general rules apply in full:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Place of work is a contract term under Article 21. For long-term home working, sign a contract annex or written agreement stating the place and period.",
+          "Working hours, rest and overtime rules in Articles 105 to 111 still apply; remote work does not mean being online at all hours.",
+          "Occupational safety duties remain, within what is reasonable for the workplace.",
+          "Collecting location, photos or device data for attendance must comply with the Personal Data Protection Law 2025 (No. 91/2025/QH15, effective 1 January 2026) and Decree 356/2025/ND-CP."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Check the current regulation, especially as remote-work provisions may be added in future amendments."
+      },
+      {
+        "type": "h2",
+        "text": "Three ways to record remote working time"
+      },
+      {
+        "type": "p",
+        "text": "Choose by the nature of the job and how closely it must sync with colleagues and customers."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "remote-methods",
+          "kind": "matrix",
+          "title": "Comparing remote attendance methods",
+          "caption": "Many companies combine app check-ins with a daily work report, giving both a time record and visibility of output.",
+          "alt": "Comparison of remote attendance methods: app check-in suits fixed-hour roles; daily reports suit autonomous office roles; output measures suit roles with clear deliverables; continuous screen monitoring is rarely justified.",
+          "corner": "Method",
+          "columns": [
+            "Suits",
+            "Watch out"
+          ],
+          "rows": [
+            {
+              "label": "App check-in and out",
+              "cells": [
+                "Support desks, on-call",
+                "Register home location"
+              ]
+            },
+            {
+              "label": "Daily work report",
+              "cells": [
+                "Office specialists",
+                "Short, with a deadline"
+              ]
+            },
+            {
+              "label": "Output and KPIs",
+              "cells": [
+                "Developers, design, sales",
+                "Needs clear targets"
+              ]
+            },
+            {
+              "label": "Continuous screen tracking",
+              "cells": [
+                "Rarely justified",
+                "Personal data risk"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "App check-in and check-out"
+      },
+      {
+        "type": "p",
+        "text": "Employees check in and out on phone or computer. The home address can be registered as a work site with a suitable radius, or check-ins can be tied to a declared Wi-Fi network or IP range. This suits roles needing presence at set times, such as customer support or system monitoring."
+      },
+      {
+        "type": "h3",
+        "text": "Daily or weekly work reports"
+      },
+      {
+        "type": "p",
+        "text": "Instead of only logging hours, employees send a short report on what they did, results, blockers and next steps. Together with online meetings, it forms the basis for recording the workday."
+      },
+      {
+        "type": "h3",
+        "text": "Output-based measurement"
+      },
+      {
+        "type": "p",
+        "text": "For roles with clear deliverables, measuring output and KPIs is often fairer than counting hours. Workdays still need recording for payroll, insurance and leave."
+      },
+      {
+        "type": "h2",
+        "text": "A remote work policy checklist"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Eligibility, days per week, how to request and who approves.",
+          "Core hours when people must be online, for example 09:00–11:30 and 14:00–16:00.",
+          "Attendance method: app, registered location, Wi-Fi or IP, work reports.",
+          "What to do when internet, power or devices fail: a correction request with a reason.",
+          "Overtime: requested and approved in advance, within legal caps.",
+          "Data collected, purpose, retention and who can see it; no monitoring outside working hours.",
+          "Equipment, internet and power costs, and information security."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How a remote workday is recorded"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "remote-day",
+          "kind": "flow",
+          "title": "How a remote workday is recorded",
+          "caption": "The work-from-home request is approved in advance; check-in, check-out and the end-of-day report form the attendance record.",
+          "alt": "Process: submit a work-from-home request, manager approves, check in on the app at the registered location, work in core hours, send an end-of-day report, check out, timesheet updated.",
+          "steps": [
+            {
+              "label": "Request remote day",
+              "detail": "Approved in advance"
+            },
+            {
+              "label": "Check in",
+              "detail": "App, location or Wi-Fi"
+            },
+            {
+              "label": "Core hours",
+              "detail": "Meetings, team responses"
+            },
+            {
+              "label": "End-of-day report",
+              "detail": "Results and next steps"
+            },
+            {
+              "label": "Check out, record",
+              "detail": "Flows into the timesheet"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: a hybrid sales team"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a 20-person team may work from home up to 2 days a week. Employees request days by the previous Friday and the manager ensures at least 12 people are in the office each day. On remote days they check in at their registered address and send a work report by 17:30. After three months on-time reports reached about 95%, corrections fell after the first month and there were no attendance disputes."
+      },
+      {
+        "type": "h2",
+        "text": "Overtime and out-of-hours work"
+      },
+      {
+        "type": "p",
+        "text": "The line between work and life blurs at home. Messages at 22:00 or evening calls with overseas partners can become overtime if required. Require approved requests for overtime, count actual evidenced hours and pay under Article 98 or give time off in lieu, and discourage out-of-hours assignments unless necessary."
+      },
+      {
+        "type": "p",
+        "text": "For teams serving customers in other time zones, consider a staggered shift such as 11:00 to 20:00 instead of paying overtime every evening. Announce it in advance, put it on the roster and keep normal-hour, break and weekly-rest rules. This cuts overtime cost while giving employees clear rest time and avoiding unrecorded long days."
+      },
+      {
+        "type": "h2",
+        "text": "What to avoid"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mandatory all-day cameras or constant screenshots without a basis and clear consent.",
+          "Tracking location outside check-in moments.",
+          "Treating chat \"online\" status as proof of work.",
+          "One measurement method for every role.",
+          "No process when technical issues prevent check-in."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Remote attendance in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "The HrOnline 2.0 mobile app supports GPS check-in by site radius, Wi-Fi or IP checks, server time and registered devices only. Employees submit corrections, overtime and other requests on mobile; managers approve through the workflow and results flow into the timesheet. Companies can combine this with daily and weekly work reports and task management, or build a work-from-home request form with the no-code tools."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do remote employees need to clock in?",
+        "a": "Employers still need a basis for recording workdays for payroll, insurance and leave. The method is set in policy: app check-ins, work reports or both."
+      },
+      {
+        "q": "Can we monitor remote employees' screens?",
+        "a": "It is highly intrusive data collection needing a clear basis and purpose under the Personal Data Protection Law 2025. In most cases check-ins plus output reports are enough."
+      },
+      {
+        "q": "Is out-of-hours remote work overtime?",
+        "a": "If the employer requires it and the employee agrees, it is overtime and must be paid or compensated with time off."
+      },
+      {
+        "q": "Do we need a contract annex for working from home?",
+        "a": "If long-term home working changes the contractual place of work, sign an annex or written agreement. Occasional remote days under a policy only need an approved request."
+      },
+      {
+        "q": "What if the internet fails and an employee cannot check in?",
+        "a": "The employee files a correction request with a reason, and the manager confirms based on the work report or contact that day."
+      }
+    ]
+  }
+}

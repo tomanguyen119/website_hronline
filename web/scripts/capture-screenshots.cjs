@@ -29,7 +29,7 @@ const MANIFEST = path.join(ROOT, 'public', 'assets', 'hr-product', 'manifest-A1.
 const EMP = 9;          // NV0012 Đỗ Thị Hồng Nhung – Kế toán trưởng (contracts, dependents, rewards, insurance, tax)
 const EMP360 = 4;       // NV0018 Hoàng Đức Thắng – Giám đốc Kinh doanh
 const SALARY_ADJ = 1;   // DCL2026-0001 điều chỉnh lương khối văn phòng 3%
-const CAREER = 1;       // Lộ trình Kinh doanh
+const CAREER = 3;       // Lộ trình Công nghệ thông tin (rẽ nhánh BA / quản trị hệ thống)
 const WF = 2;           // quy trình duyệt Nghỉ phép (điều kiện > 3 ngày / không lương)
 const RUN = 2;          // BL-202611-0001 bảng lương tháng 11/2026 (đã chốt, đã phát hành)
 const TAX_RETURN = 2;   // 05/KK-TNCN quý 2/2026 – đã chấp nhận
@@ -63,7 +63,7 @@ const S = {
   // ---------------------------------------------------------------- dashboard / system
   appLauncher: ['/nhan-su/ho-so', 'Tổng quan', 'Bảng chọn phân hệ', 'Bảng ô chọn phân hệ: Nhân sự, Chấm công, Lương, Bảo hiểm, Thuế, Tuyển dụng, Đào tạo… theo quyền của người dùng.',
     async (p) => { await p.locator('button[aria-label="Chọn phân hệ"]:visible').first().click(); await settle(p, 1000); }],
-  roles: ['/he-thong/phan-quyen/7', 'Hệ thống', 'Vai trò & ma trận phân quyền', 'Ma trận quyền theo chức năng (xem, thêm, sửa, xoá, duyệt, xuất) và phạm vi dữ liệu cho từng vai trò.'],
+  roles: ['/he-thong/phan-quyen/5', 'Hệ thống', 'Vai trò & ma trận phân quyền', 'Ma trận quyền theo chức năng (xem, thêm, sửa, xoá, duyệt, xuất) và phạm vi dữ liệu cho từng vai trò.'],
   users: ['/he-thong/nguoi-dung', 'Hệ thống', 'Quản lý người dùng', 'Danh sách tài khoản gắn hồ sơ nhân viên, vai trò, trạng thái và lần đăng nhập gần nhất.'],
   securitySettings: ['/he-thong/bao-mat', 'Hệ thống', 'Thiết lập bảo mật', 'Chính sách mật khẩu, xác thực hai lớp (OTP), phiên đăng nhập, khoá theo IP và xác thực lại cho thao tác nhạy cảm.'],
   auditLog: ['/he-thong/nhat-ky-xem-du-lieu', 'Hệ thống', 'Nhật ký xem dữ liệu nhạy cảm', 'Ghi lại ai đã xem lương, CCCD, tài khoản ngân hàng… của nhân viên nào, lúc nào.'],
@@ -78,7 +78,8 @@ const S = {
   decisions: ['/nhan-su/dieu-chuyen', 'Nhân sự', 'Quyết định điều chuyển, bổ nhiệm', 'Quyết định điều chuyển, bổ nhiệm, biệt phái có duyệt và tự cập nhật quá trình công tác.'],
   onboarding: ['/nhan-su/hoi-nhap', 'Nhân sự', 'Hội nhập nhân viên mới', 'Danh sách việc cần làm cho người mới (giấy tờ, tài khoản, đào tạo) và tiến độ từng người.'],
   offboarding: ['/nhan-su/thoi-viec', 'Nhân sự', 'Quyết định thôi việc', 'Quyết định thôi việc, bàn giao công việc / tài sản và ngày nghỉ việc chính thức.'],
-  orgChart: ['/nhan-su/so-do-to-chuc', 'Tổ chức', 'Sơ đồ tổ chức', 'Sơ đồ tổ chức trực quan theo đơn vị, người quản lý và định biên.'],
+  orgChart: ['/nhan-su/so-do-to-chuc', 'Tổ chức', 'Sơ đồ tổ chức', 'Sơ đồ tổ chức trực quan theo đơn vị, người quản lý và định biên.',
+    async (p) => { for (let i = 0; i < 5; i++) await click(p, p.locator('button[title="Phóng to"]'), { wait: 300 }); }],
   departments: ['/nhan-su/phong-ban', 'Tổ chức', 'Cơ cấu phòng ban', 'Cây đơn vị: công ty, khối, phòng, nhà máy, xưởng, tổ – với số nhân viên và người quản lý.',
     async (p) => { await click(p, 'Nhà máy Bắc Ninh', { exact: true }); }],
   careerPath: [`/nhan-su/lo-trinh-su-nghiep/${CAREER}`, 'Tổ chức', 'Lộ trình sự nghiệp', 'Lộ trình thăng tiến theo chức danh, thời gian tối thiểu và điều kiện cho từng bậc.'],
@@ -98,7 +99,9 @@ const S = {
   overtimeRequests: ['/don-tu/tang-ca', 'Đơn từ', 'Đơn đăng ký tăng ca', 'Đăng ký tăng ca theo giờ, loại tăng ca (ngày thường, nghỉ, lễ) và duyệt nhiều cấp.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
   attendanceCorrection: ['/don-tu/bo-sung-cong', 'Đơn từ', 'Đơn bổ sung / điều chỉnh công', 'Nhân viên xin bổ sung giờ vào / ra khi quên chấm công; quản lý duyệt, bảng công tự cập nhật.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
   businessTrip: ['/don-tu/cong-tac', 'Đơn từ', 'Đơn công tác', 'Đề nghị công tác với lịch trình, chi phí dự kiến; duyệt theo điều kiện chi phí.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
-  approvalInbox: ['/viec-can-duyet', 'Quy trình duyệt', 'Việc cần duyệt', 'Hộp duyệt tập trung: đơn nghỉ, tăng ca, công tác, điều chỉnh công, thôi việc – duyệt / từ chối / trả lại.'],
+  approvalInbox: ['/viec-can-duyet', 'Quy trình duyệt', 'Việc cần duyệt', 'Hộp duyệt tập trung: đơn nghỉ, tăng ca, công tác, bổ sung công, thôi việc, chốt bảng lương – duyệt / từ chối / trả lại, duyệt hàng loạt.'],
+  approvalDetail: ['/viec-can-duyet', 'Quy trình duyệt', 'Tiến trình duyệt một phiếu', 'Chi tiết phiếu và tiến trình duyệt nhiều cấp: người gửi, quản lý đã duyệt kèm ý kiến, bước đang chờ và hạn xử lý; duyệt / từ chối / trả lại / thu hồi.',
+    async (p) => { await click(p, 'Nghỉ phép pnp261200306 – Nguyễn Thị Phương – Phép năm', { exact: true, wait: 1200 }); }, 'live', { extra: 'workflow/hronline-approval-detail' }],
   workflowList: ['/he-thong/quy-trinh-duyet', 'Quy trình duyệt', 'Danh sách quy trình duyệt', 'Quy trình duyệt tự động cho từng loại đơn / chứng từ, trạng thái áp dụng.'],
   workflowDesigner: [`/he-thong/quy-trinh-duyet/${WF}`, 'Quy trình duyệt', 'Thiết kế quy trình duyệt', 'Thiết kế quy trình kéo thả: bước duyệt, điều kiện rẽ nhánh, thông báo, hạn xử lý.',
     async (p) => { await click(p, p.locator('button[title="Vừa màn hình"]'), { wait: 1000 }); }],
@@ -133,8 +136,15 @@ const S = {
   mobileHome: ['/', 'Ứng dụng di động', 'Trang chủ trên điện thoại', 'Trang chủ nhân viên: chấm công, đơn từ, phiếu lương, việc cần duyệt ngay trên điện thoại.', null, 'live', { mobile: true }],
   mobileCheckin: ['/cham-cong/gps', 'Ứng dụng di động', 'Chấm công GPS trên điện thoại', 'Chấm công bằng GPS: xác định vị trí so với văn phòng, chụp ảnh và gửi trong một chạm.', null, 'live', { mobile: true }],
   mobileLeave: ['/don-tu/nghi-phep', 'Ứng dụng di động', 'Đơn nghỉ phép trên điện thoại', 'Tạo và theo dõi đơn nghỉ phép, số ngày phép còn lại ngay trên điện thoại.', null, 'live', { mobile: true }],
-  mobilePayslip: ['/luong/cua-toi', 'Ứng dụng di động', 'Phiếu lương trên điện thoại', 'Xem phiếu lương chi tiết và xác nhận trên điện thoại.', null, 'live', { mobile: true }],
+  mobilePayslip: ['/luong/cua-toi', 'Ứng dụng di động', 'Phiếu lương trên điện thoại', 'Xem phiếu lương chi tiết và xác nhận trên điện thoại.',
+    async (p) => { await click(p, 'Bảng lương tháng 11/2026', { exact: true, wait: 1500 }); }, 'live', { mobile: true }],
   mobileApprovals: ['/viec-can-duyet', 'Ứng dụng di động', 'Duyệt đơn trên điện thoại', 'Quản lý duyệt / từ chối đơn của nhân viên mọi lúc, mọi nơi.', null, 'live', { mobile: true }],
+  mobileTimesheet: ['/bang-cong-cua-toi', 'Ứng dụng di động', 'Bảng công cá nhân trên điện thoại', 'Nhân viên xem công từng ngày, giờ vào / ra, đi trễ, phép, tăng ca trong tháng.', async (p) => { await click(p, p.locator(':text("Tháng trước"):visible'), { wait: 1200 }); }, 'live', { mobile: true, extra: 'mobile/hronline-mobile-timesheet' }],
+  mobileOvertime: ['/don-tu/tang-ca', 'Ứng dụng di động', 'Đơn tăng ca trên điện thoại', 'Đăng ký và theo dõi đơn tăng ca, trạng thái duyệt từng cấp.', null, 'live', { mobile: true, extra: 'mobile/hronline-mobile-overtime' }],
+  mobileApprovalDetail: ['/viec-can-duyet', 'Ứng dụng di động', 'Tiến trình duyệt trên điện thoại', 'Xem chi tiết phiếu, các bước đã duyệt kèm ý kiến và duyệt / từ chối ngay trên điện thoại.',
+    async (p) => { await click(p, p.locator(':text("pnp261200306"):visible'), { wait: 1500 }); }, 'live', { mobile: true, extra: 'mobile/hronline-mobile-approval-detail' }],
+  mobileProfile: ['/ca-nhan/ho-so', 'Ứng dụng di động', 'Hồ sơ cá nhân trên điện thoại', 'Nhân viên xem và đề nghị cập nhật hồ sơ, hợp đồng, người phụ thuộc trên điện thoại.', null, 'live', { mobile: true, extra: 'mobile/hronline-mobile-profile' }],
+  mobileNotifications: ['/thong-bao-cua-toi', 'Ứng dụng di động', 'Thông báo trên điện thoại', 'Thông báo duyệt đơn, phiếu lương, nhắc việc, hợp đồng sắp hết hạn theo thời gian thực.', null, 'live', { mobile: true, extra: 'mobile/hronline-mobile-notifications' }],
   // ---------------------------------------------------------------- dashboard (last)
   home: ['/', 'Tổng quan', 'Trang chủ HrOnline 2.0', 'Trang chủ: việc cần làm, việc cần duyệt, thông báo, sinh nhật, lối tắt phân hệ.'],
   employee360: [`/nhan-su/ho-so/${EMP360}`, 'Nhân sự', 'Nhân viên 360°', 'Tổng quan 360° một nhân viên: công việc, hợp đồng, lương, chấm công, đánh giá, khen thưởng trên một màn hình.'],
@@ -157,14 +167,16 @@ if len(sys.argv) > 5:
 
 async function login(ctx) {
   const p = await ctx.newPage();
-  await p.goto(WEB + '/dang-nhap'); await settle(p, 300);
-  await p.fill('input[autocomplete="username"], input[name="userName"], input[type="text"]', USER);
-  await p.fill('input[type="password"]', PASS);
-  await p.keyboard.press('Enter');
-  for (let i = 0; i < 60 && await p.locator('input[type="password"]').count(); i++) await sleep(500);
-  if (await p.locator('input[type="password"]').count()) throw new Error('login failed for ' + USER);
-  await settle(p, 1000);
-  return p;
+  for (let attempt = 0; attempt < 12; attempt++) {   // the login endpoint is rate-limited: wait and retry
+    await p.goto(WEB + '/dang-nhap'); await settle(p, 300);
+    await p.fill('input[autocomplete="username"], input[name="userName"], input[type="text"]', USER);
+    await p.fill('input[type="password"]', PASS);
+    await p.keyboard.press('Enter');
+    for (let i = 0; i < 30 && await p.locator('input[type="password"]').count(); i++) await sleep(500);
+    if (!(await p.locator('input[type="password"]').count())) { await settle(p, 1000); return p; }
+    console.warn('   login retry', attempt + 1); await sleep(15000);
+  }
+  throw new Error('login failed for ' + USER);
 }
 
 (async () => {
@@ -173,7 +185,7 @@ async function login(ctx) {
   const unknown = want.filter((id) => !S[id]); if (unknown.length) console.warn('unknown ids', unknown);
   const browser = await chromium.launch();
   const mk = (mobile) => browser.newContext({
-    viewport: mobile ? { width: 390, height: 844 } : { width: 1600, height: 1000 }, deviceScaleFactor: 2, locale: 'vi-VN', timezoneId: 'Asia/Ho_Chi_Minh',
+    viewport: mobile ? { width: 390, height: 844 } : { width: 1600, height: 1000 }, deviceScaleFactor: 2, locale: 'vi-VN',
     isMobile: mobile, hasTouch: mobile, geolocation: GEO, permissions: ['geolocation'],
   });
   const ctxs = {};
@@ -188,7 +200,7 @@ async function login(ctx) {
   const now = new Date().toISOString();
   for (const id of ids) {
     const [route, module, title, desc, prep, status = 'live', opt = {}] = S[id];
-    const file = FILES[id]; if (!file) { console.warn('no file in shots.ts for', id); continue; }
+    const file = FILES[id] || opt.extra; if (!file) { console.warn('no file in shots.ts for', id); continue; }
     const kind = opt.anon ? 'anon' : opt.mobile ? 'mobile' : 'desktop';
     const p = await page(kind);
     console.log('>', id, route);
@@ -204,7 +216,7 @@ async function login(ctx) {
     await p.screenshot({ path: png });
     const webp = path.join(webDir, base + '.webp');
     if (opt.mobile) convert(png, webp, 780, 1688); else convert(png, webp, 1600, 1000, 800, 500);
-    const entry = { id, file: `images/product/${file}.webp`, module, title_vi: title, description_vi: desc, appRoute: route, capturedAt: now, featureStatus: status };
+    const entry = { id, file: `images/product/${file}.webp`, module, title_vi: title, description_vi: desc, appRoute: route, capturedAt: now, featureStatus: status, ...(FILES[id] ? {} : { inShotsTs: false }) };
     const i = manifest.findIndex((m) => m.id === id); if (i >= 0) manifest[i] = entry; else manifest.push(entry);
   }
   const order = Object.keys(S);

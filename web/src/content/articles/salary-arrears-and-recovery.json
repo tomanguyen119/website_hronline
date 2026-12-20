@@ -1,0 +1,463 @@
+{
+  "key": "salary-arrears-and-recovery",
+  "published": "2026-11-04",
+  "cover": "payrollItems",
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "monthly-payroll-closing-process",
+    "manual-payroll-mistakes",
+    "insurance-enrollment-changes",
+    "electronic-payslips",
+    "pit-finalization"
+  ],
+  "vi": {
+    "slug": "truy-linh-truy-thu-luong-cach-xu-ly-dung",
+    "title": "Truy lĩnh, truy thu lương: cách xử lý đúng thuế TNCN và BHXH",
+    "description": "Truy lĩnh, truy thu lương là gì, khi nào phát sinh, cách tính, xử lý thuế TNCN, điều chỉnh BHXH, giới hạn khấu trừ theo Bộ luật Lao động và quy trình kiểm soát.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Truy lĩnh, truy thu lương là hai nghiệp vụ điều chỉnh mà bộ phận tiền lương gặp gần như tháng nào cũng có: quyết định tăng lương ký muộn nhưng có hiệu lực từ tháng trước, chấm công sót một ngày, tính nhầm phụ cấp, hay trả thừa cho người đã nghỉ việc giữa tháng. Nếu xử lý tùy tiện, doanh nghiệp vừa làm người lao động mất niềm tin, vừa để lại sai lệch thuế TNCN và BHXH khó giải thích khi bị kiểm tra. Bài viết làm rõ khái niệm, căn cứ pháp lý, cách tính và quy trình xử lý truy lĩnh, truy thu lương đúng cách."
+      },
+      {
+        "type": "h2",
+        "text": "Truy lĩnh và truy thu lương là gì?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Truy lĩnh: khoản doanh nghiệp trả bổ sung cho người lao động vì các kỳ trước đã trả thiếu, ví dụ tăng lương hồi tố, bổ sung công, phụ cấp bị bỏ sót.",
+          "Truy thu: khoản doanh nghiệp thu hồi từ người lao động vì các kỳ trước đã trả thừa, ví dụ tính trùng phụ cấp, chấm công thừa, trả lương cho ngày nghỉ không lương.",
+          "Cả hai đều là điều chỉnh của kỳ cũ nhưng thường được ghi nhận và chi trả hoặc khấu trừ ở kỳ lương hiện tại."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những tình huống phát sinh phổ biến"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "arrears-tree",
+          "kind": "tree",
+          "title": "Nguyên nhân phát sinh truy lĩnh và truy thu",
+          "caption": "Phân nhóm nguyên nhân giúp doanh nghiệp tìm gốc sai sót và cải tiến quy trình chốt công, chốt lương.",
+          "alt": "Sơ đồ cây hai nhánh: truy lĩnh do tăng lương hồi tố, bổ sung công, sót phụ cấp, điều chỉnh mức tối thiểu; truy thu do trả trùng, chấm công thừa, nghỉ không lương chưa trừ, nghỉ việc giữa kỳ.",
+          "root": "Điều chỉnh lương kỳ trước",
+          "children": [
+            {
+              "label": "Truy lĩnh",
+              "children": [
+                "Tăng lương hồi tố",
+                "Bổ sung công đã duyệt muộn",
+                "Sót phụ cấp, làm thêm giờ",
+                "Điều chỉnh theo mức tối thiểu"
+              ]
+            },
+            {
+              "label": "Truy thu",
+              "children": [
+                "Trả trùng phụ cấp",
+                "Chấm công thừa",
+                "Nghỉ không lương chưa trừ",
+                "Nghỉ việc giữa kỳ đã trả đủ"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Căn cứ pháp lý cần nắm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Điều 94 Bộ luật Lao động 2019: người sử dụng lao động phải trả lương trực tiếp, đầy đủ, đúng hạn.",
+          "Điều 97: nếu trả lương chậm từ 15 ngày trở lên vì lý do bất khả kháng, người sử dụng lao động phải đền bù ít nhất bằng tiền lãi của số tiền trả chậm tính theo lãi suất huy động tiền gửi có kỳ hạn 1 tháng; trả thiếu do lỗi của doanh nghiệp còn có thể bị xử phạt.",
+          "Điều 102: người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản theo Điều 129; người lao động có quyền được biết lý do khấu trừ; mức khấu trừ hằng tháng không quá 30% tiền lương thực trả sau khi trích nộp BHXH, BHYT, BHTN và thuế TNCN.",
+          "Luật BHXH 2024 (Luật số 41/2024/QH15): điều chỉnh tiền lương làm căn cứ đóng phải được kê khai và truy đóng cho các tháng tương ứng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điều 102 được viết cho trường hợp bồi thường thiệt hại, còn khoản trả thừa do lỗi tính lương là khoản người lao động nhận không có căn cứ. Thực tiễn an toàn là doanh nghiệp thông báo rõ lý do, số tiền, cách tính, đạt được sự đồng ý bằng văn bản của người lao động về việc thu hồi, và chia thu hồi qua nhiều kỳ nếu số tiền lớn, không để thu nhập thực nhận của kỳ đó giảm đột ngột."
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính truy lĩnh khi tăng lương hồi tố"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: quyết định tăng lương ký ngày 20/09/2026 nhưng có hiệu lực từ 01/07/2026, lương từ 15.000.000 đồng lên 17.000.000 đồng, lương đóng bảo hiểm bằng lương hợp đồng. Lương tháng 7 và 8 đã trả theo mức cũ, công đủ cả hai tháng."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chênh lệch lương: (17.000.000 − 15.000.000) × 2 tháng = 4.000.000 đồng truy lĩnh, chi cùng kỳ lương tháng 9.",
+          "Chênh lệch làm thêm giờ (nếu có): tính lại đơn giá giờ theo lương mới cho số giờ làm thêm tháng 7 và 8.",
+          "Bảo hiểm: báo điều chỉnh tăng mức đóng từ tháng 7; phần người lao động 10,5% × 2.000.000 × 2 = 420.000 đồng trích từ khoản truy lĩnh; phần doanh nghiệp 21,5% × 2.000.000 × 2 = 860.000 đồng.",
+          "Thuế TNCN: khoản truy lĩnh được cộng vào thu nhập chịu thuế của tháng chi trả theo nguyên tắc thời điểm xác định thu nhập là thời điểm trả; phần bảo hiểm truy đóng được trừ khi tính thu nhập tính thuế.",
+          "Phiếu lương tháng 9 thể hiện dòng truy lĩnh riêng, ghi rõ kỳ gốc tháng 7, tháng 8."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "arrears-example",
+          "kind": "matrix",
+          "title": "Bút toán truy lĩnh tăng lương hồi tố trong ví dụ",
+          "caption": "Số liệu giả định; tiền bảo hiểm tính theo tỷ lệ 10,5% và 21,5% trên phần chênh lệch lương đóng.",
+          "alt": "Bảng gồm truy lĩnh lương 4 triệu đồng, bảo hiểm người lao động truy đóng 420 nghìn đồng, bảo hiểm doanh nghiệp 860 nghìn đồng, thu nhập thực nhận thêm trước thuế 3,58 triệu đồng.",
+          "corner": "Khoản",
+          "columns": [
+            "Tháng 7",
+            "Tháng 8",
+            "Tổng (đồng)"
+          ],
+          "rows": [
+            {
+              "label": "Truy lĩnh lương",
+              "cells": [
+                "2.000.000",
+                "2.000.000",
+                "4.000.000"
+              ]
+            },
+            {
+              "label": "BH người lao động",
+              "cells": [
+                "210.000",
+                "210.000",
+                "420.000"
+              ]
+            },
+            {
+              "label": "BH doanh nghiệp",
+              "cells": [
+                "430.000",
+                "430.000",
+                "860.000"
+              ]
+            },
+            {
+              "label": "Thực nhận trước thuế",
+              "cells": [
+                "1.790.000",
+                "1.790.000",
+                "3.580.000"
+              ]
+            }
+          ],
+          "note": "Ví dụ giả định"
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Có nên khai bổ sung thuế kỳ cũ?"
+      },
+      {
+        "type": "p",
+        "text": "Với truy lĩnh do quyết định mới (tăng lương hồi tố), thông lệ là tính vào kỳ chi trả. Với sai sót số liệu của kỳ đã kê khai, ví dụ khấu trừ sai thuế tháng trước, doanh nghiệp có thể phải khai bổ sung tờ khai kỳ đó. Vì cách xử lý ảnh hưởng đến tiền chậm nộp, doanh nghiệp nên đối chiếu Luật Quản lý thuế hiện hành và hướng dẫn của cơ quan thuế quản lý trực tiếp, đồng thời thống nhất một nguyên tắc trong quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Cách xử lý truy thu lương trả thừa"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Xác minh nguyên nhân và số tiền, lập bảng tính chi tiết theo kỳ gốc.",
+          "Thông báo cho người lao động bằng văn bản hoặc trên phiếu lương, nêu rõ lý do và cách tính.",
+          "Thỏa thuận phương án thu hồi: khấu trừ một lần hoặc chia nhiều kỳ, lấy xác nhận của người lao động.",
+          "Nếu đã kê khai bảo hiểm trên mức sai, báo điều chỉnh giảm và xử lý hoàn trả theo hướng dẫn của cơ quan BHXH.",
+          "Điều chỉnh thu nhập chịu thuế: khoản thu hồi làm giảm thu nhập của kỳ ghi nhận; kiểm tra lại khi quyết toán năm.",
+          "Người đã nghỉ việc: đưa vào bảng quyết toán thôi việc trong 14 ngày làm việc; nếu đã thanh toán xong, đề nghị hoàn trả bằng văn bản."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ truy thu khoản phụ cấp trả trùng"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: nhân viên được điều chuyển sang bộ phận khác từ 01/08/2026 và không còn hưởng phụ cấp lưu động 1.500.000 đồng/tháng, nhưng bảng lương tháng 8 và tháng 9 vẫn tính khoản này. Tổng số trả thừa là 3.000.000 đồng. Phụ cấp lưu động là khoản đóng BHXH, nên doanh nghiệp đồng thời báo điều chỉnh giảm mức đóng từ tháng 8. Sau khi thông báo và được người lao động đồng ý, doanh nghiệp thu hồi 1.000.000 đồng mỗi tháng trong ba kỳ lương từ tháng 10, ghi rõ trên phiếu lương là truy thu phụ cấp lưu động tháng 8 và tháng 9."
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm soát để giảm truy lĩnh, truy thu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đặt hạn chót nhận quyết định tăng lương, phụ cấp trước ngày chốt công; quyết định sau hạn được xử lý ở kỳ sau.",
+          "Không sửa trực tiếp bảng lương đã chốt; mọi điều chỉnh đi qua phiếu truy lĩnh, truy thu có phê duyệt.",
+          "Đo số phiếu điều chỉnh mỗi kỳ theo nguyên nhân để cải tiến quy trình.",
+          "So sánh bảng lương với kỳ trước, cảnh báo biến động bất thường trước khi chốt.",
+          "Giải thích trên phiếu lương để người lao động hiểu dòng điều chỉnh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline xử lý truy lĩnh, truy thu như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Trong HrOnline 2.0, truy lĩnh và truy thu được ghi nhận bằng phiếu khoản phát sinh thuộc hai loại riêng, có thể nhập từ tệp thành phiếu nháp và đi qua phê duyệt trước khi vào kỳ lương đang mở; kỳ đã chốt bị chặn. Khi đổi lương giữa kỳ, hệ thống tách công trước và sau ngày điều chỉnh. Chức năng tự tính lại các kỳ cũ cho truy lĩnh, truy thu hiện đang ở lộ trình phát triển, nên doanh nghiệp tính phần chênh lệch rồi ghi nhận bằng phiếu. Mọi thao tác mở chốt, sửa ô đều được ghi nhật ký kiểm toán."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Truy lĩnh lương tăng hồi tố tính thuế TNCN vào tháng nào?",
+        "a": "Thông thường cộng vào thu nhập chịu thuế của tháng chi trả, vì thời điểm xác định thu nhập là thời điểm trả. Với sai sót của kỳ đã kê khai, doanh nghiệp nên đối chiếu hướng dẫn của cơ quan thuế về khai bổ sung."
+      },
+      {
+        "q": "Tăng lương hồi tố có phải truy đóng BHXH không?",
+        "a": "Có. Mức đóng phải được điều chỉnh từ tháng tăng lương có hiệu lực; phần người lao động và doanh nghiệp được truy đóng cho các tháng tương ứng."
+      },
+      {
+        "q": "Doanh nghiệp có được tự trừ lương để thu hồi tiền trả thừa không?",
+        "a": "Nên thông báo lý do, cách tính và có sự đồng ý bằng văn bản của người lao động; chia nhiều kỳ nếu số tiền lớn. Điều 102 Bộ luật Lao động giới hạn khấu trừ bồi thường thiệt hại không quá 30% tiền lương thực trả hằng tháng."
+      },
+      {
+        "q": "Trả lương chậm có phải bồi thường không?",
+        "a": "Trả chậm từ 15 ngày trở lên vì lý do bất khả kháng phải đền bù ít nhất bằng tiền lãi theo lãi suất tiền gửi kỳ hạn 1 tháng theo Điều 97; trả thiếu do lỗi của doanh nghiệp còn có thể bị xử phạt."
+      },
+      {
+        "q": "Có nên sửa trực tiếp bảng lương đã chốt khi phát hiện sai?",
+        "a": "Không nên. Giữ nguyên kỳ đã chốt và ghi nhận phiếu truy lĩnh hoặc truy thu ở kỳ sau để bảo toàn dấu vết kiểm toán."
+      }
+    ]
+  },
+  "en": {
+    "slug": "salary-arrears-and-recovery",
+    "title": "Salary arrears and overpayment recovery in Vietnam: how to handle them",
+    "description": "How to handle salary arrears and overpayment recovery in Vietnam: causes, calculations, PIT and social insurance adjustments, deduction limits and payroll controls.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Salary arrears and overpayment recovery are adjustments payroll teams face almost every month: a pay rise signed late but effective earlier, a missed attendance day, a wrong allowance or overpayment to someone who left mid-month. Handled casually, they damage trust and leave PIT and social insurance discrepancies that are hard to explain at inspection. This guide covers definitions, the legal basis, calculations and a sound process."
+      },
+      {
+        "type": "h2",
+        "text": "What are arrears and recovery?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Arrears: additional pay for earlier underpayment, such as retroactive rises, added attendance or missed allowances.",
+          "Recovery: amounts reclaimed for earlier overpayment, such as duplicated allowances, excess attendance or unpaid leave not deducted.",
+          "Both adjust past periods but are usually recorded and settled in the current payroll."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The goal is not to eliminate adjustments, which will always occur, but to make every one traceable: who requested it, which period it relates to, how it was calculated, who approved it and how it was communicated. That trail is what inspectors and employees both look for."
+      },
+      {
+        "type": "h2",
+        "text": "Common causes"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "arrears-tree",
+          "kind": "tree",
+          "title": "Causes of arrears and recovery",
+          "caption": "Grouping causes helps find root problems in attendance and payroll closing.",
+          "alt": "Tree with two branches: arrears from retroactive rises, late attendance corrections, missed allowances and minimum wage adjustments; recovery from duplicated allowances, excess attendance, undeducted unpaid leave and mid-period leavers.",
+          "root": "Adjusting past pay",
+          "children": [
+            {
+              "label": "Arrears",
+              "children": [
+                "Retroactive pay rise",
+                "Late attendance correction",
+                "Missed allowance or overtime",
+                "Minimum wage adjustment"
+              ]
+            },
+            {
+              "label": "Recovery",
+              "children": [
+                "Duplicated allowance",
+                "Excess attendance",
+                "Unpaid leave not deducted",
+                "Leaver paid in full"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Legal basis"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Article 94 of the 2019 Labour Code: wages must be paid directly, fully and on time.",
+          "Article 97: payment delayed by 15 days or more for force majeure requires compensation at least equal to interest at the one-month deposit rate; underpayment through the employer's fault may also be penalised.",
+          "Article 102: deductions are allowed only to compensate damage to tools, equipment or property under Article 129, with reasons explained and a monthly cap of 30% of pay after insurance and PIT.",
+          "Social Insurance Law 41/2024/QH15: changes to the insurable salary must be declared and contributions adjusted for the relevant months."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Article 102 addresses damage compensation, while an overpayment is money received without basis. Good practice is to explain the reason, amount and calculation, obtain the employee's written agreement and spread large recoveries over several periods."
+      },
+      {
+        "type": "h2",
+        "text": "Calculating arrears for a retroactive rise"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a rise from VND 15,000,000 to 17,000,000 is signed on 20 September 2026 but effective from 1 July 2026; the insurable salary equals the contractual wage and July and August were paid at the old rate."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Wage difference: 2,000,000 × 2 months = VND 4,000,000, paid with the September payroll.",
+          "Overtime difference, if any: recalculate the hourly rate on the new wage.",
+          "Insurance: report the increase from July; employee share 10.5% × 2,000,000 × 2 = VND 420,000; employer share 21.5% = VND 860,000.",
+          "PIT: arrears are added to taxable income in the month paid, as income is recognised when paid; the back insurance contribution is deductible.",
+          "Show a separate arrears line on the September payslip referencing July and August."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "arrears-example",
+          "kind": "matrix",
+          "title": "Retroactive rise arrears in the example",
+          "caption": "Hypothetical figures; insurance at 10.5% and 21.5% of the increase in insurable salary.",
+          "alt": "Table: wage arrears VND 4 million, employee insurance VND 420 thousand, employer insurance VND 860 thousand, extra pay before tax VND 3.58 million.",
+          "corner": "Item",
+          "columns": [
+            "July",
+            "August",
+            "Total (VND)"
+          ],
+          "rows": [
+            {
+              "label": "Wage arrears",
+              "cells": [
+                "2,000,000",
+                "2,000,000",
+                "4,000,000"
+              ]
+            },
+            {
+              "label": "Employee insurance",
+              "cells": [
+                "210,000",
+                "210,000",
+                "420,000"
+              ]
+            },
+            {
+              "label": "Employer insurance",
+              "cells": [
+                "430,000",
+                "430,000",
+                "860,000"
+              ]
+            },
+            {
+              "label": "Net before tax",
+              "cells": [
+                "1,790,000",
+                "1,790,000",
+                "3,580,000"
+              ]
+            }
+          ],
+          "note": "Hypothetical example"
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Amend past tax returns?"
+      },
+      {
+        "type": "p",
+        "text": "Arrears from a new decision are normally taxed in the month paid. Data errors in a period already declared may require an amended return for that period. Because this affects late-payment interest, check the current Tax Administration Law and your tax office's guidance and set one rule in policy."
+      },
+      {
+        "type": "h2",
+        "text": "Recovering overpayments"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Verify the cause and amount by original period.",
+          "Notify the employee in writing or on the payslip with the calculation.",
+          "Agree on a lump-sum or instalment recovery and obtain confirmation.",
+          "Report insurance decreases where contributions were overstated.",
+          "Reduce taxable income in the period recorded and recheck at annual finalisation.",
+          "For leavers, include the amount in the final settlement within 14 working days or request repayment in writing."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Recovery example: a duplicated allowance"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: an employee transferred on 1 August 2026 lost a VND 1,500,000 mobility allowance, but the August and September payrolls still paid it, an overpayment of VND 3,000,000. Because the allowance is insurable, the employer also reports a decrease in insurable salary from August. After notifying the employee and obtaining agreement, it recovers VND 1,000,000 a month over three periods from October, labelled on each payslip as recovery of the August and September mobility allowance."
+      },
+      {
+        "type": "h2",
+        "text": "Controls to reduce adjustments"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Set a cut-off for pay decisions before attendance closing.",
+          "Never edit a closed payroll; use approved arrears and recovery entries.",
+          "Count adjustments by cause each period.",
+          "Compare payroll with the previous period and flag unusual changes.",
+          "Explain adjustment lines on payslips."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline handles arrears and recovery"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0, arrears and recovery are recorded as two dedicated types of payroll adjustment, importable as drafts and approved before entering the open period; closed periods are blocked. Mid-period pay changes split attendance before and after the effective date. Automatic recalculation of past periods is on the roadmap, so companies calculate the difference and record it as an adjustment. Reopening and cell edits are audit-logged."
+      }
+    ],
+    "faq": [
+      {
+        "q": "In which month are retroactive arrears taxed?",
+        "a": "Normally in the month paid, since income is recognised when paid. For errors in declared periods, check the tax authority's guidance on amended returns."
+      },
+      {
+        "q": "Do retroactive rises require back insurance contributions?",
+        "a": "Yes. The insurable salary is adjusted from the effective month and both shares are paid for those months."
+      },
+      {
+        "q": "Can employers deduct overpayments unilaterally?",
+        "a": "Explain the reason and calculation, obtain written agreement and spread large amounts. Article 102 caps damage deductions at 30% of monthly net pay."
+      },
+      {
+        "q": "Is late payment compensated?",
+        "a": "Delays of 15 days or more due to force majeure require compensation at least equal to interest at the one-month deposit rate under Article 97; underpayment through the employer's fault may also be penalised."
+      },
+      {
+        "q": "Should a closed payroll be edited when an error is found?",
+        "a": "No. Keep it closed and record arrears or recovery in the next period to preserve the audit trail."
+      }
+    ]
+  }
+}

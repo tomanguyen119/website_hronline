@@ -1,0 +1,518 @@
+{
+  "key": "progressive-pit-rates",
+  "published": "2026-11-06",
+  "cover": "pitOverview",
+  "modules": [
+    "insurance-tax",
+    "payroll"
+  ],
+  "related": [
+    "pit-on-salary",
+    "gross-to-net-salary",
+    "family-deductions-dependants",
+    "pit-finalization",
+    "ten-percent-withholding"
+  ],
+  "vi": {
+    "slug": "bieu-thue-luy-tien-tung-phan-thue-tncn",
+    "title": "Biểu thuế lũy tiến từng phần thuế TNCN 2026: 5 bậc và cách tính",
+    "description": "Biểu thuế lũy tiến từng phần thuế TNCN 5 bậc áp dụng từ kỳ tính thuế 2026 theo Luật 109/2025/QH15: thuế suất, công thức rút gọn, so sánh 7 bậc cũ và ví dụ tính.",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Biểu thuế lũy tiến từng phần thuế TNCN là công cụ tính thuế trên thu nhập từ tiền lương, tiền công của cá nhân cư trú. Từ kỳ tính thuế năm 2026, biểu thuế được rút gọn từ 7 bậc xuống 5 bậc và giãn rộng khoảng cách giữa các bậc theo Luật Thuế thu nhập cá nhân số 109/2025/QH15, cùng với mức giảm trừ gia cảnh mới 15,5 triệu đồng/tháng. Bài viết trình bày biểu thuế mới, cách tính theo từng phần và công thức rút gọn, so sánh với biểu cũ và các lưu ý khi áp dụng trong bảng lương."
+      },
+      {
+        "type": "h2",
+        "text": "Biểu thuế lũy tiến từng phần 5 bậc áp dụng từ năm 2026"
+      },
+      {
+        "type": "p",
+        "text": "Luật Thuế TNCN số 109/2025/QH15 được Quốc hội thông qua ngày 10/12/2025, có hiệu lực từ 01/07/2026; riêng các quy định về thu nhập từ tiền lương, tiền công của cá nhân cư trú áp dụng từ kỳ tính thuế năm 2026, tức áp dụng cho cả thu nhập phát sinh từ tháng 1/2026. Biểu thuế áp dụng trên thu nhập tính thuế, tức thu nhập chịu thuế sau khi trừ bảo hiểm bắt buộc, giảm trừ gia cảnh và các khoản giảm trừ khác, không áp dụng trực tiếp trên lương Gross."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "brackets",
+          "kind": "matrix",
+          "title": "Biểu thuế lũy tiến từng phần 5 bậc",
+          "caption": "Áp dụng cho thu nhập từ tiền lương, tiền công của cá nhân cư trú từ kỳ tính thuế 2026; TNTT là thu nhập tính thuế.",
+          "alt": "Bảng năm bậc: đến 10 triệu đồng một tháng thuế suất 5%; trên 10 đến 30 triệu 10%; trên 30 đến 60 triệu 20%; trên 60 đến 100 triệu 30%; trên 100 triệu 35%; kèm ngưỡng năm và công thức rút gọn.",
+          "corner": "Bậc",
+          "columns": [
+            "TNTT/tháng",
+            "TNTT/năm",
+            "Thuế suất",
+            "Công thức rút gọn"
+          ],
+          "rows": [
+            {
+              "label": "1",
+              "cells": [
+                "Đến 10 triệu",
+                "Đến 120 triệu",
+                "5%",
+                "5% × TNTT"
+              ]
+            },
+            {
+              "label": "2",
+              "cells": [
+                "Trên 10 đến 30 triệu",
+                "Trên 120 đến 360 triệu",
+                "10%",
+                "10% × TNTT − 0,5 tr"
+              ]
+            },
+            {
+              "label": "3",
+              "cells": [
+                "Trên 30 đến 60 triệu",
+                "Trên 360 đến 720 triệu",
+                "20%",
+                "20% × TNTT − 3,5 tr"
+              ]
+            },
+            {
+              "label": "4",
+              "cells": [
+                "Trên 60 đến 100 triệu",
+                "Trên 720 đến 1.200 triệu",
+                "30%",
+                "30% × TNTT − 9,5 tr"
+              ]
+            },
+            {
+              "label": "5",
+              "cells": [
+                "Trên 100 triệu",
+                "Trên 1.200 triệu",
+                "35%",
+                "35% × TNTT − 14,5 tr"
+              ]
+            }
+          ],
+          "note": "Công thức rút gọn theo tháng; đối chiếu văn bản hiện hành"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính thuế theo từng phần"
+      },
+      {
+        "type": "p",
+        "text": "“Lũy tiến từng phần” nghĩa là mỗi phần thu nhập nằm trong bậc nào chịu thuế suất của bậc đó, không phải toàn bộ thu nhập chịu thuế suất của bậc cao nhất. Ví dụ thu nhập tính thuế 25 triệu đồng/tháng: 10 triệu đầu chịu 5% (500.000 đồng), 15 triệu tiếp theo chịu 10% (1.500.000 đồng), tổng thuế 2.000.000 đồng. Công thức rút gọn cho kết quả giống hệt: 25.000.000 × 10% − 500.000 = 2.000.000 đồng. Số trừ 0,5 triệu chính là phần chênh lệch giữa thuế suất bậc 2 và bậc 1 áp trên 10 triệu đầu."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Tính tổng thu nhập chịu thuế trong tháng (đã loại các khoản miễn thuế, khoản không tính thu nhập chịu thuế).",
+          "Trừ các khoản bảo hiểm bắt buộc phần người lao động (BHXH 8%, BHYT 1,5%, BHTN 1% trên lương đóng, có mức trần).",
+          "Trừ giảm trừ gia cảnh: 15,5 triệu đồng cho bản thân và 6,2 triệu đồng cho mỗi người phụ thuộc đã đăng ký (Nghị quyết 110/2025/UBTVQH15).",
+          "Trừ các khoản giảm trừ khác nếu có, như đóng góp từ thiện, quỹ hưu trí tự nguyện trong giới hạn.",
+          "Áp công thức rút gọn theo bậc của thu nhập tính thuế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: lương 40 triệu đồng, một người phụ thuộc"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: lương Gross 40.000.000 đồng/tháng, đóng bảo hiểm trên toàn bộ lương (dưới mức trần 50,6 triệu đồng từ 01/07/2026), có một con nhỏ đã đăng ký người phụ thuộc, không có khoản miễn thuế."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảo hiểm bắt buộc: 40.000.000 × 10,5% = 4.200.000 đồng.",
+          "Giảm trừ gia cảnh: 15.500.000 + 6.200.000 = 21.700.000 đồng.",
+          "Thu nhập tính thuế: 40.000.000 − 4.200.000 − 21.700.000 = 14.100.000 đồng, thuộc bậc 2.",
+          "Thuế TNCN: 14.100.000 × 10% − 500.000 = 910.000 đồng/tháng.",
+          "Lương Net: 40.000.000 − 4.200.000 − 910.000 = 34.890.000 đồng."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ thu nhập cao, vượt trần bảo hiểm"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: lương 90.000.000 đồng/tháng, kỳ lương sau 01/07/2026, làm việc tại vùng I, có hai người phụ thuộc. BHXH 8% và BHYT 1,5% tính trên trần 50.600.000 đồng (4.048.000 + 759.000 đồng); BHTN 1% tính trên 90.000.000 đồng vì dưới trần BHTN 106.200.000 đồng (900.000 đồng). Tổng bảo hiểm 5.707.000 đồng. Giảm trừ gia cảnh 15.500.000 + 2 × 6.200.000 = 27.900.000 đồng. Thu nhập tính thuế 90.000.000 − 5.707.000 − 27.900.000 = 56.393.000 đồng, thuộc bậc 3. Thuế = 56.393.000 × 20% − 3.500.000 = 7.778.600 đồng; lương Net 76.514.400 đồng."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ chi trả hai lần trong cùng tháng"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: nhân viên không có người phụ thuộc nhận lương 25.000.000 đồng vào ngày 5 và thưởng dự án 10.000.000 đồng vào ngày 20 cùng tháng. Lần chi thứ nhất: thu nhập tính thuế 25.000.000 − 2.625.000 − 15.500.000 = 6.875.000 đồng, thuế 343.750 đồng. Lần chi thứ hai phải cộng dồn: thu nhập tính thuế cả tháng 16.875.000 đồng, thuế cả tháng 1.187.500 đồng, nên khấu trừ thêm 843.750 đồng trên khoản thưởng. Nếu tính riêng khoản thưởng như một tháng độc lập và trừ giảm trừ gia cảnh lần nữa, doanh nghiệp sẽ khấu trừ thiếu."
+      },
+      {
+        "type": "h2",
+        "text": "So sánh biểu 5 bậc mới với biểu 7 bậc cũ"
+      },
+      {
+        "type": "p",
+        "text": "Biểu cũ có 7 bậc với thuế suất 5%, 10%, 15%, 20%, 25%, 30% và 35%, ngưỡng tháng là 5, 10, 18, 32, 52 và 80 triệu đồng. Biểu mới bỏ hai mức 15% và 25%, nâng ngưỡng bậc 1 lên 10 triệu và bậc 2 lên 30 triệu. Với cùng một thu nhập tính thuế, số thuế theo biểu mới thấp hơn đáng kể ở mọi mức thu nhập."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "old-new",
+          "kind": "bars",
+          "title": "Thuế tháng theo biểu cũ và biểu mới",
+          "caption": "So sánh số thuế trên cùng mức thu nhập tính thuế 20, 50 và 100 triệu đồng/tháng; chưa tính thay đổi giảm trừ gia cảnh.",
+          "alt": "Biểu đồ cột: thu nhập tính thuế 20 triệu, thuế cũ 2,35 triệu, mới 1,5 triệu; 50 triệu, cũ 9,25 triệu, mới 6,5 triệu; 100 triệu, cũ 25,15 triệu, mới 20,5 triệu.",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "20 tr: biểu cũ",
+              "value": 2.35,
+              "tone": "muted"
+            },
+            {
+              "label": "20 tr: biểu mới",
+              "value": 1.5,
+              "tone": "accent"
+            },
+            {
+              "label": "50 tr: biểu cũ",
+              "value": 9.25,
+              "tone": "muted"
+            },
+            {
+              "label": "50 tr: biểu mới",
+              "value": 6.5,
+              "tone": "accent"
+            },
+            {
+              "label": "100 tr: biểu cũ",
+              "value": 25.15,
+              "tone": "muted"
+            },
+            {
+              "label": "100 tr: biểu mới",
+              "value": 20.5,
+              "tone": "accent"
+            }
+          ],
+          "note": "Ví dụ minh họa trên cùng thu nhập tính thuế"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Trên thực tế người lao động còn được lợi từ mức giảm trừ gia cảnh tăng từ 11 triệu lên 15,5 triệu đồng và từ 4,4 triệu lên 6,2 triệu đồng cho mỗi người phụ thuộc, nên thu nhập tính thuế cũng giảm. Lưu ý: quyết toán thuế năm 2025 vẫn áp dụng biểu 7 bậc và mức giảm trừ cũ."
+      },
+      {
+        "type": "h2",
+        "text": "Những trường hợp không áp dụng biểu lũy tiến"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cá nhân không cư trú: thuế suất toàn phần trên thu nhập từ tiền lương phát sinh tại Việt Nam, không được giảm trừ gia cảnh.",
+          "Cá nhân cư trú không ký hợp đồng lao động hoặc ký hợp đồng dưới 3 tháng: tổ chức trả thu nhập khấu trừ 10% khi chi từ 5 triệu đồng/lần trở lên (Nghị định 253/2026/NĐ-CP, từ 01/07/2026); cá nhân quyết toán theo biểu lũy tiến nếu đủ điều kiện.",
+          "Thu nhập từ đầu tư vốn, chuyển nhượng, trúng thưởng, bản quyền: áp thuế suất riêng theo từng loại thu nhập."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý khi áp dụng trong bảng lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Khi chi nhiều lần trong tháng (lương, thưởng, truy lĩnh), cộng dồn thu nhập cả tháng để xác định bậc; không trừ giảm trừ gia cảnh hai lần.",
+          "Bảo hiểm tính theo mức trần đúng kỳ: 46,8 triệu đồng đến hết 30/06/2026 và 50,6 triệu đồng từ 01/07/2026.",
+          "Người phụ thuộc chỉ được giảm trừ khi đã đăng ký và đủ điều kiện; không khai trùng giữa hai người.",
+          "Thuế khấu trừ theo tháng là tạm tính; số thuế cuối cùng xác định khi quyết toán năm theo biểu năm (ngưỡng 120, 360, 720, 1.200 triệu đồng).",
+          "Hạn quyết toán kỳ tính thuế 2026: tổ chức trả thu nhập chậm nhất 31/03/2027, cá nhân tự quyết toán chậm nhất 30/04/2027."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline tính thuế lũy tiến như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Thuế TNCN của HrOnline 2.0 lưu biểu thuế, giảm trừ gia cảnh và tỷ lệ bảo hiểm thành tham số có ngày hiệu lực, nên bảng lương năm 2026 dùng biểu 5 bậc còn quyết toán 2025 dùng biểu cũ. Mỗi đợt chi trả ghi rõ kỳ phát sinh và ngày chi; thuế lũy tiến được cộng dồn trong tháng và có phần giải thích từng bước. Người phụ thuộc dùng chung với hồ sơ nhân sự, hệ thống phát hiện khai trùng. Doanh nghiệp lập tờ khai 05/KK-TNCN theo tháng hoặc quý và quyết toán năm từ số liệu bảng lương đã chốt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Biểu thuế TNCN năm 2026 có mấy bậc?",
+        "a": "5 bậc với thuế suất 5%, 10%, 20%, 30% và 35%, ngưỡng tháng 10, 30, 60 và 100 triệu đồng, theo Luật Thuế TNCN số 109/2025/QH15."
+      },
+      {
+        "q": "Biểu 5 bậc áp dụng từ 01/01/2026 hay 01/07/2026?",
+        "a": "Luật có hiệu lực từ 01/07/2026, nhưng quy định về thu nhập từ tiền lương, tiền công của cá nhân cư trú áp dụng từ kỳ tính thuế năm 2026, tức từ tháng 1/2026."
+      },
+      {
+        "q": "Công thức rút gọn bậc 3 là gì?",
+        "a": "Thuế = 20% × thu nhập tính thuế − 3,5 triệu đồng, áp dụng khi thu nhập tính thuế trên 30 đến 60 triệu đồng/tháng."
+      },
+      {
+        "q": "Lương 40 triệu, một người phụ thuộc nộp thuế bao nhiêu?",
+        "a": "Với bảo hiểm 10,5% trên toàn bộ lương, thu nhập tính thuế là 14,1 triệu đồng và thuế là 910.000 đồng/tháng (ví dụ giả định)."
+      },
+      {
+        "q": "Quyết toán thuế năm 2025 dùng biểu nào?",
+        "a": "Vẫn dùng biểu 7 bậc và mức giảm trừ 11 triệu, 4,4 triệu đồng theo quy định trước khi luật mới áp dụng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "progressive-pit-rates",
+    "title": "Vietnam progressive PIT rates 2026: the new five-bracket schedule",
+    "description": "Vietnam's five-bracket PIT schedule from the 2026 tax year under Law 109/2025/QH15: rates, quick formulas, comparison with the old seven brackets and examples.",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Vietnam's progressive PIT rates apply to employment income of tax residents. From the 2026 tax year, the schedule shrinks from seven brackets to five with wider bands under Personal Income Tax Law 109/2025/QH15, alongside a new personal relief of VND 15.5 million a month. This article sets out the new schedule, band-by-band and quick-formula calculations, a comparison with the old schedule and payroll tips."
+      },
+      {
+        "type": "h2",
+        "text": "The five-bracket schedule from 2026"
+      },
+      {
+        "type": "p",
+        "text": "Law 109/2025/QH15 was passed on 10 December 2025 and took effect on 1 July 2026, but its rules on employment income of residents apply from the 2026 tax year, including income from January 2026. The schedule applies to assessable income after compulsory insurance, family deductions and other deductions, not to gross salary."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "brackets",
+          "kind": "matrix",
+          "title": "Five-bracket progressive PIT schedule",
+          "caption": "Applies to employment income of tax residents from the 2026 tax year; AI means assessable income.",
+          "alt": "Table of five brackets: up to VND 10 million a month 5%; above 10 to 30 million 10%; above 30 to 60 million 20%; above 60 to 100 million 30%; above 100 million 35%, with annual thresholds and quick formulas.",
+          "corner": "Bracket",
+          "columns": [
+            "Monthly AI",
+            "Annual AI",
+            "Rate",
+            "Quick formula"
+          ],
+          "rows": [
+            {
+              "label": "1",
+              "cells": [
+                "Up to 10m",
+                "Up to 120m",
+                "5%",
+                "5% × AI"
+              ]
+            },
+            {
+              "label": "2",
+              "cells": [
+                "10m to 30m",
+                "120m to 360m",
+                "10%",
+                "10% × AI − 0.5m"
+              ]
+            },
+            {
+              "label": "3",
+              "cells": [
+                "30m to 60m",
+                "360m to 720m",
+                "20%",
+                "20% × AI − 3.5m"
+              ]
+            },
+            {
+              "label": "4",
+              "cells": [
+                "60m to 100m",
+                "720m to 1,200m",
+                "30%",
+                "30% × AI − 9.5m"
+              ]
+            },
+            {
+              "label": "5",
+              "cells": [
+                "Above 100m",
+                "Above 1,200m",
+                "35%",
+                "35% × AI − 14.5m"
+              ]
+            }
+          ],
+          "note": "Monthly quick formulas; check the current regulation"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "How band-by-band taxation works"
+      },
+      {
+        "type": "p",
+        "text": "Each slice of income is taxed at the rate of its band, not the whole amount at the top rate. With assessable income of VND 25 million a month, the first 10 million is taxed at 5% (500,000) and the next 15 million at 10% (1,500,000), totalling VND 2,000,000. The quick formula gives the same: 25,000,000 × 10% − 500,000."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Total taxable income for the month, excluding exempt items.",
+          "Subtract employee insurance (8% social, 1.5% health, 1% unemployment on the insurable salary, subject to ceilings).",
+          "Subtract family deductions: VND 15.5 million for the taxpayer and VND 6.2 million per registered dependant (Resolution 110/2025/UBTVQH15).",
+          "Subtract other deductions such as qualifying donations or voluntary pension contributions.",
+          "Apply the quick formula for the bracket."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: VND 40 million salary, one dependant"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: gross salary VND 40,000,000 a month, fully insured (below the VND 50.6 million ceiling from 1 July 2026), one registered child dependant, no exempt income."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Insurance: 40,000,000 × 10.5% = VND 4,200,000.",
+          "Family deductions: 15,500,000 + 6,200,000 = VND 21,700,000.",
+          "Assessable income: VND 14,100,000, in bracket 2.",
+          "PIT: 14,100,000 × 10% − 500,000 = VND 910,000 a month.",
+          "Net salary: VND 34,890,000."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example above the insurance ceiling"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: salary VND 90,000,000 a month after 1 July 2026, Region I, two dependants. Social insurance 8% and health insurance 1.5% apply to the 50,600,000 ceiling (4,048,000 + 759,000); unemployment insurance 1% applies to 90,000,000, below its 106,200,000 ceiling (900,000). Total insurance VND 5,707,000. Family deductions 27,900,000. Assessable income 56,393,000, in bracket 3. Tax = 56,393,000 × 20% − 3,500,000 = VND 7,778,600; net pay VND 76,514,400."
+      },
+      {
+        "type": "h3",
+        "text": "Example with two payments in one month"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: an employee with no dependants receives VND 25,000,000 salary on the 5th and a VND 10,000,000 project bonus on the 20th. First payment: assessable income 6,875,000, tax 343,750. The second payment must be aggregated: monthly assessable income 16,875,000, monthly tax 1,187,500, so a further VND 843,750 is withheld on the bonus. Treating the bonus as a separate month with another personal relief would under-withhold."
+      },
+      {
+        "type": "h2",
+        "text": "New five brackets versus old seven"
+      },
+      {
+        "type": "p",
+        "text": "The old schedule had seven rates (5% to 35%) with monthly thresholds of 5, 10, 18, 32, 52 and 80 million. The new one drops the 15% and 25% rates and widens the first two bands to 10 and 30 million, so tax on the same assessable income is lower at every level."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "old-new",
+          "kind": "bars",
+          "title": "Monthly tax under the old and new schedules",
+          "caption": "Tax on the same assessable income of 20, 50 and 100 million a month, before the change in family deductions.",
+          "alt": "Bar chart: assessable income 20 million, old tax 2.35 million, new 1.5 million; 50 million, old 9.25 million, new 6.5 million; 100 million, old 25.15 million, new 20.5 million.",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "20m: old",
+              "value": 2.35,
+              "tone": "muted"
+            },
+            {
+              "label": "20m: new",
+              "value": 1.5,
+              "tone": "accent"
+            },
+            {
+              "label": "50m: old",
+              "value": 9.25,
+              "tone": "muted"
+            },
+            {
+              "label": "50m: new",
+              "value": 6.5,
+              "tone": "accent"
+            },
+            {
+              "label": "100m: old",
+              "value": 25.15,
+              "tone": "muted"
+            },
+            {
+              "label": "100m: new",
+              "value": 20.5,
+              "tone": "accent"
+            }
+          ],
+          "note": "Illustration on the same assessable income"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Employees also benefit from higher family deductions, up from VND 11 million to 15.5 million and from 4.4 million to 6.2 million per dependant. The 2025 annual finalisation still uses the old seven brackets and deductions."
+      },
+      {
+        "type": "h2",
+        "text": "When the progressive schedule does not apply"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Non-residents: a flat rate on Vietnam-source employment income, with no family deductions.",
+          "Residents without a labour contract or with one under three months: 10% withholding on payments of VND 5 million or more (Decree 253/2026/ND-CP, from 1 July 2026); they may finalise on the progressive schedule if eligible.",
+          "Investment, transfer, prize and royalty income: separate rates by type."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Payroll tips"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Aggregate all payments in a month (salary, bonus, arrears) to find the bracket, without double-counting deductions.",
+          "Use the right insurance ceiling: VND 46.8 million to 30 June 2026 and VND 50.6 million from 1 July 2026.",
+          "Deduct only registered, eligible, non-duplicated dependants.",
+          "Monthly withholding is provisional; the final liability is set at annual finalisation on annual thresholds of 120, 360, 720 and 1,200 million.",
+          "2026 finalisation deadlines: 31 March 2027 for employers and 30 April 2027 for individuals filing themselves."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline applies the schedule"
+      },
+      {
+        "type": "p",
+        "text": "The HrOnline 2.0 PIT module stores brackets, family deductions and insurance rates as dated parameters, so 2026 payroll uses five brackets while the 2025 finalisation uses the old schedule. Each payment records its income period and payment date; tax accumulates within the month with a step-by-step explanation. Dependants are shared with the HR record and duplicates are detected. Companies prepare monthly or quarterly 05/KK-TNCN returns and the annual finalisation from closed payroll data."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many PIT brackets are there in 2026?",
+        "a": "Five, at 5%, 10%, 20%, 30% and 35%, with monthly thresholds of 10, 30, 60 and 100 million under Law 109/2025/QH15."
+      },
+      {
+        "q": "Does the five-bracket schedule apply from January or July 2026?",
+        "a": "The law took effect on 1 July 2026, but employment income rules apply from the 2026 tax year, so from January 2026."
+      },
+      {
+        "q": "What is the bracket 3 quick formula?",
+        "a": "Tax = 20% × assessable income − VND 3.5 million, for assessable income above 30 up to 60 million a month."
+      },
+      {
+        "q": "How much tax on VND 40 million with one dependant?",
+        "a": "With 10.5% insurance on the full salary, assessable income is VND 14.1 million and tax is VND 910,000 a month (hypothetical example)."
+      },
+      {
+        "q": "Which schedule applies to the 2025 finalisation?",
+        "a": "The old seven brackets with deductions of VND 11 million and 4.4 million."
+      }
+    ]
+  }
+}

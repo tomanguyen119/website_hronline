@@ -1,0 +1,529 @@
+{
+  "key": "fingerprint-and-face-time-clocks",
+  "published": "2026-11-25",
+  "cover": "timeClocks",
+  "modules": [
+    "attendance"
+  ],
+  "related": [
+    "attendance-methods",
+    "gps-attendance",
+    "attendance-fraud-prevention",
+    "attendance-payroll-integration",
+    "monthly-timesheet-reconciliation"
+  ],
+  "vi": {
+    "slug": "cham-cong-bang-may-van-tay-va-khuon-mat",
+    "title": "Chấm công bằng máy vân tay và khuôn mặt: chọn máy, lắp đặt, kết nối",
+    "description": "Chấm công bằng máy vân tay và khuôn mặt: so sánh hai công nghệ, tiêu chí chọn máy, cách lắp đặt, đăng ký mẫu, kết nối phần mềm và bảo vệ dữ liệu sinh trắc học.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chấm công bằng máy vân tay và khuôn mặt vẫn là lựa chọn phổ biến nhất ở nhà máy, kho vận, bệnh viện, trường học và văn phòng tập trung đông người. Máy đặt cố định tại cổng hoặc lối vào, mỗi người tự quét, dữ liệu giờ vào giờ ra được ghi nhận mà không phụ thuộc điện thoại cá nhân. Tuy vậy, nhiều doanh nghiệp mua máy xong mới phát hiện máy không đẩy được dữ liệu về phần mềm, công nhân xếp hàng dài đầu ca, hay vân tay của người lao động làm việc tay chân bị mòn khó nhận. Bài viết này giúp bạn chọn đúng công nghệ, lắp đặt hợp lý, đăng ký mẫu chuẩn, kết nối dữ liệu với bảng công và đáp ứng yêu cầu bảo vệ dữ liệu sinh trắc học."
+      },
+      {
+        "type": "h2",
+        "text": "Máy chấm công vân tay và khuôn mặt khác nhau thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Máy vân tay so sánh mẫu đường vân đã đăng ký với ngón tay đặt lên cảm biến. Máy khuôn mặt dùng camera, thường kèm cảm biến hồng ngoại, để đối chiếu các đặc điểm khuôn mặt. Cả hai đều lưu bản ghi gồm mã chấm công, thời điểm quét và mã máy. Khác biệt nằm ở tốc độ, độ bền, khả năng chống chấm hộ và điều kiện môi trường phù hợp."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tech-compare",
+          "kind": "matrix",
+          "title": "So sánh máy chấm công vân tay và khuôn mặt",
+          "caption": "Không có công nghệ tốt nhất cho mọi nơi; nhiều doanh nghiệp đặt máy khuôn mặt ở cổng chính và giữ máy vân tay ở khu phụ.",
+          "alt": "Bảng so sánh máy vân tay và máy khuôn mặt theo tốc độ, tiếp xúc, môi trường bụi bẩn, chống chấm hộ và chi phí.",
+          "corner": "Tiêu chí",
+          "columns": [
+            "Vân tay",
+            "Khuôn mặt"
+          ],
+          "rows": [
+            {
+              "label": "Thao tác",
+              "cells": [
+                "Đặt ngón tay lên cảm biến",
+                "Đứng trước camera"
+              ]
+            },
+            {
+              "label": "Tiếp xúc",
+              "cells": [
+                "Có tiếp xúc",
+                "Không tiếp xúc"
+              ]
+            },
+            {
+              "label": "Tay bẩn, mòn vân",
+              "cells": [
+                "Dễ nhận sai, phải quét lại",
+                "Không bị ảnh hưởng"
+              ]
+            },
+            {
+              "label": "Ánh sáng ngược, đội mũ",
+              "cells": [
+                "Không bị ảnh hưởng",
+                "Cần lắp đúng vị trí"
+              ]
+            },
+            {
+              "label": "Chống chấm hộ",
+              "cells": [
+                "Khá, có thể bị làm giả vân",
+                "Tốt hơn nếu chống ảnh giả"
+              ]
+            },
+            {
+              "label": "Chi phí thiết bị",
+              "cells": [
+                "Thấp hơn",
+                "Cao hơn"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Khi nào nên chọn máy vân tay"
+      },
+      {
+        "type": "p",
+        "text": "Máy vân tay phù hợp với văn phòng, cửa hàng, khu vực ít người vào cùng lúc và ngân sách hạn chế. Cảm biến đơn giản, giá thấp, dễ thay thế. Hạn chế lớn nhất là người lao động làm việc tay chân, tiếp xúc hóa chất, xi măng hoặc dầu mỡ có vân tay mờ, tỷ lệ nhận sai cao và phải quét nhiều lần."
+      },
+      {
+        "type": "h3",
+        "text": "Khi nào nên chọn máy khuôn mặt"
+      },
+      {
+        "type": "p",
+        "text": "Máy khuôn mặt hợp với nhà máy, công trường, bếp ăn, bệnh viện, nơi cần chấm nhanh và không tiếp xúc. Người lao động đeo găng tay hay tay bẩn vẫn chấm được. Cần lưu ý ánh sáng: máy đặt quay ra cửa có nắng chiếu ngược sẽ nhận diện kém. Nhiều dòng máy hiện nay kết hợp khuôn mặt, vân tay, thẻ từ và mã PIN để linh hoạt cho từng đối tượng."
+      },
+      {
+        "type": "h2",
+        "text": "Tiêu chí chọn máy chấm công cho doanh nghiệp"
+      },
+      {
+        "type": "p",
+        "text": "Giá thiết bị chỉ là một phần chi phí. Điều quyết định là máy có đưa được dữ liệu về phần mềm một cách ổn định hay không. Trước khi mua, hãy kiểm tra các tiêu chí sau:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giao thức kết nối: máy có hỗ trợ tự đẩy dữ liệu qua mạng (ví dụ giao thức ADMS hoặc iclock của nhiều hãng phổ biến) hay chỉ xuất file qua USB.",
+          "Dung lượng: số mẫu khuôn mặt, vân tay và số bản ghi lưu được trong máy, đủ cho số người hiện tại và dự kiến tăng trong hai đến ba năm.",
+          "Tốc độ nhận diện: dưới một giây mỗi lượt là mức cần có ở cổng đông người.",
+          "Chống giả mạo: phát hiện ảnh in, video phát lại, vân tay silicon.",
+          "Nguồn dự phòng: pin hoặc bộ lưu điện để máy vẫn ghi khi mất điện.",
+          "Bảo hành, linh kiện thay thế và đơn vị hỗ trợ kỹ thuật tại địa phương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tính số máy cần lắp ở mỗi cổng"
+      },
+      {
+        "type": "p",
+        "text": "Sai lầm phổ biến là lắp quá ít máy, khiến công nhân xếp hàng và đến muộn dù đã có mặt ở cổng. Cách ước tính đơn giản: lấy số người vào ca trong khung cao điểm chia cho số lượt mỗi máy xử lý được trong khung đó."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một nhà máy có 900 công nhân vào ca sáng, phần lớn đến trong khoảng 15 phút trước giờ vào ca. Một máy khuôn mặt xử lý trung bình khoảng 3 giây mỗi lượt tính cả thời gian di chuyển, tức khoảng 300 lượt trong 15 phút. Doanh nghiệp cần ít nhất 3 máy, nên lắp 4 máy để dự phòng khi một máy lỗi. Với máy vân tay, mỗi lượt thường lâu hơn do phải quét lại, nên số máy cần nhiều hơn."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gate-calc",
+          "kind": "bars",
+          "title": "Số máy cần lắp theo số người vào ca cao điểm",
+          "caption": "Ước tính với khung cao điểm 15 phút, khoảng 300 lượt mỗi máy khuôn mặt, cộng một máy dự phòng.",
+          "alt": "Biểu đồ cột: 300 người cần 2 máy, 600 người cần 3 máy, 900 người cần 4 máy, 1200 người cần 5 máy, đã tính một máy dự phòng.",
+          "unit": "máy",
+          "note": "Ví dụ giả định, cần đo thực tế tại cổng",
+          "items": [
+            {
+              "label": "300 người",
+              "value": 2,
+              "tone": "muted"
+            },
+            {
+              "label": "600 người",
+              "value": 3,
+              "tone": "base"
+            },
+            {
+              "label": "900 người",
+              "value": 4,
+              "tone": "accent"
+            },
+            {
+              "label": "1.200 người",
+              "value": 5,
+              "tone": "base"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Lắp đặt và đăng ký mẫu đúng cách"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn lỗi nhận diện đến từ lắp đặt và đăng ký mẫu chứ không phải từ máy. Quy trình gợi ý:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chọn vị trí có mái che, tránh nắng chiếu trực tiếp vào camera, chiều cao khoảng ngang ngực đến mặt người trưởng thành.",
+          "Kéo dây mạng cố định thay vì dùng Wi-Fi nếu có thể; đặt địa chỉ IP tĩnh cho máy.",
+          "Đồng bộ giờ máy với máy chủ thời gian, kiểm tra lại định kỳ để tránh lệch giờ.",
+          "Gán mã chấm công trên máy trùng với mã chấm công khai báo trong hồ sơ nhân viên trên phần mềm.",
+          "Đăng ký mẫu: với vân tay, lấy ít nhất hai ngón ở hai bàn tay; với khuôn mặt, đăng ký trong điều kiện ánh sáng giống lúc chấm thực tế, không đeo khẩu trang.",
+          "Cho mỗi người chấm thử ba lần ngay sau khi đăng ký và đăng ký lại nếu nhận diện chậm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Kết nối máy chấm công với phần mềm"
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu trong máy chỉ là danh sách giờ quét. Để thành bảng công, giờ quét phải được ghép với lịch ca, đơn nghỉ phép, đơn công tác, đơn tăng ca và ngày lễ. Có ba cách đưa dữ liệu từ máy về phần mềm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Máy tự đẩy dữ liệu: máy gửi giờ quét lên máy chủ ngay khi có lượt chấm. Đây là cách ổn định nhất cho nhiều chi nhánh vì không cần máy tính trung gian tại chỗ.",
+          "Phần mềm kéo dữ liệu qua bộ thư viện của hãng: cần một chương trình cài tại doanh nghiệp, kết nối trong mạng nội bộ.",
+          "Xuất file từ máy rồi nhập vào phần mềm: phù hợp khi máy không có mạng, nhưng tốn công và dễ trễ dữ liệu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dù chọn cách nào, hãy theo dõi danh sách mã chấm công chưa khớp với nhân viên nào. Đây thường là người mới chưa được khai báo mã, hoặc người được đăng ký mẫu bằng mã sai. Xử lý danh sách này hằng tuần giúp tránh tình trạng cuối tháng phát hiện một nhóm người thiếu công."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo vệ dữ liệu sinh trắc học của người lao động"
+      },
+      {
+        "type": "p",
+        "text": "Vân tay và khuôn mặt là dữ liệu sinh trắc học, thuộc nhóm dữ liệu cá nhân nhạy cảm theo quy định về bảo vệ dữ liệu cá nhân. Luật Bảo vệ dữ liệu cá nhân 2025 (số 91/2025/QH15) có hiệu lực từ 1/1/2026 và Nghị định 356/2025/NĐ-CP hướng dẫn thi hành đặt ra nghĩa vụ rõ hơn cho bên xử lý dữ liệu, doanh nghiệp nên đối chiếu văn bản hiện hành. Một số việc nên làm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thông báo mục đích thu thập, phạm vi sử dụng và thời gian lưu trữ trong quy chế chấm công; lấy sự đồng ý của người lao động khi đăng ký mẫu.",
+          "Chỉ dùng dữ liệu sinh trắc học cho mục đích chấm công và kiểm soát ra vào đã thông báo.",
+          "Giới hạn người có quyền quản trị máy, đổi mật khẩu quản trị mặc định.",
+          "Xóa mẫu vân tay, khuôn mặt khi người lao động nghỉ việc, ghi nhận việc xóa trong quy trình thôi việc.",
+          "Có phương án thay thế như thẻ từ hoặc mã PIN kèm kiểm tra cho người không đồng ý hoặc không đăng ký được mẫu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi dùng máy chấm công"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mua máy theo giá rẻ nhất, sau đó phát hiện không kết nối được với phần mềm nhân sự.",
+          "Giờ trên máy lệch vài phút so với giờ thực, gây tranh chấp đi muộn.",
+          "Không có quy trình bổ sung công khi máy hỏng, mất điện hoặc người lao động quên chấm.",
+          "Dùng chung một mã chấm công cho nhiều người ở bộ phận thời vụ.",
+          "Không xóa mẫu của người đã nghỉ việc, vừa tốn dung lượng vừa vi phạm nguyên tắc lưu trữ dữ liệu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Kết nối máy chấm công với HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 nhận dữ liệu từ máy chấm công vân tay hoặc khuôn mặt hỗ trợ giao thức tự đẩy ADMS hoặc iclock, hoặc nhập file xuất từ máy. Hệ thống có danh sách mã chấm công chưa khớp để HR ghép lại với nhân viên. Giờ quét được ghép với lịch làm việc đã công bố, đơn đã duyệt và ngày lễ để lên bảng công; trường hợp thiếu giờ quét, nhân viên gửi đơn bổ sung công trên điện thoại. Việc kéo dữ liệu trực tiếp qua bộ thư viện của hãng hiện đang ở lộ trình phát triển."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Máy chấm công khuôn mặt có chính xác hơn vân tay không?",
+        "a": "Với người lao động làm việc tay chân, máy khuôn mặt thường nhận diện ổn định hơn vì không phụ thuộc tình trạng vân tay. Ở văn phòng, cả hai đều đủ chính xác nếu lắp đặt và đăng ký mẫu đúng cách."
+      },
+      {
+        "q": "Một máy chấm công phục vụ được bao nhiêu người?",
+        "a": "Phụ thuộc dung lượng máy và lưu lượng giờ cao điểm. Hãy tính số người vào ca trong khung 15 phút cao điểm chia cho số lượt mỗi máy xử lý, rồi cộng thêm một máy dự phòng."
+      },
+      {
+        "q": "Có bắt buộc người lao động đăng ký vân tay hoặc khuôn mặt không?",
+        "a": "Dữ liệu sinh trắc học là dữ liệu cá nhân nhạy cảm, doanh nghiệp cần thông báo rõ mục đích và có sự đồng ý của người lao động. Nên có phương án thay thế như thẻ từ cho người không đăng ký được."
+      },
+      {
+        "q": "Máy mất điện hoặc mất mạng thì dữ liệu có mất không?",
+        "a": "Máy vẫn lưu giờ quét trong bộ nhớ nếu còn nguồn. Khi có mạng trở lại, máy hỗ trợ tự đẩy sẽ gửi bù dữ liệu. Nên trang bị nguồn dự phòng và kiểm tra nhật ký kết nối hằng ngày."
+      },
+      {
+        "q": "Làm sao xử lý mã chấm công không khớp nhân viên?",
+        "a": "Lập danh sách mã chưa khớp, kiểm tra với hồ sơ người mới hoặc người đăng ký sai mã, ghép lại và tính lại bảng công trước kỳ chốt."
+      }
+    ]
+  },
+  "en": {
+    "slug": "fingerprint-and-face-time-clocks",
+    "title": "Fingerprint and face time clocks: choosing, installing, connecting",
+    "description": "Fingerprint vs face recognition time clocks: how to choose, size and install devices, enrol templates, connect them to HR software and protect biometric data.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Fingerprint and face recognition time clocks remain the most common way to capture attendance in factories, warehouses, hospitals, schools and busy offices. A fixed device at the gate records each scan without depending on personal phones. Yet many companies buy devices and only then discover that data will not reach their software, workers queue at shift start, or worn fingerprints fail to read. This guide covers choosing the technology, installation, enrolment, connecting data to the timesheet and protecting biometric data."
+      },
+      {
+        "type": "h2",
+        "text": "How fingerprint and face time clocks differ"
+      },
+      {
+        "type": "p",
+        "text": "A fingerprint reader compares the finger on the sensor with enrolled ridge patterns. A face terminal uses a camera, often with an infrared sensor, to match facial features. Both store records with the attendance code, scan time and device ID. They differ in speed, durability, resistance to buddy punching and the environments they suit."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tech-compare",
+          "kind": "matrix",
+          "title": "Fingerprint vs face time clocks",
+          "caption": "No technology suits every site; many companies put face terminals at the main gate and keep fingerprint readers in secondary areas.",
+          "alt": "Comparison of fingerprint and face terminals by action, contact, dirty or worn fingers, backlight, buddy-punching resistance and device cost.",
+          "corner": "Criterion",
+          "columns": [
+            "Fingerprint",
+            "Face"
+          ],
+          "rows": [
+            {
+              "label": "Action",
+              "cells": [
+                "Finger on the sensor",
+                "Stand in front of camera"
+              ]
+            },
+            {
+              "label": "Contact",
+              "cells": [
+                "Contact",
+                "Contactless"
+              ]
+            },
+            {
+              "label": "Dirty or worn fingers",
+              "cells": [
+                "Misreads, rescans",
+                "Unaffected"
+              ]
+            },
+            {
+              "label": "Backlight, hats",
+              "cells": [
+                "Unaffected",
+                "Needs careful placement"
+              ]
+            },
+            {
+              "label": "Buddy-punching resistance",
+              "cells": [
+                "Fair, prints can be faked",
+                "Better with anti-spoofing"
+              ]
+            },
+            {
+              "label": "Device cost",
+              "cells": [
+                "Lower",
+                "Higher"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "When fingerprint readers make sense"
+      },
+      {
+        "type": "p",
+        "text": "Fingerprint readers suit offices, stores and areas where few people arrive at once, especially on a tight budget. Their weakness is manual workers exposed to chemicals, cement or grease, whose worn prints cause misreads and repeated scans."
+      },
+      {
+        "type": "h3",
+        "text": "When face terminals make sense"
+      },
+      {
+        "type": "p",
+        "text": "Face terminals suit factories, construction sites, kitchens and hospitals where speed and hygiene matter. Workers wearing gloves can still clock in. Mind the light: a terminal facing a sunlit doorway performs poorly. Many models combine face, fingerprint, card and PIN for flexibility."
+      },
+      {
+        "type": "h2",
+        "text": "Criteria for choosing a time clock"
+      },
+      {
+        "type": "p",
+        "text": "Device price is only part of the cost. What matters most is whether the device delivers data to your software reliably. Check:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Connectivity: can it push data over the network (for example the ADMS or iclock protocols used by many brands), or only export files via USB?",
+          "Capacity for face and fingerprint templates and stored records, with room for two to three years of growth.",
+          "Recognition speed: under one second per scan at busy gates.",
+          "Anti-spoofing against printed photos, replayed video and silicone fingerprints.",
+          "Backup power so the device keeps recording during outages.",
+          "Warranty, spare parts and local technical support."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How many devices each gate needs"
+      },
+      {
+        "type": "p",
+        "text": "Installing too few devices makes workers queue and arrive late even though they were at the gate on time. Divide the number of people arriving in the peak window by the scans each device can handle in that window."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: 900 workers start the morning shift, most arriving within 15 minutes. A face terminal averages about 3 seconds per person including movement, roughly 300 scans in 15 minutes. The plant needs at least 3 devices and should install 4 for redundancy. Fingerprint readers usually need more because of rescans."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gate-calc",
+          "kind": "bars",
+          "title": "Devices needed by peak shift headcount",
+          "caption": "Estimate based on a 15-minute peak window, about 300 scans per face terminal, plus one spare device.",
+          "alt": "Bar chart: 300 people need 2 devices, 600 need 3, 900 need 4, 1,200 need 5, including one spare.",
+          "unit": "devices",
+          "note": "Hypothetical example; measure at your own gates",
+          "items": [
+            {
+              "label": "300 people",
+              "value": 2,
+              "tone": "muted"
+            },
+            {
+              "label": "600 people",
+              "value": 3,
+              "tone": "base"
+            },
+            {
+              "label": "900 people",
+              "value": 4,
+              "tone": "accent"
+            },
+            {
+              "label": "1,200 people",
+              "value": 5,
+              "tone": "base"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Installing devices and enrolling templates"
+      },
+      {
+        "type": "p",
+        "text": "Most recognition problems come from installation and enrolment, not the device itself:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Choose a covered spot away from direct sunlight on the camera, at chest-to-face height.",
+          "Use wired network and a static IP where possible.",
+          "Sync the device clock with a time server and check it regularly.",
+          "Make the attendance code on the device match the code in the employee record.",
+          "Enrol at least two fingers on different hands; enrol faces in the same lighting as real use, without masks.",
+          "Have each person test three times right after enrolment and re-enrol slow matches."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Connecting time clocks to HR software"
+      },
+      {
+        "type": "p",
+        "text": "Device data is just a list of scans. To become a timesheet, scans must be matched to rosters, approved leave, business trips, overtime and public holidays. Data can reach the software in three ways: the device pushes scans to the server as they happen, which is the most robust option for multiple branches; software pulls data through the vendor's SDK via a program installed on site; or files are exported and imported, which is laborious and delays data. Whatever the method, review the list of unmatched attendance codes weekly so new joiners or mis-enrolled codes do not surface as missing hours at month end."
+      },
+      {
+        "type": "h2",
+        "text": "Protecting employees' biometric data"
+      },
+      {
+        "type": "p",
+        "text": "Fingerprints and faces are biometric data, classed as sensitive personal data. The Personal Data Protection Law 2025 (No. 91/2025/QH15), effective 1 January 2026, and its implementing Decree 356/2025/ND-CP set clearer duties for data controllers; check the current regulation. Good practice:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "State the purpose, scope and retention period in the attendance policy and obtain employee consent at enrolment.",
+          "Use biometric data only for the attendance and access purposes notified.",
+          "Restrict device administrators and change default admin passwords.",
+          "Delete templates when employees leave and record this in the offboarding process.",
+          "Offer an alternative such as card or PIN with checks for people who decline or cannot enrol."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Buying the cheapest device and finding it cannot connect to the HR system.",
+          "Device clocks running a few minutes off, triggering lateness disputes.",
+          "No correction process for device failures, outages or forgotten scans.",
+          "Sharing one attendance code among seasonal workers.",
+          "Keeping templates of former employees."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Connecting time clocks to HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 receives data from fingerprint or face terminals that push via ADMS or iclock, or from files exported from the device. An unmatched-code list lets HR map codes to employees. Scans are matched to published rosters, approved requests and holidays to build the timesheet; missing scans are fixed with attendance correction requests on mobile. Pulling data directly via vendor SDKs is on the roadmap."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are face time clocks more accurate than fingerprint readers?",
+        "a": "For manual workers, face terminals are usually more reliable because they do not depend on fingerprint condition. In offices both are accurate enough if installed and enrolled properly."
+      },
+      {
+        "q": "How many people can one time clock serve?",
+        "a": "It depends on capacity and peak flow. Divide the people arriving in the 15-minute peak by the scans one device handles, then add a spare."
+      },
+      {
+        "q": "Can we require employees to enrol fingerprints or faces?",
+        "a": "Biometric data is sensitive personal data, so state the purpose clearly and obtain consent. Provide an alternative such as a card for those who cannot enrol."
+      },
+      {
+        "q": "Is data lost during a power or network outage?",
+        "a": "The device keeps scans in memory while powered. Push-capable devices resend data when the network returns. Use backup power and check connection logs daily."
+      },
+      {
+        "q": "How do we handle attendance codes that match no employee?",
+        "a": "Keep an unmatched-code list, check it against new joiners and enrolment errors, map the codes and recalculate before closing the period."
+      }
+    ]
+  }
+}
