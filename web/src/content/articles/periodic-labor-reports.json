@@ -1,0 +1,468 @@
+{
+ "key": "periodic-labor-reports",
+ "published": "2026-11-20",
+ "cover": "reportCenter",
+ "modules": [
+  "core-hr",
+  "analytics"
+ ],
+ "related": [
+  "hr-compliance",
+  "occupational-safety-duties",
+  "foreign-worker-work-permits",
+  "hr-analytics-dashboard",
+  "employee-turnover-rate"
+ ],
+ "vi": {
+  "slug": "bao-cao-tinh-hinh-su-dung-lao-dong-dinh-ky",
+  "title": "Báo cáo tình hình sử dụng lao động định kỳ: hạn nộp, cách lập",
+  "description": "Báo cáo tình hình sử dụng lao động theo Nghị định 145/2020: khai trình trong 30 ngày, báo cáo trước 5/6 và 5/12, sổ quản lý lao động và dữ liệu cần chuẩn bị.",
+  "category": "labor-law",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 8,
+  "body": [
+   {
+    "type": "p",
+    "text": "Báo cáo tình hình sử dụng lao động là nghĩa vụ định kỳ của mọi doanh nghiệp có thuê lao động, nhưng thường bị lãng quên vì không gắn với dòng tiền như bảo hiểm hay thuế. Hậu quả là khi cơ quan quản lý thanh tra hoặc doanh nghiệp cần xác nhận hồ sơ, việc thiếu báo cáo trở thành vi phạm bị xử phạt. Bài viết hệ thống các loại báo cáo lao động định kỳ chính theo Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP, cách chuẩn bị số liệu và cách tự động hóa để báo cáo đúng hạn mỗi kỳ."
+   },
+   {
+    "type": "h2",
+    "text": "Căn cứ pháp lý của báo cáo sử dụng lao động"
+   },
+   {
+    "type": "p",
+    "text": "Điều 12 Bộ luật Lao động 2019 (Luật số 45/2019/QH14) yêu cầu người sử dụng lao động lập, cập nhật, quản lý, sử dụng sổ quản lý lao động bằng bản giấy hoặc bản điện tử và xuất trình khi cơ quan có thẩm quyền yêu cầu; đồng thời khai trình việc sử dụng lao động khi bắt đầu hoạt động và định kỳ báo cáo tình hình thay đổi về lao động. Điều 4 Nghị định 145/2020/NĐ-CP hướng dẫn chi tiết thời hạn, mẫu biểu và nơi nhận báo cáo."
+   },
+   {
+    "type": "h2",
+    "text": "Các mốc báo cáo bắt buộc trong năm"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "report-calendar",
+     "kind": "flow",
+     "title": "Các mốc khai trình và báo cáo lao động",
+     "caption": "Theo Điều 4 Nghị định 145/2020/NĐ-CP; nơi nhận báo cáo hiện là Sở Nội vụ, nộp qua cổng dịch vụ công quốc gia. Đối chiếu văn bản hiện hành.",
+     "alt": "Sơ đồ các mốc: khai trình sử dụng lao động trong 30 ngày kể từ khi bắt đầu hoạt động; báo cáo tình hình thay đổi lao động 6 tháng đầu năm trước ngày 5 tháng 6; báo cáo cả năm trước ngày 5 tháng 12; cập nhật sổ quản lý lao động liên tục.",
+     "steps": [
+      {
+       "label": "Khai trình ban đầu",
+       "detail": "Trong 30 ngày từ khi bắt đầu hoạt động"
+      },
+      {
+       "label": "Báo cáo 6 tháng",
+       "detail": "Trước ngày 05/6 hằng năm"
+      },
+      {
+       "label": "Báo cáo cả năm",
+       "detail": "Trước ngày 05/12 hằng năm"
+      },
+      {
+       "label": "Sổ quản lý lao động",
+       "detail": "Cập nhật liên tục, xuất trình khi yêu cầu"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Báo cáo tình hình thay đổi về lao động được gửi định kỳ 6 tháng và hằng năm thông qua cổng thông tin điện tử của cơ quan quản lý lao động hoặc cổng dịch vụ công quốc gia. Sau khi sắp xếp bộ máy năm 2025, chức năng quản lý lao động ở địa phương được chuyển về Sở Nội vụ. Trường hợp không thể báo cáo trực tuyến, doanh nghiệp gửi bản giấy theo hướng dẫn của địa phương."
+   },
+   {
+    "type": "h3",
+    "text": "Lưu ý về sửa đổi"
+   },
+   {
+    "type": "p",
+    "text": "Năm 2026, dự thảo Nghị định sửa đổi Nghị định 145/2020/NĐ-CP đang được xây dựng và có thể điều chỉnh mẫu biểu hoặc thời hạn. HR nên kiểm tra lại mẫu báo cáo trên cổng dịch vụ công trước mỗi kỳ nộp thay vì dùng lại tệp kỳ trước."
+   },
+   {
+    "type": "h2",
+    "text": "Các báo cáo lao động khác cần theo dõi"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "other-reports",
+     "kind": "matrix",
+     "title": "Các báo cáo liên quan đến lao động",
+     "caption": "Thời hạn cụ thể của báo cáo an toàn vệ sinh lao động và lao động nước ngoài cần đối chiếu văn bản hướng dẫn hiện hành.",
+     "alt": "Bảng báo cáo: tình hình thay đổi lao động theo Nghị định 145/2020 định kỳ 6 tháng và năm; công tác an toàn vệ sinh lao động theo Luật 84/2015 hằng năm; sử dụng người lao động nước ngoài theo Nghị định 219/2025 theo kỳ quy định; tai nạn lao động khi xảy ra.",
+     "corner": "Báo cáo",
+     "columns": [
+      "Căn cứ",
+      "Tần suất"
+     ],
+     "rows": [
+      {
+       "label": "Thay đổi lao động",
+       "cells": [
+        "NĐ 145/2020",
+        "6 tháng và năm"
+       ]
+      },
+      {
+       "label": "An toàn vệ sinh lao động",
+       "cells": [
+        "Luật 84/2015/QH13",
+        "Hằng năm"
+       ]
+      },
+      {
+       "label": "Lao động nước ngoài",
+       "cells": [
+        "NĐ 219/2025",
+        "Theo kỳ quy định"
+       ]
+      },
+      {
+       "label": "Tai nạn lao động",
+       "cells": [
+        "Luật 84/2015/QH13",
+        "Khi xảy ra và tổng hợp"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Báo cáo công tác an toàn, vệ sinh lao động: tổng hợp số người được huấn luyện, khám sức khỏe, tai nạn lao động, bệnh nghề nghiệp trong năm.",
+     "Báo cáo tình hình sử dụng người lao động nước ngoài: số lượng, vị trí, giấy phép theo Nghị định 219/2025/NĐ-CP.",
+     "Khai báo, điều tra và thống kê tai nạn lao động: khai báo ngay khi xảy ra tai nạn nghiêm trọng và tổng hợp định kỳ.",
+     "Các báo cáo bảo hiểm xã hội: biến động tăng, giảm lao động được thực hiện qua hồ sơ kê khai với cơ quan bảo hiểm, không thay thế báo cáo lao động."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Sổ quản lý lao động: nền tảng của mọi báo cáo"
+   },
+   {
+    "type": "p",
+    "text": "Theo Điều 3 Nghị định 145/2020/NĐ-CP, sổ quản lý lao động phải được lập trong 30 ngày kể từ ngày bắt đầu hoạt động và cập nhật khi có thay đổi. Nếu sổ được duy trì tốt, báo cáo định kỳ chỉ còn là bước tổng hợp. Thông tin tối thiểu gồm:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Thông tin cơ bản: họ tên, giới tính, ngày sinh, quốc tịch, địa chỉ cư trú, số giấy tờ tùy thân.",
+     "Trình độ chuyên môn kỹ thuật, bậc trình độ kỹ năng nghề.",
+     "Vị trí việc làm, loại hợp đồng, thời điểm bắt đầu làm việc.",
+     "Tiền lương, nâng bậc, nâng lương và tham gia bảo hiểm xã hội, bảo hiểm thất nghiệp.",
+     "Thời gian nghỉ trong năm, học nghề, đào tạo.",
+     "Kỷ luật lao động, trách nhiệm vật chất, tai nạn lao động, bệnh nghề nghiệp.",
+     "Thời điểm và lý do chấm dứt hợp đồng."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Sổ có thể lập bằng bản điện tử, miễn là truy xuất được và xuất trình khi cơ quan có thẩm quyền yêu cầu. Đây là lý do nhiều doanh nghiệp dùng phần mềm nhân sự làm sổ quản lý lao động điện tử thay cho tệp Excel rời rạc."
+   },
+   {
+    "type": "h2",
+    "text": "Dữ liệu cần chuẩn bị cho báo cáo"
+   },
+   {
+    "type": "p",
+    "text": "Mẫu báo cáo tình hình thay đổi về lao động yêu cầu số lao động đầu kỳ, tăng, giảm trong kỳ, cơ cấu theo giới tính, độ tuổi, trình độ chuyên môn, loại hợp đồng, vị trí việc làm và mức lương bình quân. Nếu dữ liệu nằm rải rác ở nhiều tệp Excel, HR thường mất vài ngày đối chiếu mỗi kỳ. Cách hiệu quả hơn là chuẩn hóa danh mục loại hợp đồng, trình độ và vị trí ngay trong hồ sơ nhân viên, để mỗi kỳ chỉ cần lọc và xuất số liệu."
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Chốt danh sách nhân sự tại ngày đầu kỳ và cuối kỳ từ hồ sơ nhân viên.",
+     "Lọc nhân viên vào làm và nghỉ việc trong kỳ, kèm lý do nghỉ việc.",
+     "Phân loại theo loại hợp đồng: không xác định thời hạn, xác định thời hạn.",
+     "Thống kê trình độ, nhóm tuổi, giới tính theo yêu cầu biểu mẫu.",
+     "Đối chiếu tổng số với danh sách tham gia bảo hiểm xã hội để phát hiện sai lệch."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ minh họa"
+   },
+   {
+    "type": "p",
+    "text": "Doanh nghiệp có 240 lao động ngày 01/01/2026; trong 6 tháng đầu năm tuyển mới 35 người, nghỉ việc 22 người, nên cuối kỳ còn 253 người. Khi đối chiếu, HR phát hiện danh sách bảo hiểm chỉ có 249 người vì 4 người còn trong thời gian thử việc ký hợp đồng thử việc riêng. Báo cáo lao động vẫn ghi nhận 253 người, còn chênh lệch bảo hiểm được giải trình trong hồ sơ nội bộ. Ví dụ cho thấy vì sao nên lấy số liệu từ một nguồn dữ liệu nhân sự duy nhất."
+   },
+   {
+    "type": "h2",
+    "text": "Rủi ro khi không báo cáo"
+   },
+   {
+    "type": "p",
+    "text": "Không khai trình, không báo cáo tình hình thay đổi lao động hoặc không lập sổ quản lý lao động là hành vi bị xử phạt hành chính theo Nghị định 283/2026/NĐ-CP, có hiệu lực từ 10/9/2026, thay thế quy định xử phạt trước đó. Mức phạt cụ thể cần đối chiếu văn bản hiện hành. Ngoài tiền phạt, thiếu báo cáo còn khiến doanh nghiệp gặp khó khi làm thủ tục cần xác nhận của cơ quan lao động, như cấp giấy phép lao động cho người nước ngoài."
+   },
+   {
+    "type": "h2",
+    "text": "HROnline hỗ trợ báo cáo lao động định kỳ"
+   },
+   {
+    "type": "p",
+    "text": "Trên HrOnline 2.0, dữ liệu nhân sự, hợp đồng và quyết định nằm trong một hồ sơ thống nhất, nên số đầu kỳ, tăng, giảm được lấy từ cùng một nguồn. Bảng điều khiển nhân sự hiển thị biến động lao động và tỷ lệ nghỉ việc; báo cáo động cho phép chọn trường, lọc theo kỳ và xuất Excel để điền biểu mẫu. Phân hệ Bảo hiểm có 12 báo cáo giúp đối chiếu số người tham gia với số lao động. Việc nộp báo cáo lên cổng dịch vụ công vẫn do doanh nghiệp thực hiện."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 12.",
+     "Nghị định 145/2020/NĐ-CP, Điều 3 và Điều 4 về sổ quản lý lao động và báo cáo.",
+     "Luật An toàn, vệ sinh lao động (Luật số 84/2015/QH13).",
+     "Nghị định 219/2025/NĐ-CP về người lao động nước ngoài.",
+     "Nghị định 283/2026/NĐ-CP về xử phạt vi phạm hành chính lĩnh vực lao động."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Báo cáo tình hình sử dụng lao động nộp khi nào?",
+    "a": "Định kỳ 6 tháng trước ngày 05/6 và hằng năm trước ngày 05/12 theo Nghị định 145/2020/NĐ-CP; khai trình lần đầu trong 30 ngày kể từ khi bắt đầu hoạt động."
+   },
+   {
+    "q": "Nộp báo cáo lao động ở đâu?",
+    "a": "Qua cổng dịch vụ công hoặc cổng thông tin của cơ quan quản lý lao động; nơi nhận ở địa phương hiện là Sở Nội vụ."
+   },
+   {
+    "q": "Doanh nghiệp ít lao động có phải báo cáo không?",
+    "a": "Có. Nghĩa vụ áp dụng với mọi người sử dụng lao động, không phân biệt quy mô."
+   },
+   {
+    "q": "Sổ quản lý lao động có được lập bằng điện tử không?",
+    "a": "Có. Điều 12 Bộ luật Lao động 2019 cho phép lập sổ bằng bản giấy hoặc bản điện tử."
+   },
+   {
+    "q": "Báo cáo bảo hiểm có thay thế báo cáo lao động không?",
+    "a": "Không. Hồ sơ tăng, giảm bảo hiểm là thủ tục với cơ quan bảo hiểm, còn báo cáo lao động gửi cơ quan quản lý lao động."
+   }
+  ]
+ },
+ "en": {
+  "slug": "periodic-labor-reports",
+  "title": "Periodic labour reports in Vietnam: deadlines and preparation",
+  "description": "Periodic labour reports under Decree 145/2020: the 30-day initial declaration, reports due by 5 June and 5 December, the labour register and the data to prepare.",
+  "category": "labor-law",
+  "author": "HROnline Team",
+  "readingMinutes": 7,
+  "body": [
+   {
+    "type": "p",
+    "text": "Periodic labour reports are an obligation of every employer, yet they are often forgotten because, unlike insurance or tax, no money changes hands. When an inspection comes or the business needs a confirmation from the labour authority, missing reports become a penalised violation. This article lays out the main periodic labour reports under the 2019 Labour Code and Decree 145/2020/ND-CP, how to prepare the data and how to automate so each report is on time."
+   },
+   {
+    "type": "h2",
+    "text": "Legal basis for labour usage reports"
+   },
+   {
+    "type": "p",
+    "text": "Article 12 of the 2019 Labour Code (No. 45/2019/QH14) requires employers to create, update, manage and use a labour management register on paper or electronically and present it on request, to declare labour usage when starting operations and to report labour changes periodically. Article 4 of Decree 145/2020/ND-CP sets the deadlines, forms and recipients."
+   },
+   {
+    "type": "h2",
+    "text": "Mandatory reporting milestones each year"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "report-calendar",
+     "kind": "flow",
+     "title": "Labour declaration and reporting milestones",
+     "caption": "Under Article 4 of Decree 145/2020/ND-CP; reports now go to the Department of Home Affairs via the national public service portal. Check current regulations.",
+     "alt": "Milestones: declare labour usage within 30 days of starting operations; report labour changes for the first half before 5 June; report for the year before 5 December; keep the labour register updated continuously.",
+     "steps": [
+      {
+       "label": "Initial declaration",
+       "detail": "Within 30 days of starting operations"
+      },
+      {
+       "label": "Half-year report",
+       "detail": "Before 5 June each year"
+      },
+      {
+       "label": "Annual report",
+       "detail": "Before 5 December each year"
+      },
+      {
+       "label": "Labour register",
+       "detail": "Kept current, shown on request"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Labour change reports are filed half-yearly and annually through the labour authority's portal or the national public service portal. After the 2025 government restructuring, local labour management moved to the Department of Home Affairs. If online filing is not possible, submit on paper as the locality directs."
+   },
+   {
+    "type": "h3",
+    "text": "Note on amendments"
+   },
+   {
+    "type": "p",
+    "text": "In 2026 a decree amending Decree 145/2020/ND-CP was being drafted and may change forms or deadlines. HR should check the current form on the portal before each filing rather than reusing last period's file."
+   },
+   {
+    "type": "h2",
+    "text": "Other labour reports to track"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "other-reports",
+     "kind": "matrix",
+     "title": "Labour-related reports",
+     "caption": "Check exact deadlines for occupational safety and foreign worker reports against current guidance.",
+     "alt": "Report table: labour changes under Decree 145/2020 half-yearly and annually; occupational safety and health under Law 84/2015 annually; foreign worker usage under Decree 219/2025 per the set period; occupational accidents when they occur.",
+     "corner": "Report",
+     "columns": [
+      "Basis",
+      "Frequency"
+     ],
+     "rows": [
+      {
+       "label": "Labour changes",
+       "cells": [
+        "Decree 145/2020",
+        "Half-year and year"
+       ]
+      },
+      {
+       "label": "Occupational safety",
+       "cells": [
+        "Law 84/2015/QH13",
+        "Annually"
+       ]
+      },
+      {
+       "label": "Foreign workers",
+       "cells": [
+        "Decree 219/2025",
+        "Per set period"
+       ]
+      },
+      {
+       "label": "Occupational accidents",
+       "cells": [
+        "Law 84/2015/QH13",
+        "On occurrence and summary"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Occupational safety and health report: number trained, health checks, accidents and occupational diseases in the year.",
+     "Foreign worker usage report: numbers, positions and permits under Decree 219/2025/ND-CP.",
+     "Accident declaration, investigation and statistics: declare serious accidents immediately and summarise periodically.",
+     "Social insurance filings: enrolment changes go to the insurance agency and do not replace labour reports."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "The labour register: the basis of every report"
+   },
+   {
+    "type": "p",
+    "text": "Under Article 3 of Decree 145/2020/ND-CP, the labour register must be set up within 30 days of starting operations and updated on changes. A well-kept register turns periodic reports into a simple summary. Minimum content includes:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Basic details: name, gender, date of birth, nationality, address, ID number.",
+     "Professional qualifications and skill level.",
+     "Position, contract type and start date.",
+     "Pay, grade and pay rises, and social and unemployment insurance participation.",
+     "Leave taken, apprenticeships and training.",
+     "Discipline, material liability, occupational accidents and diseases.",
+     "Termination date and reason."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The register may be electronic as long as it can be retrieved and shown on request. That is why many businesses use HR software as an electronic labour register instead of scattered spreadsheets."
+   },
+   {
+    "type": "h2",
+    "text": "Data to prepare for the report"
+   },
+   {
+    "type": "p",
+    "text": "The labour change form asks for opening headcount, joiners and leavers in the period, breakdowns by gender, age, qualification, contract type and position, and average pay. If the data is scattered across spreadsheets, HR often spends days reconciling each period."
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Fix the headcount at the start and end of the period from employee records.",
+     "Filter joiners and leavers in the period, with reasons for leaving.",
+     "Classify by contract type: indefinite or fixed-term.",
+     "Count qualifications, age groups and gender as the form requires.",
+     "Reconcile totals with the social insurance list to spot gaps."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Illustrative example"
+   },
+   {
+    "type": "p",
+    "text": "A business had 240 employees on 1 January 2026; in the first half it hired 35 and lost 22, ending with 253. Reconciling, HR found the insurance list had only 249 because 4 people were on separate probation contracts. The labour report still shows 253, and the insurance gap is explained internally. This is why figures should come from a single HR data source."
+   },
+   {
+    "type": "h2",
+    "text": "Risks of not reporting"
+   },
+   {
+    "type": "p",
+    "text": "Failing to declare, report labour changes or keep a labour register is penalised under Decree 283/2026/ND-CP, effective 10 September 2026, which replaced the earlier penalty rules. Check current regulations for the amount. Beyond fines, missing reports complicate procedures needing labour authority confirmation, such as work permits for foreigners."
+   },
+   {
+    "type": "h2",
+    "text": "How HROnline supports periodic labour reports"
+   },
+   {
+    "type": "p",
+    "text": "In HrOnline 2.0, HR data, contracts and decisions sit in one unified record, so opening headcount, joiners and leavers come from a single source. The HR dashboard shows workforce movement and turnover; dynamic reports let you pick fields, filter by period and export to Excel to fill in forms. The Insurance module's 12 reports help reconcile participants with headcount. Submission to the public service portal is still done by the business."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2019 Labour Code (No. 45/2019/QH14), Article 12.",
+     "Decree 145/2020/ND-CP, Articles 3 and 4 on the labour register and reports.",
+     "Law on Occupational Safety and Health (No. 84/2015/QH13).",
+     "Decree 219/2025/ND-CP on foreign workers.",
+     "Decree 283/2026/ND-CP on administrative penalties in labour."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "When are labour usage reports due?",
+    "a": "Half-yearly before 5 June and annually before 5 December under Decree 145/2020/ND-CP; the initial declaration is due within 30 days of starting operations."
+   },
+   {
+    "q": "Where are labour reports filed?",
+    "a": "Through the public service portal or the labour authority's portal; the local recipient is now the Department of Home Affairs."
+   },
+   {
+    "q": "Do small businesses have to report?",
+    "a": "Yes. The obligation applies to all employers regardless of size."
+   },
+   {
+    "q": "Can the labour register be electronic?",
+    "a": "Yes. Article 12 of the 2019 Labour Code allows paper or electronic registers."
+   },
+   {
+    "q": "Do insurance filings replace labour reports?",
+    "a": "No. Insurance enrolment changes go to the insurance agency, while labour reports go to the labour authority."
+   }
+  ]
+ }
+}

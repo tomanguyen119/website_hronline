@@ -1,0 +1,469 @@
+{
+  "key": "training-needs-analysis",
+  "published": "2026-12-05",
+  "cover": "trainingReport",
+  "modules": [
+    "training"
+  ],
+  "related": [
+    "competency-framework",
+    "training-effectiveness-kirkpatrick",
+    "individual-development-plan",
+    "training-policy-template",
+    "training-management-software"
+  ],
+  "vi": {
+    "slug": "xac-dinh-nhu-cau-dao-tao-tna",
+    "title": "Xác định nhu cầu đào tạo (TNA): quy trình 6 bước và biểu mẫu",
+    "description": "Cách xác định nhu cầu đào tạo (TNA) theo 3 cấp tổ chức, công việc, cá nhân: nguồn dữ liệu, phân tích khoảng thiếu năng lực, ưu tiên và lập kế hoạch đào tạo năm.",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Xác định nhu cầu đào tạo, hay phân tích nhu cầu đào tạo (Training Needs Analysis, TNA), là bước đầu tiên và quan trọng nhất của mọi kế hoạch đào tạo. Không có TNA, ngân sách đào tạo thường được chia theo đề xuất của từng phòng ban, người lao động được cử đi học những khóa không liên quan đến công việc, và cuối năm không ai trả lời được đào tạo đã giúp gì cho kết quả kinh doanh. Một quy trình TNA bài bản giúp doanh nghiệp đào tạo đúng người, đúng nội dung, đúng thời điểm và có căn cứ đo hiệu quả. Bài viết trình bày ba cấp phân tích, nguồn dữ liệu, quy trình 6 bước, cách ưu tiên và một ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "TNA là gì và vì sao cần làm?"
+      },
+      {
+        "type": "p",
+        "text": "TNA là quá trình xác định khoảng cách giữa năng lực hiện tại và năng lực cần có để đạt mục tiêu, rồi xác định khoảng cách nào có thể thu hẹp bằng đào tạo. Điểm quan trọng: không phải mọi vấn đề hiệu suất đều do thiếu kỹ năng. Nhân viên bán hàng không đạt chỉ tiêu có thể vì thiếu kỹ năng tư vấn, nhưng cũng có thể vì giá sản phẩm không cạnh tranh, quy trình duyệt chậm hoặc chỉ tiêu đặt quá cao. Đào tạo chỉ giải quyết được nhóm nguyên nhân về kiến thức, kỹ năng và thái độ."
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 59 Bộ luật Lao động 2019 (số 45/2019/QH14), người sử dụng lao động có trách nhiệm xây dựng kế hoạch hằng năm và dành kinh phí cho việc đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động. TNA chính là căn cứ để lập kế hoạch này."
+      },
+      {
+        "type": "h2",
+        "text": "Ba cấp độ phân tích nhu cầu đào tạo"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tna-levels",
+          "kind": "stack",
+          "title": "Ba cấp độ phân tích nhu cầu đào tạo",
+          "caption": "Đi từ chiến lược xuống cá nhân giúp ngân sách đào tạo bám mục tiêu kinh doanh thay vì chỉ theo đề xuất rời rạc.",
+          "alt": "Ba cấp phân tích nhu cầu đào tạo xếp tầng: cấp tổ chức gắn với chiến lược và thay đổi; cấp công việc gắn với yêu cầu năng lực của chức danh; cấp cá nhân gắn với khoảng thiếu năng lực của từng người.",
+          "layers": [
+            {
+              "label": "Cấp tổ chức",
+              "detail": "Chiến lược, thay đổi, rủi ro tuân thủ"
+            },
+            {
+              "label": "Cấp công việc",
+              "detail": "Năng lực chuẩn của từng chức danh"
+            },
+            {
+              "label": "Cấp cá nhân",
+              "detail": "Khoảng thiếu năng lực của từng người"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Cấp tổ chức"
+      },
+      {
+        "type": "p",
+        "text": "Xuất phát từ chiến lược và thay đổi: mở thị trường mới, triển khai hệ thống mới, quy định pháp luật mới, mục tiêu chất lượng, an toàn. Câu hỏi: năm tới doanh nghiệp cần những năng lực gì mà hiện chưa có đủ?"
+      },
+      {
+        "type": "h3",
+        "text": "Cấp công việc"
+      },
+      {
+        "type": "p",
+        "text": "Xác định năng lực chuẩn của từng chức danh dựa trên mô tả công việc và khung năng lực: kiến thức, kỹ năng, thái độ và mức độ cần đạt."
+      },
+      {
+        "type": "h3",
+        "text": "Cấp cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "So sánh năng lực hiện tại của từng người với năng lực chuẩn của chức danh, dựa trên kết quả đánh giá năng lực, KPI, quan sát của quản lý và tự đánh giá."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn dữ liệu cho TNA"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Kết quả đánh giá năng lực và ma trận khoảng thiếu năng lực theo chức danh.",
+          "Kết quả KPI, OKR: chỉ tiêu nào nhiều người không đạt.",
+          "Kế hoạch kinh doanh và dự án mới trong năm.",
+          "Sự cố, khiếu nại khách hàng, lỗi chất lượng, tai nạn lao động.",
+          "Yêu cầu bắt buộc theo pháp luật, ví dụ huấn luyện an toàn, vệ sinh lao động theo Luật An toàn, vệ sinh lao động 2015 và các văn bản hướng dẫn.",
+          "Kế hoạch kế thừa và lộ trình nghề nghiệp.",
+          "Khảo sát nhu cầu từ quản lý và người lao động."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình xác định nhu cầu đào tạo 6 bước"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Thu thập định hướng: ban giám đốc chia sẻ mục tiêu năm, những thay đổi lớn và ưu tiên.",
+          "Rà soát năng lực chuẩn theo chức danh, cập nhật nếu công việc đã thay đổi.",
+          "Đánh giá năng lực hiện tại: tự đánh giá, quản lý đánh giá, kết hợp dữ liệu KPI và bài kiểm tra.",
+          "Phân tích khoảng thiếu năng lực theo chức danh và phòng ban, xác định khoảng nào giải quyết được bằng đào tạo.",
+          "Ưu tiên theo tác động đến mục tiêu và mức độ cấp bách, gộp nhu cầu trùng.",
+          "Lập kế hoạch đào tạo năm: nội dung, đối tượng, hình thức, thời điểm, ngân sách, chỉ số đo hiệu quả."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ưu tiên nhu cầu đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Nhu cầu luôn nhiều hơn ngân sách. Một ma trận đơn giản giúp ra quyết định:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tna-priority",
+          "kind": "matrix",
+          "title": "Ma trận ưu tiên nhu cầu đào tạo",
+          "caption": "Nhu cầu bắt buộc theo pháp luật luôn được ưu tiên trước; các nhu cầu khác xếp theo tác động và mức độ cấp bách.",
+          "alt": "Ma trận ưu tiên: tác động cao và cấp bách thì làm ngay; tác động cao nhưng chưa cấp bách thì lên kế hoạch; tác động thấp nhưng cấp bách thì giải pháp nhanh; tác động thấp và không cấp bách thì để tự học.",
+          "corner": "Tác động",
+          "columns": [
+            "Cấp bách",
+            "Chưa cấp bách"
+          ],
+          "rows": [
+            {
+              "label": "Tác động cao",
+              "cells": [
+                "Làm ngay trong quý",
+                "Lên kế hoạch năm"
+              ]
+            },
+            {
+              "label": "Tác động thấp",
+              "cells": [
+                "Giải pháp nhanh, kèm cặp",
+                "Tự học, thư viện"
+              ]
+            },
+            {
+              "label": "Bắt buộc theo luật",
+              "cells": [
+                "Luôn ưu tiên",
+                "Đúng chu kỳ quy định"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Không phải nhu cầu nào cũng cần một khóa học. Nhiều khoảng thiếu năng lực được thu hẹp hiệu quả hơn bằng kèm cặp tại chỗ, luân chuyển công việc, tài liệu hướng dẫn ngắn, hoặc giao dự án thử thách."
+      },
+      {
+        "type": "h2",
+        "text": "Biểu mẫu tổng hợp nhu cầu đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Để tổng hợp được nhu cầu từ nhiều phòng ban, nên dùng một biểu mẫu thống nhất. Mỗi dòng nhu cầu gồm các trường sau:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phòng ban, chức danh và số người cần đào tạo.",
+          "Năng lực cần phát triển, mức hiện tại và mức cần đạt theo khung năng lực.",
+          "Bằng chứng của khoảng thiếu: kết quả đánh giá, chỉ số KPI, sự cố cụ thể.",
+          "Mục tiêu kinh doanh liên quan và kết quả kỳ vọng sau đào tạo.",
+          "Hình thức đề xuất: khóa trực tuyến, lớp tập trung, kèm cặp, tự học.",
+          "Thời điểm cần hoàn thành và mức độ ưu tiên.",
+          "Chỉ số đo hiệu quả và người chịu trách nhiệm theo dõi."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Biểu mẫu này giúp phòng nhân sự so sánh các đề xuất trên cùng một tiêu chí, gộp những nhu cầu trùng giữa các phòng ban và trình ban giám đốc một kế hoạch có căn cứ thay vì một danh sách khóa học rời rạc."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ TNA cho khối bán lẻ"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: chuỗi 40 cửa hàng đặt mục tiêu tăng giá trị trung bình mỗi đơn 10% trong năm. Phân tích dữ liệu bán hàng cho thấy cửa hàng có tỷ lệ bán kèm thấp tập trung ở nhóm cửa hàng trưởng mới bổ nhiệm dưới 1 năm. Đánh giá năng lực cho thấy 60% nhân viên bán hàng đạt dưới mức chuẩn ở năng lực tư vấn sản phẩm, và 45% cửa hàng trưởng mới chưa đạt chuẩn năng lực huấn luyện tại chỗ. Kế hoạch đào tạo gồm: khóa trực tuyến về sản phẩm và kỹ thuật tư vấn cho toàn bộ nhân viên bán hàng, có bài thi cuối khóa; chương trình huấn luyện tại chỗ cho cửa hàng trưởng mới trong 3 tháng; và đo hiệu quả bằng tỷ lệ bán kèm, giá trị trung bình đơn hàng theo cửa hàng sau 6 tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi làm TNA"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ gửi phiếu khảo sát hỏi nhân viên muốn học gì, kết quả là danh sách khóa học theo sở thích.",
+          "Không tách vấn đề do kỹ năng với vấn đề do quy trình, công cụ, chính sách.",
+          "Không gắn nhu cầu với mục tiêu kinh doanh, khó bảo vệ ngân sách.",
+          "Lập kế hoạch nhưng không xác định chỉ số đo hiệu quả ngay từ đầu.",
+          "Làm TNA một lần cho cả năm, không cập nhật khi có thay đổi lớn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Xác định nhu cầu đào tạo trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HrOnline 2.0, khung năng lực theo chức danh, phòng ban, cấp bậc và các đợt đánh giá năng lực ASK, 360 độ trong phân hệ Đánh giá hiệu suất tạo ra ma trận khoảng thiếu năng lực. Từ khoảng thiếu năng lực, quản lý lập kế hoạch phát triển cá nhân và ghi danh khóa học E-learning trực tiếp. Phân hệ Đào tạo giao khóa học theo phòng ban, chức danh, cấp bậc, cửa hàng, lộ trình theo chức danh, và báo cáo tỷ lệ hoàn thành, chi phí đào tạo theo học viên để đối chiếu với kế hoạch."
+      }
+    ],
+    "faq": [
+      {
+        "q": "TNA là gì?",
+        "a": "TNA là phân tích nhu cầu đào tạo, xác định khoảng cách giữa năng lực hiện tại và năng lực cần có, rồi chọn khoảng cách nào giải quyết được bằng đào tạo."
+      },
+      {
+        "q": "Nên làm TNA vào thời điểm nào?",
+        "a": "Thường vào quý 4 cùng lúc lập kế hoạch kinh doanh và ngân sách năm sau, và cập nhật khi có thay đổi lớn như dự án mới, hệ thống mới, quy định mới."
+      },
+      {
+        "q": "Khảo sát nhân viên muốn học gì có đủ cho TNA không?",
+        "a": "Không đủ. Khảo sát chỉ là một nguồn; cần kết hợp mục tiêu kinh doanh, kết quả đánh giá năng lực, KPI và yêu cầu bắt buộc."
+      },
+      {
+        "q": "Doanh nghiệp có bắt buộc lập kế hoạch đào tạo không?",
+        "a": "Điều 59 Bộ luật Lao động 2019 quy định người sử dụng lao động có trách nhiệm xây dựng kế hoạch hằng năm và dành kinh phí cho đào tạo; một số nội dung như huấn luyện an toàn, vệ sinh lao động là bắt buộc."
+      },
+      {
+        "q": "Làm sao biết vấn đề có cần đào tạo hay không?",
+        "a": "Hỏi: nếu người lao động có đủ động lực và công cụ, họ có làm được không? Nếu có, vấn đề không nằm ở kỹ năng và đào tạo không phải giải pháp chính."
+      }
+    ]
+  },
+  "en": {
+    "slug": "training-needs-analysis",
+    "title": "Training needs analysis (TNA): a 6-step process with examples",
+    "description": "Running a training needs analysis at organisation, job and individual level: data sources, competency gap analysis, prioritisation and the annual plan.",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Training needs analysis (TNA) is the first and most important step of any training plan. Without it, budgets are split by departmental requests, employees attend courses unrelated to their work and at year end nobody can say how training helped the business. A structured TNA trains the right people in the right content at the right time and sets a basis for measuring impact. This guide covers the three levels, data sources, a 6-step process, prioritisation and an example."
+      },
+      {
+        "type": "h2",
+        "text": "What TNA is and why it matters"
+      },
+      {
+        "type": "p",
+        "text": "TNA identifies the gap between current and required capability to reach goals, then decides which gaps training can close. Not every performance problem is a skills problem: a salesperson missing target may lack consultative skills, or the price may be uncompetitive, approvals slow or the target unrealistic. Training only addresses knowledge, skills and attitude."
+      },
+      {
+        "type": "p",
+        "text": "Article 59 of the Labour Code 2019 (No. 45/2019/QH14) requires employers to draw up an annual plan and fund training and skills development for employees; TNA is the basis for that plan."
+      },
+      {
+        "type": "h2",
+        "text": "Three levels of training needs analysis"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tna-levels",
+          "kind": "stack",
+          "title": "Three levels of training needs analysis",
+          "caption": "Working from strategy down to individuals keeps the training budget tied to business goals rather than scattered requests.",
+          "alt": "Three stacked levels of TNA: organisation linked to strategy and change; job linked to role competency requirements; individual linked to each person's gaps.",
+          "layers": [
+            {
+              "label": "Organisation",
+              "detail": "Strategy, change, compliance risks"
+            },
+            {
+              "label": "Job",
+              "detail": "Required competencies for each role"
+            },
+            {
+              "label": "Individual",
+              "detail": "Each person's competency gaps"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Organisation level"
+      },
+      {
+        "type": "p",
+        "text": "Start from strategy and change: new markets, new systems, new regulations, quality and safety goals. What capabilities will the company need next year that it lacks?"
+      },
+      {
+        "type": "h3",
+        "text": "Job level"
+      },
+      {
+        "type": "p",
+        "text": "Define required competencies for each role from the JD and competency framework: knowledge, skills, attitudes and proficiency levels."
+      },
+      {
+        "type": "h3",
+        "text": "Individual level"
+      },
+      {
+        "type": "p",
+        "text": "Compare each person's current capability with the role standard using competency assessments, KPIs, manager observation and self-assessment."
+      },
+      {
+        "type": "h2",
+        "text": "Data sources for TNA"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Competency assessment results and gap matrices by role.",
+          "KPI and OKR results: targets many people miss.",
+          "The business plan and new projects.",
+          "Incidents, customer complaints, quality defects and workplace accidents.",
+          "Mandatory requirements such as occupational safety training under the Occupational Safety and Health Law 2015 and its guidance.",
+          "Succession plans and career paths.",
+          "Surveys of managers and employees."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A 6-step TNA process"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Gather direction: leadership shares annual goals, major changes and priorities.",
+          "Review role competency standards and update changed roles.",
+          "Assess current capability through self and manager assessment, KPIs and tests.",
+          "Analyse gaps by role and department and decide which training can close.",
+          "Prioritise by impact and urgency and merge duplicate needs.",
+          "Build the annual plan: content, audience, format, timing, budget and success measures."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Prioritising training needs"
+      },
+      {
+        "type": "p",
+        "text": "Needs always exceed budget. A simple matrix helps:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tna-priority",
+          "kind": "matrix",
+          "title": "Training needs prioritisation matrix",
+          "caption": "Legally mandatory training always comes first; other needs are ranked by impact and urgency.",
+          "alt": "Prioritisation matrix: high impact and urgent means act now; high impact not urgent means plan for the year; low impact but urgent means quick fixes; low impact not urgent means self-study.",
+          "corner": "Impact",
+          "columns": [
+            "Urgent",
+            "Not urgent"
+          ],
+          "rows": [
+            {
+              "label": "High impact",
+              "cells": [
+                "Act this quarter",
+                "Plan for the year"
+              ]
+            },
+            {
+              "label": "Low impact",
+              "cells": [
+                "Quick fix, coaching",
+                "Self-study, library"
+              ]
+            },
+            {
+              "label": "Legally required",
+              "cells": [
+                "Always first",
+                "On the required cycle"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Not every need requires a course. Many gaps close better through on-the-job coaching, job rotation, short guides or stretch projects."
+      },
+      {
+        "type": "h2",
+        "text": "A training needs template"
+      },
+      {
+        "type": "p",
+        "text": "Use one template across departments. Each need records the department, role and headcount; the competency, current and target level; evidence of the gap such as assessments, KPIs or incidents; the related business goal and expected result; the proposed format (online course, classroom, coaching, self-study); timing and priority; and the success measure with an owner. This lets HR compare requests on the same basis, merge duplicates and present leadership with an evidence-based plan rather than a list of courses."
+      },
+      {
+        "type": "h2",
+        "text": "Example: TNA for a retail chain"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a 40-store chain aims to raise average basket value by 10%. Sales data shows low cross-selling concentrated in stores led by managers appointed less than a year ago. Assessments show 60% of sales staff below standard in product consultation and 45% of new store managers below standard in on-the-job coaching. The plan: an online product and consultative selling course for all sales staff with a final exam; a 3-month coaching programme for new store managers; and impact measured by cross-sell rate and average basket value per store after 6 months."
+      },
+      {
+        "type": "h2",
+        "text": "Common TNA mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Only surveying what employees want to learn, producing a wish list.",
+          "Not separating skills issues from process, tool or policy issues.",
+          "Not linking needs to business goals, making budgets hard to defend.",
+          "Planning without defining success measures up front.",
+          "Doing TNA once a year and never updating it."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Training needs analysis in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HrOnline 2.0, competency frameworks by role, department and grade and ASK and 360-degree assessments in the Performance module produce competency gap matrices. From gaps, managers create individual development plans and enrol people in e-learning courses directly. The Training module assigns courses by department, role, grade or store, supports role-based learning paths and reports completion and cost per learner to compare against the plan."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is TNA?",
+        "a": "Training needs analysis: identifying the gap between current and required capability and choosing which gaps training can close."
+      },
+      {
+        "q": "When should TNA be done?",
+        "a": "Usually in Q4 alongside next year's business plan and budget, with updates for major changes such as new projects, systems or regulations."
+      },
+      {
+        "q": "Is an employee survey enough for TNA?",
+        "a": "No. It is one source; combine it with business goals, competency assessments, KPIs and mandatory requirements."
+      },
+      {
+        "q": "Are employers required to plan training?",
+        "a": "Article 59 of the Labour Code 2019 requires an annual training plan and funding; some training, such as occupational safety, is mandatory."
+      },
+      {
+        "q": "How do we know whether training is the answer?",
+        "a": "Ask: if the employee had the motivation and tools, could they do it? If yes, the issue is not skills and training is not the main fix."
+      }
+    ]
+  }
+}

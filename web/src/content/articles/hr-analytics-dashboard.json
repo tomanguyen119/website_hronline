@@ -1,0 +1,543 @@
+{
+  "key": "hr-analytics-dashboard",
+  "published": "2026-12-16",
+  "cover": "hrDashboard",
+  "modules": [
+    "analytics"
+  ],
+  "related": [
+    "hr-department-kpi",
+    "balanced-scorecard-hr",
+    "employee-turnover-rate",
+    "multi-branch-hr-management",
+    "ai-attendance-payroll-anomalies"
+  ],
+  "vi": {
+    "slug": "bao-cao-nhan-su-hr-analytics-dashboard",
+    "title": "Báo cáo nhân sự và HR analytics dashboard: chỉ số, cách thiết kế",
+    "description": "Xây dựng báo cáo nhân sự và HR analytics dashboard cho ban giám đốc: chỉ số nên có, bốn cấp độ phân tích, nguyên tắc thiết kế, phân quyền và lỗi thường gặp.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Báo cáo nhân sự và HR analytics dashboard giúp ban giám đốc nhìn thấy tình hình con người của doanh nghiệp giống như họ xem báo cáo doanh thu: nhanh, đúng, cập nhật và có thể đào sâu khi cần. Thực tế ở nhiều doanh nghiệp, báo cáo nhân sự vẫn là file Excel tổng hợp tay vào cuối tháng, mỗi người tính một kiểu, số quân số của phòng nhân sự khác số của kế toán. HR analytics không bắt đầu từ công cụ đẹp mà từ dữ liệu sạch, định nghĩa thống nhất và câu hỏi kinh doanh rõ ràng. Bài viết trình bày bốn cấp độ phân tích, bộ chỉ số nên có, nguyên tắc thiết kế dashboard và những lỗi khiến báo cáo không ai tin."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn cấp độ của HR analytics"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "maturity",
+          "kind": "stack",
+          "title": "Bốn cấp độ phân tích dữ liệu nhân sự",
+          "caption": "Phần lớn doanh nghiệp nên làm chắc cấp mô tả và chẩn đoán trước khi nghĩ đến dự báo.",
+          "alt": "Sơ đồ bốn tầng: dưới cùng là mô tả điều gì đã xảy ra, tiếp theo chẩn đoán vì sao xảy ra, rồi dự báo điều gì sẽ xảy ra, trên cùng là đề xuất nên làm gì.",
+          "layers": [
+            {
+              "label": "Đề xuất",
+              "detail": "Nên làm gì: mô phỏng phương án"
+            },
+            {
+              "label": "Dự báo",
+              "detail": "Điều gì có thể xảy ra: rủi ro nghỉ việc"
+            },
+            {
+              "label": "Chẩn đoán",
+              "detail": "Vì sao: nghỉ việc tập trung ở đâu"
+            },
+            {
+              "label": "Mô tả",
+              "detail": "Điều gì đã xảy ra: quân số, biến động"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Cấp mô tả trả lời các câu hỏi như hiện có bao nhiêu người, tháng này bao nhiêu người vào, bao nhiêu người nghỉ. Cấp chẩn đoán đi sâu hơn: nghỉ việc tập trung ở bộ phận nào, thâm niên nào, dưới quản lý nào. Cấp dự báo dùng dữ liệu lịch sử để ước tính rủi ro, và cấp đề xuất mô phỏng tác động của các phương án như tăng lương cho nhóm có rủi ro cao. Nhảy thẳng lên dự báo khi dữ liệu mô tả còn sai là sai lầm phổ biến."
+      },
+      {
+        "type": "h2",
+        "text": "Bộ chỉ số nên có trong báo cáo nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "metrics",
+          "kind": "matrix",
+          "title": "Chỉ số nhân sự theo nhóm và tần suất",
+          "caption": "Bộ khởi đầu gợi ý; mỗi chỉ số cần định nghĩa và công thức thống nhất được ghi kèm báo cáo.",
+          "alt": "Bảng nhóm chỉ số nhân sự: quân số và cơ cấu xem hằng tháng; biến động và nghỉ việc hằng tháng; chi phí nhân sự hằng tháng; thời gian làm việc hằng tuần; tuyển dụng hằng tuần; đào tạo và hiệu suất hằng quý.",
+          "corner": "Nhóm",
+          "columns": [
+            "Chỉ số tiêu biểu",
+            "Tần suất"
+          ],
+          "rows": [
+            {
+              "label": "Quân số, cơ cấu",
+              "cells": [
+                "Quân số, giới tính, độ tuổi",
+                "Tháng"
+              ]
+            },
+            {
+              "label": "Biến động",
+              "cells": [
+                "Tuyển mới, nghỉ việc, tỷ lệ",
+                "Tháng"
+              ]
+            },
+            {
+              "label": "Chi phí",
+              "cells": [
+                "Quỹ lương, chi phí/người",
+                "Tháng"
+              ]
+            },
+            {
+              "label": "Thời gian làm việc",
+              "cells": [
+                "Làm thêm giờ, vắng mặt",
+                "Tuần"
+              ]
+            },
+            {
+              "label": "Tuyển dụng",
+              "cells": [
+                "Vị trí mở, thời gian tuyển",
+                "Tuần"
+              ]
+            },
+            {
+              "label": "Phát triển",
+              "cells": [
+                "Đào tạo, xếp loại hiệu suất",
+                "Quý"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Công thức cần thống nhất"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quân số: tính tại ngày cuối kỳ hay bình quân? Có tính người thử việc, cộng tác viên, người đang nghỉ thai sản không?",
+          "Tỷ lệ nghỉ việc = Số người nghỉ trong kỳ ÷ Quân số bình quân × 100%; tách nghỉ tự nguyện và không tự nguyện.",
+          "Chi phí nhân sự: gồm lương, thưởng, phụ cấp, bảo hiểm phần doanh nghiệp đóng, phúc lợi; có tính chi phí tuyển dụng, đào tạo không?",
+          "Tỷ lệ làm thêm giờ = Giờ làm thêm ÷ Giờ làm việc tiêu chuẩn × 100%, kèm số người tiệm cận giới hạn luật định.",
+          "Tỷ lệ vắng mặt không kế hoạch = Ngày vắng không có đơn hoặc nghỉ ốm đột xuất ÷ Ngày công kế hoạch × 100%."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc thiết kế HR analytics dashboard"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Bắt đầu từ câu hỏi của người xem: ban giám đốc cần biết chi phí và rủi ro, quản lý chi nhánh cần biết hôm nay thiếu ai.",
+          "Mỗi dashboard tối đa 6–8 thẻ chỉ số ở hàng đầu, chi tiết đặt ở các tầng sau.",
+          "Luôn có điểm so sánh: kỳ trước, cùng kỳ năm trước, chỉ tiêu; một con số đứng một mình không nói lên điều gì.",
+          "Cho phép bấm vào số để xem danh sách bản ghi nguồn, giúp người xem tin vào con số.",
+          "Ghi rõ dữ liệu tính đến ngày nào, đã chốt hay chưa, và định nghĩa chỉ số ngay cuối báo cáo.",
+          "Dùng màu có chủ đích: chỉ tô đỏ khi vượt ngưỡng, không trang trí bằng màu."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pipeline",
+          "kind": "flow",
+          "title": "Từ dữ liệu nghiệp vụ đến quyết định",
+          "caption": "Dashboard chỉ đáng tin khi dữ liệu nguồn được nhập đúng quy trình và chốt theo kỳ.",
+          "alt": "Sơ đồ năm bước: dữ liệu nghiệp vụ từ hồ sơ, chấm công, lương; chuẩn hoá và chốt kỳ; tính chỉ số theo định nghĩa thống nhất; hiển thị dashboard theo quyền; thảo luận và quyết định.",
+          "steps": [
+            {
+              "label": "Dữ liệu nghiệp vụ",
+              "detail": "Hồ sơ, chấm công, lương, tuyển dụng"
+            },
+            {
+              "label": "Chuẩn hoá, chốt kỳ",
+              "detail": "Đúng quy trình, có duyệt"
+            },
+            {
+              "label": "Tính chỉ số",
+              "detail": "Định nghĩa thống nhất, có phiên bản"
+            },
+            {
+              "label": "Dashboard theo quyền",
+              "detail": "Mỗi người thấy phạm vi của mình"
+            },
+            {
+              "label": "Quyết định",
+              "detail": "Hành động, người phụ trách, hạn"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: từ con số đến hành động"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: dashboard tháng của một doanh nghiệp sản xuất 1.500 lao động cho thấy tỷ lệ nghỉ việc tháng là 3,1%, cao hơn mức 2,2% cùng kỳ năm trước. Bấm vào phân tích theo bộ phận, 60% số người nghỉ thuộc hai chuyền lắp ráp. Lọc tiếp theo thâm niên, phần lớn có thâm niên dưới 6 tháng. Đối chiếu dữ liệu chấm công, hai chuyền này có giờ làm thêm bình quân cao gần gấp đôi các chuyền khác trong ba tháng gần nhất. Từ đó ban giám đốc quyết định tuyển bổ sung để giảm làm thêm, rà soát chương trình hội nhập và theo dõi lại chỉ số sau hai tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Phân quyền và bảo mật dữ liệu trong báo cáo"
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo nhân sự chứa dữ liệu nhạy cảm về lương, sức khoẻ, kỷ luật. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026 yêu cầu xử lý dữ liệu đúng mục đích và có biện pháp bảo vệ. Một số nguyên tắc thực tiễn:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quản lý chỉ xem dữ liệu trong phạm vi đơn vị mình; chia sẻ báo cáo không được mở rộng quyền xem dữ liệu.",
+          "Với nhóm quá nhỏ, che số tiền để tránh suy ra lương của từng người.",
+          "Xuất báo cáo ra file cần quyền riêng và được ghi nhật ký.",
+          "Khảo sát gắn kết ẩn danh chỉ hiển thị kết quả khi nhóm đủ số người tối thiểu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khiến báo cáo nhân sự không ai tin"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số liệu giữa các báo cáo không khớp vì mỗi báo cáo lấy nguồn và định nghĩa khác nhau.",
+          "Dữ liệu chưa chốt được trình bày như số chính thức, tháng sau lại thay đổi.",
+          "Dashboard quá nhiều biểu đồ, không có thông điệp chính.",
+          "Không có ai chịu trách nhiệm hành động sau khi xem báo cáo.",
+          "Đầu tư công cụ BI trước khi chuẩn hoá dữ liệu nguồn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình xây dựng báo cáo nhân sự trong 90 ngày"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp chưa có nền tảng phân tích có thể đi theo ba chặng ngắn thay vì một dự án lớn. Mỗi chặng có đầu ra cụ thể, người phụ trách và tiêu chí hoàn thành, giúp ban giám đốc thấy giá trị sớm và giữ được nhịp cải tiến."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ngày 1–30: làm sạch dữ liệu hồ sơ nhân viên, mã phòng ban, chức danh, loại hợp đồng; thống nhất định nghĩa năm đến tám chỉ số cốt lõi và ghi thành văn bản có người phê duyệt.",
+          "Ngày 31–60: dựng dashboard mô tả cho ban giám đốc và quản lý đơn vị; chạy song song với báo cáo cũ một kỳ để đối chiếu, giải thích mọi chênh lệch.",
+          "Ngày 61–90: thêm phân tích chẩn đoán cho một vấn đề ưu tiên như nghỉ việc hoặc làm thêm giờ; đưa dashboard vào cuộc họp giao ban định kỳ, mỗi chỉ số vượt ngưỡng phải có người nhận hành động."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau 90 ngày, hãy đánh giá lại: báo cáo nào được mở thường xuyên, báo cáo nào không ai xem, câu hỏi nào của ban giám đốc vẫn chưa có câu trả lời. Báo cáo không được dùng nên gỡ bỏ để dashboard gọn hơn. Vai trò của HR cũng thay đổi: từ người tổng hợp số liệu sang người diễn giải số liệu, đặt câu hỏi và đề xuất hành động cùng quản lý trực tiếp. Kỹ năng đọc dữ liệu cơ bản, hiểu phân phối, xu hướng và sự khác nhau giữa tương quan với nhân quả, nên được đưa vào kế hoạch đào tạo của đội ngũ nhân sự."
+      },
+      {
+        "type": "h2",
+        "text": "Báo cáo và phân tích nhân sự trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Báo cáo & phân tích của HROnline có dashboard quản trị nhân sự về quân số, biến động, tỷ lệ nghỉ việc và cơ cấu; báo cáo phân tích từng phân hệ với thẻ chỉ số, ngưỡng cảnh báo, biểu đồ và chế độ bảng; lọc theo pháp nhân, phòng ban, chức danh, loại hợp đồng và kỳ từ ngày đến năm; so sánh kỳ trước, cùng kỳ và chỉ tiêu. Mặc định chỉ tính số liệu đã chốt, đã duyệt; bấm vào số để xem bản ghi nguồn; định nghĩa chỉ số ghi ngay cuối báo cáo. Báo cáo động và dashboard kéo thả cho phép HR tự dựng báo cáo, chia sẻ không mở rộng quyền dữ liệu và gửi email định kỳ theo quyền từng người nhận. Số tiền được che khi nhóm dưới 3 người nếu người xem không có quyền chi tiết. Có API chỉ đọc cho hệ thống ngoài; kết nối sẵn Power BI nằm trong lộ trình phát triển."
+      }
+    ],
+    "faq": [
+      {
+        "q": "HR analytics khác báo cáo nhân sự thông thường thế nào?",
+        "a": "Báo cáo nhân sự thông thường chủ yếu mô tả điều đã xảy ra; HR analytics đi tiếp sang giải thích nguyên nhân, dự báo xu hướng và hỗ trợ ra quyết định, dựa trên dữ liệu kết nối giữa nhiều nghiệp vụ."
+      },
+      {
+        "q": "Dashboard nhân sự cho ban giám đốc nên có những chỉ số nào?",
+        "a": "Thường gồm quân số và biến động, tỷ lệ nghỉ việc, chi phí nhân sự so với ngân sách và doanh thu, giờ làm thêm, tiến độ tuyển dụng vị trí then chốt và một chỉ số gắn kết."
+      },
+      {
+        "q": "Có cần công cụ BI riêng như Power BI không?",
+        "a": "Không bắt buộc. Nếu phần mềm nhân sự đã có dashboard và báo cáo động đủ dùng, nên khai thác trước. Công cụ BI riêng phù hợp khi cần kết hợp dữ liệu nhân sự với dữ liệu tài chính, bán hàng."
+      },
+      {
+        "q": "Bao lâu nên cập nhật báo cáo nhân sự?",
+        "a": "Dữ liệu vận hành như chấm công, tuyển dụng nên cập nhật hằng ngày hoặc hằng tuần; chỉ số chính thức như nghỉ việc, chi phí nên chốt hằng tháng sau khi khoá công và lương."
+      },
+      {
+        "q": "Làm sao bảo đảm báo cáo không làm lộ lương cá nhân?",
+        "a": "Phân quyền theo phạm vi, che số tiền khi nhóm quá nhỏ, kiểm soát quyền xuất file và ghi nhật ký mọi lần xem, xuất báo cáo nhạy cảm."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-analytics-dashboard",
+    "title": "HR Analytics Dashboards: Metrics and Design Principles",
+    "description": "Build HR reports and an HR analytics dashboard for leadership: essential metrics, four levels of analysis, design principles, data access and common mistakes.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "HR reports and an HR analytics dashboard let leadership see the people side of the business the way they see revenue: quickly, accurately, up to date and with the ability to drill down. In many companies HR reporting is still a spreadsheet compiled by hand at month end, everyone calculates differently and HR's headcount differs from finance's. HR analytics does not start with a pretty tool but with clean data, shared definitions and clear business questions. This guide covers four levels of analysis, the metrics to include, dashboard design principles and the mistakes that make reports untrustworthy."
+      },
+      {
+        "type": "h2",
+        "text": "Four levels of HR analytics"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "maturity",
+          "kind": "stack",
+          "title": "Four levels of HR data analysis",
+          "caption": "Most companies should master descriptive and diagnostic analysis before thinking about prediction.",
+          "alt": "Four-layer diagram: descriptive at the base, what happened; diagnostic, why it happened; predictive, what is likely to happen; prescriptive at the top, what to do.",
+          "layers": [
+            {
+              "label": "Prescriptive",
+              "detail": "What to do: scenario modelling"
+            },
+            {
+              "label": "Predictive",
+              "detail": "What may happen: attrition risk"
+            },
+            {
+              "label": "Diagnostic",
+              "detail": "Why: where turnover concentrates"
+            },
+            {
+              "label": "Descriptive",
+              "detail": "What happened: headcount, movements"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Descriptive analysis answers questions such as how many people we have and how many joined or left this month. Diagnostic analysis goes deeper: which departments, tenures or managers turnover concentrates in. Predictive analysis uses history to estimate risk, and prescriptive analysis models the impact of options such as raising pay for a high-risk group. Jumping to prediction while descriptive data is still wrong is a common mistake."
+      },
+      {
+        "type": "h2",
+        "text": "Metrics to include in HR reporting"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "metrics",
+          "kind": "matrix",
+          "title": "HR metrics by group and frequency",
+          "caption": "A suggested starter set; every metric needs a shared definition and formula stated on the report.",
+          "alt": "Table of HR metric groups: headcount and structure monthly; movements and turnover monthly; people cost monthly; working time weekly; recruitment weekly; development and performance quarterly.",
+          "corner": "Group",
+          "columns": [
+            "Example metrics",
+            "Frequency"
+          ],
+          "rows": [
+            {
+              "label": "Headcount, structure",
+              "cells": [
+                "Headcount, gender, age",
+                "Monthly"
+              ]
+            },
+            {
+              "label": "Movements",
+              "cells": [
+                "Hires, leavers, turnover",
+                "Monthly"
+              ]
+            },
+            {
+              "label": "Cost",
+              "cells": [
+                "Payroll, cost per head",
+                "Monthly"
+              ]
+            },
+            {
+              "label": "Working time",
+              "cells": [
+                "Overtime, absence",
+                "Weekly"
+              ]
+            },
+            {
+              "label": "Recruitment",
+              "cells": [
+                "Open roles, time to hire",
+                "Weekly"
+              ]
+            },
+            {
+              "label": "Development",
+              "cells": [
+                "Training, ratings",
+                "Quarterly"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Formulas to agree on"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Headcount: at period end or average? Including probationers, contractors and people on maternity leave?",
+          "Turnover = Leavers in the period ÷ Average headcount × 100%, split into voluntary and involuntary.",
+          "People cost: pay, bonuses, allowances, employer insurance contributions and benefits; are recruitment and training costs included?",
+          "Overtime rate = Overtime hours ÷ Standard hours × 100%, plus the number of people approaching legal limits.",
+          "Unplanned absence = Days absent without a request or with sudden sick leave ÷ Planned working days × 100%."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HR analytics dashboard design principles"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Start from the viewer's questions: leadership needs cost and risk, branch managers need to know who is missing today.",
+          "Limit each dashboard to six to eight headline tiles, with detail on deeper layers.",
+          "Always provide a comparison: last period, same period last year, target; a number alone says nothing.",
+          "Let users click a number to see the underlying records, which builds trust.",
+          "State the data cut-off date, whether it is closed, and metric definitions at the bottom.",
+          "Use colour with purpose: red only when a threshold is breached, never as decoration."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "pipeline",
+          "kind": "flow",
+          "title": "From operational data to decisions",
+          "caption": "A dashboard is only trustworthy when source data follows the process and is closed by period.",
+          "alt": "Five-step diagram: operational data from records, attendance and payroll; standardise and close the period; calculate metrics with shared definitions; show dashboards by permission; discuss and decide.",
+          "steps": [
+            {
+              "label": "Operational data",
+              "detail": "Records, attendance, payroll, hiring"
+            },
+            {
+              "label": "Standardise, close",
+              "detail": "Per process, with approval"
+            },
+            {
+              "label": "Calculate metrics",
+              "detail": "Shared, versioned definitions"
+            },
+            {
+              "label": "Dashboards by role",
+              "detail": "Each sees their own scope"
+            },
+            {
+              "label": "Decide",
+              "detail": "Action, owner, deadline"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: from a number to an action"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: the monthly dashboard of a 1,500-worker manufacturer shows monthly turnover of 3.1%, above 2.2% in the same month last year. Drilling into departments, 60% of leavers come from two assembly lines. Filtering by tenure, most had less than six months' service. Cross-checking attendance, those lines averaged almost double the overtime of other lines over the last three months. Leadership decides to hire extra staff to cut overtime, review the onboarding programme and re-check the metric in two months."
+      },
+      {
+        "type": "h2",
+        "text": "Data access and security in HR reporting"
+      },
+      {
+        "type": "p",
+        "text": "HR reports contain sensitive pay, health and disciplinary data. The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, require purpose-bound processing and appropriate safeguards. Practical principles:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Managers see only data within their unit; sharing a report must not widen data access.",
+          "Mask amounts for very small groups so individual pay cannot be inferred.",
+          "Exporting requires a separate permission and is logged.",
+          "Anonymous engagement survey results appear only when a group meets the minimum size."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mistakes that make HR reports untrustworthy"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Numbers differ between reports because each uses a different source and definition.",
+          "Unclosed data is presented as official and changes the following month.",
+          "Too many charts and no main message.",
+          "Nobody owns the action after reading the report.",
+          "Buying a BI tool before cleaning source data."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A 90-day roadmap for HR reporting"
+      },
+      {
+        "type": "p",
+        "text": "A company without an analytics foundation can move in three short stages instead of one big project. Each stage has a concrete output, an owner and completion criteria, so leadership sees value early and the improvement rhythm holds."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Days 1–30: clean employee records, department codes, job titles and contract types; agree definitions for five to eight core metrics and document them with an approver.",
+          "Days 31–60: build descriptive dashboards for leadership and unit managers; run them in parallel with the old reports for one period and explain every difference.",
+          "Days 61–90: add diagnostic analysis for one priority issue such as turnover or overtime; bring the dashboard into regular management meetings, and assign an owner to every metric over threshold."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After 90 days, review: which reports are opened often, which nobody reads, and which leadership questions still have no answer. Remove unused reports to keep dashboards lean. HR's role changes too, from compiling numbers to interpreting them, asking questions and proposing actions with line managers. Basic data literacy, understanding distributions, trends and the difference between correlation and causation, belongs in the HR team's training plan."
+      },
+      {
+        "type": "h2",
+        "text": "HR reporting and analytics in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's Reports & Analytics module includes an HR dashboard for headcount, movements, turnover and structure; analysis reports for each module with KPI tiles, alert thresholds, charts and table views; filters by legal entity, department, job title, contract type and period from day to year; and comparisons with the previous period, the same period last year and targets. By default only closed and approved data is counted, you can click through to source records, and metric definitions appear at the bottom of each report. Dynamic reports and drag-and-drop dashboards let HR build their own views, share them without widening data access and schedule emails according to each recipient's permissions. Amounts are masked for groups under three people when the viewer lacks detail rights. A read-only API serves external systems; a ready-made Power BI connector is on the roadmap."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is HR analytics different from standard HR reporting?",
+        "a": "Standard reporting mainly describes what happened; HR analytics goes on to explain causes, forecast trends and support decisions, using data linked across HR processes."
+      },
+      {
+        "q": "Which metrics belong on a leadership HR dashboard?",
+        "a": "Typically headcount and movements, turnover, people cost against budget and revenue, overtime, hiring progress for key roles and an engagement measure."
+      },
+      {
+        "q": "Do we need a separate BI tool such as Power BI?",
+        "a": "Not necessarily. If your HR software has adequate dashboards and dynamic reports, use them first. A separate BI tool suits combining HR data with finance or sales data."
+      },
+      {
+        "q": "How often should HR reports be updated?",
+        "a": "Operational data such as attendance and recruitment daily or weekly; official metrics such as turnover and cost monthly, after time and payroll are closed."
+      },
+      {
+        "q": "How do we stop reports exposing individual salaries?",
+        "a": "Scope permissions, mask amounts for very small groups, control export rights and log every view and export of sensitive reports."
+      }
+    ]
+  }
+}

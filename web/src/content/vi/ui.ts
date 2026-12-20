@@ -118,6 +118,7 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   attendanceCorrection: { alt: 'Đơn bổ sung công với giờ vào ra cần điều chỉnh', caption: 'Bổ sung công – giải trình quên chấm công, cập nhật bảng công sau khi duyệt.' },
   businessTrip: { alt: 'Đơn đi công tác với thời gian và địa điểm', caption: 'Đơn công tác – thời gian, địa điểm, tính công theo ngày công tác.' },
   approvalInbox: { alt: 'Hộp việc cần duyệt với danh sách phiếu chờ tôi duyệt', caption: 'Việc cần duyệt – chờ tôi duyệt, tôi đã xử lý, phiếu tôi gửi; duyệt nhiều phiếu một lần.' },
+  approvalDetail: { alt: 'Chi tiết đơn nghỉ phép với dòng thời gian duyệt nhiều bước', caption: 'Chi tiết phiếu – dòng thời gian duyệt từng bước, người duyệt, bình luận và hạn xử lý.' },
   workflowDesigner: { alt: 'Trình thiết kế quy trình duyệt kéo thả với bước duyệt và điều kiện', caption: 'Thiết kế quy trình duyệt – kéo thả bước duyệt, điều kiện, thông báo; kiểm tra lỗi trước khi áp dụng.' },
   workflowList: { alt: 'Danh sách quy trình duyệt theo đối tượng', caption: 'Quy trình duyệt – mỗi đối tượng một quy trình đang áp dụng.' },
   payrollOverview: { alt: 'Tổng quan tiền lương với các kỳ lương và trạng thái', caption: 'Tổng quan tiền lương – kỳ lương, trạng thái tính, chốt, gửi phiếu và chi lương.' },
@@ -208,4 +209,9 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   mobileLeave: { alt: 'Tạo đơn nghỉ phép trên điện thoại', caption: 'Đơn nghỉ phép trên điện thoại – số dư phép, gửi duyệt.' },
   mobilePayslip: { alt: 'Phiếu lương trên điện thoại', caption: 'Phiếu lương trên điện thoại – xem, xác nhận, phản ánh.' },
   mobileApprovals: { alt: 'Duyệt đơn trên điện thoại', caption: 'Duyệt trên điện thoại – quản lý duyệt đơn mọi lúc.' },
+  mobileApprovalDetail: { alt: 'Chi tiết duyệt đơn trên điện thoại', caption: 'Chi tiết duyệt trên điện thoại – xem từng bước và duyệt ngay.' },
+  mobileTimesheet: { alt: 'Bảng công tháng trên điện thoại', caption: 'Bảng công cá nhân trên điện thoại – công từng ngày trong tháng.' },
+  mobileOvertime: { alt: 'Đơn tăng ca trên điện thoại', caption: 'Đăng ký tăng ca trên điện thoại.' },
+  mobileProfile: { alt: 'Hồ sơ nhân viên trên điện thoại', caption: 'Hồ sơ cá nhân trên điện thoại.' },
+  mobileNotifications: { alt: 'Thông báo trên điện thoại', caption: 'Thông báo công việc, duyệt và phiếu lương trên điện thoại.' },
 };

@@ -39,6 +39,7 @@ export const shotFiles = {
   businessTrip: 'workflow/hronline-business-trip', // /don-tu/cong-tac
   // workflow
   approvalInbox: 'workflow/hronline-approval-inbox', // /viec-can-duyet
+  approvalDetail: 'workflow/hronline-approval-detail', // request detail with the multi-step approval timeline
   workflowDesigner: 'workflow/hronline-workflow-designer', // /he-thong/quy-trinh-duyet/:id
   workflowList: 'workflow/hronline-workflow-list', // /he-thong/quy-trinh-duyet
   // payroll
@@ -141,6 +142,11 @@ export const shotFiles = {
   mobileLeave: 'mobile/hronline-mobile-leave-request',
   mobilePayslip: 'mobile/hronline-mobile-payslip',
   mobileApprovals: 'mobile/hronline-mobile-approvals',
+  mobileApprovalDetail: 'mobile/hronline-mobile-approval-detail',
+  mobileTimesheet: 'mobile/hronline-mobile-timesheet',
+  mobileOvertime: 'mobile/hronline-mobile-overtime',
+  mobileProfile: 'mobile/hronline-mobile-profile',
+  mobileNotifications: 'mobile/hronline-mobile-notifications',
 } as const;
 export type ShotId = keyof typeof shotFiles;
 
