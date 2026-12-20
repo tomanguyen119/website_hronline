@@ -192,6 +192,8 @@ async function login(ctx) {
   const page = async (kind) => {
     if (!ctxs[kind]) {
       const ctx = await mk(kind === 'mobile');
+      // HrOnline 2.0 presentation mode (?demo=1): no seasonal effects, 99+ badges; light mode for consistent shots.
+      await ctx.addInitScript(() => { try { sessionStorage.setItem('hr.demo', '1'); localStorage.setItem('hr.mode', 'light'); } catch {} });
       ctxs[kind] = kind === 'anon' ? await ctx.newPage() : await login(ctx);
     }
     return ctxs[kind];
