@@ -41,16 +41,16 @@ public static class LeadEndpoints
             utmSource = LeadRules.Clean(r.UtmSource, 100), utmMedium = LeadRules.Clean(r.UtmMedium, 100), utmCampaign = LeadRules.Clean(r.UtmCampaign, 150),
             utmTerm = LeadRules.Clean(r.UtmTerm, 150), utmContent = LeadRules.Clean(r.UtmContent, 150), consentVersion = r.ConsentVersion!.Trim(), consentAt = now,
             ipHash = ipHasher.Hash(http.Connection.RemoteIpAddress?.ToString()), userAgent = LeadRules.Clean(http.Request.Headers.UserAgent.ToString(), 300), createdAt = now,
-            package = r.Package, legalEntities = r.LegalEntities, leadSource = r.LeadSource ?? "WEBSITE", resource = r.Resource,
+            package = r.Package, legalEntities = r.LegalEntities, leadSource = r.LeadSource ?? "WEBSITE", resource = r.Resource, branches = r.Branches, deployment = r.Deployment,
         };
         var id = await c.ExecuteScalarAsync<long>("""
             INSERT INTO web.Lead (Code, Type, FullName, CompanyName, JobTitle, Phone, Email, Industry, CompanySize, ActiveProjects, Modules, Requirements, ContactTime,
               PreferredDate, Locale, SourcePage, LandingPage, Referrer, UtmSource, UtmMedium, UtmCampaign, UtmTerm, UtmContent, ConsentVersion, ConsentAt, IpHash, UserAgent, CreatedAt, UpdatedAt,
-              Package, LegalEntities, LeadSource, Resource)
+              Package, LegalEntities, LeadSource, Resource, Branches, Deployment)
             OUTPUT INSERTED.Id
             VALUES (@code, @type, @fullName, @companyName, @jobTitle, @phone, @email, @industry, @companySize, @activeProjects, @modules, @requirements, @contactTime,
               @preferredDate, @locale, @sourcePage, @landingPage, @referrer, @utmSource, @utmMedium, @utmCampaign, @utmTerm, @utmContent, @consentVersion, @consentAt, @ipHash, @userAgent, @createdAt, @createdAt,
-              @package, @legalEntities, @leadSource, @resource)
+              @package, @legalEntities, @leadSource, @resource, @branches, @deployment)
             """, p, tx);
         await c.ExecuteAsync("INSERT INTO web.LeadActivity (LeadId, Type, ToStatus, Note) VALUES (@id, 'CREATED', 'NEW', @note)",
             new { id, note = string.Join(" · ", new[] { r.Type, r.Package, r.Resource, r.Package is null ? null : p.leadSource, p.sourcePage }.Where(x => !string.IsNullOrEmpty(x))) }, tx);
@@ -60,7 +60,7 @@ public static class LeadEndpoints
         {
             var d = new LeadEmailData(code, r.Type!, p.fullName!, p.companyName, p.jobTitle, p.phone, p.email, p.industry, p.companySize, p.activeProjects, modules,
                 p.requirements, p.contactTime, r.PreferredDate, p.locale!, p.sourcePage, p.utmSource, p.utmCampaign, now,
-                p.package, p.legalEntities, p.leadSource, p.resource);
+                p.package, p.legalEntities, p.leadSource, p.resource, p.branches, p.deployment);
             var queue = new List<(string Kind, string To, string Subject, string Html)>();
             // Cap confirmation e-mails per recipient: anyone can type someone else's address into the form.
             if (p.email is not null && await c.ExecuteScalarAsync<int>(

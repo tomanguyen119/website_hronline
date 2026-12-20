@@ -78,10 +78,10 @@ public static class AdminEndpoints
     /// </summary>
     internal const string ScoreSql = """
         (CASE l.Type WHEN 'QUOTE' THEN 20 WHEN 'DEMO' THEN 15 WHEN 'CONSULTATION' THEN 10 WHEN 'CALLBACK' THEN 10 ELSE 0 END
-         + CASE l.Package WHEN 'CORPORATE' THEN 30 WHEN 'ENTERPRISE' THEN 25 WHEN 'PROFESSIONAL' THEN 15 WHEN 'STANDARD' THEN 10 ELSE 0 END
-         + CASE l.CompanySize WHEN '1000+' THEN 25 WHEN '501-1000' THEN 20 WHEN '201-500' THEN 15 WHEN '51-200' THEN 8 ELSE 0 END
+         + CASE l.Package WHEN 'ONPREM_CUSTOM' THEN 30 WHEN 'ONPREM_ENTERPRISE' THEN 28 WHEN 'ENTERPRISE' THEN 25 WHEN 'ONPREM_PROFESSIONAL' THEN 20 WHEN 'PROFESSIONAL' THEN 15 WHEN 'ONPREM_STANDARD' THEN 12 WHEN 'BUSINESS' THEN 10 WHEN 'STARTER' THEN 5 ELSE 0 END
+         + CASE l.CompanySize WHEN '3000+' THEN 30 WHEN '1001-3000' THEN 25 WHEN '501-1000' THEN 20 WHEN '201-500' THEN 15 WHEN '51-200' THEN 8 ELSE 0 END
          + CASE l.LegalEntities WHEN '10+' THEN 15 WHEN '4-10' THEN 15 WHEN '2-3' THEN 8 ELSE 0 END
-         + CASE l.ActiveProjects WHEN '50+' THEN 15 WHEN '21-50' THEN 12 WHEN '6-20' THEN 6 ELSE 0 END)
+         + CASE l.Branches WHEN '20+' THEN 15 WHEN '6-20' THEN 12 WHEN '2-5' THEN 6 ELSE 0 END)
         """;
     private const string OverdueSql = "(CASE WHEN l.Status = 'NEW' AND l.CreatedAt < DATEADD(HOUR, -24, SYSUTCDATETIME()) THEN 1 ELSE 0 END)";
     private static readonly string[] Priorities = ["HIGH", "MEDIUM", "LOW"];
@@ -134,14 +134,14 @@ public static class AdminEndpoints
         await using var c = await db.OpenAsync();
         var rows = await c.QueryAsync($"""
             SELECT TOP (5000) l.Code, l.CreatedAt, l.Type, l.Status, {ScoreSql} AS Score, l.FullName, l.CompanyName, l.JobTitle, l.Phone, l.Email, l.Industry,
-                   l.CompanySize, l.ActiveProjects, l.LegalEntities, l.Package, l.Modules, l.Resource, l.LeadSource, l.Locale, l.SourcePage,
+                   l.CompanySize, l.Branches, l.Deployment, l.LegalEntities, l.Package, l.Modules, l.Resource, l.LeadSource, l.Locale, l.SourcePage,
                    l.UtmSource, l.UtmMedium, l.UtmCampaign, u.DisplayName AS AssignedTo
             FROM web.Lead l LEFT JOIN web.AdminUser u ON u.Id = l.AssignedToId {FilterWhere}
             ORDER BY l.CreatedAt DESC, l.Id DESC
             """, new { f.Status, f.Like, f.Type, f.Package, f.Priority, f.Overdue });
         var sb = new System.Text.StringBuilder();
         string[] cols = ["Code", "CreatedAt", "Type", "Status", "Score", "FullName", "CompanyName", "JobTitle", "Phone", "Email", "Industry", "CompanySize",
-            "ActiveProjects", "LegalEntities", "Package", "Modules", "Resource", "LeadSource", "Locale", "SourcePage", "UtmSource", "UtmMedium", "UtmCampaign", "AssignedTo"];
+            "Branches", "Deployment", "LegalEntities", "Package", "Modules", "Resource", "LeadSource", "Locale", "SourcePage", "UtmSource", "UtmMedium", "UtmCampaign", "AssignedTo"];
         sb.AppendLine(string.Join(",", cols));
         var n = 0;
         foreach (IDictionary<string, object?> r in rows)
@@ -167,7 +167,7 @@ public static class AdminEndpoints
         await using var c = await db.OpenAsync();
         var lead = await c.QuerySingleOrDefaultAsync($"""
             SELECT l.Id AS id, l.Code AS code, l.Type AS type, l.Status AS status, l.FullName AS fullName, l.CompanyName AS companyName, l.JobTitle AS jobTitle,
-                   l.Phone AS phone, l.Email AS email, l.Industry AS industry, l.CompanySize AS companySize, l.ActiveProjects AS activeProjects, l.Modules AS modules,
+                   l.Phone AS phone, l.Email AS email, l.Industry AS industry, l.CompanySize AS companySize, l.ActiveProjects AS activeProjects, l.Branches AS branches, l.Deployment AS deployment, l.Modules AS modules,
                    l.Package AS package, l.LegalEntities AS legalEntities, l.LeadSource AS leadSource, l.Resource AS resource,
                    {ScoreSql} AS score,
                    l.Requirements AS requirements, l.ContactTime AS contactTime, l.PreferredDate AS preferredDate, l.Locale AS locale, l.SourcePage AS sourcePage,

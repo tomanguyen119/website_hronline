@@ -52,7 +52,7 @@ public sealed class ShortFormAndExportTests(ApiFactory f)
     }
 
     [Theory]
-    [InlineData("cost-control-checklist", HttpStatusCode.OK)]
+    [InlineData("payroll-compliance-checklist", HttpStatusCode.OK)]
     [InlineData("unknown-file", HttpStatusCode.BadRequest)]
     public async Task Resource_download_needs_email_company_and_a_known_resource(string resource, HttpStatusCode expected)
     {
@@ -70,7 +70,7 @@ public sealed class ShortFormAndExportTests(ApiFactory f)
     public async Task Lead_list_filters_by_type_and_priority_and_scores_quotes()
     {
         var q = LeadApiTests.ValidLead("Ưu tiên cao " + Guid.NewGuid().ToString("N")[..6]);
-        q["type"] = "QUOTE"; q["package"] = "CORPORATE"; q["companySize"] = "1000+"; q["legalEntities"] = "4-10";
+        q["type"] = "QUOTE"; q["package"] = "ONPREM_CUSTOM"; q["deployment"] = "ONPREM"; q["companySize"] = "3000+"; q["branches"] = "20+";
         var code = await Code(await f.Https().PostAsJsonAsync("/api/leads", q));
         var admin = await Login(ApiFactory.AdminEmail, ApiFactory.AdminPassword);
         var list = await admin.GetFromJsonAsync<JsonElement>("/api/admin/leads?type=QUOTE&priority=HIGH&pageSize=100");

@@ -30,8 +30,9 @@ try {
     $null = & robocopy.exe (Join-Path $web 'dist') $rel /E /NFL /NDL /NJH /NJS /NP /R:1 /W:1
     if ($LASTEXITCODE -ge 8) { throw "robocopy failed ($LASTEXITCODE)" }
     $config = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'web.config'), [Text.Encoding]::UTF8)
-    if ($cfg.SiteHost -ne 'www.hronline.vn') { $config = $config.Replace('www.hronline.vn', $cfg.SiteHost) }
+    if ($cfg.SiteHost -ne 'hronline.vn') { $config = $config.Replace('hronline.vn', $cfg.SiteHost) }
     [IO.File]::WriteAllText((Join-Path $rel 'web.config'), $config, (New-Object Text.UTF8Encoding $false))
+    Copy-Item (Join-Path $PSScriptRoot 'redirects.config') (Join-Path $rel 'redirects.config') -Force   # legacy URL map (configSource of web.config)
     foreach ($f in 'index.html', 'vi\index.html', 'en\index.html', 'sitemap.xml', 'robots.txt', '404.html', 'en\404.html', 'admin\index.html') {
         $p = Join-Path $rel $f
         if (-not (Test-Path $p) -or (Get-Item $p).Length -eq 0) { Remove-Item $rel -Recurse -Force; throw "release is missing $f - not switching" }

@@ -13,8 +13,8 @@ public sealed class LeadApiTests(ApiFactory f)
     public static Dictionary<string, object?> ValidLead(string? marker = null) => new()
     {
         ["type"] = "CONSULTATION", ["fullName"] = marker ?? "Nguyễn Văn Kiểm Thử", ["companyName"] = "Công ty Demo Xây dựng", ["jobTitle"] = "Giám đốc",
-        ["phone"] = "0901 234 567", ["email"] = "Test.User@Example.test", ["industry"] = "GENERAL_CONTRACTOR", ["companySize"] = "51-200",
-        ["activeProjects"] = "6-20", ["modules"] = new[] { "COST", "ESTIMATION" }, ["requirements"] = "Cần kiểm soát chi phí theo WBS.",
+        ["phone"] = "0901 234 567", ["email"] = "Test.User@Example.test", ["industry"] = "MANUFACTURING", ["companySize"] = "51-200",
+        ["branches"] = "2-5", ["modules"] = new[] { "PAYROLL", "ATTENDANCE" }, ["requirements"] = "Cần tính lương theo ca cho 3 nhà máy.",
         ["contactTime"] = "MORNING", ["consent"] = true, ["consentVersion"] = "2026-12-v2", ["locale"] = "vi", ["sourcePage"] = "/vi/dang-ky-tu-van",
         ["website"] = "", ["elapsedMs"] = 15000, ["utmSource"] = "google", ["utmCampaign"] = "erp-q4", ["landingPage"] = "/vi/giai-phap/du-toan",
     };
@@ -34,7 +34,7 @@ public sealed class LeadApiTests(ApiFactory f)
         var lead = await c.QuerySingleAsync("SELECT * FROM web.Lead WHERE Code = @code", new { code });
         Assert.Equal("NEW", (string)lead.Status);
         Assert.Equal("test.user@example.test", (string)lead.Email);
-        Assert.Equal("COST,ESTIMATION", (string)lead.Modules);
+        Assert.Equal("PAYROLL,ATTENDANCE", (string)lead.Modules);
         Assert.Equal("google", (string)lead.UtmSource);
         Assert.Equal("/vi/giai-phap/du-toan", (string)lead.LandingPage);
         Assert.Equal("2026-12-v2", (string)lead.ConsentVersion);
@@ -66,19 +66,20 @@ public sealed class LeadApiTests(ApiFactory f)
     }
 
     [Fact]
-    public async Task Quote_lead_from_pricing_page_stores_package_legal_entities_and_source()
+    public async Task Quote_lead_from_pricing_page_stores_package_deployment_branches_and_source()
     {
         var body = ValidLead("Báo giá Enterprise");
-        body["type"] = "QUOTE"; body["package"] = "ENTERPRISE"; body["legalEntities"] = "2-3"; body["leadSource"] = "PRICING_PAGE";
-        body["sourcePage"] = "/vi/bang-gia/nhan-bao-gia";
+        body["type"] = "QUOTE"; body["package"] = "ONPREM_ENTERPRISE"; body["deployment"] = "ONPREM"; body["branches"] = "6-20"; body["leadSource"] = "PRICING_PAGE";
+        body["sourcePage"] = "/bang-gia/nhan-bao-gia";
         var res = await f.Https().PostAsJsonAsync("/api/leads", body);
         Assert.Equal(HttpStatusCode.OK, res.StatusCode);
         var code = (await Json(res)).GetProperty("data").GetProperty("code").GetString()!;
         await using var c = f.Sql();
-        var lead = await c.QuerySingleAsync("SELECT Type, Package, LegalEntities, LeadSource FROM web.Lead WHERE Code = @code", new { code });
+        var lead = await c.QuerySingleAsync("SELECT Type, Package, Deployment, Branches, LeadSource FROM web.Lead WHERE Code = @code", new { code });
         Assert.Equal("QUOTE", (string)lead.Type);
-        Assert.Equal("ENTERPRISE", (string)lead.Package);
-        Assert.Equal("2-3", (string)lead.LegalEntities);
+        Assert.Equal("ONPREM_ENTERPRISE", (string)lead.Package);
+        Assert.Equal("ONPREM", (string)lead.Deployment);
+        Assert.Equal("6-20", (string)lead.Branches);
         Assert.Equal("PRICING_PAGE", (string)lead.LeadSource);
     }
 
@@ -87,7 +88,7 @@ public sealed class LeadApiTests(ApiFactory f)
     [InlineData("PLATINUM", "invalid")]
     public async Task Quote_lead_requires_a_known_package(string? package, string error)
     {
-        var body = ValidLead(); body["type"] = "QUOTE"; body["package"] = package;
+        var body = ValidLead(); body["type"] = "QUOTE"; body["deployment"] = "SAAS"; body["package"] = package;
         var res = await f.Https().PostAsJsonAsync("/api/leads", body);
         Assert.Equal(HttpStatusCode.BadRequest, res.StatusCode);
         Assert.Equal(error, (await Json(res)).GetProperty("errors").GetProperty("package").GetString());
@@ -121,24 +122,24 @@ public sealed class LeadApiTests(ApiFactory f)
     [Fact]
     public async Task Work_and_assets_modules_are_accepted_and_unknown_modules_are_rejected()
     {
-        var body = ValidLead(); body["modules"] = new[] { "WORK", "PROJECT", "ASSETS" };
+        var body = ValidLead(); body["modules"] = new[] { "TASKS", "CORE_HR", "ASSETS" };
         var ok = await f.Https().PostAsJsonAsync("/api/leads", body);
         Assert.Equal(HttpStatusCode.OK, ok.StatusCode);
         var code = (await Json(ok)).GetProperty("data").GetProperty("code").GetString()!;
         await using var c = f.Sql();
-        Assert.Equal("WORK,PROJECT,ASSETS", await c.ExecuteScalarAsync<string>("SELECT Modules FROM web.Lead WHERE Code = @code", new { code }));
+        Assert.Equal("TASKS,CORE_HR,ASSETS", await c.ExecuteScalarAsync<string>("SELECT Modules FROM web.Lead WHERE Code = @code", new { code }));
 
-        // the modules added later (quality & safety, BIM, documents, subcontracts, approvals, accounting, portals, carbon) – all 21 codes fit the column
-        body = ValidLead(); body["modules"] = new[] { "BIDDING", "ESTIMATION", "PROJECT", "WORK", "CONSTRUCTION", "QUALITY", "BIM", "DOCUMENTS", "ASSETS", "PROCUREMENT", "SUBCONTRACTS", "MATERIALS",
-            "CONTRACTS", "APPROVALS", "COST", "FINANCE", "ACCOUNTING", "PORTALS", "CARBON", "REPORTING", "AI" };
+        // every HR module code fits the column
+        body = ValidLead(); body["modules"] = new[] { "CORE_HR", "ATTENDANCE", "SHIFTS", "REQUESTS", "PAYROLL", "INSURANCE_TAX", "RECRUITMENT", "TRAINING", "PERFORMANCE", "REWARDS", "WORKFLOW", "DOCUMENTS",
+            "ESIGN", "ASSETS", "TASKS", "WORK_REPORTS", "TEAMS", "COMMS", "CALENDAR", "ANALYTICS", "NOCODE", "MOBILE", "AI" };
         var all = await f.Https().PostAsJsonAsync("/api/leads", body);
         Assert.Equal(HttpStatusCode.OK, all.StatusCode);
         var allCode = (await Json(all)).GetProperty("data").GetProperty("code").GetString()!;
         var stored = await c.ExecuteScalarAsync<string>("SELECT Modules FROM web.Lead WHERE Code = @code", new { code = allCode });
-        Assert.Equal(21, stored!.Split(',').Length);
-        Assert.Contains("ACCOUNTING", stored); Assert.Contains("PORTALS", stored); Assert.Contains("SUBCONTRACTS", stored); Assert.Contains("DOCUMENTS", stored);
+        Assert.Equal(23, stored!.Split(',').Length);
+        Assert.Contains("INSURANCE_TAX", stored); Assert.Contains("WORK_REPORTS", stored); Assert.Contains("NOCODE", stored); Assert.Contains("AI", stored);
 
-        body = ValidLead(); body["modules"] = new[] { "TASKS" };
+        body = ValidLead(); body["modules"] = new[] { "BIDDING" };
         var bad = await f.Https().PostAsJsonAsync("/api/leads", body);
         Assert.Equal(HttpStatusCode.BadRequest, bad.StatusCode);
         Assert.Equal("invalid", (await Json(bad)).GetProperty("errors").GetProperty("modules").GetString());
