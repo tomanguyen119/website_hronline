@@ -122,6 +122,7 @@ const S = {
   documents: D('/tai-lieu/kho', 'Tài liệu', 'Kho tài liệu', 'Kho tài liệu theo thư mục, phân quyền, phiên bản, độ mật, nhãn và tìm kiếm toàn văn.', async (p) => { await click(p, 'Tài liệu công ty', { exact: true, wait: 1200 }); await click(p, 'Quy trình – quy định', { exact: true, wait: 1200 }); }),
   officialLetters: D('/van-ban/den', 'Văn bản', 'Văn bản đến', 'Tiếp nhận, vào sổ, trình lãnh đạo, phân công xử lý và theo dõi hạn văn bản đến.', async (p) => { await click(p, 'Tất cả', { exact: true }) || await click(p, 'TẤT CẢ', { exact: true }); }),
   signRequests: D('/ky-so/yeu-cau', 'Ký số', 'Yêu cầu ký', 'Yêu cầu ký điện tử / ký số theo luồng nhiều bước: ai đã ký, đang chờ ai, từ chối kèm lý do.'),
+  signDocument: D('/ky-so/yeu-cau/7', 'Ký số', 'Chi tiết yêu cầu ký', 'Tài liệu PDF với vị trí ký, luồng ký nhiều bước và nhật ký bằng chứng.'),
   signDashboard: D('/ky-so', 'Ký số', 'Tổng quan ký số', 'Tài liệu chờ tôi ký, đang chờ người khác, hoàn tất, từ chối – theo trạng thái và 30 ngày gần nhất.', null, 'live', { extra: 'document/hronline-sign-dashboard' }),
   assetsOverview: D('/tai-san', 'Tài sản', 'Tổng quan tài sản', 'Giá trị tài sản, khấu hao, phân bổ theo loại / phòng ban, tài sản sắp bảo trì.'),
   fixedAssets: D('/tai-san/tscd', 'Tài sản', 'Tài sản cố định', 'Danh sách tài sản cố định: mã, nhóm, nguyên giá, giá trị còn lại, người sử dụng, vị trí.'),
@@ -202,6 +203,8 @@ async function login(ctx) {
   const page = async (kind) => {
     if (!ctxs[kind]) {
       const ctx = await mk(kind === 'mobile');
+      // HrOnline 2.0 presentation mode (?demo=1): no seasonal effects, 99+ badges; light mode for consistent shots.
+      await ctx.addInitScript(() => { try { sessionStorage.setItem('hr.demo', '1'); localStorage.setItem('hr.mode', 'light'); } catch {} });
       ctxs[kind] = kind === 'anon' ? await ctx.newPage() : await login(ctx);
     }
     return ctxs[kind];
