@@ -1,0 +1,608 @@
+{
+  "key": "interview-scorecard",
+  "published": "2026-05-04",
+  "updated": "2026-12-20",
+  "cover": "interviews",
+  "modules": [
+    "recruitment"
+  ],
+  "related": [
+    "candidate-evaluation-criteria",
+    "interviewing-skills",
+    "recruitment-software-ats"
+  ],
+  "vi": {
+    "slug": "cach-tao-phieu-danh-gia-phong-van-va-bang-danh-gia-ket-qua-phong-van",
+    "title": "Cách tạo phiếu đánh giá phỏng vấn và bảng tổng hợp kết quả",
+    "description": "Hướng dẫn tạo phiếu đánh giá phỏng vấn gồm 6 phần, mẫu bảng tổng hợp kết quả phỏng vấn nhiều người chấm, cách quy đổi điểm, ví dụ tính và lỗi cần tránh.",
+    "category": "recruitment",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Phiếu đánh giá phỏng vấn (interview scorecard) là công cụ giúp người phỏng vấn ghi nhận ứng viên theo cùng một cấu trúc, còn bảng đánh giá kết quả phỏng vấn tổng hợp điểm của nhiều người chấm để hội đồng ra quyết định. Thiếu hai công cụ này, buổi phỏng vấn dễ biến thành cuộc trò chuyện tự do, nhận xét chỉ là vài dòng “ứng viên nhanh nhẹn, ổn”, và đến khi họp chọn người, không ai nhớ chính xác ứng viên đã trả lời gì."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết hướng dẫn từng phần của một phiếu đánh giá phỏng vấn, cách lập bảng tổng hợp kết quả, quy tắc ra quyết định và các lỗi thường gặp, kèm mẫu có thể áp dụng ngay."
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu đánh giá phỏng vấn gồm những phần nào?"
+      },
+      {
+        "type": "p",
+        "text": "Một phiếu đánh giá đầy đủ nên có sáu phần:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Thông tin chung: tên ứng viên, vị trí, vòng phỏng vấn, ngày, người phỏng vấn.",
+          "Tiêu chí đánh giá: 4–6 tiêu chí gắn với vị trí, kèm trọng số.",
+          "Câu hỏi gợi ý cho từng tiêu chí: giúp người phỏng vấn hỏi đúng trọng tâm.",
+          "Thang điểm có mô tả hành vi: mỗi mức điểm 1–5 mô tả cụ thể ứng viên thể hiện điều gì.",
+          "Bằng chứng: ghi lại câu trả lời, ví dụ ứng viên đưa ra – lý do cho điểm số.",
+          "Kết luận của người phỏng vấn: đề xuất tuyển / cân nhắc / không tuyển, điểm mạnh, điểm cần lưu ý, câu hỏi cần kiểm tra thêm ở vòng sau."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scorecard-parts",
+          "kind": "stack",
+          "title": "Cấu trúc phiếu đánh giá phỏng vấn",
+          "caption": "Phần bằng chứng là phần hay bị bỏ qua nhất nhưng quan trọng nhất: không có bằng chứng, điểm số chỉ là cảm nhận.",
+          "alt": "Sơ đồ cấu trúc phiếu đánh giá phỏng vấn gồm thông tin chung, tiêu chí và trọng số, câu hỏi gợi ý, thang điểm hành vi, bằng chứng và kết luận.",
+          "layers": [
+            {
+              "label": "Kết luận, đề xuất",
+              "detail": "Tuyển / cân nhắc / không tuyển, lưu ý"
+            },
+            {
+              "label": "Bằng chứng",
+              "detail": "Câu trả lời, ví dụ cụ thể của ứng viên"
+            },
+            {
+              "label": "Thang điểm hành vi",
+              "detail": "Mô tả mức 1–5 cho từng tiêu chí"
+            },
+            {
+              "label": "Tiêu chí, câu hỏi",
+              "detail": "4–6 tiêu chí có trọng số, câu hỏi gợi ý"
+            },
+            {
+              "label": "Thông tin chung",
+              "detail": "Ứng viên, vị trí, vòng, người chấm"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu phiếu đánh giá phỏng vấn cho vị trí chuyên viên kinh doanh"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scorecard-template",
+          "kind": "matrix",
+          "title": "Mẫu phiếu đánh giá phỏng vấn (rút gọn)",
+          "caption": "Mỗi dòng là một tiêu chí; người phỏng vấn ghi điểm 1–5 và bằng chứng. Tổng trọng số 100%.",
+          "alt": "Bảng mẫu phiếu đánh giá phỏng vấn vị trí chuyên viên kinh doanh gồm tiêu chí, trọng số, câu hỏi gợi ý, điểm và bằng chứng.",
+          "corner": "Tiêu chí",
+          "columns": [
+            "Trọng số",
+            "Câu hỏi gợi ý",
+            "Điểm 1–5",
+            "Bằng chứng"
+          ],
+          "rows": [
+            {
+              "label": "Kiến thức sản phẩm, thị trường",
+              "cells": [
+                "20%",
+                "Phân tích đối thủ chính",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Kết quả bán hàng",
+              "cells": [
+                "25%",
+                "Thương vụ lớn nhất gần đây",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Giao tiếp, thuyết phục",
+              "cells": [
+                "25%",
+                "Đóng vai xử lý từ chối",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Tự chủ, kỷ luật",
+              "cells": [
+                "15%",
+                "Cách lập kế hoạch tuần",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Phù hợp giá trị",
+              "cells": [
+                "15%",
+                "Lần từ chối khách sai quy định",
+                "…",
+                "…"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi gợi ý nên là câu hỏi hành vi hoặc tình huống. Ví dụ cho tiêu chí “Kết quả bán hàng”: “Hãy kể về thương vụ lớn nhất bạn chốt trong 12 tháng qua: khách hàng là ai, bạn làm gì ở từng bước, kết quả bao nhiêu?”. Người phỏng vấn hỏi tiếp để làm rõ vai trò cá nhân, tránh nhận công của cả nhóm."
+      },
+      {
+        "type": "h2",
+        "text": "Ngân hàng câu hỏi gợi ý theo tiêu chí"
+      },
+      {
+        "type": "p",
+        "text": "Dưới đây là một số câu hỏi hành vi và tình huống có thể đưa thẳng vào phiếu đánh giá. Mỗi tiêu chí nên có 2–3 câu để người phỏng vấn chọn, kèm gợi ý hỏi tiếp."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Kiến thức sản phẩm, thị trường: “Nếu được giao bán sản phẩm của chúng tôi cho nhóm khách hàng mới, bạn sẽ tìm hiểu thị trường thế nào trong hai tuần đầu?”",
+          "Kết quả bán hàng: “Chỉ tiêu năm ngoái của bạn là bao nhiêu và bạn đạt bao nhiêu phần trăm? Điều gì giúp hoặc cản trở bạn?”",
+          "Giao tiếp, thuyết phục: “Khách hàng nói sản phẩm đắt hơn đối thủ 15%. Hãy trả lời như đang nói chuyện trực tiếp với khách.”",
+          "Tự chủ, kỷ luật: “Kể về một tuần bạn có quá nhiều việc cùng lúc. Bạn sắp xếp thứ tự ưu tiên ra sao?”",
+          "Phù hợp giá trị: “Đã bao giờ bạn từ chối một yêu cầu của khách hàng vì trái quy định công ty chưa? Kết quả thế nào?”"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Gợi ý hỏi tiếp dùng cho mọi câu: “Cụ thể bạn đã làm gì?”, “Kết quả đo được là bao nhiêu?”, “Nếu làm lại, bạn sẽ thay đổi điều gì?”. Ba câu này giúp tách vai trò cá nhân khỏi thành tích chung của nhóm và kiểm tra khả năng tự đánh giá của ứng viên."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng tổng hợp kết quả phỏng vấn"
+      },
+      {
+        "type": "p",
+        "text": "Khi có nhiều người phỏng vấn (trưởng bộ phận, chuyên viên tuyển dụng, người cùng nhóm), bảng tổng hợp gom điểm từng tiêu chí của từng người để thấy mức đồng thuận."
+      },
+      {
+        "type": "h3",
+        "text": "Cách tính"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Điểm tiêu chí của mỗi người chấm nhân với trọng số, cộng lại thành điểm tổng của người đó.",
+          "Điểm cuối cùng của ứng viên là trung bình điểm tổng của các người chấm (hoặc trung bình có trọng số nếu doanh nghiệp quy định người quản lý trực tiếp có trọng số cao hơn).",
+          "Đánh dấu tiêu chí có độ lệch giữa người chấm từ 2 điểm trở lên để thảo luận."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính"
+      },
+      {
+        "type": "p",
+        "text": "Giả định ứng viên C được hai người chấm theo mẫu trên. Người chấm 1 (trưởng phòng kinh doanh): 4, 4, 3, 4, 4 → 4×0,2 + 4×0,25 + 3×0,25 + 4×0,15 + 4×0,15 = 0,8 + 1,0 + 0,75 + 0,6 + 0,6 = 3,75. Người chấm 2 (chuyên viên tuyển dụng): 3, 4, 5, 4, 4 → 0,6 + 1,0 + 1,25 + 0,6 + 0,6 = 4,05. Điểm trung bình = (3,75 + 4,05) / 2 = 3,9. Tiêu chí “Giao tiếp, thuyết phục” lệch 2 điểm (3 và 5), hội đồng cần thảo luận: người chấm 1 thấy ứng viên nói nhiều nhưng chưa lắng nghe nhu cầu khách trong phần đóng vai."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "result-bars",
+          "kind": "bars",
+          "title": "Điểm tổng của từng người chấm và điểm trung bình",
+          "caption": "Giả định hai người chấm theo mẫu phiếu trên. Ngưỡng đề xuất tuyển của doanh nghiệp giả định là 3,5 điểm.",
+          "alt": "Biểu đồ cột ví dụ giả định: người chấm 1 cho 3,75 điểm, người chấm 2 cho 4,05 điểm, điểm trung bình 3,9 trên thang 5.",
+          "note": "Ví dụ giả định",
+          "unit": "điểm (thang 5)",
+          "items": [
+            {
+              "label": "Người chấm 1",
+              "value": 3.75,
+              "tone": "muted"
+            },
+            {
+              "label": "Người chấm 2",
+              "value": 4.05,
+              "tone": "muted"
+            },
+            {
+              "label": "Trung bình",
+              "value": 3.9,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc ra quyết định nên thống nhất trước"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ngưỡng điểm tối thiểu để đề xuất tuyển, ví dụ 3,5/5.",
+          "Tiêu chí “chặn”: dưới 3 điểm ở tiêu chí bắt buộc thì không tuyển dù tổng điểm cao.",
+          "Ai có quyền quyết định cuối cùng khi hội đồng không đồng thuận.",
+          "Thời hạn nộp phiếu sau buổi phỏng vấn, ví dụ trong 24 giờ, khi trí nhớ còn rõ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình sử dụng phiếu đánh giá"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Trước phỏng vấn: thống nhất tiêu chí, trọng số, phân công mỗi người hỏi sâu tiêu chí nào.",
+          "Trong phỏng vấn: ghi bằng chứng, chưa chấm điểm vội.",
+          "Ngay sau phỏng vấn: mỗi người chấm độc lập, không trao đổi trước.",
+          "Họp tổng hợp: xem bảng kết quả, thảo luận tiêu chí lệch điểm, ra quyết định theo quy tắc.",
+          "Lưu phiếu vào hồ sơ ứng tuyển để dùng khi đánh giá thử việc và rà soát chất lượng tuyển dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phiếu chỉ có ô “Nhận xét chung”, không có tiêu chí và thang điểm.",
+          "Thang điểm không có mô tả, mỗi người hiểu “3 điểm” khác nhau.",
+          "Chấm điểm sau khi nghe người có chức vụ cao nhất nhận xét.",
+          "Ghi nhận xét về ngoại hình, tuổi tác, hoàn cảnh gia đình – không liên quan đến công việc.",
+          "Phiếu giấy thất lạc, không lưu cùng hồ sơ ứng viên."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mẹo để người phỏng vấn dùng phiếu đều đặn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giữ phiếu ngắn gọn: một trang, tối đa sáu tiêu chí.",
+          "Gửi phiếu cùng lịch phỏng vấn để người phỏng vấn chuẩn bị câu hỏi trước.",
+          "Nhắc tự động nếu phiếu chưa nộp sau 24 giờ.",
+          "Đưa tỷ lệ nộp phiếu đúng hạn vào báo cáo tuyển dụng hằng tháng.",
+          "Tập huấn ngắn 30 phút cho người phỏng vấn mới về cách ghi bằng chứng và chấm theo mô tả hành vi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu đánh giá trên HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Tuyển dụng của HrOnline 2.0 cho cấu hình mẫu phiếu đánh giá, lịch phỏng vấn có kiểm tra trùng lịch người phỏng vấn, lời mời phỏng vấn để ứng viên phản hồi qua liên kết, và màn “Phỏng vấn của tôi” để người phỏng vấn xem lịch, chấm phiếu. Kết quả nằm cùng hồ sơ ứng tuyển, sẵn sàng cho bước offer có duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phiếu đánh giá phỏng vấn khác bảng đánh giá kết quả phỏng vấn thế nào?",
+        "a": "Phiếu đánh giá do từng người phỏng vấn điền cho một ứng viên. Bảng đánh giá kết quả tổng hợp điểm của nhiều người chấm, nhiều ứng viên để hội đồng so sánh và quyết định."
+      },
+      {
+        "q": "Nên dùng thang điểm 1–5 hay 1–10?",
+        "a": "Thang 1–5 có mô tả hành vi rõ ràng thường dễ dùng và nhất quán hơn. Thang 1–10 khó phân biệt giữa các mức liền kề."
+      },
+      {
+        "q": "Có nên cho ứng viên xem phiếu đánh giá?",
+        "a": "Thường không chia sẻ phiếu gốc, nhưng nên phản hồi ngắn gọn điểm mạnh và điểm cần cải thiện khi ứng viên yêu cầu, với ngôn ngữ trung lập."
+      },
+      {
+        "q": "Bao lâu nên rà soát mẫu phiếu?",
+        "a": "Sau mỗi đợt tuyển lớn hoặc mỗi năm, đối chiếu điểm phỏng vấn với kết quả thử việc để điều chỉnh tiêu chí và trọng số."
+      }
+    ]
+  },
+  "en": {
+    "slug": "interview-scorecard",
+    "title": "How to build an interview scorecard and a results summary",
+    "description": "How to build an interview scorecard in six parts, a summary sheet for multiple interviewers, score calculation with a worked example and common mistakes.",
+    "category": "recruitment",
+    "author": "HROnline Team",
+    "readingMinutes": 4,
+    "body": [
+      {
+        "type": "p",
+        "text": "An interview scorecard lets interviewers record each candidate in the same structure; an interview results summary combines several interviewers' scores so the panel can decide. Without them, interviews become free-form chats, notes shrink to “quick, seems fine”, and by the decision meeting nobody remembers what the candidate actually said."
+      },
+      {
+        "type": "p",
+        "text": "This guide walks through each part of a scorecard, how to build the results summary, decision rules and common mistakes, with templates you can use immediately."
+      },
+      {
+        "type": "h2",
+        "text": "What goes into a scorecard?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "General information: candidate, position, interview round, date, interviewer.",
+          "Evaluation criteria: 4–6 role-specific criteria with weights.",
+          "Suggested questions for each criterion, keeping interviewers on target.",
+          "A behaviour-anchored 1–5 scale describing what the candidate shows at each level.",
+          "Evidence: answers and examples given – the reason behind each score.",
+          "Interviewer conclusion: hire / consider / reject, strengths, concerns and points to probe in the next round."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scorecard-parts",
+          "kind": "stack",
+          "title": "Structure of an interview scorecard",
+          "caption": "Evidence is the most skipped yet most important part: without it, a score is just an impression.",
+          "alt": "Structure of an interview scorecard: general information, criteria and weights, suggested questions, behavioural scale, evidence and conclusion.",
+          "layers": [
+            {
+              "label": "Conclusion",
+              "detail": "Hire / consider / reject, concerns"
+            },
+            {
+              "label": "Evidence",
+              "detail": "The candidate's specific answers"
+            },
+            {
+              "label": "Behavioural scale",
+              "detail": "Levels 1–5 described per criterion"
+            },
+            {
+              "label": "Criteria, questions",
+              "detail": "4–6 weighted criteria, prompts"
+            },
+            {
+              "label": "General information",
+              "detail": "Candidate, role, round, interviewer"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Scorecard template: sales executive"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scorecard-template",
+          "kind": "matrix",
+          "title": "Interview scorecard template (short form)",
+          "caption": "One row per criterion; the interviewer records a 1–5 score and evidence. Weights total 100%.",
+          "alt": "Interview scorecard template for a sales executive with criteria, weight, suggested question, score and evidence columns.",
+          "corner": "Criterion",
+          "columns": [
+            "Weight",
+            "Suggested question",
+            "Score 1–5",
+            "Evidence"
+          ],
+          "rows": [
+            {
+              "label": "Product and market knowledge",
+              "cells": [
+                "20%",
+                "Analyse a main competitor",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Sales results",
+              "cells": [
+                "25%",
+                "Largest recent deal",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Communication, persuasion",
+              "cells": [
+                "25%",
+                "Role-play an objection",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Self-discipline",
+              "cells": [
+                "15%",
+                "How you plan your week",
+                "…",
+                "…"
+              ]
+            },
+            {
+              "label": "Values fit",
+              "cells": [
+                "15%",
+                "Refusing a non-compliant deal",
+                "…",
+                "…"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Suggested questions should be behavioural or situational. For “sales results”: “Tell me about the largest deal you closed in the last 12 months – who the client was, what you did at each step and the outcome.” Follow up to separate personal contribution from the team's."
+      },
+      {
+        "type": "h2",
+        "text": "Question bank by criterion"
+      },
+      {
+        "type": "p",
+        "text": "These behavioural and situational questions can go straight into the scorecard; give each criterion 2–3 options plus follow-ups."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Product and market knowledge: “If you had to sell our product to a new customer segment, how would you research the market in your first two weeks?”",
+          "Sales results: “What was your target last year and what percentage did you reach? What helped or hindered you?”",
+          "Communication, persuasion: “A client says we are 15% more expensive than a competitor. Answer as if you were talking to them now.”",
+          "Self-discipline: “Describe a week with too much on your plate. How did you prioritise?”",
+          "Values fit: “Have you ever refused a client request because it broke company rules? What happened?”"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Universal follow-ups – “What exactly did you do?”, “What was the measurable result?”, “What would you do differently?” – separate personal contribution from team success and test self-awareness."
+      },
+      {
+        "type": "h2",
+        "text": "The results summary"
+      },
+      {
+        "type": "p",
+        "text": "When several people interview – hiring manager, recruiter, a future peer – the summary collects each person's criterion scores to show the level of agreement."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Multiply each interviewer's criterion scores by the weights and add them up.",
+          "The candidate's final score is the average across interviewers (or a weighted average if the hiring manager counts more).",
+          "Flag criteria where interviewers differ by 2 points or more for discussion."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Worked example"
+      },
+      {
+        "type": "p",
+        "text": "Candidate C is scored by two interviewers using the template. Interviewer 1 (sales manager): 4, 4, 3, 4, 4 → 0.8 + 1.0 + 0.75 + 0.6 + 0.6 = 3.75. Interviewer 2 (recruiter): 3, 4, 5, 4, 4 → 0.6 + 1.0 + 1.25 + 0.6 + 0.6 = 4.05. Average = (3.75 + 4.05) / 2 = 3.9. “Communication, persuasion” differs by 2 points (3 vs 5), so the panel discusses it: interviewer 1 felt the candidate talked a lot but did not listen to the client's needs in the role-play."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "result-bars",
+          "kind": "bars",
+          "title": "Each interviewer's total and the average score",
+          "caption": "Assumption: two interviewers using the template above; the company's hire threshold is assumed to be 3.5.",
+          "alt": "Hypothetical bar chart: interviewer 1 gives 3.75, interviewer 2 gives 4.05, average 3.9 out of 5.",
+          "note": "Hypothetical example",
+          "unit": "score (out of 5)",
+          "items": [
+            {
+              "label": "Interviewer 1",
+              "value": 3.75,
+              "tone": "muted"
+            },
+            {
+              "label": "Interviewer 2",
+              "value": 4.05,
+              "tone": "muted"
+            },
+            {
+              "label": "Average",
+              "value": 3.9,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Agree decision rules in advance"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A minimum score to recommend hiring, e.g. 3.5 out of 5.",
+          "Knock-out criteria: below 3 on a mandatory criterion means no hire regardless of total.",
+          "Who makes the final call when the panel disagrees.",
+          "A deadline for submitting scorecards, e.g. within 24 hours while memory is fresh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to use scorecards"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Before the interview: agree criteria and weights; assign who probes which criterion.",
+          "During: record evidence; do not score yet.",
+          "Right after: each interviewer scores independently, without conferring.",
+          "Panel meeting: review the summary, discuss divergent criteria, decide by the rules.",
+          "File scorecards with the application for probation reviews and hiring-quality audits."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A single “general comments” box with no criteria or scale.",
+          "Scales without descriptions, so “3” means different things to different people.",
+          "Scoring after hearing the most senior person's opinion.",
+          "Notes about appearance, age or family circumstances – irrelevant to the job.",
+          "Paper forms that get lost and never reach the candidate file."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Getting interviewers to use scorecards consistently"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keep it short: one page, at most six criteria.",
+          "Send the scorecard with the interview invitation so questions are prepared.",
+          "Send automatic reminders if a scorecard is missing after 24 hours.",
+          "Report on-time scorecard submission monthly.",
+          "Give new interviewers a 30-minute briefing on recording evidence and scoring against anchors."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Scorecards in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "The Recruitment module of HrOnline 2.0 lets companies configure scorecard templates, schedule interviews with interviewer conflict checks, send invitations candidates respond to via a link, and gives interviewers a “My interviews” screen to see their schedule and submit scores. Results stay with the application, ready for the approved offer step."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How does a scorecard differ from a results summary?",
+        "a": "A scorecard is completed by one interviewer for one candidate. The summary combines several interviewers' scores across candidates so the panel can compare and decide."
+      },
+      {
+        "q": "Should we use a 1–5 or 1–10 scale?",
+        "a": "A 1–5 scale with clear behavioural anchors is usually easier and more consistent; adjacent levels on a 1–10 scale are hard to distinguish."
+      },
+      {
+        "q": "Should candidates see their scorecards?",
+        "a": "The original is usually not shared, but brief neutral feedback on strengths and development areas is good practice when candidates ask."
+      },
+      {
+        "q": "How often should templates be reviewed?",
+        "a": "After each large hiring round or annually, comparing interview scores with probation results to adjust criteria and weights."
+      }
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "key": "hrm-manufacturing-shifts",
+  "published": "2026-04-25",
+  "updated": "2026-12-20",
+  "cover": "overtimeRequests",
+  "modules": [
+    "shifts",
+    "payroll"
+  ],
+  "related": [
+    "manufacturing-kpi",
+    "attendance-payroll-integration",
+    "hrm-construction-daily-workers"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-nhan-su-cho-nganh-san-xuat-giai-quyet-bai-toan-ca-kip-tang-ca--cong-nhat",
+    "title": "Phần mềm nhân sự ngành sản xuất: ca kíp, tăng ca và công nhật",
+    "description": "Bài toán nhân sự nhà máy: xếp ca 3 ca 4 kíp, ca đêm, tăng ca trong giới hạn 200–300 giờ, lương sản phẩm, công nhật, suất ăn ca và chốt công hàng tháng.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhà máy may, điện tử hay chế biến thực phẩm có thể có từ vài trăm đến vài nghìn công nhân, chạy hai hoặc ba ca, có ca đêm, tăng ca theo đơn hàng và một phần lao động thời vụ, công nhật. Mỗi kỳ lương, phòng nhân sự phải xử lý hàng chục nghìn lượt chấm công, hàng nghìn phiếu tăng ca, đơn nghỉ, bổ sung công, cộng thêm sản lượng từ xưởng. Chỉ một quy tắc tính công sai cũng có thể làm lệch lương của cả một chuyền. Bài viết này đi qua các thách thức nhân sự đặc thù của ngành sản xuất, các mô hình ca kíp, quy định tăng ca, cách tính lương sản phẩm và công nhật, và những tính năng cần có ở phần mềm nhân sự cho nhà máy."
+      },
+      {
+        "type": "h2",
+        "text": "Năm thách thức nhân sự đặc thù của ngành sản xuất"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Quy mô lớn, dữ liệu dày: 1.000 công nhân chấm 4 lần mỗi ngày là khoảng 100.000 lượt quét mỗi tháng.",
+          "Ca kíp và đảo ca: ca ngày, ca đêm, đảo ca theo tuần; ca qua nửa đêm phải gắn đúng về ngày làm việc.",
+          "Tăng ca theo đơn hàng: tăng ca dồn vào mùa cao điểm, dễ vượt giới hạn giờ làm thêm theo tháng, theo năm.",
+          "Nhiều hình thức trả lương: lương thời gian, lương sản phẩm theo công đoạn, lương khoán theo tổ, công nhật thời vụ.",
+          "Biến động lao động: tuyển hàng loạt, thử việc, nghỉ việc nhiều; hồ sơ, hợp đồng, bảo hiểm phải theo kịp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các mô hình ca kíp phổ biến trong nhà máy"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "factory-shifts",
+          "kind": "matrix",
+          "title": "Ba mô hình ca kíp thường gặp trong nhà máy",
+          "caption": "Mô hình 3 ca 4 kíp giúp máy chạy liên tục mà vẫn bảo đảm ngày nghỉ, nhưng đòi hỏi lịch đảo kíp và tính công chính xác.",
+          "alt": "Bảng so sánh mô hình 1 ca hành chính, 2 ca 2 kíp và 3 ca 4 kíp trong nhà máy theo giờ máy chạy, ca đêm, ngày nghỉ và độ phức tạp tính công.",
+          "corner": "Tiêu chí",
+          "columns": [
+            "1 ca hành chính",
+            "2 ca 2 kíp",
+            "3 ca 4 kíp"
+          ],
+          "rows": [
+            {
+              "label": "Máy chạy mỗi ngày",
+              "cells": [
+                "8 giờ",
+                "16 giờ",
+                "24 giờ, 7 ngày"
+              ]
+            },
+            {
+              "label": "Ca đêm",
+              "cells": [
+                "Không",
+                "Có thể",
+                "Luân phiên"
+              ]
+            },
+            {
+              "label": "Ngày nghỉ",
+              "cells": [
+                "Chủ nhật",
+                "Chủ nhật",
+                "Theo chu kỳ đảo kíp"
+              ]
+            },
+            {
+              "label": "Độ phức tạp tính công",
+              "cells": [
+                "Thấp",
+                "Trung bình",
+                "Cao"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Với mô hình đảo ca, cần tuân thủ: người làm việc theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác (Điều 110 Bộ luật Lao động 2019); làm việc ban đêm từ 22 giờ đến 6 giờ được trả thêm ít nhất 30% (Điều 98, Điều 106); người làm ca đêm có thời gian nghỉ giữa giờ theo quy định. Lịch đảo kíp nên được lập theo chu kỳ cố định và công bố trước để công nhân sắp xếp sinh hoạt."
+      },
+      {
+        "type": "h2",
+        "text": "Tăng ca: giới hạn 200–300 giờ và cách kiểm soát"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 107 Bộ luật Lao động 2019, tổng số giờ làm thêm không quá 50% số giờ làm việc bình thường trong một ngày (nếu áp dụng theo tuần thì tổng giờ làm bình thường và làm thêm không quá 12 giờ một ngày), không quá 40 giờ trong một tháng và không quá 200 giờ trong một năm. Một số ngành được làm đến 300 giờ một năm, trong đó có sản xuất, gia công hàng dệt, may, da, giày, điện, điện tử, chế biến nông, lâm, thủy sản, theo Điều 61 Nghị định 145/2020/NĐ-CP. Khi tổ chức làm thêm từ trên 200 đến 300 giờ, doanh nghiệp phải thông báo bằng văn bản cho cơ quan chuyên môn về lao động cấp tỉnh theo mẫu quy định. Làm thêm phải có sự đồng ý của người lao động."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lập đơn tăng ca trước khi làm, theo danh sách chuyền, tổ; ghi rõ giờ bắt đầu, kết thúc, nghỉ giữa và hình thức (tính lương hay nghỉ bù).",
+          "Tính giờ tăng ca theo giờ chấm công thực tế, không theo giờ đăng ký, để tránh trả cho giờ không làm.",
+          "Cộng dồn theo tháng và năm cho từng người; cảnh báo khi đạt 80–90% giới hạn.",
+          "Hệ số theo loại ngày: ít nhất 150% ngày thường, 200% ngày nghỉ hằng tuần, 300% ngày lễ, Tết; làm thêm vào ban đêm cộng thêm 20% tiền lương ngày theo Điều 98."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ot-cumulative",
+          "kind": "bars",
+          "title": "Giờ tăng ca lũy kế của một công nhân theo quý",
+          "caption": "Đến hết quý III công nhân đã làm 230 giờ: nếu doanh nghiệp không thuộc diện được làm 300 giờ hoặc chưa thông báo, quý IV gần như không còn dư địa.",
+          "alt": "Biểu đồ cột ví dụ giả định về giờ tăng ca lũy kế của một công nhân: quý I 50 giờ, đến quý II 120 giờ, đến quý III 230 giờ, so với giới hạn 300 giờ.",
+          "note": "Ví dụ giả định",
+          "unit": "giờ",
+          "items": [
+            {
+              "label": "Lũy kế quý I",
+              "value": 50
+            },
+            {
+              "label": "Lũy kế quý II",
+              "value": 120
+            },
+            {
+              "label": "Lũy kế quý III",
+              "value": 230,
+              "tone": "accent"
+            },
+            {
+              "label": "Giới hạn 300 giờ",
+              "value": 300,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Lương sản phẩm và công nhật: tính sao cho đúng"
+      },
+      {
+        "type": "h3",
+        "text": "Lương sản phẩm theo công đoạn"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định ở một chuyền may: công đoạn tra cổ áo có đơn giá 1.200 đồng/chiếc, công đoạn may sườn 900 đồng/chiếc. Một công nhân trong tháng làm 3.200 chiếc tra cổ và 1.500 chiếc may sườn: lương sản phẩm = 3.200 × 1.200 + 1.500 × 900 = 5.190.000 đồng. Nếu người đó làm đủ giờ chuẩn và đạt định mức, tổng lương không được thấp hơn lương tối thiểu vùng (vùng I là 5.310.000 đồng từ 1/1/2026 theo Nghị định 293/2025/NĐ-CP); phần thiếu phải được bù. Đơn giá nên được “chụp” lại tại thời điểm ghi nhận sản lượng, để khi đơn giá thay đổi giữa tháng vẫn tính đúng."
+      },
+      {
+        "type": "h3",
+        "text": "Công nhật, thời vụ"
+      },
+      {
+        "type": "p",
+        "text": "Lao động công nhật được trả theo ngày công thực tế, thường thanh toán theo tuần. Cần có hợp đồng phù hợp với thời hạn làm việc, theo dõi để không “công nhật kéo dài” nhiều tháng mà không ký hợp đồng và không tham gia bảo hiểm khi đã thuộc diện bắt buộc theo Luật Bảo hiểm xã hội 2024."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình tính công cho hàng nghìn công nhân"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Đồng bộ dữ liệu máy chấm công hằng ngày; xử lý ngay các lượt quét chưa khớp mã nhân viên.",
+          "Bảng công tự tính theo lịch ca đã công bố, giờ quét, đơn nghỉ, bổ sung công, tăng ca đã duyệt và ngày lễ.",
+          "Tổ trưởng, quản đốc rà soát ngoại lệ hằng tuần (thiếu giờ ra, đi trễ, vắng không phép) thay vì cuối tháng.",
+          "Công nhân xem bảng công của mình trên điện thoại và phản ánh nếu sai, trước hạn chốt.",
+          "Chốt công: số liệu được khóa và chuyển sang bảng lương; điều chỉnh sau chốt phải đi qua phiếu có duyệt."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngoài ra, nhiều nhà máy cung cấp suất ăn ca; số suất cần đặt có thể lấy từ lịch ca đã công bố và phiếu đăng ký ăn, giúp bếp ăn giảm lãng phí và kế toán đối chiếu chi phí."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm khi chuyển từ Excel sang phần mềm nhân sự nhà máy"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giữ nguyên quy tắc tính công “trong đầu” người làm lương, không viết thành cấu hình trước khi chuyển.",
+          "Không chuẩn hóa mã chấm công giữa các máy, dẫn đến hàng trăm lượt quét không khớp người.",
+          "Chỉ thử với phòng văn phòng, không thử với chuyền có ca đêm và tăng ca nhiều.",
+          "Không chạy song song ít nhất một kỳ lương cho một xưởng trước khi áp dụng toàn nhà máy."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ nhà máy như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có thiết lập ca với chu kỳ ngày, tuần, tháng, ca qua đêm, nhóm làm việc (tổ, kíp), phân ca cố định và xếp lịch theo ngày, kiểm tra giờ nghỉ giữa ca, giờ ngày, giờ tuần. Máy chấm công tự đẩy dữ liệu hoặc nhập file từ máy; lượt quét chưa khớp mã được giữ lại để khớp sau. Đơn tăng ca tạo cho nhiều người, tính theo giờ chấm công, có loại tăng ca với hệ số do doanh nghiệp đặt và giới hạn giờ theo tháng, năm. Bảng công động có giờ ca đêm theo khung cấu hình, bảng công chi tiết từng ngày, chốt công có lịch sử. Lương sản phẩm ghi nhận sản lượng nhân đơn giá chụp lúc ghi nhận theo nơi làm; bảng lương động dùng công thức tự cấu hình. Phiếu ăn giúp đăng ký và tổng hợp suất ăn theo ca."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019: Điều 98, 106, 107, 110.",
+          "Nghị định 145/2020/NĐ-CP: Điều 61 (trường hợp làm thêm từ trên 200 đến 300 giờ một năm), Điều 62 (thông báo làm thêm giờ), đã được sửa đổi, bổ sung.",
+          "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu từ 1/1/2026; Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15). Đối chiếu văn bản hiện hành trước khi áp dụng."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nhà máy may được cho công nhân tăng ca tối đa bao nhiêu giờ một năm?",
+        "a": "Sản xuất, gia công hàng dệt, may thuộc nhóm được tổ chức làm thêm đến 300 giờ một năm theo Nghị định 145/2020/NĐ-CP, với điều kiện có sự đồng ý của người lao động, không quá 40 giờ một tháng và thông báo bằng văn bản cho cơ quan chuyên môn về lao động cấp tỉnh khi làm trên 200 giờ."
+      },
+      {
+        "q": "Ca đêm từ 22 giờ đến 6 giờ được trả thêm bao nhiêu?",
+        "a": "Ít nhất 30% tiền lương của công việc làm vào ban ngày. Nếu là giờ làm thêm vào ban đêm, người lao động được trả thêm 20% tiền lương tính theo ngày làm việc bình thường, ngoài tiền lương làm thêm giờ."
+      },
+      {
+        "q": "Lương sản phẩm thấp hơn lương tối thiểu vùng thì xử lý thế nào?",
+        "a": "Nếu người lao động làm đủ thời giờ làm việc bình thường và hoàn thành định mức đã thỏa thuận, doanh nghiệp phải trả ít nhất bằng lương tối thiểu vùng. Thường bảng lương có cột bù chênh lệch để bảo đảm điều này."
+      },
+      {
+        "q": "Bao lâu nên chốt công một lần với nhà máy lớn?",
+        "a": "Phần lớn nhà máy chốt theo tháng, nhưng nên rà soát ngoại lệ theo tuần. Với lao động công nhật thanh toán theo tuần, có thể chốt riêng theo kỳ tuần cho nhóm này."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hrm-manufacturing-shifts",
+    "title": "HR software for manufacturing: shifts, overtime and day labour",
+    "description": "Factory HR made practical: three-shift rosters, night work, overtime within the 200–300 hour limits, piece rates, day labour, shift meals and closing attendance.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "A garment, electronics or food-processing plant may employ several hundred to several thousand workers on two or three shifts, with night work, order-driven overtime and some seasonal or day labour. Every payroll, HR processes tens of thousands of punches, thousands of overtime forms, leave requests and corrections, plus output from the shop floor. One wrong attendance rule can skew pay for an entire line. This article covers manufacturing-specific HR challenges, shift models, overtime rules, piece-rate and day-rate pay, and what factory HR software needs."
+      },
+      {
+        "type": "h2",
+        "text": "Five HR challenges specific to manufacturing"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Scale and data volume: 1,000 workers punching four times a day is about 100,000 punches a month.",
+          "Shifts and rotation: day, night and weekly rotation; shifts that cross midnight must belong to the right working day.",
+          "Order-driven overtime: overtime bunches in peak season and easily exceeds monthly and yearly limits.",
+          "Several pay methods: time-based, piece rate by operation, crew piece-work, seasonal day labour.",
+          "Workforce churn: mass hiring, probation and frequent exits; records, contracts and insurance must keep up."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common factory shift models"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "factory-shifts",
+          "kind": "matrix",
+          "title": "Three common factory shift models",
+          "caption": "Three shifts with four crews keep machines running continuously while guaranteeing days off, but require accurate crew rotation and time calculation.",
+          "alt": "Comparison of single day shift, two shifts two crews and three shifts four crews in a factory by machine hours, night work, days off and attendance complexity.",
+          "corner": "Criterion",
+          "columns": [
+            "Single day shift",
+            "2 shifts, 2 crews",
+            "3 shifts, 4 crews"
+          ],
+          "rows": [
+            {
+              "label": "Machine hours per day",
+              "cells": [
+                "8 hours",
+                "16 hours",
+                "24 hours, 7 days"
+              ]
+            },
+            {
+              "label": "Night shift",
+              "cells": [
+                "No",
+                "Possible",
+                "Rotating"
+              ]
+            },
+            {
+              "label": "Days off",
+              "cells": [
+                "Sunday",
+                "Sunday",
+                "By rotation cycle"
+              ]
+            },
+            {
+              "label": "Time calculation",
+              "cells": [
+                "Simple",
+                "Moderate",
+                "Complex"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "With rotating shifts, observe these rules: shift workers get at least 12 hours' rest before changing to another shift (Article 110 of the 2019 Labour Code); work between 10 p.m. and 6 a.m. attracts a premium of at least 30% (Articles 98 and 106); night-shift workers get the statutory break. Rotation should follow a fixed cycle published in advance so workers can plan their lives."
+      },
+      {
+        "type": "h2",
+        "text": "Overtime: the 200–300 hour limits and how to control them"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 107 of the 2019 Labour Code, overtime must not exceed 50% of normal daily hours (or, under a weekly regime, normal plus overtime hours must not exceed 12 a day), 40 hours a month and 200 hours a year. Some sectors may go up to 300 hours a year, including textile, garment, leather, footwear, electrical and electronics production and agricultural, forestry and seafood processing, under Article 61 of Decree 145/2020/ND-CP. When organising overtime above 200 and up to 300 hours, the employer must notify the provincial labour authority in writing using the prescribed form. Overtime requires the employee's consent."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Raise overtime requests before the work, by line or crew, with start and end times, breaks and compensation type (pay or time off).",
+          "Count overtime from actual punches, not requested hours, to avoid paying for hours not worked.",
+          "Accumulate per person by month and year; warn at 80–90% of the limit.",
+          "Apply day-type rates: at least 150% on normal days, 200% on weekly rest days, 300% on public holidays; night overtime adds 20% of the daily wage under Article 98."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ot-cumulative",
+          "kind": "bars",
+          "title": "A worker's cumulative overtime by quarter",
+          "caption": "By the end of Q3 the worker has done 230 hours: if the company is not eligible for 300 hours or has not notified, Q4 has almost no headroom.",
+          "alt": "Hypothetical bar chart of a worker's cumulative overtime: 50 hours by Q1, 120 by Q2, 230 by Q3, against a 300-hour limit.",
+          "note": "Hypothetical example",
+          "unit": "hours",
+          "items": [
+            {
+              "label": "Cumulative Q1",
+              "value": 50
+            },
+            {
+              "label": "Cumulative Q2",
+              "value": 120
+            },
+            {
+              "label": "Cumulative Q3",
+              "value": 230,
+              "tone": "accent"
+            },
+            {
+              "label": "300-hour limit",
+              "value": 300,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Piece-rate and day labour: getting it right"
+      },
+      {
+        "type": "h3",
+        "text": "Piece rate by operation"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example on a sewing line: attaching collars pays VND 1,200 per piece, side seams VND 900 per piece. A worker completes 3,200 collars and 1,500 side seams in a month: piece-rate pay = 3,200 × 1,200 + 1,500 × 900 = VND 5,190,000. If that worker worked full standard hours and met the norm, total pay must not fall below the regional minimum (VND 5,310,000 in Region I from 1 January 2026 under Decree 293/2025/ND-CP); the difference must be topped up. Rates should be captured at the time output is recorded, so mid-month rate changes are still calculated correctly."
+      },
+      {
+        "type": "h3",
+        "text": "Day labour and seasonal workers"
+      },
+      {
+        "type": "p",
+        "text": "Day labourers are paid for days actually worked, often weekly. Use contracts appropriate to the duration and make sure “day labour” does not run for months without a contract or without insurance once the person falls under compulsory coverage of the 2024 Social Insurance Law."
+      },
+      {
+        "type": "h2",
+        "text": "Attendance processing for thousands of workers"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Sync time-clock data daily; resolve punches with unmatched employee codes immediately.",
+          "Timesheets calculate automatically from the published roster, punches, approved leave, corrections, overtime and holidays.",
+          "Team leaders and supervisors review exceptions weekly (missing clock-outs, lateness, unauthorised absence) instead of at month end.",
+          "Workers check their own timesheets on their phones and raise queries before the cut-off.",
+          "Close attendance: figures are locked and passed to payroll; changes after closing need an approved adjustment."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Many factories also provide shift meals; the number of meals can be taken from the published roster and meal registrations, reducing kitchen waste and helping accounting reconcile cost."
+      },
+      {
+        "type": "h2",
+        "text": "Mistakes when moving from Excel to factory HR software"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keeping attendance rules in the payroll clerk's head instead of writing them down as configuration before migrating.",
+          "Not standardising attendance codes across devices, leaving hundreds of punches unmatched.",
+          "Testing only with office staff, not with lines that have night shifts and heavy overtime.",
+          "Not running at least one payroll in parallel for one workshop before rolling out plant-wide."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports factories"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 supports shifts with daily, weekly and monthly cycles, overnight shifts, work groups (teams, crews), fixed assignments and daily rostering, with checks on rest between shifts and daily and weekly hours. Time clocks push data or are imported from files; punches with unknown codes are kept for later matching. Overtime requests can be created for many people at once, calculated from punches, with company-defined overtime types and multipliers and monthly and yearly limits. Timesheets support night hours by configured window, a detailed daily view and closing with history. Piece-rate pay records quantity times the rate captured at entry by work location; payroll uses configurable formulas. Meal registration helps plan and total meals by shift."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019: Articles 98, 106, 107 and 110.",
+          "Decree 145/2020/ND-CP: Article 61 (cases allowing 200–300 overtime hours a year), Article 62 (overtime notification), as amended.",
+          "Decree 293/2025/ND-CP on minimum wages from 1 January 2026; Social Insurance Law 2024 (No. 41/2024/QH15). Check current texts before applying."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much overtime can a garment factory organise per year?",
+        "a": "Textile and garment production is among the sectors allowed up to 300 hours a year under Decree 145/2020/ND-CP, provided employees consent, monthly overtime stays within 40 hours and the provincial labour authority is notified in writing when exceeding 200 hours."
+      },
+      {
+        "q": "How much extra is paid for night shifts from 10 p.m. to 6 a.m.?",
+        "a": "At least 30% of the daytime wage. For overtime worked at night, an additional 20% of the normal daily wage is paid on top of the overtime rate."
+      },
+      {
+        "q": "What if piece-rate pay falls below the regional minimum wage?",
+        "a": "If the worker worked full normal hours and met the agreed norm, the employer must pay at least the regional minimum. Payroll templates usually include a top-up column for this."
+      },
+      {
+        "q": "How often should a large factory close attendance?",
+        "a": "Most close monthly but review exceptions weekly. Day labourers paid weekly can have their own weekly closing period."
+      }
+    ]
+  }
+}

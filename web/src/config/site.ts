@@ -1,22 +1,38 @@
 /**
- * Site-wide configuration. Contact details and analytics ids come ONLY from build-time environment variables
- * (see .env.example). When a value is missing the matching button / script is simply not rendered:
- * the website never shows an invented phone number, e-mail or tracking id.
+ * Site-wide configuration. Contact details default to the PUBLIC company data published on the old hronline.vn
+ * (lien-he, gioi-thieu, footer); every value can be overridden by a build-time environment variable (see .env.example).
+ * Analytics ids come ONLY from the environment: no id → no script.
  */
 const env = import.meta.env;
 const clean = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim() : undefined);
 
 export const site = {
-  url: (clean(env.VITE_SITE_URL) ?? 'https://www.hronline.vn').replace(/\/$/, ''),
-  appUrl: clean(env.VITE_APP_URL), // ERP sign-in (e.g. https://app.hronline.vn) – optional
+  /** Canonical host of the old and new site: apex domain, no www. */
+  url: (clean(env.VITE_SITE_URL) ?? 'https://hronline.vn').replace(/\/$/, ''),
+  appUrl: clean(env.VITE_APP_URL), // HrOnline sign-in (e.g. https://congty.hronline.vn) – optional
   brand: 'HROnline',
-  fullName: 'HROnline Construction ERP',
+  fullName: 'HROnline – The Intelligent HR Management Platform',
+  tagline: 'The Intelligent HR Management Platform',
   developer: 'xFlow AI',
-  /** The legal entity behind HROnline / xFlow AI (business registration). */
-  legalEntity: { name: 'Công ty TNHH Công nghệ xFlow', nameEn: 'xFlow Technology Company Limited', taxId: '0319263941', addressCountry: 'VN', addressLocality: 'Thành phố Hồ Chí Minh', streetAddress: 'Số 19, Đường số 32, Khu đô thị Rio Vista, Phường Phước Long' },
+  /** The company behind HROnline, as published on the old website. */
+  legalEntity: {
+    name: 'Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne',
+    nameEn: 'SoftOne Software Technology Solutions JSC',
+    short: 'SoftOne',
+    addressCountry: 'VN',
+    addressLocality: 'TP. Hồ Chí Minh',
+    streetAddress: 'Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh',
+    foundingDate: '2016',
+  },
+  offices: [
+    { vi: 'Trụ sở: Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh, TP. Hồ Chí Minh', en: 'Head office: 8th floor, Pearl Plaza, 561A Dien Bien Phu, Ward 25, Binh Thanh District, Ho Chi Minh City' },
+    { vi: 'Văn phòng: Tầng 16, Tòa nhà S6.02, Vinhomes Grand Park, TP. Thủ Đức, TP. Hồ Chí Minh', en: 'Office: 16th floor, S6.02 building, Vinhomes Grand Park, Thu Duc City, Ho Chi Minh City' },
+    { vi: 'Chi nhánh Hà Nội: Tầng 2, Tòa nhà 29T1 Hoàng Đạo Thúy, Trung Hòa, Cầu Giấy, Hà Nội', en: 'Hanoi branch: 2nd floor, 29T1 Hoang Dao Thuy, Trung Hoa, Cau Giay, Hanoi' },
+  ],
   contact: {
-    phone: clean(env.VITE_CONTACT_PHONE), // display form, e.g. "0901 234 567"
-    email: clean(env.VITE_CONTACT_EMAIL),
+    phone: clean(env.VITE_CONTACT_PHONE) ?? '0988 849 119', // hotline
+    tel: clean(env.VITE_CONTACT_TEL) ?? '(028) 66 849 119', // switchboard
+    email: clean(env.VITE_CONTACT_EMAIL) ?? 'info@hronline.vn',
     zalo: clean(env.VITE_CONTACT_ZALO), // phone number or full https://zalo.me/... link
     address: clean(env.VITE_CONTACT_ADDRESS),
   },
@@ -25,8 +41,8 @@ export const site = {
     ga4Id: clean(env.VITE_GA4_ID),
     metaPixelId: clean(env.VITE_META_PIXEL_ID),
   },
-  /** Version of the privacy / consent text shown on the lead form; stored with every lead. */
-  consentVersion: '2026-12-v2',
+  /** Version of the privacy / consent text shown on the lead forms; stored with every lead. */
+  consentVersion: '2026-12-hr1',
 };
 
 export const telHref = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`;

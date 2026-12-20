@@ -1,0 +1,440 @@
+{
+  "key": "social-insurance-penalties",
+  "published": "2026-06-01",
+  "updated": "2026-12-20",
+  "cover": "insuranceDeclaration",
+  "modules": [
+    "insurance-tax"
+  ],
+  "related": [
+    "gross-to-net-salary",
+    "hr-compliance",
+    "labor-law-2026-15-changes"
+  ],
+  "vi": {
+    "slug": "doanh-nghiep-bi-phat-bao-nhieu-neu-khong-dong-bhxh-cho-nhan-vien",
+    "title": "Doanh nghiệp bị phạt bao nhiêu nếu không đóng BHXH cho nhân viên?",
+    "description": "Mức phạt khi không đóng, chậm đóng, trốn đóng BHXH năm 2026 theo Luật BHXH 2024 và Nghị định 283/2026/NĐ-CP: tiền phạt, truy thu, lãi 0,03%/ngày, trách nhiệm hình sự.",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Không đóng hoặc đóng thiếu bảo hiểm xã hội (BHXH) cho người lao động có thể giúp doanh nghiệp “tiết kiệm” vài phần trăm quỹ lương trước mắt, nhưng rủi ro thực tế lớn hơn nhiều: truy thu toàn bộ số tiền, tiền lãi tính theo ngày, phạt hành chính, bị công khai thông tin và trong trường hợp nghiêm trọng có thể bị truy cứu trách nhiệm hình sự. Năm 2026, khung pháp lý về chậm đóng, trốn đóng tiếp tục được siết chặt với Luật Bảo hiểm xã hội 2024 và nghị định xử phạt mới. Bài viết tổng hợp các mức chế tài, cách tính ví dụ và checklist để doanh nghiệp tự rà soát. Các con số trong bài cần được đối chiếu văn bản hiện hành trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Ai bắt buộc phải tham gia BHXH?"
+      },
+      {
+        "type": "p",
+        "text": "Theo Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15, hiệu lực từ 01/07/2025), người lao động làm việc theo hợp đồng lao động từ đủ 01 tháng trở lên thuộc đối tượng tham gia BHXH bắt buộc. Luật cũng mở rộng đối tượng sang một số nhóm như người lao động làm việc không trọn thời gian có tiền lương tháng từ mức thấp nhất làm căn cứ đóng trở lên, người quản lý doanh nghiệp không hưởng tiền lương – doanh nghiệp nên đối chiếu Điều 2 của luật để xác định đầy đủ. Hợp đồng mang tên “cộng tác viên” hay “dịch vụ” nhưng có nội dung về việc làm có trả lương và chịu sự quản lý vẫn được coi là hợp đồng lao động theo Điều 13 Bộ luật Lao động 2019."
+      },
+      {
+        "type": "p",
+        "text": "Người sử dụng lao động phải đăng ký tham gia BHXH cho người lao động trong thời hạn luật định kể từ ngày giao kết hợp đồng và đóng hằng tháng hoặc theo phương thức đã đăng ký. Tỷ lệ đóng phổ biến hiện nay: doanh nghiệp 21,5% (BHXH 17,5%, BHYT 3%, BHTN 1%), người lao động 10,5% (BHXH 8%, BHYT 1,5%, BHTN 1%)."
+      },
+      {
+        "type": "h2",
+        "text": "Chậm đóng và trốn đóng khác nhau thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Luật BHXH 2024 tách bạch hai khái niệm, kèm cơ chế xử lý khác nhau. Nghị định 274/2025/NĐ-CP quy định chi tiết việc xác định số tiền, thời gian chậm đóng, trốn đóng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "late-vs-evasion",
+          "kind": "compare",
+          "title": "Chậm đóng và trốn đóng BHXH",
+          "caption": "Trốn đóng là hành vi cố ý không đăng ký hoặc đăng ký thiếu; chế tài nặng hơn chậm đóng, có thể bị xử lý hình sự.",
+          "alt": "Sơ đồ so sánh chậm đóng và trốn đóng bảo hiểm xã hội: chậm đóng là đã đăng ký nhưng nộp không đúng hạn; trốn đóng là không đăng ký, đăng ký thiếu người hoặc khai lương thấp hơn quy định.",
+          "left": {
+            "title": "Chậm đóng",
+            "items": [
+              "Đã đăng ký đúng người, đúng lương",
+              "Nộp không đủ hoặc không đúng hạn",
+              "Nộp đủ + tiền 0,03%/ngày",
+              "Phạt hành chính theo % số tiền"
+            ]
+          },
+          "right": {
+            "title": "Trốn đóng",
+            "items": [
+              "Không đăng ký hoặc đăng ký thiếu người",
+              "Khai tiền lương đóng thấp hơn quy định",
+              "Truy thu + tiền 0,03%/ngày + phạt nặng hơn",
+              "Có thể bị truy cứu hình sự"
+            ]
+          }
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chậm đóng: doanh nghiệp đã đăng ký đúng đối tượng và tiền lương nhưng không nộp hoặc nộp không đầy đủ số tiền phải đóng sau thời hạn quy định.",
+          "Trốn đóng: các hành vi như không đăng ký hoặc đăng ký không đầy đủ số người phải tham gia, đăng ký tiền lương làm căn cứ đóng thấp hơn quy định, hoặc cố ý không nộp số tiền đã đăng ký sau thời hạn luật định – đối chiếu chi tiết tại Luật BHXH 2024 và Nghị định 274/2025/NĐ-CP."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các chế tài doanh nghiệp có thể phải chịu"
+      },
+      {
+        "type": "h3",
+        "text": "1. Nộp đủ số tiền và tiền chậm đóng 0,03%/ngày"
+      },
+      {
+        "type": "p",
+        "text": "Đây là nghĩa vụ khắc phục bắt buộc, không thay thế bằng tiền phạt. Doanh nghiệp phải nộp đủ số tiền chậm đóng, trốn đóng và nộp thêm số tiền bằng 0,03% số tiền chậm đóng, trốn đóng tính trên mỗi ngày chậm, nộp vào quỹ. Thời gian càng kéo dài, số tiền này càng lớn."
+      },
+      {
+        "type": "h3",
+        "text": "2. Phạt vi phạm hành chính"
+      },
+      {
+        "type": "p",
+        "text": "Từ 10/09/2026, Nghị định 283/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội có hiệu lực, thay thế Nghị định 12/2022/NĐ-CP. Một số điểm chính theo các bản tóm tắt đã công bố:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chậm đóng BHXH bắt buộc: phạt tiền từ 12% đến 15% tổng số tiền chậm đóng tại thời điểm lập biên bản, có mức tối đa; số tiền vi phạm rất nhỏ có thể chỉ bị cảnh cáo.",
+          "Trốn đóng BHXH bắt buộc: mức phạt cao hơn; báo chí phản ánh tổ chức có thể bị phạt đến 150 triệu đồng.",
+          "Không đăng ký hoặc đăng ký thiếu người tham gia: mức phạt tăng theo số người lao động vi phạm.",
+          "Mức phạt tiền ghi trong nghị định là mức áp dụng với cá nhân; tổ chức vi phạm bị phạt gấp 2 lần.",
+          "Bảo hiểm thất nghiệp có điều khoản xử phạt riêng cho chậm đóng, trốn đóng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Do các con số cụ thể (mức tối đa, ngưỡng cảnh cáo, khung theo số lao động) cần đọc trực tiếp từ Điều 43 và các điều liên quan của Nghị định 283/2026/NĐ-CP, doanh nghiệp nên đối chiếu văn bản hiện hành hoặc hỏi ý kiến cơ quan BHXH địa phương."
+      },
+      {
+        "type": "h3",
+        "text": "3. Các biện pháp xử lý khác"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Không được xem xét khen thưởng, trao tặng danh hiệu thi đua trong thời gian vi phạm theo quy định của Luật BHXH 2024.",
+          "Bị công khai thông tin vi phạm."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Trách nhiệm hình sự"
+      },
+      {
+        "type": "p",
+        "text": "Điều 216 Bộ luật Hình sự quy định tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động. Khi số tiền trốn đóng hoặc số người bị trốn đóng đạt ngưỡng luật định và đã bị xử phạt hành chính mà còn vi phạm, người có trách nhiệm và pháp nhân thương mại có thể bị truy cứu trách nhiệm hình sự với hình phạt tiền hoặc tù. Đây là rủi ro cá nhân trực tiếp đối với người đại diện theo pháp luật và kế toán trưởng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính số tiền phải nộp khi chậm đóng"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: doanh nghiệp có 20 lao động, tổng tiền lương làm căn cứ đóng 200 triệu đồng/tháng. Do khó khăn dòng tiền, doanh nghiệp không nộp BHXH, BHYT, BHTN trong 3 tháng."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số phải đóng mỗi tháng (cả phần doanh nghiệp 21,5% và phần người lao động 10,5% đã khấu trừ từ lương): 200.000.000 × 32% = 64.000.000 đồng.",
+          "Sau 3 tháng: 192.000.000 đồng phải nộp lại.",
+          "Tiền chậm đóng 0,03%/ngày: nếu tính bình quân 60 ngày chậm trên toàn bộ số nợ, khoảng 192.000.000 × 0,03% × 60 = 3.456.000 đồng (cách tính thực tế theo từng tháng nợ và số ngày cụ thể).",
+          "Tiền phạt hành chính nếu bị lập biên bản với hành vi chậm đóng: từ 12% đến 15% số tiền chậm đóng, tức khoảng 23 đến 28,8 triệu đồng với mức áp dụng cho cá nhân; mức với tổ chức và mức tối đa đối chiếu nghị định."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý nghiêm trọng: phần 10,5% đã khấu trừ từ lương người lao động mà không nộp vào quỹ còn làm phát sinh tranh chấp lao động và có thể bị coi là chiếm giữ tiền của người lao động. Ngoài ra, nếu người lao động ốm đau, sinh con trong thời gian doanh nghiệp nợ đóng, việc giải quyết chế độ bị ảnh hưởng và doanh nghiệp có thể phải chịu trách nhiệm chi trả."
+      },
+      {
+        "type": "h2",
+        "text": "Những hình thức “tối ưu” dễ bị coi là vi phạm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ký hợp đồng cộng tác viên, khoán việc cho người làm việc thường xuyên dưới sự quản lý của công ty.",
+          "Tách lương thành mức đóng bảo hiểm thấp và nhiều khoản phụ cấp trả thường xuyên, ổn định.",
+          "Chỉ đăng ký BHXH sau khi hết thử việc dù đã ký hợp đồng lao động có thỏa thuận thử việc.",
+          "Thỏa thuận với người lao động “không đóng BHXH để nhận thêm tiền” – thỏa thuận này không có giá trị miễn trừ nghĩa vụ.",
+          "Chậm báo giảm khi nghỉ việc hoặc chậm chốt sổ, làm ảnh hưởng quyền lợi người lao động."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist tự rà soát BHXH"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Danh sách người đang làm việc khớp với danh sách tham gia BHXH tháng gần nhất.",
+          "Mọi hợp đồng từ đủ 1 tháng trở lên đã được đăng ký trong thời hạn quy định.",
+          "Tiền lương đóng không thấp hơn lương tối thiểu vùng và gồm đủ các khoản phụ cấp, bổ sung trả thường xuyên.",
+          "Tham số trần đóng cập nhật theo lương cơ sở mới (50,6 triệu đồng từ 01/07/2026).",
+          "Nộp tiền đúng hạn, đối chiếu kết quả ghi nhận của cơ quan BHXH hằng tháng.",
+          "Báo tăng, báo giảm, điều chỉnh mức đóng được lập kịp thời khi có biến động.",
+          "Có người chịu trách nhiệm và lịch kiểm tra định kỳ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline giúp kiểm soát nghĩa vụ BHXH ra sao"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Bảo hiểm của HrOnline 2.0 kế thừa hồ sơ nhân sự, lưu quá trình tham gia theo giai đoạn không ghi đè và quá trình đóng theo tháng (phải đóng, đã kê khai, cơ quan BHXH ghi nhận, truy thu, điều chỉnh), cùng số tiền đã nộp và công nợ. Hồ sơ kê khai theo đợt (báo tăng, giảm, tạm dừng, điều chỉnh, truy thu) được kiểm tra trước khi xuất file nộp hoặc gửi qua kết nối dịch vụ khai báo nếu doanh nghiệp đã cấu hình. Hệ thống đối chiếu dữ liệu với bảng lương để phát hiện chênh lệch trước khi cơ quan quản lý phát hiện."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15).",
+          "Nghị định 274/2025/NĐ-CP quy định chi tiết về chậm đóng, trốn đóng BHXH bắt buộc, bảo hiểm thất nghiệp.",
+          "Nghị định 283/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội (thay thế Nghị định 12/2022/NĐ-CP).",
+          "Bộ luật Hình sự (Điều 216).",
+          "Nghị định 161/2026/NĐ-CP về lương cơ sở."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Không đóng BHXH cho nhân viên bị phạt bao nhiêu?",
+        "a": "Ngoài việc phải nộp đủ số tiền và tiền chậm đóng 0,03%/ngày, doanh nghiệp bị phạt hành chính theo Nghị định 283/2026/NĐ-CP (từ 10/09/2026). Chậm đóng bị phạt từ 12% đến 15% số tiền chậm đóng; trốn đóng bị phạt nặng hơn, tổ chức có thể bị phạt đến 150 triệu đồng theo các bản tóm tắt đã công bố. Hãy đối chiếu văn bản gốc."
+      },
+      {
+        "q": "Thỏa thuận với nhân viên không đóng BHXH có được không?",
+        "a": "Không. BHXH bắt buộc là nghĩa vụ theo luật; thỏa thuận không đóng không miễn trừ trách nhiệm của doanh nghiệp và vẫn bị truy thu, xử phạt."
+      },
+      {
+        "q": "Trốn đóng BHXH có bị đi tù không?",
+        "a": "Có thể. Điều 216 Bộ luật Hình sự quy định tội trốn đóng BHXH, BHYT, BHTN khi đáp ứng các điều kiện về số tiền, số người và tiền sử vi phạm theo luật định."
+      },
+      {
+        "q": "Đang thử việc có phải đóng BHXH không?",
+        "a": "Nếu thử việc được thỏa thuận trong hợp đồng lao động từ đủ 1 tháng trở lên, người lao động thuộc đối tượng tham gia BHXH bắt buộc. Với hợp đồng thử việc riêng, doanh nghiệp nên đối chiếu quy định hiện hành và hướng dẫn của cơ quan BHXH."
+      }
+    ]
+  },
+  "en": {
+    "slug": "social-insurance-penalties",
+    "title": "Penalties for not paying social insurance in Vietnam (2026)",
+    "description": "Penalties in 2026 for unpaid, late or evaded social insurance under the 2024 Social Insurance Law and Decree 283/2026/ND-CP: fines, back payments, 0.03% daily charge.",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Not paying, or under-paying, social insurance may save a few percent of payroll in the short term, but the real risk is far larger: full back payment, daily charges, administrative fines, public disclosure and, in serious cases, criminal liability. In 2026 the framework for late payment and evasion was tightened further by the 2024 Social Insurance Law and a new penalty decree. This article summarises the sanctions, works through an example and offers a self-check list. Figures should be checked against current regulations before use."
+      },
+      {
+        "type": "h2",
+        "text": "Who must be covered?"
+      },
+      {
+        "type": "p",
+        "text": "Under the 2024 Social Insurance Law (No. 41/2024/QH15, effective 1 July 2025), employees with labour contracts of one month or more must be covered by compulsory social insurance. The law also extends coverage to groups such as part-time employees earning at least the minimum contribution base and unpaid enterprise managers – check Article 2 for the full list. A “freelance” or “service” agreement that in substance involves paid, managed work is still a labour contract under Article 13 of the 2019 Labour Code."
+      },
+      {
+        "type": "p",
+        "text": "Employers must register employees within the statutory period after signing and pay monthly or under the registered method. Common rates: employer 21.5% (social 17.5%, health 3%, unemployment 1%), employee 10.5% (social 8%, health 1.5%, unemployment 1%)."
+      },
+      {
+        "type": "h2",
+        "text": "Late payment versus evasion"
+      },
+      {
+        "type": "p",
+        "text": "The 2024 law separates the two concepts with different consequences. Decree 274/2025/ND-CP details how amounts and periods of late payment and evasion are determined."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "late-vs-evasion",
+          "kind": "compare",
+          "title": "Late payment versus evasion",
+          "caption": "Evasion means deliberately not registering or under-registering; sanctions are heavier than for late payment and may be criminal.",
+          "alt": "Comparison of late payment and evasion of social insurance: late payment means correct registration but late or partial payment; evasion means not registering, under-registering people or declaring lower salaries.",
+          "left": {
+            "title": "Late payment",
+            "items": [
+              "Correct people and salaries registered",
+              "Partial or late payment",
+              "Pay in full + 0.03% per day",
+              "Fine as a % of the amount"
+            ]
+          },
+          "right": {
+            "title": "Evasion",
+            "items": [
+              "People not or partly registered",
+              "Insured salary declared too low",
+              "Back pay + 0.03%/day + heavier fines",
+              "Possible criminal liability"
+            ]
+          }
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Late payment: the right people and salaries are registered, but the amount due is unpaid or partly paid after the deadline.",
+          "Evasion: conduct such as not registering or under-registering people, declaring a contribution salary below the legal base, or deliberately not paying registered amounts after the statutory period – see the 2024 law and Decree 274/2025/ND-CP for details."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sanctions employers may face"
+      },
+      {
+        "type": "h3",
+        "text": "1. Pay in full plus 0.03% per day"
+      },
+      {
+        "type": "p",
+        "text": "This remedial obligation applies regardless of fines. The employer pays the outstanding amount plus 0.03% of it for each day of delay into the fund. The longer the delay, the larger the charge."
+      },
+      {
+        "type": "h3",
+        "text": "2. Administrative fines"
+      },
+      {
+        "type": "p",
+        "text": "From 10 September 2026, Decree 283/2026/ND-CP on administrative penalties in labour and social insurance replaces Decree 12/2022/ND-CP. Key points from published summaries:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Late payment: a fine of 12% to 15% of the late amount at the time of the violation record, subject to a maximum; very small amounts may lead only to a warning.",
+          "Evasion: higher fines; press reports say organisations may be fined up to VND 150 million.",
+          "Not registering or under-registering people: fines scale with the number of employees affected.",
+          "Fine amounts in the decree apply to individuals; organisations are fined twice as much.",
+          "Unemployment insurance has separate provisions for late payment and evasion."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Because exact figures (maximums, warning thresholds, bands by headcount) must be read from Article 43 and related articles of Decree 283/2026/ND-CP, check the current text or ask the local social insurance office."
+      },
+      {
+        "type": "h3",
+        "text": "3. Other measures"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "No consideration for awards or emulation titles during the violation, under the 2024 law.",
+          "Public disclosure of the violation."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "4. Criminal liability"
+      },
+      {
+        "type": "p",
+        "text": "Article 216 of the Criminal Code covers evasion of social, health and unemployment insurance for employees. When the amount or number of employees reaches statutory thresholds and there is a prior administrative penalty, responsible individuals and the commercial legal entity may face fines or imprisonment. This is a direct personal risk for the legal representative and chief accountant."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: late payment"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a company with 20 employees and a total insured payroll of VND 200 million a month fails to pay social, health and unemployment insurance for three months due to cash-flow problems."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Monthly amount due (employer 21.5% plus the employee 10.5% already withheld): 200,000,000 × 32% = VND 64,000,000.",
+          "After three months: VND 192,000,000 outstanding.",
+          "Daily charge at 0.03%: with an average of 60 days' delay on the whole debt, about 192,000,000 × 0.03% × 60 = VND 3,456,000 (actual calculation is per month of debt and exact days).",
+          "Administrative fine if a violation record is made for late payment: 12% to 15% of the late amount, roughly VND 23 to 28.8 million at the individual rate; check the decree for the organisation rate and maximum."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Critically, the 10.5% withheld from employees' pay but not remitted also creates labour disputes and may be treated as misappropriation of employees' money. If employees fall ill or give birth while contributions are outstanding, benefit claims are affected and the employer may bear the cost."
+      },
+      {
+        "type": "h2",
+        "text": "“Optimisations” likely to be treated as violations"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Freelance or piece-work agreements for people working regularly under company management.",
+          "Splitting pay into a low insured salary plus regular, stable allowances.",
+          "Registering only after probation even though probation is part of the labour contract.",
+          "Agreeing with employees to skip insurance in exchange for extra cash – such agreements do not remove the obligation.",
+          "Late decrease reports or late book closure on resignation, harming employees' rights."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Social insurance self-check"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Active employee list matches last month's insured list.",
+          "Every contract of one month or more registered on time.",
+          "Insured salary not below the regional minimum wage and including regular allowances and supplements.",
+          "Ceiling updated for the new base salary (VND 50.6 million from 1 July 2026).",
+          "Payments on time and reconciled monthly with the agency's records.",
+          "Increase, decrease and adjustment declarations filed promptly.",
+          "A named owner and a regular review schedule."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline helps"
+      },
+      {
+        "type": "p",
+        "text": "The HrOnline 2.0 Insurance module inherits HR records, keeps participation history by period without overwriting, and tracks monthly contributions (due, declared, recorded by the agency, back-paid, adjusted) with amounts paid and outstanding. Declaration batches (increase, decrease, suspension, adjustment, back payment) are validated before export or, where configured, sent through a declaration service connector. The system reconciles insurance with payroll to catch discrepancies before the authorities do."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "2024 Law on Social Insurance (No. 41/2024/QH15).",
+          "Decree 274/2025/ND-CP on late payment and evasion of compulsory social and unemployment insurance.",
+          "Decree 283/2026/ND-CP on administrative penalties in labour and social insurance (replacing Decree 12/2022/ND-CP).",
+          "Criminal Code (Article 216).",
+          "Decree 161/2026/ND-CP on the base salary."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the fine for not paying social insurance?",
+        "a": "Besides paying the full amount plus 0.03% per day, employers face fines under Decree 283/2026/ND-CP from 10 September 2026. Late payment is fined at 12% to 15% of the late amount; evasion is fined more heavily, with organisations reportedly facing up to VND 150 million. Check the official text."
+      },
+      {
+        "q": "Can employees agree to skip social insurance?",
+        "a": "No. Compulsory insurance is a legal duty; such agreements do not exempt the employer, who remains liable for back payments and fines."
+      },
+      {
+        "q": "Can evasion lead to prison?",
+        "a": "Yes. Article 216 of the Criminal Code criminalises evasion of social, health and unemployment insurance when statutory thresholds on amount, headcount and prior violations are met."
+      },
+      {
+        "q": "Must insurance be paid during probation?",
+        "a": "If probation is part of a labour contract of one month or more, compulsory insurance applies. For a separate probation contract, check current rules and guidance from the insurance agency."
+      }
+    ]
+  }
+}

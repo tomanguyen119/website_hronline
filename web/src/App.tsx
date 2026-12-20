@@ -7,29 +7,31 @@ import { applyHead, headFor } from './seo/head';
 import { track } from './lib/analytics';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
-import { MobileCtaBar } from './components/MobileCtaBar';
+import { FloatingCta, MobileCtaBar } from './components/MobileCtaBar';
 import { isPageLoaded, loadPage, pageModule as mod } from './pages/registry';
 
 function PageView({ page }: { page?: PageDef }) {
   if (!page) { const { NotFound } = mod('Company'); return <NotFound />; }
   switch (page.kind) {
     case 'home': { const { Home } = mod('Home'); return <Home />; }
-    case 'solutions': { const { SolutionsIndex } = mod('Solutions'); return <SolutionsIndex page={page} />; }
+    case 'product': { const { Product } = mod('Solutions'); return <Product page={page} />; }
+    case 'features': case 'solutions': { const { FeaturesHub } = mod('Solutions'); return <FeaturesHub page={page} />; }
     case 'solution': { const { Solution } = mod('Solutions'); return <Solution page={page} />; }
     case 'industries': { const { IndustriesIndex } = mod('Industries'); return <IndustriesIndex page={page} />; }
     case 'industry': { const { Industry } = mod('Industries'); return <Industry page={page} />; }
-    case 'platform': { const { Platform } = mod('Company'); return <Platform page={page} />; }
+    case 'agents': case 'ai-hrm': { const { Agents } = mod('Agents'); return <Agents page={page} />; }
+    case 'agent': { const { AgentDetail } = mod('Agents'); return <AgentDetail page={page} />; }
+    case 'customers': { const { Customers } = mod('Customers'); return <Customers page={page} />; }
+    case 'story': { const { Story } = mod('Customers'); return <Story page={page} />; }
     case 'about': { const { About } = mod('Company'); return <About page={page} />; }
     case 'consultation': case 'demo': case 'quote': { const { LeadForm } = mod('LeadForm'); return <LeadForm page={page} />; }
     case 'pricing': { const { Pricing } = mod('Pricing'); return <Pricing page={page} />; }
-    case 'compare': { const { Compare } = mod('Compare'); return <Compare page={page} />; }
     case 'resources': { const { Resources } = mod('Resources'); return <Resources page={page} />; }
     case 'security': { const { Security } = mod('Technology'); return <Security page={page} />; }
     case 'architecture': { const { Architecture } = mod('Technology'); return <Architecture page={page} />; }
-    case 'agents': { const { Agents } = mod('Agents'); return <Agents page={page} />; }
-    case 'agent': { const { AgentDetail } = mod('Agents'); return <AgentDetail page={page} />; }
     case 'thanks': { const { Thanks } = mod('Thanks'); return <Thanks />; }
     case 'insights': { const { InsightsIndex } = mod('Insights'); return <InsightsIndex page={page} />; }
+    case 'category': { const { InsightsIndex } = mod('Insights'); return <InsightsIndex page={page} />; }
     case 'article': { const { Article } = mod('Insights'); return <Article page={page} />; }
     case 'privacy': { const { Privacy } = mod('Company'); return <Privacy page={page} />; }
   }
@@ -73,6 +75,7 @@ export function App() {
       </main>
       <Footer />
       <MobileCtaBar hidden={isForm} />
+      <FloatingCta hidden={isForm || m?.page.kind === 'thanks'} />
     </LocaleProvider>
   ));
 }

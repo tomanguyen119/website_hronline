@@ -30,26 +30,26 @@ try {
   for (const locale of ['vi', 'en']) {
     const { resources } = await server.ssrLoadModule(`/src/content/${locale}/resources.ts`);
     const L = locale === 'vi'
-      ? { site: 'www.hronline.vn', done: 'Đã làm', page: 'Trang', free: 'Tài liệu miễn phí · được phép chia sẻ nội bộ doanh nghiệp' }
-      : { site: 'www.hronline.vn', done: 'Done', page: 'Page', free: 'Free resource · may be shared within your company' };
+      ? { site: 'hronline.vn', done: 'Đã làm', page: 'Trang', free: 'Tài liệu miễn phí · được phép chia sẻ nội bộ doanh nghiệp' }
+      : { site: 'hronline.vn', done: 'Done', page: 'Page', free: 'Free resource · may be shared within your company' };
     for (const [key, r] of Object.entries(resources.items)) {
       const html = `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><style>${fontCss}
         @page { size: A4; margin: 18mm 16mm 20mm; }
         * { box-sizing: border-box; } body { font-family: 'Inter Variable', sans-serif; color: #0F1B2D; font-size: 10.5pt; line-height: 1.5; margin: 0; }
         h1, h2 { font-family: 'Manrope Variable', sans-serif; }
-        .cover { background: #082653; color: #fff; border-radius: 10px; padding: 26px 28px; position: relative; overflow: hidden; }
-        .cover:after { content: ''; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(255,138,0,.45), transparent 70%); }
+        .cover { background: #0B1B33; color: #fff; border-radius: 10px; padding: 26px 28px; position: relative; overflow: hidden; }
+        .cover:after { content: ''; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(0,164,152,.35), transparent 70%); }
         .logo { background: #fff; display: inline-block; padding: 8px 12px; border-radius: 8px; } .logo img { height: 34px; display: block; }
-        .tag { color: #FF8A00; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 8.5pt; margin-top: 18px; }
+        .tag { color: #2CC4B4; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 8.5pt; margin-top: 18px; }
         h1 { font-size: 21pt; line-height: 1.2; margin: 6px 0 8px; } .sum { color: rgba(255,255,255,.85); margin: 0; }
         .intro { margin: 18px 0 6px; }
-        h2 { color: #0B3D91; font-size: 13pt; margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #FF8A00; break-after: avoid; }
+        h2 { color: #286CB4; font-size: 13pt; margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #2CC4B4; break-after: avoid; }
         table { width: 100%; border-collapse: collapse; } tr { break-inside: avoid; }
         td { padding: 6px 4px; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
         td.n { width: 30px; color: #64748B; font-weight: 600; } td.box { width: 52px; text-align: center; }
-        .cb { display: inline-block; width: 13px; height: 13px; border: 1.5px solid #0B3D91; border-radius: 3px; margin-top: 2px; }
+        .cb { display: inline-block; width: 13px; height: 13px; border: 1.5px solid #286CB4; border-radius: 3px; margin-top: 2px; }
         th { font-size: 8pt; color: #64748B; text-align: center; font-weight: 600; }
-        .note { margin-top: 20px; background: #EEF3FB; border-left: 4px solid #0B3D91; padding: 10px 14px; border-radius: 4px; break-inside: avoid; }
+        .note { margin-top: 20px; background: #EEF3FB; border-left: 4px solid #286CB4; padding: 10px 14px; border-radius: 4px; break-inside: avoid; }
         .foot { margin-top: 18px; color: #64748B; font-size: 8.5pt; }
       </style></head><body>
         <div class="cover"><div class="logo"><img src="${logo}" alt="HROnline"></div>

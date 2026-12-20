@@ -101,7 +101,7 @@ export default defineConfig({
           if (id.startsWith('\0virtual:content/') && !id.endsWith('/parts')) return 'content-' + id.slice('\0virtual:content/'.length).replace('/', '-');
           // Icons and the small components most pages share: one chunk each instead of a dozen tiny requests.
           if (id.includes('/node_modules/lucide-react/')) return 'icons';
-          if (/\/src\/components\/(Shot|Breadcrumbs|PageHero|CtaBand|cards|ui|icons|brandGlyphs|Logo)\.tsx$/.test(id)) return 'shared';
+          if (/\/src\/components\/(Shot|Breadcrumbs|PageHero|CtaBand|cards|ui|icons|Logo|logoPaths|frames)\.tsx?$/.test(id)) return 'shared';
           return undefined;
         },
       },

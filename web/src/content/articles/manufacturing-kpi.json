@@ -1,0 +1,538 @@
+{
+  "key": "manufacturing-kpi",
+  "published": "2026-08-02",
+  "updated": "2026-12-20",
+  "cover": "kpiIndicators",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "kpi-management-process",
+    "employee-performance-metrics",
+    "year-end-kpi-evaluation"
+  ],
+  "vi": {
+    "slug": "quan-ly-kpi-san-xuat",
+    "title": "Quản lý KPI sản xuất: bộ chỉ số, cách tính OEE và phân tầng",
+    "description": "Quản lý KPI sản xuất từ nhà máy đến tổ và công nhân: bộ chỉ số an toàn, chất lượng, giao hàng, năng suất, chi phí, cách tính OEE kèm ví dụ và lỗi thường gặp.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trong nhà máy, mọi người đều bận rộn nhưng không phải lúc nào cũng rõ ca hôm nay làm tốt hay chưa. Quản lý KPI sản xuất giúp trả lời câu hỏi đó bằng số liệu: sản lượng đạt bao nhiêu so với kế hoạch, máy dừng bao lâu, bao nhiêu sản phẩm lỗi, có ai bị tai nạn không, chi phí trên mỗi sản phẩm thay đổi ra sao. Khi KPI được phân tầng đúng từ nhà máy xuống chuyền, tổ và từng công nhân, mỗi người biết mình đóng góp vào kết quả chung như thế nào."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết trình bày bộ KPI sản xuất theo năm nhóm, cách tính OEE – chỉ số hiệu quả thiết bị tổng thể – kèm ví dụ, cách phân tầng KPI và những lỗi thường gặp khi gắn KPI sản xuất với đánh giá nhân viên."
+      },
+      {
+        "type": "h2",
+        "text": "Bộ KPI sản xuất theo 5 nhóm"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều nhà máy tổ chức KPI theo năm nhóm: An toàn, Chất lượng, Giao hàng, Năng suất và Chi phí. Thứ tự này cũng là thứ tự ưu tiên khi các mục tiêu xung đột – không đánh đổi an toàn lấy sản lượng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "mfg-groups",
+          "kind": "matrix",
+          "title": "Bộ KPI sản xuất theo 5 nhóm và cấp áp dụng",
+          "caption": "Không phải KPI nào cũng xuống tới từng công nhân; chỉ giao cho cá nhân những chỉ số họ tác động trực tiếp.",
+          "alt": "Bảng KPI sản xuất theo năm nhóm an toàn, chất lượng, giao hàng, năng suất, chi phí với ví dụ chỉ số ở cấp nhà máy, cấp chuyền tổ và cấp công nhân.",
+          "corner": "Nhóm",
+          "columns": [
+            "Cấp nhà máy",
+            "Cấp chuyền, tổ",
+            "Cấp công nhân"
+          ],
+          "rows": [
+            {
+              "label": "An toàn",
+              "cells": [
+                "Số vụ tai nạn lao động",
+                "Vi phạm an toàn",
+                "Tuân thủ bảo hộ"
+              ]
+            },
+            {
+              "label": "Chất lượng",
+              "cells": [
+                "Khiếu nại khách hàng",
+                "Tỷ lệ lỗi tại chuyền",
+                "Sản phẩm lỗi cá nhân"
+              ]
+            },
+            {
+              "label": "Giao hàng",
+              "cells": [
+                "Giao hàng đúng hạn",
+                "Hoàn thành kế hoạch ca",
+                "Hoàn thành định mức"
+              ]
+            },
+            {
+              "label": "Năng suất",
+              "cells": [
+                "OEE toàn nhà máy",
+                "OEE chuyền",
+                "Sản phẩm / giờ công"
+              ]
+            },
+            {
+              "label": "Chi phí",
+              "cells": [
+                "Chi phí / sản phẩm",
+                "Hao hụt vật tư",
+                "Hao hụt cá nhân"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "An toàn"
+      },
+      {
+        "type": "p",
+        "text": "Số vụ tai nạn lao động, số ngày mất do tai nạn, số vi phạm quy định an toàn, tỷ lệ hoàn thành huấn luyện an toàn. Doanh nghiệp cần tuân thủ Luật An toàn, vệ sinh lao động và các văn bản hướng dẫn hiện hành về huấn luyện, khai báo tai nạn."
+      },
+      {
+        "type": "h3",
+        "text": "Chất lượng"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ sản phẩm lỗi tại công đoạn, tỷ lệ đạt ngay lần đầu (first pass yield), số khiếu nại khách hàng, chi phí làm lại."
+      },
+      {
+        "type": "h3",
+        "text": "Giao hàng"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ đơn hàng giao đúng hạn, đúng số lượng; tỷ lệ hoàn thành kế hoạch sản xuất theo ca, theo ngày."
+      },
+      {
+        "type": "h3",
+        "text": "Năng suất"
+      },
+      {
+        "type": "p",
+        "text": "OEE, sản lượng trên giờ công, thời gian chuyển đổi sản phẩm, thời gian dừng máy."
+      },
+      {
+        "type": "h3",
+        "text": "Chi phí"
+      },
+      {
+        "type": "p",
+        "text": "Chi phí sản xuất trên đơn vị sản phẩm, tỷ lệ hao hụt nguyên vật liệu, năng lượng tiêu thụ trên đơn vị sản phẩm, chi phí làm thêm giờ."
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính OEE"
+      },
+      {
+        "type": "p",
+        "text": "OEE (Overall Equipment Effectiveness) đo mức độ sử dụng hiệu quả thiết bị, là tích của ba thành phần:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mức sẵn sàng (Availability) = thời gian chạy thực tế / thời gian kế hoạch.",
+          "Hiệu suất (Performance) = (số sản phẩm × thời gian chu kỳ lý tưởng) / thời gian chạy thực tế.",
+          "Chất lượng (Quality) = số sản phẩm đạt / tổng số sản phẩm.",
+          "OEE = Mức sẵn sàng × Hiệu suất × Chất lượng."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính OEE một ca"
+      },
+      {
+        "type": "p",
+        "text": "Giả định ca làm việc có thời gian kế hoạch 480 phút. Máy dừng do hỏng hóc và chuyển đổi khuôn 48 phút, thời gian chạy thực tế 432 phút → Mức sẵn sàng = 432 / 480 = 90%. Thời gian chu kỳ lý tưởng 1 phút/sản phẩm, ca sản xuất được 400 sản phẩm → Hiệu suất = 400 × 1 / 432 = 92,6%. Trong 400 sản phẩm có 380 sản phẩm đạt → Chất lượng = 380 / 400 = 95%. OEE = 90% × 92,6% × 95% ≈ 79,2%."
+      },
+      {
+        "type": "p",
+        "text": "Phân tích: tổn thất lớn nhất nằm ở mức sẵn sàng (mất 10%), nên ưu tiên giảm thời gian dừng máy và chuyển đổi khuôn trước khi thúc công nhân tăng tốc độ."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "oee",
+          "kind": "bars",
+          "title": "Ba thành phần của OEE trong một ca",
+          "caption": "Giả định ca 480 phút, dừng máy 48 phút, chu kỳ lý tưởng 1 phút/sản phẩm, 400 sản phẩm trong đó 380 đạt. OEE ≈ 79,2%.",
+          "alt": "Biểu đồ cột ví dụ giả định ba thành phần OEE: mức sẵn sàng 90%, hiệu suất 92,6%, chất lượng 95% và OEE 79,2%.",
+          "note": "Ví dụ giả định",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Mức sẵn sàng",
+              "value": 90,
+              "tone": "muted"
+            },
+            {
+              "label": "Hiệu suất",
+              "value": 92.6,
+              "tone": "muted"
+            },
+            {
+              "label": "Chất lượng",
+              "value": 95,
+              "tone": "muted"
+            },
+            {
+              "label": "OEE",
+              "value": 79.2,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Phân tầng KPI sản xuất"
+      },
+      {
+        "type": "p",
+        "text": "Một hệ thống KPI sản xuất hiệu quả nối liền bốn cấp:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Nhà máy: mục tiêu năm theo năm nhóm, gắn với kế hoạch kinh doanh.",
+          "Xưởng, chuyền: phân bổ mục tiêu theo công suất và sản phẩm của từng chuyền.",
+          "Tổ, ca: theo dõi hằng ca trên bảng thông tin tại chuyền, họp giao ca 10–15 phút.",
+          "Công nhân: chỉ những chỉ số cá nhân tác động được – hoàn thành định mức, sản phẩm lỗi cá nhân, tuân thủ an toàn, chuyên cần."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc quan trọng: OEE là chỉ số của thiết bị và hệ thống; không nên dùng OEE để đánh giá cá nhân công nhân, vì phần lớn tổn thất đến từ máy móc, vật tư, kế hoạch."
+      },
+      {
+        "type": "p",
+        "text": "Bảng thông tin tại chuyền nên đơn giản: mục tiêu ca, kết quả theo từng giờ, số sản phẩm lỗi, thời gian dừng máy kèm nguyên nhân và một ô cho hành động khắc phục. Tổ trưởng cập nhật theo giờ giúp phát hiện vấn đề trong ca thay vì chỉ biết vào ngày hôm sau."
+      },
+      {
+        "type": "h2",
+        "text": "Gắn KPI sản xuất với lương thưởng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương sản phẩm: trả theo số lượng sản phẩm đạt chất lượng nhân với đơn giá từng công đoạn; cần tách sản phẩm lỗi để không khuyến khích làm nhanh ẩu.",
+          "Thưởng năng suất theo tổ: khi sản phẩm là kết quả của cả chuyền, thưởng theo tổ rồi phân bổ theo ngày công và hệ số vị trí thường công bằng hơn thưởng cá nhân.",
+          "Điều kiện chặn: có tai nạn lao động do vi phạm quy định hoặc lỗi chất lượng nghiêm trọng thì không xét thưởng kỳ đó.",
+          "Lưu ý pháp lý: cách trả lương, thưởng phải được quy định trong quy chế lương thưởng, thỏa ước hoặc hợp đồng theo Bộ luật Lao động 2019; tiền lương không thấp hơn mức lương tối thiểu vùng hiện hành khi làm đủ thời giờ làm việc bình thường."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ đo sản lượng, bỏ qua chất lượng và an toàn.",
+          "Giao OEE cho cá nhân công nhân, gây bức xúc khi máy hỏng không do họ.",
+          "Số liệu ghi tay cuối ca, sai lệch và chậm, không kịp điều chỉnh trong ca.",
+          "Quá nhiều chỉ số trên bảng thông tin, tổ trưởng không biết tập trung vào đâu.",
+          "Không đối chiếu sản lượng với ngày công, giờ công thực tế, nên năng suất bị tính sai."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho quản đốc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi chuyền đã có mục tiêu ca theo năm nhóm chưa?",
+          "Thời gian dừng máy có được ghi nguyên nhân theo mã thống nhất không?",
+          "Sản phẩm lỗi có được truy về công đoạn và người thực hiện không?",
+          "Họp giao ca có xem lại KPI ca trước và hành động khắc phục không?",
+          "KPI cá nhân có chỉ gồm những yếu tố công nhân tự kiểm soát được không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu nhân sự cho KPI sản xuất trên HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 không phải là hệ thống điều hành sản xuất, nhưng cung cấp phần dữ liệu nhân sự cho KPI sản xuất: xếp ca và bảng công theo giờ thực tế, lương sản phẩm theo công đoạn (tách dòng nhiều nơi làm), thư viện KPI với nhiều cách tính điểm và thẻ KPI theo chức danh, cùng đào tạo an toàn có chứng nhận. Số liệu sản lượng, dừng máy từ hệ thống sản xuất có thể được nhập theo kỳ để tính KPI."
+      }
+    ],
+    "faq": [
+      {
+        "q": "OEE bao nhiêu là tốt?",
+        "a": "Không có con số chung cho mọi ngành. Quan trọng hơn là theo dõi xu hướng OEE của chính nhà máy và xác định thành phần nào (sẵn sàng, hiệu suất, chất lượng) đang gây tổn thất lớn nhất."
+      },
+      {
+        "q": "Có nên đánh giá công nhân bằng OEE không?",
+        "a": "Không nên. OEE phản ánh hiệu quả của cả hệ thống thiết bị, vật tư, kế hoạch. Với công nhân, dùng chỉ số họ kiểm soát được như hoàn thành định mức, sản phẩm lỗi cá nhân, tuân thủ an toàn."
+      },
+      {
+        "q": "KPI an toàn có nên gắn với thưởng?",
+        "a": "Nên dùng làm điều kiện chặn hoặc hệ số, nhưng tránh thiết kế khiến công nhân che giấu sự cố để giữ thưởng. Khuyến khích báo cáo sự cố suýt xảy ra."
+      },
+      {
+        "q": "Bao lâu nên rà soát định mức sản xuất?",
+        "a": "Khi thay đổi công nghệ, sản phẩm, quy trình hoặc ít nhất mỗi năm một lần, có tham khảo ý kiến tổ chức đại diện người lao động theo quy định."
+      }
+    ]
+  },
+  "en": {
+    "slug": "manufacturing-kpi",
+    "title": "Manufacturing KPI management: metrics, OEE and cascading",
+    "description": "Managing manufacturing KPIs from plant to team and operator: safety, quality, delivery, productivity and cost metrics, how to calculate OEE, and common mistakes.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "On the shop floor everyone is busy, yet it is not always clear whether today's shift went well. Manufacturing KPIs answer that with data: output against plan, machine downtime, defects, accidents and cost per unit. When KPIs cascade correctly from plant to line, team and operator, everyone sees how they contribute."
+      },
+      {
+        "type": "p",
+        "text": "This article sets out manufacturing KPIs in five groups, explains OEE (overall equipment effectiveness) with an example, describes cascading and highlights mistakes when linking production KPIs to employee evaluation."
+      },
+      {
+        "type": "h2",
+        "text": "Five groups of manufacturing KPIs"
+      },
+      {
+        "type": "p",
+        "text": "Many plants organise KPIs as Safety, Quality, Delivery, Productivity and Cost – also the order of priority when goals conflict: never trade safety for output."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "mfg-groups",
+          "kind": "matrix",
+          "title": "Manufacturing KPIs by group and level",
+          "caption": "Not every KPI should reach individual operators; assign only what they directly influence.",
+          "alt": "Manufacturing KPIs in five groups – safety, quality, delivery, productivity, cost – with example metrics at plant, line or team, and operator level.",
+          "corner": "Group",
+          "columns": [
+            "Plant level",
+            "Line, team level",
+            "Operator level"
+          ],
+          "rows": [
+            {
+              "label": "Safety",
+              "cells": [
+                "Lost-time accidents",
+                "Safety violations",
+                "PPE compliance"
+              ]
+            },
+            {
+              "label": "Quality",
+              "cells": [
+                "Customer complaints",
+                "In-line defect rate",
+                "Personal defects"
+              ]
+            },
+            {
+              "label": "Delivery",
+              "cells": [
+                "On-time delivery",
+                "Shift plan completion",
+                "Standard output met"
+              ]
+            },
+            {
+              "label": "Productivity",
+              "cells": [
+                "Plant OEE",
+                "Line OEE",
+                "Units per labour hour"
+              ]
+            },
+            {
+              "label": "Cost",
+              "cells": [
+                "Cost per unit",
+                "Material losses",
+                "Personal scrap"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Safety: accidents, days lost, safety violations and safety-training completion, in line with the Law on Occupational Safety and Hygiene and current guidance on training and accident reporting.",
+          "Quality: defect rate by process, first pass yield, customer complaints, rework cost.",
+          "Delivery: on-time, in-full delivery; completion of the production plan by shift and day.",
+          "Productivity: OEE, output per labour hour, changeover time, downtime.",
+          "Cost: production cost per unit, material loss, energy per unit, overtime cost."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to calculate OEE"
+      },
+      {
+        "type": "p",
+        "text": "OEE measures how effectively equipment is used, as the product of three factors:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Availability = actual run time / planned time.",
+          "Performance = (units × ideal cycle time) / actual run time.",
+          "Quality = good units / total units.",
+          "OEE = Availability × Performance × Quality."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example: OEE for one shift"
+      },
+      {
+        "type": "p",
+        "text": "Assume a planned time of 480 minutes. Breakdowns and die changes cost 48 minutes, leaving 432 minutes of run time → availability = 432 / 480 = 90%. With an ideal cycle of 1 minute per unit and 400 units produced → performance = 400 / 432 = 92.6%. Of 400 units, 380 are good → quality = 95%. OEE = 90% × 92.6% × 95% ≈ 79.2%."
+      },
+      {
+        "type": "p",
+        "text": "The largest loss is availability (10%), so reduce downtime and changeovers before pushing operators to work faster."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "oee",
+          "kind": "bars",
+          "title": "The three OEE factors for one shift",
+          "caption": "Assumption: 480-minute shift, 48 minutes downtime, ideal cycle of 1 minute per unit, 400 units of which 380 good. OEE ≈ 79.2%.",
+          "alt": "Hypothetical bar chart of OEE factors: availability 90%, performance 92.6%, quality 95% and OEE 79.2%.",
+          "note": "Hypothetical example",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Availability",
+              "value": 90,
+              "tone": "muted"
+            },
+            {
+              "label": "Performance",
+              "value": 92.6,
+              "tone": "muted"
+            },
+            {
+              "label": "Quality",
+              "value": 95,
+              "tone": "muted"
+            },
+            {
+              "label": "OEE",
+              "value": 79.2,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cascading manufacturing KPIs"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Plant: annual goals in the five groups, linked to the business plan.",
+          "Workshop and line: goals allocated by each line's capacity and product mix.",
+          "Team and shift: tracked every shift on a line board, with a 10–15 minute handover meeting.",
+          "Operator: only metrics they control – standard output, personal defects, safety compliance, attendance."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Key principle: OEE belongs to equipment and systems. Do not use it to assess individual operators, since most losses come from machines, materials and planning."
+      },
+      {
+        "type": "p",
+        "text": "Line boards should be simple: the shift target, hourly results, defects, downtime with causes and a box for corrective actions. When team leaders update it hourly, problems are caught during the shift rather than discovered the next day. Keep the board visible to everyone on the line."
+      },
+      {
+        "type": "h2",
+        "text": "Linking manufacturing KPIs to pay"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Piece rates: pay for good units times the rate per operation, excluding defects so speed does not trump quality.",
+          "Team productivity bonuses: when output is a line effort, paying the team and allocating by days worked and role factors is usually fairer than individual bonuses.",
+          "Gatekeepers: an accident caused by rule violations or a serious quality failure cancels that period's bonus.",
+          "Legal note: pay and bonus methods must be set out in the pay regulations, collective agreement or contract under the Labour Code 2019, and pay for normal working hours may not fall below the current regional minimum wage."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring output only, ignoring quality and safety.",
+          "Assigning OEE to individual operators, causing resentment when machines fail.",
+          "Handwritten end-of-shift data that is late and inaccurate.",
+          "Too many metrics on the line board.",
+          "Not reconciling output with actual hours worked, distorting productivity."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Supervisor checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Does each line have shift goals in all five groups?",
+          "Is downtime recorded with standard cause codes?",
+          "Can defects be traced to the operation and operator?",
+          "Does the handover meeting review the previous shift and corrective actions?",
+          "Do individual KPIs include only factors operators control?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HR data for manufacturing KPIs in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 is not a manufacturing execution system, but it supplies the HR side of production KPIs: shift rostering and timesheets based on actual hours, piece-rate pay by operation (split across work locations), a KPI library with multiple scoring methods and KPI cards by job title, and safety training with certificates. Output and downtime data from production systems can be imported per period for KPI scoring."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a good OEE?",
+        "a": "There is no universal figure. Track your own plant's OEE trend and identify which factor – availability, performance or quality – causes the biggest loss."
+      },
+      {
+        "q": "Should operators be assessed on OEE?",
+        "a": "No. OEE reflects the whole system of equipment, materials and planning. Use metrics operators control: standard output, personal defects and safety compliance."
+      },
+      {
+        "q": "Should safety KPIs affect bonuses?",
+        "a": "Use them as gatekeepers or factors, but avoid designs that encourage hiding incidents; reward near-miss reporting."
+      },
+      {
+        "q": "How often should output standards be reviewed?",
+        "a": "Whenever technology, products or processes change, and at least annually, consulting the employee representative organisation as required."
+      }
+    ]
+  }
+}

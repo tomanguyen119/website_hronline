@@ -1,22 +1,30 @@
-/**
- * Official HROnline logo (brand board supplied by HROnline, 12/2026). The image files are cut directly from the
- * brand board – shape, proportions and colours are not redrawn. Variants:
- *  - hronline-logo*        primary (navy + orange) for light backgrounds
- *  - hronline-logo-white*  reversed (white + orange) for navy backgrounds, as on the brand board
- *  - hronline-mark*        symbol only (favicon, admin)
- */
-const RATIO = 301 / 96;
+import { LOGO_VIEWBOX, MARK_VIEWBOX, hPath, logoColors, onlinePath, rPath, swooshPath } from './logoPaths';
 
-export function LogoMark({ className = 'h-8 w-8' }: { className?: string }) {
-  return <img src="/images/branding/hronline-mark-96.webp" width={96} height={96} alt="" aria-hidden="true" className={className} />;
+/**
+ * Official HROnline logo as inline SVG, traced 1:1 from public/images/branding/hronline-logo-source.jpg (shape, proportions
+ * and colours unchanged). Static files with the same paths: public/images/branding/hronline-logo(-white).svg / .png.
+ *  - default:  HR blue + ONLINE / swoosh teal, for light backgrounds
+ *  - inverted: HR white + teal, for navy backgrounds
+ */
+const RATIO = 1055 / 146;
+
+export function Logo({ inverted = false, height = 36, title = 'HROnline' }: { inverted?: boolean; height?: number; title?: string }) {
+  const blue = inverted ? '#FFFFFF' : logoColors.blue;
+  const teal = inverted ? '#2CC4B4' : logoColors.teal;
+  return (
+    <svg viewBox={LOGO_VIEWBOX} width={Math.round(height * RATIO)} height={height} role="img" aria-label={title} className="block max-w-none" focusable="false">
+      <path fill={blue} d={hPath + rPath} />
+      <path fill={teal} d={swooshPath + onlinePath} />
+    </svg>
+  );
 }
 
-export function Logo({ inverted = false, height = 44, alt = 'HROnline Construction ERP' }: { inverted?: boolean; height?: number; alt?: string }) {
+/** Symbol only (H + person swoosh): compact headers, admin, avatars. */
+export function LogoMark({ className = 'h-8 w-8', inverted = false }: { className?: string; inverted?: boolean }) {
   return (
-    <img
-      src={inverted ? '/images/branding/hronline-logo-white-96.webp' : '/images/branding/hronline-logo-96.webp'}
-      width={Math.round(height * RATIO)} height={height} alt={alt} decoding="async" className="block h-auto max-w-none"
-      style={{ height, width: Math.round(height * RATIO) }}
-    />
+    <svg viewBox={MARK_VIEWBOX} className={className} aria-hidden="true" focusable="false">
+      <path fill={inverted ? '#FFFFFF' : logoColors.blue} d={hPath} />
+      <path fill={inverted ? '#2CC4B4' : logoColors.teal} d={swooshPath} />
+    </svg>
   );
 }

@@ -2,17 +2,16 @@ export interface LegalSection { title: string; paragraphs?: string[]; items?: st
 
 export const legal = {
   metaTitle: 'Chính sách bảo mật và bảo vệ dữ liệu cá nhân | HROnline',
-  metaDescription: 'Cách HROnline / xFlow AI thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân bạn cung cấp qua website hronline.vn, theo Nghị định 13/2023/NĐ-CP.',
+  metaDescription: 'Cách HROnline (SoftOne) thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân bạn cung cấp qua website hronline.vn, theo Nghị định 13/2023/NĐ-CP.',
   title: 'Chính sách bảo mật và bảo vệ dữ liệu cá nhân',
   updatedLabel: 'Phiên bản',
-  intro: 'Chính sách này giải thích cách xFlow AI – đơn vị phát triển HROnline – xử lý dữ liệu cá nhân bạn cung cấp khi sử dụng website này, phù hợp với Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và các quy định pháp luật Việt Nam liên quan.',
+  intro: 'Chính sách này giải thích cách Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne – đơn vị cung cấp HROnline – xử lý dữ liệu cá nhân bạn cung cấp khi sử dụng website này, phù hợp với Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và các quy định pháp luật Việt Nam liên quan.',
   sections: [
-    { title: '1. Bên kiểm soát và xử lý dữ liệu', paragraphs: ['Công ty TNHH Công nghệ xFlow (xFlow AI) – mã số thuế 0319263941, trụ sở: Số 19, Đường số 32, Khu đô thị Rio Vista, Phường Phước Long, TP. Hồ Chí Minh – là đơn vị phát triển và cung cấp HROnline, đồng thời là bên kiểm soát và xử lý dữ liệu cá nhân thu thập qua website này.'] },
+    { title: '1. Bên kiểm soát và xử lý dữ liệu', paragraphs: ['Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne (SoftOne) – trụ sở: Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh, TP. Hồ Chí Minh – là đơn vị cung cấp HROnline, đồng thời là bên kiểm soát và xử lý dữ liệu cá nhân thu thập qua website này.', 'Website này không thu thập dữ liệu nhân sự bên trong phần mềm HROnline của khách hàng. Dữ liệu trong phần mềm được xử lý theo hợp đồng dịch vụ giữa SoftOne và doanh nghiệp khách hàng.'] },
     { title: '2. Dữ liệu chúng tôi thu thập', items: [
-      'Dữ liệu bạn chủ động nhập vào biểu mẫu đăng ký tư vấn / đặt lịch demo / nhận báo giá: họ tên, tên doanh nghiệp, chức vụ, số điện thoại, email, ngành nghề, quy mô, số dự án, số pháp nhân, gói quan tâm, phân hệ quan tâm, nhu cầu, thời gian mong muốn liên hệ.',
+      'Dữ liệu bạn chủ động nhập vào biểu mẫu đăng ký tư vấn / đặt lịch demo / nhận báo giá: họ tên, tên doanh nghiệp, chức vụ, số điện thoại, email, ngành nghề, quy mô, số chi nhánh, hình thức triển khai (SaaS / On-Premise), gói quan tâm, phân hệ quan tâm, nhu cầu, thời gian mong muốn liên hệ.',
       'Biểu mẫu “Gọi lại cho tôi”: chỉ họ tên và số điện thoại.',
       'Biểu mẫu tải tài liệu: họ tên, email công việc, tên doanh nghiệp và tài liệu bạn chọn tải.',
-      'Câu trả lời trong công cụ gợi ý gói (bảng giá) chỉ được xử lý trên trình duyệt của bạn, không gửi về máy chủ, trừ khi bạn tiếp tục gửi biểu mẫu nhận báo giá.',
       'Dữ liệu kỹ thuật kèm theo yêu cầu: thời điểm gửi, trang gửi biểu mẫu, nguồn truy cập và tham số chiến dịch (UTM), ngôn ngữ, trình duyệt. Địa chỉ IP chỉ được lưu dưới dạng mã băm một chiều để chống spam, không lưu IP gốc.',
       'Bằng chứng đồng ý: phiên bản chính sách bạn đã đồng ý và thời điểm đồng ý.',
       'Nếu doanh nghiệp bật công cụ phân tích (Google Analytics, Google Tag Manager, Meta Pixel), các công cụ này có thể dùng cookie để thống kê lượt truy cập theo chính sách của nhà cung cấp tương ứng.',
@@ -21,7 +20,7 @@ export const legal = {
       'Liên hệ tư vấn, sắp xếp buổi demo và trả lời yêu cầu của bạn.',
       'Gửi email xác nhận đã nhận yêu cầu (khi bạn cung cấp email) và cung cấp tài liệu bạn yêu cầu tải.',
       'Gọi lại theo yêu cầu “Gọi lại cho tôi”.',
-      'Quản lý quá trình tư vấn nội bộ (trạng thái, người phụ trách, lịch sử liên hệ, mức ưu tiên được tính tự động từ loại yêu cầu, gói, quy mô, số pháp nhân và số dự án bạn khai báo – không dùng để ra quyết định có hệ quả pháp lý đối với bạn).',
+      'Quản lý quá trình tư vấn nội bộ (trạng thái, người phụ trách, lịch sử liên hệ, mức ưu tiên được tính tự động từ loại yêu cầu, gói, quy mô và hình thức triển khai bạn khai báo – không dùng để ra quyết định có hệ quả pháp lý đối với bạn).',
       'Thống kê hiệu quả kênh tiếp thị ở dạng tổng hợp.',
       'Chống spam và lạm dụng biểu mẫu.',
     ], paragraphs: ['Chúng tôi không bán, cho thuê hay chia sẻ dữ liệu cá nhân của bạn cho bên thứ ba vì mục đích tiếp thị.'] },

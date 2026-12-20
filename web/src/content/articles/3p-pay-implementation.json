@@ -1,0 +1,417 @@
+{
+  "key": "3p-pay-implementation",
+  "published": "2026-05-04",
+  "updated": "2026-12-20",
+  "cover": "salaryAdjust",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "3p-salary-structure",
+    "pay-regulation",
+    "kpi-examples-by-department"
+  ],
+  "vi": {
+    "slug": "phuong-phap-tra-luong-3p-va-quy-trinh-trien-khai",
+    "title": "Phương pháp trả lương 3P và quy trình triển khai từng bước",
+    "description": "Trả lương 3P (Position, Person, Performance) là gì, cách đánh giá giá trị công việc, xây khung lương, gắn lương với năng lực và KPI, kèm ví dụ, lỗi thường gặp.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Vì sao tôi làm cùng vị trí mà lương thấp hơn đồng nghiệp?” và “Làm tốt hay làm vừa đủ thì thu nhập cũng như nhau” là hai câu hỏi khiến nhiều doanh nghiệp mất người giỏi. Phương pháp trả lương 3P ra đời để trả lời cả hai: trả lương dựa trên giá trị vị trí công việc (Position), năng lực của người đảm nhận (Person) và kết quả công việc (Performance). Bài viết này giải thích 3P một cách thực dụng, đi qua quy trình triển khai từng bước, kèm ví dụ tính toán, các điều kiện cần có và những lỗi khiến dự án 3P thất bại."
+      },
+      {
+        "type": "h2",
+        "text": "Phương pháp trả lương 3P là gì?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "three-p",
+          "kind": "stack",
+          "title": "Ba thành phần của thu nhập theo 3P",
+          "caption": "P1 trả cho vị trí, P2 trả cho năng lực của người đảm nhận, P3 trả cho kết quả đạt được trong kỳ.",
+          "alt": "Sơ đồ ba lớp của phương pháp trả lương 3P: P1 lương theo vị trí công việc, P2 phần lương theo năng lực cá nhân, P3 thưởng theo kết quả công việc.",
+          "layers": [
+            {
+              "label": "P3 – Performance",
+              "detail": "Thưởng, lương hiệu suất theo KPI, OKR trong kỳ"
+            },
+            {
+              "label": "P2 – Person",
+              "detail": "Bậc trong khung lương theo năng lực, kinh nghiệm"
+            },
+            {
+              "label": "P1 – Position",
+              "detail": "Ngạch lương theo giá trị vị trí công việc"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "P1 – Position: trả cho vị trí. Mỗi vị trí được đánh giá giá trị (độ phức tạp, trách nhiệm, tác động) và xếp vào một ngạch lương với khoảng lương tối thiểu – tối đa.",
+          "P2 – Person: trả cho con người. Trong cùng ngạch, người có năng lực, kinh nghiệm, chứng chỉ cao hơn được xếp bậc cao hơn.",
+          "P3 – Performance: trả cho kết quả. Phần thu nhập biến đổi theo mức hoàn thành KPI, OKR, doanh số, chất lượng trong tháng, quý hoặc năm."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "3P không phải một công thức cố định mà là một khung tư duy. Doanh nghiệp có thể áp dụng đầy đủ ba phần, hoặc bắt đầu bằng P1 và P3 rồi bổ sung P2 khi đã có khung năng lực."
+      },
+      {
+        "type": "h2",
+        "text": "Mục tiêu của trả lương 3P"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công bằng nội bộ: vị trí có giá trị cao hơn được trả cao hơn, có căn cứ giải thích.",
+          "Cạnh tranh bên ngoài: khoảng lương của từng ngạch được đối chiếu với thị trường.",
+          "Khuyến khích phát triển: nhân viên thấy con đường tăng lương qua nâng năng lực, không chỉ qua thâm niên.",
+          "Gắn thu nhập với kết quả: người làm tốt nhận nhiều hơn trong cùng kỳ.",
+          "Kiểm soát quỹ lương: tăng lương có quy tắc, ngân sách dự báo được."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình triển khai 3P trong 7 bước"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chuẩn hóa sơ đồ tổ chức và mô tả công việc: mỗi vị trí có mục đích, nhiệm vụ chính, quyền hạn, yêu cầu năng lực, chỉ tiêu đo lường.",
+          "Đánh giá giá trị công việc: chọn bộ yếu tố (ví dụ kiến thức chuyên môn, mức độ phức tạp, trách nhiệm quản lý, tác động tài chính, điều kiện làm việc), cho điểm từng vị trí bằng hội đồng gồm quản lý các khối và nhân sự.",
+          "Phân ngạch: nhóm các vị trí có điểm gần nhau vào cùng ngạch; thường 8–15 ngạch cho doanh nghiệp vừa.",
+          "Khảo sát thị trường và xây khung lương: xác định điểm giữa của mỗi ngạch theo chính sách (bằng, cao hơn hay thấp hơn thị trường), độ rộng khung và số bậc.",
+          "Xây khung năng lực và tiêu chí xếp bậc (P2): mỗi bậc gắn với mức năng lực, kinh nghiệm, chứng chỉ có thể đánh giá được.",
+          "Thiết kế phần hiệu suất (P3): tỷ trọng thu nhập biến đổi theo nhóm vị trí, cách tính điểm KPI, ngưỡng tối thiểu để được thưởng, trần thưởng.",
+          "Chuyển đổi và truyền thông: xếp từng người vào ngạch, bậc; xử lý người đang cao hơn hoặc thấp hơn khung; ban hành quy chế, truyền thông và trả lời thắc mắc."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "three-p-steps",
+          "kind": "flow",
+          "title": "Lộ trình triển khai 3P",
+          "caption": "Đánh giá giá trị công việc là nền móng: nếu bước này sai, mọi khung lương phía sau đều thiếu căn cứ.",
+          "alt": "Quy trình triển khai trả lương 3P: mô tả công việc, đánh giá giá trị công việc, xây khung lương theo ngạch bậc, xây khung năng lực và KPI, chuyển đổi và truyền thông.",
+          "steps": [
+            {
+              "label": "Mô tả công việc",
+              "detail": "Nhiệm vụ, yêu cầu, chỉ tiêu"
+            },
+            {
+              "label": "Đánh giá giá trị",
+              "detail": "Chấm điểm theo bộ yếu tố"
+            },
+            {
+              "label": "Khung lương ngạch bậc",
+              "detail": "Đối chiếu thị trường"
+            },
+            {
+              "label": "Năng lực và KPI",
+              "detail": "Tiêu chí xếp bậc, thưởng"
+            },
+            {
+              "label": "Chuyển đổi, truyền thông",
+              "detail": "Xếp người, ban hành quy chế"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính lương 3P cho một chuyên viên kinh doanh"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: vị trí Chuyên viên kinh doanh thuộc ngạch 5, khung lương từ 12 đến 18 triệu đồng chia 5 bậc, mỗi bậc cách nhau 1,5 triệu đồng (12; 13,5; 15; 16,5; 18). Chị A có 3 năm kinh nghiệm, đạt các tiêu chí năng lực của bậc 3, nên lương cố định (P1 + P2) là 15 triệu đồng. Phần P3 được thiết kế bằng 30% lương cố định ở mức hoàn thành 100% KPI, tức 4,5 triệu đồng mỗi tháng; dưới 70% không thưởng, trên 120% tính trần 120%."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tháng 5, chị A đạt 110% KPI: P3 = 4,5 × 110% = 4,95 triệu đồng; tổng thu nhập 19,95 triệu đồng.",
+          "Tháng 6, đạt 65% KPI (dưới ngưỡng 70%): P3 = 0; tổng thu nhập 15 triệu đồng.",
+          "Sau kỳ đánh giá năng lực cuối năm đạt tiêu chí bậc 4: lương cố định tăng lên 16,5 triệu đồng từ kỳ áp dụng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý pháp lý: theo Điều 93 Bộ luật Lao động 2019, người sử dụng lao động phải xây dựng thang lương, bảng lương và định mức lao động làm cơ sở tuyển dụng, thỏa thuận lương; khi xây dựng phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện. Mức lương thấp nhất của bậc thấp nhất không được thấp hơn lương tối thiểu vùng. Phần P3 nếu là thưởng theo Điều 104 cần được quy định trong quy chế thưởng; nếu là khoản lương theo kết quả trả hằng tháng thì cần thể hiện trong hợp đồng hoặc quy chế lương và được xem xét khi xác định tiền lương đóng bảo hiểm xã hội theo quy định hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Doanh nghiệp nào nên áp dụng 3P?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Doanh nghiệp từ khoảng 50 người trở lên, đã có nhiều vị trí và bắt đầu xuất hiện bất bình về chênh lệch lương.",
+          "Doanh nghiệp đang tăng trưởng nhanh, cần quy tắc tăng lương nhất quán cho người mới và người cũ.",
+          "Doanh nghiệp đã có hệ thống KPI hoặc OKR tương đối ổn định để làm căn cứ cho P3.",
+          "Doanh nghiệp nhỏ hơn vẫn có thể áp dụng phiên bản đơn giản: vài ngạch, ít bậc, P3 theo một vài chỉ tiêu chính."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khiến 3P thất bại"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đánh giá giá trị công việc theo người đang giữ vị trí, không theo bản chất vị trí.",
+          "Khung lương thiết kế đẹp nhưng không có ngân sách chuyển đổi, buộc giữ nguyên lương cũ “tạm thời” vô thời hạn.",
+          "KPI không đo được hoặc dễ bị thao túng, khiến P3 trở thành khoản cố định trá hình.",
+          "Không truyền thông: nhân viên chỉ thấy “bị xếp bậc thấp” mà không hiểu tiêu chí để lên bậc.",
+          "Không rà soát định kỳ: khung lương 3 năm không cập nhật theo thị trường và lương tối thiểu vùng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ vận hành 3P như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi doanh nghiệp đã thiết kế khung 3P, HrOnline 2.0 giúp vận hành hằng kỳ: hồ sơ hợp đồng lưu lương cơ bản, hệ số, ngạch bậc; phiếu điều chỉnh lương cho từng người hoặc cả phòng, tự tạo phụ lục khi được áp dụng; lộ trình sự nghiệp với điều kiện lên bậc và danh sách người đủ điều kiện. Phân hệ KPI có thư viện KPI, bộ KPI theo chức danh, 7 cách tính điểm, đánh giá nhiều cấp và chuyển thưởng hiệu suất đã duyệt sang Lương thành phiếu điều chỉnh nháp. Bảng lương động cho phép viết công thức P3 theo ngưỡng, trần bằng hàm IF, MIN, MAX. Việc đánh giá giá trị công việc, khảo sát thị trường và quyết định khung lương vẫn là công việc của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019: Điều 90 (tiền lương), Điều 93 (xây dựng thang lương, bảng lương, định mức lao động), Điều 104 (thưởng).",
+          "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu từ 1/1/2026. Đối chiếu văn bản hiện hành trước khi áp dụng."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Trả lương 3P khác gì trả lương theo thâm niên?",
+        "a": "Lương theo thâm niên tăng chủ yếu theo số năm làm việc. 3P tăng lương khi vị trí có giá trị cao hơn, khi năng lực được đánh giá đạt bậc cao hơn và trả thêm khi kết quả công việc tốt; thâm niên chỉ là một trong các yếu tố của năng lực."
+      },
+      {
+        "q": "Triển khai 3P mất bao lâu?",
+        "a": "Với doanh nghiệp 100–300 người, thường mất 3–6 tháng cho mô tả công việc, đánh giá giá trị, xây khung lương và năng lực; sau đó cần ít nhất một chu kỳ đánh giá để P3 vận hành ổn định."
+      },
+      {
+        "q": "Người đang có lương cao hơn khung thì xử lý thế nào?",
+        "a": "Thường giữ nguyên mức hiện tại (không giảm lương), tạm dừng tăng phần cố định cho đến khi khung được điều chỉnh lên, và khuyến khích tăng thu nhập qua P3 hoặc qua lên vị trí cao hơn."
+      },
+      {
+        "q": "Có bắt buộc đăng ký thang lương, bảng lương với cơ quan nhà nước không?",
+        "a": "Bộ luật Lao động 2019 không còn yêu cầu gửi thang lương, bảng lương cho cơ quan quản lý lao động; doanh nghiệp tự xây dựng, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện."
+      }
+    ]
+  },
+  "en": {
+    "slug": "3p-pay-implementation",
+    "title": "The 3P pay method and a step-by-step implementation process",
+    "description": "What 3P pay (Position, Person, Performance) is, how to evaluate jobs, build salary bands and link pay to competence and KPIs, with a worked example and pitfalls.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Why am I paid less than my colleague in the same role?” and “Doing well or doing just enough pays the same” are two questions that cost companies their best people. The 3P pay method answers both: pay is based on the value of the position (Position), the competence of the person in it (Person) and the results achieved (Performance). This article explains 3P pragmatically, walks through implementation step by step with a worked example, and covers the prerequisites and the mistakes that sink 3P projects."
+      },
+      {
+        "type": "h2",
+        "text": "What is the 3P pay method?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "three-p",
+          "kind": "stack",
+          "title": "The three components of 3P pay",
+          "caption": "P1 pays for the position, P2 for the competence of the person in it, and P3 for results achieved in the period.",
+          "alt": "Three-layer diagram of 3P pay: P1 pay for the job position, P2 pay for individual competence, P3 performance pay based on results.",
+          "layers": [
+            {
+              "label": "P3 – Performance",
+              "detail": "Bonus or performance pay from KPIs, OKRs in the period"
+            },
+            {
+              "label": "P2 – Person",
+              "detail": "Step within the band by competence and experience"
+            },
+            {
+              "label": "P1 – Position",
+              "detail": "Grade and band based on job value"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "P1 – Position: pay for the job. Each position is evaluated (complexity, responsibility, impact) and placed in a grade with a minimum–maximum band.",
+          "P2 – Person: pay for the individual. Within a grade, people with greater competence, experience or certification sit on a higher step.",
+          "P3 – Performance: pay for results. A variable portion depends on KPI or OKR achievement, sales or quality in the month, quarter or year."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "3P is a framework rather than a fixed formula. A company can apply all three parts, or start with P1 and P3 and add P2 once a competency framework exists."
+      },
+      {
+        "type": "h2",
+        "text": "What 3P aims to achieve"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Internal equity: higher-value positions are paid more, with an explainable basis.",
+          "External competitiveness: each band is benchmarked against the market.",
+          "Development: employees see a path to higher pay through growing competence, not only tenure.",
+          "Pay for results: better performers earn more in the same period.",
+          "Payroll control: increases follow rules and budgets are predictable."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Implementing 3P in seven steps"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Standardise the organisation chart and job descriptions: purpose, key duties, authority, competence requirements and measurable targets for each position.",
+          "Evaluate jobs: choose factors (for example expertise, complexity, managerial responsibility, financial impact, working conditions) and score each position through a panel of business heads and HR.",
+          "Create grades: group positions with similar scores; mid-sized companies typically use 8–15 grades.",
+          "Benchmark and build bands: set each grade's midpoint according to policy (at, above or below market), band width and number of steps.",
+          "Build the competency framework and step criteria (P2): each step tied to assessable competence, experience or certification.",
+          "Design performance pay (P3): variable share by job family, KPI scoring method, minimum threshold for payout and cap.",
+          "Convert and communicate: place each person in a grade and step, handle people above or below band, issue the policy, communicate and answer questions."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "three-p-steps",
+          "kind": "flow",
+          "title": "3P implementation roadmap",
+          "caption": "Job evaluation is the foundation: if it is wrong, every salary band built on it lacks justification.",
+          "alt": "3P implementation process: job descriptions, job evaluation, graded salary bands, competency and KPI design, conversion and communication.",
+          "steps": [
+            {
+              "label": "Job descriptions",
+              "detail": "Duties, requirements, targets"
+            },
+            {
+              "label": "Job evaluation",
+              "detail": "Score against factors"
+            },
+            {
+              "label": "Grades and bands",
+              "detail": "Benchmarked to market"
+            },
+            {
+              "label": "Competence and KPIs",
+              "detail": "Step criteria, bonus rules"
+            },
+            {
+              "label": "Convert, communicate",
+              "detail": "Place people, issue policy"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a sales specialist"
+      },
+      {
+        "type": "p",
+        "text": "Assume the Sales Specialist position sits in grade 5 with a band of VND 12–18 million split into five steps 1.5 million apart (12; 13.5; 15; 16.5; 18). Ms A has three years' experience and meets the step-3 competence criteria, so her fixed pay (P1 + P2) is VND 15 million. P3 is designed as 30% of fixed pay at 100% KPI achievement, i.e. VND 4.5 million a month; nothing below 70%, capped at 120%."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "In May she achieves 110% of KPI: P3 = 4.5 × 110% = VND 4.95 million; total VND 19.95 million.",
+          "In June she achieves 65% (below the 70% threshold): P3 = 0; total VND 15 million.",
+          "After the year-end competence review she meets step-4 criteria: fixed pay rises to VND 16.5 million from the effective period."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Legal note: under Article 93 of the 2019 Labour Code, employers must build pay scales, pay tables and labour norms as the basis for hiring and pay agreements, consult the employee representative organisation (if any) and publish them at the workplace before use. The lowest step must not be below the regional minimum wage. If P3 is a bonus under Article 104 it should be governed by the bonus policy; if it is monthly results-based pay it should appear in the contract or pay policy and be considered when determining the social insurance contribution base under current rules."
+      },
+      {
+        "type": "h2",
+        "text": "Which companies should use 3P?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Companies of roughly 50 people or more with many positions and emerging complaints about pay differences.",
+          "Fast-growing companies that need consistent pay rules for new and existing staff.",
+          "Companies with a reasonably stable KPI or OKR system to underpin P3.",
+          "Smaller companies can use a simple version: a few grades, few steps and P3 based on a handful of key measures."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mistakes that make 3P fail"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Evaluating the incumbent instead of the position itself.",
+          "Elegant bands without a conversion budget, so old pay is frozen “temporarily” forever.",
+          "Unmeasurable or easily gamed KPIs that turn P3 into disguised fixed pay.",
+          "No communication: employees only see a low step without understanding how to move up.",
+          "No periodic review: bands unchanged for three years despite market and minimum-wage changes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline helps run 3P"
+      },
+      {
+        "type": "p",
+        "text": "Once the 3P framework is designed, HrOnline 2.0 helps operate it every period: contracts store base pay, coefficients and grade/step; salary adjustment forms work for individuals or whole departments and generate contract annexes when applied; career paths define step-up conditions and list eligible employees. The KPI module offers a KPI library, KPI sets by job title, seven scoring methods, multi-level reviews, and transfers approved performance bonuses to payroll as draft adjustments. Formula-driven payroll lets you express P3 thresholds and caps with IF, MIN and MAX. Job evaluation, market benchmarking and band decisions remain the company's work."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019: Article 90 (wages), Article 93 (pay scales, pay tables and labour norms), Article 104 (bonuses).",
+          "Decree 293/2025/ND-CP on minimum wages from 1 January 2026. Check the current text before applying."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How does 3P differ from seniority-based pay?",
+        "a": "Seniority pay rises mainly with years of service. 3P raises pay when the position is worth more, when competence is assessed at a higher step, and adds pay for good results; tenure is just one input to competence."
+      },
+      {
+        "q": "How long does 3P implementation take?",
+        "a": "For 100–300 employees, typically 3–6 months for job descriptions, evaluation, bands and competencies, then at least one review cycle before P3 runs smoothly."
+      },
+      {
+        "q": "What about employees already paid above the band?",
+        "a": "Usually keep current pay (no reduction), pause fixed increases until the band catches up, and encourage higher earnings through P3 or promotion."
+      },
+      {
+        "q": "Must pay scales be registered with the authorities?",
+        "a": "The 2019 Labour Code no longer requires submitting pay scales to the labour authority; employers build them, consult the employee representative organisation if any, and publish them at the workplace before use."
+      }
+    ]
+  }
+}

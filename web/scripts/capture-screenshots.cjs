@@ -1,273 +1,216 @@
 /*
- * Captures the product screenshots used by the website from a RUNNING HROnline ERP (web + API) with DEMO data.
- * Nothing here is mocked: every image is the real ERP screen.
+ * A1 – real screenshots of HrOnline 2.0 (people & money modules) for the website.
+ * Nothing is mocked: every image is the running HrOnline 2.0 app (branch claude/hronline-unified) filled with FICTIONAL demo data
+ * (scripts in /home/user/hronline2-demo-data, see its README). Re-runnable: same data + same ids => same pictures.
  *
- *   ERP_WEB=http://localhost:5173 ERP_TENANT=DEMO ERP_USER=admin ERP_PASS=... node scripts/capture-screenshots.cjs
+ *   HR_WEB=http://localhost:5173 HR_USER=ha.pham HR_PASS=Demo@2026hr node scripts/capture-screenshots.cjs [shotId ...]
  *
- * Requirements: Playwright (Chromium) and ImageMagick `convert` with WebP support.
- * Output: public/images/product/<module>/<name>.webp (1600 px wide) and <name>-800.webp (800 px wide).
- * BIM shots use model 10004 (public BIM4LCA office IFC, © 2024 Nordic Innovation, CC BY-SA 4.0) uploaded to project 57 and linked to its WBS;
- * carbon shots use the illustrative emission factors and activity data prepared for project 57 (factors DEMO_*, values for demo only);
- * subcontract and document shots use project 57: approved BOQ EB-D00056 split into packages GT-001…004, subcontract RFQs answered from
- * demo supplier portal accounts (one still sealed), contracts HDTP-57-01/03, payment claim 10003, schematic demo drawings (KT-101…, marked
- * "bản vẽ mẫu") with versions, published to the client portal, and approval request PDCDT-2026-00001 (asked for more info, resubmitted);
- * the VAT return shot needs one draft return (Sổ sách kế toán → Tờ khai thuế → Lập bản nháp).
- * Work-management shots need scripts/demo-data/seed-work-demo.mjs (+ backdate-work-demo.sql) on project 35; task 10008 is the task it
- * gives a checklist and comments (adjust the id to the one the seed prints).
- * Ids in the manifest (project 35, BOQ 155/156, …) are the DEMO database prepared by scripts/demo-data/seed-estimate-demo.mjs
- * on top of the ERP demo seed (database/demo/seed-demo-data.sql in the ERP repository). Adjust them for another demo database.
+ * Output per shot (ids + file names from src/content/shots.ts):
+ *   desktop 1600x1000 @2x: public/assets/hr-product/<folder>/<name>.png (3200x2000 master)
+ *                          public/images/product/<folder>/hronline-<name>.webp (1600x1000) + -800.webp (800x500)
+ *   mobile  390x844  @2x:  png master + .webp 780x1688 (no -800)
+ * WebP conversion uses python3 + Pillow (quality 82). Manifest: public/assets/hr-product/manifest-A1.json (merged per run).
+ * Host must be localhost (tenant is resolved by domain). Logged-in user: Phạm Thu Hà (TP HCNS, tenant admin of the demo company).
  */
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
-const WEB = process.env.ERP_WEB || 'http://localhost:5173';
-const TENANT = process.env.ERP_TENANT || 'DEMO';
-const USER = process.env.ERP_USER || 'admin';
-const PASS = process.env.ERP_PASS;
-if (!PASS) { console.error('Set ERP_PASS (demo admin password).'); process.exit(1); }
-const OUT = path.join(__dirname, '..', 'public', 'images', 'product');
-const TMP = fs.mkdtempSync(path.join(require('os').tmpdir(), 'cb-shots-'));
-const only = process.argv.slice(2);
+const WEB = process.env.HR_WEB || 'http://localhost:5173';
+const USER = process.env.HR_USER || 'ha.pham';
+const PASS = process.env.HR_PASS || 'Demo@2026hr';
+const ROOT = path.join(__dirname, '..');
+const SHOTS_TS = fs.readFileSync(path.join(ROOT, 'src', 'content', 'shots.ts'), 'utf8');
+const FILES = Object.fromEntries([...SHOTS_TS.matchAll(/^\s*(\w+):\s*'([^']+)'/gm)].map((m) => [m[1], m[2]]));
+const MANIFEST = path.join(ROOT, 'public', 'assets', 'hr-product', 'manifest-A1.json');
 
-/** [folder, file, route, options] */
-const SHOTS = [
-  ['dashboard', 'hronline-dashboard', '/'],
-  ['dashboard', 'hronline-executive-360', '/intelligence'],
-  ['dashboard', 'hronline-apps', '/apps'],
-  ['bidding', 'hronline-opportunities', '/crm'],
-  ['bidding', 'hronline-tender-packages', '/tenders'],
-  ['bidding', 'hronline-tender-detail', '/tenders/70'],
-  ['bidding', 'hronline-bid-results', '/tenders/results'],
-  ['estimate', 'hronline-estimate', '/boqs/155/sheet'],
-  ['estimate', 'hronline-estimate-dossier', '/estimate-files/4'],
-  ['estimate', 'hronline-estimate-compare', '/boqs/155/compare/156'],
-  ['estimate', 'hronline-norm-library', '/est-library/norm-sets/5'],
-  ['estimate', 'hronline-price-library', '/est-library/price-sets/6'],
-  ['estimate', 'hronline-estimate-boq', '/boqs/155'],
-  ['estimate', 'hronline-unit-price-analysis', '/boqs/155/sheet', { action: 'analysis' }],
-  ['project', 'hronline-project-management', '/projects'],
-  ['project', 'hronline-project-overview', '/projects/35'],
-  ['project', 'hronline-wbs-progress', '/projects/35?tab=progress'],
-  ['project', 'hronline-project-360', '/projects/35?tab=intel'],
-  ['construction', 'hronline-construction', '/projects/35?tab=field'],
-  ['construction', 'hronline-site-diary', '/projects/35?tab=diary'],
-  ['construction', 'hronline-quality', '/projects/35?tab=quality'],
-  ['construction', 'hronline-subcontract-packages', '/work-packages'],
-  ['construction', 'hronline-acceptance', '/acceptances'],
-  ['construction', 'hronline-equipment', '/equipment'],
-  ['procurement', 'hronline-procurement', '/purchase-requests'],
-  ['procurement', 'hronline-rfq', '/rfqs'],
-  ['procurement', 'hronline-purchase-order', '/purchase-orders/1'],
-  ['procurement', 'hronline-purchase-plan', '/purchase-plans'],
-  ['materials', 'hronline-materials', '/materials'],
-  ['materials', 'hronline-warehouses', '/warehouses'],
-  ['materials', 'hronline-stock-documents', '/stock-documents'],
-  ['materials', 'hronline-stock-count', '/stock-counts'],
-  ['contracts', 'hronline-contracts', '/contracts'],
-  ['contracts', 'hronline-investor-contracts', '/contracts/revenue'],
-  ['contracts', 'hronline-contract-detail', '/contracts/120'],
-  ['cost-management', 'hronline-cost-control', '/projects/35?tab=finance'],
-  ['cost-management', 'hronline-project-ledger', '/projects/35?tab=cost'],
-  ['cost-management', 'hronline-profitability', '/projects/35?tab=profit'],
-  ['cost-management', 'hronline-cost-codes', '/cost-codes'],
-  ['finance', 'hronline-finance', '/payment-claims'],
-  ['finance', 'hronline-payment-plan', '/payment-plans'],
-  ['finance', 'hronline-payables', '/payables'],
-  ['finance', 'hronline-cashflow', '/cashflow'],
-  ['finance', 'hronline-project-cashflow', '/projects/35?tab=cashflow'],
-  ['reports', 'hronline-reporting', '/studio'],
-  ['reports', 'hronline-dashboards', '/dashboards'],
-  ['reports', 'hronline-reports', '/reports'],
-  ['reports', 'hronline-benchmark', '/benchmark'],
-  ['reports', 'hronline-financial-statements', '/gl/statements'],
-  // Report Studio dashboards built from the stock templates (Report Studio → "Tạo từ mẫu"); the ids are those of the demo database
-  ['reports', 'hronline-dashboard-executive', '/studio/dashboards/26', { action: 'studio-dashboard', anchor: /^Số liệu tính lúc/ }],
-  ['reports', 'hronline-dashboard-project-control', '/studio/dashboards/27', { action: 'studio-dashboard', anchor: /^Số liệu tính lúc/ }],
-  ['reports', 'hronline-dashboard-cost-wbs', '/studio/dashboards/28', { action: 'studio-dashboard', anchor: /^Chi phí dự án$/ }],
-  ['reports', 'hronline-dashboard-procurement', '/studio/dashboards/30', { action: 'studio-dashboard', anchor: /^Số liệu tính lúc/ }],
-  ['ai', 'hronline-ai', '/ai/os'],
-  ['ai', 'hronline-ai-assistant', '/ai'],
-  ['work', 'hronline-work-gantt', '/work-management?view=gantt&project=35', { action: 'gantt-baseline' }],
-  ['work', 'hronline-work-kanban', '/work-management?view=board&project=35'],
-  ['work', 'hronline-work-list', '/work-management?view=list', { action: 'list-search' }],
-  ['work', 'hronline-work-task', '/work-management?view=board&project=35&task=10008', { action: 'task-checklist' }],
-  ['work', 'hronline-work-workflow', '/work-management?view=settings'],
-  ['work', 'hronline-mobile-work', '/work-management?view=board&project=35', { mobile: true }],
-  ['assets', 'hronline-assets', '/equipment'],
-  ['assets', 'hronline-asset-detail', '/equipment/125'],
-  ['assets', 'hronline-asset-count', '/asset-counts/2'],
-  ['assets', 'hronline-depreciation', '/equipment-depreciation', { action: 'depreciation-preview' }],
-  ['accounting', 'hronline-general-journal', '/gl/journal'],
-  ['accounting', 'hronline-trial-balance', '/gl/reports'],
-  ['accounting', 'hronline-vat-return', '/gl/tax-returns/1'],
-  ['accounting', 'hronline-accounting-setup', '/gl/setup'],
-  ['approvals', 'hronline-approval-inbox', '/approvals'],
-  ['approvals', 'hronline-approval-workflows', '/admin/workflows', { action: 'workflow-list' }],
-  // diagram designer (V094/V095) of the demo purchase-request workflow: condition on value, parallel QS + finance check, notify node
-  ['approvals', 'hronline-approval-steps', '/admin/workflows/10026', { action: 'workflow-designer' }],
-  ['approvals', 'hronline-mobile-approvals', '/approvals', { mobile: true }],
-  ['bim', 'hronline-bim-4d-model', '/bim/models/10004', { action: 'bim-4d' }],
-  ['bim', 'hronline-bim-model', '/bim/models/10004', { action: 'bim-view' }],
-  ['bim', 'hronline-bim-schedule', '/bim/models/10004?tab=fourd'],
-  ['bim', 'hronline-bim-links', '/bim/models/10004?tab=links'],
-  ['quality-safety', 'hronline-safety', '/projects/35?tab=safety'],
-  ['portals', 'hronline-client-portal', '/projects/57?tab=client-portal'],
-  ['portals', 'hronline-supplier-registry', '/vendors'],
-  ['carbon', 'hronline-carbon-project', '/projects/57?tab=carbon'],
-  ['carbon', 'hronline-carbon-dashboard', '/sustainability', { action: 'scroll-chart' }],
-  ['carbon', 'hronline-emission-factors', '/sustainability?tab=factors'],
-  ['carbon', 'hronline-carbon-insights', '/sustainability?tab=insights'],
-  ['carbon', 'hronline-carbon-targets', '/sustainability?tab=targets'],
-  ['subcontracts', 'hronline-work-packages', '/work-packages?projectId=57'],
-  ['subcontracts', 'hronline-subcontract-package', '/work-packages/10004'],
-  ['subcontracts', 'hronline-subcontract-sealed-rfq', '/rfqs/10003', { action: 'tab-quotes' }],
-  ['subcontracts', 'hronline-subcontract-comparison', '/rfqs/10002'],
-  ['subcontracts', 'hronline-subcontract-contract', '/contracts/10002'],
-  ['subcontracts', 'hronline-subcontract-claim', '/payment-claims/10003'],
-  ['documents', 'hronline-project-documents', '/projects/57?tab=documents'],
-  ['documents', 'hronline-document-versions', '/projects/57?tab=documents', { action: 'doc-versions' }],
-  ['documents', 'hronline-client-publications', '/projects/57?tab=client-portal', { action: 'cpt-publications' }],
-  ['documents', 'hronline-drawing-approval', '/projects/57?tab=client-portal', { action: 'cpt-approval' }],
-  ['dashboard', 'hronline-mobile-dashboard', '/', { mobile: true }],
-  ['construction', 'hronline-mobile-field', '/projects/35?tab=field', { mobile: true }],
-];
+// demo ids (database prepared by /home/user/hronline2-demo-data)
+const EMP = 9;          // NV0012 Đỗ Thị Hồng Nhung – Kế toán trưởng (contracts, dependents, rewards, insurance, tax)
+const EMP360 = 4;       // NV0018 Hoàng Đức Thắng – Giám đốc Kinh doanh
+const SALARY_ADJ = 1;   // DCL2026-0001 điều chỉnh lương khối văn phòng 3%
+const CAREER = 1;       // Lộ trình Kinh doanh
+const WF = 2;           // quy trình duyệt Nghỉ phép (điều kiện > 3 ngày / không lương)
+const RUN = 2;          // BL-202611-0001 bảng lương tháng 11/2026 (đã chốt, đã phát hành)
+const TAX_RETURN = 2;   // 05/KK-TNCN quý 2/2026 – đã chấp nhận
+const GEO = { latitude: 21.0307, longitude: 105.7826, accuracy: 12 }; // Trụ sở Hà Nội (demo)
 
-async function login(page) {
-  await page.goto(`${WEB}/login`);
-  // Since ERP V083 each enterprise signs in on its own link (no enterprise-code field); older builds still ask for it.
-  const tenant = page.getByLabel('Mã doanh nghiệp');
-  if (await tenant.count()) await tenant.fill(TENANT);
-  await page.getByLabel('Tên đăng nhập').fill(USER);
-  await page.getByLabel(/^Mật khẩu\*?$/).fill(PASS);
-  await page.getByRole('button', { name: 'Đăng nhập' }).click();
-  await page.getByRole('heading', { name: 'Bảng điều khiển' }).waitFor({ timeout: 30000 });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function settle(p, extra = 800) {
+  await p.waitForLoadState('networkidle').catch(() => {});
+  for (let i = 0; i < 40; i++) {
+    const busy = await p.locator('.animate-spin:visible, [aria-busy="true"]:visible').count().catch(() => 0);
+    if (!busy) break;
+    await sleep(250);
+  }
+  await sleep(extra);
+}
+async function click(p, text, opt = {}) {
+  const loc = typeof text === 'string' ? p.getByText(text, { exact: opt.exact ?? true }) : text;
+  try { await loc.first().click({ timeout: 4000 }); await settle(p, opt.wait ?? 600); return true; } catch { console.warn('   ! cannot click', String(text)); return false; }
+}
+async function selectByLabel(p, label, value) {
+  try { await p.locator(`select[aria-label="${label}"]`).first().selectOption(String(value), { timeout: 4000 }); await settle(p); return true; }
+  catch { console.warn('   ! cannot select', label, value); return false; }
+}
+async function selectContaining(p, optionText, value) {
+  const sel = p.locator('select', { has: p.locator('option', { hasText: optionText }) }).first();
+  try { await sel.selectOption(value ?? { label: optionText }, { timeout: 4000 }); await settle(p); return true; } catch { console.warn('   ! cannot select option', optionText); return false; }
 }
 
-async function settle(page) {
-  await page.waitForLoadState('networkidle').catch(() => {});
-  await page.waitForTimeout(1200);
-  // hide toasts / the "skip to content" link so they never appear in marketing images
-  await page.addStyleTag({ content: '[role=status][aria-live]{display:none!important}' }).catch(() => {});
+/* id: [route, module, title_vi, description_vi, prep?, featureStatus?] */
+const S = {
+  // ---------------------------------------------------------------- dashboard / system
+  appLauncher: ['/nhan-su/ho-so', 'Tổng quan', 'Bảng chọn phân hệ', 'Bảng ô chọn phân hệ: Nhân sự, Chấm công, Lương, Bảo hiểm, Thuế, Tuyển dụng, Đào tạo… theo quyền của người dùng.',
+    async (p) => { await p.locator('button[aria-label="Chọn phân hệ"]:visible').first().click(); await settle(p, 1000); }],
+  roles: ['/he-thong/phan-quyen/7', 'Hệ thống', 'Vai trò & ma trận phân quyền', 'Ma trận quyền theo chức năng (xem, thêm, sửa, xoá, duyệt, xuất) và phạm vi dữ liệu cho từng vai trò.'],
+  users: ['/he-thong/nguoi-dung', 'Hệ thống', 'Quản lý người dùng', 'Danh sách tài khoản gắn hồ sơ nhân viên, vai trò, trạng thái và lần đăng nhập gần nhất.'],
+  securitySettings: ['/he-thong/bao-mat', 'Hệ thống', 'Thiết lập bảo mật', 'Chính sách mật khẩu, xác thực hai lớp (OTP), phiên đăng nhập, khoá theo IP và xác thực lại cho thao tác nhạy cảm.'],
+  auditLog: ['/he-thong/nhat-ky-xem-du-lieu', 'Hệ thống', 'Nhật ký xem dữ liệu nhạy cảm', 'Ghi lại ai đã xem lương, CCCD, tài khoản ngân hàng… của nhân viên nào, lúc nào.'],
+  login: ['/dang-nhap', 'Hệ thống', 'Đăng nhập', 'Màn hình đăng nhập HrOnline 2.0 theo tên miền riêng của doanh nghiệp.', null, 'live', { anon: true }],
+  // ---------------------------------------------------------------- core HR
+  employees: ['/nhan-su/ho-so', 'Nhân sự', 'Danh sách hồ sơ nhân viên', 'Hồ sơ nhân viên theo phòng ban, chức danh, trạng thái làm việc; lọc, tìm kiếm, xuất Excel.'],
+  employeeProfile: [`/nhan-su/ho-so/${EMP}`, 'Nhân sự', 'Hồ sơ nhân viên', 'Hồ sơ đầy đủ: thông tin cá nhân, công việc, hợp đồng, lương, người phụ thuộc, khen thưởng.',
+    async (p) => { await click(p, 'Hồ sơ cá nhân', { exact: true }); }],
+  employeeForm: [`/nhan-su/ho-so/${EMP}/sua`, 'Nhân sự', 'Cập nhật hồ sơ nhân viên', 'Biểu mẫu hồ sơ nhân viên có kiểm tra dữ liệu, trường tuỳ chỉnh và lịch sử thay đổi.'],
+  contracts: ['/nhan-su/hop-dong', 'Nhân sự', 'Hợp đồng lao động', 'Theo dõi hợp đồng thử việc, xác định thời hạn, không xác định thời hạn, phụ lục và hợp đồng sắp hết hạn.'],
+  salaryAdjust: [`/nhan-su/dieu-chinh-luong/${SALARY_ADJ}`, 'Nhân sự', 'Phiếu điều chỉnh lương', 'Điều chỉnh lương hàng loạt theo tỷ lệ / số tiền, có hiệu lực theo ngày và tự lập phụ lục hợp đồng.'],
+  decisions: ['/nhan-su/dieu-chuyen', 'Nhân sự', 'Quyết định điều chuyển, bổ nhiệm', 'Quyết định điều chuyển, bổ nhiệm, biệt phái có duyệt và tự cập nhật quá trình công tác.'],
+  onboarding: ['/nhan-su/hoi-nhap', 'Nhân sự', 'Hội nhập nhân viên mới', 'Danh sách việc cần làm cho người mới (giấy tờ, tài khoản, đào tạo) và tiến độ từng người.'],
+  offboarding: ['/nhan-su/thoi-viec', 'Nhân sự', 'Quyết định thôi việc', 'Quyết định thôi việc, bàn giao công việc / tài sản và ngày nghỉ việc chính thức.'],
+  orgChart: ['/nhan-su/so-do-to-chuc', 'Tổ chức', 'Sơ đồ tổ chức', 'Sơ đồ tổ chức trực quan theo đơn vị, người quản lý và định biên.'],
+  departments: ['/nhan-su/phong-ban', 'Tổ chức', 'Cơ cấu phòng ban', 'Cây đơn vị: công ty, khối, phòng, nhà máy, xưởng, tổ – với số nhân viên và người quản lý.',
+    async (p) => { await click(p, 'Nhà máy Bắc Ninh', { exact: true }); }],
+  careerPath: [`/nhan-su/lo-trinh-su-nghiep/${CAREER}`, 'Tổ chức', 'Lộ trình sự nghiệp', 'Lộ trình thăng tiến theo chức danh, thời gian tối thiểu và điều kiện cho từng bậc.'],
+  // ---------------------------------------------------------------- attendance
+  roster: ['/cham-cong/xep-lich', 'Chấm công', 'Xếp lịch ca làm việc', 'Xếp ca theo tuần / tháng cho văn phòng và nhà máy 3 ca, ca gãy, ca đêm.'],
+  shiftSetup: ['/cham-cong/quan-ly-ca', 'Chấm công', 'Thiết lập ca làm việc', 'Định nghĩa ca: giờ vào / ra, nghỉ giữa ca, ca qua đêm, cách tính công và đi trễ / về sớm.'],
+  timesheet: ['/cham-cong/bang-cong', 'Chấm công', 'Bảng công tháng', 'Bảng công tổng hợp từ máy chấm công, GPS, QR và đơn từ: công, phép, tăng ca, đi trễ.',
+    async (p) => { await selectByLabel(p, 'Tháng', 11); await settle(p, 1500); }],
+  gpsAttendance: ['/cham-cong/gps', 'Chấm công', 'Chấm công GPS', 'Chấm công theo vị trí GPS trong bán kính văn phòng / nhà máy, kèm ảnh và thiết bị.'],
+  timeClocks: ['/cham-cong/may-cham-cong', 'Chấm công', 'Máy chấm công', 'Kết nối máy chấm công vân tay / khuôn mặt (đẩy dữ liệu trực tuyến hoặc nhập file), theo dõi trạng thái.'],
+  attendanceAudit: ['/cham-cong/kiem-toan', 'Chấm công', 'Nhật ký kiểm toán bảng công', 'Ghi lại chấm công tay, khoá / mở khoá công và sửa dữ liệu công – ai sửa, lúc nào, lý do.'],
+  holidays: ['/cham-cong/nghi-le', 'Chấm công', 'Ngày nghỉ lễ', 'Lịch nghỉ lễ, Tết theo năm và ngày nghỉ riêng của công ty.'],
+  annualLeave: ['/cham-cong/phep-nam', 'Chấm công', 'Quỹ phép năm', 'Phép năm theo quy định, thâm niên, phép tồn, đã nghỉ và còn lại của từng nhân viên.'],
+  mealRegistration: ['/cham-cong/phieu-an', 'Chấm công', 'Đăng ký suất ăn', 'Đăng ký suất ăn trưa / tối tăng ca theo ngày cho từng bộ phận, tổng hợp cho bếp.'],
+  // ---------------------------------------------------------------- requests & workflow
+  leaveRequests: ['/don-tu/nghi-phep', 'Đơn từ', 'Đơn nghỉ phép', 'Đơn nghỉ phép theo loại nghỉ, trạng thái duyệt và người duyệt hiện tại.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
+  overtimeRequests: ['/don-tu/tang-ca', 'Đơn từ', 'Đơn đăng ký tăng ca', 'Đăng ký tăng ca theo giờ, loại tăng ca (ngày thường, nghỉ, lễ) và duyệt nhiều cấp.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
+  attendanceCorrection: ['/don-tu/bo-sung-cong', 'Đơn từ', 'Đơn bổ sung / điều chỉnh công', 'Nhân viên xin bổ sung giờ vào / ra khi quên chấm công; quản lý duyệt, bảng công tự cập nhật.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
+  businessTrip: ['/don-tu/cong-tac', 'Đơn từ', 'Đơn công tác', 'Đề nghị công tác với lịch trình, chi phí dự kiến; duyệt theo điều kiện chi phí.', async (p) => { await click(p, 'Tất cả', { exact: true }); }],
+  approvalInbox: ['/viec-can-duyet', 'Quy trình duyệt', 'Việc cần duyệt', 'Hộp duyệt tập trung: đơn nghỉ, tăng ca, công tác, điều chỉnh công, thôi việc – duyệt / từ chối / trả lại.'],
+  workflowList: ['/he-thong/quy-trinh-duyet', 'Quy trình duyệt', 'Danh sách quy trình duyệt', 'Quy trình duyệt tự động cho từng loại đơn / chứng từ, trạng thái áp dụng.'],
+  workflowDesigner: [`/he-thong/quy-trinh-duyet/${WF}`, 'Quy trình duyệt', 'Thiết kế quy trình duyệt', 'Thiết kế quy trình kéo thả: bước duyệt, điều kiện rẽ nhánh, thông báo, hạn xử lý.',
+    async (p) => { await click(p, p.locator('button[title="Vừa màn hình"]'), { wait: 1000 }); }],
+  // ---------------------------------------------------------------- payroll
+  payrollOverview: ['/luong', 'Tiền lương', 'Tổng quan tiền lương', 'Quỹ lương theo tháng, cơ cấu thu nhập, bảo hiểm, thuế và trạng thái các bảng lương.',
+    async (p) => { await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }); }],
+  payrollList: ['/luong/bang-luong', 'Tiền lương', 'Danh sách bảng lương', 'Bảng lương theo kỳ: tính, kiểm tra, chốt, phát hành phiếu lương, đánh dấu đã chi.'],
+  payrollSheet: [`/luong/bang-luong/${RUN}`, 'Tiền lương', 'Bảng lương chi tiết', 'Bảng lương tháng với công, tăng ca, phụ cấp, thưởng, BHXH, thuế TNCN và thực lĩnh từng người.'],
+  payrollConfig: ['/cau-hinh/luong', 'Tiền lương', 'Cấu hình công thức lương', 'Mẫu bảng lương và công thức kiểu Excel cho từng cột, có kiểm tra và phiên bản.',
+    async (p) => { await click(p, 'Sửa', { exact: true, wait: 1500 }); }],
+  allowances: ['/luong/phu-cap', 'Tiền lương', 'Phụ cấp cố định', 'Phụ cấp ăn trưa, trách nhiệm, điện thoại, xăng xe… theo người hoặc theo chức danh, có thời hạn.'],
+  payrollItems: ['/luong/khoan-phat-sinh', 'Tiền lương', 'Khoản phát sinh', 'Thưởng, tạm ứng, khoản cộng / trừ khác trong tháng – nhập tay hoặc Excel, đưa vào bảng lương.'],
+  piecework: ['/luong/san-pham', 'Tiền lương', 'Lương sản phẩm', 'Sản lượng theo công đoạn / sản phẩm của công nhân và đơn giá để tính lương khoán.'],
+  payslip: ['/luong/cua-toi', 'Tiền lương', 'Phiếu lương cá nhân', 'Nhân viên xem phiếu lương, xác nhận hoặc phản hồi ngay trên hệ thống.',
+    async (p) => { await click(p, 'Bảng lương tháng 11/2026', { exact: true, wait: 1500 }); }],
+  payrollReport: ['/luong/bao-cao', 'Tiền lương', 'Báo cáo tiền lương', 'Báo cáo quỹ lương theo đơn vị, so sánh các kỳ, chi phí doanh nghiệp.',
+    async (p) => { await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }); }],
+  payrollAudit: ['/luong/kiem-toan', 'Tiền lương', 'Nhật ký kiểm toán bảng lương', 'Mọi thao tác trên bảng lương: tính, sửa ô, chốt, phát hành, xác nhận – có lý do và người thực hiện.'],
+  // ---------------------------------------------------------------- insurance
+  insuranceOverview: ['/bao-hiem', 'Bảo hiểm', 'Tổng quan bảo hiểm', 'Số người tham gia, số phải đóng, hồ sơ kê khai đang xử lý và gợi ý báo tăng / giảm / điều chỉnh.',
+    async (p) => { await selectContaining(p, 'Tháng 11', { label: 'Tháng 11' }); }],
+  insuranceRecords: ['/bao-hiem/ho-so', 'Bảo hiểm', 'Hồ sơ bảo hiểm', 'Hồ sơ BHXH, BHYT, BHTN của người lao động: mã số, mức đóng, quỹ tham gia, tình trạng sổ.'],
+  insuranceDeclaration: ['/bao-hiem/ke-khai', 'Bảo hiểm', 'Kê khai bảo hiểm', 'Đợt kê khai báo tăng, báo giảm, điều chỉnh, chế độ: kiểm tra, xuất file nộp qua iVAN, ghi nhận kết quả.',
+    async (p) => { await click(p, 'TẤT CẢ', { exact: true }) || await click(p, 'Tất cả', { exact: true }); }],
+  insuranceBenefits: ['/bao-hiem/che-do', 'Bảo hiểm', 'Giải quyết chế độ BHXH', 'Hồ sơ ốm đau, thai sản, dưỡng sức, tai nạn lao động: từ đủ hồ sơ đến BHXH giải quyết và chi trả.'],
+  // ---------------------------------------------------------------- PIT
+  pitOverview: ['/thue', 'Thuế TNCN', 'Tổng quan thuế TNCN', 'Thu nhập chịu thuế, thuế đã khấu trừ theo tháng, tờ khai theo trạng thái và hạn nộp.'],
+  dependants: ['/thue/nguoi-phu-thuoc', 'Thuế TNCN', 'Người phụ thuộc', 'Người phụ thuộc giảm trừ gia cảnh: điều kiện, thời gian giảm trừ, hồ sơ chứng minh, đăng ký MST.'],
+  pitDeclaration: [`/thue/ke-khai/${TAX_RETURN}`, 'Thuế TNCN', 'Tờ khai 05/KK-TNCN', 'Tờ khai khấu trừ thuế TNCN theo quý lập tự động từ sổ khấu trừ, kiểm tra, xuất file và ghi nhận kết quả.'],
+  pitFinalization: ['/thue/quyet-toan/1', 'Thuế TNCN', 'Quyết toán thuế TNCN năm', 'Quyết toán thay cho người lao động ủy quyền: tính thuế năm, số nộp thừa / thiếu, lập 05/QTT-TNCN.'],
+  // ---------------------------------------------------------------- mobile (390x844)
+  mobileHome: ['/', 'Ứng dụng di động', 'Trang chủ trên điện thoại', 'Trang chủ nhân viên: chấm công, đơn từ, phiếu lương, việc cần duyệt ngay trên điện thoại.', null, 'live', { mobile: true }],
+  mobileCheckin: ['/cham-cong/gps', 'Ứng dụng di động', 'Chấm công GPS trên điện thoại', 'Chấm công bằng GPS: xác định vị trí so với văn phòng, chụp ảnh và gửi trong một chạm.', null, 'live', { mobile: true }],
+  mobileLeave: ['/don-tu/nghi-phep', 'Ứng dụng di động', 'Đơn nghỉ phép trên điện thoại', 'Tạo và theo dõi đơn nghỉ phép, số ngày phép còn lại ngay trên điện thoại.', null, 'live', { mobile: true }],
+  mobilePayslip: ['/luong/cua-toi', 'Ứng dụng di động', 'Phiếu lương trên điện thoại', 'Xem phiếu lương chi tiết và xác nhận trên điện thoại.', null, 'live', { mobile: true }],
+  mobileApprovals: ['/viec-can-duyet', 'Ứng dụng di động', 'Duyệt đơn trên điện thoại', 'Quản lý duyệt / từ chối đơn của nhân viên mọi lúc, mọi nơi.', null, 'live', { mobile: true }],
+  // ---------------------------------------------------------------- dashboard (last)
+  home: ['/', 'Tổng quan', 'Trang chủ HrOnline 2.0', 'Trang chủ: việc cần làm, việc cần duyệt, thông báo, sinh nhật, lối tắt phân hệ.'],
+  employee360: [`/nhan-su/ho-so/${EMP360}`, 'Nhân sự', 'Nhân viên 360°', 'Tổng quan 360° một nhân viên: công việc, hợp đồng, lương, chấm công, đánh giá, khen thưởng trên một màn hình.'],
+};
+
+function convert(png, webp, w, h, w2, h2) {
+  const py = `
+import sys
+from PIL import Image
+src, out, w, h = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+im = Image.open(src).convert('RGB')
+im.resize((w, h), Image.LANCZOS).save(out, 'WEBP', quality=82, method=6)
+if len(sys.argv) > 5:
+    im.resize((int(sys.argv[6]), int(sys.argv[7])), Image.LANCZOS).save(sys.argv[5], 'WEBP', quality=82, method=6)
+`;
+  const args = ['-c', py, png, webp, String(w), String(h)];
+  if (w2) args.push(webp.replace(/\.webp$/, '-800.webp'), String(w2), String(h2));
+  execFileSync('python3', args);
 }
 
-async function runAction(page, action, opt = {}) {
-  if (action === 'studio-dashboard') {
-    // let every chart finish drawing, then scroll past the filter card to the charts
-    await page.locator('svg.recharts-surface').first().waitFor({ timeout: 30000 });
-    await page.waitForTimeout(2500);
-    await page.getByText(opt.anchor).first().evaluate(el => { el.scrollIntoView({ block: 'start' }); window.scrollBy(0, -76); });
-    await page.waitForTimeout(1000);
-  }
-  if (action === 'gantt-baseline') {
-    // compare with the saved plan version (scripts/demo-data/seed-work-demo.mjs saves "Kế hoạch được duyệt")
-    await page.getByLabel('So sánh với phiên bản kế hoạch').selectOption({ index: 1 });
-    await page.waitForTimeout(1500);
-  }
-  if (action === 'list-search') {
-    await page.getByPlaceholder(/Tìm theo mã/).fill('CV-2026');
-    await page.waitForTimeout(1500);
-  }
-  if (action === 'task-checklist') {
-    await page.getByRole('dialog').getByRole('tab', { name: /Kiểm tra/ }).click();
-    await page.waitForTimeout(800);
-  }
-  if (action === 'depreciation-preview') {
-    // preview only – "Xem trước" writes nothing; the run itself is never clicked
-    await page.getByRole('button', { name: 'Trích khấu hao' }).click();
-    const dlg = page.getByRole('dialog');
-    const period = dlg.getByLabel(/Kỳ kế toán/);
-    await period.locator('option').nth(1).waitFor({ state: 'attached', timeout: 15000 }); // periods load after the dialog opens
-    // pick a demo period that has already ended (the dialog refuses periods still running)
-    const label = await period.locator('option').evaluateAll(os => (os.find(o => o.textContent.includes('CFP-D00017')) || os[1]).textContent);
-    await period.selectOption({ label });
-    await dlg.getByRole('button', { name: 'Xem trước' }).click();
-    await page.waitForTimeout(1800);
-  }
-  if (action === 'workflow-list') {
-    // bring the multi-step purchase-request diagram workflow to the top of the list
-    await page.getByText(/^Phê duyệt đề nghị mua hàng/).first().evaluate(el => { el.scrollIntoView({ block: 'start' }); window.scrollBy(0, -170); });
-    await page.waitForTimeout(800);
-  }
-  if (action === 'workflow-designer') {
-    // read-only look at the diagram: collapse the sidebar, fit the diagram, select one approval node to show its settings; nothing is saved
-    await page.locator('.react-flow__node').first().waitFor({ timeout: 30000 });
-    await page.getByRole('button', { name: 'Thu gọn thanh bên' }).click(); await page.waitForTimeout(800);
-    await page.locator('.react-flow__controls-fitview').click(); await page.waitForTimeout(600);
-    await page.locator('.react-flow__node').filter({ hasText: 'Ban lãnh đạo phê duyệt' }).click(); await page.waitForTimeout(1000);
-  }
-  if (action === 'bim-view' || action === 'bim-4d') {
-    // the IFC model streams in after the page settles; colour by verified 4D progress, then bring the 3D viewer into view
-    await page.locator('canvas').first().waitFor({ timeout: 60000 });
-    if (action === 'bim-4d') await page.locator('select').filter({ has: page.locator('option[value=fourd]') }).selectOption('fourd');
-    await page.waitForTimeout(12000);
-    await page.getByRole('button', { name: 'Phóng to' }).click(); await page.waitForTimeout(500);
-    if (action === 'bim-4d') await page.locator('canvas').first().evaluate(el => el.scrollIntoView({ block: 'center' }));
-    await page.waitForTimeout(1500);
-  }
-  if (action === 'scroll-chart') {
-    // monthly trend chart below the KPI cards
-    await page.getByText('Xu hướng theo tháng').first().evaluate(el => el.scrollIntoView({ block: 'start' }));
-    await page.waitForTimeout(800);
-  }
-  if (action === 'tab-quotes') {
-    // sealed RFQ: who submitted and when – amounts stay hidden until the seal is opened
-    await page.getByRole('tab', { name: /Báo giá/ }).click();
-    await page.waitForTimeout(1000);
-  }
-  if (action === 'doc-versions') {
-    await page.getByRole('table').getByText('KT-101 – Mặt bằng tầng 1').click();
-    await page.getByRole('dialog').waitFor();
-    await page.waitForTimeout(1000);
-  }
-  if (action === 'cpt-publications' || action === 'cpt-approval') {
-    await page.getByRole('tab', { name: action === 'cpt-approval' ? /Phê duyệt/ : /Nội dung công bố/ }).click();
-    await page.waitForTimeout(1200);
-    if (action === 'cpt-approval') {
-      await page.getByText('PDCDT-2026-00001').first().click();
-      await page.getByRole('dialog').waitFor();
-      await page.waitForTimeout(1000);
-    }
-  }
-  if (action === 'analysis') {
-    const grid = page.getByRole('grid');
-    await grid.waitFor();
-    // row 7 = line 5 (bê tông móng); column 2 = description
-    await page.locator('[role=row][aria-rowindex="8"] [role=gridcell][aria-colindex="3"]').click();
-    await page.getByRole('button', { name: 'Phân tích đơn giá' }).click();
-    await page.getByRole('dialog').waitFor();
-    await page.waitForTimeout(1500);
-  }
-}
-
-function toWebp(png, dest, width) {
-  execFileSync('convert', [png, '-resize', `${width}x`, '-strip', '-quality', '82', '-define', 'webp:method=6', dest]);
+async function login(ctx) {
+  const p = await ctx.newPage();
+  await p.goto(WEB + '/dang-nhap'); await settle(p, 300);
+  await p.fill('input[autocomplete="username"], input[name="userName"], input[type="text"]', USER);
+  await p.fill('input[type="password"]', PASS);
+  await p.keyboard.press('Enter');
+  for (let i = 0; i < 60 && await p.locator('input[type="password"]').count(); i++) await sleep(500);
+  if (await p.locator('input[type="password"]').count()) throw new Error('login failed for ' + USER);
+  await settle(p, 1000);
+  return p;
 }
 
 (async () => {
+  const want = process.argv.slice(2);
+  const ids = Object.keys(S).filter((id) => !want.length || want.includes(id));
+  const unknown = want.filter((id) => !S[id]); if (unknown.length) console.warn('unknown ids', unknown);
   const browser = await chromium.launch();
-  const desk = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2, locale: 'vi-VN' });
-  const mob = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: 'vi-VN' });
-  const dp = await desk.newPage(); await login(dp);
-  const mp = await mob.newPage(); await login(mp);
-  const problems = [];
-  for (const p of [dp, mp]) p.on('pageerror', e => problems.push(e.message));
-  for (const [folder, name, route, opt = {}] of SHOTS) {
-    if (only.length && !only.includes(name)) continue;
-    const page = opt.mobile ? mp : dp;
-    await page.goto(WEB + route);
-    await settle(page);
-    if (opt.action) await runAction(page, opt.action, opt);
-    const png = path.join(TMP, `${name}.png`);
-    await page.screenshot({ path: png });
-    if (opt.action === 'workflow-designer') await page.getByRole('button', { name: 'Mở rộng thanh bên' }).click(); // later shots keep the full sidebar
-    fs.mkdirSync(path.join(OUT, folder), { recursive: true });
-    if (opt.mobile) toWebp(png, path.join(OUT, folder, `${name}.webp`), 780);
-    else { toWebp(png, path.join(OUT, folder, `${name}.webp`), 1600); toWebp(png, path.join(OUT, folder, `${name}-800.webp`), 800); }
-    console.log(`✔ ${folder}/${name}  ←  ${route}`);
+  const mk = (mobile) => browser.newContext({
+    viewport: mobile ? { width: 390, height: 844 } : { width: 1600, height: 1000 }, deviceScaleFactor: 2, locale: 'vi-VN', timezoneId: 'Asia/Ho_Chi_Minh',
+    isMobile: mobile, hasTouch: mobile, geolocation: GEO, permissions: ['geolocation'],
+  });
+  const ctxs = {};
+  const page = async (kind) => {
+    if (!ctxs[kind]) {
+      const ctx = await mk(kind === 'mobile');
+      ctxs[kind] = kind === 'anon' ? await ctx.newPage() : await login(ctx);
+    }
+    return ctxs[kind];
+  };
+  const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8')) : [];
+  const now = new Date().toISOString();
+  for (const id of ids) {
+    const [route, module, title, desc, prep, status = 'live', opt = {}] = S[id];
+    const file = FILES[id]; if (!file) { console.warn('no file in shots.ts for', id); continue; }
+    const kind = opt.anon ? 'anon' : opt.mobile ? 'mobile' : 'desktop';
+    const p = await page(kind);
+    console.log('>', id, route);
+    await p.goto(WEB + route); await settle(p, 1500);
+    if (prep) await prep(p);
+    await p.mouse.move(5, 995).catch(() => {});
+    await settle(p, 500);
+    const [folder, base] = file.split('/');
+    const pngDir = path.join(ROOT, 'public', 'assets', 'hr-product', folder);
+    const webDir = path.join(ROOT, 'public', 'images', 'product', folder);
+    fs.mkdirSync(pngDir, { recursive: true }); fs.mkdirSync(webDir, { recursive: true });
+    const png = path.join(pngDir, base.replace(/^hronline-/, '') + '.png');
+    await p.screenshot({ path: png });
+    const webp = path.join(webDir, base + '.webp');
+    if (opt.mobile) convert(png, webp, 780, 1688); else convert(png, webp, 1600, 1000, 800, 500);
+    const entry = { id, file: `images/product/${file}.webp`, module, title_vi: title, description_vi: desc, appRoute: route, capturedAt: now, featureStatus: status };
+    const i = manifest.findIndex((m) => m.id === id); if (i >= 0) manifest[i] = entry; else manifest.push(entry);
   }
+  const order = Object.keys(S);
+  manifest.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+  fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });
+  fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n');
   await browser.close();
-  fs.rmSync(TMP, { recursive: true, force: true });
-  if (problems.length) { console.error('Page errors:\n' + problems.join('\n')); process.exitCode = 1; }
-})();
+  console.log('done', ids.length);
+})().catch((e) => { console.error(e); process.exit(1); });

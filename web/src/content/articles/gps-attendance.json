@@ -1,0 +1,441 @@
+{
+  "key": "gps-attendance",
+  "published": "2026-09-25",
+  "updated": "2026-12-20",
+  "cover": "gpsAttendance",
+  "modules": [
+    "attendance",
+    "mobile"
+  ],
+  "related": [
+    "attendance-methods",
+    "hrm-logistics",
+    "attendance-payroll-integration"
+  ],
+  "vi": {
+    "slug": "cham-cong-bang-dinh-vi-gps-buoc-tien-moi-trong-viec-quan-ly-nhan-su-a305",
+    "title": "Chấm công bằng định vị GPS: cách triển khai và chống gian lận",
+    "description": "Chấm công GPS hoạt động thế nào, phù hợp với ai, cách đặt bán kính, chống giả lập vị trí, xử lý ngoại lệ và quy định cần có khi triển khai cho nhân viên.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chấm công bằng định vị GPS cho phép nhân viên ghi nhận giờ vào, giờ ra ngay trên điện thoại khi đang ở đúng địa điểm làm việc. Với doanh nghiệp có nhiều cửa hàng, công trình, nhân viên kinh doanh thị trường hay giao nhận, đây là cách thu thập dữ liệu công nhanh mà không cần đặt máy chấm công ở từng điểm. Tuy vậy, GPS cũng có giới hạn về độ chính xác và rủi ro giả lập vị trí. Bài viết hướng dẫn cách hoạt động, đối tượng phù hợp, cách cấu hình, các lớp chống gian lận và quy định nội bộ cần ban hành."
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công GPS hoạt động như thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp khai báo tọa độ của từng địa điểm làm việc và bán kính cho phép (ví dụ 100 mét). Khi nhân viên bấm chấm công, ứng dụng lấy vị trí hiện tại của điện thoại, tính khoảng cách đến địa điểm và ghi nhận kết quả kèm thời gian. Thời gian nên lấy theo giờ máy chủ thay vì giờ trên điện thoại để tránh việc chỉnh đồng hồ. Dữ liệu sau đó được ghép với lịch ca để xác định đi muộn, về sớm, tăng ca như với máy chấm công thông thường."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gps-flow",
+          "kind": "flow",
+          "title": "Một lần chấm công GPS đi qua những bước nào",
+          "caption": "Mỗi lớp kiểm tra giảm một loại rủi ro; trường hợp nằm ở vùng cảnh báo không bị từ chối ngay mà chuyển sang giải trình và duyệt.",
+          "alt": "Quy trình chấm công GPS: nhân viên mở ứng dụng trên thiết bị đã đăng ký, hệ thống lấy vị trí và kiểm tra vị trí giả, so với bán kính địa điểm, chụp ảnh nếu yêu cầu, ghi nhận theo giờ máy chủ hoặc chuyển giải trình nếu ở vùng cảnh báo.",
+          "steps": [
+            {
+              "label": "Thiết bị đã đăng ký",
+              "detail": "Mỗi người một thiết bị được duyệt"
+            },
+            {
+              "label": "Lấy vị trí",
+              "detail": "Kiểm tra vị trí giả lập"
+            },
+            {
+              "label": "So với bán kính",
+              "detail": "Trong vùng, vùng cảnh báo, ngoài"
+            },
+            {
+              "label": "Ảnh, Wi-Fi (tùy chọn)",
+              "detail": "Tăng độ tin cậy"
+            },
+            {
+              "label": "Ghi nhận giờ máy chủ",
+              "detail": "Hoặc chuyển giải trình, duyệt"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ai nên dùng chấm công GPS?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chuỗi bán lẻ, F&B nhiều điểm nhỏ, không muốn đầu tư và bảo trì máy ở từng cửa hàng.",
+          "Công trình xây dựng thay đổi theo dự án, không có điện lưới ổn định để đặt máy.",
+          "Nhân viên kinh doanh thị trường, giám sát bán hàng, kỹ thuật lắp đặt đi nhiều điểm trong ngày.",
+          "Văn phòng nhỏ hoặc chi nhánh mới mở, cần triển khai ngay.",
+          "Doanh nghiệp có nhân viên làm việc tại nhà khách hàng, sự kiện, điểm tạm thời."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngược lại, với nhà máy đông công nhân vào ca cùng lúc, máy chấm công đặt ở cổng thường nhanh và ít phụ thuộc điện thoại cá nhân hơn. Nhiều doanh nghiệp dùng cả hai: máy chấm công cho nhà máy, GPS cho khối văn phòng và thị trường."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu hình địa điểm và bán kính"
+      },
+      {
+        "type": "p",
+        "text": "Độ chính xác GPS trên điện thoại thường dao động từ vài mét đến vài chục mét, kém hơn trong tòa nhà cao tầng, tầng hầm, khu nhiều nhà cao. Vì vậy không nên đặt bán kính quá nhỏ. Gợi ý thực tế:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cửa hàng mặt phố, công trường thoáng: bán kính 50–100 mét.",
+          "Văn phòng trong tòa nhà cao tầng, trung tâm thương mại: 100–200 mét, kết hợp Wi-Fi hoặc IP để tăng độ tin cậy.",
+          "Khu công nghiệp, kho bãi rộng: đặt nhiều điểm hoặc bán kính lớn hơn bao phủ khu vực làm việc.",
+          "Thiết lập thêm vùng cảnh báo bên ngoài bán kính: chấm công ở đây vẫn được ghi nhận nhưng cần giải trình và quản lý duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các lớp chống gian lận"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gps-fraud",
+          "kind": "matrix",
+          "title": "Rủi ro gian lận và biện pháp tương ứng",
+          "caption": "Không biện pháp nào tuyệt đối; kết hợp nhiều lớp và kiểm tra ngẫu nhiên giúp giảm đáng kể gian lận.",
+          "alt": "Bảng rủi ro và biện pháp: giả lập vị trí được xử lý bằng phát hiện vị trí giả; chấm hộ bằng điện thoại người khác được xử lý bằng giới hạn thiết bị và chụp ảnh; chỉnh giờ điện thoại được xử lý bằng giờ máy chủ; chấm xong rời đi được xử lý bằng chấm ra và kiểm tra ngẫu nhiên.",
+          "columns": [
+            "Biện pháp",
+            "Ghi chú"
+          ],
+          "rows": [
+            {
+              "label": "Giả lập vị trí",
+              "cells": [
+                "Phát hiện vị trí giả",
+                "Từ chối, ghi nhận cảnh báo"
+              ]
+            },
+            {
+              "label": "Chấm hộ bằng máy khác",
+              "cells": [
+                "Một thiết bị mỗi người",
+                "Đổi máy phải được duyệt"
+              ]
+            },
+            {
+              "label": "Chấm hộ cùng máy",
+              "cells": [
+                "Chụp ảnh khi chấm",
+                "Kiểm tra ngẫu nhiên"
+              ]
+            },
+            {
+              "label": "Chỉnh giờ điện thoại",
+              "cells": [
+                "Dùng giờ máy chủ",
+                "Không phụ thuộc thiết bị"
+              ]
+            },
+            {
+              "label": "Chấm rồi rời đi",
+              "cells": [
+                "Chấm ra, Wi-Fi, IP",
+                "Đối chiếu kết quả công việc"
+              ]
+            }
+          ],
+          "corner": "Rủi ro"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy định nội bộ cần ban hành"
+      },
+      {
+        "type": "p",
+        "text": "Chấm công GPS thu thập dữ liệu vị trí, là dữ liệu cá nhân. Doanh nghiệp nên quy định rõ trong nội quy hoặc quy chế chấm công, thông báo cho nhân viên và lấy sự đồng ý phù hợp với quy định về bảo vệ dữ liệu cá nhân. Nội dung tối thiểu:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Phạm vi áp dụng: nhóm nhân viên, địa điểm, thời điểm chấm (vào ca, ra ca, điểm bán đầu và cuối).",
+          "Dữ liệu thu thập: vị trí tại thời điểm chấm công, ảnh (nếu có), thiết bị; khẳng định không theo dõi vị trí liên tục ngoài thời điểm chấm.",
+          "Mục đích sử dụng, thời gian lưu trữ và người được xem dữ liệu.",
+          "Xử lý ngoại lệ: mất sóng, hết pin, điện thoại hỏng, đi công tác – dùng đơn bổ sung công.",
+          "Hỗ trợ thiết bị: nếu yêu cầu dùng điện thoại cá nhân, cân nhắc phụ cấp hoặc cấp thiết bị.",
+          "Hình thức xử lý khi phát hiện gian lận, phù hợp nội quy lao động đã đăng ký."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ triển khai cho đội kinh doanh thị trường"
+      },
+      {
+        "type": "p",
+        "text": "Giả định một công ty có 50 nhân viên bán hàng, mỗi người ghé 10–15 điểm bán mỗi ngày. Công ty quy định chấm công vào tại điểm bán đầu tiên trong tuyến và chấm ra tại điểm cuối, bán kính 100 mét, bắt buộc chụp ảnh. Trong tháng đầu, khoảng 6% lượt chấm rơi vào vùng cảnh báo, phần lớn do điểm bán nằm trong chợ có tín hiệu yếu; công ty điều chỉnh tọa độ và bán kính cho các điểm này. Hai trường hợp phát hiện ứng dụng giả lập vị trí được xử lý theo nội quy. Sau ba tháng, nhân sự không còn phải tổng hợp báo cáo chấm công từ nhóm chat, và dữ liệu công đi thẳng vào bảng lương. Các con số là ví dụ giả định."
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch triển khai trong hai tuần"
+      },
+      {
+        "type": "p",
+        "text": "Tuần thứ nhất dành cho chuẩn bị: rà soát danh sách địa điểm và tọa độ thực tế (nên đến tận nơi lấy tọa độ thay vì tra bản đồ), chọn bán kính cho từng loại địa điểm, gán nhân viên vào địa điểm và ca, soạn quy chế chấm công GPS và gửi thông báo. Đồng thời chọn một nhóm thí điểm khoảng 10–20 người, gồm cả người ở địa điểm khó bắt tín hiệu để phát hiện vấn đề sớm."
+      },
+      {
+        "type": "p",
+        "text": "Tuần thứ hai chạy thí điểm song song với cách chấm công cũ. Mỗi ngày, nhân sự xem danh sách lượt chấm ở vùng cảnh báo, lượt bị từ chối và nguyên nhân, rồi điều chỉnh tọa độ, bán kính hoặc hướng dẫn lại nhân viên. Cuối tuần, so sánh bảng công từ hai nguồn; nếu chênh lệch được giải thích được, chính thức chuyển sang GPS và ngừng cách cũ vào một ngày cố định đã thông báo. Đừng quên hướng dẫn quản lý trực tiếp cách duyệt giải trình nhanh, vì sự chậm trễ ở khâu duyệt là lý do phổ biến khiến nhân viên phàn nàn."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đặt bán kính quá nhỏ, nhân viên ở đúng chỗ vẫn bị từ chối và mất niềm tin vào hệ thống.",
+          "Không có quy trình ngoại lệ, mọi trường hợp đều phải gọi điện cho nhân sự.",
+          "Theo dõi vị trí liên tục mà không thông báo, gây phản ứng và rủi ro pháp lý.",
+          "Chỉ dùng GPS mà không có lớp chống giả lập hay giới hạn thiết bị."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công GPS trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Ứng dụng di động HrOnline 2.0 hỗ trợ chấm công theo bán kính địa điểm, vùng cảnh báo cần giải trình và duyệt, kiểm tra Wi-Fi hoặc IP, mỗi người một thiết bị được duyệt, phát hiện vị trí giả lập, chụp ảnh khi chấm và ghi nhận theo giờ máy chủ. Kết quả vào bảng công động cùng dữ liệu từ máy chấm công, ghép với lịch ca và chuyển sang bảng lương sau khi chốt công."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chấm công GPS có theo dõi nhân viên suốt ngày không?",
+        "a": "Không nhất thiết. Cách làm phổ biến là chỉ lấy vị trí tại thời điểm nhân viên bấm chấm công. Doanh nghiệp nên ghi rõ điều này trong quy chế để nhân viên yên tâm."
+      },
+      {
+        "q": "Nên đặt bán kính bao nhiêu mét?",
+        "a": "Thường 50–100 mét cho địa điểm thoáng và 100–200 mét cho tòa nhà cao tầng, trung tâm thương mại, kết hợp Wi-Fi hoặc IP. Hãy theo dõi tỷ lệ chấm ở vùng cảnh báo trong tháng đầu để điều chỉnh."
+      },
+      {
+        "q": "Nhân viên dùng ứng dụng giả lập vị trí thì sao?",
+        "a": "Cần ứng dụng có khả năng phát hiện vị trí giả, kết hợp giới hạn thiết bị, chụp ảnh và kiểm tra ngẫu nhiên. Hành vi gian lận nên được quy định và xử lý theo nội quy lao động."
+      },
+      {
+        "q": "Không có mạng hoặc hết pin thì chấm công thế nào?",
+        "a": "Nhân viên gửi đơn bổ sung công, quản lý trực tiếp duyệt. Nội quy nên giới hạn số lần và yêu cầu nêu lý do để tránh lạm dụng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "gps-attendance",
+    "title": "GPS attendance: how to roll it out and prevent fraud",
+    "description": "How GPS attendance works, who it suits, how to set radii, prevent location spoofing, handle exceptions and write the internal rules you need.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "GPS attendance lets employees record clock-in and clock-out on their phone when they are at the right workplace. For companies with many stores, construction sites, field sales or delivery staff, it captures attendance quickly without a device at every location. GPS has accuracy limits and spoofing risks, though. This guide covers how it works, who it suits, configuration, anti-fraud layers and the internal rules to publish."
+      },
+      {
+        "type": "h2",
+        "text": "How GPS attendance works"
+      },
+      {
+        "type": "p",
+        "text": "The company records each workplace's coordinates and an allowed radius (say 100 metres). When an employee taps check-in, the app reads the phone's location, calculates the distance and records the result with a timestamp, ideally server time rather than phone time to prevent clock tampering. Records are then matched to the roster to determine lateness, early leave and overtime like any time clock."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gps-flow",
+          "kind": "flow",
+          "title": "What happens in one GPS check-in",
+          "caption": "Each check removes one type of risk; check-ins in the warning zone are not rejected outright but go to explanation and approval.",
+          "alt": "GPS check-in process: employee opens the app on a registered device, the system reads location and checks for spoofing, compares with the site radius, takes a photo if required, and records server time or routes to explanation if in the warning zone.",
+          "steps": [
+            {
+              "label": "Registered device",
+              "detail": "One approved device per person"
+            },
+            {
+              "label": "Read location",
+              "detail": "Detect mock locations"
+            },
+            {
+              "label": "Compare with radius",
+              "detail": "Inside, warning zone, outside"
+            },
+            {
+              "label": "Photo, Wi-Fi (optional)",
+              "detail": "Extra confidence"
+            },
+            {
+              "label": "Record server time",
+              "detail": "Or route to explanation"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Who should use GPS attendance?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Retail and F&B chains with many small sites that do not want to buy and maintain devices everywhere.",
+          "Construction sites that move with projects and lack stable power.",
+          "Field sales, merchandisers and installation technicians visiting several sites a day.",
+          "Small offices and newly opened branches that need to start immediately.",
+          "Staff working at customer premises, events or temporary sites."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Factories where hundreds start a shift at once are usually better served by gate time clocks that do not depend on personal phones. Many companies use both."
+      },
+      {
+        "type": "h2",
+        "text": "Configuring sites and radii"
+      },
+      {
+        "type": "p",
+        "text": "Phone GPS accuracy ranges from a few metres to tens of metres and is worse inside tall buildings, basements and dense areas, so do not set radii too tight. Practical guidance: 50–100 metres for street-front stores and open sites; 100–200 metres for offices in towers or malls, combined with Wi-Fi or IP; multiple points or a larger radius for industrial parks and yards. Add a warning zone outside the radius where check-ins are recorded but need an explanation and manager approval."
+      },
+      {
+        "type": "h2",
+        "text": "Anti-fraud layers"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gps-fraud",
+          "kind": "matrix",
+          "title": "Fraud risks and matching controls",
+          "caption": "No control is absolute; layering them and spot checks greatly reduce fraud.",
+          "alt": "Risk and control table: spoofed location handled by mock-location detection; buddy punching on another phone by device limits and photos; changing phone time by server time; checking in then leaving by check-out, Wi-Fi or IP and spot checks.",
+          "columns": [
+            "Control",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "Spoofed location",
+              "cells": [
+                "Mock-location detection",
+                "Reject and flag"
+              ]
+            },
+            {
+              "label": "Another person's phone",
+              "cells": [
+                "One device per person",
+                "Device change needs approval"
+              ]
+            },
+            {
+              "label": "Same phone, other person",
+              "cells": [
+                "Photo at check-in",
+                "Spot checks"
+              ]
+            },
+            {
+              "label": "Changed phone clock",
+              "cells": [
+                "Server time",
+                "Device-independent"
+              ]
+            },
+            {
+              "label": "Check in then leave",
+              "cells": [
+                "Check-out, Wi-Fi, IP",
+                "Compare with work output"
+              ]
+            }
+          ],
+          "corner": "Risk"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Internal rules to publish"
+      },
+      {
+        "type": "p",
+        "text": "GPS attendance collects location data, which is personal data. Set rules in the work rules or attendance policy, inform employees and obtain appropriate consent under personal data protection rules. Cover at least: scope (groups, sites, when to check in); data collected (location at check-in only, photos, device) and that there is no continuous tracking; purpose, retention and who can view data; exceptions such as no signal, flat battery or business trips via correction requests; device support or allowances if personal phones are required; and sanctions for fraud consistent with the registered work rules."
+      },
+      {
+        "type": "h2",
+        "text": "Example: a field sales team"
+      },
+      {
+        "type": "p",
+        "text": "Assume 50 sales reps each visiting 10–15 outlets a day. They check in at the first outlet and out at the last, with a 100-metre radius and a mandatory photo. In month one about 6% of check-ins fell in the warning zone, mostly at outlets inside markets with weak signal, so coordinates and radii were adjusted. Two cases of spoofing apps were handled under the work rules. After three months HR no longer compiled attendance from chat groups and data flowed straight to payroll. Figures are hypothetical."
+      },
+      {
+        "type": "h2",
+        "text": "A two-week rollout plan"
+      },
+      {
+        "type": "p",
+        "text": "Use week one to prepare: verify site coordinates on location rather than from a map, choose radii per site type, assign employees to sites and shifts, draft the GPS attendance policy and notify staff. Pick a pilot group of 10–20 people, including some at sites with weak signal, to surface problems early."
+      },
+      {
+        "type": "p",
+        "text": "In week two, run the pilot alongside the old method. Each day, review warning-zone and rejected check-ins and their causes, then adjust coordinates, radii or guidance. At the end of the week compare timesheets from both sources; if differences are explained, switch to GPS on an announced date. Train line managers to approve explanations promptly, because slow approvals are a frequent source of complaints."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Radii so small that people in the right place are rejected and lose trust in the system.",
+          "No exception process, so every case becomes a phone call to HR.",
+          "Continuous tracking without notice, creating backlash and legal risk.",
+          "Relying on GPS alone without anti-spoofing or device limits."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "GPS attendance in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "The HrOnline 2.0 mobile app supports check-in by site radius, a warning zone with explanation and approval, Wi-Fi or IP checks, one approved device per person, mock-location detection, photo capture and server time. Results land in the dynamic timesheet with time-clock data, are matched to rosters and flow to payroll after closing."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does GPS attendance track employees all day?",
+        "a": "Not necessarily. The common approach records location only at the moment of check-in. State this in your policy to reassure employees."
+      },
+      {
+        "q": "What radius should we use?",
+        "a": "Typically 50–100 metres for open sites and 100–200 metres for towers and malls, combined with Wi-Fi or IP. Monitor warning-zone check-ins in month one and adjust."
+      },
+      {
+        "q": "What if someone uses a location spoofing app?",
+        "a": "Use an app that detects mock locations, plus device limits, photos and spot checks. Define and sanction fraud in the work rules."
+      },
+      {
+        "q": "What if there is no signal or the battery is flat?",
+        "a": "The employee submits a correction request for manager approval. Limit the number per month and require a reason to prevent abuse."
+      }
+    ]
+  }
+}
