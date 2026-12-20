@@ -2,107 +2,262 @@
   "key": "multi-branch-hr-management",
   "published": "2026-12-14",
   "cover": "orgChart",
-  "modules": ["core-hr", "analytics"],
-  "related": ["hr-analytics-dashboard", "regional-minimum-wage-guide", "work-rules-registration", "hrm-retail-part-time", "employee-shift-scheduling"],
+  "modules": [
+    "core-hr",
+    "analytics"
+  ],
+  "related": [
+    "hr-analytics-dashboard",
+    "regional-minimum-wage-guide",
+    "work-rules-registration",
+    "hrm-retail-part-time",
+    "employee-shift-scheduling"
+  ],
   "vi": {
     "slug": "quan-tri-nhan-su-cho-doanh-nghiep-da-chi-nhanh",
     "title": "Quản trị nhân sự cho doanh nghiệp đa chi nhánh: mô hình và lưu ý",
-    "description": "Quản trị nhân sự cho doanh nghiệp đa chi nhánh: mô hình tập trung hay phân quyền, lương tối thiểu theo địa bàn, nội quy, bảo hiểm, phân quyền dữ liệu và báo cáo.",
+    "description": "Quản trị nhân sự doanh nghiệp đa chi nhánh: mô hình tập trung hay phân quyền, lương tối thiểu theo địa bàn, nội quy, bảo hiểm, phân quyền dữ liệu và báo cáo.",
     "category": "hr",
     "author": "Đội ngũ HROnline",
     "readingMinutes": 10,
     "body": [
-      { "type": "p", "text": "Quản trị nhân sự cho doanh nghiệp đa chi nhánh khó hơn nhiều so với một văn phòng duy nhất. Mỗi chi nhánh có thể nằm ở vùng lương tối thiểu khác nhau, có ca làm việc riêng, quản lý địa phương với thói quen riêng, và đôi khi là pháp nhân khác nhau trong cùng tập đoàn. Nếu không có mô hình và hệ thống thống nhất, trụ sở chính sẽ mất khả năng nhìn thấy quân số, chi phí và rủi ro tuân thủ ở từng nơi, trong khi chi nhánh lại than phiền vì mọi việc đều phải chờ trụ sở duyệt. Bài viết trình bày các mô hình tổ chức nhân sự, những điểm pháp lý cần lưu ý theo địa bàn, cách phân quyền dữ liệu và bộ báo cáo quản trị cần có." },
-      { "type": "h2", "text": "Ba mô hình tổ chức nhân sự cho doanh nghiệp đa chi nhánh" },
-      { "type": "figure", "figure": {
-        "id": "models",
-        "kind": "matrix",
-        "title": "So sánh ba mô hình tổ chức nhân sự",
-        "caption": "Phần lớn doanh nghiệp vừa chọn mô hình kết hợp: chính sách và hệ thống tập trung, thực thi tại chỗ.",
-        "alt": "Bảng so sánh ba mô hình tập trung, phân quyền và kết hợp theo ba tiêu chí: ai ra chính sách, ai xử lý nghiệp vụ hằng ngày, ưu và nhược điểm chính.",
-        "corner": "Mô hình",
-        "columns": ["Chính sách", "Nghiệp vụ hằng ngày", "Điểm mạnh / yếu"],
-        "rows": [
-          { "label": "Tập trung", "cells": ["Trụ sở chính", "Trụ sở chính", "Nhất quán / chậm"] },
-          { "label": "Phân quyền", "cells": ["Từng chi nhánh", "Từng chi nhánh", "Linh hoạt / rời rạc"] },
-          { "label": "Kết hợp", "cells": ["Trụ sở chính", "Chi nhánh theo quyền", "Cân bằng / cần hệ thống"] }
-        ]
-      } },
-      { "type": "p", "text": "Trong mô hình kết hợp, trụ sở chính sở hữu chính sách lương thưởng, thang bảng lương, nội quy, quy trình và hệ thống; nhân sự chi nhánh hoặc quản lý cửa hàng xử lý tuyển dụng tại chỗ, xếp ca, duyệt đơn, theo dõi chấm công trong phạm vi được phân quyền. Mọi dữ liệu đổ về một hệ thống chung để trụ sở giám sát mà không phải xin báo cáo." },
-      { "type": "h2", "text": "Những điểm pháp lý khác nhau theo địa bàn" },
-      { "type": "h3", "text": "Lương tối thiểu vùng theo nơi chi nhánh hoạt động" },
-      { "type": "p", "text": "Mức lương tối thiểu áp dụng theo địa bàn nơi người sử dụng lao động hoạt động; đơn vị, chi nhánh hoạt động ở địa bàn nào thì áp dụng mức của địa bàn đó. Năm 2026, Nghị định 293/2025/NĐ-CP quy định mức tháng: vùng I 5,31 triệu đồng, vùng II 4,73 triệu đồng, vùng III 4,14 triệu đồng, vùng IV 3,70 triệu đồng. Từ 01/01/2027, Nghị định 399/2026/NĐ-CP nâng lên lần lượt 5,70; 5,08; 4,45 và 4,04 triệu đồng. Danh mục địa bàn được xác định đến cấp xã, phường trong phụ lục nghị định, nên sau khi sắp xếp đơn vị hành chính, doanh nghiệp cần đối chiếu lại vùng của từng chi nhánh." },
-      { "type": "figure", "figure": {
-        "id": "min-wage",
-        "kind": "bars",
-        "title": "Lương tối thiểu vùng 2026 và từ 01/01/2027",
-        "caption": "Mức tháng theo Nghị định 293/2025/NĐ-CP (năm 2026) và Nghị định 399/2026/NĐ-CP (từ 01/01/2027); đối chiếu văn bản hiện hành.",
-        "alt": "Biểu đồ cột mức lương tối thiểu tháng: vùng I 5,31 triệu năm 2026 và 5,70 triệu từ 2027; vùng IV 3,70 triệu năm 2026 và 4,04 triệu từ 2027.",
-        "note": "Đơn vị: triệu đồng/tháng",
-        "unit": "triệu đồng",
+      {
+        "type": "p",
+        "text": "Quản trị nhân sự cho doanh nghiệp đa chi nhánh khó hơn nhiều so với một văn phòng duy nhất. Mỗi chi nhánh có thể nằm ở vùng lương tối thiểu khác nhau, có ca làm việc riêng, quản lý địa phương với thói quen riêng, và đôi khi là pháp nhân khác nhau trong cùng tập đoàn. Nếu không có mô hình và hệ thống thống nhất, trụ sở chính sẽ mất khả năng nhìn thấy quân số, chi phí và rủi ro tuân thủ ở từng nơi, trong khi chi nhánh lại than phiền vì mọi việc đều phải chờ trụ sở duyệt. Bài viết trình bày các mô hình tổ chức nhân sự, những điểm pháp lý cần lưu ý theo địa bàn, cách phân quyền dữ liệu và bộ báo cáo quản trị cần có."
+      },
+      {
+        "type": "h2",
+        "text": "Ba mô hình tổ chức nhân sự cho doanh nghiệp đa chi nhánh"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "models",
+          "kind": "matrix",
+          "title": "So sánh ba mô hình tổ chức nhân sự",
+          "caption": "Phần lớn doanh nghiệp vừa chọn mô hình kết hợp: chính sách và hệ thống tập trung, thực thi tại chỗ.",
+          "alt": "Bảng so sánh ba mô hình tập trung, phân quyền và kết hợp theo ba tiêu chí: ai ra chính sách, ai xử lý nghiệp vụ hằng ngày, ưu và nhược điểm chính.",
+          "corner": "Mô hình",
+          "columns": [
+            "Chính sách",
+            "Nghiệp vụ hằng ngày",
+            "Điểm mạnh / yếu"
+          ],
+          "rows": [
+            {
+              "label": "Tập trung",
+              "cells": [
+                "Trụ sở chính",
+                "Trụ sở chính",
+                "Nhất quán / chậm"
+              ]
+            },
+            {
+              "label": "Phân quyền",
+              "cells": [
+                "Từng chi nhánh",
+                "Từng chi nhánh",
+                "Linh hoạt / rời rạc"
+              ]
+            },
+            {
+              "label": "Kết hợp",
+              "cells": [
+                "Trụ sở chính",
+                "Chi nhánh theo quyền",
+                "Cân bằng / cần hệ thống"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Trong mô hình kết hợp, trụ sở chính sở hữu chính sách lương thưởng, thang bảng lương, nội quy, quy trình và hệ thống; nhân sự chi nhánh hoặc quản lý cửa hàng xử lý tuyển dụng tại chỗ, xếp ca, duyệt đơn, theo dõi chấm công trong phạm vi được phân quyền. Mọi dữ liệu đổ về một hệ thống chung để trụ sở giám sát mà không phải xin báo cáo."
+      },
+      {
+        "type": "h2",
+        "text": "Những điểm pháp lý khác nhau theo địa bàn"
+      },
+      {
+        "type": "h3",
+        "text": "Lương tối thiểu vùng theo nơi chi nhánh hoạt động"
+      },
+      {
+        "type": "p",
+        "text": "Mức lương tối thiểu áp dụng theo địa bàn nơi người sử dụng lao động hoạt động; đơn vị, chi nhánh hoạt động ở địa bàn nào thì áp dụng mức của địa bàn đó. Năm 2026, Nghị định 293/2025/NĐ-CP quy định mức tháng: vùng I 5,31 triệu đồng, vùng II 4,73 triệu đồng, vùng III 4,14 triệu đồng, vùng IV 3,70 triệu đồng. Từ 01/01/2027, Nghị định 399/2026/NĐ-CP nâng lên lần lượt 5,70; 5,08; 4,45 và 4,04 triệu đồng. Danh mục địa bàn được xác định đến cấp xã, phường trong phụ lục nghị định, nên sau khi sắp xếp đơn vị hành chính, doanh nghiệp cần đối chiếu lại vùng của từng chi nhánh."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "min-wage",
+          "kind": "bars",
+          "title": "Lương tối thiểu vùng 2026 và từ 01/01/2027",
+          "caption": "Mức tháng theo Nghị định 293/2025/NĐ-CP (năm 2026) và Nghị định 399/2026/NĐ-CP (từ 01/01/2027); đối chiếu văn bản hiện hành.",
+          "alt": "Biểu đồ cột mức lương tối thiểu tháng: vùng I 5,31 triệu năm 2026 và 5,70 triệu từ 2027; vùng IV 3,70 triệu năm 2026 và 4,04 triệu từ 2027.",
+          "note": "Đơn vị: triệu đồng/tháng",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "Vùng I – 2026",
+              "value": 5.31
+            },
+            {
+              "label": "Vùng I – 2027",
+              "value": 5.7,
+              "tone": "accent"
+            },
+            {
+              "label": "Vùng II – 2026",
+              "value": 4.73
+            },
+            {
+              "label": "Vùng II – 2027",
+              "value": 5.08,
+              "tone": "accent"
+            },
+            {
+              "label": "Vùng IV – 2026",
+              "value": 3.7,
+              "tone": "muted"
+            },
+            {
+              "label": "Vùng IV – 2027",
+              "value": 4.04,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Nội quy lao động và đăng ký"
+      },
+      {
+        "type": "p",
+        "text": "Theo Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP, doanh nghiệp sử dụng từ 10 người lao động trở lên phải đăng ký nội quy lao động tại cơ quan chuyên môn về lao động cấp tỉnh nơi đăng ký kinh doanh. Doanh nghiệp có chi nhánh ở nhiều tỉnh, thành phố thường đăng ký tại nơi đặt trụ sở chính rồi gửi nội quy đã đăng ký đến cơ quan lao động nơi đặt chi nhánh. Nội quy có thể có phụ lục quy định riêng cho từng chi nhánh như giờ làm, ca kíp, an toàn đặc thù. Doanh nghiệp nên đối chiếu văn bản hiện hành về thủ tục."
+      },
+      {
+        "type": "h3",
+        "text": "Bảo hiểm xã hội và thuế thu nhập cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Nơi đăng ký đóng bảo hiểm xã hội của chi nhánh, việc kê khai thuế thu nhập cá nhân tập trung hay theo từng chi nhánh phụ thuộc vào hình thức hạch toán và hướng dẫn của cơ quan bảo hiểm xã hội, cơ quan thuế. Điều quan trọng là xác định rõ ngay từ đầu, ghi vào quy trình và cấu hình đúng trong hệ thống, tránh tình trạng người lao động chuyển chi nhánh mà quá trình đóng bảo hiểm bị gián đoạn hoặc khai trùng."
+      },
+      {
+        "type": "h2",
+        "text": "Chuẩn hoá cơ cấu và dữ liệu nhân sự"
+      },
+      {
+        "type": "ol",
         "items": [
-          { "label": "Vùng I – 2026", "value": 5.31 },
-          { "label": "Vùng I – 2027", "value": 5.7, "tone": "accent" },
-          { "label": "Vùng II – 2026", "value": 4.73 },
-          { "label": "Vùng II – 2027", "value": 5.08, "tone": "accent" },
-          { "label": "Vùng IV – 2026", "value": 3.7, "tone": "muted" },
-          { "label": "Vùng IV – 2027", "value": 4.04, "tone": "accent" }
+          "Xây dựng cây tổ chức thống nhất: pháp nhân, chi nhánh hoặc vùng, phòng ban, cửa hàng hoặc tổ đội; mỗi nhân viên thuộc đúng một đơn vị và một nơi làm việc.",
+          "Chuẩn hoá danh mục chức danh, cấp bậc dùng chung cho mọi chi nhánh, tránh mỗi nơi đặt tên một kiểu.",
+          "Thống nhất thang bảng lương và quy chế thưởng, cho phép phụ cấp theo địa bàn nếu cần.",
+          "Chuẩn hoá mẫu hợp đồng, quyết định, biên bản; chi nhánh không tự soạn mẫu riêng.",
+          "Quy định rõ quy trình duyệt: việc gì chi nhánh tự duyệt, việc gì phải lên vùng hoặc trụ sở.",
+          "Đưa toàn bộ dữ liệu vào một hệ thống chung, không để mỗi chi nhánh giữ một file Excel."
         ]
-      } },
-      { "type": "h3", "text": "Nội quy lao động và đăng ký" },
-      { "type": "p", "text": "Theo Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP, doanh nghiệp sử dụng từ 10 người lao động trở lên phải đăng ký nội quy lao động tại cơ quan chuyên môn về lao động cấp tỉnh nơi đăng ký kinh doanh. Doanh nghiệp có chi nhánh ở nhiều tỉnh, thành phố thường đăng ký tại nơi đặt trụ sở chính rồi gửi nội quy đã đăng ký đến cơ quan lao động nơi đặt chi nhánh. Nội quy có thể có phụ lục quy định riêng cho từng chi nhánh như giờ làm, ca kíp, an toàn đặc thù. Doanh nghiệp nên đối chiếu văn bản hiện hành về thủ tục." },
-      { "type": "h3", "text": "Bảo hiểm xã hội và thuế thu nhập cá nhân" },
-      { "type": "p", "text": "Nơi đăng ký đóng bảo hiểm xã hội của chi nhánh, việc kê khai thuế thu nhập cá nhân tập trung hay theo từng chi nhánh phụ thuộc vào hình thức hạch toán và hướng dẫn của cơ quan bảo hiểm xã hội, cơ quan thuế. Điều quan trọng là xác định rõ ngay từ đầu, ghi vào quy trình và cấu hình đúng trong hệ thống, tránh tình trạng người lao động chuyển chi nhánh mà quá trình đóng bảo hiểm bị gián đoạn hoặc khai trùng." },
-      { "type": "h2", "text": "Chuẩn hoá cơ cấu và dữ liệu nhân sự" },
-      { "type": "ol", "items": [
-        "Xây dựng cây tổ chức thống nhất: pháp nhân, chi nhánh hoặc vùng, phòng ban, cửa hàng hoặc tổ đội; mỗi nhân viên thuộc đúng một đơn vị và một nơi làm việc.",
-        "Chuẩn hoá danh mục chức danh, cấp bậc dùng chung cho mọi chi nhánh, tránh mỗi nơi đặt tên một kiểu.",
-        "Thống nhất thang bảng lương và quy chế thưởng, cho phép phụ cấp theo địa bàn nếu cần.",
-        "Chuẩn hoá mẫu hợp đồng, quyết định, biên bản; chi nhánh không tự soạn mẫu riêng.",
-        "Quy định rõ quy trình duyệt: việc gì chi nhánh tự duyệt, việc gì phải lên vùng hoặc trụ sở.",
-        "Đưa toàn bộ dữ liệu vào một hệ thống chung, không để mỗi chi nhánh giữ một file Excel."
-      ] },
-      { "type": "h2", "text": "Phân quyền dữ liệu: ai được xem gì" },
-      { "type": "figure", "figure": {
-        "id": "access",
-        "kind": "stack",
-        "title": "Các tầng phân quyền dữ liệu nhân sự",
-        "caption": "Quyền xem dữ liệu đi theo phạm vi tổ chức; dữ liệu nhạy cảm như lương, CCCD cần quyền riêng.",
-        "alt": "Sơ đồ bốn tầng phân quyền: ban giám đốc và nhân sự trụ sở xem toàn công ty, quản lý vùng xem các chi nhánh trong vùng, quản lý chi nhánh xem nhân viên chi nhánh, nhân viên xem dữ liệu cá nhân.",
-        "layers": [
-          { "label": "Ban giám đốc, HR trụ sở", "detail": "Toàn công ty, mọi pháp nhân" },
-          { "label": "Quản lý vùng", "detail": "Các chi nhánh trong vùng" },
-          { "label": "Quản lý chi nhánh", "detail": "Nhân viên thuộc chi nhánh" },
-          { "label": "Nhân viên", "detail": "Hồ sơ, công, lương của chính mình" }
+      },
+      {
+        "type": "h2",
+        "text": "Phân quyền dữ liệu: ai được xem gì"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "access",
+          "kind": "stack",
+          "title": "Các tầng phân quyền dữ liệu nhân sự",
+          "caption": "Quyền xem dữ liệu đi theo phạm vi tổ chức; dữ liệu nhạy cảm như lương, CCCD cần quyền riêng.",
+          "alt": "Sơ đồ bốn tầng phân quyền: ban giám đốc và nhân sự trụ sở xem toàn công ty, quản lý vùng xem các chi nhánh trong vùng, quản lý chi nhánh xem nhân viên chi nhánh, nhân viên xem dữ liệu cá nhân.",
+          "layers": [
+            {
+              "label": "Ban giám đốc, HR trụ sở",
+              "detail": "Toàn công ty, mọi pháp nhân"
+            },
+            {
+              "label": "Quản lý vùng",
+              "detail": "Các chi nhánh trong vùng"
+            },
+            {
+              "label": "Quản lý chi nhánh",
+              "detail": "Nhân viên thuộc chi nhánh"
+            },
+            {
+              "label": "Nhân viên",
+              "detail": "Hồ sơ, công, lương của chính mình"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026 càng đòi hỏi doanh nghiệp giới hạn quyền truy cập theo nhu cầu công việc. Quản lý cửa hàng cần xem lịch làm việc và chấm công của nhân viên mình, nhưng không cần xem số CCCD hay lương của nhân viên chi nhánh khác."
+      },
+      {
+        "type": "h2",
+        "text": "Bộ báo cáo quản trị cho doanh nghiệp đa chi nhánh"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quân số theo chi nhánh so với định biên, biến động tăng giảm trong tháng.",
+          "Tỷ lệ nghỉ việc theo chi nhánh và theo quản lý, phát hiện điểm nóng.",
+          "Chi phí nhân sự theo chi nhánh so với doanh thu chi nhánh.",
+          "Giờ làm thêm theo chi nhánh, cảnh báo nơi tiệm cận giới hạn luật định.",
+          "Tỷ lệ hoàn thành đào tạo bắt buộc theo cửa hàng.",
+          "Rủi ro tuân thủ: hợp đồng sắp hết hạn, người mới chưa tham gia bảo hiểm, lương dưới mức tối thiểu vùng."
         ]
-      } },
-      { "type": "p", "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026 càng đòi hỏi doanh nghiệp giới hạn quyền truy cập theo nhu cầu công việc. Quản lý cửa hàng cần xem lịch làm việc và chấm công của nhân viên mình, nhưng không cần xem số CCCD hay lương của nhân viên chi nhánh khác." },
-      { "type": "h2", "text": "Bộ báo cáo quản trị cho doanh nghiệp đa chi nhánh" },
-      { "type": "ul", "items": [
-        "Quân số theo chi nhánh so với định biên, biến động tăng giảm trong tháng.",
-        "Tỷ lệ nghỉ việc theo chi nhánh và theo quản lý, phát hiện điểm nóng.",
-        "Chi phí nhân sự theo chi nhánh so với doanh thu chi nhánh.",
-        "Giờ làm thêm theo chi nhánh, cảnh báo nơi tiệm cận giới hạn luật định.",
-        "Tỷ lệ hoàn thành đào tạo bắt buộc theo cửa hàng.",
-        "Rủi ro tuân thủ: hợp đồng sắp hết hạn, người mới chưa tham gia bảo hiểm, lương dưới mức tối thiểu vùng."
-      ] },
-      { "type": "p", "text": "Ví dụ minh hoạ với số liệu giả định: một chuỗi 45 cửa hàng có 1.200 nhân viên. Báo cáo tháng cho thấy tỷ lệ nghỉ việc trung bình 4%, nhưng 6 cửa hàng thuộc một vùng có tỷ lệ trên 9%. Phân tích sâu cho thấy 5 trong 6 cửa hàng có cùng quản lý vùng mới, giờ làm thêm tăng 30% so với quý trước và lịch ca được công bố muộn. Nhờ dữ liệu tập trung, trụ sở phát hiện vấn đề trong một tháng thay vì chờ đến kỳ đánh giá cuối năm." },
-      { "type": "h2", "text": "Sai lầm thường gặp" },
-      { "type": "ul", "items": [
-        "Áp một mức lương sàn chung cho mọi chi nhánh mà không kiểm tra vùng lương tối thiểu của từng nơi.",
-        "Mỗi chi nhánh tự tuyển và ký hợp đồng theo mẫu riêng, khi kiểm tra mới phát hiện thiếu điều khoản bắt buộc.",
-        "Điều chuyển nhân viên giữa chi nhánh mà không có quyết định, khiến lịch sử công tác và bảo hiểm bị đứt đoạn.",
-        "Trao quyền quá rộng cho quản lý chi nhánh trên hệ thống, ai cũng xem được lương toàn công ty."
-      ] },
-      { "type": "h2", "text": "HROnline cho doanh nghiệp đa chi nhánh" },
-      { "type": "p", "text": "HROnline quản lý nhiều pháp nhân trên một hệ thống với cây phòng ban nhiều cấp, chức danh, cấp bậc và nơi làm việc dùng chung. Phân quyền theo dữ liệu gồm toàn quyền, quản lý và cá nhân, kết hợp che một phần số CCCD, bảo hiểm, mã số thuế, tài khoản ngân hàng. Quyết định điều chuyển tự áp dụng vào hồ sơ đúng ngày hiệu lực; chấm công GPS theo địa điểm, xếp ca theo đơn vị; nhiều mẫu bảng lương cho văn phòng, sản xuất, cửa hàng. Báo cáo và dashboard lọc theo pháp nhân, phòng ban, chức danh, loại hợp đồng; khoá học có thể giao theo cửa hàng. Mô hình một người làm cùng lúc ở hai pháp nhân hiện nằm trong lộ trình phát triển." }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một chuỗi 45 cửa hàng có 1.200 nhân viên. Báo cáo tháng cho thấy tỷ lệ nghỉ việc trung bình 4%, nhưng 6 cửa hàng thuộc một vùng có tỷ lệ trên 9%. Phân tích sâu cho thấy 5 trong 6 cửa hàng có cùng quản lý vùng mới, giờ làm thêm tăng 30% so với quý trước và lịch ca được công bố muộn. Nhờ dữ liệu tập trung, trụ sở phát hiện vấn đề trong một tháng thay vì chờ đến kỳ đánh giá cuối năm."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Áp một mức lương sàn chung cho mọi chi nhánh mà không kiểm tra vùng lương tối thiểu của từng nơi.",
+          "Mỗi chi nhánh tự tuyển và ký hợp đồng theo mẫu riêng, khi kiểm tra mới phát hiện thiếu điều khoản bắt buộc.",
+          "Điều chuyển nhân viên giữa chi nhánh mà không có quyết định, khiến lịch sử công tác và bảo hiểm bị đứt đoạn.",
+          "Trao quyền quá rộng cho quản lý chi nhánh trên hệ thống, ai cũng xem được lương toàn công ty."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline cho doanh nghiệp đa chi nhánh"
+      },
+      {
+        "type": "p",
+        "text": "HROnline quản lý nhiều pháp nhân trên một hệ thống với cây phòng ban nhiều cấp, chức danh, cấp bậc và nơi làm việc dùng chung. Phân quyền theo dữ liệu gồm toàn quyền, quản lý và cá nhân, kết hợp che một phần số CCCD, bảo hiểm, mã số thuế, tài khoản ngân hàng. Quyết định điều chuyển tự áp dụng vào hồ sơ đúng ngày hiệu lực; chấm công GPS theo địa điểm, xếp ca theo đơn vị; nhiều mẫu bảng lương cho văn phòng, sản xuất, cửa hàng. Báo cáo và dashboard lọc theo pháp nhân, phòng ban, chức danh, loại hợp đồng; khoá học có thể giao theo cửa hàng. Mô hình một người làm cùng lúc ở hai pháp nhân hiện nằm trong lộ trình phát triển."
+      }
     ],
     "faq": [
-      { "q": "Chi nhánh ở tỉnh khác áp dụng lương tối thiểu vùng nào?", "a": "Áp dụng mức của địa bàn nơi chi nhánh hoạt động, không theo trụ sở chính. Năm 2026 theo Nghị định 293/2025/NĐ-CP; từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP." },
-      { "q": "Doanh nghiệp có chi nhánh nhiều tỉnh đăng ký nội quy ở đâu?", "a": "Thường đăng ký tại cơ quan chuyên môn về lao động cấp tỉnh nơi đăng ký kinh doanh của trụ sở chính, sau đó gửi nội quy đã đăng ký đến cơ quan lao động nơi đặt chi nhánh. Nên đối chiếu văn bản hiện hành về thủ tục." },
-      { "q": "Nên quản lý nhân sự chi nhánh tập trung hay phân quyền?", "a": "Mô hình kết hợp phổ biến nhất: chính sách, hệ thống và dữ liệu tập trung tại trụ sở; nghiệp vụ hằng ngày như xếp ca, duyệt đơn do chi nhánh thực hiện theo phân quyền." },
-      { "q": "Điều chuyển nhân viên giữa các chi nhánh cần thủ tục gì?", "a": "Cần quyết định điều chuyển hoặc phụ lục hợp đồng nếu thay đổi địa điểm làm việc theo hợp đồng, cập nhật hồ sơ, lương theo vùng nếu khác, và xử lý nơi đóng bảo hiểm nếu chi nhánh đóng riêng." },
-      { "q": "Làm sao trụ sở theo dõi được rủi ro tuân thủ ở chi nhánh?", "a": "Đưa dữ liệu mọi chi nhánh vào một hệ thống, dùng báo cáo cảnh báo hợp đồng sắp hết hạn, người chưa tham gia bảo hiểm, giờ làm thêm vượt ngưỡng và lương thấp hơn mức tối thiểu vùng." }
+      {
+        "q": "Chi nhánh ở tỉnh khác áp dụng lương tối thiểu vùng nào?",
+        "a": "Áp dụng mức của địa bàn nơi chi nhánh hoạt động, không theo trụ sở chính. Năm 2026 theo Nghị định 293/2025/NĐ-CP; từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP."
+      },
+      {
+        "q": "Doanh nghiệp có chi nhánh nhiều tỉnh đăng ký nội quy ở đâu?",
+        "a": "Thường đăng ký tại cơ quan chuyên môn về lao động cấp tỉnh nơi đăng ký kinh doanh của trụ sở chính, sau đó gửi nội quy đã đăng ký đến cơ quan lao động nơi đặt chi nhánh. Nên đối chiếu văn bản hiện hành về thủ tục."
+      },
+      {
+        "q": "Nên quản lý nhân sự chi nhánh tập trung hay phân quyền?",
+        "a": "Mô hình kết hợp phổ biến nhất: chính sách, hệ thống và dữ liệu tập trung tại trụ sở; nghiệp vụ hằng ngày như xếp ca, duyệt đơn do chi nhánh thực hiện theo phân quyền."
+      },
+      {
+        "q": "Điều chuyển nhân viên giữa các chi nhánh cần thủ tục gì?",
+        "a": "Cần quyết định điều chuyển hoặc phụ lục hợp đồng nếu thay đổi địa điểm làm việc theo hợp đồng, cập nhật hồ sơ, lương theo vùng nếu khác, và xử lý nơi đóng bảo hiểm nếu chi nhánh đóng riêng."
+      },
+      {
+        "q": "Làm sao trụ sở theo dõi được rủi ro tuân thủ ở chi nhánh?",
+        "a": "Đưa dữ liệu mọi chi nhánh vào một hệ thống, dùng báo cáo cảnh báo hợp đồng sắp hết hạn, người chưa tham gia bảo hiểm, giờ làm thêm vượt ngưỡng và lương thấp hơn mức tối thiểu vùng."
+      }
     ]
   },
   "en": {
@@ -113,97 +268,243 @@
     "author": "HROnline Team",
     "readingMinutes": 8,
     "body": [
-      { "type": "p", "text": "HR management for a multi-branch company is much harder than for a single office. Each branch may sit in a different minimum-wage region, run its own shifts, have local managers with their own habits, and sometimes be a separate legal entity within the group. Without a common model and system, head office loses sight of headcount, cost and compliance risk at each site, while branches complain that everything waits for head-office approval. This guide covers HR operating models, location-specific legal points in Vietnam, data access design and the management reports you need." },
-      { "type": "h2", "text": "Three HR operating models for multi-branch companies" },
-      { "type": "figure", "figure": {
-        "id": "models",
-        "kind": "matrix",
-        "title": "Comparing three HR operating models",
-        "caption": "Most mid-sized companies choose a hybrid: central policy and systems, local execution.",
-        "alt": "Table comparing centralised, decentralised and hybrid models by who sets policy, who handles daily operations, and their main strengths and weaknesses.",
-        "corner": "Model",
-        "columns": ["Policy", "Daily operations", "Strength / weakness"],
-        "rows": [
-          { "label": "Centralised", "cells": ["Head office", "Head office", "Consistent / slow"] },
-          { "label": "Decentralised", "cells": ["Each branch", "Each branch", "Flexible / fragmented"] },
-          { "label": "Hybrid", "cells": ["Head office", "Branches, per rights", "Balanced / needs system"] }
-        ]
-      } },
-      { "type": "p", "text": "In a hybrid model, head office owns pay and bonus policy, pay scales, work rules, processes and systems; branch HR or store managers handle local hiring, scheduling, request approvals and attendance within their permissions. All data flows into one system so head office can monitor without chasing reports." },
-      { "type": "h2", "text": "Legal points that vary by location" },
-      { "type": "h3", "text": "Regional minimum wage where each branch operates" },
-      { "type": "p", "text": "The minimum wage applies according to where the employer operates; a unit or branch applies the rate for its own location. For 2026, Decree 293/2025/ND-CP sets monthly rates of VND 5.31 million (Region I), 4.73 million (II), 4.14 million (III) and 3.70 million (IV). From 1 January 2027, Decree 399/2026/ND-CP raises them to 5.70, 5.08, 4.45 and 4.04 million respectively. Regions are listed down to commune and ward level in the decree's annex, so after the reorganisation of administrative units each branch's region should be rechecked." },
-      { "type": "figure", "figure": {
-        "id": "min-wage",
-        "kind": "bars",
-        "title": "Regional minimum wage 2026 and from 1 January 2027",
-        "caption": "Monthly rates under Decree 293/2025/ND-CP (2026) and Decree 399/2026/ND-CP (from 1 January 2027); check the current regulation.",
-        "alt": "Bar chart of monthly minimum wages: Region I 5.31 million in 2026 and 5.70 million from 2027; Region IV 3.70 million in 2026 and 4.04 million from 2027.",
-        "note": "VND million per month",
-        "unit": "VND million",
+      {
+        "type": "p",
+        "text": "HR management for a multi-branch company is much harder than for a single office. Each branch may sit in a different minimum-wage region, run its own shifts, have local managers with their own habits, and sometimes be a separate legal entity within the group. Without a common model and system, head office loses sight of headcount, cost and compliance risk at each site, while branches complain that everything waits for head-office approval. This guide covers HR operating models, location-specific legal points in Vietnam, data access design and the management reports you need."
+      },
+      {
+        "type": "h2",
+        "text": "Three HR operating models for multi-branch companies"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "models",
+          "kind": "matrix",
+          "title": "Comparing three HR operating models",
+          "caption": "Most mid-sized companies choose a hybrid: central policy and systems, local execution.",
+          "alt": "Table comparing centralised, decentralised and hybrid models by who sets policy, who handles daily operations, and their main strengths and weaknesses.",
+          "corner": "Model",
+          "columns": [
+            "Policy",
+            "Daily operations",
+            "Strength / weakness"
+          ],
+          "rows": [
+            {
+              "label": "Centralised",
+              "cells": [
+                "Head office",
+                "Head office",
+                "Consistent / slow"
+              ]
+            },
+            {
+              "label": "Decentralised",
+              "cells": [
+                "Each branch",
+                "Each branch",
+                "Flexible / fragmented"
+              ]
+            },
+            {
+              "label": "Hybrid",
+              "cells": [
+                "Head office",
+                "Branches, per rights",
+                "Balanced / needs system"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "In a hybrid model, head office owns pay and bonus policy, pay scales, work rules, processes and systems; branch HR or store managers handle local hiring, scheduling, request approvals and attendance within their permissions. All data flows into one system so head office can monitor without chasing reports."
+      },
+      {
+        "type": "h2",
+        "text": "Legal points that vary by location"
+      },
+      {
+        "type": "h3",
+        "text": "Regional minimum wage where each branch operates"
+      },
+      {
+        "type": "p",
+        "text": "The minimum wage applies according to where the employer operates; a unit or branch applies the rate for its own location. For 2026, Decree 293/2025/ND-CP sets monthly rates of VND 5.31 million (Region I), 4.73 million (II), 4.14 million (III) and 3.70 million (IV). From 1 January 2027, Decree 399/2026/ND-CP raises them to 5.70, 5.08, 4.45 and 4.04 million respectively. Regions are listed down to commune and ward level in the decree's annex, so after the reorganisation of administrative units each branch's region should be rechecked."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "min-wage",
+          "kind": "bars",
+          "title": "Regional minimum wage 2026 and from 1 January 2027",
+          "caption": "Monthly rates under Decree 293/2025/ND-CP (2026) and Decree 399/2026/ND-CP (from 1 January 2027); check the current regulation.",
+          "alt": "Bar chart of monthly minimum wages: Region I 5.31 million in 2026 and 5.70 million from 2027; Region IV 3.70 million in 2026 and 4.04 million from 2027.",
+          "note": "VND million per month",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "Region I – 2026",
+              "value": 5.31
+            },
+            {
+              "label": "Region I – 2027",
+              "value": 5.7,
+              "tone": "accent"
+            },
+            {
+              "label": "Region II – 2026",
+              "value": 4.73
+            },
+            {
+              "label": "Region II – 2027",
+              "value": 5.08,
+              "tone": "accent"
+            },
+            {
+              "label": "Region IV – 2026",
+              "value": 3.7,
+              "tone": "muted"
+            },
+            {
+              "label": "Region IV – 2027",
+              "value": 4.04,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Work rules and registration"
+      },
+      {
+        "type": "p",
+        "text": "Under the Labour Code 2019 and Decree 145/2020/ND-CP, employers of 10 or more employees must register their work rules with the provincial labour authority where the business is registered. Companies with branches in several provinces usually register at the head-office location and then send the registered rules to the labour authority where each branch is located. The rules may include branch-specific annexes for hours, shifts and local safety. Check the current regulation on the procedure."
+      },
+      {
+        "type": "h3",
+        "text": "Social insurance and personal income tax"
+      },
+      {
+        "type": "p",
+        "text": "Where a branch registers for social insurance, and whether personal income tax is filed centrally or per branch, depends on the accounting arrangement and guidance from the social insurance and tax authorities. The key is to decide this upfront, write it into your processes and configure it correctly in your system, so that employees moving between branches do not end up with gaps or duplicate filings."
+      },
+      {
+        "type": "h2",
+        "text": "Standardising structure and data"
+      },
+      {
+        "type": "ol",
         "items": [
-          { "label": "Region I – 2026", "value": 5.31 },
-          { "label": "Region I – 2027", "value": 5.7, "tone": "accent" },
-          { "label": "Region II – 2026", "value": 4.73 },
-          { "label": "Region II – 2027", "value": 5.08, "tone": "accent" },
-          { "label": "Region IV – 2026", "value": 3.7, "tone": "muted" },
-          { "label": "Region IV – 2027", "value": 4.04, "tone": "accent" }
+          "Build one organisation tree: legal entity, branch or region, department, store or team; every employee belongs to exactly one unit and one work location.",
+          "Standardise job titles and grades across branches so they are not named differently everywhere.",
+          "Use common pay scales and bonus policies, with location allowances where needed.",
+          "Standardise contract, decision and record templates; branches should not draft their own.",
+          "Define approval routes: what branches approve themselves and what goes to region or head office.",
+          "Put all data into one system rather than a spreadsheet per branch."
         ]
-      } },
-      { "type": "h3", "text": "Work rules and registration" },
-      { "type": "p", "text": "Under the Labour Code 2019 and Decree 145/2020/ND-CP, employers of 10 or more employees must register their work rules with the provincial labour authority where the business is registered. Companies with branches in several provinces usually register at the head-office location and then send the registered rules to the labour authority where each branch is located. The rules may include branch-specific annexes for hours, shifts and local safety. Check the current regulation on the procedure." },
-      { "type": "h3", "text": "Social insurance and personal income tax" },
-      { "type": "p", "text": "Where a branch registers for social insurance, and whether personal income tax is filed centrally or per branch, depends on the accounting arrangement and guidance from the social insurance and tax authorities. The key is to decide this upfront, write it into your processes and configure it correctly in your system, so that employees moving between branches do not end up with gaps or duplicate filings." },
-      { "type": "h2", "text": "Standardising structure and data" },
-      { "type": "ol", "items": [
-        "Build one organisation tree: legal entity, branch or region, department, store or team; every employee belongs to exactly one unit and one work location.",
-        "Standardise job titles and grades across branches so they are not named differently everywhere.",
-        "Use common pay scales and bonus policies, with location allowances where needed.",
-        "Standardise contract, decision and record templates; branches should not draft their own.",
-        "Define approval routes: what branches approve themselves and what goes to region or head office.",
-        "Put all data into one system rather than a spreadsheet per branch."
-      ] },
-      { "type": "h2", "text": "Data access: who sees what" },
-      { "type": "figure", "figure": {
-        "id": "access",
-        "kind": "stack",
-        "title": "Layers of HR data access",
-        "caption": "Access follows organisational scope; sensitive data such as pay and ID numbers needs separate rights.",
-        "alt": "Four-layer access diagram: leadership and head-office HR see the whole company, regional managers see branches in their region, branch managers see their branch staff, employees see their own data.",
-        "layers": [
-          { "label": "Leadership, head-office HR", "detail": "Whole company, all entities" },
-          { "label": "Regional managers", "detail": "Branches in their region" },
-          { "label": "Branch managers", "detail": "Staff in their branch" },
-          { "label": "Employees", "detail": "Own records, time and pay" }
+      },
+      {
+        "type": "h2",
+        "text": "Data access: who sees what"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "access",
+          "kind": "stack",
+          "title": "Layers of HR data access",
+          "caption": "Access follows organisational scope; sensitive data such as pay and ID numbers needs separate rights.",
+          "alt": "Four-layer access diagram: leadership and head-office HR see the whole company, regional managers see branches in their region, branch managers see their branch staff, employees see their own data.",
+          "layers": [
+            {
+              "label": "Leadership, head-office HR",
+              "detail": "Whole company, all entities"
+            },
+            {
+              "label": "Regional managers",
+              "detail": "Branches in their region"
+            },
+            {
+              "label": "Branch managers",
+              "detail": "Staff in their branch"
+            },
+            {
+              "label": "Employees",
+              "detail": "Own records, time and pay"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, make need-to-know access even more important. A store manager needs to see their team's schedules and attendance, not the ID numbers or salaries of staff at other branches."
+      },
+      {
+        "type": "h2",
+        "text": "Management reports for multi-branch companies"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Headcount by branch against approved headcount, with monthly movements.",
+          "Turnover by branch and by manager to spot hot spots.",
+          "People cost by branch against branch revenue.",
+          "Overtime by branch, flagging sites approaching legal limits.",
+          "Mandatory training completion by store.",
+          "Compliance risks: expiring contracts, new hires without insurance, pay below the regional minimum."
         ]
-      } },
-      { "type": "p", "text": "The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, make need-to-know access even more important. A store manager needs to see their team's schedules and attendance, not the ID numbers or salaries of staff at other branches." },
-      { "type": "h2", "text": "Management reports for multi-branch companies" },
-      { "type": "ul", "items": [
-        "Headcount by branch against approved headcount, with monthly movements.",
-        "Turnover by branch and by manager to spot hot spots.",
-        "People cost by branch against branch revenue.",
-        "Overtime by branch, flagging sites approaching legal limits.",
-        "Mandatory training completion by store.",
-        "Compliance risks: expiring contracts, new hires without insurance, pay below the regional minimum."
-      ] },
-      { "type": "p", "text": "Illustrative example with hypothetical figures: a 45-store chain employs 1,200 people. The monthly report shows average turnover of 4%, but six stores in one region exceed 9%. Drilling down, five of the six share a new regional manager, overtime is up 30% on the previous quarter and rosters are published late. With centralised data, head office spots the problem within a month instead of at the year-end review." },
-      { "type": "h2", "text": "Common mistakes" },
-      { "type": "ul", "items": [
-        "Applying one pay floor everywhere without checking each branch's minimum-wage region.",
-        "Branches hiring and contracting on their own templates, with mandatory clauses found missing during inspections.",
-        "Moving staff between branches without a transfer decision, breaking employment and insurance history.",
-        "Giving branch managers overly broad system access so anyone can see company-wide pay."
-      ] },
-      { "type": "h2", "text": "HROnline for multi-branch companies" },
-      { "type": "p", "text": "HROnline manages several legal entities on one system with a multi-level department tree and shared job titles, grades and work locations. Data-scoped permissions cover full, manager and self access, with partial masking of ID, insurance, tax and bank numbers. Transfer decisions apply to records automatically on the effective date; GPS attendance works by location, scheduling by unit, and multiple payroll templates serve office, factory and store staff. Reports and dashboards filter by legal entity, department, job title and contract type, and courses can be assigned by store. Employing one person under two legal entities at the same time is on the roadmap." }
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 45-store chain employs 1,200 people. The monthly report shows average turnover of 4%, but six stores in one region exceed 9%. Drilling down, five of the six share a new regional manager, overtime is up 30% on the previous quarter and rosters are published late. With centralised data, head office spots the problem within a month instead of at the year-end review."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Applying one pay floor everywhere without checking each branch's minimum-wage region.",
+          "Branches hiring and contracting on their own templates, with mandatory clauses found missing during inspections.",
+          "Moving staff between branches without a transfer decision, breaking employment and insurance history.",
+          "Giving branch managers overly broad system access so anyone can see company-wide pay."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline for multi-branch companies"
+      },
+      {
+        "type": "p",
+        "text": "HROnline manages several legal entities on one system with a multi-level department tree and shared job titles, grades and work locations. Data-scoped permissions cover full, manager and self access, with partial masking of ID, insurance, tax and bank numbers. Transfer decisions apply to records automatically on the effective date; GPS attendance works by location, scheduling by unit, and multiple payroll templates serve office, factory and store staff. Reports and dashboards filter by legal entity, department, job title and contract type, and courses can be assigned by store. Employing one person under two legal entities at the same time is on the roadmap."
+      }
     ],
     "faq": [
-      { "q": "Which minimum wage applies to a branch in another province?", "a": "The rate for the branch's own location, not head office's. In 2026 under Decree 293/2025/ND-CP; from 1 January 2027 under Decree 399/2026/ND-CP." },
-      { "q": "Where does a multi-province company register its work rules?", "a": "Usually with the provincial labour authority where head office is registered, then sending the registered rules to the labour authority at each branch location. Check the current regulation on the procedure." },
-      { "q": "Should branch HR be centralised or decentralised?", "a": "A hybrid is most common: policy, systems and data held centrally, with daily tasks such as scheduling and approvals handled by branches within their permissions." },
-      { "q": "What is needed to transfer an employee between branches?", "a": "A transfer decision, or a contract annex if the contractual work location changes, updated records, pay for the new region if different, and handling of insurance registration if branches contribute separately." },
-      { "q": "How can head office track branch compliance risks?", "a": "Put all branch data into one system and use alert reports for expiring contracts, uninsured staff, overtime above thresholds and pay below the regional minimum." }
+      {
+        "q": "Which minimum wage applies to a branch in another province?",
+        "a": "The rate for the branch's own location, not head office's. In 2026 under Decree 293/2025/ND-CP; from 1 January 2027 under Decree 399/2026/ND-CP."
+      },
+      {
+        "q": "Where does a multi-province company register its work rules?",
+        "a": "Usually with the provincial labour authority where head office is registered, then sending the registered rules to the labour authority at each branch location. Check the current regulation on the procedure."
+      },
+      {
+        "q": "Should branch HR be centralised or decentralised?",
+        "a": "A hybrid is most common: policy, systems and data held centrally, with daily tasks such as scheduling and approvals handled by branches within their permissions."
+      },
+      {
+        "q": "What is needed to transfer an employee between branches?",
+        "a": "A transfer decision, or a contract annex if the contractual work location changes, updated records, pay for the new region if different, and handling of insurance registration if branches contribute separately."
+      },
+      {
+        "q": "How can head office track branch compliance risks?",
+        "a": "Put all branch data into one system and use alert reports for expiring contracts, uninsured staff, overtime above thresholds and pay below the regional minimum."
+      }
     ]
   }
 }

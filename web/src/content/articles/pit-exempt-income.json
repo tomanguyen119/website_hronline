@@ -1,0 +1,449 @@
+{
+  "key": "pit-exempt-income",
+  "published": "2026-11-08",
+  "cover": "payrollAudit",
+  "modules": [
+    "insurance-tax",
+    "payroll"
+  ],
+  "related": [
+    "taxable-and-insurable-allowances",
+    "overtime-pay-calculation",
+    "unused-annual-leave-pay",
+    "pit-on-bonuses-and-benefits",
+    "pit-on-salary"
+  ],
+  "vi": {
+    "slug": "cac-khoan-thu-nhap-mien-thue-tncn",
+    "title": "Các khoản thu nhập miễn thuế TNCN năm 2026 doanh nghiệp cần biết",
+    "description": "Các khoản thu nhập miễn thuế TNCN năm 2026: trợ cấp BHXH, phụ cấp, tiền ăn giữa ca, làm thêm giờ, kiều hối; điều kiện áp dụng và cách cấu hình bảng lương.",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Các khoản thu nhập miễn thuế TNCN và các khoản không tính vào thu nhập chịu thuế là phần dễ sai nhất trong bảng lương: tính thiếu thì doanh nghiệp khấu trừ thừa, người lao động thiệt; tính thừa thì doanh nghiệp bị truy thu và phạt khi thanh tra. Năm 2026 càng cần rà soát lại vì Luật Thuế TNCN số 109/2025/QH15 và Nghị định 253/2026/NĐ-CP thay đổi một số khoản, như giới hạn tiền ăn giữa ca và cách xử lý tiền làm thêm giờ, làm đêm. Bài viết hệ thống các nhóm thu nhập miễn thuế liên quan đến người lao động, điều kiện áp dụng và cách cấu hình trong bảng lương."
+      },
+      {
+        "type": "h2",
+        "text": "Phân biệt miễn thuế và không tính vào thu nhập chịu thuế"
+      },
+      {
+        "type": "p",
+        "text": "Trong thực tế, hai khái niệm này thường bị gộp chung, nhưng chúng có căn cứ khác nhau. Thu nhập miễn thuế là các khoản luật liệt kê rõ là được miễn, như lương hưu do quỹ BHXH chi trả hay kiều hối. Các khoản không tính vào thu nhập chịu thuế là những khoản trợ cấp, phụ cấp, khoản chi mà văn bản hướng dẫn loại ra khỏi thu nhập chịu thuế từ tiền lương, tiền công, thường kèm điều kiện về đối tượng, mức chi hoặc chứng từ. Với bảng lương, cả hai nhóm đều không vào công thức tính thuế, nhưng điều kiện chứng minh khác nhau, nên mỗi khoản cần được gắn đúng nhãn và căn cứ."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm khoản thường gặp trong bảng lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phụ cấp, trợ cấp theo quy định của pháp luật về người có công, phụ cấp quốc phòng an ninh, phụ cấp độc hại nguy hiểm đối với ngành nghề, công việc thuộc danh mục, phụ cấp khu vực, phụ cấp thu hút theo quy định.",
+          "Trợ cấp từ quỹ BHXH: ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp; trợ cấp thất nghiệp; trợ cấp thôi việc, trợ cấp mất việc làm theo Bộ luật Lao động 2019.",
+          "Trợ cấp một lần khi sinh con hoặc nhận nuôi con nuôi, trợ cấp một lần cho người chuyển công tác đến vùng có điều kiện kinh tế xã hội đặc biệt khó khăn.",
+          "Tiền ăn giữa ca: nếu doanh nghiệp tự tổ chức bữa ăn thì không tính; nếu chi tiền thì chỉ phần không vượt mức giới hạn. Theo Nghị định 253/2026/NĐ-CP, giới hạn từ 01/07/2026 là 1,2 triệu đồng/tháng, trước đó là 730 nghìn đồng; doanh nghiệp đối chiếu văn bản hiện hành.",
+          "Khoản chi trang phục, công tác phí, điện thoại, văn phòng phẩm theo quy chế của doanh nghiệp, trong mức và theo chứng từ mà văn bản hướng dẫn cho phép.",
+          "Phần đóng bảo hiểm bắt buộc của người sử dụng lao động cho người lao động."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "exempt-matrix",
+          "kind": "matrix",
+          "title": "Một số khoản và cách xử lý thuế TNCN",
+          "caption": "Tóm tắt cách xử lý phổ biến; điều kiện, mức giới hạn và chứng từ cần đối chiếu Thông tư 87/2026/TT-BTC và văn bản hiện hành.",
+          "alt": "Bảng: lương hưu và trợ cấp BHXH không chịu thuế; phụ cấp độc hại theo danh mục không chịu thuế; tiền ăn giữa ca bằng tiền không chịu thuế trong giới hạn; tiền làm thêm giờ cần đối chiếu phạm vi miễn; thưởng và phụ cấp chức vụ chịu thuế.",
+          "corner": "Khoản",
+          "columns": [
+            "Xử lý thuế",
+            "Điều kiện chính"
+          ],
+          "rows": [
+            {
+              "label": "Trợ cấp ốm đau, thai sản",
+              "cells": [
+                "Không chịu thuế",
+                "Theo chế độ BHXH"
+              ]
+            },
+            {
+              "label": "Phụ cấp độc hại",
+              "cells": [
+                "Không chịu thuế",
+                "Ngành nghề thuộc danh mục"
+              ]
+            },
+            {
+              "label": "Tiền ăn giữa ca bằng tiền",
+              "cells": [
+                "Miễn trong giới hạn",
+                "Phần vượt mức chịu thuế"
+              ]
+            },
+            {
+              "label": "Tiền làm thêm, làm đêm",
+              "cells": [
+                "Miễn theo NĐ 253/2026",
+                "Đối chiếu phạm vi miễn"
+              ]
+            },
+            {
+              "label": "Thưởng, phụ cấp chức vụ",
+              "cells": [
+                "Chịu thuế",
+                "Tính vào tháng chi trả"
+              ]
+            }
+          ],
+          "note": "Tham khảo, không thay thế văn bản"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Tiền làm thêm giờ, làm đêm và nghỉ phép chưa nghỉ"
+      },
+      {
+        "type": "p",
+        "text": "Theo quy định trước đây, chỉ phần tiền làm thêm giờ, làm việc ban đêm được trả cao hơn so với tiền lương làm việc bình thường mới được miễn thuế. Từ kỳ tính thuế 2026, Nghị định 253/2026/NĐ-CP hướng dẫn miễn thuế đối với tiền lương làm thêm giờ, làm đêm và tiền lương những ngày chưa nghỉ phép năm được trả theo mức pháp luật lao động quy định. Tuy nhiên, các nguồn tổng hợp hiện chưa thống nhất là miễn toàn bộ khoản tiền hay chỉ miễn phần chênh lệch."
+      },
+      {
+        "type": "p",
+        "text": "Vì vậy, doanh nghiệp nên tách riêng phần lương giờ bình thường và phần chênh lệch trên bảng lương, lưu bảng chấm công làm thêm giờ đã được duyệt, và đối chiếu văn bản hiện hành hoặc hướng dẫn của cơ quan thuế quản lý trước khi chọn cách xử lý. Cách tách này giúp chuyển đổi nhanh nếu hướng dẫn được làm rõ theo hướng nào. Phần trả vượt mức pháp luật quy định theo thỏa thuận riêng cần được xem xét riêng."
+      },
+      {
+        "type": "h2",
+        "text": "Thu nhập miễn thuế ngoài tiền lương"
+      },
+      {
+        "type": "p",
+        "text": "Người lao động có thể hỏi HR về những khoản thu nhập ngoài bảng lương. Một số nhóm được miễn thuế theo luật hiện hành gồm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương hưu do quỹ BHXH chi trả và thu nhập từ quỹ hưu trí tự nguyện theo quy định.",
+          "Kiều hối nhận từ người thân ở nước ngoài.",
+          "Lãi tiền gửi tại tổ chức tín dụng và lãi từ hợp đồng bảo hiểm nhân thọ.",
+          "Thu nhập từ chuyển nhượng, thừa kế, quà tặng bất động sản giữa các thành viên trong gia đình theo danh sách quan hệ luật quy định.",
+          "Học bổng từ ngân sách hoặc tổ chức trong và ngoài nước theo chương trình khuyến học.",
+          "Tiền bồi thường hợp đồng bảo hiểm, tiền bồi thường tai nạn lao động theo quy định."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp không khấu trừ các khoản này vì không phải là người chi trả, nhưng nên hướng dẫn người lao động khi tự quyết toán để tránh khai nhầm."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ giả định: tách khoản chịu thuế và không chịu thuế"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: tháng 8/2026, nhân viên C làm công việc thuộc danh mục nặng nhọc độc hại, nhận lương 20 triệu đồng, phụ cấp độc hại theo quy định 500 nghìn đồng, tiền ăn giữa ca bằng tiền 700 nghìn đồng và khoản trợ cấp ốm đau 2 triệu đồng do doanh nghiệp chi hộ quỹ BHXH. Tổng tiền nhận là 23,2 triệu đồng, không có người phụ thuộc."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Khoản không chịu thuế: phụ cấp độc hại 0,5 triệu, tiền ăn 0,7 triệu (nằm trong giới hạn), trợ cấp ốm đau 2 triệu.",
+          "Thu nhập chịu thuế: 20 triệu đồng.",
+          "Bảo hiểm bắt buộc 10,5% trên mức đóng 20,5 triệu đồng (lương và phụ cấp): 2,1525 triệu đồng.",
+          "Thu nhập tính thuế: 20 − 2,1525 − 15,5 = 2,3475 triệu đồng; thuế bậc 1 là 5%, tức 117.375 đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu bảng lương gộp tất cả vào một cột thu nhập, thu nhập tính thuế sẽ là 5,5475 triệu đồng và thuế 277.375 đồng, gấp hơn hai lần số đúng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "exempt-stack",
+          "kind": "stack",
+          "title": "Từ tổng thu nhập đến thu nhập tính thuế",
+          "caption": "Các lớp loại trừ trong ví dụ: tách khoản không chịu thuế trước, sau đó trừ bảo hiểm và giảm trừ bản thân.",
+          "alt": "Bốn lớp: tổng nhận 23,2 triệu; loại khoản không chịu thuế còn 20 triệu; trừ bảo hiểm 2,1525 triệu; trừ giảm trừ bản thân 15,5 triệu còn 2,3475 triệu thu nhập tính thuế.",
+          "layers": [
+            {
+              "label": "Tổng nhận 23,2 triệu",
+              "detail": "Lương, phụ cấp, tiền ăn, trợ cấp ốm đau"
+            },
+            {
+              "label": "Chịu thuế 20 triệu",
+              "detail": "Loại 3,2 triệu không chịu thuế"
+            },
+            {
+              "label": "Trừ bảo hiểm 2,1525 triệu",
+              "detail": "10,5% trên 20,5 triệu"
+            },
+            {
+              "label": "Tính thuế 2,3475 triệu",
+              "detail": "Sau giảm trừ 15,5 triệu"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cấu hình bảng lương để không sai"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lập danh mục khoản thu nhập, mỗi khoản có thuộc tính chịu thuế, không chịu thuế hoặc miễn trong giới hạn, kèm căn cứ.",
+          "Với khoản có giới hạn, cấu hình mức trần là tham số có ngày hiệu lực để tự chuyển từ 730 nghìn sang 1,2 triệu đồng khi đến ngày áp dụng.",
+          "Tách phần chênh lệch làm thêm giờ, làm đêm thành cột riêng.",
+          "Khoản phụ cấp chỉ được loại khi đáp ứng điều kiện đối tượng: ví dụ phụ cấp độc hại phải gắn với vị trí thuộc danh mục.",
+          "Rà soát quy chế lương, quy chế chi tiêu nội bộ để các khoản chi có căn cứ và chứng từ.",
+          "Kiểm tra lại toàn bộ cấu hình mỗi khi có văn bản mới, trước kỳ lương đầu tiên áp dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Theo dõi khoản miễn thuế trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, mỗi khoản phụ cấp, khoản phát sinh được khai báo có chịu thuế, có tính vào mức đóng bảo hiểm hay không; bảng lương tính thuế theo các thuộc tính này và giải thích từng bước trên phiếu lương. Tham số thuế như giảm trừ gia cảnh và các giới hạn là dữ liệu có ngày hiệu lực, bản chưa xác minh được cảnh báo. Việc đánh giá một khoản có đủ điều kiện miễn hay không vẫn thuộc trách nhiệm của kế toán và doanh nghiệp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tiền ăn giữa ca bao nhiêu thì không chịu thuế năm 2026?",
+        "a": "Theo Nghị định 253/2026/NĐ-CP, khoản chi bằng tiền được loại trừ trong giới hạn 1,2 triệu đồng/tháng từ 01/07/2026, trước đó là 730 nghìn đồng. Nếu doanh nghiệp tự tổ chức bữa ăn thì không tính vào thu nhập chịu thuế. Doanh nghiệp đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Tiền làm thêm giờ có được miễn toàn bộ không?",
+        "a": "Từ 2026, Nghị định 253/2026/NĐ-CP hướng dẫn miễn thuế tiền làm thêm giờ, làm đêm trả theo mức luật định, nhưng các nguồn chưa thống nhất là miễn toàn bộ hay chỉ phần chênh lệch. Doanh nghiệp nên tách cột và đối chiếu hướng dẫn cơ quan thuế."
+      },
+      {
+        "q": "Trợ cấp ốm đau doanh nghiệp chi hộ có phải khấu trừ thuế không?",
+        "a": "Không. Trợ cấp ốm đau, thai sản, tai nạn lao động từ quỹ BHXH không tính vào thu nhập chịu thuế, kể cả khi doanh nghiệp chi hộ qua bảng lương."
+      },
+      {
+        "q": "Trợ cấp thôi việc có chịu thuế TNCN không?",
+        "a": "Trợ cấp thôi việc, trợ cấp mất việc làm theo mức của Bộ luật Lao động 2019 không tính vào thu nhập chịu thuế. Phần doanh nghiệp chi vượt mức luật định cần xem xét theo hướng dẫn hiện hành."
+      },
+      {
+        "q": "Phụ cấp độc hại có tính bảo hiểm không?",
+        "a": "Có thể có. Không chịu thuế TNCN không có nghĩa là không đóng bảo hiểm: phụ cấp theo hợp đồng thường vẫn nằm trong tiền lương đóng BHXH theo Luật BHXH 41/2024/QH15."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pit-exempt-income",
+    "title": "PIT-exempt income in Vietnam: what employers need to know in 2026",
+    "description": "PIT-exempt income in Vietnam for 2026: insurance benefits, allowances, meal limits, overtime pay and remittances, with conditions and payroll setup tips.",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "PIT-exempt income and items excluded from taxable income are where payroll errors cluster. Miss an exemption and employees are over-withheld; treat a taxable item as exempt and the employer faces back tax and penalties. In 2026 the rules need a fresh review because PIT Law 109/2025/QH15 and Decree 253/2026/ND-CP change several items, including the meal allowance limit and overtime and night pay. This article groups the items relevant to employees, their conditions and how to set them up in payroll."
+      },
+      {
+        "type": "h2",
+        "text": "Exempt versus excluded"
+      },
+      {
+        "type": "p",
+        "text": "The two terms are often merged but rest on different bases. Exempt income is listed in the law itself, such as state pensions or remittances. Excluded items are allowances and payments that guidance removes from employment income, usually subject to conditions on eligibility, amount or documents. In payroll neither enters the tax formula, but proof requirements differ, so each item needs the right label and legal basis."
+      },
+      {
+        "type": "h2",
+        "text": "Items commonly found in payroll"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Statutory allowances: for people with meritorious service, defence and security, hazardous work on the official list, regional and attraction allowances.",
+          "Social insurance benefits for sickness, maternity, occupational accident and disease; unemployment benefit; severance and job-loss allowances under the 2019 Labour Code.",
+          "One-off childbirth or adoption allowances and one-off relocation allowances to disadvantaged areas.",
+          "Meal allowances: free if the employer provides meals; if paid in cash, only up to the limit. Decree 253/2026/ND-CP sets VND 1.2 million a month from 1 July 2026, up from VND 730,000; check the current texts.",
+          "Uniform, travel, phone and stationery costs under company policy within the limits and documents guidance allows.",
+          "The employer's own compulsory insurance contributions."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "exempt-matrix",
+          "kind": "matrix",
+          "title": "Selected items and their PIT treatment",
+          "caption": "Common treatment; conditions, limits and documents should be checked against Circular 87/2026/TT-BTC and current texts.",
+          "alt": "Table: pensions and insurance benefits not taxable; listed hazard allowances not taxable; cash meal allowances exempt within a limit; overtime pay subject to the scope of the exemption; bonuses and position allowances taxable.",
+          "corner": "Item",
+          "columns": [
+            "PIT treatment",
+            "Main condition"
+          ],
+          "rows": [
+            {
+              "label": "Sickness, maternity benefit",
+              "cells": [
+                "Not taxable",
+                "Paid under social insurance"
+              ]
+            },
+            {
+              "label": "Hazard allowance",
+              "cells": [
+                "Not taxable",
+                "Job on the official list"
+              ]
+            },
+            {
+              "label": "Cash meal allowance",
+              "cells": [
+                "Exempt up to limit",
+                "Excess is taxable"
+              ]
+            },
+            {
+              "label": "Overtime and night pay",
+              "cells": [
+                "Exempt under D253/2026",
+                "Check scope of exemption"
+              ]
+            },
+            {
+              "label": "Bonus, position allowance",
+              "cells": [
+                "Taxable",
+                "Taxed in month paid"
+              ]
+            }
+          ],
+          "note": "Reference only, not a legal text"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Overtime, night work and unused leave"
+      },
+      {
+        "type": "p",
+        "text": "Previously only the premium above normal pay for overtime and night work was exempt. From tax year 2026, Decree 253/2026/ND-CP exempts overtime and night pay, and pay for untaken annual leave, paid at statutory rates. Commentaries do not yet agree on whether the full amount or only the premium is exempt. Split normal-rate pay and the premium into separate payroll lines, keep approved overtime records, and confirm the treatment with current guidance or your tax office. Amounts above the statutory rate by private agreement need separate review."
+      },
+      {
+        "type": "h2",
+        "text": "Exempt income outside payroll"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "State pensions and voluntary pension fund payouts.",
+          "Remittances from relatives abroad.",
+          "Bank deposit interest and life insurance interest.",
+          "Transfers, inheritance and gifts of real estate between listed family members.",
+          "Qualifying scholarships and insurance compensation."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Employers do not withhold on these, but can help employees avoid declaring them by mistake when they file."
+      },
+      {
+        "type": "h2",
+        "text": "Hypothetical example"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: in August 2026 employee C, in a listed hazardous job, earns VND 20 million salary, a VND 500,000 hazard allowance, a VND 700,000 cash meal allowance and VND 2 million sickness benefit paid through payroll on behalf of the insurance fund. Total received is VND 23.2 million, no dependants."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Not taxable: hazard 0.5m, meals 0.7m (within the limit), sickness benefit 2m.",
+          "Taxable income: VND 20 million.",
+          "Insurance at 10.5% of the insurable VND 20.5 million: VND 2.1525 million.",
+          "Assessable: 20 − 2.1525 − 15.5 = VND 2.3475 million; tax at 5% is VND 117,375."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lumping everything into one income column would give assessable income of VND 5.5475 million and tax of VND 277,375, more than double the right figure."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "exempt-stack",
+          "kind": "stack",
+          "title": "From total receipts to assessable income",
+          "caption": "Layers in the example: remove non-taxable items first, then insurance and personal relief.",
+          "alt": "Four layers: total received 23.2 million; non-taxable items removed leaves 20 million; insurance 2.1525 million deducted; personal relief 15.5 million leaves 2.3475 million assessable.",
+          "layers": [
+            {
+              "label": "Received VND 23.2m",
+              "detail": "Salary, allowances, meals, sick pay"
+            },
+            {
+              "label": "Taxable VND 20m",
+              "detail": "3.2m non-taxable removed"
+            },
+            {
+              "label": "Less insurance 2.1525m",
+              "detail": "10.5% of VND 20.5m"
+            },
+            {
+              "label": "Assessable VND 2.3475m",
+              "detail": "After VND 15.5m relief"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Configuring payroll"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Keep a catalogue of income items, each tagged taxable, not taxable or exempt up to a limit, with its legal basis.",
+          "Store limits as dated parameters so the meal cap switches automatically on its effective date.",
+          "Put overtime and night premiums in their own lines.",
+          "Exclude allowances only for eligible roles.",
+          "Align pay and expense policies so every payment has a basis and documents.",
+          "Re-check the setup whenever new rules arrive, before the first affected payroll."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tax audits usually test excluded items first because they are easy to sample. For each one, the inspector asks for the policy that sets the amount, the list of eligible roles, the attendance or approval record behind it and proof of payment. If any link is missing, the item is reclassified as taxable and back tax is calculated for every month involved, so build the evidence trail when the item is configured, not when the audit letter arrives."
+      },
+      {
+        "type": "h2",
+        "text": "Tracking exempt items in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline each allowance and pay item is flagged for PIT and for insurable salary; payroll calculates tax from those flags and explains each step on the payslip. Family deductions and limits are dated parameters, and unverified versions are flagged. Deciding whether a given payment qualifies remains the employer's responsibility."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the 2026 meal allowance limit?",
+        "a": "Under Decree 253/2026/ND-CP, cash meal allowances are excluded up to VND 1.2 million a month from 1 July 2026, up from VND 730,000. Meals provided in kind are not taxable. Check the current texts."
+      },
+      {
+        "q": "Is overtime pay fully exempt?",
+        "a": "From 2026, Decree 253/2026/ND-CP exempts overtime and night pay at statutory rates, but commentaries differ on full versus premium-only exemption. Split the lines and confirm with current guidance."
+      },
+      {
+        "q": "Is sickness benefit paid through payroll taxable?",
+        "a": "No. Social insurance benefits are excluded even when the employer pays them on the fund's behalf."
+      },
+      {
+        "q": "Is severance taxable?",
+        "a": "Severance and job-loss allowances at Labour Code rates are excluded. Amounts above the statutory level need review under current guidance."
+      },
+      {
+        "q": "Is a hazard allowance insurable?",
+        "a": "Often yes. Being PIT-free does not make an item exempt from social insurance contributions under Law 41/2024/QH15."
+      }
+    ]
+  }
+}

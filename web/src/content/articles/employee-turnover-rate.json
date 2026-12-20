@@ -1,0 +1,470 @@
+{
+ "key": "employee-turnover-rate",
+ "published": "2026-11-23",
+ "cover": "hrDashboard",
+ "modules": [
+  "analytics",
+  "core-hr"
+ ],
+ "related": [
+  "reducing-early-turnover",
+  "hr-analytics-dashboard",
+  "employee-satisfaction-survey",
+  "employee-offboarding",
+  "employee-engagement-models"
+ ],
+ "vi": {
+  "slug": "ty-le-nghi-viec-cach-tinh-va-giam-turnover",
+  "title": "Tỷ lệ nghỉ việc: cách tính turnover và giải pháp giảm hiệu quả",
+  "description": "Tỷ lệ nghỉ việc (turnover rate) là gì, công thức tính theo tháng và năm, phân loại tự nguyện và không tự nguyện, cách tính chi phí và 7 giải pháp giảm turnover.",
+  "category": "hr",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 9,
+  "body": [
+   {
+    "type": "p",
+    "text": "Tỷ lệ nghỉ việc, hay turnover rate, là chỉ số cho biết bao nhiêu phần trăm nhân sự rời doanh nghiệp trong một kỳ. Đây là một trong những chỉ số nhân sự được ban lãnh đạo quan tâm nhất vì mỗi người nghỉ việc kéo theo chi phí tuyển dụng, đào tạo, năng suất bị gián đoạn và ảnh hưởng đến tinh thần đội ngũ. Tuy nhiên, nhiều doanh nghiệp tính sai công thức, gộp chung mọi loại nghỉ việc hoặc chỉ nhìn một con số tổng mà không biết vấn đề nằm ở đâu. Bài viết hướng dẫn cách tính tỷ lệ nghỉ việc chuẩn, cách phân tích sâu và các giải pháp giảm turnover có thể áp dụng ngay."
+   },
+   {
+    "type": "h2",
+    "text": "Công thức tính tỷ lệ nghỉ việc"
+   },
+   {
+    "type": "p",
+    "text": "Công thức phổ biến nhất là:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Tỷ lệ nghỉ việc = Số người nghỉ việc trong kỳ / Số lao động bình quân trong kỳ × 100%.",
+     "Số lao động bình quân = (Số lao động đầu kỳ + Số lao động cuối kỳ) / 2. Doanh nghiệp biến động lớn có thể lấy bình quân của số lao động cuối mỗi tháng.",
+     "Tỷ lệ giữ chân = Số người có mặt cả đầu kỳ và cuối kỳ / Số lao động đầu kỳ × 100%."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ tính theo tháng và năm"
+   },
+   {
+    "type": "p",
+    "text": "Doanh nghiệp có 200 người ngày 01/10 và 210 người ngày 31/10; trong tháng có 6 người nghỉ. Lao động bình quân là (200 + 210) / 2 = 205, tỷ lệ nghỉ việc tháng 10 là 6 / 205 × 100% ≈ 2,9%. Cả năm 2026, nếu tổng số người nghỉ là 58 và lao động bình quân năm là 204, tỷ lệ nghỉ việc năm là 58 / 204 × 100% ≈ 28,4%. Không nên lấy tỷ lệ một tháng nhân 12 nếu biến động theo mùa lớn, vì sẽ phóng đại hoặc làm nhẹ vấn đề."
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "monthly-turnover",
+     "kind": "bars",
+     "title": "Ví dụ tỷ lệ nghỉ việc theo tháng",
+     "caption": "Số liệu minh họa giả định cho một doanh nghiệp khoảng 200 người; tỷ lệ thường tăng sau khi nhận thưởng Tết.",
+     "alt": "Biểu đồ cột tỷ lệ nghỉ việc minh họa theo tháng: tháng 1 là 1,5%; tháng 2 là 2,0%; tháng 3 là 4,2% sau thưởng Tết; tháng 4 là 2,6%; tháng 5 là 2,1%; tháng 6 là 1,8%.",
+     "unit": "%",
+     "note": "Số liệu minh họa, không phải số liệu thị trường",
+     "items": [
+      {
+       "label": "Tháng 1",
+       "value": 1.5
+      },
+      {
+       "label": "Tháng 2",
+       "value": 2.0
+      },
+      {
+       "label": "Tháng 3",
+       "value": 4.2
+      },
+      {
+       "label": "Tháng 4",
+       "value": 2.6
+      },
+      {
+       "label": "Tháng 5",
+       "value": 2.1
+      },
+      {
+       "label": "Tháng 6",
+       "value": 1.8
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Phân loại nghỉ việc để phân tích đúng"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Nghỉ việc tự nguyện: người lao động chủ động xin nghỉ. Đây là nhóm doanh nghiệp có thể tác động nhiều nhất.",
+     "Nghỉ việc không tự nguyện: sa thải, cho thôi việc do cơ cấu, không đạt thử việc, hết hạn hợp đồng không gia hạn.",
+     "Nghỉ việc sớm: nghỉ trong 90 ngày hoặc 6 tháng đầu, phản ánh chất lượng tuyển dụng và hội nhập.",
+     "Nghỉ việc của nhân sự giỏi: người có đánh giá hiệu suất cao rời đi, gây tổn thất lớn hơn nhiều so với con số.",
+     "Nghỉ việc theo nhóm: theo phòng ban, quản lý trực tiếp, chi nhánh, thâm niên, độ tuổi."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Một tỷ lệ tổng 20% có thể là bình thường với chuỗi bán lẻ nhưng đáng báo động với đội kỹ sư. Vì vậy hãy so sánh với chính doanh nghiệp qua các kỳ và giữa các nhóm, thay vì dựa vào một con số chuẩn chung cho mọi ngành."
+   },
+   {
+    "type": "h2",
+    "text": "Chi phí của nghỉ việc"
+   },
+   {
+    "type": "p",
+    "text": "Chi phí thay thế một nhân viên thường gồm chi phí tuyển dụng (đăng tin, phí giới thiệu, thời gian phỏng vấn), chi phí đào tạo và hội nhập, năng suất giảm trong thời gian trống vị trí và thời gian người mới làm quen, chi phí làm thêm giờ của đồng nghiệp gánh việc, và các chi phí vô hình như mất khách hàng, mất tri thức."
+   },
+   {
+    "type": "p",
+    "text": "Ví dụ giả định: vị trí chuyên viên lương 15.000.000 đồng/tháng. Chi phí tuyển dụng 8.000.000 đồng, đào tạo 5.000.000 đồng, vị trí trống 1 tháng và người mới đạt 50% năng suất trong 2 tháng, tương đương mất khoảng 2 tháng năng suất, ước tính 30.000.000 đồng. Tổng chi phí khoảng 43.000.000 đồng cho một lần thay thế. Với 20 người nghỉ tự nguyện mỗi năm ở các vị trí tương tự, doanh nghiệp mất khoảng 860.000.000 đồng, đủ để đầu tư đáng kể vào chương trình giữ chân."
+   },
+   {
+    "type": "h2",
+    "text": "Chỉ số dẫn báo trước tỷ lệ nghỉ việc tăng"
+   },
+   {
+    "type": "p",
+    "text": "Tỷ lệ nghỉ việc là chỉ số trễ: khi con số tăng, người đã rời đi. Để chủ động hơn, HR nên theo dõi thêm các chỉ số dẫn có thể cảnh báo sớm từ vài tuần đến vài tháng:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Số ngày nghỉ phép ngắn, nghỉ không lương đột ngột tăng ở một nhóm.",
+     "Tỷ lệ đi muộn, về sớm hoặc giờ làm thêm bất thường kéo dài.",
+     "Điểm khảo sát hài lòng hoặc gắn kết giảm ở một phòng ban hay dưới một quản lý cụ thể.",
+     "Nhân viên giỏi lâu không được tăng lương, đề bạt hoặc ghi nhận.",
+     "Quản lý trực tiếp thay đổi nhiều lần trong năm.",
+     "Tỷ lệ không hoàn thành khóa học, mục tiêu tăng lên trong nhóm."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Những tín hiệu này không chứng minh ai sắp nghỉ, nhưng giúp quản lý có cuộc trò chuyện kịp thời. Cần sử dụng dữ liệu một cách minh bạch, tôn trọng quyền riêng tư theo Luật Bảo vệ dữ liệu cá nhân 2025, tránh biến phân tích thành giám sát cá nhân."
+   },
+   {
+    "type": "h2",
+    "text": "7 giải pháp giảm tỷ lệ nghỉ việc"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "reduce-flow",
+     "kind": "flow",
+     "title": "Chu trình giảm tỷ lệ nghỉ việc",
+     "caption": "Chu trình tham khảo dựa trên dữ liệu: đo lường, chẩn đoán, can thiệp và theo dõi lại.",
+     "alt": "Sơ đồ năm bước: đo tỷ lệ nghỉ việc theo nhóm; chẩn đoán nguyên nhân từ phỏng vấn nghỉ việc và khảo sát; ưu tiên nhóm rủi ro cao; triển khai giải pháp; theo dõi kết quả mỗi quý.",
+     "steps": [
+      {
+       "label": "Đo lường",
+       "detail": "Tỷ lệ theo phòng ban, quản lý, thâm niên"
+      },
+      {
+       "label": "Chẩn đoán",
+       "detail": "Phỏng vấn nghỉ việc, khảo sát"
+      },
+      {
+       "label": "Ưu tiên",
+       "detail": "Nhóm rủi ro và nhân sự giỏi"
+      },
+      {
+       "label": "Can thiệp",
+       "detail": "Đãi ngộ, quản lý, phát triển"
+      },
+      {
+       "label": "Theo dõi",
+       "detail": "So sánh mỗi quý"
+      }
+     ]
+    }
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Tuyển đúng người: mô tả công việc trung thực, phỏng vấn theo năng lực, cho ứng viên biết rõ khó khăn của vị trí.",
+     "Hội nhập bài bản 30-60-90 ngày để giảm nghỉ việc sớm.",
+     "Đào tạo quản lý trực tiếp: phần lớn lý do nghỉ việc gắn với cách quản lý, phản hồi và ghi nhận hằng ngày.",
+     "Rà soát đãi ngộ định kỳ so với thị trường và công bằng nội bộ.",
+     "Lộ trình phát triển rõ ràng: kế hoạch phát triển cá nhân, cơ hội luân chuyển nội bộ.",
+     "Ghi nhận và khen thưởng kịp thời, không chỉ chờ đánh giá cuối năm.",
+     "Lắng nghe thường xuyên qua khảo sát hài lòng và phỏng vấn nghỉ việc, rồi hành động và phản hồi kết quả."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Báo cáo tỷ lệ nghỉ việc cho ban lãnh đạo"
+   },
+   {
+    "type": "p",
+    "text": "Một báo cáo hữu ích nên có tỷ lệ tổng theo tháng và lũy kế năm, tách tự nguyện và không tự nguyện, tỷ lệ nghỉ việc sớm, top phòng ban có tỷ lệ cao nhất, top lý do nghỉ việc và ước tính chi phí. Kèm theo đó là danh sách hành động đã cam kết và tiến độ. Báo cáo chỉ có con số mà không có hành động sẽ nhanh chóng bị bỏ qua."
+   },
+   {
+    "type": "h2",
+    "text": "HROnline hỗ trợ theo dõi tỷ lệ nghỉ việc"
+   },
+   {
+    "type": "p",
+    "text": "Trên HrOnline 2.0, bảng điều khiển nhân sự hiển thị tỷ lệ nghỉ việc cùng biến động lao động; báo cáo động cho phép lọc theo phòng ban, chi nhánh, thâm niên và xuất Excel. Lý do nghỉ việc được ghi nhận trên quyết định thôi việc, còn phỏng vấn nghỉ việc có báo cáo ẩn danh khi nhóm dưới 3 người. Khảo sát nội bộ hỗ trợ chế độ ẩn danh để đo mức độ hài lòng trước khi nhân viên quyết định rời đi."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Công thức tính tỷ lệ nghỉ việc theo thông lệ quản trị nhân sự phổ biến.",
+     "Bộ luật Lao động 2019 (Luật số 45/2019/QH14) về các trường hợp chấm dứt hợp đồng.",
+     "Nghị định 145/2020/NĐ-CP về báo cáo tình hình thay đổi lao động."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Công thức tính tỷ lệ nghỉ việc là gì?",
+    "a": "Số người nghỉ việc trong kỳ chia cho số lao động bình quân trong kỳ, nhân 100%; lao động bình quân bằng trung bình cộng đầu kỳ và cuối kỳ."
+   },
+   {
+    "q": "Tỷ lệ nghỉ việc bao nhiêu là cao?",
+    "a": "Tùy ngành và vị trí; nên so sánh với chính doanh nghiệp qua các kỳ và giữa các nhóm thay vì một con số chuẩn chung."
+   },
+   {
+    "q": "Có nên tính hết hạn hợp đồng vào tỷ lệ nghỉ việc không?",
+    "a": "Có, nhưng nên tách thành nghỉ việc không tự nguyện để phân tích riêng với nghỉ việc tự nguyện."
+   },
+   {
+    "q": "Nghỉ việc sớm là gì?",
+    "a": "Là trường hợp nhân viên nghỉ trong 90 ngày hoặc 6 tháng đầu, phản ánh chất lượng tuyển dụng và hội nhập."
+   },
+   {
+    "q": "Bao lâu nên báo cáo tỷ lệ nghỉ việc?",
+    "a": "Hằng tháng cho quản lý vận hành và hằng quý cho ban lãnh đạo, kèm phân tích nguyên nhân và hành động."
+   }
+  ]
+ },
+ "en": {
+  "slug": "employee-turnover-rate",
+  "title": "Employee turnover rate: how to calculate it and reduce turnover",
+  "description": "What employee turnover rate is, how to calculate it monthly and annually, voluntary versus involuntary exits, turnover costs and seven ways to reduce it.",
+  "category": "hr",
+  "author": "HROnline Team",
+  "readingMinutes": 8,
+  "body": [
+   {
+    "type": "p",
+    "text": "Employee turnover rate is the percentage of staff leaving a business in a period. It is one of the HR metrics leaders watch most, because each leaver brings hiring and training costs, disrupted productivity and lower team morale. Yet many businesses use the wrong formula, lump all exits together or look only at a headline figure without knowing where the problem lies. This article explains how to calculate turnover correctly, analyse it in depth and reduce it with practical measures."
+   },
+   {
+    "type": "h2",
+    "text": "The turnover rate formula"
+   },
+   {
+    "type": "p",
+    "text": "The most common formula is:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Turnover rate = Leavers in the period / Average headcount in the period × 100%.",
+     "Average headcount = (Opening headcount + Closing headcount) / 2. Businesses with large swings can average month-end headcounts.",
+     "Retention rate = People present at both start and end / Opening headcount × 100%."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Monthly and annual examples"
+   },
+   {
+    "type": "p",
+    "text": "A business has 200 people on 1 October and 210 on 31 October, with 6 leavers. Average headcount is (200 + 210) / 2 = 205, so October turnover is 6 / 205 × 100% ≈ 2.9%. For 2026, with 58 leavers and an average headcount of 204, annual turnover is 58 / 204 × 100% ≈ 28.4%. Do not multiply one month by 12 when seasonality is strong, as it distorts the picture."
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "monthly-turnover",
+     "kind": "bars",
+     "title": "Example monthly turnover rate",
+     "caption": "Illustrative data for a business of about 200 people; turnover often rises after the Tet bonus.",
+     "alt": "Bar chart of illustrative monthly turnover: January 1.5%; February 2.0%; March 4.2% after the Tet bonus; April 2.6%; May 2.1%; June 1.8%.",
+     "unit": "%",
+     "note": "Illustrative data, not market figures",
+     "items": [
+      {
+       "label": "January",
+       "value": 1.5
+      },
+      {
+       "label": "February",
+       "value": 2.0
+      },
+      {
+       "label": "March",
+       "value": 4.2
+      },
+      {
+       "label": "April",
+       "value": 2.6
+      },
+      {
+       "label": "May",
+       "value": 2.1
+      },
+      {
+       "label": "June",
+       "value": 1.8
+      }
+     ]
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Classifying exits for proper analysis"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Voluntary turnover: employees choose to leave. This is where the business can act most.",
+     "Involuntary turnover: dismissal, redundancy, failed probation, non-renewed contracts.",
+     "Early turnover: exits within the first 90 days or 6 months, reflecting hiring and onboarding quality.",
+     "Regretted turnover: high performers leaving, costing far more than the number suggests.",
+     "Segmented turnover: by department, manager, branch, tenure and age."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A 20% overall rate may be normal for a retail chain but alarming for an engineering team. Compare the business with itself over time and across groups rather than relying on one benchmark for every industry."
+   },
+   {
+    "type": "h2",
+    "text": "The cost of turnover"
+   },
+   {
+    "type": "p",
+    "text": "Replacing an employee typically involves hiring costs (job ads, agency fees, interview time), training and onboarding, lost productivity while the role is vacant and while the new hire ramps up, overtime for colleagues covering, and intangible costs such as lost customers and knowledge."
+   },
+   {
+    "type": "p",
+    "text": "Hypothetical example: a specialist role paying VND 15,000,000 a month. Hiring costs VND 8,000,000, training VND 5,000,000, the role is vacant for 1 month and the new hire works at 50% for 2 months, about 2 months of lost output, estimated at VND 30,000,000. The total is about VND 43,000,000 per replacement. With 20 voluntary leavers a year in similar roles, the business loses around VND 860,000,000, enough to fund a serious retention programme."
+   },
+   {
+    "type": "h2",
+    "text": "Leading indicators of rising turnover"
+   },
+   {
+    "type": "p",
+    "text": "Turnover is a lagging indicator: when it rises, people have already gone. To act earlier, HR should also watch leading indicators that can warn weeks or months ahead:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "A sudden rise in short leave or unpaid leave in a group.",
+     "Persistent lateness, early departures or unusual overtime.",
+     "Falling satisfaction or engagement scores in a department or under one manager.",
+     "Strong performers going long without a raise, promotion or recognition.",
+     "Frequent changes of line manager in a year.",
+     "Rising rates of unfinished courses or missed goals in a team."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "These signals do not prove anyone will leave, but they prompt timely conversations. Use the data transparently and respect privacy under the 2025 Personal Data Protection Law, so analysis does not become individual surveillance."
+   },
+   {
+    "type": "h2",
+    "text": "Seven ways to reduce turnover"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "reduce-flow",
+     "kind": "flow",
+     "title": "Turnover reduction cycle",
+     "caption": "Indicative data-driven cycle: measure, diagnose, intervene and review.",
+     "alt": "Five-step flow: measure turnover by group; diagnose causes from exit interviews and surveys; prioritise high-risk groups; implement measures; review results each quarter.",
+     "steps": [
+      {
+       "label": "Measure",
+       "detail": "By department, manager, tenure"
+      },
+      {
+       "label": "Diagnose",
+       "detail": "Exit interviews and surveys"
+      },
+      {
+       "label": "Prioritise",
+       "detail": "Risk groups and top talent"
+      },
+      {
+       "label": "Intervene",
+       "detail": "Pay, management, development"
+      },
+      {
+       "label": "Review",
+       "detail": "Compare each quarter"
+      }
+     ]
+    }
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Hire the right people: honest job descriptions, competency-based interviews and a realistic view of the role.",
+     "Structured 30-60-90 day onboarding to cut early turnover.",
+     "Train line managers: most reasons for leaving relate to daily management, feedback and recognition.",
+     "Review pay regularly against the market and internal equity.",
+     "Clear development paths: individual development plans and internal mobility.",
+     "Timely recognition and rewards, not only at year-end reviews.",
+     "Listen regularly through satisfaction surveys and exit interviews, then act and report back."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Reporting turnover to leadership"
+   },
+   {
+    "type": "p",
+    "text": "A useful report shows monthly and year-to-date turnover, voluntary versus involuntary, early turnover, the departments with the highest rates, top reasons for leaving and estimated cost, together with committed actions and progress. Reports with numbers but no actions are quickly ignored."
+   },
+   {
+    "type": "h2",
+    "text": "How HROnline tracks turnover"
+   },
+   {
+    "type": "p",
+    "text": "In HrOnline 2.0, the HR dashboard shows turnover alongside workforce movement; dynamic reports filter by department, branch and tenure and export to Excel. Reasons for leaving are captured on termination decisions, and exit interview reports are anonymised for groups under three people. Internal surveys support anonymous mode to measure satisfaction before people decide to leave."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Turnover rate formula based on common HR management practice.",
+     "2019 Labour Code (No. 45/2019/QH14) on termination cases.",
+     "Decree 145/2020/ND-CP on labour change reports."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the turnover rate formula?",
+    "a": "Leavers in the period divided by average headcount in the period, times 100%; average headcount is the mean of opening and closing headcount."
+   },
+   {
+    "q": "What turnover rate is too high?",
+    "a": "It depends on industry and role; compare with your own history and across groups rather than one universal benchmark."
+   },
+   {
+    "q": "Should contract expiries count as turnover?",
+    "a": "Yes, but classify them as involuntary so they are analysed separately from voluntary exits."
+   },
+   {
+    "q": "What is early turnover?",
+    "a": "Employees leaving within the first 90 days or 6 months, reflecting hiring and onboarding quality."
+   },
+   {
+    "q": "How often should turnover be reported?",
+    "a": "Monthly for operational managers and quarterly for leadership, with cause analysis and actions."
+   }
+  ]
+ }
+}

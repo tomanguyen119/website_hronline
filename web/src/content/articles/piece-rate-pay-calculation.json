@@ -2,8 +2,16 @@
   "key": "piece-rate-pay-calculation",
   "published": "2026-11-01",
   "cover": "piecework",
-  "modules": ["payroll"],
-  "related": ["hrm-manufacturing-shifts", "regional-minimum-wage-guide", "overtime-pay-calculation", "manufacturing-kpi", "pay-regulation"],
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "hrm-manufacturing-shifts",
+    "regional-minimum-wage-guide",
+    "overtime-pay-calculation",
+    "manufacturing-kpi",
+    "pay-regulation"
+  ],
   "vi": {
     "slug": "cach-tinh-luong-theo-san-pham",
     "title": "Cách tính lương theo sản phẩm: đơn giá, định mức và ví dụ",
@@ -12,156 +20,478 @@
     "author": "Đội ngũ HROnline",
     "readingMinutes": 9,
     "body": [
-      { "type": "p", "text": "Cách tính lương theo sản phẩm được dùng rộng rãi trong may mặc, da giày, chế biến thủy sản, lắp ráp điện tử và nhiều xưởng gia công. Hình thức này gắn thu nhập với sản lượng nên tạo động lực rõ ràng, nhưng cũng dễ phát sinh tranh chấp nếu định mức đặt quá cao, đơn giá không minh bạch hoặc doanh nghiệp quên rằng lương sản phẩm vẫn phải bảo đảm lương tối thiểu vùng. Bài viết hướng dẫn từng bước xây dựng định mức, đơn giá và tính lương sản phẩm cá nhân, tập thể theo Bộ luật Lao động 2019, kèm ví dụ số cụ thể." },
-      { "type": "h2", "text": "Lương sản phẩm là gì và căn cứ pháp lý" },
-      { "type": "p", "text": "Điều 96 Bộ luật Lao động 2019 cho phép người sử dụng lao động và người lao động thỏa thuận hình thức trả lương theo thời gian, theo sản phẩm hoặc khoán. Theo Điều 54 Nghị định 145/2020/NĐ-CP, tiền lương theo sản phẩm được trả căn cứ vào mức độ hoàn thành số lượng, chất lượng sản phẩm theo định mức lao động và đơn giá sản phẩm được giao. Hình thức trả lương phải được ghi trong hợp đồng lao động và quy chế lương; đổi hình thức trả lương cần thỏa thuận lại với người lao động." },
-      { "type": "h2", "text": "Bước 1: Xây dựng định mức lao động đúng luật" },
-      { "type": "p", "text": "Định mức là nền tảng của lương sản phẩm. Điều 93 Bộ luật Lao động 2019 yêu cầu định mức lao động phải là mức trung bình bảo đảm số đông người lao động thực hiện được mà không phải kéo dài thời giờ làm việc bình thường, và phải được áp dụng thử trước khi ban hành chính thức. Khi xây dựng định mức, doanh nghiệp phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện." },
-      { "type": "ol", "items": [
-        "Chọn công đoạn và sản phẩm cần định mức; mô tả rõ quy cách, tiêu chuẩn chất lượng.",
-        "Bấm giờ hoặc thống kê sản lượng thực tế của nhóm lao động đại diện trong nhiều ca.",
-        "Loại bỏ giá trị bất thường, tính mức trung bình tiên tiến mà số đông đạt được trong 8 giờ.",
-        "Áp dụng thử, ghi nhận tỷ lệ người đạt định mức; điều chỉnh nếu đa số không đạt.",
-        "Tham khảo ý kiến tổ chức đại diện người lao động, ban hành và công bố công khai."
-      ] },
-      { "type": "h2", "text": "Bước 2: Tính đơn giá sản phẩm" },
-      { "type": "p", "text": "Đơn giá sản phẩm thường được tính ngược từ mức lương mục tiêu của vị trí: Đơn giá = Tiền lương tháng mục tiêu : Định mức sản lượng tháng. Mức lương mục tiêu không được thấp hơn lương tối thiểu vùng và nên phản ánh mặt bằng thị trường, độ phức tạp của công đoạn. Khi một sản phẩm đi qua nhiều công đoạn, doanh nghiệp tách đơn giá theo từng công đoạn dựa trên thời gian chuẩn của công đoạn đó." },
-      { "type": "figure", "figure": { "id": "piece-flow", "kind": "flow", "title": "Từ định mức đến lương sản phẩm", "caption": "Chuỗi bước để tính lương sản phẩm minh bạch; mỗi bước cần lưu văn bản hoặc dữ liệu làm bằng chứng.", "alt": "Sơ đồ năm bước: xây dựng định mức, tính đơn giá, ghi nhận sản lượng đạt chất lượng, tính lương sản phẩm, kiểm tra sàn lương tối thiểu vùng.", "steps": [
-        { "label": "Xây dựng định mức", "detail": "Mức trung bình số đông đạt được" },
-        { "label": "Tính đơn giá", "detail": "Lương mục tiêu chia định mức" },
-        { "label": "Ghi nhận sản lượng", "detail": "Chỉ tính sản phẩm đạt chất lượng" },
-        { "label": "Tính lương sản phẩm", "detail": "Sản lượng × đơn giá theo công đoạn" },
-        { "label": "Kiểm tra sàn lương", "detail": "Không thấp hơn lương tối thiểu vùng" }
-      ], "highlight": 4 } },
-      { "type": "h2", "text": "Cách tính lương theo sản phẩm cá nhân" },
-      { "type": "p", "text": "Công thức cơ bản: Lương sản phẩm = Σ (Sản lượng đạt chất lượng của từng công đoạn × Đơn giá công đoạn đó). Ví dụ giả định: doanh nghiệp may tại vùng II đặt lương mục tiêu cho công đoạn may cổ áo là 8.000.000 đồng/tháng, định mức 160 sản phẩm/ngày, 26 ngày công chuẩn, tức 4.160 sản phẩm/tháng. Đơn giá = 8.000.000 : 4.160 ≈ 1.923 đồng, doanh nghiệp làm tròn 1.925 đồng/sản phẩm." },
-      { "type": "ul", "items": [
-        "Công nhân A làm 26 ngày, đạt 4.420 sản phẩm đạt chất lượng: 4.420 × 1.925 = 8.508.500 đồng.",
-        "Công nhân B làm 26 ngày, đạt 3.900 sản phẩm: 3.900 × 1.925 = 7.507.500 đồng, vẫn cao hơn lương tối thiểu vùng II năm 2026 (4.730.000 đồng).",
-        "Công nhân C mới vào, làm 20 ngày, đạt 2.100 sản phẩm: 4.042.500 đồng. Cần kiểm tra lại theo số ngày làm việc thực tế và nguyên nhân không đạt định mức."
-      ] },
-      { "type": "h3", "text": "Bảo đảm lương tối thiểu vùng" },
-      { "type": "p", "text": "Theo Nghị định 293/2025/NĐ-CP, với người hưởng lương sản phẩm, tiền lương trả cho người lao động làm việc đủ thời giờ làm việc bình thường và hoàn thành định mức lao động đã thỏa thuận không được thấp hơn mức lương tối thiểu vùng. Mức năm 2026 là 5.310.000, 4.730.000, 4.140.000 và 3.700.000 đồng/tháng cho vùng I đến IV. Từ 01/01/2027, Nghị định 399/2026/NĐ-CP nâng lên 5.700.000, 5.080.000, 4.450.000 và 4.040.000 đồng/tháng. Nếu người lao động không đạt định mức vì lý do khách quan như thiếu nguyên liệu, máy hỏng, doanh nghiệp phải xử lý theo quy định về ngừng việc hoặc thỏa thuận, không thể đơn giản trả theo sản lượng thấp." },
-      { "type": "h2", "text": "Lương sản phẩm tập thể: chia theo hệ số và ngày công" },
-      { "type": "p", "text": "Ở dây chuyền mà sản lượng chỉ đo được ở đầu ra của cả tổ, doanh nghiệp trả lương sản phẩm tập thể rồi chia cho từng người. Cách phổ biến là chia theo ngày công nhân hệ số cấp bậc hoặc hệ số hoàn thành công việc." },
-      { "type": "ol", "items": [
-        "Quỹ lương tổ = Sản lượng đạt chất lượng của tổ × Đơn giá tổ.",
-        "Điểm của mỗi người = Ngày công thực tế × Hệ số (ví dụ tổ trưởng 1,2; thợ chính 1,0; thợ phụ 0,8).",
-        "Lương mỗi người = Quỹ lương tổ × Điểm của người đó : Tổng điểm của tổ."
-      ] },
-      { "type": "figure", "figure": { "id": "team-split", "kind": "matrix", "title": "Ví dụ chia lương sản phẩm tập thể", "caption": "Quỹ lương tổ 30.000.000 đồng chia theo ngày công nhân hệ số; số liệu giả định, làm tròn đến nghìn đồng.", "alt": "Bảng chia quỹ lương tổ 30 triệu đồng cho bốn người theo ngày công và hệ số: tổ trưởng 31,2 điểm được 8.425.000 đồng, hai thợ chính 26 và 24 điểm, thợ đứng máy kép 29,9 điểm.", "corner": "Thành viên", "columns": ["Công × hệ số", "Điểm", "Lương (đồng)"], "rows": [
-        { "label": "Tổ trưởng", "cells": ["26 × 1,2", "31,2", "8.425.000"] },
-        { "label": "Thợ chính 1", "cells": ["26 × 1,0", "26,0", "7.021.000"] },
-        { "label": "Thợ chính 2", "cells": ["24 × 1,0", "24,0", "6.481.000"] },
-        { "label": "Thợ đứng máy kép", "cells": ["26 × 1,15", "29,9", "8.074.000"] }
-      ], "note": "Ví dụ giả định; tổng điểm 111,1" } },
-      { "type": "p", "text": "Hệ số của từng vị trí và cách chấm hệ số hoàn thành phải được ghi trong quy chế lương, tránh để tổ trưởng tự quyết theo cảm tính. Bảng chia lương nên được công khai trong tổ để người lao động tự kiểm tra." },
-      { "type": "h2", "text": "Làm thêm giờ, chất lượng và khấu trừ" },
-      { "type": "ul", "items": [
-        "Sản phẩm làm ngoài giờ được trả theo đơn giá giờ chuẩn nhân 150%, 200% hoặc 300% tùy loại ngày; làm ban đêm cộng thêm ít nhất 30%. Vì vậy sản lượng phải được ghi nhận riêng trong giờ và ngoài giờ.",
-        "Chỉ trả cho sản phẩm đạt chất lượng nếu quy chế quy định rõ tiêu chuẩn nghiệm thu; không được trừ lương để phạt hàng lỗi vì Điều 127 Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay cho xử lý kỷ luật.",
-        "Bồi thường thiệt hại do làm hỏng dụng cụ, thiết bị chỉ được khấu trừ theo thủ tục tại Điều 129 và giới hạn tại Điều 102 (không quá 30% tiền lương thực trả hằng tháng sau khi trích nộp bảo hiểm bắt buộc và thuế TNCN).",
-        "Đơn giá đã ghi nhận cho một lô sản phẩm không được tự ý điều chỉnh hồi tố làm giảm thu nhập của người lao động."
-      ] },
-      { "type": "h2", "text": "Đóng BHXH và thuế TNCN với lương sản phẩm" },
-      { "type": "p", "text": "Lương sản phẩm biến động theo tháng, nên hợp đồng lao động cần ghi một mức lương cụ thể làm căn cứ. Theo Luật BHXH 2024 (Luật số 41/2024/QH15), với người hưởng lương theo sản phẩm hoặc lương khoán, tiền lương làm căn cứ đóng BHXH là tiền lương tháng tính theo thời gian dùng để xác định đơn giá sản phẩm hoặc lương khoán, và không thấp hơn lương tối thiểu vùng; doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành. Về thuế, toàn bộ lương sản phẩm là thu nhập từ tiền lương, tiền công, tính theo biểu lũy tiến 5 bậc sau khi trừ bảo hiểm bắt buộc và giảm trừ gia cảnh 15,5 triệu đồng/tháng cho bản thân, 6,2 triệu đồng/tháng cho mỗi người phụ thuộc." },
-      { "type": "h2", "text": "Những sai sót thường gặp" },
-      { "type": "ul", "items": [
-        "Định mức đặt theo người giỏi nhất, khiến số đông không đạt dù làm đủ giờ.",
-        "Không áp dụng thử và không công bố định mức trước khi thực hiện.",
-        "Gộp sản lượng trong giờ và ngoài giờ nên trả thiếu tiền làm thêm.",
-        "Không kiểm tra sàn lương tối thiểu vùng sau mỗi lần nhà nước điều chỉnh.",
-        "Chia lương tập thể theo cảm tính, không có bảng điểm công khai."
-      ] },
-      { "type": "h2", "text": "HROnline hỗ trợ tính lương sản phẩm" },
-      { "type": "p", "text": "Phân hệ Tính lương của HrOnline 2.0 có màn hình lương sản phẩm: sản lượng được ghi nhận theo nhân viên, công đoạn và ngày, đơn giá được chụp lại tại thời điểm ghi nhận nên thay đổi đơn giá sau đó không làm sai các lô đã làm. Khi một người làm ở nhiều nơi, sản lượng được tách dòng theo nơi làm. Doanh nghiệp tự ghép lương sản phẩm vào công thức bảng lương cùng phụ cấp, tăng ca, và dùng hàm điều kiện để so sánh với mức sàn lương tối thiểu vùng có ngày hiệu lực." }
+      {
+        "type": "p",
+        "text": "Cách tính lương theo sản phẩm được dùng rộng rãi trong may mặc, da giày, chế biến thủy sản, lắp ráp điện tử và nhiều xưởng gia công. Hình thức này gắn thu nhập với sản lượng nên tạo động lực rõ ràng, nhưng cũng dễ phát sinh tranh chấp nếu định mức đặt quá cao, đơn giá không minh bạch hoặc doanh nghiệp quên rằng lương sản phẩm vẫn phải bảo đảm lương tối thiểu vùng. Bài viết hướng dẫn từng bước xây dựng định mức, đơn giá và tính lương sản phẩm cá nhân, tập thể theo Bộ luật Lao động 2019, kèm ví dụ số cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Lương sản phẩm là gì và căn cứ pháp lý"
+      },
+      {
+        "type": "p",
+        "text": "Điều 96 Bộ luật Lao động 2019 cho phép người sử dụng lao động và người lao động thỏa thuận hình thức trả lương theo thời gian, theo sản phẩm hoặc khoán. Theo Điều 54 Nghị định 145/2020/NĐ-CP, tiền lương theo sản phẩm được trả căn cứ vào mức độ hoàn thành số lượng, chất lượng sản phẩm theo định mức lao động và đơn giá sản phẩm được giao. Hình thức trả lương phải được ghi trong hợp đồng lao động và quy chế lương; đổi hình thức trả lương cần thỏa thuận lại với người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Xây dựng định mức lao động đúng luật"
+      },
+      {
+        "type": "p",
+        "text": "Định mức là nền tảng của lương sản phẩm. Điều 93 Bộ luật Lao động 2019 yêu cầu định mức lao động phải là mức trung bình bảo đảm số đông người lao động thực hiện được mà không phải kéo dài thời giờ làm việc bình thường, và phải được áp dụng thử trước khi ban hành chính thức. Khi xây dựng định mức, doanh nghiệp phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chọn công đoạn và sản phẩm cần định mức; mô tả rõ quy cách, tiêu chuẩn chất lượng.",
+          "Bấm giờ hoặc thống kê sản lượng thực tế của nhóm lao động đại diện trong nhiều ca.",
+          "Loại bỏ giá trị bất thường, tính mức trung bình tiên tiến mà số đông đạt được trong 8 giờ.",
+          "Áp dụng thử, ghi nhận tỷ lệ người đạt định mức; điều chỉnh nếu đa số không đạt.",
+          "Tham khảo ý kiến tổ chức đại diện người lao động, ban hành và công bố công khai."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Tính đơn giá sản phẩm"
+      },
+      {
+        "type": "p",
+        "text": "Đơn giá sản phẩm thường được tính ngược từ mức lương mục tiêu của vị trí: Đơn giá = Tiền lương tháng mục tiêu : Định mức sản lượng tháng. Mức lương mục tiêu không được thấp hơn lương tối thiểu vùng và nên phản ánh mặt bằng thị trường, độ phức tạp của công đoạn. Khi một sản phẩm đi qua nhiều công đoạn, doanh nghiệp tách đơn giá theo từng công đoạn dựa trên thời gian chuẩn của công đoạn đó."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "piece-flow",
+          "kind": "flow",
+          "title": "Từ định mức đến lương sản phẩm",
+          "caption": "Chuỗi bước để tính lương sản phẩm minh bạch; mỗi bước cần lưu văn bản hoặc dữ liệu làm bằng chứng.",
+          "alt": "Sơ đồ năm bước: xây dựng định mức, tính đơn giá, ghi nhận sản lượng đạt chất lượng, tính lương sản phẩm, kiểm tra sàn lương tối thiểu vùng.",
+          "steps": [
+            {
+              "label": "Xây dựng định mức",
+              "detail": "Mức trung bình số đông đạt được"
+            },
+            {
+              "label": "Tính đơn giá",
+              "detail": "Lương mục tiêu chia định mức"
+            },
+            {
+              "label": "Ghi nhận sản lượng",
+              "detail": "Chỉ tính sản phẩm đạt chất lượng"
+            },
+            {
+              "label": "Tính lương sản phẩm",
+              "detail": "Sản lượng × đơn giá theo công đoạn"
+            },
+            {
+              "label": "Kiểm tra sàn lương",
+              "detail": "Không thấp hơn lương tối thiểu vùng"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính lương theo sản phẩm cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Công thức cơ bản: Lương sản phẩm = Σ (Sản lượng đạt chất lượng của từng công đoạn × Đơn giá công đoạn đó). Ví dụ giả định: doanh nghiệp may tại vùng II đặt lương mục tiêu cho công đoạn may cổ áo là 8.000.000 đồng/tháng, định mức 160 sản phẩm/ngày, 26 ngày công chuẩn, tức 4.160 sản phẩm/tháng. Đơn giá = 8.000.000 : 4.160 ≈ 1.923 đồng, doanh nghiệp làm tròn 1.925 đồng/sản phẩm."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công nhân A làm 26 ngày, đạt 4.420 sản phẩm đạt chất lượng: 4.420 × 1.925 = 8.508.500 đồng.",
+          "Công nhân B làm 26 ngày, đạt 3.900 sản phẩm: 3.900 × 1.925 = 7.507.500 đồng, vẫn cao hơn lương tối thiểu vùng II năm 2026 (4.730.000 đồng).",
+          "Công nhân C mới vào, làm 20 ngày, đạt 2.100 sản phẩm: 4.042.500 đồng. Cần kiểm tra lại theo số ngày làm việc thực tế và nguyên nhân không đạt định mức."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Bảo đảm lương tối thiểu vùng"
+      },
+      {
+        "type": "p",
+        "text": "Theo Nghị định 293/2025/NĐ-CP, với người hưởng lương sản phẩm, tiền lương trả cho người lao động làm việc đủ thời giờ làm việc bình thường và hoàn thành định mức lao động đã thỏa thuận không được thấp hơn mức lương tối thiểu vùng. Mức năm 2026 là 5.310.000, 4.730.000, 4.140.000 và 3.700.000 đồng/tháng cho vùng I đến IV. Từ 01/01/2027, Nghị định 399/2026/NĐ-CP nâng lên 5.700.000, 5.080.000, 4.450.000 và 4.040.000 đồng/tháng. Nếu người lao động không đạt định mức vì lý do khách quan như thiếu nguyên liệu, máy hỏng, doanh nghiệp phải xử lý theo quy định về ngừng việc hoặc thỏa thuận, không thể đơn giản trả theo sản lượng thấp."
+      },
+      {
+        "type": "h2",
+        "text": "Lương sản phẩm tập thể: chia theo hệ số và ngày công"
+      },
+      {
+        "type": "p",
+        "text": "Ở dây chuyền mà sản lượng chỉ đo được ở đầu ra của cả tổ, doanh nghiệp trả lương sản phẩm tập thể rồi chia cho từng người. Cách phổ biến là chia theo ngày công nhân hệ số cấp bậc hoặc hệ số hoàn thành công việc."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Quỹ lương tổ = Sản lượng đạt chất lượng của tổ × Đơn giá tổ.",
+          "Điểm của mỗi người = Ngày công thực tế × Hệ số (ví dụ tổ trưởng 1,2; thợ chính 1,0; thợ phụ 0,8).",
+          "Lương mỗi người = Quỹ lương tổ × Điểm của người đó : Tổng điểm của tổ."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "team-split",
+          "kind": "matrix",
+          "title": "Ví dụ chia lương sản phẩm tập thể",
+          "caption": "Quỹ lương tổ 30.000.000 đồng chia theo ngày công nhân hệ số; số liệu giả định, làm tròn đến nghìn đồng.",
+          "alt": "Bảng chia quỹ lương tổ 30 triệu đồng cho bốn người theo ngày công và hệ số: tổ trưởng 31,2 điểm được 8.425.000 đồng, hai thợ chính 26 và 24 điểm, thợ đứng máy kép 29,9 điểm.",
+          "corner": "Thành viên",
+          "columns": [
+            "Công × hệ số",
+            "Điểm",
+            "Lương (đồng)"
+          ],
+          "rows": [
+            {
+              "label": "Tổ trưởng",
+              "cells": [
+                "26 × 1,2",
+                "31,2",
+                "8.425.000"
+              ]
+            },
+            {
+              "label": "Thợ chính 1",
+              "cells": [
+                "26 × 1,0",
+                "26,0",
+                "7.021.000"
+              ]
+            },
+            {
+              "label": "Thợ chính 2",
+              "cells": [
+                "24 × 1,0",
+                "24,0",
+                "6.481.000"
+              ]
+            },
+            {
+              "label": "Thợ đứng máy kép",
+              "cells": [
+                "26 × 1,15",
+                "29,9",
+                "8.074.000"
+              ]
+            }
+          ],
+          "note": "Ví dụ giả định; tổng điểm 111,1"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Hệ số của từng vị trí và cách chấm hệ số hoàn thành phải được ghi trong quy chế lương, tránh để tổ trưởng tự quyết theo cảm tính. Bảng chia lương nên được công khai trong tổ để người lao động tự kiểm tra."
+      },
+      {
+        "type": "h2",
+        "text": "Làm thêm giờ, chất lượng và khấu trừ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sản phẩm làm ngoài giờ được trả theo đơn giá giờ chuẩn nhân 150%, 200% hoặc 300% tùy loại ngày; làm ban đêm cộng thêm ít nhất 30%. Vì vậy sản lượng phải được ghi nhận riêng trong giờ và ngoài giờ.",
+          "Chỉ trả cho sản phẩm đạt chất lượng nếu quy chế quy định rõ tiêu chuẩn nghiệm thu; không được trừ lương để phạt hàng lỗi vì Điều 127 Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay cho xử lý kỷ luật.",
+          "Bồi thường thiệt hại do làm hỏng dụng cụ, thiết bị chỉ được khấu trừ theo thủ tục tại Điều 129 và giới hạn tại Điều 102 (không quá 30% tiền lương thực trả hằng tháng sau khi trích nộp bảo hiểm bắt buộc và thuế TNCN).",
+          "Đơn giá đã ghi nhận cho một lô sản phẩm không được tự ý điều chỉnh hồi tố làm giảm thu nhập của người lao động."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đóng BHXH và thuế TNCN với lương sản phẩm"
+      },
+      {
+        "type": "p",
+        "text": "Lương sản phẩm biến động theo tháng, nên hợp đồng lao động cần ghi một mức lương cụ thể làm căn cứ. Theo Luật BHXH 2024 (Luật số 41/2024/QH15), với người hưởng lương theo sản phẩm hoặc lương khoán, tiền lương làm căn cứ đóng BHXH là tiền lương tháng tính theo thời gian dùng để xác định đơn giá sản phẩm hoặc lương khoán, và không thấp hơn lương tối thiểu vùng; doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành. Về thuế, toàn bộ lương sản phẩm là thu nhập từ tiền lương, tiền công, tính theo biểu lũy tiến 5 bậc sau khi trừ bảo hiểm bắt buộc và giảm trừ gia cảnh 15,5 triệu đồng/tháng cho bản thân, 6,2 triệu đồng/tháng cho mỗi người phụ thuộc."
+      },
+      {
+        "type": "h2",
+        "text": "Những sai sót thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Định mức đặt theo người giỏi nhất, khiến số đông không đạt dù làm đủ giờ.",
+          "Không áp dụng thử và không công bố định mức trước khi thực hiện.",
+          "Gộp sản lượng trong giờ và ngoài giờ nên trả thiếu tiền làm thêm.",
+          "Không kiểm tra sàn lương tối thiểu vùng sau mỗi lần nhà nước điều chỉnh.",
+          "Chia lương tập thể theo cảm tính, không có bảng điểm công khai."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ tính lương sản phẩm"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Tính lương của HrOnline 2.0 có màn hình lương sản phẩm: sản lượng được ghi nhận theo nhân viên, công đoạn và ngày, đơn giá được chụp lại tại thời điểm ghi nhận nên thay đổi đơn giá sau đó không làm sai các lô đã làm. Khi một người làm ở nhiều nơi, sản lượng được tách dòng theo nơi làm. Doanh nghiệp tự ghép lương sản phẩm vào công thức bảng lương cùng phụ cấp, tăng ca, và dùng hàm điều kiện để so sánh với mức sàn lương tối thiểu vùng có ngày hiệu lực."
+      }
     ],
     "faq": [
-      { "q": "Lương sản phẩm có phải bảo đảm lương tối thiểu vùng không?", "a": "Có. Người làm đủ thời giờ làm việc bình thường và hoàn thành định mức đã thỏa thuận phải nhận không thấp hơn lương tối thiểu vùng theo Nghị định 293/2025/NĐ-CP (năm 2026) và Nghị định 399/2026/NĐ-CP (từ 01/01/2027)." },
-      { "q": "Định mức lao động có phải đăng ký với cơ quan nhà nước không?", "a": "Không phải đăng ký, nhưng phải là mức trung bình số đông đạt được, áp dụng thử trước khi ban hành, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc theo Điều 93 Bộ luật Lao động 2019." },
-      { "q": "Hàng lỗi có được trừ vào lương sản phẩm không?", "a": "Doanh nghiệp có thể chỉ trả cho sản phẩm đạt chất lượng nếu tiêu chuẩn nghiệm thu được quy định rõ, nhưng không được phạt tiền hoặc cắt lương thay cho xử lý kỷ luật theo Điều 127. Bồi thường thiệt hại phải theo thủ tục tại Điều 129." },
-      { "q": "Lương sản phẩm đóng BHXH theo mức nào?", "a": "Theo tiền lương tháng tính theo thời gian dùng để xác định đơn giá sản phẩm, không thấp hơn lương tối thiểu vùng; mức này nên được ghi rõ trong hợp đồng lao động. Doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành." },
-      { "q": "Làm thêm giờ với lương sản phẩm tính thế nào?", "a": "Sản phẩm làm ngoài giờ được trả theo đơn giá giờ chuẩn nhân ít nhất 150%, 200% hoặc 300% tùy loại ngày, cộng thêm phần làm đêm nếu có." }
+      {
+        "q": "Lương sản phẩm có phải bảo đảm lương tối thiểu vùng không?",
+        "a": "Có. Người làm đủ thời giờ làm việc bình thường và hoàn thành định mức đã thỏa thuận phải nhận không thấp hơn lương tối thiểu vùng theo Nghị định 293/2025/NĐ-CP (năm 2026) và Nghị định 399/2026/NĐ-CP (từ 01/01/2027)."
+      },
+      {
+        "q": "Định mức lao động có phải đăng ký với cơ quan nhà nước không?",
+        "a": "Không phải đăng ký, nhưng phải là mức trung bình số đông đạt được, áp dụng thử trước khi ban hành, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc theo Điều 93 Bộ luật Lao động 2019."
+      },
+      {
+        "q": "Hàng lỗi có được trừ vào lương sản phẩm không?",
+        "a": "Doanh nghiệp có thể chỉ trả cho sản phẩm đạt chất lượng nếu tiêu chuẩn nghiệm thu được quy định rõ, nhưng không được phạt tiền hoặc cắt lương thay cho xử lý kỷ luật theo Điều 127. Bồi thường thiệt hại phải theo thủ tục tại Điều 129."
+      },
+      {
+        "q": "Lương sản phẩm đóng BHXH theo mức nào?",
+        "a": "Theo tiền lương tháng tính theo thời gian dùng để xác định đơn giá sản phẩm, không thấp hơn lương tối thiểu vùng; mức này nên được ghi rõ trong hợp đồng lao động. Doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành."
+      },
+      {
+        "q": "Làm thêm giờ với lương sản phẩm tính thế nào?",
+        "a": "Sản phẩm làm ngoài giờ được trả theo đơn giá giờ chuẩn nhân ít nhất 150%, 200% hoặc 300% tùy loại ngày, cộng thêm phần làm đêm nếu có."
+      }
     ]
   },
   "en": {
     "slug": "piece-rate-pay-calculation",
     "title": "Piece-rate pay calculation in Vietnam: norms, rates and examples",
-    "description": "How to calculate individual and team piece-rate pay in Vietnam: setting labour norms and unit rates, the minimum wage floor, overtime, social insurance and examples.",
+    "description": "How to calculate individual and team piece-rate pay in Vietnam: labour norms, unit rates, the minimum wage floor, overtime, social insurance and examples.",
     "category": "payroll",
     "author": "HROnline Team",
     "readingMinutes": 7,
     "body": [
-      { "type": "p", "text": "Piece-rate pay calculation is common in garments, footwear, seafood processing, electronics assembly and contract manufacturing. Linking pay to output creates clear incentives but leads to disputes when norms are too high, rates are opaque or employers forget that piece-rate pay must still respect the regional minimum wage. This guide walks through setting norms and unit rates and calculating individual and team piece-rate pay under the 2019 Labour Code." },
-      { "type": "h2", "text": "What piece-rate pay is and the legal basis" },
-      { "type": "p", "text": "Article 96 of the 2019 Labour Code allows time-based, piece-rate or lump-sum pay by agreement. Under Article 54 of Decree 145/2020/ND-CP, piece-rate pay is based on the quantity and quality of output against the labour norm and unit rate assigned. The pay method must appear in the employment contract and pay regulation; changing it requires the employee's agreement." },
-      { "type": "h2", "text": "Step 1: Set lawful labour norms" },
-      { "type": "p", "text": "Article 93 requires norms to be an average level that most employees can achieve without extending normal working hours, and to be trialled before formal adoption. The employer must consult the grassroots employee representative organisation, if any, and publish the norms at the workplace before applying them." },
-      { "type": "ol", "items": [
-        "Define the operation and product, including specifications and quality standards.",
-        "Time or record the output of a representative group over several shifts.",
-        "Remove outliers and set a level most employees reach in 8 hours.",
-        "Trial the norm and adjust if most employees fall short.",
-        "Consult the employee representative, adopt and publish it."
-      ] },
-      { "type": "h2", "text": "Step 2: Calculate the unit rate" },
-      { "type": "p", "text": "The unit rate is usually derived from a target monthly wage: unit rate = target monthly wage / monthly output norm. The target wage must be at least the regional minimum wage and should reflect the market and the complexity of the operation. Multi-step products get a separate rate per operation based on its standard time." },
-      { "type": "figure", "figure": { "id": "piece-flow", "kind": "flow", "title": "From labour norm to piece-rate pay", "caption": "Steps for transparent piece-rate pay; keep documents or data as evidence for each step.", "alt": "Five-step flow: set the labour norm, calculate the unit rate, record accepted output, calculate piece-rate pay, check the regional minimum wage floor.", "steps": [
-        { "label": "Set the labour norm", "detail": "A level most employees can reach" },
-        { "label": "Calculate the unit rate", "detail": "Target wage divided by the norm" },
-        { "label": "Record output", "detail": "Count only accepted units" },
-        { "label": "Calculate pay", "detail": "Output × rate per operation" },
-        { "label": "Check the wage floor", "detail": "Not below the regional minimum" }
-      ], "highlight": 4 } },
-      { "type": "h2", "text": "Individual piece-rate pay" },
-      { "type": "p", "text": "Basic formula: pay = Σ (accepted output per operation × rate for that operation). Hypothetical example: a Region II garment factory sets a target of VND 8,000,000 a month for collar sewing, with a norm of 160 units a day over 26 days, or 4,160 units a month. The rate is about VND 1,923, rounded to VND 1,925 per unit." },
-      { "type": "ul", "items": [
-        "Worker A, 26 days, 4,420 accepted units: VND 8,508,500.",
-        "Worker B, 26 days, 3,900 units: VND 7,507,500, above the 2026 Region II minimum of VND 4,730,000.",
-        "Worker C, a new joiner, 20 days, 2,100 units: VND 4,042,500; check actual working days and the reason for missing the norm."
-      ] },
-      { "type": "h3", "text": "The minimum wage floor" },
-      { "type": "p", "text": "Under Decree 293/2025/ND-CP, a piece-rate worker who works full normal hours and meets the agreed norm must earn at least the regional minimum wage: VND 5,310,000, 4,730,000, 4,140,000 and 3,700,000 a month for Regions I to IV in 2026. From 1 January 2027, Decree 399/2026/ND-CP raises these to VND 5,700,000, 5,080,000, 4,450,000 and 4,040,000. If output falls for objective reasons such as missing materials or machine breakdowns, the work-stoppage rules apply." },
-      { "type": "h2", "text": "Team piece-rate pay" },
-      { "type": "p", "text": "Where output is only measurable for the whole line, the team is paid collectively and the pool is split, typically by working days multiplied by a grade or performance coefficient." },
-      { "type": "ol", "items": [
-        "Team pool = accepted team output × team rate.",
-        "Points per person = actual days × coefficient (for example leader 1.2, operator 1.0).",
-        "Individual pay = team pool × individual points / total points."
-      ] },
-      { "type": "figure", "figure": { "id": "team-split", "kind": "matrix", "title": "Example of splitting a team pool", "caption": "A VND 30,000,000 team pool split by days × coefficient; hypothetical figures rounded to the nearest thousand.", "alt": "Table splitting a VND 30 million pool among four members by days and coefficient: leader 31.2 points VND 8,425,000, two operators with 26 and 24 points, a double-machine operator with 29.9 points.", "corner": "Member", "columns": ["Days × coefficient", "Points", "Pay (VND)"], "rows": [
-        { "label": "Team leader", "cells": ["26 × 1.2", "31.2", "8,425,000"] },
-        { "label": "Operator 1", "cells": ["26 × 1.0", "26.0", "7,021,000"] },
-        { "label": "Operator 2", "cells": ["24 × 1.0", "24.0", "6,481,000"] },
-        { "label": "Double-machine operator", "cells": ["26 × 1.15", "29.9", "8,074,000"] }
-      ], "note": "Hypothetical example; total 111.1 points" } },
-      { "type": "p", "text": "Coefficients and scoring rules belong in the pay regulation, not at the team leader's discretion, and the split should be visible to the team." },
-      { "type": "h2", "text": "Overtime, quality and deductions" },
-      { "type": "ul", "items": [
-        "Overtime output is paid at the normal rate × 150%, 200% or 300%, plus at least 30% at night, so output must be recorded separately inside and outside normal hours.",
-        "Paying only for accepted units is fine if acceptance standards are clear, but fines or pay cuts in place of discipline are banned by Article 127.",
-        "Compensation for damaged equipment may be deducted only under Article 129 and within the Article 102 cap of 30% of monthly net pay.",
-        "Rates already recorded for a batch must not be cut retroactively."
-      ] },
-      { "type": "h2", "text": "Social insurance and PIT" },
-      { "type": "p", "text": "Because piece-rate pay varies, the contract should state a fixed wage. Under the 2024 Social Insurance Law (Law 41/2024/QH15), the insurable salary of piece-rate and lump-sum workers is the time-based monthly wage used to set the rate, and not below the regional minimum; check the current guidance. All piece-rate pay is employment income taxed on the five-bracket schedule after insurance and family deductions of VND 15.5 million a month for the taxpayer and VND 6.2 million per dependant." },
-      { "type": "h2", "text": "Common mistakes" },
-      { "type": "ul", "items": [
-        "Setting norms at the level of the best performer.",
-        "Skipping the trial and publication of norms.",
-        "Mixing normal-hour and overtime output.",
-        "Not rechecking the minimum wage floor after each increase.",
-        "Splitting team pay without a published scoring table."
-      ] },
-      { "type": "h2", "text": "How HROnline helps" },
-      { "type": "p", "text": "HrOnline 2.0 payroll includes a piece-rate screen: output is recorded by employee, operation and date, and the unit rate is captured at the time of recording so later rate changes do not affect completed batches. Output at multiple sites is split by site. Companies combine piece-rate pay with allowances and overtime in their payroll formulas and can compare it against the dated minimum wage parameter with conditional functions." }
+      {
+        "type": "p",
+        "text": "Piece-rate pay calculation is common in garments, footwear, seafood processing, electronics assembly and contract manufacturing. Linking pay to output creates clear incentives but leads to disputes when norms are too high, rates are opaque or employers forget that piece-rate pay must still respect the regional minimum wage. This guide walks through setting norms and unit rates and calculating individual and team piece-rate pay under the 2019 Labour Code."
+      },
+      {
+        "type": "h2",
+        "text": "What piece-rate pay is and the legal basis"
+      },
+      {
+        "type": "p",
+        "text": "Article 96 of the 2019 Labour Code allows time-based, piece-rate or lump-sum pay by agreement. Under Article 54 of Decree 145/2020/ND-CP, piece-rate pay is based on the quantity and quality of output against the labour norm and unit rate assigned. The pay method must appear in the employment contract and pay regulation; changing it requires the employee's agreement."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Set lawful labour norms"
+      },
+      {
+        "type": "p",
+        "text": "Article 93 requires norms to be an average level that most employees can achieve without extending normal working hours, and to be trialled before formal adoption. The employer must consult the grassroots employee representative organisation, if any, and publish the norms at the workplace before applying them."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Define the operation and product, including specifications and quality standards.",
+          "Time or record the output of a representative group over several shifts.",
+          "Remove outliers and set a level most employees reach in 8 hours.",
+          "Trial the norm and adjust if most employees fall short.",
+          "Consult the employee representative, adopt and publish it."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Calculate the unit rate"
+      },
+      {
+        "type": "p",
+        "text": "The unit rate is usually derived from a target monthly wage: unit rate = target monthly wage / monthly output norm. The target wage must be at least the regional minimum wage and should reflect the market and the complexity of the operation. Multi-step products get a separate rate per operation based on its standard time."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "piece-flow",
+          "kind": "flow",
+          "title": "From labour norm to piece-rate pay",
+          "caption": "Steps for transparent piece-rate pay; keep documents or data as evidence for each step.",
+          "alt": "Five-step flow: set the labour norm, calculate the unit rate, record accepted output, calculate piece-rate pay, check the regional minimum wage floor.",
+          "steps": [
+            {
+              "label": "Set the labour norm",
+              "detail": "A level most employees can reach"
+            },
+            {
+              "label": "Calculate the unit rate",
+              "detail": "Target wage divided by the norm"
+            },
+            {
+              "label": "Record output",
+              "detail": "Count only accepted units"
+            },
+            {
+              "label": "Calculate pay",
+              "detail": "Output × rate per operation"
+            },
+            {
+              "label": "Check the wage floor",
+              "detail": "Not below the regional minimum"
+            }
+          ],
+          "highlight": 4
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Individual piece-rate pay"
+      },
+      {
+        "type": "p",
+        "text": "Basic formula: pay = Σ (accepted output per operation × rate for that operation). Hypothetical example: a Region II garment factory sets a target of VND 8,000,000 a month for collar sewing, with a norm of 160 units a day over 26 days, or 4,160 units a month. The rate is about VND 1,923, rounded to VND 1,925 per unit."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Worker A, 26 days, 4,420 accepted units: VND 8,508,500.",
+          "Worker B, 26 days, 3,900 units: VND 7,507,500, above the 2026 Region II minimum of VND 4,730,000.",
+          "Worker C, a new joiner, 20 days, 2,100 units: VND 4,042,500; check actual working days and the reason for missing the norm."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "The minimum wage floor"
+      },
+      {
+        "type": "p",
+        "text": "Under Decree 293/2025/ND-CP, a piece-rate worker who works full normal hours and meets the agreed norm must earn at least the regional minimum wage: VND 5,310,000, 4,730,000, 4,140,000 and 3,700,000 a month for Regions I to IV in 2026. From 1 January 2027, Decree 399/2026/ND-CP raises these to VND 5,700,000, 5,080,000, 4,450,000 and 4,040,000. If output falls for objective reasons such as missing materials or machine breakdowns, the work-stoppage rules apply."
+      },
+      {
+        "type": "h2",
+        "text": "Team piece-rate pay"
+      },
+      {
+        "type": "p",
+        "text": "Where output is only measurable for the whole line, the team is paid collectively and the pool is split, typically by working days multiplied by a grade or performance coefficient."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Team pool = accepted team output × team rate.",
+          "Points per person = actual days × coefficient (for example leader 1.2, operator 1.0).",
+          "Individual pay = team pool × individual points / total points."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "team-split",
+          "kind": "matrix",
+          "title": "Example of splitting a team pool",
+          "caption": "A VND 30,000,000 team pool split by days × coefficient; hypothetical figures rounded to the nearest thousand.",
+          "alt": "Table splitting a VND 30 million pool among four members by days and coefficient: leader 31.2 points VND 8,425,000, two operators with 26 and 24 points, a double-machine operator with 29.9 points.",
+          "corner": "Member",
+          "columns": [
+            "Days × coefficient",
+            "Points",
+            "Pay (VND)"
+          ],
+          "rows": [
+            {
+              "label": "Team leader",
+              "cells": [
+                "26 × 1.2",
+                "31.2",
+                "8,425,000"
+              ]
+            },
+            {
+              "label": "Operator 1",
+              "cells": [
+                "26 × 1.0",
+                "26.0",
+                "7,021,000"
+              ]
+            },
+            {
+              "label": "Operator 2",
+              "cells": [
+                "24 × 1.0",
+                "24.0",
+                "6,481,000"
+              ]
+            },
+            {
+              "label": "Double-machine operator",
+              "cells": [
+                "26 × 1.15",
+                "29.9",
+                "8,074,000"
+              ]
+            }
+          ],
+          "note": "Hypothetical example; total 111.1 points"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Coefficients and scoring rules belong in the pay regulation, not at the team leader's discretion, and the split should be visible to the team."
+      },
+      {
+        "type": "h2",
+        "text": "Overtime, quality and deductions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Overtime output is paid at the normal rate × 150%, 200% or 300%, plus at least 30% at night, so output must be recorded separately inside and outside normal hours.",
+          "Paying only for accepted units is fine if acceptance standards are clear, but fines or pay cuts in place of discipline are banned by Article 127.",
+          "Compensation for damaged equipment may be deducted only under Article 129 and within the Article 102 cap of 30% of monthly net pay.",
+          "Rates already recorded for a batch must not be cut retroactively."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Social insurance and PIT"
+      },
+      {
+        "type": "p",
+        "text": "Because piece-rate pay varies, the contract should state a fixed wage. Under the 2024 Social Insurance Law (Law 41/2024/QH15), the insurable salary of piece-rate and lump-sum workers is the time-based monthly wage used to set the rate, and not below the regional minimum; check the current guidance. All piece-rate pay is employment income taxed on the five-bracket schedule after insurance and family deductions of VND 15.5 million a month for the taxpayer and VND 6.2 million per dependant."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Setting norms at the level of the best performer.",
+          "Skipping the trial and publication of norms.",
+          "Mixing normal-hour and overtime output.",
+          "Not rechecking the minimum wage floor after each increase.",
+          "Splitting team pay without a published scoring table."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline helps"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 payroll includes a piece-rate screen: output is recorded by employee, operation and date, and the unit rate is captured at the time of recording so later rate changes do not affect completed batches. Output at multiple sites is split by site. Companies combine piece-rate pay with allowances and overtime in their payroll formulas and can compare it against the dated minimum wage parameter with conditional functions."
+      }
     ],
     "faq": [
-      { "q": "Must piece-rate pay meet the regional minimum wage?", "a": "Yes. Workers who complete normal hours and meet the agreed norm must earn at least the regional minimum wage under Decree 293/2025/ND-CP for 2026 and Decree 399/2026/ND-CP from 1 January 2027." },
-      { "q": "Do labour norms have to be registered?", "a": "No, but they must be achievable by most employees, trialled, discussed with the employee representative where one exists and published at the workplace under Article 93." },
-      { "q": "Can defective output be deducted from pay?", "a": "Employers may pay only for accepted units if standards are clear, but may not fine or cut pay in place of discipline. Damage compensation follows Article 129." },
-      { "q": "What is the insurable salary for piece-rate workers?", "a": "The time-based monthly wage used to set the unit rate, not below the regional minimum, ideally stated in the contract. Check the current guidance." },
-      { "q": "How is piece-rate overtime paid?", "a": "Overtime output is paid at the normal unit rate × at least 150%, 200% or 300% depending on the day, plus the night premium where relevant." }
+      {
+        "q": "Must piece-rate pay meet the regional minimum wage?",
+        "a": "Yes. Workers who complete normal hours and meet the agreed norm must earn at least the regional minimum wage under Decree 293/2025/ND-CP for 2026 and Decree 399/2026/ND-CP from 1 January 2027."
+      },
+      {
+        "q": "Do labour norms have to be registered?",
+        "a": "No, but they must be achievable by most employees, trialled, discussed with the employee representative where one exists and published at the workplace under Article 93."
+      },
+      {
+        "q": "Can defective output be deducted from pay?",
+        "a": "Employers may pay only for accepted units if standards are clear, but may not fine or cut pay in place of discipline. Damage compensation follows Article 129."
+      },
+      {
+        "q": "What is the insurable salary for piece-rate workers?",
+        "a": "The time-based monthly wage used to set the unit rate, not below the regional minimum, ideally stated in the contract. Check the current guidance."
+      },
+      {
+        "q": "How is piece-rate overtime paid?",
+        "a": "Overtime output is paid at the normal unit rate × at least 150%, 200% or 300% depending on the day, plus the night premium where relevant."
+      }
     ]
   }
 }
