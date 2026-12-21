@@ -32,7 +32,7 @@ export const site = {
   contact: {
     phone: clean(env.VITE_CONTACT_PHONE) ?? '0988 849 119', // hotline
     tel: clean(env.VITE_CONTACT_TEL) ?? '(028) 66 849 119', // switchboard
-    email: clean(env.VITE_CONTACT_EMAIL) ?? 'info@hronline.vn',
+    email: clean(env.VITE_CONTACT_EMAIL) ?? 'danh.nguyen@hronline.vn',
     zalo: clean(env.VITE_CONTACT_ZALO), // phone number or full https://zalo.me/... link
     address: clean(env.VITE_CONTACT_ADDRESS),
   },

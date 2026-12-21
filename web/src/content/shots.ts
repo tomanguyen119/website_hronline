@@ -139,6 +139,7 @@ export const shotFiles = {
   // mobile (390×844 @2x → 780×1688)
   mobileHome: 'mobile/hronline-mobile-home',
   mobileCheckin: 'mobile/hronline-mobile-gps-checkin',
+  mobileFaceCheckin: 'mobile/hronline-mobile-face-checkin',
   mobileLeave: 'mobile/hronline-mobile-leave-request',
   mobilePayslip: 'mobile/hronline-mobile-payslip',
   mobileApprovals: 'mobile/hronline-mobile-approvals',

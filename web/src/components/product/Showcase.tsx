@@ -6,6 +6,7 @@ import { useLocale } from '../../i18n/context';
 import { useLightbox } from '../Shot';
 import { ProductShot, ShotProvenance } from './ProductShot';
 import { Heading } from './blocks';
+import { BrandGlow, BrandWaves } from '../brand/Wave';
 
 /*
  * Showcases for the product pages: desktop + phone pairs, the approval workflow end to end, and reports / analytics.
@@ -199,18 +200,18 @@ function Tabs<T extends { title: string; text: string }>({ items, label, dark = 
     (e.currentTarget.querySelectorAll('[role=tab]')[k] as HTMLElement | undefined)?.focus();
   };
   const tabCls = (on: boolean) => side
-    ? `w-full rounded-xl px-4 py-3.5 text-left transition lg:min-h-[76px] ${on ? (dark ? 'bg-white/10 ring-1 ring-white/15' : 'bg-white shadow-card ring-1 ring-slate-200') : (dark ? 'hover:bg-white/5' : 'hover:bg-white/70')}`
-    : `min-h-[44px] shrink-0 rounded-full px-4 text-[14px] font-semibold transition ${on ? (dark ? 'bg-white text-navy' : 'bg-navy text-white') : (dark ? 'text-white/70 ring-1 ring-white/15 hover:bg-white/10' : 'bg-white text-ink-muted ring-1 ring-slate-200 hover:text-ink')}`;
+    ? `relative w-full overflow-hidden rounded-xl px-4 py-3.5 text-left transition lg:min-h-[76px] lg:pl-5 lg:before:absolute lg:before:inset-y-3 lg:before:left-0 lg:before:w-[3px] lg:before:rounded-full ${on ? (dark ? 'bg-white/10 ring-1 ring-white/20 lg:before:bg-accent-300' : 'bg-white shadow-card ring-1 ring-brand-200 lg:before:bg-brand-gradient-vivid') : (dark ? 'ring-1 ring-transparent hover:bg-white/5' : 'ring-1 ring-transparent hover:bg-white hover:ring-brand-100')}`
+    : `min-h-[44px] shrink-0 rounded-full px-4 font-display text-[13.5px] font-semibold transition ${on ? (dark ? 'bg-white text-navy' : 'bg-brand-gradient text-white shadow-[0_6px_16px_-8px_rgba(37,99,235,.6)]') : (dark ? 'text-white/75 ring-1 ring-white/15 hover:bg-white/10' : 'bg-white text-ink-muted ring-1 ring-brand-100 hover:bg-brand-50 hover:text-brand-700')}`;
   return (
     <div className={side ? 'grid gap-6 lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-10' : ''}>
       <div role="tablist" aria-label={label} aria-orientation={side ? 'vertical' : 'horizontal'} onKeyDown={onKey}
-        className={side ? '-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:mx-0 sm:px-0 lg:flex-col lg:overflow-visible' : '-mx-5 mb-8 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0'}>
+        className={side ? '-mx-5 flex gap-2 overflow-x-auto px-5 pb-2 pt-1 [scrollbar-width:none] sm:mx-0 sm:px-0 lg:flex-col lg:overflow-visible' : '-mx-5 mb-6 flex gap-2 overflow-x-auto px-5 pb-3 pt-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0'}>
         {items.map((it, k) => (
           <button key={it.title} type="button" role="tab" id={`${uid}-t${k}`} aria-selected={k === i} aria-controls={`${uid}-p${k}`} tabIndex={k === i ? 0 : -1} onClick={() => setI(k)}
             className={`${tabCls(k === i)} ${side ? 'shrink-0 max-lg:min-h-[44px] max-lg:w-auto max-lg:rounded-full max-lg:py-2.5' : ''}`}>
             {side ? (
               <>
-                <span className={`block whitespace-nowrap text-[14.5px] font-semibold lg:whitespace-normal ${dark ? 'text-white' : 'text-ink'}`}>{it.title}</span>
+                <span className={`block whitespace-nowrap font-display text-[14.5px] font-semibold lg:whitespace-normal ${dark ? 'text-white' : (k === i ? 'text-brand-700' : 'text-ink')}`}>{it.title}</span>
                 <span className={`mt-1 hidden text-[13px] leading-snug lg:block ${dark ? 'text-white/60' : 'text-ink-muted'}`}>{it.text}</span>
               </>
             ) : it.title}
@@ -231,8 +232,8 @@ export function DeviceShowcase({ keys = ['attendance', 'requests', 'workflow', '
   const s = useShowcaseCopy();
   const items = keys.map(k => ({ k, ...s.pairs[k] }));
   return (
-    <section aria-labelledby="h-devices" className={`py-16 sm:py-24 ${tone === 'canvas' ? 'bg-canvas' : 'bg-white'}`}>
-      <div className="mx-auto max-w-site px-5 sm:px-8">
+    <section aria-labelledby="h-devices" className={`relative overflow-hidden py-16 sm:py-24 ${tone === 'canvas' ? 'bg-brand-gradient-soft' : 'bg-white'}`}>
+      <div className="relative mx-auto max-w-site px-5 sm:px-8">
         <Heading id="h-devices" eyebrow={s.devicesEyebrow} title={s.devicesTitle} lead={s.devicesLead} />
         <Tabs items={items} label={s.devicesEyebrow} render={it => (
           <div className="grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-12">
@@ -268,13 +269,13 @@ export function ApprovalShowcase({ tone = 'canvas', embedded = false }: { tone?:
             <li key={st.title} className={`grid items-center gap-8 ${embedded ? '2xl:grid-cols-[320px_minmax(0,1fr)]' : `lg:gap-14 ${i % 2 ? 'lg:grid-cols-[minmax(0,1fr)_340px]' : 'lg:grid-cols-[340px_minmax(0,1fr)]'}`}`}>
               <div className={!embedded && i % 2 ? 'lg:order-2' : ''}>
                 <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand text-white shadow-card"><Icon className="h-5 w-5" aria-hidden="true" /></span>
-                  <span className="font-mono text-[12.5px] text-ink-soft">{String(i + 1).padStart(2, '0')} / {String(s.apSteps.length).padStart(2, '0')}</span>
+                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-gradient-vivid text-white shadow-glow"><Icon className="h-5 w-5" aria-hidden="true" /></span>
+                  <span className="font-display text-[13px] font-bold tracking-[0.08em] text-accent-700">{String(i + 1).padStart(2, '0')} <span className="font-medium text-ink-soft">/ {String(s.apSteps.length).padStart(2, '0')}</span></span>
                 </div>
                 <h3 className="mt-4 font-display text-[22px] font-bold leading-snug text-ink sm:text-[24px]">{st.title}</h3>
                 <p className="mt-2 text-[15.5px] leading-relaxed text-ink-muted">{st.text}</p>
                 <ul className="mt-5 space-y-2.5">
-                  {st.points.map(p => <li key={p} className="flex gap-2.5 text-[14.5px] leading-snug text-ink"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-600" aria-hidden="true" />{p}</li>)}
+                  {st.points.map(p => <li key={p} className="flex gap-2.5 text-[14.5px] leading-snug text-ink"><span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-accent-50 text-accent-700 ring-1 ring-accent-600/20"><Check className="h-3 w-3" aria-hidden="true" /></span>{p}</li>)}
                 </ul>
               </div>
               <div className={`min-w-0 ${!embedded && i % 2 ? 'lg:order-1' : ''}`}>{visual}</div>
@@ -303,12 +304,12 @@ export function AnalyticsShowcase({ dark = false }: { dark?: boolean }) {
   const { openAt, node } = useLightbox(ids);
   return (
     <section aria-labelledby="h-analytics" className={`relative overflow-hidden py-16 sm:py-24 ${dark ? 'bg-navy text-white' : 'bg-white'}`}>
-      {dark && <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:radial-gradient(ellipse_at_top_right,black,transparent_65%)]" aria-hidden="true" />}
+      {dark && <><div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:radial-gradient(ellipse_at_top_right,black,transparent_65%)]" aria-hidden="true" /><BrandGlow className="opacity-50" /><BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" /></>}
       <div className="relative mx-auto max-w-site px-5 sm:px-8">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end lg:gap-14">
           <Heading id="h-analytics" eyebrow={s.anEyebrow} title={s.anTitle} lead={s.anLead} light={dark} />
           <ul className="mb-8 grid gap-x-6 gap-y-2.5 sm:mb-10 sm:grid-cols-2">
-            {s.anPoints.map(p => <li key={p} className={`flex gap-2.5 text-[14.5px] leading-snug ${dark ? 'text-white/85' : 'text-ink'}`}><BarChart3 className={`mt-0.5 h-4 w-4 shrink-0 ${dark ? 'text-accent-300' : 'text-accent-600'}`} aria-hidden="true" />{p}</li>)}
+            {s.anPoints.map(p => <li key={p} className={`flex gap-2.5 text-[14.5px] leading-snug ${dark ? 'text-white/85' : 'text-ink'}`}><span className={`mt-px flex h-5 w-5 shrink-0 items-center justify-center rounded-md ${dark ? 'bg-accent-400/15 text-accent-300' : 'bg-brand-gradient-vivid text-white'}`}><BarChart3 className="h-3 w-3" aria-hidden="true" /></span>{p}</li>)}
           </ul>
         </div>
         {tabs.length > 1 ? (

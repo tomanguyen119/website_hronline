@@ -284,7 +284,7 @@ await run('responsive', async () => {
       const target = await page.locator('#mobile-menu a[href="/bang-gia"]').first();
       await target.click();
       await page.waitForURL(BASE + '/bang-gia', { timeout: 8000 }).catch(() => {});
-      const bar = await page.locator('div.fixed.bottom-0 a').first().isVisible().catch(() => false);
+      const bar = await page.locator('aside.fixed.bottom-0 a').first().isVisible().catch(() => false);
       record('responsive', `${w}px: mobile menu opens and navigates, sticky mobile CTA visible`, visible && new URL(page.url()).pathname === '/bang-gia' && bar, page.url());
     }
     await ctx.close();

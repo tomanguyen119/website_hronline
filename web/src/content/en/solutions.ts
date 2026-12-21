@@ -113,7 +113,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     ],
     flowTitle: 'From punch to closed timesheet',
     flow: ['Schedules are published', 'Employees clock in by GPS, WiFi or time clock', 'Approved requests and holidays flow into the timesheet', 'HR resolves data errors and feedback', 'Close the period → run payroll'],
-    shots: ['timesheet', 'gpsAttendance', 'timeClocks', 'attendanceAudit', 'annualLeave'],
+    shots: ['timesheet', 'gpsAttendance', 'mobileFaceCheckin', 'timeClocks', 'attendanceAudit', 'annualLeave'],
     agents: ['att.timesheet', 'att.leave'],
     notes: [
       'Default GPS policies are sample values only; the company sets radius, photo rules and devices according to its own policy.',
@@ -1099,7 +1099,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     ],
     flowTitle: 'A working day on the phone',
     flow: ['GPS check-in', 'Check the schedule and tasks', 'Submit / approve requests', 'Read the feed and take a lesson', 'Check out'],
-    shots: ['mobileHome', 'mobileCheckin', 'mobilePayslip', 'mobileApprovals'],
+    shots: ['mobileHome', 'mobileCheckin', 'mobileFaceCheckin', 'mobilePayslip', 'mobileApprovals'],
     notes: ['The mobile interface runs in the browser and inside the HrOnline app; some device features (FaceID, device information) require the app to be updated to the new protocol.'],
     related: ['attendance', 'requests', 'payroll'],
     faq: [

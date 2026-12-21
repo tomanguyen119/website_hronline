@@ -206,6 +206,7 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   login: { alt: 'Màn hình đăng nhập HrOnline 2.0', caption: 'Đăng nhập – theo tên miền công ty, hỗ trợ QR và xác thực 2 lớp.' },
   mobileHome: { alt: 'Trang chủ ứng dụng HrOnline trên điện thoại', caption: 'Di động – lối tắt hồ sơ, bảng công, phiếu lương, chấm công vào / ra.' },
   mobileCheckin: { alt: 'Chấm công GPS trên điện thoại', caption: 'Chấm công GPS trên điện thoại – vị trí, ảnh, giờ máy chủ.' },
+  mobileFaceCheckin: { alt: 'Chụp ảnh khuôn mặt khi chấm công GPS trên điện thoại', caption: 'Chấm công GPS kèm ảnh khuôn mặt chụp trực tiếp bằng camera trước (ảnh minh hoạ, không phải nhân viên thật).' },
   mobileLeave: { alt: 'Tạo đơn nghỉ phép trên điện thoại', caption: 'Đơn nghỉ phép trên điện thoại – số dư phép, gửi duyệt.' },
   mobilePayslip: { alt: 'Phiếu lương trên điện thoại', caption: 'Phiếu lương trên điện thoại – xem, xác nhận, phản ánh.' },
   mobileApprovals: { alt: 'Duyệt đơn trên điện thoại', caption: 'Duyệt trên điện thoại – quản lý duyệt đơn mọi lúc.' },

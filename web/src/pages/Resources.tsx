@@ -12,6 +12,7 @@ import { PageHero } from '../components/PageHero';
 import { Section } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { LogoMark } from '../components/Logo';
+import { BrandSwoosh } from '../components/brand/Wave';
 
 export const resourceKeys = ['hr-digital-checklist', 'payroll-compliance-checklist'] as const;
 export type ResourceKey = (typeof resourceKeys)[number];
@@ -61,13 +62,13 @@ function GateForm({ resource, onDone }: { resource: ResourceKey; onDone: () => v
       <label htmlFor={`${uid}-${k}`} className="block text-[14px] font-semibold text-ink">{label} <span className="text-red-700" aria-hidden="true">*</span></label>
       <input id={`${uid}-${k}`} name={k} type={type} autoComplete={auto} maxLength={k === 'email' ? 160 : 200} value={v[k]} onChange={ev => setV({ ...v, [k]: ev.target.value })}
         aria-invalid={err[k] ? true : undefined} aria-describedby={err[k] ? `${uid}-${k}-e` : undefined}
-        className={`mt-1 h-11 w-full rounded-lg border bg-white px-3.5 text-[15px] outline-none focus:ring-2 focus:ring-brand/30 ${err[k] ? 'border-red-500' : 'border-slate-300'}`} />
+        className={`mt-1 h-11 w-full rounded-xl border bg-white px-3.5 text-[15px] text-ink outline-none transition hover:border-brand-300 focus:border-brand-600 focus:ring-4 focus:ring-brand-500/20 ${err[k] ? 'border-red-500' : 'border-slate-300'}`} />
       {err[k] && <p id={`${uid}-${k}-e`} className="mt-1 text-[13px] font-medium text-red-700">{err[k]}</p>}
     </div>
   );
 
   return (
-    <form noValidate onSubmit={onSubmit} className="mt-5 space-y-3 rounded-xl bg-canvas p-4 ring-1 ring-slate-200" data-testid={`resource-form-${resource}`}>
+    <form noValidate onSubmit={onSubmit} className="mt-5 space-y-3 rounded-2xl bg-brand-gradient-soft p-5 ring-1 ring-brand-100" data-testid={`resource-form-${resource}`}>
       <p className="font-display text-[15.5px] font-bold text-ink">{t.title}</p>
       {field('fullName', t.name, 'text', 'name')}
       {field('email', t.email, 'email', 'email')}
@@ -76,12 +77,12 @@ function GateForm({ resource, onDone }: { resource: ResourceKey; onDone: () => v
         <input tabIndex={-1} autoComplete="off" name="website" value={v.website} onChange={ev => setV({ ...v, website: ev.target.value })} />
       </div>
       <label className="flex cursor-pointer gap-2.5 text-[13.5px] leading-relaxed text-ink-muted">
-        <input type="checkbox" checked={consent} onChange={ev => setConsent(ev.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#286CB4]" aria-invalid={err.consent ? true : undefined} />
-        <span>{t.consent} <Link to={path('privacy')} target="_blank" className="font-semibold text-brand underline">{c.pages.form.fields.consentLink}</Link>.</span>
+        <input type="checkbox" checked={consent} onChange={ev => setConsent(ev.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-brand-600" aria-invalid={err.consent ? true : undefined} />
+        <span>{t.consent} <Link to={path('privacy')} target="_blank" className="font-semibold text-brand-700 underline hover:text-brand-800">{c.pages.form.fields.consentLink}</Link>.</span>
       </label>
       {err.consent && <p className="text-[13px] font-medium text-red-700">{err.consent}</p>}
       {err.form && <p role="alert" className="text-[13px] font-medium text-red-700">{err.form}</p>}
-      <button type="submit" disabled={sending} className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-brand px-4 text-[15px] font-semibold text-white hover:bg-brand-700 disabled:opacity-70">
+      <button type="submit" disabled={sending} className="btn-gradient inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl px-4 font-display text-[15px] font-semibold text-white shadow-glow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/40 focus-visible:ring-offset-2 disabled:opacity-70">
         <Download className="h-4 w-4" aria-hidden="true" />{sending ? c.pages.form.sending : t.submit}
       </button>
     </form>
@@ -105,40 +106,41 @@ export function Resources({ page }: { page: PageDef }) {
   return (
     <>
       <PageHero trail={trailFor(page, locale)} eyebrow={p.eyebrow} title={p.title} lead={p.lead} />
-      <Section labelledBy="h-resources">
+      <Section tone="canvas" labelledBy="h-resources">
         <h2 id="h-resources" className="sr-only">{p.title}</h2>
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-10">
           {resourceKeys.map(k => {
             const r = p.items[k];
             const open = unlocked.includes(k);
             return (
-              <article key={k} className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-slate-200" data-testid={`resource-${k}`}>
+              <article key={k} className="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-brand-100 transition duration-300 hover:-translate-y-1 hover:shadow-float hover:ring-brand-300 motion-reduce:transform-none" data-testid={`resource-${k}`}>
                 {/* Cover: the PDF's real title and chapters, drawn as a document page. */}
-                <div className="relative flex h-48 items-end justify-center overflow-hidden border-b border-slate-200 bg-canvas sm:h-56" aria-hidden="true">
-                  <div className="pointer-events-none absolute inset-0 bg-grid [mask-image:linear-gradient(to_bottom,black,transparent)]" />
-                  <div className="relative w-[78%] max-w-[360px] translate-y-3 rounded-t-xl bg-white px-5 pb-6 pt-5 shadow-shot ring-1 ring-slate-200 transition-transform duration-500 motion-safe:group-hover:translate-y-1">
+                <div className="relative flex h-48 items-end justify-center overflow-hidden bg-brand-gradient-dark sm:h-56" aria-hidden="true">
+                  <div className="pointer-events-none absolute -left-16 -top-16 h-56 w-56 rounded-full bg-accent-400/30 blur-3xl" />
+                  <BrandSwoosh tone="dark" className="absolute -right-6 top-3 w-40 opacity-40 sm:w-52" />
+                  <div className="relative w-[78%] max-w-[360px] translate-y-3 rounded-t-xl bg-white px-5 pb-6 pt-5 shadow-shot ring-1 ring-white/40 transition-transform duration-500 motion-safe:group-hover:translate-y-1">
                     <div className="flex items-center justify-between">
                       <LogoMark className="h-6 w-6" />
-                      <span className="rounded bg-accent-50 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-accent-700">PDF</span>
+                      <span className="rounded-md bg-brand-gradient px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">PDF</span>
                     </div>
                     <p className="mt-3 line-clamp-2 font-display text-[14px] font-extrabold leading-snug text-navy">{r.title}</p>
-                    <div className="mt-2 h-0.5 w-10 rounded bg-accent" />
-                    <ul className="mt-3 space-y-1.5">{r.sections.slice(0, 4).map((x, i) => <li key={x.title} className="flex items-center gap-2 text-[10.5px] text-ink-muted"><span className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-sm bg-brand-50 text-[8px] font-bold text-brand">{i + 1}</span><span className="truncate">{x.title.replace(/^\d+\.\s*/, '')}</span></li>)}</ul>
+                    <div className="mt-2 h-1 w-10 rounded-full bg-brand-gradient-vivid" />
+                    <ul className="mt-3 space-y-1.5">{r.sections.slice(0, 4).map((x, i) => <li key={x.title} className="flex items-center gap-2 text-[10.5px] text-ink-muted"><span className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-sm bg-brand-gradient-vivid text-[8px] font-bold text-white">{i + 1}</span><span className="truncate">{x.title.replace(/^\d+\.\s*/, '')}</span></li>)}</ul>
                   </div>
                 </div>
                 <div className="flex flex-1 flex-col p-6 sm:p-7">
-                <p className="flex items-center gap-2 text-[12.5px] font-semibold uppercase tracking-wider text-ink-soft"><FileText className="h-4 w-4 text-brand" aria-hidden="true" />{t.pages}</p>
-                <h3 className="mt-2 font-display text-[21px] font-bold leading-snug text-ink">{r.title}</h3>
+                <p className="flex items-center gap-2 font-display text-[12.5px] font-semibold uppercase tracking-wider text-accent-700"><span className="flex h-7 w-7 items-center justify-center rounded-lg bg-brand-gradient-vivid text-white" aria-hidden="true"><FileText className="h-4 w-4" /></span>{t.pages}</p>
+                <h3 className="mt-3 font-display text-[21px] font-bold leading-snug tracking-tight text-ink">{r.title}</h3>
                 <p className="mt-3 text-[15px] leading-relaxed text-ink-muted">{r.summary}</p>
                 <ul className="mt-4 grid gap-1.5 text-[14px] text-ink sm:grid-cols-2">
-                  {r.sections.map(s => <li key={s.title} className="flex gap-2"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600" aria-hidden="true" />{s.title}</li>)}
+                  {r.sections.map(s => <li key={s.title} className="flex gap-2"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{s.title}</li>)}
                 </ul>
                 <div className="mt-auto">
                   {open ? (
-                    <div className="mt-5 rounded-xl bg-emerald-50 p-4 ring-1 ring-emerald-200" role="status">
-                      <p className="flex items-center gap-2 text-[15px] font-semibold text-ink"><CheckCircle2 className="h-5 w-5 text-emerald-700" aria-hidden="true" />{t.done}</p>
+                    <div className="mt-5 rounded-2xl bg-brand-gradient-soft p-5 ring-1 ring-accent-200" role="status">
+                      <p className="flex items-center gap-2 text-[15px] font-semibold text-ink"><CheckCircle2 className="h-5 w-5 text-accent-700" aria-hidden="true" />{t.done}</p>
                       <a href={resourcePdf(k, locale)} download data-testid={`resource-download-${k}`} onClick={() => track('download_resource', { resource: k, locale })}
-                        className="mt-3 inline-flex h-11 items-center gap-2 rounded-lg bg-brand px-5 text-[15px] font-semibold text-white hover:bg-brand-700">
+                        className="btn-gradient mt-3 inline-flex h-11 items-center gap-2 rounded-xl px-5 font-display text-[15px] font-semibold text-white shadow-glow">
                         <Download className="h-4 w-4" aria-hidden="true" />{t.download}
                       </a>
                     </div>

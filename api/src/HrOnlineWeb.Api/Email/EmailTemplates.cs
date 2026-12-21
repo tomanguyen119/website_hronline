@@ -13,12 +13,13 @@ public static class EmailTemplates
     private static string E(string? s) => WebUtility.HtmlEncode(s ?? "");
 
     private static string Shell(string title, string body) => $"""
-        <!doctype html><html><body style="margin:0;background:#F2F4F8;font-family:Arial,Helvetica,sans-serif;color:#1E293B">
+        <!doctype html><html><body style="margin:0;background:#F3F6F9;font-family:Arial,Helvetica,sans-serif;color:#0F172A">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px">
-        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#fff;border-radius:12px;overflow:hidden">
-        <tr><td style="background:#0B3D91;color:#fff;padding:20px 28px;font-size:20px;font-weight:bold;letter-spacing:2px">HRONLINE</td></tr>
-        <tr><td style="padding:28px"><h1 style="font-size:20px;margin:0 0 16px">{E(title)}</h1>{body}</td></tr>
-        <tr><td style="background:#082653;color:#cbd5e1;padding:16px 28px;font-size:12px">HROnline · The Intelligent HR Management Platform · Powered by xFlow AI</td></tr>
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#fff;border-radius:12px;overflow:hidden;border:1px solid #E2E8F0">
+        <tr><td bgcolor="#2563EB" style="background-color:#2563EB;background-image:linear-gradient(120deg,#2563EB 0%,#00857A 100%);color:#fff;padding:20px 28px;font-size:20px;font-weight:bold;letter-spacing:2px">HR<span style="color:#A7F3EC">ONLINE</span></td></tr>
+        <tr><td style="height:4px;line-height:4px;font-size:0;background-color:#00B3A4;background-image:linear-gradient(90deg,#2563EB,#00B3A4)">&nbsp;</td></tr>
+        <tr><td style="padding:28px"><h1 style="font-size:20px;margin:0 0 16px;color:#0F172A">{E(title)}</h1>{body}</td></tr>
+        <tr><td bgcolor="#0F172A" style="background-color:#0F172A;color:#CBD5E1;padding:16px 28px;font-size:12px">HROnline · The Intelligent HR Management Platform · Powered by xFlow AI</td></tr>
         </table></td></tr></table></body></html>
         """;
 
@@ -43,7 +44,7 @@ public static class EmailTemplates
         };
         var table = string.Concat(rows.Where(r => !string.IsNullOrEmpty(r.Item2)).Select(r =>
             $"<tr><td style=\"padding:6px 12px 6px 0;color:#64748b;vertical-align:top;white-space:nowrap\">{E(r.Item1)}</td><td style=\"padding:6px 0\">{E(r.Item2).Replace("\n", "<br>")}</td></tr>"));
-        var link = string.IsNullOrEmpty(adminUrl) ? "" : $"<p><a href=\"{E(adminUrl)}\" style=\"color:#0B3D91;font-weight:bold\">Mở trang quản lý lead</a></p>";
+        var link = string.IsNullOrEmpty(adminUrl) ? "" : $"<p><a href=\"{E(adminUrl)}\" style=\"color:#2563EB;font-weight:bold\">Mở trang quản lý lead</a></p>";
         return ($"{(d.Type == "CALLBACK" ? "[Yêu cầu gọi lại]" : "[Lead mới]")} {d.Code} – {d.CompanyName ?? d.FullName}", Shell($"Lead mới {d.Code}", $"<table>{table}</table>{link}"));
     }
 }

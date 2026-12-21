@@ -139,7 +139,11 @@ const S = {
   pitFinalization: ['/thue/quyet-toan/1', 'Thuế TNCN', 'Quyết toán thuế TNCN năm', 'Quyết toán thay cho người lao động ủy quyền: tính thuế năm, số nộp thừa / thiếu, lập 05/QTT-TNCN.'],
   // ---------------------------------------------------------------- mobile (390x844)
   mobileHome: ['/', 'Ứng dụng di động', 'Trang chủ trên điện thoại', 'Trang chủ nhân viên: chấm công, đơn từ, phiếu lương, việc cần duyệt ngay trên điện thoại.', null, 'live', { mobile: true }],
-  mobileCheckin: ['/cham-cong/gps', 'Ứng dụng di động', 'Chấm công GPS trên điện thoại', 'Chấm công bằng GPS: xác định vị trí so với văn phòng, chụp ảnh và gửi trong một chạm.', null, 'live', { mobile: true }],
+  // Face photo: the browser camera is a simulated feed of an ILLUSTRATED stand-in (scripts/demo-data/stand-in-face.png) – never a real person.
+  mobileCheckin: ['/cham-cong/gps', 'Ứng dụng di động', 'Chấm công GPS trên điện thoại', 'Chấm công bằng GPS: xác định vị trí so với văn phòng, chụp ảnh khuôn mặt và gửi trong một chạm.',
+    async (p) => { await click(p, p.locator('button:has-text("Chụp ảnh"):visible').first(), { wait: 2500 }); await click(p, p.getByRole('button', { name: 'Chụp', exact: true }), { wait: 1500 }); }, 'live', { mobile: true, at: '2026-12-21T07:56:12+07:00' }],
+  mobileFaceCheckin: ['/cham-cong/gps', 'Ứng dụng di động', 'Chụp ảnh khuôn mặt khi chấm công', 'Chấm công GPS kèm ảnh khuôn mặt chụp trực tiếp bằng camera trước – không chọn ảnh có sẵn.',
+    async (p) => { await click(p, p.locator('button:has-text("Chụp ảnh"):visible').first(), { wait: 3000 }); }, 'live', { mobile: true, at: '2026-12-21T07:56:12+07:00' }],
   mobileLeave: ['/don-tu/nghi-phep', 'Ứng dụng di động', 'Đơn nghỉ phép trên điện thoại', 'Tạo và theo dõi đơn nghỉ phép, số ngày phép còn lại ngay trên điện thoại.', null, 'live', { mobile: true }],
   mobilePayslip: ['/luong/cua-toi', 'Ứng dụng di động', 'Phiếu lương trên điện thoại', 'Xem phiếu lương chi tiết và xác nhận trên điện thoại.',
     async (p) => { await click(p, 'Bảng lương tháng 11/2026', { exact: true, wait: 1500 }); }, 'live', { mobile: true }],
@@ -190,7 +194,7 @@ async function login(ctx) {
   const unknown = want.filter((id) => !S[id]); if (unknown.length) console.warn('unknown ids', unknown);
   const browser = await chromium.launch();
   const mk = (mobile) => browser.newContext({
-    viewport: mobile ? { width: 390, height: 844 } : { width: 1600, height: 1000 }, deviceScaleFactor: 2, locale: 'vi-VN',
+    viewport: mobile ? { width: 390, height: 844 } : { width: 1600, height: 1000 }, deviceScaleFactor: 2, locale: 'vi-VN', timezoneId: 'Asia/Ho_Chi_Minh',
     isMobile: mobile, hasTouch: mobile, geolocation: GEO, permissions: ['geolocation'],
   });
   const ctxs = {};
@@ -199,6 +203,17 @@ async function login(ctx) {
       const ctx = await mk(kind === 'mobile');
       // HrOnline 2.0 presentation mode (?demo=1): no seasonal effects, 99+ badges; light mode for consistent shots.
       await ctx.addInitScript(() => { try { sessionStorage.setItem('hr.demo', '1'); localStorage.setItem('hr.mode', 'light'); } catch {} });
+      // Simulated front camera: canvas stream of the illustrated stand-in face (no real personal data).
+      await ctx.addInitScript((src) => {
+        if (!navigator.mediaDevices) return;
+        navigator.mediaDevices.getUserMedia = async () => {
+          const img = new Image(); img.src = src; await img.decode();
+          const cv = document.createElement('canvas'); cv.width = 480; cv.height = 640;
+          const g = cv.getContext('2d');
+          const draw = () => { g.drawImage(img, 0, 0, 480, 640); requestAnimationFrame(draw); }; draw();
+          return cv.captureStream(15);
+        };
+      }, 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'demo-data', 'stand-in-face.png')).toString('base64'));
       ctxs[kind] = kind === 'anon' ? await ctx.newPage() : await login(ctx);
     }
     return ctxs[kind];
@@ -211,10 +226,20 @@ async function login(ctx) {
     const kind = opt.anon ? 'anon' : opt.mobile ? 'mobile' : 'desktop';
     const p = await page(kind);
     console.log('>', id, route);
+    if (opt.at) {   // presentation time for check-in shots (device clock + the API's serverTime field), e.g. 07:56 morning check-in
+      await p.clock.setFixedTime(new Date(opt.at));
+      await p.route('**/api/**', async (r) => {
+        const res = await r.fetch(); const ct = res.headers()['content-type'] || '';
+        if (!ct.includes('json')) return r.fulfill({ response: res });
+        const body = (await res.text()).replace(/"serverTime":"[^"]*"/g, `"serverTime":"${new Date(opt.at).toISOString()}"`);
+        return r.fulfill({ response: res, body });
+      });
+    }
     await p.goto(WEB + route); await settle(p, 1500);
     if (prep) await prep(p);
     await p.mouse.move(5, 995).catch(() => {});
     await settle(p, 500);
+    if (opt.at) await p.unrouteAll({ behavior: 'ignoreErrors' }).catch(() => {});
     const [folder, base] = file.split('/');
     const pngDir = path.join(ROOT, 'public', 'assets', 'hr-product', folder);
     const webDir = path.join(ROOT, 'public', 'images', 'product', folder);

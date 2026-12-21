@@ -7,8 +7,9 @@ const prioCls: Record<string, string> = { HIGH: 'bg-red-50 text-red-800 ring-red
 const PriorityBadge = ({ score }: { score?: number }) => { const p = priorityOf(score); return <span title={`Điểm ${score ?? 0}/100`} className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${prioCls[p]}`}>{PRIORITIES.find(x => x[0] === p)?.[1]} · {score ?? 0}</span>; };
 
 const fmt = (d?: string | null) => (d ? new Date(d.endsWith('Z') ? d : d + 'Z').toLocaleString('vi-VN') : '');
-const input = 'rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20';
-const btn = 'inline-flex items-center gap-1.5 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-60';
+const input = 'rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20';
+const btn = 'btn-gradient inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 font-display text-sm font-semibold text-white shadow-sm disabled:opacity-60';
+const chip = (on: boolean) => `rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${on ? 'bg-brand-600 text-white shadow-sm' : 'bg-white text-ink ring-1 ring-slate-200 hover:ring-brand-300'}`;
 
 function Login({ onDone }: { onDone: (m: Me) => void }) {
   const [email, setEmail] = useState(''); const [password, setPassword] = useState(''); const [err, setErr] = useState(''); const [busy, setBusy] = useState(false);
@@ -19,8 +20,9 @@ function Login({ onDone }: { onDone: (m: Me) => void }) {
     finally { setBusy(false); }
   }
   return (
-    <main className="flex min-h-screen items-center justify-center p-4">
-      <form onSubmit={submit} className="w-full max-w-sm rounded-2xl bg-white p-8 shadow-card ring-1 ring-slate-200">
+    <main className="relative flex min-h-screen items-center justify-center overflow-hidden bg-brand-gradient-dark p-4">
+      <form onSubmit={submit} className="relative w-full max-w-sm rounded-2xl bg-white p-8 shadow-float ring-1 ring-white/10">
+        <div aria-hidden="true" className="absolute inset-x-8 top-0 h-1 rounded-b-full bg-brand-gradient-vivid" />
         <div className="mb-6 flex items-center gap-2"><LogoMark /><h1 className="font-display text-lg font-bold">Quản lý lead HROnline</h1></div>
         {err && <p role="alert" className="mb-4 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-800">{err}</p>}
         <label className="block text-sm font-semibold" htmlFor="a-email">Email</label>
@@ -54,7 +56,7 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
   return (
     <div className="space-y-6 p-6">
       <div>
-        <p className="font-mono text-sm text-brand">{L.code} · {typeLabel(String(L.type))}</p>
+        <p className="font-mono text-sm text-brand-700">{L.code} · {typeLabel(String(L.type))}</p>
         <h2 className="font-display text-xl font-bold">{L.fullName}</h2>
       </div>
       {err && <p role="alert" className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-800">{err}</p>}
@@ -72,13 +74,13 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
         {rows.filter(([, v]) => v).map(([k, v]) => <div key={k} className="contents"><dt className="text-ink-muted">{k}</dt><dd className="break-words">{String(v)}</dd></div>)}
       </dl>
       {L.requirements && <div><h3 className="text-sm font-semibold">Nhu cầu</h3><p className="mt-1 whitespace-pre-wrap rounded-lg bg-canvas p-3 text-sm">{String(L.requirements)}</p></div>}
-      <form onSubmit={addActivity} className="rounded-xl border border-slate-200 p-4">
+      <form onSubmit={addActivity} className="rounded-xl border border-brand-100 bg-brand-50/40 p-4">
         <h3 className="text-sm font-semibold">Ghi nhận liên hệ</h3>
         <div className="mt-2 flex gap-2">
           <select value={type} onChange={e => setType(e.target.value)} className={input} aria-label="Loại hoạt động">
             <option value="CALL">Cuộc gọi</option><option value="EMAIL">Email</option><option value="MEETING">Cuộc họp</option><option value="NOTE">Ghi chú</option>
           </select>
-          <input value={note} onChange={e => setNote(e.target.value)} maxLength={2000} placeholder="Nội dung…" className={`${input} flex-1`} aria-label="Nội dung" />
+          <input value={note} onChange={e => setNote(e.target.value)} maxLength={2000} placeholder="Nội dung…" className={`${input} min-w-0 flex-1`} aria-label="Nội dung" />
           <button type="submit" className={btn}>Lưu</button>
         </div>
       </form>
@@ -86,7 +88,7 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
         <h3 className="text-sm font-semibold">Lịch sử</h3>
         <ol className="mt-2 space-y-2">
           {d.activities.map(a => (
-            <li key={a.id} className="rounded-lg bg-canvas px-3 py-2 text-sm">
+            <li key={a.id} className="rounded-lg border-l-4 border-accent-500 bg-canvas px-3 py-2 text-sm">
               <span className="font-semibold">{a.type === 'STATUS_CHANGE' ? `${statusLabel(a.fromStatus!)} → ${statusLabel(a.toStatus!)}` : a.type}</span>
               {a.note && <span> · {a.note}</span>}
               <span className="block text-xs text-ink-muted">{fmt(a.createdAt)}{a.actorName ? ` · ${a.actorName}` : ''}</span>
@@ -131,16 +133,17 @@ export function AdminApp() {
   const count = (s: string) => data?.counts.find(c => c.status === s)?.count ?? 0;
 
   return (
-    <div className="min-h-screen">
-      <header className="flex items-center justify-between border-b border-slate-200 bg-white px-6 py-3">
-        <div className="flex items-center gap-2"><LogoMark className="h-7 w-7" /><span className="font-display font-bold">Quản lý lead</span></div>
-        <div className="flex items-center gap-3 text-sm"><span className="text-ink-muted">{me.name}</span><button onClick={logout} className="inline-flex items-center gap-1 text-brand"><LogOut className="h-4 w-4" />Đăng xuất</button></div>
+    <div className="min-h-screen bg-canvas">
+      <header className="relative flex items-center justify-between bg-navy px-6 py-3 text-white">
+        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 bg-brand-gradient-vivid" />
+        <div className="flex items-center gap-2"><LogoMark className="h-7 w-7" inverted /><span className="font-display font-bold tracking-tight">Quản lý lead</span></div>
+        <div className="flex items-center gap-3 text-sm"><span className="text-slate-300">{me.name}</span><button onClick={logout} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 font-semibold text-white ring-1 ring-white/25 hover:bg-white/10"><LogOut className="h-4 w-4" />Đăng xuất</button></div>
       </header>
       <div className="grid lg:grid-cols-[1fr_480px]">
         <section className="p-6">
           <div className="flex flex-wrap gap-2">
-            <button onClick={() => { setStatus(''); setPage(1); }} className={`rounded-full px-3 py-1.5 text-sm font-semibold ${status === '' ? 'bg-brand text-white' : 'bg-white ring-1 ring-slate-200'}`}>Tất cả</button>
-            {STATUSES.map(([v, l]) => <button key={v} onClick={() => { setStatus(v); setPage(1); }} className={`rounded-full px-3 py-1.5 text-sm font-semibold ${status === v ? 'bg-brand text-white' : 'bg-white ring-1 ring-slate-200'}`}>{l} ({count(v)})</button>)}
+            <button onClick={() => { setStatus(''); setPage(1); }} className={chip(status === '')}>Tất cả</button>
+            {STATUSES.map(([v, l]) => <button key={v} onClick={() => { setStatus(v); setPage(1); }} className={chip(status === v)}>{l} ({count(v)})</button>)}
           </div>
           <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
             <select value={type} onChange={e => { setType(e.target.value); setPage(1); }} className={input} aria-label="Loại yêu cầu"><option value="">Mọi loại yêu cầu</option>{TYPES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
@@ -157,13 +160,13 @@ export function AdminApp() {
             <div className="relative flex-1"><Search className="absolute left-3 top-2.5 h-4 w-4 text-ink-soft" /><input value={q} onChange={e => setQ(e.target.value)} placeholder="Tìm mã, tên, doanh nghiệp, email, điện thoại" className={`${input} w-full pl-9`} aria-label="Tìm kiếm" /></div>
             <button type="submit" className={btn}><RefreshCw className="h-4 w-4" />Tải lại</button>
           </form>
-          <div className="mt-4 overflow-x-auto rounded-xl bg-white ring-1 ring-slate-200">
+          <div className="mt-4 overflow-x-auto rounded-xl bg-white shadow-card ring-1 ring-slate-200">
             <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs uppercase text-ink-muted"><tr><th className="px-3 py-2">Mã</th><th className="px-3 py-2">Khách hàng</th><th className="px-3 py-2">Yêu cầu / phân hệ</th><th className="px-3 py-2">Ưu tiên</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Phụ trách</th><th className="px-3 py-2">Ngày</th></tr></thead>
+              <thead className="bg-brand-50 font-display text-xs uppercase tracking-wide text-brand-800"><tr><th className="px-3 py-2">Mã</th><th className="px-3 py-2">Khách hàng</th><th className="px-3 py-2">Yêu cầu / phân hệ</th><th className="px-3 py-2">Ưu tiên</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Phụ trách</th><th className="px-3 py-2">Ngày</th></tr></thead>
               <tbody>
                 {data?.items.map(l => (
                   <tr key={l.id} onClick={() => setSel(l.id)} className={`cursor-pointer border-t border-slate-100 hover:bg-brand-50 ${sel === l.id ? 'bg-brand-50' : ''}`}>
-                    <td className="px-3 py-2 font-mono text-xs"><button className="text-brand underline-offset-2 hover:underline" onClick={() => setSel(l.id)}>{l.code}</button></td>
+                    <td className="px-3 py-2 font-mono text-xs"><button className="font-semibold text-brand-700 underline-offset-2 hover:underline" onClick={() => setSel(l.id)}>{l.code}</button></td>
                     <td className="px-3 py-2"><span className="font-semibold">{l.fullName}</span><span className="block text-xs text-ink-muted">{l.companyName ?? l.phone}</span></td>
                     <td className="px-3 py-2 text-xs"><span className={`mb-0.5 block font-semibold ${l.type === 'QUOTE' ? 'text-accent-700' : 'text-ink'}`}>{typeLabel(l.type)}{l.package ? ` · ${l.package}` : ''}{l.resource ? ` · ${l.resource}` : ''}</span>{l.modules}</td>
                     <td className="px-3 py-2"><PriorityBadge score={l.score} /></td>
@@ -184,7 +187,7 @@ export function AdminApp() {
             </div>
           )}
         </section>
-        <aside className="border-l border-slate-200 bg-white">{sel ? <Detail id={sel} users={users} onChanged={load} /> : <p className="p-6 text-sm text-ink-muted">Chọn một lead để xem chi tiết.</p>}</aside>
+        <aside className="border-l border-slate-200 bg-white lg:min-h-[calc(100vh-3.25rem)]">{sel ? <Detail id={sel} users={users} onChanged={load} /> : <p className="p-6 text-sm text-ink-muted">Chọn một lead để xem chi tiết.</p>}</aside>
       </div>
     </div>
   );
