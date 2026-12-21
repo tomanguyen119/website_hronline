@@ -1,0 +1,482 @@
+{
+  "key": "task-management-software",
+  "published": "2026-08-29",
+  "updated": "2026-12-20",
+  "cover": "taskKanban",
+  "modules": [
+    "tasks"
+  ],
+  "related": [
+    "project-management-kpi",
+    "remote-employee-management",
+    "burnout-prevention"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-cong-viec-nhan-vien",
+    "title": "Phần mềm quản lý công việc nhân viên: chức năng và cách áp dụng",
+    "description": "Phần mềm quản lý công việc nhân viên: chức năng cần có, quy tắc giao việc, cân bằng khối lượng, lộ trình triển khai 4 tuần và chỉ số đo hiệu quả.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Việc này ai đang làm?”, “Đến đâu rồi?”, “Sao không ai nhắc?” – nếu những câu hỏi này xuất hiện hằng ngày trong nhóm chat của công ty, có thể doanh nghiệp đang quản lý công việc bằng trí nhớ và tin nhắn. Cách làm này chạy được khi đội ngũ nhỏ, nhưng khi số người và số việc tăng lên, việc bị giao trùng, bị quên, hạn chót trôi qua mà không ai biết, và quản lý mất nhiều thời gian hỏi tiến độ hơn là giải quyết vấn đề."
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm quản lý công việc nhân viên giúp mọi việc có người chịu trách nhiệm, có hạn, có trạng thái và có lịch sử trao đổi ở một nơi. Bài viết trình bày các chức năng cần có, quy tắc giao việc hiệu quả, lộ trình triển khai và các chỉ số để biết phần mềm đang thực sự giúp đội ngũ làm việc tốt hơn."
+      },
+      {
+        "type": "h2",
+        "text": "Dấu hiệu doanh nghiệp cần phần mềm quản lý công việc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Việc được giao qua nhiều kênh: lời nói, email, nhóm chat, sổ tay; không có danh sách tổng hợp.",
+          "Không rõ ai chịu trách nhiệm chính khi nhiều người cùng tham gia một việc.",
+          "Báo cáo tuần mất nhiều giờ tổng hợp mà vẫn thiếu thông tin.",
+          "Một số người luôn quá tải trong khi người khác còn thời gian.",
+          "Khi nhân viên nghỉ việc, không ai biết họ đang dở dang những việc gì."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chức năng cần có của phần mềm quản lý công việc"
+      },
+      {
+        "type": "h3",
+        "text": "Giao việc rõ vai trò"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi việc có người chịu trách nhiệm chính, người thực hiện, người phối hợp, người theo dõi và người nghiệm thu nếu cần. Giao được cho một người, nhiều người hoặc cả phòng ban; chia việc con và checklist."
+      },
+      {
+        "type": "h3",
+        "text": "Hạn chót, ưu tiên và phụ thuộc"
+      },
+      {
+        "type": "p",
+        "text": "Đặt ngày bắt đầu, hạn hoàn thành, mức ưu tiên; khai báo việc này phụ thuộc việc khác, khi việc trước trễ thì hệ thống đề xuất dời lịch các việc sau."
+      },
+      {
+        "type": "h3",
+        "text": "Nhiều chế độ xem trên cùng dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Danh sách cho người thích chi tiết, Kanban cho nhóm làm theo quy trình, Gantt cho dự án có tiến độ, lịch cho việc theo ngày, và Workload để xem tải của từng người."
+      },
+      {
+        "type": "h3",
+        "text": "Trao đổi ngay trên công việc"
+      },
+      {
+        "type": "p",
+        "text": "Bình luận, nhắc tên đồng nghiệp, đính kèm tệp, lịch sử thay đổi. Mọi trao đổi gắn với việc, không thất lạc trong nhóm chat."
+      },
+      {
+        "type": "h3",
+        "text": "Việc lặp lại và quy trình"
+      },
+      {
+        "type": "p",
+        "text": "Việc định kỳ (báo cáo tháng, kiểm kê quý) tự tạo theo lịch; công việc theo quy trình có các bước, thời hạn từng bước (SLA)."
+      },
+      {
+        "type": "h3",
+        "text": "Nhắc nhở và tự động hóa"
+      },
+      {
+        "type": "p",
+        "text": "Nhắc trước hạn, cảnh báo quá hạn, tự giao việc khi có sự kiện (ví dụ nhân viên mới vào làm thì tạo checklist hội nhập)."
+      },
+      {
+        "type": "h3",
+        "text": "Báo cáo và bàn giao"
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo theo người, phòng ban, dự án; khi nhân viên nghỉ việc, danh sách việc đang dở được bàn giao cho người khác mà không mất lịch sử."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "task-views",
+          "kind": "compare",
+          "title": "Quản lý công việc bằng tin nhắn và bằng phần mềm",
+          "caption": "Phần mềm không thay thế trao đổi, mà gắn trao đổi vào đúng công việc để ai cũng tìm lại được.",
+          "alt": "So sánh quản lý công việc qua nhóm chat và email với quản lý trên phần mềm: trách nhiệm, hạn chót, tiến độ, khối lượng việc và bàn giao.",
+          "left": {
+            "title": "Nhóm chat, email",
+            "items": [
+              "Việc trôi theo tin nhắn",
+              "Không rõ ai chịu trách nhiệm",
+              "Hỏi tiến độ thủ công",
+              "Không thấy ai quá tải",
+              "Nghỉ việc là mất dấu"
+            ]
+          },
+          "right": {
+            "title": "Phần mềm công việc",
+            "items": [
+              "Mỗi việc một thẻ, có lịch sử",
+              "Vai trò rõ: chịu trách nhiệm, phối hợp",
+              "Trạng thái cập nhật trực tiếp",
+              "Workload theo từng người",
+              "Bàn giao giữ nguyên lịch sử"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc giao việc hiệu quả"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Mỗi việc chỉ có một người chịu trách nhiệm chính, dù nhiều người cùng làm.",
+          "Tên việc bắt đầu bằng động từ và kết quả cụ thể: “Gửi báo giá cho khách hàng X”, không phải “Khách hàng X”.",
+          "Có hạn chót thật; việc không có hạn sẽ luôn bị đẩy xuống cuối.",
+          "Mô tả tiêu chí hoàn thành: thế nào là xong, ai nghiệm thu.",
+          "Việc lớn hơn 2–3 ngày nên chia nhỏ để theo dõi được tiến độ.",
+          "Trước khi giao, xem Workload của người nhận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: đo hiệu quả sau 3 tháng áp dụng"
+      },
+      {
+        "type": "p",
+        "text": "Giả định phòng hành chính – nhân sự 8 người. Trước khi áp dụng, ghi nhận trong một tháng: 120 việc được giao, 30 việc trễ hạn (25%), trưởng phòng mất khoảng 5 giờ mỗi tuần hỏi tiến độ và tổng hợp báo cáo. Sau 3 tháng dùng phần mềm với quy tắc giao việc ở trên: 130 việc, 13 việc trễ hạn (10%), thời gian tổng hợp báo cáo còn khoảng 1 giờ mỗi tuần nhờ báo cáo có sẵn. Con số cụ thể tùy doanh nghiệp, nhưng nên đo trước và sau để đánh giá đúng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "late-rate",
+          "kind": "bars",
+          "title": "Tỷ lệ việc trễ hạn trước và sau khi áp dụng",
+          "caption": "Giả định phòng 8 người: tháng trước áp dụng 30/120 việc trễ hạn; tháng thứ ba sau áp dụng 13/130 việc trễ hạn.",
+          "alt": "Biểu đồ cột ví dụ giả định: tỷ lệ việc trễ hạn giảm từ 25% trước khi áp dụng xuống 10% sau ba tháng dùng phần mềm quản lý công việc.",
+          "note": "Ví dụ giả định",
+          "unit": "% việc trễ hạn",
+          "items": [
+            {
+              "label": "Trước áp dụng",
+              "value": 25,
+              "tone": "muted"
+            },
+            {
+              "label": "Sau 3 tháng",
+              "value": 10,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Họp nhóm hằng tuần dựa trên bảng công việc"
+      },
+      {
+        "type": "p",
+        "text": "Một buổi họp tuần 20–30 phút trên màn hình công việc hiệu quả hơn nhiều so với vòng báo cáo miệng. Gợi ý trình tự:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Xem các việc quá hạn: nguyên nhân, cần ai hỗ trợ, hạn mới.",
+          "Xem các việc đến hạn trong tuần: có rủi ro trễ không.",
+          "Xem Workload: ai đang quá tải, ai còn trống để chia lại việc.",
+          "Thống nhất ba ưu tiên của nhóm trong tuần."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Những vấn đề cần thảo luận sâu được tạo thành việc riêng có người chịu trách nhiệm, thay vì kéo dài cuộc họp."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai 4 tuần"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Tuần 1: chọn một phòng ban thí điểm, thống nhất quy tắc giao việc, trạng thái công việc, mẫu việc lặp lại.",
+          "Tuần 2: chuyển toàn bộ việc đang mở của phòng thí điểm vào phần mềm; quy định giao việc mới chỉ qua phần mềm.",
+          "Tuần 3: họp nhóm hằng tuần dùng màn hình Kanban hoặc danh sách thay cho báo cáo miệng.",
+          "Tuần 4: xem báo cáo, điều chỉnh quy tắc, mở rộng sang phòng ban khác."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số theo dõi"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ việc hoàn thành đúng hạn theo người, phòng ban.",
+          "Số việc quá hạn đang mở.",
+          "Thời gian trung bình hoàn thành theo loại việc.",
+          "Số việc đang mở trên mỗi người (tải công việc).",
+          "Tỷ lệ việc có người chịu trách nhiệm và hạn chót rõ ràng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm khi áp dụng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Vẫn giao việc qua nhóm chat song song, phần mềm thành nơi “ghi lại cho có”.",
+          "Tạo quá nhiều trạng thái, nhãn, trường bắt buộc, khiến nhân viên ngại dùng.",
+          "Dùng bộ đếm giờ trong phần mềm để chấm công hoặc giám sát từng phút, gây mất niềm tin.",
+          "Quản lý không dùng, chỉ yêu cầu nhân viên dùng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý công việc trên HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Công việc & dự án của HrOnline 2.0 dùng một nguồn dữ liệu cho mọi chế độ xem: Danh sách, Kanban, Gantt, Lịch và Workload (tính cả ca làm, nghỉ phép từ phân hệ nhân sự). Công việc có việc con, checklist, năm vai trò, việc lặp lại, phụ thuộc có đề xuất dời lịch, bình luận nhắc tên, tệp đính kèm, “Việc của tôi”, quy trình có SLA, tự động hóa khi – nếu – thì, dashboard và báo cáo xuất Excel, PDF. Khi nhân viên nghỉ việc, công việc được bàn giao chứ không bị xóa. Bộ đếm giờ trong công việc không dùng để tính công."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phần mềm quản lý công việc khác phần mềm quản lý dự án thế nào?",
+        "a": "Quản lý công việc tập trung vào việc hằng ngày của từng người và nhóm; quản lý dự án thêm giai đoạn, mốc, ngân sách, rủi ro. Nhiều phần mềm kết hợp cả hai trên cùng dữ liệu."
+      },
+      {
+        "q": "Nhân viên có ngại dùng phần mềm không?",
+        "a": "Thường có lúc đầu. Giữ quy tắc đơn giản, quản lý dùng trước và thay báo cáo miệng bằng màn hình công việc giúp việc áp dụng nhanh hơn."
+      },
+      {
+        "q": "Có nên dùng phần mềm công việc để giám sát thời gian làm việc?",
+        "a": "Không nên dùng để giám sát từng phút. Hãy đo kết quả: việc đúng hạn, chất lượng đầu ra, tải công việc hợp lý."
+      },
+      {
+        "q": "Bao lâu thì thấy hiệu quả?",
+        "a": "Thường sau 1–3 tháng nếu mọi việc mới đều được giao qua phần mềm và có họp nhóm dựa trên dữ liệu công việc."
+      }
+    ]
+  },
+  "en": {
+    "slug": "task-management-software",
+    "title": "Employee task management software: features and adoption",
+    "description": "Task software for assigning work, tracking progress and balancing workload: key features, assignment rules, a rollout plan and metrics to measure impact.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Who's on this?”, “Where are we?”, “Why did nobody remind me?” – if these questions appear daily in company chat groups, work is probably being managed through memory and messages. That works for small teams, but as people and tasks multiply, work gets duplicated or forgotten, deadlines pass unnoticed and managers spend more time chasing status than solving problems."
+      },
+      {
+        "type": "p",
+        "text": "Task management software gives every task an owner, a deadline, a status and a discussion history in one place. This article covers the features you need, rules for assigning work, a rollout plan and metrics that show whether the tool is really helping."
+      },
+      {
+        "type": "h2",
+        "text": "Signs you need task management software"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Work is assigned through many channels – verbal, email, chat, notebooks – with no consolidated list.",
+          "Nobody knows who is primarily responsible when several people are involved.",
+          "Weekly reports take hours and still miss information.",
+          "Some people are always overloaded while others have spare capacity.",
+          "When someone resigns, nobody knows what they left unfinished."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Features to look for"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clear roles per task: accountable owner, doers, collaborators, followers and approver where needed; assign to one person, several or a whole department; subtasks and checklists.",
+          "Deadlines, priorities and dependencies: start and due dates, priority, and dependencies with rescheduling proposals when a predecessor slips.",
+          "Several views on the same data: list, Kanban, Gantt, calendar and a Workload view of each person's load.",
+          "Discussion on the task: comments, mentions, attachments and change history, so nothing gets lost in chat.",
+          "Recurring tasks and processes: periodic tasks created on schedule; process-based work with steps and per-step SLAs.",
+          "Reminders and automation: pre-deadline reminders, overdue alerts, tasks created by events (e.g. an onboarding checklist when someone joins).",
+          "Reports and handover: reports by person, department and project; open tasks handed over when someone leaves, with history intact."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "task-views",
+          "kind": "compare",
+          "title": "Managing work by message versus by software",
+          "caption": "Software does not replace conversation; it attaches conversation to the right task so anyone can find it again.",
+          "alt": "Comparison of managing tasks through chat and email versus task software across responsibility, deadlines, progress, workload and handover.",
+          "left": {
+            "title": "Chat and email",
+            "items": [
+              "Tasks drift with messages",
+              "Unclear who is accountable",
+              "Status chased manually",
+              "Overload invisible",
+              "Lost when people leave"
+            ]
+          },
+          "right": {
+            "title": "Task software",
+            "items": [
+              "One card per task, with history",
+              "Clear roles: owner, collaborators",
+              "Live status updates",
+              "Workload per person",
+              "Handover keeps history"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Rules for assigning work"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "One accountable owner per task, even when many contribute.",
+          "Start task names with a verb and a concrete outcome: “Send quote to client X”, not “Client X”.",
+          "Set a real deadline; tasks without one always sink to the bottom.",
+          "Describe the definition of done and who accepts it.",
+          "Break anything longer than 2–3 days into smaller tasks.",
+          "Check the assignee's workload before assigning."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: measuring impact after three months"
+      },
+      {
+        "type": "p",
+        "text": "Assume an eight-person admin and HR team. In the month before adoption: 120 tasks assigned, 30 late (25%), and the manager spends about five hours a week chasing status and compiling reports. After three months with the software and the rules above: 130 tasks, 13 late (10%), and reporting takes about one hour a week thanks to ready-made reports. Your numbers will differ; measure before and after."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "late-rate",
+          "kind": "bars",
+          "title": "Late tasks before and after adoption",
+          "caption": "Assumption for an eight-person team: 30 of 120 tasks late in the month before adoption; 13 of 130 late in the third month after.",
+          "alt": "Hypothetical bar chart: late tasks fall from 25% before adoption to 10% after three months of task software.",
+          "note": "Hypothetical example",
+          "unit": "% of tasks late",
+          "items": [
+            {
+              "label": "Before adoption",
+              "value": 25,
+              "tone": "muted"
+            },
+            {
+              "label": "After 3 months",
+              "value": 10,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Weekly team meetings on the task board"
+      },
+      {
+        "type": "p",
+        "text": "A 20–30 minute weekly meeting on the task board beats a round of verbal updates. A suggested agenda:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Overdue tasks: cause, who can help, new deadline.",
+          "Tasks due this week: any risk of slipping?",
+          "Workload: who is overloaded and who has capacity to take work.",
+          "Agree the team's three priorities for the week."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Issues needing deeper discussion become separate tasks with an owner instead of extending the meeting."
+      },
+      {
+        "type": "h2",
+        "text": "A four-week rollout"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Week 1: pick a pilot department; agree assignment rules, task statuses and recurring-task templates.",
+          "Week 2: move all the pilot team's open tasks into the software; new work is assigned only there.",
+          "Week 3: run weekly team meetings from the Kanban or list view instead of verbal updates.",
+          "Week 4: review reports, refine the rules and extend to other departments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Metrics to track"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "On-time completion by person and department.",
+          "Open overdue tasks.",
+          "Average completion time by task type.",
+          "Open tasks per person (workload).",
+          "Share of tasks with a clear owner and deadline."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Adoption mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Still assigning work in chat in parallel, so the software becomes a box-ticking log.",
+          "Too many statuses, labels and mandatory fields.",
+          "Using task timers to track attendance or monitor every minute, destroying trust.",
+          "Managers not using the tool themselves while requiring staff to."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Task management in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0's Tasks & Projects module uses one data source for every view – List, Kanban, Gantt, Calendar and Workload (taking shifts and leave from HR into account). Tasks support subtasks, checklists, five roles, recurrence, dependencies with rescheduling proposals, mentions, attachments, a “My tasks” page, processes with SLAs, when-if-then automation, dashboards and Excel or PDF reports. When an employee leaves, tasks are handed over rather than deleted, and task timers are never used for attendance."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is task management different from project management software?",
+        "a": "Task management focuses on daily work of individuals and teams; project management adds phases, milestones, budgets and risks. Many tools combine both on the same data."
+      },
+      {
+        "q": "Will employees resist using it?",
+        "a": "Often at first. Simple rules, managers going first and replacing verbal updates with the task board speed up adoption."
+      },
+      {
+        "q": "Should task software be used to monitor working time?",
+        "a": "Not minute by minute. Measure outcomes: on-time delivery, output quality and reasonable workload."
+      },
+      {
+        "q": "How soon will we see results?",
+        "a": "Usually within one to three months, provided all new work goes through the software and team meetings use the task data."
+      }
+    ]
+  }
+}

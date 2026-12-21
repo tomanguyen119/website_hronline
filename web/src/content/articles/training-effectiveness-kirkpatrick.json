@@ -1,0 +1,542 @@
+{
+  "key": "training-effectiveness-kirkpatrick",
+  "published": "2026-12-05",
+  "cover": "exams",
+  "modules": [
+    "training",
+    "analytics"
+  ],
+  "related": [
+    "training-needs-analysis",
+    "building-internal-elearning",
+    "training-management-software",
+    "individual-development-plan",
+    "hr-analytics-dashboard"
+  ],
+  "vi": {
+    "slug": "do-luong-hieu-qua-dao-tao-mo-hinh-kirkpatrick",
+    "title": "Đo lường hiệu quả đào tạo theo mô hình Kirkpatrick 4 cấp độ",
+    "description": "Đo lường hiệu quả đào tạo theo mô hình Kirkpatrick: phản ứng, học tập, hành vi, kết quả; công cụ cho từng cấp, cách tính ROI đào tạo và ví dụ có số liệu.",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Đo lường hiệu quả đào tạo theo mô hình Kirkpatrick là cách tiếp cận phổ biến nhất để trả lời câu hỏi mà ban giám đốc luôn đặt ra: tiền chi cho đào tạo mang lại gì? Nhiều doanh nghiệp dừng lại ở việc phát phiếu đánh giá cuối khóa với câu hỏi học viên có hài lòng không, trong khi điều quan trọng là học viên có làm việc khác đi và kết quả kinh doanh có thay đổi hay không. Mô hình Kirkpatrick chia việc đánh giá thành bốn cấp độ, từ phản ứng của học viên đến kết quả của tổ chức. Bài viết giải thích từng cấp độ, công cụ đo, thời điểm đo, cách tính tỷ suất hoàn vốn đào tạo và một ví dụ áp dụng hoàn chỉnh."
+      },
+      {
+        "type": "h2",
+        "text": "Mô hình Kirkpatrick là gì?"
+      },
+      {
+        "type": "p",
+        "text": "Mô hình do Donald Kirkpatrick đề xuất từ cuối những năm 1950 và được cập nhật nhiều lần, gồm bốn cấp độ đánh giá nối tiếp nhau. Mỗi cấp độ trả lời một câu hỏi khác nhau, và cấp độ sau thường khó đo hơn nhưng có giá trị cao hơn với doanh nghiệp. Một số chuyên gia bổ sung cấp độ thứ năm là tỷ suất hoàn vốn (ROI) theo cách tiếp cận của Jack Phillips."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirk-levels",
+          "kind": "stack",
+          "title": "Bốn cấp độ đánh giá đào tạo Kirkpatrick",
+          "caption": "Cấp độ càng cao càng gần kết quả kinh doanh; nên thiết kế từ cấp 4 xuống cấp 1 khi lập kế hoạch đào tạo.",
+          "alt": "Bốn cấp độ Kirkpatrick xếp tầng: cấp 1 phản ứng, học viên có hài lòng; cấp 2 học tập, học viên có tiếp thu; cấp 3 hành vi, học viên có áp dụng; cấp 4 kết quả, tổ chức có cải thiện.",
+          "layers": [
+            {
+              "label": "Cấp 4, kết quả",
+              "detail": "Chỉ số kinh doanh có cải thiện không"
+            },
+            {
+              "label": "Cấp 3, hành vi",
+              "detail": "Học viên có áp dụng vào công việc không"
+            },
+            {
+              "label": "Cấp 2, học tập",
+              "detail": "Học viên có tiếp thu kiến thức, kỹ năng không"
+            },
+            {
+              "label": "Cấp 1, phản ứng",
+              "detail": "Học viên đánh giá khóa học thế nào"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Cấp độ 1: Phản ứng"
+      },
+      {
+        "type": "p",
+        "text": "Đo mức độ hài lòng và mức độ phù hợp mà học viên cảm nhận về khóa học: nội dung có liên quan đến công việc không, giảng viên có dễ hiểu không, thời lượng, hình thức có hợp lý không."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công cụ: phiếu khảo sát cuối khóa với thang điểm 1 đến 5 và câu hỏi mở.",
+          "Thời điểm: ngay sau khóa học hoặc sau mỗi buổi.",
+          "Lưu ý: hài lòng cao không có nghĩa là học được nhiều. Hãy hỏi thêm học viên dự định áp dụng điều gì vào công việc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cấp độ 2: Học tập"
+      },
+      {
+        "type": "p",
+        "text": "Đo mức độ học viên tiếp thu kiến thức, kỹ năng và thay đổi thái độ."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công cụ: bài kiểm tra đầu vào và đầu ra, bài thực hành, tình huống mô phỏng, chấm theo thang tiêu chí.",
+          "Thời điểm: trước và ngay sau khóa học; có thể kiểm tra lại sau 1 đến 3 tháng để đo mức ghi nhớ.",
+          "Lưu ý: bài kiểm tra phải bám mục tiêu học tập, tránh câu hỏi chỉ kiểm tra học thuộc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cấp độ 3: Hành vi"
+      },
+      {
+        "type": "p",
+        "text": "Đo việc học viên có áp dụng điều đã học vào công việc hay không. Đây là cấp độ quan trọng nhất và cũng hay bị bỏ qua nhất."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công cụ: quan sát của quản lý theo danh sách hành vi, đánh giá 360 độ, dữ liệu công việc như số lỗi, số lần tuân thủ quy trình.",
+          "Thời điểm: sau 1 đến 3 tháng, khi học viên có đủ thời gian áp dụng.",
+          "Lưu ý: hành vi chỉ thay đổi khi môi trường làm việc ủng hộ. Quản lý trực tiếp cần biết học viên đã học gì và tạo cơ hội áp dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cấp độ 4: Kết quả"
+      },
+      {
+        "type": "p",
+        "text": "Đo tác động của đào tạo lên chỉ số kinh doanh: doanh số, năng suất, tỷ lệ lỗi, tai nạn lao động, mức hài lòng khách hàng, tỷ lệ nghỉ việc."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công cụ: so sánh chỉ số trước và sau, so sánh nhóm đã học với nhóm chưa học.",
+          "Thời điểm: sau 3 đến 12 tháng tùy chỉ số.",
+          "Lưu ý: kết quả kinh doanh chịu nhiều yếu tố khác. Nhóm đối chứng giúp tách tác động của đào tạo."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảng tổng hợp cách đo theo từng cấp độ"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirk-matrix",
+          "kind": "matrix",
+          "title": "Công cụ và thời điểm đo cho từng cấp độ",
+          "caption": "Không cần đo cấp 3 và 4 cho mọi khóa; hãy chọn những chương trình có ngân sách lớn hoặc gắn chặt mục tiêu kinh doanh.",
+          "alt": "Bảng đo hiệu quả đào tạo: cấp 1 dùng khảo sát cuối khóa ngay sau học; cấp 2 dùng bài kiểm tra đầu vào đầu ra; cấp 3 dùng quan sát và 360 độ sau 1 đến 3 tháng; cấp 4 dùng chỉ số kinh doanh sau 3 đến 12 tháng.",
+          "corner": "Cấp độ",
+          "columns": [
+            "Công cụ",
+            "Thời điểm",
+            "Người thực hiện"
+          ],
+          "rows": [
+            {
+              "label": "1, phản ứng",
+              "cells": [
+                "Khảo sát cuối khóa",
+                "Ngay sau khóa học",
+                "Đào tạo"
+              ]
+            },
+            {
+              "label": "2, học tập",
+              "cells": [
+                "Kiểm tra đầu vào, đầu ra",
+                "Trước và sau khóa",
+                "Đào tạo, giảng viên"
+              ]
+            },
+            {
+              "label": "3, hành vi",
+              "cells": [
+                "Quan sát, 360 độ",
+                "Sau 1 đến 3 tháng",
+                "Quản lý trực tiếp"
+              ]
+            },
+            {
+              "label": "4, kết quả",
+              "cells": [
+                "Chỉ số kinh doanh",
+                "Sau 3 đến 12 tháng",
+                "Quản lý, nhân sự"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Tính tỷ suất hoàn vốn đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "ROI đào tạo bằng lợi ích ròng chia chi phí đào tạo, nhân 100%. Lợi ích ròng là lợi ích quy đổi ra tiền trừ đi chi phí. Chi phí gồm chi phí trực tiếp như giảng viên, tài liệu, nền tảng học, địa điểm, và chi phí gián tiếp như tiền lương của học viên trong thời gian học."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một nhà máy đào tạo 50 công nhân về quy trình kiểm tra chất lượng tại chuyền, tổng chi phí 120 triệu đồng gồm cả tiền lương giờ học. Trước đào tạo, tỷ lệ hàng lỗi phải làm lại là 4%, chi phí làm lại khoảng 50 triệu đồng mỗi tháng. Sau 6 tháng, tỷ lệ giảm còn 2,5%, chi phí làm lại còn khoảng 31 triệu đồng mỗi tháng. Chuyền đối chứng chưa đào tạo chỉ giảm nhẹ, cho thấy phần lớn cải thiện đến từ đào tạo. Lợi ích trong 6 tháng ước tính khoảng 19 triệu nhân 6, bằng 114 triệu đồng; nếu tính cho 12 tháng là 228 triệu đồng. ROI 12 tháng bằng 228 trừ 120, chia 120, khoảng 90%."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirk-roi",
+          "kind": "bars",
+          "title": "Chi phí làm lại hằng tháng trước và sau đào tạo",
+          "caption": "Chi phí làm lại giảm khoảng 19 triệu đồng mỗi tháng ở chuyền đã đào tạo, trong khi chuyền đối chứng gần như không đổi.",
+          "alt": "Biểu đồ cột chi phí làm lại mỗi tháng: trước đào tạo 50 triệu, sau đào tạo 31 triệu ở chuyền đã đào tạo; chuyền đối chứng 49 triệu.",
+          "unit": "triệu đồng",
+          "note": "Ví dụ giả định",
+          "items": [
+            {
+              "label": "Trước đào tạo",
+              "value": 50,
+              "tone": "muted"
+            },
+            {
+              "label": "Sau 6 tháng, đã học",
+              "value": 31,
+              "tone": "accent"
+            },
+            {
+              "label": "Chuyền đối chứng",
+              "value": 49,
+              "tone": "base"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ đo một khóa kỹ năng mềm"
+      },
+      {
+        "type": "p",
+        "text": "Không phải khóa nào cũng có chỉ số tài chính rõ như tỷ lệ hàng lỗi. Với một khóa kỹ năng giao tiếp cho nhân viên chăm sóc khách hàng, doanh nghiệp có thể đo như sau. Cấp 1: phiếu khảo sát cuối khóa, mục tiêu điểm trung bình từ 4 trên 5 và ít nhất 80% học viên ghi được một việc sẽ áp dụng. Cấp 2: bài tình huống mô phỏng cuộc gọi khó, chấm theo thang tiêu chí trước và sau khóa. Cấp 3: trưởng nhóm nghe ngẫu nhiên một số cuộc gọi mỗi tuần trong hai tháng, chấm theo danh sách hành vi như chào hỏi, xác nhận vấn đề, đề xuất giải pháp. Cấp 4: so sánh điểm hài lòng khách hàng, tỷ lệ khiếu nại phải chuyển cấp và thời gian xử lý trung bình giữa nhóm đã học và nhóm chưa học."
+      },
+      {
+        "type": "p",
+        "text": "Khi không quy đổi được hết ra tiền, hãy báo cáo lợi ích phi tài chính một cách trung thực, ghi rõ mức độ chắc chắn và các yếu tố khác có thể ảnh hưởng. Ban giám đốc thường tin vào một báo cáo thận trọng hơn một con số ROI quá đẹp nhưng thiếu cơ sở."
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường hiệu quả đào tạo theo Kirkpatrick trong doanh nghiệp"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Thiết kế ngược: khi lập kế hoạch, bắt đầu từ kết quả cấp 4 muốn đạt, xác định hành vi cấp 3 cần thay đổi, rồi mới chọn nội dung học.",
+          "Chọn chương trình để đo sâu: đo cấp 1 và 2 cho mọi khóa, đo cấp 3 và 4 cho các chương trình trọng điểm.",
+          "Ghi nhận số liệu nền trước khi đào tạo, nếu không sẽ không có gì để so sánh.",
+          "Phối hợp với quản lý trực tiếp ngay từ đầu, vì họ là người quan sát hành vi và tạo cơ hội áp dụng.",
+          "Báo cáo bằng ngôn ngữ kinh doanh: tỷ lệ lỗi, doanh số, thời gian xử lý, thay vì chỉ số giờ học."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ đo mức hài lòng, coi điểm cao là đào tạo hiệu quả.",
+          "Không có số liệu nền nên không chứng minh được thay đổi.",
+          "Đổ hết thay đổi kết quả cho đào tạo, bỏ qua các yếu tố khác.",
+          "Không có sự tham gia của quản lý, học viên học xong không có cơ hội áp dụng.",
+          "Đo quá nhiều chỉ số cho mọi khóa, tốn công mà không dùng đến."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đo hiệu quả đào tạo trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Đào tạo và E-learning của HrOnline 2.0 hỗ trợ đo cấp độ 2 bằng ngân hàng câu hỏi, kỳ thi nhiều bộ đề, chấm tự luận và cấp chứng nhận, đồng thời ghi nhận thời lượng xem thực và tỷ lệ hoàn thành theo phòng ban, chức danh, cửa hàng. Báo cáo chi phí đào tạo theo học viên và theo người hoàn thành giúp tính ROI. Với cấp độ 3 và 4, doanh nghiệp kết hợp đánh giá năng lực 360 độ, KPI trong phân hệ Đánh giá hiệu suất và trung tâm báo cáo để so sánh trước và sau. Phiếu phản hồi cuối khóa có thể gửi bằng tính năng khảo sát của phân hệ truyền thông nội bộ."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mô hình Kirkpatrick gồm mấy cấp độ?",
+        "a": "Bốn cấp độ: phản ứng, học tập, hành vi và kết quả. Một số cách tiếp cận bổ sung cấp thứ năm là tỷ suất hoàn vốn ROI."
+      },
+      {
+        "q": "Có cần đo cả 4 cấp độ cho mọi khóa học không?",
+        "a": "Không. Nên đo cấp 1 và 2 cho mọi khóa, còn cấp 3 và 4 cho chương trình có ngân sách lớn hoặc gắn chặt mục tiêu kinh doanh."
+      },
+      {
+        "q": "Cách tính ROI đào tạo như thế nào?",
+        "a": "ROI bằng lợi ích quy đổi ra tiền trừ chi phí, chia chi phí, nhân 100%. Chi phí nên gồm cả tiền lương của học viên trong thời gian học."
+      },
+      {
+        "q": "Vì sao học viên hài lòng nhưng không áp dụng?",
+        "a": "Thường do nội dung chưa sát công việc, quản lý không tạo cơ hội áp dụng, hoặc quy trình, công cụ tại nơi làm việc không thay đổi theo."
+      },
+      {
+        "q": "Khi nào nên đo cấp độ hành vi?",
+        "a": "Sau 1 đến 3 tháng, khi học viên đã có thời gian áp dụng, thông qua quan sát của quản lý, đánh giá 360 độ và dữ liệu công việc."
+      }
+    ]
+  },
+  "en": {
+    "slug": "training-effectiveness-kirkpatrick",
+    "title": "Measuring training effectiveness with the Kirkpatrick model",
+    "description": "Measuring training effectiveness with the Kirkpatrick model: reaction, learning, behaviour and results; tools for each level, training ROI and a worked example.",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "The Kirkpatrick model is the most widely used way to answer leadership's question about training: what did we get for the money? Many companies stop at an end-of-course satisfaction form, when what matters is whether people work differently and business results change. The model splits evaluation into four levels, from learner reaction to organisational results. This guide explains each level, tools, timing, training ROI and a complete example."
+      },
+      {
+        "type": "h2",
+        "text": "What is the Kirkpatrick model?"
+      },
+      {
+        "type": "p",
+        "text": "Proposed by Donald Kirkpatrick in the late 1950s and updated several times, it has four sequential levels. Each answers a different question, and higher levels are harder to measure but more valuable. Some practitioners add a fifth level, return on investment, following Jack Phillips."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirk-levels",
+          "kind": "stack",
+          "title": "The four Kirkpatrick evaluation levels",
+          "caption": "Higher levels sit closer to business results; plan training from level 4 down to level 1.",
+          "alt": "Four stacked Kirkpatrick levels: level 1 reaction, did learners like it; level 2 learning, did they learn; level 3 behaviour, do they apply it; level 4 results, did the organisation improve.",
+          "layers": [
+            {
+              "label": "Level 4, results",
+              "detail": "Did business metrics improve?"
+            },
+            {
+              "label": "Level 3, behaviour",
+              "detail": "Do learners apply it at work?"
+            },
+            {
+              "label": "Level 2, learning",
+              "detail": "Did learners gain knowledge and skills?"
+            },
+            {
+              "label": "Level 1, reaction",
+              "detail": "How did learners rate the course?"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Level 1: Reaction"
+      },
+      {
+        "type": "p",
+        "text": "Measures perceived satisfaction and relevance: content, trainer, duration, format. Use an end-of-course survey with 1–5 scales and open questions, immediately after the course or session. High satisfaction does not mean much was learned, so also ask what learners plan to apply."
+      },
+      {
+        "type": "h2",
+        "text": "Level 2: Learning"
+      },
+      {
+        "type": "p",
+        "text": "Measures knowledge, skills and attitude gained, through pre- and post-tests, practical exercises, simulations and rubric-scored tasks, before and right after the course, with optional retests after 1–3 months. Tests must follow learning objectives, not rote recall."
+      },
+      {
+        "type": "h2",
+        "text": "Level 3: Behaviour"
+      },
+      {
+        "type": "p",
+        "text": "Measures whether learners apply what they learned; the most important and most neglected level. Use manager observation against behaviour checklists, 360-degree feedback and work data such as error counts or process compliance, after 1–3 months. Behaviour changes only when the work environment supports it, so managers must know what was learned and create opportunities to apply it."
+      },
+      {
+        "type": "h2",
+        "text": "Level 4: Results"
+      },
+      {
+        "type": "p",
+        "text": "Measures impact on business metrics: sales, productivity, defects, accidents, customer satisfaction, turnover. Compare before and after, and trained versus untrained groups, after 3–12 months. Many factors affect results; a control group helps isolate training's effect."
+      },
+      {
+        "type": "h2",
+        "text": "Summary by level"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirk-matrix",
+          "kind": "matrix",
+          "title": "Tools and timing for each level",
+          "caption": "Levels 3 and 4 are not needed for every course; focus on large-budget or business-critical programmes.",
+          "alt": "Evaluation table: level 1 end-of-course survey immediately; level 2 pre and post tests; level 3 observation and 360 after 1 to 3 months; level 4 business metrics after 3 to 12 months.",
+          "corner": "Level",
+          "columns": [
+            "Tool",
+            "Timing",
+            "Owner"
+          ],
+          "rows": [
+            {
+              "label": "1, reaction",
+              "cells": [
+                "End-of-course survey",
+                "Right after the course",
+                "L&D"
+              ]
+            },
+            {
+              "label": "2, learning",
+              "cells": [
+                "Pre and post tests",
+                "Before and after",
+                "L&D, trainer"
+              ]
+            },
+            {
+              "label": "3, behaviour",
+              "cells": [
+                "Observation, 360",
+                "After 1 to 3 months",
+                "Line manager"
+              ]
+            },
+            {
+              "label": "4, results",
+              "cells": [
+                "Business metrics",
+                "After 3 to 12 months",
+                "Managers, HR"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Calculating training ROI"
+      },
+      {
+        "type": "p",
+        "text": "Training ROI = (monetary benefit − cost) ÷ cost × 100%. Costs include direct items such as trainers, materials, platforms and venues, and indirect items such as learners' wages during training."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a factory trains 50 workers in in-line quality checks for VND 120 million including paid learning time. Before training 4% of output needed rework, costing about VND 50 million a month. After 6 months the rate is 2.5% and rework costs about VND 31 million a month, while an untrained control line barely changes. The benefit is about 19 × 6 = VND 114 million over 6 months, or VND 228 million over 12. Twelve-month ROI is (228 − 120) ÷ 120, about 90%."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kirk-roi",
+          "kind": "bars",
+          "title": "Monthly rework cost before and after training",
+          "caption": "Rework cost fell by about VND 19 million a month on trained lines while the control line barely changed.",
+          "alt": "Bar chart of monthly rework cost: before training VND 50 million, trained lines after 6 months 31 million, control line 49 million.",
+          "unit": "VND million",
+          "note": "Hypothetical example",
+          "items": [
+            {
+              "label": "Before training",
+              "value": 50,
+              "tone": "muted"
+            },
+            {
+              "label": "Trained, after 6 months",
+              "value": 31,
+              "tone": "accent"
+            },
+            {
+              "label": "Control line",
+              "value": 49,
+              "tone": "base"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: measuring a soft-skills course"
+      },
+      {
+        "type": "p",
+        "text": "Not every course has a financial metric as clear as defects. For a communication course for customer service staff: level 1, an end-of-course survey targeting an average of 4 out of 5 and at least 80% of learners naming one thing they will apply; level 2, a simulated difficult call scored against a rubric before and after; level 3, team leads sample several calls a week for two months and score them against a behaviour checklist such as greeting, confirming the issue and proposing a solution; level 4, compare customer satisfaction, escalation rate and average handling time between trained and untrained groups."
+      },
+      {
+        "type": "p",
+        "text": "When benefits cannot all be converted into money, report the non-financial gains honestly, with the level of confidence and other factors that may have contributed. Leadership usually trusts a cautious report more than an attractive ROI figure without a solid basis."
+      },
+      {
+        "type": "h2",
+        "text": "Applying Kirkpatrick in practice"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Design backwards: start from the level 4 result, define level 3 behaviours, then choose content.",
+          "Measure levels 1 and 2 for every course and levels 3 and 4 for flagship programmes.",
+          "Capture baseline data before training.",
+          "Involve line managers from the start; they observe behaviour and create chances to apply it.",
+          "Report in business language such as defects, sales and handling time, not just hours trained."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Treating high satisfaction scores as proof of effectiveness.",
+          "No baseline, so change cannot be shown.",
+          "Attributing all results to training.",
+          "No manager involvement, so learning is never applied.",
+          "Measuring everything for every course."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Measuring training in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "The HrOnline 2.0 Training and e-learning module supports level 2 measurement with a question bank, multi-version exams, essay marking and certificates, and records real viewing time and completion by department, role and store. Training cost per learner and per completer supports ROI calculations. For levels 3 and 4, combine 360-degree competency assessments and KPIs in the Performance module with the report centre for before-and-after comparisons. End-of-course feedback can be collected with the survey feature of the internal communications module."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many levels does the Kirkpatrick model have?",
+        "a": "Four: reaction, learning, behaviour and results. Some approaches add ROI as a fifth."
+      },
+      {
+        "q": "Must every course be measured at all four levels?",
+        "a": "No. Measure levels 1 and 2 for all courses and 3 and 4 for large or business-critical programmes."
+      },
+      {
+        "q": "How is training ROI calculated?",
+        "a": "(Monetary benefit − cost) ÷ cost × 100%, including learners' wages during training in the cost."
+      },
+      {
+        "q": "Why do satisfied learners not apply what they learned?",
+        "a": "Often the content is not close to the job, managers give no chance to apply it, or processes and tools do not change."
+      },
+      {
+        "q": "When should behaviour be measured?",
+        "a": "After 1 to 3 months, through manager observation, 360-degree feedback and work data."
+      }
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "key": "linking-performance-and-pay",
+  "published": "2026-12-12",
+  "cover": "salaryAdjust",
+  "modules": [
+    "performance",
+    "payroll",
+    "rewards"
+  ],
+  "related": [
+    "salary-increase-strategy",
+    "3p-salary-structure",
+    "pay-and-bonus-problems",
+    "nine-box-talent-matrix",
+    "hr-role-in-compensation"
+  ],
+  "vi": {
+    "slug": "lien-ket-danh-gia-hieu-suat-voi-luong-thuong",
+    "title": "Liên kết đánh giá hiệu suất với lương thưởng: mô hình và ví dụ",
+    "description": "Cách liên kết đánh giá hiệu suất với lương thưởng công bằng: ma trận tăng lương, quỹ thưởng theo kết quả, quy chế thưởng theo Bộ luật Lao động và ví dụ tính.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Liên kết đánh giá hiệu suất với lương thưởng là cách doanh nghiệp truyền thông điệp rõ ràng nhất về điều gì được coi trọng. Khi người làm tốt và người làm chưa tốt nhận mức tăng lương gần như nhau, nhân viên giỏi sẽ mất động lực hoặc rời đi. Ngược lại, khi kết quả đánh giá được chuyển thẳng thành tiền mà không có quy tắc minh bạch, đánh giá dễ bị bóp méo và tranh cãi. Bài viết trình bày hai cơ chế chính – tăng lương theo hiệu suất và thưởng theo kết quả – cùng ma trận tăng lương, cách phân bổ quỹ thưởng, căn cứ pháp lý và ví dụ tính cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Hai cơ chế liên kết hiệu suất với lương thưởng"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "two-mechanisms",
+          "kind": "compare",
+          "title": "Tăng lương theo hiệu suất và thưởng theo kết quả",
+          "caption": "Hai cơ chế bổ sung cho nhau; nhiều doanh nghiệp dùng cả hai với tỷ trọng khác nhau theo cấp bậc.",
+          "alt": "So sánh tăng lương theo hiệu suất: cộng dồn vào lương cơ bản, dựa trên hiệu suất và vị trí lương, làm mỗi năm, ảnh hưởng đến chi phí lâu dài; với thưởng theo kết quả: trả một lần, dựa trên kết quả kỳ, có thể theo quý hoặc năm, linh hoạt theo lợi nhuận.",
+          "left": {
+            "title": "Tăng lương theo hiệu suất",
+            "items": [
+              "Cộng dồn vào lương, ảnh hưởng nhiều năm",
+              "Dựa trên xếp loại và vị trí lương",
+              "Thường xét mỗi năm một lần",
+              "Chi phí cố định tăng dần",
+              "Phản ánh năng lực bền vững"
+            ]
+          },
+          "right": {
+            "title": "Thưởng theo kết quả",
+            "items": [
+              "Trả một lần, không cộng dồn",
+              "Dựa trên kết quả kỳ và quỹ thưởng",
+              "Theo quý, nửa năm hoặc năm",
+              "Linh hoạt theo lợi nhuận",
+              "Phản ánh kết quả ngắn hạn"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Căn cứ pháp lý khi liên kết đánh giá hiệu suất với lương thưởng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Điều 104 Bộ luật Lao động 2019 (45/2019/QH14): thưởng là số tiền, tài sản hoặc hình thức khác người sử dụng lao động thưởng cho người lao động căn cứ vào kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc. Quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở, nếu có.",
+          "Điều 93: thang lương, bảng lương phải được xây dựng, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai trước khi thực hiện. Mức tăng lương theo hiệu suất nên nằm trong khung của thang bảng lương.",
+          "Điều 90: bảo đảm trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau – một lý do quan trọng để quy tắc tăng lương phải minh bạch.",
+          "Thuế thu nhập cá nhân: tiền thưởng là thu nhập từ tiền lương, tiền công chịu thuế, trừ một số khoản thưởng được miễn theo quy định.",
+          "Bảo hiểm xã hội: khoản thưởng theo Điều 104 thường không thuộc tiền lương làm căn cứ đóng bảo hiểm bắt buộc; nếu là khoản trả thường xuyên, ổn định gắn với tiền lương thì cần xem xét kỹ. Doanh nghiệp nên đối chiếu văn bản hiện hành."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ma trận tăng lương theo hiệu suất (merit matrix)"
+      },
+      {
+        "type": "p",
+        "text": "Ma trận tăng lương kết hợp hai yếu tố: xếp loại hiệu suất và vị trí lương hiện tại so với điểm giữa của dải lương (compa-ratio = lương hiện tại ÷ điểm giữa dải lương). Người hiệu suất cao nhưng lương còn thấp so với dải được tăng nhiều hơn; người đã ở gần trần dải lương được tăng ít hơn hoặc nhận thưởng một lần thay thế. Cách này vừa thưởng hiệu suất, vừa kéo dần lương về đúng giá trị vị trí."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "merit-matrix",
+          "kind": "matrix",
+          "title": "Ví dụ ma trận tăng lương theo hiệu suất",
+          "caption": "Tỷ lệ minh hoạ cho ngân sách tăng lương bình quân khoảng 6%; doanh nghiệp điều chỉnh theo ngân sách và thị trường.",
+          "alt": "Ma trận tăng lương: xếp loại xuất sắc tăng 12%, 9%, 6% tương ứng khi lương dưới, trong và trên điểm giữa dải; tốt tăng 8%, 6%, 4%; đạt tăng 5%, 3%, 2%; chưa đạt không tăng.",
+          "corner": "Xếp loại / Vị trí lương",
+          "columns": [
+            "Dưới 90% điểm giữa",
+            "90–110% điểm giữa",
+            "Trên 110% điểm giữa"
+          ],
+          "rows": [
+            {
+              "label": "Xuất sắc",
+              "cells": [
+                "12%",
+                "9%",
+                "6%"
+              ]
+            },
+            {
+              "label": "Tốt",
+              "cells": [
+                "8%",
+                "6%",
+                "4%"
+              ]
+            },
+            {
+              "label": "Đạt",
+              "cells": [
+                "5%",
+                "3%",
+                "2%"
+              ]
+            },
+            {
+              "label": "Chưa đạt",
+              "cells": [
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: dải lương của vị trí chuyên viên có điểm giữa 20 triệu đồng. Nhân viên A lương 17 triệu (compa-ratio 85%), xếp loại Tốt: tăng 8%, lương mới 18,36 triệu. Nhân viên B lương 22,5 triệu (compa-ratio 112,5%), cũng xếp loại Tốt: tăng 4%, lương mới 23,4 triệu. Cả hai cùng xếp loại nhưng mức tăng khác nhau, và lý do được giải thích bằng vị trí lương trong dải chứ không phải cảm tính của quản lý."
+      },
+      {
+        "type": "h3",
+        "text": "Mô phỏng ngân sách trước khi chốt"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi công bố, HR nên mô phỏng tổng chi phí tăng lương bằng cách áp ma trận lên toàn bộ danh sách nhân viên với xếp loại dự kiến. Nếu tổng mức tăng vượt ngân sách, điều chỉnh đồng đều các tỷ lệ trong ma trận thay vì cắt riêng từng người. Cần lưu ý chi phí thực tế không chỉ là phần lương tăng thêm mà còn gồm phần đóng bảo hiểm bắt buộc của doanh nghiệp trên mức lương mới, các khoản phụ cấp hoặc thưởng tính theo lương cơ bản như tháng lương thứ 13. Mô phỏng cũng giúp phát hiện sớm những trường hợp mức lương mới vượt trần dải lương."
+      },
+      {
+        "type": "h2",
+        "text": "Phân bổ quỹ thưởng theo kết quả"
+      },
+      {
+        "type": "p",
+        "text": "Thưởng theo kết quả thường đi qua ba tầng: quỹ thưởng của công ty phụ thuộc kết quả kinh doanh, quỹ được chia cho đơn vị theo kết quả của đơn vị, và cuối cùng phân bổ cho cá nhân theo xếp loại."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "bonus-flow",
+          "kind": "flow",
+          "title": "Từ quỹ thưởng công ty đến thưởng cá nhân",
+          "caption": "Mỗi tầng có quy tắc công khai trong quy chế thưởng; kết quả cá nhân phải qua duyệt trước khi chuyển sang bảng lương.",
+          "alt": "Sơ đồ bốn bước: xác định quỹ thưởng theo lợi nhuận, chia quỹ cho đơn vị theo hệ số kết quả, phân bổ cho cá nhân theo xếp loại và lương, duyệt và chi trả qua bảng lương.",
+          "steps": [
+            {
+              "label": "Quỹ thưởng công ty",
+              "detail": "Theo lợi nhuận, doanh thu thực tế"
+            },
+            {
+              "label": "Quỹ đơn vị",
+              "detail": "Theo hệ số kết quả của đơn vị"
+            },
+            {
+              "label": "Thưởng cá nhân",
+              "detail": "Lương tham chiếu × hệ số xếp loại"
+            },
+            {
+              "label": "Duyệt, chi trả",
+              "detail": "Chuyển sang bảng lương kỳ chi"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: thưởng mục tiêu của nhân viên là 1 tháng lương. Công ty đạt 100% kế hoạch lợi nhuận nên hệ số công ty là 1,0; đơn vị đạt 110% kế hoạch, hệ số đơn vị 1,1; nhân viên xếp loại Tốt, hệ số cá nhân 1,2. Với lương 20 triệu đồng, thưởng = 20 triệu × 1 × 1,0 × 1,1 × 1,2 = 26,4 triệu đồng trước thuế. Khoản này được cộng vào thu nhập chịu thuế của kỳ chi trả."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc để liên kết công bằng và bền vững"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Đánh giá trước, quyết định lương sau: tách cuộc họp đánh giá hiệu suất và cuộc họp lương để quản lý không chấm điểm theo số tiền muốn trả.",
+          "Hiệu chỉnh xếp loại giữa các phòng ban trước khi áp ma trận, tránh phòng dễ tính có nhiều người xuất sắc.",
+          "Công bố quy tắc: ma trận tăng lương, hệ số thưởng, điều kiện được xét thưởng như thời gian làm việc tối thiểu trong kỳ.",
+          "Kiểm soát ngân sách: mô phỏng tổng chi phí trước khi chốt, điều chỉnh tỷ lệ trong ma trận nếu vượt ngân sách.",
+          "Rà soát chênh lệch: kiểm tra mức tăng theo giới tính, phòng ban, thâm niên để phát hiện thiên lệch.",
+          "Cho phép khiếu nại kết quả đánh giá trong thời hạn nhất định trước khi chi trả."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tăng lương đồng loạt cho mọi người rồi gọi là tăng theo hiệu suất.",
+          "Không có ngân sách trước, quản lý đề xuất xong mới cắt giảm theo tỷ lệ, làm mất ý nghĩa của xếp loại.",
+          "Gắn 100% thưởng vào một chỉ số duy nhất như doanh số, khuyến khích hành vi ngắn hạn.",
+          "Quy chế thưởng không công bố công khai, trái tinh thần Điều 104 và gây nghi ngờ trong nhân viên.",
+          "Giữ một phần thưởng không trả khi nhân viên nghỉ việc mà quy chế không quy định rõ, dễ phát sinh tranh chấp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ liên kết hiệu suất với lương thưởng"
+      },
+      {
+        "type": "p",
+        "text": "Trong HROnline, kết quả KPI được xếp loại theo thang đã chụp lúc mở kỳ, qua duyệt, công bố, cho phép khiếu nại và khoá kỳ. Thưởng hiệu suất được lập và duyệt trong phân hệ Đánh giá hiệu suất, sau đó chuyển sang phân hệ Tính lương thành phiếu nháp để bộ phận tiền lương kiểm tra trước khi đưa vào kỳ chi, nơi thuế thu nhập cá nhân được tính trên bảng lương. Với tăng lương, phiếu điều chỉnh lương cho từng người hoặc cả phòng ban đi qua quy trình duyệt và tự tạo phụ lục hợp đồng. Ma trận tăng lương tự động theo kết quả đánh giá hiện nằm trong lộ trình phát triển, chưa có sẵn; doanh nghiệp có thể tính theo ma trận bên ngoài rồi nhập vào phiếu điều chỉnh lương."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có bắt buộc phải có quy chế thưởng bằng văn bản không?",
+        "a": "Điều 104 Bộ luật Lao động 2019 quy định quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động nếu có. Văn bản hoá là cách tốt nhất để công bố và tránh tranh chấp."
+      },
+      {
+        "q": "Nên tăng lương theo hiệu suất hay thưởng một lần?",
+        "a": "Kết hợp cả hai. Tăng lương phản ánh năng lực bền vững và vị trí lương; thưởng một lần phù hợp với kết quả ngắn hạn hoặc khi lương đã gần trần dải lương."
+      },
+      {
+        "q": "Compa-ratio là gì?",
+        "a": "Compa-ratio là tỷ lệ giữa lương hiện tại và điểm giữa của dải lương vị trí. Dưới 100% nghĩa là lương thấp hơn mức tham chiếu, trên 100% là cao hơn."
+      },
+      {
+        "q": "Tiền thưởng theo hiệu suất có phải đóng bảo hiểm xã hội không?",
+        "a": "Khoản thưởng theo Điều 104 dựa trên kết quả kinh doanh và mức độ hoàn thành công việc thường không thuộc tiền lương đóng bảo hiểm bắt buộc, nhưng khoản trả thường xuyên, ổn định cần xem xét riêng. Doanh nghiệp nên đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Nhân viên xếp loại chưa đạt có được thưởng không?",
+        "a": "Tuỳ quy chế thưởng của doanh nghiệp. Phổ biến là không được tăng lương theo hiệu suất và nhận hệ số thưởng thấp hoặc bằng 0, kèm kế hoạch cải thiện hiệu suất."
+      }
+    ]
+  },
+  "en": {
+    "slug": "linking-performance-and-pay",
+    "title": "Linking Performance and Pay: Merit Matrices and Bonus Models",
+    "description": "How to link performance reviews to pay fairly: merit increase matrices, results-based bonus pools, bonus rules under Vietnam's Labour Code and worked examples.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Linking performance and pay is the clearest message a company sends about what it values. When strong and weak performers receive almost the same pay rise, top people lose motivation or leave. Conversely, when ratings are converted straight into money without transparent rules, reviews get distorted and disputed. This guide covers the two main mechanisms, merit increases and results-based bonuses, with a merit matrix, bonus pool allocation, the legal framework in Vietnam and worked examples."
+      },
+      {
+        "type": "h2",
+        "text": "Two ways to link performance and pay"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "two-mechanisms",
+          "kind": "compare",
+          "title": "Merit increases versus results-based bonuses",
+          "caption": "The two complement each other; many companies use both, with the mix varying by grade.",
+          "alt": "Comparison of merit increases, which compound into base pay, depend on rating and pay position, are reviewed annually and raise fixed cost; with results-based bonuses, which are one-off, depend on period results and the pool, and flex with profit.",
+          "left": {
+            "title": "Merit increase",
+            "items": [
+              "Compounds into base pay for years",
+              "Based on rating and pay position",
+              "Usually reviewed once a year",
+              "Fixed cost rises over time",
+              "Reflects sustained capability"
+            ]
+          },
+          "right": {
+            "title": "Results-based bonus",
+            "items": [
+              "One-off, does not compound",
+              "Based on period results and pool",
+              "Quarterly, half-yearly or annual",
+              "Flexes with profit",
+              "Reflects short-term results"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Legal framework for linking performance and pay in Vietnam"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Article 104 of the Labour Code 2019 (45/2019/QH14): a bonus is money, assets or another form the employer awards based on business results and the employee's level of task completion. The bonus policy is decided by the employer and published at the workplace after consulting the employee representative organisation, where one exists.",
+          "Article 93: pay scales must be developed, discussed with the employee representative organisation (where one exists) and published before use. Merit increases should stay within the pay scale.",
+          "Article 90: equal pay without gender discrimination for work of equal value, an important reason for transparent increase rules.",
+          "Personal income tax: bonuses are taxable employment income, except certain exempt awards defined by law.",
+          "Social insurance: bonuses under Article 104 are generally not part of the insurable salary; payments made regularly and stably alongside salary need careful review. Check the current regulation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The merit increase matrix"
+      },
+      {
+        "type": "p",
+        "text": "A merit matrix combines two factors: the performance rating and the current pay position against the midpoint of the pay range (compa-ratio = current pay ÷ range midpoint). High performers paid low in the range get larger increases; those near the top of the range get smaller increases or a one-off bonus instead. This rewards performance while gradually aligning pay with the value of the role."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "merit-matrix",
+          "kind": "matrix",
+          "title": "Sample merit increase matrix",
+          "caption": "Illustrative percentages for an average merit budget of about 6%; adjust to your budget and market.",
+          "alt": "Merit matrix: outstanding 12%, 9%, 6% when pay is below, within and above the midpoint band; good 8%, 6%, 4%; meets 5%, 3%, 2%; below expectations no increase.",
+          "corner": "Rating / Pay position",
+          "columns": [
+            "Below 90% of midpoint",
+            "90–110% of midpoint",
+            "Above 110% of midpoint"
+          ],
+          "rows": [
+            {
+              "label": "Outstanding",
+              "cells": [
+                "12%",
+                "9%",
+                "6%"
+              ]
+            },
+            {
+              "label": "Good",
+              "cells": [
+                "8%",
+                "6%",
+                "4%"
+              ]
+            },
+            {
+              "label": "Meets",
+              "cells": [
+                "5%",
+                "3%",
+                "2%"
+              ]
+            },
+            {
+              "label": "Below expectations",
+              "cells": [
+                "0%",
+                "0%",
+                "0%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a specialist pay range has a VND 20 million midpoint. Employee A earns 17 million (compa-ratio 85%) and is rated Good: an 8% rise to 18.36 million. Employee B earns 22.5 million (compa-ratio 112.5%), also rated Good: a 4% rise to 23.4 million. Same rating, different increases, explained by pay position rather than the manager's preference."
+      },
+      {
+        "type": "h3",
+        "text": "Model the budget before finalising"
+      },
+      {
+        "type": "p",
+        "text": "Before announcing, HR should model total cost by applying the matrix to the whole workforce with expected ratings. If the total exceeds budget, adjust the matrix percentages evenly rather than cutting individuals. Remember that real cost includes not just the increase but the employer's compulsory insurance contributions on the new salary and any allowances or bonuses tied to base pay, such as a 13th-month salary. Modelling also reveals early any new salaries that would exceed the range maximum."
+      },
+      {
+        "type": "h2",
+        "text": "Allocating a results-based bonus pool"
+      },
+      {
+        "type": "p",
+        "text": "Results-based bonuses usually pass through three layers: the company pool depends on business results, the pool is split across units by unit results, and finally allocated to individuals by rating."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "bonus-flow",
+          "kind": "flow",
+          "title": "From company bonus pool to individual bonus",
+          "caption": "Each layer follows published rules in the bonus policy; individual results must be approved before reaching payroll.",
+          "alt": "Four-step diagram: set the bonus pool from profit, split it across units by result multipliers, allocate to individuals by rating and pay, approve and pay through payroll.",
+          "steps": [
+            {
+              "label": "Company pool",
+              "detail": "Based on actual profit and revenue"
+            },
+            {
+              "label": "Unit pool",
+              "detail": "Unit result multiplier"
+            },
+            {
+              "label": "Individual bonus",
+              "detail": "Reference pay × rating multiplier"
+            },
+            {
+              "label": "Approve and pay",
+              "detail": "Into the payout payroll"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: an employee's target bonus is one month's pay. The company hits 100% of its profit plan (multiplier 1.0), the unit reaches 110% (multiplier 1.1) and the employee is rated Good (multiplier 1.2). On a VND 20 million salary, bonus = 20 million × 1 × 1.0 × 1.1 × 1.2 = VND 26.4 million before tax, added to taxable income in the payout period."
+      },
+      {
+        "type": "h2",
+        "text": "Principles for a fair, sustainable link"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Rate first, decide pay later: separate the review meeting from the pay meeting so managers do not rate to justify a desired amount.",
+          "Calibrate ratings across departments before applying the matrix, so lenient teams do not end up with more outstanding ratings.",
+          "Publish the rules: the merit matrix, bonus multipliers and eligibility, such as minimum service in the period.",
+          "Control the budget: model total cost before finalising and adjust matrix percentages if it overruns.",
+          "Check for gaps: review increases by gender, department and tenure to detect bias.",
+          "Allow appeals against ratings within a set window before payment."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giving everyone the same increase and calling it merit pay.",
+          "No budget up front, so proposals are cut pro rata afterwards and ratings lose meaning.",
+          "Tying 100% of the bonus to a single measure such as sales, encouraging short-term behaviour.",
+          "An unpublished bonus policy, contrary to the spirit of Article 104 and a source of suspicion.",
+          "Withholding bonuses from leavers without clear rules in the policy, which invites disputes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports performance-based pay"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, KPI results are rated on the scale captured when the period opened, then approved, published, open to appeal and locked. Performance bonuses are prepared and approved in the Performance module and then passed to Payroll as draft entries, so the payroll team can check them before the payout period, where personal income tax is calculated. For pay rises, salary adjustment forms for individuals or whole departments go through approval and automatically create a contract annex. An automatic merit matrix driven by review results is on the roadmap and not yet available; companies can apply their own matrix and enter the results in salary adjustment forms."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Must the bonus policy be in writing?",
+        "a": "Article 104 requires the employer to decide the bonus policy and publish it at the workplace after consulting the employee representative organisation where one exists. A written policy is the best way to publish it and avoid disputes."
+      },
+      {
+        "q": "Merit increase or one-off bonus?",
+        "a": "Use both. Increases reflect sustained capability and pay position; one-off bonuses suit short-term results or employees near the top of their range."
+      },
+      {
+        "q": "What is compa-ratio?",
+        "a": "The ratio of current pay to the midpoint of the role's pay range. Below 100% means pay is below the reference point; above 100% means above it."
+      },
+      {
+        "q": "Are performance bonuses subject to social insurance?",
+        "a": "Bonuses under Article 104 based on business results and task completion are generally outside the insurable salary, but regular, stable payments need separate review. Check the current regulation."
+      },
+      {
+        "q": "Do employees rated below expectations get a bonus?",
+        "a": "It depends on the bonus policy. Commonly they receive no merit increase and a low or zero bonus multiplier, together with a performance improvement plan."
+      }
+    ]
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "key": "no-code-hr-automation",
+  "published": "2026-12-16",
+  "cover": "automation",
+  "modules": [
+    "nocode",
+    "workflow"
+  ],
+  "related": [
+    "digital-approval-workflows",
+    "hr-digital-transformation",
+    "hr-analytics-dashboard",
+    "ai-agents-in-hr",
+    "employee-self-service-mobile"
+  ],
+  "vi": {
+    "slug": "tu-dong-hoa-quy-trinh-nhan-su-khong-can-code",
+    "title": "Tự động hoá quy trình nhân sự không cần code: cách làm đúng",
+    "description": "Tự động hoá quy trình nhân sự không cần code: quy trình nào nên làm trước, cấu trúc khi–nếu–thì, cách kiểm thử, phân quyền kích hoạt và quản trị rủi ro.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tự động hoá quy trình nhân sự không cần code cho phép bộ phận nhân sự tự thiết kế biểu mẫu, luồng duyệt và quy tắc nhắc việc mà không phải chờ đội lập trình. Một phòng nhân sự trung bình mất nhiều giờ mỗi tuần cho các việc lặp lại: nhắc hợp đồng sắp hết hạn, nhắc nhân viên nộp hồ sơ còn thiếu, chuyển đơn cho đúng người duyệt, gửi lời chào ngày đầu đi làm. Công cụ no-code giúp giải phóng thời gian đó, nhưng cũng có thể tạo ra hỗn loạn nếu ai cũng tự dựng quy tắc mà không có kiểm soát. Bài viết hướng dẫn chọn quy trình để tự động hoá trước, cách thiết kế quy tắc, kiểm thử và quản trị để tự động hoá thực sự giúp ích."
+      },
+      {
+        "type": "h2",
+        "text": "No-code trong nhân sự là gì và khác gì phần mềm đóng gói"
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm nhân sự đóng gói cung cấp sẵn các nghiệp vụ chuẩn như hồ sơ, chấm công, tính lương. Nhưng mỗi doanh nghiệp lại có những biểu mẫu và luồng riêng: đơn đề xuất mua đồng phục, phiếu đánh giá cuối thử việc theo mẫu nội bộ, quy trình xin xác nhận thu nhập để vay ngân hàng. Trước đây, mỗi yêu cầu như vậy phải đặt hàng lập trình, chờ hàng tuần. Nền tảng no-code cho phép người dùng nghiệp vụ tự kéo thả trường dữ liệu, cấu hình người duyệt và quy tắc tự động bằng giao diện, trong khuôn khổ phân quyền do quản trị hệ thống thiết lập."
+      },
+      {
+        "type": "p",
+        "text": "Điểm khác biệt quan trọng là no-code không thay thế các phân hệ lõi. Tính lương, khoá công, đóng bảo hiểm vẫn nên chạy trên logic đã được kiểm chứng. No-code phù hợp nhất cho phần “mềm” bao quanh: thu thập thông tin, điều phối phê duyệt, nhắc việc và thông báo."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình nhân sự nào nên tự động hoá trước"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "priority",
+          "kind": "matrix",
+          "title": "Chọn quy trình để tự động hoá trước",
+          "caption": "Ưu tiên việc lặp lại nhiều, quy tắc rõ và rủi ro thấp; để sau những việc cần phán đoán hoặc tác động tiền lương.",
+          "alt": "Bảng đánh giá quy trình theo tần suất, độ rõ của quy tắc và rủi ro: nhắc hợp đồng hết hạn và nhắc hồ sơ thiếu nên làm trước; luồng duyệt đơn làm tiếp; điều chỉnh lương không tự động hoá quyết định.",
+          "corner": "Quy trình",
+          "columns": [
+            "Tần suất",
+            "Quy tắc",
+            "Rủi ro",
+            "Ưu tiên"
+          ],
+          "rows": [
+            {
+              "label": "Nhắc hợp đồng hết hạn",
+              "cells": [
+                "Cao",
+                "Rõ",
+                "Thấp",
+                "Làm ngay"
+              ]
+            },
+            {
+              "label": "Nhắc hồ sơ còn thiếu",
+              "cells": [
+                "Cao",
+                "Rõ",
+                "Thấp",
+                "Làm ngay"
+              ]
+            },
+            {
+              "label": "Chuyển đơn đúng người duyệt",
+              "cells": [
+                "Cao",
+                "Rõ",
+                "Trung bình",
+                "Làm tiếp"
+              ]
+            },
+            {
+              "label": "Chào mừng nhân viên mới",
+              "cells": [
+                "Trung bình",
+                "Rõ",
+                "Thấp",
+                "Làm tiếp"
+              ]
+            },
+            {
+              "label": "Điều chỉnh lương",
+              "cells": [
+                "Thấp",
+                "Cần phán đoán",
+                "Cao",
+                "Chỉ nhắc, người quyết"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc chung: tự động hoá những gì lặp lại nhiều, có quy tắc rõ ràng và nếu sai thì hậu quả nhỏ. Với những việc tác động đến tiền lương, hợp đồng hoặc kỷ luật, tự động hoá chỉ nên dừng ở mức nhắc việc và chuẩn bị dữ liệu, còn quyết định vẫn do con người đưa ra."
+      },
+      {
+        "type": "h3",
+        "text": "Những ứng dụng phổ biến"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhắc quản lý và HR trước 30 ngày khi hợp đồng lao động hoặc thời gian thử việc sắp kết thúc.",
+          "Nhắc nhân viên mới bổ sung giấy tờ còn thiếu sau ngày đầu đi làm, lặp lại đến khi đủ.",
+          "Tự chuyển đơn nghỉ phép, đề xuất mua sắm cho đúng cấp duyệt theo phòng ban và giá trị.",
+          "Gửi lời chào mừng và lịch tuần đầu cho nhân viên mới, thông báo cho đội nhóm.",
+          "Nhắc nhân viên và quản lý khi kỳ đánh giá sắp đến hạn mà chưa hoàn thành.",
+          "Tạo công việc cho bộ phận IT cấp tài khoản, thiết bị khi có quyết định tiếp nhận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc một quy tắc tự động: khi – nếu – thì"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "rule",
+          "kind": "flow",
+          "title": "Cấu trúc quy tắc tự động hoá",
+          "caption": "Mỗi quy tắc nên đọc được thành một câu tiếng Việt rõ nghĩa trước khi bật.",
+          "alt": "Sơ đồ bốn bước của một quy tắc tự động: khi có sự kiện hoặc đến lịch; nếu thoả điều kiện; thì thực hiện hành động như gửi thông báo, tạo công việc; lặp lại theo chu kỳ đến khi điều kiện không còn đúng.",
+          "steps": [
+            {
+              "label": "KHI",
+              "detail": "Sự kiện xảy ra hoặc đến lịch"
+            },
+            {
+              "label": "NẾU",
+              "detail": "Thoả điều kiện dữ liệu"
+            },
+            {
+              "label": "THÌ",
+              "detail": "Gửi nhắc, tạo việc, cập nhật trường"
+            },
+            {
+              "label": "LẶP LẠI",
+              "detail": "Theo chu kỳ đến khi hết điều kiện"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: KHI đến 8 giờ sáng mỗi thứ Hai, NẾU có hợp đồng lao động hết hạn trong 30 ngày tới và chưa có đề xuất tái ký, THÌ gửi thông báo cho quản lý trực tiếp và HR phụ trách, kèm danh sách. LẶP LẠI hằng tuần cho đến khi có quyết định. Nếu viết ra thành câu mà thấy khó hiểu, quy tắc đó sẽ khó vận hành và khó gỡ lỗi."
+      },
+      {
+        "type": "h3",
+        "text": "Những lỗi thiết kế thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Điều kiện quá rộng, gửi hàng trăm thông báo mỗi ngày khiến mọi người bỏ qua.",
+          "Hai quy tắc chồng lấn cùng cập nhật một trường, tạo vòng lặp.",
+          "Người nhận là một cá nhân cụ thể thay vì vai trò, khi người đó nghỉ thì luồng bị đứt.",
+          "Không có điều kiện dừng, nhân viên đã nộp đủ hồ sơ vẫn bị nhắc.",
+          "Thông báo chứa dữ liệu nhạy cảm như mức lương gửi qua kênh không bảo mật."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm thử, kích hoạt và quản trị tự động hoá"
+      },
+      {
+        "type": "p",
+        "text": "Tự động hoá chạy âm thầm nên khi sai thì sai hàng loạt. Do đó cần quy trình quản trị tương tự quản lý thay đổi trong công nghệ thông tin. Người dựng quy tắc không nhất thiết là người được kích hoạt; quy tắc mới nên chạy thử trên dữ liệu mẫu hoặc một phòng ban trước; mọi lần chạy phải để lại nhật ký; và hệ thống nên tự tạm dừng khi một quy tắc liên tục lỗi."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "governance",
+          "kind": "compare",
+          "title": "Tự động hoá có kiểm soát và tự phát",
+          "caption": "Sự khác biệt nằm ở quy trình quản trị, không phải ở công cụ.",
+          "alt": "So sánh hai cách làm: tự phát với quy tắc không ai sở hữu, bật ngay không thử, không nhật ký; có kiểm soát với chủ sở hữu rõ, chạy thử, phân quyền kích hoạt, nhật ký và tự dừng khi lỗi.",
+          "left": {
+            "title": "Tự phát",
+            "items": [
+              "Không rõ ai sở hữu quy tắc",
+              "Bật ngay, không chạy thử",
+              "Ai cũng kích hoạt được",
+              "Không có nhật ký chạy"
+            ]
+          },
+          "right": {
+            "title": "Có kiểm soát",
+            "items": [
+              "Mỗi quy tắc có chủ sở hữu",
+              "Chạy thử trước khi bật",
+              "Kích hoạt cần quyền riêng",
+              "Nhật ký và tự dừng khi lỗi"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Danh mục kiểm soát trước khi bật một quy tắc"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Quy tắc đã được mô tả thành câu, có chủ sở hữu và mục đích rõ.",
+          "Đã chạy thử, kiểm tra số lượng bản ghi bị tác động có hợp lý không.",
+          "Người nhận được xác định theo vai trò, có người dự phòng.",
+          "Nội dung thông báo không chứa dữ liệu cá nhân vượt quá mức cần thiết.",
+          "Có điều kiện dừng và tần suất phù hợp.",
+          "Người có thẩm quyền đã phê duyệt kích hoạt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tự động hoá và bảo vệ dữ liệu cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi quy tắc tự động là một hoạt động xử lý dữ liệu cá nhân của người lao động. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026 yêu cầu xử lý đúng mục đích, tối thiểu và có biện pháp bảo vệ. Khi tích hợp với hệ thống bên ngoài qua webhook hoặc API, doanh nghiệp cần xác định rõ dữ liệu nào được gửi đi, gửi cho ai và vì sao. Doanh nghiệp nên đối chiếu văn bản hiện hành và quy chế nội bộ về dữ liệu trước khi bật các luồng gửi dữ liệu ra ngoài."
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường hiệu quả tự động hoá"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một doanh nghiệp 400 nhân viên trước đây mất khoảng 6 giờ mỗi tuần để rà soát và nhắc hợp đồng, hồ sơ thiếu, đơn chờ duyệt. Sau khi bật năm quy tắc nhắc việc, thời gian này giảm còn khoảng 1 giờ dành cho xử lý ngoại lệ. Ngoài thời gian, nên theo dõi số đơn quá hạn duyệt, số hợp đồng hết hạn mà chưa có quyết định và tỷ lệ hồ sơ nhân viên mới đầy đủ sau hai tuần. Nếu số thông báo tăng mà các chỉ số này không cải thiện, quy tắc đang tạo ra tiếng ồn chứ không tạo ra giá trị."
+      },
+      {
+        "type": "h2",
+        "text": "No-code và tự động hoá trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Nền tảng no-code của HROnline có trình dựng biểu mẫu kéo thả với 27 loại trường, quy trình duyệt nhiều bước và quy tắc tự động theo cấu trúc KHI – NẾU – THÌ – LẶP LẠI. Thư viện có 85 mẫu tự động hoá trong 13 nhóm; áp dụng mẫu chỉ tạo bản nháp, việc kích hoạt cần quyền riêng. Quy tắc lỗi liên tục sẽ tự tạm dừng, mọi lần chạy được ghi nhật ký, và webhook gửi ra ngoài được ký HMAC. Kênh SMS, Zalo, Teams và nhập, xuất định nghĩa biểu mẫu đang trong lộ trình phát triển."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tự động hoá không cần code có thay được phần mềm nhân sự không?",
+        "a": "Không. No-code phù hợp cho biểu mẫu, luồng duyệt và nhắc việc đặc thù; các nghiệp vụ lõi như tính lương, chấm công, bảo hiểm nên chạy trên phân hệ chuyên dụng đã được kiểm chứng."
+      },
+      {
+        "q": "Ai nên được quyền tạo và kích hoạt quy tắc tự động?",
+        "a": "Có thể cho nhiều người dựng bản nháp, nhưng quyền kích hoạt nên giới hạn ở người có thẩm quyền, sau khi quy tắc đã được chạy thử và có chủ sở hữu rõ ràng."
+      },
+      {
+        "q": "Có nên tự động duyệt đơn nghỉ phép không?",
+        "a": "Có thể tự động chuyển đơn đúng người duyệt và nhắc khi quá hạn. Việc tự động chấp thuận chỉ nên cân nhắc cho trường hợp rủi ro rất thấp và theo quy chế nội bộ rõ ràng."
+      },
+      {
+        "q": "Làm sao tránh tình trạng quá nhiều thông báo?",
+        "a": "Gộp thông báo theo lịch, đặt điều kiện dừng, gửi theo vai trò và định kỳ rà soát xem thông báo nào không dẫn đến hành động thì tắt đi."
+      },
+      {
+        "q": "Tự động hoá có cần tuân thủ quy định bảo vệ dữ liệu cá nhân không?",
+        "a": "Có. Mỗi quy tắc là một hoạt động xử lý dữ liệu, cần đúng mục đích, tối thiểu dữ liệu và kiểm soát việc gửi dữ liệu ra hệ thống bên ngoài."
+      }
+    ]
+  },
+  "en": {
+    "slug": "no-code-hr-automation",
+    "title": "No-Code HR Automation: How to Do It Right",
+    "description": "No-code HR automation: which processes to automate first, the when-if-then rule structure, testing, activation permissions and managing operational risk.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "No-code HR automation lets HR design its own forms, approval flows and reminder rules without waiting for developers. An average HR team spends hours every week on repetitive work: chasing expiring contracts, reminding staff about missing documents, routing requests to the right approver, sending first-day welcomes. No-code tools free up that time, but they can also create chaos if everyone builds rules without control. This guide covers which processes to automate first, how to design rules, and how to test and govern automation so it actually helps."
+      },
+      {
+        "type": "h2",
+        "text": "What no-code means in HR and how it differs from packaged software"
+      },
+      {
+        "type": "p",
+        "text": "Packaged HR software provides standard processes such as records, attendance and payroll. But every company has its own forms and flows: a uniform purchase request, an internal end-of-probation review, an income confirmation request for a bank loan. Previously each request meant commissioning development and waiting weeks. A no-code platform lets business users drag and drop fields, configure approvers and automation rules through an interface, within permissions set by system administrators."
+      },
+      {
+        "type": "p",
+        "text": "Crucially, no-code does not replace core modules. Payroll, timesheet closing and insurance should still run on proven logic. No-code fits best around the edges: collecting information, routing approvals, reminders and notifications."
+      },
+      {
+        "type": "h2",
+        "text": "Which HR processes to automate first"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "priority",
+          "kind": "matrix",
+          "title": "Choosing processes to automate first",
+          "caption": "Prioritise frequent, rule-based, low-risk work; leave judgement calls and pay-affecting decisions for later.",
+          "alt": "Table rating processes by frequency, rule clarity and risk: expiring contract and missing document reminders first; request routing next; salary adjustment decisions are not automated.",
+          "corner": "Process",
+          "columns": [
+            "Frequency",
+            "Rules",
+            "Risk",
+            "Priority"
+          ],
+          "rows": [
+            {
+              "label": "Contract expiry reminder",
+              "cells": [
+                "High",
+                "Clear",
+                "Low",
+                "Now"
+              ]
+            },
+            {
+              "label": "Missing document reminder",
+              "cells": [
+                "High",
+                "Clear",
+                "Low",
+                "Now"
+              ]
+            },
+            {
+              "label": "Route to right approver",
+              "cells": [
+                "High",
+                "Clear",
+                "Medium",
+                "Next"
+              ]
+            },
+            {
+              "label": "New hire welcome",
+              "cells": [
+                "Medium",
+                "Clear",
+                "Low",
+                "Next"
+              ]
+            },
+            {
+              "label": "Salary adjustment",
+              "cells": [
+                "Low",
+                "Judgement",
+                "High",
+                "Remind only"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The general rule: automate what is frequent, clearly rule-based and low-impact if wrong. For anything affecting pay, contracts or discipline, automation should stop at reminders and data preparation; people still make the decision."
+      },
+      {
+        "type": "h3",
+        "text": "Common uses"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Remind managers and HR 30 days before a labour contract or probation ends.",
+          "Remind new hires to submit missing documents after day one, repeating until complete.",
+          "Route leave and purchase requests to the right approval level by department and value.",
+          "Send a welcome and first-week schedule to new hires and notify the team.",
+          "Remind staff and managers when a review cycle is due but incomplete.",
+          "Create IT tasks for accounts and equipment when an onboarding decision is issued."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rule structure: when – if – then"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "rule",
+          "kind": "flow",
+          "title": "Structure of an automation rule",
+          "caption": "Every rule should read as one clear sentence before it is switched on.",
+          "alt": "Four-step diagram of an automation rule: when an event occurs or a schedule fires; if conditions are met; then act, such as notify or create a task; repeat on a cycle until the condition no longer holds.",
+          "steps": [
+            {
+              "label": "WHEN",
+              "detail": "Event occurs or schedule fires"
+            },
+            {
+              "label": "IF",
+              "detail": "Data conditions are met"
+            },
+            {
+              "label": "THEN",
+              "detail": "Remind, create task, update field"
+            },
+            {
+              "label": "REPEAT",
+              "detail": "On a cycle until resolved"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "p",
+        "text": "Example: WHEN it is 8 a.m. every Monday, IF a labour contract expires within 30 days and has no renewal proposal, THEN notify the line manager and the responsible HR officer with the list. REPEAT weekly until a decision is made. If the sentence is hard to read, the rule will be hard to run and debug."
+      },
+      {
+        "type": "h3",
+        "text": "Common design mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Conditions so broad they send hundreds of notifications a day and people ignore them.",
+          "Two overlapping rules updating the same field, creating a loop.",
+          "Recipients set as a named person rather than a role, so the flow breaks when they leave.",
+          "No stop condition, so staff who have submitted everything are still reminded.",
+          "Notifications containing sensitive data such as salary sent over insecure channels."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Testing, activation and governance"
+      },
+      {
+        "type": "p",
+        "text": "Automation runs silently, so when it goes wrong it goes wrong at scale. It needs governance similar to IT change management. The person who builds a rule need not be the one allowed to activate it; new rules should run on sample data or one department first; every run must be logged; and the system should pause a rule that keeps failing."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "governance",
+          "kind": "compare",
+          "title": "Governed versus ad hoc automation",
+          "caption": "The difference lies in governance, not in the tool.",
+          "alt": "Comparison of two approaches: ad hoc with unowned rules, switched on untested, no logs; governed with clear owners, test runs, activation permissions, logs and automatic pause on errors.",
+          "left": {
+            "title": "Ad hoc",
+            "items": [
+              "Nobody owns the rule",
+              "Switched on untested",
+              "Anyone can activate",
+              "No run log"
+            ]
+          },
+          "right": {
+            "title": "Governed",
+            "items": [
+              "Every rule has an owner",
+              "Test run before activation",
+              "Activation needs permission",
+              "Logs and auto-pause on errors"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Checklist before switching a rule on"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "The rule is written as a sentence with an owner and a clear purpose.",
+          "It has been test-run and the number of affected records looks sensible.",
+          "Recipients are defined by role, with a backup.",
+          "Notification content contains no more personal data than necessary.",
+          "There is a stop condition and a sensible frequency.",
+          "An authorised person has approved activation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Automation and personal data protection"
+      },
+      {
+        "type": "p",
+        "text": "Every automation rule is a processing activity on employees' personal data. The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, require purpose-bound, minimal processing with safeguards. When integrating with external systems via webhooks or APIs, define what data is sent, to whom and why. Check current regulations and internal data policies before enabling flows that send data outside."
+      },
+      {
+        "type": "h2",
+        "text": "Measuring automation results"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 400-employee company used to spend about six hours a week reviewing and chasing contracts, missing documents and pending approvals. After switching on five reminder rules, this fell to about one hour spent on exceptions. Beyond time, track overdue approvals, expiring contracts without a decision and the share of new-hire files complete after two weeks. If notifications rise but these metrics do not improve, the rules are creating noise, not value."
+      },
+      {
+        "type": "h2",
+        "text": "No-code and automation in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's no-code platform offers a drag-and-drop form builder with 27 field types, multi-step approval flows and automation rules built as WHEN – IF – THEN – REPEAT. The library holds 85 automation templates in 13 groups; applying a template only creates a draft, and activation requires a separate permission. Rules that keep failing pause automatically, every run is logged, and outbound webhooks are HMAC-signed. SMS, Zalo and Teams channels and form definition import and export are on the roadmap."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can no-code automation replace HR software?",
+        "a": "No. No-code suits company-specific forms, approval flows and reminders; core processes such as payroll, attendance and insurance should run on proven dedicated modules."
+      },
+      {
+        "q": "Who should be allowed to create and activate automation rules?",
+        "a": "Many people can build drafts, but activation should be limited to authorised people, after a test run and with a clear owner."
+      },
+      {
+        "q": "Should leave requests be approved automatically?",
+        "a": "You can automatically route requests to the right approver and remind them when overdue. Automatic approval should only be considered for very low-risk cases under clear internal policy."
+      },
+      {
+        "q": "How do we avoid notification overload?",
+        "a": "Batch notifications on a schedule, set stop conditions, send by role and regularly switch off notifications that lead to no action."
+      },
+      {
+        "q": "Does automation have to comply with personal data rules?",
+        "a": "Yes. Each rule is a data processing activity and must be purpose-bound, minimal and controlled when sending data to external systems."
+      }
+    ]
+  }
+}

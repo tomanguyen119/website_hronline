@@ -1,0 +1,423 @@
+{
+  "key": "social-insurance-sickness-benefit",
+  "published": "2026-11-11",
+  "cover": "timesheet",
+  "modules": [
+    "insurance-tax"
+  ],
+  "related": [
+    "sick-and-maternity-leave-timekeeping",
+    "maternity-benefits-guide",
+    "social-insurance-law-2024",
+    "insurance-enrollment-changes",
+    "insurable-salary-components"
+  ],
+  "vi": {
+    "slug": "che-do-om-dau-bhxh",
+    "title": "Chế độ ốm đau BHXH: điều kiện, mức hưởng và cách tính 2026",
+    "description": "Chế độ ốm đau BHXH theo Luật BHXH 2024: điều kiện hưởng, số ngày tối đa, mức 75% và cách tính theo ngày, quy trình hồ sơ, ví dụ và lỗi doanh nghiệp hay gặp.",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chế độ ốm đau BHXH là khoản trợ cấp quỹ BHXH trả thay tiền lương khi người lao động phải nghỉ việc vì ốm, tai nạn không phải tai nạn lao động hoặc để chăm con nhỏ ốm. Với doanh nghiệp, đây là nghiệp vụ phát sinh hằng tháng: nhận giấy nghỉ ốm, chấm công đúng loại nghỉ, lập hồ sơ đề nghị, theo dõi kết quả và điều chỉnh bảng lương, mức đóng. Luật BHXH số 41/2024/QH15, hiệu lực từ 01/07/2025, giữ khung cơ bản của chế độ nhưng có một số điều chỉnh về cách tính và thủ tục. Bài viết tóm tắt điều kiện, thời gian hưởng, mức hưởng, quy trình hồ sơ và ví dụ tính cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Điều kiện hưởng chế độ ốm đau BHXH"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người lao động đang tham gia BHXH bắt buộc, nghỉ việc do ốm đau hoặc tai nạn không phải tai nạn lao động, có xác nhận của cơ sở khám bệnh, chữa bệnh theo quy định.",
+          "Nghỉ việc để chăm sóc con dưới 7 tuổi bị ốm, có xác nhận của cơ sở khám bệnh, chữa bệnh.",
+          "Nghỉ việc để điều trị một số trường hợp khác theo quy định của Luật BHXH 2024, như hiến bộ phận cơ thể, theo điều kiện cụ thể.",
+          "Không thuộc các trường hợp loại trừ, như ốm đau do tự hủy hoại sức khỏe, sử dụng chất ma túy, say rượu theo quy định, hoặc nghỉ trùng với thời gian nghỉ phép, nghỉ không lương, tạm hoãn hợp đồng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thời gian hưởng trong một năm"
+      },
+      {
+        "type": "p",
+        "text": "Thời gian tối đa hưởng chế độ ốm đau tính theo ngày làm việc, không kể ngày nghỉ lễ, Tết và nghỉ hằng tuần, và phụ thuộc thời gian đã đóng BHXH. Với điều kiện làm việc bình thường, mức tối đa là 30 ngày/năm nếu đóng dưới 15 năm, 40 ngày nếu đóng từ đủ 15 năm đến dưới 30 năm và 60 ngày nếu đóng từ đủ 30 năm trở lên. Người làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở nơi có phụ cấp khu vực cao được hưởng thời gian dài hơn; doanh nghiệp đối chiếu Luật BHXH 41/2024/QH15 cho từng trường hợp."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sick-days",
+          "kind": "bars",
+          "title": "Số ngày tối đa hưởng ốm đau mỗi năm",
+          "caption": "Điều kiện làm việc bình thường, theo số năm đã đóng BHXH; người mắc bệnh thuộc danh mục cần điều trị dài ngày áp dụng quy định riêng.",
+          "alt": "Biểu đồ cột: đóng dưới 15 năm tối đa 30 ngày; từ 15 đến dưới 30 năm tối đa 40 ngày; từ 30 năm trở lên tối đa 60 ngày làm việc mỗi năm.",
+          "unit": "ngày làm việc/năm",
+          "items": [
+            {
+              "label": "Đóng dưới 15 năm",
+              "value": 30,
+              "tone": "muted"
+            },
+            {
+              "label": "15 đến dưới 30 năm",
+              "value": 40,
+              "tone": "base"
+            },
+            {
+              "label": "Từ 30 năm",
+              "value": 60,
+              "tone": "accent"
+            }
+          ],
+          "note": "Điều kiện bình thường; đối chiếu luật hiện hành"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người mắc bệnh thuộc danh mục bệnh cần chữa trị dài ngày do Bộ Y tế ban hành được hưởng thời gian dài hơn, với mức hưởng giảm dần sau giai đoạn đầu.",
+          "Nghỉ chăm con ốm có giới hạn số ngày mỗi năm theo độ tuổi của con; nếu cả cha và mẹ cùng tham gia BHXH, mỗi người đều có thể được hưởng theo điều kiện luật định.",
+          "Sau thời gian ốm đau, người lao động sức khỏe chưa phục hồi có thể được nghỉ dưỡng sức, phục hồi sức khỏe theo quy định."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính mức hưởng chế độ ốm đau"
+      },
+      {
+        "type": "p",
+        "text": "Mức hưởng chế độ ốm đau thông thường bằng 75% tiền lương đóng BHXH của tháng liền kề trước tháng nghỉ việc. Mức hưởng một ngày bằng mức hưởng tháng chia cho 24 ngày; nghỉ nửa ngày được tính bằng một nửa mức hưởng một ngày. Trường hợp người lao động mới bắt đầu làm việc hoặc nghỉ ngay trong tháng đầu tham gia, tiền lương tính hưởng là tiền lương đóng của chính tháng đó."
+      },
+      {
+        "type": "p",
+        "text": "Trong những ngày hưởng chế độ, doanh nghiệp không trả lương cho ngày nghỉ, trừ khi quy chế hoặc thỏa ước có chính sách bù thêm. Nếu nghỉ từ 14 ngày làm việc trở lên trong tháng, người lao động và doanh nghiệp không đóng BHXH tháng đó, và thời gian này vẫn được tính là thời gian tham gia BHXH theo quy định."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ giả định"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định 1: nhân viên U có tiền lương đóng BHXH 12 triệu đồng/tháng, đã đóng 6 năm, nghỉ ốm 5 ngày làm việc trong tháng 9/2026 có giấy xác nhận."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mức hưởng một ngày: 12 triệu ÷ 24 × 75% = 375.000 đồng.",
+          "Trợ cấp 5 ngày: 1.875.000 đồng, do quỹ BHXH chi trả.",
+          "Bảng lương tháng 9 trừ 5 ngày công nghỉ ốm; U vẫn đóng BHXH tháng 9 vì nghỉ dưới 14 ngày làm việc."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định 2: nhân viên V có cùng mức lương đóng, phẫu thuật và nghỉ 16 ngày làm việc trong tháng 10/2026. Trợ cấp ốm đau là 16 × 375.000 = 6 triệu đồng. Vì nghỉ từ 14 ngày làm việc trở lên, doanh nghiệp báo giảm và không đóng BHXH tháng 10 cho V, rồi báo tăng lại từ tháng 11. Tổng số ngày V đã hưởng trong năm cần theo dõi để không vượt mức 30 ngày nếu V đóng dưới 15 năm."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình hồ sơ hưởng chế độ"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sick-flow",
+          "kind": "flow",
+          "title": "Luồng xử lý một trường hợp nghỉ ốm",
+          "caption": "Từ giấy nghỉ ốm đến khi người lao động nhận tiền; dữ liệu nghỉ phải khớp giữa chấm công, bảng lương và hồ sơ BHXH.",
+          "alt": "Luồng sáu bước: người lao động nộp giấy nghỉ ốm, HR ghi nhận loại nghỉ trên chấm công, kiểm tra số ngày đã hưởng, lập danh sách đề nghị, nộp cơ quan BHXH, nhận kết quả và chi trả.",
+          "steps": [
+            {
+              "label": "Nộp giấy nghỉ",
+              "detail": "Giấy xác nhận của cơ sở y tế"
+            },
+            {
+              "label": "Ghi nhận chấm công",
+              "detail": "Loại nghỉ ốm hưởng BHXH"
+            },
+            {
+              "label": "Kiểm tra số ngày",
+              "detail": "Lũy kế trong năm, điều kiện"
+            },
+            {
+              "label": "Lập danh sách đề nghị",
+              "detail": "Theo mẫu hiện hành"
+            },
+            {
+              "label": "Nộp cơ quan BHXH",
+              "detail": "Điện tử, theo đợt"
+            },
+            {
+              "label": "Nhận kết quả, chi trả",
+              "detail": "Qua doanh nghiệp hoặc tài khoản"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Người lao động nộp giấy chứng nhận nghỉ việc hưởng BHXH hoặc giấy ra viện cho doanh nghiệp trong thời hạn luật định sau khi đi làm lại; nhiều cơ sở y tế đã liên thông dữ liệu điện tử với cơ quan BHXH.",
+          "HR ghi nhận đúng loại nghỉ trên bảng chấm công, tách khỏi nghỉ phép năm và nghỉ không lương.",
+          "Kiểm tra lũy kế số ngày đã hưởng trong năm và điều kiện của từng trường hợp.",
+          "Lập danh sách đề nghị giải quyết theo mẫu của Quyết định 366/QĐ-BHXH và nộp qua giao dịch điện tử.",
+          "Nhận kết quả, chi trả cho người lao động hoặc theo dõi việc cơ quan BHXH chi trực tiếp vào tài khoản."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Có nên bù thêm lương cho ngày nghỉ ốm?"
+      },
+      {
+        "type": "p",
+        "text": "Mức 75% khiến thu nhập của người lao động giảm trong những ngày ốm, nhất là với người có nhiều khoản không tính vào tiền lương đóng. Một số doanh nghiệp chọn bù thêm phần chênh lệch như một phúc lợi. Nếu làm vậy, cần lưu ý ba điểm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ghi rõ chính sách trong quy chế lương hoặc thỏa ước lao động tập thể: đối tượng, số ngày tối đa được bù, cách tính.",
+          "Khoản bù do doanh nghiệp trả là thu nhập từ tiền lương, tiền công và chịu thuế TNCN như bình thường, khác với trợ cấp từ quỹ BHXH.",
+          "Không được vì bù lương mà bỏ qua việc lập hồ sơ hưởng chế độ; người lao động vẫn có quyền nhận trợ cấp từ quỹ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chính sách bù lương rõ ràng giúp người lao động yên tâm nghỉ khi thực sự ốm, hạn chế tình trạng đi làm khi chưa khỏe, và giúp HR trả lời thắc mắc nhất quán."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Vừa trả lương đầy đủ vừa lập hồ sơ hưởng ốm đau cho cùng ngày nghỉ.",
+          "Ghi nhận nghỉ ốm thành nghỉ phép năm, làm người lao động mất quyền hưởng.",
+          "Không theo dõi lũy kế, lập hồ sơ vượt số ngày tối đa và bị từ chối.",
+          "Quên báo giảm khi nghỉ từ 14 ngày làm việc trở lên trong tháng.",
+          "Nộp hồ sơ quá hạn khiến người lao động chậm nhận tiền."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Giải quyết chế độ ốm đau trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, đơn nghỉ ốm được ghi nhận qua phân hệ Đơn từ và chuyển sang chấm công với đúng loại nghỉ. Phân hệ Bảo hiểm & Thuế TNCN có màn hình giải quyết chế độ, mô phỏng mức hưởng theo chính sách đang hiệu lực và gợi ý báo giảm khi số ngày nghỉ trong tháng đến ngưỡng. Hồ sơ đề nghị được lập theo đợt và xuất file để nộp; kết quả được nhập lại để đối chiếu. Doanh nghiệp vẫn cần kiểm tra điều kiện cụ thể theo văn bản hiện hành."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mức hưởng chế độ ốm đau BHXH là bao nhiêu?",
+        "a": "Thông thường bằng 75% tiền lương đóng BHXH của tháng liền kề trước khi nghỉ; mức một ngày bằng mức tháng chia 24."
+      },
+      {
+        "q": "Đóng BHXH dưới 15 năm được nghỉ ốm bao nhiêu ngày?",
+        "a": "Tối đa 30 ngày làm việc mỗi năm trong điều kiện làm việc bình thường; công việc nặng nhọc, độc hại được hưởng dài hơn theo Luật BHXH 41/2024/QH15."
+      },
+      {
+        "q": "Nghỉ ốm có được trả lương không?",
+        "a": "Doanh nghiệp không trả lương cho ngày nghỉ hưởng chế độ, quỹ BHXH trả trợ cấp. Doanh nghiệp có thể bù thêm nếu quy chế hoặc thỏa ước quy định."
+      },
+      {
+        "q": "Nghỉ ốm cả tháng có phải đóng BHXH không?",
+        "a": "Nghỉ từ 14 ngày làm việc trở lên trong tháng thì không đóng BHXH tháng đó; doanh nghiệp báo giảm và báo tăng lại khi người lao động đi làm."
+      },
+      {
+        "q": "Nghỉ chăm con ốm có được hưởng không?",
+        "a": "Có, khi con dưới 7 tuổi bị ốm và có xác nhận của cơ sở y tế, trong giới hạn số ngày theo độ tuổi của con."
+      }
+    ]
+  },
+  "en": {
+    "slug": "social-insurance-sickness-benefit",
+    "title": "Social insurance sickness benefit in Vietnam: rules for 2026",
+    "description": "Social insurance sickness benefit in Vietnam under the 2024 law: eligibility, maximum days, the 75% rate and daily calculation, filing steps and examples.",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The social insurance sickness benefit replaces salary when an employee misses work because of illness, a non-occupational accident or caring for a sick young child. For employers it is a monthly routine: receive sick notes, record the right leave type, file claims, track results and adjust payroll and contributions. Social Insurance Law 41/2024/QH15, effective 1 July 2025, keeps the core of the benefit with some changes to calculation and procedure. This guide covers eligibility, duration, amount, filing and worked examples."
+      },
+      {
+        "type": "h2",
+        "text": "Who qualifies for the sickness benefit"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Employees in compulsory social insurance who miss work through illness or a non-occupational accident, certified by a medical facility.",
+          "Employees caring for a sick child under seven, with medical certification.",
+          "Certain other treatment cases defined in the 2024 law, such as organ donation.",
+          "Exclusions include self-inflicted harm, drug use or intoxication, and absence overlapping annual leave, unpaid leave or contract suspension."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How many days per year"
+      },
+      {
+        "type": "p",
+        "text": "The maximum is counted in working days, excluding holidays and weekly rest days, and depends on contribution history. In normal conditions it is 30 days a year for under 15 years of contributions, 40 days for 15 to under 30 years and 60 days for 30 years or more. Heavy, hazardous or remote-area work earns longer periods; check Law 41/2024/QH15."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sick-days",
+          "kind": "bars",
+          "title": "Maximum sickness benefit days per year",
+          "caption": "Normal working conditions, by years of contributions; long-term illnesses on the official list follow separate rules.",
+          "alt": "Bar chart: under 15 years of contributions up to 30 days; 15 to under 30 years up to 40 days; 30 years or more up to 60 working days a year.",
+          "unit": "working days a year",
+          "items": [
+            {
+              "label": "Under 15 years",
+              "value": 30,
+              "tone": "muted"
+            },
+            {
+              "label": "15 to under 30 years",
+              "value": 40,
+              "tone": "base"
+            },
+            {
+              "label": "30 years or more",
+              "value": 60,
+              "tone": "accent"
+            }
+          ],
+          "note": "Normal conditions; check current law"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Illnesses on the Ministry of Health long-term list allow longer periods at a reduced rate after the initial phase.",
+          "Childcare days are capped by the child's age; both parents may qualify if both contribute.",
+          "Recovery leave may follow if health has not returned."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Calculating the sickness benefit"
+      },
+      {
+        "type": "p",
+        "text": "The standard benefit is 75% of the insurable salary for the month before the absence. The daily rate is the monthly amount divided by 24; a half day is half the daily rate. For someone absent in their first month of coverage, that month's insurable salary is used. The employer does not pay salary for benefit days unless its policy tops up. Absence of 14 or more working days in a month means no contributions that month, while the period still counts as covered."
+      },
+      {
+        "type": "h2",
+        "text": "Hypothetical examples"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example 1: employee U has insurable salary of VND 12 million, six years of contributions, and takes five certified sick days in September 2026. Daily rate: 12 ÷ 24 × 75% = VND 375,000; benefit VND 1,875,000 from the fund. Payroll deducts five days and contributions continue, since the absence is under 14 working days."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example 2: employee V, on the same salary, is off 16 working days after surgery in October 2026. Benefit: 16 × 375,000 = VND 6 million. Because the absence is 14 days or more, V is suspended from contributions for October and re-enrolled from November. HR tracks V's cumulative days against the 30-day limit."
+      },
+      {
+        "type": "h2",
+        "text": "Filing a claim"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sick-flow",
+          "kind": "flow",
+          "title": "Handling a sick leave case",
+          "caption": "From sick note to payment; leave data must match across attendance, payroll and insurance records.",
+          "alt": "Six-step flow: employee submits sick note, HR records leave type, checks days used, prepares claim list, files with the insurance agency, receives result and pays.",
+          "steps": [
+            {
+              "label": "Submit sick note",
+              "detail": "Medical facility certificate"
+            },
+            {
+              "label": "Record attendance",
+              "detail": "Insured sick leave type"
+            },
+            {
+              "label": "Check days used",
+              "detail": "Year-to-date, conditions"
+            },
+            {
+              "label": "Prepare claim list",
+              "detail": "Current template"
+            },
+            {
+              "label": "File with agency",
+              "detail": "Electronic, in batches"
+            },
+            {
+              "label": "Receive and pay",
+              "detail": "Via employer or bank account"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "p",
+        "text": "Employees submit certificates within the statutory period after returning; many hospitals now send data electronically. HR records the leave type separately from annual and unpaid leave, checks cumulative days, prepares the claim under Decision 366/QD-BHXH and files electronically, then pays the employee or confirms direct payment."
+      },
+      {
+        "type": "h2",
+        "text": "Should employers top up sick pay?"
+      },
+      {
+        "type": "p",
+        "text": "At 75%, income drops on sick days, especially for employees with many non-insurable pay items. Some employers top up the difference as a benefit. If you do, set out eligibility, the maximum days and the formula in the pay policy or collective agreement. The top-up is employment income taxed as usual, unlike the fund's benefit, and it does not replace the claim: the employee is still entitled to the fund's payment. A clear policy encourages people to rest when genuinely ill and lets HR answer questions consistently."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Paying full salary and claiming the benefit for the same days.",
+          "Recording sick leave as annual leave.",
+          "Ignoring cumulative limits and filing claims that are rejected.",
+          "Forgetting to suspend contributions after 14 or more days.",
+          "Late filing that delays payment."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sickness claims in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, sick leave requests flow from the Requests module into attendance with the correct leave type. The Insurance and PIT module has a benefits screen that simulates the amount under the policy in force and suggests suspensions when monthly absence reaches the threshold. Claims are prepared in batches and exported for filing; results are imported for reconciliation. Eligibility checks against current texts remain the employer's job."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much is the sickness benefit?",
+        "a": "Usually 75% of insurable salary for the month before the absence; the daily rate is the monthly amount divided by 24."
+      },
+      {
+        "q": "How many days with under 15 years of contributions?",
+        "a": "Up to 30 working days a year in normal conditions; heavy or hazardous work earns more under Law 41/2024/QH15."
+      },
+      {
+        "q": "Does the employer pay salary on sick days?",
+        "a": "No, the fund pays the benefit. Employers may top up under their policy or collective agreement."
+      },
+      {
+        "q": "Are contributions due when off sick most of the month?",
+        "a": "Not if the absence is 14 or more working days; suspend and re-enroll on return."
+      },
+      {
+        "q": "Is caring for a sick child covered?",
+        "a": "Yes, for children under seven with medical certification, within age-based day limits."
+      }
+    ]
+  }
+}

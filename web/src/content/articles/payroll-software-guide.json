@@ -1,0 +1,435 @@
+{
+  "key": "payroll-software-guide",
+  "published": "2026-10-13",
+  "updated": "2026-12-20",
+  "cover": "payslip",
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "attendance-payroll-integration",
+    "payroll-automation-benefits",
+    "gross-to-net-salary"
+  ],
+  "vi": {
+    "slug": "phan-mem-tinh-luong-nhan-vien",
+    "title": "Phần mềm tính lương nhân viên: chức năng cần có và cách chọn",
+    "description": "Phần mềm tính lương cần những chức năng gì, ví dụ tính lương gross sang net theo tham số 2026, checklist chọn phần mềm và các bước chuyển đổi từ Excel.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tính lương là công việc lặp lại mỗi tháng nhưng có độ phức tạp cao: hàng chục khoản phụ cấp, nhiều loại hợp đồng, tăng ca theo hệ số, bảo hiểm bắt buộc, thuế thu nhập cá nhân và các tham số pháp lý thay đổi theo thời gian. Năm 2026 là ví dụ điển hình khi lương tối thiểu vùng, mức giảm trừ gia cảnh và biểu thuế thu nhập cá nhân đều thay đổi. Phần mềm tính lương giúp doanh nghiệp áp dụng các thay đổi này nhất quán, giảm sai sót và rút ngắn thời gian chốt lương. Bài viết liệt kê các nhóm chức năng cần có, ví dụ tính lương theo tham số 2026, checklist lựa chọn và lộ trình chuyển đổi từ Excel."
+      },
+      {
+        "type": "h2",
+        "text": "Những thay đổi năm 2026 ảnh hưởng đến tính lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương tối thiểu vùng từ 1/1/2026 theo Nghị định 293/2025/NĐ-CP: 5.310.000 đồng (vùng I), 4.730.000 đồng (vùng II), 4.140.000 đồng (vùng III), 3.700.000 đồng (vùng IV) mỗi tháng; mức giờ tương ứng 25.500 / 22.700 / 20.000 / 17.800 đồng.",
+          "Giảm trừ gia cảnh theo Nghị quyết 110/2025/UBTVQH15, áp dụng từ kỳ tính thuế năm 2026: 15,5 triệu đồng/tháng cho bản thân người nộp thuế và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc.",
+          "Luật Thuế thu nhập cá nhân số 109/2025/QH15 có hiệu lực từ 1/7/2026; với thu nhập từ tiền lương, tiền công của cá nhân cư trú, biểu thuế lũy tiến 5 bậc áp dụng từ kỳ tính thuế năm 2026: đến 10 triệu đồng 5%; trên 10 đến 30 triệu 10%; trên 30 đến 60 triệu 20%; trên 60 đến 100 triệu 30%; trên 100 triệu 35%.",
+          "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15) có hiệu lực từ 1/7/2025, mở rộng đối tượng tham gia bắt buộc, trong đó có người làm việc không trọn thời gian có tiền lương từ mức thấp nhất làm căn cứ đóng trở lên."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "p",
+        "text": "Mỗi thay đổi trên đều phải được cập nhật đúng ngày hiệu lực. Nếu bảng lương nằm trong nhiều file Excel, việc sửa công thức ở từng file vừa tốn thời gian vừa dễ sót."
+      },
+      {
+        "type": "h2",
+        "text": "Các nhóm chức năng cần có"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "payroll-sw-tree",
+          "kind": "tree",
+          "title": "Bản đồ chức năng của phần mềm tính lương",
+          "caption": "Năm nhóm chức năng cốt lõi; doanh nghiệp nhiều ca, nhiều chi nhánh cần đặc biệt chú ý nhóm dữ liệu đầu vào và phân quyền.",
+          "alt": "Sơ đồ cây: phần mềm tính lương gồm năm nhánh: dữ liệu đầu vào, công thức và tham số, kiểm soát và phê duyệt, chi trả và phiếu lương, báo cáo và bảo mật.",
+          "root": "Phần mềm tính lương",
+          "children": [
+            {
+              "label": "Dữ liệu đầu vào",
+              "children": [
+                "Bảng công",
+                "Đơn từ, tăng ca",
+                "Hồ sơ, hợp đồng"
+              ]
+            },
+            {
+              "label": "Công thức, tham số",
+              "children": [
+                "Công thức linh hoạt",
+                "Tham số có hiệu lực"
+              ]
+            },
+            {
+              "label": "Kiểm soát, phê duyệt",
+              "children": [
+                "Lịch sử sửa",
+                "Chốt qua duyệt"
+              ]
+            },
+            {
+              "label": "Chi trả, phiếu lương",
+              "children": [
+                "File ngân hàng",
+                "Phiếu lương điện tử"
+              ]
+            },
+            {
+              "label": "Báo cáo, bảo mật",
+              "children": [
+                "Chi phí theo bộ phận",
+                "Phân quyền dữ liệu"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "1. Dữ liệu đầu vào liên thông"
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm nên lấy trực tiếp ngày công, giờ tăng ca, ngày phép từ bảng công đã chốt, thông tin lương cơ bản, phụ cấp từ hồ sơ và hợp đồng, quyết định điều chỉnh lương có ngày hiệu lực. Càng ít bước nhập lại, càng ít sai sót."
+      },
+      {
+        "type": "h3",
+        "text": "2. Công thức và tham số linh hoạt"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi doanh nghiệp có quy chế lương riêng: lương theo thời gian, theo sản phẩm, lương khoán, thưởng theo KPI, phụ cấp tính theo ngày công thực tế hay cố định. Phần mềm cần cho phép cấu hình công thức (tốt nhất theo cú pháp quen thuộc như Excel), đánh dấu khoản nào chịu thuế, khoản nào tính bảo hiểm, và quản lý tham số pháp lý theo ngày hiệu lực để kỳ lương cũ vẫn tính theo tham số cũ."
+      },
+      {
+        "type": "h3",
+        "text": "3. Kiểm soát và phê duyệt"
+      },
+      {
+        "type": "p",
+        "text": "Mọi chỉnh sửa số liệu cần ghi lý do và lưu lịch sử; bảng lương được chốt qua quy trình duyệt; hệ thống cảnh báo bất thường như nhân viên xuất hiện ở hai bảng lương, lương giảm hoặc tăng đột biến so với kỳ trước."
+      },
+      {
+        "type": "h3",
+        "text": "4. Chi trả và phiếu lương"
+      },
+      {
+        "type": "p",
+        "text": "Tạo file chuyển khoản theo mẫu ngân hàng, gửi phiếu lương điện tử có bảo mật, cho nhân viên xác nhận hoặc phản hồi. Điều 95 Bộ luật Lao động 2019 yêu cầu mỗi lần trả lương phải thông báo bảng kê trả lương ghi rõ tiền lương, làm thêm giờ, làm đêm, các khoản khấu trừ."
+      },
+      {
+        "type": "h3",
+        "text": "5. Báo cáo và bảo mật"
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo quỹ lương theo phòng ban, chi nhánh, dự án; so sánh giữa các kỳ; phân quyền xem dữ liệu theo phạm vi và ghi nhật ký truy cập dữ liệu nhạy cảm."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính lương gross sang net theo tham số 2026"
+      },
+      {
+        "type": "p",
+        "text": "Giả định nhân viên cư trú có lương gross 20.000.000 đồng/tháng, toàn bộ là khoản tính đóng bảo hiểm và chịu thuế, không có người phụ thuộc, mức lương nằm dưới mức trần đóng bảo hiểm. Tỷ lệ bảo hiểm bắt buộc người lao động đóng là 10,5% (bảo hiểm xã hội 8%, bảo hiểm y tế 1,5%, bảo hiểm thất nghiệp 1%)."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Bảo hiểm bắt buộc: 20.000.000 × 10,5% = 2.100.000 đồng.",
+          "Thu nhập tính thuế: 20.000.000 − 2.100.000 − 15.500.000 = 2.400.000 đồng.",
+          "Thuế thu nhập cá nhân (bậc 1, 5%): 2.400.000 × 5% = 120.000 đồng.",
+          "Lương thực nhận: 20.000.000 − 2.100.000 − 120.000 = 17.780.000 đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu vẫn dùng mức giảm trừ cũ 11 triệu đồng, thu nhập tính thuế sẽ là 6.900.000 đồng và thuế tính ra 345.000 đồng – chênh lệch 225.000 đồng mỗi tháng chỉ vì một tham số chưa cập nhật. Với vài trăm nhân viên, sai lệch này kéo theo khối lượng điều chỉnh lớn khi quyết toán."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chọn phần mềm tính lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cấu hình được toàn bộ quy chế lương hiện tại mà không cần viết lại code.",
+          "Có tham số pháp lý theo ngày hiệu lực và nhà cung cấp cập nhật khi luật thay đổi.",
+          "Liên thông với chấm công, đơn từ, hồ sơ; hoặc nhập được dữ liệu từ hệ thống hiện có.",
+          "Hỗ trợ nhiều mẫu bảng lương cho từng nhóm (văn phòng, sản xuất, bán hàng).",
+          "Có lịch sử chỉnh sửa, chốt qua duyệt, cảnh báo bất thường.",
+          "Phiếu lương trên điện thoại, có bảo mật và kênh phản hồi.",
+          "Phân quyền theo phạm vi dữ liệu, xác thực hai lớp.",
+          "Phương án triển khai phù hợp: thuê bao đám mây hoặc cài đặt tại chỗ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình chuyển từ Excel sang phần mềm"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chuẩn hóa quy chế lương và danh mục khoản thu nhập, khấu trừ.",
+          "Làm sạch dữ liệu nhân viên: mã, phòng ban, hợp đồng, lương, người phụ thuộc.",
+          "Cấu hình công thức, chạy thử với dữ liệu kỳ trước.",
+          "Chạy song song ít nhất một kỳ, đối chiếu từng nhân viên.",
+          "Chính thức chuyển đổi, đào tạo người dùng và truyền thông cho nhân viên về phiếu lương mới."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chọn phần mềm theo giao diện, không kiểm tra khả năng cấu hình quy chế thực tế.",
+          "Không chạy song song, phát hiện sai khi nhân viên đã nhận lương.",
+          "Bỏ qua dữ liệu người phụ thuộc, khiến thuế tính sai cả năm.",
+          "Không phân quyền, ai cũng xem được bảng lương toàn công ty."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tính lương trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có bảng lương động với công thức kiểu Excel (SUM, IF, IFS, SUMIF), đánh dấu khoản chịu thuế và tính bảo hiểm, nhiều mẫu bảng lương có phiên bản, phụ cấp theo nhiều cách tính, lương sản phẩm, sửa số liệu phải ghi lý do, chốt qua duyệt, đề nghị chi và file ngân hàng. Phiếu lương có mật khẩu, nhân viên xác nhận hoặc phản hồi. Tham số pháp lý có ngày hiệu lực; doanh nghiệp liên hệ để được báo giá theo quy mô."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nghị định 293/2025/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động.",
+          "Nghị quyết 110/2025/UBTVQH15 về điều chỉnh mức giảm trừ gia cảnh của thuế thu nhập cá nhân.",
+          "Luật Thuế thu nhập cá nhân số 109/2025/QH15.",
+          "Luật Bảo hiểm xã hội số 41/2024/QH15.",
+          "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 95."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp nhỏ có cần phần mềm tính lương?",
+        "a": "Khi có trên vài chục nhân viên, nhiều khoản phụ cấp hoặc làm theo ca, phần mềm giúp giảm đáng kể thời gian và sai sót. Doanh nghiệp rất nhỏ có thể bắt đầu với Excel nhưng cần cập nhật tham số pháp lý cẩn thận."
+      },
+      {
+        "q": "Mức giảm trừ gia cảnh năm 2026 là bao nhiêu?",
+        "a": "Theo Nghị quyết 110/2025/UBTVQH15, từ kỳ tính thuế 2026: 15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc."
+      },
+      {
+        "q": "Biểu thuế thu nhập cá nhân mới có mấy bậc?",
+        "a": "Theo Luật Thuế TNCN 109/2025/QH15, biểu thuế lũy tiến với thu nhập từ tiền lương, tiền công có 5 bậc: 5%, 10%, 20%, 30% và 35%, áp dụng từ kỳ tính thuế 2026."
+      },
+      {
+        "q": "Chuyển từ Excel sang phần mềm mất bao lâu?",
+        "a": "Tùy độ phức tạp của quy chế và chất lượng dữ liệu; nên dành ít nhất một kỳ chạy song song để đối chiếu trước khi chuyển hẳn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "payroll-software-guide",
+    "title": "Payroll software: essential features and how to choose",
+    "description": "Essential payroll software features, a gross-to-net example using 2026 parameters, a selection checklist and the steps for moving off Excel.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Payroll repeats every month but is complex: dozens of allowances, several contract types, overtime rates, compulsory insurance, personal income tax and legal parameters that change over time. 2026 is a good example, with changes to minimum wages, family deductions and the PIT schedule. Payroll software applies such changes consistently, reduces errors and shortens closing. This guide lists essential features, a worked example with 2026 parameters, a checklist and a migration path from Excel."
+      },
+      {
+        "type": "h2",
+        "text": "2026 changes that affect payroll"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Regional minimum wages from 1 January 2026 under Decree 293/2025/ND-CP: VND 5,310,000 (region I), 4,730,000 (II), 4,140,000 (III) and 3,700,000 (IV) per month; hourly 25,500 / 22,700 / 20,000 / 17,800.",
+          "Family deductions under Resolution 110/2025/UBTVQH15 from tax year 2026: VND 15.5 million per month for the taxpayer and 6.2 million per dependant.",
+          "PIT Law 109/2025/QH15 takes effect on 1 July 2026; for residents' employment income the five-bracket schedule applies from tax year 2026: up to 10 million 5%; 10–30 million 10%; 30–60 million 20%; 60–100 million 30%; above 100 million 35%.",
+          "The 2024 Social Insurance Law (Law 41/2024/QH15), effective 1 July 2025, extends compulsory coverage, including part-time workers earning at least the lowest contribution base."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
+      },
+      {
+        "type": "p",
+        "text": "Each change must apply from its effective date. With payroll spread over many Excel files, editing every formula is slow and easy to miss."
+      },
+      {
+        "type": "h2",
+        "text": "Essential feature groups"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "payroll-sw-tree",
+          "kind": "tree",
+          "title": "Feature map of payroll software",
+          "caption": "Five core groups; multi-shift, multi-site companies should pay special attention to input data and access control.",
+          "alt": "Tree diagram: payroll software with five branches: input data, formulas and parameters, control and approval, payment and payslips, reports and security.",
+          "root": "Payroll software",
+          "children": [
+            {
+              "label": "Input data",
+              "children": [
+                "Timesheets",
+                "Requests, overtime",
+                "Records, contracts"
+              ]
+            },
+            {
+              "label": "Formulas, parameters",
+              "children": [
+                "Flexible formulas",
+                "Dated parameters"
+              ]
+            },
+            {
+              "label": "Control, approval",
+              "children": [
+                "Edit history",
+                "Approved closing"
+              ]
+            },
+            {
+              "label": "Payment, payslips",
+              "children": [
+                "Bank files",
+                "Digital payslips"
+              ]
+            },
+            {
+              "label": "Reports, security",
+              "children": [
+                "Cost by department",
+                "Data access rights"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Input data should come straight from the closed timesheet, employee records, contracts and dated pay-change decisions. Formulas must be configurable, ideally in familiar Excel-like syntax, with flags for taxable and insurable items and legal parameters tied to effective dates so past periods still use past values. Every edit should carry a reason and history, closing should go through approval, and the system should flag anomalies such as an employee in two payrolls or sharp changes from last period. Payment needs bank transfer files and secure digital payslips with confirmation or feedback; Article 95 of the 2019 Labour Code requires a pay statement showing wages, overtime, night work and deductions at every payment. Reports should show cost by department, site and project, with scoped access and logs for sensitive data."
+      },
+      {
+        "type": "h2",
+        "text": "Gross-to-net example with 2026 parameters"
+      },
+      {
+        "type": "p",
+        "text": "Assume a resident employee earning VND 20,000,000 gross per month, all insurable and taxable, no dependants and below the insurance cap. The employee's compulsory insurance rate is 10.5% (social 8%, health 1.5%, unemployment 1%)."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Insurance: 20,000,000 × 10.5% = 2,100,000.",
+          "Taxable income: 20,000,000 − 2,100,000 − 15,500,000 = 2,400,000.",
+          "PIT (first bracket, 5%): 2,400,000 × 5% = 120,000.",
+          "Net pay: 20,000,000 − 2,100,000 − 120,000 = VND 17,780,000."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Using the old 11 million deduction, taxable income would be 6,900,000 and tax 345,000 – a VND 225,000 monthly difference from one outdated parameter, multiplied across hundreds of employees at finalisation."
+      },
+      {
+        "type": "p",
+        "text": "The same logic applies to dependants: each registered dependant reduces taxable income by VND 6.2 million a month in 2026, so missing or outdated dependant records can shift an employee into a different bracket. Good payroll software keeps dependant registrations with start and end dates and applies them automatically in each period."
+      },
+      {
+        "type": "h2",
+        "text": "Selection checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Configures your current pay rules without custom code.",
+          "Dated legal parameters, updated by the vendor when the law changes.",
+          "Integrates with attendance, requests and records, or imports from existing systems.",
+          "Multiple payroll templates for office, production and sales groups.",
+          "Edit history, approved closing and anomaly warnings.",
+          "Secure mobile payslips with a feedback channel.",
+          "Scoped access rights and two-factor authentication.",
+          "A suitable deployment option: cloud subscription or on-premise."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Moving from Excel and mistakes to avoid"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Standardise pay rules and the catalogue of earnings and deductions.",
+          "Clean employee data: codes, departments, contracts, pay and dependants.",
+          "Configure formulas and test with last period's data.",
+          "Run in parallel for at least one period and reconcile each employee.",
+          "Go live, train users and explain the new payslip to staff. Avoid choosing on looks alone, skipping the parallel run, ignoring dependant data and leaving payroll open to everyone."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Payroll in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 offers dynamic payroll with Excel-style formulas (SUM, IF, IFS, SUMIF), taxable and insurable flags, multiple versioned templates, allowances with several proration modes, piece-rate pay, edits with mandatory reasons, approved closing, payment requests and bank files. Payslips are password-protected and employees can confirm or give feedback. Legal parameters carry effective dates; contact us for a quote based on your size."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Decree 293/2025/ND-CP on minimum wages.",
+          "Resolution 110/2025/UBTVQH15 on family deductions.",
+          "Personal Income Tax Law 109/2025/QH15.",
+          "Social Insurance Law 41/2024/QH15.",
+          "Labour Code 2019 (Law 45/2019/QH14), Article 95."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do small businesses need payroll software?",
+        "a": "Beyond a few dozen employees, many allowances or shift work, software saves significant time and errors. Very small teams can start in Excel but must update legal parameters carefully."
+      },
+      {
+        "q": "What are the 2026 family deductions?",
+        "a": "Under Resolution 110/2025/UBTVQH15, from tax year 2026: VND 15.5 million per month for the taxpayer and 6.2 million per dependant."
+      },
+      {
+        "q": "How many brackets does the new PIT schedule have?",
+        "a": "Under PIT Law 109/2025/QH15, employment income uses five brackets – 5%, 10%, 20%, 30% and 35% – from tax year 2026."
+      },
+      {
+        "q": "How long does moving from Excel take?",
+        "a": "It depends on rule complexity and data quality; allow at least one parallel period before switching fully."
+      }
+    ]
+  }
+}

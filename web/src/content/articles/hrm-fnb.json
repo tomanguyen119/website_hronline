@@ -1,0 +1,503 @@
+{
+  "key": "hrm-fnb",
+  "published": "2026-03-02",
+  "updated": "2026-12-20",
+  "cover": "roster",
+  "modules": [
+    "shifts",
+    "payroll"
+  ],
+  "related": [
+    "hrm-retail-part-time",
+    "attendance-payroll-integration",
+    "gps-attendance"
+  ],
+  "vi": {
+    "slug": "phan-mem-hrm-cho-nganh-fb-quan-ly-nhan-vien-theo-ca-doanh-thu",
+    "title": "Phần mềm HRM cho ngành F&B: quản lý nhân viên theo ca và doanh thu",
+    "description": "Quản lý nhân sự chuỗi nhà hàng, quán cà phê: xếp ca theo lưu lượng khách, ca gãy, part-time, tăng ca, lương theo giờ và tỷ lệ chi phí nhân sự/doanh thu.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một quán cà phê đông khách lúc 7–9 giờ sáng và 17–20 giờ tối, vắng vào đầu giờ chiều. Một nhà hàng lẩu gần như trống buổi trưa ngày thường nhưng kín bàn tối thứ Sáu, thứ Bảy. Với ngành F&B, chi phí nhân sự là khoản chi lớn thứ hai sau nguyên liệu, và nó phụ thuộc gần như hoàn toàn vào cách xếp ca. Xếp thừa người vào giờ vắng là mất tiền; xếp thiếu người vào giờ cao điểm là mất khách. Bài viết này đi qua các bài toán nhân sự đặc thù của chuỗi F&B, cách xếp ca theo doanh thu, cách tính công và lương cho nhân viên theo giờ, và những tiêu chí cần có khi chọn phần mềm HRM cho nhà hàng, quán cà phê."
+      },
+      {
+        "type": "h2",
+        "text": "Năm bài toán nhân sự đặc thù của ngành F&B"
+      },
+      {
+        "type": "p",
+        "text": "Quản lý nhân sự F&B khác văn phòng ở chỗ mọi thứ đều diễn ra theo ca, tại nhiều điểm bán, với lực lượng lao động biến động mạnh. Những bài toán thường gặp nhất là:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ca kíp phức tạp và thay đổi liên tục: ca sáng, ca chiều, ca tối, ca gãy (làm 10–14 giờ rồi quay lại 17–22 giờ), ca qua đêm cho quán mở muộn; lịch thay đổi theo tuần, theo mùa, theo dịp lễ.",
+          "Tỷ lệ nhân viên bán thời gian cao: sinh viên đăng ký ca theo lịch học, có người làm ở hai cửa hàng trong cùng một tuần.",
+          "Biến động nhân sự lớn: tuyển liên tục, đào tạo nhanh, nghỉ việc nhanh; hồ sơ, hợp đồng, bàn giao đồng phục, công cụ dễ bị bỏ sót.",
+          "Chi phí nhân sự phải gắn với doanh thu từng cửa hàng: quản lý vùng cần biết cửa hàng nào đang “đốt” giờ công so với doanh thu.",
+          "Gian lận chấm công: chấm công hộ, khai khống giờ ra ca, sửa bảng công thủ công trước kỳ lương."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu chỉ dùng Excel và nhóm chat, mỗi cửa hàng trưởng sẽ có một file lịch riêng, phòng nhân sự nhận lại vào cuối tháng, đối chiếu với dữ liệu máy chấm công rồi mới tính lương. Sai lệch phát hiện muộn, tranh cãi về giờ công kéo dài, và gần như không ai biết chi phí nhân sự thực tế của từng cửa hàng cho đến khi kế toán chốt sổ."
+      },
+      {
+        "type": "h2",
+        "text": "Xếp ca theo lưu lượng khách và doanh thu"
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc cơ bản: số người trên ca phải bám theo nhu cầu phục vụ, không bám theo thói quen. Cách làm thực tế gồm bốn bước:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lấy doanh thu hoặc số hóa đơn theo khung giờ trong 4–8 tuần gần nhất từ hệ thống bán hàng, tách theo ngày trong tuần.",
+          "Đặt định mức phục vụ cho từng vị trí, ví dụ một nhân viên pha chế xử lý được khoảng 25–30 ly mỗi giờ, một nhân viên phục vụ phụ trách 4–6 bàn.",
+          "Quy đổi nhu cầu theo khung giờ thành số người cần có cho từng vị trí; từ đó thiết kế các ca chuẩn (ca sáng, ca gãy, ca tối) sao cho phủ được các đỉnh.",
+          "Xếp người vào ca, rồi kiểm tra lại tổng giờ công tuần của từng người, giờ nghỉ giữa hai ca và chi phí dự kiến so với doanh thu dự báo."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chỉ số nên theo dõi hằng tuần là tỷ lệ chi phí nhân sự trên doanh thu của từng cửa hàng và doanh thu trên mỗi giờ công. Mỗi chuỗi có mức mục tiêu riêng tùy mô hình (quán cà phê mang đi, nhà hàng phục vụ bàn, bếp trung tâm), nên hãy lấy số liệu lịch sử của chính mình làm mốc thay vì sao chép con số của nơi khác."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "labour-cost-ratio",
+          "kind": "bars",
+          "title": "Tỷ lệ chi phí nhân sự/doanh thu ở bốn cửa hàng",
+          "caption": "Cửa hàng D có doanh thu thấp nhưng vẫn giữ số ca như các cửa hàng đông khách, nên tỷ lệ chi phí nhân sự cao vượt trội.",
+          "alt": "Biểu đồ cột ví dụ giả định về tỷ lệ chi phí nhân sự trên doanh thu của bốn cửa hàng F&B: A 22%, B 24%, C 21% và D 33%.",
+          "note": "Ví dụ giả định",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Cửa hàng A",
+              "value": 22
+            },
+            {
+              "label": "Cửa hàng B",
+              "value": 24
+            },
+            {
+              "label": "Cửa hàng C",
+              "value": 21
+            },
+            {
+              "label": "Cửa hàng D",
+              "value": 33,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính nhanh cho một quán cà phê"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: quán bán trung bình 180 ly trong khung 7–9 giờ sáng, 60 ly trong khung 13–16 giờ. Với định mức 30 ly/giờ/pha chế, khung sáng cần 3 pha chế (180 ly : 2 giờ : 30), khung chiều chỉ cần 1. Nếu quán đang xếp cố định 2 pha chế suốt ngày thì buổi sáng thiếu người (khách chờ lâu), buổi chiều thừa người. Thiết kế lại: 1 ca sáng 6–14 giờ, 1 ca gãy 7–11 giờ và 17–21 giờ, 1 ca tối 14–22 giờ. Tổng giờ công gần như không đổi nhưng phân bổ khớp với lưu lượng khách."
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công và tính công cho nhân viên theo ca"
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu giờ vào, giờ ra là nền móng của lương. Với F&B, cần chú ý các điểm sau:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chấm công tại đúng cửa hàng: dùng máy chấm công đặt tại quầy hoặc chấm công trên điện thoại có giới hạn vị trí, Wifi của cửa hàng và ảnh chụp lúc chấm để hạn chế chấm hộ.",
+          "Ca gãy phải được nhận diện là hai khung giờ trong cùng một ngày, không phải một ca dài có nghỉ giữa; nếu không, giờ công và giờ nghỉ sẽ bị tính sai.",
+          "Ca qua đêm (ví dụ 18–2 giờ) phải gắn về ngày bắt đầu ca; giờ làm trong khoảng 22 giờ đến 6 giờ sáng là làm việc ban đêm theo Điều 106 Bộ luật Lao động 2019 và được trả thêm ít nhất 30% theo Điều 98.",
+          "Quên chấm công là chuyện thường ngày: cần một luồng đơn bổ sung công có người duyệt, thay vì để cửa hàng trưởng sửa tay trên bảng công.",
+          "Chốt công theo kỳ: sau khi chốt, số liệu không được thay đổi lặng lẽ; mọi điều chỉnh sau đó phải đi qua phiếu có lý do."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Tăng ca, lễ Tết và giới hạn giờ làm"
+      },
+      {
+        "type": "p",
+        "text": "Mùa cao điểm như Tết, Trung thu hay các ngày lễ dài là lúc F&B phải tăng ca nhiều nhất. Bộ luật Lao động 2019 (Điều 107) giới hạn giờ làm thêm không quá 50% số giờ làm việc bình thường trong ngày, không quá 40 giờ trong tháng và không quá 200 giờ trong năm (300 giờ chỉ áp dụng cho một số ngành, nghề theo Nghị định 145/2020/NĐ-CP, không bao gồm dịch vụ ăn uống thông thường). Làm thêm phải có sự đồng ý của người lao động. Tiền lương làm thêm tối thiểu bằng 150% vào ngày thường, 200% vào ngày nghỉ hằng tuần và 300% vào ngày lễ, Tết (chưa kể tiền lương ngày lễ được hưởng). Phần mềm cần cảnh báo khi một nhân viên sắp vượt giới hạn, đặc biệt với người làm ở nhiều cửa hàng."
+      },
+      {
+        "type": "h2",
+        "text": "Tính lương theo giờ, theo ca và các khoản đặc thù"
+      },
+      {
+        "type": "p",
+        "text": "Lương nhân viên F&B thường gồm nhiều thành phần: lương theo giờ hoặc theo ngày công, phụ cấp ca gãy, phụ cấp ca đêm, tiền tăng ca, thưởng doanh số cửa hàng, tiền ăn ca, phạt đi trễ theo nội quy (cần lưu ý pháp luật không cho phép phạt tiền thay cho xử lý kỷ luật lao động – Điều 127 Bộ luật Lao động 2019). Một số lưu ý quan trọng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đơn giá giờ của nhân viên bán thời gian không được thấp hơn mức lương tối thiểu giờ của vùng; từ ngày 1/1/2026 theo Nghị định 293/2025/NĐ-CP, mức giờ vùng I là 25.500 đồng, vùng II 22.700 đồng, vùng III 20.000 đồng, vùng IV 17.800 đồng.",
+          "Nhân viên làm ở hai cửa hàng trong tháng: giờ công phải tách theo cửa hàng để phân bổ chi phí đúng, nhưng thuế TNCN và bảo hiểm vẫn tính trên một người.",
+          "Tiền boa (tip) và phí phục vụ: cần quy chế rõ ràng về cách chia, đưa vào bảng lương như một khoản thu nhập để minh bạch.",
+          "Thưởng theo doanh thu cửa hàng: công thức nên đơn giản, ví dụ quỹ thưởng bằng một tỷ lệ phần trăm phần doanh thu vượt chỉ tiêu, chia theo giờ công thực tế của từng người."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "fnb-pay-flow",
+          "kind": "flow",
+          "title": "Từ lịch ca đến phiếu lương trong chuỗi F&B",
+          "caption": "Mỗi bước dùng lại dữ liệu đã được duyệt ở bước trước, nên cửa hàng trưởng không phải nhập lại giờ công bằng tay.",
+          "alt": "Quy trình quản lý nhân sự F&B: xếp ca theo dự báo doanh thu, công bố lịch, chấm công tại cửa hàng, duyệt đơn bổ sung công và tăng ca, chốt công, tính lương và gửi phiếu lương.",
+          "steps": [
+            {
+              "label": "Xếp ca theo dự báo",
+              "detail": "Số người theo khung giờ, vị trí"
+            },
+            {
+              "label": "Công bố lịch",
+              "detail": "Nhân viên xem ca trên điện thoại"
+            },
+            {
+              "label": "Chấm công tại cửa hàng",
+              "detail": "Máy chấm công hoặc GPS, Wifi"
+            },
+            {
+              "label": "Duyệt đơn, chốt công",
+              "detail": "Bổ sung công, tăng ca, nghỉ"
+            },
+            {
+              "label": "Tính lương, gửi phiếu",
+              "detail": "Theo giờ, ca, cửa hàng"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Giữ chân nhân viên F&B: không chỉ là lương"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên F&B nghỉ việc thường vì lịch làm việc thất thường, không biết trước ca, bị đổi ca phút chót, hoặc thấy mình bị tính thiếu giờ. Những việc nhỏ nhưng có tác động lớn:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công bố lịch trước ít nhất một tuần và hạn chế đổi lịch sát giờ; nếu đổi, người bị ảnh hưởng phải được báo ngay.",
+          "Cho nhân viên tự đăng ký ca mong muốn trong đợt mở đăng ký, và cho phép đổi ca với đồng nghiệp có sự đồng ý của quản lý.",
+          "Cho nhân viên tự xem bảng công và phiếu lương trên điện thoại, có kênh phản ánh khi thấy sai.",
+          "Ghi nhận nhanh những nhân viên làm tốt, có lộ trình lên trưởng ca, quản lý cửa hàng rõ ràng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi chọn phần mềm HRM cho F&B"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chọn phần mềm chỉ có ca cố định theo tuần, không xử lý được ca gãy, ca qua đêm và xếp lịch theo từng ngày.",
+          "Không kiểm tra cách phần mềm xử lý nhân viên làm ở nhiều cửa hàng và phân bổ chi phí theo cửa hàng.",
+          "Bỏ qua ứng dụng di động: nhân viên ca không ngồi máy tính, mọi thao tác xem lịch, chấm công, gửi đơn phải làm được trên điện thoại.",
+          "Không thử với dữ liệu thật: hãy chạy song song một kỳ lương của 1–2 cửa hàng trước khi triển khai toàn chuỗi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ chuỗi F&B như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có thiết lập ca linh hoạt (ca gãy, ca qua đêm, chu kỳ theo ngày, tuần, tháng), phân ca cố định và xếp lịch từng ngày theo phòng ban hoặc cửa hàng, kiểm tra trùng giờ, giờ nghỉ giữa ca và giới hạn giờ ngày, giờ tuần trước khi lưu, công bố lịch kèm thông báo cho người bị thay đổi. Nhân viên đăng ký ca trong các đợt mở, đổi ca hoặc nhường ca có quản lý duyệt, chấm công GPS có bán kính, Wifi, thiết bị đã duyệt và ảnh. Bảng công tự tổng hợp từ lịch đã công bố, giờ quét và các đơn đã duyệt; bảng lương động dùng công thức tự cấu hình, đơn giá lương theo giờ và tách dòng khi nhân viên làm nhiều nơi. HROnline không thay thế phần mềm bán hàng; số liệu doanh thu cần được nhập hoặc đưa vào từ hệ thống bán hàng của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019: Điều 98 (tiền lương làm thêm giờ, làm việc ban đêm), Điều 106 (giờ làm việc ban đêm), Điều 107 (làm thêm giờ), Điều 127 (các hành vi bị nghiêm cấm khi xử lý kỷ luật).",
+          "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động về điều kiện lao động và quan hệ lao động.",
+          "Nghị định 293/2025/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động (áp dụng từ 1/1/2026). Đối chiếu văn bản hiện hành trước khi áp dụng."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quán cà phê một cửa hàng, khoảng 10 nhân viên có cần phần mềm HRM không?",
+        "a": "Không bắt buộc, nhưng ngay cả quy mô nhỏ cũng hay sai giờ công, quên tính ca đêm hoặc tăng ca. Nếu đang mất nhiều giờ mỗi tháng để đối chiếu lịch, chấm công và lương, hoặc có kế hoạch mở thêm cửa hàng, việc chuẩn hóa trên phần mềm từ sớm sẽ đỡ tốn công chuyển đổi về sau."
+      },
+      {
+        "q": "Nhân viên part-time F&B có cần ký hợp đồng lao động không?",
+        "a": "Có. Người làm việc không trọn thời gian vẫn là người lao động nếu có việc làm, trả lương, quản lý, điều hành; doanh nghiệp cần giao kết hợp đồng lao động phù hợp và xem xét nghĩa vụ bảo hiểm xã hội theo Luật Bảo hiểm xã hội 2024."
+      },
+      {
+        "q": "Làm thế nào để tính tỷ lệ chi phí nhân sự trên doanh thu của từng cửa hàng?",
+        "a": "Lấy tổng chi phí nhân sự của cửa hàng trong kỳ (lương, phụ cấp, tăng ca, phần bảo hiểm doanh nghiệp đóng) chia cho doanh thu thuần của cửa hàng cùng kỳ. Điều kiện là giờ công và lương phải được tách theo cửa hàng, kể cả với nhân viên làm ở nhiều nơi."
+      },
+      {
+        "q": "Nhân viên làm ca qua đêm được trả lương thế nào?",
+        "a": "Giờ làm trong khoảng 22 giờ đến 6 giờ sáng hôm sau được trả thêm ít nhất 30% tiền lương của công việc làm vào ban ngày; nếu đó là giờ làm thêm thì còn được trả thêm 20% tiền lương tính theo ngày làm việc bình thường, theo Điều 98 Bộ luật Lao động 2019."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hrm-fnb",
+    "title": "HRM software for F&B: managing staff by shift and revenue",
+    "description": "A practical guide to staffing restaurant and café chains: demand-based rostering, split shifts, part-timers, overtime, hourly pay and labour cost ratio.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "A café is packed from 7 to 9 a.m. and from 5 to 8 p.m., and quiet in the early afternoon. A hotpot restaurant is almost empty at weekday lunch but full on Friday and Saturday nights. In food and beverage, labour is the second-largest cost after ingredients, and it depends almost entirely on how shifts are planned. Too many people in quiet hours wastes money; too few at the peak loses customers. This article covers the HR challenges specific to F&B chains, how to roster against revenue, how to calculate time and pay for hourly staff, and what to look for in HRM software for restaurants and cafés."
+      },
+      {
+        "type": "h2",
+        "text": "Five HR challenges specific to F&B"
+      },
+      {
+        "type": "p",
+        "text": "F&B differs from office work because everything runs in shifts, across many outlets, with a highly mobile workforce. The most common challenges are:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Complex, constantly changing shifts: morning, afternoon, evening, split shifts (10 a.m.–2 p.m. then 5–10 p.m.), overnight shifts for late-opening outlets; schedules change by week, season and holiday.",
+          "A high share of part-time staff: students choose shifts around classes, and some people work at two outlets in the same week.",
+          "High turnover: constant hiring, fast onboarding, fast exits; records, contracts and returned uniforms or equipment are easily missed.",
+          "Labour cost must be tied to each outlet's revenue: area managers need to know which outlet is burning hours relative to sales.",
+          "Time fraud: buddy punching, inflated clock-out times, manual edits to timesheets before payroll."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "With spreadsheets and chat groups, every store manager keeps a separate schedule file; HR collects them at month end, reconciles them with time-clock data and only then runs payroll. Errors surface late, disputes over hours drag on, and almost nobody knows the real labour cost of each outlet until accounting closes the books."
+      },
+      {
+        "type": "h2",
+        "text": "Rostering against customer traffic and revenue"
+      },
+      {
+        "type": "p",
+        "text": "The basic rule: headcount per shift should follow service demand, not habit. A practical approach has four steps:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Pull revenue or ticket counts by time slot for the last 4–8 weeks from the point-of-sale system, split by weekday.",
+          "Set service standards per role, for example one barista handles about 25–30 drinks an hour and one server covers 4–6 tables.",
+          "Convert demand per time slot into required headcount per role, then design standard shifts (morning, split, evening) that cover the peaks.",
+          "Assign people to shifts, then check each person's weekly hours, rest between shifts and projected cost against forecast revenue."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Track two figures weekly for every outlet: labour cost as a percentage of revenue, and revenue per labour hour. Targets differ by format (grab-and-go café, table-service restaurant, central kitchen), so use your own history as the baseline rather than borrowing someone else's benchmark."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "labour-cost-ratio",
+          "kind": "bars",
+          "title": "Labour cost to revenue at four outlets",
+          "caption": "Outlet D has lower revenue but keeps the same number of shifts as busier outlets, so its labour cost ratio stands out.",
+          "alt": "Hypothetical bar chart of labour cost as a share of revenue at four F&B outlets: A 22%, B 24%, C 21% and D 33%.",
+          "note": "Hypothetical example",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Outlet A",
+              "value": 22
+            },
+            {
+              "label": "Outlet B",
+              "value": 24
+            },
+            {
+              "label": "Outlet C",
+              "value": 21
+            },
+            {
+              "label": "Outlet D",
+              "value": 33,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "A quick worked example for a café"
+      },
+      {
+        "type": "p",
+        "text": "Assume a café sells on average 180 drinks between 7 and 9 a.m. and 60 drinks between 1 and 4 p.m. At 30 drinks per barista per hour, the morning slot needs three baristas (180 ÷ 2 hours ÷ 30) and the afternoon needs one. If the café keeps two baristas all day, mornings are understaffed and afternoons overstaffed. A redesign could be: one morning shift 6 a.m.–2 p.m., one split shift 7–11 a.m. and 5–9 p.m., and one evening shift 2–10 p.m. Total hours barely change, but coverage now matches traffic."
+      },
+      {
+        "type": "h2",
+        "text": "Time and attendance for shift workers"
+      },
+      {
+        "type": "p",
+        "text": "Clock-in and clock-out data is the foundation of pay. In F&B, pay attention to the following:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clock in at the right outlet: a time clock at the counter, or mobile attendance restricted by location, the outlet's Wi-Fi and a photo, to reduce buddy punching.",
+          "A split shift must be recognised as two time windows on the same day, not one long shift with a break, otherwise hours and breaks are miscalculated.",
+          "An overnight shift (for example 6 p.m.–2 a.m.) belongs to the day it starts; hours between 10 p.m. and 6 a.m. are night work under Article 106 of the 2019 Labour Code and attract a premium of at least 30% under Article 98.",
+          "Missed punches happen daily: use an attendance-correction request with an approver instead of letting store managers edit timesheets by hand.",
+          "Close attendance per period: once closed, figures must not change silently; later adjustments need a documented reason."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Overtime, public holidays and working-time limits"
+      },
+      {
+        "type": "p",
+        "text": "Peak seasons such as Lunar New Year, Mid-Autumn and long holidays are when F&B relies most on overtime. Article 107 of the 2019 Labour Code caps overtime at 50% of normal daily hours, 40 hours a month and 200 hours a year (300 hours applies only to certain sectors listed in Decree 145/2020/ND-CP, which do not include ordinary food service). Overtime requires the employee's consent. Overtime pay is at least 150% on normal days, 200% on weekly rest days and 300% on public holidays, excluding the holiday pay itself. Software should warn when an employee approaches the limit, especially someone working across several outlets."
+      },
+      {
+        "type": "h2",
+        "text": "Hourly, shift-based pay and F&B-specific items"
+      },
+      {
+        "type": "p",
+        "text": "F&B pay usually combines several components: hourly or daily pay, split-shift and night allowances, overtime, outlet sales bonus, shift meals and deductions under the company rules (note that the Labour Code prohibits fines as a substitute for labour discipline – Article 127). Key points:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Part-time hourly rates must not fall below the regional hourly minimum wage; from 1 January 2026 under Decree 293/2025/ND-CP these are VND 25,500 for Region I, 22,700 for Region II, 20,000 for Region III and 17,800 for Region IV.",
+          "Staff who work at two outlets in a month: hours must be split by outlet to allocate cost correctly, while personal income tax and social insurance are still calculated per person.",
+          "Tips and service charges: set clear rules on how they are shared and pay them through payroll as income for transparency.",
+          "Outlet revenue bonuses: keep the formula simple, for example a bonus pool equal to a percentage of revenue above target, shared by actual hours worked."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "fnb-pay-flow",
+          "kind": "flow",
+          "title": "From roster to payslip in an F&B chain",
+          "caption": "Each step reuses data approved in the previous one, so store managers never re-key hours by hand.",
+          "alt": "F&B people-management flow: roster against revenue forecast, publish schedule, clock in at the outlet, approve corrections and overtime, close attendance, run payroll and send payslips.",
+          "steps": [
+            {
+              "label": "Roster to forecast",
+              "detail": "Headcount by time slot and role"
+            },
+            {
+              "label": "Publish schedule",
+              "detail": "Staff see shifts on their phones"
+            },
+            {
+              "label": "Clock in at outlet",
+              "detail": "Time clock or GPS and Wi-Fi"
+            },
+            {
+              "label": "Approve and close",
+              "detail": "Corrections, overtime, leave"
+            },
+            {
+              "label": "Pay and payslips",
+              "detail": "By hour, shift and outlet"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Retaining F&B staff: it is not only about pay"
+      },
+      {
+        "type": "p",
+        "text": "F&B employees often leave because schedules are erratic, shifts are announced late or changed at the last minute, or they believe their hours were under-counted. Small things with large impact:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Publish schedules at least a week ahead and limit last-minute changes; when a change is unavoidable, notify the affected person immediately.",
+          "Let staff state shift preferences during open sign-up periods and swap shifts with colleagues subject to manager approval.",
+          "Let staff view their timesheets and payslips on their phones, with a way to raise a query.",
+          "Recognise good work quickly and show a clear path to shift lead and store manager."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes when choosing HRM software for F&B"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Choosing software that only supports fixed weekly shifts and cannot handle split shifts, overnight shifts or day-by-day rostering.",
+          "Not testing how the software handles staff working at several outlets and cost allocation by outlet.",
+          "Ignoring mobile: shift workers are not at a desk, so viewing schedules, clocking in and submitting requests must work on a phone.",
+          "Skipping a real-data pilot: run one payroll period for one or two outlets in parallel before rolling out to the whole chain."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports F&B chains"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 provides flexible shift definitions (split, overnight, daily, weekly or monthly cycles), fixed shift assignments and day-by-day rostering by department or outlet, checks for overlaps, rest between shifts and daily or weekly hour limits before saving, and publishes schedules with notifications to the people affected. Employees sign up for shifts in open periods, swap or hand over shifts with manager approval, and clock in by GPS with radius, Wi-Fi, approved devices and photos. Timesheets are built from the published schedule, punches and approved requests; the formula-driven payroll supports hourly rates and splits lines when an employee works at several locations. HROnline does not replace your point-of-sale system; revenue data has to be entered or imported from it."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019: Article 98 (overtime and night-work pay), Article 106 (night work), Article 107 (overtime), Article 127 (prohibited acts in labour discipline).",
+          "Decree 145/2020/ND-CP guiding the Labour Code on working conditions and labour relations.",
+          "Decree 293/2025/ND-CP on minimum wages for employees under labour contracts (effective 1 January 2026). Check the current text before applying."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a single café with about 10 staff need HRM software?",
+        "a": "It is not mandatory, but even small outlets frequently miscount hours or forget night and overtime premiums. If reconciling schedules, punches and pay takes hours every month, or you plan to open more outlets, standardising on software early saves migration effort later."
+      },
+      {
+        "q": "Do part-time F&B staff need a labour contract?",
+        "a": "Yes. Part-time workers are still employees when there is paid work under the employer's management and direction; the company should sign an appropriate labour contract and review social insurance obligations under the 2024 Social Insurance Law."
+      },
+      {
+        "q": "How do I calculate labour cost to revenue for each outlet?",
+        "a": "Divide the outlet's total labour cost for the period (pay, allowances, overtime and employer insurance contributions) by its net revenue for the same period. This only works if hours and pay are split by outlet, including for staff working at several locations."
+      },
+      {
+        "q": "How is overnight work paid?",
+        "a": "Hours between 10 p.m. and 6 a.m. are paid at least 30% more than daytime work; if they are also overtime, an additional 20% of the normal daily wage applies, under Article 98 of the 2019 Labour Code."
+      }
+    ]
+  }
+}

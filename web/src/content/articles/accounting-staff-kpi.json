@@ -1,0 +1,609 @@
+{
+  "key": "accounting-staff-kpi",
+  "published": "2026-12-11",
+  "cover": "kpiResults",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "hr-department-kpi",
+    "kpi-examples-by-department",
+    "kpi-guide",
+    "monthly-payroll-closing-process",
+    "customer-service-kpi"
+  ],
+  "vi": {
+    "slug": "kpi-cho-nhan-vien-ke-toan",
+    "title": "KPI cho nhân viên kế toán: bộ chỉ số theo từng vị trí kèm ví dụ",
+    "description": "Bộ KPI cho nhân viên kế toán theo vị trí: kế toán tổng hợp, công nợ, thanh toán, thuế, kho. Công thức, trọng số mẫu, ví dụ chấm điểm và lỗi khi giao KPI.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Xây dựng KPI cho nhân viên kế toán thường bị xem là khó, vì công việc kế toán mang tính quy trình, ít tạo ra doanh thu trực tiếp và kết quả tốt thường là không có gì xảy ra: không sai sót, không trễ hạn, không bị phạt. Tuy nhiên, chính vì vậy, các chỉ số về độ chính xác, tính kịp thời và tuân thủ lại rất đo được. Bài viết đề xuất bộ KPI cho từng vị trí trong phòng kế toán, công thức tính, trọng số tham khảo, ví dụ chấm điểm và những lỗi cần tránh khi giao KPI cho bộ phận này."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn nhóm chỉ số cốt lõi trong KPI kế toán"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "four-groups",
+          "kind": "matrix",
+          "title": "Bốn nhóm KPI cho nhân viên kế toán",
+          "caption": "Mỗi vị trí chọn chỉ số từ các nhóm phù hợp; tổng trọng số 100%.",
+          "alt": "Bảng bốn nhóm KPI kế toán: chính xác với tỷ lệ bút toán phải điều chỉnh; kịp thời với số ngày đóng sổ; tuân thủ với số lần nộp tờ khai trễ hạn; hỗ trợ quản trị với thời gian trả lời yêu cầu số liệu.",
+          "corner": "Nhóm",
+          "columns": [
+            "Câu hỏi trả lời",
+            "Chỉ số ví dụ"
+          ],
+          "rows": [
+            {
+              "label": "Chính xác",
+              "cells": [
+                "Số liệu có đúng không?",
+                "Tỷ lệ bút toán điều chỉnh"
+              ]
+            },
+            {
+              "label": "Kịp thời",
+              "cells": [
+                "Có đúng hạn không?",
+                "Số ngày đóng sổ tháng"
+              ]
+            },
+            {
+              "label": "Tuân thủ",
+              "cells": [
+                "Có đúng luật không?",
+                "Số tờ khai nộp trễ"
+              ]
+            },
+            {
+              "label": "Hỗ trợ quản trị",
+              "cells": [
+                "Có hữu ích không?",
+                "Thời gian trả số liệu"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "KPI cho nhân viên kế toán theo từng vị trí"
+      },
+      {
+        "type": "h3",
+        "text": "Kế toán tổng hợp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số ngày làm việc để đóng sổ tháng, tính từ ngày cuối tháng.",
+          "Số bút toán điều chỉnh sau khi đã đóng sổ.",
+          "Tỷ lệ báo cáo quản trị nộp đúng hạn cho ban giám đốc.",
+          "Số phát hiện trọng yếu từ kiểm toán hoặc kiểm tra nội bộ."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Kế toán công nợ phải thu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số ngày thu tiền bình quân (DSO) = Phải thu bình quân ÷ Doanh thu bán chịu trong kỳ × Số ngày trong kỳ.",
+          "Tỷ lệ nợ quá hạn trên 90 ngày so với tổng phải thu.",
+          "Tỷ lệ khách hàng được đối chiếu công nợ định kỳ đúng hạn."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Kế toán thanh toán và công nợ phải trả"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ thanh toán nhà cung cấp đúng hạn hợp đồng.",
+          "Số lỗi thanh toán: trả trùng, trả sai người, sai số tiền.",
+          "Thời gian xử lý hồ sơ đề nghị thanh toán, tạm ứng từ khi nhận đủ chứng từ."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Kế toán thuế"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số tờ khai nộp trễ hạn trong kỳ; mục tiêu thông thường là 0.",
+          "Số lần phải khai bổ sung do sai sót của bộ phận.",
+          "Tiền phạt, tiền chậm nộp phát sinh do lỗi nội bộ.",
+          "Tỷ lệ hoá đơn đầu vào được kiểm tra hợp lệ trước khi hạch toán."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Kế toán kho và kế toán tiền lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chênh lệch kiểm kê kho so với sổ sách, tính theo giá trị.",
+          "Tỷ lệ phiếu nhập, xuất được hạch toán trong ngày.",
+          "Với kế toán tiền lương: tỷ lệ bảng lương không phải điều chỉnh, số ngày từ khi chốt công đến khi chốt lương, tỷ lệ hạch toán chi phí lương và bảo hiểm khớp với bảng lương đã duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ chấm điểm KPI cho kế toán thuế"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu và thang điểm giả định cho một kế toán thuế trong quý: bốn KPI, mỗi KPI chấm theo thang 0–120% rồi nhân trọng số."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tax-scorecard",
+          "kind": "matrix",
+          "title": "Phiếu KPI quý của kế toán thuế (giả định)",
+          "caption": "Điểm tổng = tổng (điểm từng KPI × trọng số). Số liệu và thang điểm chỉ để minh hoạ.",
+          "alt": "Phiếu KPI kế toán thuế gồm bốn chỉ số: nộp tờ khai đúng hạn trọng số 40% đạt 100%; khai bổ sung do sai sót trọng số 25% đạt 80%; kiểm tra hoá đơn đầu vào trọng số 20% đạt 110%; hỗ trợ phòng ban trọng số 15% đạt 100%.",
+          "corner": "KPI",
+          "columns": [
+            "Trọng số",
+            "Kết quả",
+            "Điểm",
+            "Quy đổi"
+          ],
+          "rows": [
+            {
+              "label": "Nộp tờ khai đúng hạn",
+              "cells": [
+                "40%",
+                "0 tờ khai trễ",
+                "100%",
+                "40,0"
+              ]
+            },
+            {
+              "label": "Khai bổ sung do sai sót",
+              "cells": [
+                "25%",
+                "1 lần",
+                "80%",
+                "20,0"
+              ]
+            },
+            {
+              "label": "Kiểm tra hoá đơn đầu vào",
+              "cells": [
+                "20%",
+                "100% trước hạch toán",
+                "110%",
+                "22,0"
+              ]
+            },
+            {
+              "label": "Hỗ trợ phòng ban",
+              "cells": [
+                "15%",
+                "Trả lời trong 2 ngày",
+                "100%",
+                "15,0"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Điểm tổng của quý là 40 + 20 + 22 + 15 = 97 điểm, xếp loại hoàn thành tốt theo thang của doanh nghiệp. Điểm đáng chú ý: KPI khai bổ sung có một lần sai sót kéo điểm xuống, nhưng không làm mất toàn bộ điểm, vì quy tắc chấm là trừ 20% cho mỗi lần khai bổ sung do lỗi của bộ phận."
+      },
+      {
+        "type": "h2",
+        "text": "Trọng số tham khảo cho kế toán tổng hợp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đóng sổ tháng đúng hạn: 30%.",
+          "Độ chính xác (số bút toán điều chỉnh sau đóng sổ): 30%.",
+          "Báo cáo quản trị đúng hạn và đầy đủ: 20%.",
+          "Tuân thủ: không có phát hiện trọng yếu từ kiểm toán: 10%.",
+          "Năng lực và phát triển: hoàn thành kế hoạch học tập, hướng dẫn nhân viên mới: 10%."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cách thu thập dữ liệu để chấm KPI kế toán công bằng"
+      },
+      {
+        "type": "p",
+        "text": "Điểm yếu lớn nhất của KPI kế toán là dữ liệu chấm điểm thường được tổng hợp vào cuối kỳ, dựa trên trí nhớ của trưởng phòng. Để chấm công bằng, phòng kế toán cần ghi nhận dữ liệu ngay khi sự việc xảy ra."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lập nhật ký sai sót: mỗi bút toán điều chỉnh, mỗi lần khai bổ sung ghi rõ ngày, nguyên nhân, người thực hiện và lỗi thuộc bộ phận nào.",
+          "Lập lịch nghĩa vụ định kỳ: tờ khai thuế, báo cáo nội bộ, đối chiếu công nợ, mỗi việc có hạn và người phụ trách; khi hoàn thành ghi ngày thực tế.",
+          "Đo thời gian xử lý hồ sơ thanh toán bằng ngày nhận đủ chứng từ và ngày chuyển tiền, không dựa vào cảm nhận của phòng đề nghị.",
+          "Khảo sát ngắn hằng quý với trưởng các phòng ban về mức độ hỗ trợ số liệu của phòng kế toán."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi dữ liệu được ghi nhận liên tục, cuộc trao đổi cuối kỳ giữa trưởng phòng và nhân viên chuyển từ tranh luận về con số sang thảo luận nguyên nhân và cách cải thiện. Đây cũng là cơ sở để giải thích minh bạch khi KPI được dùng làm căn cứ xét thưởng."
+      },
+      {
+        "type": "h3",
+        "text": "KPI cho kế toán trưởng"
+      },
+      {
+        "type": "p",
+        "text": "Kế toán trưởng chịu trách nhiệm kết quả của cả bộ phận, vì vậy KPI nên ở mức tổng thể: thời gian lập báo cáo tài chính năm, chất lượng báo cáo quản trị theo đánh giá của ban giám đốc, kết quả kiểm toán độc lập, không phát sinh tiền phạt thuế do lỗi nội bộ, mức độ kiểm soát dòng tiền và kết quả phát triển đội ngũ như tỷ lệ nhân viên đạt chứng chỉ chuyên môn hoặc có người kế thừa cho các vị trí quan trọng."
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khi giao KPI cho phòng kế toán"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đo khối lượng thay vì chất lượng: đếm số chứng từ đã nhập khiến nhân viên nhập nhanh nhưng sai nhiều.",
+          "Chỉ tiêu phụ thuộc phòng khác mà không ghi nhận: đóng sổ trễ vì phòng kinh doanh nộp chứng từ chậm. Nên có KPI tương ứng cho phòng nộp chứng từ.",
+          "Thiếu định nghĩa rõ: sai sót trọng yếu là gì, đúng hạn tính theo ngày nào.",
+          "Không có số liệu nền, đặt chỉ tiêu đóng sổ 3 ngày trong khi hiện tại mất 12 ngày.",
+          "Chấm điểm cảm tính cuối kỳ, không có nhật ký sai sót trong kỳ để đối chiếu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các bước triển khai KPI cho phòng kế toán"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Liệt kê quy trình chính của từng vị trí và mốc thời hạn liên quan.",
+          "Thu thập số liệu nền 3–6 tháng: thời gian đóng sổ, số điều chỉnh, số lần trễ hạn.",
+          "Chọn 4–6 KPI cho mỗi vị trí từ bốn nhóm, thống nhất định nghĩa và nguồn dữ liệu.",
+          "Đặt chỉ tiêu và thang điểm, chạy thử một quý không gắn thưởng.",
+          "Điều chỉnh rồi áp dụng chính thức, rà soát mỗi năm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý KPI kế toán trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, doanh nghiệp tạo bộ KPI cho từng chức danh kế toán từ thư viện KPI có phiên bản, chọn kỳ tháng, quý hoặc năm và một trong 7 cách tính điểm, có chạy thử, trần và sàn. Nhân viên tự đánh giá, quản lý đánh giá; khi điểm giữa các cấp lệch lớn, người quyết định phải ghi lý do. Thiếu số liệu thực tế không bị tự tính là 0. Khi bật Agent KPI, agent nhắc cập nhật số liệu và nhắc các mốc đánh giá bị trễ; agent không chấm điểm, không xếp loại và không duyệt kết quả."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nhân viên kế toán nên có bao nhiêu KPI?",
+        "a": "Khoảng 4–6 KPI có trọng số, tập trung vào độ chính xác, tính kịp thời và tuân thủ. Nhiều hơn dễ khiến việc chấm điểm trở thành gánh nặng."
+      },
+      {
+        "q": "KPI của kế toán trưởng gồm những gì?",
+        "a": "Thường gồm thời gian đóng sổ và lập báo cáo tài chính, chất lượng báo cáo quản trị, kết quả kiểm toán, tuân thủ thuế, kiểm soát dòng tiền và phát triển đội ngũ."
+      },
+      {
+        "q": "Có nên đo số chứng từ nhập mỗi ngày?",
+        "a": "Chỉ nên dùng làm chỉ số tham khảo về khối lượng, không nên là KPI chính, vì dễ khuyến khích nhập nhanh mà sai."
+      },
+      {
+        "q": "Làm sao đo độ chính xác của kế toán?",
+        "a": "Dùng số bút toán điều chỉnh sau đóng sổ, số lần khai bổ sung do lỗi nội bộ, chênh lệch đối chiếu công nợ và phát hiện từ kiểm toán, ghi nhận trong nhật ký sai sót suốt kỳ."
+      },
+      {
+        "q": "KPI kế toán nên đánh giá theo tháng hay quý?",
+        "a": "Theo dõi hằng tháng vì kế toán vận hành theo kỳ tháng, nhưng chấm điểm chính thức theo quý giúp giảm biến động do yếu tố mùa vụ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "accounting-staff-kpi",
+    "title": "KPIs for Accounting Staff: Metrics by Role, With Examples",
+    "description": "KPIs for accounting staff by role: general ledger, receivables, payables, tax and inventory. Formulas, sample weights, a scoring example and mistakes to avoid.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Setting KPIs for accounting staff is often seen as hard because accounting work is process-driven, rarely generates revenue directly and success usually means nothing happened: no errors, no missed deadlines, no penalties. That is exactly why accuracy, timeliness and compliance are so measurable. This guide proposes KPIs for each role in the accounting team, with formulas, reference weights, a scoring example and mistakes to avoid."
+      },
+      {
+        "type": "h2",
+        "text": "Four core groups of accounting KPIs"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "four-groups",
+          "kind": "matrix",
+          "title": "Four groups of KPIs for accounting staff",
+          "caption": "Each role draws measures from the relevant groups; weights total 100%.",
+          "alt": "Table of four accounting KPI groups: accuracy with the share of adjusting entries; timeliness with days to close; compliance with late tax filings; management support with response time to data requests.",
+          "corner": "Group",
+          "columns": [
+            "Question answered",
+            "Example measure"
+          ],
+          "rows": [
+            {
+              "label": "Accuracy",
+              "cells": [
+                "Are the numbers right?",
+                "Adjusting entries rate"
+              ]
+            },
+            {
+              "label": "Timeliness",
+              "cells": [
+                "Is it on time?",
+                "Days to month-end close"
+              ]
+            },
+            {
+              "label": "Compliance",
+              "cells": [
+                "Is it lawful?",
+                "Late tax filings"
+              ]
+            },
+            {
+              "label": "Management support",
+              "cells": [
+                "Is it useful?",
+                "Time to deliver data"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "KPIs for accounting staff by role"
+      },
+      {
+        "type": "h3",
+        "text": "General ledger accountant"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Working days to close the month, counted from month end.",
+          "Number of adjusting entries after close.",
+          "Share of management reports delivered to leadership on time.",
+          "Material findings from audits or internal reviews."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Accounts receivable"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Days sales outstanding (DSO) = Average receivables ÷ Credit sales in the period × Days in the period.",
+          "Share of receivables more than 90 days overdue.",
+          "Share of customers whose balances are confirmed on schedule."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Accounts payable"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Share of supplier payments made on contract terms.",
+          "Payment errors: duplicates, wrong payee, wrong amount.",
+          "Processing time for payment and advance requests once documents are complete."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Tax accountant"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Late tax filings in the period; the usual target is zero.",
+          "Supplementary filings caused by the team's own errors.",
+          "Penalties and late-payment interest caused by internal mistakes.",
+          "Share of input invoices validated before booking."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Inventory and payroll accountants"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Stock count variance against the books, by value.",
+          "Share of goods receipts and issues booked the same day.",
+          "For payroll accountants: share of payrolls needing no correction, days from timesheet close to payroll close, and payroll and insurance cost postings matching the approved payroll."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Scoring example: tax accountant"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures and scales for a tax accountant over one quarter: four KPIs, each scored 0–120% and multiplied by its weight."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tax-scorecard",
+          "kind": "matrix",
+          "title": "Quarterly KPI sheet for a tax accountant (hypothetical)",
+          "caption": "Total = sum of (KPI score × weight). Figures and scales are illustrative only.",
+          "alt": "Tax accountant KPI sheet with four measures: on-time filings weight 40% scored 100%; error-driven amendments weight 25% scored 80%; input invoice checks weight 20% scored 110%; support to departments weight 15% scored 100%.",
+          "corner": "KPI",
+          "columns": [
+            "Weight",
+            "Result",
+            "Score",
+            "Weighted"
+          ],
+          "rows": [
+            {
+              "label": "On-time filings",
+              "cells": [
+                "40%",
+                "0 late filings",
+                "100%",
+                "40.0"
+              ]
+            },
+            {
+              "label": "Error amendments",
+              "cells": [
+                "25%",
+                "1 amendment",
+                "80%",
+                "20.0"
+              ]
+            },
+            {
+              "label": "Input invoice checks",
+              "cells": [
+                "20%",
+                "100% before booking",
+                "110%",
+                "22.0"
+              ]
+            },
+            {
+              "label": "Support to teams",
+              "cells": [
+                "15%",
+                "Reply within 2 days",
+                "100%",
+                "15.0"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The quarterly total is 40 + 20 + 22 + 15 = 97 points, rated good on the company's scale. Note that one error-driven amendment pulls the score down without wiping it out, because the rule deducts 20% per amendment caused by the team."
+      },
+      {
+        "type": "h2",
+        "text": "Reference weights for a general ledger accountant"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "On-time month-end close: 30%.",
+          "Accuracy (adjusting entries after close): 30%.",
+          "Timely, complete management reports: 20%.",
+          "Compliance: no material audit findings: 10%.",
+          "Capability: completing the learning plan and coaching new staff: 10%."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Collecting data to score accounting KPIs fairly"
+      },
+      {
+        "type": "p",
+        "text": "The biggest weakness of accounting KPIs is that scoring data is often compiled at period end from the manager's memory. To score fairly, the team needs to record data as events happen."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keep an error log: every adjusting entry and supplementary filing with date, cause, person and the team at fault.",
+          "Keep a compliance calendar: tax filings, internal reports and balance confirmations, each with a deadline and owner, recording the actual completion date.",
+          "Measure payment processing from the date documents are complete to the transfer date, not from the requesting team's impression.",
+          "Run a short quarterly survey of department heads on the accounting team's data support."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "With continuous records, the end-of-period conversation moves from arguing about numbers to discussing causes and improvements. It also provides a transparent basis when KPIs feed bonus decisions."
+      },
+      {
+        "type": "h3",
+        "text": "KPIs for the chief accountant"
+      },
+      {
+        "type": "p",
+        "text": "The chief accountant owns the whole team's results, so KPIs should be high-level: time to produce annual financial statements, quality of management reports as rated by leadership, external audit results, no tax penalties caused by internal errors, cash control and team development, such as the share of staff gaining professional certificates or successors for key roles."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes when setting accounting KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring volume rather than quality: counting documents entered encourages fast but error-prone work.",
+          "Targets that depend on other teams without recognising it: the close is late because sales submit documents late. Give the submitting team a matching KPI.",
+          "Unclear definitions: what counts as a material error, and which date defines on time?",
+          "No baseline: a 3-day close target when today it takes 12 days.",
+          "Subjective end-of-period scoring with no error log kept during the period."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rolling out accounting KPIs"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "List each role's main processes and related deadlines.",
+          "Collect three to six months of baseline data: close time, adjustments, late items.",
+          "Pick four to six KPIs per role from the four groups and agree definitions and data sources.",
+          "Set targets and scoring scales, then run one quarter without linking to bonuses.",
+          "Adjust, go live and review annually."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Managing accounting KPIs in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, companies build KPI sets for each accounting job title from the versioned KPI library, choose monthly, quarterly or annual periods and one of seven scoring methods, with test runs, caps and floors. Employees self-assess and managers review; where scores differ widely between levels, the decision-maker must record a reason. Missing actuals are never scored as zero. With the KPI Agent switched on, it reminds people to update actuals and flags late review milestones; it never scores, rates or approves results."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many KPIs should an accountant have?",
+        "a": "About four to six weighted KPIs focused on accuracy, timeliness and compliance. More makes scoring a burden."
+      },
+      {
+        "q": "What KPIs suit a chief accountant?",
+        "a": "Typically close and financial reporting time, quality of management reports, audit results, tax compliance, cash control and team development."
+      },
+      {
+        "q": "Should we measure documents entered per day?",
+        "a": "Only as a reference volume indicator, not a main KPI, because it rewards speed over accuracy."
+      },
+      {
+        "q": "How do we measure accounting accuracy?",
+        "a": "Use adjusting entries after close, supplementary filings due to internal errors, reconciliation differences and audit findings, recorded in an error log throughout the period."
+      },
+      {
+        "q": "Should accounting KPIs be reviewed monthly or quarterly?",
+        "a": "Track monthly, since accounting runs on monthly cycles, but score formally each quarter to smooth seasonal effects."
+      }
+    ]
+  }
+}

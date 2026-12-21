@@ -1,0 +1,562 @@
+{
+ "key": "monthly-social-insurance-reconciliation",
+ "published": "2026-11-15",
+ "cover": "payrollAudit",
+ "modules": [
+  "insurance-tax",
+  "payroll"
+ ],
+ "related": [
+  "insurance-enrollment-changes",
+  "electronic-social-insurance-filing",
+  "monthly-payroll-closing-process",
+  "social-insurance-penalties",
+  "insurable-salary-components"
+ ],
+ "vi": {
+  "slug": "doi-soat-bhxh-hang-thang-cho-doanh-nghiep",
+  "title": "Đối soát BHXH hằng tháng cho doanh nghiệp: quy trình và mẫu kiểm tra",
+  "description": "Quy trình đối soát BHXH hằng tháng giữa bảng lương, hồ sơ kê khai, thông báo C12-TS và số đã nộp; nguyên nhân chênh lệch thường gặp và ví dụ xử lý cụ thể.",
+  "category": "social-insurance",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 9,
+  "body": [
+   {
+    "type": "p",
+    "text": "Đối soát BHXH hằng tháng cho doanh nghiệp là việc so khớp bốn nguồn số liệu: bảng lương đã chốt, hồ sơ kê khai đã nộp, thông báo kết quả đóng của cơ quan BHXH (mẫu C12-TS) và số tiền đã chuyển. Khi bốn nguồn này lệch nhau mà không được phát hiện kịp, doanh nghiệp có thể bị tính lãi chậm đóng, người lao động bị ghi thiếu thời gian đóng, và đến cuối năm việc truy tìm nguyên nhân mất rất nhiều công sức. Bài viết đưa ra quy trình đối soát năm bước, bảng nguyên nhân chênh lệch thường gặp, ví dụ tính và checklist để phòng nhân sự, kế toán thực hiện đều đặn mỗi tháng."
+   },
+   {
+    "type": "h2",
+    "text": "Vì sao cần đối soát BHXH hằng tháng?"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15) quy định thời hạn đóng hằng tháng chậm nhất là ngày cuối cùng của tháng tiếp theo; quá hạn bị tính lãi 0,03%/ngày trên số tiền chậm đóng.",
+     "Luật phân biệt hành vi chậm đóng và trốn đóng; vi phạm bị xử phạt theo Nghị định 283/2026/NĐ-CP từ 10/9/2026, trong đó tổ chức bị phạt gấp hai lần cá nhân.",
+     "Người lao động chỉ được giải quyết ốm đau, thai sản, trợ cấp thất nghiệp khi quá trình đóng được ghi nhận đầy đủ.",
+     "Số khấu trừ 10,5% trên phiếu lương phải khớp với số doanh nghiệp thực nộp; chênh lệch là rủi ro tranh chấp và rủi ro thuế (khoản bảo hiểm được trừ khi tính thuế TNCN)."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Bốn nguồn số liệu cần so khớp"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "four-sources",
+     "kind": "stack",
+     "title": "Bốn lớp số liệu trong đối soát BHXH",
+     "caption": "Mỗi lớp phải khớp với lớp liền kề; chênh lệch được giải thích bằng nghiệp vụ cụ thể, không điều chỉnh bằng số tổng.",
+     "alt": "Sơ đồ bốn lớp: bảng lương đã chốt, hồ sơ kê khai đã nộp, thông báo kết quả đóng C12-TS, số tiền đã chuyển và lãi chậm đóng.",
+     "layers": [
+      {
+       "label": "Bảng lương đã chốt",
+       "detail": "Tiền lương đóng, số khấu trừ 10,5% từng người"
+      },
+      {
+       "label": "Hồ sơ kê khai",
+       "detail": "Báo tăng, giảm, điều chỉnh đã nộp trong kỳ"
+      },
+      {
+       "label": "Thông báo C12-TS",
+       "detail": "Số phải đóng, đã đóng, còn thiếu hoặc thừa"
+      },
+      {
+       "label": "Số tiền đã chuyển",
+       "detail": "Ủy nhiệm chi, ngày nộp, lãi chậm đóng"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Thông báo kết quả đóng (thường gọi là C12-TS) do cơ quan BHXH gửi cho đơn vị, thể hiện số lao động, quỹ tiền lương, số phải đóng trong kỳ, số đã nộp, số thiếu hoặc thừa chuyển kỳ sau và tiền lãi nếu có. Đây là căn cứ chính để biết cơ quan BHXH đang ghi nhận doanh nghiệp như thế nào."
+   },
+   {
+    "type": "h2",
+    "text": "Quy trình đối soát BHXH 5 bước"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "recon-flow",
+     "kind": "flow",
+     "title": "Quy trình đối soát BHXH hằng tháng",
+     "caption": "Trình tự tham khảo; nên hoàn thành trước hạn đóng cuối tháng tiếp theo để kịp nộp bổ sung.",
+     "alt": "Sơ đồ năm bước: chốt bảng lương, đối chiếu biến động với hồ sơ kê khai, đối chiếu thông báo C12-TS, đối chiếu số đã nộp, xử lý chênh lệch và lưu biên bản.",
+     "steps": [
+      {
+       "label": "Chốt lương",
+       "detail": "Danh sách và tiền lương đóng từng người"
+      },
+      {
+       "label": "Đối chiếu kê khai",
+       "detail": "Mọi biến động đã có hồ sơ"
+      },
+      {
+       "label": "Đối chiếu C12-TS",
+       "detail": "Số người, quỹ lương, số phải đóng"
+      },
+      {
+       "label": "Đối chiếu tiền nộp",
+       "detail": "Ngày nộp, số tiền, lãi"
+      },
+      {
+       "label": "Xử lý chênh lệch",
+       "detail": "Nộp bổ sung, điều chỉnh, lưu vết"
+      }
+     ],
+     "highlight": 2
+    }
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Chốt bảng lương tháng, xuất danh sách người tham gia với tiền lương đóng, phần người lao động và phần doanh nghiệp. Áp đúng sàn (lương tối thiểu vùng: vùng I 5.310.000 đồng năm 2026, 5.700.000 đồng từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP) và trần (20 lần lương cơ sở, 50,6 triệu đồng từ 01/7/2026).",
+     "Đối chiếu biến động nhân sự trong tháng với hồ sơ kê khai đã nộp: người mới đã báo tăng, người nghỉ đã báo giảm, người tăng lương đã điều chỉnh, người nghỉ thai sản hoặc nghỉ không lương từ 14 ngày làm việc trở lên đã tạm dừng.",
+     "Đối chiếu tổng số lao động, quỹ tiền lương và số phải đóng trên thông báo kết quả đóng với bảng lương; giải thích từng dòng chênh.",
+     "Đối chiếu số tiền đã chuyển theo ủy nhiệm chi với số đã ghi nhận trên thông báo, kiểm tra tiền lãi chậm đóng nếu có.",
+     "Xử lý chênh lệch: lập hồ sơ bổ sung, nộp tiền còn thiếu, đề nghị điều chỉnh nếu cơ quan BHXH ghi nhận sai; lập biên bản đối soát có người lập, người kiểm tra."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Nguyên nhân chênh lệch thường gặp"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "diff-causes",
+     "kind": "matrix",
+     "title": "Nguyên nhân chênh lệch và cách xử lý",
+     "caption": "Tổng hợp từ thực tế vận hành; cách xử lý cụ thể theo hướng dẫn của cơ quan BHXH nơi đăng ký.",
+     "alt": "Bảng nguyên nhân: người mới chưa báo tăng thì lập hồ sơ báo tăng; người nghỉ chưa báo giảm thì báo giảm; tăng lương chưa điều chỉnh thì điều chỉnh mức đóng; nộp tiền trễ thì nộp lãi; tỷ lệ tai nạn lao động sai thì kiểm tra chính sách.",
+     "corner": "Nguyên nhân",
+     "columns": [
+      "Dấu hiệu",
+      "Cách xử lý"
+     ],
+     "rows": [
+      {
+       "label": "Người mới chưa báo tăng",
+       "cells": [
+        "Lương có, C12 không có",
+        "Lập hồ sơ báo tăng"
+       ]
+      },
+      {
+       "label": "Nghỉ việc chưa báo giảm",
+       "cells": [
+        "C12 có, lương không có",
+        "Báo giảm đúng tháng"
+       ]
+      },
+      {
+       "label": "Tăng lương chưa điều chỉnh",
+       "cells": [
+        "Quỹ lương lệch",
+        "Điều chỉnh mức đóng"
+       ]
+      },
+      {
+       "label": "Nộp tiền trễ hạn",
+       "cells": [
+        "Phát sinh lãi",
+        "Nộp đủ lãi chậm đóng"
+       ]
+      },
+      {
+       "label": "Sai tỷ lệ TNLĐ – BNN",
+       "cells": [
+        "Lệch đều mọi người",
+        "Kiểm tra chính sách áp dụng"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Về tỷ lệ quỹ tai nạn lao động – bệnh nghề nghiệp: năm 2026, doanh nghiệp đủ điều kiện có thể đóng 0,3% thay vì 0,5%. Theo Nghị định 424/2026/NĐ-CP (hiệu lực 01/02/2027), mức này là 0,3% đến hết năm 2027 và 0,5% từ 01/01/2028. Khi tỷ lệ thay đổi, bảng lương và hồ sơ phải cập nhật cùng kỳ để tránh lệch hàng loạt."
+   },
+   {
+    "type": "h2",
+    "text": "Ví dụ đối soát một tháng"
+   },
+   {
+    "type": "p",
+    "text": "Ví dụ minh họa với số liệu giả định: công ty 120 lao động, kỳ tháng 10/2026. Quỹ tiền lương đóng theo bảng lương là 1.850.000.000 đồng, trong khi thông báo kết quả đóng ghi nhận 1.835.000.000 đồng, lệch 15.000.000 đồng."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Truy nguyên: một nhân viên mới vào ngày 01/10 với tiền lương đóng 8.000.000 đồng chưa được báo tăng; một nhân viên được tăng lương 7.000.000 đồng từ tháng 10 chưa được điều chỉnh mức đóng.",
+     "Số phải đóng bổ sung cho phần chênh: 15.000.000 × 32% (21,5% doanh nghiệp + 10,5% người lao động) = 4.800.000 đồng.",
+     "Việc cần làm: lập hồ sơ báo tăng và điều chỉnh, nộp bổ sung trước hạn cuối tháng 11/2026 để không phát sinh lãi.",
+     "Nếu để đến tháng 12/2026 mới nộp, phần chậm đóng bị tính lãi 0,03%/ngày theo số ngày chậm."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Lưu ý số khấu trừ trên phiếu lương tháng 10 của hai nhân viên này đã đúng 10,5% theo tiền lương thực tế; vấn đề nằm ở hồ sơ kê khai. Đây là lý do không thể đối soát chỉ bằng cách so số tổng tiền nộp."
+   },
+   {
+    "type": "h2",
+    "text": "Checklist đối soát BHXH hằng tháng"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Số người tham gia trên bảng lương bằng số trên thông báo kết quả đóng, sau khi loại trừ trường hợp tạm dừng hợp lệ.",
+     "Không có người mới, người nghỉ, người tăng lương nào chưa có hồ sơ kê khai.",
+     "Tiền lương đóng không thấp hơn lương tối thiểu vùng và không vượt trần theo ngày hiệu lực.",
+     "Người lao động nước ngoài không bị tính BHTN; người hưởng lương hưu được phân loại đúng.",
+     "Số đã nộp trùng khớp ủy nhiệm chi; không còn khoản thiếu chuyển kỳ sau.",
+     "Kinh phí công đoàn 2% được đối chiếu riêng, không gộp vào số BHXH.",
+     "Biên bản đối soát có chữ ký người lập, người kiểm tra và được lưu cùng bảng lương."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Lịch đối soát và phân công trách nhiệm"
+   },
+   {
+    "type": "p",
+    "text": "Đối soát chỉ hiệu quả khi được làm đều đặn theo lịch cố định, không dồn đến cuối năm. Một lịch tham khảo cho doanh nghiệp trả lương một kỳ mỗi tháng như sau:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Ngày 1–5 tháng sau: chốt bảng lương, xuất danh sách tham gia và tiền lương đóng.",
+     "Ngày 5–10: rà soát biến động nhân sự, lập và nộp hồ sơ kê khai còn thiếu.",
+     "Khi nhận thông báo kết quả đóng: đối chiếu số người, quỹ lương, số phải đóng; ghi rõ từng dòng chênh lệch.",
+     "Trước hạn đóng cuối tháng: nộp bổ sung phần thiếu, lưu ủy nhiệm chi.",
+     "Cuối quý: tổng hợp các chênh lệch đã xử lý, rà soát nguyên nhân lặp lại để sửa quy trình gốc, ví dụ quy trình tiếp nhận nhân viên mới hoặc quy trình duyệt tăng lương."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Người lập đối soát nên là chuyên viên bảo hiểm của phòng nhân sự, người kiểm tra là kế toán phụ trách thanh toán. Với doanh nghiệp nhiều pháp nhân hoặc nhiều mã đơn vị BHXH, mỗi mã đơn vị cần một biên bản riêng, tránh gộp số liệu khiến chênh lệch bị bù trừ lẫn nhau."
+   },
+   {
+    "type": "h2",
+    "text": "Đối soát BHXH trên HROnline"
+   },
+   {
+    "type": "p",
+    "text": "HrOnline 2.0 ghi quá trình đóng theo tháng với các trạng thái phải đóng, đã kê khai, truy thu, điều chỉnh, hoàn trả, và hỗ trợ đối chiếu thông báo C12-TS với bảng lương đã chốt. Hệ thống gợi ý nghiệp vụ khi phát hiện người mới chưa tham gia, nghỉ việc chưa báo giảm, lương khác mức đóng, thai sản hay nghỉ dài; tỷ lệ và mức trần là chính sách có ngày hiệu lực. Phân hệ có 12 báo cáo bảo hiểm, giúp HR và kế toán làm việc trên cùng một bộ số liệu."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15); Nghị định 158/2025/NĐ-CP.",
+     "Quyết định 366/QĐ-BHXH năm 2026 về quy trình thu.",
+     "Nghị định 161/2026/NĐ-CP; Nghị định 293/2025/NĐ-CP và Nghị định 399/2026/NĐ-CP.",
+     "Nghị định 424/2026/NĐ-CP về mức đóng quỹ TNLĐ – BNN; Nghị định 283/2026/NĐ-CP về xử phạt.",
+     "Luật Việc làm 2025 (Luật số 74/2025/QH15); Luật Công đoàn 2024."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Thông báo C12-TS dùng để làm gì?",
+    "a": "Đây là thông báo kết quả đóng BHXH, BHYT, BHTN cơ quan BHXH gửi đơn vị, thể hiện số lao động, quỹ lương, số phải đóng, đã đóng, còn thiếu hoặc thừa và tiền lãi; là căn cứ chính để đối soát với bảng lương."
+   },
+   {
+    "q": "Hạn nộp tiền BHXH hằng tháng là khi nào?",
+    "a": "Theo Luật BHXH 2024, doanh nghiệp đóng theo tháng chậm nhất là ngày cuối cùng của tháng tiếp theo; quá hạn bị tính lãi 0,03%/ngày trên số tiền chậm đóng."
+   },
+   {
+    "q": "Số tiền BHXH trên C12-TS lệch bảng lương thì xử lý thế nào?",
+    "a": "Truy nguyên từng người: thường do chưa báo tăng, chưa báo giảm, chưa điều chỉnh mức đóng hoặc sai tỷ lệ. Lập hồ sơ bổ sung và nộp phần còn thiếu trước hạn; không điều chỉnh bằng số tổng."
+   },
+   {
+    "q": "Tỷ lệ đóng quỹ tai nạn lao động năm 2027 là bao nhiêu?",
+    "a": "Theo Nghị định 424/2026/NĐ-CP có hiệu lực từ 01/02/2027, mức đóng quỹ TNLĐ – BNN là 0,3% đến hết năm 2027 và 0,5% từ 01/01/2028. Doanh nghiệp nên đối chiếu văn bản khi cập nhật bảng lương."
+   },
+   {
+    "q": "Ai nên chịu trách nhiệm đối soát BHXH?",
+    "a": "Thường là phòng nhân sự phụ trách bảo hiểm phối hợp với kế toán. Nên tách người lập và người kiểm tra, có biên bản hằng tháng và lưu cùng bảng lương đã chốt."
+   }
+  ]
+ },
+ "en": {
+  "slug": "monthly-social-insurance-reconciliation",
+  "title": "Monthly social insurance reconciliation: process and checklist",
+  "description": "How to reconcile social insurance monthly across payroll, filings, the C12-TS statement and payments, with common causes of differences and a worked example.",
+  "category": "social-insurance",
+  "author": "HROnline Team",
+  "readingMinutes": 8,
+  "body": [
+   {
+    "type": "p",
+    "text": "Monthly social insurance reconciliation means matching four data sources: the closed payroll, the filings submitted, the social insurance office's contribution statement (form C12-TS) and the money actually paid. When these drift apart unnoticed, the employer may incur late-payment interest, employees may be credited with too little contribution time, and tracing the cause at year end takes a great deal of effort. This article sets out a five-step process, a table of common causes, a worked example and a checklist for HR and accounting to run every month."
+   },
+   {
+    "type": "h2",
+    "text": "Why reconcile social insurance every month?"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "The 2024 Law on Social Insurance (No. 41/2024/QH15) sets the monthly deadline as the last day of the following month; late payment accrues interest of 0.03% a day.",
+     "The law distinguishes late payment from evasion; breaches are fined under Decree 283/2026/ND-CP from 10 September 2026, with organisations fined twice the amount for individuals.",
+     "Employees can only claim sickness, maternity and unemployment benefits when their contributions are fully recorded.",
+     "The 10.5% deducted on payslips must match what the employer pays; gaps create dispute and tax risk, since insurance is deductible for personal income tax."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Four data sources to match"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "four-sources",
+     "kind": "stack",
+     "title": "Four layers of data in social insurance reconciliation",
+     "caption": "Each layer must match the next; differences are explained by specific transactions, never adjusted at total level.",
+     "alt": "Four-layer diagram: closed payroll, filings submitted, C12-TS contribution statement, payments made and late interest.",
+     "layers": [
+      {
+       "label": "Closed payroll",
+       "detail": "Contribution base and 10.5% deduction per person"
+      },
+      {
+       "label": "Filings",
+       "detail": "Enrolments, de-registrations, adjustments filed"
+      },
+      {
+       "label": "C12-TS statement",
+       "detail": "Amount due, paid, short or over"
+      },
+      {
+       "label": "Payments",
+       "detail": "Transfers, payment dates, late interest"
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "The contribution statement (commonly called C12-TS) is sent by the social insurance office and shows headcount, insured payroll, amount due for the period, amount paid, any shortfall or surplus carried forward and interest. It is the main evidence of how the office records the employer."
+   },
+   {
+    "type": "h2",
+    "text": "A five-step social insurance reconciliation process"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "recon-flow",
+     "kind": "flow",
+     "title": "Monthly social insurance reconciliation",
+     "caption": "Reference sequence; finish before the deadline at the end of the following month so any top-up can be paid in time.",
+     "alt": "Five-step flow: close payroll, match changes to filings, match the C12-TS statement, match payments, resolve differences and keep a record.",
+     "steps": [
+      {
+       "label": "Close payroll",
+       "detail": "Participants and base per person"
+      },
+      {
+       "label": "Match filings",
+       "detail": "Every change has a filing"
+      },
+      {
+       "label": "Match C12-TS",
+       "detail": "Headcount, payroll, amount due"
+      },
+      {
+       "label": "Match payments",
+       "detail": "Dates, amounts, interest"
+      },
+      {
+       "label": "Resolve differences",
+       "detail": "Top up, adjust, document"
+      }
+     ],
+     "highlight": 2
+    }
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Close the month's payroll and export participants with their contribution base, employee and employer shares. Apply the floor (regional minimum wage: Region I VND 5,310,000 in 2026 and VND 5,700,000 from 1 January 2027 under Decree 399/2026/ND-CP) and the cap (20 times the base salary, VND 50.6 million from 1 July 2026).",
+     "Match the month's HR changes with filings: new hires enrolled, leavers de-registered, pay rises adjusted, and maternity leave or unpaid leave of 14 working days or more suspended.",
+     "Compare headcount, insured payroll and amount due on the statement with payroll; explain each line of difference.",
+     "Compare transfers with payments recorded on the statement and check any late-payment interest.",
+     "Resolve differences: file supplements, pay shortfalls, ask for corrections if the office recorded something wrongly; sign a reconciliation record with preparer and reviewer."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Common causes of differences"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "diff-causes",
+     "kind": "matrix",
+     "title": "Causes of differences and how to fix them",
+     "caption": "Compiled from day-to-day practice; follow your social insurance office's guidance for the exact fix.",
+     "alt": "Causes table: new hire not enrolled, file an enrolment; leaver not de-registered, de-register; pay rise not adjusted, adjust the base; late payment, pay interest; wrong accident rate, check the policy.",
+     "corner": "Cause",
+     "columns": [
+      "Symptom",
+      "Fix"
+     ],
+     "rows": [
+      {
+       "label": "New hire not enrolled",
+       "cells": [
+        "On payroll, not on C12",
+        "File enrolment"
+       ]
+      },
+      {
+       "label": "Leaver not de-registered",
+       "cells": [
+        "On C12, not on payroll",
+        "De-register in right month"
+       ]
+      },
+      {
+       "label": "Pay rise not adjusted",
+       "cells": [
+        "Insured payroll differs",
+        "Adjust contribution base"
+       ]
+      },
+      {
+       "label": "Late payment",
+       "cells": [
+        "Interest charged",
+        "Pay interest in full"
+       ]
+      },
+      {
+       "label": "Wrong accident fund rate",
+       "cells": [
+        "Everyone off evenly",
+        "Check the policy applied"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "On the occupational accident and disease fund: in 2026, eligible employers may pay 0.3% instead of 0.5%. Under Decree 424/2026/ND-CP (effective 1 February 2027), the rate is 0.3% until the end of 2027 and 0.5% from 1 January 2028. When the rate changes, payroll and filings must be updated in the same period to avoid across-the-board differences."
+   },
+   {
+    "type": "h2",
+    "text": "Worked example: one month's reconciliation"
+   },
+   {
+    "type": "p",
+    "text": "Illustrative example with hypothetical figures: a company with 120 employees, October 2026. Insured payroll per the payroll is VND 1,850,000,000, while the statement records VND 1,835,000,000 – a gap of VND 15,000,000."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Cause: a new hire starting 1 October with a base of VND 8,000,000 was not enrolled, and an employee whose pay rose by VND 7,000,000 from October was not adjusted.",
+     "Top-up for the gap: 15,000,000 × 32% (21.5% employer + 10.5% employee) = VND 4,800,000.",
+     "Action: file the enrolment and adjustment and pay the top-up before the end of November 2026 to avoid interest.",
+     "If paid only in December 2026, the late amount accrues interest at 0.03% a day for each day late."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Note that both employees' October payslips already showed the correct 10.5% deduction; the problem lay in the filings. That is why reconciliation cannot rely on comparing total payments alone."
+   },
+   {
+    "type": "h2",
+    "text": "Monthly reconciliation checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Participants on payroll equal those on the statement, after valid suspensions.",
+     "No new hire, leaver or pay rise without a filing.",
+     "Contribution base not below the regional minimum wage and not above the cap by effective date.",
+     "No unemployment insurance for foreign employees; pension recipients classified correctly.",
+     "Payments match bank transfers; no shortfall carried forward.",
+     "The 2% trade union fee reconciled separately, not mixed with social insurance.",
+     "Reconciliation record signed by preparer and reviewer and filed with payroll."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Reconciliation calendar and ownership"
+   },
+   {
+    "type": "p",
+    "text": "Reconciliation only works when it runs to a fixed monthly schedule rather than piling up at year end. A reference calendar for a company with one pay run a month:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Days 1–5 of the following month: close payroll and export participants and contribution bases.",
+     "Days 5–10: review HR changes and file any missing transactions.",
+     "On receiving the statement: match headcount, insured payroll and amount due; document each difference.",
+     "Before the month-end deadline: pay any shortfall and keep the transfer record.",
+     "Quarter end: review resolved differences and fix recurring root causes, such as the onboarding or pay-rise approval process."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The preparer is usually HR's insurance specialist and the reviewer the accountant responsible for payments. Groups with several legal entities or social insurance employer codes should keep a separate record per code so differences do not offset each other."
+   },
+   {
+    "type": "h2",
+    "text": "Social insurance reconciliation in HROnline"
+   },
+   {
+    "type": "p",
+    "text": "HrOnline 2.0 records monthly contributions with statuses for due, declared, back-paid, adjusted and refunded, and supports matching the C12-TS statement with the closed payroll. It suggests transactions when it detects new hires not enrolled, leavers not de-registered, pay that differs from the base, maternity or long leave; rates and caps are effective-dated policies. The module includes 12 insurance reports so HR and accounting work from one set of figures."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2024 Law on Social Insurance (No. 41/2024/QH15); Decree 158/2025/ND-CP.",
+     "Decision 366/QD-BHXH (2026) on the collection procedure.",
+     "Decree 161/2026/ND-CP; Decrees 293/2025/ND-CP and 399/2026/ND-CP.",
+     "Decree 424/2026/ND-CP on the occupational accident fund rate; Decree 283/2026/ND-CP on penalties.",
+     "2025 Employment Law (No. 74/2025/QH15); 2024 Trade Union Law."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the C12-TS statement used for?",
+    "a": "It is the contribution statement the social insurance office sends to employers, showing headcount, insured payroll, amounts due and paid, any shortfall or surplus and interest; it is the main reference for reconciling with payroll."
+   },
+   {
+    "q": "When is monthly social insurance due?",
+    "a": "Under the 2024 Social Insurance Law, monthly contributions are due by the last day of the following month; late payment accrues interest of 0.03% a day."
+   },
+   {
+    "q": "What if the C12-TS amount differs from payroll?",
+    "a": "Trace it person by person: usually a missing enrolment, de-registration or adjustment, or a wrong rate. File the supplement and pay any shortfall before the deadline; never adjust at total level."
+   },
+   {
+    "q": "What is the occupational accident fund rate in 2027?",
+    "a": "Under Decree 424/2026/ND-CP, effective 1 February 2027, the rate is 0.3% until the end of 2027 and 0.5% from 1 January 2028. Check the decree when updating payroll."
+   },
+   {
+    "q": "Who should own social insurance reconciliation?",
+    "a": "Usually the HR insurance specialist working with accounting. Separate preparer and reviewer, sign a monthly record and file it with the closed payroll."
+   }
+  ]
+ }
+}

@@ -1,0 +1,466 @@
+{
+  "key": "leave-and-business-trip-requests",
+  "published": "2026-11-28",
+  "cover": "businessTrip",
+  "modules": [
+    "requests",
+    "workflow"
+  ],
+  "related": [
+    "annual-leave-rules-2026",
+    "digital-approval-workflows",
+    "unused-annual-leave-pay",
+    "sick-and-maternity-leave-timekeeping",
+    "monthly-timesheet-reconciliation"
+  ],
+  "vi": {
+    "slug": "quy-trinh-xu-ly-don-tu-nghi-phep-di-cong-tac",
+    "title": "Quy trình xử lý đơn từ nghỉ phép, đi công tác chuẩn cho doanh nghiệp",
+    "description": "Quy trình xử lý đơn nghỉ phép, đi công tác: loại đơn, căn cứ pháp lý, kiểm tra số dư phép, phân cấp duyệt, thời hạn xử lý và cách đưa kết quả vào bảng công.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quy trình xử lý đơn từ nghỉ phép, đi công tác tưởng đơn giản nhưng lại là nguồn phát sinh nhiều sai sót bảng công nhất. Đơn giấy thất lạc, quản lý đi vắng không ai duyệt, nhân sự nhập tay sai ngày, số phép còn lại không ai nắm chắc, và cuối tháng người lao động phát hiện mình bị trừ công cho ngày đã xin nghỉ. Một quy trình chuẩn giúp mỗi lá đơn được kiểm tra ngay khi tạo, duyệt đúng người, đúng hạn và tự động đi vào bảng công. Bài viết trình bày các loại đơn, căn cứ pháp lý, quy trình mẫu, ma trận phân cấp duyệt và những lỗi cần tránh."
+      },
+      {
+        "type": "h2",
+        "text": "Các loại đơn từ phổ biến và căn cứ pháp lý"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi loại đơn có căn cứ và cách ghi công khác nhau. Doanh nghiệp nên chuẩn hóa danh mục loại đơn kèm ký hiệu trên bảng công:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nghỉ phép năm: Điều 113 Bộ luật Lao động 2019 (số 45/2019/QH14), 12, 14 hoặc 16 ngày làm việc tùy điều kiện công việc, cộng thêm theo thâm niên tại Điều 114. Người sử dụng lao động quy định lịch nghỉ hằng năm sau khi tham khảo ý kiến người lao động và phải thông báo trước.",
+          "Nghỉ việc riêng có hưởng lương theo Điều 115: bản thân kết hôn 3 ngày, con kết hôn 1 ngày, cha mẹ, vợ hoặc chồng, con chết 3 ngày.",
+          "Nghỉ không hưởng lương: theo thỏa thuận, và 1 ngày khi ông bà, anh chị em ruột chết hoặc cha mẹ kết hôn, có thông báo cho người sử dụng lao động.",
+          "Nghỉ ốm, thai sản: hưởng chế độ bảo hiểm xã hội theo Luật Bảo hiểm xã hội 2024 (số 41/2024/QH15), cần chứng từ y tế.",
+          "Đi công tác: không có quy định riêng về đơn, doanh nghiệp quy định trong quy chế công tác và quy chế chi tiêu nội bộ.",
+          "Bổ sung công, tăng ca, đơn theo chế độ lao động nữ nuôi con nhỏ: theo nội quy và Điều 137 Bộ luật Lao động 2019."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình xử lý đơn nghỉ phép chuẩn"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "leave-flow",
+          "kind": "flow",
+          "title": "Vòng đời một đơn nghỉ phép",
+          "caption": "Kiểm tra tự động ở bước tạo đơn giúp chặn phần lớn sai sót trước khi đơn đến người duyệt.",
+          "alt": "Quy trình đơn nghỉ phép: nhân viên tạo đơn trên điện thoại, hệ thống kiểm tra số dư phép, trùng lặp và thời gian báo trước, quản lý trực tiếp duyệt, cấp trên duyệt nếu vượt ngưỡng, đơn vào bảng công, chốt công và tính lương.",
+          "highlight": 1,
+          "steps": [
+            {
+              "label": "Tạo đơn",
+              "detail": "Loại nghỉ, thời gian, lý do"
+            },
+            {
+              "label": "Kiểm tra tự động",
+              "detail": "Số dư phép, trùng, báo trước"
+            },
+            {
+              "label": "Quản lý duyệt",
+              "detail": "Trong thời hạn quy định"
+            },
+            {
+              "label": "Cấp trên duyệt",
+              "detail": "Khi vượt số ngày ngưỡng"
+            },
+            {
+              "label": "Vào bảng công",
+              "detail": "Ký hiệu, hưởng lương hay không"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Người lao động tạo đơn, chọn loại nghỉ, ngày giờ bắt đầu và kết thúc, lý do, người bàn giao công việc.",
+          "Hệ thống kiểm tra số phép còn lại, đơn trùng thời gian, số ngày báo trước theo quy chế và kỳ công đã chốt.",
+          "Quản lý trực tiếp duyệt hoặc từ chối kèm lý do trong thời hạn, ví dụ 2 ngày làm việc.",
+          "Đơn vượt ngưỡng, ví dụ nghỉ từ 5 ngày liên tục, chuyển tiếp cấp trên hoặc nhân sự.",
+          "Đơn được duyệt tự động cập nhật bảng công, lịch làm việc, số dư phép và thông báo cho người liên quan.",
+          "Trường hợp cần hủy hoặc sửa đơn đã duyệt, người lao động gửi yêu cầu hủy, được duyệt thì đơn trở về trạng thái ban đầu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ma trận phân cấp duyệt đơn"
+      },
+      {
+        "type": "p",
+        "text": "Phân cấp duyệt rõ ràng giúp đơn không bị treo khi quản lý đi vắng, đồng thời kiểm soát đúng mức rủi ro của từng loại đơn."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "approval-matrix",
+          "kind": "matrix",
+          "title": "Ví dụ ma trận phân cấp duyệt đơn",
+          "caption": "Ma trận mẫu để tham khảo; mỗi doanh nghiệp điều chỉnh ngưỡng theo quy mô và quy chế nội bộ.",
+          "alt": "Ma trận phân cấp duyệt: nghỉ phép dưới 3 ngày do quản lý trực tiếp duyệt, từ 3 ngày thêm trưởng bộ phận; nghỉ không lương thêm nhân sự; công tác trong nước do trưởng bộ phận duyệt, nước ngoài thêm ban giám đốc.",
+          "corner": "Loại đơn",
+          "columns": [
+            "Cấp 1",
+            "Cấp 2",
+            "Thời hạn duyệt"
+          ],
+          "rows": [
+            {
+              "label": "Nghỉ phép dưới 3 ngày",
+              "cells": [
+                "Quản lý trực tiếp",
+                "Không",
+                "1 ngày làm việc"
+              ]
+            },
+            {
+              "label": "Nghỉ phép từ 3 ngày",
+              "cells": [
+                "Quản lý trực tiếp",
+                "Trưởng bộ phận",
+                "2 ngày làm việc"
+              ]
+            },
+            {
+              "label": "Nghỉ không lương",
+              "cells": [
+                "Quản lý trực tiếp",
+                "Nhân sự",
+                "2 ngày làm việc"
+              ]
+            },
+            {
+              "label": "Công tác trong nước",
+              "cells": [
+                "Trưởng bộ phận",
+                "Không",
+                "Trước ngày đi"
+              ]
+            },
+            {
+              "label": "Công tác nước ngoài",
+              "cells": [
+                "Trưởng bộ phận",
+                "Ban giám đốc",
+                "Trước 5 ngày"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Nên có thêm cơ chế ủy quyền duyệt khi người duyệt vắng mặt và tự động nhắc, chuyển cấp khi quá hạn xử lý."
+      },
+      {
+        "type": "h3",
+        "text": "Lưu ý khi lập lịch nghỉ phép năm"
+      },
+      {
+        "type": "p",
+        "text": "Điều 113 cho phép người lao động thỏa thuận với người sử dụng lao động để nghỉ hằng năm thành nhiều lần hoặc nghỉ gộp tối đa 3 năm một lần. Khi người lao động thôi việc, bị mất việc làm mà chưa nghỉ hoặc chưa nghỉ hết số ngày nghỉ hằng năm thì được người sử dụng lao động thanh toán tiền lương cho những ngày chưa nghỉ. Vì vậy, quy chế nên nêu rõ cách xử lý phép tồn cuối năm: được chuyển sang năm sau trong thời hạn nào, hay được thanh toán. Với doanh nghiệp sản xuất, nên lập kế hoạch nghỉ phép theo quý để tránh dồn đơn vào dịp cao điểm và vẫn đủ người cho dây chuyền."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình đơn đi công tác"
+      },
+      {
+        "type": "p",
+        "text": "Đơn công tác khác đơn nghỉ ở chỗ người lao động vẫn làm việc và được tính công, đồng thời phát sinh chi phí. Đơn nên có:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Loại công tác: trong nước, nước ngoài, nội bộ giữa các chi nhánh.",
+          "Thời gian đi, về, địa điểm, mục đích, kết quả dự kiến.",
+          "Phương tiện: xe công ty, máy bay, tàu xe, phương tiện cá nhân.",
+          "Dự toán chi phí: lưu trú, đi lại, phụ cấp công tác theo quy chế chi tiêu nội bộ, tạm ứng nếu có.",
+          "Người phụ trách công việc thay trong thời gian vắng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Về ghi công, ngày đi công tác thường được tính đủ công dù người lao động không chấm công tại văn phòng. Thời gian làm việc vượt giờ bình thường trong chuyến công tác chỉ tính làm thêm giờ khi được yêu cầu, có đơn và được duyệt. Khoản phụ cấp công tác chi theo quy chế có chứng từ hợp lệ thường không tính vào thu nhập chịu thuế, doanh nghiệp nên đối chiếu văn bản hiện hành về thuế thu nhập cá nhân."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ số dư phép khi duyệt đơn"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một nhân viên làm việc từ năm 2019, đến năm 2026 đã đủ 5 năm nên được 12 cộng 1 bằng 13 ngày phép năm. Đến tháng 10, người này đã nghỉ 8 ngày và có một đơn 2 ngày đang chờ duyệt. Khi tạo đơn mới 4 ngày cho kỳ nghỉ cuối năm, hệ thống tính số dư khả dụng bằng 13 trừ 8 trừ 2, còn 3 ngày, và báo không đủ phép. Nhân viên có thể sửa thành 3 ngày phép cộng 1 ngày nghỉ không lương, hoặc ứng phép nếu quy chế cho phép. Không có kiểm tra này, sai lệch thường chỉ được phát hiện khi chốt công cuối năm."
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khi xử lý đơn từ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đơn duyệt qua tin nhắn, không có bản lưu, nhân sự phải nhập lại vào bảng công.",
+          "Không kiểm tra số dư phép, dẫn đến nghỉ quá số ngày được hưởng.",
+          "Đơn gửi sau khi đã chốt công, làm sai bảng lương đã tính.",
+          "Không có người duyệt thay khi quản lý đi công tác.",
+          "Không phân biệt nghỉ có lương và không lương trên bảng công.",
+          "Đơn công tác không gắn với tạm ứng và thanh toán, khó đối chiếu chi phí."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý đơn từ trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có các loại đơn nghỉ phép, bổ sung công, tăng ca, công tác trong nước, nước ngoài, nội bộ, đơn theo chế độ lao động nữ và đề xuất thôi việc. Khi tạo đơn, hệ thống tính số giờ, số ngày theo ca từng ngày, hiện số phép còn lại, kiểm tra trùng thời gian, số ngày báo trước, giới hạn mỗi tháng, năm và chặn đơn rơi vào kỳ đã chốt. Mỗi loại đơn gắn quy trình duyệt riêng, hỗ trợ duyệt nhiều phiếu một lần, duyệt qua liên kết trong email, ủy quyền khi vắng mặt và nhắc, chuyển cấp khi quá hạn. Đơn đã duyệt tự vào bảng công và bảng lương; khi cần sửa, người lao động gửi đơn xin xóa lịch sử duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Người sử dụng lao động có được từ chối đơn nghỉ phép năm không?",
+        "a": "Theo Điều 113, người sử dụng lao động quy định lịch nghỉ hằng năm sau khi tham khảo ý kiến người lao động. Doanh nghiệp có thể không duyệt thời điểm cụ thể vì lý do công việc nhưng phải bảo đảm người lao động được nghỉ đủ số ngày."
+      },
+      {
+        "q": "Ngày đi công tác có được tính công không?",
+        "a": "Thường được tính đủ công theo quy chế công tác. Giờ làm vượt giờ bình thường chỉ tính làm thêm giờ khi được yêu cầu và duyệt."
+      },
+      {
+        "q": "Nhân viên xin nghỉ khi đã hết phép thì xử lý thế nào?",
+        "a": "Có thể chuyển sang nghỉ không hưởng lương theo thỏa thuận hoặc ứng phép nếu quy chế cho phép. Phần mềm nên chặn đơn vượt số dư để tránh sai sót."
+      },
+      {
+        "q": "Đơn đã duyệt muốn hủy thì làm sao?",
+        "a": "Người lao động gửi yêu cầu hủy hoặc xóa lịch sử duyệt, người có thẩm quyền duyệt, đơn trở về trạng thái ban đầu và bảng công được cập nhật lại."
+      },
+      {
+        "q": "Bao lâu thì quản lý phải duyệt đơn?",
+        "a": "Pháp luật không quy định, doanh nghiệp đặt thời hạn trong quy chế, thường 1 đến 2 ngày làm việc, kèm cơ chế nhắc và chuyển cấp khi quá hạn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "leave-and-business-trip-requests",
+    "title": "Leave and business trip requests: a standard approval process",
+    "description": "A standard process for leave and business trip requests: request types, legal basis, leave balance checks, approval levels, deadlines and timesheet updates.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Leave and business trip requests look simple but cause more timesheet errors than almost anything else. Paper forms go missing, absent managers leave requests unapproved, HR keys in wrong dates, nobody is sure of the leave balance, and at month end employees find they were marked absent on approved days. A standard process checks every request when it is created, routes it to the right approver on time and updates the timesheet automatically. This guide covers request types, the legal basis, a model process, an approval matrix and common mistakes."
+      },
+      {
+        "type": "h2",
+        "text": "Common request types and their legal basis"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Annual leave: Article 113 of the Labour Code 2019 (No. 45/2019/QH14), 12, 14 or 16 working days depending on working conditions, plus seniority days under Article 114. The employer sets the leave schedule after consulting employees and must give notice.",
+          "Paid personal leave under Article 115: 3 days for one's own marriage, 1 day for a child's marriage, 3 days on the death of a parent, spouse or child.",
+          "Unpaid leave: by agreement, and 1 day on the death of a grandparent or sibling or a parent's marriage, with notice.",
+          "Sick and maternity leave: social insurance benefits under the Social Insurance Law 2024 (No. 41/2024/QH15), with medical documents.",
+          "Business trips: no specific statutory form; set out in the travel policy and internal expense rules.",
+          "Attendance corrections, overtime and entitlements for mothers of young children: under the work rules and Article 137."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A standard leave request process"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "leave-flow",
+          "kind": "flow",
+          "title": "Life cycle of a leave request",
+          "caption": "Automatic checks at creation stop most errors before the request reaches an approver.",
+          "alt": "Leave request process: employee creates a request on mobile, system checks balance, overlaps and notice, line manager approves, senior manager approves above a threshold, request updates the timesheet, payroll follows.",
+          "highlight": 1,
+          "steps": [
+            {
+              "label": "Create request",
+              "detail": "Type, dates, reason"
+            },
+            {
+              "label": "Automatic checks",
+              "detail": "Balance, overlaps, notice"
+            },
+            {
+              "label": "Manager approval",
+              "detail": "Within the set deadline"
+            },
+            {
+              "label": "Senior approval",
+              "detail": "Above a day threshold"
+            },
+            {
+              "label": "Timesheet update",
+              "detail": "Code, paid or unpaid"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "The employee creates a request with leave type, start and end, reason and handover person.",
+          "The system checks remaining leave, overlapping requests, required notice and closed periods.",
+          "The line manager approves or rejects with a reason within the deadline, for example 2 working days.",
+          "Requests above a threshold, such as 5 consecutive days, go to a senior manager or HR.",
+          "Approved requests update the timesheet, roster and leave balance and notify those concerned.",
+          "To cancel or change an approved request, the employee submits a cancellation that, once approved, returns the request to draft."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "An approval matrix"
+      },
+      {
+        "type": "p",
+        "text": "Clear approval levels keep requests moving when managers are away and match control to risk."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "approval-matrix",
+          "kind": "matrix",
+          "title": "Example request approval matrix",
+          "caption": "A sample matrix; adjust thresholds to your size and internal policy.",
+          "alt": "Approval matrix: leave under 3 days approved by line manager; 3 days or more adds the department head; unpaid leave adds HR; domestic trips approved by department head; overseas trips add the executive board.",
+          "corner": "Request",
+          "columns": [
+            "Level 1",
+            "Level 2",
+            "Deadline"
+          ],
+          "rows": [
+            {
+              "label": "Leave under 3 days",
+              "cells": [
+                "Line manager",
+                "None",
+                "1 working day"
+              ]
+            },
+            {
+              "label": "Leave of 3+ days",
+              "cells": [
+                "Line manager",
+                "Department head",
+                "2 working days"
+              ]
+            },
+            {
+              "label": "Unpaid leave",
+              "cells": [
+                "Line manager",
+                "HR",
+                "2 working days"
+              ]
+            },
+            {
+              "label": "Domestic trip",
+              "cells": [
+                "Department head",
+                "None",
+                "Before departure"
+              ]
+            },
+            {
+              "label": "Overseas trip",
+              "cells": [
+                "Department head",
+                "Executive board",
+                "5 days before"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Add delegation when approvers are away and automatic reminders and escalation when deadlines pass."
+      },
+      {
+        "type": "h3",
+        "text": "Planning annual leave"
+      },
+      {
+        "type": "p",
+        "text": "Article 113 allows employees to agree to split annual leave or combine up to 3 years' leave at once. Employees leaving or losing their job are paid for untaken annual leave. The policy should state how unused leave is handled at year end, carried over for a set period or paid, and manufacturers should plan leave by quarter to avoid peak-season clusters."
+      },
+      {
+        "type": "h2",
+        "text": "The business trip process"
+      },
+      {
+        "type": "p",
+        "text": "A trip request differs from leave: the employee is working and incurs costs. Include trip type (domestic, overseas, between branches), dates, destination, purpose, transport, a cost estimate under the internal expense rules with any advance, and a stand-in. Trip days are usually counted as full workdays even without a check-in. Extra hours count as overtime only when required, requested and approved. Travel allowances paid under the policy with valid documents are generally not taxable income; check the current PIT regulation."
+      },
+      {
+        "type": "h2",
+        "text": "Example: checking the balance"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: an employee who joined in 2019 has 5 years' service by 2026 and is entitled to 12 + 1 = 13 days. By October they have taken 8 days and have a 2-day request pending. A new 4-day request for year end leaves an available balance of 13 − 8 − 2 = 3 days, so the system warns of insufficient leave. The employee can change it to 3 days of annual leave plus 1 unpaid day, or borrow leave if the policy allows. Without this check, the discrepancy usually surfaces at year-end closing."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Approvals by chat message with no record, re-keyed by HR.",
+          "No balance check, so people take more than their entitlement.",
+          "Requests filed after the period is closed, breaking calculated payroll.",
+          "No stand-in approver when managers travel.",
+          "No distinction between paid and unpaid leave on the timesheet.",
+          "Trip requests not linked to advances and expense claims."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Handling requests in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 covers leave, attendance correction, overtime, domestic, overseas and internal business trips, entitlements for female employees and resignation requests. When a request is created, it calculates hours and days from each day's shift, shows the remaining balance, checks overlaps, notice, monthly and yearly limits and blocks closed periods. Each request type has its own approval workflow, with bulk approval, approval via email links, delegation and reminders with escalation. Approved requests flow to the timesheet and payroll; to change one, the employee files a request to clear its approval history."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can an employer refuse an annual leave request?",
+        "a": "Under Article 113 the employer sets the leave schedule after consulting employees. It may decline specific dates for business reasons but must ensure the full entitlement is taken."
+      },
+      {
+        "q": "Are business trip days counted as workdays?",
+        "a": "Usually yes, under the travel policy. Hours beyond normal hours count as overtime only when required and approved."
+      },
+      {
+        "q": "What if an employee has no leave left?",
+        "a": "Use unpaid leave by agreement or borrow leave if the policy allows. Software should block requests above the balance."
+      },
+      {
+        "q": "How do we cancel an approved request?",
+        "a": "The employee files a cancellation; once approved, the request returns to draft and the timesheet is recalculated."
+      },
+      {
+        "q": "How quickly must managers approve?",
+        "a": "The law does not say. Set a deadline in policy, typically 1 to 2 working days, with reminders and escalation."
+      }
+    ]
+  }
+}

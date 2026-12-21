@@ -1,0 +1,14 @@
+# /etc/systemd/system/hronline-publish.service – build the website from main and publish due articles.
+[Unit]
+Description=HROnline website: build and publish
+After=network-online.target hronline-api.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=hronline
+Group=hronline
+EnvironmentFile=/etc/hronline/publish.env
+Environment=HOME=/var/lib/hronline
+ExecStart=/usr/local/bin/hronline-publish
+TimeoutStartSec=30min

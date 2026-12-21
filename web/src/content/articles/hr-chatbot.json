@@ -1,0 +1,440 @@
+{
+  "key": "hr-chatbot",
+  "published": "2026-12-18",
+  "cover": "documents",
+  "modules": [
+    "ai",
+    "documents"
+  ],
+  "related": [
+    "employee-handbook",
+    "employee-self-service-mobile",
+    "ai-agents-in-hr",
+    "responsible-ai-in-hr",
+    "ai-cv-screening"
+  ],
+  "vi": {
+    "slug": "chatbot-nhan-su-tra-loi-cau-hoi-nhan-vien",
+    "title": "Chatbot nhân sự trả lời câu hỏi nhân viên: làm đúng và an toàn",
+    "description": "Chatbot nhân sự giúp trả lời nhanh câu hỏi về phép, lương, chính sách. Bài viết hướng dẫn chuẩn bị tri thức, phân quyền, chống trả lời sai và bảo vệ dữ liệu.",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chatbot nhân sự là công cụ trả lời tự động các câu hỏi thường gặp của nhân viên như còn bao nhiêu ngày phép, quy trình xin nghỉ ốm, chính sách công tác phí hay vì sao lương tháng này khác tháng trước. Phòng nhân sự ở nhiều doanh nghiệp nhận hàng chục câu hỏi lặp lại mỗi ngày qua điện thoại, tin nhắn và email, trong khi câu trả lời đã nằm sẵn trong sổ tay nhân viên hoặc quy chế. Mô hình ngôn ngữ lớn khiến việc xây dựng chatbot dễ hơn bao giờ hết, nhưng cũng tạo ra rủi ro mới: chatbot trả lời sai một cách tự tin, hoặc tiết lộ thông tin mà người hỏi không được phép xem. Bài viết hướng dẫn cách làm chatbot nhân sự đúng và an toàn."
+      },
+      {
+        "type": "h2",
+        "text": "Chatbot nhân sự trả lời được những câu hỏi nào"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "questions",
+          "kind": "matrix",
+          "title": "Ba nhóm câu hỏi và nguồn trả lời",
+          "caption": "Mỗi nhóm cần một nguồn dữ liệu và mức kiểm soát khác nhau; không phải câu nào cũng nên để chatbot trả lời.",
+          "alt": "Bảng ba nhóm câu hỏi: chính sách chung trả lời từ quy chế và sổ tay, rủi ro thấp; dữ liệu cá nhân như số ngày phép, phiếu lương trả lời từ hệ thống theo quyền của người hỏi; vấn đề nhạy cảm như khiếu nại, kỷ luật chuyển cho người.",
+          "corner": "Nhóm câu hỏi",
+          "columns": [
+            "Ví dụ",
+            "Nguồn trả lời",
+            "Cách xử lý"
+          ],
+          "rows": [
+            {
+              "label": "Chính sách chung",
+              "cells": [
+                "Quy trình xin nghỉ ốm",
+                "Quy chế, sổ tay",
+                "Trả lời, kèm trích dẫn"
+              ]
+            },
+            {
+              "label": "Dữ liệu cá nhân",
+              "cells": [
+                "Còn bao nhiêu ngày phép",
+                "Hệ thống, theo quyền",
+                "Chỉ dữ liệu của chính mình"
+              ]
+            },
+            {
+              "label": "Vấn đề nhạy cảm",
+              "cells": [
+                "Khiếu nại, kỷ luật",
+                "Con người",
+                "Chuyển cho HR phụ trách"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Nhóm thứ nhất là câu hỏi về chính sách chung: thời gian thử việc, chế độ phúc lợi, quy trình đăng ký làm thêm giờ. Đây là nhóm chatbot làm tốt nhất, miễn là tài liệu nguồn đúng và được cập nhật. Nhóm thứ hai là câu hỏi về dữ liệu của chính người hỏi: số ngày phép còn lại, các khoản trong phiếu lương. Nhóm này cần kết nối với hệ thống và kiểm soát quyền chặt chẽ. Nhóm thứ ba là những vấn đề cần sự cảm thông và phán đoán: khiếu nại, xung đột, kỷ luật, sức khoẻ tâm lý. Chatbot không nên cố trả lời mà cần chuyển cho người phụ trách."
+      },
+      {
+        "type": "h2",
+        "text": "Nền tảng tri thức: chatbot chỉ đúng khi tài liệu đúng"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn chatbot nhân sự hiện đại dùng cách tìm kiếm tài liệu liên quan rồi để mô hình ngôn ngữ tổng hợp câu trả lời từ đó. Nếu quy chế lương có ba phiên bản khác nhau nằm rải rác, chatbot có thể trích phiên bản cũ. Vì vậy, việc đầu tiên không phải là chọn mô hình AI mà là dọn dẹp tri thức."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Gom các tài liệu chính sách về một kho duy nhất, có phiên bản và ngày hiệu lực.",
+          "Gỡ bỏ hoặc đánh dấu hết hiệu lực các phiên bản cũ.",
+          "Viết lại các câu hỏi thường gặp thành bộ FAQ ngắn gọn, mỗi câu có người phụ trách.",
+          "Phân loại độ mật cho từng tài liệu: công khai toàn công ty, chỉ quản lý, chỉ HR.",
+          "Đặt lịch rà soát định kỳ, nhất là khi luật thay đổi như lương tối thiểu vùng hay mức đóng bảo hiểm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Kiến trúc an toàn cho chatbot nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "flow",
+          "kind": "flow",
+          "title": "Luồng xử lý một câu hỏi an toàn",
+          "caption": "Kiểm tra quyền phải diễn ra trước khi tìm tài liệu, không phải sau khi AI đã đọc.",
+          "alt": "Sơ đồ năm bước: nhân viên đặt câu hỏi; hệ thống xác định danh tính và quyền; chỉ tìm trong tài liệu người hỏi được xem; AI trả lời kèm trích dẫn nguồn; nếu không chắc hoặc vấn đề nhạy cảm thì chuyển cho người.",
+          "steps": [
+            {
+              "label": "Đặt câu hỏi",
+              "detail": "Trên ứng dụng hoặc cổng nhân viên"
+            },
+            {
+              "label": "Xác định quyền",
+              "detail": "Danh tính, vai trò, độ mật"
+            },
+            {
+              "label": "Tìm tài liệu",
+              "detail": "Chỉ trong phạm vi được xem"
+            },
+            {
+              "label": "Trả lời có trích dẫn",
+              "detail": "Ghi rõ tài liệu, mục"
+            },
+            {
+              "label": "Chuyển người khi cần",
+              "detail": "Không chắc hoặc nhạy cảm"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Phân quyền trước khi tìm kiếm"
+      },
+      {
+        "type": "p",
+        "text": "Sai lầm nguy hiểm nhất là đưa toàn bộ tài liệu, kể cả bảng lương hay biên bản kỷ luật, vào một kho cho AI đọc rồi dặn AI “đừng tiết lộ”. Mô hình ngôn ngữ có thể bị dẫn dắt để nói ra. Cách đúng là hệ thống chỉ tìm trong những tài liệu người hỏi có quyền xem và độ mật cho phép; AI không bao giờ thấy phần còn lại."
+      },
+      {
+        "type": "h3",
+        "text": "Trích dẫn và thừa nhận không biết"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi câu trả lời nên kèm tên tài liệu và mục được trích, để nhân viên tự kiểm tra. Khi không tìm thấy nguồn phù hợp, chatbot cần nói rõ là không có thông tin và hướng dẫn liên hệ HR, thay vì đoán. Một câu trả lời sai về chế độ thai sản hay trợ cấp thôi việc có thể gây thiệt hại thật cho người lao động và tranh chấp cho doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Trải nghiệm người dùng: kênh, giọng điệu và lối thoát"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên văn phòng có thể hỏi trên cổng web, còn công nhân, nhân viên cửa hàng thường chỉ dùng điện thoại trong giờ nghỉ. Vì vậy chatbot nên đặt ở nơi nhân viên đã quen dùng, thường là ứng dụng di động tự phục vụ, thay vì một trang riêng ít ai biết. Giọng điệu cần thân thiện nhưng chính xác, dùng đúng thuật ngữ trong quy chế của doanh nghiệp. Câu trả lời ngắn, có bước tiếp theo rõ ràng như “mở mục Đơn từ để tạo đơn nghỉ ốm”. Quan trọng nhất là luôn có nút chuyển sang người thật, và khi chuyển thì người nhận thấy được toàn bộ câu hỏi trước đó để nhân viên không phải kể lại từ đầu. Với những câu hỏi liên quan đến sức khoẻ hoặc khó khăn cá nhân, hệ thống nên ưu tiên chuyển ngay cho HR thay vì để AI trả lời."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo vệ dữ liệu cá nhân và quy định về AI"
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi của nhân viên có thể chứa dữ liệu cá nhân, kể cả dữ liệu nhạy cảm như tình trạng sức khoẻ khi hỏi về nghỉ ốm. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP, hiệu lực từ 01/01/2026, yêu cầu xử lý đúng mục đích, tối thiểu và có biện pháp bảo vệ. Doanh nghiệp cần biết câu hỏi được gửi tới nhà cung cấp AI nào, có được lưu lại hay dùng để huấn luyện không. Luật Trí tuệ nhân tạo (134/2025/QH15), hiệu lực từ 01/03/2026, đặt yêu cầu minh bạch: người dùng nên biết mình đang trao đổi với hệ thống AI. Doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường hiệu quả chatbot nhân sự"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ câu hỏi được trả lời mà không cần chuyển cho người.",
+          "Tỷ lệ câu trả lời được nhân viên đánh giá hữu ích.",
+          "Số câu trả lời sai phát hiện qua rà soát mẫu hằng tháng.",
+          "Thời gian HR tiết kiệm được cho câu hỏi lặp lại.",
+          "Danh sách câu hỏi không tìm thấy nguồn, dùng để bổ sung tài liệu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: một doanh nghiệp 1.000 nhân viên ghi nhận khoảng 250 câu hỏi nhân sự mỗi tháng. Sau khi chuẩn hoá FAQ và bật hỏi đáp tài liệu, khoảng một nửa số câu hỏi chính sách chung được trả lời tự động kèm trích dẫn. Danh sách câu hỏi không tìm thấy nguồn giúp HR phát hiện ba chính sách chưa từng được viết thành văn bản."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai thận trọng"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Bắt đầu với câu hỏi chính sách chung, dữ liệu công khai toàn công ty.",
+          "Thí điểm với một nhóm nhỏ, rà soát toàn bộ câu trả lời trong vài tuần đầu.",
+          "Mở rộng sang tra cứu dữ liệu cá nhân chỉ khi đã kiểm chứng phân quyền.",
+          "Luôn có lối thoát rõ ràng để nhân viên gặp người thật."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Hỏi đáp tài liệu và giải thích phiếu lương trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline hiện không có một chatbot nhân sự độc lập. Thay vào đó, các trợ lý AI nằm trong từng phân hệ. Phân hệ Tài liệu có AI tóm tắt, phân loại và hỏi đáp chỉ trong những tài liệu người hỏi được xem và độ mật cho phép, kèm trích dẫn. Phân hệ Tiền lương có AI giải thích phiếu lương cho chính nhân viên, chỉ gửi tên khoản, giá trị và công thức, không gửi họ tên hay số tài khoản. Phân hệ Truyền thông nội bộ có tri thức nội bộ với danh mục, FAQ, hỏi đáp và chuyên gia; AI hỗ trợ soạn bài, tóm tắt, tìm tri thức nhưng không tự đăng, không tự xoá. Các trợ lý này chỉ hoạt động khi doanh nghiệp kết nối nhà cung cấp AI bằng khoá riêng qua AI Gateway."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chatbot nhân sự có thay được nhân viên HR không?",
+        "a": "Không. Chatbot giảm tải câu hỏi lặp lại về chính sách chung; các vấn đề cá nhân, nhạy cảm và cần phán đoán vẫn cần HR xử lý trực tiếp."
+      },
+      {
+        "q": "Làm sao để chatbot không tiết lộ lương của người khác?",
+        "a": "Kiểm tra quyền trước khi tìm tài liệu: hệ thống chỉ tìm trong dữ liệu người hỏi được phép xem, AI không bao giờ được đọc phần còn lại."
+      },
+      {
+        "q": "Chatbot trả lời sai thì ai chịu trách nhiệm?",
+        "a": "Doanh nghiệp vẫn chịu trách nhiệm về thông tin cung cấp cho người lao động. Vì vậy cần trích dẫn nguồn, rà soát định kỳ và có lối chuyển sang người thật."
+      },
+      {
+        "q": "Có cần cho nhân viên biết họ đang hỏi AI không?",
+        "a": "Nên. Minh bạch việc dùng AI là thực hành tốt và phù hợp với tinh thần Luật Trí tuệ nhân tạo; doanh nghiệp nên đối chiếu văn bản hướng dẫn hiện hành."
+      },
+      {
+        "q": "Nên bắt đầu chatbot nhân sự từ đâu?",
+        "a": "Từ việc chuẩn hoá tài liệu chính sách và bộ FAQ, sau đó thí điểm hỏi đáp với một nhóm nhỏ trước khi mở rộng sang dữ liệu cá nhân."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-chatbot",
+    "title": "HR Chatbots for Employee Questions: Getting It Right and Safe",
+    "description": "HR chatbots answer questions on leave, pay and policy quickly. This guide covers preparing knowledge, permissions, preventing wrong answers and protecting data.",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "An HR chatbot automatically answers common employee questions such as how much leave is left, how to request sick leave, what the travel allowance policy is or why this month's pay differs from last month's. In many companies HR receives dozens of repetitive questions a day by phone, chat and email, while the answers already sit in the handbook or policies. Large language models make chatbots easier to build than ever, but create new risks: confidently wrong answers, or disclosure of information the asker may not see. This guide explains how to build an HR chatbot correctly and safely."
+      },
+      {
+        "type": "h2",
+        "text": "Which questions an HR chatbot can answer"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "questions",
+          "kind": "matrix",
+          "title": "Three question types and their sources",
+          "caption": "Each type needs a different data source and level of control; not every question should go to a chatbot.",
+          "alt": "Table of three question types: general policy answered from policies and handbook; personal data such as leave balance answered from the system under the asker's permissions; sensitive matters such as grievances handed to a person.",
+          "corner": "Question type",
+          "columns": [
+            "Example",
+            "Source",
+            "Handling"
+          ],
+          "rows": [
+            {
+              "label": "General policy",
+              "cells": [
+                "How to request sick leave",
+                "Policies, handbook",
+                "Answer with citation"
+              ]
+            },
+            {
+              "label": "Personal data",
+              "cells": [
+                "Leave days remaining",
+                "System, by permission",
+                "Own data only"
+              ]
+            },
+            {
+              "label": "Sensitive matters",
+              "cells": [
+                "Grievance, discipline",
+                "People",
+                "Hand over to HR"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The first type is general policy: probation length, benefits, the overtime request process. Chatbots do this best, provided source documents are correct and current. The second is the asker's own data: remaining leave, payslip items. This needs system integration and strict permission control. The third covers matters needing empathy and judgement: grievances, conflict, discipline, mental health. The chatbot should not try to answer but hand over to the responsible person."
+      },
+      {
+        "type": "h2",
+        "text": "The knowledge base: a chatbot is only as right as its documents"
+      },
+      {
+        "type": "p",
+        "text": "Most modern HR chatbots retrieve relevant documents and let a language model compose the answer from them. If the pay policy exists in three scattered versions, the chatbot may quote an old one. So the first job is not choosing an AI model but cleaning up knowledge."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Gather policy documents into one repository with versions and effective dates.",
+          "Remove or mark superseded versions.",
+          "Rewrite common questions into a concise FAQ, each with an owner.",
+          "Classify each document's confidentiality: company-wide, managers only, HR only.",
+          "Schedule regular reviews, especially when laws change, such as regional minimum wage or insurance rates."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A safe architecture for HR chatbots"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "flow",
+          "kind": "flow",
+          "title": "Safe handling of a question",
+          "caption": "Permission checks must happen before document search, not after the AI has read everything.",
+          "alt": "Five-step diagram: the employee asks; the system identifies the user and permissions; it searches only documents the asker may view; AI answers with source citations; if unsure or sensitive, it hands over to a person.",
+          "steps": [
+            {
+              "label": "Ask",
+              "detail": "In the app or employee portal"
+            },
+            {
+              "label": "Check permissions",
+              "detail": "Identity, role, confidentiality"
+            },
+            {
+              "label": "Search documents",
+              "detail": "Only within visible scope"
+            },
+            {
+              "label": "Answer with citation",
+              "detail": "Document and section named"
+            },
+            {
+              "label": "Hand over if needed",
+              "detail": "Unsure or sensitive"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Permissions before search"
+      },
+      {
+        "type": "p",
+        "text": "The most dangerous mistake is putting everything, including payroll and disciplinary records, into one store for AI to read and then telling the AI not to disclose. Language models can be led into revealing it. The right approach is to search only documents the asker may view at the permitted confidentiality level; the AI never sees the rest."
+      },
+      {
+        "type": "h3",
+        "text": "Citations and admitting ignorance"
+      },
+      {
+        "type": "p",
+        "text": "Every answer should name the document and section quoted, so employees can check. When no suitable source is found, the chatbot should say so and point to HR rather than guess. A wrong answer on maternity benefits or severance can cause real harm to workers and disputes for the company."
+      },
+      {
+        "type": "h2",
+        "text": "User experience: channel, tone and an exit"
+      },
+      {
+        "type": "p",
+        "text": "Office staff may ask on a web portal, but factory and store workers often only use their phones during breaks. Put the chatbot where employees already are, usually the self-service mobile app, rather than a separate page few people know. Keep the tone friendly but precise, using the company's own policy terms. Answers should be short with a clear next step, such as open Requests to create a sick leave request. Most importantly, always offer a route to a real person, and when handing over, let the recipient see the whole conversation so the employee does not have to start again. For questions about health or personal hardship, route straight to HR rather than letting AI answer."
+      },
+      {
+        "type": "h2",
+        "text": "Personal data protection and AI rules"
+      },
+      {
+        "type": "p",
+        "text": "Employee questions may contain personal data, even sensitive data such as health when asking about sick leave. The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP, effective 1 January 2026, require purpose-bound, minimal processing with safeguards. Know which AI provider receives questions and whether they are stored or used for training. The Law on Artificial Intelligence (134/2025/QH15), effective 1 March 2026, requires transparency: users should know they are interacting with an AI system. Check current implementing guidance."
+      },
+      {
+        "type": "h2",
+        "text": "Measuring HR chatbot performance"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Share of questions answered without handover to a person.",
+          "Share of answers rated helpful by employees.",
+          "Wrong answers found in monthly sample reviews.",
+          "HR time saved on repetitive questions.",
+          "Questions with no source found, used to fill documentation gaps."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 1,000-employee company logs about 250 HR questions a month. After standardising the FAQ and enabling document Q&A, about half of general policy questions are answered automatically with citations. The list of unanswered questions reveals three policies that had never been written down."
+      },
+      {
+        "type": "h2",
+        "text": "A cautious rollout"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Start with general policy questions and company-wide public documents.",
+          "Pilot with a small group and review every answer for the first few weeks.",
+          "Extend to personal data lookups only once permissions are verified.",
+          "Always provide a clear route to a real person."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Document Q&A and payslip explanations in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline does not currently offer a standalone HR chatbot. Instead, AI assistants sit inside individual modules. The Documents module offers AI summaries, classification and Q&A limited to documents the asker may view at the permitted confidentiality level, with citations. The Payroll module offers an AI payslip explanation for the employee themself, sending only item names, values and formulas, never names or bank account numbers. The Internal Communications module includes an internal knowledge base with categories, FAQs, Q&A and experts; AI helps draft posts, summarise and find knowledge but never posts or deletes on its own. These assistants work only once the company connects an AI provider with its own key via the AI Gateway."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can an HR chatbot replace HR staff?",
+        "a": "No. It reduces repetitive general policy questions; personal, sensitive and judgement-heavy matters still need HR directly."
+      },
+      {
+        "q": "How do we stop the chatbot revealing other people's pay?",
+        "a": "Check permissions before searching: the system searches only data the asker may view, and the AI never reads the rest."
+      },
+      {
+        "q": "Who is responsible if the chatbot answers wrongly?",
+        "a": "The company remains responsible for information given to workers, which is why citations, regular reviews and a route to a real person matter."
+      },
+      {
+        "q": "Should employees know they are asking an AI?",
+        "a": "Yes. Transparency about AI use is good practice and consistent with the Law on Artificial Intelligence; check current implementing guidance."
+      },
+      {
+        "q": "Where should an HR chatbot project start?",
+        "a": "With cleaning up policy documents and the FAQ, then piloting Q&A with a small group before extending to personal data."
+      }
+    ]
+  }
+}

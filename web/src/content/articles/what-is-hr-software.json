@@ -1,0 +1,455 @@
+{
+  "key": "what-is-hr-software",
+  "published": "2026-10-31",
+  "updated": "2026-12-20",
+  "cover": "employeeProfile",
+  "modules": [
+    "core-hr"
+  ],
+  "related": [
+    "what-is-hrm",
+    "hr-software-selection-criteria",
+    "popular-hr-software-types"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-nhan-su-la-gi",
+    "title": "Phần mềm quản lý nhân sự là gì? Chức năng, lợi ích và cách chọn",
+    "description": "Phần mềm quản lý nhân sự là gì, gồm những phân hệ nào, khác gì Excel, lợi ích với từng vai trò, khi nào doanh nghiệp nên dùng và các bước triển khai hiệu quả.",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Phần mềm quản lý nhân sự (còn gọi là HRM, HRMS hay HRIS) là hệ thống giúp doanh nghiệp lưu trữ và xử lý dữ liệu về con người trên một nền tảng chung: hồ sơ nhân viên, hợp đồng, chấm công, ca làm, đơn từ, tính lương, bảo hiểm, thuế, tuyển dụng, đào tạo, đánh giá hiệu suất và truyền thông nội bộ. Thay vì mỗi bộ phận giữ một file Excel riêng, dữ liệu được nhập một lần và dùng lại ở mọi nghiệp vụ. Bài viết giải thích các phân hệ phổ biến, so sánh với cách làm thủ công, lợi ích cho từng vai trò, dấu hiệu doanh nghiệp cần phần mềm và lộ trình triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Các phân hệ chính của phần mềm quản lý nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-sw-modules",
+          "kind": "tree",
+          "title": "Các nhóm phân hệ trong phần mềm quản lý nhân sự",
+          "caption": "Hồ sơ nhân sự là lõi; các phân hệ khác dùng chung dữ liệu này. Doanh nghiệp có thể bắt đầu với một vài phân hệ rồi mở rộng.",
+          "alt": "Sơ đồ cây: phần mềm quản lý nhân sự gồm năm nhóm: nhân sự lõi, thời gian và chấm công, lương và phúc lợi, tài năng, gắn kết và báo cáo.",
+          "root": "Phần mềm quản lý nhân sự",
+          "children": [
+            {
+              "label": "Nhân sự lõi",
+              "children": [
+                "Hồ sơ, sơ đồ tổ chức",
+                "Hợp đồng, quyết định"
+              ]
+            },
+            {
+              "label": "Thời gian",
+              "children": [
+                "Ca làm, chấm công",
+                "Đơn từ, nghỉ phép"
+              ]
+            },
+            {
+              "label": "Lương, phúc lợi",
+              "children": [
+                "Tính lương",
+                "Bảo hiểm, thuế"
+              ]
+            },
+            {
+              "label": "Tài năng",
+              "children": [
+                "Tuyển dụng",
+                "Đào tạo, KPI"
+              ]
+            },
+            {
+              "label": "Gắn kết, báo cáo",
+              "children": [
+                "Truyền thông nội bộ",
+                "Báo cáo, phân tích"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Nhân sự lõi"
+      },
+      {
+        "type": "p",
+        "text": "Lưu hồ sơ nhân viên (thông tin cá nhân, học vấn, người phụ thuộc, tài khoản ngân hàng), sơ đồ tổ chức, chức danh, hợp đồng lao động và phụ lục, quyết định bổ nhiệm, điều chuyển, tăng lương. Hệ thống tốt cảnh báo hợp đồng sắp hết hạn và lưu lịch sử quá trình công tác."
+      },
+      {
+        "type": "h3",
+        "text": "Thời gian và chấm công"
+      },
+      {
+        "type": "p",
+        "text": "Xếp ca, nhận dữ liệu từ máy chấm công hoặc ứng dụng di động, quản lý đơn nghỉ phép, tăng ca, công tác, bổ sung công, tính bảng công tự động. Đây là phân hệ quan trọng với doanh nghiệp sản xuất, bán lẻ, F&B có nhiều ca và chi nhánh."
+      },
+      {
+        "type": "h3",
+        "text": "Lương và phúc lợi"
+      },
+      {
+        "type": "p",
+        "text": "Tính lương theo công thức, phụ cấp, thưởng, khấu trừ bảo hiểm bắt buộc và thuế thu nhập cá nhân, gửi phiếu lương, tạo file chi trả. Tham số pháp lý như lương tối thiểu vùng, giảm trừ gia cảnh cần được quản lý theo ngày hiệu lực."
+      },
+      {
+        "type": "h3",
+        "text": "Tài năng"
+      },
+      {
+        "type": "p",
+        "text": "Tuyển dụng (đăng tin, quản lý ứng viên, phỏng vấn), hội nhập, đào tạo, đánh giá KPI hoặc OKR, lộ trình nghề nghiệp."
+      },
+      {
+        "type": "h3",
+        "text": "Gắn kết và báo cáo"
+      },
+      {
+        "type": "p",
+        "text": "Bảng tin, thông báo, khảo sát, khen thưởng; báo cáo biến động nhân sự, chi phí, tỷ lệ nghỉ việc, giúp lãnh đạo ra quyết định dựa trên dữ liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Phần mềm quản lý nhân sự khác gì Excel?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-sw-compare",
+          "kind": "compare",
+          "title": "Excel và phần mềm quản lý nhân sự",
+          "caption": "Excel linh hoạt và quen thuộc; phần mềm mạnh ở dữ liệu dùng chung, quy trình duyệt, phân quyền và tự phục vụ của nhân viên.",
+          "alt": "So sánh hai cột: Excel có dữ liệu rời rạc nhiều file, nhập lại nhiều lần, khó phân quyền, không có quy trình duyệt; phần mềm có dữ liệu tập trung, nhập một lần, phân quyền theo vai trò, duyệt trực tuyến và nhân viên tự xem trên điện thoại.",
+          "left": {
+            "title": "Excel, file rời",
+            "items": [
+              "Nhiều file, nhiều phiên bản",
+              "Nhập lại dữ liệu nhiều lần",
+              "Khó phân quyền, dễ lộ lương",
+              "Duyệt qua giấy, tin nhắn",
+              "Nhân viên phải hỏi nhân sự"
+            ]
+          },
+          "right": {
+            "title": "Phần mềm nhân sự",
+            "items": [
+              "Một nguồn dữ liệu chung",
+              "Nhập một lần, dùng nhiều nơi",
+              "Phân quyền theo vai trò, phạm vi",
+              "Quy trình duyệt trực tuyến",
+              "Nhân viên tự xem trên điện thoại"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích cho từng vai trò"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ban lãnh đạo: thấy số lượng, chi phí, biến động nhân sự theo thời gian thực; ra quyết định dựa trên số liệu.",
+          "Bộ phận nhân sự: giảm việc nhập liệu, tổng hợp; có thời gian cho tuyển dụng, đào tạo, chính sách.",
+          "Quản lý trực tiếp: duyệt đơn, xếp ca, đánh giá nhân viên ngay trên điện thoại.",
+          "Nhân viên: xem ca, bảng công, phiếu lương, số ngày phép còn lại, gửi đơn mà không phải chờ đợi.",
+          "Kế toán: nhận số liệu lương đã chốt, file chi trả, báo cáo chi phí theo bộ phận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phần mềm giúp tuân thủ pháp luật lao động như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều nghĩa vụ của người sử dụng lao động gắn với dữ liệu nhân sự: giao kết hợp đồng bằng văn bản và theo dõi thời hạn, tính số ngày nghỉ hằng năm theo Điều 113 và 114 Bộ luật Lao động 2019, giới hạn giờ làm thêm theo Điều 107, trả lương làm thêm giờ, làm đêm theo Điều 98, thông báo bảng kê trả lương theo Điều 95, đóng bảo hiểm bắt buộc và khấu trừ thuế thu nhập cá nhân theo tham số hiện hành. Khi dữ liệu nằm rải rác, việc chứng minh đã thực hiện đúng các nghĩa vụ này rất khó."
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm không thay thế hiểu biết pháp lý của bộ phận nhân sự, nhưng giúp áp dụng quy tắc nhất quán, cảnh báo sớm khi sắp vượt giới hạn hoặc hợp đồng sắp hết hạn, và lưu lại lịch sử để giải trình khi có thanh tra hoặc tranh chấp. Doanh nghiệp vẫn cần rà soát quy chế định kỳ và kiểm tra cấu hình mỗi khi pháp luật thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào doanh nghiệp nên dùng phần mềm quản lý nhân sự?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Việc tổng hợp công và tính lương mất nhiều ngày mỗi tháng.",
+          "Có nhiều chi nhánh, ca làm hoặc nhóm lao động khác nhau.",
+          "Thường xuyên phát hiện sai sót lương sau khi đã trả.",
+          "Không trả lời ngay được câu hỏi “hiện có bao nhiêu nhân viên, hợp đồng nào sắp hết hạn”.",
+          "Nhân viên phàn nàn về việc xin nghỉ phép, xem lương phải qua nhiều bước.",
+          "Chuẩn bị tăng trưởng nhanh hoặc mở thêm điểm kinh doanh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: một công ty 150 nhân viên chuyển đổi"
+      },
+      {
+        "type": "p",
+        "text": "Giả định một công ty thương mại 150 người, 5 chi nhánh. Trước đây mỗi chi nhánh gửi file chấm công về trụ sở, nhân sự mất khoảng 3 ngày ghép file, đơn nghỉ phép gửi qua tin nhắn nên cuối năm khó đối chiếu số ngày phép còn lại. Công ty triển khai theo thứ tự: tháng 1 nhập hồ sơ và hợp đồng; tháng 2 triển khai chấm công trên điện thoại và đơn từ; tháng 3 chạy song song bảng lương; tháng 4 chính thức gửi phiếu lương điện tử. Sau triển khai, thời gian tổng hợp công còn khoảng nửa ngày và số ngày phép của từng người được cập nhật ngay khi đơn được duyệt. Đây là ví dụ minh họa; tiến độ thực tế tùy quy mô và mức độ sẵn sàng của dữ liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Các bước triển khai hiệu quả"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Xác định vấn đề ưu tiên cần giải quyết và chỉ số đo lường thành công.",
+          "Chuẩn hóa quy chế: ca làm, chấm công, nghỉ phép, lương, thưởng.",
+          "Làm sạch dữ liệu nhân viên và cơ cấu tổ chức.",
+          "Triển khai theo giai đoạn, bắt đầu từ phân hệ mang lại giá trị nhanh nhất.",
+          "Đào tạo quản lý và nhân viên; chỉ định người phụ trách ở từng bộ phận.",
+          "Chạy song song với cách cũ trong giai đoạn đầu, đo lường và điều chỉnh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chọn phần mềm theo danh sách tính năng dài nhất thay vì theo vấn đề thực tế.",
+          "Triển khai tất cả phân hệ cùng lúc, người dùng quá tải.",
+          "Không chú trọng ứng dụng di động cho nhân viên không ngồi văn phòng.",
+          "Bỏ qua phân quyền và bảo mật dữ liệu cá nhân."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HrOnline 2.0 – nền tảng quản trị nhân sự hợp nhất"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 bao gồm hồ sơ nhân sự, hợp đồng, quyết định, hội nhập và nghỉ việc, ca làm, chấm công từ máy và điện thoại, đơn từ, bảng lương động, bảo hiểm và thuế, KPI, OKR, truyền thông nội bộ, khen thưởng, báo cáo và trung tâm tự động hóa, có ứng dụng di động cho nhân viên. Doanh nghiệp chọn triển khai dạng thuê bao đám mây hoặc cài đặt tại chỗ, hỗ trợ năm ngôn ngữ; liên hệ để được báo giá."
+      }
+    ],
+    "faq": [
+      {
+        "q": "HRM, HRMS và HRIS khác nhau thế nào?",
+        "a": "Trong thực tế các thuật ngữ thường được dùng thay thế nhau. HRIS nhấn mạnh lưu trữ thông tin nhân sự; HRMS, HRM thường bao quát cả chấm công, lương, tuyển dụng, đánh giá. Quan trọng là phần mềm có các phân hệ doanh nghiệp cần."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có cần phần mềm quản lý nhân sự?",
+        "a": "Không bắt buộc, nhưng khi có vài chục nhân viên, làm theo ca hoặc nhiều chi nhánh, phần mềm giúp tiết kiệm thời gian và giảm sai sót. Có thể bắt đầu với các phân hệ cơ bản."
+      },
+      {
+        "q": "Triển khai phần mềm quản lý nhân sự mất bao lâu?",
+        "a": "Tùy quy mô và phạm vi; các phân hệ cơ bản thường có thể đưa vào dùng trong vài tuần đến vài tháng, nhanh hơn nếu quy chế và dữ liệu đã chuẩn hóa."
+      },
+      {
+        "q": "Nên chọn phần mềm đám mây hay cài đặt tại chỗ?",
+        "a": "Đám mây triển khai nhanh, không cần hạ tầng riêng; cài đặt tại chỗ phù hợp doanh nghiệp có yêu cầu đặc thù về lưu trữ dữ liệu. Nên cân nhắc chi phí tổng, bảo mật và nguồn lực IT."
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-is-hr-software",
+    "title": "What is HR software? Features, benefits and how to choose",
+    "description": "What HR software is, its main modules, how it differs from Excel, benefits for each role, when a company needs it and how to implement it well.",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "HR software (also called HRM, HRMS or HRIS) stores and processes people data on one platform: employee records, contracts, attendance, shifts, requests, payroll, insurance, tax, recruitment, training, performance and internal communications. Instead of each department keeping its own Excel file, data is entered once and reused everywhere. This article explains the common modules, compares software with manual work, outlines benefits by role, lists signs you need it and sets out an implementation path."
+      },
+      {
+        "type": "h2",
+        "text": "Main modules of HR software"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-sw-modules",
+          "kind": "tree",
+          "title": "Module groups in HR software",
+          "caption": "Core HR records are the hub; other modules share that data. You can start with a few modules and expand.",
+          "alt": "Tree diagram: HR software with five groups: core HR, time and attendance, pay and benefits, talent, engagement and reporting.",
+          "root": "HR software",
+          "children": [
+            {
+              "label": "Core HR",
+              "children": [
+                "Records, org chart",
+                "Contracts, decisions"
+              ]
+            },
+            {
+              "label": "Time",
+              "children": [
+                "Shifts, attendance",
+                "Requests, leave"
+              ]
+            },
+            {
+              "label": "Pay, benefits",
+              "children": [
+                "Payroll",
+                "Insurance, tax"
+              ]
+            },
+            {
+              "label": "Talent",
+              "children": [
+                "Recruitment",
+                "Training, KPIs"
+              ]
+            },
+            {
+              "label": "Engagement, reports",
+              "children": [
+                "Internal comms",
+                "Reports, analytics"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Core HR holds personal details, education, dependants and bank accounts, the org chart, job titles, contracts and annexes, and decisions on appointments, transfers and pay rises, with alerts for expiring contracts and a full work history. Time and attendance covers rosters, data from time clocks or mobile apps, leave, overtime, trips and corrections, with automatic timesheets – vital for manufacturing, retail and F&B with many shifts and sites. Pay and benefits calculates pay by formula with allowances, bonuses, compulsory insurance and PIT, sends payslips and creates payment files, with legal parameters managed by effective date. Talent covers recruitment, onboarding, training, KPI or OKR reviews and career paths. Engagement and reporting includes news, announcements, surveys and recognition, plus reports on headcount, cost and turnover."
+      },
+      {
+        "type": "h2",
+        "text": "How does HR software differ from Excel?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hr-sw-compare",
+          "kind": "compare",
+          "title": "Excel versus HR software",
+          "caption": "Excel is flexible and familiar; software excels at shared data, approvals, access control and employee self-service.",
+          "alt": "Two-column comparison: Excel has scattered files, repeated data entry, weak access control and no approval workflow; software has central data, single entry, role-based access, online approvals and mobile self-service.",
+          "left": {
+            "title": "Excel, separate files",
+            "items": [
+              "Many files and versions",
+              "Data re-entered repeatedly",
+              "Weak access control",
+              "Approvals on paper or chat",
+              "Employees must ask HR"
+            ]
+          },
+          "right": {
+            "title": "HR software",
+            "items": [
+              "One shared data source",
+              "Enter once, use everywhere",
+              "Role- and scope-based access",
+              "Online approval workflows",
+              "Mobile self-service"
+            ]
+          }
+        }
+      },
+      {
+        "type": "p",
+        "text": "A practical tip: when evaluating products, ask the vendor to run one of your real monthly scenarios end to end – a new hire, a leave request, an overtime shift and the resulting payslip – rather than watching a generic demo."
+      },
+      {
+        "type": "h2",
+        "text": "Benefits by role"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Leadership: real-time headcount, cost and movement for data-driven decisions.",
+          "HR: less data entry and consolidation, more time for hiring, training and policy.",
+          "Line managers: approve requests, build rosters and review staff on mobile.",
+          "Employees: see shifts, timesheets, payslips and leave balances and submit requests without waiting.",
+          "Finance: closed payroll figures, payment files and cost reports by department."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HR software supports labour law compliance"
+      },
+      {
+        "type": "p",
+        "text": "Many employer obligations depend on people data: written contracts and their terms, annual leave entitlement under Articles 113 and 114 of the 2019 Labour Code, overtime limits under Article 107, overtime and night pay under Article 98, pay statements under Article 95, compulsory insurance and PIT withholding with current parameters. When data is scattered, proving compliance is hard."
+      },
+      {
+        "type": "p",
+        "text": "Software does not replace HR's legal knowledge, but it applies rules consistently, warns early when limits are near or contracts are expiring, and keeps a history for inspections or disputes. You still need to review policies periodically and check configuration whenever the law changes."
+      },
+      {
+        "type": "h2",
+        "text": "When does a company need HR software?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Attendance consolidation and payroll take several days every month.",
+          "There are multiple sites, shifts or worker groups.",
+          "Pay errors are often found after payment.",
+          "You cannot instantly answer “how many employees do we have, and whose contract expires soon?”.",
+          "Employees complain that leave requests and payslip questions take too many steps.",
+          "You are preparing for rapid growth or new locations."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: a 150-person company"
+      },
+      {
+        "type": "p",
+        "text": "Assume a trading company with 150 people and five branches. Branches emailed attendance files to head office, HR spent about three days merging them, and leave requests went by chat, so year-end leave balances were hard to reconcile. The company rolled out in stages: month one records and contracts; month two mobile attendance and requests; month three a parallel payroll run; month four live digital payslips. Afterwards, consolidation took about half a day and leave balances updated as soon as requests were approved. This is illustrative; real timelines depend on size and data readiness."
+      },
+      {
+        "type": "h2",
+        "text": "Implementation steps and common mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Define priority problems and success metrics.",
+          "Standardise rules for shifts, attendance, leave, pay and bonuses.",
+          "Clean employee and organisation data.",
+          "Roll out in phases, starting with the module that delivers value fastest.",
+          "Train managers and staff and appoint a champion in each department.",
+          "Run in parallel at first, measure and adjust. Avoid choosing by longest feature list, launching everything at once, ignoring mobile for non-desk staff and neglecting access control and personal data protection."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HrOnline 2.0 – a unified HR platform"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 covers employee records, contracts, decisions, onboarding and offboarding, shifts, attendance from time clocks and mobile, requests, dynamic payroll, insurance and tax, KPIs and OKRs, internal communications, rewards, reporting and an Automation Center, with a mobile app for employees. It is available as a cloud subscription or on-premise, in five languages; contact us for a quote."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between HRM, HRMS and HRIS?",
+        "a": "In practice the terms are often interchangeable. HRIS emphasises storing HR information; HRMS or HRM usually also covers attendance, payroll, recruitment and performance. What matters is that the software has the modules you need."
+      },
+      {
+        "q": "Do small businesses need HR software?",
+        "a": "It is not mandatory, but with a few dozen employees, shift work or several sites, software saves time and reduces errors. You can start with basic modules."
+      },
+      {
+        "q": "How long does implementation take?",
+        "a": "It depends on size and scope; basic modules can often go live within weeks to a few months, faster if rules and data are already standardised."
+      },
+      {
+        "q": "Cloud or on-premise?",
+        "a": "Cloud is quick to deploy with no infrastructure; on-premise suits companies with specific data storage requirements. Weigh total cost, security and IT resources."
+      }
+    ]
+  }
+}

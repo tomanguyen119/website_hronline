@@ -1,0 +1,27 @@
+# /etc/systemd/system/hronline-api.service – website Lead API (ASP.NET Core), listens on 127.0.0.1:5090 only.
+[Unit]
+Description=HROnline website Lead API
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+User=hronline
+Group=hronline
+WorkingDirectory=/srv/hronline/api/current
+ExecStart=/usr/bin/dotnet /srv/hronline/api/current/HrOnlineWeb.Api.dll --urls http://127.0.0.1:5090
+EnvironmentFile=/etc/hronline/api.env
+Environment=ASPNETCORE_ENVIRONMENT=Production
+# Keys that sign the admin sign-in cookie are kept here, so admins stay signed in across restarts.
+Environment=HOME=/var/lib/hronline
+Environment=DOTNET_CLI_TELEMETRY_OPTOUT=1
+Restart=always
+RestartSec=5
+# Hardening: the API only needs to write its key folder.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/hronline
+
+[Install]
+WantedBy=multi-user.target

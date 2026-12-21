@@ -1,0 +1,448 @@
+{
+  "key": "manual-payroll-mistakes",
+  "published": "2026-06-18",
+  "updated": "2026-12-20",
+  "cover": "payrollAudit",
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "payroll-automation-benefits",
+    "gross-to-net-salary",
+    "pay-regulation"
+  ],
+  "vi": {
+    "slug": "sai-lam-dat-gia-trong-tinh-luong-thu-cong-rui-ro-phap-ly-va-that-thoat-tai-chinh",
+    "title": "Sai lầm đắt giá khi tính lương thủ công: rủi ro pháp lý, thất thoát",
+    "description": "Sai lầm phổ biến khi tính lương bằng Excel: sai công, sai tham số thuế 2026, bảo hiểm, tăng ca, trả trùng; ví dụ thiệt hại và quy trình kiểm soát bảng lương.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tính lương bằng Excel không sai về bản chất: nhiều doanh nghiệp đã dùng nhiều năm. Vấn đề là bảng tính không có cơ chế tự bảo vệ: một công thức bị kéo lệch dòng, một tham số thuế chưa cập nhật, một nhân viên nằm trong hai file lương… đều có thể đi qua nhiều kỳ mà không ai phát hiện. Khi phát hiện, hậu quả thường là truy thu thuế, bảo hiểm, tiền phạt chậm nộp, trả bù cho người lao động hoặc khó đòi lại khoản trả thừa. Bài viết này liệt kê những sai lầm đắt giá nhất khi tính lương thủ công, minh họa thiệt hại bằng ví dụ, và đưa ra quy trình kiểm soát bảng lương mà doanh nghiệp nào cũng áp dụng được."
+      },
+      {
+        "type": "h2",
+        "text": "Những rủi ro phổ biến khi tính lương thủ công"
+      },
+      {
+        "type": "h3",
+        "text": "1. Sai dữ liệu đầu vào: ngày công, tăng ca, nghỉ phép"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn sai sót không nằm ở công thức lương mà ở dữ liệu công. Bảng chấm công được gõ lại từ máy chấm công, đơn nghỉ được duyệt qua tin nhắn, giờ tăng ca theo đăng ký chứ không theo giờ làm thực tế. Chỉ cần một ngày nghỉ không lương bị bỏ sót hay một ca đêm không được nhân hệ số là lương đã sai."
+      },
+      {
+        "type": "h3",
+        "text": "2. Dùng tham số pháp lý cũ"
+      },
+      {
+        "type": "p",
+        "text": "Năm 2026 có nhiều thay đổi cùng lúc: mức lương tối thiểu vùng mới từ 1/1/2026 theo Nghị định 293/2025/NĐ-CP; mức giảm trừ gia cảnh 15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc từ kỳ tính thuế 2026 theo Nghị quyết 110/2025/UBTVQH15; biểu thuế lũy tiến 5 bậc (5%, 10%, 20%, 30%, 35%) theo Luật Thuế thu nhập cá nhân số 109/2025/QH15 áp dụng với thu nhập từ tiền lương, tiền công của cá nhân cư trú từ kỳ tính thuế 2026. File Excel được sao chép từ năm trước rất dễ giữ nguyên tham số cũ."
+      },
+      {
+        "type": "p",
+        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "h3",
+        "text": "3. Sai bảo hiểm bắt buộc"
+      },
+      {
+        "type": "p",
+        "text": "Tính bảo hiểm trên lương cơ bản thấp thay vì trên tiền lương theo quy định của Luật Bảo hiểm xã hội 2024 (mức lương, phụ cấp lương và các khoản bổ sung trả thường xuyên, ổn định), quên báo tăng người mới, quên báo giảm người nghỉ, không áp trần mức đóng. Sai bảo hiểm dẫn đến truy đóng, tiền chậm đóng và ảnh hưởng quyền lợi người lao động."
+      },
+      {
+        "type": "h3",
+        "text": "4. Trả trùng, trả nhầm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhân viên chuyển bộ phận giữa tháng xuất hiện trong hai bảng lương.",
+          "Khoản thưởng, truy lĩnh được nhập ở cả bảng lương và phiếu chi riêng.",
+          "Người đã nghỉ việc vẫn còn trong danh sách chuyển khoản.",
+          "Số tài khoản ngân hàng bị sửa mà không có kiểm soát."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Lỗi công thức và lỗi thao tác"
+      },
+      {
+        "type": "p",
+        "text": "Công thức bị ghi đè bằng số, vùng tham chiếu SUM thiếu dòng mới thêm, làm tròn không thống nhất, sắp xếp lại dữ liệu làm lệch dòng giữa các sheet. Những lỗi này khó phát hiện vì tổng bảng lương vẫn “trông hợp lý”."
+      },
+      {
+        "type": "h3",
+        "text": "6. Rò rỉ dữ liệu lương"
+      },
+      {
+        "type": "p",
+        "text": "File lương được gửi qua email, lưu trên máy cá nhân, chia sẻ cho nhiều người duyệt. Rò rỉ dữ liệu lương gây bất ổn nội bộ và là vi phạm về bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: một tham số cũ đáng giá bao nhiêu?"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: nhân viên E có tổng thu nhập chịu thuế 25.000.000 đồng/tháng, đóng bảo hiểm bắt buộc 10,5% trên 25.000.000 đồng (8% bảo hiểm xã hội, 1,5% bảo hiểm y tế, 1% bảo hiểm thất nghiệp) = 2.625.000 đồng, có 1 người phụ thuộc đã đăng ký, không có khoản miễn thuế khác."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Theo tham số 2026: thu nhập tính thuế = 25.000.000 − 2.625.000 − 15.500.000 − 6.200.000 = 675.000 đồng; thuế = 5% × 675.000 = 33.750 đồng.",
+          "Nếu file vẫn dùng mức giảm trừ cũ 11.000.000 và 4.400.000 đồng: thu nhập tính thuế = 6.975.000 đồng; thuế tính theo biểu cũ = 5% × 5.000.000 + 10% × 1.975.000 = 447.500 đồng.",
+          "Chênh lệch khoảng 413.750 đồng mỗi tháng cho một người. Với 200 nhân viên tương tự, doanh nghiệp khấu trừ thừa hơn 80 triệu đồng mỗi tháng, phải xử lý hoàn trả, điều chỉnh khi quyết toán và giải trình với người lao động."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "old-parameter-cost",
+          "kind": "bars",
+          "title": "Thuế TNCN khấu trừ mỗi tháng: tham số đúng và tham số cũ",
+          "caption": "Cùng một mức lương, dùng mức giảm trừ cũ khiến thuế khấu trừ cao hơn hơn 13 lần trong ví dụ này.",
+          "alt": "Biểu đồ cột ví dụ giả định so sánh thuế thu nhập cá nhân khấu trừ mỗi tháng với thu nhập 25 triệu đồng và 1 người phụ thuộc: tham số 2026 là 33.750 đồng, tham số cũ là 447.500 đồng.",
+          "note": "Ví dụ giả định",
+          "unit": "nghìn đồng",
+          "items": [
+            {
+              "label": "Tham số 2026",
+              "value": 33.75,
+              "tone": "accent"
+            },
+            {
+              "label": "Tham số cũ",
+              "value": 447.5,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "So sánh tính lương thủ công và tự động"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "manual-vs-auto",
+          "kind": "compare",
+          "title": "Tính lương thủ công và trên hệ thống",
+          "caption": "Hệ thống không làm thay quyết định của người làm lương, nhưng loại bỏ phần lớn lỗi dữ liệu và lỗi thao tác.",
+          "alt": "So sánh tính lương thủ công bằng bảng tính với tính lương trên hệ thống: dữ liệu công, tham số pháp lý, kiểm soát chỉnh sửa, bảo mật và phiếu lương.",
+          "left": {
+            "title": "Thủ công bằng bảng tính",
+            "items": [
+              "Gõ lại công từ nhiều nguồn",
+              "Tham số nằm trong ô, dễ quên cập nhật",
+              "Sửa số không để lại dấu vết",
+              "File lương gửi qua email",
+              "Phiếu lương làm tay từng người"
+            ]
+          },
+          "right": {
+            "title": "Trên hệ thống",
+            "items": [
+              "Công lấy từ bảng công đã chốt",
+              "Tham số có ngày hiệu lực",
+              "Sửa ô bắt buộc lý do, có lịch sử",
+              "Phân quyền, nhật ký truy cập",
+              "Phiếu lương gửi tự động"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình kiểm soát bảng lương nên áp dụng"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chốt công trước khi tính lương: dữ liệu công, đơn từ đã duyệt, khóa kỳ công.",
+          "Cập nhật biến động trong kỳ: người mới, người nghỉ, điều chỉnh lương, phụ cấp có ngày hiệu lực, người phụ thuộc mới đăng ký.",
+          "Rà tham số pháp lý: lương tối thiểu vùng, giảm trừ gia cảnh, biểu thuế, tỷ lệ và trần bảo hiểm có hiệu lực trong kỳ.",
+          "Tính lương và đối soát: so với kỳ trước theo từng người, đánh dấu chênh lệch lớn hơn một ngưỡng (ví dụ 10%), kiểm tra người xuất hiện trong hai bảng lương.",
+          "Duyệt theo nguyên tắc bốn mắt: người tính và người duyệt khác nhau; mọi chỉnh sửa sau tính phải có lý do.",
+          "Chốt bảng lương, lập đề nghị chi, file chuyển khoản từ dữ liệu đã chốt.",
+          "Gửi phiếu lương, tiếp nhận phản ánh trong thời hạn, điều chỉnh vào kỳ sau bằng phiếu có duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dấu hiệu bảng lương của bạn đang có vấn đề"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi kỳ có nhiều hơn vài phản ánh sai lương.",
+          "Chỉ một người hiểu toàn bộ file lương.",
+          "Không trả lời được câu hỏi “vì sao lương tháng này của tôi khác tháng trước” trong vài phút.",
+          "Số liệu bảo hiểm, thuế trên tờ khai không khớp với bảng lương.",
+          "Thường xuyên phải làm “bảng lương bổ sung” cho các khoản quên."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline giúp kiểm soát bảng lương như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 tính lương từ bảng công đã chốt (cùng nguồn với màn hình bảng công), hợp đồng còn hiệu lực, phụ cấp có ngày hiệu lực và các phiếu khoản phát sinh. Tham số thuế TNCN, bảo hiểm, lương tối thiểu vùng có hiệu lực theo ngày và được đánh dấu “chờ xác minh” cho đến khi doanh nghiệp kiểm tra. Bộ tính báo lỗi từng ô (vòng lặp, từ khóa lạ, cú pháp); còn lỗi thì không chốt được. Sửa tay một ô phải có lý do và lưu lịch sử; hệ thống cảnh báo nhân viên nằm trong hai bảng lương tháng cùng kỳ. Chốt lương có thể đi qua quy trình duyệt; đề nghị chi lương chụp tài khoản ngân hàng lúc lập và xuất file chuyển khoản. Phiếu lương có mật khẩu xem riêng, nhân viên xác nhận hoặc phản ánh. Doanh nghiệp vẫn cần kế toán kiểm tra một kỳ lương thật trước khi dùng chính thức."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu từ 1/1/2026.",
+          "Nghị quyết 110/2025/UBTVQH15 về điều chỉnh mức giảm trừ gia cảnh, áp dụng từ kỳ tính thuế 2026.",
+          "Luật Thuế thu nhập cá nhân số 109/2025/QH15; Luật Bảo hiểm xã hội 2024 số 41/2024/QH15. Đối chiếu văn bản và hướng dẫn hiện hành trước khi áp dụng."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mức giảm trừ gia cảnh năm 2026 là bao nhiêu?",
+        "a": "Theo Nghị quyết 110/2025/UBTVQH15, từ kỳ tính thuế 2026 mức giảm trừ cho người nộp thuế là 15,5 triệu đồng/tháng và cho mỗi người phụ thuộc là 6,2 triệu đồng/tháng."
+      },
+      {
+        "q": "Trả lương thừa cho nhân viên thì có được trừ lại vào kỳ sau không?",
+        "a": "Có thể thỏa thuận thu hồi, nhưng cần thông báo rõ cho người lao động và tuân thủ giới hạn khấu trừ tiền lương; tốt nhất là điều chỉnh bằng phiếu có lý do, có duyệt và lưu chứng từ."
+      },
+      {
+        "q": "Bao lâu nên rà soát lại công thức bảng lương?",
+        "a": "Ít nhất mỗi khi có văn bản mới về lương tối thiểu, thuế, bảo hiểm hoặc khi thay đổi quy chế lương; ngoài ra nên đối soát mỗi kỳ với kỳ trước theo từng người để phát hiện chênh lệch bất thường."
+      },
+      {
+        "q": "Tính lương thủ công có vi phạm pháp luật không?",
+        "a": "Không. Pháp luật không bắt buộc dùng phần mềm. Rủi ro nằm ở sai sót: trả thiếu lương, khấu trừ sai thuế, đóng thiếu bảo hiểm mới là vi phạm, bất kể dùng công cụ gì."
+      }
+    ]
+  },
+  "en": {
+    "slug": "manual-payroll-mistakes",
+    "title": "Costly manual payroll mistakes: legal risk and financial leakage",
+    "description": "The costliest spreadsheet payroll mistakes – attendance errors, outdated 2026 tax parameters, insurance, overtime, duplicates – with an example and a control process.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Running payroll in Excel is not wrong in itself; many companies have done it for years. The problem is that spreadsheets have no self-protection: a formula dragged one row off, a tax parameter not updated, an employee in two payroll files can all pass through several periods unnoticed. When found, the result is usually back taxes and insurance, late-payment interest, top-ups to employees or overpayments that are hard to recover. This article lists the costliest manual payroll mistakes, illustrates the damage with an example and proposes a payroll control process any company can apply."
+      },
+      {
+        "type": "h2",
+        "text": "Common risks in manual payroll"
+      },
+      {
+        "type": "h3",
+        "text": "1. Wrong inputs: working days, overtime, leave"
+      },
+      {
+        "type": "p",
+        "text": "Most errors are not in the pay formula but in attendance data. Timesheets are re-keyed from time clocks, leave is approved in chat, overtime follows requests rather than hours actually worked. A missed unpaid-leave day or an unmultiplied night shift is enough to get pay wrong."
+      },
+      {
+        "type": "h3",
+        "text": "2. Outdated legal parameters"
+      },
+      {
+        "type": "p",
+        "text": "2026 brought several changes at once: new regional minimum wages from 1 January 2026 under Decree 293/2025/ND-CP; family deductions of VND 15.5 million a month for the taxpayer and 6.2 million per dependant from the 2026 tax year under Resolution 110/2025/UBTVQH15; and a five-bracket progressive schedule (5%, 10%, 20%, 30%, 35%) under Personal Income Tax Law No. 109/2025/QH15 applying to residents' employment income from the 2026 tax year. A spreadsheet copied from last year easily keeps the old parameters."
+      },
+      {
+        "type": "p",
+        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
+      },
+      {
+        "type": "h3",
+        "text": "3. Wrong compulsory insurance"
+      },
+      {
+        "type": "p",
+        "text": "Calculating insurance on a low base salary instead of the wage defined by the 2024 Social Insurance Law (pay, pay allowances and regular, stable supplements), forgetting to register new joiners or deregister leavers, not applying the contribution cap. Insurance errors lead to back contributions, late-payment interest and harm to employees' benefits."
+      },
+      {
+        "type": "h3",
+        "text": "4. Duplicate and misdirected payments"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "An employee transferring mid-month appears in two payrolls.",
+          "A bonus or back pay is entered both in payroll and as a separate payment.",
+          "Leavers remain on the bank transfer list.",
+          "Bank account numbers are changed without control."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "5. Formula and handling errors"
+      },
+      {
+        "type": "p",
+        "text": "Formulas overwritten by numbers, SUM ranges that miss newly added rows, inconsistent rounding, sorting that misaligns rows across sheets. These are hard to spot because the payroll total still looks reasonable."
+      },
+      {
+        "type": "h3",
+        "text": "6. Payroll data leaks"
+      },
+      {
+        "type": "p",
+        "text": "Payroll files are emailed, stored on personal laptops and shared with several approvers. Leaks cause internal friction and breach personal data protection rules."
+      },
+      {
+        "type": "h2",
+        "text": "Example: what does one outdated parameter cost?"
+      },
+      {
+        "type": "p",
+        "text": "Assume employee E has taxable earnings of VND 25,000,000 a month, compulsory insurance of 10.5% on 25,000,000 (8% social, 1.5% health, 1% unemployment) = 2,625,000, one registered dependant and no other exemptions."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "With 2026 parameters: taxable income = 25,000,000 − 2,625,000 − 15,500,000 − 6,200,000 = 675,000; tax = 5% × 675,000 = VND 33,750.",
+          "If the file still uses the old deductions of 11,000,000 and 4,400,000: taxable income = 6,975,000; tax on the old schedule = 5% × 5,000,000 + 10% × 1,975,000 = VND 447,500.",
+          "The difference is about VND 413,750 per person per month. With 200 similar employees, the company over-withholds more than VND 80 million a month and must refund, adjust at finalisation and explain to employees."
+        ]
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "old-parameter-cost",
+          "kind": "bars",
+          "title": "Monthly PIT withheld: correct versus outdated parameters",
+          "caption": "For the same salary, using the old deductions makes withholding more than 13 times higher in this example.",
+          "alt": "Hypothetical bar chart comparing monthly personal income tax withheld on VND 25 million with one dependant: 2026 parameters VND 33,750, old parameters VND 447,500.",
+          "note": "Hypothetical example",
+          "unit": "VND thousand",
+          "items": [
+            {
+              "label": "2026 parameters",
+              "value": 33.75,
+              "tone": "accent"
+            },
+            {
+              "label": "Old parameters",
+              "value": 447.5,
+              "tone": "muted"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Manual versus system payroll"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "manual-vs-auto",
+          "kind": "compare",
+          "title": "Spreadsheet payroll and system payroll",
+          "caption": "A system does not replace the payroll officer's judgement, but it removes most data and handling errors.",
+          "alt": "Comparison of spreadsheet payroll and system payroll on attendance data, legal parameters, edit control, security and payslips.",
+          "left": {
+            "title": "Spreadsheet payroll",
+            "items": [
+              "Re-keyed attendance from many sources",
+              "Parameters in cells, easily forgotten",
+              "Edits leave no trail",
+              "Payroll files sent by email",
+              "Payslips made by hand"
+            ]
+          },
+          "right": {
+            "title": "System payroll",
+            "items": [
+              "Attendance from closed timesheets",
+              "Parameters with effective dates",
+              "Edits need a reason, history kept",
+              "Permissions and access logs",
+              "Payslips sent automatically"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "A payroll control process to adopt"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Close attendance before payroll: attendance data and approved requests, period locked.",
+          "Update period changes: joiners, leavers, pay adjustments, allowances with effective dates, newly registered dependants.",
+          "Check legal parameters: minimum wage, family deductions, tax schedule, insurance rates and caps effective in the period.",
+          "Calculate and reconcile: compare with last period per person, flag differences above a threshold (say 10%), check for people in two payrolls.",
+          "Four-eyes approval: preparer and approver are different; any post-calculation edit needs a reason.",
+          "Close payroll and produce the payment request and bank file from closed data.",
+          "Send payslips, accept queries within a deadline, correct in the next period through approved adjustments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Signs your payroll has a problem"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "More than a handful of pay queries every period.",
+          "Only one person understands the whole payroll file.",
+          "You cannot answer “why is my pay different from last month?” within minutes.",
+          "Insurance and tax filings do not match payroll.",
+          "You regularly run “supplementary payrolls” for forgotten items."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline helps control payroll"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 calculates pay from closed timesheets (the same source as the timesheet screen), contracts in force, allowances with effective dates and adjustment vouchers. Tax, insurance and minimum-wage parameters have effective dates and are flagged “pending verification” until the company checks them. The engine reports errors per cell (circular references, unknown codes, syntax); payroll cannot be closed while errors remain. Manual edits require a reason and keep history; the system warns when an employee appears in two monthly payrolls for the same period. Closing can go through an approval workflow; payment requests capture bank details at creation and export the transfer file. Payslips have a separate viewing password, and employees confirm or raise queries. Accountants should still verify one real payroll period before going live."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Decree 293/2025/ND-CP on minimum wages from 1 January 2026.",
+          "Resolution 110/2025/UBTVQH15 adjusting family deductions from the 2026 tax year.",
+          "Personal Income Tax Law No. 109/2025/QH15; Social Insurance Law 2024 No. 41/2024/QH15. Check current texts and guidance before applying."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the family deductions for 2026?",
+        "a": "Under Resolution 110/2025/UBTVQH15, from the 2026 tax year the deduction is VND 15.5 million a month for the taxpayer and VND 6.2 million a month per dependant."
+      },
+      {
+        "q": "Can an overpayment be deducted in the next period?",
+        "a": "Recovery can be agreed, but the employee must be clearly informed and wage-deduction limits respected; ideally adjust through an approved voucher with a reason and supporting documents."
+      },
+      {
+        "q": "How often should payroll formulas be reviewed?",
+        "a": "At least whenever minimum wage, tax or insurance rules change or the pay policy is amended; also reconcile each period against the last per person to catch unusual differences."
+      },
+      {
+        "q": "Is manual payroll illegal?",
+        "a": "No. The law does not require software. The risk is in errors: underpayment, incorrect withholding and insufficient insurance contributions are violations whatever tool you use."
+      }
+    ]
+  }
+}

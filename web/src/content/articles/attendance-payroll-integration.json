@@ -1,0 +1,449 @@
+{
+  "key": "attendance-payroll-integration",
+  "published": "2026-10-04",
+  "updated": "2026-12-20",
+  "cover": "payrollOverview",
+  "modules": [
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "attendance-methods",
+    "payroll-software-guide",
+    "manual-payroll-mistakes"
+  ],
+  "vi": {
+    "slug": "phan-mem-cham-cong-tinh-luong",
+    "title": "Phần mềm chấm công tính lương: liên thông từ ca làm đến phiếu lương",
+    "description": "Vì sao nên liên thông chấm công và tính lương, luồng dữ liệu chuẩn từ lịch ca đến phiếu lương, ví dụ tính lương theo công, tăng ca và tiêu chí chọn phần mềm.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ở nhiều doanh nghiệp, chấm công và tính lương vẫn là hai thế giới tách biệt: máy chấm công xuất file, nhân sự dán vào Excel, sửa tay các trường hợp quên chấm, công tác, nghỉ phép, rồi gửi sang bảng lương. Mỗi lần sao chép là một lần có thể sai. Phần mềm chấm công tính lương liên thông giải quyết vấn đề này bằng cách để dữ liệu đi một mạch từ lịch ca, giờ vào ra, đơn từ đến bảng công và bảng lương. Bài viết mô tả luồng dữ liệu chuẩn, ví dụ tính lương có tăng ca và làm đêm, cách xử lý các tình huống khó và tiêu chí chọn phần mềm."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao cần liên thông chấm công và tính lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giảm nhập liệu lại: số công, giờ tăng ca, giờ làm đêm, ngày phép được dùng trực tiếp trong công thức lương.",
+          "Giảm sai sót và tranh chấp: nhân viên thấy cùng một dữ liệu ở bảng công và phiếu lương.",
+          "Rút ngắn thời gian chốt lương: không còn vài ngày đối chiếu file giữa các bộ phận.",
+          "Tuân thủ dễ hơn: kiểm soát giới hạn làm thêm giờ, tính đúng hệ số theo Điều 98 Bộ luật Lao động 2019.",
+          "Có dấu vết kiểm tra: biết ai sửa công, sửa lương, khi nào và vì sao."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Luồng dữ liệu chuẩn từ ca làm đến phiếu lương"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "att-pay-flow",
+          "kind": "flow",
+          "title": "Sáu bước từ lịch ca đến phiếu lương",
+          "caption": "Mỗi bước dùng dữ liệu đã được duyệt ở bước trước; sau khi chốt công, số liệu được khóa để bảng lương không thay đổi ngầm.",
+          "alt": "Luồng dữ liệu: xếp lịch ca, ghi nhận giờ vào ra từ máy chấm công hoặc điện thoại, duyệt đơn từ như nghỉ phép, tăng ca, bổ sung công, tính bảng công và cho nhân viên phản hồi, chốt công, tính lương và gửi phiếu lương.",
+          "steps": [
+            {
+              "label": "Lịch ca",
+              "detail": "Ca cố định, xoay ca, ca qua đêm"
+            },
+            {
+              "label": "Giờ vào ra",
+              "detail": "Máy chấm công, GPS, Wi-Fi"
+            },
+            {
+              "label": "Đơn từ đã duyệt",
+              "detail": "Phép, tăng ca, công tác, bổ sung"
+            },
+            {
+              "label": "Bảng công, phản hồi",
+              "detail": "Nhân viên xem trước hạn chốt"
+            },
+            {
+              "label": "Chốt công",
+              "detail": "Khóa số liệu kỳ lương"
+            },
+            {
+              "label": "Bảng lương, phiếu lương",
+              "detail": "Công thức, thuế, bảo hiểm"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Bước 1–2: lịch ca và giờ vào ra"
+      },
+      {
+        "type": "p",
+        "text": "Lịch ca cho biết nhân viên phải làm khi nào; giờ vào ra cho biết họ thực sự có mặt khi nào. Ghép hai dữ liệu này mới xác định được đi muộn, về sớm, thiếu giờ, làm ngoài ca. Với ca qua đêm (ví dụ 22:00–06:00), phần mềm phải gán lượt chấm ra buổi sáng về đúng ca của ngày hôm trước và tách giờ làm việc ban đêm (từ 22 giờ đến 6 giờ sáng theo Điều 106) để tính phụ cấp."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 3: đơn từ"
+      },
+      {
+        "type": "p",
+        "text": "Nghỉ phép năm, nghỉ việc riêng có lương, công tác, quên chấm công, tăng ca… đều làm thay đổi bảng công. Đơn được duyệt trên hệ thống sẽ tự cập nhật vào ngày công tương ứng; đơn tăng ca ghi nhận loại ngày (thường, nghỉ hằng tuần, lễ Tết) để áp dụng đúng hệ số và có thể chọn trả tiền hay nghỉ bù."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 4–5: bảng công và chốt công"
+      },
+      {
+        "type": "p",
+        "text": "Trước hạn chốt, nhân viên xem bảng công của mình và phản hồi nếu thấy sai. Khi chốt, hệ thống lưu ảnh chụp số liệu tại thời điểm đó; mọi điều chỉnh sau chốt phải qua quy trình riêng và để lại lịch sử."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 6: bảng lương"
+      },
+      {
+        "type": "p",
+        "text": "Công thức lương dùng trực tiếp các cột từ bảng công: ngày công thực tế, giờ tăng ca theo từng hệ số, giờ làm đêm, ngày phép. Sau đó tính bảo hiểm bắt buộc phần người lao động, thuế thu nhập cá nhân và các khoản khấu trừ khác."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính lương có tăng ca và làm đêm"
+      },
+      {
+        "type": "p",
+        "text": "Giả định một công nhân có lương theo hợp đồng 8.320.000 đồng/tháng, công ty quy định 26 ngày công chuẩn, 8 giờ/ngày, nên lương giờ là 8.320.000 : 26 : 8 = 40.000 đồng. Trong tháng, người này đi làm đủ 26 ngày, tăng ca 20 giờ vào ngày thường, 8 giờ vào ngày nghỉ hằng tuần và làm 6 ca đêm (mỗi ca 8 giờ trong khung 22:00–06:00, trong giờ làm việc bình thường)."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương ngày công: 8.320.000 đồng.",
+          "Tăng ca ngày thường: 20 × 40.000 × 150% = 1.200.000 đồng.",
+          "Tăng ca ngày nghỉ hằng tuần: 8 × 40.000 × 200% = 640.000 đồng.",
+          "Phụ cấp làm đêm: 6 × 8 × 40.000 × 30% = 576.000 đồng.",
+          "Tổng thu nhập trước khấu trừ: 10.736.000 đồng (chưa tính phụ cấp khác)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ này minh họa nguyên tắc; cách xác định lương giờ (chia 26 hay số ngày làm việc thực tế của tháng), các khoản đưa vào lương làm căn cứ tính tăng ca và việc tăng ca vào ban đêm (cộng thêm 20% tiền lương ngày làm việc bình thường) cần theo quy chế lương của doanh nghiệp và Điều 98 Bộ luật Lao động 2019. Phần mềm giúp áp dụng nhất quán cho hàng trăm người mà không phải tính tay."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "att-pay-bars",
+          "kind": "bars",
+          "title": "Cơ cấu thu nhập trong ví dụ",
+          "caption": "Phần tăng ca và làm đêm chiếm gần 23% thu nhập; sai một hệ số có thể làm lệch đáng kể phiếu lương.",
+          "alt": "Biểu đồ cột ví dụ giả định: lương ngày công 8,32 triệu, tăng ca ngày thường 1,2 triệu, tăng ca ngày nghỉ 0,64 triệu, phụ cấp làm đêm 0,576 triệu đồng.",
+          "note": "Ví dụ giả định",
+          "unit": "nghìn đồng",
+          "items": [
+            {
+              "label": "Lương ngày công",
+              "value": 8320
+            },
+            {
+              "label": "Tăng ca ngày thường",
+              "value": 1200,
+              "tone": "accent"
+            },
+            {
+              "label": "Tăng ca ngày nghỉ",
+              "value": 640,
+              "tone": "accent"
+            },
+            {
+              "label": "Phụ cấp làm đêm",
+              "value": 576,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Các tình huống khó cần phần mềm xử lý"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhân viên vào làm hoặc nghỉ việc giữa tháng: phụ cấp tính theo tỷ lệ ngày công.",
+          "Điều chỉnh lương giữa kỳ: lương tính theo hai mức trước và sau ngày hiệu lực.",
+          "Chuyển phòng ban, chi nhánh giữa tháng: chi phí phân bổ đúng nơi.",
+          "Tăng ca vượt giới hạn: cảnh báo khi vượt 40 giờ/tháng hoặc 200 giờ/năm (300 giờ với một số ngành, nghề theo Điều 107 và Nghị định 145/2020/NĐ-CP).",
+          "Mã máy chấm công chưa gắn với nhân viên: dữ liệu được giữ lại, không bị bỏ qua.",
+          "Nghỉ phép năm: số ngày được hưởng theo thâm niên (Điều 113, 114) và trừ đúng khi duyệt đơn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tiêu chí chọn phần mềm chấm công tính lương"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Nhận dữ liệu từ nhiều nguồn: máy chấm công (đẩy tự động hoặc nhập file), ứng dụng di động.",
+          "Quản lý ca linh hoạt: ca gãy, ca qua đêm, xoay ca, kiểm tra thời gian nghỉ giữa ca.",
+          "Đơn từ trực tuyến gắn với quy trình duyệt và tự cập nhật bảng công.",
+          "Công thức lương linh hoạt, không phải nhờ nhà cung cấp sửa code mỗi khi đổi chính sách.",
+          "Chốt công, chốt lương có khóa số liệu và lịch sử thay đổi.",
+          "Nhân viên tự xem bảng công, phiếu lương và phản hồi trên điện thoại.",
+          "Phân quyền dữ liệu theo phòng ban, chi nhánh; bảo mật thông tin lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi triển khai"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chuyển phần mềm nhưng giữ nguyên quy chế mơ hồ, khiến công thức không thể cấu hình.",
+          "Không chạy song song một kỳ để đối chiếu kết quả với cách cũ.",
+          "Cho sửa bảng công sau khi chốt mà không có quy trình và lịch sử.",
+          "Không đào tạo quản lý trực tiếp duyệt đơn đúng hạn, làm chậm cả kỳ lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline liên thông chấm công và tính lương"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 kết nối lịch ca, dữ liệu từ máy chấm công và ứng dụng di động, đơn từ (nghỉ phép, bổ sung công, tăng ca với lựa chọn trả tiền hoặc nghỉ bù, công tác) vào bảng công động. Chốt công lưu ảnh chụp số liệu; nhân viên xem “Bảng công của tôi” và phản hồi. Bảng lương động dùng công thức kiểu Excel, tính phụ cấp theo ngày công, cảnh báo nhân viên nằm trong hai bảng lương, chốt qua quy trình duyệt và gửi phiếu lương có mật khẩu."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), các Điều 98, 106, 107, 113, 114.",
+          "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động về điều kiện lao động và quan hệ lao động."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phần mềm chấm công tính lương khác gì dùng máy chấm công và Excel?",
+        "a": "Máy chấm công chỉ ghi giờ vào ra. Phần mềm liên thông ghép giờ vào ra với lịch ca, đơn từ, tính bảng công và đưa thẳng vào công thức lương, giảm nhập liệu lại và sai sót."
+      },
+      {
+        "q": "Tiền làm thêm giờ vào ban đêm tính thế nào?",
+        "a": "Theo Điều 98 Bộ luật Lao động 2019, ngoài tiền làm thêm giờ (150%, 200% hoặc 300%) và phụ cấp làm đêm ít nhất 30%, người lao động còn được trả thêm 20% tiền lương tính theo ngày làm việc bình thường hoặc ngày nghỉ, lễ tương ứng."
+      },
+      {
+        "q": "Có cần cho nhân viên xem bảng công trước khi chốt?",
+        "a": "Nên có. Cho nhân viên xem và phản hồi trước hạn chốt giúp phát hiện sai sót sớm, giảm khiếu nại sau khi nhận lương."
+      },
+      {
+        "q": "Sau khi chốt công phát hiện sai thì xử lý thế nào?",
+        "a": "Nên điều chỉnh qua quy trình có duyệt và ghi lý do, hoặc truy lĩnh, truy thu ở kỳ sau, thay vì sửa trực tiếp số liệu đã chốt."
+      }
+    ]
+  },
+  "en": {
+    "slug": "attendance-payroll-integration",
+    "title": "Integrated attendance and payroll: from shift to payslip",
+    "description": "Why to integrate attendance and payroll, the standard data flow from roster to payslip, a worked overtime and night-work example and how to choose software.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "In many companies, attendance and payroll are still separate worlds: the time clock exports a file, HR pastes it into Excel, fixes missed punches, trips and leave by hand, then passes it to payroll. Every copy is a chance for error. Integrated attendance and payroll software lets data flow from roster, clock-ins and requests to the timesheet and payroll. This article describes the standard data flow, a worked example with overtime and night work, difficult cases and selection criteria."
+      },
+      {
+        "type": "h2",
+        "text": "Why integrate attendance and payroll"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Less re-entry: working days, overtime, night hours and leave feed pay formulas directly.",
+          "Fewer errors and disputes: employees see the same data on timesheet and payslip.",
+          "Faster closing: no more days reconciling files between departments.",
+          "Easier compliance: overtime limits and Article 98 rates applied consistently.",
+          "Audit trail: who changed attendance or pay, when and why."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The standard flow from shift to payslip"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "att-pay-flow",
+          "kind": "flow",
+          "title": "Six steps from roster to payslip",
+          "caption": "Each step uses data approved in the previous one; after closing, figures are locked so payroll does not change silently.",
+          "alt": "Data flow: build rosters, record clock-ins from time clocks or phones, approve requests such as leave, overtime and corrections, calculate the timesheet with employee feedback, close attendance, calculate payroll and send payslips.",
+          "steps": [
+            {
+              "label": "Roster",
+              "detail": "Fixed, rotating, overnight shifts"
+            },
+            {
+              "label": "Clock-ins",
+              "detail": "Time clocks, GPS, Wi-Fi"
+            },
+            {
+              "label": "Approved requests",
+              "detail": "Leave, overtime, trips, fixes"
+            },
+            {
+              "label": "Timesheet, feedback",
+              "detail": "Employees review before closing"
+            },
+            {
+              "label": "Close attendance",
+              "detail": "Lock the period's data"
+            },
+            {
+              "label": "Payroll, payslips",
+              "detail": "Formulas, tax, insurance"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The roster says when people should work; clock-ins say when they were actually there. Matching both identifies lateness, early leave, short hours and off-roster work. For overnight shifts (say 22:00–06:00) the morning clock-out must attach to the previous day's shift, and night hours (22:00 to 06:00 under Article 106) must be separated for the night premium. Approved requests update the timesheet automatically; overtime requests record the day type (normal, weekly rest, holiday) to apply the right rate and allow pay or time off in lieu. Before closing, employees review and flag errors; at closing a snapshot is stored and later changes need a separate, logged process. Payroll formulas then use timesheet columns directly before insurance, PIT and other deductions."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example with overtime and night work"
+      },
+      {
+        "type": "p",
+        "text": "Assume a worker with a contract wage of VND 8,320,000 per month and a company standard of 26 days of 8 hours, so the hourly rate is 8,320,000 ÷ 26 ÷ 8 = VND 40,000. In the month they work all 26 days, 20 overtime hours on normal days, 8 hours on a weekly rest day and 6 night shifts of 8 hours within 22:00–06:00 as normal hours."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Base pay: VND 8,320,000.",
+          "Normal-day overtime: 20 × 40,000 × 150% = 1,200,000.",
+          "Rest-day overtime: 8 × 40,000 × 200% = 640,000.",
+          "Night premium: 6 × 8 × 40,000 × 30% = 576,000.",
+          "Gross before deductions: VND 10,736,000 (excluding other allowances)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This illustrates the principle; how the hourly rate is derived, which pay items form the overtime base and the extra 20% for night overtime should follow your pay regulation and Article 98 of the 2019 Labour Code. Software applies them consistently to hundreds of people."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "att-pay-bars",
+          "kind": "bars",
+          "title": "Pay components in the example",
+          "caption": "Overtime and night work make up almost 23% of pay; one wrong rate can noticeably distort a payslip.",
+          "alt": "Hypothetical bar chart: base pay 8.32 million, normal-day overtime 1.2 million, rest-day overtime 0.64 million, night premium 0.576 million VND.",
+          "note": "Hypothetical example",
+          "unit": "VND thousand",
+          "items": [
+            {
+              "label": "Base pay",
+              "value": 8320
+            },
+            {
+              "label": "Normal-day overtime",
+              "value": 1200,
+              "tone": "accent"
+            },
+            {
+              "label": "Rest-day overtime",
+              "value": 640,
+              "tone": "accent"
+            },
+            {
+              "label": "Night premium",
+              "value": 576,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Difficult cases the software must handle"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mid-month joiners and leavers: allowances prorated by working days.",
+          "Mid-period pay changes: two rates before and after the effective date.",
+          "Mid-month transfers between departments or sites: cost allocated correctly.",
+          "Overtime limits: warnings above 40 hours a month or 200 a year (300 in certain sectors under Article 107 and Decree 145/2020/ND-CP).",
+          "Unmatched time-clock codes: held for resolution, not dropped.",
+          "Annual leave entitlement by seniority (Articles 113, 114) deducted on approval."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Prepare these cases before go-live by listing every exception that happened in the last three payroll periods and checking how the new system would treat each one. If an exception can only be handled by exporting to Excel, either simplify the policy or confirm that the software can model it; otherwise the old manual work simply moves to a new place."
+      },
+      {
+        "type": "h2",
+        "text": "Selection criteria and common mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Multiple data sources: time clocks (push or file import) and mobile apps.",
+          "Flexible shifts: split, overnight, rotating, rest-between-shifts checks.",
+          "Online requests tied to approvals that update the timesheet.",
+          "Configurable pay formulas without vendor code changes.",
+          "Locked closing with change history; employee self-service on mobile; data access by department and site.",
+          "Avoid: vague pay rules that cannot be configured, skipping a parallel run, editing closed data without process, and untrained approvers delaying the cycle."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline integrates attendance and payroll"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 connects rosters, time-clock and mobile data and requests (leave, corrections, overtime with pay or time off in lieu, business trips) into a dynamic timesheet. Closing stores a snapshot; employees review “My timesheet” and give feedback. Dynamic payroll uses Excel-style formulas, prorates allowances, warns when an employee appears in two payrolls, closes through approval and sends password-protected payslips."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019 (Law 45/2019/QH14), Articles 98, 106, 107, 113, 114.",
+          "Decree 145/2020/ND-CP guiding the Labour Code on working conditions and labour relations."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is integrated software different from a time clock plus Excel?",
+        "a": "A time clock only records punches. Integrated software matches punches to rosters and requests, builds the timesheet and feeds pay formulas directly, cutting re-entry and errors."
+      },
+      {
+        "q": "How is night overtime paid?",
+        "a": "Under Article 98 of the 2019 Labour Code, on top of overtime pay (150%, 200% or 300%) and the night premium of at least 30%, the employee receives an extra 20% of the day-time wage for the corresponding day type."
+      },
+      {
+        "q": "Should employees review timesheets before closing?",
+        "a": "Yes. Letting them review and flag issues before the deadline catches errors early and reduces complaints after payday."
+      },
+      {
+        "q": "What if an error is found after closing?",
+        "a": "Adjust through an approved, reasoned process or as arrears or recovery in the next period, rather than editing closed data directly."
+      }
+    ]
+  }
+}

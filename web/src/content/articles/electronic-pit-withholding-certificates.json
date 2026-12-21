@@ -1,0 +1,488 @@
+{
+  "key": "electronic-pit-withholding-certificates",
+  "published": "2026-11-09",
+  "cover": "pitFinalization",
+  "modules": [
+    "insurance-tax",
+    "documents"
+  ],
+  "related": [
+    "ten-percent-withholding",
+    "pit-finalization",
+    "digital-signatures-in-hr",
+    "electronic-payslips",
+    "hr-records-retention"
+  ],
+  "vi": {
+    "slug": "chung-tu-khau-tru-thue-tncn-dien-tu",
+    "title": "Chứng từ khấu trừ thuế TNCN điện tử: cách lập, ký và điều chỉnh",
+    "description": "Chứng từ khấu trừ thuế TNCN điện tử theo Nghị định 70/2025/NĐ-CP: khi nào phải cấp, nội dung bắt buộc, quy trình ký số, gửi, điều chỉnh sai sót và lưu trữ.",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chứng từ khấu trừ thuế TNCN điện tử là chứng từ tổ chức trả thu nhập lập bằng phương tiện điện tử để xác nhận số thuế đã khấu trừ của từng cá nhân. Từ ngày 01/06/2025, Nghị định 70/2025/NĐ-CP sửa đổi Nghị định 123/2020/NĐ-CP đã chuẩn hóa lại mẫu, nội dung và cách xử lý sai sót của chứng từ khấu trừ, khiến nhiều doanh nghiệp phải thay đổi quy trình đang làm. Bài viết giải thích khi nào phải cấp, nội dung bắt buộc, cách lập, ký, gửi, điều chỉnh và lưu trữ, kèm ví dụ cho người nghỉ việc giữa năm và cộng tác viên."
+      },
+      {
+        "type": "p",
+        "text": "Chứng từ khấu trừ không chỉ là thủ tục. Đó là căn cứ để cá nhân tự quyết toán, đề nghị hoàn thuế, chứng minh thu nhập khi vay vốn hoặc xin thị thực, và là bằng chứng doanh nghiệp đã thực hiện nghĩa vụ khấu trừ. Chứng từ sai hoặc thiếu sẽ khiến số liệu quyết toán của cá nhân không khớp với dữ liệu cơ quan thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Căn cứ pháp lý của chứng từ khấu trừ thuế TNCN điện tử"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nghị định 123/2020/NĐ-CP về hóa đơn, chứng từ, được sửa đổi bởi Nghị định 70/2025/NĐ-CP, hiệu lực từ 01/06/2025.",
+          "Luật Quản lý thuế số 108/2025/QH15 và Nghị định 252/2026/NĐ-CP hướng dẫn về quản lý thuế.",
+          "Luật Thuế TNCN số 109/2025/QH15, Nghị định 253/2026/NĐ-CP và Thông tư 89/2026/TT-BTC về hồ sơ khai thuế.",
+          "Luật Giao dịch điện tử số 20/2023/QH15 về giá trị pháp lý của chữ ký số và thông điệp dữ liệu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Theo các nguồn tổng hợp về Nghị định 70/2025/NĐ-CP, mẫu chứng từ khấu trừ thuế TNCN điện tử tham khảo là mẫu 03/TNCN, và thông báo sai sót chứng từ sử dụng mẫu 04/SS-CTĐT. Doanh nghiệp nên đối chiếu phụ lục của văn bản hiện hành trước khi thiết kế mẫu riêng."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào phải cấp chứng từ khấu trừ?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Khi đã khấu trừ thuế và cá nhân đề nghị cấp, đặc biệt là người tự quyết toán hoặc cần chứng minh thu nhập.",
+          "Khi người lao động nghỉ việc giữa năm và sẽ tự quyết toán hoặc chuyển sang nơi làm việc mới.",
+          "Với cá nhân bị khấu trừ 10% hoặc 20%, cấp theo từng lần khấu trừ hoặc gộp một chứng từ cho nhiều lần trong năm tính thuế theo hướng dẫn hiện hành.",
+          "Khi cá nhân ủy quyền cho doanh nghiệp quyết toán, theo các nguồn tổng hợp Nghị định 70/2025/NĐ-CP thì doanh nghiệp không phải cấp chứng từ; doanh nghiệp đối chiếu văn bản hiện hành."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nội dung bắt buộc trên chứng từ"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "cert-fields",
+          "kind": "matrix",
+          "title": "Nội dung chính và nguồn dữ liệu",
+          "caption": "Các nhóm thông tin cần có trên chứng từ khấu trừ điện tử và nơi lấy dữ liệu trong hệ thống nhân sự, tiền lương.",
+          "alt": "Bảng: thông tin tổ chức trả thu nhập lấy từ hồ sơ doanh nghiệp; thông tin cá nhân lấy từ hồ sơ thuế; khoản thu nhập và thời điểm trả lấy từ bảng lương đã chốt; số thuế đã khấu trừ lấy từ bảng tính thuế; chữ ký số của tổ chức.",
+          "corner": "Nhóm thông tin",
+          "columns": [
+            "Ví dụ trường dữ liệu",
+            "Nguồn dữ liệu"
+          ],
+          "rows": [
+            {
+              "label": "Tổ chức trả thu nhập",
+              "cells": [
+                "Tên, MST, địa chỉ",
+                "Hồ sơ doanh nghiệp"
+              ]
+            },
+            {
+              "label": "Cá nhân nhận thu nhập",
+              "cells": [
+                "Họ tên, số định danh, cư trú",
+                "Hồ sơ thuế cá nhân"
+              ]
+            },
+            {
+              "label": "Thu nhập",
+              "cells": [
+                "Loại, kỳ trả, tổng chịu thuế",
+                "Bảng lương đã chốt"
+              ]
+            },
+            {
+              "label": "Thuế đã khấu trừ",
+              "cells": [
+                "Số tiền, thời điểm",
+                "Bảng tính thuế"
+              ]
+            },
+            {
+              "label": "Ký và số hiệu",
+              "cells": [
+                "Ký hiệu, số, chữ ký số",
+                "Quy trình phát hành"
+              ]
+            }
+          ],
+          "note": "Đối chiếu mẫu theo văn bản hiện hành"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Từ ngày 01/07/2025, số định danh cá nhân được dùng thay mã số thuế theo Thông tư 86/2024/TT-BTC, vì vậy trường mã số thuế của cá nhân cần lấy đúng số định danh 12 số. Sai lệch giữa họ tên, số định danh trong hồ sơ nhân sự và dữ liệu dân cư là lỗi phổ biến nhất khiến cá nhân không tra cứu được chứng từ khi quyết toán."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình lập, ký và gửi chứng từ điện tử"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "cert-flow",
+          "kind": "flow",
+          "title": "Vòng đời một chứng từ khấu trừ điện tử",
+          "caption": "Từ số liệu lương đã chốt đến chứng từ đã ký, gửi và lưu trữ; dữ liệu nguồn không được sửa sau khi phát hành.",
+          "alt": "Luồng sáu bước: chốt bảng lương và bảng thuế, kiểm tra hồ sơ cá nhân, lập chứng từ, ký số, gửi cho cá nhân, lưu trữ và xử lý sai sót.",
+          "steps": [
+            {
+              "label": "Chốt số liệu",
+              "detail": "Bảng lương và bảng thuế đã khóa"
+            },
+            {
+              "label": "Kiểm tra hồ sơ",
+              "detail": "Họ tên, số định danh, cư trú"
+            },
+            {
+              "label": "Lập chứng từ",
+              "detail": "Ký hiệu, số thứ tự liên tục"
+            },
+            {
+              "label": "Ký số",
+              "detail": "Chữ ký số của tổ chức"
+            },
+            {
+              "label": "Gửi cá nhân",
+              "detail": "Qua hệ thống hoặc thư điện tử"
+            },
+            {
+              "label": "Lưu và điều chỉnh",
+              "detail": "Thay thế hoặc điều chỉnh khi sai"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Chỉ lập chứng từ từ số liệu đã chốt. Lập từ bảng nháp là nguyên nhân hàng đầu của chứng từ sai.",
+          "Mỗi chứng từ có ký hiệu và số thứ tự theo quy định, không trùng, không nhảy số.",
+          "Ký bằng chữ ký số của tổ chức trả thu nhập; bản điện tử đã ký có giá trị pháp lý theo Luật Giao dịch điện tử.",
+          "Gửi cho cá nhân qua kênh an toàn và ghi nhận thời điểm gửi; cá nhân có thể in bản thể hiện khi cần.",
+          "Lưu dữ liệu chứng từ điện tử đầy đủ, toàn vẹn theo thời hạn lưu trữ chứng từ kế toán."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý chứng từ bị sai"
+      },
+      {
+        "type": "p",
+        "text": "Khi phát hiện sai sót sau khi đã gửi, doanh nghiệp không sửa trực tiếp chứng từ cũ. Tùy trường hợp, doanh nghiệp lập chứng từ thay thế hoặc chứng từ điều chỉnh có tham chiếu đến chứng từ gốc, và thông báo sai sót theo mẫu quy định khi văn bản yêu cầu. Nếu sai số thuế, cần điều chỉnh đồng thời tờ khai khấu trừ của kỳ liên quan bằng tờ khai bổ sung để số liệu khớp với cơ quan thuế."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sai thông tin cá nhân như họ tên, số định danh: lập chứng từ thay thế với thông tin đúng.",
+          "Sai số tiền thu nhập hoặc số thuế: điều chỉnh chứng từ và khai bổ sung tờ khai kỳ phát sinh.",
+          "Cấp trùng hai chứng từ cho cùng một khoản: hủy hoặc thay thế theo hướng dẫn, ghi chú rõ lý do."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ giả định"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định 1: nhân viên D nghỉ việc ngày 30/06/2026 và sẽ làm ở công ty mới từ tháng 8. Trong 6 tháng, tổng thu nhập chịu thuế của D là 180 triệu đồng, tổng thuế đã khấu trừ là 4,2 triệu đồng. D không ủy quyền quyết toán vì có thu nhập từ hai nơi trong năm. Doanh nghiệp lập một chứng từ khấu trừ cho kỳ từ tháng 1 đến tháng 6, ký số và gửi cho D trong tháng thanh toán cuối cùng, kèm hướng dẫn tra cứu."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định 2: cộng tác viên E nhận 3 khoản thù lao 8 triệu, 6 triệu và 12 triệu đồng trong các tháng 8, 9 và 11 năm 2026, mỗi lần bị khấu trừ 10% vì đều từ 5 triệu đồng trở lên. Tổng thuế đã khấu trừ là 2,6 triệu đồng. Theo đề nghị của E, doanh nghiệp có thể cấp từng chứng từ cho mỗi lần hoặc một chứng từ tổng hợp cho cả năm tính thuế, tùy hướng dẫn hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Liên kết chứng từ với quyết toán năm"
+      },
+      {
+        "type": "p",
+        "text": "Chứng từ khấu trừ là cầu nối giữa số liệu của doanh nghiệp và tờ khai quyết toán của cá nhân. Khi cá nhân tự quyết toán, cơ quan thuế đối chiếu số thuế đã khấu trừ trên tờ khai cá nhân với bảng kê trong hồ sơ quyết toán của tổ chức trả thu nhập. Vì vậy, tổng số trên các chứng từ đã cấp cho một người trong năm phải bằng đúng số đã kê khai cho người đó. Trước hạn quyết toán của tổ chức là 31/03/2027 cho kỳ tính thuế 2026, doanh nghiệp nên chạy một lượt đối chiếu toàn bộ chứng từ đã phát hành với bảng kê, xử lý chênh lệch trước khi nộp, thay vì đợi cá nhân phát hiện khi tự quyết toán trước ngày 30/04/2027."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cấp chứng từ dạng file văn bản không ký số hoặc chụp ảnh bản giấy.",
+          "Số liệu trên chứng từ không khớp tờ khai khấu trừ và bảng kê quyết toán.",
+          "Lập lại số mới cho chứng từ đã gửi thay vì lập chứng từ thay thế.",
+          "Gửi chứng từ qua kênh không bảo mật, lộ thông tin thu nhập, vi phạm Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15.",
+          "Không lưu bằng chứng đã gửi, khi cá nhân khiếu nại không có cơ sở đối chiếu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lập chứng từ khấu trừ trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Bảo hiểm & Thuế TNCN của HROnline lập chứng từ khấu trừ và sổ theo dõi khấu trừ từ bảng lương đã chốt, nên số liệu khớp với tờ khai 05/KK-TNCN và quyết toán năm. Kỳ thuế được khóa sau khi kê khai và chỉ mở lại khi có quyền; hệ thống đối chiếu các loại chênh lệch giữa bảng lương, tờ khai và chứng từ. Việc ký số dùng thiết bị hoặc dịch vụ chữ ký số bên ngoài, sau đó tải file đã ký lên hệ thống. Nhân viên xem chứng từ của mình trong mục Thuế của tôi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp có bắt buộc cấp chứng từ khấu trừ điện tử không?",
+        "a": "Nghị định 123/2020/NĐ-CP được sửa đổi bởi Nghị định 70/2025/NĐ-CP quy định tổ chức khấu trừ lập chứng từ khấu trừ thuế TNCN điện tử. Doanh nghiệp đối chiếu văn bản hiện hành về các trường hợp cụ thể."
+      },
+      {
+        "q": "Nhân viên ủy quyền quyết toán có cần chứng từ khấu trừ không?",
+        "a": "Theo các nguồn tổng hợp Nghị định 70/2025/NĐ-CP, doanh nghiệp không phải cấp chứng từ cho cá nhân đã ủy quyền quyết toán. Nếu cá nhân cần để chứng minh thu nhập, doanh nghiệp vẫn có thể cấp."
+      },
+      {
+        "q": "Chứng từ sai thì sửa thế nào?",
+        "a": "Không sửa trực tiếp chứng từ đã gửi. Lập chứng từ thay thế hoặc điều chỉnh có tham chiếu chứng từ gốc, thông báo sai sót theo mẫu khi được yêu cầu và khai bổ sung tờ khai nếu sai số thuế."
+      },
+      {
+        "q": "Có cần ký số trên chứng từ khấu trừ điện tử không?",
+        "a": "Có. Chứng từ điện tử cần chữ ký số của tổ chức trả thu nhập để có giá trị pháp lý theo Luật Giao dịch điện tử số 20/2023/QH15."
+      },
+      {
+        "q": "Cộng tác viên có được cấp một chứng từ cho cả năm không?",
+        "a": "Có thể cấp từng lần hoặc gộp cho nhiều lần khấu trừ trong năm tính thuế theo đề nghị của cá nhân và hướng dẫn hiện hành."
+      }
+    ]
+  },
+  "en": {
+    "slug": "electronic-pit-withholding-certificates",
+    "title": "Electronic PIT withholding certificates: issue, sign and correct",
+    "description": "Electronic PIT withholding certificates under Decree 70/2025/ND-CP: when to issue them, required content, digital signing, delivery, corrections and retention.",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "An electronic PIT withholding certificate is the document an income payer issues electronically to confirm how much tax it withheld from an individual. Since 1 June 2025, Decree 70/2025/ND-CP, amending Decree 123/2020/ND-CP on invoices and documents, has reset the template, content and error-handling rules, and many employers have had to change how they work. This article explains when to issue certificates, what they must contain, and how to sign, deliver, correct and retain them."
+      },
+      {
+        "type": "p",
+        "text": "Certificates are not mere formality. Individuals rely on them to file returns, claim refunds and prove income for loans or visas, and they evidence that the employer met its withholding duty. Errors leave the individual's return out of line with the tax authority's data."
+      },
+      {
+        "type": "h2",
+        "text": "Legal basis for electronic PIT withholding certificates"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Decree 123/2020/ND-CP as amended by Decree 70/2025/ND-CP, effective 1 June 2025.",
+          "Tax Administration Law 108/2025/QH15 and Decree 252/2026/ND-CP.",
+          "PIT Law 109/2025/QH15, Decree 253/2026/ND-CP and Circular 89/2026/TT-BTC on tax filing.",
+          "E-Transactions Law 20/2023/QH15 on the legal value of digital signatures."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Commentaries on Decree 70/2025/ND-CP refer to form 03/TNCN for the certificate and form 04/SS-CTDT for error notices. Check the annexes of the current texts before designing your own layout."
+      },
+      {
+        "type": "h2",
+        "text": "When certificates are issued"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "When tax was withheld and the individual asks for one, especially to file their own return or prove income.",
+          "When an employee leaves mid-year and will file personally or join a new employer.",
+          "For 10% or 20% withholding, per payment or as one certificate covering the tax year, under current guidance.",
+          "Where the employee authorizes the employer to file for them, commentaries say no certificate is required; check the current texts."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Required content"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "cert-fields",
+          "kind": "matrix",
+          "title": "Main content and data sources",
+          "caption": "Information groups on an electronic withholding certificate and where each comes from in HR and payroll data.",
+          "alt": "Table: payer details from the company profile; individual details from the tax profile; income and payment period from closed payroll; tax withheld from the tax calculation; serial and digital signature from the issuing process.",
+          "corner": "Information",
+          "columns": [
+            "Example fields",
+            "Data source"
+          ],
+          "rows": [
+            {
+              "label": "Income payer",
+              "cells": [
+                "Name, tax code, address",
+                "Company profile"
+              ]
+            },
+            {
+              "label": "Individual",
+              "cells": [
+                "Name, ID number, residency",
+                "Individual tax profile"
+              ]
+            },
+            {
+              "label": "Income",
+              "cells": [
+                "Type, period, taxable total",
+                "Closed payroll"
+              ]
+            },
+            {
+              "label": "Tax withheld",
+              "cells": [
+                "Amount, date",
+                "Tax calculation"
+              ]
+            },
+            {
+              "label": "Signature and serial",
+              "cells": [
+                "Series, number, signature",
+                "Issuing process"
+              ]
+            }
+          ],
+          "note": "Check the template in current texts"
+        }
+      },
+      {
+        "type": "p",
+        "text": "From 1 July 2025 the personal ID number replaces the tax code under Circular 86/2024/TT-BTC. Mismatches between names, ID numbers and the national population database are the most common reason individuals cannot find their certificate when filing."
+      },
+      {
+        "type": "h2",
+        "text": "Issuing, signing and delivering"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "cert-flow",
+          "kind": "flow",
+          "title": "Life cycle of an electronic certificate",
+          "caption": "From closed payroll data to a signed, delivered and archived certificate; source data must not change after issue.",
+          "alt": "Six-step flow: close payroll and tax, check the individual's profile, create the certificate, sign digitally, deliver to the individual, archive and handle corrections.",
+          "steps": [
+            {
+              "label": "Close the figures",
+              "detail": "Payroll and tax locked"
+            },
+            {
+              "label": "Check the profile",
+              "detail": "Name, ID number, residency"
+            },
+            {
+              "label": "Create certificate",
+              "detail": "Series and sequential number"
+            },
+            {
+              "label": "Sign digitally",
+              "detail": "Payer's digital signature"
+            },
+            {
+              "label": "Deliver",
+              "detail": "Through the system or email"
+            },
+            {
+              "label": "Archive and correct",
+              "detail": "Replace or adjust if wrong"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Issue only from closed figures; draft payroll is the main source of wrong certificates.",
+          "Give each certificate a unique series and sequential number.",
+          "Sign with the payer's digital signature.",
+          "Deliver through a secure channel and record when it was sent.",
+          "Retain the electronic data intact for the accounting document retention period."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Correcting errors"
+      },
+      {
+        "type": "p",
+        "text": "Never edit a certificate already sent. Issue a replacement or an adjustment that references the original, send an error notice where required, and if the tax amount was wrong, file a supplementary return for the period so your figures match the tax authority's."
+      },
+      {
+        "type": "h2",
+        "text": "Hypothetical examples"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example 1: employee D leaves on 30 June 2026 and joins another company in August. Over six months D's taxable income was VND 180 million and tax withheld VND 4.2 million. D will file personally because of two employers in the year, so the company issues one certificate for January to June, signs it and sends it with the final pay."
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example 2: contractor E receives VND 8, 6 and 12 million in August, September and November 2026, each withheld at 10% because it is at least VND 5 million. Total withheld is VND 2.6 million. On E's request, the company may issue one certificate per payment or a single annual certificate under current guidance."
+      },
+      {
+        "type": "h2",
+        "text": "Linking certificates to annual finalization"
+      },
+      {
+        "type": "p",
+        "text": "When an individual files their own return, the tax authority matches the tax they claim as withheld against the payer's finalization schedule. The certificates issued to a person for the year must therefore add up exactly to what was reported for them. Before the employer deadline of 31 March 2027 for tax year 2026, reconcile every issued certificate with the schedule and clear differences, rather than waiting for employees to find them before the individual deadline of 30 April 2027."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sending unsigned files or photos of paper forms.",
+          "Certificate amounts that do not match returns and the annual schedule.",
+          "Issuing a new number for a sent certificate instead of a formal replacement.",
+          "Sending income data over insecure channels, contrary to Personal Data Protection Law 91/2025/QH15.",
+          "Keeping no record of delivery, leaving nothing to check when an employee disputes receipt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Certificates in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's Insurance and PIT module creates withholding certificates and the withholding ledger from closed payroll, so figures match form 05/KK-TNCN and annual finalization. Tax periods lock after filing and reopen only with permission, and the system reconciles differences between payroll, returns and certificates. Signing uses an external digital signature device or service, after which the signed file is uploaded. Employees see their certificates under My Tax."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are electronic withholding certificates mandatory?",
+        "a": "Decree 123/2020/ND-CP as amended by Decree 70/2025/ND-CP requires withholding organizations to issue electronic PIT certificates. Check the current texts for specific cases."
+      },
+      {
+        "q": "Does an employee who authorizes finalization need a certificate?",
+        "a": "Commentaries on Decree 70/2025/ND-CP say not. If the employee needs proof of income, the employer can still issue one."
+      },
+      {
+        "q": "How do I fix a wrong certificate?",
+        "a": "Issue a replacement or adjustment referencing the original, send an error notice where required and file a supplementary return if the tax amount changes."
+      },
+      {
+        "q": "Must the certificate be digitally signed?",
+        "a": "Yes. The payer's digital signature gives it legal effect under E-Transactions Law 20/2023/QH15."
+      },
+      {
+        "q": "Can a contractor get one certificate for the year?",
+        "a": "Yes, per payment or combined for the tax year, depending on the request and current guidance."
+      }
+    ]
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "key": "hrbp-model",
+  "published": "2026-11-18",
+  "updated": "2026-12-20",
+  "cover": "hrDashboard",
+  "modules": [
+    "core-hr",
+    "analytics"
+  ],
+  "related": [
+    "what-is-hrm",
+    "management-vs-administration",
+    "hr-role-in-compensation"
+  ],
+  "vi": {
+    "slug": "hrbp-model-la-gi-cach-trien-khai-hrbp-hieu-qua-trong-doanh-nghiep",
+    "title": "HRBP model là gì? Cách triển khai HRBP hiệu quả",
+    "description": "Mô hình HRBP là gì, cấu trúc ba trụ cột, vai trò và năng lực của HRBP, khi nào nên áp dụng, lộ trình triển khai 6 bước và chỉ số đo lường hiệu quả.",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "HRBP (Human Resource Business Partner – đối tác nhân sự kinh doanh) là người làm nhân sự được gắn với một khối, bộ phận hoặc vùng kinh doanh, làm việc sát với lãnh đạo khối đó để giải quyết các vấn đề con người phục vụ mục tiêu kinh doanh. Mô hình HRBP thường được nhắc cùng cấu trúc “ba trụ cột” do Dave Ulrich đề xuất vào cuối thập niên 1990. Với doanh nghiệp Việt Nam đang tăng trưởng nhanh, nhiều chi nhánh hoặc nhiều mảng kinh doanh, HRBP giúp phòng nhân sự thoát khỏi vai trò “bộ phận giấy tờ” để trở thành đối tác thực sự của các trưởng bộ phận. Bài viết giải thích cấu trúc, vai trò, năng lực cần có, điều kiện áp dụng và lộ trình triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc ba trụ cột của mô hình HRBP"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hrbp-pillars",
+          "kind": "tree",
+          "title": "Ba trụ cột trong mô hình nhân sự hiện đại",
+          "caption": "HRBP chỉ hiệu quả khi hai trụ cột còn lại đảm nhận tốt chuyên môn sâu và nghiệp vụ giao dịch; nếu không, HRBP sẽ bị kéo về việc hành chính.",
+          "alt": "Sơ đồ cây: mô hình nhân sự gồm ba trụ cột: HRBP làm đối tác với các khối kinh doanh; trung tâm chuyên môn phụ trách lương thưởng, đào tạo, tuyển dụng; trung tâm dịch vụ chung xử lý chấm công, lương, hồ sơ, giải đáp.",
+          "root": "Mô hình nhân sự",
+          "children": [
+            {
+              "label": "HRBP",
+              "children": [
+                "Đối tác của khối",
+                "Chẩn đoán vấn đề",
+                "Tư vấn quản lý"
+              ]
+            },
+            {
+              "label": "Trung tâm chuyên môn",
+              "children": [
+                "Lương thưởng",
+                "Đào tạo, phát triển",
+                "Tuyển dụng"
+              ]
+            },
+            {
+              "label": "Dịch vụ nhân sự chung",
+              "children": [
+                "Chấm công, lương",
+                "Hồ sơ, hợp đồng",
+                "Giải đáp nhân viên"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "HRBP: hiểu kinh doanh của khối, chẩn đoán vấn đề về con người, tư vấn lãnh đạo khối, điều phối giải pháp.",
+          "Trung tâm chuyên môn (Center of Excellence – CoE): thiết kế chính sách và công cụ chuyên sâu như lương thưởng, đào tạo, đánh giá, tuyển dụng.",
+          "Trung tâm dịch vụ nhân sự chung (Shared Services): xử lý nghiệp vụ lặp lại như hồ sơ, hợp đồng, chấm công, tính lương, bảo hiểm, giải đáp thắc mắc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò của HRBP"
+      },
+      {
+        "type": "h3",
+        "text": "Đối tác chiến lược"
+      },
+      {
+        "type": "p",
+        "text": "HRBP tham gia họp kế hoạch của khối, chuyển mục tiêu kinh doanh thành kế hoạch nhân lực: cần thêm bao nhiêu người, kỹ năng gì, cơ cấu tổ chức có phù hợp không, chi phí nhân sự bao nhiêu."
+      },
+      {
+        "type": "h3",
+        "text": "Người chẩn đoán dựa trên dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Khi khối gặp vấn đề như nghỉ việc tăng, năng suất giảm, tăng ca kéo dài, HRBP phân tích dữ liệu (tỷ lệ nghỉ việc theo nhóm, thâm niên, quản lý; giờ tăng ca; kết quả KPI; khảo sát) để tìm nguyên nhân gốc thay vì phản ứng theo cảm tính."
+      },
+      {
+        "type": "h3",
+        "text": "Huấn luyện quản lý"
+      },
+      {
+        "type": "p",
+        "text": "HRBP hỗ trợ quản lý trực tiếp trong đánh giá, phản hồi, xử lý nhân viên chưa đạt, kỷ luật đúng trình tự pháp luật, xây dựng đội ngũ."
+      },
+      {
+        "type": "h3",
+        "text": "Người dẫn dắt thay đổi"
+      },
+      {
+        "type": "p",
+        "text": "Tái cấu trúc, sáp nhập, triển khai hệ thống mới, thay đổi chính sách – HRBP lập kế hoạch truyền thông, xử lý phản ứng và đảm bảo tuân thủ quy định khi thay đổi cơ cấu, chẳng hạn trình tự theo Điều 42 Bộ luật Lao động 2019 khi thay đổi cơ cấu, công nghệ ảnh hưởng đến việc làm của nhiều người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Năng lực cần có của một HRBP"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hrbp-skills",
+          "kind": "matrix",
+          "title": "Khung năng lực HRBP",
+          "caption": "HRBP cần cân bằng giữa hiểu biết kinh doanh và chuyên môn nhân sự; thiếu một bên sẽ khó được lãnh đạo khối tin tưởng.",
+          "alt": "Bảng năng lực HRBP gồm bốn nhóm: hiểu biết kinh doanh, chuyên môn nhân sự, phân tích dữ liệu, kỹ năng ảnh hưởng, mỗi nhóm có biểu hiện cụ thể và cách phát triển.",
+          "columns": [
+            "Biểu hiện",
+            "Cách phát triển"
+          ],
+          "rows": [
+            {
+              "label": "Hiểu biết kinh doanh",
+              "cells": [
+                "Đọc được kết quả, chi phí khối",
+                "Dự họp kinh doanh, luân chuyển"
+              ]
+            },
+            {
+              "label": "Chuyên môn nhân sự",
+              "cells": [
+                "Nắm luật lao động, chính sách",
+                "Đào tạo, phối hợp CoE"
+              ]
+            },
+            {
+              "label": "Phân tích dữ liệu",
+              "cells": [
+                "Đặt giả thuyết, đọc báo cáo",
+                "Thực hành với dữ liệu thật"
+              ]
+            },
+            {
+              "label": "Ảnh hưởng, tư vấn",
+              "cells": [
+                "Được lãnh đạo khối hỏi ý kiến",
+                "Kèm cặp, phản hồi 360 độ"
+              ]
+            }
+          ],
+          "corner": "Nhóm năng lực"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Một tháng làm việc điển hình của HRBP"
+      },
+      {
+        "type": "p",
+        "text": "Để hình dung rõ hơn, hãy xem lịch làm việc một tháng của HRBP phụ trách khối bán hàng. Tuần đầu, HRBP dự họp kết quả kinh doanh tháng trước, ghi nhận các vấn đề về con người như vùng thiếu người, cửa hàng có doanh số giảm do thay quản lý. Tuần thứ hai, HRBP xem báo cáo nghỉ việc, tăng ca, kết quả KPI theo vùng, đặt giả thuyết và trao đổi với quản lý vùng để kiểm chứng. Tuần thứ ba, HRBP làm việc với trung tâm chuyên môn để thiết kế giải pháp, chẳng hạn điều chỉnh cơ chế thưởng hoặc chương trình đào tạo, và với đội dịch vụ chung để đảm bảo dữ liệu, thủ tục được xử lý kịp thời. Tuần cuối, HRBP theo dõi tiến độ, chuẩn bị báo cáo ngắn cho lãnh đạo khối."
+      },
+      {
+        "type": "p",
+        "text": "Trong lịch này gần như không có việc nhập công, tính lương hay làm hồ sơ. Nếu những việc đó vẫn chiếm phần lớn thời gian, doanh nghiệp chưa thực sự có HRBP mà chỉ có nhân sự hành chính mang chức danh mới."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào doanh nghiệp nên áp dụng HRBP?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có nhiều khối, mảng kinh doanh hoặc vùng với đặc thù nhân sự khác nhau (ví dụ khối sản xuất và khối bán lẻ).",
+          "Quy mô đủ lớn, thường từ vài trăm nhân viên trở lên, để mỗi HRBP phụ trách một nhóm có ý nghĩa.",
+          "Nghiệp vụ hành chính đã được chuẩn hóa và số hóa, có đơn vị hoặc hệ thống xử lý tập trung.",
+          "Lãnh đạo các khối sẵn sàng đưa nhân sự vào bàn thảo luận kinh doanh."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp nhỏ vẫn có thể áp dụng tinh thần HRBP: trưởng phòng nhân sự dành thời gian định kỳ làm việc với từng trưởng bộ phận, dùng dữ liệu để thảo luận, thay vì chỉ phản hồi yêu cầu tuyển người hay tính lương."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai HRBP trong 6 bước"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hrbp-roadmap",
+          "kind": "flow",
+          "title": "Sáu bước triển khai mô hình HRBP",
+          "caption": "Bước giải phóng HRBP khỏi việc hành chính thường bị bỏ qua nhưng quyết định thành bại của mô hình.",
+          "alt": "Sáu bước triển khai: đánh giá hiện trạng, thiết kế mô hình và phân bổ khối, chuẩn hóa và số hóa nghiệp vụ hành chính, tuyển chọn và đào tạo HRBP, thí điểm tại một khối, đo lường và mở rộng.",
+          "steps": [
+            {
+              "label": "Đánh giá hiện trạng",
+              "detail": "Thời gian nhân sự dùng cho việc gì"
+            },
+            {
+              "label": "Thiết kế mô hình",
+              "detail": "Phân khối, vai trò, phân quyền"
+            },
+            {
+              "label": "Số hóa hành chính",
+              "detail": "Công, lương, hồ sơ tập trung"
+            },
+            {
+              "label": "Chọn, đào tạo HRBP",
+              "detail": "Kinh doanh và dữ liệu"
+            },
+            {
+              "label": "Thí điểm một khối",
+              "detail": "3–6 tháng, có chỉ số"
+            },
+            {
+              "label": "Đo lường, mở rộng",
+              "detail": "Điều chỉnh rồi nhân rộng"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ thí điểm"
+      },
+      {
+        "type": "p",
+        "text": "Giả định một tập đoàn bán lẻ 1.200 nhân viên với 3 khối: cửa hàng, kho vận và văn phòng. Trước đây 8 nhân sự làm tất cả mọi việc cho mọi khối. Công ty số hóa chấm công, đơn từ và lương, giao 3 người làm dịch vụ nhân sự chung, 2 người làm chuyên môn (lương thưởng, tuyển dụng – đào tạo) và 3 người làm HRBP cho ba khối. HRBP khối cửa hàng phân tích dữ liệu và thấy tỷ lệ nghỉ việc ở nhân viên mới tập trung ở các cửa hàng có quản lý mới bổ nhiệm; giải pháp là chương trình kèm cặp quản lý cửa hàng mới trong ba tháng đầu. Các con số là ví dụ giả định."
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường hiệu quả HRBP"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ thời gian HRBP dành cho công việc tư vấn, chiến lược so với hành chính.",
+          "Chỉ số kinh doanh của khối liên quan đến con người: tỷ lệ nghỉ việc, năng suất, chi phí nhân sự trên doanh thu.",
+          "Thời gian lấp đầy vị trí then chốt và tỷ lệ có người kế thừa.",
+          "Mức độ hài lòng của lãnh đạo khối với HRBP.",
+          "Chỉ số gắn kết của nhân viên trong khối."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đổi chức danh thành HRBP nhưng công việc vẫn là tính công, làm hồ sơ.",
+          "HRBP không có dữ liệu, chỉ mang ý kiến cá nhân vào cuộc họp.",
+          "Ranh giới không rõ giữa HRBP, trung tâm chuyên môn và dịch vụ chung, dẫn đến chồng chéo.",
+          "HRBP chiều theo lãnh đạo khối mà bỏ qua chính sách chung và quy định pháp luật."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ mô hình HRBP"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 giúp tập trung nghiệp vụ hành chính (hồ sơ, hợp đồng, chấm công, đơn từ, lương) trên một hệ thống để đội dịch vụ chung xử lý, trong khi HRBP dùng báo cáo động và bảng điều khiển phân tích theo khối, chi nhánh. Phân quyền theo phạm vi dữ liệu cho phép mỗi HRBP chỉ xem đúng khối mình phụ trách; KPI, khảo sát và dữ liệu nghỉ việc là đầu vào cho các cuộc thảo luận với lãnh đạo khối."
+      }
+    ],
+    "faq": [
+      {
+        "q": "HRBP khác trưởng phòng nhân sự thế nào?",
+        "a": "Trưởng phòng nhân sự quản lý toàn bộ chức năng nhân sự; HRBP gắn với một khối kinh doanh cụ thể, làm đối tác với lãnh đạo khối đó. Ở doanh nghiệp nhỏ, một người có thể kiêm cả hai vai trò."
+      },
+      {
+        "q": "Một HRBP phụ trách bao nhiêu nhân viên?",
+        "a": "Không có con số chuẩn; tùy độ phức tạp của khối và mức độ số hóa nghiệp vụ hành chính. Điều quan trọng là HRBP có đủ thời gian cho công việc tư vấn."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có nên áp dụng HRBP?",
+        "a": "Có thể áp dụng tinh thần HRBP mà không cần cấu trúc ba trụ cột đầy đủ: nhân sự làm việc định kỳ với từng trưởng bộ phận dựa trên dữ liệu."
+      },
+      {
+        "q": "Điều kiện tiên quyết để HRBP thành công là gì?",
+        "a": "Nghiệp vụ hành chính được chuẩn hóa và số hóa, dữ liệu nhân sự đáng tin cậy, và lãnh đạo các khối sẵn sàng coi nhân sự là đối tác."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hrbp-model",
+    "title": "What is the HRBP model? How to implement HR business partnering",
+    "description": "What the HRBP model is, the three-pillar structure, HRBP roles and skills, when to adopt it, a six-step rollout and metrics for success.",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "An HRBP (HR business partner) is an HR professional assigned to a division, function or region who works closely with its leaders to solve people issues in service of business goals. The model is usually discussed with the “three-pillar” structure popularised by Dave Ulrich in the late 1990s. For fast-growing Vietnamese companies with many sites or business lines, HRBPs help HR move from a paperwork department to a genuine partner of line leaders. This article covers the structure, roles, skills, prerequisites and a rollout plan."
+      },
+      {
+        "type": "h2",
+        "text": "The three-pillar structure"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hrbp-pillars",
+          "kind": "tree",
+          "title": "Three pillars of a modern HR model",
+          "caption": "HRBPs only work when the other two pillars handle expertise and transactions well; otherwise HRBPs get pulled back into administration.",
+          "alt": "Tree diagram: HR model with three pillars: HRBPs partnering with business units; centres of excellence for reward, development and recruitment; shared services for attendance, payroll, records and employee queries.",
+          "root": "HR model",
+          "children": [
+            {
+              "label": "HRBP",
+              "children": [
+                "Unit partner",
+                "Diagnoses issues",
+                "Advises managers"
+              ]
+            },
+            {
+              "label": "Centres of excellence",
+              "children": [
+                "Reward",
+                "Learning, development",
+                "Recruitment"
+              ]
+            },
+            {
+              "label": "Shared services",
+              "children": [
+                "Attendance, payroll",
+                "Records, contracts",
+                "Employee queries"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "HRBPs understand the unit's business, diagnose people issues, advise leaders and coordinate solutions. Centres of excellence (CoE) design specialist policies and tools for reward, learning, performance and recruitment. Shared services handle repetitive transactions such as records, contracts, attendance, payroll, insurance and employee questions."
+      },
+      {
+        "type": "p",
+        "text": "Clear boundaries are essential. A simple rule many companies use: shared services own the accuracy of transactions, centres of excellence own the design of policies, and HRBPs own the outcome in their unit – they decide which problems matter most and pull in the other pillars to solve them."
+      },
+      {
+        "type": "h2",
+        "text": "HRBP roles"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Strategic partner: joins planning meetings and turns business goals into workforce plans – headcount, skills, structure and labour cost.",
+          "Data-driven diagnostician: analyses turnover by group, tenure and manager, overtime, KPI results and surveys to find root causes rather than reacting on instinct.",
+          "Manager coach: supports reviews, feedback, underperformance, lawful discipline and team building.",
+          "Change leader: plans communication for restructuring, mergers, new systems or policies, and ensures compliance, such as the procedure under Article 42 of the 2019 Labour Code when structural or technological change affects many jobs."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HRBP competencies"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hrbp-skills",
+          "kind": "matrix",
+          "title": "HRBP competency framework",
+          "caption": "HRBPs need both business acumen and HR expertise; lacking either makes it hard to win leaders' trust.",
+          "alt": "HRBP competency table with four groups: business acumen, HR expertise, data analysis and influence, each with observable behaviour and development methods.",
+          "columns": [
+            "Looks like",
+            "How to develop"
+          ],
+          "rows": [
+            {
+              "label": "Business acumen",
+              "cells": [
+                "Reads unit results, costs",
+                "Business meetings, rotation"
+              ]
+            },
+            {
+              "label": "HR expertise",
+              "cells": [
+                "Knows labour law, policy",
+                "Training, work with CoE"
+              ]
+            },
+            {
+              "label": "Data analysis",
+              "cells": [
+                "Forms hypotheses, reads reports",
+                "Practice on real data"
+              ]
+            },
+            {
+              "label": "Influence, advice",
+              "cells": [
+                "Leaders seek their view",
+                "Coaching, 360 feedback"
+              ]
+            }
+          ],
+          "corner": "Competency"
+        }
+      },
+      {
+        "type": "h2",
+        "text": "A typical month for an HRBP"
+      },
+      {
+        "type": "p",
+        "text": "Consider the month of an HRBP covering a sales division. In week one they join the monthly results review and note people issues, such as regions short of staff or stores whose sales fell after a manager change. In week two they review turnover, overtime and KPI reports by region, form hypotheses and test them with regional managers. In week three they work with the centres of excellence to design solutions, such as adjusting incentives or a training programme, and with shared services to make sure data and paperwork are handled on time. In the final week they track progress and prepare a short update for the division head."
+      },
+      {
+        "type": "p",
+        "text": "Almost none of this involves entering attendance, calculating pay or processing paperwork. If those tasks still take most of the time, the company does not yet have HRBPs, only administrators with a new title."
+      },
+      {
+        "type": "h2",
+        "text": "When should a company adopt HRBP?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Several divisions, business lines or regions with different people needs (for example manufacturing and retail).",
+          "Enough scale, often several hundred employees or more, for each HRBP to cover a meaningful group.",
+          "Administration already standardised and digitised, with a central team or system handling it.",
+          "Leaders willing to bring HR into business discussions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Smaller companies can still apply the spirit: the HR head meets each department head regularly and discusses data, rather than only responding to hiring or payroll requests."
+      },
+      {
+        "type": "p",
+        "text": "For those companies, a monthly one-hour review per department, built around three or four people metrics, is a low-cost way to start."
+      },
+      {
+        "type": "h2",
+        "text": "A six-step rollout"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hrbp-roadmap",
+          "kind": "flow",
+          "title": "Six steps to implement HRBP",
+          "caption": "Freeing HRBPs from administration is often skipped but decides whether the model succeeds.",
+          "alt": "Six rollout steps: assess the current state, design the model and assign units, standardise and digitise administration, select and train HRBPs, pilot in one unit, measure and scale.",
+          "steps": [
+            {
+              "label": "Assess current state",
+              "detail": "Where HR time goes"
+            },
+            {
+              "label": "Design the model",
+              "detail": "Units, roles, access"
+            },
+            {
+              "label": "Digitise admin",
+              "detail": "Central attendance, pay, records"
+            },
+            {
+              "label": "Select, train HRBPs",
+              "detail": "Business and data skills"
+            },
+            {
+              "label": "Pilot one unit",
+              "detail": "3–6 months with metrics"
+            },
+            {
+              "label": "Measure, scale",
+              "detail": "Adjust then expand"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Example: assume a 1,200-person retailer with stores, logistics and head office, where eight HR staff did everything for everyone. After digitising attendance, requests and payroll, three people ran shared services, two covered expertise (reward; recruitment and learning) and three became HRBPs. The stores HRBP found that new-hire turnover clustered in stores with newly appointed managers, and introduced a three-month coaching programme for new store managers. Figures are hypothetical."
+      },
+      {
+        "type": "h2",
+        "text": "Measuring HRBP effectiveness and common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Share of HRBP time on advisory and strategic work versus administration.",
+          "People-related business metrics: turnover, productivity, labour cost to revenue.",
+          "Time to fill key roles and succession coverage; leader satisfaction; unit engagement.",
+          "Mistakes: renaming roles to HRBP while the work stays clerical; HRBPs bringing opinions without data; blurred boundaries between pillars; HRBPs siding with unit leaders against company policy or the law."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports the HRBP model"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 centralises administration – records, contracts, attendance, requests and payroll – for shared services, while HRBPs use dynamic reports and dashboards by division and site. Data scopes let each HRBP see only their own unit; KPIs, surveys and exit data feed discussions with unit leaders."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is an HRBP different from an HR manager?",
+        "a": "The HR manager runs the whole HR function; an HRBP is attached to a specific unit and partners with its leaders. In small companies one person may do both."
+      },
+      {
+        "q": "How many employees should one HRBP cover?",
+        "a": "There is no standard ratio; it depends on the unit's complexity and how far administration is digitised. What matters is enough time for advisory work."
+      },
+      {
+        "q": "Should small companies adopt HRBP?",
+        "a": "They can adopt the spirit without the full three-pillar structure: HR meets each department head regularly using data."
+      },
+      {
+        "q": "What are the prerequisites for success?",
+        "a": "Standardised, digitised administration, reliable HR data and unit leaders who treat HR as a partner."
+      }
+    ]
+  }
+}

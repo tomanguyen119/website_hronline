@@ -1,0 +1,561 @@
+{
+  "key": "on-premise-vs-saas-hrm",
+  "published": "2026-12-17",
+  "cover": "securitySettings",
+  "modules": [
+    "core-hr"
+  ],
+  "related": [
+    "choosing-hr-software",
+    "hr-software-pricing",
+    "hr-software-selection-criteria",
+    "multi-branch-hr-management",
+    "responsible-ai-in-hr"
+  ],
+  "vi": {
+    "slug": "trien-khai-phan-mem-nhan-su-on-premise-hay-saas",
+    "title": "Triển khai phần mềm nhân sự On-Premise hay SaaS: chọn thế nào?",
+    "description": "So sánh triển khai phần mềm nhân sự On-Premise và SaaS: chi phí, bảo mật, vận hành, cập nhật và dữ liệu cá nhân, kèm câu hỏi giúp doanh nghiệp chọn đúng.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Triển khai phần mềm nhân sự On-Premise hay SaaS là câu hỏi mà hầu hết doanh nghiệp vừa và lớn phải trả lời khi chuyển từ Excel sang hệ thống. SaaS là thuê phần mềm chạy trên hạ tầng của nhà cung cấp, truy cập qua trình duyệt và ứng dụng di động. On-Premise là mua bản quyền và cài phần mềm trên máy chủ do doanh nghiệp quản lý, trong phòng máy riêng hoặc trên đám mây riêng. Không có lựa chọn đúng cho mọi doanh nghiệp: quyết định phụ thuộc vào năng lực IT, yêu cầu về dữ liệu, ngân sách và tốc độ thay đổi của tổ chức. Bài viết so sánh hai hình thức theo các tiêu chí thực tế và đưa ra bộ câu hỏi giúp ra quyết định."
+      },
+      {
+        "type": "h2",
+        "text": "SaaS và On-Premise khác nhau ở đâu"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "compare",
+          "kind": "matrix",
+          "title": "So sánh SaaS và On-Premise theo tiêu chí",
+          "caption": "So sánh mang tính khái quát; điều khoản cụ thể phụ thuộc hợp đồng và nhà cung cấp.",
+          "alt": "Bảng so sánh SaaS và On-Premise: chi phí ban đầu thấp so với cao; chi phí định kỳ là phí thuê so với bảo trì và hạ tầng; vận hành do nhà cung cấp so với IT nội bộ; cập nhật liên tục so với theo kế hoạch; dữ liệu nằm ở hạ tầng nhà cung cấp so với nội bộ.",
+          "corner": "Tiêu chí",
+          "columns": [
+            "SaaS",
+            "On-Premise"
+          ],
+          "rows": [
+            {
+              "label": "Chi phí ban đầu",
+              "cells": [
+                "Thấp",
+                "Cao: bản quyền, máy chủ"
+              ]
+            },
+            {
+              "label": "Chi phí định kỳ",
+              "cells": [
+                "Phí thuê theo năm",
+                "Bảo trì, hạ tầng, nhân sự IT"
+              ]
+            },
+            {
+              "label": "Vận hành máy chủ",
+              "cells": [
+                "Nhà cung cấp",
+                "IT doanh nghiệp"
+              ]
+            },
+            {
+              "label": "Cập nhật phiên bản",
+              "cells": [
+                "Thường xuyên, tự động",
+                "Theo kế hoạch nội bộ"
+              ]
+            },
+            {
+              "label": "Vị trí dữ liệu",
+              "cells": [
+                "Hạ tầng nhà cung cấp",
+                "Hạ tầng doanh nghiệp"
+              ]
+            },
+            {
+              "label": "Tuỳ chỉnh sâu",
+              "cells": [
+                "Theo cấu hình",
+                "Rộng hơn, theo dự án"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "SaaS phù hợp khi"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Doanh nghiệp không có hoặc có ít nhân sự IT vận hành máy chủ, cơ sở dữ liệu.",
+          "Cần triển khai nhanh, muốn chi phí ban đầu thấp và dự đoán được.",
+          "Muốn luôn dùng phiên bản mới, nhận cập nhật quy định như lương tối thiểu, mức đóng bảo hiểm mà không phải tự nâng cấp.",
+          "Nhân viên làm việc phân tán nhiều chi nhánh, cần truy cập từ internet ổn định."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "On-Premise phù hợp khi"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chính sách nội bộ hoặc yêu cầu của tập đoàn, ngành nghề đòi hỏi dữ liệu nằm trong hạ tầng do doanh nghiệp kiểm soát.",
+          "Đã có đội IT, phòng máy hoặc đám mây riêng, quy trình sao lưu và giám sát an ninh.",
+          "Cần tích hợp sâu với hệ thống nội bộ chỉ truy cập được trong mạng riêng.",
+          "Muốn dùng mô hình AI tự vận hành trong mạng nội bộ để dữ liệu không ra ngoài."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chi phí: nhìn theo tổng chi phí sở hữu nhiều năm"
+      },
+      {
+        "type": "p",
+        "text": "So sánh giá thuê một năm với giá bản quyền là so sánh khập khiễng. Cách đúng là tính tổng chi phí sở hữu (TCO) trong ba đến năm năm, gồm cả những khoản thường bị bỏ quên."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tco",
+          "kind": "tree",
+          "title": "Các thành phần tổng chi phí sở hữu",
+          "caption": "Liệt kê đủ các khoản trước khi so sánh; nhiều chi phí On-Premise nằm ngoài báo giá phần mềm.",
+          "alt": "Sơ đồ cây tổng chi phí sở hữu gồm bốn nhánh: phần mềm với phí thuê hoặc bản quyền và bảo trì; hạ tầng với máy chủ, hệ điều hành, cơ sở dữ liệu, sao lưu; con người với IT vận hành và quản trị hệ thống; triển khai với chuyển dữ liệu, đào tạo, tuỳ chỉnh.",
+          "root": "Tổng chi phí sở hữu",
+          "children": [
+            {
+              "label": "Phần mềm",
+              "children": [
+                "Phí thuê hoặc bản quyền",
+                "Bảo trì năm"
+              ]
+            },
+            {
+              "label": "Hạ tầng",
+              "children": [
+                "Máy chủ, hệ điều hành, CSDL",
+                "Sao lưu, điện, chỗ đặt"
+              ]
+            },
+            {
+              "label": "Con người",
+              "children": [
+                "IT vận hành",
+                "Vá lỗi, nâng cấp"
+              ]
+            },
+            {
+              "label": "Triển khai",
+              "children": [
+                "Chuyển dữ liệu",
+                "Đào tạo, tuỳ chỉnh"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Với On-Premise, ngoài bản quyền còn có máy chủ, bản quyền hệ điều hành và cơ sở dữ liệu, thiết bị sao lưu, điện, chỗ đặt máy, và quan trọng nhất là thời gian của nhân sự IT cho vận hành, vá lỗi bảo mật, nâng cấp. Với SaaS, chi phí định kỳ cao hơn qua các năm nhưng bao gồm hạ tầng và vận hành. Doanh nghiệp nên lập bảng so sánh với cùng phạm vi tính năng, cùng số nhân viên và cùng mức dịch vụ hỗ trợ."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo mật và dữ liệu cá nhân: không phải cứ nội bộ là an toàn hơn"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp mặc định On-Premise an toàn hơn vì “dữ liệu nằm trong nhà”. Thực tế, mức độ an toàn phụ thuộc vào cách vận hành: máy chủ có được vá lỗi kịp thời không, sao lưu có được kiểm tra khôi phục định kỳ không, ai có quyền quản trị cơ sở dữ liệu, có giám sát truy cập bất thường không. Một máy chủ nội bộ không được vá có thể rủi ro hơn hạ tầng SaaS được vận hành chuyên nghiệp. Ngược lại, với SaaS, doanh nghiệp cần đánh giá cách nhà cung cấp cách ly dữ liệu giữa các khách hàng, mã hoá, sao lưu và quy trình xử lý sự cố."
+      },
+      {
+        "type": "p",
+        "text": "Về pháp lý, dữ liệu nhân sự là dữ liệu cá nhân, một phần là dữ liệu nhạy cảm như sức khoẻ, tài khoản ngân hàng. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026. Dù chọn hình thức nào, doanh nghiệp vẫn là bên chịu trách nhiệm chính về việc xử lý dữ liệu của người lao động; khi dùng SaaS, quan hệ với nhà cung cấp cần được thể hiện trong hợp đồng với phạm vi xử lý, biện pháp bảo vệ và trách nhiệm khi có sự cố. Nếu dữ liệu được lưu trữ hoặc xử lý ở nước ngoài, cần xem xét các nghĩa vụ về chuyển dữ liệu ra nước ngoài. Doanh nghiệp nên đối chiếu văn bản hiện hành và quy định về an ninh mạng áp dụng cho ngành của mình."
+      },
+      {
+        "type": "h3",
+        "text": "Câu hỏi bảo mật nên hỏi nhà cung cấp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dữ liệu của chúng tôi được cách ly với khách hàng khác bằng cơ chế nào?",
+          "Dữ liệu đặt ở đâu, sao lưu bao lâu một lần, đã thử khôi phục chưa?",
+          "Ai trong đội nhà cung cấp có thể truy cập dữ liệu và việc đó có được ghi nhật ký không?",
+          "Khi chấm dứt hợp đồng, dữ liệu được trả lại ở định dạng nào và xoá ra sao?",
+          "Có hỗ trợ đăng nhập một lần, xác thực hai lớp, giới hạn địa chỉ IP không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Vận hành, cập nhật và tuỳ chỉnh"
+      },
+      {
+        "type": "p",
+        "text": "Quy định lao động, tiền lương, bảo hiểm, thuế ở Việt Nam thay đổi thường xuyên. Ví dụ lương tối thiểu vùng áp dụng năm 2026 theo Nghị định 293/2025/NĐ-CP và mức mới từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP. Với SaaS, nhà cung cấp cập nhật tham số và tính năng cho mọi khách hàng. Với On-Premise, doanh nghiệp cần kế hoạch nâng cấp: thử trên môi trường kiểm thử, sao lưu, nâng cấp ngoài giờ, kiểm tra lại bảng lương. Bỏ qua nâng cấp lâu ngày sẽ khiến khoảng cách phiên bản lớn và nâng cấp sau này rủi ro hơn."
+      },
+      {
+        "type": "p",
+        "text": "Về tuỳ chỉnh, SaaS thường cho cấu hình rộng như trường dữ liệu, biểu mẫu, quy trình duyệt, công thức lương, nhưng hạn chế sửa mã nguồn riêng cho một khách hàng. On-Premise cho phép tuỳ chỉnh sâu hơn theo dự án, đổi lại mỗi tuỳ chỉnh có thể làm việc nâng cấp phức tạp hơn. Nguyên tắc tốt là ưu tiên cấu hình trước, chỉ tuỳ chỉnh mã khi thật cần."
+      },
+      {
+        "type": "h2",
+        "text": "Bộ câu hỏi giúp doanh nghiệp quyết định"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "decision",
+          "kind": "flow",
+          "title": "Trình tự ra quyết định SaaS hay On-Premise",
+          "caption": "Trả lời lần lượt; một câu trả lời “bắt buộc” ở bước đầu có thể quyết định luôn hình thức.",
+          "alt": "Sơ đồ năm bước ra quyết định: có yêu cầu bắt buộc dữ liệu nội bộ không; năng lực IT hiện có; tổng chi phí sở hữu ba đến năm năm; nhu cầu tuỳ chỉnh và tích hợp; chọn hình thức và lộ trình.",
+          "steps": [
+            {
+              "label": "Yêu cầu bắt buộc",
+              "detail": "Chính sách dữ liệu, tập đoàn, ngành"
+            },
+            {
+              "label": "Năng lực IT",
+              "detail": "Người, hạ tầng, sao lưu, giám sát"
+            },
+            {
+              "label": "Tổng chi phí 3–5 năm",
+              "detail": "Cùng phạm vi, cùng mức hỗ trợ"
+            },
+            {
+              "label": "Tuỳ chỉnh, tích hợp",
+              "detail": "Hệ thống nội bộ, AI tự vận hành"
+            },
+            {
+              "label": "Chọn và lập lộ trình",
+              "detail": "Thí điểm, chuyển dữ liệu, đào tạo"
+            }
+          ],
+          "highlight": 0
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ: một công ty bán lẻ 800 nhân viên, 40 cửa hàng, đội IT hai người chủ yếu hỗ trợ máy bán hàng. Không có yêu cầu bắt buộc lưu dữ liệu nội bộ, cần triển khai trước kỳ lương quý tới. SaaS là lựa chọn hợp lý. Ngược lại, một nhà máy thuộc tập đoàn có quy định mọi dữ liệu nhân sự phải nằm trong trung tâm dữ liệu của tập đoàn, đã có đội vận hành máy chủ Windows và SQL Server, sẽ phù hợp với On-Premise."
+      },
+      {
+        "type": "h2",
+        "text": "Chuyển đổi giữa hai hình thức và chiến lược thoát"
+      },
+      {
+        "type": "p",
+        "text": "Quyết định hôm nay không nhất thiết là mãi mãi. Doanh nghiệp có thể bắt đầu bằng SaaS để triển khai nhanh, sau đó chuyển sang On-Premise khi quy mô và năng lực IT tăng, hoặc ngược lại khi muốn giảm gánh nặng vận hành. Điều kiện là dữ liệu có thể xuất đầy đủ, cấu hình và công thức được ghi chép, và hai hình thức dùng chung nền tảng để không phải triển khai lại từ đầu. Khi đàm phán hợp đồng, hãy đưa vào điều khoản về xuất dữ liệu, định dạng, thời hạn hỗ trợ chuyển đổi và xoá dữ liệu sau khi kết thúc."
+      },
+      {
+        "type": "h2",
+        "text": "SaaS và On-Premise trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline cung cấp cả hai hình thức trên cùng một nền tảng mã nguồn. Bản SaaS chạy trên hạ tầng HROnline, mỗi công ty một tên miền riêng, dữ liệu được cách ly bằng Row-Level Security của SQL Server và cập nhật phiên bản thường xuyên. Bản On-Premise cài trên Windows Server 2016 trở lên với IIS và SQL Server của doanh nghiệp, có tài liệu vận hành, sao lưu và nâng cấp; gói bản quyền gồm triển khai, tuỳ chỉnh, đào tạo, bảo trì năm và tích hợp theo phạm vi. Với bản On-Premise, quản trị máy chủ có thể khai báo máy AI nội bộ trong danh sách cho phép để dùng AI tự vận hành. Giá được báo theo số nhân viên, tính năng và yêu cầu tuỳ chỉnh."
+      }
+    ],
+    "faq": [
+      {
+        "q": "SaaS có an toàn cho dữ liệu lương và hồ sơ nhân viên không?",
+        "a": "Có thể an toàn nếu nhà cung cấp cách ly dữ liệu, mã hoá, sao lưu, kiểm soát truy cập và có hợp đồng xử lý dữ liệu rõ ràng. Doanh nghiệp nên yêu cầu nhà cung cấp trả lời cụ thể các câu hỏi bảo mật."
+      },
+      {
+        "q": "On-Premise có rẻ hơn SaaS về lâu dài không?",
+        "a": "Không chắc. Cần tính tổng chi phí sở hữu ba đến năm năm gồm hạ tầng, bảo trì và thời gian nhân sự IT; với doanh nghiệp không có sẵn đội IT, On-Premise thường tốn hơn."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có nên chọn On-Premise?",
+        "a": "Thường không, trừ khi có yêu cầu bắt buộc về vị trí dữ liệu. Doanh nghiệp nhỏ hưởng lợi nhiều từ SaaS nhờ chi phí ban đầu thấp và không phải vận hành máy chủ."
+      },
+      {
+        "q": "Có thể chuyển từ SaaS sang On-Premise sau này không?",
+        "a": "Có nếu nhà cung cấp hỗ trợ cả hai hình thức trên cùng nền tảng và cho phép xuất đầy đủ dữ liệu, cấu hình. Nên đưa điều khoản này vào hợp đồng ngay từ đầu."
+      },
+      {
+        "q": "Dùng On-Premise có phải tự cập nhật quy định lương, bảo hiểm không?",
+        "a": "Doanh nghiệp cần cài các bản cập nhật nhà cung cấp phát hành theo kế hoạch nâng cấp nội bộ; nếu không nâng cấp, tham số quy định có thể bị lạc hậu."
+      }
+    ]
+  },
+  "en": {
+    "slug": "on-premise-vs-saas-hrm",
+    "title": "On-Premise vs SaaS HR Software: How to Choose",
+    "description": "On-premise vs SaaS HR software compared: cost, security, operations, updates and personal data, with the questions that help a company make the right call.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "On-premise vs SaaS HR software is a question most mid-sized and large companies face when moving from spreadsheets to a system. SaaS means renting software that runs on the vendor's infrastructure, accessed via browser and mobile app. On-premise means buying a licence and installing the software on servers the company manages, in its own server room or private cloud. There is no single right answer: the decision depends on IT capability, data requirements, budget and how fast the organisation changes. This guide compares the two on practical criteria and offers a set of decision questions."
+      },
+      {
+        "type": "h2",
+        "text": "How SaaS and on-premise differ"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "compare",
+          "kind": "matrix",
+          "title": "SaaS and on-premise compared",
+          "caption": "A general comparison; specific terms depend on the contract and vendor.",
+          "alt": "Table comparing SaaS and on-premise: low versus high upfront cost; subscription versus maintenance and infrastructure; vendor versus in-house operations; continuous versus planned updates; data on vendor versus company infrastructure.",
+          "corner": "Criterion",
+          "columns": [
+            "SaaS",
+            "On-premise"
+          ],
+          "rows": [
+            {
+              "label": "Upfront cost",
+              "cells": [
+                "Low",
+                "High: licence, servers"
+              ]
+            },
+            {
+              "label": "Recurring cost",
+              "cells": [
+                "Annual subscription",
+                "Maintenance, infra, IT staff"
+              ]
+            },
+            {
+              "label": "Server operations",
+              "cells": [
+                "Vendor",
+                "Company IT"
+              ]
+            },
+            {
+              "label": "Version updates",
+              "cells": [
+                "Frequent, automatic",
+                "Per internal plan"
+              ]
+            },
+            {
+              "label": "Data location",
+              "cells": [
+                "Vendor infrastructure",
+                "Company infrastructure"
+              ]
+            },
+            {
+              "label": "Deep customisation",
+              "cells": [
+                "Via configuration",
+                "Wider, project-based"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "SaaS fits when"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The company has little or no IT staff to run servers and databases.",
+          "It needs fast deployment with low, predictable upfront cost.",
+          "It wants the latest version and regulatory updates such as minimum wage or insurance rates without upgrading itself.",
+          "Staff are spread across many branches and need reliable internet access."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "On-premise fits when"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Internal, group or industry policy requires data to sit in company-controlled infrastructure.",
+          "There is already an IT team, server room or private cloud, with backup and security monitoring.",
+          "Deep integration is needed with internal systems reachable only on the private network.",
+          "The company wants self-hosted AI models inside its network so data never leaves."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cost: think total cost of ownership over several years"
+      },
+      {
+        "type": "p",
+        "text": "Comparing one year's subscription with a licence price is misleading. The right approach is total cost of ownership (TCO) over three to five years, including items that are often forgotten."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tco",
+          "kind": "tree",
+          "title": "Components of total cost of ownership",
+          "caption": "List every item before comparing; many on-premise costs sit outside the software quote.",
+          "alt": "Tree of total cost of ownership with four branches: software (subscription or licence, maintenance); infrastructure (servers, OS, database, backup); people (IT operations, patching); implementation (migration, training, customisation).",
+          "root": "Total cost of ownership",
+          "children": [
+            {
+              "label": "Software",
+              "children": [
+                "Subscription or licence",
+                "Annual maintenance"
+              ]
+            },
+            {
+              "label": "Infrastructure",
+              "children": [
+                "Servers, OS, database",
+                "Backup, power, space"
+              ]
+            },
+            {
+              "label": "People",
+              "children": [
+                "IT operations",
+                "Patching, upgrades"
+              ]
+            },
+            {
+              "label": "Implementation",
+              "children": [
+                "Data migration",
+                "Training, customisation"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "On-premise adds servers, operating system and database licences, backup hardware, power, rack space and, above all, IT staff time for operations, security patching and upgrades. SaaS has higher recurring cost over the years but includes infrastructure and operations. Compare like for like: the same feature scope, headcount and support level."
+      },
+      {
+        "type": "h2",
+        "text": "Security and personal data: in-house is not automatically safer"
+      },
+      {
+        "type": "p",
+        "text": "Many companies assume on-premise is safer because the data is in the building. In practice, security depends on operations: are servers patched promptly, are backups restore-tested, who has database admin rights, is unusual access monitored? An unpatched internal server can be riskier than professionally run SaaS infrastructure. With SaaS, assess how the vendor isolates customers' data, encrypts, backs up and handles incidents."
+      },
+      {
+        "type": "p",
+        "text": "Legally, HR data is personal data, and some of it, such as health or bank details, is sensitive. The Personal Data Protection Law 2025 (91/2025/QH15) and Decree 356/2025/ND-CP took effect on 1 January 2026. Whichever model you choose, the company remains primarily responsible for processing employees' data; with SaaS, the vendor relationship should be set out in a contract covering processing scope, safeguards and incident responsibilities. If data is stored or processed abroad, cross-border transfer obligations need review. Check current regulations and the cybersecurity rules that apply to your industry."
+      },
+      {
+        "type": "h3",
+        "text": "Security questions to ask a vendor"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "How is our data isolated from other customers?",
+          "Where is data hosted, how often is it backed up, and has restore been tested?",
+          "Who at the vendor can access our data, and is that access logged?",
+          "On termination, in what format is data returned and how is it deleted?",
+          "Do you support single sign-on, two-factor authentication and IP restrictions?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Operations, updates and customisation"
+      },
+      {
+        "type": "p",
+        "text": "Vietnamese labour, payroll, insurance and tax rules change often. For example, the 2026 regional minimum wage follows Decree 293/2025/ND-CP and new rates apply from 1 January 2027 under Decree 399/2026/ND-CP. With SaaS, the vendor updates parameters and features for every customer. With on-premise, the company needs an upgrade plan: test environment, backup, out-of-hours upgrade, payroll re-check. Skipping upgrades for long periods widens the version gap and makes later upgrades riskier."
+      },
+      {
+        "type": "p",
+        "text": "On customisation, SaaS usually offers broad configuration such as fields, forms, approval flows and pay formulas, but limits custom code for a single customer. On-premise allows deeper project-based customisation, at the price that each change can complicate upgrades. A good rule is configuration first, custom code only when truly necessary."
+      },
+      {
+        "type": "h2",
+        "text": "Decision questions"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "decision",
+          "kind": "flow",
+          "title": "Deciding between SaaS and on-premise",
+          "caption": "Answer in order; a mandatory requirement at the first step may settle the choice.",
+          "alt": "Five-step decision diagram: is in-house data mandatory; current IT capability; three- to five-year total cost; customisation and integration needs; choose the model and plan the roadmap.",
+          "steps": [
+            {
+              "label": "Mandatory rules",
+              "detail": "Data policy, group, industry"
+            },
+            {
+              "label": "IT capability",
+              "detail": "People, infra, backup, monitoring"
+            },
+            {
+              "label": "3–5 year TCO",
+              "detail": "Same scope, same support"
+            },
+            {
+              "label": "Customise, integrate",
+              "detail": "Internal systems, self-hosted AI"
+            },
+            {
+              "label": "Choose and plan",
+              "detail": "Pilot, migration, training"
+            }
+          ],
+          "highlight": 0
+        }
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example: a retailer with 800 staff, 40 stores and a two-person IT team mainly supporting point-of-sale terminals has no mandatory in-house data rule and must go live before next quarter's payroll. SaaS is the sensible choice. By contrast, a factory within a group that requires all HR data in the group data centre, with an existing Windows Server and SQL Server operations team, suits on-premise."
+      },
+      {
+        "type": "h2",
+        "text": "Switching models and exit strategy"
+      },
+      {
+        "type": "p",
+        "text": "Today's decision need not be permanent. A company can start on SaaS for speed and move on-premise as scale and IT capability grow, or the reverse to reduce the operating burden. This requires full data export, documented configuration and formulas, and both models sharing one platform so you do not start over. When negotiating, include clauses on data export, formats, migration support and deletion after termination."
+      },
+      {
+        "type": "h2",
+        "text": "SaaS and on-premise with HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline offers both models on the same codebase. SaaS runs on HROnline infrastructure with a dedicated domain per company, data isolated with SQL Server Row-Level Security and frequent version updates. On-premise installs on Windows Server 2016 or later with the company's IIS and SQL Server, with operations, backup and upgrade documentation; licence packages include implementation, customisation, training, annual maintenance and integration within scope. On-premise administrators can allow-list internal AI servers to use self-hosted AI. Pricing depends on headcount, features and customisation needs."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is SaaS safe for payroll and employee records?",
+        "a": "It can be, if the vendor isolates data, encrypts, backs up, controls access and signs a clear data processing contract. Ask the vendor for specific answers to security questions."
+      },
+      {
+        "q": "Is on-premise cheaper than SaaS in the long run?",
+        "a": "Not necessarily. Calculate three- to five-year TCO including infrastructure, maintenance and IT staff time; without an existing IT team, on-premise usually costs more."
+      },
+      {
+        "q": "Should a small business choose on-premise?",
+        "a": "Usually not, unless data location is mandatory. Small businesses benefit most from SaaS through low upfront cost and no server operations."
+      },
+      {
+        "q": "Can we move from SaaS to on-premise later?",
+        "a": "Yes, if the vendor supports both on one platform and allows full export of data and configuration. Put this in the contract from the start."
+      },
+      {
+        "q": "With on-premise, do we update payroll and insurance rules ourselves?",
+        "a": "You install the vendor's updates according to your internal upgrade plan; without upgrades, regulatory parameters can fall out of date."
+      }
+    ]
+  }
+}

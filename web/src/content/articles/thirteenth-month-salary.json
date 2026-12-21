@@ -1,0 +1,153 @@
+{
+  "key": "thirteenth-month-salary",
+  "published": "2026-11-02",
+  "cover": "payrollItems",
+  "modules": ["payroll", "rewards"],
+  "related": ["pit-on-bonuses-and-benefits", "pay-regulation", "pay-and-bonus-problems", "pit-finalization", "salary-arrears-and-recovery"],
+  "vi": {
+    "slug": "luong-thang-13-quy-dinh-va-cach-tinh",
+    "title": "Lương tháng 13: quy định, cách tính và thuế TNCN năm 2026",
+    "description": "Lương tháng 13 có bắt buộc không, cách tính cho người làm chưa đủ năm, nghỉ việc giữa năm, thuế TNCN khi chi thưởng cuối năm và ví dụ khấu trừ, quyết toán 2026.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      { "type": "p", "text": "Lương tháng 13 là khoản được người lao động mong chờ nhất mỗi dịp cuối năm, nhưng cũng là nguồn gốc của nhiều thắc mắc: doanh nghiệp có bắt buộc phải trả không, người vào làm giữa năm được bao nhiêu, nghỉ việc trước Tết có được nhận, và khoản này bị khấu trừ thuế TNCN ra sao. Bài viết làm rõ quy định về lương tháng 13 theo Bộ luật Lao động 2019, gợi ý cách thiết kế chính sách, công thức tính phổ biến và ví dụ thuế TNCN theo biểu 5 bậc áp dụng từ kỳ tính thuế 2026." },
+      { "type": "h2", "text": "Lương tháng 13 có bắt buộc không?" },
+      { "type": "p", "text": "Pháp luật lao động không có khái niệm “lương tháng 13”. Điều 104 Bộ luật Lao động 2019 chỉ quy định về thưởng: thưởng là số tiền, tài sản hoặc hình thức khác mà người sử dụng lao động thưởng cho người lao động căn cứ vào kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc. Quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có)." },
+      { "type": "p", "text": "Như vậy lương tháng 13 không bắt buộc theo luật. Tuy nhiên, khoản này trở thành nghĩa vụ nếu đã được ghi trong hợp đồng lao động, thư mời làm việc, quy chế lương thưởng hoặc thỏa ước lao động tập thể. Khi đó doanh nghiệp phải trả đúng điều kiện đã cam kết; tự ý cắt bỏ hoặc thay đổi điều kiện bất lợi cho người lao động có thể dẫn đến tranh chấp." },
+      { "type": "h3", "text": "Phân biệt lương tháng 13 và thưởng Tết theo hiệu quả" },
+      { "type": "ul", "items": [
+        "Lương tháng 13 cố định: thường bằng một tháng lương, trả cho người đủ điều kiện thời gian làm việc, ít phụ thuộc kết quả kinh doanh.",
+        "Thưởng hiệu quả cuối năm: phụ thuộc lợi nhuận và xếp loại đánh giá, có thể bằng 0 nếu doanh nghiệp không đạt chỉ tiêu.",
+        "Nhiều doanh nghiệp kết hợp: một phần cố định bằng lương tháng 13 và một phần biến đổi theo KPI."
+      ] },
+      { "type": "h2", "text": "Cách tính lương tháng 13 phổ biến" },
+      { "type": "p", "text": "Vì do doanh nghiệp tự quy định, mỗi nơi có cách tính khác nhau. Ba yếu tố cần thống nhất trong quy chế là: căn cứ tính (lương cơ bản, lương hợp đồng hay tổng thu nhập), thời gian làm việc được tính và điều kiện được nhận." },
+      { "type": "ul", "items": [
+        "Đủ 12 tháng: Lương tháng 13 = Mức lương căn cứ của tháng 12 (hoặc bình quân 12 tháng).",
+        "Chưa đủ 12 tháng: Lương tháng 13 = Mức lương căn cứ × Số tháng làm việc thực tế trong năm : 12.",
+        "Có hệ số đánh giá: Lương tháng 13 = Mức lương căn cứ × Số tháng làm việc : 12 × Hệ số xếp loại (ví dụ A = 1,2; B = 1,0; C = 0,7).",
+        "Thời gian nghỉ không lương dài ngày, nghỉ thai sản: quy chế cần nêu rõ có tính hay không để tránh khiếu nại."
+      ] },
+      { "type": "figure", "figure": { "id": "bonus-cases", "kind": "matrix", "title": "Ví dụ tính lương tháng 13 theo thời gian làm việc", "caption": "Mức lương căn cứ 15.000.000 đồng, quy chế tính theo tỷ lệ tháng làm việc; số liệu giả định để minh họa.", "alt": "Bảng ba trường hợp: làm đủ 12 tháng nhận 15 triệu đồng; vào làm từ tháng 5 có 8 tháng nhận 10 triệu đồng; làm đủ năm xếp loại C hệ số 0,7 nhận 10,5 triệu đồng.", "corner": "Trường hợp", "columns": ["Tháng làm việc", "Hệ số", "Lương tháng 13 (đồng)"], "rows": [
+        { "label": "Đủ năm, xếp loại B", "cells": ["12", "1,0", "15.000.000"] },
+        { "label": "Vào làm từ tháng 5", "cells": ["8", "1,0", "10.000.000"] },
+        { "label": "Đủ năm, xếp loại C", "cells": ["12", "0,7", "10.500.000"] }
+      ], "note": "Ví dụ giả định" } },
+      { "type": "h2", "text": "Nghỉ việc trước Tết có được nhận lương tháng 13?" },
+      { "type": "p", "text": "Câu trả lời phụ thuộc vào văn bản của doanh nghiệp. Nếu quy chế ghi điều kiện “đang làm việc tại thời điểm chi trả” thì người đã nghỉ việc trước ngày chi không được nhận. Nếu quy chế tính theo tỷ lệ thời gian làm việc trong năm và không đặt điều kiện này, người nghỉ việc có cơ sở yêu cầu phần tương ứng khi thanh toán các khoản trong 14 ngày làm việc theo Điều 48 Bộ luật Lao động 2019. Doanh nghiệp nên viết rõ điều kiện ngay từ đầu, công bố cho người lao động, và áp dụng nhất quán cho mọi trường hợp." },
+      { "type": "h2", "text": "Lương tháng 13 có đóng BHXH không?" },
+      { "type": "p", "text": "Tiền thưởng theo Điều 104 Bộ luật Lao động 2019 không thuộc tiền lương làm căn cứ đóng BHXH bắt buộc, vì đây không phải khoản trả thường xuyên, ổn định trong mỗi kỳ trả lương theo Điều 31 Luật BHXH 2024 (Luật số 41/2024/QH15). Do đó khi chi lương tháng 13, doanh nghiệp không trích BHXH, BHYT, BHTN trên khoản này. Lưu ý: nếu doanh nghiệp chia nhỏ “lương tháng 13” trả đều hằng tháng như một khoản cố định, cơ quan BHXH có thể coi đó là khoản bổ sung trả thường xuyên và yêu cầu tính đóng." },
+      { "type": "h2", "text": "Thuế TNCN đối với lương tháng 13" },
+      { "type": "p", "text": "Lương tháng 13 là thu nhập từ tiền lương, tiền công, được cộng vào thu nhập của tháng chi trả để khấu trừ thuế theo biểu lũy tiến 5 bậc của Luật Thuế TNCN số 109/2025/QH15: đến 10 triệu đồng 5%; trên 10 đến 30 triệu 10%; trên 30 đến 60 triệu 20%; trên 60 đến 100 triệu 30%; trên 100 triệu 35%. Giảm trừ gia cảnh là 15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc theo Nghị quyết 110/2025/UBTVQH15. Khoản chi vào tháng 1 năm sau thuộc kỳ tính thuế năm sau, kể cả khi là thưởng cho năm trước." },
+      { "type": "h3", "text": "Ví dụ khấu trừ và quyết toán" },
+      { "type": "p", "text": "Ví dụ giả định: nhân viên lương 20.000.000 đồng/tháng, đóng bảo hiểm trên toàn bộ lương, không có người phụ thuộc, nhận lương tháng 13 là 20.000.000 đồng cùng kỳ lương tháng 12/2026." },
+      { "type": "ol", "items": [
+        "Tháng thường: thu nhập tính thuế = 20.000.000 − 2.100.000 (10,5% bảo hiểm) − 15.500.000 = 2.400.000 đồng; thuế = 120.000 đồng.",
+        "Tháng 12 có thưởng: thu nhập tính thuế = 40.000.000 − 2.100.000 − 15.500.000 = 22.400.000 đồng; thuế = 22.400.000 × 10% − 500.000 = 1.740.000 đồng.",
+        "Tổng thuế đã khấu trừ cả năm: 11 × 120.000 + 1.740.000 = 3.060.000 đồng.",
+        "Quyết toán năm: thu nhập 260.000.000 − bảo hiểm 25.200.000 − giảm trừ 186.000.000 = 48.800.000 đồng, thuộc bậc 1 năm (đến 120 triệu), thuế phải nộp = 2.440.000 đồng.",
+        "Số nộp thừa 620.000 đồng được bù trừ hoặc hoàn khi doanh nghiệp quyết toán thay nếu người lao động ủy quyền."
+      ] },
+      { "type": "figure", "figure": { "id": "pit-month", "kind": "bars", "title": "Thuế TNCN tháng thường và tháng có lương tháng 13", "caption": "Thuế khấu trừ tháng 12 tăng mạnh do cộng thưởng vào một tháng; quyết toán năm sẽ điều chỉnh lại theo thu nhập cả năm.", "alt": "Biểu đồ cột: thuế tháng thường 120 nghìn đồng, tháng 12 có thưởng 1.740 nghìn đồng, tổng khấu trừ năm 3.060 nghìn đồng, thuế phải nộp theo quyết toán 2.440 nghìn đồng.", "unit": "nghìn đồng", "items": [
+        { "label": "Tháng thường", "value": 120, "tone": "muted" },
+        { "label": "Tháng 12 có thưởng", "value": 1740, "tone": "accent" },
+        { "label": "Tổng khấu trừ năm", "value": 3060, "tone": "base" },
+        { "label": "Thuế theo quyết toán", "value": 2440, "tone": "base" }
+      ], "note": "Ví dụ giả định" } },
+      { "type": "p", "text": "Ví dụ cho thấy việc dồn thưởng vào một tháng làm thuế tạm khấu trừ cao hơn số phải nộp cả năm. Đây không phải sai sót mà là cơ chế khấu trừ theo tháng; phần chênh lệch được xử lý khi quyết toán. Doanh nghiệp nên giải thích trước để người lao động không thắc mắc khi nhìn phiếu lương tháng 12." },
+      { "type": "h2", "text": "Gợi ý xây dựng quy chế lương tháng 13" },
+      { "type": "ol", "items": [
+        "Xác định mục tiêu: giữ chân, chia sẻ kết quả hay tạo cạnh tranh tuyển dụng.",
+        "Chọn căn cứ tính và công thức theo tỷ lệ thời gian làm việc.",
+        "Quy định điều kiện: thời gian tối thiểu, trạng thái đang làm việc, xử lý thử việc, thai sản, nghỉ không lương.",
+        "Gắn hệ số xếp loại nếu muốn khuyến khích hiệu suất, với tiêu chí đánh giá công khai.",
+        "Tham khảo ý kiến tổ chức đại diện người lao động, ban hành và công bố trước kỳ chi trả.",
+        "Dự toán quỹ thưởng từ đầu năm để không bị động dòng tiền."
+      ] },
+      { "type": "h2", "text": "HROnline hỗ trợ chi lương tháng 13" },
+      { "type": "p", "text": "Trên HrOnline 2.0, khoản lương tháng 13 có thể khai báo là một từ khóa thu nhập riêng, đánh dấu chịu thuế TNCN và không đóng bảo hiểm, rồi tính bằng công thức theo số tháng làm việc lấy từ hồ sơ nhân sự. Các khoản thưởng đã được duyệt trong phân hệ khen thưởng hoặc KPI được chuyển sang bảng lương dưới dạng phiếu nháp. Phân hệ Thuế TNCN tính lũy tiến cộng dồn khi doanh nghiệp chi nhiều đợt trong cùng tháng và hỗ trợ quyết toán năm, còn nhân viên xem phiếu lương chi tiết từng khoản trên điện thoại." }
+    ],
+    "faq": [
+      { "q": "Doanh nghiệp có bắt buộc trả lương tháng 13 không?", "a": "Không bắt buộc theo luật. Điều 104 Bộ luật Lao động 2019 chỉ quy định thưởng do người sử dụng lao động quyết định theo quy chế. Khoản này trở thành nghĩa vụ nếu đã cam kết trong hợp đồng, quy chế hoặc thỏa ước." },
+      { "q": "Làm chưa đủ 12 tháng có được lương tháng 13 không?", "a": "Tùy quy chế. Cách phổ biến là tính theo tỷ lệ: mức lương căn cứ × số tháng làm việc thực tế : 12." },
+      { "q": "Lương tháng 13 có phải đóng BHXH không?", "a": "Không. Tiền thưởng theo Điều 104 Bộ luật Lao động 2019 không thuộc tiền lương làm căn cứ đóng BHXH bắt buộc theo Điều 31 Luật BHXH 2024." },
+      { "q": "Lương tháng 13 có bị tính thuế TNCN không?", "a": "Có. Khoản này được cộng vào thu nhập của tháng chi trả để khấu trừ theo biểu lũy tiến 5 bậc, sau đó được tính lại khi quyết toán năm." },
+      { "q": "Thưởng Tết trả vào tháng 1 năm sau tính thuế năm nào?", "a": "Tính vào kỳ tính thuế của năm chi trả, tức năm sau, dù là thưởng cho kết quả năm trước." }
+    ]
+  },
+  "en": {
+    "slug": "thirteenth-month-salary",
+    "title": "13th month salary in Vietnam: rules, calculation and PIT in 2026",
+    "description": "Is the 13th month salary mandatory in Vietnam? How to prorate it, what happens when staff leave before Tet, and how PIT applies to year-end bonuses from 2026.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      { "type": "p", "text": "The 13th month salary is the payment employees look forward to most at year end, and it raises recurring questions: is it mandatory, how much do mid-year joiners receive, do leavers before Tet qualify, and how is PIT withheld? This article explains the rules under the 2019 Labour Code, suggests how to design the policy and works through a PIT example on the five-bracket schedule applying from the 2026 tax year." },
+      { "type": "h2", "text": "Is the 13th month salary mandatory?" },
+      { "type": "p", "text": "Vietnamese labour law has no concept of a 13th month salary. Article 104 of the 2019 Labour Code only covers bonuses, paid on the basis of business results and individual performance under a bonus regulation decided by the employer and published at the workplace after consulting the grassroots employee representative, if any." },
+      { "type": "p", "text": "It is therefore not a legal requirement, but it becomes an obligation once written into the employment contract, offer letter, pay and bonus regulation or collective agreement. The employer must then honour the stated conditions; cancelling or worsening them unilaterally invites disputes." },
+      { "type": "h3", "text": "Fixed 13th month versus performance bonus" },
+      { "type": "ul", "items": [
+        "Fixed 13th month: usually one month's pay for eligible staff, largely independent of results.",
+        "Year-end performance bonus: depends on profit and ratings and may be zero.",
+        "Many companies combine a fixed 13th month with a KPI-based variable part."
+      ] },
+      { "type": "h2", "text": "Common calculation methods" },
+      { "type": "p", "text": "The policy should settle three points: the base (basic wage, contract wage or total pay), which service counts and the eligibility conditions." },
+      { "type": "ul", "items": [
+        "Full year: 13th month = December base pay (or the 12-month average).",
+        "Part year: base pay × months worked in the year / 12.",
+        "With a rating factor: base pay × months worked / 12 × factor (for example A = 1.2, B = 1.0, C = 0.7).",
+        "Long unpaid leave or maternity leave: state explicitly whether it counts."
+      ] },
+      { "type": "figure", "figure": { "id": "bonus-cases", "kind": "matrix", "title": "13th month salary by length of service", "caption": "Base pay VND 15,000,000 prorated by months worked; hypothetical figures for illustration.", "alt": "Table of three cases: full year VND 15 million; joined in May with 8 months VND 10 million; full year rated C at 0.7 VND 10.5 million.", "corner": "Case", "columns": ["Months worked", "Factor", "13th month (VND)"], "rows": [
+        { "label": "Full year, rating B", "cells": ["12", "1.0", "15,000,000"] },
+        { "label": "Joined in May", "cells": ["8", "1.0", "10,000,000"] },
+        { "label": "Full year, rating C", "cells": ["12", "0.7", "10,500,000"] }
+      ], "note": "Hypothetical example" } },
+      { "type": "h2", "text": "Do leavers before Tet qualify?" },
+      { "type": "p", "text": "It depends on the wording. If the policy requires the employee to be employed on the payment date, leavers do not qualify. If it prorates by service without that condition, leavers have grounds to claim their share in the final settlement due within 14 working days under Article 48. Write the condition clearly, publish it and apply it consistently." },
+      { "type": "h2", "text": "Social insurance" },
+      { "type": "p", "text": "Bonuses under Article 104 are not part of the insurable salary under Article 31 of the 2024 Social Insurance Law (Law 41/2024/QH15), so no social, health or unemployment insurance is deducted. If a so-called 13th month is split into fixed monthly instalments, the social insurance agency may treat it as a regular supplement." },
+      { "type": "h2", "text": "PIT on the 13th month salary" },
+      { "type": "p", "text": "The payment is employment income added to the month in which it is paid and taxed under the five-bracket schedule of PIT Law 109/2025/QH15: up to VND 10 million 5%, 10–30 million 10%, 30–60 million 20%, 60–100 million 30% and above 100 million 35%. Family deductions are VND 15.5 million a month for the taxpayer and VND 6.2 million per dependant under Resolution 110/2025/UBTVQH15. A bonus paid in January belongs to that new tax year." },
+      { "type": "h3", "text": "Withholding and finalisation example" },
+      { "type": "p", "text": "Hypothetical example: salary VND 20,000,000 a month, fully insured, no dependants, a 13th month of VND 20,000,000 paid with the December 2026 payroll." },
+      { "type": "ol", "items": [
+        "Normal month: taxable income 20,000,000 − 2,100,000 − 15,500,000 = 2,400,000; tax VND 120,000.",
+        "December with bonus: taxable income 22,400,000; tax = 22,400,000 × 10% − 500,000 = VND 1,740,000.",
+        "Total withheld in the year: 11 × 120,000 + 1,740,000 = VND 3,060,000.",
+        "Annual finalisation: 260,000,000 − 25,200,000 − 186,000,000 = 48,800,000, within the first annual bracket, so tax due is VND 2,440,000.",
+        "The VND 620,000 overpayment is offset or refunded through finalisation."
+      ] },
+      { "type": "figure", "figure": { "id": "pit-month", "kind": "bars", "title": "PIT in a normal month and in the bonus month", "caption": "December withholding jumps because the bonus falls into one month; the annual finalisation corrects it.", "alt": "Bar chart: normal month tax VND 120 thousand, December with bonus VND 1,740 thousand, total withheld VND 3,060 thousand, tax due on finalisation VND 2,440 thousand.", "unit": "VND thousand", "items": [
+        { "label": "Normal month", "value": 120, "tone": "muted" },
+        { "label": "December with bonus", "value": 1740, "tone": "accent" },
+        { "label": "Total withheld", "value": 3060, "tone": "base" },
+        { "label": "Tax on finalisation", "value": 2440, "tone": "base" }
+      ], "note": "Hypothetical example" } },
+      { "type": "p", "text": "Concentrating the bonus in one month raises withholding above the annual liability. This is how monthly withholding works, not an error; explain it before employees see their December payslip." },
+      { "type": "h2", "text": "Designing a 13th month policy" },
+      { "type": "ol", "items": [
+        "Define the purpose: retention, profit sharing or hiring competitiveness.",
+        "Choose the base and the proration formula.",
+        "Set conditions for minimum service, employment on the payment date, probation, maternity and unpaid leave.",
+        "Add rating factors with published criteria if performance matters.",
+        "Consult the employee representative, adopt and publish the policy before payment.",
+        "Budget the bonus pool at the start of the year."
+      ] },
+      { "type": "h2", "text": "How HROnline helps" },
+      { "type": "p", "text": "In HrOnline 2.0, the 13th month can be set up as its own income item, flagged as taxable and not insurable, and calculated with a formula using months of service from the employee record. Approved rewards and KPI bonuses flow into payroll as draft entries. The PIT module accumulates withholding when several payments fall in one month and supports annual finalisation, while employees see an itemised payslip on their phones." }
+    ],
+    "faq": [
+      { "q": "Is the 13th month salary mandatory?", "a": "No. Article 104 of the 2019 Labour Code leaves bonuses to the employer's regulation. It becomes binding once promised in a contract, policy or collective agreement." },
+      { "q": "Do employees with less than 12 months qualify?", "a": "That depends on the policy. The usual approach is base pay × months worked / 12." },
+      { "q": "Is the 13th month subject to social insurance?", "a": "No. Bonuses under Article 104 are excluded from the insurable salary under Article 31 of the 2024 Social Insurance Law." },
+      { "q": "Is the 13th month subject to PIT?", "a": "Yes. It is added to the income of the month paid and taxed on the five-bracket schedule, then recalculated at annual finalisation." },
+      { "q": "Which tax year applies to a Tet bonus paid in January?", "a": "The tax year in which it is paid, even if it rewards the previous year." }
+    ]
+  }
+}

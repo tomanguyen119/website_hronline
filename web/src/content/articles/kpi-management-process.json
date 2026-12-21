@@ -1,0 +1,520 @@
+{
+  "key": "kpi-management-process",
+  "published": "2026-08-20",
+  "updated": "2026-12-20",
+  "cover": "kpiOverview",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "year-end-kpi-evaluation",
+    "sales-kpi",
+    "employee-performance-metrics"
+  ],
+  "vi": {
+    "slug": "quy-trinh-quan-ly-kpi",
+    "title": "Quy trình quản lý KPI 6 bước: từ chiến lược đến đánh giá",
+    "description": "Quy trình quản lý KPI 6 bước: xác định KPI công ty, phân bổ xuống phòng ban và cá nhân, thẻ KPI, theo dõi, đánh giá, cải tiến, kèm ma trận vai trò và ví dụ.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp đã có KPI nhưng chưa có quy trình quản lý KPI. KPI được giao đầu năm trên một file Excel, rồi đến cuối năm mới mở lại để chấm điểm. Trong suốt năm, không ai theo dõi, không có buổi trao đổi nào về tiến độ, và khi kết quả kém thì đã quá muộn để điều chỉnh. Hệ quả là KPI trở thành thủ tục hành chính, nhân viên coi đó là công cụ trừ thưởng chứ không phải công cụ quản lý."
+      },
+      {
+        "type": "p",
+        "text": "Quy trình quản lý KPI biến KPI thành một chu trình liên tục: từ chiến lược của công ty xuống tới từng người, được theo dõi định kỳ, đánh giá công bằng và cải tiến sau mỗi kỳ. Bài viết trình bày quy trình 6 bước, ma trận vai trò của các bên và ví dụ phân bổ KPI từ công ty xuống cá nhân."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kpi-cycle",
+          "kind": "flow",
+          "title": "Quy trình quản lý KPI 6 bước",
+          "caption": "Bước 4 (theo dõi và trao đổi định kỳ) là bước thường bị bỏ qua nhất nhưng quyết định KPI có thực sự giúp cải thiện kết quả hay không.",
+          "alt": "Sơ đồ quy trình quản lý KPI sáu bước: xác định KPI công ty, phân bổ xuống phòng ban, lập thẻ KPI cá nhân, theo dõi và trao đổi định kỳ, đánh giá và xếp loại, rà soát cải tiến.",
+          "steps": [
+            {
+              "label": "KPI công ty",
+              "detail": "Từ chiến lược, kế hoạch năm"
+            },
+            {
+              "label": "Phân bổ phòng ban",
+              "detail": "Mục tiêu theo chức năng"
+            },
+            {
+              "label": "Thẻ KPI cá nhân",
+              "detail": "Chỉ tiêu, trọng số, cách tính"
+            },
+            {
+              "label": "Theo dõi, trao đổi",
+              "detail": "Số liệu tháng, check-in"
+            },
+            {
+              "label": "Đánh giá, xếp loại",
+              "detail": "Nhiều cấp, hiệu chỉnh"
+            },
+            {
+              "label": "Rà soát, cải tiến",
+              "detail": "Sửa KPI, kế hoạch kỳ sau"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Xác định KPI cấp công ty"
+      },
+      {
+        "type": "p",
+        "text": "KPI công ty xuất phát từ chiến lược và kế hoạch kinh doanh năm. Một cách tiếp cận phổ biến là thẻ điểm cân bằng (Balanced Scorecard) với bốn khía cạnh: tài chính, khách hàng, quy trình nội bộ, học hỏi và phát triển. Mỗi khía cạnh chọn 2–4 chỉ số, tổng cộng khoảng 8–15 KPI cấp công ty. Mỗi KPI cần có người chịu trách nhiệm cấp ban giám đốc."
+      },
+      {
+        "type": "p",
+        "text": "Tiêu chí SMART vẫn là bộ lọc hữu ích: cụ thể, đo được, khả thi, liên quan đến mục tiêu, có thời hạn."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Phân bổ KPI xuống phòng ban"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi KPI công ty được phân bổ theo một trong ba cách:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phân bổ trực tiếp: doanh thu công ty chia cho các phòng kinh doanh, chi nhánh.",
+          "Chỉ số dẫn dắt: KPI công ty “tỷ lệ khách hàng hài lòng” trở thành KPI “thời gian xử lý khiếu nại” của bộ phận chăm sóc khách hàng.",
+          "KPI dùng chung: nhiều phòng cùng chịu trách nhiệm một chỉ số liên phòng ban, ví dụ “thời gian giao hàng” giữa kho, vận tải và kinh doanh."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Họp phân bổ nên có mặt trưởng các phòng ban để thống nhất, tránh trường hợp phòng ban nhận chỉ tiêu mà không có nguồn lực tương ứng."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 3: Lập thẻ KPI cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Thẻ KPI cá nhân gồm 4–6 chỉ tiêu, mỗi chỉ tiêu có: tên, định nghĩa, công thức, chỉ tiêu, trọng số, nguồn dữ liệu, tần suất đo, trần và sàn. Với các vị trí giống nhau (ví dụ 50 nhân viên bán hàng), dùng bộ KPI theo chức danh rồi điều chỉnh chỉ tiêu theo địa bàn, thay vì soạn từng thẻ riêng lẻ."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ phân bổ từ công ty xuống cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Giả định mục tiêu công ty năm là doanh thu 120 tỷ đồng, tăng 15% so với năm trước. Phân bổ: khối Kinh doanh miền Nam 54 tỷ đồng (45%), miền Bắc 42 tỷ đồng (35%), kênh trực tuyến 24 tỷ đồng (20%). Trong khối miền Nam có 3 nhóm; nhóm A nhận 20 tỷ đồng/năm, tương đương 5 tỷ đồng/quý. Nhóm A có 5 nhân viên, trưởng nhóm phân bổ theo lịch sử và địa bàn, ví dụ nhân viên B nhận 1,1 tỷ đồng/quý. Đồng thời, KPI “tỷ lệ thu hồi công nợ đúng hạn” của phòng Kế toán và “tỷ lệ giao hàng đúng hẹn” của bộ phận Kho được gắn cùng mục tiêu doanh thu để bảo đảm chất lượng tăng trưởng."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 4: Theo dõi và trao đổi định kỳ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cập nhật số liệu theo tần suất đã định (tuần, tháng), từ nguồn chính thức.",
+          "Mỗi tháng, quản lý và nhân viên check-in 15–20 phút: kết quả đến nay, dự báo cuối kỳ, vướng mắc, hỗ trợ cần có.",
+          "Cảnh báo sớm khi chỉ số dưới ngưỡng (ví dụ dưới 80% tiến độ kỳ vọng).",
+          "Khi có thay đổi lớn (mất khách hàng lớn, thay đổi chiến lược), điều chỉnh mục tiêu theo quy trình có duyệt và ghi lý do."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bước 5: Đánh giá và xếp loại"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên tự đánh giá, quản lý đánh giá, cấp trên duyệt. Hội đồng hiệu chỉnh xem phân bố điểm giữa các phòng ban. Xếp loại theo thang đã công bố khi mở kỳ; công bố kết quả, cho phép khiếu nại trong thời hạn, sau đó khóa kỳ. Kết quả được dùng cho thưởng, điều chỉnh lương, đào tạo và kế hoạch cải thiện hiệu suất (PIP) với người chưa đạt."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 6: Rà soát và cải tiến"
+      },
+      {
+        "type": "p",
+        "text": "Sau mỗi kỳ, rà soát bộ KPI: chỉ số nào khó đo, chỉ số nào nhân viên không tác động được, chỉ số nào dẫn đến hành vi không mong muốn, chỉ tiêu nào quá dễ hoặc quá khó. Cập nhật thư viện KPI với phiên bản mới cho kỳ sau, giữ nguyên phiên bản cũ cho dữ liệu lịch sử. Kết quả rà soát nên được chia sẻ lại với nhân viên để họ thấy ý kiến phản hồi của mình đã được lắng nghe và sử dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Ma trận vai trò trong quy trình quản lý KPI"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "raci",
+          "kind": "matrix",
+          "title": "Vai trò của các bên trong quy trình quản lý KPI",
+          "caption": "Phòng nhân sự thiết kế và vận hành quy trình, nhưng người chịu trách nhiệm kết quả là quản lý trực tiếp và ban giám đốc.",
+          "alt": "Ma trận vai trò của ban giám đốc, trưởng phòng ban, phòng nhân sự và nhân viên trong các bước xác định KPI, phân bổ, theo dõi, đánh giá và cải tiến.",
+          "corner": "Bước",
+          "columns": [
+            "Ban giám đốc",
+            "Trưởng phòng",
+            "Nhân sự",
+            "Nhân viên"
+          ],
+          "rows": [
+            {
+              "label": "KPI công ty",
+              "cells": [
+                "Quyết định",
+                "Góp ý",
+                "Hỗ trợ phương pháp",
+                "Được thông báo"
+              ]
+            },
+            {
+              "label": "Phân bổ, thẻ KPI",
+              "cells": [
+                "Phê duyệt",
+                "Chủ trì",
+                "Kiểm tra, chuẩn hóa",
+                "Thống nhất chỉ tiêu"
+              ]
+            },
+            {
+              "label": "Theo dõi",
+              "cells": [
+                "Xem dashboard",
+                "Check-in hằng tháng",
+                "Cung cấp công cụ",
+                "Cập nhật, báo vướng"
+              ]
+            },
+            {
+              "label": "Đánh giá",
+              "cells": [
+                "Hiệu chỉnh, duyệt",
+                "Chấm điểm",
+                "Điều phối, khiếu nại",
+                "Tự đánh giá"
+              ]
+            },
+            {
+              "label": "Cải tiến",
+              "cells": [
+                "Định hướng",
+                "Đề xuất sửa KPI",
+                "Cập nhật thư viện",
+                "Phản hồi"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp trong quản lý KPI"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "KPI công ty không gắn với chiến lược, chỉ là danh sách chỉ số “cho đủ”.",
+          "Phân bổ từ trên xuống mà không trao đổi, phòng ban nhận chỉ tiêu bất khả thi.",
+          "Không có check-in giữa kỳ, cuối kỳ mới biết không đạt.",
+          "Mỗi phòng tự quản lý KPI trên file riêng, công thức không thống nhất.",
+          "Dùng KPI chỉ để trừ thưởng, không dùng để phát triển nhân viên.",
+          "Không có phiên bản: sửa KPI kỳ này làm sai dữ liệu kỳ trước."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist triển khai"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã có danh sách KPI công ty với người chịu trách nhiệm chưa?",
+          "Mỗi phòng ban đã có KPI phân bổ và được trưởng phòng xác nhận chưa?",
+          "Mỗi nhân viên đã có thẻ KPI với công thức, trọng số, nguồn dữ liệu chưa?",
+          "Đã có lịch check-in hằng tháng và dashboard theo dõi chưa?",
+          "Thang xếp loại, quy trình khiếu nại đã được công bố chưa?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý KPI trên HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Đánh giá KPI của HrOnline 2.0 có thư viện KPI có phiên bản, bộ KPI theo chức danh, kỳ đánh giá tháng, quý, năm hoặc theo dự án, mục tiêu phân tầng 4 cấp (phân bổ, dùng chung, liên phòng ban, dự án), 7 cách tính điểm, đánh giá nhiều cấp, xếp loại, phê duyệt qua quy trình duyệt chung, khiếu nại, khóa kỳ, PIP, dashboard và báo cáo. Phân hệ OKR có thể liên kết KR với chỉ tiêu KPI khi doanh nghiệp dùng cả hai."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quy trình quản lý KPI gồm những bước nào?",
+        "a": "Thường gồm: xác định KPI công ty, phân bổ xuống phòng ban, lập thẻ KPI cá nhân, theo dõi và trao đổi định kỳ, đánh giá và xếp loại, rà soát và cải tiến."
+      },
+      {
+        "q": "Ai chịu trách nhiệm quản lý KPI trong doanh nghiệp?",
+        "a": "Phòng nhân sự thiết kế phương pháp và vận hành quy trình; ban giám đốc và quản lý trực tiếp chịu trách nhiệm đặt mục tiêu, theo dõi và đánh giá."
+      },
+      {
+        "q": "Có được thay đổi KPI giữa kỳ không?",
+        "a": "Có, khi có thay đổi lớn về chiến lược hoặc điều kiện kinh doanh, nhưng phải qua phê duyệt, ghi lý do và ngày hiệu lực, và kết quả được tính theo từng giai đoạn."
+      },
+      {
+        "q": "KPI và OKR có dùng cùng lúc được không?",
+        "a": "Được. KPI đo hiệu suất vận hành ổn định, OKR dùng cho mục tiêu đột phá. Cần quy định rõ cách hai hệ thống liên kết để tránh tính trùng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "kpi-management-process",
+    "title": "A six-step KPI management process from strategy to review",
+    "description": "A six-step KPI management process: set company KPIs, cascade them, build KPI cards, track, evaluate and improve, with a roles matrix and a worked example.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "Many companies have KPIs but no KPI management process. KPIs are assigned in a spreadsheet at the start of the year and opened again only at year end for scoring. Nobody tracks them in between, there are no progress conversations, and when results disappoint it is too late to act. KPIs become paperwork that employees see as a tool for cutting bonuses rather than for managing performance."
+      },
+      {
+        "type": "p",
+        "text": "A KPI management process turns KPIs into a continuous cycle: from company strategy to every individual, tracked regularly, evaluated fairly and improved after each period. This article presents a six-step process, a roles matrix and an example of cascading KPIs from company to individual."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "kpi-cycle",
+          "kind": "flow",
+          "title": "A six-step KPI management process",
+          "caption": "Step 4 (regular tracking and conversations) is the most often skipped, yet it decides whether KPIs actually improve results.",
+          "alt": "Six-step KPI management process: set company KPIs, cascade to departments, build individual KPI cards, track and discuss regularly, evaluate and rate, review and improve.",
+          "steps": [
+            {
+              "label": "Company KPIs",
+              "detail": "From strategy and annual plan"
+            },
+            {
+              "label": "Cascade to units",
+              "detail": "Goals by function"
+            },
+            {
+              "label": "Individual KPI cards",
+              "detail": "Targets, weights, formulas"
+            },
+            {
+              "label": "Track and discuss",
+              "detail": "Monthly data, check-ins"
+            },
+            {
+              "label": "Evaluate and rate",
+              "detail": "Multi-level, calibration"
+            },
+            {
+              "label": "Review and improve",
+              "detail": "Fix KPIs, plan next period"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Set company KPIs"
+      },
+      {
+        "type": "p",
+        "text": "Company KPIs come from strategy and the annual business plan. A common approach is the Balanced Scorecard with four perspectives – financial, customer, internal process, learning and growth – choosing 2–4 measures each, for roughly 8–15 company KPIs, each owned by an executive. SMART remains a useful filter: specific, measurable, achievable, relevant and time-bound."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Cascade to departments"
+      },
+      {
+        "type": "p",
+        "text": "Each company KPI is cascaded in one of three ways:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Direct allocation: company revenue split among sales units and branches.",
+          "Driver metrics: a company KPI on customer satisfaction becomes “complaint resolution time” for customer service.",
+          "Shared KPIs: several departments jointly own a cross-functional measure, such as delivery lead time across warehouse, transport and sales."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hold the cascade meeting with all department heads so no unit receives targets without matching resources."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Build individual KPI cards"
+      },
+      {
+        "type": "p",
+        "text": "An individual card has 4–6 KPIs, each with a name, definition, formula, target, weight, data source, frequency, cap and floor. For similar roles (say 50 sales associates), use a KPI set by job title and adjust targets by territory rather than writing each card from scratch."
+      },
+      {
+        "type": "h3",
+        "text": "Example: cascading from company to individual"
+      },
+      {
+        "type": "p",
+        "text": "Assume an annual company revenue target of VND 120 billion, up 15%. Allocation: Southern sales VND 54 billion (45%), Northern sales VND 42 billion (35%), online channel VND 24 billion (20%). Within the South, team A receives VND 20 billion a year – VND 5 billion a quarter – and its lead allocates by history and territory, giving salesperson B VND 1.1 billion a quarter. Accounting's on-time collection KPI and the warehouse's on-time delivery KPI are linked to the same revenue goal to protect the quality of growth."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Track and discuss regularly"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Update data at the agreed frequency from official sources.",
+          "Hold a monthly 15–20 minute check-in: results so far, forecast, obstacles, support needed.",
+          "Trigger early warnings when a KPI falls below a threshold (e.g. under 80% of expected progress).",
+          "After major changes – losing a key client, a strategy shift – adjust goals through an approved process and record the reason."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: Evaluate and rate"
+      },
+      {
+        "type": "p",
+        "text": "The employee self-assesses, the manager assesses and a senior manager approves; a calibration panel reviews score distributions across departments. Ratings use the scale published when the cycle opened; results are published, appeals allowed within a deadline and the period then locked. Results feed bonuses, pay reviews, training and performance improvement plans (PIPs)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 6: Review and improve"
+      },
+      {
+        "type": "p",
+        "text": "After each period, review the KPI set: which measures were hard to track, which employees could not influence, which drove unwanted behaviour, which targets were too easy or too hard. Publish a new version in the KPI library for the next period while keeping the old version for historical data."
+      },
+      {
+        "type": "h2",
+        "text": "Roles in the KPI process"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "raci",
+          "kind": "matrix",
+          "title": "Roles in the KPI management process",
+          "caption": "HR designs and runs the process, but line managers and executives own the results.",
+          "alt": "Roles matrix for executives, department heads, HR and employees across setting KPIs, cascading, tracking, evaluation and improvement.",
+          "corner": "Step",
+          "columns": [
+            "Executives",
+            "Dept. heads",
+            "HR",
+            "Employees"
+          ],
+          "rows": [
+            {
+              "label": "Company KPIs",
+              "cells": [
+                "Decide",
+                "Advise",
+                "Method support",
+                "Informed"
+              ]
+            },
+            {
+              "label": "Cascade, KPI cards",
+              "cells": [
+                "Approve",
+                "Lead",
+                "Check, standardise",
+                "Agree targets"
+              ]
+            },
+            {
+              "label": "Tracking",
+              "cells": [
+                "View dashboards",
+                "Monthly check-ins",
+                "Provide tools",
+                "Update, flag issues"
+              ]
+            },
+            {
+              "label": "Evaluation",
+              "cells": [
+                "Calibrate, approve",
+                "Score",
+                "Coordinate, appeals",
+                "Self-assess"
+              ]
+            },
+            {
+              "label": "Improvement",
+              "cells": [
+                "Set direction",
+                "Propose changes",
+                "Update library",
+                "Give feedback"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Company KPIs unrelated to strategy – a list of measures “for completeness”.",
+          "Top-down cascading without discussion, leaving units with impossible targets.",
+          "No mid-period check-ins, so shortfalls surface only at the end.",
+          "Each department running KPIs in its own spreadsheet with different formulas.",
+          "Using KPIs only to cut bonuses, never to develop people.",
+          "No versioning, so editing this period's KPI corrupts last period's data."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Implementation checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Is there a list of company KPIs with owners?",
+          "Does each department have cascaded KPIs confirmed by its head?",
+          "Does each employee have a KPI card with formulas, weights and data sources?",
+          "Are monthly check-ins scheduled and dashboards in place?",
+          "Are the rating scale and appeal process published?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "KPI management in HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0's KPI module provides a versioned KPI library, KPI sets by job title, monthly, quarterly, annual or project periods, four-level goal cascading (allocated, shared, cross-department, project), seven scoring methods, multi-level reviews, ratings, approval through the shared workflow, appeals, period locking, PIPs, dashboards and reports. The OKR module can link key results to KPI targets when a company uses both."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the steps of a KPI management process?",
+        "a": "Typically: set company KPIs, cascade to departments, build individual KPI cards, track and discuss regularly, evaluate and rate, then review and improve."
+      },
+      {
+        "q": "Who owns KPI management?",
+        "a": "HR designs the method and runs the process; executives and line managers own goal setting, tracking and evaluation."
+      },
+      {
+        "q": "Can KPIs change mid-period?",
+        "a": "Yes, after major strategic or business changes, but only with approval, a recorded reason and effective date, scoring each period separately."
+      },
+      {
+        "q": "Can KPIs and OKRs be used together?",
+        "a": "Yes. KPIs measure steady operational performance; OKRs drive breakthrough goals. Define clearly how the two link to avoid double counting."
+      }
+    ]
+  }
+}

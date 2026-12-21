@@ -1,0 +1,581 @@
+{
+  "key": "field-sales-staff-management",
+  "published": "2026-09-16",
+  "updated": "2026-12-20",
+  "cover": "gpsAttendance",
+  "modules": [
+    "attendance",
+    "mobile"
+  ],
+  "related": [
+    "sales-kpi",
+    "remote-employee-management",
+    "task-management-software"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-nhan-vien-thi-truong",
+    "title": "Phần mềm quản lý nhân viên thị trường: chấm công GPS và KPI",
+    "description": "Quản lý nhân viên thị trường hiệu quả: chấm công GPS chống gian lận, lịch làm việc, báo cáo viếng thăm, KPI hoạt động và kết quả, quy trình và lưu ý pháp lý.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Nhân viên thị trường – nhân viên bán hàng đi tuyến, giao nhận, kỹ thuật lắp đặt, khảo sát, chăm sóc điểm bán – làm việc phần lớn thời gian ngoài văn phòng. Quản lý họ luôn là bài toán khó: không biết nhân viên có thực sự có mặt tại điểm bán, bảng công dựa vào tự khai, báo cáo viếng thăm nộp muộn hoặc thiếu, và khi doanh số giảm thì không rõ do thị trường hay do hoạt động của nhân viên."
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm quản lý nhân viên thị trường giúp ghi nhận chấm công bằng vị trí, lịch làm việc, báo cáo công việc ngay trên điện thoại, đồng thời cung cấp dữ liệu để đánh giá KPI công bằng. Bài viết trình bày các thành phần cần có, cách chống gian lận chấm công GPS, bộ KPI tham khảo và những lưu ý về quyền riêng tư của người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Những vấn đề thường gặp khi quản lý nhân viên thị trường"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chấm công bằng tin nhắn, ảnh tự chụp gửi vào nhóm chat, khó kiểm tra và tổng hợp.",
+          "Gian lận vị trí: dùng ứng dụng giả lập GPS, nhờ người khác chấm hộ, dùng lại ảnh cũ.",
+          "Thiếu dữ liệu hoạt động: không biết mỗi ngày nhân viên gặp bao nhiêu khách hàng, ở đâu, kết quả thế nào.",
+          "Báo cáo cuối ngày tốn thời gian, thường nộp gộp vào cuối tuần.",
+          "Tính công tác phí, phụ cấp đi lại không có căn cứ rõ ràng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thành phần của hệ thống quản lý nhân viên thị trường"
+      },
+      {
+        "type": "h3",
+        "text": "Chấm công bằng điện thoại theo vị trí"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên check-in, check-out trên ứng dụng tại các điểm chấm công đã khai báo (văn phòng, kho, điểm bán) hoặc theo chính sách riêng cho nhân viên đi tuyến. Hệ thống kiểm tra vị trí so với bán kính cho phép, ghi nhận giờ theo máy chủ thay vì giờ trên điện thoại."
+      },
+      {
+        "type": "h3",
+        "text": "Lịch làm việc và đơn từ"
+      },
+      {
+        "type": "p",
+        "text": "Lịch ca hoặc lịch tuyến được công bố trước; đơn công tác, đơn bổ sung công, nghỉ phép gửi và duyệt trên điện thoại."
+      },
+      {
+        "type": "h3",
+        "text": "Báo cáo công việc"
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo ngày ngắn gọn: khách hàng đã gặp, kết quả, vướng mắc; ảnh hiện trường khi cần. Quản lý xem và phản hồi ngay."
+      },
+      {
+        "type": "h3",
+        "text": "KPI và đánh giá"
+      },
+      {
+        "type": "p",
+        "text": "Kết hợp KPI hoạt động (số lần viếng thăm, độ phủ điểm bán) và KPI kết quả (doanh số, đơn hàng) để đánh giá công bằng."
+      },
+      {
+        "type": "h2",
+        "text": "Chống gian lận khi chấm công GPS"
+      },
+      {
+        "type": "p",
+        "text": "Chấm công GPS chỉ có giá trị khi hệ thống phát hiện được các thủ thuật phổ biến:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gps-checks",
+          "kind": "matrix",
+          "title": "Các lớp kiểm tra khi chấm công GPS",
+          "caption": "Không lớp kiểm tra nào hoàn hảo; kết hợp nhiều lớp và quy trình giải trình có duyệt giúp giảm gian lận mà không làm khó người trung thực.",
+          "alt": "Bảng các lớp kiểm tra chấm công GPS gồm bán kính vị trí, giả lập vị trí, thiết bị, ảnh chấm công, thời gian máy chủ và di chuyển bất thường, kèm mục đích và cách xử lý.",
+          "corner": "Lớp kiểm tra",
+          "columns": [
+            "Phát hiện điều gì",
+            "Khi vi phạm"
+          ],
+          "rows": [
+            {
+              "label": "Bán kính, vùng cảnh báo",
+              "cells": [
+                "Chấm ngoài địa điểm",
+                "Từ chối hoặc giải trình"
+              ]
+            },
+            {
+              "label": "Giả lập vị trí",
+              "cells": [
+                "Ứng dụng đổi GPS",
+                "Từ chối, ghi nhật ký"
+              ]
+            },
+            {
+              "label": "Thiết bị đã duyệt",
+              "cells": [
+                "Chấm hộ bằng máy khác",
+                "Từ chối"
+              ]
+            },
+            {
+              "label": "Ảnh chấm công",
+              "cells": [
+                "Ảnh dùng lại",
+                "Đánh dấu để duyệt"
+              ]
+            },
+            {
+              "label": "Giờ máy chủ",
+              "cells": [
+                "Sửa giờ điện thoại",
+                "Lấy giờ máy chủ"
+              ]
+            },
+            {
+              "label": "Di chuyển phi lý",
+              "cells": [
+                "Vị trí nhảy bất thường",
+                "Đánh dấu để duyệt"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Các lớp kiểm tra quan trọng gồm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bán kính và vùng cảnh báo: ngoài bán kính thì từ chối; trong vùng cảnh báo thì cho chấm kèm giải trình chờ quản lý duyệt.",
+          "Phát hiện vị trí giả lập, thiết bị đã can thiệp hệ thống, sai số vị trí lớn hoặc vị trí cũ.",
+          "Thiết bị đã đăng ký: một thiết bị gắn với một người, hạn chế chấm hộ.",
+          "Ảnh bắt buộc khi chấm và phát hiện ảnh dùng lại.",
+          "Giờ chấm công lấy theo máy chủ, không theo giờ điện thoại.",
+          "Phát hiện di chuyển phi lý: hai lần chấm cách nhau quá xa trong thời gian quá ngắn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bộ KPI tham khảo cho nhân viên thị trường"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "field-kpi",
+          "kind": "matrix",
+          "title": "Bộ KPI tham khảo cho nhân viên bán hàng thị trường",
+          "caption": "Trọng số minh họa; nhân viên mới hoặc tuyến mới nên có tỷ trọng KPI hoạt động cao hơn.",
+          "alt": "Bảng KPI tham khảo cho nhân viên bán hàng thị trường gồm tỷ lệ viếng thăm theo tuyến, số điểm bán có đơn, doanh số, độ phủ sản phẩm trọng điểm và tỷ lệ báo cáo đúng hạn.",
+          "corner": "KPI",
+          "columns": [
+            "Loại",
+            "Trọng số",
+            "Nguồn dữ liệu"
+          ],
+          "rows": [
+            {
+              "label": "Tỷ lệ viếng thăm theo tuyến",
+              "cells": [
+                "Hoạt động",
+                "20%",
+                "Chấm công, báo cáo"
+              ]
+            },
+            {
+              "label": "Điểm bán có đơn hàng",
+              "cells": [
+                "Kết quả",
+                "20%",
+                "Hệ thống bán hàng"
+              ]
+            },
+            {
+              "label": "Doanh số",
+              "cells": [
+                "Kết quả",
+                "40%",
+                "Kế toán, bán hàng"
+              ]
+            },
+            {
+              "label": "Độ phủ hàng trọng điểm",
+              "cells": [
+                "Kết quả",
+                "10%",
+                "Báo cáo điểm bán"
+              ]
+            },
+            {
+              "label": "Báo cáo đúng hạn",
+              "cells": [
+                "Hoạt động",
+                "10%",
+                "Báo cáo ngày"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: đối chiếu chấm công với lịch tuyến"
+      },
+      {
+        "type": "p",
+        "text": "Giả định nhân viên được giao lịch tuyến 22 ngày công trong tháng, mỗi ngày 8 điểm bán, tổng 176 lượt viếng thăm kế hoạch. Dữ liệu tháng ghi nhận 160 lượt có chấm công hợp lệ tại điểm bán, 6 lượt nằm trong vùng cảnh báo có giải trình được quản lý duyệt (ví dụ điểm bán chuyển địa điểm), 10 lượt không có dữ liệu. Tỷ lệ viếng thăm theo tuyến = (160 + 6) / 176 ≈ 94,3%. Với 10 lượt thiếu, quản lý trao đổi để tìm nguyên nhân (điểm bán đóng cửa, đổi lịch, quên chấm) trước khi kết luận."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho quản lý vùng mỗi tuần"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xem danh sách lần chấm trong vùng cảnh báo và giải trình đang chờ duyệt, xử lý trong 48 giờ.",
+          "Đối chiếu tỷ lệ viếng thăm theo tuyến với doanh số từng nhân viên để tìm điểm bất thường.",
+          "Đọc báo cáo ngày, phản hồi ít nhất một vướng mắc của mỗi nhân viên.",
+          "Rà soát các điểm bán không có lượt viếng thăm trong hai tuần liên tiếp.",
+          "Ghi nhận nhân viên có kết quả tốt và chia sẻ cách làm trong buổi họp đầu tuần."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình triển khai"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Khai báo điểm chấm công, bán kính, vùng cảnh báo cho từng địa điểm cố định.",
+          "Ban hành chính sách chấm công cho nhân viên thị trường bằng văn bản: khi nào chấm, chấm ở đâu, xử lý khi mất sóng, hết pin.",
+          "Đăng ký thiết bị cho nhân viên, hướng dẫn cài đặt và cấp quyền vị trí.",
+          "Chạy thử 2–4 tuần, điều chỉnh bán kính và quy trình giải trình.",
+          "Gắn dữ liệu chấm công, báo cáo với KPI và công tác phí theo quy chế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý về quyền riêng tư và pháp lý"
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu vị trí là dữ liệu cá nhân. Doanh nghiệp cần thông báo rõ mục đích thu thập (chấm công, xác nhận viếng thăm), chỉ thu thập khi chấm công trong giờ làm việc, không theo dõi vị trí liên tục ngoài giờ, phân quyền người được xem và lưu trữ có thời hạn – theo Nghị định 13/2023/NĐ-CP, Luật Bảo vệ dữ liệu cá nhân và văn bản hướng dẫn hiện hành. Quy định chấm công, công tác phí nên được đưa vào nội quy lao động, quy chế tài chính và thông báo cho người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng chấm công GPS để theo dõi vị trí cả ngày, gây phản ứng và rủi ro pháp lý.",
+          "Bán kính quá nhỏ, nhân viên trung thực liên tục bị từ chối do sai số GPS.",
+          "Không có quy trình giải trình, mọi trường hợp ngoại lệ đều bị tính thiếu công.",
+          "Chỉ dùng doanh số để đánh giá, bỏ qua dữ liệu hoạt động có sẵn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Hỗ trợ từ HrOnline 2.0"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có chấm công GPS trên điện thoại với các lớp kiểm tra: bán kính và vùng cảnh báo có giải trình chờ duyệt, Wifi/IP, thiết bị đã duyệt và một máy một người, phát hiện vị trí giả lập, thiết bị can thiệp hệ thống, sai số, vị trí cũ, di chuyển phi lý, ảnh bắt buộc và phát hiện ảnh dùng lại; giờ chấm theo máy chủ và lần chấm hợp lệ tự vào bảng công. Kèm theo là đơn công tác, bổ sung công, báo cáo ngày và thư viện KPI. Doanh nghiệp nên chạy thử trên thiết bị thực tế của nhân viên trước khi áp dụng chính thức."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chấm công GPS có chống được gian lận hoàn toàn không?",
+        "a": "Không có giải pháp hoàn hảo. Kết hợp nhiều lớp kiểm tra (giả lập vị trí, thiết bị, ảnh, giờ máy chủ, di chuyển bất thường) và quy trình giải trình giúp giảm đáng kể gian lận."
+      },
+      {
+        "q": "Có được theo dõi vị trí nhân viên cả ngày không?",
+        "a": "Không nên. Chỉ thu thập vị trí khi chấm công hoặc xác nhận hoạt động trong giờ làm việc, thông báo rõ mục đích và tuân thủ quy định về bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "q": "Nhân viên mất sóng, hết pin thì chấm công thế nào?",
+        "a": "Quy chế nên có đơn bổ sung công hoặc giải trình có duyệt cho các trường hợp này, kèm bằng chứng như xác nhận của điểm bán."
+      },
+      {
+        "q": "Bán kính chấm công bao nhiêu là hợp lý?",
+        "a": "Tùy địa điểm và độ chính xác GPS trong khu vực. Nên chạy thử, xem phân bố sai số thực tế rồi đặt bán kính và vùng cảnh báo phù hợp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "field-sales-staff-management",
+    "title": "Field staff management software: GPS attendance and KPIs",
+    "description": "Managing field staff: anti-fraud GPS attendance, schedules, visit reports, activity and result KPIs, a rollout process and privacy considerations.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 3,
+    "body": [
+      {
+        "type": "p",
+        "text": "Field staff – route salespeople, delivery crews, installation technicians, surveyors and merchandisers – spend most of their time outside the office. Managing them is hard: you cannot be sure they are at the outlet, timesheets rely on self-reporting, visit reports arrive late or incomplete, and when sales fall it is unclear whether the market or the activity is to blame."
+      },
+      {
+        "type": "p",
+        "text": "Field staff management software records location-based attendance, schedules and work reports on the phone, and provides the data for fair KPI evaluation. This article covers the components you need, how to prevent GPS attendance fraud, a reference KPI set and employee privacy considerations."
+      },
+      {
+        "type": "h2",
+        "text": "Common problems"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Attendance by chat message or selfie in a group, hard to verify and consolidate.",
+          "Location fraud: GPS spoofing apps, buddy punching, reused photos.",
+          "No activity data: how many customers each person sees, where and with what result.",
+          "End-of-day reports that take time and get batched at the end of the week.",
+          "Travel allowances without a clear basis."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Components of a field management system"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mobile, location-based attendance: check-in and check-out at declared points (office, warehouse, outlets) or under a policy for route staff, verified against an allowed radius and recorded in server time rather than phone time.",
+          "Schedules and requests: shifts or route plans published in advance; business-trip, attendance-correction and leave requests submitted and approved on the phone.",
+          "Work reports: short daily reports – customers met, outcomes, issues – with site photos where needed, reviewed promptly by managers.",
+          "KPIs and evaluation: activity KPIs (visits, outlet coverage) combined with result KPIs (sales, orders)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Preventing GPS attendance fraud"
+      },
+      {
+        "type": "p",
+        "text": "GPS attendance is only meaningful if the system detects common tricks:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gps-checks",
+          "kind": "matrix",
+          "title": "Layers of GPS attendance checks",
+          "caption": "No single check is perfect; several layers plus an approved explanation process reduce fraud without penalising honest staff.",
+          "alt": "Table of GPS attendance checks – location radius, spoofing, device, photo, server time and implausible movement – with purpose and handling.",
+          "corner": "Check",
+          "columns": [
+            "Detects",
+            "On violation"
+          ],
+          "rows": [
+            {
+              "label": "Radius, warning zone",
+              "cells": [
+                "Off-site check-in",
+                "Reject or explain"
+              ]
+            },
+            {
+              "label": "Mock location",
+              "cells": [
+                "GPS spoofing apps",
+                "Reject and log"
+              ]
+            },
+            {
+              "label": "Approved device",
+              "cells": [
+                "Buddy punching",
+                "Reject"
+              ]
+            },
+            {
+              "label": "Check-in photo",
+              "cells": [
+                "Reused photos",
+                "Flag for review"
+              ]
+            },
+            {
+              "label": "Server time",
+              "cells": [
+                "Changed phone clock",
+                "Use server time"
+              ]
+            },
+            {
+              "label": "Implausible movement",
+              "cells": [
+                "Location jumps",
+                "Flag for review"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Key layers include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Radius and warning zone: outside the radius is rejected; inside the warning zone, check-in is allowed with an explanation pending manager approval.",
+          "Detection of mock locations, tampered devices, poor accuracy and stale locations.",
+          "Registered devices: one device per person to limit buddy punching.",
+          "Mandatory photos at check-in with detection of reused photos.",
+          "Server time, not phone time.",
+          "Implausible movement: two check-ins too far apart in too short a time."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Reference KPIs for field sales"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "field-kpi",
+          "kind": "matrix",
+          "title": "Reference KPIs for field salespeople",
+          "caption": "Illustrative weights; new staff or new routes should carry a higher share of activity KPIs.",
+          "alt": "Reference KPI table for field salespeople: route visit rate, outlets with orders, sales, focus-SKU coverage and on-time reporting, with type, weight and data source.",
+          "corner": "KPI",
+          "columns": [
+            "Type",
+            "Weight",
+            "Data source"
+          ],
+          "rows": [
+            {
+              "label": "Route visit rate",
+              "cells": [
+                "Activity",
+                "20%",
+                "Attendance, reports"
+              ]
+            },
+            {
+              "label": "Outlets with orders",
+              "cells": [
+                "Result",
+                "20%",
+                "Sales system"
+              ]
+            },
+            {
+              "label": "Sales",
+              "cells": [
+                "Result",
+                "40%",
+                "Accounting, sales"
+              ]
+            },
+            {
+              "label": "Focus-SKU coverage",
+              "cells": [
+                "Result",
+                "10%",
+                "Outlet reports"
+              ]
+            },
+            {
+              "label": "On-time reporting",
+              "cells": [
+                "Activity",
+                "10%",
+                "Daily reports"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Example: reconciling attendance with the route plan"
+      },
+      {
+        "type": "p",
+        "text": "Assume a salesperson's route plan covers 22 working days with 8 outlets a day – 176 planned visits. The month shows 160 valid outlet check-ins, 6 in the warning zone with approved explanations (e.g. an outlet that moved) and 10 with no data. Route visit rate = (160 + 6) / 176 ≈ 94.3%. For the 10 missing visits, the manager first finds out why – closed outlet, rescheduled route, forgotten check-in – before drawing conclusions."
+      },
+      {
+        "type": "h2",
+        "text": "Weekly checklist for area managers"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Review warning-zone check-ins and pending explanations; resolve them within 48 hours.",
+          "Compare each person's route visit rate with sales to spot anomalies.",
+          "Read daily reports and respond to at least one issue per person.",
+          "Check outlets with no visits for two consecutive weeks."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rollout process"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Declare check-in points, radii and warning zones for each fixed location.",
+          "Publish a written attendance policy for field staff: when and where to check in, what to do without signal or battery.",
+          "Register devices, guide installation and location permissions.",
+          "Pilot for 2–4 weeks and tune radii and the explanation process.",
+          "Link attendance and report data to KPIs and travel allowances under company rules."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Privacy and legal considerations"
+      },
+      {
+        "type": "p",
+        "text": "Location data is personal data. State the purpose (attendance, visit confirmation), collect location only at check-in during working hours, never track continuously after hours, restrict who can view it and retain it for a limited period, in line with Decree 13/2023/ND-CP, the Personal Data Protection Law and current guidance. Attendance and travel-allowance rules should be included in the internal labour rules and financial regulations and communicated to employees."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Using GPS attendance to track location all day, provoking backlash and legal risk.",
+          "Radii too small, so honest staff are rejected because of GPS error.",
+          "No explanation process, so every exception counts as an absence.",
+          "Judging by sales alone and ignoring available activity data."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HrOnline 2.0 helps"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 provides mobile GPS attendance with layered checks: radius and warning zone with explanations pending approval, Wi-Fi/IP, approved devices and one device per person, detection of mock locations, tampered devices, poor accuracy, stale locations and implausible movement, mandatory photos with reused-photo detection; times come from the server and valid check-ins flow into the timesheet. Business-trip and attendance-correction requests, daily reports and the KPI library complete the picture. Pilot on employees' actual devices before going live."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can GPS attendance eliminate fraud completely?",
+        "a": "No solution is perfect. Several layers of checks – spoofing, device, photo, server time, implausible movement – plus an explanation process reduce fraud significantly."
+      },
+      {
+        "q": "May we track employees' location all day?",
+        "a": "You should not. Collect location only at check-in or activity confirmation during working hours, state the purpose clearly and comply with personal-data rules."
+      },
+      {
+        "q": "What if staff lose signal or battery?",
+        "a": "The policy should provide attendance-correction requests or approved explanations, supported by evidence such as outlet confirmation."
+      },
+      {
+        "q": "What radius is reasonable?",
+        "a": "It depends on the location and local GPS accuracy. Pilot first, look at the actual error distribution, then set the radius and warning zone."
+      }
+    ]
+  }
+}

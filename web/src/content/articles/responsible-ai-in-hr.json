@@ -1,0 +1,509 @@
+{
+  "key": "responsible-ai-in-hr",
+  "published": "2026-12-19",
+  "cover": "aiGateway",
+  "modules": [
+    "ai"
+  ],
+  "related": [
+    "ai-agents-in-hr",
+    "ai-cv-screening",
+    "hr-chatbot",
+    "ai-attendance-payroll-anomalies",
+    "ai-employee-evaluation"
+  ],
+  "vi": {
+    "slug": "quan-tri-rui-ro-khi-ung-dung-ai-trong-hr",
+    "title": "Quản trị rủi ro khi ứng dụng AI trong HR: khung kiểm soát thực tế",
+    "description": "Quản trị rủi ro khi ứng dụng AI trong HR: phân loại rủi ro, khung pháp lý Việt Nam 2026, nguyên tắc con người quyết định, kiểm soát dữ liệu, chi phí và nhật ký.",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quản trị rủi ro khi ứng dụng AI trong HR không còn là chủ đề của riêng các tập đoàn lớn. Chỉ cần một nhân viên dán bảng lương vào một công cụ AI công cộng để “nhờ phân tích”, hoặc một công cụ tuyển dụng tự động loại hồ sơ theo tiêu chí không ai kiểm tra, doanh nghiệp đã đối mặt với rủi ro lộ dữ liệu, phân biệt đối xử và tranh chấp lao động. Từ năm 2026, khung pháp lý tại Việt Nam cũng rõ ràng hơn với Luật Bảo vệ dữ liệu cá nhân và Luật Trí tuệ nhân tạo. Bài viết đề xuất một khung kiểm soát thực tế, đủ gọn để doanh nghiệp vừa và nhỏ áp dụng, gồm phân loại rủi ro, nguyên tắc, kiểm soát dữ liệu, chi phí và nhật ký."
+      },
+      {
+        "type": "h2",
+        "text": "Những rủi ro chính khi dùng AI trong nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "risks",
+          "kind": "matrix",
+          "title": "Bản đồ rủi ro AI trong nhân sự",
+          "caption": "Mức độ mang tính tham khảo; doanh nghiệp cần tự đánh giá theo bối cảnh và dữ liệu của mình.",
+          "alt": "Bảng năm nhóm rủi ro AI trong nhân sự: lộ dữ liệu cá nhân, thiên lệch và phân biệt đối xử, trả lời sai hoặc bịa thông tin, quyết định không có người chịu trách nhiệm, chi phí AI vượt kiểm soát; kèm ví dụ và mức tác động.",
+          "corner": "Rủi ro",
+          "columns": [
+            "Ví dụ",
+            "Tác động"
+          ],
+          "rows": [
+            {
+              "label": "Lộ dữ liệu cá nhân",
+              "cells": [
+                "Dán bảng lương vào AI công cộng",
+                "Cao"
+              ]
+            },
+            {
+              "label": "Thiên lệch",
+              "cells": [
+                "AI chấm thấp một nhóm ứng viên",
+                "Cao"
+              ]
+            },
+            {
+              "label": "Trả lời sai, bịa",
+              "cells": [
+                "Sai chế độ thai sản",
+                "Trung bình – cao"
+              ]
+            },
+            {
+              "label": "Không ai chịu trách nhiệm",
+              "cells": [
+                "AI tự duyệt, tự gửi",
+                "Cao"
+              ]
+            },
+            {
+              "label": "Chi phí vượt kiểm soát",
+              "cells": [
+                "Không có hạn mức gọi AI",
+                "Trung bình"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Điểm chung của các rủi ro này là chúng hiếm khi đến từ công nghệ đơn lẻ, mà từ việc thiếu quy định: không ai quyết định dữ liệu nào được gửi cho AI, AI được làm đến đâu, ai chịu trách nhiệm khi AI sai. Vì vậy, quản trị rủi ro AI trước hết là quản trị con người và quy trình."
+      },
+      {
+        "type": "h2",
+        "text": "Khung pháp lý cần biết năm 2026"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15), hiệu lực từ 01/01/2026, cùng Nghị định 356/2025/NĐ-CP: xử lý dữ liệu đúng mục đích, tối thiểu, có biện pháp bảo vệ; dữ liệu ứng viên không trúng tuyển phải được xoá trừ khi có thoả thuận khác.",
+          "Luật Trí tuệ nhân tạo (134/2025/QH15), hiệu lực từ 01/03/2026: nguyên tắc về minh bạch, trách nhiệm, sự giám sát của con người, quản lý theo mức rủi ro và yêu cầu ghi nhãn nội dung do AI tạo ra trong các trường hợp luật định.",
+          "Bộ luật Lao động 2019: nghiêm cấm phân biệt đối xử; các quyết định về kỷ luật, chấm dứt hợp đồng phải theo trình tự và do người có thẩm quyền thực hiện."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nhiều văn bản hướng dẫn chi tiết Luật Trí tuệ nhân tạo vẫn đang được ban hành, đặc biệt về tiêu chí phân loại hệ thống AI rủi ro cao. Doanh nghiệp nên đối chiếu văn bản hiện hành và cập nhật quy chế nội bộ khi có hướng dẫn mới, thay vì chờ đầy đủ rồi mới bắt đầu quản trị."
+      },
+      {
+        "type": "h2",
+        "text": "Phân loại ứng dụng AI theo mức rủi ro"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tiers",
+          "kind": "stack",
+          "title": "Ba mức rủi ro của ứng dụng AI trong HR",
+          "caption": "Mức càng cao càng cần nhiều kiểm soát; ứng dụng ảnh hưởng đến quyền lợi người lao động luôn cần con người quyết định.",
+          "alt": "Sơ đồ ba tầng rủi ro: thấp gồm soạn nháp thông báo, tóm tắt tài liệu; trung bình gồm phát hiện bất thường chấm công, giải thích phiếu lương; cao gồm sàng lọc ứng viên, đánh giá hiệu suất, gợi ý điều chỉnh lương.",
+          "layers": [
+            {
+              "label": "Rủi ro cao",
+              "detail": "Sàng lọc ứng viên, đánh giá, lương"
+            },
+            {
+              "label": "Rủi ro trung bình",
+              "detail": "Phát hiện bất thường, giải thích lương"
+            },
+            {
+              "label": "Rủi ro thấp",
+              "detail": "Soạn nháp, tóm tắt tài liệu"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ứng dụng rủi ro thấp như soạn nháp thông báo, tóm tắt tài liệu công khai có thể triển khai nhanh với kiểm soát cơ bản. Ứng dụng rủi ro trung bình như phát hiện bất thường, giải thích phiếu lương cần phân quyền chặt và kiểm tra định kỳ. Ứng dụng rủi ro cao, bất cứ thứ gì ảnh hưởng đến việc tuyển ai, đánh giá ai, trả bao nhiêu, cần đánh giá tác động trước khi dùng, con người quyết định cuối cùng và rà soát thiên lệch thường xuyên."
+      },
+      {
+        "type": "h2",
+        "text": "Năm nguyên tắc cho AI có trách nhiệm trong HR"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Con người quyết định: AI phát hiện, gợi ý, soạn nháp; duyệt, ký, chi trả, thay đổi lương và hợp đồng là việc của người có thẩm quyền.",
+          "Tối thiểu dữ liệu: chỉ gửi cho AI phần dữ liệu cần thiết; báo cáo dùng số liệu tổng hợp, không có tên; ẩn thông tin nhạy cảm trước khi xử lý.",
+          "Phân quyền nhất quán: AI không được thấy rộng hơn người dùng hoặc người phụ trách nó.",
+          "Minh bạch và giải thích được: người lao động biết khi AI tham gia, gợi ý của AI phải kèm lý do hoặc trích dẫn.",
+          "Truy vết và dừng được: mọi lần chạy có nhật ký; có cơ chế tắt khẩn cấp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm soát dữ liệu và nhà cung cấp AI"
+      },
+      {
+        "type": "p",
+        "text": "Một trong những rủi ro lớn nhất là “AI bóng tối”: nhân viên tự dùng tài khoản AI cá nhân để xử lý dữ liệu công ty. Cấm hoàn toàn thường không hiệu quả; cách tốt hơn là cung cấp kênh AI chính thức có kiểm soát và quy định rõ dữ liệu nào tuyệt đối không được đưa vào công cụ ngoài danh sách."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gateway",
+          "kind": "flow",
+          "title": "Kênh AI chính thức có kiểm soát",
+          "caption": "Tập trung mọi lệnh gọi AI qua một cổng giúp kiểm soát nhà cung cấp, dữ liệu, chi phí và nhật ký.",
+          "alt": "Sơ đồ năm bước: người dùng hoặc agent yêu cầu AI; cổng kiểm tra quyền và loại dữ liệu; chọn nhà cung cấp phù hợp như máy chủ trong nước cho dữ liệu ứng viên; kiểm tra ngân sách và hạn mức; ghi nhật ký lệnh gọi và trả kết quả.",
+          "steps": [
+            {
+              "label": "Yêu cầu AI",
+              "detail": "Người dùng hoặc agent"
+            },
+            {
+              "label": "Kiểm tra quyền",
+              "detail": "Loại dữ liệu, phạm vi"
+            },
+            {
+              "label": "Chọn nhà cung cấp",
+              "detail": "Theo loại dữ liệu, chính sách"
+            },
+            {
+              "label": "Ngân sách, hạn mức",
+              "detail": "Cảnh báo khi gần vượt"
+            },
+            {
+              "label": "Nhật ký, trả kết quả",
+              "detail": "Ai gọi, khi nào, chi phí"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Câu hỏi khi chọn nhà cung cấp AI"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dữ liệu được xử lý ở đâu, có được lưu lại hay dùng để huấn luyện mô hình không?",
+          "Có lựa chọn máy chủ trong nước hoặc tự vận hành cho dữ liệu nhạy cảm không?",
+          "Doanh nghiệp dùng khoá API riêng hay dùng chung tài khoản của nhà cung cấp phần mềm?",
+          "Có đặt được ngân sách, hạn mức theo người dùng và cảnh báo chi phí không?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy chế dùng AI nội bộ: những nội dung cần có"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách công cụ AI được phép dùng và mục đích tương ứng.",
+          "Loại dữ liệu không bao giờ được đưa vào AI ngoài kênh chính thức: lương, sức khoẻ, kỷ luật, CV ứng viên.",
+          "Người phụ trách từng ứng dụng AI và quy trình phê duyệt khi đưa ứng dụng mới vào dùng.",
+          "Cách thông báo cho người lao động và ứng viên khi AI tham gia xử lý.",
+          "Quy trình báo cáo, xử lý sự cố khi AI cho kết quả sai hoặc lộ dữ liệu.",
+          "Lịch rà soát định kỳ: thiên lệch, độ chính xác, chi phí, nhật ký truy cập."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ: một doanh nghiệp 500 nhân viên ban hành quy chế AI một trang, thành lập nhóm ba người gồm HR, IT và pháp chế, rà soát mỗi quý. Quý đầu, nhóm phát hiện một phòng ban dùng AI công cộng để viết đánh giá nhân viên có kèm tên và nhận xét chi tiết. Thay vì kỷ luật, nhóm hướng dẫn chuyển sang kênh chính thức có ẩn danh và cập nhật đào tạo cho quản lý."
+      },
+      {
+        "type": "h2",
+        "text": "Đào tạo và văn hoá: phần thường bị bỏ quên"
+      },
+      {
+        "type": "p",
+        "text": "Quy chế chỉ hiệu quả khi người dùng hiểu lý do. Quản lý cần được đào tạo về giới hạn của AI: AI có thể bịa thông tin một cách thuyết phục, có thể thiên lệch, và câu trả lời trôi chảy không có nghĩa là đúng. HR cần biết cách đọc gợi ý của AI một cách hoài nghi và kiểm chứng với nguồn. Người lao động cần được biết AI tham gia vào quy trình nào và họ có thể hỏi lại hoặc khiếu nại ở đâu. Một văn hoá khuyến khích báo cáo khi AI sai sẽ giúp doanh nghiệp phát hiện vấn đề sớm hơn mọi công cụ kiểm tra."
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm soát AI trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline dùng AI Gateway để doanh nghiệp kết nối nhà cung cấp AI bằng khoá của chính mình: OpenAI, Anthropic, Google Gemini, Azure OpenAI và các máy chủ tương thích chuẩn OpenAI kể cả máy tự vận hành; có định tuyến, ngân sách tháng với cảnh báo 50/80/100%, hạn mức theo người dùng và nhật ký gọi không lưu nội dung câu hỏi, trả lời. Dữ liệu ứng viên chỉ gửi tới máy chủ AI trong nước hoặc tự vận hành, sau khi bỏ các thông tin nhạy cảm. 14 AI Agent mặc định ở chế độ Tắt, chạy bằng quyền của người phụ trách, chỉ tạo đề xuất chờ duyệt và không bao giờ tự duyệt, ký, trả tiền, sửa lương hay hợp đồng; có nút dừng khẩn cấp cho toàn công ty. Báo cáo AI của agent chỉ nhận số liệu tổng hợp, không có tên nhân viên."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp nhỏ có cần quy chế dùng AI không?",
+        "a": "Có, nhưng có thể rất gọn: danh sách công cụ được phép, dữ liệu cấm đưa vào AI, người phụ trách và cách xử lý khi có sự cố. Một trang là đủ để bắt đầu."
+      },
+      {
+        "q": "Luật Trí tuệ nhân tạo áp dụng cho doanh nghiệp dùng AI trong HR thế nào?",
+        "a": "Luật 134/2025/QH15 có hiệu lực từ 01/03/2026 đặt nguyên tắc về minh bạch, trách nhiệm và giám sát của con người. Văn bản hướng dẫn chi tiết đang được ban hành, doanh nghiệp nên đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Có nên cấm nhân viên dùng AI công cộng?",
+        "a": "Cấm hoàn toàn thường khó thực thi. Hiệu quả hơn là cung cấp kênh AI chính thức có kiểm soát và cấm đưa các loại dữ liệu nhạy cảm vào công cụ ngoài danh sách."
+      },
+      {
+        "q": "Ứng dụng AI nào trong HR có rủi ro cao nhất?",
+        "a": "Những ứng dụng ảnh hưởng trực tiếp đến quyền lợi người lao động: sàng lọc ứng viên, đánh giá hiệu suất, gợi ý lương thưởng. Các ứng dụng này luôn cần con người quyết định và rà soát thiên lệch."
+      },
+      {
+        "q": "Làm sao kiểm soát chi phí AI?",
+        "a": "Tập trung lệnh gọi AI qua một cổng, đặt ngân sách tháng, hạn mức theo người dùng, cảnh báo khi gần vượt và xem nhật ký chi phí định kỳ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "responsible-ai-in-hr",
+    "title": "Managing AI Risk in HR: A Practical Control Framework",
+    "description": "Managing AI risk in HR: risk categories, Vietnam's 2026 legal framework, human decision-making, data controls, AI cost limits and logs in a practical framework.",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Managing AI risk in HR is no longer just for large corporations. One employee pasting a payroll sheet into a public AI tool for analysis, or a recruitment tool silently rejecting applications on unchecked criteria, is enough to expose a company to data leaks, discrimination and labour disputes. From 2026 Vietnam's legal framework is also clearer, with the Personal Data Protection Law and the Law on Artificial Intelligence. This guide proposes a practical control framework, lean enough for small and mid-sized companies, covering risk classification, principles, data controls, cost and logging."
+      },
+      {
+        "type": "h2",
+        "text": "The main risks of AI in HR"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "risks",
+          "kind": "matrix",
+          "title": "AI risk map for HR",
+          "caption": "Ratings are indicative; each company should assess them against its own context and data.",
+          "alt": "Table of five AI risk groups in HR: personal data leaks, bias and discrimination, wrong or fabricated answers, decisions nobody owns, uncontrolled AI costs; with examples and impact levels.",
+          "corner": "Risk",
+          "columns": [
+            "Example",
+            "Impact"
+          ],
+          "rows": [
+            {
+              "label": "Personal data leak",
+              "cells": [
+                "Payroll pasted into public AI",
+                "High"
+              ]
+            },
+            {
+              "label": "Bias",
+              "cells": [
+                "AI scores a group lower",
+                "High"
+              ]
+            },
+            {
+              "label": "Wrong or invented",
+              "cells": [
+                "Wrong maternity entitlement",
+                "Medium–high"
+              ]
+            },
+            {
+              "label": "Nobody accountable",
+              "cells": [
+                "AI approves or sends itself",
+                "High"
+              ]
+            },
+            {
+              "label": "Uncontrolled cost",
+              "cells": [
+                "No limits on AI calls",
+                "Medium"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "What these risks share is that they rarely come from technology alone but from missing rules: nobody decided which data may go to AI, how far AI may act, or who is accountable when it is wrong. Managing AI risk is first about managing people and process."
+      },
+      {
+        "type": "h2",
+        "text": "The 2026 legal framework"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Personal Data Protection Law 2025 (91/2025/QH15), effective 1 January 2026, with Decree 356/2025/ND-CP: purpose-bound, minimal processing with safeguards; unsuccessful candidates' data must be deleted unless otherwise agreed.",
+          "Law on Artificial Intelligence (134/2025/QH15), effective 1 March 2026: principles of transparency, accountability and human oversight, risk-based management and labelling of AI-generated content where the law requires.",
+          "Labour Code 2019: prohibits discrimination; decisions on discipline and termination must follow procedure and be made by authorised people."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Many detailed implementing rules for the AI Law are still being issued, especially criteria for classifying high-risk AI systems. Check current regulations and update internal policies as guidance appears, rather than waiting for completeness before starting governance."
+      },
+      {
+        "type": "h2",
+        "text": "Classifying AI uses by risk"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "tiers",
+          "kind": "stack",
+          "title": "Three risk levels for AI in HR",
+          "caption": "The higher the level, the more controls; uses affecting workers' rights always need a human decision.",
+          "alt": "Three-tier risk diagram: low includes drafting announcements and summarising documents; medium includes attendance anomaly detection and payslip explanations; high includes candidate screening, performance review and pay suggestions.",
+          "layers": [
+            {
+              "label": "High risk",
+              "detail": "Screening, reviews, pay"
+            },
+            {
+              "label": "Medium risk",
+              "detail": "Anomaly detection, payslip help"
+            },
+            {
+              "label": "Low risk",
+              "detail": "Drafting, document summaries"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Low-risk uses such as drafting announcements or summarising public documents can be deployed quickly with basic controls. Medium-risk uses such as anomaly detection or payslip explanations need strict permissions and periodic checks. High-risk uses, anything affecting who is hired, how someone is rated or how much they are paid, need an impact assessment before use, a final human decision and regular bias reviews."
+      },
+      {
+        "type": "h2",
+        "text": "Five principles for responsible AI in HR"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Humans decide: AI detects, suggests and drafts; approving, signing, paying and changing pay or contracts belong to authorised people.",
+          "Data minimisation: send AI only what is needed; reports use aggregates without names; hide sensitive data before processing.",
+          "Consistent permissions: AI must never see more than its user or owner.",
+          "Transparency and explainability: workers know when AI is involved, and AI suggestions come with reasons or citations.",
+          "Traceable and stoppable: every run is logged, with an emergency off switch."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Controlling data and AI providers"
+      },
+      {
+        "type": "p",
+        "text": "One of the biggest risks is shadow AI: employees using personal AI accounts to process company data. Outright bans rarely work; a better approach is to provide an official, controlled AI channel and state clearly which data must never go into tools outside the approved list."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "gateway",
+          "kind": "flow",
+          "title": "An official, controlled AI channel",
+          "caption": "Routing every AI call through one gateway controls providers, data, cost and logs.",
+          "alt": "Five-step diagram: a user or agent requests AI; the gateway checks permissions and data type; it picks a suitable provider such as domestic servers for candidate data; checks budget and limits; logs the call and returns the result.",
+          "steps": [
+            {
+              "label": "AI request",
+              "detail": "User or agent"
+            },
+            {
+              "label": "Check permissions",
+              "detail": "Data type, scope"
+            },
+            {
+              "label": "Pick provider",
+              "detail": "By data type and policy"
+            },
+            {
+              "label": "Budget, limits",
+              "detail": "Alerts near the cap"
+            },
+            {
+              "label": "Log, return",
+              "detail": "Who, when, cost"
+            }
+          ],
+          "highlight": 1
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Questions when choosing an AI provider"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Where is data processed, and is it stored or used to train models?",
+          "Is there a domestic or self-hosted option for sensitive data?",
+          "Does the company use its own API key or share the software vendor's account?",
+          "Can you set budgets, per-user limits and cost alerts?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What an internal AI policy should contain"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The approved AI tools and their purposes.",
+          "Data that must never go into AI outside the official channel: pay, health, discipline, candidate CVs.",
+          "An owner for each AI use and an approval process for new uses.",
+          "How workers and candidates are told when AI is involved.",
+          "How to report and handle incidents when AI is wrong or data leaks.",
+          "A review schedule: bias, accuracy, cost, access logs."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example: a 500-employee company issues a one-page AI policy and forms a three-person group from HR, IT and legal that reviews quarterly. In the first quarter the group finds one department using public AI to write performance reviews with names and detailed comments. Instead of disciplining, it moves them to the official channel with anonymisation and updates manager training."
+      },
+      {
+        "type": "h2",
+        "text": "Training and culture: the forgotten part"
+      },
+      {
+        "type": "p",
+        "text": "Policies only work when users understand why. Managers need training on AI's limits: it can invent information convincingly, it can be biased, and fluent answers are not necessarily correct. HR needs to read AI suggestions sceptically and verify against sources. Workers should know where AI is involved and where they can question or complain. A culture that encourages reporting AI mistakes catches problems earlier than any checking tool."
+      },
+      {
+        "type": "h2",
+        "text": "AI controls in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's AI Gateway lets companies connect AI providers with their own keys: OpenAI, Anthropic, Google Gemini, Azure OpenAI and OpenAI-compatible servers including self-hosted ones; it offers routing, monthly budgets with 50/80/100% alerts, per-user limits and a call log that does not store prompt or answer content. Candidate data goes only to domestic or self-hosted AI servers, after sensitive fields are removed. The 14 AI agents are Off by default, run with their owner's permissions, only create proposals awaiting approval and never approve, sign, pay or change salaries or contracts on their own; there is a company-wide emergency stop. Agents' AI reports receive aggregates only, with no employee names."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a small business need an AI policy?",
+        "a": "Yes, but it can be short: approved tools, data banned from AI, owners and incident handling. One page is enough to start."
+      },
+      {
+        "q": "How does the AI Law apply to companies using AI in HR?",
+        "a": "Law 134/2025/QH15, effective 1 March 2026, sets principles of transparency, accountability and human oversight. Detailed guidance is still being issued; check current regulations."
+      },
+      {
+        "q": "Should we ban employees from public AI tools?",
+        "a": "Outright bans are hard to enforce. It works better to provide an official controlled AI channel and forbid sensitive data in unapproved tools."
+      },
+      {
+        "q": "Which HR AI uses carry the highest risk?",
+        "a": "Those directly affecting workers' rights: candidate screening, performance reviews, pay and bonus suggestions. They always need human decisions and bias reviews."
+      },
+      {
+        "q": "How can we control AI costs?",
+        "a": "Route AI calls through one gateway, set monthly budgets and per-user limits, alert near the cap and review the cost log regularly."
+      }
+    ]
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "key": "hrm-logistics",
+  "published": "2026-03-29",
+  "updated": "2026-12-20",
+  "cover": "mobileCheckin",
+  "modules": [
+    "attendance",
+    "mobile"
+  ],
+  "related": [
+    "gps-attendance",
+    "attendance-methods",
+    "hrm-retail-part-time"
+  ],
+  "vi": {
+    "slug": "phan-mem-nhan-su-cho-doanh-nghiep-logistics-quan-ly-nhan-vien-giao-nhan",
+    "title": "Phần mềm nhân sự cho logistics: quản lý nhân viên giao nhận",
+    "description": "Quản lý nhân sự logistics: chấm công di động cho nhân viên giao nhận, tài xế, kho ca đêm; tính lương theo chuyến, đơn; hợp đồng shipper và giữ chân lao động.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trong một doanh nghiệp giao nhận, phần lớn nhân viên không bao giờ ngồi ở văn phòng. Nhân viên giao hàng xuất phát từ bưu cục lúc 7 giờ, chạy tuyến cả ngày; tài xế xe tải đi liên tỉnh qua đêm; công nhân kho chia ca để xử lý hàng theo đợt xe về. Quản lý nhân sự cho lực lượng phân tán như vậy khác hẳn công ty văn phòng: chấm công phải làm trên điện thoại hoặc tại điểm tập kết, lương gắn với sản lượng giao, và tỷ lệ nghỉ việc thường cao. Bài viết này đi qua những đặc thù đó, cách tổ chức chấm công, tính lương, các lưu ý pháp lý và tiêu chí chọn phần mềm nhân sự cho doanh nghiệp logistics."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao quản lý nhân sự logistics khác công ty văn phòng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhiều nhóm lao động với chế độ khác nhau: nhân viên giao nhận theo tuyến, tài xế đường dài, công nhân kho làm ca, nhân viên điều phối văn phòng.",
+          "Làm việc phân tán: hàng chục bưu cục, kho trung chuyển, điểm tập kết ở nhiều tỉnh; không có một máy chấm công chung.",
+          "Lương gắn với sản lượng: số đơn giao thành công, số chuyến, số km, tỷ lệ giao lần đầu thành công, phạt hoàn hàng theo quy chế.",
+          "Cao điểm theo mùa: các đợt khuyến mãi lớn, Tết làm khối lượng tăng nhiều lần; doanh nghiệp tăng ca, thuê thêm lao động thời vụ.",
+          "Tỷ lệ nghỉ việc cao và cạnh tranh lao động trực tiếp với các nền tảng giao hàng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công cho nhân viên giao nhận và tài xế"
+      },
+      {
+        "type": "p",
+        "text": "Mục tiêu của chấm công trong logistics không phải theo dõi từng bước di chuyển, mà là xác nhận người lao động bắt đầu và kết thúc ngày làm việc ở đúng nơi, đúng giờ, làm căn cứ tính công và giờ làm thêm. Một số mô hình:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "logistics-attendance",
+          "kind": "matrix",
+          "title": "Cách chấm công phù hợp cho từng nhóm lao động",
+          "caption": "Mỗi nhóm lao động logistics có điểm bắt đầu và kết thúc ngày làm việc khác nhau, nên cách chấm công cũng khác.",
+          "alt": "Bảng gợi ý cách chấm công cho nhân viên giao nhận, tài xế đường dài, công nhân kho ca đêm và điều phối văn phòng theo phương thức, nơi chấm và lưu ý.",
+          "corner": "Nhóm lao động",
+          "columns": [
+            "Phương thức",
+            "Nơi chấm",
+            "Lưu ý"
+          ],
+          "rows": [
+            {
+              "label": "Giao nhận theo tuyến",
+              "cells": [
+                "GPS trên điện thoại",
+                "Bưu cục đầu, cuối ngày",
+                "Ảnh, thiết bị đã duyệt"
+              ]
+            },
+            {
+              "label": "Tài xế đường dài",
+              "cells": [
+                "GPS, đơn công tác",
+                "Kho đi, kho đến",
+                "Giới hạn giờ lái xe"
+              ]
+            },
+            {
+              "label": "Công nhân kho",
+              "cells": [
+                "Máy chấm công",
+                "Cổng kho",
+                "Ca đêm, ca gãy"
+              ]
+            },
+            {
+              "label": "Điều phối",
+              "cells": [
+                "Máy hoặc Wifi",
+                "Văn phòng",
+                "Giờ hành chính"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Với chấm công GPS, hãy đặt điểm chấm công cho từng bưu cục với bán kính hợp lý (thường vài chục đến vài trăm mét tùy mặt bằng), yêu cầu ảnh khi chấm, chỉ chấp nhận thiết bị đã đăng ký và dùng giờ máy chủ thay vì giờ trên điện thoại. Trường hợp nhân viên chấm ngoài vùng vì lý do chính đáng (giao đơn cuối ở xa, kết thúc tại kho khác), hệ thống nên cho phép gửi giải trình để quản lý duyệt thay vì từ chối thẳng."
+      },
+      {
+        "type": "h3",
+        "text": "Thời gian làm việc của tài xế"
+      },
+      {
+        "type": "p",
+        "text": "Tài xế ô tô kinh doanh vận tải ngoài Bộ luật Lao động còn chịu quy định riêng về thời gian lái xe tại Điều 64 Luật Trật tự, an toàn giao thông đường bộ 2024 (đã được sửa đổi, bổ sung), trong đó có giới hạn thời gian lái xe liên tục không quá 4 giờ. Lịch chạy xe cần tính trước điểm nghỉ, người lái thay; giờ làm thêm vẫn phải nằm trong giới hạn của Điều 107 Bộ luật Lao động 2019. Do quy định về giới hạn theo ngày, theo tuần đã có thay đổi, doanh nghiệp nên đối chiếu văn bản hiện hành trước khi lập quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Tính lương theo sản lượng: đơn, chuyến, km"
+      },
+      {
+        "type": "p",
+        "text": "Lương nhân viên giao nhận thường có ba phần: lương cơ bản (không thấp hơn lương tối thiểu vùng khi làm đủ thời giờ làm việc bình thường), phần sản lượng và các khoản phụ cấp, thưởng, khấu trừ theo quy chế. Ví dụ giả định cho một nhân viên giao hàng ở vùng I:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương cơ bản: 5.500.000 đồng một tháng cho 26 ngày công (cao hơn mức tối thiểu vùng I 5.310.000 đồng theo Nghị định 293/2025/NĐ-CP).",
+          "Đơn giá sản lượng: 3.000 đồng mỗi đơn giao thành công trong 1.200 đơn đầu tiên, 4.000 đồng mỗi đơn từ đơn thứ 1.201.",
+          "Tháng có 1.450 đơn thành công: phần sản lượng = 1.200 × 3.000 + 250 × 4.000 = 4.600.000 đồng.",
+          "Phụ cấp xăng xe, điện thoại theo quy chế; thưởng tỷ lệ giao lần đầu thành công trên 95%.",
+          "Tổng thu nhập trước bảo hiểm và thuế khoảng 10–11 triệu đồng tùy phụ cấp, thưởng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+      },
+      {
+        "type": "p",
+        "text": "Điểm mấu chốt là dữ liệu sản lượng phải lấy từ hệ thống vận hành (quản lý vận đơn) theo kỳ, đã được đối chiếu, rồi mới đưa vào bảng lương. Nhập tay số đơn từ báo cáo của từng bưu cục là nguồn sai sót và tranh cãi lớn nhất. Ngoài ra, cần lưu ý: khoản “phạt” hoàn hàng, mất hàng phải tuân thủ quy định về bồi thường thiệt hại và trách nhiệm vật chất (Điều 129 Bộ luật Lao động 2019), không được phạt tiền thay cho xử lý kỷ luật."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "courier-pay",
+          "kind": "bars",
+          "title": "Cơ cấu thu nhập tháng của một nhân viên giao hàng",
+          "caption": "Phần sản lượng chiếm tỷ trọng lớn, nên số đơn thành công phải được lấy từ hệ thống vận hành đã đối chiếu, không nhập tay.",
+          "alt": "Biểu đồ cột ví dụ giả định về cơ cấu thu nhập tháng của nhân viên giao hàng: lương cơ bản 5,5 triệu, sản lượng 4,6 triệu, phụ cấp 1 triệu, thưởng chất lượng 0,5 triệu đồng.",
+          "note": "Ví dụ giả định",
+          "unit": "triệu đồng",
+          "items": [
+            {
+              "label": "Lương cơ bản",
+              "value": 5.5,
+              "tone": "muted"
+            },
+            {
+              "label": "Sản lượng 1.450 đơn",
+              "value": 4.6,
+              "tone": "accent"
+            },
+            {
+              "label": "Phụ cấp xăng, điện thoại",
+              "value": 1
+            },
+            {
+              "label": "Thưởng chất lượng",
+              "value": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Shipper là nhân viên hay đối tác?"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp ký “hợp đồng hợp tác” hoặc “hợp đồng dịch vụ” với nhân viên giao hàng để giảm chi phí bảo hiểm. Cần lưu ý: theo Điều 13 Bộ luật Lao động 2019, nếu hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động. Những dấu hiệu dễ bị xem là quan hệ lao động: doanh nghiệp xếp ca, quy định giờ có mặt, giao tuyến, đánh giá và kỷ luật theo nội quy. Khi đó, doanh nghiệp có nghĩa vụ đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và chịu rủi ro truy thu nếu bị thanh tra. Nếu thực sự áp dụng mô hình đối tác, quan hệ đó phải được vận hành đúng bản chất: đối tác tự quyết định thời gian, nhận đơn theo nhu cầu, không chịu nội quy lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Giữ chân nhân viên giao nhận"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Minh bạch thu nhập: nhân viên xem được số đơn, số tiền sản lượng của từng ngày trên điện thoại, không phải chờ cuối tháng.",
+          "Trả lương đúng hạn, có kênh phản ánh khi thấy thiếu đơn, có người xử lý trong vài ngày.",
+          "Tuyến ổn định và công bằng: phân tuyến theo khối lượng thực tế, luân chuyển tuyến khó.",
+          "Ghi nhận và lộ trình: từ giao nhận lên trưởng nhóm, điều phối, quản lý bưu cục.",
+          "Chăm sóc an toàn: trang bị bảo hộ, bảo hiểm tai nạn, quy định nghỉ khi thời tiết xấu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi chọn phần mềm nhân sự cho logistics"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chọn phần mềm chấm công GPS không có cơ chế chống vị trí giả lập và không kiểm soát thiết bị, dẫn đến chấm công hộ.",
+          "Không có cách đưa sản lượng từ hệ thống vận hành vào bảng lương, buộc kế toán nhập tay hàng nghìn dòng.",
+          "Không phân quyền theo bưu cục, vùng: trưởng bưu cục thấy dữ liệu của cả công ty.",
+          "Bỏ qua ứng dụng di động cho nhân viên: xem lịch, chấm công, xem phiếu lương, gửi đơn đều phải làm trên điện thoại."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HROnline hỗ trợ doanh nghiệp logistics như thế nào"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 có chấm công GPS với điểm chấm công và bán kính riêng, vùng cảnh báo cho phép giải trình chờ duyệt, kiểm tra Wifi, IP, thiết bị đã duyệt (một máy một người), phát hiện vị trí giả lập, sai số và di chuyển bất thường, ảnh bắt buộc, giờ chấm theo giờ máy chủ. Công nhân kho có thể chấm bằng máy chấm công tự đẩy dữ liệu hoặc nhập file từ máy. Đơn công tác ghi nơi đến, phương tiện và phụ phí công tác. Bảng lương động cho phép cột nhập tay hoặc import sản lượng theo kỳ và công thức tính theo bậc; lương sản phẩm ghi nhận sản lượng nhân đơn giá theo nơi làm. Nhân viên xem lịch làm, bảng công, phiếu lương và gửi phản ánh trên giao diện điện thoại. HROnline không phải hệ thống quản lý vận đơn; số đơn, số chuyến được đưa vào từ hệ thống vận hành của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Nguồn tham khảo"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bộ luật Lao động 2019: Điều 13 (hợp đồng lao động), Điều 107 (làm thêm giờ), Điều 129 (bồi thường thiệt hại).",
+          "Luật Trật tự, an toàn giao thông đường bộ 2024 (đã được sửa đổi, bổ sung), Điều 64 về thời gian làm việc của người lái xe.",
+          "Nghị định 293/2025/NĐ-CP về mức lương tối thiểu, áp dụng từ 1/1/2026. Đối chiếu văn bản hiện hành trước khi áp dụng."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chấm công GPS có xâm phạm quyền riêng tư của nhân viên giao hàng không?",
+        "a": "Chấm công GPS chỉ ghi nhận vị trí tại thời điểm chấm vào, chấm ra để xác định nơi làm việc, không phải theo dõi liên tục. Doanh nghiệp nên quy định rõ trong nội quy mục đích thu thập, phạm vi sử dụng dữ liệu vị trí và thông báo cho người lao động."
+      },
+      {
+        "q": "Ký hợp đồng dịch vụ với shipper có tránh được nghĩa vụ đóng bảo hiểm không?",
+        "a": "Không chắc. Nếu nội dung thực tế có trả lương và có sự quản lý, điều hành, giám sát của doanh nghiệp, quan hệ đó được coi là hợp đồng lao động theo Điều 13 Bộ luật Lao động 2019, kéo theo nghĩa vụ bảo hiểm bắt buộc."
+      },
+      {
+        "q": "Lương theo sản lượng có phải bảo đảm lương tối thiểu vùng không?",
+        "a": "Có. Tiền lương trả cho người lao động làm đủ thời giờ làm việc bình thường và hoàn thành định mức không được thấp hơn mức lương tối thiểu vùng, kể cả khi trả theo sản phẩm hay khoán."
+      },
+      {
+        "q": "Làm sao đưa số đơn giao thành công vào bảng lương?",
+        "a": "Cách an toàn là xuất số liệu sản lượng đã đối chiếu từ hệ thống quản lý vận đơn theo mã nhân viên và kỳ lương, rồi import vào cột sản lượng của bảng lương; mọi chỉnh sửa sau đó nên có lý do và lịch sử."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hrm-logistics",
+    "title": "HR software for logistics: managing couriers and delivery staff",
+    "description": "People management in logistics: mobile attendance for couriers, drivers and night-shift warehouse staff; pay per delivery or trip; contractor risk and retention.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "In a delivery company most employees never sit in an office. Couriers leave the hub at 7 a.m. and ride their routes all day; truck drivers run overnight between provinces; warehouse workers split into shifts to process freight as trucks arrive. Managing such a dispersed workforce is very different from an office: attendance happens on phones or at depots, pay is tied to delivery volume and turnover is high. This article covers those specifics, how to organise attendance and pay, the legal points and how to choose HR software for logistics."
+      },
+      {
+        "type": "h2",
+        "text": "Why logistics HR differs from office HR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Several workforce groups with different regimes: route couriers, long-haul drivers, shift-based warehouse staff and office dispatchers.",
+          "Dispersed work: dozens of hubs, cross-docks and depots across provinces; no single time clock.",
+          "Pay tied to output: successful deliveries, trips, kilometres, first-attempt success rate, deductions for returns under company rules.",
+          "Seasonal peaks: big sales campaigns and Lunar New Year multiply volume; companies add overtime and seasonal workers.",
+          "High turnover and direct competition for workers with delivery platforms."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Attendance for couriers and drivers"
+      },
+      {
+        "type": "p",
+        "text": "The aim of attendance in logistics is not to track every movement but to confirm that the employee starts and ends the working day at the right place and time, as the basis for working days and overtime. Typical models:"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "logistics-attendance",
+          "kind": "matrix",
+          "title": "Attendance methods for each workforce group",
+          "caption": "Each logistics group starts and ends its day at different places, so attendance methods differ too.",
+          "alt": "Table suggesting attendance methods for route couriers, long-haul drivers, night-shift warehouse staff and dispatchers by method, location and notes.",
+          "corner": "Workforce group",
+          "columns": [
+            "Method",
+            "Where",
+            "Notes"
+          ],
+          "rows": [
+            {
+              "label": "Route couriers",
+              "cells": [
+                "Mobile GPS",
+                "Hub, start and end",
+                "Photo, approved device"
+              ]
+            },
+            {
+              "label": "Long-haul drivers",
+              "cells": [
+                "GPS, trip request",
+                "Origin, destination",
+                "Driving-time limits"
+              ]
+            },
+            {
+              "label": "Warehouse staff",
+              "cells": [
+                "Time clock",
+                "Warehouse gate",
+                "Night and split shifts"
+              ]
+            },
+            {
+              "label": "Dispatchers",
+              "cells": [
+                "Clock or Wi-Fi",
+                "Office",
+                "Office hours"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "For GPS attendance, set a check-in point per hub with a sensible radius (typically tens to a few hundred metres depending on the site), require a photo, accept only registered devices and use server time rather than phone time. When someone clocks in outside the zone for a legitimate reason (last delivery far away, ending at another depot), the system should allow an explanation for manager approval rather than rejecting it outright."
+      },
+      {
+        "type": "h3",
+        "text": "Drivers' working time"
+      },
+      {
+        "type": "p",
+        "text": "Commercial drivers are subject not only to the Labour Code but also to Article 64 of the 2024 Law on Road Traffic Order and Safety (as amended), which among other things limits continuous driving to four hours. Route plans should schedule rest stops and relief drivers in advance; overtime must still respect Article 107 of the 2019 Labour Code. Because the daily and weekly limits have been amended, check the current text before writing your policy."
+      },
+      {
+        "type": "h2",
+        "text": "Output-based pay: deliveries, trips, kilometres"
+      },
+      {
+        "type": "p",
+        "text": "Courier pay usually has three parts: base pay (not below the regional minimum wage for full normal hours), an output component, and allowances, bonuses and deductions under company rules. A hypothetical example for a courier in Region I:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Base pay: VND 5,500,000 a month for 26 working days (above the Region I minimum of VND 5,310,000 under Decree 293/2025/ND-CP).",
+          "Output rate: VND 3,000 per successful delivery for the first 1,200, VND 4,000 per delivery from the 1,201st.",
+          "A month with 1,450 successful deliveries: output pay = 1,200 × 3,000 + 250 × 4,000 = VND 4,600,000.",
+          "Fuel and phone allowances under company rules; bonus for a first-attempt success rate above 95%.",
+          "Gross earnings before insurance and tax of roughly VND 10–11 million depending on allowances and bonuses."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
+      },
+      {
+        "type": "p",
+        "text": "The key is that output data comes from the operations (waybill) system per period, reconciled, before entering payroll. Keying delivery counts from each hub's report is the biggest source of errors and disputes. Note also that deductions for returns or lost goods must follow the rules on compensation for damage (Article 129 of the 2019 Labour Code); fines cannot replace labour discipline."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "courier-pay",
+          "kind": "bars",
+          "title": "Monthly earnings structure of a courier",
+          "caption": "Output pay is a large share, so successful deliveries must come from the reconciled operations system, not manual entry.",
+          "alt": "Hypothetical bar chart of a courier's monthly earnings: base pay VND 5.5 million, output 4.6 million, allowances 1 million, quality bonus 0.5 million.",
+          "note": "Hypothetical example",
+          "unit": "VND million",
+          "items": [
+            {
+              "label": "Base pay",
+              "value": 5.5,
+              "tone": "muted"
+            },
+            {
+              "label": "Output, 1,450 drops",
+              "value": 4.6,
+              "tone": "accent"
+            },
+            {
+              "label": "Fuel, phone allowance",
+              "value": 1
+            },
+            {
+              "label": "Quality bonus",
+              "value": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Are couriers employees or contractors?"
+      },
+      {
+        "type": "p",
+        "text": "Many companies sign “cooperation” or “service” agreements with couriers to reduce insurance costs. Be careful: under Article 13 of the 2019 Labour Code, an agreement with a different name is still a labour contract if it involves paid work under one party's management, direction and supervision. Signs that point to employment: the company sets shifts, required attendance times, assigns routes, and evaluates and disciplines under internal rules. The company then owes social, health and unemployment insurance and risks back-payment on inspection. If a contractor model is genuinely used, it must operate as such: contractors decide their own time, accept jobs as they wish and are not subject to labour rules."
+      },
+      {
+        "type": "h2",
+        "text": "Retaining couriers"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Transparent earnings: couriers see daily delivery counts and output pay on their phones instead of waiting until month end.",
+          "Pay on time, with a channel to query missing deliveries and someone resolving it within days.",
+          "Stable, fair routes: allocate by actual volume and rotate difficult routes.",
+          "Recognition and a career path: from courier to team lead, dispatcher and hub manager.",
+          "Safety: protective equipment, accident insurance, rules for stopping in severe weather."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes when choosing HR software for logistics"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "GPS attendance without fake-location detection or device control, which invites buddy punching.",
+          "No way to bring output from the operations system into payroll, forcing accountants to key thousands of lines.",
+          "No access scoping by hub or region: hub managers see company-wide data.",
+          "Ignoring the employee mobile experience: schedules, clock-in, payslips and requests all need to work on a phone."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How HROnline supports logistics companies"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline 2.0 offers GPS attendance with per-site check-in points and radius, a warning zone that allows explanations for approval, Wi-Fi and IP checks, approved devices (one device per person), detection of mock locations, poor accuracy and implausible movement, mandatory photos and server-side timestamps. Warehouse staff can use time clocks that push data or file imports from the device. Business-trip requests record destination, transport and trip expenses. The formula-driven payroll accepts per-period input columns or imported output figures with tiered formulas, and piece-rate pay records quantity times rate by work location. Employees see schedules, timesheets and payslips and raise queries on the mobile interface. HROnline is not a waybill system; delivery and trip counts come from your operations system."
+      },
+      {
+        "type": "h2",
+        "text": "References"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Labour Code 2019: Article 13 (labour contracts), Article 107 (overtime), Article 129 (compensation for damage).",
+          "Law on Road Traffic Order and Safety 2024 (as amended), Article 64 on drivers' working time.",
+          "Decree 293/2025/ND-CP on minimum wages, effective 1 January 2026. Check the current text before applying."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does GPS attendance invade couriers' privacy?",
+        "a": "GPS attendance only records location at clock-in and clock-out to confirm the workplace; it is not continuous tracking. Companies should state the purpose and use of location data in their internal rules and inform employees."
+      },
+      {
+        "q": "Does a service agreement with couriers avoid insurance obligations?",
+        "a": "Not necessarily. If the actual relationship involves pay and the company's management, direction and supervision, it is a labour contract under Article 13 of the 2019 Labour Code, with compulsory insurance obligations."
+      },
+      {
+        "q": "Must output-based pay respect the regional minimum wage?",
+        "a": "Yes. Pay for an employee who works full normal hours and meets the agreed norm must not fall below the regional minimum wage, even when paid by piece or by output."
+      },
+      {
+        "q": "How do successful deliveries get into payroll?",
+        "a": "The safe approach is to export reconciled output by employee code and pay period from the waybill system and import it into the payroll output column; any later change should carry a reason and history."
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+import type { AgentCode, ArticleKey, IndustryKey, SolutionKey, StoryKey } from '../i18n/routes';
+import type { ShotId } from './shots';
+
+/**
+ * CONTENT CONTRACT (see docs/content-contract.md). VI files define the data; EN files must have the identical shape.
+ * Only describe what HrOnline 2.0 (/home/user/hronline2) actually does. Never mark something "live" that the app does not do.
+ */
+export type FeatureStatus = 'live' | 'partial' | 'roadmap';
+
+export interface FeatureItem { text: string; status: FeatureStatus }
+export interface FeatureGroup { title: string; status?: FeatureStatus; items: (string | FeatureItem)[] }
+export interface Benefit { title: string; text: string }
+export interface Faq { q: string; a: string }
+
+/** A module (feature) page: /tinh-nang-cham-cong.html … */
+export interface SolutionContent {
+  key: SolutionKey;
+  /** Module family shown above the name, e.g. "Nhân sự cốt lõi", "Chấm công & Tiền lương", "AI HRM". */
+  product: string;
+  name: string; // menu / card name, e.g. "Chấm công"
+  short: string; // card description (1 sentence, ≤ 140 chars)
+  metaTitle: string; // ≤ 65 chars incl. "| HROnline"
+  metaDescription: string; // 140–160 chars
+  eyebrow: string;
+  heroTitle: string;
+  heroLead: string;
+  highlights: string[]; // exactly 3 short proof points in the hero
+  groups: FeatureGroup[]; // 3–6 groups of real features
+  benefits: Benefit[]; // 3–4
+  flowTitle: string;
+  flow: string[]; // 4–7 steps of the business flow
+  shots: ShotId[]; // 2–5 real screenshots; first = hero
+  /** AI agents that work in this module (optional). */
+  agents?: AgentCode[];
+  notes?: string[]; // honest scope notes (what needs configuration, roadmap items…)
+  related: SolutionKey[]; // 3
+  faq?: Faq[]; // 3–5, shown on page + FAQPage JSON-LD
+}
+
+/** An industry page: /giai-phap-phan-mem-nhan-su-nganh-san-xuat … */
+export interface IndustryContent {
+  key: IndustryKey;
+  name: string;
+  short: string;
+  metaTitle: string;
+  metaDescription: string;
+  heroTitle: string;
+  heroLead: string;
+  /** Workforce characteristics of the industry (2–4 short paragraphs/bullets). */
+  context: string[];
+  /** Pain points, each paired with how HROnline handles it (3–5). */
+  pains: { title: string; text: string; answer: string }[];
+  /** Industry-specific HR operations HROnline supports (e.g. 3-shift rosters, piece-rate pay) (3–6). */
+  operations: Benefit[];
+  /** Short paragraph(s) describing the overall solution. */
+  solution: string[];
+  modules: SolutionKey[]; // 4–8 relevant modules
+  agents?: AgentCode[];
+  benefits: Benefit[]; // 3–4
+  /** Questions management can answer from HROnline data – no customer claims. */
+  questions: string[];
+  shot: ShotId; // hero
+  gallery: ShotId[]; // 3 other real screenshots
+  faq?: Faq[];
+}
+
+/**
+ * AI agents. Modes are the real ones of HrOnline 2.0 (ai.AgentSetting.Mode 0–3): off · assist · semi-auto · auto.
+ * No agent ever approves, signs, pays, changes salary/contracts, deletes or sends anything outside (db/0082_ai_agents.sql).
+ */
+export type AgentMode = 'off' | 'assist' | 'semi' | 'auto';
+export type AgentIcon = 'director' | 'profile' | 'contract' | 'clock' | 'leave' | 'payroll' | 'insurance' | 'tax' | 'recruit'
+  | 'training' | 'kpi' | 'okr' | 'task' | 'knowledge';
+export interface AgentCard {
+  code: AgentCode;
+  icon: AgentIcon;
+  name: string; // e.g. "Agent Chấm công"
+  module: SolutionKey; // module it belongs to
+  short: string; // one sentence for cards/menus
+  trigger: string; // when it runs (schedule / event / on demand)
+  does: string[]; // 2–4 things it checks / proposes
+  never: string; // its hard limit in one sentence
+}
+export interface AgentGroup { title: string; lead: string; agents: AgentCard[] }
+export interface AgentDetail {
+  summary: string; // hero lead + meta description (≤ 160 chars)
+  who: string; // who receives the result
+  reads: string[]; // data it reads (plain language)
+  checks: string[]; // what it detects / analyses
+  proposes: string[]; // proposals it can create (internal actions waiting for approval)
+  result: string[]; // what the person receives after a run
+  example: string[]; // illustrative scenario with demo data, 3–5 steps
+  shot?: ShotId;
+  faq?: Faq[];
+}
+export interface AgentsContent {
+  groups: AgentGroup[];
+  details: Record<AgentCode, AgentDetail>;
+}
+
+/** Customer stories & company news kept from the old site (only what the old site states). */
+export interface StoryContent {
+  key: StoryKey;
+  kind: 'case' | 'news';
+  title: string;
+  metaDescription: string;
+  customer: string; // customer or event name
+  industry: string; // free text label, e.g. "Nhà hàng – F&B"
+  industryKey?: IndustryKey;
+  date: string; // ISO yyyy-mm-dd (old site publish date)
+  /** Optional cover: a real HrOnline 2.0 screenshot id (never the old system's images). */
+  cover?: ShotId;
+  /** Optional customer logo file under /images/customers/ (only logos the old site published). */
+  logo?: string;
+  summary: string;
+  challenge: string[];
+  solution: string[];
+  results: string[]; // only claims stated on the old site; may be empty
+  modules: SolutionKey[];
+}
+export type StoriesContent = Record<StoryKey, StoryContent>;
+
+export type { ArticleBlock, ArticleFaq } from './articles';
+export interface ArticleContent {
+  key: ArticleKey;
+  title: string;
+  description: string;
+  category: string;
+  author: string;
+  published: string; // ISO date
+  updated?: string;
+  readingMinutes: number;
+  cover: ShotId;
+  related: ArticleKey[];
+  modules: SolutionKey[];
+}

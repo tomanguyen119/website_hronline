@@ -1,0 +1,520 @@
+{
+ "key": "severance-and-job-loss-allowance",
+ "published": "2026-11-16",
+ "cover": "payrollItems",
+ "modules": [
+  "payroll",
+  "core-hr"
+ ],
+ "related": [
+  "unemployment-insurance",
+  "lawful-dismissal-process",
+  "employee-unilateral-termination",
+  "closing-social-insurance-books",
+  "pit-exempt-income"
+ ],
+ "vi": {
+  "slug": "tro-cap-thoi-viec-va-tro-cap-mat-viec",
+  "title": "Trợ cấp thôi việc và trợ cấp mất việc: điều kiện, cách tính 2026",
+  "description": "Trợ cấp thôi việc và trợ cấp mất việc làm theo Điều 46, 47 Bộ luật Lao động 2019: điều kiện, thời gian tính, lương làm căn cứ và ví dụ tính có trừ BHTN.",
+  "category": "labor-law",
+  "author": "Đội ngũ HROnline",
+  "readingMinutes": 10,
+  "body": [
+   {
+    "type": "p",
+    "text": "Trợ cấp thôi việc và trợ cấp mất việc là hai khoản người sử dụng lao động chi trả khi chấm dứt hợp đồng, nhưng thường bị nhầm lẫn với nhau và với trợ cấp thất nghiệp. Sai lầm phổ biến nhất là tính trên toàn bộ thời gian làm việc mà quên trừ thời gian đã tham gia bảo hiểm thất nghiệp, hoặc ngược lại cho rằng nhân viên đã đóng BHTN thì không bao giờ được trợ cấp. Bài viết hệ thống quy định tại Điều 46, 47 Bộ luật Lao động 2019 (Luật số 45/2019/QH14) và Nghị định 145/2020/NĐ-CP: khi nào phải trả, cách xác định thời gian làm việc để tính, tiền lương làm căn cứ, ba ví dụ tính chi tiết và lưu ý về thuế."
+   },
+   {
+    "type": "h2",
+    "text": "Phân biệt trợ cấp thôi việc, trợ cấp mất việc và trợ cấp thất nghiệp"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "three-allowances",
+     "kind": "matrix",
+     "title": "So sánh ba khoản trợ cấp khi chấm dứt hợp đồng",
+     "caption": "Tóm tắt theo Bộ luật Lao động 2019 và Luật Việc làm 2025; điều kiện chi tiết xem văn bản gốc.",
+     "alt": "Bảng so sánh: trợ cấp thôi việc do doanh nghiệp trả nửa tháng lương mỗi năm; trợ cấp mất việc làm do doanh nghiệp trả một tháng lương mỗi năm, tối thiểu hai tháng; trợ cấp thất nghiệp do quỹ BHTN trả 60% bình quân lương đóng BHTN.",
+     "corner": "Khoản",
+     "columns": [
+      "Người trả",
+      "Mức hưởng",
+      "Khi nào"
+     ],
+     "rows": [
+      {
+       "label": "Trợ cấp thôi việc",
+       "cells": [
+        "Doanh nghiệp",
+        "1/2 tháng lương/năm",
+        "Chấm dứt HĐ hợp pháp"
+       ]
+      },
+      {
+       "label": "Trợ cấp mất việc làm",
+       "cells": [
+        "Doanh nghiệp",
+        "1 tháng/năm, tối thiểu 2",
+        "Cơ cấu, lý do kinh tế"
+       ]
+      },
+      {
+       "label": "Trợ cấp thất nghiệp",
+       "cells": [
+        "Quỹ BHTN",
+        "60% bình quân lương BHTN",
+        "Đủ điều kiện BHTN"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Thời gian người lao động đã tham gia BHTN được quỹ BHTN bảo vệ, nên doanh nghiệp không phải trả trợ cấp thôi việc hay mất việc cho khoảng thời gian đó. Bảo hiểm thất nghiệp được áp dụng từ năm 2009, vì vậy trợ cấp thôi việc chủ yếu còn phát sinh với người làm việc từ trước khi tham gia BHTN, thời gian làm việc chưa thuộc diện tham gia hoặc trường hợp doanh nghiệp không đóng BHTN."
+   },
+   {
+    "type": "h2",
+    "text": "Khi nào phải trả trợ cấp thôi việc?"
+   },
+   {
+    "type": "p",
+    "text": "Theo Điều 46, khi hợp đồng lao động chấm dứt theo các khoản 1, 2, 3, 4, 6, 7, 9 và 10 Điều 34 Bộ luật Lao động 2019, người sử dụng lao động trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên. Các trường hợp này gồm hết hạn hợp đồng, hoàn thành công việc, hai bên thỏa thuận chấm dứt, người lao động bị kết án tù, người lao động hoặc người sử dụng lao động đơn phương chấm dứt hợp pháp, và một số trường hợp khác."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Không trả khi người lao động đủ điều kiện hưởng lương hưu theo pháp luật về BHXH.",
+     "Không trả khi người lao động tự ý bỏ việc 05 ngày làm việc liên tục không có lý do chính đáng (trường hợp người sử dụng lao động được đơn phương chấm dứt không cần báo trước).",
+     "Không trả khi người lao động bị sa thải hoặc đơn phương chấm dứt hợp đồng trái pháp luật.",
+     "Trường hợp chấm dứt do thay đổi cơ cấu, công nghệ, lý do kinh tế, chia tách, sáp nhập thì áp dụng trợ cấp mất việc làm thay vì trợ cấp thôi việc."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Khi nào phải trả trợ cấp mất việc làm?"
+   },
+   {
+    "type": "p",
+    "text": "Theo Điều 47, người sử dụng lao động trả trợ cấp mất việc làm cho người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên mà bị mất việc làm do thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế (Điều 42), hoặc do chia, tách, hợp nhất, sáp nhập, bán, cho thuê, chuyển đổi loại hình, chuyển nhượng quyền sở hữu, quyền sử dụng tài sản (Điều 43). Mức trợ cấp là 1 tháng tiền lương cho mỗi năm làm việc nhưng ít nhất bằng 2 tháng tiền lương. Doanh nghiệp còn phải xây dựng phương án sử dụng lao động và thông báo trước cho cơ quan quản lý lao động cấp tỉnh, tổ chức đại diện người lao động theo thủ tục luật định."
+   },
+   {
+    "type": "h2",
+    "text": "Cách tính thời gian làm việc và tiền lương làm căn cứ"
+   },
+   {
+    "type": "h3",
+    "text": "Thời gian làm việc để tính trợ cấp"
+   },
+   {
+    "type": "p",
+    "text": "Thời gian làm việc để tính trợ cấp là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động, trừ đi thời gian đã tham gia BHTN theo quy định của pháp luật về việc làm và thời gian đã được chi trả trợ cấp thôi việc, trợ cấp mất việc làm trước đó. Nghị định 145/2020/NĐ-CP hướng dẫn chi tiết các khoảng thời gian được tính là thời gian làm việc thực tế (như thời gian thử việc, thời gian được cử đi học, thời gian nghỉ hưởng chế độ BHXH) và cách làm tròn: tháng lẻ ít hơn hoặc bằng 06 tháng được tính bằng 1/2 năm; trên 06 tháng được tính bằng 01 năm."
+   },
+   {
+    "type": "h3",
+    "text": "Tiền lương làm căn cứ"
+   },
+   {
+    "type": "p",
+    "text": "Tiền lương để tính trợ cấp là tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động thôi việc hoặc mất việc làm. Tiền lương theo hợp đồng gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác đã thỏa thuận, không chỉ là lương đóng bảo hiểm."
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "severance-calc",
+     "kind": "flow",
+     "title": "Các bước tính trợ cấp thôi việc",
+     "caption": "Trình tự tham khảo theo Điều 46 Bộ luật Lao động 2019 và Nghị định 145/2020/NĐ-CP.",
+     "alt": "Sơ đồ năm bước: xác định lý do chấm dứt, tổng thời gian làm việc thực tế, trừ thời gian tham gia BHTN và đã trả trợ cấp, làm tròn theo năm, nhân nửa tháng lương bình quân sáu tháng.",
+     "steps": [
+      {
+       "label": "Lý do chấm dứt",
+       "detail": "Thuộc trường hợp được hưởng?"
+      },
+      {
+       "label": "Tổng thời gian",
+       "detail": "Làm việc thực tế cho doanh nghiệp"
+      },
+      {
+       "label": "Trừ thời gian",
+       "detail": "Đã tham gia BHTN, đã trả trợ cấp"
+      },
+      {
+       "label": "Làm tròn",
+       "detail": "≤ 6 tháng = 1/2 năm; > 6 tháng = 1 năm"
+      },
+      {
+       "label": "Tính tiền",
+       "detail": "Số năm × 1/2 × lương bình quân 6 tháng"
+      }
+     ],
+     "highlight": 2
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Ba ví dụ tính trợ cấp"
+   },
+   {
+    "type": "p",
+    "text": "Các ví dụ dùng số liệu giả định, tiền lương bình quân 6 tháng theo hợp đồng là 18.000.000 đồng."
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ 1: trợ cấp thôi việc khi có thời gian chưa tham gia BHTN"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Anh A vào làm 01/01/2008, hai bên thỏa thuận chấm dứt hợp đồng ngày 31/10/2026; tham gia BHTN từ 01/01/2009 liên tục đến khi nghỉ.",
+     "Thời gian làm việc chưa tham gia BHTN: 01/2008 – 12/2008 = 12 tháng = 1 năm.",
+     "Trợ cấp thôi việc: 1 × 1/2 × 18.000.000 = 9.000.000 đồng."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ 2: trợ cấp mất việc làm áp dụng mức tối thiểu"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Cùng dữ liệu như anh A nhưng mất việc do doanh nghiệp tái cơ cấu theo Điều 42.",
+     "Thời gian tính trợ cấp vẫn là 1 năm sau khi trừ thời gian tham gia BHTN.",
+     "1 năm × 1 tháng = 1 tháng, thấp hơn mức tối thiểu, nên được 2 tháng: 2 × 18.000.000 = 36.000.000 đồng."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Ví dụ 3: toàn bộ thời gian đã tham gia BHTN"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Chị B vào làm 01/3/2020, chấm dứt theo thỏa thuận ngày 30/11/2026, tham gia BHTN đầy đủ toàn bộ thời gian.",
+     "Thời gian tính trợ cấp thôi việc bằng 0, doanh nghiệp không phải trả trợ cấp thôi việc.",
+     "Chị B có thể đề nghị hưởng trợ cấp thất nghiệp từ quỹ BHTN nếu đủ điều kiện theo Luật Việc làm 2025: 60% bình quân tiền lương đóng BHTN, tối đa 5 lần lương tối thiểu vùng."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Thời hạn chi trả và lưu ý về thuế"
+   },
+   {
+    "type": "p",
+    "text": "Theo Điều 48, các khoản trợ cấp phải được thanh toán trong 14 ngày làm việc kể từ ngày chấm dứt hợp đồng, có thể kéo dài nhưng không quá 30 ngày trong một số trường hợp như thay đổi cơ cấu, lý do kinh tế hoặc sáp nhập. Về thuế thu nhập cá nhân, trợ cấp thôi việc, trợ cấp mất việc làm chi theo mức quy định của Bộ luật Lao động không tính vào thu nhập chịu thuế; phần doanh nghiệp chi cao hơn mức luật định cần đối chiếu Luật Thuế TNCN số 109/2025/QH15 và văn bản hướng dẫn để xác định nghĩa vụ khấu trừ."
+   },
+   {
+    "type": "h2",
+    "text": "Những lỗi thường gặp"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Tính trên toàn bộ thâm niên mà không trừ thời gian tham gia BHTN.",
+     "Dùng lương đóng bảo hiểm thay cho tiền lương bình quân 6 tháng theo hợp đồng.",
+     "Trả trợ cấp thôi việc cho trường hợp đủ điều kiện hưởng lương hưu hoặc bị sa thải.",
+     "Áp dụng trợ cấp thôi việc thay cho trợ cấp mất việc khi chấm dứt vì tái cơ cấu, dẫn đến trả thiếu.",
+     "Không có quyết định chấm dứt ghi rõ căn cứ, khiến việc xác định loại trợ cấp không có cơ sở.",
+     "Chi trả quá hạn 14 ngày làm việc."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "HROnline hỗ trợ tính trợ cấp như thế nào"
+   },
+   {
+    "type": "p",
+    "text": "Trong HrOnline 2.0, quyết định thôi việc được lập và duyệt trên hệ thống, có danh sách bàn giao và tự áp dụng vào hồ sơ đúng ngày hiệu lực. Quá trình công tác, hợp đồng, phụ lục và quá trình tham gia bảo hiểm theo giai đoạn được lưu trên cùng hồ sơ, giúp HR xác định thời gian làm việc và thời gian tham gia BHTN để tính trợ cấp. Khoản trợ cấp có thể ghi nhận vào kỳ lương bằng phiếu khoản phát sinh và được giải thích trên phiếu lương."
+   },
+   {
+    "type": "h2",
+    "text": "Nguồn tham khảo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Bộ luật Lao động 2019 (Luật số 45/2019/QH14), Điều 34, 42, 43, 46, 47, 48.",
+     "Nghị định 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động về điều kiện lao động và quan hệ lao động.",
+     "Luật Việc làm 2025 (Luật số 74/2025/QH15).",
+     "Luật Thuế thu nhập cá nhân số 109/2025/QH15."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Trợ cấp thôi việc được tính như thế nào?",
+    "a": "Mỗi năm làm việc được nửa tháng tiền lương bình quân 6 tháng liền kề theo hợp đồng; thời gian tính là tổng thời gian làm việc thực tế trừ thời gian đã tham gia BHTN và thời gian đã được trả trợ cấp."
+   },
+   {
+    "q": "Đã đóng bảo hiểm thất nghiệp có được trợ cấp thôi việc không?",
+    "a": "Thời gian đã tham gia BHTN không được tính trợ cấp thôi việc. Nếu toàn bộ thời gian làm việc đều tham gia BHTN thì doanh nghiệp không phải trả trợ cấp thôi việc; người lao động có thể hưởng trợ cấp thất nghiệp nếu đủ điều kiện."
+   },
+   {
+    "q": "Trợ cấp mất việc làm tối thiểu bao nhiêu?",
+    "a": "Theo Điều 47 Bộ luật Lao động 2019, mỗi năm làm việc được 1 tháng tiền lương nhưng ít nhất bằng 2 tháng tiền lương."
+   },
+   {
+    "q": "Nhân viên nghỉ việc để nghỉ hưu có được trợ cấp thôi việc không?",
+    "a": "Không. Người lao động đủ điều kiện hưởng lương hưu không được trả trợ cấp thôi việc theo Điều 46."
+   },
+   {
+    "q": "Trợ cấp thôi việc có phải nộp thuế TNCN không?",
+    "a": "Khoản trợ cấp chi theo mức quy định của Bộ luật Lao động không tính vào thu nhập chịu thuế. Phần chi cao hơn mức luật định cần đối chiếu văn bản hướng dẫn thuế hiện hành."
+   }
+  ]
+ },
+ "en": {
+  "slug": "severance-and-job-loss-allowance",
+  "title": "Severance and job loss allowance in Vietnam: rules and calculation",
+  "description": "Severance and job loss allowance under Articles 46–47 of the 2019 Labour Code: eligibility, service period, salary basis and worked examples net of insurance.",
+  "category": "labor-law",
+  "author": "HROnline Team",
+  "readingMinutes": 9,
+  "body": [
+   {
+    "type": "p",
+    "text": "Severance allowance and job loss allowance are both paid by the employer when a contract ends, but they are often confused with each other and with unemployment benefit. The most common mistake is calculating on total service without deducting the period covered by unemployment insurance – or, conversely, assuming that anyone who paid unemployment insurance never receives an allowance. This article sets out Articles 46 and 47 of the 2019 Labour Code (No. 45/2019/QH14) and Decree 145/2020/ND-CP: when payment is due, how to determine service time, the salary basis, three worked examples and tax notes."
+   },
+   {
+    "type": "h2",
+    "text": "Severance, job loss allowance and unemployment benefit compared"
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "three-allowances",
+     "kind": "matrix",
+     "title": "Three payments on termination compared",
+     "caption": "Summary based on the 2019 Labour Code and the 2025 Employment Law; see the source texts for detailed conditions.",
+     "alt": "Comparison table: severance paid by the employer at half a month's salary per year; job loss allowance paid by the employer at one month per year, minimum two months; unemployment benefit paid by the insurance fund at 60% of average insured pay.",
+     "corner": "Payment",
+     "columns": [
+      "Paid by",
+      "Amount",
+      "When"
+     ],
+     "rows": [
+      {
+       "label": "Severance allowance",
+       "cells": [
+        "Employer",
+        "1/2 month per year",
+        "Lawful termination"
+       ]
+      },
+      {
+       "label": "Job loss allowance",
+       "cells": [
+        "Employer",
+        "1 month/year, min. 2",
+        "Restructuring, economic"
+       ]
+      },
+      {
+       "label": "Unemployment benefit",
+       "cells": [
+        "Unemployment fund",
+        "60% of insured pay",
+        "Eligible under the fund"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "p",
+    "text": "Time covered by unemployment insurance is protected by the fund, so the employer does not pay severance or job loss allowance for it. Unemployment insurance has applied since 2009, so severance now mainly arises for service before an employee joined the scheme, periods outside coverage, or where the employer failed to contribute."
+   },
+   {
+    "type": "h2",
+    "text": "When is severance allowance payable?"
+   },
+   {
+    "type": "p",
+    "text": "Under Article 46, when a labour contract ends under clauses 1, 2, 3, 4, 6, 7, 9 and 10 of Article 34, the employer pays severance to an employee who has worked regularly for 12 months or more. These cases include contract expiry, completion of work, mutual agreement, imprisonment of the employee, lawful unilateral termination by either party, and certain others."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Not payable when the employee qualifies for a pension under social insurance law.",
+     "Not payable when the employee is absent without good reason for five consecutive working days (a case where the employer may terminate without notice).",
+     "Not payable when the employee is dismissed for discipline or terminates unlawfully.",
+     "Termination for restructuring, technological change, economic reasons, division or merger triggers job loss allowance instead."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "When is job loss allowance payable?"
+   },
+   {
+    "type": "p",
+    "text": "Under Article 47, the employer pays job loss allowance to an employee with 12 months or more of regular work who loses the job because of structural or technological change or economic reasons (Article 42), or division, separation, consolidation, merger, sale, lease, conversion or transfer of ownership or use rights (Article 43). The amount is one month's salary per year of service, with a minimum of two months. The employer must also prepare a labour utilisation plan and notify the provincial labour authority and employee representatives in advance as the law requires."
+   },
+   {
+    "type": "h2",
+    "text": "Service period and salary basis"
+   },
+   {
+    "type": "h3",
+    "text": "Service period for the allowance"
+   },
+   {
+    "type": "p",
+    "text": "The service period is the total time actually worked for the employer, minus time covered by unemployment insurance and any period for which severance or job loss allowance was already paid. Decree 145/2020/ND-CP details what counts as actual work (such as probation, assigned study and leave on social insurance benefits) and the rounding rule: a remainder of up to six months counts as half a year, more than six months as a full year."
+   },
+   {
+    "type": "h3",
+    "text": "Salary basis"
+   },
+   {
+    "type": "p",
+    "text": "The salary basis is the average contractual salary of the six consecutive months before the employee leaves or loses the job. Contractual salary includes the job or title salary, salary allowances and other agreed supplements – not just the insured salary."
+   },
+   {
+    "type": "figure",
+    "figure": {
+     "id": "severance-calc",
+     "kind": "flow",
+     "title": "Steps to calculate severance allowance",
+     "caption": "Reference sequence under Article 46 of the 2019 Labour Code and Decree 145/2020/ND-CP.",
+     "alt": "Five-step flow: confirm the termination reason, total actual service, deduct unemployment insurance time and periods already paid, round to years, multiply by half the six-month average salary.",
+     "steps": [
+      {
+       "label": "Termination reason",
+       "detail": "Is it an eligible case?"
+      },
+      {
+       "label": "Total service",
+       "detail": "Actual work for the employer"
+      },
+      {
+       "label": "Deduct time",
+       "detail": "Unemployment insurance, prior payouts"
+      },
+      {
+       "label": "Round",
+       "detail": "≤ 6 months = 1/2 year; > 6 = 1 year"
+      },
+      {
+       "label": "Calculate",
+       "detail": "Years × 1/2 × six-month average"
+      }
+     ],
+     "highlight": 2
+    }
+   },
+   {
+    "type": "h2",
+    "text": "Three worked examples"
+   },
+   {
+    "type": "p",
+    "text": "The examples use hypothetical figures, with an average six-month contractual salary of VND 18,000,000."
+   },
+   {
+    "type": "h3",
+    "text": "Example 1: severance with service before unemployment insurance"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Mr A joined on 1 January 2008 and left by mutual agreement on 31 October 2026; he was covered by unemployment insurance continuously from 1 January 2009.",
+     "Service not covered: January–December 2008 = 12 months = 1 year.",
+     "Severance: 1 × 1/2 × 18,000,000 = VND 9,000,000."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Example 2: job loss allowance at the minimum"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Same facts, but Mr A loses his job in a restructuring under Article 42.",
+     "The service period is still one year after deducting covered time.",
+     "1 year × 1 month = 1 month, below the minimum, so he receives 2 months: 2 × 18,000,000 = VND 36,000,000."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Example 3: all service covered by unemployment insurance"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Ms B joined on 1 March 2020 and left by mutual agreement on 30 November 2026, with unemployment insurance for the whole period.",
+     "The severance service period is zero, so no severance is payable.",
+     "Ms B may claim unemployment benefit if eligible under the 2025 Employment Law: 60% of average insured pay, capped at five times the regional minimum wage."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Payment deadline and tax"
+   },
+   {
+    "type": "p",
+    "text": "Under Article 48, allowances must be paid within 14 working days of termination, extendable to no more than 30 days in cases such as restructuring, economic reasons or mergers. For personal income tax, severance and job loss allowances paid at the Labour Code level are not taxable income; amounts above the statutory level should be checked against PIT Law No. 109/2025/QH15 and its guidance to decide whether to withhold."
+   },
+   {
+    "type": "h2",
+    "text": "Common mistakes"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Calculating on total service without deducting unemployment insurance time.",
+     "Using the insured salary instead of the six-month average contractual salary.",
+     "Paying severance to someone eligible for a pension or dismissed for discipline.",
+     "Paying severance instead of job loss allowance in a restructuring, which underpays.",
+     "No termination decision stating the legal basis, leaving the allowance type unsupported.",
+     "Paying after the 14-working-day deadline."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "How HROnline supports allowance calculation"
+   },
+   {
+    "type": "p",
+    "text": "In HrOnline 2.0, termination decisions are prepared and approved in the system, carry a handover list and update the employee record on the effective date. Work history, contracts, annexes and insurance participation by period sit on the same record, helping HR determine service time and unemployment insurance coverage. The allowance can be recorded in the pay run as an ad hoc payroll item and is explained on the payslip."
+   },
+   {
+    "type": "h2",
+    "text": "References"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2019 Labour Code (No. 45/2019/QH14), Articles 34, 42, 43, 46, 47 and 48.",
+     "Decree 145/2020/ND-CP guiding the Labour Code on working conditions and labour relations.",
+     "2025 Employment Law (No. 74/2025/QH15).",
+     "Personal Income Tax Law No. 109/2025/QH15."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is severance allowance calculated in Vietnam?",
+    "a": "Half a month of the six-month average contractual salary for each year of service; service is total actual work minus time covered by unemployment insurance and periods already paid."
+   },
+   {
+    "q": "Does an employee who paid unemployment insurance get severance?",
+    "a": "Time covered by unemployment insurance is excluded. If all service was covered, no severance is payable, and the employee may claim unemployment benefit if eligible."
+   },
+   {
+    "q": "What is the minimum job loss allowance?",
+    "a": "Under Article 47 of the 2019 Labour Code, one month's salary per year of service, but at least two months' salary."
+   },
+   {
+    "q": "Does an employee retiring on a pension get severance?",
+    "a": "No. Employees eligible for a pension are excluded from severance under Article 46."
+   },
+   {
+    "q": "Is severance subject to personal income tax?",
+    "a": "Allowances paid at the Labour Code level are not taxable income. Amounts above the statutory level should be checked against current tax guidance."
+   }
+  ]
+ }
+}
