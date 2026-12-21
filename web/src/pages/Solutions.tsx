@@ -255,7 +255,7 @@ export function Solution({ page }: { page: PageDef }) {
               <ul className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
                 {s.benefits.map((b, i) => (
                   <li key={b.title} className="relative pl-14">
-                    <span className="absolute left-0 top-0 font-display text-[30px] font-extrabold leading-none text-brand-200" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="absolute left-0 top-0 font-display text-[30px] font-extrabold leading-none text-brand-400" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
                     <h3 className="font-display text-[17.5px] font-bold leading-snug text-ink">{b.title}</h3>
                     <p className="mt-2 max-w-[52ch] text-[15px] leading-[1.65] text-ink-muted">{b.text}</p>
                   </li>

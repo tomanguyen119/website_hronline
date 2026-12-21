@@ -27,8 +27,9 @@ export function BrowserFrame({ children, dark = false, className = '' }: { child
     <div className={`overflow-hidden rounded-xl border shadow-shot ${dark ? 'border-white/10 bg-navy-800' : 'border-slate-200 bg-white'} ${className}`}>
       <div className={`flex h-8 items-center gap-3 border-b px-3 ${dark ? 'border-white/10 bg-navy-700' : 'border-slate-200 bg-slate-50'}`} aria-hidden="true">
         <span className="flex gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]/80" /><span className="h-2.5 w-2.5 rounded-full bg-[#FEBC2E]/80" /><span className="h-2.5 w-2.5 rounded-full bg-[#28C840]/80" /></span>
-        <span className={`mx-auto hidden h-5 min-w-0 max-w-[60%] flex-1 items-center justify-center gap-1.5 rounded-md text-[11px] sm:flex ${dark ? 'bg-white/5 text-white/50' : 'bg-white text-ink-soft ring-1 ring-slate-200'}`}>
-          <Lock className="h-3 w-3" />{c.ui.browser.url}
+        {/* URL drawn with CSS content: decorative, so it never counts as text inside the zoom button's accessible name */}
+        <span data-url={c.ui.browser.url} className={`mx-auto hidden h-5 min-w-0 max-w-[60%] flex-1 items-center justify-center gap-1.5 rounded-md text-[11px] after:content-[attr(data-url)] sm:flex ${dark ? 'bg-white/5 text-white/75' : 'bg-white text-ink-soft ring-1 ring-slate-200'}`}>
+          <Lock className="h-3 w-3" />
         </span>
         <span className="w-[42px]" />
       </div>

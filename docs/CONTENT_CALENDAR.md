@@ -23,68 +23,44 @@ Quy trình đăng một đợt bài:
 
 ## 2. Nhịp đăng đề xuất
 
-- **2 bài/tuần** (thứ Ba và thứ Năm), đủ đều để Google thu thập thường xuyên mà không giảm chất lượng.
-- Mỗi tháng có 1 bài trụ cột (≥ 2.000 chữ, nhiều hình) và 7 bài vệ tinh liên kết về bài trụ cột.
-- Mỗi bài trỏ tới ít nhất 1 phân hệ (`modules`). Khối CTA theo ngữ cảnh cuối bài tự lấy phân hệ đầu tiên.
-- Bài nào cũng phải đối chiếu với `HRONLINE_FEATURE_INVENTORY.md` trước khi đăng. Chức năng chưa có thì ghi rõ "lộ trình".
+- **2 bài/tuần** (thứ Ba và thứ Năm): đủ đều để Google thu thập thường xuyên mà không giảm chất lượng.
+- Mỗi tháng 1 bài trụ cột (≥ 2.000 chữ, nhiều sơ đồ) và các bài vệ tinh liên kết về bài trụ cột.
+- Mỗi bài trỏ tới ít nhất 1 phân hệ (`modules`); khối CTA cuối bài tự lấy phân hệ đầu tiên.
+- Mọi con số pháp lý (lương tối thiểu vùng, mức đóng BHXH, biểu thuế TNCN, ngày nghỉ lễ…) phải đối chiếu văn bản gốc
+  trước khi đăng, ghi số hiệu văn bản và ngày hiệu lực. Thông tin chưa xác minh được thì không ghi số, hoặc ghi
+  "đối chiếu văn bản hiện hành". Chức năng HROnline chưa có thì ghi rõ "lộ trình", không mô tả như đã có.
 
-## 3. Phân bổ chủ đề hiện có (153 bài) và khoảng trống
+## 3. Hiện trạng: 200 bài song ngữ (đã xuất bản, 02/03/2026 – 19/12/2026)
 
-| Nhóm | Số bài | Ưu tiên đợt tới |
+| Chủ đề (`category`) | Số bài | Ghi chú khoảng trống |
 |---|---|---|
-| Quản trị doanh nghiệp xây dựng | 23 | thấp |
-| Tài chính & dòng tiền | 20 | trung bình |
-| Quản lý chi phí | 19 | trung bình: đã có bài trụ cột đa dự án |
-| Quản lý dự án | 18 | thấp |
-| Quản lý thi công | 18 | thấp |
-| Chuyển đổi số | 17 | trung bình |
-| Dự toán xây dựng | 16 | **cao**: đấu thầu và dự toán ít bài mới |
-| Quản lý mua hàng | 16 | trung bình |
-| AI trong ngành xây dựng | 6 | thấp: AI phần lớn đang ở lộ trình, viết thận trọng |
+| Quản trị nhân sự (`hr`) | 26 | |
+| Tiền lương (`payroll`) | 25 | |
+| Luật lao động (`labor-law`) | 24 | cập nhật khi Bộ luật Lao động sửa đổi có hiệu lực 01/3/2027 |
+| Hiệu suất, KPI/OKR (`performance`) | 23 | |
+| Chấm công, ca làm (`attendance`) | 21 | |
+| Chuyển đổi số (`digital`) | 20 | |
+| Tuyển dụng (`recruitment`) | 18 | |
+| BHXH, BHYT, BHTN (`social-insurance`) | 13 | **nên bổ sung** |
+| Đào tạo (`training`) | 11 | **nên bổ sung** |
+| Thuế TNCN (`pit`) | 11 | quyết toán 2026 (tháng 3–4/2027) |
+| AI trong nhân sự (`ai`) | 8 | **nên bổ sung**, chỉ mô tả tính năng AI đã có |
 
-## 4. Lịch mẫu 8 tuần (điền tiêu đề cụ thể khi lên kế hoạch)
+Kế hoạch chủ đề: `docs/article-plan.tsv` (bài 1–100) và `docs/article-plan-2.tsv` (bài 101–200).
+Bài đã nạp vào SQL Server (`web.Article`): 400 dòng (200 vi + 200 en), lệnh `tools/db/load-articles.sh`.
 
-| Tuần | Thứ Ba | Thứ Năm | Gắn với |
-|---|---|---|---|
-| 1 | Chi phí: dự báo chi phí hoàn thành (EAC) | Chuyển đổi số: lộ trình rời Excel theo giai đoạn | Trang so sánh |
-| 2 | Dòng tiền: kế hoạch thanh toán tuần | Mua hàng: so sánh báo giá nhà cung cấp | Checklist chi phí |
-| 3 | Chi phí: kiểm soát phát sinh, thay đổi | Thi công: nghiệm thu khối lượng | Bảng giá |
-| 4 | **Bài trụ cột**: kiểm soát chi phí đa dự án | Chuyển đổi số: chuẩn hóa danh mục trước ERP | Checklist ERP |
-| 5 | Tài chính: tạm ứng và thu hồi tạm ứng | Dự án: báo cáo tuần cho ban điều hành | Demo |
-| 6 | Chi phí: chi phí chung công trường | Mua hàng: kế hoạch mua theo tiến độ | Checklist chi phí |
-| 7 | Chuyển đổi số: phân quyền và nhật ký | Tài chính: công nợ nhà thầu phụ | Bảng giá |
-| 8 | **Bài trụ cột**: dòng tiền dự án xây dựng | Tổng kết câu hỏi thường gặp từ khách hàng | Demo |
+## 4. Mốc pháp lý cần cập nhật bài (theo dõi)
+
+| Mốc | Nội dung | Bài liên quan |
+|---|---|---|
+| 01/01/2027 | Lương tối thiểu vùng mới theo NĐ 399/2026/NĐ-CP (5,70 / 5,08 / 4,45 / 4,04 triệu đồng) | bài lương, BHXH, thử việc, lao động chưa thành niên |
+| 01/3/2027 | Bổ sung ngày nghỉ lễ 27/7, tổng 13 ngày (năm 2026: 12 ngày gồm 24/11 theo NQ 28/2026/QH16) | `public-holidays-paid-leave`, `working-hours-and-rest-rules`, `monthly-timesheet-reconciliation` |
+| 01/3/2027 | Luật An toàn, vệ sinh lao động sửa đổi (theo thông tin đã công bố) | `occupational-safety-duties` |
+| 01/01/2028 | Mức đóng quỹ bảo hiểm TNLĐ-BNN 0,5% (NĐ 424/2026; 0,3% đến 31/12/2027) | `occupational-accident-insurance` |
+| 03–04/2027 | Quyết toán thuế TNCN năm 2026 | bài nhóm `pit` |
 
 ## 5. Sau khi đăng
 
-- Gửi URL mới qua Google Search Console ("Kiểm tra URL" → "Yêu cầu lập chỉ mục").
-- Chia sẻ lên LinkedIn / Facebook / Zalo OA của công ty. Ảnh OG đã được tạo sẵn.
-- Sau 4–6 tuần, xem Search Console: bài có hiển thị nhưng CTR thấp thì sửa tiêu đề/mô tả. Bài không có hiển thị thì bổ sung liên kết nội bộ.
-
-## 6. Lịch đăng đợt 3 (50 bài, 21/12/2026 – 15/01/2027)
-
-Đăng các ngày làm việc trong 4 tuần, nghỉ 01/01/2027: 3 bài/ngày trong 12 ngày đầu, 2 bài/ngày trong 7 ngày cuối. Các chủ đề được xen kẽ; bài trụ cột đăng ngày đầu tiên. Bài liên quan chưa đến ngày đăng tự ẩn khỏi trang; mỗi bài khi lên đều có ít nhất 3 bài liên quan đã đăng.
-
-**Bài chỉ hiện sau khi website được build lại vào hoặc sau ngày đăng** (xem §1). Trên máy chủ production, việc này do `hronline-publish.timer` tự làm lúc 06:05 mỗi sáng (build lại, chuyển bản mới, nạp bài vào SQL) – xem `docs/DEPLOYMENT.md` bước 12.
-
-| Ngày | Bài |
-|---|---|
-| 21/12/2026 | Kiểm soát chi phí đa dự án: hướng dẫn toàn diện cho nhà thầu<br>Chi phí chung công trường: lập ngân sách và theo dõi theo tháng<br>Chi phí dở dang TK 154 theo công trình: tập hợp và kết chuyển giá vốn |
-| 22/12/2026 | BIM cho nhà thầu thi công: bắt đầu từ đâu để dùng được cho quản lý<br>Mục tiêu giảm phát thải và báo cáo ESG nháp cho dự án xây dựng<br>Chia gói thầu phụ từ dự toán: không giao trùng, rõ phần còn lại |
-| 23/12/2026 | Định khoản tự động từ chứng từ: vai trò, xem trước và bút toán đảo<br>BIM 4D: liên kết mô hình với tiến độ thi công đã xác nhận<br>Rà soát chi phí còn lại (cost to complete) hằng tháng theo hạng mục |
-| 24/12/2026 | Quản lý hệ số phát thải: nguồn, phiên bản và xác minh trong xây dựng<br>Phát sinh chưa được chủ đầu tư duyệt: kiểm soát rủi ro chi phí<br>Chấm điểm báo giá thầu phụ: đừng chỉ chọn giá rẻ nhất |
-| 25/12/2026 | Đối chiếu khối lượng BIM với BOQ: kiểm tra chéo cho QS<br>Khóa sổ cuối tháng doanh nghiệp xây dựng: checklist và khóa kỳ<br>Niêm phong báo giá thầu phụ: tách quyền mở, chống lộ giá |
-| 28/12/2026 | Doanh thu hợp đồng xây dựng: ghi nhận theo nghiệm thu hay tiến độ?<br>Quản lý phiên bản mô hình IFC: so sánh, liên kết mất, bản hiện hành<br>Quản lý công việc văn phòng công ty xây dựng: giao việc, hạn và Kanban |
-| 29/12/2026 | Chi phí máy thi công: ca máy, nhiên liệu, khấu hao, thuê ngoài<br>Quy trình công việc lặp lại và checklist mẫu cho doanh nghiệp xây dựng<br>Quyết toán, thanh lý hợp đồng thầu phụ: đối chiếu và giữ lại |
-| 30/12/2026 | Thiết kế quy trình phê duyệt chứng từ cho doanh nghiệp xây dựng<br>Kiểm soát phiên bản bản vẽ: tránh thi công theo bản vẽ cũ<br>Điểm dừng kiểm tra (hold point): lập kế hoạch và ghi kết quả |
-| 31/12/2026 | SLA phê duyệt và leo thang: duyệt nhanh mà không mất kiểm soát<br>Dự phòng ngân sách thi công: lập, giữ tập trung, giải phóng có duyệt<br>Gantt hay Kanban: chọn cách theo dõi công việc xây dựng phù hợp |
-| 04/01/2027 | Kiểm tra vật liệu đầu vào tại công trường: chứng chỉ, mẫu thử<br>Lộ trình rời Excel theo giai đoạn: phòng nào trước, khi nào dừng file<br>Trình duyệt bản vẽ thi công và vật liệu mẫu với chủ đầu tư |
-| 05/01/2027 | Ủy quyền phê duyệt khi vắng mặt: phạm vi, thời hạn và nhật ký<br>Phân loại mức bảo mật tài liệu dự án: ai được xem hồ sơ nào<br>Đường cong S dòng tiền dự án: đọc, lập và tìm khoảng thiếu vốn |
-| 06/01/2027 | Chuẩn hóa danh mục trước khi lên ERP: ai sở hữu, quy tắc tạo mới<br>Đối chiếu công nợ thầu phụ định kỳ: biên bản, chênh lệch, giữ lại<br>Họp an toàn đầu ca (toolbox talk): ghi nhận đủ để chứng minh |
-| 07/01/2027 | Công bố tài liệu cho chủ đầu tư: chọn phiên bản, thu hồi có lý do<br>Duyệt chứng từ trên điện thoại: đủ ngữ cảnh, an toàn, không duyệt mù |
-| 08/01/2027 | Đo hiệu quả sau triển khai ERP xây dựng: chỉ số trước và sau<br>Giấy phép làm việc cho công việc rủi ro cao trên công trường |
-| 11/01/2027 | Quản lý tài sản, công cụ dụng cụ xây dựng: điều động và kiểm kê<br>Điều khoản thanh toán nhà cung cấp và tác động lên dòng tiền dự án |
-| 12/01/2027 | Đo phát thải carbon công trình: dữ liệu hoạt động × hệ số<br>Hồ sơ năng lực nhà cung cấp, thầu phụ: duyệt trước khi mời báo giá |
-| 13/01/2027 | Câu hỏi thường gặp về ERP xây dựng: dữ liệu, triển khai, bảo mật<br>Theo dõi thuế GTGT theo công trình: đầu vào, đầu ra và tờ khai nháp |
-| 14/01/2027 | Chủ đầu tư phê duyệt trực tuyến: vai trò, xác thực lại và lưu vết<br>Khấu hao máy móc thiết bị thi công và phân bổ vào chi phí công trình |
-| 15/01/2027 | Carbon hàm chứa trong vật liệu xây dựng: thép, xi măng, bê tông<br>Checklist hồ sơ dự thầu xây dựng: kiểm tra chéo trước khi nộp |
+- Gửi URL mới trong Google Search Console (Kiểm tra URL → Yêu cầu lập chỉ mục) và theo dõi báo cáo Hiệu suất sau 4–6 tuần.
+- Bài cập nhật nội dung pháp lý: sửa trường `updated` trong JSON, build lại, chạy lại `tools/db/load-articles.sh`.
+- Không xóa bài có traffic hoặc backlink; nếu đổi slug phải thêm 301 trong `deploy/` (xem `docs/seo-redirect-map.csv`).

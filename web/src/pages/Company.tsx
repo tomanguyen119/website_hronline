@@ -38,17 +38,17 @@ export function About({ page }: { page: PageDef }) {
 
       <section aria-label={t.facts} className="border-b border-slate-200 bg-white">
         <Container>
-          <dl className="grid grid-cols-2 divide-slate-200 lg:grid-cols-4 lg:divide-x">
+          <ul className="grid grid-cols-2 divide-slate-200 lg:grid-cols-4 lg:divide-x">
             {facts.map(({ icon: I, value, label }, i) => (
-              <div key={label} className={`flex items-center gap-4 py-6 sm:py-8 lg:px-8 lg:first:pl-0 ${i % 2 ? 'pl-4 sm:pl-6' : 'pr-4'} lg:pr-0`}>
+              <li key={label} className={`flex items-center gap-4 py-6 sm:py-8 lg:px-8 lg:first:pl-0 ${i % 2 ? 'pl-4 sm:pl-6' : 'pr-4'} lg:pr-0`}>
                 <span className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand-100 sm:flex"><I className="h-5 w-5" aria-hidden="true" /></span>
                 <div className="flex min-w-0 flex-col-reverse">
-                  <dt className="mt-0.5 text-[13px] text-ink-muted">{label}</dt>
-                  <dd className="font-display text-[20px] font-extrabold leading-tight text-ink sm:text-[24px]">{value}</dd>
+                  <span className="mt-0.5 text-[13px] text-ink-muted">{label}</span>
+                  <span className="font-display text-[20px] font-extrabold leading-tight text-ink sm:text-[24px]">{value}</span>
                 </div>
-              </div>
+              </li>
             ))}
-          </dl>
+          </ul>
         </Container>
       </section>
 
