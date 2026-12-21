@@ -14,8 +14,8 @@ const outDir = path.join(root, 'public/resources');
 fs.mkdirSync(outDir, { recursive: true });
 
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
-const logo = `data:image/png;base64,${fs.readFileSync(path.join(root, 'public/images/branding/hronline-logo.png')).toString('base64')}`;
-const fontCss = ['@fontsource-variable/inter/index.css', '@fontsource-variable/manrope/index.css']
+const logo = `data:image/png;base64,${fs.readFileSync(path.join(root, 'public/images/branding/hronline-logo-white.png')).toString('base64')}`;
+const fontCss = ['@fontsource-variable/inter/index.css', '@fontsource-variable/montserrat/index.css']
   .map(f => {
     // Inline the latin + vietnamese subsets as data URIs (file:// URLs are blocked in setContent pages).
     const p = require.resolve(f);
@@ -35,25 +35,30 @@ try {
     for (const [key, r] of Object.entries(resources.items)) {
       const html = `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><style>${fontCss}
         @page { size: A4; margin: 18mm 16mm 20mm; }
-        * { box-sizing: border-box; } body { font-family: 'Inter Variable', sans-serif; color: #0F1B2D; font-size: 10.5pt; line-height: 1.5; margin: 0; }
-        h1, h2 { font-family: 'Manrope Variable', sans-serif; }
-        .cover { background: #0B1B33; color: #fff; border-radius: 10px; padding: 26px 28px; position: relative; overflow: hidden; }
-        .cover:after { content: ''; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(0,164,152,.35), transparent 70%); }
-        .logo { background: #fff; display: inline-block; padding: 8px 12px; border-radius: 8px; } .logo img { height: 34px; display: block; }
-        .tag { color: #2CC4B4; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 8.5pt; margin-top: 18px; }
-        h1 { font-size: 21pt; line-height: 1.2; margin: 6px 0 8px; } .sum { color: rgba(255,255,255,.85); margin: 0; }
+        * { box-sizing: border-box; } body { font-family: 'Inter Variable', sans-serif; color: #0F172A; font-size: 10.5pt; line-height: 1.5; margin: 0; }
+        h1, h2, .tag { font-family: 'Montserrat Variable', sans-serif; }
+        /* Brand gradient #2563EB → teal, teal end darkened (#00857A) so white text stays ≥ 4.5:1. */
+        .cover { background: linear-gradient(120deg, #1D4ED8 0%, #2563EB 45%, #00857A 100%); color: #fff; border-radius: 14px; padding: 26px 28px 34px; position: relative; overflow: hidden; }
+        .cover > * { position: relative; z-index: 1; }
+        .cover svg { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 60px; z-index: 0; }
+        .cover:after { content: ''; position: absolute; right: -60px; top: -70px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(0,179,164,.55), transparent 70%); }
+        .logo img { height: 30px; display: block; }
+        .tag { display: inline-flex; align-items: center; gap: 6px; color: #fff; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 8pt; margin-top: 18px; padding: 3px 10px 3px 7px; border-radius: 99px; background: rgba(15,23,42,.3); border: 1px solid rgba(255,255,255,.25); }
+        .tag i { width: 7px; height: 7px; border-radius: 50%; background: #2DD4BF; }
+        h1 { font-size: 21pt; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; margin: 8px 0 8px; } .sum { color: rgba(255,255,255,.92); margin: 0; }
         .intro { margin: 18px 0 6px; }
-        h2 { color: #286CB4; font-size: 13pt; margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #2CC4B4; break-after: avoid; }
+        h2 { color: #1D4ED8; font-weight: 700; font-size: 13pt; margin: 20px 0 6px; padding-bottom: 5px; border-bottom: 2px solid; border-image: linear-gradient(90deg, #2563EB, #00B3A4) 1; break-after: avoid; }
         table { width: 100%; border-collapse: collapse; } tr { break-inside: avoid; }
         td { padding: 6px 4px; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
         td.n { width: 30px; color: #64748B; font-weight: 600; } td.box { width: 52px; text-align: center; }
-        .cb { display: inline-block; width: 13px; height: 13px; border: 1.5px solid #286CB4; border-radius: 3px; margin-top: 2px; }
+        .cb { display: inline-block; width: 13px; height: 13px; border: 1.5px solid #2563EB; border-radius: 3px; margin-top: 2px; }
         th { font-size: 8pt; color: #64748B; text-align: center; font-weight: 600; }
-        .note { margin-top: 20px; background: #EEF3FB; border-left: 4px solid #286CB4; padding: 10px 14px; border-radius: 4px; break-inside: avoid; }
+        .note { margin-top: 20px; background: #EFF6FF; border-left: 4px solid #00B3A4; padding: 10px 14px; border-radius: 6px; break-inside: avoid; }
         .foot { margin-top: 18px; color: #64748B; font-size: 8.5pt; }
       </style></head><body>
         <div class="cover"><div class="logo"><img src="${logo}" alt="HROnline"></div>
-          <div class="tag">HROnline · Checklist</div><h1>${esc(r.title)}</h1><p class="sum">${esc(r.summary)}</p></div>
+          <div class="tag"><i></i>HROnline · Checklist</div><h1>${esc(r.title)}</h1><p class="sum">${esc(r.summary)}</p>
+          <svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" opacity=".08" d="M0 30C200 0 400 0 600 20s400 30 600 0v40H0Z"/><path fill="#0F172A" opacity=".15" d="M0 45c250-20 450-20 700-5s350 15 500 0v20H0Z"/></svg></div>
         <p class="intro">${esc(r.intro)}</p>
         ${r.sections.map((s, si) => `<h2>${esc(s.title)}</h2><table>${si === 0 ? `<tr><th></th><th></th><th>${L.done}</th></tr>` : ''}
           ${s.items.map((it, i) => `<tr><td class="n">${si + 1}.${i + 1}</td><td>${esc(it)}</td><td class="box"><span class="cb"></span></td></tr>`).join('')}</table>`).join('')}

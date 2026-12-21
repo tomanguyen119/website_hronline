@@ -204,6 +204,7 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   login: { alt: 'HrOnline 2.0 sign-in screen', caption: 'Sign-in – per company domain, QR sign-in and two-factor authentication.' },
   mobileHome: { alt: 'HrOnline mobile home', caption: 'Mobile – shortcuts to profile, timesheet, payslip, clock in / out.' },
   mobileCheckin: { alt: 'GPS clock-in on a phone', caption: 'GPS clock-in on mobile – location, photo, server time.' },
+  mobileFaceCheckin: { alt: 'Taking a face photo during GPS clock-in on a phone', caption: 'GPS clock-in with a live front-camera face photo (illustrated stand-in, not a real employee).' },
   mobileLeave: { alt: 'Leave request on a phone', caption: 'Leave request on mobile – balance, submit for approval.' },
   mobilePayslip: { alt: 'Payslip on a phone', caption: 'Payslip on mobile – view, confirm, query.' },
   mobileApprovals: { alt: 'Approvals on a phone', caption: 'Mobile approvals – managers approve on the go.' },

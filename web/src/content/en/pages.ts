@@ -9,7 +9,7 @@ export const pages: PagesContent = {
       title: 'Intelligent HR management. Efficient business operations.',
       lead: 'HROnline is an AI-powered HRM platform that manages the entire employee lifecycle – from recruitment, records, time & attendance and payroll to training and performance – in one unified system.',
       proof: ['23 feature areas on one dataset', '14 AI agents – people approve', 'SaaS or on-premise'],
-      cards: { ai: 'AI agent proposals', aiText: '3 proposals awaiting approval', payroll: 'Dynamic payroll', payrollText: 'Excel-like formulas', attendance: 'GPS attendance', attendanceText: 'Right place, right shift' },
+      cards: { ai: 'AI agent proposals', aiText: '3 proposals awaiting approval', payroll: 'Dynamic payroll', payrollText: 'Excel-like formulas', attendance: 'GPS attendance', attendanceText: 'Right place, right person' },
     },
     trusted: { title: '5,000+ businesses have trusted HROnline', lead: 'Some of the companies that have shared their HROnline stories', more: 'Read customer stories' },
     challenges: {
@@ -257,7 +257,7 @@ export const pages: PagesContent = {
   form: {
     consultation: {
       metaTitle: 'Contact HROnline & request an HR software consultation | HROnline',
-      metaDescription: 'Contact HROnline: hotline 0988 849 119, info@hronline.vn or request a consultation. A consultant reviews your HR processes and proposes the right solution.',
+      metaDescription: 'Contact HROnline: hotline 0988 849 119, danh.nguyen@hronline.vn or request a consultation. A consultant reviews your HR processes and proposes a solution.',
       eyebrow: 'Contact', title: 'Request an HR solution consultation', lead: 'Tell us about your size and needs. An HROnline consultant will contact you about scope, deployment model and roll-out plan.',
       submit: 'Send consultation request',
     },

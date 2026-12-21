@@ -11,6 +11,8 @@ import { readAttribution } from '../lib/attribution';
 import { track } from '../lib/analytics';
 import { Container } from '../components/ui';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { BrandGlow, BrandWaves } from '../components/brand/Wave';
+import { AccentTail } from '../components/brand/Highlight';
 
 type Values = {
   fullName: string; companyName: string; jobTitle: string; phone: string; email: string; industry: string; companySize: string;
@@ -118,7 +120,7 @@ export function LeadForm({ page }: { page: PageDef }) {
   }
 
   const fld = f.fields;
-  const input = (k: keyof Values) => `mt-1.5 block w-full rounded-lg border bg-white px-3.5 py-2.5 text-[15px] text-ink shadow-sm outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/20 ${errors[k] ? 'border-red-500' : 'border-slate-300'}`;
+  const input = (k: keyof Values) => `mt-1.5 block w-full rounded-xl border bg-white px-3.5 py-2.5 text-[15px] text-ink shadow-sm outline-none transition hover:border-brand-300 focus:border-brand-600 focus:ring-4 focus:ring-brand-500/20 ${errors[k] ? 'border-red-500' : 'border-slate-300'}`;
   const aria = (k: keyof Values) => ({ 'aria-invalid': errors[k] ? true : undefined, 'aria-describedby': errors[k] ? `err-${k}` : undefined });
   const Err = ({ k }: { k: keyof Values }) => (errors[k] ? <p id={`err-${k}`} className="mt-1 text-[13px] font-medium text-red-700">{errors[k]}</p> : null);
   const Label = ({ k, text, req }: { k: string; text: string; req?: boolean }) => (
@@ -144,34 +146,39 @@ export function LeadForm({ page }: { page: PageDef }) {
   );
 
   return (
-    <section className="bg-canvas pb-20 pt-8 sm:pt-10">
-      <Container>
+    <section className="relative overflow-hidden bg-brand-gradient-soft pb-20 pt-8 sm:pt-10">
+      <BrandGlow className="opacity-60" />
+      <Container className="relative">
         <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
-          <div>
-            <p className="mb-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-700">{t.eyebrow}</p>
-            <h1 className="font-display text-[32px] font-extrabold leading-[1.15] tracking-tight text-ink sm:text-[42px]">{t.title}</h1>
-            <p className="mt-5 text-lg leading-relaxed text-ink-muted">{t.lead}</p>
-            <h2 className="mt-10 font-display text-lg font-bold text-ink">{f.asideTitle}</h2>
-            <ul className="mt-4 space-y-3">{aside.map(a => <li key={a} className="flex gap-2.5 text-[15px] text-ink"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />{a}</li>)}</ul>
-            <p className="mt-8 flex gap-2.5 rounded-lg bg-white p-4 text-[14px] leading-relaxed text-ink-muted ring-1 ring-slate-200"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{f.privacyNote}</p>
+        <div className="grid items-start gap-8 lg:grid-cols-[1fr_1.55fr] lg:gap-10">
+          <div className="relative overflow-hidden rounded-3xl bg-brand-gradient-dark p-7 pb-24 text-white shadow-float sm:p-9 sm:pb-28">
+            <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-20 sm:h-24" />
+            <div className="relative">
+            <p className="mb-3 flex items-center gap-2.5 font-display text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-200"><span aria-hidden="true" className="h-1 w-6 rounded-full bg-accent-300" />{t.eyebrow}</p>
+            <h1 className="font-display text-[30px] font-extrabold leading-[1.15] tracking-tight text-white sm:text-[40px]"><AccentTail text={t.title} words={2} light /></h1>
+            <p className="mt-5 text-[17px] leading-relaxed text-white/85">{t.lead}</p>
+            <h2 className="mt-9 font-display text-lg font-bold text-white">{f.asideTitle}</h2>
+            <ul className="mt-4 space-y-3">{aside.map(a => <li key={a} className="flex gap-2.5 text-[15px] text-white/90"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />{a}</li>)}</ul>
+            <p className="mt-8 flex gap-2.5 rounded-xl bg-white/10 p-4 text-[14px] leading-relaxed text-white/85 ring-1 ring-white/20 backdrop-blur-sm"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{f.privacyNote}</p>
             {kind === 'consultation' && (
-              <div className="mt-8 rounded-lg bg-navy p-6 text-white" data-testid="contact-info">
+              <div className="mt-6 rounded-xl bg-navy-900/40 p-6 text-white ring-1 ring-white/15" data-testid="contact-info">
                 <h2 className="font-display text-lg font-bold">{f.contactTitle}</h2>
-                <p className="mt-1 text-[14px] text-white/65">{f.contactLead}</p>
+                <p className="mt-1 text-[14px] text-white/75">{f.contactLead}</p>
                 <ul className="mt-5 space-y-3 text-[15px]">
                   <li><a href={telHref(site.contact.phone)} onClick={() => track('click_phone', { placement: 'contact' })} className="flex items-center gap-2.5 font-semibold hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.hotline}: {site.contact.phone}</a></li>
                   {site.contact.tel && <li><a href={telHref(site.contact.tel)} className="flex items-center gap-2.5 text-white/85 hover:text-white"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.tel}: {site.contact.tel}</a></li>}
                   <li><a href={`mailto:${site.contact.email}`} onClick={() => track('click_email', { placement: 'contact' })} className="flex items-center gap-2.5 text-white/85 hover:text-white"><Mail className="h-4 w-4 text-accent-300" aria-hidden="true" />{site.contact.email}</a></li>
                 </ul>
-                <ul className="mt-5 space-y-2.5 border-t border-white/10 pt-5">
-                  {site.offices.map(o => <li key={o.vi} className="flex gap-2 text-[13.5px] leading-relaxed text-white/65"><MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{o[locale]}</li>)}
+                <ul className="mt-5 space-y-2.5 border-t border-white/15 pt-5">
+                  {site.offices.map(o => <li key={o.vi} className="flex gap-2 text-[13.5px] leading-relaxed text-white/75"><MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{o[locale]}</li>)}
                 </ul>
               </div>
             )}
+            </div>
           </div>
 
-          <form noValidate onSubmit={onSubmit} className="rounded-xl bg-white p-6 shadow-card ring-1 ring-slate-200 sm:p-8" aria-labelledby="form-title" data-testid="lead-form">
+          <form noValidate onSubmit={onSubmit} className="relative overflow-hidden rounded-2xl bg-white p-6 pt-8 shadow-float ring-1 ring-brand-100 sm:p-9 sm:pt-10" aria-labelledby="form-title" data-testid="lead-form">
+            <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-brand-gradient-vivid" />
             <h2 id="form-title" className="sr-only">{t.title}</h2>
             <div ref={summaryRef} tabIndex={-1} role="alert" aria-live="assertive" className="outline-none">
               {formError && <p className="mb-5 rounded-lg bg-red-50 px-4 py-3 text-[14.5px] font-medium text-red-800 ring-1 ring-red-200">{formError}</p>}
@@ -201,8 +208,8 @@ export function LeadForm({ page }: { page: PageDef }) {
               <legend className="text-[14px] font-semibold text-ink">{fld.modules}<span className="text-red-600" aria-hidden="true"> *</span></legend>
               <div className="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-3">
                 {moduleOptions.map(([val, label]) => (
-                  <label key={val} className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2.5 text-[14px] transition ${v.modules.includes(val) ? 'border-brand bg-brand-50 text-brand-800' : 'border-slate-300 text-ink hover:border-brand/40'}`}>
-                    <input type="checkbox" name="modules" value={val} checked={v.modules.includes(val)} onChange={() => toggleModule(val)} className="h-4 w-4 accent-[#286CB4]" />{label}
+                  <label key={val} className={`flex cursor-pointer items-center gap-2 rounded-xl border px-3 py-2.5 text-[14px] transition focus-within:ring-4 focus-within:ring-brand-500/20 ${v.modules.includes(val) ? 'border-brand-600 bg-brand-50 font-semibold text-brand-800 shadow-sm' : 'border-slate-300 text-ink hover:border-brand-300 hover:bg-brand-50/50'}`}>
+                    <input type="checkbox" name="modules" value={val} checked={v.modules.includes(val)} onChange={() => toggleModule(val)} className="h-4 w-4 shrink-0 accent-brand-600" />{label}
                   </label>
                 ))}
               </div>
@@ -223,13 +230,13 @@ export function LeadForm({ page }: { page: PageDef }) {
 
             <div className="mt-6">
               <label className="flex cursor-pointer gap-3 text-[14px] leading-relaxed text-ink">
-                <input id="f-consent" type="checkbox" name="consent" checked={v.consent} onChange={e => set('consent', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#286CB4]" {...aria('consent')} />
-                <span>{fld.consent} <Link to={path('privacy')} className="font-semibold text-brand underline" target="_blank">{fld.consentLink}</Link>.<span className="text-red-600" aria-hidden="true"> *</span></span>
+                <input id="f-consent" type="checkbox" name="consent" checked={v.consent} onChange={e => set('consent', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-brand-600" {...aria('consent')} />
+                <span>{fld.consent} <Link to={path('privacy')} className="font-semibold text-brand-700 underline hover:text-brand-800" target="_blank">{fld.consentLink}</Link>.<span className="text-red-600" aria-hidden="true"> *</span></span>
               </label>
               <Err k="consent" />
             </div>
 
-            <button type="submit" disabled={status === 'sending'} className="mt-7 inline-flex h-[52px] w-full items-center justify-center rounded-lg bg-brand px-6 text-[15.5px] font-bold text-white shadow-sm transition hover:bg-brand-700 disabled:opacity-70">
+            <button type="submit" disabled={status === 'sending'} className="btn-gradient mt-7 inline-flex h-[54px] w-full items-center justify-center rounded-xl px-6 font-display text-[15.5px] font-bold text-white shadow-glow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/40 focus-visible:ring-offset-2 disabled:opacity-70">
               {status === 'sending' ? f.sending : t.submit}
             </button>
           </form>

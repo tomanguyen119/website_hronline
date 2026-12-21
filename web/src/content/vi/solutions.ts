@@ -116,7 +116,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     ],
     flowTitle: 'Từ giờ quét đến công chốt',
     flow: ['Lịch làm việc được công bố', 'Nhân viên chấm GPS / WiFi / máy chấm công', 'Đơn từ đã duyệt và ngày lễ vào bảng công', 'HR xử lý lỗi dữ liệu và phản ánh', 'Chốt công → Tính lương'],
-    shots: ['timesheet', 'gpsAttendance', 'timeClocks', 'attendanceAudit', 'annualLeave'],
+    shots: ['timesheet', 'gpsAttendance', 'mobileFaceCheckin', 'timeClocks', 'attendanceAudit', 'annualLeave'],
     agents: ['att.timesheet', 'att.leave'],
     notes: [
       'Chính sách chấm công GPS mặc định chỉ là giá trị mẫu; doanh nghiệp đặt bán kính, quy tắc ảnh, thiết bị theo quy chế nội bộ.',
@@ -1102,7 +1102,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     ],
     flowTitle: 'Một ngày làm việc trên điện thoại',
     flow: ['Check in GPS', 'Xem lịch, công việc cần xử lý', 'Gửi đơn / duyệt đơn', 'Xem bảng tin, học bài', 'Check out'],
-    shots: ['mobileHome', 'mobileCheckin', 'mobilePayslip', 'mobileApprovals'],
+    shots: ['mobileHome', 'mobileCheckin', 'mobileFaceCheckin', 'mobilePayslip', 'mobileApprovals'],
     notes: ['Giao diện điện thoại chạy trên trình duyệt và trong ứng dụng HrOnline; một số chức năng thiết bị (FaceID, thông tin thiết bị) cần ứng dụng được cập nhật theo giao thức mới.'],
     related: ['attendance', 'requests', 'payroll'],
     faq: [

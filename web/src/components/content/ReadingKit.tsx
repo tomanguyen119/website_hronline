@@ -24,8 +24,8 @@ export function ReadingProgress({ targetId }: { targetId: string }) {
     return () => { window.removeEventListener('scroll', on); window.removeEventListener('resize', on); cancelAnimationFrame(raf); };
   }, [targetId]);
   return (
-    <div className="pointer-events-none fixed inset-x-0 top-[68px] z-40 h-[3px] bg-transparent" aria-hidden="true">
-      <div ref={bar} className="h-full origin-left bg-gradient-to-r from-brand to-accent" style={{ transform: 'scaleX(0)' }} />
+    <div className="pointer-events-none fixed inset-x-0 top-[68px] z-40 h-1 bg-transparent" aria-hidden="true">
+      <div ref={bar} className="h-full origin-left rounded-r-full bg-brand-gradient-vivid shadow-[0_0_12px_rgba(37,99,235,.45)]" style={{ transform: 'scaleX(0)' }} />
     </div>
   );
 }
@@ -54,14 +54,14 @@ export function TocDesktop({ items, title }: { items: TocItem[]; title: string }
   if (!items.length) return null;
   return (
     <nav aria-label={title}>
-      <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-ink-soft">{title}</p>
-      <ol className="mt-4 space-y-0.5 border-l border-slate-200">
+      <p className="inline-flex items-center gap-2 font-display text-[12px] font-bold uppercase tracking-[0.14em] text-brand-700"><span className="h-1 w-5 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{title}</p>
+      <ol className="mt-4 space-y-0.5 border-l-2 border-brand-100">
         {items.map(i => {
           const on = active === i.id;
           return (
             <li key={i.id}>
               <a href={`#${i.id}`} aria-current={on ? 'location' : undefined}
-                className={`-ml-px block border-l-2 py-1.5 pl-4 pr-2 text-[14px] leading-snug transition-colors ${on ? 'border-brand font-semibold text-brand-700' : 'border-transparent text-ink-muted hover:border-slate-400 hover:text-ink'}`}>
+                className={`-ml-[2px] block rounded-r-lg border-l-2 py-1.5 pl-4 pr-2 text-[14px] leading-snug transition-colors ${on ? 'border-brand bg-brand-50 font-semibold text-brand-700' : 'border-transparent text-ink-muted hover:border-brand-300 hover:text-brand-700'}`}>
                 {i.text}
               </a>
             </li>
@@ -77,18 +77,18 @@ export function TocMobile({ items, title, count }: { items: TocItem[]; title: st
   const ref = useRef<HTMLDetailsElement>(null);
   if (!items.length) return null;
   return (
-    <details ref={ref} className="group rounded-xl bg-canvas ring-1 ring-slate-200 lg:hidden">
-      <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-[15px] font-semibold text-ink">
+    <details ref={ref} className="group overflow-hidden rounded-xl bg-brand-gradient-soft shadow-card ring-1 ring-brand-100 lg:hidden">
+      <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 font-display text-[15px] font-semibold text-navy">
         <span>{title} <span className="font-normal text-ink-soft">· {count}</span></span>
         <ChevronDown className="h-5 w-5 shrink-0 text-brand transition-transform group-open:rotate-180" aria-hidden="true" />
       </summary>
-      <nav aria-label={title} className="border-t border-slate-200 px-2 pb-2 pt-1">
+      <nav aria-label={title} className="border-t border-brand-100 bg-white/70 px-2 pb-2 pt-1">
         <ol>
           {items.map((i, n) => (
             <li key={i.id}>
               <a href={`#${i.id}`} onClick={() => { if (ref.current) ref.current.open = false; }}
-                className="flex min-h-[44px] items-center gap-3 rounded-lg px-2 py-2 text-[14.5px] leading-snug text-ink-muted hover:bg-white hover:text-brand">
-                <span className="w-5 shrink-0 text-right text-[12.5px] font-bold tabular-nums text-brand/60">{n + 1}</span>{i.text}
+                className="flex min-h-[44px] items-center gap-3 rounded-lg px-2 py-2 text-[14.5px] leading-snug text-ink-muted hover:bg-brand-50 hover:text-brand-700">
+                <span className="w-5 shrink-0 text-right font-display text-[12.5px] font-bold tabular-nums text-brand-700">{n + 1}</span>{i.text}
               </a>
             </li>
           ))}
@@ -112,11 +112,11 @@ export function ShareBar({ path, title, labels, compact = false }: { path: strin
     setCopied(true); track('share', { method: 'copy', link_url: path });
     window.setTimeout(() => setCopied(false), 2200);
   };
-  const btn = 'inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-ink-muted ring-1 ring-slate-200 transition hover:text-brand hover:ring-brand/50';
+  const btn = 'inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-brand-700 shadow-sm ring-1 ring-brand-100 transition hover:bg-brand-50 hover:ring-brand-300';
   const enc = encodeURIComponent(url);
   return (
     <div className={`flex items-center gap-2 ${compact ? '' : 'flex-wrap'}`}>
-      {!compact && <span className="mr-1 text-[12px] font-bold uppercase tracking-[0.14em] text-ink-soft">{labels.share}</span>}
+      {!compact && <span className="mr-1 font-display text-[12px] font-bold uppercase tracking-[0.14em] text-ink-muted">{labels.share}</span>}
       <button type="button" onClick={copy} className={btn} aria-label={copied ? labels.copied : labels.copy} title={labels.copy}>
         {copied ? <Check className="h-[18px] w-[18px] text-accent-700" aria-hidden="true" /> : <Link2 className="h-[18px] w-[18px]" aria-hidden="true" />}
       </button>

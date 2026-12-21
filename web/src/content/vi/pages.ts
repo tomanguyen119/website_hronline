@@ -15,7 +15,7 @@ export const pages = {
       title: 'Quản trị nhân sự thông minh. Vận hành doanh nghiệp hiệu quả.',
       lead: 'HROnline là nền tảng HRM tích hợp AI, quản lý toàn bộ vòng đời nhân sự – từ tuyển dụng, hồ sơ, chấm công, tiền lương, đào tạo đến đánh giá hiệu suất – trên một hệ thống thống nhất.',
       proof: ['23 nhóm tính năng trên một dữ liệu', '14 AI Agent – con người phê duyệt', 'SaaS hoặc On-Premise'],
-      cards: { ai: 'AI Agent đề xuất', aiText: '3 đề xuất chờ duyệt', payroll: 'Bảng lương động', payrollText: 'Công thức như Excel', attendance: 'Chấm công GPS', attendanceText: 'Đúng vị trí, đúng ca' },
+      cards: { ai: 'AI Agent đề xuất', aiText: '3 đề xuất chờ duyệt', payroll: 'Bảng lương động', payrollText: 'Công thức như Excel', attendance: 'Chấm công GPS', attendanceText: 'Đúng vị trí, đúng người' },
     },
     trusted: { title: '5.000+ doanh nghiệp đã tin dùng HROnline', lead: 'Một số doanh nghiệp đã chia sẻ câu chuyện triển khai HROnline', more: 'Xem câu chuyện khách hàng' },
     challenges: {
@@ -263,7 +263,7 @@ export const pages = {
   form: {
     consultation: {
       metaTitle: 'Liên hệ & đăng ký tư vấn phần mềm nhân sự | HROnline',
-      metaDescription: 'Liên hệ HROnline: hotline 0988 849 119, email info@hronline.vn hoặc đăng ký tư vấn. Chuyên viên khảo sát quy trình nhân sự và đề xuất giải pháp phù hợp.',
+      metaDescription: 'Liên hệ HROnline: hotline 0988 849 119, email danh.nguyen@hronline.vn hoặc đăng ký tư vấn. Chuyên viên khảo sát quy trình nhân sự và đề xuất giải pháp phù hợp.',
       eyebrow: 'Liên hệ', title: 'Đăng ký tư vấn giải pháp nhân sự', lead: 'Cho chúng tôi biết quy mô và nhu cầu của doanh nghiệp. Chuyên viên HROnline sẽ liên hệ để tư vấn phạm vi, hình thức triển khai và lộ trình phù hợp.',
       submit: 'Gửi yêu cầu tư vấn',
     },

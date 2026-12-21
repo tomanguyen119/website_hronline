@@ -20,20 +20,22 @@ function ShotImg({ id, priority = false, sizes, small = false, className = '' }:
   );
 }
 
-/** Browser window chrome: three dots and the tenant URL, as customers see HrOnline 2.0 (congty.hronline.vn). */
+/** Browser window chrome: three dots and the tenant URL, as customers see HrOnline 2.0 (congty.hronline.vn). Gradient hairline ring + deep brand shadow. */
 export function BrowserFrame({ children, dark = false, className = '' }: { children: ReactNode; dark?: boolean; className?: string }) {
   const { c } = useLocale();
   return (
-    <div className={`overflow-hidden rounded-xl border shadow-shot ${dark ? 'border-white/10 bg-navy-800' : 'border-slate-200 bg-white'} ${className}`}>
-      <div className={`flex h-8 items-center gap-3 border-b px-3 ${dark ? 'border-white/10 bg-navy-700' : 'border-slate-200 bg-slate-50'}`} aria-hidden="true">
-        <span className="flex gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]/80" /><span className="h-2.5 w-2.5 rounded-full bg-[#FEBC2E]/80" /><span className="h-2.5 w-2.5 rounded-full bg-[#28C840]/80" /></span>
-        {/* URL drawn with CSS content: decorative, so it never counts as text inside the zoom button's accessible name */}
-        <span data-url={c.ui.browser.url} className={`mx-auto hidden h-5 min-w-0 max-w-[60%] flex-1 items-center justify-center gap-1.5 rounded-md text-[11px] after:content-[attr(data-url)] sm:flex ${dark ? 'bg-white/5 text-white/75' : 'bg-white text-ink-soft ring-1 ring-slate-200'}`}>
-          <Lock className="h-3 w-3" />
-        </span>
-        <span className="w-[42px]" />
+    <div className={`rounded-2xl p-[1.5px] shadow-shot ${dark ? 'bg-gradient-to-br from-brand-300/50 via-white/10 to-accent-300/50' : 'bg-gradient-to-br from-brand-300 via-brand-100 to-accent-300'} ${className}`}>
+      <div className={`overflow-hidden rounded-[calc(1rem-1.5px)] ${dark ? 'bg-navy-800' : 'bg-white'}`}>
+        <div className={`flex h-8 items-center gap-3 border-b px-3 sm:h-9 ${dark ? 'border-white/10 bg-navy-700' : 'border-slate-200/80 bg-gradient-to-r from-slate-50 via-white to-brand-50'}`} aria-hidden="true">
+          <span className="flex gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]" /><span className="h-2.5 w-2.5 rounded-full bg-[#FEBC2E]" /><span className="h-2.5 w-2.5 rounded-full bg-[#28C840]" /></span>
+          {/* URL drawn with CSS content: decorative, so it never counts as text inside the zoom button's accessible name */}
+          <span data-url={c.ui.browser.url} className={`mx-auto hidden h-5 min-w-0 max-w-[60%] flex-1 items-center justify-center gap-1.5 rounded-full text-[11px] font-medium after:content-[attr(data-url)] sm:flex ${dark ? 'bg-white/5 text-white/75 ring-1 ring-white/10' : 'bg-white text-ink-soft ring-1 ring-slate-200'}`}>
+            <Lock className={`h-3 w-3 ${dark ? 'text-accent-300' : 'text-accent-700'}`} />
+          </span>
+          <span className="w-[42px]" />
+        </div>
+        <div className="shot-ph">{children}</div>
       </div>
-      <div className="shot-ph">{children}</div>
     </div>
   );
 }
@@ -41,10 +43,12 @@ export function BrowserFrame({ children, dark = false, className = '' }: { child
 /** Phone frame for the mobile screenshots (780×1688). */
 export function PhoneFrame({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`mx-auto w-full max-w-[280px] rounded-[2.4rem] bg-navy p-[9px] shadow-shot ring-1 ring-black/10 ${className}`}>
-      <div className="relative overflow-hidden rounded-[1.9rem] shot-ph">
-        <span className="absolute left-1/2 top-2 z-10 h-[18px] w-[76px] -translate-x-1/2 rounded-full bg-navy" aria-hidden="true" />
-        {children}
+    <div className={`mx-auto w-full max-w-[280px] rounded-[2.4rem] bg-gradient-to-br from-brand-400 via-navy-700 to-accent-500 p-[2px] shadow-shot ${className}`}>
+      <div className="rounded-[calc(2.4rem-2px)] bg-navy p-[7px]">
+        <div className="relative overflow-hidden rounded-[1.9rem] shot-ph">
+          <span className="absolute left-1/2 top-2 z-10 h-[18px] w-[76px] -translate-x-1/2 rounded-full bg-navy" aria-hidden="true" />
+          {children}
+        </div>
       </div>
     </div>
   );
@@ -61,9 +65,9 @@ export function ShotFrame({ id, priority = false, sizes = '(min-width: 1280px) 1
   return (
     <figure className={className}>
       {onOpen ? (
-        <button type="button" onClick={onOpen} className="group relative block w-full rounded-xl text-left" aria-label={`${c.ui.gallery.open}: ${t?.alt ?? ''}`}>
+        <button type="button" onClick={onOpen} className="group relative block w-full rounded-2xl text-left transition-transform duration-300 hover:-translate-y-1" aria-label={`${c.ui.gallery.open}: ${t?.alt ?? ''}`}>
           {frame}
-          <span className="pointer-events-none absolute right-3 top-11 inline-flex items-center gap-1 rounded-md bg-navy/85 px-2 py-1 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+          <span className="pointer-events-none absolute right-3 top-12 inline-flex items-center gap-1 rounded-full bg-navy/90 px-2.5 py-1 text-xs font-semibold text-white shadow-float opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
             <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />{c.ui.gallery.open}
           </span>
         </button>
@@ -82,17 +86,41 @@ export function FloatingShot({ id, title, text, icon, focus = '50% 0%', classNam
 }) {
   const { width, height } = shotSize(id);
   return (
-    <div className={`w-[248px] overflow-hidden rounded-xl shadow-float ring-1 ${tone === 'dark' ? 'bg-navy-800 text-white ring-white/10' : 'bg-white ring-slate-200'} ${className}`}>
+    <div className={`w-[248px] overflow-hidden rounded-2xl shadow-float ring-1 ${tone === 'dark' ? 'bg-navy-800 text-white ring-white/15' : 'bg-white ring-brand-100'} ${className}`}>
       <div className="flex items-center gap-2.5 px-3.5 pb-2.5 pt-3">
-        {icon && <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${tone === 'dark' ? 'bg-accent/15 text-accent-300' : 'bg-brand-50 text-brand'}`}>{icon}</span>}
+        {icon && <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-gradient-vivid text-white shadow-glow">{icon}</span>}
         <span className="min-w-0">
-          <span className="block text-[13px] font-semibold leading-tight">{title}</span>
-          {text && <span className={`mt-0.5 block text-[11.5px] leading-snug ${tone === 'dark' ? 'text-white/60' : 'text-ink-soft'}`}>{text}</span>}
+          <span className={`block font-display text-[13px] font-bold leading-tight ${tone === 'dark' ? 'text-white' : 'text-ink'}`}>{title}</span>
+          {text && <span className={`mt-0.5 block text-[11.5px] leading-snug ${tone === 'dark' ? 'text-white/75' : 'text-ink-soft'}`}>{text}</span>}
         </span>
       </div>
-      <div className="mx-2 mb-2 overflow-hidden rounded-lg shot-ph ring-1 ring-slate-200/70">
+      <div className={`mx-2 mb-2 overflow-hidden rounded-xl shot-ph ring-1 ${tone === 'dark' ? 'ring-white/10' : 'ring-slate-200/70'}`}>
         <img src={shotSrc(id, true)} width={width} height={height} alt="" aria-hidden="true" loading="lazy" decoding="async"
           className="h-[112px] w-full object-cover" style={{ objectPosition: focus }} data-shot="" onError={e => { e.currentTarget.style.visibility = 'hidden'; }} />
+      </div>
+    </div>
+  );
+}
+
+/** Compact floating phone card (portrait mobile screenshot), e.g. GPS + face check-in in the home hero. */
+export function FloatingPhone({ id, title, text, icon, focus = '50% 50%', className = '' }: {
+  id: ShotId; title: string; text?: string; icon?: ReactNode; focus?: string; className?: string;
+}) {
+  const { width, height } = shotSize(id);
+  return (
+    <div className={`w-[214px] overflow-hidden rounded-2xl bg-white shadow-float ring-1 ring-brand-100 ${className}`}>
+      <div className="flex items-center gap-2.5 px-3.5 pb-2.5 pt-3">
+        {icon && <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-gradient-vivid text-white shadow-glow">{icon}</span>}
+        <span className="min-w-0">
+          <span className="block font-display text-[13px] font-bold leading-tight text-ink">{title}</span>
+          {text && <span className="mt-0.5 block text-[11.5px] leading-snug text-ink-soft">{text}</span>}
+        </span>
+      </div>
+      <div className="mx-auto mb-3 w-[150px] rounded-[1.6rem] bg-navy p-[5px] shadow-shot ring-2 ring-brand-500/40">
+        <div className="overflow-hidden rounded-[1.3rem] shot-ph">
+          <img src={shotSrc(id, true)} width={width} height={height} alt="" aria-hidden="true" loading="lazy" decoding="async"
+            className="h-[210px] w-full object-cover" style={{ objectPosition: focus }} data-shot="" onError={e => { e.currentTarget.style.visibility = 'hidden'; }} />
+        </div>
       </div>
     </div>
   );
@@ -127,10 +155,10 @@ export function Lightbox({ ids, index, onClose, onIndex }: { ids: ShotId[]; inde
     <div ref={ref} tabIndex={-1} role="dialog" aria-modal="true" aria-label={c.ui.gallery.viewer} className="fixed inset-0 z-[100] flex flex-col bg-navy-900/95 p-3 outline-none sm:p-6" onClick={e => { if (e.target === e.currentTarget) onClose(); }}>
       <div className="flex items-center justify-between gap-4 text-white">
         <p className="text-sm text-white/80" aria-live="polite">{index + 1} {c.ui.gallery.of} {ids.length} — {c.shots[id]?.caption}</p>
-        <button type="button" onClick={onClose} className="rounded-lg p-2 hover:bg-white/10" aria-label={c.ui.gallery.close}><X className="h-6 w-6" aria-hidden="true" /></button>
+        <button type="button" onClick={onClose} className="rounded-full p-2 ring-1 ring-white/15 hover:bg-white/10" aria-label={c.ui.gallery.close}><X className="h-6 w-6" aria-hidden="true" /></button>
       </div>
       <div className="relative flex min-h-0 flex-1 items-center justify-center py-3" onClick={e => { if (e.target === e.currentTarget) onClose(); }}>
-        <img data-shot="" src={shotSrc(id)} width={width} height={height} alt={c.shots[id]?.alt ?? ''} className="max-h-full w-auto max-w-full rounded-lg bg-white object-contain shadow-2xl" />
+        <img data-shot="" src={shotSrc(id)} width={width} height={height} alt={c.shots[id]?.alt ?? ''} className="max-h-full w-auto max-w-full rounded-xl bg-white object-contain shadow-2xl ring-1 ring-white/10" />
         {ids.length > 1 && <>
           <button type="button" onClick={() => go(-1)} className="absolute left-0 top-1/2 -translate-y-1/2 rounded-full bg-white/10 p-2 text-white hover:bg-white/20 sm:left-2" aria-label={c.ui.gallery.prev}><ChevronLeft className="h-7 w-7" aria-hidden="true" /></button>
           <button type="button" onClick={() => go(1)} className="absolute right-0 top-1/2 -translate-y-1/2 rounded-full bg-white/10 p-2 text-white hover:bg-white/20 sm:right-2" aria-label={c.ui.gallery.next}><ChevronRight className="h-7 w-7" aria-hidden="true" /></button>
@@ -183,21 +211,22 @@ export function ShowcaseTabs({ tabs, dark = false }: { tabs: { id: ShotId; label
   const t = tabs[i];
   return (
     <div className="grid gap-8 lg:grid-cols-[300px_1fr] lg:gap-10">
-      <div role="tablist" aria-orientation="vertical" onKeyDown={onKey} className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 lg:mx-0 lg:flex-col lg:gap-1 lg:overflow-visible lg:px-0">
+      <div role="tablist" aria-orientation="vertical" onKeyDown={onKey} className={`-mx-5 flex gap-2 overflow-x-auto px-5 pb-2 lg:mx-0 lg:flex-col lg:gap-1.5 lg:self-start lg:overflow-visible lg:rounded-2xl lg:p-2 lg:ring-1 ${dark ? 'lg:bg-white/[0.04] lg:ring-white/10' : 'lg:bg-white lg:shadow-card lg:ring-slate-200'}`}>
         {tabs.map((x, n) => (
           <button key={x.id} ref={el => { refs.current[n] = el; }} role="tab" type="button" id={`${uid}-t${n}`} aria-selected={n === i} aria-controls={`${uid}-p`} tabIndex={n === i ? 0 : -1}
             onClick={() => setI(n)}
-            className={`shrink-0 whitespace-nowrap rounded-lg px-4 py-2.5 text-left text-[14.5px] font-semibold transition-colors lg:whitespace-normal lg:border-l-2 lg:rounded-none lg:rounded-r-lg lg:py-3 ${n === i
-              ? (dark ? 'bg-white/10 text-white lg:border-accent-400' : 'bg-brand-50 text-brand-700 lg:border-brand')
-              : (dark ? 'text-white/70 hover:bg-white/5 hover:text-white lg:border-white/10' : 'text-ink-muted hover:bg-canvas hover:text-ink lg:border-slate-200')}`}>
+            className={`group flex shrink-0 items-center gap-3 whitespace-nowrap rounded-xl px-4 py-2.5 text-left font-display text-[14.5px] font-semibold transition-all lg:whitespace-normal lg:py-3 ${n === i
+              ? 'bg-brand-gradient text-white shadow-glow'
+              : (dark ? 'bg-white/5 text-white/80 ring-1 ring-white/10 hover:bg-white/10 hover:text-white lg:bg-transparent lg:ring-0' : 'bg-white text-ink-muted ring-1 ring-slate-200 hover:bg-brand-50 hover:text-brand-700 lg:bg-transparent lg:ring-0')}`}>
+            <span aria-hidden="true" className={`hidden h-6 w-6 shrink-0 items-center justify-center rounded-md text-[11px] font-bold tabular-nums lg:flex ${n === i ? 'bg-white/20 text-white' : (dark ? 'bg-white/10 text-white/80' : 'bg-brand-50 text-brand-700 group-hover:bg-white')}`}>{String(n + 1).padStart(2, '0')}</span>
             {x.label}
           </button>
         ))}
       </div>
       <div role="tabpanel" id={`${uid}-p`} aria-labelledby={`${uid}-t${i}`}>
         <div className="mb-5 max-w-2xl">
-          <h3 className={`font-display text-xl font-bold ${dark ? 'text-white' : 'text-ink'}`}>{t.title}</h3>
-          <p className={`mt-2 text-[15.5px] leading-relaxed ${dark ? 'text-white/70' : 'text-ink-muted'}`}>{t.text}</p>
+          <h3 className={`font-display text-xl font-bold tracking-tight sm:text-2xl ${dark ? 'text-white' : 'text-ink'}`}>{t.title}</h3>
+          <p className={`mt-2 text-[15.5px] leading-relaxed ${dark ? 'text-white/75' : 'text-ink-muted'}`}>{t.text}</p>
         </div>
         <ShotFrame key={t.id} id={t.id} onOpen={() => openAt(i)} sizes="(min-width: 1280px) 900px, 100vw" />
       </div>
