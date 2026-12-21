@@ -243,6 +243,7 @@ await run('admin', async () => {
   await ap.fill('#a-pass', process.env.ADMIN_PASSWORD);
   await ap.getByRole('button', { name: 'Đăng nhập' }).click();
   await ap.locator('select[aria-label="Loại yêu cầu"]').waitFor({ timeout: 10000 });
+  if (leadCodes.length) await ap.getByRole('button', { name: leadCodes[leadCodes.length - 1], exact: true }).waitFor({ timeout: 10000 }).catch(() => {});
   const body = await ap.locator('main, body').first().innerText();
   const seen = leadCodes.filter(c => body.includes(c));
   record('admin', 'leads submitted in this run appear in the admin list', leadCodes.length > 0 && seen.length === leadCodes.length, `${seen.length}/${leadCodes.length}`);
