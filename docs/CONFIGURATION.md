@@ -74,26 +74,14 @@ component dùng chung là `web/src/components/Logo.tsx`.
 
 ### Biểu tượng phân hệ
 
-Biểu tượng các phân hệ cũng cắt từ mục "Biểu tượng phân hệ (Module)" của bộ nhận diện (nét xanh navy, điểm nhấn cam),
-tách nền, lưu tại `web/public/images/branding/modules/<key>.webp` (48×48, kèm bản `.png`). Component: `web/src/components/icons.tsx`.
+Mỗi phân hệ trên website dùng một biểu tượng nét (thư viện `lucide-react`), khai báo trong `solutionIcons` của
+`web/src/components/icons.tsx`. Bộ nhận diện HROnline chưa có biểu tượng riêng cho từng phân hệ. Khi có bản chính thức,
+đặt file vào `web/public/images/branding/modules/<key>.svg` và thay ánh xạ trong `icons.tsx`. Logo HROnline không bị vẽ lại.
 
-Phân hệ Quản lý công việc (`work`), Tài sản & thiết bị (`assets`), Trí tuệ nhân tạo (`ai`), Chất lượng & An toàn (`quality`), Mô hình BIM (`bim`), Quy trình phê duyệt (`approvals`), Kế toán (`accounting`), Cổng chủ đầu tư & nhà cung cấp (`portals`), Phát triển bền vững & Carbon (`carbon`, dùng chung icon với Agent phát thải carbon), Quản lý thầu phụ (`subcontracts`), Hồ sơ & Bản vẽ (`documents`) và 13 AI Agent **không có trên bộ nhận diện**: website vẽ icon SVG riêng cùng phong cách (nét navy `#0A1F5C` + điểm nhấn cam `#F77A00`, nét 3/48, đầu bo tròn) trong `web/src/components/brandGlyphs.tsx`. Đây là icon minh họa của website, không phải icon chính thức trên bộ nhận diện; logo HROnline không bị vẽ lại. Khi bộ nhận diện bổ sung icon chính thức cho các mục này, thay bằng file cắt từ bộ nhận diện.
-
-| Phân hệ website (`key`) | Biểu tượng trên bộ nhận diện |
-|---|---|
-| `bidding` – Kinh doanh & Đấu thầu | Thầu phụ & Nhà thầu |
-| `estimation` – Dự toán công trình | Dự toán & Đấu thầu |
-| `project` – Quản lý dự án | Dự án & WBS |
-| `construction` – Quản lý thi công | Thi công & Sản lượng |
-| `procurement` – Mua hàng | Mua hàng & Nhà cung cấp |
-| `materials` – Vật tư & Kho | Vật tư & Kho |
-| `contracts` – Quản lý hợp đồng | Hợp đồng & Cam kết |
-| `cost` – Quản lý chi phí | Chi phí & Giá thành |
-| `finance` – Tài chính | Kiểm soát Ngân sách |
-| `reporting` – Báo cáo & Dashboard | Báo cáo & Dashboard |
-| `ai` – Trí tuệ nhân tạo | *chưa có trên bộ nhận diện* – tạm dùng biểu tượng nét (lucide `Bot`) màu thương hiệu |
-
-Khi có biểu tượng AI chính thức hoặc bản vector, đặt file vào thư mục trên và khai báo trong `brandIcons` của `icons.tsx`.
+23 phân hệ (`solutionKeys` trong `web/src/i18n/routes.ts`): `core-hr`, `attendance`, `shifts`, `requests`, `payroll`,
+`insurance-tax`, `recruitment`, `training`, `performance`, `rewards`, `workflow`, `documents`, `esign`, `assets`, `tasks`,
+`work-reports`, `teams`, `comms`, `calendar`, `analytics`, `nocode`, `mobile`, `ai`. Mã lead tương ứng (`modules` trong form)
+là bản viết hoa, gạch dưới (ví dụ `CORE_HR`, `INSURANCE_TAX`), được Lead API kiểm tra trong `LeadModels.cs`.
 
 ## 5. Nội dung
 
@@ -145,21 +133,25 @@ Cùng một nguồn này dùng cho website (prerender, sitemap, JSON-LD `Article
 - Trong SQL, khối `figure` trong `BodyJson` có thêm trường `image` (đường dẫn WebP).
 
 
-## Mô hình BIM dùng cho ảnh chụp
+## Ảnh chụp sản phẩm (HrOnline 2.0, dữ liệu demo)
 
-Ảnh trang Mô hình BIM dùng bộ IFC công khai **BIM4LCA** (tòa văn phòng mẫu, kết cấu bê tông, file `ARK_NordicLCA_Office_Concrete_BuildingPermit_Archicad.ifc`), © 2024 Nordic Innovation, giấy phép **CC BY-SA 4.0** (nguồn: nordicsustainableconstruction.com – BIM4LCA Files). File được tải vào ERP demo (dự án 57, mô hình 10004) và liên kết WBS bằng dữ liệu mẫu. Giấy phép yêu cầu ghi nguồn: chú thích ảnh và mục "Phạm vi & lưu ý" của trang BIM đã ghi; giữ nguyên khi thay ảnh. Không dùng bản vẽ/mô hình công trình thật của bên khác khi chưa có quyền. Khi doanh nghiệp có mô hình IFC của dự án riêng (được chủ đầu tư cho phép), có thể thay bằng mô hình đó.
+Mọi ảnh giao diện trên website chụp từ hệ thống mới **HrOnline 2.0** (nhánh `claude/hronline-unified`) chạy local,
+đăng nhập bằng tài khoản demo, dữ liệu hoàn toàn hư cấu (tên người Việt ngẫu nhiên, email `@demo-hronline.vn` / `example.com`).
+Không dùng ảnh của website cũ, không dùng dữ liệu nhân sự thật.
 
-## Dữ liệu carbon dùng cho ảnh chụp
-
-HROnline không cung cấp sẵn hệ số phát thải. Ảnh trang Phát triển bền vững & Carbon dùng 8 hệ số mã `DEMO_*` (giá trị minh họa, nguồn ghi "Giá trị minh họa cho demo") và dữ liệu hoạt động mẫu của dự án 57 trong ERP demo (phiếu xuất kho vật liệu, nhiên liệu máy, điện, nước, vận chuyển, chất thải tháng 3–11/2026). Dữ liệu carbon tự sinh cũ của bộ demo (giá trị không hợp lý) đã được hủy / ngừng dùng trong CSDL demo. Không đưa các hệ số minh họa này vào báo cáo thật; doanh nghiệp tự nhập hệ số kèm nguồn công bố.
-
-## Dữ liệu thầu phụ và bản vẽ dùng cho ảnh chụp
-
-Ảnh trang Quản lý thầu phụ và Hồ sơ & Bản vẽ lấy từ dự án 57 trong ERP demo, dữ liệu tạo qua API thật của ERP (không chèn kết quả giả):
-dự toán EB-D00056 (hạng mục mẫu) → gói thầu phụ GT-001…004 → RFQ thầu phụ, báo giá nộp bằng tài khoản cổng nhà cung cấp demo (`ncc.demo*`),
-một RFQ còn niêm phong → chọn thầu và hợp đồng HDTP-57-01/03 duyệt bằng tài khoản `gd.duyet.demo` (tài khoản demo riêng để người trình không tự duyệt)
-→ nghiệm thu, hồ sơ thanh toán thầu phụ. Bản vẽ KT-101… là bản vẽ sơ đồ mẫu tạo riêng cho demo, có dòng "BẢN VẼ MẪU – DỮ LIỆU DEMO, KHÔNG DÙNG THI CÔNG";
-yêu cầu phê duyệt PDCDT-2026-00001 do tài khoản chủ đầu tư demo `cdt.demo58` yêu cầu bổ sung rồi được trình lại. Tên đối tác "… Demo NN" là tên mẫu.
+- Script: `web/scripts/capture-screenshots.cjs` (nhân sự, chấm công, lương, bảo hiểm, thuế, quy trình duyệt, ứng dụng di động)
+  và `web/scripts/capture-screenshots-a2.cjs` (tuyển dụng, đào tạo, KPI/OKR, công việc, tài sản, ký số, báo cáo, AI).
+- Chạy: `HR_WEB=http://localhost:5173 HR_USER=<tài khoản demo> HR_PASS=<mật khẩu demo> node scripts/capture-screenshots.cjs [id…]`.
+  Mật khẩu demo không được ghi vào kho mã; truyền qua biến môi trường.
+- Script bật **chế độ trình diễn** của HrOnline 2.0 (`sessionStorage['hr.demo']=1`: tắt hiệu ứng mùa lễ, huy hiệu "99+")
+  và chế độ sáng (`localStorage['hr.mode']='light'`) để mọi ảnh đồng nhất.
+- Đầu ra: PNG gốc 1600×1000 @2x trong `web/public/assets/hr-product/<thư mục>/`, WebP 1600 và `-800` trong
+  `web/public/images/product/<thư mục>/`, ảnh điện thoại 390×844 @2x trong `images/product/mobile/`.
+  Danh mục ảnh: `web/public/assets/hr-product/manifest.json` (gộp từ manifest-A1/A2), mã ảnh dùng trong nội dung ở `web/src/content/shots.ts`.
+- Mỗi bước thao tác lỗi in dòng bắt đầu bằng `!` trong log; kiểm tra log sau mỗi lần chụp.
+- Sau khi chụp lại: `npm run articles:og -- --force` (ảnh chia sẻ dùng ảnh bìa) rồi `npm run build`.
+- Chuỗi bằng chứng ký số (`sgn.Event`) băm cả thời điểm. Nếu dữ liệu demo bị lùi ngày, chạy
+  `hronline2-demo-data/a2/fix_sgn_chain.py` trên CSDL demo local để tính lại chuỗi, nếu không màn ký số sẽ báo "Nhật ký bị sửa".
 
 ## Font rút gọn (Inter, Manrope)
 

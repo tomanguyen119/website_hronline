@@ -181,9 +181,9 @@ export function AgentDetail({ page }: { page: PageDef }) {
         title={a.name} lead={d.summary}
         aside={<><ProductShot id={shot} dark priority onOpen={() => hero.openAt(0)} /><ShotProvenance light className="mt-4" />{hero.node}</>}>
         <dl className="mt-8 grid gap-px overflow-hidden rounded-xl bg-white/10 text-[14.5px] ring-1 ring-white/10 sm:grid-cols-2">
-          <div className="bg-navy-800 p-4"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/45">{u.module}</dt><dd className="mt-1"><Link to={path(`solution:${a.module}`)} className="font-semibold text-accent-300 underline-offset-4 hover:underline">{c.solutions[a.module].name}</Link></dd></div>
-          <div className="bg-navy-800 p-4"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/45">{u.trigger}</dt><dd className="mt-1 text-white/85">{a.trigger}</dd></div>
-          <div className="bg-navy-800 p-4 sm:col-span-2"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/45">{u.who}</dt><dd className="mt-1 flex gap-2 text-white/85"><UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{d.who}</dd></div>
+          <div className="bg-navy-800 p-4"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/70">{u.module}</dt><dd className="mt-1"><Link to={path(`solution:${a.module}`)} className="font-semibold text-accent-300 underline-offset-4 hover:underline">{c.solutions[a.module].name}</Link></dd></div>
+          <div className="bg-navy-800 p-4"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/70">{u.trigger}</dt><dd className="mt-1 text-white/85">{a.trigger}</dd></div>
+          <div className="bg-navy-800 p-4 sm:col-span-2"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/70">{u.who}</dt><dd className="mt-1 flex gap-2 text-white/85"><UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{d.who}</dd></div>
         </dl>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>

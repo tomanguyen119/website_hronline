@@ -10,7 +10,7 @@ export default {
         accent: { DEFAULT: '#00A498', 50: '#E7F7F5', 100: '#C6EEE9', 200: '#93DED5', 300: '#5ACDC0', 400: '#2CC4B4', 500: '#00A498', 600: '#008C82', 700: '#00706A', 800: '#05564F' },
         navy: { DEFAULT: '#0B1B33', 700: '#132A4A', 800: '#0E2140', 900: '#071226' },
         canvas: '#F5F7FA',
-        ink: { DEFAULT: '#0F172A', muted: '#475569', soft: '#64748B' },
+        ink: { DEFAULT: '#0F172A', muted: '#475569', soft: '#5B6678' },
       },
       fontFamily: {
         sans: ['"Inter Variable"', 'Inter', 'system-ui', 'sans-serif'],

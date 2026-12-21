@@ -18,7 +18,7 @@ public static class EmailTemplates
         <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#fff;border-radius:12px;overflow:hidden">
         <tr><td style="background:#0B3D91;color:#fff;padding:20px 28px;font-size:20px;font-weight:bold;letter-spacing:2px">HRONLINE</td></tr>
         <tr><td style="padding:28px"><h1 style="font-size:20px;margin:0 0 16px">{E(title)}</h1>{body}</td></tr>
-        <tr><td style="background:#082653;color:#cbd5e1;padding:16px 28px;font-size:12px">HROnline Construction ERP · Powered by xFlow AI</td></tr>
+        <tr><td style="background:#082653;color:#cbd5e1;padding:16px 28px;font-size:12px">HROnline · The Intelligent HR Management Platform · Powered by xFlow AI</td></tr>
         </table></td></tr></table></body></html>
         """;
 

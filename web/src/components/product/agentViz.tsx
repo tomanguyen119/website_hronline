@@ -75,7 +75,7 @@ export function RunLoop() {
           return (
             <div key={s.title} className="absolute w-[25%] -translate-x-1/2 -translate-y-1/2" style={{ left: `${x}%`, top: `${y}%` }}>
               <div className={`rounded-xl px-3 py-2.5 text-center backdrop-blur ${isGate ? 'bg-accent-700 ring-2 ring-accent-300/60 shadow-[0_0_0_6px_rgba(0,164,152,.12)]' : 'bg-navy-700/95 ring-1 ring-white/15'}`}>
-                <p className={`font-mono text-[10.5px] ${isGate ? 'text-white/80' : 'text-accent-300'}`}>{String(i + 1).padStart(2, '0')}</p>
+                <p className={`font-mono text-[10.5px] ${isGate ? 'text-white' : 'text-accent-300'}`}>{String(i + 1).padStart(2, '0')}</p>
                 <p className="mt-0.5 flex items-center justify-center gap-1.5 font-display text-[14px] font-bold text-white">{isGate && <UserCheck className="h-3.5 w-3.5" />}{s.title}</p>
                 <p className={`mt-0.5 text-[11.5px] leading-snug ${isGate ? 'text-white/85' : 'text-white/55'}`}>{s.text}</p>
               </div>

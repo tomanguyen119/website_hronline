@@ -1,40 +1,69 @@
 # HROnline website
 
-Website giới thiệu **HROnline Construction ERP** – *Powered by xFlow AI* (hronline.vn), song ngữ Tiếng Việt / English,
-kèm hệ thống tiếp nhận và quản lý yêu cầu tư vấn / đặt lịch demo.
-
-> Quản trị toàn diện – Kiểm soát chi phí – Tối ưu hiệu quả · *Total Control. Cost Optimization. Operational Excellence.*
+Website giới thiệu **HROnline – The Intelligent HR Management Platform**, *Powered by xFlow AI* (hronline.vn).
+Website song ngữ Tiếng Việt / English, có hệ thống tiếp nhận và quản lý yêu cầu tư vấn, đặt lịch demo và nhận báo giá.
 
 | Thư mục | Nội dung |
 |---|---|
-| `web/` | Website React + TypeScript + Tailwind, prerender HTML tĩnh (325 trang, 425 khi 50 bài hẹn giờ đã đăng, 21 phân hệ gồm Quản lý công việc, Tài sản & thiết bị, Chất lượng & An toàn, Mô hình BIM, Quy trình phê duyệt, Kế toán, Cổng chủ đầu tư & nhà cung cấp, Phát triển bền vững & Carbon, Quản lý thầu phụ, Hồ sơ & Bản vẽ, trang tổng quan AI Agent + 13 trang riêng cho từng agent (có trong menu Giải pháp), trang Bảo mật hệ thống và Kiến trúc công nghệ, 103 bài viết song ngữ có ảnh OG riêng, Bảng giá + công cụ gợi ý gói + form Nhận báo giá, trang So sánh HROnline vs Excel, Tài liệu miễn phí PDF, form “Gọi lại cho tôi”), trang quản trị lead `/admin`, kiểm thử E2E |
-| `api/` | Lead API ASP.NET Core 8 + Dapper + SQL Server, kiểm thử tích hợp xUnit |
-| `docs/` | Triển khai, cấu hình, bằng chứng kiểm thử |
+| `web/` | Website React 18 + TypeScript + Tailwind + Vite, prerender thành HTML tĩnh (594 trang, sitemap 590 URL có hreflang vi/en). Trang quản trị lead ở `/admin`. Có kiểm thử E2E. |
+| `api/` | Lead API (ASP.NET Core 8 + Dapper + SQL Server, schema `web`, migration 0001–0006) và API bài viết `/api/articles`. Kèm kiểm thử tích hợp xUnit. |
+| `deploy/` | Cấu hình nginx / IIS: bảo mật, chuyển hướng 301 từ URL cũ, gói cài Windows |
+| `tools/` | Bản đồ chuyển hướng SEO (`tools/seo`), nạp bài viết vào SQL Server (`tools/db/load-articles.sh`) |
+| `docs/` | Triển khai, cấu hình, lịch nội dung, kế hoạch bài viết, bản đồ URL / redirect |
 
-## Tài liệu
+## Nội dung website
 
-- [HRONLINE_FEATURE_INVENTORY.md](HRONLINE_FEATURE_INVENTORY.md) – kiểm kê chức năng HROnline từ mã nguồn (cơ sở cho mọi nội dung website) + ảnh chụp tương ứng
-- [WEBSITE_ARCHITECTURE.md](WEBSITE_ARCHITECTURE.md) – kiến trúc
-- [WEBSITE_TEST_REPORT.md](WEBSITE_TEST_REPORT.md) – kết quả kiểm thử (46/46 API, 350/350 E2E, Lighthouse)
-- [WEBSITE_SEO_REPORT.md](WEBSITE_SEO_REPORT.md) – SEO
-- [WEBSITE_SECURITY_REPORT.md](WEBSITE_SECURITY_REPORT.md) – bảo mật & bảo vệ dữ liệu cá nhân
-- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) – hướng dẫn từng bước đưa lên hronline.vn (cấu hình mẫu và script trong `deploy/`)
-- [docs/DEPLOYMENT_WINDOWS.md](docs/DEPLOYMENT_WINDOWS.md) – bản dành cho Windows Server + IIS (script trong `deploy/windows/`)
-- [docs/CONFIGURATION.md](docs/CONFIGURATION.md) – cấu hình (liên hệ, analytics, email, quản trị)
-- [docs/CONTENT_CALENDAR.md](docs/CONTENT_CALENDAR.md) – lịch nội dung & hẹn giờ xuất bản bài viết (`PUBLISH_DATE`)
-- [docs/GOOGLE_BUSINESS_PROFILE_AND_BACKLINKS.md](docs/GOOGLE_BUSINESS_PROFILE_AND_BACKLINKS.md) – hướng dẫn Google Business Profile & backlink
-- [docs/LEGAL_REVIEW_CHECKLIST.md](docs/LEGAL_REVIEW_CHECKLIST.md) – checklist rà soát pháp lý trước khi chạy production
-- CI: `.github/workflows/ci.yml` – API tests trên SQL Server, build + E2E (Chromium), smoke Firefox / WebKit
+- **Sản phẩm và 23 phân hệ**: hồ sơ nhân sự, chấm công, ca làm, đơn từ, tiền lương, bảo hiểm và thuế, tuyển dụng,
+  đào tạo, KPI/OKR, khen thưởng, quy trình duyệt, tài liệu, ký số, tài sản, công việc, báo cáo công việc, nhóm,
+  truyền thông nội bộ, lịch, phân tích, no-code, ứng dụng di động và AI.
+- **AI Agents** (`/agentic-ai`): mỗi agent có trang riêng. Chỉ mô tả tính năng AI đã có trong hệ thống: agent đề xuất,
+  người có quyền mới được duyệt.
+- **14 ngành** (`/giai-phap`): FDI, sản xuất, xây dựng, bán lẻ, F&B, đa chi nhánh…
+- **Bảng giá** (`/bang-gia`): gói SaaS và On-Premise, **không có giá cố định**, chỉ có form nhận báo giá.
+- **Bảo mật hệ thống** và **Kiến trúc công nghệ**: chỉ nêu chứng nhận đã xác minh. Không tự nhận ISO hay SOC 2.
+- **Blog**: 200 bài chuẩn SEO song ngữ, có sơ đồ minh họa và ảnh chia sẻ (OG) riêng. Các bài đã được nạp vào SQL Server
+  (`web.Article`, 400 dòng).
+- **Ảnh giao diện**: 141 ảnh máy tính và điện thoại, chụp thật từ **HrOnline 2.0** với dữ liệu demo hư cấu
+  (`web/public/assets/hr-product/manifest.json`).
+- **URL cũ của hronline.vn**: giữ nguyên các URL có giá trị SEO. Các URL còn lại chuyển 301 về trang tương ứng, không dồn
+  về trang chủ (`docs/seo-redirect-map.csv`, `deploy/`).
 
 ## Bắt đầu nhanh
 
 ```bash
-cd web && npm ci && npm run dev          # http://localhost:5175
-cd api/src/HrOnlineWeb.Api && dotnet run  # http://localhost:5090 (cần SQL Server, xem docs/DEPLOYMENT.md, Phụ lục B)
+cd web && npm ci && npm run dev                      # http://localhost:5175
+cd api/src/HrOnlineWeb.Api && dotnet run             # http://localhost:5090 (cần SQL Server, xem docs/DEPLOYMENT.md)
 ```
+
+## Lệnh thường dùng (`web/`)
+
+| Lệnh | Việc |
+|---|---|
+| `npm run build` | Kiểm tra bài viết → tsc → build client + SSR → prerender + sitemap |
+| `npm run preview` | Máy chủ tĩnh giống production (clean URL, 404, header bảo mật, proxy `/api`) |
+| `npm run articles:check` | Kiểm tra 200 bài: cấu trúc, độ dài title/description, liên kết bài liên quan, ảnh |
+| `npm run articles:figures` / `articles:og` | Render sơ đồ minh họa / ảnh chia sẻ 1200×630 |
+| `npm run articles:sql` | Sinh `api/database/seed/articles.sql` (MERGE idempotent vào `web.Article`) |
+| `../tools/db/load-articles.sh` | Sinh và chạy SQL nạp bài, in số bài theo ngôn ngữ |
+| `npm run screenshots` | Chụp lại ảnh từ HrOnline 2.0 (xem docs/CONFIGURATION.md) |
+| `npm run test:e2e` | E2E Chromium: toàn bộ trang, link, ảnh, i18n, form lead, bảng giá, admin, responsive, a11y, hiệu năng, bảo mật |
+| `npm run test:smoke` | Smoke Firefox / WebKit (`BROWSER=firefox|webkit`) |
+
+## Tài liệu
+
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): đưa lên hronline.vn với nginx (cấu hình mẫu và script trong `deploy/`)
+- [docs/DEPLOYMENT_WINDOWS.md](docs/DEPLOYMENT_WINDOWS.md): Windows Server + IIS (script trong `deploy/windows/`)
+- [docs/CONFIGURATION.md](docs/CONFIGURATION.md): cấu hình liên hệ, analytics, email, quản trị, ảnh chụp sản phẩm
+- [docs/CONTENT_CALENDAR.md](docs/CONTENT_CALENDAR.md): lịch nội dung, mốc pháp lý cần cập nhật bài
+- [docs/content-contract.md](docs/content-contract.md): định dạng nội dung, bài viết JSON
+- [docs/seo-url-inventory.csv](docs/seo-url-inventory.csv) / [docs/seo-redirect-map.csv](docs/seo-redirect-map.csv): kiểm kê 335 URL cũ và bản đồ 301
+- [docs/GOOGLE_BUSINESS_PROFILE_AND_BACKLINKS.md](docs/GOOGLE_BUSINESS_PROFILE_AND_BACKLINKS.md), [docs/LEGAL_REVIEW_CHECKLIST.md](docs/LEGAL_REVIEW_CHECKLIST.md)
+- CI: `.github/workflows/ci.yml` chạy kiểm thử API trên SQL Server, build + E2E (Chromium), smoke Firefox / WebKit
 
 ## Nguyên tắc nội dung
 
-- Chỉ quảng bá chức năng có trong mã nguồn HROnline; chức năng một phần / lộ trình được gắn nhãn rõ.
-- Mọi ảnh giao diện là ảnh chụp thật từ HROnline với dữ liệu demo hư cấu.
-- Không có khách hàng, số liệu kinh doanh, chứng nhận, số điện thoại/email hay mã tracking giả.
+- Chỉ quảng bá chức năng có trong HrOnline 2.0. Chức năng một phần hoặc thuộc lộ trình phải được ghi rõ.
+- Mọi ảnh giao diện là ảnh chụp thật từ HrOnline 2.0 với dữ liệu demo hư cấu. Không dùng dữ liệu nhân sự hay khách hàng thật.
+- Không tạo tên khách hàng, logo, lời chứng thực, giá bán hay chứng nhận khi chưa có căn cứ.
+- Con số pháp lý trong bài viết phải đối chiếu văn bản gốc, ghi số hiệu và ngày hiệu lực.
+- Form lead chỉ gửi tới Lead API của chính website. Không gửi dữ liệu khách hàng tới endpoint chưa xác minh.

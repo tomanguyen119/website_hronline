@@ -42,7 +42,7 @@ export function ArticleRow({ k, index }: { k: ArticleKey; index?: number }) {
   if (!a) return null;
   return (
     <article className="group relative flex gap-4 py-4">
-      {index !== undefined && <span className="mt-0.5 w-6 shrink-0 font-display text-[15px] font-extrabold tabular-nums text-brand/40" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>}
+      {index !== undefined && <span className="mt-0.5 w-6 shrink-0 font-display text-[15px] font-extrabold tabular-nums text-brand" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>}
       <div className="min-w-0">
         <p className="text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{categoryName(c, a.category)}</p>
         <h3 className="mt-1 font-display text-[16px] font-bold leading-snug text-ink">

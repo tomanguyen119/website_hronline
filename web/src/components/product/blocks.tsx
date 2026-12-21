@@ -111,7 +111,7 @@ export function Stepper({ steps, stepLabel, dark = false }: { steps: string[]; s
               ? 'bg-accent-700 text-white ring-accent-50'
               : dark ? 'bg-navy-700 text-accent-300 ring-navy' : 'bg-white text-brand ring-white shadow-[inset_0_0_0_1.5px_theme(colors.brand.200)]'}`}>{i + 1}</span>
             <div className="pt-1.5 lg:pr-2 lg:pt-5">
-              <span className={`text-[12px] font-semibold uppercase tracking-[0.12em] ${dark ? 'text-white/45' : 'text-ink-soft'}`}>{stepLabel} {i + 1}</span>
+              <span className={`text-[12px] font-semibold uppercase tracking-[0.12em] ${dark ? 'text-white/70' : 'text-ink-soft'}`}>{stepLabel} {i + 1}</span>
               <p className={`mt-1 text-[15.5px] font-semibold leading-snug ${dark ? 'text-white' : 'text-ink'}`}>{s}</p>
             </div>
           </li>

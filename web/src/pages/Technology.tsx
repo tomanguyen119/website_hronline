@@ -70,7 +70,7 @@ export function Security({ page }: { page: PageDef }) {
         <ol className="grid gap-px overflow-hidden rounded-2xl bg-slate-200 ring-1 ring-slate-200 sm:grid-cols-2 lg:grid-cols-4">
           {s.principles.map((p, i) => (
             <li key={p.title} className="bg-white p-6 sm:p-7">
-              <span className="font-display text-[28px] font-extrabold leading-none text-brand-200">{String(i + 1).padStart(2, '0')}</span>
+              <span className="font-display text-[28px] font-extrabold leading-none text-brand-400">{String(i + 1).padStart(2, '0')}</span>
               <h3 className="mt-4 font-display text-[17.5px] font-bold text-ink">{p.title}</h3>
               <p className="mt-2 text-[15px] leading-[1.65] text-ink-muted">{p.text}</p>
             </li>

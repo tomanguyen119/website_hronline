@@ -1,6 +1,6 @@
 // Cross-browser smoke test (Firefox / WebKit) for the static build – no API needed.
 //   BROWSER=firefox|webkit BASE=http://localhost:4173 node e2e/smoke-browsers.mjs
-// Checks: key pages render (one h1, no page errors), desktop + mobile menu, form validation, quiz, compare table.
+// Checks: key pages render (one h1, no page errors, no horizontal overflow), mobile menu, form validation, pricing CTAs.
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const pw = require('playwright');
@@ -10,8 +10,8 @@ const browser = await pw[name].launch();
 let failed = 0;
 const record = (label, ok, detail = '') => { if (!ok) failed++; console.log(`${ok ? 'PASS' : 'FAIL'}  [${name}] ${label}${detail ? ' — ' + detail : ''}`); };
 
-const pages = ['/vi', '/en', '/vi/giai-phap/quan-ly-chi-phi', '/en/industries/mep-contractors', '/vi/bang-gia', '/en/pricing', '/vi/dang-ky-tu-van',
-  '/vi/kien-thuc', '/en/insights/construction-cost-control-wbs-cbs', '/vi/so-sanh/hronline-va-excel', '/en/resources', '/vi/chinh-sach-bao-mat', '/vi/giai-phap/quan-ly-cong-viec', '/vi/nen-tang/bao-mat-he-thong', '/en/platform/technology-architecture', '/vi/giai-phap/ai/ai-agent', '/en/solutions/assets-equipment', '/vi/giai-phap/mo-hinh-bim', '/en/solutions/accounting', '/vi/giai-phap/phat-trien-ben-vung-carbon', '/vi/giai-phap/quan-ly-thau-phu', '/en/solutions/document-drawing-management'];
+const pages = ['/', '/en', '/san-pham', '/en/product', '/tinh-nang', '/en/features/payroll', '/agentic-ai', '/en/ai-agents', '/giai-phap', '/en/solutions/fdi-enterprises',
+  '/bang-gia', '/en/pricing', '/bang-gia/nhan-bao-gia', '/bao-mat-he-thong', '/en/technology', '/blog', '/en/insights', '/lien-he', '/en/book-a-demo', '/gioi-thieu', '/tai-lieu'];
 for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
   const ctx = await browser.newContext({ viewport: vp });
   const page = await ctx.newPage();
@@ -25,26 +25,23 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
     record(`${vp.width}px ${p}`, res.status() === 200 && h1 === 1 && errors.length === 0 && !overflow, `${res.status()} h1=${h1}${overflow ? ' overflow' : ''} ${errors.join(' | ')}`);
   }
   if (vp.width < 768) {
-    await page.goto(BASE + '/vi', { waitUntil: 'networkidle' });
-    await page.getByRole('button', { name: /menu/i }).first().click();
-    const link = page.locator('#mobile-menu a', { hasText: 'Bảng giá' }).first();
+    await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+    await page.getByRole('button', { name: 'Mở menu' }).click();
+    const link = page.locator('#mobile-menu a[href="/bang-gia"]').first();
     const visible = await link.isVisible().catch(() => false);
-    if (visible) { await link.click(); await page.waitForURL(BASE + '/vi/bang-gia'); }
-    record('mobile menu opens and navigates', visible && page.url().endsWith('/vi/bang-gia'));
+    if (visible) { await link.click(); await page.waitForURL(BASE + '/bang-gia').catch(() => {}); }
+    record('mobile menu opens and navigates', visible && new URL(page.url()).pathname === '/bang-gia');
   }
   await ctx.close();
 }
 
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
 const page = await ctx.newPage();
-await page.goto(BASE + '/vi/dang-ky-tu-van', { waitUntil: 'networkidle' });
-await page.locator('form button[type=submit]').first().click();
+await page.goto(BASE + '/lien-he', { waitUntil: 'networkidle' });
+await page.getByTestId('lead-form').locator('button[type=submit]').click();
 record('lead form: empty submit shows validation', (await page.locator('[aria-invalid=true]').count()) >= 3);
 await page.goto(BASE + '/en/pricing', { waitUntil: 'networkidle' });
-for (const q of ['size', 'projects', 'entities', 'scope']) await page.locator(`input[name="quiz-${q}"][value="s"]`).check();
-record('pricing quiz suggests a package', (await page.getByTestId('quiz-package').innerText()).includes('Standard'));
-await page.goto(BASE + '/vi/so-sanh/hronline-va-excel', { waitUntil: 'networkidle' });
-record('compare table renders', (await page.locator('[data-testid=compare-table] tbody tr').count()) >= 9);
+record('pricing: a quote CTA per SaaS and On-Premise package', (await page.locator('main a[href*="request-a-quote?package="]').count()) >= 8);
 await browser.close();
 console.log(failed ? `${failed} check(s) failed` : 'all smoke checks passed');
 process.exit(failed ? 1 : 0);
