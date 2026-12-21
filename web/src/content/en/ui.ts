@@ -82,7 +82,7 @@ export const ui: UiStrings = {
     hotline: 'Hotline', tel: 'Switchboard', email: 'Email', offices: 'Offices',
   },
   notFound: { title: 'Page not found', text: 'The page you are looking for does not exist or has moved.', meta: 'Page not found – HROnline', suggest: 'You may be looking for' },
-  mobileBar: { consult: 'Consult', demo: 'Demo', call: 'Call' },
+  mobileBar: { consult: 'Consultation', demo: 'Book a demo', consultShort: 'Consult', demoShort: 'Demo', call: 'Call', contact: 'Talk to us directly' },
   browser: { url: 'company.hronline.vn' },
   dates: { locale: 'en-GB' },
 };

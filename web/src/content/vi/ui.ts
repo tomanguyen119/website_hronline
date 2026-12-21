@@ -82,7 +82,7 @@ export const ui = {
     hotline: 'Hotline', tel: 'Tổng đài', email: 'Email', offices: 'Văn phòng',
   },
   notFound: { title: 'Không tìm thấy trang', text: 'Trang bạn tìm không tồn tại hoặc đã được chuyển.', meta: 'Không tìm thấy trang – HROnline', suggest: 'Có thể bạn đang tìm' },
-  mobileBar: { consult: 'Tư vấn', demo: 'Demo', call: 'Gọi' },
+  mobileBar: { consult: 'Đăng ký tư vấn', demo: 'Đặt lịch Demo', consultShort: 'Tư vấn', demoShort: 'Đặt Demo', call: 'Gọi', contact: 'Liên hệ trực tiếp' },
   browser: { url: 'congty.hronline.vn' },
   dates: { locale: 'vi-VN' },
 };

@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { BookOpen, Building2, ChevronDown, Download, Globe, LayoutGrid, Menu, Network, ShieldCheck, X } from 'lucide-react';
+import { BookOpen, Building2, ChevronDown, Download, Globe, LayoutGrid, Mail, Menu, Network, Phone, ShieldCheck, X } from 'lucide-react';
 import { agentKeys, industryKeys, alternatePath, matchPath } from '../i18n/routes';
 import { moduleGroups } from '../content/moduleGroups';
 import { agentCard } from '../content/agentCard';
 import { agentIcons } from './agentIcons';
 import { useLocale } from '../i18n/context';
 import { loadContent, sectionsFor } from '../content';
-import { site } from '../config/site';
+import { site, telHref } from '../config/site';
 import { track } from '../lib/analytics';
 import { Logo } from './Logo';
 import { LinkButton } from './ui';
@@ -198,6 +198,13 @@ export function Header() {
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             <LinkButton to={path('consultation')} variant="primary" event="click_consultation">{c.ui.cta.consult}</LinkButton>
             <LinkButton to={path('demo')} variant="outline" event="click_demo">{c.ui.cta.demo}</LinkButton>
+          </div>
+          <div className="mt-6 rounded-2xl bg-brand-gradient-soft p-4 ring-1 ring-brand-100">
+            <p className="font-display text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{c.ui.mobileBar.contact}</p>
+            <ul className="mt-2 space-y-1">
+              {site.contact.phone && <li><a href={telHref(site.contact.phone)} className="flex items-center gap-2.5 py-1.5 font-display text-[15px] font-semibold text-ink"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-gradient-vivid text-white"><Phone className="h-4 w-4" aria-hidden="true" /></span>{site.contact.phone}</a></li>}
+              <li><a href={`mailto:${site.contact.email}`} className="flex items-center gap-2.5 py-1.5 text-[15px] font-medium text-ink"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-brand-600 ring-1 ring-brand-100"><Mail className="h-4 w-4" aria-hidden="true" /></span><span className="min-w-0 break-all">{site.contact.email}</span></a></li>
+            </ul>
           </div>
           {site.appUrl && <a href={site.appUrl} className="mt-4 block text-center text-[15px] font-medium text-ink-muted" rel="noopener">{n.signIn}</a>}
         </nav>
