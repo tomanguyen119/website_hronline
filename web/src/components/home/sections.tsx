@@ -7,7 +7,7 @@ import { Container, Eyebrow, LinkButton, Section } from '../ui';
 import { SolutionIcon } from '../icons';
 import { BrandSwoosh, BrandWaves } from '../brand/Wave';
 import { knowledgeLinks } from '../knowledgeLinks';
-import { CheckinPhoneVisual } from './HeroScene';
+import { AppScreensTrio, CheckinScreen } from '../appScreens';
 
 /* ── Pains: bold numbered statements ─────────────────────────────────────────── */
 export function PainsBand() {
@@ -234,7 +234,7 @@ export function PromoBand() {
                 <span className="text-[13.5px] text-ink-muted">{h.note}</span>
               </div>
             </div>
-            <div className="hidden justify-center lg:flex"><CheckinPhoneVisual className="rotate-[4deg]" /></div>
+            <div className="hidden justify-center lg:flex"><div className="rotate-[4deg] text-[16px]" aria-hidden="true"><CheckinScreen /></div></div>
           </div>
         </div>
       </Container>
@@ -279,6 +279,26 @@ export function FounderEditorial() {
             </ul>
           </div>
         )}
+      </Container>
+    </section>
+  );
+}
+
+/* ── Mobile app: three screens built after the real app layout ───────────────── */
+export function MobileAppBand() {
+  const { locale, path } = useLocale();
+  const vi = locale === 'vi';
+  return (
+    <section aria-labelledby="h-app" className="relative overflow-hidden bg-[linear-gradient(180deg,#E8F5FC_0%,#FFFFFF_100%)] py-20 lg:py-28">
+      <Container>
+        <div className="mx-auto max-w-2xl text-center">
+          <Eyebrow>{vi ? 'Ứng dụng di động' : 'Mobile app'}</Eyebrow>
+          <h2 id="h-app" className="text-[clamp(1.9rem,1.3rem+2vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">{vi ? 'Nhân viên tự phục vụ, quản lý nắm số liệu ngay trên điện thoại' : 'Self-service for employees, live numbers for managers – on the phone'}</h2>
+          <p className="mt-4 text-[17px] leading-relaxed text-ink-muted">{vi ? 'Chấm công GPS kèm ảnh theo đúng ca đang áp dụng, bảng công cá nhân tô màu từng ngày đủ công, đi trễ hay quên chấm, báo cáo độ tuổi và giới tính cho ban lãnh đạo.' : 'GPS check-in with a photo against the active shift, a colour-coded personal timesheet, and age and gender reports for leadership.'}</p>
+        </div>
+        <AppScreensTrio className="mt-14 text-[15px] sm:text-[16px] lg:text-[19px]" />
+        <p className="mt-10 text-center"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{vi ? 'Xem ứng dụng di động' : 'See the mobile app'}</LinkButton></p>
+        <p className="mt-3 text-center text-[13px] text-ink-soft">{vi ? 'Minh hoạ theo giao diện ứng dụng HROnline, dữ liệu mẫu.' : 'Illustration based on the HROnline app interface, sample data.'}</p>
       </Container>
     </section>
   );

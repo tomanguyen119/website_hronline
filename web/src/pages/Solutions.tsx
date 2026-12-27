@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { AgeGenderScreen, CheckinScreen, TimesheetScreen } from '../components/appScreens';
 import { ArrowRight, Bot, CalendarCheck, Check, Cloud, Info, Server } from 'lucide-react';
 import { agentKeys, solutionKeys, type PageDef, type SolutionKey } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
@@ -190,6 +191,9 @@ export function Solution({ page }: { page: PageDef }) {
   const approval = s.key === 'workflow';
   const devices = !approval && !!pairFor(s.key);
   const heroPair = approval ? pairFor(s.key)?.[0] : undefined;
+  const appLabel = locale === 'vi' ? 'Minh hoạ màn hình ứng dụng HROnline với dữ liệu mẫu' : 'Illustration of HROnline app screens with sample data';
+  const appHero = s.key === 'attendance' || s.key === 'mobile' ? { label: appLabel, screens: [CheckinScreen, TimesheetScreen] }
+    : s.key === 'analytics' ? { label: appLabel, screens: [AgeGenderScreen] } : undefined;
 
   const nav: NavItem[] = [
     { id: 'features', label: u.features },
@@ -208,7 +212,9 @@ export function Solution({ page }: { page: PageDef }) {
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<SolutionIcon k={s.key} className="h-3.5 w-3.5" />}>{s.product}<span className="mx-1.5 opacity-60" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={heroPair
+        aside={appHero
+          ? <div role="img" aria-label={appHero.label} className="flex justify-center gap-[1em] text-[14px] sm:text-[16px]"><div aria-hidden="true" className="contents">{appHero.screens.map((Scr, i) => <div key={i} className={i ? 'hidden translate-y-[1.5em] sm:block' : ''}><Scr /></div>)}</div></div>
+          : heroPair
           ? <><DevicePair {...heroPair} priority caption={false} /><ShotProvenance className="mt-4" /></>
           : <><ProductShot id={s.shots[0]} priority onOpen={() => hero.openAt(0)} /><ShotProvenance className="mt-4" />{hero.node}</>}
         below={

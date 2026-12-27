@@ -5,7 +5,7 @@ import { StoryCard } from '../components/cards';
 import { CtaBand } from '../components/CtaBand';
 import { HomeHero } from '../components/home/HomeHero';
 import { LogoMarquee } from '../components/home/LogoMarquee';
-import { FounderEditorial, KnowledgeCards, ModulesBento, PainsBand, PromoBand, WhyBand } from '../components/home/sections';
+import { FounderEditorial, KnowledgeCards, ModulesBento, PainsBand, PromoBand, WhyBand, MobileAppBand } from '../components/home/sections';
 
 export function Home() {
   const { c, path } = useLocale();
@@ -24,6 +24,8 @@ export function Home() {
       <ModulesBento />
       {/* 5 · Why HROnline (the dark band) */}
       <WhyBand />
+
+      <MobileAppBand />
       {/* 6 · Knowledge centre */}
       <KnowledgeCards />
       {/* 7 · Promo */}
