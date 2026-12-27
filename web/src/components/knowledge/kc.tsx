@@ -9,7 +9,7 @@ import { trailFor } from '../../seo/head';
 import { PageHero } from '../PageHero';
 import { Callout, FaqList, Tag } from '../ui';
 import { kcStrings } from '../../knowledge/strings';
-import { kcPages } from '../../knowledge/ui';
+import { kcPages, type KcStaticKind } from '../../knowledge/ui';
 import type { DocBlock, Faq, Ref, Sheet } from '../../knowledge/types';
 
 export const useKc = () => { const l = useLocale(); return { ...l, t: kcStrings[l.locale] }; };
@@ -50,7 +50,7 @@ export function KcNav({ current }: { current: string }) {
             <li key={id} className="shrink-0">
               <Link to={path(id)} aria-current={on ? 'page' : undefined}
                 className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-3 text-[14px] font-semibold transition-colors ${on ? 'bg-brand-50 text-brand-700' : 'text-ink-muted hover:bg-canvas hover:text-ink'}`}>
-                <I className="h-4 w-4" aria-hidden="true" />{kcPages[locale]['kind' in s ? s.kind : id].name}
+                <I className="h-4 w-4" aria-hidden="true" />{kcPages[locale][('kind' in s ? s.kind : id) as KcStaticKind].name}
               </Link>
             </li>
           );

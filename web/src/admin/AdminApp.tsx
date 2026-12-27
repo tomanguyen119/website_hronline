@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { AlertTriangle, Download, LogOut, RefreshCw, Search } from 'lucide-react';
 import { LogoMark } from '../components/Logo';
-import { api, ApiError, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
+import { api, ApiError, CERT_BANDS, CERT_EXAMS, type CertificateRow, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
 
 const prioCls: Record<string, string> = { HIGH: 'bg-red-50 text-red-800 ring-red-200', MEDIUM: 'bg-amber-50 text-amber-800 ring-amber-200', LOW: 'bg-slate-50 text-slate-600 ring-slate-200' };
 const PriorityBadge = ({ score }: { score?: number }) => { const p = priorityOf(score); return <span title={`Điểm ${score ?? 0}/100`} className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${prioCls[p]}`}>{PRIORITIES.find(x => x[0] === p)?.[1]} · {score ?? 0}</span>; };
@@ -109,7 +109,7 @@ export function AdminApp() {
   const [data, setData] = useState<{ total: number; pageSize: number; items: LeadRow[]; counts: { status: string; count: number }[]; overdue: number } | null>(null);
   const [users, setUsers] = useState<{ id: number; name: string }[]>([]);
   const [sel, setSel] = useState<number | null>(null);
-  const [tab, setTab] = useState<'leads' | 'partners'>('leads');
+  const [tab, setTab] = useState<'leads' | 'partners' | 'certificates'>('leads');
 
   useEffect(() => { api<Me>('/api/admin/auth/me').then(setMe).catch(() => setMe(null)); }, []);
   const load = useCallback(() => {
@@ -139,11 +139,11 @@ export function AdminApp() {
         <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 bg-brand-gradient-vivid" />
         <div className="flex items-center gap-4"><span className="flex items-center gap-2"><LogoMark className="h-7 w-7" inverted /><span className="font-display font-bold tracking-tight">Quản lý lead</span></span>
           <nav aria-label="Khu vực quản lý" className="flex gap-1 text-sm">
-            {([['leads', 'Lead'], ['partners', 'Đối tác']] as const).map(([k, l]) => <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)} data-testid={`tab-${k}`} className={`rounded-lg px-3 py-1.5 font-semibold ${tab === k ? 'bg-white text-navy' : 'text-white ring-1 ring-white/25 hover:bg-white/10'}`}>{l}</button>)}
+            {([['leads', 'Lead'], ['partners', 'Đối tác'], ['certificates', 'Chứng nhận']] as const).map(([k, l]) => <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)} data-testid={`tab-${k}`} className={`rounded-lg px-3 py-1.5 font-semibold ${tab === k ? 'bg-white text-navy' : 'text-white ring-1 ring-white/25 hover:bg-white/10'}`}>{l}</button>)}
           </nav></div>
         <div className="flex items-center gap-3 text-sm"><span className="text-slate-300">{me.name}</span><button onClick={logout} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 font-semibold text-white ring-1 ring-white/25 hover:bg-white/10"><LogOut className="h-4 w-4" />Đăng xuất</button></div>
       </header>
-      {tab === 'partners' ? <PartnersAdmin onUnauthorized={() => setMe(null)} /> : (
+      {tab === 'certificates' ? <CertificatesAdmin me={me} onUnauthorized={() => setMe(null)} /> : tab === 'partners' ? <PartnersAdmin onUnauthorized={() => setMe(null)} /> : (
       <div className="grid lg:grid-cols-[1fr_480px]">
         <section className="p-6">
           <div className="flex flex-wrap gap-2">
@@ -278,6 +278,90 @@ function PartnersAdmin({ onUnauthorized }: { onUnauthorized: () => void }) {
               {rows.filter(([, v]) => v).map(([k, v]) => <div key={k} className="contents"><dt className="text-ink-muted">{k}</dt><dd className="break-words">{String(v)}</dd></div>)}
             </dl>
             {sel.note && <div><h3 className="text-sm font-semibold">Ghi chú của người đăng ký</h3><p className="mt-1 whitespace-pre-wrap rounded-lg bg-canvas p-3 text-sm">{sel.note}</p></div>}
+          </div>
+        )}
+      </aside>
+    </div>
+  );
+}
+
+/** "Chứng nhận" tab: certificates issued by the assessment system; ADMIN can revoke one with a reason. E-mails are never stored in clear. */
+function CertificatesAdmin({ me, onUnauthorized }: { me: Me; onUnauthorized: () => void }) {
+  const [q, setQ] = useState(''); const [status, setStatus] = useState(''); const [exam, setExam] = useState(''); const [page, setPage] = useState(1);
+  const [data, setData] = useState<{ total: number; pageSize: number; items: CertificateRow[] } | null>(null);
+  const [sel, setSel] = useState<CertificateRow | null>(null);
+  const [reason, setReason] = useState(''); const [msg, setMsg] = useState('');
+  const load = useCallback(() => {
+    const p = new URLSearchParams({ page: String(page), pageSize: '25' });
+    if (q.trim()) p.set('q', q.trim()); if (status) p.set('status', status); if (exam) p.set('exam', exam);
+    api<typeof data>(`/api/admin/certificates?${p}`).then(d => { setData(d); setSel(s => (s ? d?.items.find(x => x.code === s.code) ?? s : s)); }).catch(e => { if (e instanceof ApiError && e.status === 401) onUnauthorized(); });
+  }, [q, status, exam, page, onUnauthorized]);
+  useEffect(() => { load(); }, [load]);
+  useEffect(() => { setReason(''); setMsg(''); }, [sel?.code]);
+  const revoke = async (e: FormEvent) => {
+    e.preventDefault(); if (!sel) return;
+    if (reason.trim().length < 3) { setMsg('Nhập lý do thu hồi (ít nhất 3 ký tự).'); return; }
+    if (!window.confirm(`Thu hồi chứng nhận ${sel.code}? Trang xác thực sẽ hiển thị "Đã thu hồi".`)) return;
+    try { await api(`/api/admin/certificates/${sel.code}/revoke`, { method: 'POST', body: JSON.stringify({ reason: reason.trim() }) }); setMsg('Đã thu hồi.'); load(); }
+    catch (err) { setMsg(err instanceof ApiError && err.status === 403 ? 'Chỉ quản trị viên (ADMIN) được thu hồi.' : err instanceof ApiError && err.status === 409 ? 'Chứng nhận đã bị thu hồi trước đó.' : 'Không thu hồi được.'); }
+  };
+  const examName = (k: string) => CERT_EXAMS.find(x => x[0] === k)?.[1] ?? k;
+  const rows: [string, unknown][] = sel ? [
+    ['Bài đánh giá', examName(sel.examKey)], ['Điểm', `${sel.score}/${sel.total} (${sel.percent}%)`], ['Xếp loại', CERT_BANDS[sel.band] ?? sel.band], ['Ngôn ngữ', sel.locale],
+    ['Ngày cấp', fmt(sel.issuedAt)], ['Trạng thái', sel.status === 'VALID' ? 'Hợp lệ' : 'Đã thu hồi'], ['Có lead (đồng ý nhận tin)', sel.hasLead ? 'Có' : 'Không'],
+    ['Thu hồi lúc', fmt(sel.revokedAt)], ['Lý do thu hồi', sel.revokedReason], ['Người thu hồi', sel.revokedBy],
+  ] : [];
+  return (
+    <div className="grid lg:grid-cols-[1fr_440px]" data-testid="certificates-admin">
+      <section className="p-6">
+        <form className="flex flex-wrap items-center gap-2 text-sm" onSubmit={e => { e.preventDefault(); setPage(1); load(); }}>
+          <input value={q} onChange={e => setQ(e.target.value)} placeholder="Mã hoặc họ tên…" className={`${input} min-w-[220px]`} aria-label="Tìm chứng nhận" />
+          <select value={status} onChange={e => { setStatus(e.target.value); setPage(1); }} className={input} aria-label="Trạng thái"><option value="">Mọi trạng thái</option><option value="VALID">Hợp lệ</option><option value="REVOKED">Đã thu hồi</option></select>
+          <select value={exam} onChange={e => { setExam(e.target.value); setPage(1); }} className={input} aria-label="Bài đánh giá"><option value="">Mọi bài</option>{CERT_EXAMS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+          <button type="submit" className={btn}><Search className="h-4 w-4" />Tìm</button>
+        </form>
+        <div className="mt-4 overflow-x-auto rounded-xl bg-white shadow-card ring-1 ring-slate-200">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-brand-50 font-display text-xs uppercase tracking-wide text-brand-800"><tr><th className="px-3 py-2">Mã</th><th className="px-3 py-2">Họ tên</th><th className="px-3 py-2">Bài</th><th className="px-3 py-2">Điểm</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Ngày cấp</th></tr></thead>
+            <tbody>
+              {data?.items.map(c => (
+                <tr key={c.code} onClick={() => setSel(c)} className={`cursor-pointer border-t border-slate-100 hover:bg-brand-50 ${sel?.code === c.code ? 'bg-brand-50' : ''}`}>
+                  <td className="px-3 py-2 font-mono text-xs"><button className="font-semibold text-brand-700 underline-offset-2 hover:underline" onClick={() => setSel(c)}>{c.code}</button></td>
+                  <td className="px-3 py-2 font-semibold">{c.fullName}</td>
+                  <td className="px-3 py-2 text-xs">{examName(c.examKey)}</td>
+                  <td className="px-3 py-2 text-xs">{c.percent}% · {CERT_BANDS[c.band] ?? c.band}</td>
+                  <td className="px-3 py-2">{c.status === 'VALID' ? 'Hợp lệ' : <span className="font-semibold text-red-700">Đã thu hồi</span>}</td>
+                  <td className="px-3 py-2 text-xs">{fmt(c.issuedAt)}</td>
+                </tr>
+              ))}
+              {data && data.items.length === 0 && <tr><td colSpan={6} className="px-3 py-8 text-center text-ink-muted">Chưa có chứng nhận.</td></tr>}
+            </tbody>
+          </table>
+        </div>
+        {data && data.total > data.pageSize && (
+          <div className="mt-3 flex items-center gap-3 text-sm">
+            <button disabled={page <= 1} onClick={() => setPage(p => p - 1)} className="rounded border px-2 py-1 disabled:opacity-40">‹</button>
+            <span>Trang {page} / {Math.ceil(data.total / data.pageSize)}</span>
+            <button disabled={page >= Math.ceil(data.total / data.pageSize)} onClick={() => setPage(p => p + 1)} className="rounded border px-2 py-1 disabled:opacity-40">›</button>
+          </div>
+        )}
+      </section>
+      <aside className="border-l border-slate-200 bg-white lg:min-h-[calc(100vh-3.25rem)]">
+        {!sel ? <p className="p-6 text-sm text-ink-muted">Chọn một chứng nhận để xem chi tiết.</p> : (
+          <div className="space-y-6 p-6">
+            <div><p className="font-mono text-sm text-brand-700">{sel.code}</p><h2 className="font-display text-xl font-bold">{sel.fullName}</h2>
+              <a className="text-sm font-semibold text-brand-700 underline" href={`/xac-thuc-chung-nhan?ma=${sel.code}`} target="_blank" rel="noopener noreferrer">Mở trang xác thực</a></div>
+            <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">{rows.filter(r => r[1]).map(([k, v]) => <div key={k} className="contents"><dt className="text-ink-muted">{k}</dt><dd className="break-words">{String(v)}</dd></div>)}</dl>
+            {sel.status === 'VALID' && (me.role === 'ADMIN' ? (
+              <form onSubmit={revoke} className="rounded-xl border border-red-200 bg-red-50/50 p-4">
+                <h3 className="flex items-center gap-1.5 text-sm font-semibold text-red-800"><AlertTriangle className="h-4 w-4" />Thu hồi chứng nhận</h3>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  <input value={reason} onChange={e => setReason(e.target.value)} maxLength={300} placeholder="Lý do (bắt buộc)…" className={`${input} min-w-0 flex-1`} aria-label="Lý do thu hồi" />
+                  <button type="submit" className="inline-flex items-center rounded-lg bg-red-700 px-3.5 py-2 text-sm font-semibold text-white hover:bg-red-800">Thu hồi</button>
+                </div>
+              </form>
+            ) : <p className="text-sm text-ink-muted">Chỉ quản trị viên (ADMIN) được thu hồi chứng nhận.</p>)}
+            {msg && <p role="status" className="text-sm text-ink-muted">{msg}</p>}
           </div>
         )}
       </aside>

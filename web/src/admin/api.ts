@@ -67,3 +67,11 @@ export async function downloadCsv(query: URLSearchParams) {
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+/** Certificates issued by the assessment system (GET /api/admin/certificates, POST …/{code}/revoke – ADMIN only). */
+export interface CertificateRow {
+  code: string; fullName: string; examKey: string; score: number; total: number; percent: number; band: string; locale: string;
+  status: 'VALID' | 'REVOKED'; issuedAt: string; revokedAt?: string | null; revokedReason?: string | null; revokedBy?: string | null; hasLead: boolean;
+}
+export const CERT_EXAMS: [string, string][] = [['labour-law', 'Luật lao động 2026'], ['insurance', 'BHXH – BHYT – BHTN'], ['pit', 'Thuế TNCN cho HR'], ['cb', 'Tiền lương & C&B'], ['recruitment', 'Tuyển dụng & hội nhập']];
+export const CERT_BANDS: Record<string, string> = { 'xuat-sac': 'Xuất sắc', 'vung-vang': 'Vững vàng' };
