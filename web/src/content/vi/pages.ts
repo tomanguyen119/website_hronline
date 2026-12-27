@@ -11,8 +11,8 @@ export const pages = {
     metaDescription: 'HROnline quản lý hồ sơ, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI trên một nền tảng đúng luật Việt Nam. Triển khai On Cloud hoặc On Premise, có app mobile.',
     hero: {
       eyebrow: 'Made in Vietnam · Powered by xFlow AI',
-      title: 'Nền tảng nhân sự Việt – vận hành chuẩn luật, sẵn sàng vươn ra thế\u00A0giới',
-      accent: 'sẵn sàng vươn ra thế\u00A0giới',
+      title: 'Nền tảng phần mềm quản lý và vận hành nhân sự toàn diện tích hợp AI\u00A0Agent',
+      accent: 'tích hợp AI\u00A0Agent',
       lead: 'Bảng công tự tổng hợp từ máy chấm công và app, bảng lương tự áp mức BHXH, thuế TNCN đang có hiệu lực, đơn từ duyệt ngay trên điện thoại. Từ hồ sơ, hợp đồng đến tuyển dụng, đào tạo và KPI – trên một dữ liệu duy nhất.',
       promoChip: 'Miễn phí 1 năm cho doanh nghiệp dưới 100 nhân viên',
       promoUntil: 'đến 31/03/2027',

@@ -6,8 +6,8 @@ export const pages: PagesContent = {
     metaDescription: 'HROnline runs records, contracts, time & attendance, shifts, requests, payroll, social insurance, PIT, recruitment, training and KPIs on one platform built for Vietnamese labour law. On Cloud or On Premise, with a mobile app.',
     hero: {
       eyebrow: 'Made in Vietnam · Powered by xFlow AI',
-      title: 'The HR platform built in Vietnam – compliant by design, ready for the\u00A0world',
-      accent: 'ready for the\u00A0world',
+      title: 'An all-in-one platform for managing and running HR, with built-in AI\u00A0Agents',
+      accent: 'with built-in AI\u00A0Agents',
       lead: 'Timesheets that compile themselves from clocks and the app, payroll that applies the social insurance and PIT rates in force, requests approved right on the phone. From records and contracts to hiring, training and KPIs – on one dataset.',
       promoChip: '1 year free for businesses under 100 employees',
       promoUntil: 'until 31/03/2027',
