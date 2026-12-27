@@ -134,7 +134,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     heroTitle: 'Ghi nhận kịp thời, khen thưởng minh bạch, ngân sách không vượt.',
     heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Từ phiếu đến hồ sơ và bảng lương',
-    shots: ['recognition', 'rewardStore'],
+    shots: [],
     related: ['comms', 'performance', 'payroll'],
   },
 
@@ -296,14 +296,14 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
   ai: {
     key: 'ai', product: 'AI HRM', name: 'AI trong quản trị nhân sự',
-    short: 'AI Gateway dùng khoá AI của chính doanh nghiệp, 14 AI Agent rà soát nghiệp vụ và đề xuất chờ duyệt, trợ lý AI trong từng phân hệ.',
+    short: '14 AI Agent rà soát nghiệp vụ và đề xuất chờ duyệt, trợ lý AI trong từng phân hệ.',
     metaTitle: 'AI HRM – AI Agent quản trị nhân sự | HROnline',
-    metaDescription: 'HROnline AI-first: 14 AI Agent rà hồ sơ, hợp đồng, công, phép, lương, bảo hiểm, thuế, tuyển dụng, đào tạo, KPI; đề xuất chờ duyệt, AI Gateway khoá riêng.',
+    metaDescription: 'HROnline AI-first: 14 AI Agent rà hồ sơ, hợp đồng, công, phép, lương, bảo hiểm, thuế, tuyển dụng, đào tạo, KPI; đề xuất chờ người có quyền duyệt.',
     eyebrow: 'AI HRM · Powered by xFlow AI',
     heroTitle: 'AI làm phần rà soát, con người giữ phần quyết định.',
-    heroLead: 'HROnline có 14 AI Agent chạy trên chính dữ liệu nghiệp vụ, phát hiện vấn đề – hồ sơ thiếu, hợp đồng sắp hết hạn, công lỗi, phép âm, thực lĩnh âm, người mới chưa báo tăng bảo hiểm – và tạo đề xuất chờ người có quyền duyệt. Mọi lời gọi mô hình AI đi qua AI Gateway bằng khoá của chính doanh nghiệp.',
+    heroLead: 'HROnline có 14 AI Agent chạy trên chính dữ liệu nghiệp vụ, phát hiện vấn đề – hồ sơ thiếu, hợp đồng sắp hết hạn, công lỗi, phép âm, thực lĩnh âm, người mới chưa báo tăng bảo hiểm – và tạo đề xuất chờ người có quyền duyệt.',
     flowTitle: 'Một lần chạy của AI Agent',
-    shots: ['aiAgents', 'aiCenter', 'aiProposals', 'aiGateway', 'aiTaskAssistant'],
+    shots: ['aiAgents', 'aiCenter', 'aiProposals', 'aiTaskAssistant'],
     related: ['analytics', 'core-hr', 'payroll'],
   },
 };

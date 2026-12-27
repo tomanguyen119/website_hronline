@@ -131,7 +131,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     heroTitle: 'Timely recognition, transparent rewards and budgets that never overrun.',
     heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'From form to record and payroll',
-    shots: ['recognition', 'rewardStore'],
+    shots: [],
     related: ['comms', 'performance', 'payroll'],
   },
 
@@ -293,14 +293,14 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
   ai: {
     key: 'ai', product: 'AI HRM', name: 'AI in HR management',
-    short: 'An AI Gateway on your own AI keys, 14 AI agents that review HR operations and propose actions for approval, and AI in each module.',
+    short: '14 AI agents that review HR operations and propose actions for approval, and AI in each module.',
     metaTitle: 'AI HRM – AI agents for HR management | HROnline',
-    metaDescription: 'HROnline AI-first: 14 AI agents review records, contracts, time, leave, payroll, insurance, tax, hiring and KPIs; proposals await approval; own-key gateway.',
+    metaDescription: 'HROnline AI-first: 14 AI agents review records, contracts, time, leave, payroll, insurance, tax, hiring and KPIs; proposals await an authorised person’s approval.',
     eyebrow: 'AI HRM · Powered by xFlow AI',
     heroTitle: 'AI does the reviewing; people keep the decisions.',
-    heroLead: 'HROnline has 14 AI agents that run on live HR data, detect issues – incomplete records, expiring contracts, timesheet errors, negative leave balances, negative net pay, new hires not enrolled in insurance – and create proposals for an authorised person to approve. Every AI model call goes through the AI Gateway using the company’s own key.',
+    heroLead: 'HROnline has 14 AI agents that run on live HR data, detect issues – incomplete records, expiring contracts, timesheet errors, negative leave balances, negative net pay, new hires not enrolled in insurance – and create proposals for an authorised person to approve.',
     flowTitle: 'One AI agent run',
-    shots: ['aiAgents', 'aiCenter', 'aiProposals', 'aiGateway', 'aiTaskAssistant'],
+    shots: ['aiAgents', 'aiCenter', 'aiProposals', 'aiTaskAssistant'],
     related: ['analytics', 'core-hr', 'payroll'],
   },
 };

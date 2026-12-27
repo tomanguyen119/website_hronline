@@ -4,7 +4,7 @@ import type { AgentDetail } from '../types';
 /**
  * English agent pages: pain → reads / proposes / who decides → step-by-step example → guardrails → related modules.
  * Examples and panels use SAMPLE data (Nguyen Van A, Tran Thi B…), not real customers; no metrics or results.
- * Consistent with the real product: no face recognition, "self-designed dashboards", no IDP,
+ * Consistent with the real product: no face recognition, "self-designed dashboards", development plans only for the talent pool, made by HR,
  * insurance and tax are exported as files (not filed electronically).
  */
 export const agentDetails: Record<AgentCode, AgentDetail> = {
@@ -558,12 +558,12 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
 
   'tal.succession': {
     metaTitle: 'Talent and succession AI agent – key positions, capability gaps | HROnline',
-    summary: 'The Talent and succession agent shows key positions with no successor, each candidate’s capability gaps and courses to close them. The board and HR decide.',
+    summary: 'The Talent and succession agent shows key positions with no successor, each candidate’s capability gaps and courses to close them, and proposes a draft development plan for the manager to review and edit. The board, managers and HR decide.',
     who: 'The board and HR',
     reads: ['Talent profiles', 'Review results across periods', 'Courses completed', 'The list of key positions'],
     checks: ['Key positions with no successor', 'Capability gaps against the position’s requirements', 'Courses that could close the gaps'],
-    proposes: ['Positions that need a successor', 'A capability-gap table for each succession candidate', 'Suggested courses to discuss with the employee'],
-    result: ['The board and HR discuss and choose successors', 'HR enrols people in courses as decided'],
+    proposes: ['Positions that need a successor', 'A capability-gap table for each succession candidate', 'Suggested courses to discuss with the employee', 'A draft development plan for the manager to review and edit'],
+    result: ['The board and HR discuss and choose successors', 'The manager or HR edits the draft development plan and decides whether to use it', 'HR enrols people in courses as decided'],
     pain: {
       title: 'A key person leaves and nobody can step in',
       lead: 'Succession is often discussed only after someone resigns. Capability, review and training data exist but sit apart, and nobody puts them together.',
@@ -576,7 +576,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     example: [
       'Before the year-end talent review, HR opens the Talent and succession agent.',
       'The agent shows that Production shift lead has no successor and reads the profiles of two potential candidates.',
-      'For each candidate it shows the capability gaps against the position and courses that could close them.',
+      'For each candidate it shows the capability gaps against the position, courses that could close them and a draft development plan.',
+      'The manager reviews and edits the draft plan before the meeting.',
       'The board discusses and decides; HR enrols people in courses accordingly.',
     ],
     screen: {
@@ -585,15 +586,16 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
         { who: 'Production shift lead', text: 'No successor named', tag: 'No successor', tone: 'warn', source: 'Key positions list' },
         { who: 'Le Van C', text: 'Meets technical needs; gap in shift coordination', tag: 'Gap', tone: 'info', source: 'Talent profile · reviews 2026' },
         { who: 'Suggested course', text: '“Coordinating and delegating work” for Le Van C', tag: 'Suggested', tone: 'info', source: 'Course catalogue' },
+        { who: 'Draft plan', text: 'Draft development plan for Le Van C, awaiting the manager’s review and edits', tag: 'Draft', tone: 'info', source: 'Development plan' },
       ],
       actions: ['Add to meeting', 'Open talent profile'],
     },
-    guards: ['Never nominates or appoints anyone', 'Never reads confidential talent notes', 'Never scores individuals for “attrition risk”', 'Only the assigned board members and HR see the results'],
+    guards: ['Never nominates or appoints anyone', 'Never applies a development plan itself; the manager or HR edits and decides', 'Never reads confidential talent notes', 'Never scores individuals for “attrition risk”', 'Only the assigned board members and HR see the results'],
     modules: ['performance', 'training', 'core-hr'],
     related: ['kpi.scorecard', 'el.training', 'rpt.executive'],
     faq: [
       { q: 'Does the agent read confidential talent notes?', a: 'No. Confidential notes have their own viewing permission and are never given to the agent.' },
-      { q: 'Does the agent pick successors?', a: 'No. It only shows gaps and suggests courses; the board and HR decide.' },
+      { q: 'Does the agent pick successors?', a: 'No. It shows gaps, suggests courses and proposes a draft development plan; the board, managers and HR decide.' },
       { q: 'Does it predict who will leave?', a: 'No. HROnline does not score individuals for attrition risk.' },
     ],
   },

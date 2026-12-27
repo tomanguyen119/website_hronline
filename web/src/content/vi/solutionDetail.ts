@@ -324,24 +324,24 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
   performance: {
     name: 'KPI, OKR & nhân tài',
     metaTitle: 'Phần mềm KPI, OKR, đánh giá định kỳ và nhân tài | HROnline',
-    short: 'Kế hoạch và phiếu KPI, đánh giá định kỳ nhiều người chấm, OKR có tiến độ; hồ sơ nhân tài, đề cử có duyệt, kế nhiệm vị trí then chốt, ghi chú mật.',
-    metaDescription: 'Kế hoạch KPI, phiếu KPI, tiêu chí, mẫu; đánh giá định kỳ nhiều người chấm; OKR theo chu kỳ có tiến độ; hồ sơ nhân tài, đề cử, kế nhiệm vị trí then chốt.',
-    heroLead: 'KPI có kế hoạch, phiếu, tiêu chí, mẫu và kết quả; đánh giá định kỳ có nhiều người chấm; OKR theo chu kỳ với mục tiêu và tiến độ. Phần nhân tài giữ hồ sơ nhân tài, đề cử có duyệt, kế nhiệm cho vị trí then chốt, phỏng vấn nội bộ và ghi chú mật có quyền riêng.',
+    short: 'Kế hoạch và phiếu KPI, đánh giá định kỳ nhiều người chấm, OKR có tiến độ; hồ sơ nhân tài, ma trận 9 ô, kế hoạch kế nhiệm theo vị trí, kế hoạch phát triển cho nhóm nhân tài.',
+    metaDescription: 'Kế hoạch KPI, phiếu KPI; đánh giá định kỳ nhiều người chấm; OKR có tiến độ; hồ sơ nhân tài, ma trận 9 ô, kế hoạch kế nhiệm theo vị trí, kế hoạch phát triển.',
+    heroLead: 'KPI có kế hoạch, phiếu, tiêu chí, mẫu và kết quả; đánh giá định kỳ có nhiều người chấm; OKR theo chu kỳ với mục tiêu và tiến độ. Phần nhân tài giữ hồ sơ nhân tài, ma trận 9 ô (9-box), đề cử có duyệt, kế hoạch kế nhiệm theo vị trí, phỏng vấn nội bộ và ghi chú mật có quyền riêng. Với người trong nhóm nhân tài, nhân sự xem khoảng cách năng lực so với yêu cầu vị trí, lập kế hoạch phát triển và ghi danh khoá học.',
     process: [
       { title: 'Đặt mục tiêu', text: 'Kế hoạch KPI theo mẫu và tiêu chí; OKR theo chu kỳ với mục tiêu.' },
       { title: 'Theo dõi', text: 'Phiếu KPI và tiến độ OKR được cập nhật trong kỳ.' },
       { title: 'Đánh giá', text: 'Đánh giá định kỳ với nhiều người chấm.' },
-      { title: 'Kết quả và nhân tài', text: 'Kết quả KPI; xác định nhân tài, đề cử có duyệt, kế nhiệm vị trí then chốt.' },
+      { title: 'Kết quả và nhân tài', text: 'Kết quả KPI; xếp nhân tài trên ma trận 9 ô, đề cử có duyệt, kế hoạch kế nhiệm theo vị trí và kế hoạch phát triển cho nhóm nhân tài.' },
     ],
-    capabilities: ['Kế hoạch KPI, phiếu KPI, tiêu chí, mẫu, kết quả', 'Đánh giá định kỳ nhiều người chấm', 'OKR: chu kỳ, mục tiêu, tiến độ', 'Hồ sơ nhân tài và xác định nhân tài', 'Đề cử có duyệt, kế nhiệm vị trí then chốt', 'Nhóm nhân tài, phỏng vấn nội bộ', 'Ghi chú mật có quyền xem riêng'],
+    capabilities: ['Kế hoạch KPI, phiếu KPI, tiêu chí, mẫu, kết quả', 'Đánh giá định kỳ nhiều người chấm', 'OKR: chu kỳ, mục tiêu, tiến độ', 'Hồ sơ nhân tài và xác định nhân tài', 'Ma trận 9 ô (9-box)', 'Đề cử có duyệt, kế hoạch kế nhiệm theo vị trí', 'Khoảng cách năng lực, kế hoạch phát triển và ghi danh khoá học cho nhân sự trong nhóm nhân tài', 'Nhóm nhân tài, phỏng vấn nội bộ', 'Ghi chú mật có quyền xem riêng'],
     groups: [
       { title: 'KPI', items: ['Kế hoạch KPI', 'Phiếu KPI', 'Tiêu chí và mẫu', 'Kết quả KPI'] },
       { title: 'Đánh giá và OKR', items: ['Đánh giá định kỳ với nhiều người chấm', 'Chu kỳ OKR', 'Mục tiêu và tiến độ'] },
-      { title: 'Nhân tài nội bộ', items: ['Hồ sơ nhân tài', 'Xác định nhân tài', 'Đề cử có duyệt', 'Kế nhiệm vị trí then chốt', 'Nhóm nhân tài', 'Phỏng vấn nội bộ', 'Ghi chú mật có quyền xem riêng'] },
+      { title: 'Nhân tài nội bộ', items: ['Hồ sơ nhân tài', 'Xác định nhân tài', 'Ma trận 9 ô (9-box)', 'Đề cử có duyệt', 'Kế hoạch kế nhiệm theo vị trí', 'Nhóm nhân tài', 'Khoảng cách năng lực, kế hoạch phát triển và ghi danh khoá học cho nhân sự trong nhóm nhân tài', 'Phỏng vấn nội bộ', 'Ghi chú mật có quyền xem riêng'] },
     ],
     connections: [
       { k: 'core-hr', text: 'Phiếu vi phạm / trừ KPI và kết quả đánh giá nằm trong hồ sơ nhân viên.' },
-      { k: 'training', text: 'Khoá đã học là một phần hồ sơ nhân tài.' },
+      { k: 'training', text: 'Khoá đã học là một phần hồ sơ nhân tài; khoá trong kế hoạch phát triển được ghi danh từ phân hệ Đào tạo.' },
       { k: 'tasks', text: 'Công việc đã làm là dữ liệu cho buổi đánh giá.' },
     ],
     agents: ['kpi.scorecard', 'tal.succession'],
@@ -349,6 +349,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     faq: [
       { q: 'Một nhân viên có được nhiều người chấm không?', a: 'Có. Đánh giá định kỳ hỗ trợ nhiều người chấm.' },
       { q: 'Ghi chú về nhân tài có ai cũng xem được không?', a: 'Không. Ghi chú mật có quyền xem riêng, tách khỏi quyền xem hồ sơ nhân tài.' },
+      { q: 'Kế hoạch phát triển có áp dụng cho mọi nhân viên không?', a: 'Không. Kế hoạch phát triển dành cho người trong nhóm nhân tài: nhân sự xem khoảng cách năng lực so với yêu cầu vị trí, nhập các mục kế hoạch và ghi danh khoá học.' },
       { q: 'HROnline có dùng một khung đánh giá cố định không?', a: 'Không. Doanh nghiệp tự đặt tiêu chí, mẫu KPI và chu kỳ OKR.' },
     ],
   },
@@ -502,17 +503,18 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
 
   tasks: {
     short: 'Giao việc có người thực hiện, người quản lý, người theo dõi, việc con, checklist, bình luận, xin gia hạn, nhắc việc; danh sách, Kanban, lịch, Gantt có phụ thuộc và mốc.',
-    heroLead: 'Mỗi việc có người thực hiện, người quản lý, người theo dõi, việc con và checklist; trao đổi bằng bình luận, xin gia hạn ngay trên việc. Xem theo danh sách, Kanban, lịch hoặc Gantt có việc phụ thuộc và mốc; hệ thống cảnh báo khi ngày của các việc liên kết bị chồng và cho phép hoàn tác.',
+    heroLead: 'Mỗi việc có người thực hiện, người quản lý, người theo dõi, việc con và checklist; trao đổi bằng bình luận, xin gia hạn ngay trên việc. Xem theo danh sách, Kanban, lịch hoặc Gantt có việc phụ thuộc và mốc; hệ thống cảnh báo khi ngày của các việc liên kết bị chồng và cho phép hoàn tác. Báo cáo công việc theo nhân viên cho thấy số việc và khối lượng việc của từng người.',
     process: [
       { title: 'Giao việc', text: 'Người thực hiện, người quản lý, người theo dõi, hạn hoàn thành.' },
       { title: 'Chia nhỏ', text: 'Việc con và checklist.' },
       { title: 'Theo dõi', text: 'Bình luận, xin gia hạn, nhắc việc; Gantt cảnh báo khi ngày của các việc liên kết bị chồng.' },
-      { title: 'Xem tiến độ', text: 'Danh sách, Kanban, lịch, Gantt có phụ thuộc và mốc.' },
+      { title: 'Xem tiến độ', text: 'Danh sách, Kanban, lịch, Gantt có phụ thuộc và mốc; báo cáo công việc theo nhân viên.' },
     ],
-    capabilities: ['Người thực hiện, người quản lý, người theo dõi', 'Việc con và checklist', 'Bình luận, xin gia hạn, nhắc việc', 'Danh sách, Kanban, lịch', 'Gantt có phụ thuộc và mốc', 'Cảnh báo khi ngày việc liên kết bị chồng, hoàn tác'],
+    capabilities: ['Người thực hiện, người quản lý, người theo dõi', 'Việc con và checklist', 'Bình luận, xin gia hạn, nhắc việc', 'Danh sách, Kanban, lịch', 'Gantt có phụ thuộc và mốc', 'Cảnh báo khi ngày việc liên kết bị chồng, hoàn tác', 'Báo cáo công việc theo nhân viên'],
     groups: [
       { title: 'Công việc', items: ['Người thực hiện, người quản lý, người theo dõi', 'Việc con', 'Checklist', 'Bình luận', 'Xin gia hạn', 'Nhắc việc'] },
       { title: 'Cách xem', items: ['Danh sách', 'Kanban', 'Lịch', 'Gantt có việc phụ thuộc và mốc', 'Cảnh báo khi ngày của việc liên kết bị chồng', 'Hoàn tác'] },
+      { title: 'Báo cáo', items: ['Báo cáo công việc theo nhân viên: số việc và khối lượng việc của từng người'] },
     ],
     connections: [
       { k: 'core-hr', text: 'Bàn giao công việc là một việc trong danh sách nghỉ việc.' },
@@ -602,29 +604,35 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     shots: ['calendar'],
     name: 'Lịch biểu & sự kiện',
     metaTitle: 'Lịch họp, sự kiện và lịch làm việc chung | HROnline',
-    short: 'Lịch họp và sự kiện của công ty, lịch công việc, dùng trên web và điện thoại; liên kết Google Calendar cần cấu hình.',
-    metaDescription: 'Lịch họp và sự kiện trên HROnline: lịch chung của công ty, lịch công việc theo hạn, dùng trên web và điện thoại; liên kết Google Calendar khi cấu hình.',
+    short: 'Lịch họp và sự kiện của công ty, lịch công việc, đặt phòng họp và xe, dùng trên web và điện thoại; liên kết Google Calendar cần cấu hình.',
+    metaDescription: 'Lịch họp và sự kiện trên HROnline: lịch chung của công ty, lịch công việc, đặt phòng họp và xe, lịch tuần theo phòng, theo xe; dùng trên web và điện thoại.',
     heroTitle: 'Một lịch cho họp, sự kiện và công việc',
-    heroLead: 'Cuộc họp và sự kiện của công ty nằm trên một lịch chung, xem được trên web và điện thoại. Công việc có hạn hiện trong chế độ xem lịch; doanh nghiệp có thể liên kết Google Calendar khi cấu hình.',
+    heroLead: 'Cuộc họp và sự kiện của công ty nằm trên một lịch chung, xem được trên web và điện thoại. Khi tạo lịch, người tạo chọn phòng họp hoặc xe; phòng và xe được khai báo trước trong danh mục, và mỗi phòng, mỗi xe có lịch tuần riêng. Công việc có hạn hiện trong chế độ xem lịch; doanh nghiệp có thể liên kết Google Calendar khi cấu hình.',
     pains: [
       { title: 'Đặt họp rồi mới biết người vắng', text: 'Không có lịch chung, cuộc họp được xếp vào ngày nhân sự chủ chốt đã xin nghỉ.' },
       { title: 'Sự kiện báo qua nhóm chat', text: 'Thông tin sự kiện trôi trong tin nhắn; đến ngày mới hỏi lại giờ và địa điểm.' },
       { title: 'Lịch nằm ở nhiều nơi', text: 'Lịch họp ở email, hạn công việc ở file, sự kiện ở nhóm chat.' },
     ],
     process: [
-      { title: 'Tạo lịch', text: 'Cuộc họp và sự kiện.' },
+      { title: 'Tạo lịch', text: 'Cuộc họp và sự kiện; chọn phòng họp hoặc xe đã khai báo trong danh mục.' },
       { title: 'Mời và thông báo', text: 'Người tham dự nhận thông báo.' },
-      { title: 'Xem chung', text: 'Lịch trên web và điện thoại; công việc có hạn xem dạng lịch.' },
+      { title: 'Xem chung', text: 'Lịch trên web và điện thoại; lịch tuần theo từng phòng họp, từng xe; công việc có hạn xem dạng lịch.' },
       { title: 'Đồng bộ', text: 'Liên kết Google Calendar khi doanh nghiệp cấu hình.' },
     ],
-    capabilities: ['Cuộc họp và sự kiện', 'Thông báo cho người tham dự', 'Lịch trên web và điện thoại', 'Công việc xem dạng lịch', setup('Liên kết Google Calendar')],
-    groups: [{ title: 'Lịch', items: ['Cuộc họp', 'Sự kiện', 'Thông báo', 'Xem trên web và điện thoại', 'Công việc xem dạng lịch', setup('Liên kết Google Calendar')] }],
+    capabilities: ['Cuộc họp và sự kiện', 'Đặt phòng họp và xe khi tạo lịch', 'Lịch tuần theo phòng họp, theo xe', 'Thông báo cho người tham dự', 'Lịch trên web và điện thoại', 'Công việc xem dạng lịch', setup('Liên kết Google Calendar')],
+    groups: [
+      { title: 'Lịch', items: ['Cuộc họp', 'Sự kiện', 'Thông báo', 'Xem trên web và điện thoại', 'Công việc xem dạng lịch', setup('Liên kết Google Calendar')] },
+      { title: 'Phòng họp và xe', items: ['Danh mục phòng họp và xe', 'Chọn phòng hoặc xe khi tạo lịch', 'Lịch tuần theo từng phòng', 'Lịch tuần theo từng xe'] },
+    ],
     connections: [
       { k: 'tasks', text: 'Công việc có hạn xem được dạng lịch.' },
       { k: 'comms', text: 'Sự kiện được thông báo trên bảng tin.' },
       { k: 'mobile', text: 'Lịch xem được trên điện thoại.' },
     ],
-    faq: [{ q: 'Có đồng bộ với Google Calendar không?', a: 'Có thể liên kết Google Calendar; phần này cần cấu hình phía doanh nghiệp.' }],
+    faq: [
+      { q: 'Có đặt phòng họp và xe được không?', a: 'Có. Phòng họp và xe được khai báo trong danh mục; khi tạo lịch, người tạo chọn phòng hoặc xe, và có lịch tuần theo từng phòng, từng xe để xem phòng, xe đã được đặt lúc nào.' },
+      { q: 'Có đồng bộ với Google Calendar không?', a: 'Có thể liên kết Google Calendar; phần này cần cấu hình phía doanh nghiệp.' },
+    ],
   },
 
   analytics: {

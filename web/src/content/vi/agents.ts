@@ -6,7 +6,7 @@ import { agentDetails } from './agentDetails';
  * Nguyên tắc: agent đọc, kiểm tra và đề xuất; con người quyết định. Phép tính do hệ thống làm, AI chỉ diễn giải.
  * Không nêu số liệu, tỷ lệ, kết quả, đợt triển khai, giá hay nhà cung cấp AI.
  * Sự thật sản phẩm: không có nhận diện khuôn mặt (ảnh chấm công + sinh trắc học của điện thoại); "Dashboard tự thiết kế";
- * không có IDP; bảo hiểm và thuế xuất file, không nộp điện tử.
+ * kế hoạch phát triển chỉ dành cho người trong nhóm nhân tài, do nhân sự lập (agent chỉ soạn nháp); bảo hiểm và thuế xuất file, không nộp điện tử.
  */
 export const agents: AgentsContent = {
   groups: [
@@ -121,9 +121,9 @@ export const agents: AgentsContent = {
         },
         {
           code: 'tal.succession', icon: 'talent', name: 'Nhân tài và kế nhiệm', module: 'performance',
-          short: 'Chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực và khoá học nên học để thu hẹp khoảng cách.',
+          short: 'Chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực, khoá học nên học và đề xuất kế hoạch phát triển nháp để quản lý xem và chỉnh.',
           trigger: 'Khi rà soát nhân tài và kế nhiệm',
-          does: ['Đọc hồ sơ năng lực, đánh giá, khoá đã học, vị trí then chốt', 'Chỉ ra vị trí chưa có người kế nhiệm', 'Nêu khoảng cách năng lực và khoá học gợi ý'],
+          does: ['Đọc hồ sơ năng lực, đánh giá, khoá đã học, vị trí then chốt', 'Chỉ ra vị trí chưa có người kế nhiệm', 'Nêu khoảng cách năng lực và khoá học gợi ý', 'Đề xuất kế hoạch phát triển nháp để quản lý xem và chỉnh'],
           never: 'Không tự đề cử hay bổ nhiệm, không đọc ghi chú mật về nhân tài.',
         },
       ],

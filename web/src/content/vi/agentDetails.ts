@@ -4,7 +4,7 @@ import type { AgentDetail } from '../types';
 /**
  * Trang chi tiết của 20 AI Agent: nỗi đau → đọc gì / đề xuất gì / ai quyết định → ví dụ từng bước → giới hạn → phân hệ liên quan.
  * Ví dụ và bảng minh hoạ dùng DỮ LIỆU MẪU (Nguyễn Văn A, Trần Thị B…), không phải khách hàng thật; không nêu số liệu hay kết quả.
- * Không mâu thuẫn với sản phẩm thật: không có nhận diện khuôn mặt, "Dashboard tự thiết kế", không có IDP,
+ * Không mâu thuẫn với sản phẩm thật: không có nhận diện khuôn mặt, "Dashboard tự thiết kế", kế hoạch phát triển chỉ dành cho nhóm nhân tài, do nhân sự lập,
  * bảo hiểm và thuế được xuất file (không nộp điện tử).
  */
 export const agentDetails: Record<AgentCode, AgentDetail> = {
@@ -558,12 +558,12 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
 
   'tal.succession': {
     metaTitle: 'AI Agent Nhân tài và kế nhiệm – chuẩn bị người kế nhiệm | HROnline',
-    summary: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực của ứng viên kế nhiệm và khoá học nên học. Ban giám đốc và nhân sự quyết định.',
+    summary: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực của ứng viên kế nhiệm, khoá học nên học và đề xuất kế hoạch phát triển nháp để quản lý xem và chỉnh. Ban giám đốc, quản lý và nhân sự quyết định.',
     who: 'Ban giám đốc, nhân sự',
     reads: ['Hồ sơ năng lực', 'Kết quả đánh giá các kỳ', 'Khoá học đã hoàn thành', 'Danh sách vị trí then chốt'],
     checks: ['Vị trí then chốt chưa có người kế nhiệm', 'Khoảng cách năng lực so với yêu cầu vị trí', 'Khoá học có thể thu hẹp khoảng cách'],
-    proposes: ['Danh sách vị trí cần chuẩn bị người kế nhiệm', 'Bảng khoảng cách năng lực của từng ứng viên kế nhiệm', 'Khoá học gợi ý để trao đổi với nhân viên'],
-    result: ['Ban giám đốc và nhân sự thảo luận, tự quyết định người kế nhiệm', 'Nhân sự ghi danh khoá học theo quyết định'],
+    proposes: ['Danh sách vị trí cần chuẩn bị người kế nhiệm', 'Bảng khoảng cách năng lực của từng ứng viên kế nhiệm', 'Khoá học gợi ý để trao đổi với nhân viên', 'Kế hoạch phát triển nháp để quản lý xem và chỉnh'],
+    result: ['Ban giám đốc và nhân sự thảo luận, tự quyết định người kế nhiệm', 'Quản lý hoặc nhân sự chỉnh kế hoạch phát triển nháp và quyết định có dùng hay không', 'Nhân sự ghi danh khoá học theo quyết định'],
     pain: {
       title: 'Người giữ vị trí then chốt nghỉ, không ai thay được',
       lead: 'Kế nhiệm thường chỉ được bàn khi đã có người xin nghỉ. Dữ liệu năng lực, đánh giá và đào tạo có sẵn nhưng nằm rời rạc, không ai ghép lại thành bức tranh.',
@@ -576,7 +576,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     example: [
       'Trước buổi họp rà soát nhân tài cuối năm, nhân sự mở agent Nhân tài và kế nhiệm.',
       'Agent chỉ ra vị trí Trưởng ca sản xuất chưa có người kế nhiệm và đọc hồ sơ năng lực của hai ứng viên tiềm năng.',
-      'Với mỗi ứng viên, agent nêu khoảng cách năng lực so với yêu cầu vị trí và khoá học có thể thu hẹp khoảng cách.',
+      'Với mỗi ứng viên, agent nêu khoảng cách năng lực so với yêu cầu vị trí, khoá học có thể thu hẹp khoảng cách và đề xuất kế hoạch phát triển nháp.',
+      'Quản lý xem và chỉnh kế hoạch nháp trước buổi họp.',
       'Ban giám đốc thảo luận và tự quyết định; nhân sự ghi danh khoá học theo quyết định đó.',
     ],
     screen: {
@@ -585,15 +586,16 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
         { who: 'Trưởng ca sản xuất', text: 'Chưa có người kế nhiệm được chỉ định', tag: 'Chưa có kế nhiệm', tone: 'warn', source: 'Danh sách vị trí then chốt' },
         { who: 'Lê Văn C', text: 'Đáp ứng chuyên môn; còn khoảng cách về kỹ năng điều phối ca', tag: 'Khoảng cách', tone: 'info', source: 'Hồ sơ năng lực · đánh giá 2026' },
         { who: 'Khoá gợi ý', text: '“Kỹ năng điều phối và giao việc” cho Lê Văn C', tag: 'Gợi ý', tone: 'info', source: 'Danh mục khoá học' },
+        { who: 'Kế hoạch nháp', text: 'Kế hoạch phát triển nháp cho Lê Văn C, chờ quản lý xem và chỉnh', tag: 'Nháp', tone: 'info', source: 'Kế hoạch phát triển' },
       ],
       actions: ['Đưa vào buổi họp', 'Mở hồ sơ năng lực'],
     },
-    guards: ['Không tự đề cử hay bổ nhiệm', 'Không đọc ghi chú mật về nhân tài', 'Không chấm điểm “nguy cơ nghỉ việc” cho từng người', 'Chỉ ban giám đốc và nhân sự được giao mới thấy kết quả'],
+    guards: ['Không tự đề cử hay bổ nhiệm', 'Không tự áp dụng kế hoạch phát triển; quản lý hoặc nhân sự chỉnh và quyết định', 'Không đọc ghi chú mật về nhân tài', 'Không chấm điểm “nguy cơ nghỉ việc” cho từng người', 'Chỉ ban giám đốc và nhân sự được giao mới thấy kết quả'],
     modules: ['performance', 'training', 'core-hr'],
     related: ['kpi.scorecard', 'el.training', 'rpt.executive'],
     faq: [
       { q: 'Agent có đọc ghi chú mật về nhân tài không?', a: 'Không. Ghi chú mật có quyền xem riêng và không được đưa cho agent.' },
-      { q: 'Agent có chọn người kế nhiệm không?', a: 'Không. Agent chỉ chỉ ra khoảng cách và gợi ý khoá học; ban giám đốc và nhân sự quyết định.' },
+      { q: 'Agent có chọn người kế nhiệm không?', a: 'Không. Agent chỉ ra khoảng cách, gợi ý khoá học và đề xuất kế hoạch phát triển nháp; ban giám đốc, quản lý và nhân sự quyết định.' },
       { q: 'Có dự đoán ai sắp nghỉ việc không?', a: 'Không. HROnline không chấm điểm nguy cơ nghỉ việc cho từng người.' },
     ],
   },

@@ -324,24 +324,24 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
   performance: {
     name: 'KPI, OKR & talent',
     metaTitle: 'KPI, OKR, periodic review and talent software | HROnline',
-    short: 'KPI plans and scorecards, periodic reviews with several raters, OKRs with progress; talent profiles, approved nominations, succession for key roles and confidential notes.',
-    metaDescription: 'KPI plans, scorecards, criteria and templates; periodic reviews with several raters; OKR cycles with progress; talent profiles, nominations, succession for key roles.',
-    heroLead: 'KPIs have plans, scorecards, criteria, templates and results; periodic reviews have several raters; OKRs run in cycles with objectives and progress. The talent area keeps talent profiles, approved nominations, succession for key roles, internal interviews and confidential notes with their own permissions.',
+    short: 'KPI plans and scorecards, periodic reviews with several raters, OKRs with progress; talent profiles, a 9-box grid, succession plans by position and development plans for the talent pool.',
+    metaDescription: 'KPI plans and scorecards; periodic reviews with several raters; OKRs with progress; talent profiles, 9-box grid, succession plans by position, development plans.',
+    heroLead: 'KPIs have plans, scorecards, criteria, templates and results; periodic reviews have several raters; OKRs run in cycles with objectives and progress. The talent area keeps talent profiles, a 9-box grid, approved nominations, succession plans by position, internal interviews and confidential notes with their own permissions. For people in the talent pool, HR sees the competency gap against the job requirements, builds a development plan and enrols them in courses.',
     process: [
       { title: 'Set goals', text: 'KPI plans from templates and criteria; OKR cycles with objectives.' },
       { title: 'Track', text: 'KPI scorecards and OKR progress are updated during the period.' },
       { title: 'Review', text: 'Periodic reviews with several raters.' },
-      { title: 'Results and talent', text: 'KPI results; talent identification, approved nominations, succession for key roles.' },
+      { title: 'Results and talent', text: 'KPI results; talent placed on the 9-box grid, approved nominations, succession plans by position and development plans for the talent pool.' },
     ],
-    capabilities: ['KPI plans, scorecards, criteria, templates, results', 'Periodic reviews with several raters', 'OKR: cycles, objectives, progress', 'Talent profiles and talent identification', 'Approved nominations, succession for key roles', 'Talent pools, internal interviews', 'Confidential notes with separate permissions'],
+    capabilities: ['KPI plans, scorecards, criteria, templates, results', 'Periodic reviews with several raters', 'OKR: cycles, objectives, progress', 'Talent profiles and talent identification', '9-box grid', 'Approved nominations, succession plans by position', 'Competency gaps, development plans and course enrolment for people in the talent pool', 'Talent pools, internal interviews', 'Confidential notes with separate permissions'],
     groups: [
       { title: 'KPI', items: ['KPI plans', 'KPI scorecards', 'Criteria and templates', 'KPI results'] },
       { title: 'Reviews and OKR', items: ['Periodic reviews with several raters', 'OKR cycles', 'Objectives and progress'] },
-      { title: 'Internal talent', items: ['Talent profiles', 'Talent identification', 'Approved nominations', 'Succession for key roles', 'Talent pools', 'Internal interviews', 'Confidential notes with separate permissions'] },
+      { title: 'Internal talent', items: ['Talent profiles', 'Talent identification', '9-box grid', 'Approved nominations', 'Succession plans by position', 'Talent pools', 'Competency gaps, development plans and course enrolment for people in the talent pool', 'Internal interviews', 'Confidential notes with separate permissions'] },
     ],
     connections: [
       { k: 'core-hr', text: 'Violation / KPI deduction forms and review results sit in the employee record.' },
-      { k: 'training', text: 'Completed courses form part of the talent profile.' },
+      { k: 'training', text: 'Completed courses form part of the talent profile; courses in a development plan are enrolled through the Training module.' },
       { k: 'tasks', text: 'Completed work is input for the review.' },
     ],
     agents: ['kpi.scorecard', 'tal.succession'],
@@ -349,6 +349,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     faq: [
       { q: 'Can one employee have several raters?', a: 'Yes. Periodic reviews support several raters.' },
       { q: 'Can anyone read notes about talent?', a: 'No. Confidential notes have their own view permission, separate from access to the talent profile.' },
+      { q: 'Do development plans apply to every employee?', a: 'No. Development plans are for people in the talent pool: HR sees the competency gap against the job requirements, enters the plan items and enrols them in courses.' },
       { q: 'Does HROnline impose a fixed review framework?', a: 'No. The company sets its own criteria, KPI templates and OKR cycles.' },
     ],
   },
@@ -502,17 +503,18 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
 
   tasks: {
     short: 'Tasks with assignee, manager and followers, subtasks, checklists, comments, extension requests and reminders; list, Kanban, calendar and Gantt with dependencies and milestones.',
-    heroLead: 'Each task has an assignee, a manager, followers, subtasks and a checklist; people discuss in comments and request extensions on the task. View as a list, Kanban, calendar or Gantt with dependencies and milestones; the system warns when linked task dates overlap and lets you undo.',
+    heroLead: 'Each task has an assignee, a manager, followers, subtasks and a checklist; people discuss in comments and request extensions on the task. View as a list, Kanban, calendar or Gantt with dependencies and milestones; the system warns when linked task dates overlap and lets you undo. A per-employee work report shows each person’s tasks and work volume.',
     process: [
       { title: 'Assign', text: 'Assignee, manager, followers, due date.' },
       { title: 'Break down', text: 'Subtasks and checklists.' },
       { title: 'Follow up', text: 'Comments, extension requests, reminders; the Gantt warns when linked task dates overlap.' },
-      { title: 'See progress', text: 'List, Kanban, calendar, Gantt with dependencies and milestones.' },
+      { title: 'See progress', text: 'List, Kanban, calendar, Gantt with dependencies and milestones; a work report per employee.' },
     ],
-    capabilities: ['Assignee, manager, followers', 'Subtasks and checklists', 'Comments, extension requests, reminders', 'List, Kanban, calendar', 'Gantt with dependencies and milestones', 'Overlap warnings for linked tasks, undo'],
+    capabilities: ['Assignee, manager, followers', 'Subtasks and checklists', 'Comments, extension requests, reminders', 'List, Kanban, calendar', 'Gantt with dependencies and milestones', 'Overlap warnings for linked tasks, undo', 'Work report per employee'],
     groups: [
       { title: 'Tasks', items: ['Assignee, manager, followers', 'Subtasks', 'Checklists', 'Comments', 'Extension requests', 'Reminders'] },
       { title: 'Views', items: ['List', 'Kanban', 'Calendar', 'Gantt with dependencies and milestones', 'Warning when linked task dates overlap', 'Undo'] },
+      { title: 'Reports', items: ['Work report per employee: each person’s tasks and work volume'] },
     ],
     connections: [
       { k: 'core-hr', text: 'Work handover is a task on the offboarding list.' },
@@ -602,29 +604,35 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     shots: ['calendar'],
     name: 'Calendar & events',
     metaTitle: 'Meetings, events and a shared work calendar | HROnline',
-    short: 'Company meetings and events and a task calendar, on the web and phone; Google Calendar link needs setup.',
-    metaDescription: 'Meetings and events on HROnline: a shared company calendar, tasks by due date, on the web and phone; Google Calendar link when set up.',
+    short: 'Company meetings and events, a task calendar and meeting room and vehicle booking, on the web and phone; Google Calendar link needs setup.',
+    metaDescription: 'Meetings and events on HROnline: a shared company calendar, tasks by due date, meeting room and vehicle booking with weekly views per room and vehicle.',
     heroTitle: 'One calendar for meetings, events and tasks',
-    heroLead: 'Company meetings and events sit on one shared calendar, on the web and phone. Tasks with due dates show in the calendar view; companies can link Google Calendar once it is set up.',
+    heroLead: 'Company meetings and events sit on one shared calendar, on the web and phone. When creating an event you pick a meeting room or vehicle; rooms and vehicles are set up in the catalogue first, and each room and vehicle has its own weekly view. Tasks with due dates show in the calendar view; companies can link Google Calendar once it is set up.',
     pains: [
       { title: 'Meeting booked, key people away', text: 'With no shared calendar, meetings land on days key staff have already taken off.' },
       { title: 'Events announced in group chats', text: 'Event details get lost in messages; on the day people ask again for the time and place.' },
       { title: 'Calendars everywhere', text: 'Meetings in email, task deadlines in spreadsheets, events in group chats.' },
     ],
     process: [
-      { title: 'Create', text: 'Meetings and events.' },
+      { title: 'Create', text: 'Meetings and events; pick a meeting room or vehicle from the catalogue.' },
       { title: 'Invite and notify', text: 'Attendees are notified.' },
-      { title: 'Shared view', text: 'Calendar on the web and phone; tasks with due dates in calendar view.' },
+      { title: 'Shared view', text: 'Calendar on the web and phone; weekly views per meeting room and per vehicle; tasks with due dates in calendar view.' },
       { title: 'Sync', text: 'Google Calendar link when the company sets it up.' },
     ],
-    capabilities: ['Meetings and events', 'Attendee notifications', 'Calendar on the web and phone', 'Tasks in calendar view', setup('Google Calendar link')],
-    groups: [{ title: 'Calendar', items: ['Meetings', 'Events', 'Notifications', 'On the web and phone', 'Tasks in calendar view', setup('Google Calendar link')] }],
+    capabilities: ['Meetings and events', 'Meeting room and vehicle booking when creating an event', 'Weekly views per room and per vehicle', 'Attendee notifications', 'Calendar on the web and phone', 'Tasks in calendar view', setup('Google Calendar link')],
+    groups: [
+      { title: 'Calendar', items: ['Meetings', 'Events', 'Notifications', 'On the web and phone', 'Tasks in calendar view', setup('Google Calendar link')] },
+      { title: 'Rooms and vehicles', items: ['Catalogue of meeting rooms and vehicles', 'Pick a room or vehicle when creating an event', 'Weekly view per room', 'Weekly view per vehicle'] },
+    ],
     connections: [
       { k: 'tasks', text: 'Tasks with due dates can be viewed as a calendar.' },
       { k: 'comms', text: 'Events are announced on the news feed.' },
       { k: 'mobile', text: 'The calendar is available on the phone.' },
     ],
-    faq: [{ q: 'Does it sync with Google Calendar?', a: 'Google Calendar can be linked; this needs setup on the company’s side.' }],
+    faq: [
+      { q: 'Can I book meeting rooms and vehicles?', a: 'Yes. Rooms and vehicles are set up in the catalogue; when creating an event you pick a room or vehicle, and the weekly view per room and per vehicle shows when each is booked.' },
+      { q: 'Does it sync with Google Calendar?', a: 'Google Calendar can be linked; this needs setup on the company’s side.' },
+    ],
   },
 
   analytics: {

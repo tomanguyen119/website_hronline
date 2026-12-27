@@ -4,7 +4,7 @@ import { agentDetails } from './agentDetails';
 /**
  * English edition of the 20 HROnline AI Agents in 5 groups. Same structure as ../vi/agents.ts.
  * The agent reads, checks and proposes; a person decides. The system calculates; AI only explains. No metrics or results.
- * Product facts: no face recognition; “self-designed dashboards”; no IDP; insurance and tax are exported as files.
+ * Product facts: no face recognition; “self-designed dashboards”; development plans only for people in the talent pool, made by HR (the agent only drafts); insurance and tax are exported as files.
  */
 export const agents: AgentsContent = {
   groups: [
@@ -91,9 +91,9 @@ export const agents: AgentsContent = {
           does: ['Reads goals, results, work done and comments', 'Suggests measurable draft goals', 'Shows score sheets where reviewers differ a lot'],
           never: 'Never scores or ranks employees for the manager.' },
         { code: 'tal.succession', icon: 'talent', name: 'Talent and succession', module: 'performance',
-          short: 'Shows key positions with no successor, each candidate’s capability gaps and courses to close them.',
+          short: 'Shows key positions with no successor, each candidate’s capability gaps and courses to close them, and proposes a draft development plan for the manager to review and edit.',
           trigger: 'During talent and succession reviews',
-          does: ['Reads talent profiles, reviews, courses taken and key positions', 'Shows positions with no successor', 'Shows capability gaps and suggested courses'],
+          does: ['Reads talent profiles, reviews, courses taken and key positions', 'Shows positions with no successor', 'Shows capability gaps and suggested courses', 'Proposes a draft development plan for the manager to review and edit'],
           never: 'Never nominates or appoints anyone, and never reads confidential talent notes.' },
       ],
     },
