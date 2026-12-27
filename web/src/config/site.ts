@@ -56,6 +56,14 @@ export const site = {
   },
   reviewer: { name: 'Nguyễn Thành Danh', role: { vi: 'CEO & Founder HROnline', en: 'CEO & Founder, HROnline' } },
   promo: { endsOn: '2027-03-31', maxEmployees: 100, freeMonths: 12 },
+  /**
+   * Running campaigns next to the promo. `key` is what the lead form sends (?campaign=… → LeadRules.Campaigns in the API).
+   * endDate 'YYYY-MM-DD' or null: null = no end date, and the pages say nothing about one; once set, they show "đến DD/MM/YYYY"
+   * and the campaign disappears after that day (campaignActive()).
+   */
+  campaigns: {
+    dataMigration: { key: 'data-migration', endDate: null as string | null },
+  },
   /** AI Agent availability (pages/Agents.tsx). 'live' = present tense, no badge; 'soon' = "Sắp ra mắt" badge + coming-soon hero line. */
   /** Default 'live'. VITE_AI_AGENTS_STATUS=soon previews the coming-soon state without editing this file. */
   aiAgents: { status: (env?.VITE_AI_AGENTS_STATUS === 'soon' ? 'soon' : 'live') as 'live' | 'soon' },
@@ -80,3 +88,16 @@ export const zaloHref = (z: string) => (z.startsWith('http') ? z : `https://zalo
 declare const __BUILD_DATE__: string;
 export const buildDate: string = typeof __BUILD_DATE__ === 'string' ? __BUILD_DATE__ : new Date().toISOString().slice(0, 10);
 export const promoActive = (): boolean => buildDate <= site.promo.endsOn;
+
+export type Campaign = { key: string; endDate: string | null };
+export type CampaignKey = keyof typeof site.campaigns;
+export const campaignActive = (c: Campaign): boolean => !c.endDate || buildDate <= c.endDate;
+/** "đến 31/03/2027" / "until 31/03/2027", or '' when the campaign has no end date. */
+export const campaignUntil = (c: Campaign, locale: 'vi' | 'en'): string => {
+  if (!c.endDate) return '';
+  const [y, m, d] = c.endDate.split('-');
+  return `${locale === 'vi' ? 'đến' : 'until'} ${d}/${m}/${y}`;
+};
+/** The campaign whose key a URL carries (?campaign=data-migration), if it is running. */
+export const campaignByKey = (key: string | null | undefined): Campaign | undefined =>
+  Object.values(site.campaigns).find(c => c.key === key && campaignActive(c));

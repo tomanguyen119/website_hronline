@@ -81,6 +81,19 @@ public sealed class CrmUnitTests
         Assert.Contains("\"tags\":[\"web-bao-gia\"]", CrmMapper.Serialize(CrmMapper.FromLead(Lead("QUOTE"), Site).Payload));
     }
 
+    [Fact]
+    public void Campaign_adds_its_tag_and_a_needs_line_and_no_campaign_adds_neither()
+    {
+        var p = CrmMapper.FromLead(Lead("CONSULTATION") with { Campaign = "data-migration" }, Site).Payload;
+        Assert.Equal(["web-tu-van", "web-chuyen-doi-du-lieu"], p.Tags);
+        Assert.Contains("Chiến dịch: Chuyển đổi dữ liệu miễn phí", p.Needs);
+        Assert.StartsWith("[Website · Tư vấn]", p.Needs);
+        Assert.True(CrmMapper.ValidTag("web-chuyen-doi-du-lieu"));
+        var plain = CrmMapper.FromLead(Lead("CONSULTATION"), Site).Payload;
+        Assert.Equal(["web-tu-van"], plain.Tags);
+        Assert.DoesNotContain("Chiến dịch", plain.Needs);
+    }
+
     [Theory]
     [InlineData("1-50", null)]
     [InlineData("1-10", "1-10")]

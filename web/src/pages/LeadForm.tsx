@@ -6,7 +6,7 @@ import { moduleGroups } from '../content/moduleGroups';
 import { cloudPlanKeys, deploymentOfPackage, normalisePackage, onpremPlanKeys, packageValue } from '../content/pricing-keys';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { site, telHref } from '../config/site';
+import { campaignByKey, site, telHref } from '../config/site';
 import { submitLead, type LeadPayload } from '../lib/api';
 import { readAttribution } from '../lib/attribution';
 import { track } from '../lib/analytics';
@@ -50,6 +50,8 @@ export function LeadForm({ page }: { page: PageDef }) {
   const t = kind === 'quote' ? c.pricing.quote : f[kind];
   const aside = quote ? c.pricing.quote.aside : f.aside;
   const [fromPricing, setFromPricing] = useState(quote);
+  /** Campaign from ?campaign=… (site.campaigns), sent with the lead so sales and the CRM can tell campaign leads apart. */
+  const [campaign, setCampaign] = useState<string | undefined>(undefined);
   const moduleOptions: [string, string][] = solutionKeys.map(k => [moduleValue(k), c.solutions[k].name]);
   const pr = c.pricing;
   // Grouped by deployment option (On Cloud / On Premise); option labels repeat the option for screen readers that skip <optgroup>.
@@ -81,6 +83,12 @@ export function LeadForm({ page }: { page: PageDef }) {
       setFromPricing(true);
     }
     if (q.get('source') === 'pricing') setFromPricing(true);
+    const camp = campaignByKey(q.get('campaign'));
+    if (camp && kind === 'consultation') {
+      setCampaign(camp.key);
+      // Data migration starts from employee records: preselect Core HR unless a module came with the link.
+      if (camp.key === site.campaigns.dataMigration.key) setV(x => (x.modules.length ? x : { ...x, modules: ['CORE_HR'] }));
+    }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const set = <K extends keyof Values>(k: K, val: Values[K]) => { setV(x => ({ ...x, [k]: val })); if (errors[k]) setErrors(e => ({ ...e, [k]: undefined })); };
@@ -103,13 +111,13 @@ export function LeadForm({ page }: { page: PageDef }) {
       industry: v.industry, companySize: v.companySize, branches: v.branches || undefined, deployment: (v.deployment || undefined) as LeadPayload['deployment'], modules: v.modules, requirements: v.requirements.trim(),
       contactTime: v.contactTime, preferredDate: v.preferredDate || undefined, consent: v.consent, consentVersion: site.consentVersion, locale,
       sourcePage: window.location.pathname, website: v.website,
-      package: quote ? v.package : undefined, leadSource: fromPricing ? 'PRICING_PAGE' : 'WEBSITE', elapsedMs: Date.now() - started.current, ...readAttribution(),
+      package: quote ? v.package : undefined, campaign, leadSource: fromPricing ? 'PRICING_PAGE' : 'WEBSITE', elapsedMs: Date.now() - started.current, ...readAttribution(),
     };
     const r = await submitLead(payload);
     setStatus('idle');
     if (r.ok) {
       try { sessionStorage.setItem(LEAD_CODE_KEY, r.code); sessionStorage.setItem(LEAD_TYPE_KEY, payload.type); } catch { /* ignore */ }
-      track('submit_lead', { form_type: payload.type, modules: (payload.modules ?? []).join(','), package: payload.package, lead_source: payload.leadSource, locale });
+      track('submit_lead', { form_type: payload.type, modules: (payload.modules ?? []).join(','), package: payload.package, lead_source: payload.leadSource, campaign: payload.campaign, locale });
       navigate(path('thanks'));
       return;
     }
@@ -196,6 +204,12 @@ export function LeadForm({ page }: { page: PageDef }) {
             <div ref={summaryRef} tabIndex={-1} role="alert" aria-live="assertive" className="outline-none">
               {formError && <p className="mb-5 rounded-lg bg-red-50 px-4 py-3 text-[14.5px] font-medium text-red-800 ring-1 ring-red-200">{formError}</p>}
             </div>
+            {campaign && (
+              <div className="mb-5 rounded-xl border border-brand-100 bg-tint p-4" data-testid="lead-campaign">
+                <p className="text-[14px] font-semibold text-brand-800">{c.pages.home.migration.formTag}</p>
+                <p className="mt-1 text-[13.5px] leading-relaxed text-ink-muted">{c.pages.home.migration.formNote}</p>
+              </div>
+            )}
             <p className="mb-5 text-[13px] text-ink-soft"><span className="text-red-600">*</span> {fld.requiredHint}</p>
             <div className="grid gap-5 sm:grid-cols-2">
               {text('fullName', true, 'text', 'name')}

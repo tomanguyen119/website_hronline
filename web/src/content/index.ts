@@ -15,7 +15,7 @@ export type { Section };
 const pageSections: Partial<Record<PageKind, Section[]>> = {
   solution: ['solutions', 'agents'], industries: ['industries'], industry: ['industries', 'agents'],
   security: ['tech'], architecture: ['tech'], story: ['stories'],
-  consultation: ['pricing'], demo: ['pricing'], quote: ['pricing'], thanks: ['pricing'], pricing: ['pricing'], partners: ['pricing'],
+  consultation: ['pricing'], demo: ['pricing'], quote: ['pricing'], thanks: ['pricing'], pricing: ['pricing'], partners: ['pricing'], migration: ['pricing'],
   resources: ['resources'], agents: ['agents'], agent: ['agents'], privacy: ['legal'],
 };
 export const sectionsFor = (kind?: PageKind): Section[] => (kind && pageSections[kind]) || [];

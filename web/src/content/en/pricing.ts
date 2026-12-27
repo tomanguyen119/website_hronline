@@ -1,5 +1,6 @@
 import type { PricingContent } from '../vi/pricing';
 import { partner } from './partner';
+import { migration } from './migration';
 
 export const pricing: PricingContent = {
   metaTitle: 'HROnline pricing – HR software On Cloud & On Premise',
@@ -260,4 +261,5 @@ export const pricing: PricingContent = {
     thanksTitle: 'Thank you for your quote request', thanksText: 'An HROnline specialist will contact you to clarify your needs and send a detailed quote.',
   },
   partner,
+  migration,
 };

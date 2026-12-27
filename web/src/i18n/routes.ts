@@ -56,7 +56,7 @@ export const featuredArticleKeys: ArticleKey[] = ['gross-to-net-salary', 'kpi-gu
 
 export type PageKind = 'home' | 'product' | 'solutions' | 'solution' | 'features' | 'industries' | 'industry' | 'ai-hrm' | 'agents' | 'agent'
   | 'about' | 'consultation' | 'demo' | 'thanks' | 'insights' | 'category' | 'article' | 'privacy' | 'pricing' | 'quote'
-  | 'customers' | 'story' | 'resources' | 'security' | 'architecture' | 'partners'
+  | 'customers' | 'story' | 'resources' | 'security' | 'architecture' | 'partners' | 'migration'
   // Knowledge centre (src/knowledge, src/pages/Knowledge*.tsx)
   | 'kc-hub' | 'kc-templates' | 'kc-template' | 'kc-laws' | 'kc-law' | 'kc-tools' | 'kc-tool' | 'kc-glossary' | 'kc-calendar'
   // Quizzes, assessments and certificates (src/pages/Quizzes.tsx, src/pages/Certificate.tsx)
@@ -176,6 +176,8 @@ export const pages: PageDef[] = [
   { id: 'resources', kind: 'resources', paths: { vi: '/tai-lieu', en: '/en/resources' } },
   { id: 'about', kind: 'about', paths: { vi: '/gioi-thieu', en: '/en/about' } },
   { id: 'partners', kind: 'partners', paths: { vi: '/doi-tac', en: '/en/partners' } },
+  // Campaign landing page (site.campaigns.dataMigration).
+  { id: 'migration', kind: 'migration', paths: { vi: '/chuyen-doi-du-lieu-mien-phi', en: '/en/free-data-migration' } },
   { id: 'consultation', kind: 'consultation', paths: { vi: '/lien-he', en: '/en/contact' } },
   { id: 'demo', kind: 'demo', paths: { vi: '/dat-lich-demo', en: '/en/book-a-demo' } },
   { id: 'thanks', kind: 'thanks', paths: { vi: '/cam-on', en: '/en/thank-you' }, noindex: true },

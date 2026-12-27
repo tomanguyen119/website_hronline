@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { AlertTriangle, Download, LogOut, RefreshCw, Search, Send } from 'lucide-react';
 import { LogoMark } from '../components/Logo';
-import { api, ApiError, CERT_BANDS, CERT_EXAMS, type CertificateRow, CRM_SOURCES, CRM_STATUSES, type CrmConfig, type CrmOutboxRow, type CrmPing, type CrmStatus, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
+import { api, ApiError, CAMPAIGNS, campaignLabel, CERT_BANDS, CERT_EXAMS, type CertificateRow, CRM_SOURCES, CRM_STATUSES, type CrmConfig, type CrmOutboxRow, type CrmPing, type CrmStatus, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
 
 const prioCls: Record<string, string> = { HIGH: 'bg-red-50 text-red-800 ring-red-200', MEDIUM: 'bg-amber-50 text-amber-800 ring-amber-200', LOW: 'bg-slate-50 text-slate-600 ring-slate-200' };
 const PriorityBadge = ({ score }: { score?: number }) => { const p = priorityOf(score); return <span title={`Điểm ${score ?? 0}/100`} className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${prioCls[p]}`}>{PRIORITIES.find(x => x[0] === p)?.[1]} · {score ?? 0}</span>; };
@@ -59,7 +59,7 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
     try { setD(await api<LeadDetail>(`/api/admin/leads/${id}/activities`, { method: 'POST', body: JSON.stringify({ type, note }) })); setNote(''); } catch { setErr('Không lưu được hoạt động.'); }
   };
   const rows: [string, unknown][] = [
-    ['Loại yêu cầu', typeLabel(String(L.type))], ['Điểm ưu tiên', `${L.score ?? 0}/100 (${PRIORITIES.find(x => x[0] === priorityOf(Number(L.score)))?.[1]})`], ['Tài liệu', L.resource], ['Gói quan tâm', packageLabel(L.package as string)], ['Triển khai', deploymentLabel(L.deployment as string)], ['Số chi nhánh', L.branches], ['Nguồn lead', leadSourceLabel(L.leadSource as string)],
+    ['Loại yêu cầu', typeLabel(String(L.type))], ['Điểm ưu tiên', `${L.score ?? 0}/100 (${PRIORITIES.find(x => x[0] === priorityOf(Number(L.score)))?.[1]})`], ['Tài liệu', L.resource], ['Chiến dịch', campaignLabel(L.campaign as string)], ['Gói quan tâm', packageLabel(L.package as string)], ['Triển khai', deploymentLabel(L.deployment as string)], ['Số chi nhánh', L.branches], ['Nguồn lead', leadSourceLabel(L.leadSource as string)],
     ['Doanh nghiệp', L.companyName], ['Chức vụ', L.jobTitle], ['Điện thoại', L.phone], ['Email', L.email], ['Ngành', L.industry], ['Quy mô', L.companySize],
     ['Phân hệ', L.modules], ['Liên hệ lúc', L.contactTime], ['Ngày demo', L.preferredDate], ['Ngôn ngữ', L.locale],
     ['Trang gửi', L.sourcePage], ['Landing page', L.landingPage], ['Referrer', L.referrer], ['UTM', [L.utmSource, L.utmMedium, L.utmCampaign, L.utmTerm, L.utmContent].filter(Boolean).join(' / ')],
@@ -123,6 +123,7 @@ export function AdminApp() {
   const [me, setMe] = useState<Me | null | undefined>(undefined);
   const [status, setStatus] = useState(''); const [q, setQ] = useState(''); const [page, setPage] = useState(1);
   const [type, setType] = useState(''); const [pkg, setPkg] = useState(''); const [prio, setPrio] = useState(''); const [overdue, setOverdue] = useState(false);
+  const [campaign, setCampaign] = useState('');
   const [exportErr, setExportErr] = useState('');
   const [data, setData] = useState<{ total: number; pageSize: number; items: LeadRow[]; counts: { status: string; count: number }[]; overdue: number } | null>(null);
   const [users, setUsers] = useState<{ id: number; name: string }[]>([]);
@@ -133,11 +134,11 @@ export function AdminApp() {
   const load = useCallback(() => {
     const p = filters(); p.set('page', String(page)); p.set('pageSize', '25');
     api<typeof data>(`/api/admin/leads?${p}`).then(setData).catch(e => { if (e instanceof ApiError && e.status === 401) setMe(null); });
-  }, [page, status, q, type, pkg, prio, overdue]);
+  }, [page, status, q, type, pkg, prio, overdue, campaign]);
   function filters() {
     const p = new URLSearchParams();
     if (status) p.set('status', status); if (q.trim()) p.set('q', q.trim()); if (type) p.set('type', type);
-    if (pkg) p.set('package', pkg); if (prio) p.set('priority', prio); if (overdue) p.set('overdue', 'true');
+    if (pkg) p.set('package', pkg); if (prio) p.set('priority', prio); if (overdue) p.set('overdue', 'true'); if (campaign) p.set('campaign', campaign);
     return p;
   }
   const exportCsv = async () => {
@@ -172,6 +173,7 @@ export function AdminApp() {
             <select value={type} onChange={e => { setType(e.target.value); setPage(1); }} className={input} aria-label="Loại yêu cầu"><option value="">Mọi loại yêu cầu</option>{TYPES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
             <select value={pkg} onChange={e => { setPkg(e.target.value); setPage(1); }} className={input} aria-label="Gói"><option value="">Mọi gói</option>{PACKAGE_LABELS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
             <select value={prio} onChange={e => { setPrio(e.target.value); setPage(1); }} className={input} aria-label="Mức ưu tiên"><option value="">Mọi mức ưu tiên</option>{PRIORITIES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+            <select value={campaign} onChange={e => { setCampaign(e.target.value); setPage(1); }} className={input} aria-label="Chiến dịch" data-testid="filter-campaign"><option value="">Mọi chiến dịch</option>{CAMPAIGNS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
             <button type="button" onClick={() => { setOverdue(o => !o); setPage(1); }} aria-pressed={overdue} data-testid="filter-overdue"
               className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-semibold ${overdue ? 'bg-red-600 text-white' : 'bg-white text-red-700 ring-1 ring-red-200'}`}>
               <AlertTriangle className="h-4 w-4" aria-hidden="true" />Quá 24h chưa xử lý ({data?.overdue ?? 0})
@@ -191,7 +193,7 @@ export function AdminApp() {
                   <tr key={l.id} onClick={() => setSel(l.id)} className={`cursor-pointer border-t border-slate-100 hover:bg-brand-50 ${sel === l.id ? 'bg-brand-50' : ''}`}>
                     <td className="px-3 py-2 font-mono text-xs"><button className="font-semibold text-brand-700 underline-offset-2 hover:underline" onClick={() => setSel(l.id)}>{l.code}</button></td>
                     <td className="px-3 py-2"><span className="font-semibold">{l.fullName}</span><span className="block text-xs text-ink-muted">{l.companyName ?? l.phone}</span></td>
-                    <td className="px-3 py-2 text-xs"><span className={`mb-0.5 block font-semibold ${l.type === 'QUOTE' ? 'text-accent-700' : 'text-ink'}`}>{typeLabel(l.type)}{l.leadSource === 'PARTNER' ? ' · Đối tác' : ''}{l.package ? ` · ${packageLabel(l.package)}` : ''}{l.resource ? ` · ${l.resource}` : ''}</span>{l.modules}</td>
+                    <td className="px-3 py-2 text-xs"><span className={`mb-0.5 block font-semibold ${l.type === 'QUOTE' ? 'text-accent-700' : 'text-ink'}`}>{typeLabel(l.type)}{l.leadSource === 'PARTNER' ? ' · Đối tác' : ''}{l.package ? ` · ${packageLabel(l.package)}` : ''}{l.resource ? ` · ${l.resource}` : ''}</span>{l.campaign && <span className="mb-0.5 block w-fit rounded-full bg-brand-50 px-2 py-0.5 text-[11px] font-semibold text-brand-800 ring-1 ring-brand-100" data-testid="campaign-badge">{campaignLabel(l.campaign)}</span>}{l.modules}</td>
                     <td className="px-3 py-2"><PriorityBadge score={l.score} /></td>
                     <td className="px-3 py-2">{statusLabel(l.status)}{l.overdue && <span className="mt-0.5 flex items-center gap-1 text-[11px] font-semibold text-red-700" data-testid="overdue-flag"><AlertTriangle className="h-3 w-3" aria-hidden="true" />Quá 24h</span>}</td>
                     <td className="px-3 py-2 text-xs">{l.assignedToName ?? '—'}</td>

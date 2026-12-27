@@ -100,6 +100,18 @@ export const pages = {
       cta: 'Đăng ký nhận ưu đãi',
       note: 'Điều kiện chi tiết được chuyên viên xác nhận khi tư vấn.',
     },
+    migration: {
+      eyebrow: 'Chương trình hỗ trợ',
+      title: 'Chuyển đổi dữ liệu miễn phí sang HROnline',
+      text: 'Đang dùng phần mềm nhân sự khác, Excel hay Google Sheets? Đội triển khai HROnline cùng bạn chuyển hồ sơ, hợp đồng, số dư phép, thiết lập lương và bảo hiểm – đối chiếu từng bước, hệ thống cũ vẫn chạy đến khi bạn xác nhận.',
+      points: ['Miễn phí chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát', 'Đối chiếu từng bước trước khi chuyển hẳn', 'Dữ liệu vẫn thuộc về doanh nghiệp'],
+      cta: 'Đăng ký khảo sát dữ liệu',
+      more: 'Xem chi tiết chương trình',
+      crumb: 'Chuyển đổi dữ liệu miễn phí',
+      headerLink: 'Miễn phí chuyển đổi dữ liệu',
+      formTag: 'Chương trình: Chuyển đổi dữ liệu miễn phí',
+      formNote: 'Ghi giúp chúng tôi hệ thống bạn đang dùng (phần mềm khác, Excel, Google Sheets hoặc HROnline phiên bản cũ) ở ô yêu cầu bên dưới.',
+    },
     founder: { eyebrow: 'Lời từ nhà sáng lập', awardsTitle: 'Giải thưởng đã nhận' },
     stories: { eyebrow: 'Khách hàng', title: 'Doanh nghiệp đã đồng hành cùng HROnline', keys: ['sushi-tei', 'gas-south', 'pi-group'] as StoryKey[] },
     faq: {

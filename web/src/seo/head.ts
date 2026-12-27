@@ -43,6 +43,7 @@ function nameOf(page: PageDef, locale: Locale): string {
     case 'privacy': return c.ui.footer.privacy;
     case 'pricing': return n.pricing;
     case 'partners': return n.partners;
+    case 'migration': return c.pages.home.migration.crumb;
     case 'quote': return c.ui.cta.quote;
     case 'customers': return n.customers;
     case 'story': return c.stories[page.param as StoryKey].title;
@@ -113,6 +114,7 @@ function meta(page: PageDef, locale: Locale): { title: string; description: stri
     case 'privacy': return { title: c.legal.metaTitle, description: c.legal.metaDescription, shot: 'home' };
     case 'pricing': return { title: c.pricing.metaTitle, description: c.pricing.metaDescription, shot: 'payrollOverview' };
     case 'partners': return { title: c.pricing.partner.metaTitle, description: c.pricing.partner.metaDescription, shot: 'home' };
+    case 'migration': return { title: c.pricing.migration.metaTitle, description: c.pricing.migration.metaDescription, shot: 'home' };
     case 'quote': return { title: c.pricing.quote.metaTitle, description: c.pricing.quote.metaDescription, shot: 'home' };
     case 'customers': return { title: p.customers.metaTitle, description: p.customers.metaDescription, shot: 'home' };
     case 'story': { const s = c.stories[page.param as StoryKey]; return { title: `${s.title} | HROnline`, description: s.metaDescription, shot: s.cover ?? 'home' }; }
@@ -134,6 +136,7 @@ export function visibleFaq(page: PageDef, locale: Locale): { q: string; a: strin
     case 'agent': return c.agents.details?.[page.param as AgentCode]?.faq ?? [];
     case 'pricing': return c.pricing.faq;
     case 'partners': return c.pricing.partner.faq;
+    case 'migration': return c.pricing.migration.faq;
     case 'security': return c.security.faq;
     case 'architecture': return c.architecture.faq;
     case 'article': return getArticleBody(page.param as ArticleKey, locale)?.faq ?? [];

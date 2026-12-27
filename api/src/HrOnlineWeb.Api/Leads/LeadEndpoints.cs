@@ -42,19 +42,19 @@ public static class LeadEndpoints
             utmSource = LeadRules.Clean(r.UtmSource, 100), utmMedium = LeadRules.Clean(r.UtmMedium, 100), utmCampaign = LeadRules.Clean(r.UtmCampaign, 150),
             utmTerm = LeadRules.Clean(r.UtmTerm, 150), utmContent = LeadRules.Clean(r.UtmContent, 150), consentVersion = r.ConsentVersion!.Trim(), consentAt = now,
             ipHash = ipHasher.Hash(http.Connection.RemoteIpAddress?.ToString()), userAgent = LeadRules.Clean(http.Request.Headers.UserAgent.ToString(), 300), createdAt = now,
-            package = r.Package, legalEntities = r.LegalEntities, leadSource = r.LeadSource ?? "WEBSITE", resource = r.Resource, branches = r.Branches, deployment = r.Deployment,
+            package = r.Package, legalEntities = r.LegalEntities, leadSource = r.LeadSource ?? "WEBSITE", resource = r.Resource, branches = r.Branches, deployment = r.Deployment, campaign = r.Campaign,
         };
         var id = await c.ExecuteScalarAsync<long>("""
             INSERT INTO web.Lead (Code, Type, FullName, CompanyName, JobTitle, Phone, Email, Industry, CompanySize, ActiveProjects, Modules, Requirements, ContactTime,
               PreferredDate, Locale, SourcePage, LandingPage, Referrer, UtmSource, UtmMedium, UtmCampaign, UtmTerm, UtmContent, ConsentVersion, ConsentAt, IpHash, UserAgent, CreatedAt, UpdatedAt,
-              Package, LegalEntities, LeadSource, Resource, Branches, Deployment)
+              Package, LegalEntities, LeadSource, Resource, Branches, Deployment, Campaign)
             OUTPUT INSERTED.Id
             VALUES (@code, @type, @fullName, @companyName, @jobTitle, @phone, @email, @industry, @companySize, @activeProjects, @modules, @requirements, @contactTime,
               @preferredDate, @locale, @sourcePage, @landingPage, @referrer, @utmSource, @utmMedium, @utmCampaign, @utmTerm, @utmContent, @consentVersion, @consentAt, @ipHash, @userAgent, @createdAt, @createdAt,
-              @package, @legalEntities, @leadSource, @resource, @branches, @deployment)
+              @package, @legalEntities, @leadSource, @resource, @branches, @deployment, @campaign)
             """, p, tx);
         await c.ExecuteAsync("INSERT INTO web.LeadActivity (LeadId, Type, ToStatus, Note) VALUES (@id, 'CREATED', 'NEW', @note)",
-            new { id, note = string.Join(" · ", new[] { r.Type, r.Package, r.Resource, r.Package is null ? null : p.leadSource, p.sourcePage }.Where(x => !string.IsNullOrEmpty(x))) }, tx);
+            new { id, note = string.Join(" · ", new[] { r.Type, r.Package, r.Resource, r.Campaign, r.Package is null ? null : p.leadSource, p.sourcePage }.Where(x => !string.IsNullOrEmpty(x))) }, tx);
 
         var o = emailOptions.Value;
         if (o.Enabled)
@@ -80,7 +80,7 @@ public static class LeadEndpoints
         // Queued with the lead (same transaction): CrmOutboxWorker pushes it to the xFlow CRM, retrying until accepted.
         var crm = CrmMapper.FromLead(new CrmLeadInput(id, code, r.Type!, p.fullName, p.companyName, p.jobTitle, p.phone, p.email, p.industry, p.companySize, modules,
             p.requirements, p.contactTime, r.PreferredDate, p.locale!, p.sourcePage, p.landingPage, p.referrer, p.utmSource, p.utmMedium, p.utmCampaign, p.utmTerm,
-            p.utmContent, p.consentVersion, now, p.package, p.legalEntities, p.leadSource, p.resource, p.branches, p.deployment, p.activeProjects), crmOptions.Value.SiteUrl);
+            p.utmContent, p.consentVersion, now, p.package, p.legalEntities, p.leadSource, p.resource, p.branches, p.deployment, p.activeProjects, p.campaign), crmOptions.Value.SiteUrl);
         await CrmOutbox.EnqueueAsync(c, tx, CrmOutbox.Lead, id.ToString(), id, crm);
         await tx.CommitAsync(ct);
         log.LogInformation("Lead {Code} created ({Type})", code, r.Type);

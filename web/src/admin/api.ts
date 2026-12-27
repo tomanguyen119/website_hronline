@@ -15,7 +15,7 @@ export async function api<T>(url: string, init: RequestInit = {}): Promise<T> {
 export interface Me { id: number; email: string; name: string; role: string }
 export interface LeadRow {
   id: number; code: string; type: string; status: string; fullName: string; companyName?: string; phone?: string; email?: string; industry?: string;
-  modules?: string; package?: string; leadSource?: string; resource?: string; score?: number; overdue?: boolean; locale: string; utmSource?: string; utmCampaign?: string; createdAt: string; assignedToId?: number; assignedToName?: string;
+  modules?: string; package?: string; leadSource?: string; resource?: string; campaign?: string | null; score?: number; overdue?: boolean; locale: string; utmSource?: string; utmCampaign?: string; createdAt: string; assignedToId?: number; assignedToName?: string;
   crmStatus?: CrmStatus | null; crmError?: string | null; crmSentAt?: string | null;
 }
 export interface LeadDetail {
@@ -42,6 +42,9 @@ export const PACKAGE_LABELS: [string, string][] = [
 export const PACKAGES = PACKAGE_LABELS.map(x => x[0]);
 export const packageLabel = (p?: string | null) => (p ? PACKAGE_LABELS.find(x => x[0] === p)?.[1] ?? p : '');
 export const deploymentLabel = (d?: string | null) => (d === 'SAAS' ? 'On Cloud' : d === 'ONPREM' ? 'On Premise' : d === 'UNSURE' ? 'Cần tư vấn' : d ?? '');
+/** Lead campaigns (API LeadRules.Campaigns, web site.campaigns). */
+export const CAMPAIGNS: [string, string][] = [['data-migration', 'Chuyển đổi dữ liệu miễn phí']];
+export const campaignLabel = (k?: string | null) => (k ? CAMPAIGNS.find(x => x[0] === k)?.[1] ?? k : '');
 export const leadSourceLabel = (s?: string | null) => (s === 'PRICING_PAGE' ? 'Pricing Page' : s === 'PARTNER' ? 'Đăng ký đối tác' : s ?? '');
 
 /** Partner programme applications (/api/admin/partners). */

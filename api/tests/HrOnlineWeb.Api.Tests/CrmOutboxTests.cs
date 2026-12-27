@@ -94,6 +94,19 @@ public sealed class CrmOutboxTests(ApiFactory f)
         Assert.Equal(XFlowCrmClient.Sign(TestSecret, ts, r.Method.Method, r.Path, r.Body), r.Headers["X-Signature"]);
     }
 
+    [Fact]
+    public async Task Data_migration_campaign_lead_is_stored_and_queued_with_the_campaign_tag_and_needs_line()
+    {
+        var body = LeadApiTests.ValidLead("CRM chiến dịch chuyển đổi");
+        body["consentVersion"] = "2026-12-hr1"; body["campaign"] = "data-migration"; body["sourcePage"] = "/chuyen-doi-du-lieu-mien-phi";
+        var id = await PostLead(body);
+        await using (var c = f.Sql())
+            Assert.Equal("data-migration", await c.ExecuteScalarAsync<string>("SELECT Campaign FROM web.Lead WHERE Id = @id", new { id }));
+        var p = JsonDocument.Parse((await Outbox(CrmOutbox.Lead, id.ToString())).PayloadJson).RootElement;
+        Assert.Equal(["web-tu-van", "web-chuyen-doi-du-lieu"], p.GetProperty("tags").EnumerateArray().Select(t => t.GetString()!).ToArray());
+        Assert.Contains("Chiến dịch: Chuyển đổi dữ liệu miễn phí", p.GetProperty("needs").GetString());
+    }
+
     [Theory]
     [InlineData("CONSULTATION", "leads", "[Website · Tư vấn]", "web-tu-van")]
     [InlineData("DEMO", "demo-requests", "[Website · Demo]", "web-demo")]

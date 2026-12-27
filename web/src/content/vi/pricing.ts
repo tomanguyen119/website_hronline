@@ -1,5 +1,6 @@
 import type { CompareGroup, CloudPlanKey, DeploymentModel, OnPremPlanKey, PlanContent } from '../pricing-keys';
 import { partner } from './partner';
+import { migration } from './migration';
 
 type Item = { title: string; text: string };
 
@@ -262,5 +263,6 @@ export const pricing = {
     thanksTitle: 'Cảm ơn bạn đã gửi yêu cầu báo giá', thanksText: 'Chuyên viên HROnline sẽ liên hệ để làm rõ nhu cầu và gửi báo giá chi tiết.',
   },
   partner,
+  migration,
 };
 export type PricingContent = typeof pricing;

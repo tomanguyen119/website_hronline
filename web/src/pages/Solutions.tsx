@@ -8,6 +8,7 @@ import { agentCard } from '../content/agentCard';
 import { Container, Eyebrow, FaqList, FeatureText, LinkButton, Section, StatusBadge, TextLink, featureKey } from '../components/ui';
 import type { FeatureGroup } from '../content/types';
 import { CtaBand } from '../components/CtaBand';
+import { MigrationCard } from '../components/MigrationCard';
 import { BrandWaves } from '../components/brand/Wave';
 import { SolutionIcon } from '../components/icons';
 import { agentIcons } from '../components/agentIcons';
@@ -351,6 +352,9 @@ export function Solution({ page }: { page: PageDef }) {
             : <div className="mt-12 grid gap-5 lg:mt-16">{agents.map(code => <AgentBrief key={code} code={code} />)}</div>}
         </Section>
       ) : null}
+
+      {/* Moving from another HR system is the first question on the records page: the data-migration campaign. */}
+      {s.key === 'core-hr' && <MigrationCard placement="core-hr" />}
 
       {s.faq?.length ? (
         <Section tone="tint" labelledBy="h-faq" size="lg">

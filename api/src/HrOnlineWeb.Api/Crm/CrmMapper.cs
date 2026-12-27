@@ -29,7 +29,8 @@ public sealed record CrmLeadInput(
     string Locale, string? SourcePage, string? LandingPage, string? Referrer,
     string? UtmSource, string? UtmMedium, string? UtmCampaign, string? UtmTerm, string? UtmContent,
     string? ConsentVersion, DateTime CreatedAtUtc,
-    string? Package, string? LegalEntities, string? LeadSource, string? Resource, string? Branches, string? Deployment, string? ActiveProjects);
+    string? Package, string? LegalEntities, string? LeadSource, string? Resource, string? Branches, string? Deployment, string? ActiveProjects,
+    string? Campaign = null);
 
 /// <summary>A web.PartnerApplication row as saved by POST /api/partners/apply.</summary>
 public sealed record CrmPartnerInput(
@@ -82,6 +83,19 @@ public static partial class CrmMapper
         _ => "web",
     };
 
+    /// <summary>Extra CRM tag per campaign (LeadRules.Campaigns), next to the form-type tag.</summary>
+    public static string? CampaignTag(string? campaign) => campaign switch
+    {
+        "data-migration" => "web-chuyen-doi-du-lieu",
+        _ => null,
+    };
+    public static string? CampaignLabel(string? campaign) => campaign switch
+    {
+        null or "" => null,
+        "data-migration" => "Chuyển đổi dữ liệu miễn phí",
+        _ => campaign,
+    };
+
     [GeneratedRegex(@"^[\p{L}\p{N} ._-]{1,50}$")] private static partial Regex TagRx();
     public static bool ValidTag(string t) => TagRx().IsMatch(t);
 
@@ -124,6 +138,7 @@ public static partial class CrmMapper
             lines.Add(Join(" · ", Pair("Triển khai", DeploymentLabel(l.Deployment)), Pair("Gói", PackageLabel(l.Package)), Pair("Số pháp nhân", l.LegalEntities)));
         if (l.Type == "RESOURCE") lines.Add(Pair("Tài liệu", ResourceLabel(l.Resource)));
         if (l.LeadSource == "PRICING_PAGE") lines.Add("Nguồn: trang bảng giá");
+        lines.Add(Pair("Chiến dịch", CampaignLabel(l.Campaign)));
         lines.Add(Pair("Quy mô", l.CompanySize is null ? null : l.CompanySize + " nhân sự"));
         lines.Add(Pair("Số chi nhánh", l.Branches));
         lines.Add(Pair("Số dự án", l.ActiveProjects));
@@ -138,7 +153,7 @@ public static partial class CrmMapper
             // The lead forms have one required checkbox: consent to be contacted about this request. There is no
             // marketing opt-in on them, so marketingConsent stays false; the sentence shown is sent as evidence.
             false, ConsentTexts.For(l.ConsentVersion, form, l.Locale),
-            RegisteredAt(l.CreatedAtUtc), $"web-{l.Id}", [Tag(l.Type)]);
+            RegisteredAt(l.CreatedAtUtc), $"web-{l.Id}", CampaignTag(l.Campaign) is { } ct ? [Tag(l.Type), ct] : [Tag(l.Type)]);
         return new CrmItem(EndpointFor(l.Type), payload.ExternalRef, payload);
     }
 

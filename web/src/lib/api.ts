@@ -9,6 +9,8 @@ export interface LeadPayload extends Attribution {
   website: string; // honeypot – must stay empty
   elapsedMs: number; // time spent on the form (anti-bot)
   package?: string; leadSource: 'WEBSITE' | 'PRICING_PAGE';
+  /** site.campaigns[…].key, e.g. 'data-migration' (API LeadRules.Campaigns). */
+  campaign?: string;
 }
 export type LeadResult = { ok: true; code: string } | { ok: false; kind: 'validation' | 'rateLimited' | 'server' | 'network'; fields?: Record<string, string> };
 

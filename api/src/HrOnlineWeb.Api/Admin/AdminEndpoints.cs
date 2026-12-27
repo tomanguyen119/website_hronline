@@ -86,36 +86,38 @@ public static class AdminEndpoints
     private const string OverdueSql = "(CASE WHEN l.Status = 'NEW' AND l.CreatedAt < DATEADD(HOUR, -24, SYSUTCDATETIME()) THEN 1 ELSE 0 END)";
     private static readonly string[] Priorities = ["HIGH", "MEDIUM", "LOW"];
 
-    private sealed record LeadFilter(string? Status, string? Like, string? Type, string? Package, string? Priority, bool Overdue);
+    private sealed record LeadFilter(string? Status, string? Like, string? Type, string? Package, string? Priority, bool Overdue, string? Campaign = null);
 
-    private static (LeadFilter? Filter, IResult? Error) ParseFilter(string? status, string? q, string? type, string? package, string? priority, bool? overdue)
+    private static (LeadFilter? Filter, IResult? Error) ParseFilter(string? status, string? q, string? type, string? package, string? priority, bool? overdue, string? campaign = null)
     {
         if (status is not null && !LeadRules.Statuses.Contains(status)) return (null, Results.BadRequest(new { success = false, error = "invalid_status" }));
         if (type is not null && !LeadRules.Types.Contains(type)) return (null, Results.BadRequest(new { success = false, error = "invalid_type" }));
         if (package is not null && !LeadRules.Packages.Contains(package)) return (null, Results.BadRequest(new { success = false, error = "invalid_package" }));
+        if (campaign is not null && !LeadRules.Campaigns.Contains(campaign)) return (null, Results.BadRequest(new { success = false, error = "invalid_campaign" }));
         if (priority is not null && !Priorities.Contains(priority)) return (null, Results.BadRequest(new { success = false, error = "invalid_priority" }));
         var like = string.IsNullOrWhiteSpace(q) ? null : "%" + q.Trim().Replace("[", "[[]").Replace("%", "[%]").Replace("_", "[_]") + "%";
-        return (new LeadFilter(status, like, type, package, priority, overdue == true), null);
+        return (new LeadFilter(status, like, type, package, priority, overdue == true, campaign), null);
     }
 
     private const string FilterWhere = $"""
         WHERE (@Status IS NULL OR l.Status = @Status) AND (@Type IS NULL OR l.Type = @Type) AND (@Package IS NULL OR l.Package = @Package)
+          AND (@Campaign IS NULL OR l.Campaign = @Campaign)
           AND (@Overdue = 0 OR {OverdueSql} = 1)
           AND (@Priority IS NULL OR (CASE WHEN {ScoreSql} >= 50 THEN 'HIGH' WHEN {ScoreSql} >= 25 THEN 'MEDIUM' ELSE 'LOW' END) = @Priority)
           AND (@Like IS NULL OR l.Code LIKE @Like OR l.FullName LIKE @Like OR l.CompanyName LIKE @Like OR l.Email LIKE @Like OR l.Phone LIKE @Like)
         """;
 
-    private static async Task<IResult> ListLeadsAsync(Db db, string? status, string? q, string? type, string? package, string? priority, bool? overdue, int page = 1, int pageSize = 25)
+    private static async Task<IResult> ListLeadsAsync(Db db, string? status, string? q, string? type, string? package, string? priority, bool? overdue, string? campaign = null, int page = 1, int pageSize = 25)
     {
-        var (f, err) = ParseFilter(status, q, type, package, priority, overdue);
+        var (f, err) = ParseFilter(status, q, type, package, priority, overdue, campaign);
         if (f is null) return err!;
         page = Math.Max(1, page); pageSize = Math.Clamp(pageSize, 1, 100);
         await using var c = await db.OpenAsync();
-        var args = new { f.Status, f.Like, f.Type, f.Package, f.Priority, f.Overdue, skip = (page - 1) * pageSize, take = pageSize };
+        var args = new { f.Status, f.Like, f.Type, f.Package, f.Priority, f.Overdue, f.Campaign, skip = (page - 1) * pageSize, take = pageSize };
         var total = await c.ExecuteScalarAsync<int>($"SELECT COUNT(*) FROM web.Lead l {FilterWhere}", args);
         var items = await c.QueryAsync($"""
             SELECT l.Id AS id, l.Code AS code, l.Type AS type, l.Status AS status, l.FullName AS fullName, l.CompanyName AS companyName, l.Phone AS phone, l.Email AS email,
-                   l.Industry AS industry, l.Modules AS modules, l.Package AS package, l.LeadSource AS leadSource, l.Resource AS resource, l.Locale AS locale,
+                   l.Industry AS industry, l.Modules AS modules, l.Package AS package, l.LeadSource AS leadSource, l.Resource AS resource, l.Campaign AS campaign, l.Locale AS locale,
                    l.UtmSource AS utmSource, l.UtmCampaign AS utmCampaign, l.CreatedAt AS createdAt,
                    l.AssignedToId AS assignedToId, u.DisplayName AS assignedToName, {ScoreSql} AS score, CAST({OverdueSql} AS bit) AS overdue,
                    crm.Status AS crmStatus, crm.LastError AS crmError, crm.SentAt AS crmSentAt
@@ -129,21 +131,21 @@ public static class AdminEndpoints
     }
 
     /// <summary>CSV (UTF-8 with BOM for Excel) of the filtered leads, newest first, at most 5,000 rows. Cells are protected against formula injection.</summary>
-    private static async Task<IResult> ExportLeadsAsync(Db db, ClaimsPrincipal user, ILogger<LoginRequest> log, string? status, string? q, string? type, string? package, string? priority, bool? overdue)
+    private static async Task<IResult> ExportLeadsAsync(Db db, ClaimsPrincipal user, ILogger<LoginRequest> log, string? status, string? q, string? type, string? package, string? priority, bool? overdue, string? campaign = null)
     {
-        var (f, err) = ParseFilter(status, q, type, package, priority, overdue);
+        var (f, err) = ParseFilter(status, q, type, package, priority, overdue, campaign);
         if (f is null) return err!;
         await using var c = await db.OpenAsync();
         var rows = await c.QueryAsync($"""
             SELECT TOP (5000) l.Code, l.CreatedAt, l.Type, l.Status, {ScoreSql} AS Score, l.FullName, l.CompanyName, l.JobTitle, l.Phone, l.Email, l.Industry,
-                   l.CompanySize, l.Branches, l.Deployment, l.LegalEntities, l.Package, l.Modules, l.Resource, l.LeadSource, l.Locale, l.SourcePage,
+                   l.CompanySize, l.Branches, l.Deployment, l.LegalEntities, l.Package, l.Modules, l.Resource, l.Campaign, l.LeadSource, l.Locale, l.SourcePage,
                    l.UtmSource, l.UtmMedium, l.UtmCampaign, u.DisplayName AS AssignedTo
             FROM web.Lead l LEFT JOIN web.AdminUser u ON u.Id = l.AssignedToId {FilterWhere}
             ORDER BY l.CreatedAt DESC, l.Id DESC
-            """, new { f.Status, f.Like, f.Type, f.Package, f.Priority, f.Overdue });
+            """, new { f.Status, f.Like, f.Type, f.Package, f.Priority, f.Overdue, f.Campaign });
         var sb = new System.Text.StringBuilder();
         string[] cols = ["Code", "CreatedAt", "Type", "Status", "Score", "FullName", "CompanyName", "JobTitle", "Phone", "Email", "Industry", "CompanySize",
-            "Branches", "Deployment", "LegalEntities", "Package", "Modules", "Resource", "LeadSource", "Locale", "SourcePage", "UtmSource", "UtmMedium", "UtmCampaign", "AssignedTo"];
+            "Branches", "Deployment", "LegalEntities", "Package", "Modules", "Resource", "Campaign", "LeadSource", "Locale", "SourcePage", "UtmSource", "UtmMedium", "UtmCampaign", "AssignedTo"];
         sb.AppendLine(string.Join(",", cols));
         var n = 0;
         foreach (IDictionary<string, object?> r in rows)
@@ -170,7 +172,7 @@ public static class AdminEndpoints
         var lead = await c.QuerySingleOrDefaultAsync($"""
             SELECT l.Id AS id, l.Code AS code, l.Type AS type, l.Status AS status, l.FullName AS fullName, l.CompanyName AS companyName, l.JobTitle AS jobTitle,
                    l.Phone AS phone, l.Email AS email, l.Industry AS industry, l.CompanySize AS companySize, l.ActiveProjects AS activeProjects, l.Branches AS branches, l.Deployment AS deployment, l.Modules AS modules,
-                   l.Package AS package, l.LegalEntities AS legalEntities, l.LeadSource AS leadSource, l.Resource AS resource,
+                   l.Package AS package, l.LegalEntities AS legalEntities, l.LeadSource AS leadSource, l.Resource AS resource, l.Campaign AS campaign,
                    {ScoreSql} AS score,
                    l.Requirements AS requirements, l.ContactTime AS contactTime, l.PreferredDate AS preferredDate, l.Locale AS locale, l.SourcePage AS sourcePage,
                    l.LandingPage AS landingPage, l.Referrer AS referrer, l.UtmSource AS utmSource, l.UtmMedium AS utmMedium, l.UtmCampaign AS utmCampaign,

@@ -104,4 +104,22 @@ public sealed class AdminApiTests(ApiFactory f)
         Assert.Equal(HttpStatusCode.OK, (await c.PostAsync("/api/admin/auth/logout", null)).StatusCode);
         Assert.Equal(HttpStatusCode.Unauthorized, (await c.GetAsync("/api/admin/leads")).StatusCode);
     }
+
+    [Fact]
+    public async Task Leads_list_shows_and_filters_by_campaign()
+    {
+        var c = await LoggedIn();
+        var body = LeadApiTests.ValidLead("Admin campaign " + Guid.NewGuid().ToString("N")[..6]);
+        body["campaign"] = "data-migration";
+        var res = await f.Https().PostAsJsonAsync("/api/leads", body);
+        var code = (await res.Content.ReadFromJsonAsync<JsonElement>()).GetProperty("data").GetProperty("code").GetString();
+        var plain = await CreateLead();
+
+        var list = await c.GetFromJsonAsync<JsonElement>("/api/admin/leads?campaign=data-migration&pageSize=100");
+        var items = list.GetProperty("data").GetProperty("items").EnumerateArray().ToList();
+        Assert.Contains(items, x => x.GetProperty("code").GetString() == code && x.GetProperty("campaign").GetString() == "data-migration");
+        Assert.DoesNotContain(items, x => x.GetProperty("id").GetInt64() == plain);
+        Assert.All(items, x => Assert.Equal("data-migration", x.GetProperty("campaign").GetString()));
+        Assert.Equal(HttpStatusCode.BadRequest, (await c.GetAsync("/api/admin/leads?campaign=nope")).StatusCode);
+    }
 }

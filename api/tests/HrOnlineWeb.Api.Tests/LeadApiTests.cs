@@ -129,6 +129,7 @@ public sealed class LeadApiTests(ApiFactory f)
     [InlineData("type", "OTHER", "invalid")]
     [InlineData("leadSource", "ADS", "invalid")]
     [InlineData("legalEntities", "many", "invalid")]
+    [InlineData("campaign", "black-friday", "invalid")]
     public async Task Invalid_fields_are_rejected(string field, string value, string error)
     {
         var body = ValidLead(); body[field] = value;

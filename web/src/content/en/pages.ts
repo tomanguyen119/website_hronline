@@ -97,6 +97,18 @@ export const pages: PagesContent = {
       cta: 'Claim the offer',
       note: 'Detailed conditions are confirmed by our specialist during consultation.',
     },
+    migration: {
+      eyebrow: 'Support programme',
+      title: 'Free data migration to HROnline',
+      text: 'Running HR on another system, Excel or Google Sheets? The HROnline implementation team moves your records, contracts, leave balances, pay and insurance settings with you – checked step by step, with your old system running until you confirm.',
+      points: ['No migration fee within the scope agreed at the data review', 'Checked step by step before you switch over', 'Your data stays yours'],
+      cta: 'Book a data review',
+      more: 'See the programme',
+      crumb: 'Free data migration',
+      headerLink: 'Free data migration',
+      formTag: 'Programme: Free data migration',
+      formNote: 'Please tell us which system you use today (another HR software, Excel, Google Sheets or an older HROnline version) in the requirements box below.',
+    },
     founder: { eyebrow: 'A word from our founder', awardsTitle: 'Awards' },
     stories: { eyebrow: 'Customers', title: 'Businesses that work with HROnline', keys: ['sushi-tei', 'gas-south', 'pi-group'] },
     faq: {

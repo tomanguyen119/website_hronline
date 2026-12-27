@@ -9,7 +9,7 @@ public sealed record LeadRequest(
     string? Website, long ElapsedMs,
     string? Package, string? LegalEntities, string? LeadSource, string? Resource,
     string? UtmSource, string? UtmMedium, string? UtmCampaign, string? UtmTerm, string? UtmContent, string? Referrer, string? LandingPage,
-    string? Branches = null, string? Deployment = null);
+    string? Branches = null, string? Deployment = null, string? Campaign = null);
 
 public static partial class LeadRules
 {
@@ -26,6 +26,8 @@ public static partial class LeadRules
         "STARTER", "BUSINESS", "PROFESSIONAL", "ENTERPRISE"];
     public static readonly string[] LegalEntityCounts = ["1", "2-3", "4-10", "10+"];
     public static readonly string[] LeadSources = ["WEBSITE", "PRICING_PAGE"];
+    /// <summary>Marketing campaigns a lead can be tagged with (web site.campaigns; landing page passes ?campaign=…). Optional on every form.</summary>
+    public static readonly string[] Campaigns = ["data-migration"];
     /// <summary>Set only by POST /api/partners/apply (never accepted from the public lead form).</summary>
     public const string PartnerLeadSource = "PARTNER";
     public static readonly string[] Statuses = ["NEW", "CONTACTED", "QUALIFIED", "DEMO_SCHEDULED", "PROPOSAL_SENT", "NEGOTIATION", "WON", "LOST"];
@@ -87,6 +89,7 @@ public static partial class LeadRules
         OneOf("deployment", r.Deployment, Deployments, r.Type == "QUOTE");
         OneOf("leadSource", r.LeadSource, LeadSources, false);
         OneOf("resource", r.Resource, Resources, resource);
+        OneOf("campaign", r.Campaign, Campaigns, false);
         if (r.Modules is null || r.Modules.Length == 0) { if (full) e["modules"] = "required"; }
         else if (r.Modules.Length > Modules.Length || r.Modules.Any(m => !Modules.Contains(m))) e["modules"] = "invalid";
         Max("requirements", r.Requirements, 2000);

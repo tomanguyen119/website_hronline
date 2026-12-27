@@ -9,9 +9,11 @@ import { CheckList, FaqList, LinkButton, Section, SectionHead, StatusBadge } fro
 import { PageHero } from '../components/PageHero';
 import { CtaBand } from '../components/CtaBand';
 import { PromoCard } from '../components/PromoCard';
+import { MigrationCard } from '../components/MigrationCard';
 
 // The partner programme page shares this chunk and the "pricing" content section.
 export { Partners } from './Partners';
+export { Migration } from './Migration';
 
 const modeIcon: Record<DeploymentModel, typeof Cloud> = { cloud: Cloud, onprem: Server };
 
@@ -287,6 +289,7 @@ export function Pricing({ page }: { page: PageDef }) {
       </Section>
 
       {promoActive() && <PromoCard title={promo.title} />}
+      <MigrationCard placement="pricing" className={promoActive() ? 'pb-16 sm:pb-20' : undefined} />
 
       <Section tone="canvas" labelledBy="h-faq">
         <div className="mx-auto max-w-3xl"><FaqList title={c.ui.solution.faq} faq={p.faq} id="h-faq" /></div>
