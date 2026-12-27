@@ -26,9 +26,9 @@ export const pricing = {
   cloud: {
     starter: {
       name: 'Khởi đầu', tagline: 'Thay Excel cho việc nhân sự hằng ngày', headcount: 'Gợi ý: dưới 100 nhân viên',
-      audience: 'Doanh nghiệp nhỏ muốn đưa hồ sơ, chấm công và đơn từ lên một hệ thống thay cho bảng tính.',
+      audience: 'Doanh nghiệp nhỏ muốn đưa hồ sơ, chấm công, ca làm việc và đơn từ lên một hệ thống thay cho bảng tính.',
       items: [
-        { text: 'Hồ sơ nhân sự và hợp đồng lao động' }, { text: 'Chấm công' }, { text: 'Đơn từ: nghỉ phép, tăng ca, bổ sung công' },
+        { text: 'Hồ sơ nhân sự và hợp đồng lao động' }, { text: 'Chấm công' }, { text: 'Quản lý ca làm việc' }, { text: 'Đơn từ: nghỉ phép, tăng ca, bổ sung công' },
         { text: 'Ứng dụng di động cho nhân viên' }, { text: 'Báo cáo nhân sự cơ bản' },
         { text: 'Hướng dẫn thiết lập ban đầu', note: 'service' },
       ],
@@ -36,9 +36,9 @@ export const pricing = {
     },
     standard: {
       name: 'Tiêu chuẩn', tagline: 'Chấm công – tính lương liên thông', headcount: 'Gợi ý: 50 – 500 nhân viên',
-      audience: 'Doanh nghiệp làm theo ca, nhiều chi nhánh, cần tính lương, BHXH và thuế TNCN ngay trên hệ thống.', includesPrev: 'Mọi phân hệ gói Khởi đầu, cộng thêm:',
+      audience: 'Doanh nghiệp nhiều chi nhánh, cần tính lương, BHXH và thuế TNCN ngay trên hệ thống.', includesPrev: 'Mọi phân hệ gói Khởi đầu, cộng thêm:',
       items: [
-        { text: 'Quản lý ca làm việc' }, { text: 'Tính lương và phiếu lương' }, { text: 'BHXH và thuế TNCN' },
+        { text: 'Tính lương và phiếu lương' }, { text: 'BHXH và thuế TNCN' },
         { text: 'Quy trình duyệt' }, { text: 'Báo cáo nhân sự – tiền lương' },
         { text: 'Cấu hình bảng lương theo quy chế', note: 'service' },
       ],
@@ -131,7 +131,7 @@ export const pricing = {
       { label: 'Hồ sơ nhân sự, hợp đồng', plans: [true, true, true, true] },
       { label: 'Chấm công, đơn từ', plans: [true, true, true, true] },
       { label: 'Ứng dụng di động', plans: [true, true, true, true] },
-      { label: 'Quản lý ca', plans: [false, true, true, true] },
+      { label: 'Quản lý ca', plans: [true, true, true, true] },
       { label: 'Tính lương, BHXH, thuế TNCN', plans: [false, true, true, true] },
       { label: 'Quy trình duyệt', plans: [false, true, true, true] },
       { label: 'Tuyển dụng', plans: [false, false, true, true] },

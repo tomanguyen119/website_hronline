@@ -24,9 +24,9 @@ export const pricing: PricingContent = {
   cloud: {
     starter: {
       name: 'Starter', tagline: 'Replace spreadsheets for day-to-day HR', headcount: 'Guide: under 100 employees',
-      audience: 'Small businesses moving records, attendance and requests from spreadsheets onto one system.',
+      audience: 'Small businesses moving records, attendance, shifts and requests from spreadsheets onto one system.',
       items: [
-        { text: 'Employee records and labour contracts' }, { text: 'Time and attendance' }, { text: 'Requests: leave, overtime, attendance corrections' },
+        { text: 'Employee records and labour contracts' }, { text: 'Time and attendance' }, { text: 'Shift management' }, { text: 'Requests: leave, overtime, attendance corrections' },
         { text: 'Mobile app for employees' }, { text: 'Basic HR reports' },
         { text: 'Guided initial set-up', note: 'service' },
       ],
@@ -34,9 +34,9 @@ export const pricing: PricingContent = {
     },
     standard: {
       name: 'Standard', tagline: 'Attendance and payroll in one flow', headcount: 'Guide: 50–500 employees',
-      audience: 'Shift-based or multi-branch businesses that need payroll, social insurance and PIT in the system.', includesPrev: 'Everything in Starter, plus:',
+      audience: 'Multi-branch businesses that need payroll, social insurance and PIT in the system.', includesPrev: 'Everything in Starter, plus:',
       items: [
-        { text: 'Shift management' }, { text: 'Payroll and payslips' }, { text: 'Social insurance and personal income tax' },
+        { text: 'Payroll and payslips' }, { text: 'Social insurance and personal income tax' },
         { text: 'Approval workflows' }, { text: 'HR and payroll reports' },
         { text: 'Payroll set-up to your pay policy', note: 'service' },
       ],
@@ -129,7 +129,7 @@ export const pricing: PricingContent = {
       { label: 'Employee records, contracts', plans: [true, true, true, true] },
       { label: 'Attendance, requests', plans: [true, true, true, true] },
       { label: 'Mobile app', plans: [true, true, true, true] },
-      { label: 'Shift management', plans: [false, true, true, true] },
+      { label: 'Shift management', plans: [true, true, true, true] },
       { label: 'Payroll, social insurance, PIT', plans: [false, true, true, true] },
       { label: 'Approval workflows', plans: [false, true, true, true] },
       { label: 'Recruitment', plans: [false, false, true, true] },

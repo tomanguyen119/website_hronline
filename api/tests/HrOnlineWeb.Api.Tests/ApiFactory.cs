@@ -24,6 +24,8 @@ public sealed class ApiFactory : WebApplicationFactory<Program>
     {
         using var c = new SqlConnection(ConnectionString);
         c.Execute("""
+            IF OBJECT_ID('web.Certificate','U') IS NOT NULL DELETE FROM web.Certificate;
+            IF OBJECT_ID('web.CertifyAttempt','U') IS NOT NULL DELETE FROM web.CertifyAttempt;
             IF OBJECT_ID('web.EmailOutbox','U') IS NOT NULL DELETE FROM web.EmailOutbox;
             IF OBJECT_ID('web.PartnerApplication','U') IS NOT NULL DELETE FROM web.PartnerApplication;
             IF OBJECT_ID('web.LeadActivity','U') IS NOT NULL DELETE FROM web.LeadActivity;
@@ -50,6 +52,10 @@ public sealed class ApiFactory : WebApplicationFactory<Program>
         b.UseSetting("RateLimit:LeadPerWindow", "1000");
         b.UseSetting("RateLimit:LoginPerWindow", "1000"); // RateLimitTests checks the real limits on a derived host
         b.UseSetting("RateLimit:GlobalPerMinute", "100000");
+        b.UseSetting("RateLimit:CertifyStartPerWindow", "1000");
+        b.UseSetting("RateLimit:CertifySubmitPerWindow", "1000");
+        b.UseSetting("RateLimit:CertifyLookupPerMinute", "1000");
+        b.UseSetting("Security:EmailHashKey", "test-email-key");
         // TestServer has no socket: give every request a client IP, as Kestrel / the reverse proxy would.
         b.ConfigureServices(s => s.AddTransient<IStartupFilter, FakeRemoteIp>());
     }
