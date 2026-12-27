@@ -302,8 +302,8 @@ export const pages = {
     demo: {
       metaTitle: 'Đặt lịch demo phần mềm quản lý nhân sự HROnline | HROnline',
       metaDescription: 'Đặt lịch demo HROnline: xem trực tiếp chấm công, ca làm việc, tiền lương, tuyển dụng, KPI và quy trình duyệt trên kịch bản gần với doanh nghiệp của bạn.',
-      eyebrow: 'Trải nghiệm Demo', title: 'Đặt lịch demo HROnline', lead: 'Buổi demo trực tuyến 45–60 phút, theo đúng các tính năng doanh nghiệp quan tâm, trên dữ liệu demo gần với ngành của bạn.',
-      submit: 'Đặt lịch demo',
+      eyebrow: 'Đăng ký demo', title: 'Đặt lịch demo HROnline', lead: 'Buổi demo trực tuyến 45–60 phút, theo đúng các tính năng doanh nghiệp quan tâm, trên dữ liệu demo gần với ngành của bạn.',
+      submit: 'Đăng ký demo',
     },
     contactTitle: 'Liên hệ trực tiếp', contactLead: 'Đội ngũ tư vấn HROnline làm việc giờ hành chính, thứ Hai – thứ Sáu.',
     asideTitle: 'Bạn sẽ nhận được',
@@ -339,7 +339,7 @@ export const pages = {
   thanks: {
     metaTitle: 'Cảm ơn bạn đã liên hệ | HROnline', title: 'Cảm ơn bạn đã liên hệ HROnline',
     text: 'Yêu cầu của bạn đã được ghi nhận. Chuyên viên HROnline sẽ liên hệ trong giờ làm việc gần nhất.',
-    code: 'Mã yêu cầu', emailNote: 'Email xác nhận đã được gửi tới địa chỉ bạn cung cấp (nếu có).', next: 'Trong lúc chờ, bạn có thể', demoCta: 'Đặt lịch demo',
+    code: 'Mã yêu cầu', emailNote: 'Email xác nhận đã được gửi tới địa chỉ bạn cung cấp (nếu có).', next: 'Trong lúc chờ, bạn có thể', demoCta: 'Đăng ký demo',
     explore: 'Hoặc tìm hiểu các tính năng HROnline:',
   },
 

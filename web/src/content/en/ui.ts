@@ -23,11 +23,11 @@ export const ui: UiStrings = {
     data: { title: 'Data, Automation & AI', desc: 'Reports, no-code, automation, mobile, AI' },
   },
   cta: {
-    consult: 'Request a consultation', demo: 'Book a demo', explore: 'Explore features', quote: 'Request a quote', contactSales: 'Contact sales',
+    consult: 'Talk to an advisor', demo: 'Book a demo', explore: 'Explore features', quote: 'Request a quote', contactSales: 'Contact sales',
     details: 'View details', learnMore: 'Learn more', call: 'Call us', email: 'Email us', zalo: 'Chat on Zalo', readArticle: 'Read article',
     allArticles: 'All articles', backHome: 'Back to home', readStory: 'Read the story', viewAll: 'View all',
   },
-  floating: { label: 'Need advice?', consult: 'Request a consultation', call: 'Call hotline' },
+  floating: { label: 'Need advice?', consult: 'Talk to an advisor', call: 'Call hotline' },
   callback: {
     title: 'Busy? Leave your number and an HROnline consultant will call you back.',
     name: 'Full name', phone: 'Phone number', submit: 'Call me back',

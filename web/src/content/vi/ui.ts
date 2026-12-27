@@ -23,11 +23,11 @@ export const ui = {
     data: { title: 'Dữ liệu, tự động hóa & AI', desc: 'Báo cáo, No-code, Automation, di động, AI' },
   } as Record<ModuleGroupId, { title: string; desc: string }>,
   cta: {
-    consult: 'Đăng ký tư vấn', demo: 'Trải nghiệm Demo', explore: 'Khám phá tính năng', quote: 'Nhận báo giá', contactSales: 'Liên hệ báo giá',
+    consult: 'Liên hệ tư vấn', demo: 'Đăng ký demo', explore: 'Khám phá tính năng', quote: 'Nhận báo giá', contactSales: 'Liên hệ báo giá',
     details: 'Xem chi tiết', learnMore: 'Tìm hiểu thêm', call: 'Gọi hotline', email: 'Gửi email', zalo: 'Chat Zalo', readArticle: 'Đọc bài viết',
     allArticles: 'Tất cả bài viết', backHome: 'Về trang chủ', readStory: 'Đọc câu chuyện', viewAll: 'Xem tất cả',
   },
-  floating: { label: 'Cần tư vấn?', consult: 'Đăng ký tư vấn', call: 'Gọi hotline' },
+  floating: { label: 'Cần tư vấn?', consult: 'Liên hệ tư vấn', call: 'Gọi hotline' },
   callback: {
     title: 'Bận? Để lại số điện thoại, chuyên viên HROnline sẽ gọi lại.',
     name: 'Họ và tên', phone: 'Số điện thoại', submit: 'Gọi lại cho tôi',
@@ -36,7 +36,7 @@ export const ui = {
   },
   articleCta: {
     eyebrow: 'Áp dụng trên HROnline', text: 'Xem cách tính năng {module} hỗ trợ nội dung trong bài viết này trên hệ thống thật.',
-    module: 'Xem tính năng', quote: 'Nhận báo giá', demo: 'Trải nghiệm Demo',
+    module: 'Xem tính năng', quote: 'Nhận báo giá', demo: 'Đăng ký demo',
   },
   resourceForm: {
     title: 'Nhận tài liệu', name: 'Họ và tên', email: 'Email công việc', company: 'Tên công ty',
@@ -82,7 +82,7 @@ export const ui = {
     hotline: 'Hotline', tel: 'Tổng đài', email: 'Email', offices: 'Văn phòng',
   },
   notFound: { title: 'Không tìm thấy trang', text: 'Trang bạn tìm không tồn tại hoặc đã được chuyển.', meta: 'Không tìm thấy trang – HROnline', suggest: 'Có thể bạn đang tìm' },
-  mobileBar: { consult: 'Đăng ký tư vấn', demo: 'Đặt lịch Demo', consultShort: 'Tư vấn', demoShort: 'Đặt Demo', call: 'Gọi', contact: 'Liên hệ trực tiếp' },
+  mobileBar: { consult: 'Liên hệ tư vấn', demo: 'Đăng ký demo', consultShort: 'Tư vấn', demoShort: 'Đăng ký demo', call: 'Gọi', contact: 'Liên hệ trực tiếp' },
   browser: { url: 'congty.hronline.vn' },
   dates: { locale: 'vi-VN' },
 };

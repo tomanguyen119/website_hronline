@@ -184,7 +184,7 @@ function WhatWeBuild() {
       links: [[vi ? 'Kiến thức nhân sự' : 'HR knowledge hub', path('kc-hub')], [vi ? 'Biểu mẫu' : 'Templates', path('kc-templates')], [vi ? 'Công cụ tính' : 'Calculators', path('kc-tools')]] },
     { Icon: Users, title: vi ? 'Đội ngũ triển khai' : 'The implementation team',
       text: vi ? 'Chuyên viên khảo sát quy trình, cấu hình theo quy chế lương thưởng, chuyển dữ liệu và đào tạo người dùng; triển khai On Cloud hoặc On Premise.' : 'Consultants who map your processes, configure pay policies, migrate data and train users; deployed On Cloud or On Premise.',
-      links: [[vi ? 'Bảng giá' : 'Pricing', path('pricing')], [vi ? 'Đặt lịch demo' : 'Book a demo', path('demo')]] },
+      links: [[vi ? 'Bảng giá' : 'Pricing', path('pricing')], [vi ? 'Đăng ký demo' : 'Book a demo', path('demo')]] },
   ] as const;
   return (
     <Section tone="canvas" labelledBy="h-build">
