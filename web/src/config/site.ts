@@ -33,7 +33,8 @@ export const site = {
     phone: clean(env.VITE_CONTACT_PHONE) ?? '0988 849 119', // hotline
     tel: clean(env.VITE_CONTACT_TEL) ?? '(028) 66 849 119', // switchboard
     email: clean(env.VITE_CONTACT_EMAIL) ?? 'danh.nguyen@hronline.vn',
-    zalo: clean(env.VITE_CONTACT_ZALO), // phone number or full https://zalo.me/... link
+    zalo: clean(env.VITE_CONTACT_ZALO) ?? 'https://zalo.me/568717865762599232', // Zalo OA "Hronline nền tảng quản lý nhân sự"
+    zaloOaId: '568717865762599232', // phone number or full https://zalo.me/... link
     address: clean(env.VITE_CONTACT_ADDRESS),
   },
   analytics: {

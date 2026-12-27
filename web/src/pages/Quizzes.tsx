@@ -371,12 +371,12 @@ function Exam({ quiz, headingRef }: { quiz: KnowledgeQuiz; headingRef: React.Ref
             </div>
           ) : graded.passed ? <p className="mt-4 text-ink-muted">{q.exam.noCert}</p> : null}
         </section>
-        <section aria-labelledby="ex-rev">
+        {graded.review.length > 0 && <section aria-labelledby="ex-rev">
           <h2 id="ex-rev" className="text-h3 font-semibold text-ink">{q.exam.reviewTitle}</h2>
           <ol className="mt-4 space-y-4">
             {exam.questions.map((qq, k) => { const r = graded.review[k]; return <ReviewItem key={qq.id} n={k + 1} q={qq.q} options={qq.options} chosen={r?.chosen ?? null} correct={r?.correct ?? 0} explain={r?.explain ?? ''} refText={r?.ref ?? ''} />; })}
           </ol>
-        </section>
+        </section>}
         <p><Link className="font-semibold text-brand-700 underline underline-offset-2" to={path('quizzes')}>{kcPages[l]['kc-quizzes'].name}</Link></p>
       </div>
     );

@@ -45,4 +45,10 @@
   .marquee { animation: marquee 40s linear infinite; }
   .marquee-paused:hover .marquee, .marquee-paused:focus-within .marquee { animation-play-state: paused; }
   @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  /* Home v3: reverse marquee row, third float rhythm, em-scaled hero scene (1em = container width / 40). */
+  .marquee-rev { animation: marquee 46s linear infinite reverse; }
+  .marquee-paused:hover .marquee-rev, .marquee-paused:focus-within .marquee-rev { animation-play-state: paused; }
+  .float-mid { animation: float-y 8s ease-in-out infinite; animation-delay: -5s; }
+  .scene-wrap { container-type: inline-size; }
+  .scene { font-size: 14px; font-size: calc(100cqw / 40); }
 }

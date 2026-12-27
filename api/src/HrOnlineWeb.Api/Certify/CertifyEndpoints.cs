@@ -190,7 +190,7 @@ public static class CertifyEndpoints
             log.LogInformation("Certificate {Code} issued for {Exam} ({Percent}%)", code, a.ExamKey, percent);
         }
         await tx.CommitAsync(ct);
-        return Results.Ok(new { success = true, data = new { score, total, percent, passed, band, passPercent = exam.PassPercent, review, certificate } });
+        return Results.Ok(new { success = true, data = new { score, total, percent, passed, band, passPercent = exam.PassPercent, review = Array.Empty<object>(), certificate } });
     }
 
     private sealed record CertRow(string Code, string ExamKey, string FullName, string Locale, int Score, int Total, int Percent, string Band, string Status, DateTime IssuedAt, DateTime? RevokedAt);

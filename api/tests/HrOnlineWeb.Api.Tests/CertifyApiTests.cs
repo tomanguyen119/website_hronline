@@ -78,7 +78,7 @@ public sealed class CertifyApiTests(ApiFactory f)
         var d = JsonDocument.Parse(raw).RootElement.GetProperty("data");
         Assert.Equal(20, d.GetProperty("score").GetInt32());
         Assert.Equal("xuat-sac", d.GetProperty("band").GetString());
-        Assert.Equal(20, d.GetProperty("review").GetArrayLength());
+        Assert.Equal(0, d.GetProperty("review").GetArrayLength()); // only the score is shown, never the answers
         var code = d.GetProperty("certificate").GetProperty("code").GetString()!;
         Assert.Matches(@"^HRO-\d{4}-[0-9A-HJKMNP-TV-Z]{8}$", code);
         Assert.Equal($"/xac-thuc-chung-nhan?ma={code}", d.GetProperty("certificate").GetProperty("verifyPath").GetString());
@@ -110,7 +110,7 @@ public sealed class CertifyApiTests(ApiFactory f)
     }
 
     [Fact]
-    public async Task Failing_attempt_gets_a_review_but_no_certificate()
+    public async Task Failing_attempt_gets_only_the_score_and_no_certificate()
     {
         var c = f.Https();
         var s = await Start(c, "insurance");
@@ -120,10 +120,8 @@ public sealed class CertifyApiTests(ApiFactory f)
         Assert.Equal(75, d.GetProperty("percent").GetInt32());
         Assert.False(d.GetProperty("passed").GetBoolean());
         Assert.Equal(JsonValueKind.Null, d.GetProperty("certificate").ValueKind);
-        var first = d.GetProperty("review")[0];
-        Assert.Equal(correct[0], first.GetProperty("correct").GetInt32());
-        Assert.False(string.IsNullOrEmpty(first.GetProperty("explain").GetString()));
-        Assert.False(string.IsNullOrEmpty(first.GetProperty("ref").GetString()));
+        Assert.Equal(0, d.GetProperty("review").GetArrayLength());
+        Assert.DoesNotContain("\"correct\"", d.GetRawText());
     }
 
     [Fact]
