@@ -1,79 +1,39 @@
 {
   "key": "remote-employee-management",
   "published": "2026-09-07",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "weeklyReport",
   "modules": [
     "tasks",
     "attendance"
   ],
   "related": [
+    "hybrid-work-performance",
+    "remote-work-attendance",
     "task-management-software",
-    "burnout-prevention",
-    "internal-communications-process"
+    "employee-asset-management",
+    "employee-offboarding",
+    "employee-personal-data-protection"
   ],
   "vi": {
     "slug": "phan-mem-quan-ly-nhan-vien-tu-xa",
-    "title": "Phần mềm quản lý nhân viên từ xa: quy trình, công cụ và lưu ý",
-    "description": "Cách quản lý nhân viên làm việc từ xa và hybrid: chính sách, chấm công, giao việc theo kết quả, nhịp báo cáo, giao tiếp, bảo mật và tiêu chí chọn phần mềm.",
+    "title": "Phần mềm quản lý nhân viên từ xa: quy trình, công cụ và lưu ý pháp lý",
+    "description": "Quản lý nhân viên làm từ xa toàn thời gian: 5 lớp hệ thống, giao việc theo kết quả, chấm công, bảo mật, onboarding, offboarding, tiêu chí chọn phần mềm.",
     "category": "digital",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 6,
+    "readingMinutes": 10,
     "body": [
       {
         "type": "p",
-        "text": "Làm việc từ xa và mô hình hybrid (kết hợp văn phòng và từ xa) không còn là giải pháp tạm thời. Nhiều doanh nghiệp công nghệ, dịch vụ, bán hàng, chăm sóc khách hàng duy trì một phần nhân sự làm việc ngoài văn phòng để mở rộng nguồn tuyển, tiết kiệm mặt bằng và giữ chân nhân viên. Tuy vậy, quản lý nhân viên từ xa đặt ra những câu hỏi mà quản lý tại chỗ ít gặp: làm sao biết nhân viên đang làm gì, chấm công thế nào cho đúng, giữ kết nối trong nhóm ra sao và bảo vệ dữ liệu công ty khi nhân viên làm việc trên mạng gia đình."
+        "text": "Một công ty phần mềm ở Hà Nội tuyển 15 lập trình viên làm việc từ xa toàn thời gian ở Đà Nẵng, Huế và Cần Thơ. Năm đầu mọi thứ trôi chảy. Năm thứ hai, ba vấn đề xuất hiện cùng lúc: một nhân viên nghỉ việc mang theo máy tính công ty và vẫn còn quyền truy cập kho mã nguồn hai tuần sau; một nhân viên khác khiếu nại đã làm thêm cuối tuần suốt ba tháng mà không được trả vì “không có ai chấm công”; và trưởng nhóm thừa nhận anh không biết ai đang quá tải, ai đang rảnh, vì mọi việc đều giao qua tin nhắn."
       },
       {
         "type": "p",
-        "text": "Bài viết đưa ra khung quản lý nhân viên từ xa gồm chính sách, chấm công, giao việc theo kết quả, nhịp báo cáo, giao tiếp, bảo mật – và các tiêu chí chọn phần mềm hỗ trợ."
+        "text": "Quản lý nhân viên từ xa không chỉ là chọn một công cụ họp trực tuyến. Đó là một hệ thống gồm chính sách, chấm công, giao việc, báo cáo và văn hóa. Bài viết mô tả năm lớp của hệ thống này, quy trình tiếp nhận và cho nghỉ việc từ xa, các lưu ý pháp lý tại Việt Nam, tiêu chí chọn phần mềm và chỉ số theo dõi."
       },
       {
         "type": "h2",
-        "text": "Bước 1: Ban hành chính sách làm việc từ xa"
-      },
-      {
-        "type": "p",
-        "text": "Trước khi chọn công cụ, cần có chính sách bằng văn bản. Theo Bộ luật Lao động 2019, địa điểm làm việc và thời giờ làm việc là nội dung của hợp đồng lao động, vì vậy việc làm việc từ xa nên được thỏa thuận rõ trong hợp đồng, phụ lục hoặc nội quy, quy chế của doanh nghiệp. Doanh nghiệp nên đối chiếu văn bản hiện hành và tham khảo tổ chức đại diện người lao động khi ban hành quy chế. Chính sách nên trả lời:"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Vị trí nào được làm việc từ xa, bao nhiêu ngày mỗi tuần, ai phê duyệt.",
-          "Khung giờ bắt buộc có mặt trực tuyến (ví dụ 9h–11h30 và 14h–16h30) và cách ghi nhận giờ làm.",
-          "Cách đăng ký làm từ xa, làm thêm giờ, nghỉ phép.",
-          "Thiết bị, chi phí internet, điện thoại: doanh nghiệp hỗ trợ gì.",
-          "Quy định bảo mật thông tin, dữ liệu.",
-          "An toàn, vệ sinh lao động và cách xử lý khi có sự cố trong giờ làm việc tại nhà."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Bước 2: Chấm công và ghi nhận giờ làm"
-      },
-      {
-        "type": "p",
-        "text": "Chấm công cho nhân viên từ xa không nhằm theo dõi từng phút mà để có căn cứ tính lương, làm thêm giờ, phép năm. Các cách phổ biến:"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Đăng ký ngày làm từ xa qua đơn có duyệt, hệ thống ghi nhận công theo đơn.",
-          "Check-in, check-out trên ứng dụng điện thoại theo chính sách doanh nghiệp đặt ra.",
-          "Ghi nhận theo khung giờ trực tuyến bắt buộc kết hợp báo cáo công việc ngày."
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Tránh dùng phần mềm chụp màn hình liên tục hoặc ghi lại thao tác bàn phím: vừa gây mất niềm tin, vừa có thể phát sinh vấn đề về bảo vệ dữ liệu cá nhân nếu không có căn cứ và sự đồng ý phù hợp."
-      },
-      {
-        "type": "h2",
-        "text": "Bước 3: Giao việc và đánh giá theo kết quả"
-      },
-      {
-        "type": "p",
-        "text": "Điểm khác biệt lớn nhất khi quản lý từ xa là chuyển từ “thấy nhân viên làm việc” sang “thấy kết quả công việc”. Mỗi việc cần có người chịu trách nhiệm, hạn chót, tiêu chí hoàn thành; mục tiêu tuần, tháng được thống nhất rõ."
+        "text": "Quản lý theo sự hiện diện và quản lý theo kết quả"
       },
       {
         "type": "figure",
@@ -104,52 +64,12 @@
         }
       },
       {
-        "type": "h2",
-        "text": "Bước 4: Thiết lập nhịp báo cáo và họp"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Báo cáo ngày ngắn (3 câu): hôm nay đã làm gì, ngày mai làm gì, đang vướng gì.",
-          "Báo cáo tuần: kết quả so với mục tiêu tuần, kế hoạch tuần tới.",
-          "Họp nhóm ngắn đầu tuần, 1:1 với từng người mỗi hai tuần.",
-          "Lịch nhóm chung để biết ai làm từ xa, ai nghỉ, ai ở văn phòng."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "Ví dụ: tính thời gian dành cho báo cáo"
-      },
-      {
         "type": "p",
-        "text": "Giả định nhóm 6 người làm hybrid. Báo cáo ngày mất khoảng 5 phút mỗi người, báo cáo tuần 15 phút, họp đầu tuần 30 phút, 1:1 mỗi hai tuần 20 phút. Mỗi người dành khoảng 5 × 5 + 15 + 30 + 10 = 80 phút mỗi tuần, tức khoảng 3% của 40 giờ làm việc. Nếu con số này vượt quá 10%, nhóm đang báo cáo nhiều hơn cần thiết và nên gộp hoặc bỏ bớt."
+        "text": "Khi không thể nhìn thấy nhân viên, nhiều quản lý tìm cách “nhìn thấy” bằng phần mềm chụp màn hình, đếm thời gian hoạt động bàn phím. Cách này đo hoạt động, không đo kết quả, làm nhân viên giỏi khó chịu và tạo rủi ro về dữ liệu cá nhân. Quản lý theo kết quả bắt đầu từ một câu hỏi khác: tuần này người này phải bàn giao gì, với chất lượng nào?"
       },
       {
         "type": "h2",
-        "text": "Bước 5: Giữ kết nối và văn hóa"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Kênh trò chuyện theo nhóm và theo chủ đề công việc, quy ước thời gian phản hồi.",
-          "Bảng tin nội bộ để thông báo, chúc mừng, ghi nhận thành tích.",
-          "Gặp mặt trực tiếp định kỳ (tháng hoặc quý) cho nhóm hybrid.",
-          "Quy ước “quyền ngắt kết nối”: ngoài giờ không bắt buộc trả lời trừ sự cố đã định nghĩa.",
-          "Đối xử công bằng giữa người làm từ xa và người ở văn phòng khi giao dự án, ghi nhận thành tích và xét thăng tiến; quản lý cần chủ động mời nhân viên từ xa tham gia các cuộc thảo luận quan trọng."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Bước 6: Bảo mật thông tin"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Đăng nhập có xác thực hai lớp với hệ thống chứa dữ liệu nhân sự, tài chính.",
-          "Phân quyền theo vai trò; tài liệu lưu trên hệ thống của công ty, không lưu trên máy cá nhân.",
-          "Hướng dẫn nhận diện email lừa đảo, không dùng wifi công cộng không bảo mật cho dữ liệu nhạy cảm.",
-          "Quy trình thu hồi thiết bị, tài khoản khi nhân viên nghỉ việc."
-        ]
+        "text": "Năm lớp của hệ thống quản lý nhân viên từ xa"
       },
       {
         "type": "figure",
@@ -184,19 +104,295 @@
         }
       },
       {
+        "type": "table",
+        "head": [
+          "Lớp",
+          "Nội dung",
+          "Câu hỏi kiểm tra"
+        ],
+        "rows": [
+          [
+            "1. Chính sách, bảo mật",
+            "Quy chế làm việc từ xa, hợp đồng, phân quyền, thiết bị",
+            "Nhân viên biết rõ khung giờ, cách liên lạc, quy định bảo mật chưa?"
+          ],
+          [
+            "2. Chấm công, đơn từ",
+            "Chấm công bằng ứng dụng, đơn nghỉ phép, làm thêm giờ",
+            "Có ghi nhận đủ giờ làm, giờ làm thêm, ngày nghỉ không?"
+          ],
+          [
+            "3. Giao việc theo kết quả",
+            "Mục tiêu, hạn chót, tiêu chí nghiệm thu",
+            "Mỗi việc có người chịu trách nhiệm và hạn rõ không?"
+          ],
+          [
+            "4. Báo cáo, họp",
+            "Báo cáo ngày hoặc tuần, 1-1, họp nhóm",
+            "Quản lý có biết tiến độ mà không phải hỏi liên tục không?"
+          ],
+          [
+            "5. Giao tiếp, văn hóa",
+            "Kênh chat, bảng tin, gặp mặt định kỳ",
+            "Nhân viên có cảm thấy là một phần của công ty không?"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trong tình huống đầu bài, công ty chỉ có lớp 5. Lỗ hổng ở lớp 1 gây sự cố thiết bị và quyền truy cập; lỗ hổng ở lớp 2 gây tranh chấp làm thêm giờ; lỗ hổng ở lớp 3 khiến không ai thấy khối lượng công việc."
+      },
+      {
         "type": "h2",
-        "text": "Tiêu chí chọn phần mềm quản lý nhân viên từ xa"
+        "text": "Quy trình quản lý hằng tuần"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Thứ hai: Giao mục tiêu tuần",
+            "text": "Mỗi người có 3–5 đầu việc tuần trên hệ thống, có hạn và tiêu chí nghiệm thu; họp nhóm 20–30 phút để thống nhất ưu tiên."
+          },
+          {
+            "title": "Hằng ngày: Chấm công và cập nhật trạng thái",
+            "text": "Chấm công vào, ra trên ứng dụng; cập nhật trạng thái việc trước khi kết thúc ngày."
+          },
+          {
+            "title": "Giữa tuần: 1-1 và gỡ vướng",
+            "text": "Quản lý gặp riêng từng người 2 tuần một lần; xử lý việc bị chặn."
+          },
+          {
+            "title": "Thứ sáu: Báo cáo tuần và nghiệm thu",
+            "text": "Báo cáo ngắn: đã xong, chưa xong, lý do, kế hoạch tuần sau; quản lý nghiệm thu các việc đã bàn giao."
+          },
+          {
+            "title": "Cuối tháng: Đối chiếu công và đánh giá",
+            "text": "HR chốt công, giờ làm thêm đã duyệt; quản lý xem tỷ lệ việc đúng hạn và chất lượng."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tiếp nhận nhân viên làm việc từ xa"
       },
       {
         "type": "ul",
         "items": [
-          "Có ứng dụng điện thoại cho chấm công, đơn từ, phiếu lương.",
-          "Quản lý công việc với nhiều chế độ xem và Workload.",
-          "Báo cáo ngày, tuần có mẫu, không phải viết lại từ đầu.",
-          "Trò chuyện nội bộ gắn với công việc, dự án.",
-          "Bảo mật: xác thực hai lớp, phân quyền theo dữ liệu, nhật ký truy cập.",
-          "Dùng chung dữ liệu nhân sự, không phải nhập lại ở nhiều công cụ rời rạc."
+          "Trước ngày đầu: ký hợp đồng điện tử, gửi thiết bị kèm biên bản bàn giao, tạo tài khoản với quyền tối thiểu.",
+          "Ngày đầu: buổi gọi video chào đón, giới thiệu người kèm cặp, hướng dẫn cách chấm công và gửi đơn.",
+          "Tuần đầu: tài liệu quy trình, lịch gặp các bộ phận liên quan, đầu việc nhỏ có hạn rõ.",
+          "Tháng đầu: 1-1 hằng tuần thay vì hai tuần một lần; nếu có thể, mời lên văn phòng 1–2 ngày."
         ]
+      },
+      {
+        "type": "h2",
+        "text": "Cho nghỉ việc từ xa: checklist không được bỏ sót"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc",
+          "Thời điểm",
+          "Người chịu trách nhiệm"
+        ],
+        "rows": [
+          [
+            "Xác nhận ngày làm việc cuối cùng và kế hoạch bàn giao",
+            "Ngay khi nhận đơn",
+            "Quản lý trực tiếp"
+          ],
+          [
+            "Bàn giao công việc, tài liệu, mật khẩu dùng chung",
+            "Trước ngày cuối",
+            "Nhân viên, quản lý"
+          ],
+          [
+            "Thu hồi thiết bị: gửi chuyển phát có biên bản",
+            "Trước hoặc ngay ngày cuối",
+            "HR, IT"
+          ],
+          [
+            "Khóa toàn bộ tài khoản, quyền truy cập",
+            "Cuối ngày làm việc cuối cùng",
+            "IT"
+          ],
+          [
+            "Thanh toán lương, phép năm chưa nghỉ, trợ cấp nếu có",
+            "Trong 14 ngày làm việc",
+            "HR, kế toán"
+          ],
+          [
+            "Chốt sổ BHXH, trả hồ sơ",
+            "Theo quy định",
+            "HR"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Thời hạn thanh toán khi chấm dứt hợp đồng",
+        "text": "Trong 14 ngày làm việc kể từ ngày chấm dứt hợp đồng, hai bên có trách nhiệm thanh toán đầy đủ các khoản liên quan, có thể kéo dài nhưng không quá 30 ngày trong một số trường hợp (BLLĐ 2019 Điều 48). Ngày phép năm chưa nghỉ được thanh toán bằng tiền (Điều 113 khoản 3). Việc nhân viên làm từ xa không làm thay đổi các thời hạn này."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp lý khi quản lý nhân viên từ xa"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Lưu ý",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Địa điểm làm việc",
+            "Nội dung bắt buộc của hợp đồng; ghi rõ làm việc từ xa và địa bàn",
+            "BLLĐ 2019 Điều 21"
+          ],
+          [
+            "Thời giờ làm việc",
+            "Tối đa 8 giờ/ngày, 48 giờ/tuần",
+            "BLLĐ 2019 Điều 105"
+          ],
+          [
+            "Làm thêm giờ",
+            "Cần sự đồng ý, trong giới hạn 40 giờ/tháng, 200 giờ/năm; trả ít nhất 150%, 200%, 300%",
+            "BLLĐ 2019 Điều 98, 107"
+          ],
+          [
+            "Hợp đồng điện tử",
+            "Có giá trị như hợp đồng bằng văn bản",
+            "BLLĐ 2019 Điều 14; NĐ 337/2025"
+          ],
+          [
+            "Giám sát, theo dõi",
+            "Cần cơ sở hợp pháp, thông báo mục đích, phạm vi",
+            "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15"
+          ],
+          [
+            "Lương tối thiểu vùng",
+            "Cần xác định vùng áp dụng cho người làm từ xa ở địa bàn khác trụ sở",
+            "NĐ 293/2025; từ 01/01/2027 NĐ 399/2026"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Vùng lương tối thiểu của nhân viên làm từ xa",
+        "text": "Nghị định lương tối thiểu vùng xác định mức theo địa bàn nơi người sử dụng lao động hoạt động, với chi nhánh áp dụng theo nơi chi nhánh hoạt động. Với nhân viên làm việc hoàn toàn từ xa ở tỉnh khác mà không có chi nhánh, cách xác định vùng chưa có hướng dẫn riêng mà chúng tôi xác minh được. Cách an toàn là áp dụng mức cao hơn giữa nơi đặt trụ sở và nơi người lao động làm việc, và hỏi ý kiến cơ quan lao động địa phương."
+      },
+      {
+        "type": "h2",
+        "text": "Tiêu chí chọn phần mềm quản lý nhân viên từ xa"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Câu hỏi cần trả lời"
+        ],
+        "rows": [
+          [
+            "Chấm công từ xa",
+            "Chấm công trên điện thoại có xác thực, ghi nhận vị trí hoặc mạng theo chính sách?"
+          ],
+          [
+            "Đơn từ trực tuyến",
+            "Nghỉ phép, làm thêm giờ, đăng ký làm từ xa duyệt trên ứng dụng?"
+          ],
+          [
+            "Quản lý công việc",
+            "Giao việc, hạn, người phối hợp, trạng thái, khối lượng theo người?"
+          ],
+          [
+            "Báo cáo tuần",
+            "Mẫu báo cáo, nhắc nộp, tổng hợp cho quản lý?"
+          ],
+          [
+            "Liên thông lương",
+            "Công, làm thêm giờ đã duyệt đi thẳng vào bảng lương?"
+          ],
+          [
+            "Phân quyền, bảo mật",
+            "Quyền theo vai trò, khóa tài khoản nhanh khi nghỉ việc?"
+          ],
+          [
+            "Quản lý tài sản",
+            "Ghi nhận thiết bị đã cấp, biên bản bàn giao, thu hồi?"
+          ],
+          [
+            "Ứng dụng di động",
+            "Nhân viên tự xem phép, phiếu lương, gửi đơn?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số theo dõi"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Ý nghĩa"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ việc đúng hạn",
+            "Việc xong đúng hạn ÷ Việc đến hạn",
+            "Hiệu quả giao việc và thực hiện"
+          ],
+          [
+            "Khối lượng theo người",
+            "Số việc đang mở ÷ Người",
+            "Phát hiện quá tải, phân bổ lại"
+          ],
+          [
+            "Tỷ lệ nộp báo cáo tuần",
+            "Số báo cáo nộp đúng hạn ÷ Số người",
+            "Kỷ luật vận hành"
+          ],
+          [
+            "Giờ làm thêm đã duyệt",
+            "Tổng giờ ÷ Người",
+            "Kiểm soát chi phí, giới hạn pháp luật"
+          ],
+          [
+            "Thời gian khóa tài khoản sau nghỉ việc",
+            "Giờ từ ngày cuối đến khi khóa",
+            "Mục tiêu: trong ngày"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: nhóm 15 người có 120 việc đến hạn trong tháng, 102 việc đúng hạn, tỷ lệ 85%. Khối lượng trung bình 6 việc mở/người, nhưng hai người có 14 việc. Trưởng nhóm chuyển bớt việc trước khi hai người này trễ hạn hàng loạt."
+      },
+      {
+        "type": "h2",
+        "text": "Giữ gắn kết khi không gặp mặt"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên làm từ xa toàn thời gian thường không nghỉ việc vì khối lượng công việc, mà vì cảm giác “làm cho một công ty mà mình không thật sự thuộc về”. Lớp thứ năm của hệ thống cần được thiết kế có chủ đích, không để tự phát:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gặp mặt trực tiếp định kỳ: ít nhất mỗi quý một lần cho cả nhóm, ngân sách đi lại được lập từ đầu năm.",
+          "Nghi thức nhỏ nhưng đều đặn: 10 phút đầu buổi họp thứ hai để mỗi người chia sẻ một việc ngoài công việc, ghi nhận đồng nghiệp trên bảng tin nội bộ.",
+          "Thông tin công ty đến cùng lúc với người ở văn phòng: thông báo chính sách, kết quả kinh doanh, sự kiện không được “truyền miệng” trước ở văn phòng.",
+          "Cơ hội phát triển bình đẳng: người làm từ xa được xét đề bạt, đào tạo theo cùng tiêu chí, có bằng chứng kết quả trên hệ thống.",
+          "Quản lý chủ động hỏi về khối lượng công việc và sức khỏe trong mỗi buổi 1-1, vì người làm từ xa ít khi tự nói khi quá tải."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Đo bằng khảo sát nhanh hằng quý với hai câu: “Tôi cảm thấy được kết nối với nhóm” và “Tôi biết công ty đang hướng tới đâu”, thang 1–5. Nếu điểm của nhóm làm từ xa thấp hơn nhóm văn phòng từ 0,5 trở lên, đó là việc của quản lý và HR trong quý tới."
       },
       {
         "type": "h2",
@@ -205,91 +401,64 @@
       {
         "type": "ul",
         "items": [
-          "Cho làm từ xa mà không có chính sách, mỗi quản lý xử lý một kiểu.",
-          "Giám sát quá mức thay vì đặt mục tiêu rõ ràng.",
-          "Họp trực tuyến quá nhiều, nhân viên không còn thời gian làm việc.",
-          "Quên nhân viên từ xa khi giao dự án quan trọng, xét thăng tiến.",
-          "Không có buổi gặp trực tiếp nào, gắn kết nhóm giảm dần."
+          "Dùng phần mềm theo dõi màn hình thay cho mục tiêu rõ ràng.",
+          "Không chấm công vì “làm từ xa thì tính theo kết quả”, dẫn đến tranh chấp làm thêm giờ.",
+          "Cấp quá nhiều quyền truy cập ngay từ đầu, không thu hồi khi nghỉ việc.",
+          "Giao việc qua nhiều kênh chat khác nhau.",
+          "Không có biên bản bàn giao thiết bị."
         ]
       },
       {
         "type": "h2",
-        "text": "Hỗ trợ từ HrOnline 2.0"
+        "text": "Làm việc này trên HrOnline"
       },
       {
         "type": "p",
-        "text": "HrOnline 2.0 có ứng dụng trên điện thoại cho chấm công (theo chính sách điểm chấm công, GPS, Wifi/IP doanh nghiệp cấu hình), đơn từ có quy trình duyệt và phiếu lương; phân hệ Công việc & dự án với Kanban, Gantt, Workload; báo cáo ngày và báo cáo tuần; trò chuyện nội bộ gắn với đối tượng công việc; mạng xã hội nội bộ; lịch biểu tổng hợp ca, phép, công tác; xác thực hai lớp và phân quyền theo phạm vi dữ liệu."
+        "text": "HrOnline có phân hệ chấm công và đơn từ trên ứng dụng di động cho nhân viên làm từ xa, phân hệ quản lý công việc và báo cáo tuần để giao việc theo kết quả, cùng hồ sơ, hợp đồng điện tử và quản lý tài sản cấp phát. Công và giờ làm thêm đã duyệt đi vào kỳ tính lương. Doanh nghiệp tự thiết lập quy chế làm việc từ xa, mức độ ghi nhận vị trí và quy trình khóa tài khoản phù hợp với chính sách bảo mật."
       }
     ],
     "faq": [
       {
-        "q": "Làm việc từ xa có cần ghi vào hợp đồng lao động không?",
-        "a": "Địa điểm và thời giờ làm việc là nội dung của hợp đồng theo Bộ luật Lao động 2019, nên việc làm từ xa nên được thỏa thuận trong hợp đồng, phụ lục hoặc quy chế. Doanh nghiệp nên đối chiếu văn bản hiện hành."
+        "q": "Có cần chấm công cho nhân viên làm việc từ xa không?",
+        "a": "Nên có. Chấm công giúp xác định thời giờ làm việc, làm thêm giờ và ngày nghỉ theo BLLĐ 2019, tránh tranh chấp, kể cả khi đánh giá hiệu suất theo kết quả."
       },
       {
-        "q": "Chấm công nhân viên từ xa thế nào?",
-        "a": "Kết hợp đơn đăng ký làm từ xa có duyệt, check-in trên ứng dụng theo chính sách và báo cáo công việc. Không nên giám sát màn hình liên tục."
+        "q": "Có được dùng phần mềm chụp màn hình nhân viên làm từ xa không?",
+        "a": "Chỉ khi có cơ sở hợp pháp, thông báo mục đích và phạm vi theo Luật Bảo vệ dữ liệu cá nhân 2025. Quản lý theo mục tiêu và kết quả thường hiệu quả hơn."
       },
       {
-        "q": "Làm sao biết nhân viên từ xa có làm việc hiệu quả?",
-        "a": "Đo kết quả: việc hoàn thành đúng hạn, chất lượng đầu ra, mục tiêu tuần, kết hợp 1:1 định kỳ để hiểu vướng mắc."
+        "q": "Nhân viên làm từ xa ở tỉnh khác áp dụng lương tối thiểu vùng nào?",
+        "a": "Chưa có hướng dẫn riêng mà chúng tôi xác minh được. Cách an toàn là áp dụng mức cao hơn giữa nơi đặt trụ sở và nơi làm việc, và hỏi cơ quan lao động địa phương."
       },
       {
-        "q": "Mô hình hybrid nên bao nhiêu ngày ở văn phòng?",
-        "a": "Tùy tính chất công việc. Nhiều doanh nghiệp chọn 2–3 ngày ở văn phòng, với ít nhất một ngày cả nhóm có mặt để họp và phối hợp."
+        "q": "Thu hồi máy tính khi nhân viên làm từ xa nghỉ việc thế nào?",
+        "a": "Ghi rõ trong biên bản bàn giao lúc cấp, thỏa thuận cách gửi trả trước ngày cuối, và khóa tài khoản ngay cuối ngày làm việc cuối cùng."
+      },
+      {
+        "q": "Ký hợp đồng với nhân viên làm từ xa có cần gặp trực tiếp không?",
+        "a": "Không bắt buộc. Hợp đồng lao động điện tử có giá trị như hợp đồng bằng văn bản theo Điều 14 BLLĐ 2019 và NĐ 337/2025."
       }
     ]
   },
   "en": {
     "slug": "remote-employee-management",
-    "title": "Remote employee management software: process, tools and tips",
-    "description": "How to manage remote and hybrid employees: policies, attendance, results-based tasks, reporting rhythm, communication, security and choosing the right software.",
+    "title": "Remote employee management software: process, tools and legal notes",
+    "description": "Managing fully remote staff in Vietnam: a five-layer system, results-based tasks, timekeeping, security, onboarding, offboarding, software criteria.",
     "category": "digital",
     "author": "HROnline Team",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "body": [
       {
         "type": "p",
-        "text": "Remote and hybrid work are no longer temporary fixes. Many technology, service, sales and customer-care businesses keep part of their workforce outside the office to widen the talent pool, save space and retain staff. Yet managing remote employees raises questions on-site managers rarely face: how to know what people are working on, how to record attendance correctly, how to keep the team connected and how to protect company data on home networks."
+        "text": "A Hanoi software firm hires 15 developers who work fully remotely from Da Nang, Hue and Can Tho. Year one goes smoothly. In year two, three problems arrive together. A leaver keeps his company laptop and still has repository access two weeks later. Another developer complains that three months of weekend overtime went unpaid because \"nobody tracks time\". And the team lead admits he cannot tell who is overloaded and who is idle, because all work is handed out in chat."
       },
       {
         "type": "p",
-        "text": "This article provides a remote management framework – policy, attendance, results-based work, reporting rhythm, communication and security – plus criteria for choosing supporting software."
+        "text": "Managing remote staff is more than choosing a video tool. It is a system of policy, timekeeping, task management, reporting and culture."
       },
       {
         "type": "h2",
-        "text": "Step 1: Issue a remote-work policy"
-      },
-      {
-        "type": "p",
-        "text": "Before choosing tools, put a policy in writing. Under the Labour Code 2019, place of work and working hours are contract terms, so remote work should be agreed in the contract, an annex or the company's internal rules and regulations; check current regulations and consult the employee representative organisation where required. The policy should cover:"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Which roles may work remotely, how many days a week and who approves.",
-          "Core online hours (e.g. 9:00–11:30 and 14:00–16:30) and how working time is recorded.",
-          "How to request remote days, overtime and leave.",
-          "Equipment, internet and phone costs the company supports.",
-          "Information security rules.",
-          "Occupational safety and how incidents during home working hours are handled."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Step 2: Attendance and working time"
-      },
-      {
-        "type": "p",
-        "text": "Remote attendance is not about tracking every minute but about a basis for pay, overtime and leave. Common approaches: remote-day requests with approval, recorded as attendance; check-in and check-out in a mobile app under company policy; or core online hours combined with daily work reports. Avoid continuous screenshots or keystroke logging – they erode trust and can raise personal-data issues without a proper basis and consent."
-      },
-      {
-        "type": "h2",
-        "text": "Step 3: Assign and assess by results"
-      },
-      {
-        "type": "p",
-        "text": "The biggest shift is from “seeing people work” to “seeing results”. Every task needs an owner, a deadline and a definition of done; weekly and monthly goals must be explicit."
+        "text": "Presence vs results"
       },
       {
         "type": "figure",
@@ -320,41 +489,12 @@
         }
       },
       {
-        "type": "h2",
-        "text": "Step 4: Set a reporting and meeting rhythm"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "A three-line daily report: done today, plan for tomorrow, blockers.",
-          "A weekly report: results against weekly goals and next week's plan.",
-          "A short team meeting at the start of the week and a 1:1 every two weeks.",
-          "A shared team calendar showing who is remote, on leave or in the office."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "Example: time spent on reporting"
-      },
-      {
         "type": "p",
-        "text": "Assume a six-person hybrid team. Daily reports take about 5 minutes, the weekly report 15 minutes, the Monday meeting 30 minutes and a fortnightly 1:1 20 minutes. Each person spends about 5 × 5 + 15 + 30 + 10 = 80 minutes a week, roughly 3% of a 40-hour week. If this exceeds 10%, the team is over-reporting and should merge or drop something."
+        "text": "Screen-capture and keystroke tools measure activity, not results. They irritate strong performers and create personal-data risk. Results-based management starts with a different question: what must this person deliver this week, and to what standard?"
       },
       {
         "type": "h2",
-        "text": "Step 5: Keep connection and culture"
-      },
-      {
-        "type": "p",
-        "text": "Use team and topic channels with agreed response times, an internal news feed for announcements and recognition, regular in-person meet-ups (monthly or quarterly) for hybrid teams, and a “right to disconnect” rule: no obligation to reply after hours except for defined incidents."
-      },
-      {
-        "type": "h2",
-        "text": "Step 6: Information security"
-      },
-      {
-        "type": "p",
-        "text": "Require two-factor authentication for systems holding HR and financial data; apply role-based access and keep documents in company systems rather than on personal devices; train staff to spot phishing and avoid unsecured public Wi-Fi for sensitive data; and have a process for recovering devices and accounts when people leave."
+        "text": "Five layers"
       },
       {
         "type": "figure",
@@ -389,19 +529,295 @@
         }
       },
       {
+        "type": "table",
+        "head": [
+          "Layer",
+          "Content",
+          "Check"
+        ],
+        "rows": [
+          [
+            "1. Policy, security",
+            "Remote policy, contract, access, equipment",
+            "Do staff know the hours, contact rules and security rules?"
+          ],
+          [
+            "2. Timekeeping, requests",
+            "App clock-in, leave, overtime",
+            "Are hours, overtime and leave recorded?"
+          ],
+          [
+            "3. Results-based tasks",
+            "Goals, deadlines, acceptance criteria",
+            "Does every task have an owner and a deadline?"
+          ],
+          [
+            "4. Reporting, meetings",
+            "Daily or weekly reports, 1-to-1s",
+            "Do managers know progress without chasing?"
+          ],
+          [
+            "5. Communication, culture",
+            "Chat, notices, regular meetups",
+            "Do people feel part of the company?"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The opening case had only layer 5."
+      },
+      {
         "type": "h2",
-        "text": "Criteria for choosing software"
+        "text": "A weekly rhythm"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Monday: set weekly goals",
+            "text": "3–5 tasks each, with deadlines and acceptance criteria, plus a 20–30 minute team call."
+          },
+          {
+            "title": "Daily: clock in and update",
+            "text": "App clock-in and clock-out, with task status updated before signing off."
+          },
+          {
+            "title": "Mid-week: 1-to-1s",
+            "text": "Fortnightly, to unblock work."
+          },
+          {
+            "title": "Friday: report and accept",
+            "text": "Done, not done, why, next week; managers accept deliveries."
+          },
+          {
+            "title": "Month end: reconcile and review",
+            "text": "HR closes attendance and approved overtime, and managers check on-time rates and quality."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Remote onboarding"
       },
       {
         "type": "ul",
         "items": [
-          "A mobile app for attendance, requests and payslips.",
-          "Task management with multiple views and a workload view.",
-          "Daily and weekly report templates.",
-          "Internal chat linked to tasks and projects.",
-          "Security: two-factor authentication, data-scope permissions, access logs.",
-          "Shared HR data, not re-entered across disconnected tools."
+          "Before day one: e-sign the contract, ship equipment with a handover record, and create least-privilege accounts.",
+          "Day one: a welcome video call, a buddy, and how to clock in and submit requests.",
+          "Week one: process documents, introductions to key teams, small tasks with clear deadlines.",
+          "Month one: weekly 1-to-1s and, if possible, 1–2 days in the office."
         ]
+      },
+      {
+        "type": "h2",
+        "text": "Remote offboarding checklist"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "When",
+          "Owner"
+        ],
+        "rows": [
+          [
+            "Confirm last day and handover plan",
+            "On receiving notice",
+            "Line manager"
+          ],
+          [
+            "Hand over work, files, shared passwords",
+            "Before the last day",
+            "Employee, manager"
+          ],
+          [
+            "Recover equipment by tracked courier, with a record",
+            "By the last day",
+            "HR, IT"
+          ],
+          [
+            "Disable all accounts and access",
+            "End of the last day",
+            "IT"
+          ],
+          [
+            "Final pay, untaken leave, any allowance",
+            "Within 14 working days",
+            "HR, finance"
+          ],
+          [
+            "Close social insurance records",
+            "As required",
+            "HR"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Final settlement deadline",
+        "text": "Both parties must settle all amounts within 14 working days of termination, extendable to 30 days in listed cases (Labour Code Art. 48). Untaken annual leave is paid in cash (Art. 113(3)). Remote work does not change these deadlines."
+      },
+      {
+        "type": "h2",
+        "text": "Legal notes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Issue",
+          "Note",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Workplace",
+            "A mandatory contract item; state that work is remote and where",
+            "Labour Code 2019 Art. 21"
+          ],
+          [
+            "Hours",
+            "Up to 8 h/day and 48 h/week",
+            "Art. 105"
+          ],
+          [
+            "Overtime",
+            "Consent, caps of 40 h/month and 200 h/year, pay ≥150%/200%/300%",
+            "Arts. 98, 107"
+          ],
+          [
+            "E-contracts",
+            "As valid as written contracts",
+            "Art. 14; Decree 337/2025"
+          ],
+          [
+            "Monitoring",
+            "Lawful basis, notified purpose and scope",
+            "Law 91/2025/QH15"
+          ],
+          [
+            "Minimum wage region",
+            "Decide which region applies to staff outside head-office areas",
+            "Decree 293/2025; Decree 399/2026 from 01/01/2027"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Minimum wage region for remote staff",
+        "text": "The decree sets the rate by where the employer operates, and branches use their own location. We could not verify specific guidance for fully remote staff in another province with no branch there. The safe approach is to apply the higher of the two regions and ask the local labour authority."
+      },
+      {
+        "type": "h2",
+        "text": "Software criteria"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Question"
+        ],
+        "rows": [
+          [
+            "Remote clock-in",
+            "Authenticated mobile clock-in, with location or network per policy?"
+          ],
+          [
+            "Online requests",
+            "Leave, overtime and remote-day requests approved in the app?"
+          ],
+          [
+            "Task management",
+            "Tasks, deadlines, collaborators, status, workload per person?"
+          ],
+          [
+            "Weekly reports",
+            "Templates, reminders, roll-ups?"
+          ],
+          [
+            "Payroll link",
+            "Approved time and overtime flow into payroll?"
+          ],
+          [
+            "Access and security",
+            "Role-based access and fast lock-out on exit?"
+          ],
+          [
+            "Assets",
+            "Issued equipment, handover and return records?"
+          ],
+          [
+            "Mobile self-service",
+            "Leave, payslips, requests?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Metrics"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "On-time rate",
+            "Done on time ÷ due",
+            "Delegation and delivery"
+          ],
+          [
+            "Workload",
+            "Open tasks ÷ person",
+            "Spot overload"
+          ],
+          [
+            "Weekly report rate",
+            "On-time reports ÷ people",
+            "Operating discipline"
+          ],
+          [
+            "Approved overtime",
+            "Hours ÷ person",
+            "Cost and legal limits"
+          ],
+          [
+            "Time to lock accounts after exit",
+            "Hours from last day to lock-out",
+            "Target: same day"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For example, 102 of 120 tasks were on time (85%). Average load was 6 open tasks, but two people had 14, so the lead rebalanced the work."
+      },
+      {
+        "type": "h2",
+        "text": "Keeping people connected"
+      },
+      {
+        "type": "p",
+        "text": "Fully remote staff rarely leave over workload. They leave because they feel they work for a company they do not belong to. Design layer five on purpose:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Meet in person at least once a quarter, with a travel budget set at the start of the year.",
+          "Keep small regular rituals, such as ten personal minutes in the Monday call and peer recognition on the notice board.",
+          "Make sure company news reaches remote staff at the same time as the office.",
+          "Apply the same promotion and training criteria to everyone, based on evidence in the system.",
+          "Ask about workload and wellbeing in every 1-to-1."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Run a quarterly pulse with two items, \"I feel connected to my team\" and \"I know where the company is heading\". A gap of 0.5 or more against office staff is next quarter's job for managers and HR."
       },
       {
         "type": "h2",
@@ -410,38 +826,42 @@
       {
         "type": "ul",
         "items": [
-          "Allowing remote work without a policy, so every manager improvises.",
-          "Over-monitoring instead of setting clear goals.",
-          "Too many online meetings, leaving no time to work.",
-          "Overlooking remote staff for key projects and promotions.",
-          "Never meeting in person, so team cohesion fades."
+          "Screen monitoring instead of clear goals.",
+          "No timekeeping \"because we manage by results\", which leads to overtime disputes.",
+          "Too much access from day one, never revoked.",
+          "Tasks spread across many chats.",
+          "No equipment handover record."
         ]
       },
       {
         "type": "h2",
-        "text": "How HrOnline 2.0 helps"
+        "text": "Doing this on HrOnline"
       },
       {
         "type": "p",
-        "text": "HrOnline 2.0 offers a mobile app for attendance (under the check-in points, GPS and Wi-Fi/IP policies the company configures), requests with approval workflows and payslips; a Tasks & Projects module with Kanban, Gantt and Workload views; daily and weekly reports; internal chat linked to work items; an internal social network; a combined calendar of shifts, leave and business trips; and two-factor authentication with data-scope permissions."
+        "text": "HrOnline provides mobile timekeeping and requests for remote staff, task management and weekly reports for results-based work, records, e-contracts and asset tracking. Approved time and overtime flow into payroll. You set the remote policy, how location is recorded, and the account lock-out process."
       }
     ],
     "faq": [
       {
-        "q": "Does remote work need to be in the labour contract?",
-        "a": "Place and hours of work are contract terms under the Labour Code 2019, so remote work should be agreed in the contract, an annex or company regulations. Check current rules."
+        "q": "Should remote staff clock in?",
+        "a": "Yes. It records hours, overtime and leave under the Labour Code and prevents disputes, even when performance is judged on results."
       },
       {
-        "q": "How should remote attendance be recorded?",
-        "a": "Combine approved remote-day requests, app check-ins under company policy and work reports. Avoid continuous screen monitoring."
+        "q": "Can we screen-capture remote employees?",
+        "a": "Only with a lawful basis and a notified purpose and scope under the 2025 data law. Goal-based management usually works better."
       },
       {
-        "q": "How do we know remote staff are effective?",
-        "a": "Measure results – on-time completion, output quality, weekly goals – and hold regular 1:1s to understand obstacles."
+        "q": "Which minimum wage applies to remote staff in another province?",
+        "a": "We found no specific guidance. Apply the higher region and ask the local labour authority."
       },
       {
-        "q": "How many office days suit a hybrid model?",
-        "a": "It depends on the work. Many companies choose 2–3 office days, with at least one day when the whole team is present."
+        "q": "How do we recover laptops from remote leavers?",
+        "a": "Put it in the handover record at issue, agree return before the last day and lock accounts at the end of that day."
+      },
+      {
+        "q": "Must contracts be signed in person?",
+        "a": "No. E-contracts are valid under Article 14 and Decree 337/2025."
       }
     ]
   }

@@ -1,0 +1,961 @@
+{
+  "key": "discipline-dismissal-guide",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "cover": "decisions",
+  "modules": [
+    "core-hr",
+    "workflow"
+  ],
+  "related": [
+    "labor-discipline-procedure",
+    "lawful-dismissal-process",
+    "severance-and-job-loss-allowance",
+    "hr-legal-mistakes",
+    "work-rules-registration"
+  ],
+  "vi": {
+    "slug": "cam-nang-xu-ly-ky-luat-lao-dong-va-sa-thai-dung-luat",
+    "title": "Cẩm nang xử lý kỷ luật lao động và sa thải đúng luật cho HR",
+    "description": "Cẩm nang kỷ luật lao động: nguyên tắc, thời hiệu, bốn hình thức, căn cứ sa thải, trình tự họp, tạm đình chỉ, bồi thường và rủi ro chấm dứt trái luật, kèm ví dụ.",
+    "category": "labor-law",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 16,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Cho nó nghỉ ngay từ mai.” Hầu như HR nào cũng từng nghe câu này từ một trưởng bộ phận đang bực bội. Nhân viên đó có thể đã nghỉ không phép nhiều ngày, gây thất thoát hàng hóa hoặc cư xử thiếu tôn trọng với khách hàng. Cảm xúc của người quản lý là thật, nhưng một quyết định sa thải ra đời trong một buổi chiều, không biên bản, không họp, không căn cứ nội quy, gần như chắc chắn sẽ thua nếu người lao động khởi kiện. Khi đó doanh nghiệp không chỉ phải nhận người lao động trở lại mà còn trả lương cho toàn bộ thời gian không được làm việc và bồi thường thêm."
+      },
+      {
+        "type": "p",
+        "text": "Kỷ luật lao động không phải là công cụ trừng phạt, mà là một thủ tục pháp lý có trình tự chặt chẽ. Cẩm nang này hướng dẫn HR từ nền móng (nội quy) đến từng bước xử lý, giải thích bốn hình thức kỷ luật, các căn cứ sa thải, cách tính thời hiệu, cách tổ chức cuộc họp, và những tình huống không được xử lý. Phần cuối phân biệt sa thải với đơn phương chấm dứt hợp đồng, hai con đường thường bị nhầm lẫn. Căn cứ chính là Bộ luật Lao động 2019 (BLLĐ 2019) Chương VIII và Nghị định 145/2020/NĐ-CP. Số liệu cập nhật đến tháng 12/2026."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Nguyên tắc số một",
+        "text": "Không có nội quy lao động hợp lệ thì gần như không có cơ sở để xử lý kỷ luật. Doanh nghiệp chỉ được xử lý hành vi vi phạm đã được quy định trong nội quy, hợp đồng lao động đã giao kết hoặc pháp luật về lao động (BLLĐ 2019 Điều 127). Nếu nội quy chưa có hoặc chưa đăng ký đúng hạn, hãy xử lý việc đó trước."
+      },
+      {
+        "type": "h2",
+        "text": "1. Nền móng: nội quy, hợp đồng và bằng chứng"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi nói đến hình thức kỷ luật, HR cần kiểm tra ba nền móng. Thứ nhất, nội quy lao động đã được ban hành, tham khảo ý kiến tổ chức đại diện người lao động, thông báo đến người lao động và, với doanh nghiệp từ 10 người lao động trở lên, đã đăng ký tại cơ quan chuyên môn về lao động cấp tỉnh (BLLĐ 2019 Điều 118–120). Thứ hai, hành vi vi phạm được mô tả cụ thể trong nội quy cùng hình thức kỷ luật tương ứng. Thứ ba, có bằng chứng: biên bản sự việc, dữ liệu chấm công, hình ảnh camera, xác nhận của người làm chứng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại vi phạm",
+          "Bằng chứng nên có",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Nghỉ không phép",
+            "Dữ liệu chấm công, tin nhắn liên hệ, thông báo yêu cầu đi làm",
+            "Ghi nhận các lần doanh nghiệp đã liên hệ"
+          ],
+          [
+            "Trộm cắp, tham ô tài sản",
+            "Biên bản sự việc, kiểm kê, camera, lời khai",
+            "Không tự ý khám người; phối hợp cơ quan chức năng khi cần"
+          ],
+          [
+            "Tiết lộ bí mật kinh doanh",
+            "Nhật ký truy cập, email, thỏa thuận bảo mật",
+            "Thời hiệu 12 tháng"
+          ],
+          [
+            "Quấy rối tình dục",
+            "Đơn tố cáo, lời khai, tin nhắn",
+            "Bảo mật thông tin người tố cáo"
+          ],
+          [
+            "Vi phạm an toàn lao động",
+            "Biên bản, quy trình an toàn đã được huấn luyện",
+            "Lưu hồ sơ huấn luyện"
+          ]
+        ],
+        "caption": "Bằng chứng nên thu thập theo loại vi phạm"
+      },
+      {
+        "type": "h2",
+        "text": "2. Nguyên tắc xử lý kỷ luật"
+      },
+      {
+        "type": "p",
+        "text": "BLLĐ 2019 Điều 122 đặt ra các nguyên tắc mà mọi quy trình phải tuân thủ:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người sử dụng lao động phải chứng minh được lỗi của người lao động.",
+          "Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động là thành viên.",
+          "Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện người lao động bào chữa; người dưới 15 tuổi phải có người đại diện theo pháp luật.",
+          "Việc xử lý phải được ghi thành biên bản.",
+          "Không áp dụng nhiều hình thức kỷ luật cho một hành vi vi phạm. Khi người lao động đồng thời có nhiều hành vi vi phạm thì chỉ áp dụng hình thức cao nhất tương ứng với hành vi nặng nhất."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Không được xử lý kỷ luật trong các thời gian sau",
+        "text": "Theo BLLĐ 2019 Điều 122: nghỉ ốm đau, điều dưỡng; nghỉ việc được sự đồng ý của người sử dụng lao động; đang bị tạm giữ, tạm giam; đang chờ kết quả xác minh, kết luận của cơ quan có thẩm quyền với một số hành vi tại Điều 125; lao động nữ mang thai, nghỉ thai sản; người lao động nuôi con dưới 12 tháng tuổi. Cũng không xử lý kỷ luật người lao động vi phạm khi mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức, khả năng điều khiển hành vi."
+      },
+      {
+        "type": "h2",
+        "text": "3. Bốn hình thức kỷ luật"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hình thức",
+          "Mức độ",
+          "Khi nào thường áp dụng",
+          "Thời hạn xóa kỷ luật (Điều 126)"
+        ],
+        "rows": [
+          [
+            "Khiển trách",
+            "Nhẹ nhất",
+            "Vi phạm lần đầu, mức độ nhẹ",
+            "Sau 3 tháng nếu không tái phạm"
+          ],
+          [
+            "Kéo dài thời hạn nâng lương không quá 6 tháng",
+            "Trung bình",
+            "Vi phạm lặp lại hoặc gây thiệt hại nhỏ",
+            "Sau 6 tháng nếu không tái phạm"
+          ],
+          [
+            "Cách chức",
+            "Nặng",
+            "Người giữ chức vụ vi phạm liên quan nhiệm vụ quản lý",
+            "Sau 3 năm, vi phạm tiếp không bị coi là tái phạm"
+          ],
+          [
+            "Sa thải",
+            "Nặng nhất",
+            "Chỉ trong các trường hợp tại Điều 125",
+            "Chấm dứt hợp đồng"
+          ]
+        ],
+        "caption": "Các hình thức kỷ luật theo BLLĐ 2019 Điều 124"
+      },
+      {
+        "type": "p",
+        "text": "Phạt tiền, cắt lương thay việc xử lý kỷ luật là hành vi bị cấm (Điều 127). Nhiều doanh nghiệp vẫn duy trì “quỹ phạt đi muộn” hoặc “trừ 200.000 đồng mỗi lần quên chấm công”; đây là điểm cần loại bỏ ngay khỏi nội quy và quy chế lương."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Kéo dài thời hạn nâng lương chỉ có ý nghĩa khi có lộ trình nâng lương",
+        "text": "Nếu thang bảng lương và quy chế không có chu kỳ nâng bậc rõ ràng, hình thức này gần như không có hiệu lực thực tế. Hãy kiểm tra quy chế lương để hình thức kỷ luật thứ hai thực sự vận hành."
+      },
+      {
+        "type": "h2",
+        "text": "4. Khi nào được sa thải"
+      },
+      {
+        "type": "p",
+        "text": "Sa thải chỉ được áp dụng trong các trường hợp liệt kê tại BLLĐ 2019 Điều 125:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma túy tại nơi làm việc.",
+          "Tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ của người sử dụng lao động; có hành vi gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của người sử dụng lao động; quấy rối tình dục tại nơi làm việc được quy định trong nội quy.",
+          "Bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật.",
+          "Tự ý bỏ việc 5 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lý do chính đáng gồm thiên tai, hỏa hoạn, bản thân hoặc thân nhân bị ốm có xác nhận của cơ sở khám chữa bệnh có thẩm quyền và các trường hợp khác được quy định trong nội quy. Nội quy nên liệt kê rõ các trường hợp này để tránh tranh cãi."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: tính mốc “5 ngày cộng dồn trong 30 ngày”"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên M tự ý nghỉ các ngày 03/3, 04/3, 12/3, 20/3 và 28/3/2027, không báo và không có lý do chính đáng. Ngày đầu tiên tự ý bỏ việc là 03/3; thời hạn 30 ngày kéo dài đến 01/4/2027. Trong khoảng đó M có đủ 5 ngày tự ý nghỉ, nên đáp ứng căn cứ tại Điều 125 khoản 4. HR cần chứng minh từng ngày bằng dữ liệu chấm công, chứng minh đã liên hệ và M không có lý do chính đáng, rồi tiến hành đúng trình tự ở chương 6. Nếu ngày nghỉ thứ năm rơi vào 05/4, tức ngoài thời hạn 30 ngày tính từ 03/3, thì chưa đủ căn cứ theo nhánh 30 ngày."
+      },
+      {
+        "type": "h2",
+        "text": "5. Thời hiệu xử lý kỷ luật"
+      },
+      {
+        "type": "p",
+        "text": "Thời hiệu là 6 tháng kể từ ngày xảy ra hành vi vi phạm; 12 tháng với hành vi vi phạm liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh (BLLĐ 2019 Điều 123). Khi hết thời gian không được xử lý (ví dụ người lao động nghỉ ốm, nghỉ thai sản) mà thời hiệu đã hết hoặc còn dưới 60 ngày, doanh nghiệp được kéo dài thời hiệu nhưng không quá 60 ngày kể từ ngày hết thời gian đó. Quyết định kỷ luật phải được ban hành trong thời hạn thời hiệu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tình huống",
+          "Ngày vi phạm",
+          "Thời hiệu thông thường",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Đi muộn nhiều lần, vi phạm nội quy",
+            "10/3/2027",
+            "Đến 10/9/2027",
+            "6 tháng"
+          ],
+          [
+            "Làm thất thoát tiền hàng",
+            "10/3/2027",
+            "Đến 10/3/2028",
+            "12 tháng, liên quan tài sản"
+          ],
+          [
+            "Vi phạm ngày 10/3/2027, nghỉ thai sản từ 01/5 đến 31/10/2027",
+            "10/3/2027",
+            "Hết 10/9/2027 trong lúc nghỉ thai sản",
+            "Được kéo dài tối đa 60 ngày từ khi hết thời gian không được xử lý; cần lưu ý bảo vệ lao động nuôi con dưới 12 tháng"
+          ]
+        ],
+        "caption": "Ví dụ tính thời hiệu"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ cuối cho thấy sự phức tạp: sau thai sản, người lao động nuôi con dưới 12 tháng tuổi vẫn thuộc diện không được xử lý kỷ luật, nên thời điểm “hết thời gian không được xử lý” bị lùi xa hơn. Trường hợp như vậy nên tham vấn luật sư trước khi tiến hành."
+      },
+      {
+        "type": "h2",
+        "text": "6. Trình tự xử lý kỷ luật từng bước"
+      },
+      {
+        "type": "p",
+        "text": "Nghị định 145/2020/NĐ-CP Điều 70 hướng dẫn trình tự. Dưới đây là cách triển khai thực tế:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lập biên bản vi phạm",
+            "text": "Khi phát hiện vi phạm tại thời điểm xảy ra, lập biên bản ghi rõ thời gian, địa điểm, hành vi, thiệt hại; thông báo cho tổ chức đại diện người lao động (nếu người lao động là thành viên) và người đại diện theo pháp luật nếu là người dưới 18 tuổi."
+          },
+          {
+            "title": "Thu thập chứng cứ",
+            "text": "Nếu phát hiện sau thời điểm xảy ra, tiến hành thu thập chứng cứ chứng minh lỗi trước khi mời họp."
+          },
+          {
+            "title": "Gửi thông báo mời họp",
+            "text": "Gửi thông báo về nội dung, thời gian, địa điểm cuộc họp, họ tên người bị xử lý và hành vi vi phạm đến các thành phần phải tham dự ít nhất 5 ngày làm việc trước ngày họp."
+          },
+          {
+            "title": "Xác nhận tham dự",
+            "text": "Các thành phần phải xác nhận tham dự; nếu không tham dự phải thông báo lý do. Trường hợp người lao động đã được thông báo hợp lệ mà không tham dự, doanh nghiệp vẫn tiến hành theo hướng dẫn."
+          },
+          {
+            "title": "Tổ chức cuộc họp",
+            "text": "Trình bày hành vi, chứng cứ; người lao động tự bào chữa; lập biên bản và thông qua trước khi kết thúc; các thành phần ký tên, ai không ký phải ghi rõ lý do."
+          },
+          {
+            "title": "Ban hành quyết định",
+            "text": "Người có thẩm quyền ban hành quyết định trong thời hiệu và gửi đến các thành phần tham dự cuộc họp."
+          },
+          {
+            "title": "Thực hiện và lưu hồ sơ",
+            "text": "Áp dụng hình thức kỷ luật; với sa thải, thực hiện thủ tục chấm dứt, thanh toán và chốt BHXH; lưu toàn bộ hồ sơ."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Mức độ chắc chắn về trình tự",
+        "text": "Các bước trên tóm lược Nghị định 145/2020 Điều 70 và BLLĐ 2019 Điều 122. Một số chi tiết như việc cuộc họp vẫn tiến hành khi thành phần vắng mặt cần đối chiếu nguyên văn nghị định để áp dụng đúng từng trường hợp."
+      },
+      {
+        "type": "p",
+        "text": "Mẫu biên bản họp xử lý kỷ luật lao động trong thư viện Biểu mẫu nhân sự đã có đủ các mục thành phần, nội dung bào chữa, kết luận và chữ ký."
+      },
+      {
+        "type": "h2",
+        "text": "7. Tạm đình chỉ công việc và bồi thường thiệt hại"
+      },
+      {
+        "type": "h3",
+        "text": "Tạm đình chỉ công việc"
+      },
+      {
+        "type": "p",
+        "text": "Khi vụ việc vi phạm có những tình tiết phức tạp, nếu xét thấy để người lao động tiếp tục làm việc sẽ gây khó khăn cho việc xác minh, doanh nghiệp được tạm đình chỉ công việc sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có). Thời hạn không quá 15 ngày, trường hợp đặc biệt không quá 90 ngày. Trong thời gian tạm đình chỉ, người lao động được tạm ứng 50% tiền lương trước khi bị đình chỉ. Nếu sau đó người lao động không bị xử lý kỷ luật thì được trả đủ tiền lương; nếu bị xử lý kỷ luật cũng không phải trả lại số tiền đã tạm ứng (BLLĐ 2019 Điều 128)."
+      },
+      {
+        "type": "h3",
+        "text": "Bồi thường thiệt hại"
+      },
+      {
+        "type": "p",
+        "text": "Người lao động làm hư hỏng dụng cụ, thiết bị hoặc có hành vi khác gây thiệt hại tài sản phải bồi thường. Nếu do sơ suất, thiệt hại không nghiêm trọng, giá trị không quá 10 tháng lương tối thiểu vùng, mức bồi thường tối đa 3 tháng tiền lương, khấu trừ hằng tháng theo Điều 102 (BLLĐ 2019 Điều 129). Bồi thường là chế định riêng, không phải hình thức kỷ luật, và có thể áp dụng song song."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: bồi thường do sơ suất"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên N làm việc tại Vùng I, lương 10.000.000 đồng, do sơ suất làm hỏng thiết bị trị giá 30.000.000 đồng vào tháng 02/2027. Ngưỡng 10 tháng lương tối thiểu Vùng I năm 2027 là 57.000.000 đồng, nên thiệt hại thuộc diện không nghiêm trọng; mức bồi thường tối đa 3 tháng lương, tức 30.000.000 đồng. Lương sau khi trừ bảo hiểm 10,5% (1.050.000 đồng) và thuế TNCN (bằng 0) là 8.950.000 đồng; khấu trừ hằng tháng tối đa 30% là 2.685.000 đồng. Nếu hai bên thống nhất mức bồi thường 15.000.000 đồng, việc khấu trừ kéo dài khoảng 6 tháng."
+      },
+      {
+        "type": "h2",
+        "text": "8. Sa thải hay đơn phương chấm dứt: hai con đường khác nhau"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Sa thải",
+          "Đơn phương chấm dứt"
+        ],
+        "rows": [
+          [
+            "Bản chất",
+            "Hình thức kỷ luật",
+            "Quyền chấm dứt hợp đồng"
+          ],
+          [
+            "Căn cứ",
+            "Điều 125",
+            "Điều 36 khoản 1 (ví dụ thường xuyên không hoàn thành công việc theo quy chế đánh giá, ốm đau dài ngày, không có mặt sau 15 ngày hết tạm hoãn, tự ý bỏ việc từ 5 ngày làm việc liên tục)"
+          ],
+          [
+            "Thủ tục",
+            "Trình tự kỷ luật theo Điều 122 và Nghị định 145/2020 Điều 70",
+            "Báo trước 45, 30 hoặc 3 ngày làm việc, trừ một số trường hợp không cần báo trước"
+          ],
+          [
+            "Trợ cấp thôi việc",
+            "Không",
+            "Có, nếu đủ điều kiện theo Điều 46"
+          ],
+          [
+            "Rủi ro thường gặp",
+            "Sai trình tự, hết thời hiệu, thiếu căn cứ nội quy",
+            "Thiếu quy chế đánh giá, sai thời hạn báo trước, rơi vào trường hợp bị cấm tại Điều 37"
+          ]
+        ],
+        "caption": "So sánh sa thải và đơn phương chấm dứt hợp đồng của người sử dụng lao động"
+      },
+      {
+        "type": "p",
+        "text": "Với nhân viên làm việc kém, con đường đúng thường là đơn phương chấm dứt theo Điều 36 khoản 1 điểm a dựa trên quy chế đánh giá mức độ hoàn thành công việc đã ban hành, chứ không phải sa thải. Với hành vi gian lận, trộm cắp, con đường đúng là kỷ luật sa thải."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Hậu quả của chấm dứt trái pháp luật",
+        "text": "Theo BLLĐ 2019 Điều 41, doanh nghiệp phải nhận người lao động trở lại làm việc theo hợp đồng đã giao kết, trả tiền lương, đóng BHXH, BHYT, BHTN cho những ngày người lao động không được làm việc, và trả thêm ít nhất 2 tháng tiền lương theo hợp đồng; vi phạm thời hạn báo trước thì phải trả tiền lương cho những ngày không báo trước. Một vụ việc kéo dài một năm có thể khiến doanh nghiệp trả hơn 14 tháng lương mà không nhận được ngày công nào."
+      },
+      {
+        "type": "h2",
+        "text": "9. Ba tình huống thực tế và cách xử lý"
+      },
+      {
+        "type": "h3",
+        "text": "Tình huống 1: quấy rối tình dục tại nơi làm việc"
+      },
+      {
+        "type": "p",
+        "text": "Nội quy lao động bắt buộc phải có nội dung về phòng, chống quấy rối tình dục tại nơi làm việc, trình tự xử lý hành vi quấy rối và hình thức kỷ luật tương ứng (BLLĐ 2019 Điều 118 khoản 2; Nghị định 145/2020 Điều 84–85). Khi nhận được phản ánh, HR nên tiếp nhận bằng văn bản, bảo mật danh tính người phản ánh, tách hai bên nếu cần, xác minh trong thời hạn hợp lý và chỉ đưa ra hình thức kỷ luật khi đã đủ chứng cứ. Sa thải chỉ áp dụng khi hành vi quấy rối được quy định trong nội quy là căn cứ sa thải."
+      },
+      {
+        "type": "h3",
+        "text": "Tình huống 2: nhân viên bán hàng làm thất thoát tiền thu"
+      },
+      {
+        "type": "p",
+        "text": "Thất thoát tiền liên quan trực tiếp đến tài chính, nên thời hiệu là 12 tháng. Doanh nghiệp cần tách hai câu hỏi: có lỗi cố ý hay sơ suất, và thiệt hại là bao nhiêu. Nếu có dấu hiệu tham ô, đó là căn cứ sa thải theo Điều 125 khoản 1 và có thể cần phối hợp cơ quan chức năng. Nếu chỉ là sơ suất, xử lý bằng hình thức nhẹ hơn kèm bồi thường theo Điều 129. Trộn hai câu hỏi làm một là nguyên nhân thường gặp của các quyết định sa thải bị tuyên trái luật."
+      },
+      {
+        "type": "h3",
+        "text": "Tình huống 3: trưởng nhóm thường xuyên không đạt chỉ tiêu"
+      },
+      {
+        "type": "p",
+        "text": "Không đạt chỉ tiêu tự nó không phải là vi phạm kỷ luật. Nếu doanh nghiệp đã ban hành quy chế đánh giá mức độ hoàn thành công việc có tham khảo ý kiến tổ chức đại diện người lao động, con đường phù hợp là đơn phương chấm dứt theo Điều 36 khoản 1 điểm a với thời hạn báo trước tương ứng, hoặc điều chuyển, đào tạo lại. Nếu trưởng nhóm vi phạm nghĩa vụ quản lý được quy định trong nội quy, có thể xem xét hình thức cách chức."
+      },
+      {
+        "type": "h2",
+        "text": "10. Phòng ngừa: kỷ luật hiệu quả bắt đầu trước khi có vi phạm"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp xử lý kỷ luật ít nhất thường không phải vì nhân viên ít vi phạm, mà vì họ phát hiện và điều chỉnh sớm. Một số thực hành nên áp dụng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đào tạo quản lý trực tiếp về nội quy, cách ghi nhận vi phạm và cách trao đổi nhắc nhở trước khi chuyển lên HR.",
+          "Dùng trao đổi nhắc nhở có ghi chép cho vi phạm nhỏ lần đầu, trước khi áp dụng hình thức khiển trách.",
+          "Công khai danh mục hành vi vi phạm và hình thức tương ứng trong buổi hội nhập nhân viên mới.",
+          "Rà soát nội quy mỗi năm, bổ sung hành vi mới phát sinh như sử dụng dữ liệu, mạng xã hội, làm việc từ xa."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "11. Mười lỗi kỷ luật thường gặp"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Không có nội quy hoặc nội quy chưa đăng ký nhưng vẫn xử lý kỷ luật.",
+          "Hành vi vi phạm không có trong nội quy, hợp đồng hoặc luật.",
+          "Phạt tiền, trừ lương thay cho hình thức kỷ luật.",
+          "Không gửi thông báo mời họp đủ 5 ngày làm việc.",
+          "Không mời tổ chức đại diện người lao động khi người lao động là thành viên.",
+          "Xử lý khi người lao động đang nghỉ ốm, mang thai hoặc nuôi con dưới 12 tháng tuổi.",
+          "Ban hành quyết định sau khi hết thời hiệu.",
+          "Áp dụng hai hình thức kỷ luật cho một hành vi.",
+          "Coi “tái phạm” trong khi kỷ luật trước đã được xóa.",
+          "Biên bản họp không có chữ ký hoặc không ghi lý do người vắng mặt, từ chối ký."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "12. Checklist trước khi ký quyết định kỷ luật"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hành vi có trong nội quy đã đăng ký, hợp đồng hoặc luật không?",
+          "Có biên bản vi phạm và chứng cứ chứng minh lỗi không?",
+          "Người lao động có đang trong thời gian không được xử lý kỷ luật không?",
+          "Còn trong thời hiệu 6 hoặc 12 tháng không?",
+          "Đã gửi thông báo mời họp ít nhất 5 ngày làm việc trước chưa?",
+          "Cuộc họp có đủ thành phần, người lao động được bào chữa, biên bản đã thông qua và ký chưa?",
+          "Hình thức kỷ luật có tương xứng và đúng một hình thức cho một hành vi không?",
+          "Người ký quyết định có đúng thẩm quyền không?",
+          "Với sa thải: đã chuẩn bị thanh toán trong 14 ngày làm việc, chốt BHXH, trả giấy tờ chưa?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. Thực hiện trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Kỷ luật đúng luật đòi hỏi hồ sơ đầy đủ và mốc thời gian chính xác. Trên HrOnline, hồ sơ nhân viên lưu lịch sử vi phạm, quyết định kỷ luật và tài liệu liên quan; dữ liệu chấm công và đơn từ là bằng chứng khách quan về ngày nghỉ; quy trình duyệt giúp biên bản và quyết định được trình theo đúng thẩm quyền; module văn bản lưu trữ nội quy và các quyết định đã ban hành. Doanh nghiệp vẫn cần tư vấn pháp lý với các vụ việc phức tạp; đội ngũ HROnline sẽ trao đổi cách tổ chức hồ sơ trong buổi demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đọc tiếp",
+        "text": "Các bài chuyên sâu: trình tự xử lý kỷ luật, quy trình sa thải đúng luật, trợ cấp thôi việc, các lỗi pháp lý HR thường mắc và cách xây dựng, đăng ký nội quy. Thông tin mang tính tham khảo; với vụ việc cụ thể, hãy tham vấn luật sư."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có mấy hình thức kỷ luật lao động?",
+        "a": "Bốn hình thức theo BLLĐ 2019 Điều 124: khiển trách; kéo dài thời hạn nâng lương không quá 6 tháng; cách chức; sa thải."
+      },
+      {
+        "q": "Nghỉ không phép bao nhiêu ngày thì bị sa thải?",
+        "a": "Tự ý bỏ việc 5 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày, tính từ ngày đầu tiên tự ý bỏ việc, mà không có lý do chính đáng (BLLĐ 2019 Điều 125 khoản 4). Doanh nghiệp vẫn phải thực hiện đúng trình tự kỷ luật."
+      },
+      {
+        "q": "Thời hiệu xử lý kỷ luật là bao lâu?",
+        "a": "6 tháng kể từ ngày xảy ra vi phạm; 12 tháng với vi phạm liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh (BLLĐ 2019 Điều 123)."
+      },
+      {
+        "q": "Có được phạt tiền nhân viên đi muộn không?",
+        "a": "Không. BLLĐ 2019 Điều 127 cấm dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+      },
+      {
+        "q": "Nhân viên không đến họp kỷ luật thì có xử lý được không?",
+        "a": "Người lao động có quyền có mặt và bào chữa. Nghị định 145/2020 Điều 70 hướng dẫn cách xử lý khi các thành phần đã được thông báo hợp lệ nhưng không tham dự; doanh nghiệp cần lưu bằng chứng đã thông báo đúng hạn và nên đối chiếu nguyên văn nghị định cho từng trường hợp."
+      },
+      {
+        "q": "Bị sa thải có được trợ cấp thôi việc không?",
+        "a": "Không. Trợ cấp thôi việc theo BLLĐ 2019 Điều 46 không áp dụng cho trường hợp chấm dứt hợp đồng do bị sa thải."
+      },
+      {
+        "q": "Có được xử lý kỷ luật lao động nữ đang mang thai không?",
+        "a": "Không. BLLĐ 2019 Điều 122 và Điều 137 không cho phép xử lý kỷ luật lao động nữ mang thai, nghỉ thai sản và người lao động nuôi con dưới 12 tháng tuổi."
+      },
+      {
+        "q": "Tạm đình chỉ công việc được bao lâu?",
+        "a": "Không quá 15 ngày, trường hợp đặc biệt không quá 90 ngày; người lao động được tạm ứng 50% tiền lương trong thời gian tạm đình chỉ (BLLĐ 2019 Điều 128)."
+      }
+    ]
+  },
+  "en": {
+    "slug": "vietnam-labour-discipline-and-lawful-dismissal-guide",
+    "title": "Labour discipline and lawful dismissal in Vietnam: a guide for HR",
+    "description": "A labour discipline guide for Vietnam: principles, limitation periods, the four forms, dismissal grounds, hearing procedure, suspension, compensation and unlawful termination.",
+    "category": "labor-law",
+    "author": "HROnline Team",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "\"Let them go from tomorrow.\" Almost every HR person has heard this from an angry manager. The employee may have skipped work for days, lost goods or been rude to customers. The manager's frustration is real, but a dismissal decided in one afternoon, without minutes, a hearing or a basis in the work rules, will almost certainly lose if the employee sues. The employer then has to reinstate the employee, pay wages for the whole period out of work and pay extra compensation."
+      },
+      {
+        "type": "p",
+        "text": "Labour discipline is not a punishment tool but a legal procedure with strict steps. This guide takes HR from the foundation (work rules) through each step: the four disciplinary forms, dismissal grounds, limitation periods, how to run the hearing and when discipline is not allowed. The last part separates dismissal from unilateral termination, two routes that are often confused. The main sources are the Labour Code 2019, Chapter VIII, and Decree 145/2020/ND-CP. Figures are current to December 2026."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Rule number one",
+        "text": "Without valid work rules there is almost no basis for discipline. Employers may only discipline conduct set out in the work rules, the labour contract or labour law (Labour Code Article 127). If your work rules are missing or not registered on time, fix that first."
+      },
+      {
+        "type": "h2",
+        "text": "1. Foundations: work rules, contracts and evidence"
+      },
+      {
+        "type": "p",
+        "text": "Before choosing a disciplinary form, HR checks three foundations. First, the work rules were issued, the employee representative was consulted, employees were informed and, for employers with 10 or more employees, the rules were registered with the provincial labour authority (Labour Code Articles 118–120). Second, the misconduct and its form of discipline are described in the rules. Third, there is evidence: incident reports, attendance data, camera footage, witness statements."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Misconduct",
+          "Evidence",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Unauthorised absence",
+            "Attendance data, contact messages, notices to return",
+            "Record each attempt to contact"
+          ],
+          [
+            "Theft or embezzlement",
+            "Incident report, stock count, camera, statements",
+            "Do not search people yourself; involve authorities where needed"
+          ],
+          [
+            "Disclosure of trade secrets",
+            "Access logs, emails, confidentiality agreement",
+            "12-month limitation"
+          ],
+          [
+            "Sexual harassment",
+            "Complaint, statements, messages",
+            "Protect the complainant's identity"
+          ],
+          [
+            "Safety breach",
+            "Report, safety procedure the employee was trained on",
+            "Keep training records"
+          ]
+        ],
+        "caption": "Evidence to collect by type of misconduct"
+      },
+      {
+        "type": "h2",
+        "text": "2. Principles of discipline"
+      },
+      {
+        "type": "p",
+        "text": "Labour Code Article 122 sets principles every procedure must follow:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The employer must prove the employee's fault.",
+          "The grassroots employee representative organisation of which the employee is a member must take part.",
+          "The employee must be present and may defend themselves or be defended by a lawyer or the employee representative; under-15s need a legal representative.",
+          "The process must be recorded in minutes.",
+          "Only one disciplinary form per violation. If several violations occur together, apply only the highest form for the most serious one."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "No discipline during these periods",
+        "text": "Under Labour Code Article 122: sick leave or convalescence; leave approved by the employer; police custody or detention; awaiting verification by authorities for certain Article 125 acts; pregnancy or maternity leave; raising a child under 12 months. Nor may employees be disciplined for acts committed while suffering a mental illness or another disease that removes awareness or control of behaviour."
+      },
+      {
+        "type": "h2",
+        "text": "3. The four disciplinary forms"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Form",
+          "Severity",
+          "Typical use",
+          "Removal from record (Article 126)"
+        ],
+        "rows": [
+          [
+            "Reprimand",
+            "Lightest",
+            "First, minor violation",
+            "After 3 months without repeat"
+          ],
+          [
+            "Extending the pay-rise period by up to 6 months",
+            "Medium",
+            "Repeat violation or minor damage",
+            "After 6 months without repeat"
+          ],
+          [
+            "Removal from position",
+            "Serious",
+            "Managers breaching managerial duties",
+            "After 3 years further violations are not repeat offences"
+          ],
+          [
+            "Dismissal",
+            "Most serious",
+            "Only in Article 125 cases",
+            "Ends the contract"
+          ]
+        ],
+        "caption": "Disciplinary forms under Labour Code Article 124"
+      },
+      {
+        "type": "p",
+        "text": "Fines or pay cuts in place of discipline are prohibited (Article 127). Many companies still run a \"lateness fine fund\" or deduct VND 200,000 per missed clock-in; remove these from work rules and pay policies now."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Extending the pay-rise period only works if raises are scheduled",
+        "text": "If the wage scale and policy have no clear step cycle, this form has little real effect. Check the pay policy so the second form actually works."
+      },
+      {
+        "type": "h2",
+        "text": "4. When dismissal is allowed"
+      },
+      {
+        "type": "p",
+        "text": "Dismissal applies only in the cases listed in Labour Code Article 125:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Theft, embezzlement, gambling, intentional injury or drug use at the workplace.",
+          "Disclosing trade or technology secrets, infringing the employer's intellectual property; causing serious damage or threatening especially serious damage to the employer's property or interests; sexual harassment at work as defined in the work rules.",
+          "Repeating a violation while a pay-rise extension or removal from position has not yet been cleared.",
+          "Being absent without permission for 5 cumulative days within 30 days, or 20 cumulative days within 365 days, counted from the first day of absence, without a legitimate reason."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Legitimate reasons include natural disasters, fire, the employee's or a relative's illness certified by an authorised medical facility, and other cases in the work rules. List these cases clearly in the rules to avoid disputes."
+      },
+      {
+        "type": "h3",
+        "text": "Example: counting \"5 cumulative days in 30 days\""
+      },
+      {
+        "type": "p",
+        "text": "Employee M is absent without notice or legitimate reason on 3, 4, 12, 20 and 28 March 2027. The first day is 3 March; the 30-day window runs to 1 April 2027. M has 5 days of absence within it, meeting the Article 125(4) ground. HR must prove each day with attendance data, show it tried to contact M and that M had no legitimate reason, then follow the procedure in chapter 6. If the fifth day fell on 5 April, outside the 30-day window from 3 March, the 30-day ground would not yet be met."
+      },
+      {
+        "type": "h2",
+        "text": "5. Limitation periods"
+      },
+      {
+        "type": "p",
+        "text": "The limitation period is 6 months from the violation; 12 months for violations directly involving finance, property, or disclosure of technology or trade secrets (Labour Code Article 123). If the period expires, or less than 60 days remain, during a time when discipline is not allowed (e.g. sick or maternity leave), it may be extended by up to 60 days from the end of that time. The decision must be issued within the limitation period."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Situation",
+          "Violation date",
+          "Normal limitation",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Repeated lateness, breach of work rules",
+            "10 March 2027",
+            "Until 10 September 2027",
+            "6 months"
+          ],
+          [
+            "Loss of sales cash",
+            "10 March 2027",
+            "Until 10 March 2028",
+            "12 months, involves property"
+          ],
+          [
+            "Violation on 10 March 2027, maternity leave 1 May to 31 October 2027",
+            "10 March 2027",
+            "Expires 10 September 2027 during maternity leave",
+            "Extendable by up to 60 days after the protected period ends; note protection for parents of children under 12 months"
+          ]
+        ],
+        "caption": "Limitation examples"
+      },
+      {
+        "type": "p",
+        "text": "The last example shows the complexity: after maternity leave the employee is raising a child under 12 months and is still protected, so the end of the protected period moves further out. Take legal advice in such cases before proceeding."
+      },
+      {
+        "type": "h2",
+        "text": "6. The procedure step by step"
+      },
+      {
+        "type": "p",
+        "text": "Decree 145/2020/ND-CP Article 70 sets the procedure. In practice:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Record the violation",
+            "text": "When discovered at the time, prepare a report with time, place, conduct and damage; inform the employee representative (if the employee is a member) and the legal representative of under-18s."
+          },
+          {
+            "title": "Gather evidence",
+            "text": "If discovered later, collect evidence proving fault before inviting the employee to a hearing."
+          },
+          {
+            "title": "Send the hearing notice",
+            "text": "Send the content, time, place, the employee's name and the alleged conduct to everyone who must attend at least 5 working days before the hearing."
+          },
+          {
+            "title": "Confirm attendance",
+            "text": "Attendees confirm; those who cannot attend give reasons. If the employee was validly notified but does not attend, the employer proceeds as guided."
+          },
+          {
+            "title": "Hold the hearing",
+            "text": "Present the conduct and evidence; the employee defends; minutes are adopted before closing and signed, with reasons recorded for anyone refusing to sign."
+          },
+          {
+            "title": "Issue the decision",
+            "text": "The authorised person issues the decision within the limitation period and sends it to the attendees."
+          },
+          {
+            "title": "Implement and archive",
+            "text": "Apply the form; for dismissal, complete termination, settlement and insurance closing; archive the full file."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Certainty about the procedure",
+        "text": "These steps summarise Decree 145/2020 Article 70 and Labour Code Article 122. Some details, such as proceeding when attendees are absent, should be checked against the decree text for each case."
+      },
+      {
+        "type": "p",
+        "text": "The Disciplinary meeting minutes template in the HR templates library covers attendees, defence, conclusions and signatures."
+      },
+      {
+        "type": "h2",
+        "text": "7. Temporary suspension and compensation for damage"
+      },
+      {
+        "type": "h3",
+        "text": "Temporary suspension"
+      },
+      {
+        "type": "p",
+        "text": "Where a case is complex and keeping the employee at work would hinder verification, the employer may suspend them after consulting the employee representative (if any). Suspension lasts up to 15 days, or up to 90 days in special cases. The employee receives an advance of 50% of pre-suspension pay. If not disciplined afterwards, they receive full pay; if disciplined, they do not repay the advance (Labour Code Article 128)."
+      },
+      {
+        "type": "h3",
+        "text": "Compensation for damage"
+      },
+      {
+        "type": "p",
+        "text": "An employee who damages tools or equipment or otherwise causes loss of property must compensate. For negligent, non-serious damage worth up to 10 months of regional minimum wage, compensation is at most 3 months' pay, deducted monthly under Article 102 (Article 129). Compensation is a separate mechanism, not a disciplinary form, and may apply alongside discipline."
+      },
+      {
+        "type": "h3",
+        "text": "Example: negligent damage"
+      },
+      {
+        "type": "p",
+        "text": "Employee N works in Region I on VND 10,000,000 and negligently damages equipment worth 30,000,000 in February 2027. Ten months of the 2027 Region I minimum wage is 57,000,000, so the damage is non-serious; compensation is capped at 3 months' pay, 30,000,000. Pay after 10.5% insurance (1,050,000) and PIT (zero) is 8,950,000; the monthly deduction is capped at 30%, i.e. 2,685,000. If both sides agree on 15,000,000, deductions run for about 6 months."
+      },
+      {
+        "type": "h2",
+        "text": "8. Dismissal or unilateral termination: two different routes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Dismissal",
+          "Unilateral termination"
+        ],
+        "rows": [
+          [
+            "Nature",
+            "Disciplinary form",
+            "Right to end the contract"
+          ],
+          [
+            "Grounds",
+            "Article 125",
+            "Article 36(1) (e.g. frequent failure to complete work under the evaluation policy, long illness, not returning 15 days after suspension ends, unauthorised absence of 5 consecutive working days)"
+          ],
+          [
+            "Procedure",
+            "Disciplinary procedure under Article 122 and Decree 145/2020 Article 70",
+            "Notice of 45, 30 or 3 working days, with some exceptions"
+          ],
+          [
+            "Severance",
+            "No",
+            "Yes, if eligible under Article 46"
+          ],
+          [
+            "Typical risks",
+            "Wrong procedure, expired limitation, no basis in work rules",
+            "No evaluation policy, wrong notice, falling into a prohibited case under Article 37"
+          ]
+        ],
+        "caption": "Dismissal versus employer's unilateral termination"
+      },
+      {
+        "type": "p",
+        "text": "For poor performance the right route is usually unilateral termination under Article 36(1)(a), based on a published policy for assessing job completion, not dismissal. For fraud or theft, the right route is disciplinary dismissal."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Consequences of unlawful termination",
+        "text": "Under Labour Code Article 41, the employer must reinstate the employee under the original contract, pay wages and social, health and unemployment insurance for the days out of work, and pay at least 2 months' wages in addition; breaching the notice period requires paying wages for the days of missing notice. A case lasting a year can cost more than 14 months' pay with no work in return."
+      },
+      {
+        "type": "h2",
+        "text": "9. Three real-world situations"
+      },
+      {
+        "type": "h3",
+        "text": "Situation 1: sexual harassment at work"
+      },
+      {
+        "type": "p",
+        "text": "Work rules must cover prevention of sexual harassment, the handling procedure and the corresponding disciplinary forms (Labour Code Article 118(2); Decree 145/2020 Articles 84–85). On receiving a complaint, HR should record it in writing, protect the complainant's identity, separate the parties if needed, investigate within a reasonable time and decide only with sufficient evidence. Dismissal applies only if the work rules make the harassment a dismissal ground."
+      },
+      {
+        "type": "h3",
+        "text": "Situation 2: a sales employee loses collected cash"
+      },
+      {
+        "type": "p",
+        "text": "Loss of cash directly involves finance, so the limitation period is 12 months. Separate two questions: was it intentional or negligent, and how large is the loss. Signs of embezzlement are a dismissal ground under Article 125(1) and may require involving authorities. If it was negligence, use a lighter form plus compensation under Article 129. Mixing the two questions is a common reason dismissals are ruled unlawful."
+      },
+      {
+        "type": "h3",
+        "text": "Situation 3: a team lead keeps missing targets"
+      },
+      {
+        "type": "p",
+        "text": "Missing targets is not misconduct in itself. If the employer has issued a job-completion evaluation policy after consulting the employee representative, the appropriate route is unilateral termination under Article 36(1)(a) with the right notice, or reassignment and retraining. If the team lead breached managerial duties set out in the work rules, removal from position may be considered."
+      },
+      {
+        "type": "h2",
+        "text": "10. Prevention: good discipline starts before misconduct"
+      },
+      {
+        "type": "p",
+        "text": "The companies that discipline least are usually not those with fewer violations but those that detect and correct early. Useful practices:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Train line managers on the work rules, how to record misconduct and how to have a corrective conversation before escalating to HR.",
+          "Use documented corrective conversations for first minor violations before a reprimand.",
+          "Publish the list of misconduct and corresponding forms during onboarding.",
+          "Review the work rules each year, adding new issues such as data use, social media and remote work."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "11. Ten common disciplinary mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Disciplining without work rules, or with unregistered rules.",
+          "Conduct not set out in the work rules, contract or law.",
+          "Fines or pay deductions instead of disciplinary forms.",
+          "Hearing notices sent less than 5 working days ahead.",
+          "Not inviting the employee representative when the employee is a member.",
+          "Disciplining during sick leave, pregnancy or while raising a child under 12 months.",
+          "Issuing the decision after the limitation period.",
+          "Applying two forms to one violation.",
+          "Treating as a \"repeat\" a violation whose earlier discipline was already cleared.",
+          "Hearing minutes without signatures or without reasons for absence or refusal to sign."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "12. Checklist before signing a disciplinary decision"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Is the conduct in the registered work rules, the contract or the law?",
+          "Is there a violation report and evidence of fault?",
+          "Is the employee in a protected period?",
+          "Is it within the 6- or 12-month limitation?",
+          "Was the hearing notice sent at least 5 working days ahead?",
+          "Did the hearing have all attendees, did the employee defend, were minutes adopted and signed?",
+          "Is the form proportionate, and only one form per violation?",
+          "Does the signatory have authority?",
+          "For dismissal: are settlement within 14 working days, insurance closing and document return prepared?"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. Doing it in HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Lawful discipline requires complete files and accurate dates. In HrOnline, the employee record keeps the history of violations, disciplinary decisions and related documents; attendance and request data provide objective evidence of absence; approval workflows route reports and decisions to the right authority; the documents module stores the work rules and issued decisions. Complex cases still need legal advice; the HROnline team will discuss how to organise files in a demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Read next",
+        "text": "In-depth articles: the disciplinary procedure, a lawful dismissal process, severance, common HR legal mistakes and building and registering work rules. This guide is for reference; take legal advice on specific cases."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many disciplinary forms are there?",
+        "a": "Four under Labour Code Article 124: reprimand; extending the pay-rise period by up to 6 months; removal from position; dismissal."
+      },
+      {
+        "q": "How many days of unauthorised absence justify dismissal?",
+        "a": "5 cumulative days within 30 days, or 20 cumulative days within 365 days, counted from the first day of absence, without a legitimate reason (Labour Code Article 125(4)). The disciplinary procedure must still be followed."
+      },
+      {
+        "q": "What is the limitation period for discipline?",
+        "a": "6 months from the violation; 12 months for violations directly involving finance, property, or disclosure of technology or trade secrets (Labour Code Article 123)."
+      },
+      {
+        "q": "Can employees be fined for lateness?",
+        "a": "No. Labour Code Article 127 prohibits fines or pay cuts in place of discipline."
+      },
+      {
+        "q": "Can discipline proceed if the employee does not attend the hearing?",
+        "a": "The employee has the right to attend and defend. Decree 145/2020 Article 70 guides what happens when validly notified attendees do not attend; keep proof of timely notice and check the decree text for each case."
+      },
+      {
+        "q": "Does a dismissed employee receive severance?",
+        "a": "No. Severance under Labour Code Article 46 does not apply when the contract ends by dismissal."
+      },
+      {
+        "q": "Can a pregnant employee be disciplined?",
+        "a": "No. Labour Code Articles 122 and 137 prohibit disciplining pregnant employees, employees on maternity leave and those raising a child under 12 months."
+      },
+      {
+        "q": "How long can a temporary suspension last?",
+        "a": "Up to 15 days, or up to 90 days in special cases; the employee receives a 50% pay advance during suspension (Labour Code Article 128)."
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "key": "project-management-kpi",
   "published": "2026-08-11",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "projects",
   "modules": [
     "performance",
@@ -10,97 +10,30 @@
   "related": [
     "task-management-software",
     "kpi-management-process",
-    "manufacturing-kpi"
+    "balanced-scorecard-hr",
+    "linking-performance-and-pay",
+    "overtime-limits-management",
+    "okr-guide"
   ],
   "vi": {
     "slug": "kpi-quan-ly-du-an",
-    "title": "KPI quản lý dự án: chỉ số tiến độ, chi phí, chất lượng và nhân sự",
-    "description": "Bộ KPI quản lý dự án theo 6 nhóm, cách tính SPI và CPI theo giá trị thu được, KPI cho quản lý dự án và thành viên, ví dụ tính toán và lỗi thường gặp.",
+    "title": "KPI quản lý dự án: chỉ số tiến độ, chi phí, chất lượng, nhân sự và cách tính",
+    "description": "KPI quản lý dự án 6 nhóm: tiến độ, chi phí, phạm vi, chất lượng, rủi ro, nhân sự. Công thức SPI, CPI, EAC có ví dụ số, thẻ KPI mẫu, cách gắn với thưởng.",
     "category": "performance",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 6,
+    "readingMinutes": 10,
     "body": [
       {
         "type": "p",
-        "text": "Một dự án có thể “đúng tiến độ” trong báo cáo cho đến tuần cuối cùng rồi bất ngờ chậm hai tháng. Nguyên nhân thường không phải do thiếu cố gắng, mà do dự án được theo dõi bằng cảm nhận – “đã xong khoảng 80%” – thay vì bằng chỉ số. KPI quản lý dự án giúp ban lãnh đạo nhìn thấy sớm dấu hiệu chậm tiến độ, vượt ngân sách, chất lượng không đạt hay thành viên quá tải, khi vẫn còn thời gian điều chỉnh."
+        "text": "Một công ty triển khai phần mềm cho khách hàng doanh nghiệp đánh giá quản lý dự án bằng một tiêu chí: bàn giao đúng hạn. Dự án ngân hàng năm ngoái được bàn giao đúng ngày, quản lý dự án được xếp loại xuất sắc và nhận thưởng. Ba tháng sau, kế toán quản trị chốt số liệu: chi phí nhân công vượt dự toán 35% vì cả đội làm thêm giờ liên tục bốn tháng cuối, hai kỹ sư chủ chốt nghỉ việc, và khách hàng gửi 60 yêu cầu sửa lỗi trong tháng đầu vận hành. “Đúng hạn” đã đạt, nhưng dự án lỗ."
       },
       {
         "type": "p",
-        "text": "Bài viết giới thiệu bộ KPI quản lý dự án theo sáu nhóm, cách tính hai chỉ số cốt lõi SPI và CPI bằng phương pháp giá trị thu được, cách đặt KPI cho quản lý dự án và thành viên, kèm ví dụ tính và những lỗi thường gặp."
+        "text": "KPI quản lý dự án chỉ có ý nghĩa khi nó nhìn được đồng thời tiến độ, chi phí, chất lượng và con người. Bài viết đưa ra sáu nhóm KPI, công thức quản lý giá trị thu được (EVM) với ví dụ bằng số, thẻ KPI mẫu cho quản lý dự án, cách đo KPI nhân sự trong dự án, cách gắn KPI với đánh giá và thưởng, và những sai lầm phổ biến."
       },
       {
         "type": "h2",
         "text": "Sáu nhóm KPI quản lý dự án"
-      },
-      {
-        "type": "h3",
-        "text": "1. Tiến độ"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Chỉ số hiệu suất tiến độ (SPI).",
-          "Tỷ lệ mốc quan trọng đạt đúng hạn.",
-          "Số ngày chậm so với kế hoạch cơ sở trên đường găng."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "2. Chi phí"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Chỉ số hiệu suất chi phí (CPI).",
-          "Chênh lệch chi phí so với ngân sách đã duyệt.",
-          "Dự báo chi phí hoàn thành (EAC)."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "3. Phạm vi"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Số yêu cầu thay đổi phạm vi và tỷ lệ được phê duyệt.",
-          "Tỷ lệ hạng mục bàn giao đúng phạm vi đã thống nhất."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "4. Chất lượng"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Tỷ lệ đầu ra được nghiệm thu ngay lần đầu.",
-          "Số lỗi phát hiện sau bàn giao.",
-          "Mức hài lòng của khách hàng hoặc chủ đầu tư."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "5. Rủi ro và vấn đề"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Số rủi ro mức cao đang mở và tỷ lệ có kế hoạch ứng phó.",
-          "Thời gian trung bình xử lý vướng mắc."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "6. Nguồn lực và con người"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Mức sử dụng nguồn lực so với kế hoạch.",
-          "Số thành viên quá tải kéo dài.",
-          "Tỷ lệ thay đổi nhân sự chủ chốt trong dự án."
-        ]
       },
       {
         "type": "figure",
@@ -150,44 +83,56 @@
         }
       },
       {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Câu hỏi KPI trả lời",
+          "Ví dụ chỉ số"
+        ],
+        "rows": [
+          [
+            "Tiến độ",
+            "Dự án đang nhanh hay chậm so với kế hoạch?",
+            "SPI, tỷ lệ mốc đúng hạn"
+          ],
+          [
+            "Chi phí",
+            "Dự án đang tiêu nhiều hay ít hơn giá trị tạo ra?",
+            "CPI, dự báo chi phí khi hoàn thành (EAC)"
+          ],
+          [
+            "Phạm vi",
+            "Yêu cầu có bị phình ra không kiểm soát?",
+            "Số yêu cầu thay đổi, tỷ lệ được duyệt chính thức"
+          ],
+          [
+            "Chất lượng",
+            "Sản phẩm có đạt ngay lần nghiệm thu đầu?",
+            "Tỷ lệ nghiệm thu lần đầu, lỗi sau bàn giao"
+          ],
+          [
+            "Rủi ro",
+            "Rủi ro lớn có được xử lý kịp không?",
+            "Số rủi ro cao đang mở quá hạn"
+          ],
+          [
+            "Nhân sự",
+            "Đội ngũ có bền vững qua dự án không?",
+            "Thành viên quá tải, giờ làm thêm, nghỉ việc trong dự án"
+          ]
+        ]
+      },
+      {
         "type": "h2",
-        "text": "Cách tính SPI và CPI theo giá trị thu được"
-      },
-      {
-        "type": "p",
-        "text": "Phương pháp giá trị thu được (Earned Value) dùng ba đại lượng:"
+        "text": "Quản lý giá trị thu được (EVM): ba con số cốt lõi"
       },
       {
         "type": "ul",
         "items": [
-          "PV (giá trị kế hoạch): ngân sách của phần việc lẽ ra phải xong đến thời điểm đo.",
-          "EV (giá trị thu được): ngân sách của phần việc thực tế đã xong.",
-          "AC (chi phí thực tế): số tiền thực tế đã chi cho phần việc đã xong."
+          "PV (giá trị kế hoạch): chi phí dự toán của khối lượng công việc lẽ ra phải hoàn thành đến thời điểm đo.",
+          "EV (giá trị thu được): chi phí dự toán của khối lượng công việc thực tế đã hoàn thành.",
+          "AC (chi phí thực tế): chi phí thực tế đã chi cho khối lượng công việc đó."
         ]
-      },
-      {
-        "type": "p",
-        "text": "Từ đó: SPI = EV / PV và CPI = EV / AC. Chỉ số bằng 1 là đúng kế hoạch, nhỏ hơn 1 là chậm tiến độ hoặc vượt chi phí."
-      },
-      {
-        "type": "h3",
-        "text": "Ví dụ tính"
-      },
-      {
-        "type": "p",
-        "text": "Giả định dự án triển khai hệ thống có ngân sách hoàn thành (BAC) 1 tỷ đồng, kéo dài 6 tháng. Cuối tháng thứ 3: theo kế hoạch lẽ ra đã xong khối lượng trị giá 400 triệu đồng (PV); thực tế đã xong khối lượng trị giá 360 triệu đồng (EV); đã chi 420 triệu đồng (AC)."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "SPI = 360 / 400 = 0,90 → dự án chậm khoảng 10% so với kế hoạch.",
-          "CPI = 360 / 420 ≈ 0,86 → mỗi đồng chi ra chỉ tạo ra khoảng 0,86 đồng giá trị.",
-          "Dự báo chi phí hoàn thành nếu hiệu suất chi phí không đổi: EAC = BAC / CPI = 1.000 / 0,857 ≈ 1.167 triệu đồng, tức vượt khoảng 167 triệu đồng."
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Phát hiện ở tháng thứ 3 cho phép quản lý dự án đề xuất giải pháp – điều chỉnh phạm vi, bổ sung nhân lực có kinh nghiệm, đàm phán lại tiến độ – thay vì báo cáo vượt ngân sách ở tháng cuối."
       },
       {
         "type": "figure",
@@ -219,56 +164,250 @@
         }
       },
       {
+        "type": "h3",
+        "text": "Ví dụ tính tại cuối tháng thứ 3"
+      },
+      {
         "type": "p",
-        "text": "Lưu ý: EV chỉ chính xác khi cách tính “đã xong” được thống nhất. Cách đơn giản và an toàn là quy tắc 0/100 (chỉ tính khi hạng mục được nghiệm thu) hoặc 50/50 (tính 50% khi bắt đầu, 50% khi nghiệm thu) cho các hạng mục nhỏ. Hạng mục lớn nên chia nhỏ thành các gói có tiêu chí nghiệm thu riêng để EV phản ánh đúng thực tế."
+        "text": "Dự án có tổng ngân sách (BAC) 1.200 triệu đồng, thời gian 9 tháng. Cuối tháng thứ 3: PV = 400 triệu, EV = 360 triệu, AC = 420 triệu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Kết quả",
+          "Diễn giải"
+        ],
+        "rows": [
+          [
+            "Chênh lệch tiến độ (SV)",
+            "EV − PV",
+            "−40 triệu",
+            "Chậm so với kế hoạch"
+          ],
+          [
+            "Chỉ số tiến độ (SPI)",
+            "EV ÷ PV",
+            "0,90",
+            "Mới làm được 90% khối lượng kế hoạch"
+          ],
+          [
+            "Chênh lệch chi phí (CV)",
+            "EV − AC",
+            "−60 triệu",
+            "Chi nhiều hơn giá trị tạo ra"
+          ],
+          [
+            "Chỉ số chi phí (CPI)",
+            "EV ÷ AC",
+            "0,857",
+            "Mỗi 1 đồng chi tạo ra 0,857 đồng giá trị"
+          ],
+          [
+            "Dự báo chi phí hoàn thành (EAC)",
+            "BAC ÷ CPI",
+            "khoảng 1.400 triệu",
+            "Vượt ngân sách khoảng 200 triệu nếu giữ hiệu suất hiện tại"
+          ],
+          [
+            "Dự báo thời gian hoàn thành",
+            "Thời gian kế hoạch ÷ SPI",
+            "khoảng 10 tháng",
+            "Trễ khoảng 1 tháng"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Đây là cảnh báo sớm mà dự án ở tình huống đầu bài không có. Nếu đo ở tháng thứ 3, quản lý dự án và ban giám đốc có sáu tháng để điều chỉnh: thu hẹp phạm vi, đàm phán lại với khách hàng, bổ sung người có kinh nghiệm, thay vì dồn toàn bộ chi phí vào làm thêm giờ ở cuối dự án."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "EV cần một quy tắc đo tiến độ thống nhất",
+        "text": "Nếu mỗi người tự báo “xong 80%”, EV sẽ bị thổi phồng. Quy tắc đơn giản hơn: một hạng mục chỉ được tính 0% khi chưa bắt đầu, 50% khi đã bắt đầu, 100% khi đã nghiệm thu. Hạng mục càng nhỏ, sai số càng ít."
       },
       {
         "type": "h2",
-        "text": "KPI cho quản lý dự án và thành viên"
+        "text": "Thẻ KPI mẫu cho quản lý dự án"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Trọng số",
+          "Công thức",
+          "Ngưỡng điểm"
+        ],
+        "rows": [
+          [
+            "Chỉ số tiến độ SPI",
+            "20%",
+            "EV ÷ PV cuối kỳ",
+            "≥ 1,0: 100%; 0,9–0,99: 80%; dưới 0,9: 50%"
+          ],
+          [
+            "Chỉ số chi phí CPI",
+            "25%",
+            "EV ÷ AC cuối kỳ",
+            "≥ 1,0: 100%; 0,9–0,99: 80%; dưới 0,9: 50%"
+          ],
+          [
+            "Tỷ lệ mốc chính đúng hạn",
+            "10%",
+            "Mốc đúng hạn ÷ Tổng mốc đến hạn",
+            "Mức đạt tuyến tính"
+          ],
+          [
+            "Tỷ lệ nghiệm thu lần đầu",
+            "15%",
+            "Hạng mục đạt ngay ÷ Hạng mục nghiệm thu",
+            "Mức đạt tuyến tính"
+          ],
+          [
+            "Lỗi nghiêm trọng sau bàn giao 30 ngày",
+            "10%",
+            "Đếm",
+            "0 lỗi: 100%; 1–2: 70%; trên 2: 0%"
+          ],
+          [
+            "Yêu cầu thay đổi được duyệt chính thức",
+            "5%",
+            "Yêu cầu có văn bản duyệt ÷ Tổng yêu cầu thay đổi",
+            "Mức đạt tuyến tính"
+          ],
+          [
+            "Sức khỏe đội dự án",
+            "15%",
+            "Tổng hợp chỉ số nhân sự bên dưới",
+            "Xem bảng nhân sự"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: cuối dự án SPI 0,95 (80%), CPI 0,88 (50%), mốc đúng hạn 9/10 (90%), nghiệm thu lần đầu 85%, 1 lỗi nghiêm trọng (70%), yêu cầu thay đổi duyệt 18/20 (90%), sức khỏe đội 60%. Điểm = 0,2×80 + 0,25×50 + 0,1×90 + 0,15×85 + 0,1×70 + 0,05×90 + 0,15×60 = 16 + 12,5 + 9 + 12,75 + 7 + 4,5 + 9 = 70,75 điểm. Một dự án “bàn giao gần đúng hạn” vẫn chỉ đạt 70,75 vì chi phí và đội ngũ."
+      },
+      {
+        "type": "h2",
+        "text": "KPI nhân sự trong dự án"
+      },
+      {
+        "type": "p",
+        "text": "Đây là nhóm KPI hay bị bỏ qua nhất, và cũng là nhóm phòng nhân sự có dữ liệu tốt nhất."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Ngưỡng cảnh báo"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ thành viên quá tải",
+            "Số người có khối lượng việc trên 110% công suất ÷ Số thành viên",
+            "Trên 20% trong 2 tuần liên tiếp"
+          ],
+          [
+            "Giờ làm thêm bình quân",
+            "Tổng giờ làm thêm đã duyệt ÷ Số thành viên ÷ Tháng",
+            "Gần 40 giờ/tháng"
+          ],
+          [
+            "Tỷ lệ nghỉ việc trong dự án",
+            "Số thành viên nghỉ việc ÷ Số thành viên bình quân",
+            "Bất kỳ người chủ chốt nào"
+          ],
+          [
+            "Điểm khảo sát nhanh của đội",
+            "Điểm trung bình thang 1–5 mỗi tháng",
+            "Giảm 2 kỳ liên tiếp"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Làm thêm giờ để kịp tiến độ vẫn phải trong giới hạn",
+        "text": "BLLĐ 2019 Điều 107 giới hạn làm thêm giờ không quá 40 giờ/tháng, 200 giờ/năm (300 giờ/năm với một số ngành, nghề theo NĐ 145/2020), và cần sự đồng ý của người lao động. Tiền lương làm thêm ít nhất 150% ngày thường, 200% ngày nghỉ hằng tuần, 300% ngày lễ (Điều 98). Từ kỳ tính thuế 2026, tiền lương làm thêm giờ được miễn thuế TNCN theo Luật 109/2025/QH15. Kế hoạch dự án dựa vào làm thêm giờ kéo dài là kế hoạch đã có rủi ro pháp lý ngay từ đầu."
       },
       {
         "type": "h3",
-        "text": "Quản lý dự án"
+        "text": "Chi phí làm thêm giờ trong ví dụ đầu bài"
+      },
+      {
+        "type": "p",
+        "text": "Giả định 8 kỹ sư, lương bình quân 25 triệu đồng/tháng, 26 ngày công, 8 giờ/ngày: lương giờ = 25.000.000 ÷ 208 ≈ 120.200 đồng. Mỗi người làm thêm 35 giờ/tháng ngày thường trong 4 tháng: chi phí = 8 × 35 × 4 × 120.200 × 150% ≈ 201,9 triệu đồng, chưa tính chi phí tuyển thay hai kỹ sư nghỉ việc. Con số này lẽ ra đã hiện ra từ chỉ số CPI ở tháng thứ 3."
+      },
+      {
+        "type": "h2",
+        "text": "Báo cáo dự án một trang cho ban giám đốc"
+      },
+      {
+        "type": "p",
+        "text": "Ban giám đốc không cần đọc toàn bộ bảng hạng mục. Một báo cáo một trang mỗi tháng, giống nhau cho mọi dự án, giúp so sánh và ra quyết định nhanh:"
       },
       {
         "type": "ul",
         "items": [
-          "SPI và CPI tại các mốc chính (không chỉ cuối dự án).",
-          "Tỷ lệ mốc đạt đúng hạn.",
-          "Mức hài lòng của chủ đầu tư hoặc phòng ban sử dụng.",
-          "Chất lượng quản trị: báo cáo đúng hạn, rủi ro được cập nhật, biên bản họp đầy đủ."
-        ]
-      },
-      {
-        "type": "h3",
-        "text": "Thành viên dự án"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Tỷ lệ công việc hoàn thành đúng hạn.",
-          "Tỷ lệ đầu ra được nghiệm thu không phải làm lại.",
-          "Độ chính xác ước lượng công việc (thời gian thực tế so với ước lượng).",
-          "Phản hồi của quản lý dự án và đồng nghiệp về phối hợp."
+          "Ba con số EVM và hai chỉ số: PV, EV, AC; SPI, CPI; kèm EAC và ngày hoàn thành dự báo.",
+          "Đèn tín hiệu: xanh khi SPI và CPI từ 0,95 trở lên, vàng từ 0,9 đến dưới 0,95, đỏ dưới 0,9.",
+          "Ba rủi ro lớn nhất đang mở, người xử lý, hạn xử lý.",
+          "Yêu cầu thay đổi phát sinh trong tháng, đã duyệt hay chưa, ảnh hưởng đến chi phí, thời gian.",
+          "Chỉ số nhân sự: số người quá tải, giờ làm thêm bình quân, người chủ chốt có nguy cơ nghỉ.",
+          "Một quyết định cần ban giám đốc đưa ra, nếu có."
         ]
       },
       {
         "type": "p",
-        "text": "Với nhân viên tham gia nhiều dự án song song, điểm KPI dự án nên được tổng hợp theo tỷ trọng thời gian tham gia, và quản lý dự án là một người đánh giá bên cạnh quản lý trực tiếp."
+        "text": "Với dự án ở tình huống đầu bài, báo cáo tháng thứ 3 sẽ có đèn đỏ ở CPI và đèn vàng ở SPI. Đó là thời điểm phù hợp để quyết định đàm phán lại phạm vi với khách hàng, thay vì phát hiện ra lỗ sau khi đã bàn giao. Khi mọi dự án dùng chung một mẫu, ban giám đốc cũng thấy được quản lý dự án nào thường xuyên báo cáo “xanh” đến tháng cuối rồi chuyển “đỏ”, một dấu hiệu cần kèm cặp kỹ năng lập kế hoạch."
       },
       {
         "type": "h2",
-        "text": "Quy trình áp dụng KPI dự án"
+        "text": "Gắn KPI dự án với đánh giá và thưởng"
       },
       {
-        "type": "ol",
+        "type": "ul",
         "items": [
-          "Lập kế hoạch cơ sở: phạm vi, tiến độ, ngân sách theo hạng mục, được phê duyệt trước khi bắt đầu.",
-          "Thống nhất định nghĩa “hoàn thành” và tiêu chí nghiệm thu cho từng hạng mục.",
-          "Cập nhật tiến độ và chi phí định kỳ (hằng tuần hoặc hai tuần).",
-          "Tính SPI, CPI, xem xét rủi ro và vướng mắc trong họp dự án.",
-          "Kiểm soát thay đổi: mọi thay đổi phạm vi đi qua yêu cầu thay đổi có duyệt, cập nhật kế hoạch cơ sở.",
-          "Đánh giá cuối dự án: so với kế hoạch, bài học kinh nghiệm, đánh giá thành viên."
+          "Đánh giá giữa dự án theo mốc, không chỉ cuối dự án: mỗi mốc lớn là một lần cập nhật SPI, CPI.",
+          "Thưởng dự án nên chia hai phần: một phần khi bàn giao, một phần sau thời gian bảo hành hoặc vận hành 30–90 ngày để phản ánh chất lượng thật.",
+          "Quản lý dự án và thành viên có KPI khác nhau: quản lý chịu trách nhiệm SPI, CPI, rủi ro, sức khỏe đội; thành viên chịu trách nhiệm việc được giao đúng hạn, chất lượng.",
+          "Quy chế thưởng dự án phải ban hành, công bố theo Điều 104 BLLĐ 2019, ghi rõ công thức và điều kiện."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: quỹ thưởng dự án 100 triệu, 40% chi khi bàn giao, 60% chi sau 60 ngày vận hành theo điểm KPI. Với điểm 70,75 và quy định điểm từ 70 đến dưới 85 nhận 70%, phần thứ hai là 60.000.000 × 70% = 42.000.000 đồng."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình triển khai KPI dự án"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chuẩn hóa cấu trúc phân rã công việc",
+            "text": "Mỗi dự án có danh sách hạng mục nhỏ, dự toán chi phí và thời gian cho từng hạng mục."
+          },
+          {
+            "title": "Thống nhất quy tắc đo tiến độ",
+            "text": "Áp dụng quy tắc 0–50–100 hoặc tương tự cho tất cả dự án."
+          },
+          {
+            "title": "Ghi nhận chi phí thực tế theo dự án",
+            "text": "Giờ công, làm thêm, chi phí khác được gắn mã dự án ngay khi phát sinh."
+          },
+          {
+            "title": "Cập nhật hằng tuần, báo cáo hằng tháng",
+            "text": "Quản lý dự án cập nhật trạng thái hạng mục; báo cáo SPI, CPI, EAC và chỉ số nhân sự mỗi tháng."
+          },
+          {
+            "title": "Đánh giá theo mốc và sau bàn giao",
+            "text": "Chấm điểm theo thẻ KPI, chi thưởng theo quy chế."
+          }
         ]
       },
       {
@@ -276,73 +415,87 @@
         "text": "Sai lầm thường gặp"
       },
       {
-        "type": "ul",
-        "items": [
-          "Báo cáo phần trăm hoàn thành theo cảm nhận, không gắn với nghiệm thu.",
-          "Thay đổi phạm vi bằng lời nói, không cập nhật kế hoạch, cuối dự án không biết vì sao vượt.",
-          "Chỉ đánh giá quản lý dự án bằng việc có xong đúng hạn hay không, bỏ qua chất lượng và con người.",
-          "Không theo dõi tải công việc, thành viên chủ chốt quá tải rồi nghỉ việc giữa dự án.",
-          "Đánh giá thành viên dự án mà không lấy ý kiến quản lý dự án."
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách tránh"
+        ],
+        "rows": [
+          [
+            "Chỉ đo đúng hạn",
+            "Dự án lỗ, đội kiệt sức",
+            "Thẻ KPI cân bằng 6 nhóm"
+          ],
+          [
+            "Tiến độ tự báo theo phần trăm",
+            "EV bị thổi phồng",
+            "Quy tắc 0–50–100, hạng mục nhỏ"
+          ],
+          [
+            "Không gắn chi phí giờ công vào dự án",
+            "Không tính được AC, CPI",
+            "Chấm công, giờ làm theo mã dự án"
+          ],
+          [
+            "Thưởng toàn bộ khi bàn giao",
+            "Không ai chịu trách nhiệm chất lượng sau đó",
+            "Chia thưởng theo giai đoạn"
+          ],
+          [
+            "Bỏ qua chỉ số nhân sự",
+            "Mất người chủ chốt giữa dự án",
+            "Theo dõi quá tải, làm thêm giờ hằng tuần"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Theo dõi dự án trên HrOnline 2.0"
+        "text": "Làm việc này trên HrOnline"
       },
       {
         "type": "p",
-        "text": "Phân hệ Công việc & dự án của HrOnline 2.0 quản lý dự án theo giai đoạn, mốc, rủi ro, vướng mắc và thành viên, có mẫu dự án; công việc có phụ thuộc và đề xuất dời lịch, xem theo danh sách, Kanban, Gantt, lịch và Workload (tính cả ca làm, nghỉ phép); quy trình có SLA; cùng dashboard và báo cáo xuất Excel, PDF. Kết quả có thể làm nguồn dữ liệu cho phân hệ Đánh giá KPI với kỳ đánh giá theo dự án."
+        "text": "HrOnline có phân hệ quản lý công việc để chia hạng mục, giao việc, theo dõi trạng thái và khối lượng theo từng người; phân hệ chấm công, đơn từ ghi nhận giờ làm và làm thêm giờ đã duyệt; phân hệ KPI/đánh giá để tạo thẻ KPI cho quản lý dự án và thành viên. Báo cáo giúp HR theo dõi quá tải và làm thêm giờ theo nhóm. Các chỉ số EVM cần dữ liệu dự toán và chi phí do doanh nghiệp tự thiết lập."
       }
     ],
     "faq": [
       {
-        "q": "SPI và CPI là gì?",
-        "a": "SPI (chỉ số hiệu suất tiến độ) = giá trị thu được / giá trị kế hoạch; CPI (chỉ số hiệu suất chi phí) = giá trị thu được / chi phí thực tế. Nhỏ hơn 1 nghĩa là chậm tiến độ hoặc vượt chi phí."
+        "q": "KPI quan trọng nhất của quản lý dự án là gì?",
+        "a": "Không có một KPI duy nhất. Nên kết hợp tiến độ (SPI), chi phí (CPI), chất lượng (nghiệm thu lần đầu, lỗi sau bàn giao) và sức khỏe đội ngũ."
       },
       {
-        "q": "Dự án nhỏ có cần tính giá trị thu được không?",
-        "a": "Không bắt buộc. Dự án nhỏ có thể dùng tỷ lệ mốc đạt đúng hạn và chênh lệch chi phí. Giá trị thu được hữu ích với dự án có ngân sách và thời gian đủ lớn."
+        "q": "SPI và CPI bao nhiêu là tốt?",
+        "a": "Từ 1,0 trở lên nghĩa là đúng hoặc nhanh hơn kế hoạch và không vượt chi phí. Dưới 0,9 là cảnh báo cần hành động."
       },
       {
-        "q": "Làm sao đánh giá nhân viên tham gia nhiều dự án?",
-        "a": "Tổng hợp điểm từng dự án theo tỷ trọng thời gian tham gia, lấy ý kiến quản lý dự án và quản lý trực tiếp."
+        "q": "Doanh nghiệp nhỏ có cần dùng EVM không?",
+        "a": "Có thể dùng bản đơn giản: chia dự án thành hạng mục nhỏ, đo theo quy tắc 0–50–100, ghi giờ công theo dự án là đủ tính SPI, CPI."
       },
       {
-        "q": "Bao lâu nên cập nhật KPI dự án?",
-        "a": "Thường hằng tuần hoặc hai tuần một lần, gắn với họp dự án, để kịp phát hiện chênh lệch."
+        "q": "Có nên thưởng toàn bộ khi bàn giao dự án không?",
+        "a": "Nên chia: một phần khi bàn giao, một phần sau thời gian vận hành để phản ánh chất lượng thật, ghi rõ trong quy chế thưởng."
+      },
+      {
+        "q": "Làm thêm giờ để kịp tiến độ có giới hạn không?",
+        "a": "Có. Không quá 40 giờ/tháng và 200 giờ/năm (300 giờ với một số ngành, nghề), cần sự đồng ý của người lao động theo Điều 107 BLLĐ 2019."
       }
     ]
   },
   "en": {
     "slug": "project-management-kpi",
-    "title": "Project management KPIs: schedule, cost, quality and people",
-    "description": "Project management KPIs in six groups, how to calculate SPI and CPI with earned value, KPIs for project managers and team members, an example and pitfalls.",
+    "title": "Project management KPIs: schedule, cost, quality, people and how to calculate them",
+    "description": "PM KPIs in six groups: schedule, cost, scope, quality, risk and people. SPI, CPI and EAC worked in numbers, a sample KPI card and bonus linkage.",
     "category": "performance",
     "author": "HROnline Team",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "body": [
       {
         "type": "p",
-        "text": "A project can report “on schedule” until the final week and then suddenly slip by two months. The cause is rarely lack of effort; it is tracking by feel – “about 80% done” – instead of by indicators. Project management KPIs show leaders early signs of delay, overspend, quality issues or overloaded team members while there is still time to act."
-      },
-      {
-        "type": "p",
-        "text": "This article presents project KPIs in six groups, explains the two core earned-value indicators SPI and CPI, shows how to set KPIs for project managers and team members, and gives a worked example and common mistakes."
+        "text": "A software implementation firm judges project managers on one thing: on-time delivery. Last year's bank project shipped on the day, and the PM was rated \"Excellent\" and paid a bonus. Three months later, management accounts close the books. Labour cost is 35% over budget because the whole team worked overtime for the last four months. Two key engineers have quit, and the client logged 60 defects in the first month live. \"On time\" was met, and the project lost money."
       },
       {
         "type": "h2",
-        "text": "Six groups of project KPIs"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Schedule: schedule performance index (SPI), share of milestones met on time, days of slippage on the critical path.",
-          "Cost: cost performance index (CPI), variance against the approved budget, estimate at completion (EAC).",
-          "Scope: number of change requests and approval rate; share of deliverables within agreed scope.",
-          "Quality: first-time acceptance rate, defects found after handover, client or sponsor satisfaction.",
-          "Risks and issues: open high risks and share with response plans; average time to resolve issues.",
-          "Resources and people: resource utilisation against plan, members overloaded for long periods, turnover of key project staff."
-        ]
+        "text": "Six KPI groups"
       },
       {
         "type": "figure",
@@ -392,44 +545,56 @@
         }
       },
       {
+        "type": "table",
+        "head": [
+          "Group",
+          "Question",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Schedule",
+            "Ahead of or behind plan?",
+            "SPI, milestones on time"
+          ],
+          [
+            "Cost",
+            "Spending more or less than the value created?",
+            "CPI, estimate at completion (EAC)"
+          ],
+          [
+            "Scope",
+            "Is scope creeping uncontrolled?",
+            "Change requests, share formally approved"
+          ],
+          [
+            "Quality",
+            "Accepted first time?",
+            "First-pass acceptance, post-handover defects"
+          ],
+          [
+            "Risk",
+            "Are big risks handled in time?",
+            "Overdue high risks"
+          ],
+          [
+            "People",
+            "Is the team sustainable?",
+            "Overload, overtime, attrition"
+          ]
+        ]
+      },
+      {
         "type": "h2",
-        "text": "Calculating SPI and CPI with earned value"
-      },
-      {
-        "type": "p",
-        "text": "Earned value uses three quantities:"
+        "text": "Earned value: three core numbers"
       },
       {
         "type": "ul",
         "items": [
-          "PV (planned value): the budget of work scheduled to be complete by the measurement date.",
-          "EV (earned value): the budget of work actually completed.",
-          "AC (actual cost): what was actually spent on the completed work."
+          "PV (planned value): the budgeted cost of work that should be done by now.",
+          "EV (earned value): the budgeted cost of work actually done.",
+          "AC (actual cost): what that work actually cost."
         ]
-      },
-      {
-        "type": "p",
-        "text": "Then SPI = EV / PV and CPI = EV / AC. A value of 1 is on plan; below 1 means behind schedule or over budget."
-      },
-      {
-        "type": "h3",
-        "text": "Worked example"
-      },
-      {
-        "type": "p",
-        "text": "Assume a system implementation with a budget at completion (BAC) of VND 1 billion over six months. At the end of month 3, work worth VND 400 million should be complete (PV); work worth VND 360 million is complete (EV); VND 420 million has been spent (AC)."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "SPI = 360 / 400 = 0.90 → about 10% behind schedule.",
-          "CPI = 360 / 420 ≈ 0.86 → each dong spent delivers about 0.86 dong of value.",
-          "If cost performance stays the same, EAC = BAC / CPI = 1,000 / 0.857 ≈ VND 1,167 million, an overrun of about VND 167 million."
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Spotting this in month 3 lets the project manager propose options – adjust scope, add experienced people, renegotiate the schedule – instead of reporting an overrun in the final month."
       },
       {
         "type": "figure",
@@ -462,37 +627,233 @@
       },
       {
         "type": "p",
-        "text": "EV is only accurate when “done” is clearly defined. For small work packages, the 0/100 rule (credit only on acceptance) or the 50/50 rule (half at start, half at acceptance) is simple and safe."
+        "text": "Budget at completion (BAC) is VND 1,200m over 9 months. At the end of month 3, PV is 400m, EV is 360m and AC is 420m."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Result",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Schedule variance",
+            "EV − PV",
+            "−40m",
+            "Behind plan"
+          ],
+          [
+            "SPI",
+            "EV ÷ PV",
+            "0.90",
+            "90% of planned work done"
+          ],
+          [
+            "Cost variance",
+            "EV − AC",
+            "−60m",
+            "Spending more than value created"
+          ],
+          [
+            "CPI",
+            "EV ÷ AC",
+            "0.857",
+            "Each VND 1 spent creates VND 0.857 of value"
+          ],
+          [
+            "EAC",
+            "BAC ÷ CPI",
+            "about 1,400m",
+            "About 200m over budget at the current rate"
+          ],
+          [
+            "Forecast duration",
+            "Planned duration ÷ SPI",
+            "about 10 months",
+            "About 1 month late"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Measured at month 3, this leaves six months to act: cut scope, renegotiate or add experienced people, rather than paying for months of overtime at the end."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "EV needs one progress rule",
+        "text": "If people self-report \"80% done\", EV inflates. Use 0% for not started, 50% for started and 100% for accepted, and keep work items small."
       },
       {
         "type": "h2",
-        "text": "KPIs for project managers and team members"
+        "text": "A sample PM KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Weight",
+          "Formula",
+          "Scoring"
+        ],
+        "rows": [
+          [
+            "SPI",
+            "20%",
+            "EV ÷ PV",
+            "≥1.0: 100%; 0.9–0.99: 80%; <0.9: 50%"
+          ],
+          [
+            "CPI",
+            "25%",
+            "EV ÷ AC",
+            "≥1.0: 100%; 0.9–0.99: 80%; <0.9: 50%"
+          ],
+          [
+            "Milestones on time",
+            "10%",
+            "On time ÷ due",
+            "Linear"
+          ],
+          [
+            "First-pass acceptance",
+            "15%",
+            "Accepted first time ÷ submitted",
+            "Linear"
+          ],
+          [
+            "Critical defects within 30 days",
+            "10%",
+            "Count",
+            "0: 100%; 1–2: 70%; >2: 0%"
+          ],
+          [
+            "Changes formally approved",
+            "5%",
+            "Approved in writing ÷ all changes",
+            "Linear"
+          ],
+          [
+            "Team health",
+            "15%",
+            "Composite of people metrics",
+            "See below"
+          ]
+        ]
       },
       {
         "type": "p",
-        "text": "Project managers: SPI and CPI at key milestones (not just at the end), milestones met on time, sponsor or user satisfaction, and governance quality – timely reports, updated risk logs, complete meeting minutes."
-      },
-      {
-        "type": "p",
-        "text": "Team members: on-time task completion, deliverables accepted without rework, estimation accuracy (actual versus estimated effort) and feedback from the project manager and peers on collaboration."
-      },
-      {
-        "type": "p",
-        "text": "For people on several projects at once, combine project scores by share of time, with the project manager as a reviewer alongside the line manager."
+        "text": "Example: SPI 0.95 (80%), CPI 0.88 (50%), milestones 90%, first-pass 85%, one critical defect (70%), approved changes 90%, team health 60%. The score is 16 + 12.5 + 9 + 12.75 + 7 + 4.5 + 9 = 70.75."
       },
       {
         "type": "h2",
-        "text": "Applying project KPIs"
+        "text": "People KPIs in projects"
       },
       {
-        "type": "ol",
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Warning"
+        ],
+        "rows": [
+          [
+            "Overloaded members",
+            "People above 110% capacity ÷ members",
+            "Over 20% for 2 weeks"
+          ],
+          [
+            "Average overtime",
+            "Approved overtime ÷ members ÷ month",
+            "Near 40 h/month"
+          ],
+          [
+            "Attrition during the project",
+            "Leavers ÷ average members",
+            "Any key person"
+          ],
+          [
+            "Team pulse",
+            "Monthly 1–5 average",
+            "Two consecutive drops"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Deadline overtime still has limits",
+        "text": "Labour Code Article 107 caps overtime at 40 h a month and 200 h a year (300 h for listed sectors) and requires consent. Pay is at least 150%, 200% and 300% under Article 98. From tax year 2026, overtime pay is PIT-exempt under Law 109/2025/QH15. A plan that depends on sustained overtime carries legal risk from day one."
+      },
+      {
+        "type": "p",
+        "text": "Assume 8 engineers on VND 25m (26 days × 8 h, so about VND 120,200 an hour) each working 35 overtime hours a month for 4 months. That costs 8 × 35 × 4 × 120,200 × 150% ≈ VND 201.9m, before replacing two leavers."
+      },
+      {
+        "type": "h2",
+        "text": "A one-page monthly report for leadership"
+      },
+      {
+        "type": "ul",
         "items": [
-          "Set a baseline: scope, schedule and budget by work package, approved before kick-off.",
-          "Agree the definition of done and acceptance criteria for each package.",
-          "Update progress and cost weekly or fortnightly.",
-          "Calculate SPI and CPI and review risks and issues in project meetings.",
-          "Control change: every scope change goes through an approved change request and updates the baseline.",
-          "Close out: compare with plan, capture lessons learned and assess team members."
+          "PV, EV, AC, SPI, CPI, EAC and the forecast end date.",
+          "A traffic light: green at 0.95 or more, amber at 0.9–0.95, red below 0.9.",
+          "The top three open risks, with owners and dates.",
+          "New change requests, whether approved, and their cost and time impact.",
+          "People metrics: overloaded staff, average overtime, key people at risk.",
+          "One decision leadership needs to make."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In the opening case, the month-3 report would show red on CPI and amber on SPI, the right moment to renegotiate scope. A shared template also exposes PMs who report green until the last month and then go red."
+      },
+      {
+        "type": "h2",
+        "text": "Linking KPIs to reviews and bonuses"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Review at milestones, not only at the end.",
+          "Split the bonus: part at handover and part after 30–90 days live.",
+          "Give PMs and members different KPIs.",
+          "Publish the bonus rules under Article 104."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For example, take a VND 100m pool paid 40% at handover and 60% after 60 days. With a score of 70.75 in the 70–85 band paying 70%, the second part is 60m × 70% = VND 42m."
+      },
+      {
+        "type": "h2",
+        "text": "Rollout"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Standardise the work breakdown",
+            "text": "Small items, each with a cost and time estimate."
+          },
+          {
+            "title": "Agree one progress rule",
+            "text": "0–50–100 or similar, for every project."
+          },
+          {
+            "title": "Book actual cost to projects",
+            "text": "Hours, overtime and other costs coded by project as they occur."
+          },
+          {
+            "title": "Update weekly, report monthly",
+            "text": "SPI, CPI, EAC and people metrics."
+          },
+          {
+            "title": "Score at milestones and after handover",
+            "text": "Pay by the rules."
+          }
         ]
       },
       {
@@ -500,40 +861,69 @@
         "text": "Common mistakes"
       },
       {
-        "type": "ul",
-        "items": [
-          "Reporting percent complete by feel rather than acceptance.",
-          "Verbal scope changes without plan updates, so nobody knows why the project overran.",
-          "Judging project managers only on finishing on time, ignoring quality and people.",
-          "Not tracking workload, so key members burn out and leave mid-project.",
-          "Assessing project members without the project manager's input."
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Effect",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "On-time only",
+            "Losses and burnout",
+            "A balanced six-group card"
+          ],
+          [
+            "Self-reported percentages",
+            "Inflated EV",
+            "0–50–100 and small items"
+          ],
+          [
+            "Labour not coded to projects",
+            "No AC or CPI",
+            "Time by project code"
+          ],
+          [
+            "Full bonus at handover",
+            "No one owns quality afterwards",
+            "A staged bonus"
+          ],
+          [
+            "Ignoring people metrics",
+            "Key people leave mid-project",
+            "Weekly overload and overtime tracking"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Tracking projects in HrOnline 2.0"
+        "text": "Doing this on HrOnline"
       },
       {
         "type": "p",
-        "text": "HrOnline 2.0's Tasks & Projects module manages projects by phase, milestone, risk, issue and member, with project templates; tasks support dependencies and rescheduling proposals, with list, Kanban, Gantt, calendar and Workload views (accounting for shifts and leave); processes carry SLAs; and dashboards and reports export to Excel and PDF. Results can feed the KPI module, which supports project-based review periods."
+        "text": "HrOnline's task module breaks projects into items, assigns them and tracks status and workload per person. Timekeeping and requests record hours and approved overtime, and the KPI and performance module builds cards for PMs and members. Reports help HR track overload and overtime by team. EVM needs budget and cost data that you set up."
       }
     ],
     "faq": [
       {
-        "q": "What are SPI and CPI?",
-        "a": "SPI (schedule performance index) = earned value / planned value; CPI (cost performance index) = earned value / actual cost. Below 1 means behind schedule or over budget."
+        "q": "What is the most important PM KPI?",
+        "a": "There is no single one. Combine SPI, CPI, quality and team health."
       },
       {
-        "q": "Do small projects need earned value?",
-        "a": "Not necessarily. Small projects can use milestones met on time and cost variance; earned value pays off on projects with meaningful budgets and durations."
+        "q": "What are good SPI and CPI values?",
+        "a": "1.0 or more means on or ahead of plan and within cost. Below 0.9 calls for action."
       },
       {
-        "q": "How do we assess people on several projects?",
-        "a": "Combine project scores by share of time and gather input from both project managers and the line manager."
+        "q": "Do small firms need EVM?",
+        "a": "A simple version is enough: small items, the 0–50–100 rule and time logged by project."
       },
       {
-        "q": "How often should project KPIs be updated?",
-        "a": "Usually weekly or fortnightly, alongside project meetings, so variances are caught early."
+        "q": "Should the whole bonus be paid at handover?",
+        "a": "Split it, paying part after a live period, and write it into the bonus rules."
+      },
+      {
+        "q": "Is deadline overtime limited?",
+        "a": "Yes: 40 h a month and 200 h a year (300 h in listed sectors), with consent under Article 107."
       }
     ]
   }
