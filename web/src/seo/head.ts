@@ -71,6 +71,8 @@ const parentOf = (page: PageDef, locale: Locale): string | undefined => {
 };
 
 export function trailFor(page: PageDef, locale: Locale): Crumb[] {
+  // An alias URL (old agent slugs) shows its canonical page: the trail (and BreadcrumbList) names the canonical URL, never the alias.
+  if (page.alias && page.canonicalId) page = pageById(page.canonicalId) ?? page;
   const t: Crumb[] = [{ name: content(locale).ui.breadcrumbHome, path: pathOf('home', locale) }];
   if (page.kind === 'home') return t;
   const chain: PageDef[] = [];
@@ -82,6 +84,11 @@ export function trailFor(page: PageDef, locale: Locale): Crumb[] {
   for (const p of chain) t.push({ name: nameOf(p, locale), path: p.paths[locale] });
   return t;
 }
+
+/** "<title> | HROnline" only while it stays within ~65 characters (what Google shows); a longer title goes out as written,
+ *  so the brand suffix never pushes the article's own words out of the result snippet. */
+const TITLE_MAX = 65;
+const brandTitle = (t: string) => (t.length + ' | HROnline'.length <= TITLE_MAX ? `${t} | HROnline` : t);
 
 function meta(page: PageDef, locale: Locale): { title: string; description: string; shot: ShotId } {
   if (isKcKind(page.kind)) { const k = kcMeta(page, locale); return { title: k.title, description: k.description, shot: 'reportCenter' }; }
@@ -110,14 +117,14 @@ function meta(page: PageDef, locale: Locale): { title: string; description: stri
       const cat = p.insights.categories[page.param as CategoryKey];
       return { title: p.insights.categoryMeta.replace('{name}', cat.name), description: cat.desc, shot: 'home' };
     }
-    case 'article': { const a = c.articles[page.param as ArticleKey]; return { title: `${a.title} | HROnline`, description: a.description, shot: a.cover }; }
+    case 'article': { const a = c.articles[page.param as ArticleKey]; return { title: brandTitle(a.title), description: a.description, shot: a.cover }; }
     case 'privacy': return { title: c.legal.metaTitle, description: c.legal.metaDescription, shot: 'home' };
     case 'pricing': return { title: c.pricing.metaTitle, description: c.pricing.metaDescription, shot: 'payrollOverview' };
     case 'partners': return { title: c.pricing.partner.metaTitle, description: c.pricing.partner.metaDescription, shot: 'home' };
     case 'migration': return { title: c.pricing.migration.metaTitle, description: c.pricing.migration.metaDescription, shot: 'home' };
     case 'quote': return { title: c.pricing.quote.metaTitle, description: c.pricing.quote.metaDescription, shot: 'home' };
     case 'customers': return { title: p.customers.metaTitle, description: p.customers.metaDescription, shot: 'home' };
-    case 'story': { const s = c.stories[page.param as StoryKey]; return { title: `${s.title} | HROnline`, description: s.metaDescription, shot: s.cover ?? 'home' }; }
+    case 'story': { const s = c.stories[page.param as StoryKey]; return { title: brandTitle(s.title), description: s.metaDescription, shot: s.cover ?? 'home' }; }
     case 'resources': return { title: c.resources.metaTitle, description: c.resources.metaDescription, shot: 'reportCenter' };
     case 'security': return { title: c.security.metaTitle, description: c.security.metaDescription, shot: 'securitySettings' };
     case 'architecture': return { title: c.architecture.metaTitle, description: c.architecture.metaDescription, shot: 'appLauncher' };
@@ -147,10 +154,15 @@ export function visibleFaq(page: PageDef, locale: Locale): { q: string; a: strin
 const organization = () => ({
   '@type': 'Organization', '@id': `${site.url}/#organization`, name: site.brand, alternateName: site.fullName, url: site.url + '/',
   logo: `${site.url}/images/branding/hronline-logo.png`, slogan: site.tagline, foundingDate: site.legalEntity.foundingDate,
-  parentOrganization: { '@type': 'Organization', name: site.legalEntity.name, alternateName: site.legalEntity.nameEn,
+  parentOrganization: { '@type': 'Organization', '@id': `${site.url}/#legal-entity`, name: site.legalEntity.name, legalName: site.legalEntity.name,
+    alternateName: site.legalEntity.nameEn, taxID: site.legalEntity.taxCode, vatID: site.legalEntity.taxCode, foundingDate: site.legalEntity.foundingDate,
     address: { '@type': 'PostalAddress', streetAddress: site.legalEntity.streetAddress, addressLocality: site.legalEntity.addressLocality, addressCountry: site.legalEntity.addressCountry } },
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: site.contact.email, telephone: site.contact.phone, areaServed: 'VN', availableLanguage: ['vi', 'en'] }],
 });
+
+/** The person who reviews every knowledge article (shown on the article as "Thẩm định"). */
+const reviewer = (locale: Locale) => ({ '@type': 'Person', '@id': `${site.url}/#reviewer`, name: site.reviewer.name, jobTitle: site.reviewer.role[locale],
+  worksFor: { '@id': `${site.url}/#organization` } });
 
 /** The product. Prices are quoted per customer, so the Offer carries no price on purpose. */
 const software = (description: string, url: string, locale: Locale, name = 'HROnline') => ({
@@ -191,16 +203,21 @@ export function headFor(pathname: string): HeadData {
     const a = c.articles[page.param as ArticleKey];
     const body = getArticleBody(a.key, locale);
     jsonLd.push({
-      '@type': 'Article', headline: a.title, description: a.description, inLanguage: locale, datePublished: a.published, dateModified: a.updated ?? a.published,
-      author: { '@type': 'Organization', name: a.author }, publisher: { '@id': `${site.url}/#organization` },
+      '@type': 'Article', '@id': `${canonical}#article`, headline: a.title, description: a.description, inLanguage: locale, datePublished: a.published, dateModified: a.updated ?? a.published,
+      // Byline as shown on the page: compiled by the HROnline team, reviewed ("Thẩm định") by site.reviewer.
+      author: [{ '@type': 'Organization', name: a.author, url: site.url + '/', parentOrganization: { '@id': `${site.url}/#organization` } }],
+      editor: reviewer(locale), publisher: { '@id': `${site.url}/#organization` },
       image: [abs(coverSrc(a.key)), ...(body?.body ?? []).filter(b => b.type === 'figure' && b.figure).map(b => abs(figureImagePath(a.key, b.figure!.id, locale)))],
       mainEntityOfPage: canonical, articleSection: isCategory(a.category) ? c.pages.insights.categories[a.category].name : a.category,
       ...(body && { wordCount: body.body.reduce((n, b) => n + blockText(b).split(/\s+/).filter(Boolean).length, 0) }),
     });
+    // reviewedBy / lastReviewed belong to the WebPage (schema.org), not to the Article.
+    jsonLd.push({ '@type': 'WebPage', '@id': canonical, url: canonical, name: a.title, inLanguage: locale, mainEntity: { '@id': `${canonical}#article` },
+      reviewedBy: { '@id': `${site.url}/#reviewer` }, lastReviewed: a.updated ?? a.published });
   }
   if (page.kind === 'story') {
     const s = c.stories[page.param as StoryKey];
-    jsonLd.push({ '@type': 'Article', headline: s.title, description: s.metaDescription, inLanguage: locale, datePublished: s.date, author: { '@id': `${site.url}/#organization` }, publisher: { '@id': `${site.url}/#organization` }, mainEntityOfPage: canonical, ...(s.cover ? { image: abs(shotSrc(s.cover)) } : {}) });
+    jsonLd.push({ '@type': 'Article', headline: s.title, description: s.metaDescription, inLanguage: locale, datePublished: s.date, author: { '@id': `${site.url}/#organization` }, publisher: { '@id': `${site.url}/#organization` }, mainEntityOfPage: canonical, image: s.cover ? abs(shotSrc(s.cover)) : abs(`/images/og/hronline-default-${locale}.jpg`) });
   }
   if (isKcKind(page.kind)) jsonLd.push(...kcMeta(page, locale).jsonLd);
   const faq = visibleFaq(page, locale);
