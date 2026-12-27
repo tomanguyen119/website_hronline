@@ -1,0 +1,370 @@
+{
+ "key": "labor-contract-fixed-term",
+ "group": "contract",
+ "format": "docx",
+ "order": 21,
+ "laws": [
+  "labour-code-2019",
+  "circular-10-2020",
+  "min-wage-2027",
+  "decree-337-2025",
+  "foreign-workers-2026"
+ ],
+ "tools": [
+  "gross-net",
+  "insurance",
+  "severance"
+ ],
+ "articles": [
+  "employment-contract-template",
+  "employment-contract-types"
+ ],
+ "vi": {
+  "slug": "mau-hop-dong-lao-dong-xac-dinh-thoi-han",
+  "title": "Mẫu hợp đồng lao động xác định thời hạn",
+  "summary": "Hợp đồng lao động thời hạn tối đa 36 tháng với đủ nội dung bắt buộc theo Điều 21 BLLĐ 2019 và Thông tư 10/2020, cập nhật lương tối thiểu vùng 2027.",
+  "pain": "Hợp đồng là tài liệu đầu tiên thanh tra và tòa án đọc. Thiếu chế độ nâng lương, ghi sai loại hợp đồng hay ký hợp đồng thứ ba xác định thời hạn đều có thể khiến doanh nghiệp thua tranh chấp.",
+  "purpose": [
+   "Giao kết quan hệ lao động có thời hạn (dự án, thời vụ dài, nhân sự mới cần đánh giá).",
+   "Ghi đủ nội dung bắt buộc làm căn cứ trả lương, đóng bảo hiểm.",
+   "Theo dõi số lần ký để chuyển sang hợp đồng không xác định thời hạn đúng hạn."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 13–14",
+    "text": "Khái niệm và hình thức hợp đồng; hợp đồng điện tử có giá trị như văn bản."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 20",
+    "text": "Loại hợp đồng; giới hạn số lần ký xác định thời hạn."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 21; TT 10/2020/TT-BLĐTBXH, Điều 3",
+    "text": "Nội dung chủ yếu của hợp đồng."
+   },
+   {
+    "ref": "NĐ 399/2026/NĐ-CP",
+    "text": "Lương tối thiểu vùng từ 01/01/2027."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Công việc, địa điểm",
+    "note": "Ghi chức danh và nơi làm việc; nhiều địa điểm thì liệt kê đủ."
+   },
+   {
+    "name": "Mức lương",
+    "note": "Lương theo công việc hoặc chức danh, bằng tiền đồng; không thấp hơn tối thiểu vùng."
+   },
+   {
+    "name": "Phụ cấp, khoản bổ sung",
+    "note": "Ghi từng khoản – đây là căn cứ đóng BHXH nếu trả thường xuyên."
+   },
+   {
+    "name": "Chế độ nâng lương",
+    "note": "Điều kiện, thời gian xét nâng lương – nội dung bắt buộc."
+   },
+   {
+    "name": "Thời giờ làm việc",
+    "note": "Khớp nội quy và quy định ca."
+   },
+   {
+    "name": "Bảo hiểm",
+    "note": "Mức lương đóng BHXH theo Điều 31 Luật BHXH 2024."
+   },
+   {
+    "name": "Thời hạn",
+    "note": "Không quá 36 tháng; hết hạn mà vẫn làm việc, trong 30 ngày phải ký hợp đồng mới."
+   }
+  ],
+  "mistakes": [
+   "Ký liên tiếp 3 hợp đồng xác định thời hạn – từ hợp đồng thứ ba phải là không xác định thời hạn.",
+   "Ghi \"lương theo quy chế\" mà không ghi mức lương, phụ cấp, chế độ nâng lương.",
+   "Ghi lương thấp hơn lương tối thiểu vùng mới (từ 01/01/2027 theo NĐ 399/2026).",
+   "Dùng phụ lục để sửa thời hạn hợp đồng.",
+   "Không giao 01 bản cho người lao động."
+  ],
+  "faq": [
+   {
+    "q": "Hết hạn hợp đồng mà chưa ký mới thì sao?",
+    "a": "Trong 30 ngày kể từ ngày hết hạn, hai bên phải ký hợp đồng mới; nếu không ký, hợp đồng đã giao kết trở thành hợp đồng không xác định thời hạn."
+   },
+   {
+    "q": "Người lao động nước ngoài ký loại nào?",
+    "a": "Hợp đồng xác định thời hạn, thời hạn không vượt quá thời hạn giấy phép lao động; được ký nhiều lần hợp đồng xác định thời hạn."
+   },
+   {
+    "q": "Có cần báo trước khi không gia hạn?",
+    "a": "Thông báo việc hết hạn hợp đồng là thực hành tốt; với một số trường hợp (thành viên ban lãnh đạo công đoàn) phải gia hạn đến hết nhiệm kỳ."
+   }
+  ],
+  "doc": {
+   "title": "HỢP ĐỒNG LAO ĐỘNG",
+   "blocks": [
+    {
+     "p": [
+      "Số: [__]/HĐLĐ",
+      "Hôm nay, ngày [dd/mm/yyyy], tại [địa chỉ], chúng tôi gồm:"
+     ]
+    },
+    {
+     "h": "Bên A – Người sử dụng lao động",
+     "fields": [
+      "Tên doanh nghiệp",
+      "Mã số doanh nghiệp",
+      "Địa chỉ",
+      "Người đại diện, chức vụ"
+     ]
+    },
+    {
+     "h": "Bên B – Người lao động",
+     "fields": [
+      "Họ và tên",
+      "Ngày sinh",
+      "Số CCCD/hộ chiếu, ngày cấp, nơi cấp",
+      "Địa chỉ cư trú",
+      "Mã số thuế, số sổ BHXH (nếu có)"
+     ]
+    },
+    {
+     "h": "Điều 1. Công việc, địa điểm, thời hạn",
+     "fields": [
+      "Chức danh, công việc (chi tiết tại bản mô tả công việc đính kèm)",
+      "Địa điểm làm việc"
+     ]
+    },
+    {
+     "p": [
+      "Loại hợp đồng: Hợp đồng lao động xác định thời hạn [__] tháng (không quá 36 tháng), từ ngày [dd/mm/yyyy] đến ngày [dd/mm/yyyy]."
+     ]
+    },
+    {
+     "h": "Điều 2. Thời giờ làm việc, nghỉ ngơi",
+     "p": [
+      "Thời giờ làm việc: [8] giờ/ngày, [48] giờ/tuần, từ [giờ] đến [giờ]. Nghỉ hằng tuần: [ngày]. Nghỉ hằng năm: [12] ngày và thâm niên theo Điều 113–114 BLLĐ. Làm thêm giờ theo yêu cầu, có sự đồng ý của Bên B và trong giới hạn của pháp luật."
+     ]
+    },
+    {
+     "h": "Điều 3. Tiền lương, phụ cấp, các khoản bổ sung",
+     "fields": [
+      "Mức lương theo công việc/chức danh (Gross)",
+      "Phụ cấp lương",
+      "Các khoản bổ sung khác",
+      "Hình thức trả lương (chuyển khoản/tiền mặt)",
+      "Kỳ hạn trả lương (ngày [__] hằng tháng)",
+      "Chế độ nâng bậc, nâng lương"
+     ]
+    },
+    {
+     "h": "Điều 4. Bảo hiểm và phúc lợi",
+     "p": [
+      "Bên A đóng BHXH, BHYT, BHTN cho Bên B theo quy định; Bên B đóng phần của mình qua khấu trừ lương. Các phúc lợi khác theo quy chế của Bên A."
+     ]
+    },
+    {
+     "h": "Điều 5. Đào tạo, nâng cao trình độ",
+     "p": [
+      "Quyền, nghĩa vụ đào tạo theo quy chế đào tạo; trường hợp Bên A chi phí đào tạo, hai bên ký hợp đồng đào tạo riêng theo Điều 62 BLLĐ."
+     ]
+    },
+    {
+     "h": "Điều 6. Quyền và nghĩa vụ của hai bên",
+     "p": [
+      "Bên B thực hiện công việc theo hợp đồng, chấp hành nội quy, bảo mật thông tin. Bên A bảo đảm việc làm, trả lương đầy đủ, đúng hạn, bảo đảm an toàn, vệ sinh lao động."
+     ]
+    },
+    {
+     "h": "Điều 7. Chấm dứt hợp đồng",
+     "p": [
+      "Việc chấm dứt hợp đồng, thời hạn báo trước và trợ cấp thực hiện theo Điều 34–48 BLLĐ 2019."
+     ]
+    },
+    {
+     "h": "Điều 8. Điều khoản thi hành",
+     "p": [
+      "Hợp đồng lập thành 02 bản có giá trị như nhau, mỗi bên giữ 01 bản. Những vấn đề chưa thỏa thuận thực hiện theo pháp luật lao động và nội quy của Bên A."
+     ],
+     "sign": [
+      "NGƯỜI LAO ĐỘNG",
+      "NGƯỜI SỬ DỤNG LAO ĐỘNG"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "fixed-term-labour-contract-template",
+  "title": "Fixed-term labour contract template",
+  "summary": "A labour contract of up to 36 months with all mandatory content under Art. 21 of the Labour Code and Circular 10/2020, updated for the 2027 minimum wage.",
+  "pain": "The contract is the first document inspectors and courts read. No raise regime, the wrong contract type or a third fixed-term contract can lose you a dispute.",
+  "purpose": [
+   "Create a fixed-term employment (projects, long seasons, new staff to be assessed).",
+   "Record mandatory content as the basis for pay and insurance.",
+   "Track renewals so the switch to indefinite happens on time."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 13–14",
+    "text": "Definition and form; e-contracts are as valid as written ones."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 20",
+    "text": "Contract types; limit on consecutive fixed terms."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 21; Circular 10/2020, Art. 3",
+    "text": "Mandatory content."
+   },
+   {
+    "ref": "Decree 399/2026/ND-CP",
+    "text": "Regional minimum wage from 01/01/2027."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Job, workplace",
+    "note": "Title and place of work; list every place if several."
+   },
+   {
+    "name": "Wage",
+    "note": "Job or title wage in VND; not below the regional minimum."
+   },
+   {
+    "name": "Allowances, supplements",
+    "note": "List each item – regular items are insurable."
+   },
+   {
+    "name": "Raise regime",
+    "note": "Conditions and timing of pay reviews – mandatory content."
+   },
+   {
+    "name": "Working time",
+    "note": "Consistent with the work rules and shift policy."
+   },
+   {
+    "name": "Insurance",
+    "note": "Insurable salary under Art. 31 of the 2024 Social Insurance Law."
+   },
+   {
+    "name": "Term",
+    "note": "No more than 36 months; if work continues after expiry, a new contract within 30 days."
+   }
+  ],
+  "mistakes": [
+   "Three fixed-term contracts in a row – the third must be indefinite.",
+   "“Pay per company policy” with no wage, allowances or raise regime.",
+   "A wage below the new regional minimum (from 01/01/2027 under Decree 399/2026).",
+   "Using an annex to change the contract term.",
+   "Not giving the employee an original."
+  ],
+  "faq": [
+   {
+    "q": "What if the contract expires without renewal?",
+    "a": "Within 30 days of expiry the parties must sign a new contract; otherwise the existing one becomes indefinite."
+   },
+   {
+    "q": "Which type for foreign employees?",
+    "a": "Fixed-term, not longer than the work permit; repeated fixed terms are allowed."
+   },
+   {
+    "q": "Must we give notice of non-renewal?",
+    "a": "Notifying expiry is good practice; in some cases (union leadership members) the contract must be extended to the end of the term."
+   }
+  ],
+  "doc": {
+   "title": "LABOUR CONTRACT",
+   "blocks": [
+    {
+     "p": [
+      "No.: [__]/HDLD",
+      "On [dd/mm/yyyy], at [address], the parties are:"
+     ]
+    },
+    {
+     "h": "Party A – Employer",
+     "fields": [
+      "Company name",
+      "Enterprise code",
+      "Address",
+      "Representative, title"
+     ]
+    },
+    {
+     "h": "Party B – Employee",
+     "fields": [
+      "Full name",
+      "Date of birth",
+      "ID/passport no., date and place of issue",
+      "Residence",
+      "Tax code, social-insurance no. (if any)"
+     ]
+    },
+    {
+     "h": "Article 1. Job, workplace, term",
+     "fields": [
+      "Title and job (detailed in the attached job description)",
+      "Workplace"
+     ]
+    },
+    {
+     "p": [
+      "Contract type: fixed-term labour contract of [__] months (36 months at most), from [dd/mm/yyyy] to [dd/mm/yyyy]."
+     ]
+    },
+    {
+     "h": "Article 2. Working time and rest",
+     "p": [
+      "Working time: [8] hours a day, [48] hours a week, from [time] to [time]. Weekly rest: [day]. Annual leave: [12] days plus seniority days under Art. 113–114 of the Labour Code. Overtime on request, with Party B’s consent and within legal limits."
+     ]
+    },
+    {
+     "h": "Article 3. Wage, allowances and supplements",
+     "fields": [
+      "Job/title wage (gross)",
+      "Wage allowances",
+      "Other supplements",
+      "Payment method (transfer/cash)",
+      "Pay date ([__] of each month)",
+      "Grade and pay-raise regime"
+     ]
+    },
+    {
+     "h": "Article 4. Insurance and benefits",
+     "p": [
+      "Party A pays social, health and unemployment insurance for Party B as required; Party B’s share is deducted from pay. Other benefits per Party A’s policies."
+     ]
+    },
+    {
+     "h": "Article 5. Training",
+     "p": [
+      "Training rights and duties per the training policy; where Party A funds training, the parties sign a separate training contract under Art. 62 of the Labour Code."
+     ]
+    },
+    {
+     "h": "Article 6. Rights and obligations",
+     "p": [
+      "Party B performs the job, follows the work rules and keeps information confidential. Party A provides the work, pays fully and on time and ensures occupational safety and health."
+     ]
+    },
+    {
+     "h": "Article 7. Termination",
+     "p": [
+      "Termination, notice and allowances follow Articles 34–48 of the Labour Code 2019."
+     ]
+    },
+    {
+     "h": "Article 8. Final provisions",
+     "p": [
+      "Made in 02 originals of equal value, one for each party. Matters not agreed follow labour law and Party A’s work rules."
+     ],
+     "sign": [
+      "EMPLOYEE",
+      "EMPLOYER"
+     ]
+    }
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

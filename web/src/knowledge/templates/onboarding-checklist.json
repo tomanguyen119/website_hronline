@@ -1,0 +1,304 @@
+{
+ "key": "onboarding-checklist",
+ "group": "onboarding",
+ "format": "xlsx",
+ "order": 30,
+ "laws": [
+  "labour-code-2019",
+  "social-insurance-law-2024",
+  "osh-law-2015",
+  "data-protection-law-2025"
+ ],
+ "tools": [],
+ "articles": [
+  "employee-onboarding-30-60-90",
+  "new-hire-orientation-training",
+  "employee-file-checklist"
+ ],
+ "vi": {
+  "slug": "checklist-onboarding-nhan-vien-moi",
+  "title": "Checklist hội nhập nhân viên mới (onboarding)",
+  "summary": "Danh sách việc trước ngày đầu, tuần đầu và 30–60–90 ngày: giấy tờ, tài khoản, bảo hiểm, huấn luyện an toàn, mục tiêu thử việc – có người phụ trách và hạn.",
+  "pain": "Nhân viên mới đến ngày đầu không có máy tính, không ai đón, hai tuần sau vẫn chưa được báo tăng BHXH. Phần lớn nghỉ việc sớm xảy ra trong 90 ngày đầu vì trải nghiệm này.",
+  "purpose": [
+   "Không bỏ sót thủ tục pháp lý: hợp đồng, BHXH, mã số thuế, huấn luyện an toàn.",
+   "Phân công rõ HR – IT – quản lý – người hướng dẫn.",
+   "Đặt mục tiêu 30–60–90 ngày để đánh giá thử việc có căn cứ."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 16",
+    "text": "Cung cấp thông tin cho người lao động về công việc, điều kiện làm việc, nội quy."
+   },
+   {
+    "ref": "Luật ATVSLĐ 2015, Điều 14",
+    "text": "Huấn luyện an toàn, vệ sinh lao động khi tuyển dụng."
+   },
+   {
+    "ref": "Luật BHXH 2024",
+    "text": "Báo tăng lao động, đóng BHXH đúng thời hạn."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Giai đoạn",
+    "note": "Trước ngày đầu / Ngày đầu / Tuần đầu / 30 / 60 / 90 ngày."
+   },
+   {
+    "name": "Người phụ trách",
+    "note": "Mỗi việc một người chịu trách nhiệm."
+   },
+   {
+    "name": "Hạn hoàn thành",
+    "note": "Ngày cụ thể, không ghi \"sớm\"."
+   },
+   {
+    "name": "Trạng thái",
+    "note": "Chưa làm / Đang làm / Xong."
+   }
+  ],
+  "mistakes": [
+   "Gửi checklist nhưng không ai theo dõi trạng thái.",
+   "Bỏ quên huấn luyện an toàn với nhân viên văn phòng.",
+   "Thu bản gốc bằng cấp, CCCD của người lao động – bị cấm theo Điều 17 BLLĐ."
+  ],
+  "faq": [
+   {
+    "q": "Có được giữ bản gốc giấy tờ của nhân viên không?",
+    "a": "Không. Điều 17 BLLĐ cấm giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động; chỉ lưu bản sao."
+   }
+  ],
+  "sheet": {
+   "name": "Onboarding",
+   "cols": [
+    "Giai đoạn",
+    "Việc cần làm",
+    "Phụ trách",
+    "Hạn",
+    "Trạng thái",
+    "Ghi chú"
+   ],
+   "rows": [
+    [
+     "Trước ngày đầu",
+     "Gửi thư chào mừng, lịch ngày đầu",
+     "HR",
+     "D-3",
+     "Xong",
+     ""
+    ],
+    [
+     "Trước ngày đầu",
+     "Chuẩn bị máy tính, email, tài khoản phần mềm",
+     "IT",
+     "D-1",
+     "Đang làm",
+     ""
+    ],
+    [
+     "Ngày đầu",
+     "Ký hợp đồng, nhận hồ sơ (bản sao)",
+     "HR",
+     "D0",
+     "",
+     ""
+    ],
+    [
+     "Ngày đầu",
+     "Giới thiệu nội quy, văn hóa, an toàn lao động",
+     "HR",
+     "D0",
+     "",
+     ""
+    ],
+    [
+     "Tuần đầu",
+     "Báo tăng BHXH, đăng ký MST/người phụ thuộc",
+     "C&B",
+     "D+5",
+     "",
+     ""
+    ],
+    [
+     "Tuần đầu",
+     "Thống nhất mục tiêu 30–60–90 ngày",
+     "Quản lý",
+     "D+5",
+     "",
+     ""
+    ],
+    [
+     "30 ngày",
+     "Check-in 1:1, phản hồi hai chiều",
+     "Quản lý",
+     "D+30",
+     "",
+     ""
+    ],
+    [
+     "60 ngày",
+     "Đánh giá giữa kỳ thử việc",
+     "Quản lý + HR",
+     "D+55",
+     "",
+     ""
+    ],
+    [
+     "90 ngày",
+     "Khảo sát trải nghiệm onboarding",
+     "HR",
+     "D+90",
+     "",
+     ""
+    ]
+   ],
+   "notes": [
+    "D0 = ngày nhận việc. Không thu bản chính giấy tờ tùy thân, văn bằng của người lao động (BLLĐ 2019 Điều 17)."
+   ]
+  }
+ },
+ "en": {
+  "slug": "employee-onboarding-checklist",
+  "title": "New-hire onboarding checklist",
+  "summary": "Tasks before day one, in week one and at 30–60–90 days: documents, accounts, insurance, safety training, probation goals – each with an owner and a deadline.",
+  "pain": "A new hire arrives without a laptop, nobody meets them, and two weeks later insurance still has not been registered. Most early leavers quit in the first 90 days because of experiences like this.",
+  "purpose": [
+   "Cover every legal step: contract, insurance, tax code, safety training.",
+   "Split work clearly between HR, IT, manager and buddy.",
+   "Set 30–60–90-day goals so the probation review has a basis."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 16",
+    "text": "Inform the employee about the job, conditions and work rules."
+   },
+   {
+    "ref": "OSH Law 2015, Art. 14",
+    "text": "Safety and health training on hiring."
+   },
+   {
+    "ref": "Social Insurance Law 2024",
+    "text": "Register joiners and pay contributions on time."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Stage",
+    "note": "Before day one / Day one / Week one / 30 / 60 / 90 days."
+   },
+   {
+    "name": "Owner",
+    "note": "One accountable person per task."
+   },
+   {
+    "name": "Deadline",
+    "note": "A real date, not “asap”."
+   },
+   {
+    "name": "Status",
+    "note": "To do / In progress / Done."
+   }
+  ],
+  "mistakes": [
+   "Sending the checklist but nobody tracks it.",
+   "Forgetting safety training for office staff.",
+   "Keeping original diplomas or ID cards – prohibited by Art. 17 of the Labour Code."
+  ],
+  "faq": [
+   {
+    "q": "May we keep employees’ original documents?",
+    "a": "No. Article 17 prohibits keeping originals of ID papers, diplomas and certificates; keep copies only."
+   }
+  ],
+  "sheet": {
+   "name": "Onboarding",
+   "cols": [
+    "Stage",
+    "Task",
+    "Owner",
+    "Due",
+    "Status",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Before day one",
+     "Send welcome email and day-one schedule",
+     "HR",
+     "D-3",
+     "Done",
+     ""
+    ],
+    [
+     "Before day one",
+     "Prepare laptop, email, software accounts",
+     "IT",
+     "D-1",
+     "In progress",
+     ""
+    ],
+    [
+     "Day one",
+     "Sign contract, collect file (copies)",
+     "HR",
+     "D0",
+     "",
+     ""
+    ],
+    [
+     "Day one",
+     "Introduce work rules, culture, safety",
+     "HR",
+     "D0",
+     "",
+     ""
+    ],
+    [
+     "Week one",
+     "Register social insurance, tax code/dependants",
+     "C&B",
+     "D+5",
+     "",
+     ""
+    ],
+    [
+     "Week one",
+     "Agree 30–60–90-day goals",
+     "Manager",
+     "D+5",
+     "",
+     ""
+    ],
+    [
+     "30 days",
+     "1:1 check-in, two-way feedback",
+     "Manager",
+     "D+30",
+     "",
+     ""
+    ],
+    [
+     "60 days",
+     "Mid-probation review",
+     "Manager + HR",
+     "D+55",
+     "",
+     ""
+    ],
+    [
+     "90 days",
+     "Onboarding experience survey",
+     "HR",
+     "D+90",
+     "",
+     ""
+    ]
+   ],
+   "notes": [
+    "D0 = start date. Do not keep originals of ID papers or diplomas (Labour Code 2019, Art. 17)."
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

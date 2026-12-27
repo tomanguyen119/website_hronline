@@ -1,0 +1,277 @@
+{
+ "key": "probation-contract",
+ "group": "contract",
+ "format": "docx",
+ "order": 20,
+ "laws": [
+  "labour-code-2019",
+  "decree-158-2025",
+  "circular-10-2020"
+ ],
+ "tools": [
+  "gross-net",
+  "insurance"
+ ],
+ "articles": [
+  "probation-rules",
+  "probation-evaluation-template"
+ ],
+ "vi": {
+  "slug": "mau-hop-dong-thu-viec",
+  "title": "Mẫu hợp đồng thử việc 2027",
+  "summary": "Hợp đồng thử việc riêng với thời gian, lương thử việc (≥ 85%), nội dung công việc và cách kết thúc thử việc đúng Điều 24–27 BLLĐ 2019.",
+  "pain": "Thử việc là giai đoạn xảy ra tranh chấp nhiều nhất: thử việc hai lần, quá 60 ngày với vị trí không quản lý, lương thử việc 70%, hoặc hết thử việc mà không thông báo kết quả.",
+  "purpose": [
+   "Thỏa thuận thử việc bằng hợp đồng riêng (hoặc ghi trong hợp đồng lao động).",
+   "Xác định rõ tiêu chí đánh giá để kết thúc thử việc minh bạch.",
+   "Phân định nghĩa vụ BHXH: hợp đồng thử việc riêng không thuộc diện đóng theo NĐ 158/2025."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 24",
+    "text": "Thỏa thuận thử việc; không áp dụng với hợp đồng dưới 1 tháng."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 25",
+    "text": "Tối đa 180 ngày (quản lý doanh nghiệp), 60 ngày (cao đẳng trở lên), 30 ngày (trung cấp, kỹ thuật), 6 ngày làm việc (công việc khác)."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 26–27",
+    "text": "Lương thử việc ≥ 85%; thông báo kết quả khi kết thúc; mỗi bên được hủy thỏa thuận thử việc không cần báo trước."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Thời gian thử việc",
+    "note": "Đếm theo ngày, không vượt giới hạn Điều 25; chỉ thử việc một lần cho một công việc."
+   },
+   {
+    "name": "Lương thử việc",
+    "note": "Ít nhất 85% lương chính thức; ghi số tiền cụ thể."
+   },
+   {
+    "name": "Tiêu chí đánh giá",
+    "note": "Gắn với JD: kết quả, kỹ năng, tuân thủ."
+   },
+   {
+    "name": "Kết thúc thử việc",
+    "note": "Thông báo kết quả; đạt thì ký hợp đồng lao động ngay."
+   }
+  ],
+  "mistakes": [
+   "Thử việc hai lần cho cùng một công việc.",
+   "Lương thử việc thấp hơn 85%.",
+   "Hết thử việc mà không thông báo kết quả – người lao động tiếp tục làm thì coi như hợp đồng lao động đã giao kết.",
+   "Áp thời gian 60 ngày cho mọi vị trí."
+  ],
+  "faq": [
+   {
+    "q": "Thử việc có phải đóng BHXH không?",
+    "a": "Nếu ký hợp đồng thử việc riêng: theo NĐ 158/2025, không thuộc diện đóng BHXH bắt buộc. Nếu thử việc ghi trong hợp đồng lao động: đóng từ tháng giao kết."
+   },
+   {
+    "q": "Có được kéo dài thử việc không?",
+    "a": "Không được thử việc quá thời gian tối đa của Điều 25 và chỉ thử việc một lần cho một công việc."
+   },
+   {
+    "q": "Thử việc có được tính phép năm không?",
+    "a": "Có, nếu tiếp tục làm việc sau thử việc thì thời gian thử việc được tính để tính phép năm."
+   }
+  ],
+  "doc": {
+   "title": "HỢP ĐỒNG THỬ VIỆC",
+   "blocks": [
+    {
+     "p": [
+      "Số: [__]/HĐTV"
+     ]
+    },
+    {
+     "h": "Bên A – Người sử dụng lao động",
+     "fields": [
+      "Tên doanh nghiệp",
+      "Địa chỉ",
+      "Người đại diện"
+     ]
+    },
+    {
+     "h": "Bên B – Người lao động",
+     "fields": [
+      "Họ và tên",
+      "Ngày sinh",
+      "Số CCCD",
+      "Địa chỉ"
+     ]
+    },
+    {
+     "h": "Điều 1. Công việc thử việc",
+     "fields": [
+      "Chức danh",
+      "Địa điểm làm việc",
+      "Quản lý hướng dẫn"
+     ]
+    },
+    {
+     "h": "Điều 2. Thời gian thử việc",
+     "p": [
+      "Từ ngày [dd/mm/yyyy] đến ngày [dd/mm/yyyy] ([__] ngày, không quá thời gian tối đa tại Điều 25 BLLĐ 2019)."
+     ]
+    },
+    {
+     "h": "Điều 3. Tiền lương thử việc",
+     "fields": [
+      "Mức lương thử việc (≥ 85% lương chính thức)",
+      "Lương chính thức dự kiến",
+      "Kỳ hạn trả lương"
+     ]
+    },
+    {
+     "h": "Điều 4. Tiêu chí đánh giá",
+     "p": [
+      "[Kết quả công việc, kỹ năng, mức độ tuân thủ – chi tiết tại phiếu đánh giá thử việc.]"
+     ]
+    },
+    {
+     "h": "Điều 5. Kết thúc thử việc",
+     "p": [
+      "Bên A thông báo kết quả thử việc khi kết thúc. Đạt yêu cầu: hai bên giao kết hợp đồng lao động. Trong thời gian thử việc, mỗi bên có quyền hủy bỏ thỏa thuận thử việc mà không cần báo trước và không phải bồi thường."
+     ],
+     "sign": [
+      "NGƯỜI LAO ĐỘNG",
+      "NGƯỜI SỬ DỤNG LAO ĐỘNG"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "probation-contract-template",
+  "title": "Probation contract template (2027)",
+  "summary": "A separate probation contract with length, probation pay (≥ 85%), the job and how probation ends, in line with Art. 24–27 of the Labour Code.",
+  "pain": "Probation is where most disputes arise: a second probation, 60 days for a non-managerial role, 70% pay, or probation ending with no result notified.",
+  "purpose": [
+   "Agree probation in a separate contract (or within the labour contract).",
+   "Set clear criteria so probation ends transparently.",
+   "Clarify insurance: a separate probation contract is not covered under Decree 158/2025."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 24",
+    "text": "Probation agreement; not for contracts under 1 month."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 25",
+    "text": "At most 180 days (enterprise managers), 60 (college degree+), 30 (intermediate/technical), 6 working days (other jobs)."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 26–27",
+    "text": "Probation pay ≥ 85%; result notified at the end; either party may cancel without notice."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Probation length",
+    "note": "In days, within Art. 25; only one probation per job."
+   },
+   {
+    "name": "Probation pay",
+    "note": "At least 85% of the regular wage; state the amount."
+   },
+   {
+    "name": "Criteria",
+    "note": "Linked to the JD: results, skills, compliance."
+   },
+   {
+    "name": "End of probation",
+    "note": "Notify the result; if passed, sign the labour contract at once."
+   }
+  ],
+  "mistakes": [
+   "Two probations for the same job.",
+   "Probation pay below 85%.",
+   "No result notified – if the employee keeps working, a labour contract is deemed concluded.",
+   "60 days for every role."
+  ],
+  "faq": [
+   {
+    "q": "Does probation attract social insurance?",
+    "a": "For a separate probation contract: not covered under Decree 158/2025. If probation is in the labour contract: contributions start from that month."
+   },
+   {
+    "q": "Can probation be extended?",
+    "a": "Not beyond the Art. 25 maximum, and only once per job."
+   },
+   {
+    "q": "Does probation count for annual leave?",
+    "a": "Yes, if the employee stays on after probation."
+   }
+  ],
+  "doc": {
+   "title": "PROBATION CONTRACT",
+   "blocks": [
+    {
+     "p": [
+      "No.: [__]/HDTV"
+     ]
+    },
+    {
+     "h": "Party A – Employer",
+     "fields": [
+      "Company name",
+      "Address",
+      "Representative"
+     ]
+    },
+    {
+     "h": "Party B – Employee",
+     "fields": [
+      "Full name",
+      "Date of birth",
+      "ID no.",
+      "Address"
+     ]
+    },
+    {
+     "h": "Article 1. Job",
+     "fields": [
+      "Title",
+      "Workplace",
+      "Supervisor"
+     ]
+    },
+    {
+     "h": "Article 2. Probation period",
+     "p": [
+      "From [dd/mm/yyyy] to [dd/mm/yyyy] ([__] days, within the maximum of Art. 25 of the Labour Code 2019)."
+     ]
+    },
+    {
+     "h": "Article 3. Probation pay",
+     "fields": [
+      "Probation wage (≥ 85% of the regular wage)",
+      "Expected regular wage",
+      "Pay date"
+     ]
+    },
+    {
+     "h": "Article 4. Criteria",
+     "p": [
+      "[Results, skills, compliance – detailed in the probation review form.]"
+     ]
+    },
+    {
+     "h": "Article 5. End of probation",
+     "p": [
+      "Party A notifies the result at the end. If passed, the parties sign a labour contract. During probation either party may cancel the agreement without notice or compensation."
+     ],
+     "sign": [
+      "EMPLOYEE",
+      "EMPLOYER"
+     ]
+    }
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}
