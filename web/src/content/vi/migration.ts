@@ -60,6 +60,7 @@ export const migration = {
   terms: [
     'Miễn phí chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát.',
     'Áp dụng khi doanh nghiệp đăng ký sử dụng HROnline.',
+    'Chương trình áp dụng lâu dài, không giới hạn thời gian.',
     'Dữ liệu cần ở dạng xuất được (Excel/CSV hoặc file xuất của hệ thống).',
     'Chi tiết trao đổi khi khảo sát.',
   ],

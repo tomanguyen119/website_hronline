@@ -55,6 +55,7 @@ export const migration: MigrationContent = {
   terms: [
     'No migration fee within the scope agreed at the data review.',
     'Applies when your business subscribes to HROnline.',
+    'An ongoing programme with no end date.',
     'Your data must be exportable (Excel/CSV or the system’s export file).',
     'Details are agreed at the data review.',
   ],
