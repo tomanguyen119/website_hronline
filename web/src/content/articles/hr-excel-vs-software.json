@@ -17,10 +17,10 @@
   "vi": {
     "slug": "phan-mem-quan-ly-nhan-su-excel",
     "title": "Quản lý nhân sự bằng Excel hay phần mềm: khi nào nên chuyển đổi và cách chuyển",
-    "description": "Excel hay phần mềm nhân sự: ưu nhược điểm, 8 dấu hiệu nên chuyển, cách tổ chức file Excel nếu chưa chuyển, quy trình chuyển dữ liệu 5 bước và lỗi cần tránh.",
+    "description": "Excel hay phần mềm nhân sự: ưu nhược điểm, 8 dấu hiệu nên chuyển, cách tổ chức Excel an toàn nếu chưa chuyển, quy trình chuyển dữ liệu 5 bước.",
     "category": "digital",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 8,
+    "readingMinutes": 10,
     "body": [
       {
         "type": "p",
@@ -129,6 +129,47 @@
             }
           ]
         }
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào Excel vẫn là lựa chọn hợp lý?"
+      },
+      {
+        "type": "p",
+        "text": "Không phải doanh nghiệp nào cũng cần chuyển ngay. Excel vẫn hợp lý khi:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điều kiện",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Dưới khoảng 20–30 người, một địa điểm",
+            "Văn phòng tư vấn, cửa hàng nhỏ"
+          ],
+          [
+            "Lương cố định, ít phụ cấp, ít làm thêm giờ",
+            "Nhân viên văn phòng giờ hành chính"
+          ],
+          [
+            "Một người phụ trách, có người dự phòng hiểu file",
+            "Kế toán và giám đốc cùng nắm"
+          ],
+          [
+            "Biến động nhân sự thấp",
+            "Vài người vào, nghỉ mỗi năm"
+          ],
+          [
+            "File đã được tổ chức theo nguyên tắc ở phần dưới",
+            "Có sheet tham số, khóa công thức, lưu bản chốt"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngược lại, một công ty 30 người nhưng có ba ca, làm thêm giờ nhiều và lương khoán sản phẩm có thể cần phần mềm sớm hơn một công ty 80 người làm giờ hành chính."
       },
       {
         "type": "h2",
@@ -276,6 +317,47 @@
       },
       {
         "type": "h2",
+        "text": "Những gì không nên chuyển và nên lưu lại"
+      },
+      {
+        "type": "p",
+        "text": "Không phải mọi dữ liệu trong file Excel cũ đều cần đưa vào hệ thống mới. Chuyển quá nhiều làm kéo dài thời gian làm sạch; chuyển quá ít làm mất căn cứ tra cứu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại dữ liệu",
+          "Gợi ý"
+        ],
+        "rows": [
+          [
+            "Nhân viên đang làm việc, hợp đồng hiện hành",
+            "Chuyển đầy đủ"
+          ],
+          [
+            "Lương hiện hành, người phụ thuộc, số dư phép",
+            "Chuyển đầy đủ, đối chiếu từng người"
+          ],
+          [
+            "Lịch sử lương các năm trước",
+            "Chuyển tóm tắt hoặc lưu file chỉ đọc"
+          ],
+          [
+            "Nhân viên đã nghỉ việc",
+            "Lưu file chỉ đọc theo thời hạn lưu trữ; chuyển nếu cần cho báo cáo"
+          ],
+          [
+            "Ghi chú cá nhân, cột tự tạo không rõ mục đích",
+            "Không chuyển; xóa nếu không còn mục đích xử lý"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Việc xóa dữ liệu không còn mục đích cũng là một yêu cầu của nguyên tắc bảo vệ dữ liệu cá nhân, chứ không chỉ là dọn dẹp."
+      },
+      {
+        "type": "h2",
         "text": "Quy trình chuyển dữ liệu từ Excel sang phần mềm"
       },
       {
@@ -370,6 +452,39 @@
       },
       {
         "type": "h2",
+        "text": "30 ngày đầu sau khi chuyển"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời điểm",
+          "Việc cần làm"
+        ],
+        "rows": [
+          [
+            "Tuần 1",
+            "Mở ứng dụng di động cho nhân viên; hướng dẫn xem bảng công, gửi đơn nghỉ; người dùng nòng cốt hỗ trợ tại chỗ"
+          ],
+          [
+            "Tuần 2",
+            "Ngừng nhận đơn giấy; quản lý duyệt đơn trên hệ thống"
+          ],
+          [
+            "Tuần 3",
+            "Kiểm tra bảng công trước ngày chốt, xử lý các ca, quy tắc chưa đúng"
+          ],
+          [
+            "Tuần 4",
+            "Chạy kỳ lương đầu tiên chỉ trên hệ thống; phát hành phiếu lương điện tử; tổng hợp câu hỏi của nhân viên"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau kỳ lương đầu, so lại các chỉ số đã ghi ở bước ước tính thời gian: số giờ chốt lương, số phiếu điều chỉnh, số câu hỏi của nhân viên. Đây là bằng chứng để ban giám đốc thấy giá trị của việc chuyển đổi, và cũng là cách phát hiện quy tắc nào cần cấu hình lại."
+      },
+      {
+        "type": "h2",
         "text": "Sai lầm thường gặp khi chuyển đổi"
       },
       {
@@ -432,10 +547,10 @@
   "en": {
     "slug": "hr-excel-vs-software",
     "title": "Managing HR in Excel or software: when to switch and how to migrate",
-    "description": "Excel or HR software: pros and cons, eight signs it is time to switch, how to structure Excel safely if you stay, a five-step migration and mistakes to avoid.",
+    "description": "Excel or HR software: pros and cons, eight signs it is time to switch, how to keep Excel safe if you stay, a five-step migration and mistakes to avoid.",
     "category": "digital",
     "author": "HROnline Team",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "body": [
       {
         "type": "p",
@@ -544,6 +659,43 @@
             }
           ]
         }
+      },
+      {
+        "type": "h2",
+        "text": "When Excel is still reasonable"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Condition",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Under about 20–30 staff on one site",
+            "A consultancy or small shop"
+          ],
+          [
+            "Fixed pay, few allowances, little overtime",
+            "Office hours"
+          ],
+          [
+            "One owner plus a backup who knows the file",
+            "Accountant and director"
+          ],
+          [
+            "Low turnover",
+            "A few joiners and leavers a year"
+          ],
+          [
+            "A file organised as described below",
+            "Parameter sheet, locked formulas, closed copies"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A 30-person firm with three shifts, heavy overtime and piece rates may need software sooner than an 80-person office."
       },
       {
         "type": "h2",
@@ -683,6 +835,39 @@
       },
       {
         "type": "h2",
+        "text": "What not to migrate"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data",
+          "Suggestion"
+        ],
+        "rows": [
+          [
+            "Current staff and contracts",
+            "Migrate fully"
+          ],
+          [
+            "Current pay, dependants, leave balances",
+            "Migrate and check person by person"
+          ],
+          [
+            "Past years' pay history",
+            "Summarise or keep read-only"
+          ],
+          [
+            "Leavers",
+            "Keep read-only for the retention period"
+          ],
+          [
+            "Personal notes, unexplained columns",
+            "Do not migrate; delete if no purpose remains"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
         "text": "A five-step migration"
       },
       {
@@ -770,6 +955,39 @@
             "Equal"
           ]
         ]
+      },
+      {
+        "type": "h2",
+        "text": "The first 30 days"
+      },
+      {
+        "type": "table",
+        "head": [
+          "When",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Week 1",
+            "Open the mobile app and show staff timesheets and leave requests, with power users on site"
+          ],
+          [
+            "Week 2",
+            "Stop accepting paper; managers approve in the system"
+          ],
+          [
+            "Week 3",
+            "Check timesheets before cut-off and fix shift rules"
+          ],
+          [
+            "Week 4",
+            "First system-only payroll, e-payslips, collect questions"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then compare close time, corrections and staff queries with your baseline. That is your evidence of value."
       },
       {
         "type": "h2",

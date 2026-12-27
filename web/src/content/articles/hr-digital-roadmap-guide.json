@@ -1,0 +1,1331 @@
+{
+  "key": "hr-digital-roadmap-guide",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "cover": "hrDashboard",
+  "modules": [
+    "core-hr",
+    "workflow",
+    "analytics",
+    "mobile"
+  ],
+  "related": [
+    "hr-digital-transformation",
+    "hr-excel-vs-software",
+    "choosing-hr-software",
+    "digital-approval-workflows",
+    "electronic-payslips"
+  ],
+  "vi": {
+    "slug": "cam-nang-lo-trinh-chuyen-doi-so-nhan-su-cho-sme",
+    "title": "Cẩm nang lộ trình chuyển đổi số nhân sự cho doanh nghiệp vừa và nhỏ",
+    "description": "Lộ trình chuyển đổi số nhân sự cho SME: chẩn đoán, chuẩn hóa dữ liệu, số hóa chấm công và lương, quy trình duyệt, tự phục vụ, chọn phần mềm, chuyển dữ liệu và đo hiệu quả.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 16,
+    "body": [
+      {
+        "type": "p",
+        "text": "Phòng nhân sự của một doanh nghiệp 150 người có thể đang dùng cùng lúc: một file Excel hồ sơ nhân viên, một file chấm công xuất từ máy vân tay, một file tính lương do kế toán giữ, một nhóm chat để duyệt đơn nghỉ phép, và một tủ hồ sơ giấy cho hợp đồng. Mỗi tháng, HR mất vài ngày chỉ để đối chiếu các file này với nhau. Khi ban giám đốc hỏi “tỷ lệ nghỉ việc quý này bao nhiêu”, câu trả lời phải đợi đến tuần sau. Chuyển đổi số nhân sự không bắt đầu từ việc mua phần mềm, mà từ việc nhận ra phần lớn thời gian của HR đang dành cho chuyển dữ liệu từ nơi này sang nơi khác."
+      },
+      {
+        "type": "p",
+        "text": "Cẩm nang này đưa ra một lộ trình chuyển đổi số nhân sự thực tế cho doanh nghiệp vừa và nhỏ, chia thành 6 giai đoạn, từ chẩn đoán hiện trạng đến phân tích dữ liệu. Mỗi giai đoạn có mục tiêu, đầu ra, chỉ số đo lường và những lưu ý pháp lý về hợp đồng điện tử, giao dịch điện tử và bảo vệ dữ liệu cá nhân. Cẩm nang cũng hướng dẫn cách chọn phần mềm, chuyển dữ liệu, quản lý thay đổi và tính toán hiệu quả bằng ví dụ cụ thể."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chuyển đổi số là thay đổi cách làm việc",
+        "text": "Phần mềm chỉ là công cụ. Nếu quy trình duyệt đơn hiện tại có năm cấp ký không cần thiết, đưa nó lên phần mềm chỉ giúp sai nhanh hơn. Hãy đơn giản hóa quy trình trước hoặc cùng lúc với việc số hóa."
+      },
+      {
+        "type": "h2",
+        "text": "1. Sáu giai đoạn của lộ trình"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Giai đoạn",
+          "Mục tiêu",
+          "Phạm vi chính",
+          "Thời gian tham khảo"
+        ],
+        "rows": [
+          [
+            "0. Chẩn đoán",
+            "Hiểu hiện trạng, chọn ưu tiên",
+            "Quy trình, dữ liệu, điểm đau, mức sẵn sàng",
+            "2–4 tuần"
+          ],
+          [
+            "1. Nền tảng dữ liệu",
+            "Một nguồn dữ liệu nhân sự duy nhất",
+            "Hồ sơ, cơ cấu tổ chức, hợp đồng",
+            "1–2 tháng"
+          ],
+          [
+            "2. Vận hành cốt lõi",
+            "Tự động hóa việc lặp lại hằng tháng",
+            "Chấm công, ca, nghỉ phép, tính lương, BHXH, thuế TNCN",
+            "2–3 tháng"
+          ],
+          [
+            "3. Quy trình và tự phục vụ",
+            "Giảm giấy tờ và tin nhắn duyệt",
+            "Đơn từ, quy trình duyệt, ứng dụng di động cho nhân viên",
+            "1–2 tháng"
+          ],
+          [
+            "4. Phát triển nhân tài",
+            "Kết nối tuyển dụng, đào tạo, hiệu suất",
+            "Tuyển dụng, đào tạo, KPI và đánh giá",
+            "2–4 tháng"
+          ],
+          [
+            "5. Phân tích dữ liệu",
+            "Ra quyết định dựa trên số liệu",
+            "Báo cáo, chỉ số nhân sự, dashboard",
+            "Liên tục"
+          ]
+        ],
+        "caption": "Lộ trình chuyển đổi số nhân sự 6 giai đoạn"
+      },
+      {
+        "type": "p",
+        "text": "Thời gian trên chỉ để tham khảo; doanh nghiệp có thể chạy song song giai đoạn 2 và 3 nếu nguồn lực cho phép. Điều quan trọng là không bỏ qua giai đoạn 1: mọi tính năng phía sau đều dựa trên dữ liệu hồ sơ chính xác."
+      },
+      {
+        "type": "h2",
+        "text": "2. Giai đoạn 0: chẩn đoán hiện trạng"
+      },
+      {
+        "type": "p",
+        "text": "Chẩn đoán trả lời ba câu hỏi: HR đang mất thời gian vào đâu, dữ liệu đang nằm ở đâu và chất lượng ra sao, và rủi ro tuân thủ lớn nhất là gì."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quy trình",
+          "Cách làm hiện tại",
+          "Thời gian mỗi tháng (giờ)",
+          "Rủi ro",
+          "Mức ưu tiên"
+        ],
+        "rows": [
+          [
+            "Chốt công",
+            "Xuất máy chấm công, đối chiếu Excel và đơn giấy",
+            "40",
+            "Sai công, tranh chấp",
+            "Cao"
+          ],
+          [
+            "Tính lương",
+            "Excel nhiều sheet, công thức thủ công",
+            "32",
+            "Sai lương, sai thuế, sai BHXH",
+            "Cao"
+          ],
+          [
+            "Duyệt nghỉ phép",
+            "Đơn giấy hoặc nhóm chat",
+            "20",
+            "Mất dấu, không trừ phép",
+            "Trung bình"
+          ],
+          [
+            "Quản lý hợp đồng",
+            "Tủ hồ sơ, file Excel theo dõi hạn",
+            "8",
+            "Hợp đồng hết hạn không biết",
+            "Cao"
+          ],
+          [
+            "Báo cáo cho ban giám đốc",
+            "Tổng hợp thủ công khi được hỏi",
+            "10",
+            "Số liệu chậm, không nhất quán",
+            "Trung bình"
+          ]
+        ],
+        "caption": "Bảng chẩn đoán mẫu"
+      },
+      {
+        "type": "p",
+        "text": "Các con số trong bảng là ví dụ giả định cho một doanh nghiệp khoảng 150 người. Khi tự chẩn đoán, hãy yêu cầu từng người trong phòng nhân sự ghi lại thời gian thực tế trong hai tuần; số liệu thực thường khác đáng kể so với ước lượng."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phỏng vấn ngắn ban giám đốc, trưởng bộ phận và một nhóm nhân viên về điểm đau.",
+          "Kiểm kê dữ liệu: có bao nhiêu file, ai giữ, trường dữ liệu nào trùng hoặc mâu thuẫn.",
+          "Rà soát tuân thủ: hợp đồng, nội quy, BHXH, thuế, phép năm, dữ liệu cá nhân.",
+          "Đánh giá mức sẵn sàng: thiết bị của nhân viên, kỹ năng số, hạ tầng mạng tại các điểm làm việc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "3. Giai đoạn 1: nền tảng dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Mục tiêu là có một nguồn dữ liệu nhân sự duy nhất, được cập nhật bởi người có trách nhiệm, và các hệ thống khác cùng dùng nguồn này."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm dữ liệu",
+          "Trường chính",
+          "Người cập nhật"
+        ],
+        "rows": [
+          [
+            "Thông tin cá nhân",
+            "Họ tên, ngày sinh, giấy tờ định danh, liên hệ, tài khoản ngân hàng",
+            "HR, nhân viên tự cập nhật có kiểm soát"
+          ],
+          [
+            "Cơ cấu tổ chức",
+            "Công ty, chi nhánh, phòng ban, vị trí, quản lý trực tiếp",
+            "HR"
+          ],
+          [
+            "Hợp đồng",
+            "Loại, số lần ký, ngày bắt đầu, ngày kết thúc, phụ lục",
+            "HR"
+          ],
+          [
+            "Lương và phụ cấp",
+            "Mức lương, phụ cấp, khoản bổ sung, mức đóng BHXH",
+            "HR, kế toán"
+          ],
+          [
+            "Bảo hiểm, thuế",
+            "Mã số BHXH, mã số thuế, người phụ thuộc",
+            "HR"
+          ],
+          [
+            "Ca và lịch làm việc",
+            "Ca mặc định, chế độ làm việc, địa điểm chấm công",
+            "HR, quản lý"
+          ]
+        ],
+        "caption": "Danh mục dữ liệu nền tảng"
+      },
+      {
+        "type": "h3",
+        "text": "Làm sạch dữ liệu trước khi chuyển"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chọn nguồn gốc cho từng trường",
+            "text": "Ví dụ lương lấy theo hợp đồng và phụ lục mới nhất, không lấy theo bảng lương tháng trước."
+          },
+          {
+            "title": "Chuẩn hóa định dạng",
+            "text": "Ngày tháng, số giấy tờ, tên phòng ban, mã nhân viên thống nhất."
+          },
+          {
+            "title": "Xử lý trùng lặp và thiếu",
+            "text": "Gộp bản ghi trùng; lập danh sách trường thiếu và người bổ sung."
+          },
+          {
+            "title": "Đối chiếu chéo",
+            "text": "So hồ sơ với danh sách đóng BHXH và bảng lương; mọi chênh lệch phải có giải thích."
+          },
+          {
+            "title": "Khóa và ký xác nhận",
+            "text": "Trưởng bộ phận xác nhận danh sách nhân sự của mình trước khi nhập hệ thống."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Dữ liệu cá nhân của nhân viên",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (Luật 91/2025/QH15) có hiệu lực từ 01/01/2026. Việc xử lý dữ liệu nhân viên cần có cơ sở pháp lý phù hợp; doanh nghiệp nên thông báo mục đích, giới hạn quyền truy cập theo vai trò, có nhật ký truy cập, và xem xét nơi lưu trữ dữ liệu khi chọn nhà cung cấp. Các nghĩa vụ chi tiết cần được đối chiếu với văn bản hướng dẫn luật."
+      },
+      {
+        "type": "h2",
+        "text": "4. Giai đoạn 2: vận hành cốt lõi"
+      },
+      {
+        "type": "p",
+        "text": "Đây là giai đoạn mang lại tiết kiệm thời gian rõ nhất vì chấm công, tính lương, BHXH và thuế TNCN lặp lại mỗi tháng. Thứ tự hợp lý là: ca và chấm công, rồi nghỉ phép và tăng ca, rồi tính lương với BHXH và thuế TNCN."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thiết lập ca, quy tắc chấm công, khung giờ hợp lệ, cách xử lý ca gối ngày.",
+          "Thiết lập loại nghỉ (phép năm 12 ngày cơ bản, nghỉ việc riêng có lương, nghỉ không lương), quy tắc tích lũy phép theo tháng làm việc.",
+          "Thiết lập các khoản lương, phụ cấp, công thức tăng ca theo hệ số luật định, giảm trừ gia cảnh, tỷ lệ bảo hiểm và mức trần.",
+          "Chạy song song ít nhất một kỳ lương: tính trên hệ thống mới và trên file cũ, so sánh từng người."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Chạy song song không phải là tùy chọn",
+        "text": "Kỳ lương đầu tiên trên hệ thống mới gần như luôn có chênh lệch so với file cũ. Mỗi chênh lệch là một trong hai: lỗi cấu hình hệ thống mới, hoặc lỗi đã tồn tại trong file cũ. Cả hai đều cần được tìm ra trước khi tắt file cũ."
+      },
+      {
+        "type": "h2",
+        "text": "5. Giai đoạn 3: quy trình duyệt và tự phục vụ"
+      },
+      {
+        "type": "p",
+        "text": "Khi nền tảng và vận hành cốt lõi đã ổn định, bước tiếp theo là đưa các yêu cầu hằng ngày của nhân viên lên kênh số: đơn nghỉ phép, đơn tăng ca, giải trình chấm công, đề nghị công tác, cập nhật thông tin cá nhân, xem phiếu lương."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại đơn",
+          "Trước",
+          "Sau"
+        ],
+        "rows": [
+          [
+            "Nghỉ phép dưới 3 ngày",
+            "Nhân viên, trưởng nhóm, trưởng phòng, HR, giám đốc",
+            "Nhân viên, quản lý trực tiếp; HR nhận thông báo"
+          ],
+          [
+            "Tăng ca",
+            "Đăng ký giấy, ký sau khi đã làm",
+            "Đăng ký trước, quản lý trực tiếp duyệt; hệ thống cảnh báo khi gần giới hạn giờ"
+          ],
+          [
+            "Giải trình quên chấm công",
+            "Viết tay nộp HR cuối tháng",
+            "Gửi trong 2 ngày làm việc, quản lý xác nhận"
+          ],
+          [
+            "Cập nhật tài khoản ngân hàng",
+            "Gửi email cho HR",
+            "Nhân viên tự cập nhật, HR xác nhận"
+          ]
+        ],
+        "caption": "Thiết kế quy trình duyệt: trước và sau khi đơn giản hóa"
+      },
+      {
+        "type": "p",
+        "text": "Phiếu lương điện tử giúp đáp ứng nghĩa vụ thông báo bảng kê trả lương cho người lao động mỗi lần trả lương (BLLĐ 2019 Điều 95 khoản 3) mà không cần in giấy, với điều kiện thông tin đầy đủ và người lao động truy cập được. Thông điệp dữ liệu và chữ ký điện tử có giá trị pháp lý theo Luật Giao dịch điện tử 2023 (Luật 20/2023/QH15). Hợp đồng lao động giao kết bằng phương tiện điện tử có giá trị như hợp đồng bằng văn bản (BLLĐ 2019 Điều 14), với hướng dẫn chi tiết tại Nghị định 337/2025/NĐ-CP từ 01/01/2026."
+      },
+      {
+        "type": "h2",
+        "text": "6. Hồ sơ nhân sự điện tử: cái gì số hóa được, cần lưu ý gì"
+      },
+      {
+        "type": "p",
+        "text": "Một câu hỏi thường gặp khi số hóa là: tài liệu nào có thể chuyển hoàn toàn sang dạng điện tử. Bảng dưới đây tóm tắt căn cứ pháp lý chính và mức độ chắc chắn."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tài liệu",
+          "Căn cứ",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Hợp đồng lao động, phụ lục",
+            "BLLĐ 2019 Điều 14; Nghị định 337/2025/NĐ-CP",
+            "Giao kết bằng phương tiện điện tử có giá trị như văn bản; thực hiện theo yêu cầu về nền tảng và chữ ký điện tử tại Nghị định 337/2025"
+          ],
+          [
+            "Phiếu lương, bảng kê trả lương",
+            "BLLĐ 2019 Điều 95 khoản 3",
+            "Không bắt buộc hình thức giấy; cần đủ nội dung và người lao động truy cập được"
+          ],
+          [
+            "Đơn từ, phê duyệt nội bộ",
+            "Luật Giao dịch điện tử 2023",
+            "Thông điệp dữ liệu có giá trị pháp lý; nên lưu nhật ký người duyệt và thời điểm"
+          ],
+          [
+            "Quyết định nhân sự nội bộ",
+            "Luật Giao dịch điện tử 2023",
+            "Có thể ký điện tử; kiểm tra yêu cầu riêng nếu phải nộp cho cơ quan nhà nước"
+          ],
+          [
+            "Biên bản xử lý kỷ luật",
+            "BLLĐ 2019 Điều 122",
+            "Phải lập biên bản cuộc họp; nếu dùng hình thức điện tử, cần bảo đảm chữ ký của các thành phần theo luật, nên tham vấn pháp lý"
+          ]
+        ],
+        "caption": "Căn cứ pháp lý cho các loại tài liệu nhân sự điện tử"
+      },
+      {
+        "type": "p",
+        "text": "Giá trị pháp lý của tài liệu điện tử phụ thuộc vào việc có xác định được người ký, bảo đảm toàn vẹn nội dung và truy cập được khi cần. Với hợp đồng lao động, hãy đối chiếu quy trình của doanh nghiệp với các yêu cầu chi tiết của Nghị định 337/2025/NĐ-CP trước khi bỏ hoàn toàn bản giấy."
+      },
+      {
+        "type": "p",
+        "text": "Một điểm cần theo dõi trong năm 2026: Nghị định 337/2025/NĐ-CP có hiệu lực từ 01/01/2026, nền tảng hợp đồng lao động điện tử quốc gia dự kiến vận hành chậm nhất từ 01/7/2026, và các hợp đồng điện tử đã giao kết trước ngày 01/01/2026 tiếp tục thực hiện đến hết thời hạn. Lộ trình kết nối cụ thể giữa các nền tảng của nhà cung cấp và nền tảng quốc gia có thể còn được hướng dẫn thêm, vì vậy doanh nghiệp nên hỏi nhà cung cấp về kế hoạch đáp ứng và kiểm tra thông báo mới nhất của cơ quan quản lý trước khi chuyển toàn bộ hợp đồng sang điện tử. Trong thời gian chuyển tiếp, việc giữ song song hồ sơ giấy cho các hợp đồng đang hiệu lực là cách làm thận trọng."
+      },
+      {
+        "type": "h2",
+        "text": "7. Giai đoạn 4 và 5: phát triển nhân tài và phân tích dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Khi dữ liệu vận hành đã tin cậy, doanh nghiệp có thể mở rộng sang tuyển dụng, đào tạo và quản trị hiệu suất, rồi khai thác dữ liệu để ra quyết định. Ở giai đoạn phân tích, nên bắt đầu với một bộ chỉ số nhỏ mà ban giám đốc thực sự dùng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Tần suất"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ nghỉ việc",
+            "Số người nghỉ trong kỳ / số lao động bình quân × 100%",
+            "Tháng, quý"
+          ],
+          [
+            "Tỷ lệ nghỉ việc trong 90 ngày đầu",
+            "Số người nghỉ trong 90 ngày / số người nhận việc",
+            "Quý"
+          ],
+          [
+            "Thời gian tuyển",
+            "Ngày nhận việc − ngày duyệt đề xuất",
+            "Theo vị trí"
+          ],
+          [
+            "Chi phí nhân sự trên doanh thu",
+            "Tổng chi phí nhân sự / doanh thu",
+            "Tháng"
+          ],
+          [
+            "Giờ tăng ca bình quân",
+            "Tổng giờ tăng ca / số lao động",
+            "Tháng"
+          ],
+          [
+            "Tỷ lệ vắng mặt không kế hoạch",
+            "Ngày vắng không kế hoạch / tổng ngày công chuẩn",
+            "Tháng"
+          ],
+          [
+            "Tỷ lệ hoàn thành đào tạo bắt buộc",
+            "Số người hoàn thành / số người phải tham gia",
+            "Quý"
+          ]
+        ],
+        "caption": "Bộ chỉ số nhân sự khởi đầu"
+      },
+      {
+        "type": "p",
+        "text": "Một dashboard tốt có ít chỉ số, được cập nhật tự động, và mỗi chỉ số có người chịu trách nhiệm hành động khi chỉ số lệch."
+      },
+      {
+        "type": "h2",
+        "text": "8. Chọn phần mềm: tiêu chí thực tế"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm tiêu chí",
+          "Câu hỏi cần hỏi nhà cung cấp"
+        ],
+        "rows": [
+          [
+            "Phù hợp nghiệp vụ Việt Nam",
+            "Có hỗ trợ cách tính tăng ca, ca đêm, phép năm, BHXH và thuế TNCN theo quy định hiện hành không? Cập nhật khi luật thay đổi thế nào?"
+          ],
+          [
+            "Mức độ cấu hình",
+            "Doanh nghiệp tự thay đổi công thức lương, quy trình duyệt, loại đơn được đến đâu?"
+          ],
+          [
+            "Dữ liệu và bảo mật",
+            "Dữ liệu lưu ở đâu, phân quyền theo vai trò, nhật ký truy cập, sao lưu, xuất dữ liệu khi ngừng dùng?"
+          ],
+          [
+            "Trải nghiệm nhân viên",
+            "Có ứng dụng di động cho chấm công, gửi đơn, xem phiếu lương không?"
+          ],
+          [
+            "Tích hợp",
+            "Kết nối với máy chấm công, kế toán, các hệ thống khác bằng cách nào?"
+          ],
+          [
+            "Triển khai và hỗ trợ",
+            "Ai hỗ trợ chuyển dữ liệu, đào tạo, hỗ trợ sau triển khai, thời gian phản hồi?"
+          ],
+          [
+            "Chi phí tổng",
+            "Chi phí triển khai, thuê bao, mở rộng người dùng, tùy chỉnh; điều khoản hợp đồng"
+          ]
+        ],
+        "caption": "Bảng tiêu chí chọn phần mềm nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Hãy yêu cầu nhà cung cấp demo bằng chính tình huống của doanh nghiệp, ví dụ một nhân viên ca đêm có tăng ca ngày lễ và một người phụ thuộc, thay vì xem demo chung. Hỏi thêm về khách hàng cùng ngành và quy mô nếu nhà cung cấp có thể chia sẻ."
+      },
+      {
+        "type": "h2",
+        "text": "9. Kế hoạch chuyển dữ liệu và ngày vận hành chính thức"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chốt phạm vi dữ liệu",
+            "text": "Danh sách nhân sự đang làm việc, nhân sự đã nghỉ cần giữ lịch sử, số dư phép, lịch sử lương 12 tháng gần nhất, người phụ thuộc."
+          },
+          {
+            "title": "Chuẩn bị mẫu nhập",
+            "text": "Dùng mẫu của nhà cung cấp; ghi rõ định dạng từng cột và trường bắt buộc."
+          },
+          {
+            "title": "Nhập thử",
+            "text": "Nhập một phòng ban, kiểm tra hiển thị, phân quyền và báo cáo trước khi nhập toàn bộ."
+          },
+          {
+            "title": "Nhập toàn bộ và đối chiếu",
+            "text": "So sánh tổng số người, tổng quỹ lương, tổng số dư phép với file gốc."
+          },
+          {
+            "title": "Chạy song song",
+            "text": "Một kỳ chấm công và một kỳ lương chạy trên cả hai hệ thống; ghi và xử lý từng chênh lệch."
+          },
+          {
+            "title": "Vận hành chính thức",
+            "text": "Công bố ngày bỏ file cũ; file cũ chuyển sang chế độ chỉ đọc để tra cứu."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Thời điểm tốt để chuyển là đầu tháng hoặc đầu quý, tránh tháng có Tết, quyết toán thuế TNCN hoặc kỳ điều chỉnh lương tối thiểu vùng. Với doanh nghiệp có số dư phép năm, cần chốt số dư tại ngày chuyển và được trưởng bộ phận xác nhận, vì đây là dữ liệu dễ phát sinh tranh chấp nhất."
+      },
+      {
+        "type": "h2",
+        "text": "10. Quản lý thay đổi và đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn dự án chuyển đổi số thất bại vì con người không dùng hệ thống, không phải vì phần mềm không chạy. Một vài nguyên tắc giúp tăng tỷ lệ sử dụng:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có người bảo trợ từ ban giám đốc, tuyên bố rõ ngày bỏ file cũ và đơn giấy.",
+          "Chọn “đại sứ” ở mỗi phòng ban hoặc chi nhánh, đào tạo trước để hỗ trợ đồng nghiệp.",
+          "Đào tạo theo vai trò: nhân viên học gửi đơn, xem phiếu lương; quản lý học duyệt đơn, xem báo cáo đội; HR học cấu hình.",
+          "Bắt đầu với một nhóm thí điểm, sửa vấn đề, rồi mở rộng.",
+          "Đo tỷ lệ sử dụng hằng tuần trong 2 tháng đầu và xử lý ngay nơi tỷ lệ thấp.",
+          "Giữ một kênh hỏi đáp rõ ràng; câu hỏi lặp lại nên được đưa vào tài liệu hướng dẫn."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với nhân viên ở xưởng sản xuất hoặc cửa hàng ít dùng máy tính, nên tổ chức hướng dẫn trực tiếp tại ca làm việc, có thiết bị dùng chung tại điểm làm việc cho người không có điện thoại phù hợp, và giữ cách làm thay thế trong vài tuần đầu."
+      },
+      {
+        "type": "h2",
+        "text": "11. Ví dụ tính hiệu quả"
+      },
+      {
+        "type": "p",
+        "text": "Dựa trên bảng chẩn đoán giả định ở chương 2 của cẩm nang, tổng thời gian HR dành cho năm quy trình là 110 giờ/tháng. Giả sử sau khi số hóa, thời gian giảm như sau: chốt công từ 40 xuống 12 giờ, tính lương từ 32 xuống 10 giờ, duyệt nghỉ phép từ 20 xuống 4 giờ, quản lý hợp đồng từ 8 xuống 2 giờ, báo cáo từ 10 xuống 2 giờ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quy trình",
+          "Trước (giờ/tháng)",
+          "Sau (giờ/tháng)",
+          "Tiết kiệm (giờ/tháng)"
+        ],
+        "rows": [
+          [
+            "Chốt công",
+            "40",
+            "12",
+            "28"
+          ],
+          [
+            "Tính lương",
+            "32",
+            "10",
+            "22"
+          ],
+          [
+            "Duyệt nghỉ phép",
+            "20",
+            "4",
+            "16"
+          ],
+          [
+            "Quản lý hợp đồng",
+            "8",
+            "2",
+            "6"
+          ],
+          [
+            "Báo cáo",
+            "10",
+            "2",
+            "8"
+          ],
+          [
+            "Tổng",
+            "110",
+            "30",
+            "80"
+          ]
+        ],
+        "caption": "Ước tính thời gian tiết kiệm (số liệu giả định)"
+      },
+      {
+        "type": "p",
+        "text": "Với chi phí nhân sự HR giả định 150.000 đồng/giờ, 80 giờ tiết kiệm mỗi tháng tương đương 12.000.000 đồng/tháng, hay 144.000.000 đồng/năm. Con số này chưa tính giá trị khó đo hơn nhưng thường lớn hơn: giảm sai sót lương và rủi ro truy thu BHXH, nhân viên nhận phiếu lương đúng hạn, quản lý có số liệu để ra quyết định. Khi so sánh với chi phí phần mềm và triển khai, hãy dùng số liệu chẩn đoán thực tế của doanh nghiệp thay cho số liệu giả định này."
+      },
+      {
+        "type": "h2",
+        "text": "12. Mười lỗi thường gặp"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Mua phần mềm trước khi chẩn đoán và đơn giản hóa quy trình.",
+          "Bỏ qua làm sạch dữ liệu, đưa dữ liệu sai lên hệ thống mới.",
+          "Triển khai tất cả phân hệ cùng lúc với nguồn lực mỏng.",
+          "Không chạy song song kỳ lương đầu tiên.",
+          "Giữ file cũ song song vô thời hạn, nhân viên không biết nguồn nào đúng.",
+          "Không có người bảo trợ từ ban giám đốc.",
+          "Đào tạo một lần chung cho mọi người, không theo vai trò.",
+          "Phân quyền quá rộng, nhiều người xem được dữ liệu lương.",
+          "Không có kế hoạch xuất dữ liệu khi thay đổi nhà cung cấp.",
+          "Không đo lường kết quả, không biết dự án có tạo giá trị hay không."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. Checklist chuyển đổi số nhân sự"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã chẩn đoán thời gian, dữ liệu, rủi ro và chọn ưu tiên.",
+          "Có người bảo trợ, trưởng dự án và đại sứ ở các phòng ban.",
+          "Đã đơn giản hóa quy trình duyệt trước khi số hóa.",
+          "Dữ liệu nền tảng đã làm sạch, đối chiếu và được xác nhận.",
+          "Đã đánh giá yêu cầu bảo vệ dữ liệu cá nhân và phân quyền theo vai trò.",
+          "Chạy song song ít nhất một kỳ chấm công và tính lương.",
+          "Có kế hoạch đào tạo theo vai trò và kênh hỗ trợ.",
+          "Có ngày bỏ file cũ được công bố.",
+          "Có bộ chỉ số đo hiệu quả dự án và chỉ số nhân sự cho ban giám đốc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "14. Thực hiện trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline là nền tảng nhân sự cho doanh nghiệp Việt Nam, gồm các module có thể triển khai theo lộ trình trong cẩm nang: hồ sơ nhân sự, cơ cấu tổ chức và hợp đồng cho giai đoạn nền tảng; chấm công, ca làm việc, đơn từ, tính lương, BHXH và thuế TNCN cho vận hành cốt lõi; quy trình duyệt và mobile app cho tự phục vụ; tuyển dụng, đào tạo, KPI và đánh giá cho phát triển nhân tài; báo cáo cho phân tích dữ liệu. Doanh nghiệp có thể bắt đầu từ nhóm module phù hợp với ưu tiên của mình. Đội ngũ HROnline sẽ cùng doanh nghiệp chẩn đoán hiện trạng và đề xuất thứ tự triển khai trong buổi demo; chi phí được báo giá theo nhu cầu cụ thể."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đọc tiếp",
+        "text": "Các bài chuyên sâu: lộ trình chuyển đổi số quản lý nguồn nhân lực, khi nào nên chuyển từ Excel sang phần mềm, tiêu chí chọn phần mềm nhân sự, số hóa quy trình phê duyệt và phiếu lương điện tử. Thông tin mang tính tham khảo; các con số trong ví dụ là giả định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chuyển đổi số nhân sự nên bắt đầu từ đâu?",
+        "a": "Bắt đầu từ chẩn đoán: đo thời gian HR dành cho từng quy trình, kiểm kê dữ liệu và rủi ro tuân thủ. Sau đó xây nền tảng dữ liệu nhân sự duy nhất trước khi số hóa chấm công, tính lương và các quy trình khác."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có cần phần mềm nhân sự không?",
+        "a": "Không có ngưỡng bắt buộc. Dấu hiệu nên chuyển là khi HR mất nhiều ngày mỗi tháng để đối chiếu file, sai sót lương lặp lại, hoặc không có số liệu kịp thời cho ban giám đốc. Hãy so sánh thời gian và rủi ro hiện tại với chi phí triển khai."
+      },
+      {
+        "q": "Hợp đồng lao động điện tử có hợp pháp không?",
+        "a": "Có. BLLĐ 2019 Điều 14 công nhận hợp đồng giao kết bằng phương tiện điện tử có giá trị như hợp đồng bằng văn bản; Nghị định 337/2025/NĐ-CP hướng dẫn chi tiết từ 01/01/2026."
+      },
+      {
+        "q": "Phiếu lương điện tử có thay được phiếu lương giấy không?",
+        "a": "BLLĐ 2019 Điều 95 khoản 3 yêu cầu thông báo bảng kê trả lương mỗi lần trả lương, không bắt buộc hình thức giấy. Phiếu lương điện tử đáp ứng được nếu đủ nội dung và người lao động truy cập được."
+      },
+      {
+        "q": "Cần lưu ý gì về dữ liệu cá nhân khi dùng phần mềm nhân sự?",
+        "a": "Luật Bảo vệ dữ liệu cá nhân 2025 có hiệu lực từ 01/01/2026. Doanh nghiệp cần có cơ sở pháp lý khi xử lý dữ liệu nhân viên, thông báo mục đích, phân quyền theo vai trò, có nhật ký truy cập và xem xét nơi lưu trữ dữ liệu của nhà cung cấp."
+      },
+      {
+        "q": "Có nên triển khai tất cả các module cùng lúc không?",
+        "a": "Thường không nên với SME. Thứ tự hợp lý là nền tảng dữ liệu, rồi chấm công và tính lương, rồi quy trình duyệt và tự phục vụ, sau đó mới đến tuyển dụng, đào tạo và hiệu suất."
+      },
+      {
+        "q": "Làm sao đo hiệu quả của chuyển đổi số nhân sự?",
+        "a": "So sánh thời gian xử lý từng quy trình trước và sau, số lỗi lương mỗi kỳ, tỷ lệ nhân viên sử dụng ứng dụng, thời gian có báo cáo cho ban giám đốc, và các chỉ số tuân thủ như hợp đồng quá hạn, chậm đóng BHXH."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-digital-transformation-roadmap-for-smes",
+    "title": "An HR digital transformation roadmap for small and mid-sized businesses",
+    "description": "An HR digital roadmap for SMEs: diagnosis, data clean-up, digital attendance and payroll, approval workflows, self-service, software choice, migration and results.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "The HR team of a 150-person company may be using at once: an Excel file of employee records, an attendance file exported from the fingerprint reader, a payroll file kept by accounting, a chat group to approve leave, and a paper cabinet for contracts. Every month HR spends days just reconciling these files. When management asks \"what was turnover this quarter\", the answer has to wait until next week. HR digital transformation does not start with buying software but with realising most HR time goes to moving data from one place to another."
+      },
+      {
+        "type": "p",
+        "text": "This guide sets out a practical HR digital roadmap for SMEs in 6 phases, from diagnosis to data analysis. Each phase has goals, outputs, measures and legal notes on electronic contracts, electronic transactions and personal data protection. It also covers choosing software, migrating data, managing change and estimating benefits with worked examples."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Digital transformation changes how work is done",
+        "text": "Software is only a tool. If the current leave approval has five unnecessary sign-off levels, putting it into software only makes mistakes faster. Simplify the process before or while digitising."
+      },
+      {
+        "type": "h2",
+        "text": "1. The six phases of the roadmap"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phase",
+          "Goal",
+          "Main scope",
+          "Indicative time"
+        ],
+        "rows": [
+          [
+            "0. Diagnosis",
+            "Understand the current state, choose priorities",
+            "Processes, data, pain points, readiness",
+            "2–4 weeks"
+          ],
+          [
+            "1. Data foundation",
+            "A single source of HR data",
+            "Records, organisation structure, contracts",
+            "1–2 months"
+          ],
+          [
+            "2. Core operations",
+            "Automate monthly repeat work",
+            "Attendance, shifts, leave, payroll, social insurance, PIT",
+            "2–3 months"
+          ],
+          [
+            "3. Workflows and self-service",
+            "Cut paper and approval messages",
+            "Requests, approval workflows, employee mobile app",
+            "1–2 months"
+          ],
+          [
+            "4. Talent development",
+            "Connect hiring, training and performance",
+            "Recruitment, training, KPIs and reviews",
+            "2–4 months"
+          ],
+          [
+            "5. Data analysis",
+            "Data-driven decisions",
+            "Reports, HR metrics, dashboards",
+            "Ongoing"
+          ]
+        ],
+        "caption": "A 6-phase HR digital roadmap"
+      },
+      {
+        "type": "p",
+        "text": "Times are indicative; phases 2 and 3 can run in parallel with enough resources. The key is not to skip phase 1: every later feature depends on accurate record data."
+      },
+      {
+        "type": "h2",
+        "text": "2. Phase 0: diagnosing the current state"
+      },
+      {
+        "type": "p",
+        "text": "Diagnosis answers three questions: where is HR time going, where is data held and how good is it, and what is the biggest compliance risk."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Process",
+          "Current method",
+          "Hours per month",
+          "Risk",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "Attendance close",
+            "Export from the reader, reconcile with Excel and paper requests",
+            "40",
+            "Wrong timesheets, disputes",
+            "High"
+          ],
+          [
+            "Payroll",
+            "Multi-sheet Excel, manual formulas",
+            "32",
+            "Wrong pay, tax and insurance",
+            "High"
+          ],
+          [
+            "Leave approval",
+            "Paper forms or chat group",
+            "20",
+            "Lost track, leave not deducted",
+            "Medium"
+          ],
+          [
+            "Contract management",
+            "Cabinet, Excel tracking of expiry dates",
+            "8",
+            "Contracts expiring unnoticed",
+            "High"
+          ],
+          [
+            "Reports for management",
+            "Compiled by hand when asked",
+            "10",
+            "Slow, inconsistent figures",
+            "Medium"
+          ]
+        ],
+        "caption": "Sample diagnosis table"
+      },
+      {
+        "type": "p",
+        "text": "The figures are hypothetical for a company of about 150 people. When diagnosing, ask each HR team member to log actual time for two weeks; real figures often differ significantly from estimates."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Run short interviews with management, department heads and a group of employees on pain points.",
+          "Inventory data: how many files, who holds them, which fields overlap or conflict.",
+          "Review compliance: contracts, work rules, social insurance, tax, annual leave, personal data.",
+          "Assess readiness: employee devices, digital skills, network at each work site."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "3. Phase 1: the data foundation"
+      },
+      {
+        "type": "p",
+        "text": "The goal is a single source of HR data, updated by those responsible, used by all other systems."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data group",
+          "Main fields",
+          "Updated by"
+        ],
+        "rows": [
+          [
+            "Personal information",
+            "Name, date of birth, ID documents, contacts, bank account",
+            "HR, employee self-service with controls"
+          ],
+          [
+            "Organisation structure",
+            "Company, branch, department, role, line manager",
+            "HR"
+          ],
+          [
+            "Contracts",
+            "Type, number of renewals, start date, end date, annexes",
+            "HR"
+          ],
+          [
+            "Pay and allowances",
+            "Salary, allowances, supplements, insured amount",
+            "HR, accounting"
+          ],
+          [
+            "Insurance and tax",
+            "Social insurance number, tax code, dependants",
+            "HR"
+          ],
+          [
+            "Shifts and schedules",
+            "Default shift, work pattern, clock-in location",
+            "HR, managers"
+          ]
+        ],
+        "caption": "Foundation data catalogue"
+      },
+      {
+        "type": "h3",
+        "text": "Cleaning data before migration"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Choose a source for each field",
+            "text": "E.g. salary from the latest contract and annex, not from last month's payroll."
+          },
+          {
+            "title": "Standardise formats",
+            "text": "Consistent dates, ID numbers, department names and employee codes."
+          },
+          {
+            "title": "Handle duplicates and gaps",
+            "text": "Merge duplicate records; list missing fields and who will fill them."
+          },
+          {
+            "title": "Cross-check",
+            "text": "Compare records with the insurance contribution list and payroll; explain every difference."
+          },
+          {
+            "title": "Lock and sign off",
+            "text": "Department heads confirm their staff list before import."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Employee personal data",
+        "text": "The Personal Data Protection Law 2025 (Law 91/2025/QH15) is effective from 1 January 2026. Processing employee data needs an appropriate legal basis; employers should give notice of purposes, restrict access by role, keep access logs and consider where data is stored when choosing a vendor. Check detailed obligations against the implementing guidance."
+      },
+      {
+        "type": "h2",
+        "text": "4. Phase 2: core operations"
+      },
+      {
+        "type": "p",
+        "text": "This phase saves the most time because attendance, payroll, social insurance and PIT repeat every month. A sensible order is shifts and attendance, then leave and overtime, then payroll with insurance and PIT."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Set up shifts, attendance rules, valid time windows and handling of overnight shifts.",
+          "Set up leave types (12 basic days of annual leave, paid personal leave, unpaid leave) and monthly accrual rules.",
+          "Set up pay items, allowances, overtime formulas with statutory rates, family deductions, insurance rates and caps.",
+          "Run at least one payroll in parallel: calculate on the new system and the old file and compare person by person."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Parallel runs are not optional",
+        "text": "The first payroll on a new system almost always differs from the old file. Each difference is either a configuration error in the new system or an error that already existed in the old file. Both must be found before the old file is retired."
+      },
+      {
+        "type": "h2",
+        "text": "5. Phase 3: approval workflows and self-service"
+      },
+      {
+        "type": "p",
+        "text": "With the foundation and core operations stable, move daily employee requests to digital channels: leave, overtime, attendance corrections, business trips, personal data updates and payslips."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Request",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          [
+            "Leave under 3 days",
+            "Employee, team lead, department head, HR, director",
+            "Employee, line manager; HR notified"
+          ],
+          [
+            "Overtime",
+            "Paper registration, signed after the work",
+            "Registered in advance, line manager approves; system warns near hour limits"
+          ],
+          [
+            "Missed clock-in",
+            "Handwritten note to HR at month end",
+            "Submitted within 2 working days, manager confirms"
+          ],
+          [
+            "Bank account update",
+            "Email to HR",
+            "Employee updates, HR confirms"
+          ]
+        ],
+        "caption": "Approval workflow design: before and after simplification"
+      },
+      {
+        "type": "p",
+        "text": "Electronic payslips meet the duty to give employees a pay statement at each payment (Labour Code Article 95(3)) without printing, provided the information is complete and accessible. Data messages and e-signatures have legal validity under the Electronic Transactions Law 2023 (Law 20/2023/QH15). Labour contracts concluded electronically are as valid as written contracts (Labour Code Article 14), with detailed guidance in Decree 337/2025/ND-CP from 1 January 2026."
+      },
+      {
+        "type": "h2",
+        "text": "6. Electronic HR records: what can go digital"
+      },
+      {
+        "type": "p",
+        "text": "A common question is which documents can go fully electronic. The table summarises the main legal bases and caveats."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Document",
+          "Basis",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Labour contracts and annexes",
+            "Labour Code Article 14; Decree 337/2025/ND-CP",
+            "Electronic conclusion is as valid as written; follow the platform and e-signature requirements of Decree 337/2025"
+          ],
+          [
+            "Payslips and pay statements",
+            "Labour Code Article 95(3)",
+            "Paper not required; must be complete and accessible to the employee"
+          ],
+          [
+            "Internal requests and approvals",
+            "Electronic Transactions Law 2023",
+            "Data messages are legally valid; log approvers and timestamps"
+          ],
+          [
+            "Internal HR decisions",
+            "Electronic Transactions Law 2023",
+            "May be e-signed; check specific requirements if filed with authorities"
+          ],
+          [
+            "Disciplinary hearing minutes",
+            "Labour Code Article 122",
+            "Minutes are mandatory; if electronic, the participants' signatures must meet legal requirements; take legal advice"
+          ]
+        ],
+        "caption": "Legal bases for electronic HR documents"
+      },
+      {
+        "type": "p",
+        "text": "The legal value of an electronic document depends on identifying the signer, preserving content integrity and being accessible when needed. For labour contracts, check the company's process against Decree 337/2025/ND-CP's detailed requirements before dropping paper entirely."
+      },
+      {
+        "type": "p",
+        "text": "One point to watch in 2026: Decree 337/2025/ND-CP is effective from 1 January 2026, the national electronic labour contract platform is to operate by 1 July 2026 at the latest, and e-contracts signed before 1 January 2026 continue until expiry. The specific connection path between vendor platforms and the national platform may be further guided, so ask vendors about their compliance plan and check the latest regulator notices before moving all contracts to electronic form. During the transition, keeping paper copies of contracts in force is a cautious approach."
+      },
+      {
+        "type": "h2",
+        "text": "7. Phases 4 and 5: talent development and data analysis"
+      },
+      {
+        "type": "p",
+        "text": "Once operational data is reliable, extend to recruitment, training and performance, then use the data for decisions. In the analysis phase, start with a small set of metrics management actually uses."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "Turnover rate",
+            "Leavers in the period / average headcount × 100%",
+            "Monthly, quarterly"
+          ],
+          [
+            "90-day turnover",
+            "Leavers within 90 days / new starters",
+            "Quarterly"
+          ],
+          [
+            "Time to hire",
+            "Start date − requisition approval date",
+            "Per role"
+          ],
+          [
+            "People cost to revenue",
+            "Total people cost / revenue",
+            "Monthly"
+          ],
+          [
+            "Average overtime hours",
+            "Total overtime hours / headcount",
+            "Monthly"
+          ],
+          [
+            "Unplanned absence rate",
+            "Unplanned absence days / standard working days",
+            "Monthly"
+          ],
+          [
+            "Mandatory training completion",
+            "Completers / people required",
+            "Quarterly"
+          ]
+        ],
+        "caption": "Starter HR metrics"
+      },
+      {
+        "type": "p",
+        "text": "A good dashboard has few metrics, updates automatically, and each metric has an owner who acts when it drifts."
+      },
+      {
+        "type": "h2",
+        "text": "8. Choosing software: practical criteria"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criteria group",
+          "Questions for the vendor"
+        ],
+        "rows": [
+          [
+            "Fit with Vietnamese practice",
+            "Does it handle overtime, night shifts, annual leave, social insurance and PIT under current rules? How are legal changes updated?"
+          ],
+          [
+            "Configurability",
+            "How far can the company change pay formulas, approval flows and request types itself?"
+          ],
+          [
+            "Data and security",
+            "Where is data stored; role-based access, access logs, backups, data export on exit?"
+          ],
+          [
+            "Employee experience",
+            "Is there a mobile app for attendance, requests and payslips?"
+          ],
+          [
+            "Integration",
+            "How does it connect to time clocks, accounting and other systems?"
+          ],
+          [
+            "Implementation and support",
+            "Who supports migration, training and post-launch support; response times?"
+          ],
+          [
+            "Total cost",
+            "Implementation, subscription, user growth, customisation; contract terms"
+          ]
+        ],
+        "caption": "HR software selection criteria"
+      },
+      {
+        "type": "p",
+        "text": "Ask vendors to demo your own scenarios, e.g. a night-shift employee with holiday overtime and one dependant, rather than a generic demo. Ask about customers of similar industry and size if the vendor can share them."
+      },
+      {
+        "type": "h2",
+        "text": "9. Data migration plan and go-live"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Fix the data scope",
+            "text": "Active employees, leavers whose history must be kept, leave balances, last 12 months of pay history, dependants."
+          },
+          {
+            "title": "Prepare import templates",
+            "text": "Use the vendor's templates; specify each column's format and required fields."
+          },
+          {
+            "title": "Trial import",
+            "text": "Import one department and check display, permissions and reports before the full import."
+          },
+          {
+            "title": "Full import and reconciliation",
+            "text": "Compare headcount, total payroll and total leave balances with the source files."
+          },
+          {
+            "title": "Parallel run",
+            "text": "One attendance and one payroll cycle on both systems; log and resolve every difference."
+          },
+          {
+            "title": "Go live",
+            "text": "Announce the date the old files are retired; switch them to read-only for reference."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Good times to switch are the start of a month or quarter, avoiding Tet, PIT finalisation or a regional minimum wage change. If there are annual leave balances, fix them at the switch date and have department heads confirm them, as these are the data most prone to disputes."
+      },
+      {
+        "type": "h2",
+        "text": "10. Change management and training"
+      },
+      {
+        "type": "p",
+        "text": "Most digital projects fail because people do not use the system, not because software does not work. A few principles raise adoption:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A sponsor from management who clearly announces the date paper forms and old files end.",
+          "\"Ambassadors\" in each department or branch, trained first to support colleagues.",
+          "Role-based training: employees learn requests and payslips; managers learn approvals and team reports; HR learns configuration.",
+          "Start with a pilot group, fix issues, then scale.",
+          "Measure weekly usage in the first 2 months and act quickly where it is low.",
+          "Keep a clear Q&A channel; repeated questions go into the user guide."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For factory or store staff who rarely use computers, run on-shift hands-on sessions, provide shared devices at the work site for those without a suitable phone, and keep a fallback method for the first few weeks."
+      },
+      {
+        "type": "h2",
+        "text": "11. Example benefit estimate"
+      },
+      {
+        "type": "p",
+        "text": "Based on the hypothetical diagnosis in chapter 2 of this guide, HR spends 110 hours a month on five processes. Suppose after digitising: attendance close drops from 40 to 12 hours, payroll from 32 to 10, leave approval from 20 to 4, contract management from 8 to 2 and reporting from 10 to 2."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Process",
+          "Before (hours/month)",
+          "After (hours/month)",
+          "Saved (hours/month)"
+        ],
+        "rows": [
+          [
+            "Attendance close",
+            "40",
+            "12",
+            "28"
+          ],
+          [
+            "Payroll",
+            "32",
+            "10",
+            "22"
+          ],
+          [
+            "Leave approval",
+            "20",
+            "4",
+            "16"
+          ],
+          [
+            "Contract management",
+            "8",
+            "2",
+            "6"
+          ],
+          [
+            "Reporting",
+            "10",
+            "2",
+            "8"
+          ],
+          [
+            "Total",
+            "110",
+            "30",
+            "80"
+          ]
+        ],
+        "caption": "Estimated time saved (hypothetical figures)"
+      },
+      {
+        "type": "p",
+        "text": "At an assumed HR cost of VND 150,000 per hour, 80 hours saved a month equals VND 12,000,000 a month or 144,000,000 a year. This excludes harder-to-measure but often larger value: fewer payroll errors and insurance back-assessment risks, payslips on time, and managers with data for decisions. When comparing with software and implementation costs, use your own diagnosis figures instead of these."
+      },
+      {
+        "type": "h2",
+        "text": "12. Ten common mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Buying software before diagnosing and simplifying processes.",
+          "Skipping data cleaning and loading bad data into the new system.",
+          "Rolling out every module at once with thin resources.",
+          "Not running the first payroll in parallel.",
+          "Keeping old files alongside indefinitely, so nobody knows which is right.",
+          "No sponsor from management.",
+          "One generic training for everyone instead of role-based training.",
+          "Overly broad permissions, letting many people see pay data.",
+          "No plan to export data when changing vendors.",
+          "Not measuring results, so nobody knows whether the project created value."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. HR digital transformation checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Time, data and risks diagnosed and priorities chosen.",
+          "A sponsor, project lead and departmental ambassadors in place.",
+          "Approval workflows simplified before digitising.",
+          "Foundation data cleaned, reconciled and confirmed.",
+          "Personal data protection requirements assessed and role-based access set.",
+          "At least one attendance and payroll cycle run in parallel.",
+          "A role-based training plan and support channel.",
+          "A published date for retiring old files.",
+          "Metrics for project benefits and HR metrics for management."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "14. Doing it in HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline is an HR platform for Vietnamese businesses with modules that can be rolled out along this roadmap: employee records, organisation structure and contracts for the foundation; attendance, shifts, requests, payroll, social insurance and PIT for core operations; approval workflows and the mobile app for self-service; recruitment, training, KPIs and reviews for talent development; reports for data analysis. Companies can start with the module group matching their priorities. The HROnline team will review your current state with you and propose a rollout order in a demo; pricing is quoted to specific needs."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Read next",
+        "text": "In-depth articles: the HR digital transformation roadmap, when to move from Excel to software, criteria for choosing HR software, digitising approval workflows and electronic payslips. This guide is for reference; figures in the examples are hypothetical."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where should HR digital transformation start?",
+        "a": "With diagnosis: measure HR time per process and inventory data and compliance risks. Then build a single HR data source before digitising attendance, payroll and other processes."
+      },
+      {
+        "q": "Does a small business need HR software?",
+        "a": "There is no mandatory threshold. Signs it is time are HR spending days each month reconciling files, recurring payroll errors, or no timely data for management. Compare current time and risk with implementation cost."
+      },
+      {
+        "q": "Are electronic labour contracts legal?",
+        "a": "Yes. Labour Code Article 14 treats contracts concluded electronically as equal to written contracts; Decree 337/2025/ND-CP gives detailed guidance from 1 January 2026."
+      },
+      {
+        "q": "Can electronic payslips replace paper payslips?",
+        "a": "Labour Code Article 95(3) requires a pay statement at each payment but not paper. Electronic payslips comply if complete and accessible to employees."
+      },
+      {
+        "q": "What about personal data when using HR software?",
+        "a": "The Personal Data Protection Law 2025 is effective from 1 January 2026. Employers need a legal basis for processing employee data, notice of purposes, role-based access, access logs and attention to where the vendor stores data."
+      },
+      {
+        "q": "Should all modules be rolled out at once?",
+        "a": "Usually not for SMEs. A sensible order is the data foundation, then attendance and payroll, then workflows and self-service, then recruitment, training and performance."
+      },
+      {
+        "q": "How do we measure the benefits?",
+        "a": "Compare processing time per process before and after, payroll errors per cycle, employee app usage, time to produce management reports, and compliance indicators such as overdue contracts or late insurance payments."
+      }
+    ]
+  }
+}
