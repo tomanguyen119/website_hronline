@@ -162,7 +162,7 @@ export function headFor(pathname: string): HeadData {
   if (!m) {
     const locale = localeOfPath(pathname);
     const c = content(locale);
-    return { lang: locale, title: c.ui.notFound.meta, description: c.ui.notFound.text, robots: 'noindex, follow', alternates: [], ogType: 'website', ogImage: abs(shotSrc('home')), ogImageAlt: c.shots.home.alt, jsonLd: [] };
+    return { lang: locale, title: c.ui.notFound.meta, description: c.ui.notFound.text, robots: 'noindex, follow', alternates: [], ogType: 'website', ogImage: abs(`/images/og/hronline-default-${locale}.jpg`), ogImageAlt: 'HROnline', ogImageSize: [1200, 630], jsonLd: [] };
   }
   const { page, locale } = m;
   const c = content(locale);
@@ -209,12 +209,12 @@ export function headFor(pathname: string): HeadData {
     ...(page.canonicalId ? { ogUrl: canonical } : {}),
     robots: page.robots ?? (page.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'),
     alternates, ogType: page.kind === 'article' || page.kind === 'story' ? 'article' : 'website', jsonLd,
-    // Articles get their illustrated 1200×630 cover card (scripts/render-covers.mjs); other pages use a real screenshot.
+    // Articles get their illustrated 1200×630 cover card (scripts/render-covers.mjs); other pages use the brand card (public/images/og/hronline-default-*.jpg).
     ...(isKcKind(page.kind) && kcMeta(page, locale).ogImage
       ? { ogImage: abs(kcMeta(page, locale).ogImage!), ogImageAlt: kcMeta(page, locale).ogImageAlt ?? title, ogImageSize: kcMeta(page, locale).ogImageSize ?? [1200, 630] as [number, number] }
       : page.kind === 'article'
       ? { ogImage: abs(coverOg(page.param as string, locale)), ogImageAlt: title, ogImageSize: [1200, 630] as [number, number] }
-      : { ogImage: abs(shotSrc(shot)), ogImageAlt: c.shots[shot]?.alt ?? title }),
+      : { ogImage: abs(`/images/og/hronline-default-${locale}.jpg`), ogImageAlt: title, ogImageSize: [1200, 630] as [number, number] }),
   };
 }
 
