@@ -13,20 +13,20 @@ export function CtaBand({ title, text }: { title?: string; text?: string }) {
   const { phone, email } = site.contact;
   const chip = 'inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/[0.06] px-4 text-[15px] font-medium text-white ring-1 ring-inset ring-white/15 transition-colors hover:bg-white/20';
   return (
-    <section className="relative overflow-hidden bg-navy py-16 pb-28 text-white sm:py-24 sm:pb-36" aria-labelledby="cta-band-title">
+    <section className="relative overflow-hidden bg-navy py-12 pb-20 text-white sm:py-24 sm:pb-36" aria-labelledby="cta-band-title">
       <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:radial-gradient(ellipse_at_top_left,black,transparent_70%)]" aria-hidden="true" />
       <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-20 sm:h-28" />
       <Container className="relative">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.4fr_1fr]">
+        <div className="grid items-center gap-8 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
           <div>
             <Eyebrow light>{c.ui.ctaBand.eyebrow}</Eyebrow>
             <h2 id="cta-band-title" className="text-h2 font-bold"><AccentTail text={title ?? c.ui.ctaBand.title} words={2} light /></h2>
             <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/85">{text ?? c.ui.ctaBand.text}</p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <div className="mt-6 flex flex-wrap gap-3 sm:mt-7">
               <LinkButton to={path('consultation')} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
               <LinkButton to={path('demo')} variant="white" size="lg" event="click_demo">{c.ui.cta.demo}</LinkButton>
             </div>
-            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-1 sm:mt-6 sm:gap-y-3">
               {phone && <a className={chip} href={telHref(phone)} onClick={() => track('click_phone', { placement: 'cta_band' })}><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.hotline} {phone}</a>}
               {email && <a className={chip} href={`mailto:${email}`} onClick={() => track('click_email', { placement: 'cta_band' })}><Mail className="h-4 w-4 text-accent-300" aria-hidden="true" />{email}</a>}
             </div>

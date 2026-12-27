@@ -242,7 +242,7 @@ export function Header() {
         <nav id="mobile-menu" aria-label={n.main} style={{ top: menuTop }} className="fixed inset-x-0 bottom-0 overflow-y-auto border-t border-brand-100 bg-white px-5 pb-28 pt-3 lg:hidden">
           <details className="group border-b border-slate-100 py-1">
             <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-[16px] font-semibold text-ink group-open:text-brand-700">{n.product}<ChevronDown className="h-5 w-5 text-brand-600 transition-transform group-open:rotate-180" aria-hidden="true" /></summary>
-            <Link to={path('product')} className="mb-2 block rounded-xl bg-tint px-3 py-2.5 text-[15px] font-semibold text-brand-700 ring-1 ring-brand-100">{n.productOverview}</Link>
+            <Link to={path('product')} className="mb-2 flex min-h-[44px] items-center rounded-xl bg-tint px-3 py-2.5 text-[15px] font-semibold text-brand-700 ring-1 ring-brand-100">{n.productOverview}</Link>
             {moduleGroups.map(g => (
               <div key={g.id} className="pb-2">
                 <p className="px-1 pb-1 pt-2 text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{c.ui.groups[g.id].title}</p>

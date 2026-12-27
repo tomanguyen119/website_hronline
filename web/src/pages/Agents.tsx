@@ -27,6 +27,10 @@ function SoonLine() {
 const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k: string) => v[k] ?? '');
 const useHub = () => useLocale().c.pages.agentsHub;
 /** All 20 agents in list order (their number on the hub). */
+/** Card grid per agent group, so no group ends on a lone card: 4 → 2×2 / one row of 4, 5 → 3 + 2 wider cards. */
+const groupGrid = (n: number) => n === 4 ? 'lg:grid-cols-2 xl:grid-cols-4'
+  : n % 3 === 2 ? 'lg:grid-cols-6 lg:[&>*]:col-span-2 lg:[&>*:nth-last-child(-n+2)]:col-span-3'
+  : 'lg:grid-cols-3';
 const useAllAgents = () => useLocale().c.agents.groups.flatMap(g => g.agents);
 
 /* ── Code-built illustration: an agent's proposals waiting for a person (sample data) ───────────────────────────── */
@@ -392,7 +396,7 @@ export function Agents({ page }: { page: PageDef }) {
             <div key={g.title} hidden={group !== -1 && group !== gi}>
               <h3 className="text-[22px] font-semibold tracking-[-0.02em] text-ink">{g.title}</h3>
               <p className="mt-2 max-w-2xl text-[15.5px] leading-relaxed text-ink-muted">{g.lead}</p>
-              <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{g.agents.map(a => <AgentTile key={a.code} a={a} n={num(a.code)} />)}</ul>
+              <ul className={`mt-6 grid gap-4 sm:grid-cols-2 ${groupGrid(g.agents.length)}`}>{g.agents.map(a => <AgentTile key={a.code} a={a} n={num(a.code)} />)}</ul>
             </div>
           ))}
         </div>

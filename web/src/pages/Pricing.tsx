@@ -289,7 +289,7 @@ export function Pricing({ page }: { page: PageDef }) {
       </Section>
 
       {promoActive() && <PromoCard title={promo.title} />}
-      <MigrationCard placement="pricing" className={promoActive() ? 'pb-16 sm:pb-20' : undefined} />
+      <MigrationCard placement="pricing" className={promoActive() ? 'pb-10 sm:pb-20' : undefined} />
 
       <Section tone="canvas" labelledBy="h-faq">
         <div className="mx-auto max-w-3xl"><FaqList title={c.ui.solution.faq} faq={p.faq} id="h-faq" /></div>

@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, Download, FileText } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Download, FileText } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
@@ -9,7 +9,8 @@ import { submitLead } from '../lib/api';
 import { readAttribution } from '../lib/attribution';
 import { track } from '../lib/analytics';
 import { PageHero } from '../components/PageHero';
-import { Section } from '../components/ui';
+import { Section, SectionHead } from '../components/ui';
+import { knowledgeLinks } from '../components/knowledgeLinks';
 import { CtaBand } from '../components/CtaBand';
 import { LogoMark } from '../components/Logo';
 import { BrandSwoosh } from '../components/brand/Wave';
@@ -90,7 +91,11 @@ function GateForm({ resource, onDone }: { resource: ResourceKey; onDone: () => v
 }
 
 export function Resources({ page }: { page: PageDef }) {
-  const { c, locale } = useLocale();
+  const { c, locale, path } = useLocale();
+  const kl = knowledgeLinks(locale).filter(k => ['templates', 'laws', 'tools', 'quiz'].includes(k.key));
+  const more = locale === 'vi'
+    ? { eyebrow: 'Miễn phí, không cần đăng ký', title: 'Còn nhiều hơn trong Kiến thức nhân sự', lead: 'Biểu mẫu tải về dùng ngay, văn bản luật còn hiệu lực, công cụ tính lương – BHXH – thuế TNCN và trắc nghiệm có chứng nhận.' }
+    : { eyebrow: 'Free, no sign-up', title: 'More in the HR knowledge centre', lead: 'Ready-to-use templates, the labour laws in force, payroll, insurance and PIT calculators, and quizzes with a certificate.' };
   const p = c.resources;
   const t = c.ui.resourceForm;
   const [unlocked, setUnlocked] = useState<string[]>([]);
@@ -151,6 +156,22 @@ export function Resources({ page }: { page: PageDef }) {
             );
           })}
         </div>
+      </Section>
+      {/* More free material: the knowledge centre's libraries (no gate). */}
+      <Section labelledBy="h-more-free">
+        <SectionHead id="h-more-free" eyebrow={more.eyebrow} title={more.title} lead={more.lead} />
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {kl.map(({ key, id, hash, Icon, label, desc }) => (
+            <li key={key} className="min-w-0">
+              <Link to={path(id) + hash} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-float motion-reduce:transition-none">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-tint text-brand-700" aria-hidden="true"><Icon className="h-5 w-5" /></span>
+                <span className="mt-4 text-[16.5px] font-semibold text-ink group-hover:text-brand-700">{label}</span>
+                <span className="mt-1.5 mb-auto text-[14.5px] leading-relaxed text-ink-muted">{desc}</span>
+                <ArrowRight className="mt-4 h-4 w-4 text-brand-700 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
       </Section>
       <CtaBand />
     </>

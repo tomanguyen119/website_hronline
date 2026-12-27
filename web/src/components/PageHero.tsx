@@ -27,7 +27,7 @@ export function PageHero({ trail, eyebrow, title, lead, children, aside, dark = 
             {eyebrow && <Eyebrow light={dark}>{eyebrow}</Eyebrow>}
             <h1 className={`font-display text-[32px] font-extrabold leading-[1.14] tracking-tight sm:text-[48px] ${dark ? 'text-white' : 'text-ink'}`}>{heading}</h1>
             {lead && <p className={`mt-5 text-[17px] leading-relaxed sm:text-lg ${dark ? 'text-white/80' : 'text-ink-muted'}`}>{lead}</p>}
-            {children}
+            {children && <div className="max-sm:[&_.flex-wrap>a]:flex-auto max-sm:[&_.flex-wrap>a]:justify-center">{children}</div>}
           </div>
           {aside}
         </div>

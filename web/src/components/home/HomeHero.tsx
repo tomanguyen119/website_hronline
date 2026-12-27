@@ -53,7 +53,7 @@ export function HomeHero() {
             <AccentTail text={h.title} accent={h.accent} light />
           </h1>
           <p className="mt-6 max-w-[560px] text-[17px] leading-relaxed text-white/85 sm:text-[18.5px]">{h.lead}</p>
-          <div className="mt-9 flex flex-wrap items-center gap-3">
+          <div className="mt-9 flex flex-wrap items-center gap-3 max-[359px]:[&>a]:w-full">
             <LinkButton to={path('consultation')} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
             <LinkButton to={path('demo')} variant="white" size="lg" event="click_demo" className="!border-white/60">{c.ui.cta.demo}</LinkButton>
           </div>
@@ -61,7 +61,7 @@ export function HomeHero() {
             {h.points.map(p => <li key={p} className="flex items-start gap-2.5"><span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-accent-300/25 text-accent-300"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
           </ul>
         </div>
-        <div className="lg:-mr-10 xl:-mr-20"><HeroScene /></div>
+        <div className="min-w-0 lg:-mr-10 xl:-mr-20"><HeroScene /></div>
       </Container>
       {/* Wave hand-off into the white logo band */}
       <svg aria-hidden="true" focusable="false" viewBox="0 0 1440 80" preserveAspectRatio="none" className="absolute inset-x-0 bottom-[-1px] block h-12 w-full sm:h-16">
