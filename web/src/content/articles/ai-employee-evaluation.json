@@ -1,94 +1,767 @@
 {
   "key": "ai-employee-evaluation",
   "published": "2026-03-23",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "aiProposals",
-  "modules": ["ai", "performance"],
-  "related": ["hr-40-ai-big-data", "okr-implementation-mistakes", "technology-reshaping-hr"],
+  "modules": [
+    "ai",
+    "performance"
+  ],
+  "related": [
+    "responsible-ai-in-hr",
+    "year-end-performance-review",
+    "performance-review-methods",
+    "nine-box-talent-matrix",
+    "360-degree-feedback",
+    "employee-personal-data-protection"
+  ],
   "vi": {
     "slug": "ai-trong-danh-gia-nhan-vien-xu-huong-quan-tri-nhan-su-2026",
-    "title": "AI trong đánh giá nhân viên: xu hướng quản trị nhân sự 2026",
-    "description": "AI hỗ trợ đánh giá nhân viên thế nào: tổng hợp dữ liệu, phát hiện thiên lệch, gợi ý nhận xét. Giới hạn, rủi ro dữ liệu cá nhân và lộ trình áp dụng an toàn.",
+    "title": "AI trong đánh giá nhân viên: dùng ở đâu, giới hạn nào và cách áp dụng an toàn",
+    "description": "AI hỗ trợ đánh giá nhân viên: tổng hợp dữ liệu, phát hiện lệch điểm, gợi ý nhận xét. Giới hạn pháp lý, chỉ số thiên lệch, lộ trình thí điểm 4 bước.",
     "category": "future",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 9,
+    "readingMinutes": 10,
     "body": [
-      { "type": "p", "text": "Đánh giá nhân viên là khâu tốn thời gian và dễ gây tranh cãi nhất trong quản trị hiệu suất. Quản lý phải nhớ lại cả kỳ làm việc, viết nhận xét cho hàng chục người, cân nhắc điểm số sao cho công bằng. Trí tuệ nhân tạo (AI) đang thay đổi khâu này – không phải bằng cách “chấm điểm thay người”, mà bằng cách giúp người đánh giá có dữ liệu đầy đủ hơn và ít thiên lệch hơn. Bài viết phân tích AI làm được gì, không nên làm gì, và cách doanh nghiệp Việt Nam áp dụng an toàn trong năm 2026." },
-      { "type": "h2", "text": "Vì sao đánh giá truyền thống hay thất bại?" },
-      { "type": "ul", "items": [ "Hiệu ứng gần đây: quản lý nhớ rõ sự việc trong tháng cuối hơn cả kỳ.", "Hiệu ứng hào quang: một điểm mạnh nổi bật kéo theo điểm cao ở mọi tiêu chí.", "Xu hướng trung bình: chấm mọi người ở mức “đạt” để tránh tranh luận.", "Thiếu dữ liệu: kết quả KPI, phản hồi khách hàng, chấm công nằm rải rác ở nhiều file.", "Nhận xét chung chung: “cần cố gắng hơn” không giúp nhân viên biết cải thiện điều gì." ] },
-      { "type": "h2", "text": "AI hỗ trợ đánh giá ở những khâu nào?" },
-      { "type": "h3", "text": "Tổng hợp dữ liệu hiệu suất" },
-      { "type": "p", "text": "AI có thể đọc dữ liệu từ nhiều nguồn – kết quả KPI, tiến độ OKR, công việc hoàn thành, khóa học đã học, ghi nhận khen thưởng – và tóm tắt thành bản tổng quan cho từng nhân viên trước buổi đánh giá. Quản lý bắt đầu từ dữ liệu, không phải từ trí nhớ." },
-      { "type": "h3", "text": "Gợi ý nhận xét và kế hoạch phát triển" },
-      { "type": "p", "text": "Từ khoảng cách giữa kết quả và mục tiêu, AI gợi ý bản nháp nhận xét cụ thể hơn, đề xuất khóa học hoặc hoạt động phát triển phù hợp với năng lực còn thiếu. Quản lý chỉnh sửa và chịu trách nhiệm nội dung cuối cùng." },
-      { "type": "h3", "text": "Phát hiện dấu hiệu bất thường và thiên lệch" },
-      { "type": "p", "text": "Một quản lý chấm toàn bộ nhóm ở mức cao nhất, hoặc điểm tự đánh giá và điểm quản lý lệch nhau quá lớn, là tín hiệu cần xem lại. Nhiều kiểm tra loại này thực ra chỉ cần quy tắc cố định; AI hữu ích hơn khi phân tích văn bản nhận xét, ví dụ nhận ra nhận xét quá chung chung hoặc dùng ngôn ngữ thiếu khách quan." },
-      { "type": "h3", "text": "Theo dõi liên tục thay vì cuối năm" },
-      { "type": "p", "text": "Khi dữ liệu được cập nhật liên tục, AI có thể nhắc quản lý về KR đang chậm, nhân viên lâu chưa được phản hồi, giúp chuyển từ đánh giá một lần mỗi năm sang trao đổi thường xuyên." },
-      { "type": "figure", "figure": { "id": "ai-human-split", "kind": "compare", "title": "Phân vai giữa AI và người đánh giá", "caption": "AI chuẩn bị dữ liệu và gợi ý; con người quyết định điểm số, xếp loại và mọi hệ quả về lương, hợp đồng.", "alt": "Sơ đồ so sánh hai cột: AI tổng hợp dữ liệu, gợi ý nhận xét, cảnh báo bất thường; con người quyết định điểm, trao đổi trực tiếp và phê duyệt hệ quả lương thưởng.", "left": { "title": "AI nên làm", "items": [ "Tổng hợp KPI, OKR, công việc, đào tạo", "Gợi ý bản nháp nhận xét", "Cảnh báo lệch điểm, thiếu phản hồi", "Đề xuất khóa học phát triển" ] }, "right": { "title": "Con người quyết định", "items": [ "Điểm số và xếp loại cuối cùng", "Trao đổi trực tiếp với nhân viên", "Tăng lương, thưởng, kỷ luật", "Giải quyết khiếu nại" ] } } },
-      { "type": "h2", "text": "Những giới hạn và rủi ro cần biết" },
-      { "type": "p", "text": "AI chỉ tốt bằng dữ liệu nó nhận. Nếu KPI thiết kế kém hoặc dữ liệu thiếu, bản tóm tắt cũng sai lệch. Mô hình ngôn ngữ có thể “bịa” chi tiết không có trong dữ liệu nếu không được kiểm soát. Quan trọng hơn, quyết định ảnh hưởng đến thu nhập, hợp đồng của người lao động không nên giao cho máy." },
-      { "type": "ul", "items": [ "Dữ liệu cá nhân: Luật Bảo vệ dữ liệu cá nhân 2025 (Luật số 91/2025/QH15, hiệu lực từ 01/01/2026) và Nghị định 356/2025/NĐ-CP đặt ra yêu cầu về mục đích, sự đồng ý và bảo mật khi xử lý dữ liệu người lao động. Cần xác định rõ dữ liệu nào được gửi tới dịch vụ AI, máy chủ đặt ở đâu.", "Minh bạch: nhân viên nên được biết AI được dùng ở khâu nào và quyền yêu cầu xem xét lại.", "Chi phí: gọi mô hình AI phát sinh chi phí theo lượng sử dụng; cần ngân sách và hạn mức.", "Trách nhiệm: mọi nội dung AI gợi ý phải được người có thẩm quyền xem và phê duyệt." ] },
-      { "type": "h2", "text": "Lộ trình áp dụng AI vào đánh giá trong 4 bước" },
-      { "type": "ol", "items": [ "Chuẩn hóa dữ liệu trước: KPI có định nghĩa rõ, OKR có baseline, kết quả công việc được ghi nhận trên hệ thống. Không có dữ liệu tốt, AI không giúp được nhiều.", "Bắt đầu với tác vụ rủi ro thấp: tóm tắt dữ liệu trước buổi đánh giá, gợi ý câu hỏi cho buổi trao đổi một – một.", "Thiết lập nguyên tắc: AI chỉ đề xuất, không phê duyệt; ghi nhật ký mọi lần gọi AI; giới hạn dữ liệu nhạy cảm như lương, sức khỏe.", "Đo lường và điều chỉnh: thời gian quản lý dành cho đánh giá, mức độ hài lòng của nhân viên với phản hồi, số khiếu nại sau đánh giá." ] },
-      { "type": "h2", "text": "Ví dụ ứng dụng thực tế" },
-      { "type": "p", "text": "Ví dụ giả định: một chuỗi bán lẻ 40 cửa hàng đánh giá quản lý cửa hàng theo quý. Trước đây, quản lý vùng mất khoảng hai ngày để gom số liệu doanh thu, tỷ lệ chuyển đổi, kết quả kiểm tra vận hành và khóa học bắt buộc. Khi dữ liệu nằm trên một hệ thống, AI tạo bản tóm tắt từng cửa hàng kèm điểm mạnh, điểm cần cải thiện và gợi ý khóa học. Quản lý vùng dành thời gian tiết kiệm được cho buổi trao đổi trực tiếp – phần mà không công nghệ nào thay thế được." },
-      { "type": "h2", "text": "Những sai lầm khi đưa AI vào đánh giá" },
-      { "type": "ul", "items": [ "Dùng điểm do AI tính để xếp loại tự động mà không có người xem lại.", "Gửi toàn bộ hồ sơ nhân sự, kể cả lương và thông tin sức khỏe, cho dịch vụ AI bên ngoài khi không cần thiết.", "Không thông báo cho nhân viên rằng AI được sử dụng.", "Kỳ vọng AI sửa được hệ thống KPI thiết kế sai." ] },
-      { "type": "h2", "text": "Câu hỏi cần đặt ra khi chọn công cụ AI cho đánh giá" },
-      { "type": "ul", "items": [ "Dữ liệu nào được gửi tới mô hình AI, có thể loại trừ trường nhạy cảm như lương, sức khỏe không?", "Doanh nghiệp có tự chọn nhà cung cấp AI, kể cả máy chủ trong nước hoặc tự vận hành không?", "Có nhật ký từng lần gọi AI, ai gọi, cho mục đích gì, chi phí bao nhiêu không?", "Có ngân sách, hạn mức và nút dừng khẩn khi chi phí hoặc hành vi bất thường không?", "Đề xuất của AI có bắt buộc qua người duyệt trước khi ghi vào hồ sơ không?" ] },
-      { "type": "p", "text": "Nếu nhà cung cấp phần mềm không trả lời rõ các câu hỏi này, rủi ro về dữ liệu và chi phí sẽ dồn về phía doanh nghiệp." },
-      { "type": "h2", "text": "HROnline tiếp cận AI trong đánh giá như thế nào" },
-      { "type": "p", "text": "HrOnline 2.0 có các AI Agent cho KPI, OKR, đào tạo và nhiều nghiệp vụ khác. Nguyên tắc thiết kế: agent chỉ đề xuất – không phê duyệt, không thay đổi lương, hợp đồng, không gửi ra ngoài; mọi đề xuất vào hàng chờ để người có quyền duyệt hoặc từ chối. Mọi lời gọi AI đi qua AI Gateway với nhật ký, ngân sách và hạn mức; doanh nghiệp dùng khóa API của nhà cung cấp AI do mình chọn. Phân hệ đánh giá năng lực cũng chỉ dùng AI để gợi ý, không thay quyết định của hội đồng đánh giá." }
+      {
+        "type": "p",
+        "text": "Mỗi tháng 12, trưởng phòng kinh doanh của một công ty phân phối mất gần một tuần để viết nhận xét cho 25 nhân viên. Anh mở lại bảng doanh số, lục tin nhắn cũ, cố nhớ ai đã xử lý khiếu nại khách hàng hồi tháng 3. Cuối cùng, 20 người nhận điểm 3,5 trên 5 với nhận xét gần giống nhau. Hai nhân viên làm tốt nhất nghỉ việc vào tháng 2, lý do: “Làm nhiều hay ít cũng như nhau.” Khi ban giám đốc đề xuất “dùng AI cho đánh giá”, HR vừa thấy hy vọng, vừa lo: AI chấm điểm nhân viên có công bằng không, có hợp pháp không, và ai chịu trách nhiệm nếu kết quả sai?"
+      },
+      {
+        "type": "p",
+        "text": "Câu trả lời ngắn: AI có thể giúp nhiều ở khâu chuẩn bị và kiểm tra, nhưng không nên là người ra quyết định. Bài viết chỉ ra vì sao đánh giá truyền thống hay thất bại, AI hỗ trợ được ở những khâu nào, các giới hạn pháp lý và đạo đức, chỉ số để phát hiện thiên lệch, lộ trình thí điểm bốn bước và bộ câu hỏi khi chọn công cụ."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao đánh giá truyền thống hay thất bại?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lỗi",
+          "Biểu hiện",
+          "Nguyên nhân"
+        ],
+        "rows": [
+          [
+            "Thiên lệch gần đây",
+            "Chỉ nhớ việc của 1–2 tháng cuối",
+            "Không ghi nhận liên tục trong năm"
+          ],
+          [
+            "Xu hướng trung bình",
+            "Ai cũng 3 hoặc 3,5",
+            "Né xung đột, thiếu bằng chứng để cho điểm cao hoặc thấp"
+          ],
+          [
+            "Dễ dãi, khắt khe khác nhau",
+            "Phòng A trung bình 4,2, phòng B 3,1 với kết quả tương đương",
+            "Không hiệu chỉnh giữa các quản lý"
+          ],
+          [
+            "Hiệu ứng hào quang",
+            "Một điểm mạnh nổi bật kéo mọi tiêu chí lên",
+            "Đánh giá theo ấn tượng chung"
+          ],
+          [
+            "Nhận xét chung chung",
+            "“Cần cố gắng hơn”",
+            "Thiếu thời gian và dữ liệu cụ thể"
+          ],
+          [
+            "Thiếu phản hồi",
+            "Nhân viên chỉ biết điểm, không biết vì sao",
+            "Không có buổi trao đổi thực chất"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn các lỗi này đến từ thiếu dữ liệu và thiếu thời gian, không phải từ thiếu thiện chí. Đó cũng chính là chỗ công nghệ giúp được nhiều nhất."
+      },
+      {
+        "type": "h2",
+        "text": "AI hỗ trợ đánh giá ở những khâu nào?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ai-human-split",
+          "kind": "compare",
+          "title": "Phân vai giữa AI và người đánh giá",
+          "caption": "AI chuẩn bị dữ liệu và gợi ý; con người quyết định điểm số, xếp loại và mọi hệ quả về lương, hợp đồng.",
+          "alt": "Sơ đồ so sánh hai cột: AI tổng hợp dữ liệu, gợi ý nhận xét, cảnh báo bất thường; con người quyết định điểm, trao đổi trực tiếp và phê duyệt hệ quả lương thưởng.",
+          "left": {
+            "title": "AI nên làm",
+            "items": [
+              "Tổng hợp KPI, OKR, công việc, đào tạo",
+              "Gợi ý bản nháp nhận xét",
+              "Cảnh báo lệch điểm, thiếu phản hồi",
+              "Đề xuất khóa học phát triển"
+            ]
+          },
+          "right": {
+            "title": "Con người quyết định",
+            "items": [
+              "Điểm số và xếp loại cuối cùng",
+              "Trao đổi trực tiếp với nhân viên",
+              "Tăng lương, thưởng, kỷ luật",
+              "Giải quyết khiếu nại"
+            ]
+          }
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khâu",
+          "AI và tự động hóa có thể làm",
+          "Điều kiện để dùng được"
+        ],
+        "rows": [
+          [
+            "Tổng hợp dữ liệu",
+            "Gom KPI, OKR, việc hoàn thành, phản hồi, khóa học vào một bản tóm tắt cho từng người",
+            "Dữ liệu đã nằm trên hệ thống, cùng mã nhân viên"
+          ],
+          [
+            "Gợi ý bản nháp nhận xét",
+            "Viết nháp dựa trên dữ liệu đã tổng hợp, quản lý chỉnh sửa",
+            "Quản lý đọc và sửa, không gửi nguyên văn"
+          ],
+          [
+            "Phát hiện bất thường",
+            "Cảnh báo điểm lệch so với dữ liệu kết quả, quản lý cho điểm đồng loạt",
+            "Có quy tắc kiểm tra rõ"
+          ],
+          [
+            "Kiểm tra ngôn ngữ",
+            "Phát hiện nhận xét mơ hồ hoặc mang tính cá nhân, định kiến",
+            "Quy tắc viết nhận xét đã ban hành"
+          ],
+          [
+            "Gợi ý phát triển",
+            "Đề xuất khóa học theo khoảng trống năng lực",
+            "Có khung năng lực và thư viện khóa học"
+          ],
+          [
+            "Tóm tắt phản hồi 360",
+            "Gom chủ đề từ nhiều câu trả lời mở",
+            "Bảo đảm ẩn danh người góp ý"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lợi ích thực tế: trưởng phòng ở tình huống đầu bài nhận bản tóm tắt dữ liệu của từng người thay vì tự lục lại cả năm, có bản nháp để sửa thay vì viết từ đầu, và được cảnh báo khi 20 trên 25 người có cùng một mức điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Những giới hạn và rủi ro cần biết"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dữ liệu sai thì gợi ý sai: nếu KPI nhập thiếu hoặc công việc không được ghi nhận trên hệ thống, bản tóm tắt sẽ thiên về người “có nhiều dữ liệu” hơn người làm tốt hơn.",
+          "Thiên lệch lịch sử: mô hình học từ điểm đánh giá cũ có thể lặp lại thiên lệch của quản lý cũ.",
+          "Đo cái dễ đo: số ticket, số cuộc gọi dễ đo hơn chất lượng tư vấn hay tinh thần hỗ trợ đồng nghiệp.",
+          "Ảo tưởng khách quan: một con số do máy tính tạo ra dễ được tin hơn mức nó xứng đáng.",
+          "Rủi ro dữ liệu cá nhân: đưa nhận xét, lương, sức khỏe vào công cụ bên ngoài mà không kiểm soát."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khung pháp lý cần lưu ý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Yêu cầu",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Dữ liệu cá nhân của người lao động",
+            "Cơ sở hợp pháp, thông báo mục đích, phạm vi xử lý, bảo mật",
+            "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026)"
+          ],
+          [
+            "Không phân biệt đối xử",
+            "Tiêu chí đánh giá không được phân biệt theo giới tính, tuổi, thai sản, và các đặc điểm được bảo vệ",
+            "BLLĐ 2019 Điều 8"
+          ],
+          [
+            "Chấm dứt hợp đồng vì không hoàn thành công việc",
+            "Phải dựa trên tiêu chí đánh giá mức độ hoàn thành công việc trong quy chế của doanh nghiệp, quy chế có tham khảo ý kiến tổ chức đại diện người lao động",
+            "BLLĐ 2019 Điều 36 khoản 1 điểm a"
+          ],
+          [
+            "Kỷ luật lao động",
+            "Phải chứng minh lỗi, có biên bản, người lao động được bào chữa",
+            "BLLĐ 2019 Điều 122"
+          ],
+          [
+            "Lao động nữ mang thai, nuôi con dưới 12 tháng",
+            "Không được xử lý kỷ luật, đơn phương chấm dứt vì lý do này",
+            "BLLĐ 2019 Điều 137"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Điểm do máy tạo ra không thay thế quy chế",
+        "text": "Nếu kết quả đánh giá được dùng làm căn cứ chấm dứt hợp đồng theo Điều 36 khoản 1 điểm a, tiêu chí phải nằm trong quy chế đánh giá đã ban hành đúng thủ tục. Một điểm số do công cụ tự tính, không gắn với quy chế, rất khó bảo vệ khi tranh chấp."
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số kiểm tra thiên lệch trong đánh giá"
+      },
+      {
+        "type": "p",
+        "text": "Các chỉ số này dùng được dù có hay không có AI, và nên chạy trước buổi hiệu chỉnh điểm."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Dấu hiệu cần xem lại"
+        ],
+        "rows": [
+          [
+            "Độ lệch điểm theo quản lý",
+            "Điểm trung bình của quản lý − Điểm trung bình toàn công ty",
+            "Lệch trên ±0,5 trên thang 5 khi kết quả KPI tương đương"
+          ],
+          [
+            "Tỷ lệ tập trung",
+            "Số người cùng một mức điểm ÷ Tổng số người được đánh giá",
+            "Trên 60%"
+          ],
+          [
+            "Tương quan điểm và KPI",
+            "So sánh xếp hạng điểm đánh giá với xếp hạng mức đạt KPI",
+            "Nhiều người KPI cao nhưng điểm thấp, hoặc ngược lại"
+          ],
+          [
+            "Chênh lệch theo nhóm",
+            "Điểm trung bình nam − nữ, theo độ tuổi, theo nơi làm việc",
+            "Chênh rõ khi kết quả tương đương"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: trưởng phòng ở đầu bài có 20 trên 25 người cùng điểm 3,5, tỷ lệ tập trung 80%. Trong khi đó mức đạt doanh số của nhóm dao động từ 62% đến 138%. Đây là tín hiệu rõ rằng điểm đánh giá không phản ánh kết quả, và cần được hiệu chỉnh trước khi chốt."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình áp dụng AI vào đánh giá trong 4 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chuẩn hóa dữ liệu và quy chế",
+            "text": "Mục tiêu, KPI, tiêu chí năng lực nằm trên hệ thống; quy chế đánh giá ban hành, có thang điểm mô tả hành vi. Không có bước này, đừng đi tiếp."
+          },
+          {
+            "title": "Thí điểm ở khâu hỗ trợ",
+            "text": "Chọn một bộ phận, dùng AI để tổng hợp dữ liệu và gợi ý bản nháp nhận xét. Quản lý vẫn chấm điểm thủ công."
+          },
+          {
+            "title": "Đo và so sánh",
+            "text": "So sánh thời gian chuẩn bị, chất lượng nhận xét (cụ thể, có bằng chứng), mức hài lòng của nhân viên, chỉ số thiên lệch giữa bộ phận thí điểm và bộ phận đối chứng."
+          },
+          {
+            "title": "Mở rộng có quản trị",
+            "text": "Ban hành quy định sử dụng AI trong đánh giá: dữ liệu nào được đưa vào, ai xem, quyết định nào bắt buộc do người thực hiện, cách nhân viên khiếu nại."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Checklist quản trị trước khi mở rộng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã thông báo cho người lao động về việc dùng công cụ hỗ trợ đánh giá và dữ liệu được xử lý.",
+          "Dữ liệu nhạy cảm như sức khỏe, thai sản, công đoàn không được đưa vào gợi ý điểm.",
+          "Mọi điểm số và xếp loại cuối cùng do người đánh giá quyết định và ký.",
+          "Có buổi trao đổi trực tiếp với nhân viên, không chỉ gửi kết quả.",
+          "Có kênh khiếu nại và thời hạn phản hồi.",
+          "Định kỳ chạy các chỉ số thiên lệch và lưu kết quả."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ ứng dụng thực tế"
+      },
+      {
+        "type": "p",
+        "text": "Một công ty dịch vụ 150 người thí điểm ở khối chăm sóc khách hàng, 30 nhân viên, 3 trưởng nhóm. Dữ liệu sẵn có: số yêu cầu xử lý, thời gian phản hồi, điểm hài lòng của khách, nhận xét chất lượng cuộc gọi, khóa học hoàn thành."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi trưởng nhóm nhận bản tóm tắt một trang cho từng nhân viên, kèm số liệu từng quý.",
+          "Bản nháp nhận xét được trưởng nhóm sửa trung bình 40–60% nội dung trước khi dùng.",
+          "Cảnh báo phát hiện một trưởng nhóm cho 9/10 người điểm 4 trong khi điểm hài lòng của khách thấp hơn hai nhóm còn lại; buổi hiệu chỉnh điều chỉnh lại 4 trường hợp.",
+          "Khảo sát sau đánh giá cho thấy nhân viên cảm nhận nhận xét “cụ thể hơn”."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Các con số trên là ví dụ minh họa cách đo, doanh nghiệp cần tự đo trên dữ liệu của mình."
+      },
+      {
+        "type": "h2",
+        "text": "Những sai lầm khi đưa AI vào đánh giá"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Để công cụ tự chấm điểm và gửi thẳng cho nhân viên.",
+          "Đưa toàn bộ dữ liệu cá nhân vào công cụ bên ngoài không có thỏa thuận xử lý dữ liệu.",
+          "Dùng điểm “dự đoán hiệu suất” để quyết định tăng lương, kỷ luật.",
+          "Không thông báo cho nhân viên, khiến họ mất niềm tin khi phát hiện.",
+          "Bỏ qua buổi trao đổi trực tiếp vì “đã có nhận xét tự động”."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Câu hỏi cần đặt ra khi chọn công cụ AI cho đánh giá"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Câu hỏi",
+          "Vì sao quan trọng"
+        ],
+        "rows": [
+          [
+            "Dữ liệu được lưu ở đâu, ai truy cập được?",
+            "Tuân thủ Luật Bảo vệ dữ liệu cá nhân"
+          ],
+          [
+            "Dữ liệu của doanh nghiệp có được dùng để huấn luyện mô hình cho bên khác không?",
+            "Rủi ro lộ thông tin"
+          ],
+          [
+            "Gợi ý có giải thích được dựa trên dữ liệu nào không?",
+            "Để quản lý kiểm tra và nhân viên hiểu"
+          ],
+          [
+            "Có tắt được từng chức năng gợi ý không?",
+            "Kiểm soát phạm vi thí điểm"
+          ],
+          [
+            "Có nhật ký ai đã xem, sửa gì không?",
+            "Bằng chứng khi khiếu nại"
+          ],
+          [
+            "Có báo cáo thiên lệch theo nhóm không?",
+            "Phát hiện phân biệt đối xử sớm"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có phân hệ KPI/đánh giá với mục tiêu, tiêu chí, thang điểm, tự đánh giá, đánh giá của quản lý và quy trình duyệt kết quả; dữ liệu công việc, đào tạo, chấm công nằm cùng mã nhân viên, giúp người đánh giá có số liệu cả năm thay vì dựa vào trí nhớ. Báo cáo theo phòng ban hỗ trợ so sánh phân bố điểm trước buổi hiệu chỉnh. Doanh nghiệp quyết định quy chế đánh giá, và mọi điểm số cuối cùng do người đánh giá chịu trách nhiệm."
+      }
     ],
     "faq": [
-      { "q": "AI có thể thay quản lý đánh giá nhân viên không?", "a": "Không nên. AI phù hợp để tổng hợp dữ liệu, gợi ý nhận xét và cảnh báo bất thường. Điểm số, xếp loại và các quyết định về lương, hợp đồng cần do con người quyết định và chịu trách nhiệm." },
-      { "q": "Dùng AI phân tích dữ liệu nhân viên có vi phạm pháp luật không?", "a": "Không vi phạm nếu tuân thủ quy định bảo vệ dữ liệu cá nhân: có mục đích rõ ràng, thông báo hoặc có sự đồng ý theo quy định, giới hạn dữ liệu và bảo mật. Doanh nghiệp nên đối chiếu Luật Bảo vệ dữ liệu cá nhân 2025 và văn bản hướng dẫn." },
-      { "q": "Cần chuẩn bị gì trước khi áp dụng AI vào đánh giá?", "a": "Chuẩn hóa KPI, OKR và dữ liệu công việc trên một hệ thống; ban hành nguyên tắc sử dụng AI; xác định ngân sách và nhà cung cấp AI phù hợp." },
-      { "q": "AI có giúp giảm thiên lệch trong đánh giá không?", "a": "Có thể hỗ trợ, ví dụ cảnh báo phân phối điểm bất thường hoặc nhận xét quá chung chung. Tuy nhiên AI cũng có thể mang thiên lệch từ dữ liệu, nên cần người xem lại." }
+      {
+        "q": "AI có được tự chấm điểm nhân viên không?",
+        "a": "Không nên. AI phù hợp với tổng hợp dữ liệu, gợi ý và cảnh báo; điểm số, xếp loại và quyết định lương thưởng, kỷ luật cần do người đánh giá quyết định và chịu trách nhiệm."
+      },
+      {
+        "q": "Dùng AI trong đánh giá có cần thông báo cho nhân viên không?",
+        "a": "Nên thông báo về mục đích, dữ liệu được xử lý và quyền khiếu nại, phù hợp Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15."
+      },
+      {
+        "q": "Kết quả đánh giá có công cụ hỗ trợ có dùng để chấm dứt hợp đồng được không?",
+        "a": "Chỉ khi tiêu chí nằm trong quy chế đánh giá đã ban hành theo Điều 36 khoản 1 điểm a BLLĐ 2019 và có người đánh giá chịu trách nhiệm."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có cần AI cho đánh giá không?",
+        "a": "Thường chưa cần. Chuẩn hóa mục tiêu, thang điểm, ghi nhận phản hồi trong năm và hiệu chỉnh điểm sẽ mang lại phần lớn lợi ích."
+      },
+      {
+        "q": "Làm sao biết đánh giá đang bị thiên lệch?",
+        "a": "Theo dõi độ lệch điểm theo quản lý, tỷ lệ tập trung, tương quan điểm với KPI và chênh lệch theo nhóm nhân viên."
+      }
     ]
   },
   "en": {
     "slug": "ai-employee-evaluation",
-    "title": "AI in employee evaluation: an HR management trend for 2026",
-    "description": "How AI supports employee evaluation – consolidating data, flagging bias, drafting feedback – plus its limits, personal data risks and a safe adoption roadmap.",
+    "title": "AI in employee evaluation: where it helps, its limits and how to use it safely",
+    "description": "AI can help performance reviews by consolidating data, flagging rating anomalies and drafting comments. Legal limits, bias metrics and a four-step pilot.",
     "category": "future",
     "author": "HROnline Team",
-    "readingMinutes": 8,
+    "readingMinutes": 4,
     "body": [
-      { "type": "p", "text": "Employee evaluation is the most time-consuming and contentious part of performance management. Managers must recall a whole period, write comments for dozens of people and keep scores fair. Artificial intelligence is changing this step – not by scoring people instead of managers, but by giving reviewers more complete data and less bias. This article explains what AI can do, what it should not do, and how Vietnamese companies can adopt it safely in 2026." },
-      { "type": "h2", "text": "Why traditional reviews often fail" },
-      { "type": "ul", "items": [ "Recency bias: the last month is remembered better than the whole period.", "Halo effect: one strength lifts every criterion.", "Central tendency: everyone is rated “meets expectations” to avoid debate.", "Missing data: KPI results, customer feedback and attendance sit in separate files.", "Vague comments: “needs to try harder” does not say what to improve." ] },
-      { "type": "h2", "text": "Where AI helps" },
-      { "type": "h3", "text": "Consolidating performance data" },
-      { "type": "p", "text": "AI can read KPI results, OKR progress, completed work, courses taken and recognition records and summarise them for each employee before the review. Managers start from data rather than memory." },
-      { "type": "h3", "text": "Drafting feedback and development plans" },
-      { "type": "p", "text": "Based on gaps between results and targets, AI can draft more specific comments and suggest courses or development activities for missing competencies. The manager edits and owns the final text." },
-      { "type": "h3", "text": "Flagging anomalies and bias" },
-      { "type": "p", "text": "A manager who rates the whole team at the top, or large gaps between self and manager scores, are signals to review. Many such checks only need fixed rules; AI adds most value in analysing comment text, for example spotting feedback that is too generic or not objective." },
-      { "type": "h3", "text": "Continuous follow-up instead of year-end only" },
-      { "type": "p", "text": "With continuously updated data, AI can remind managers about lagging key results or employees who have not received feedback for a while, shifting reviews from once a year to regular conversations." },
-      { "type": "figure", "figure": { "id": "ai-human-split", "kind": "compare", "title": "Dividing work between AI and reviewers", "caption": "AI prepares data and suggestions; people decide scores, ratings and every consequence for pay or contracts.", "alt": "Two-column comparison: AI consolidates data, drafts comments and flags anomalies; people decide scores, talk with employees and approve pay consequences.", "left": { "title": "What AI should do", "items": [ "Consolidate KPI, OKR, work, training", "Draft feedback", "Flag score gaps, missing feedback", "Suggest development courses" ] }, "right": { "title": "What people decide", "items": [ "Final scores and ratings", "Face-to-face conversations", "Raises, bonuses, discipline", "Handling appeals" ] } } },
-      { "type": "h2", "text": "Limits and risks" },
-      { "type": "p", "text": "AI is only as good as its data. Poorly designed KPIs or missing data produce misleading summaries, and language models can invent details if not controlled. Above all, decisions affecting an employee's income or contract should not be delegated to a machine." },
-      { "type": "ul", "items": [ "Personal data: the 2025 Personal Data Protection Law (No. 91/2025/QH15, effective 1 January 2026) and Decree 356/2025/ND-CP set requirements on purpose, consent and security when processing employee data. Be clear about which data goes to an AI service and where it is hosted.", "Transparency: employees should know where AI is used and how to request a review.", "Cost: model calls are billed by usage; set budgets and limits.", "Accountability: every AI suggestion must be reviewed and approved by an authorised person." ] },
-      { "type": "h2", "text": "A four-step adoption roadmap" },
-      { "type": "ol", "items": [ "Fix the data first: clearly defined KPIs, OKRs with baselines and work results recorded in a system.", "Start with low-risk tasks: pre-review summaries and suggested questions for one-to-ones.", "Set principles: AI proposes, never approves; log every AI call; restrict sensitive data such as pay and health.", "Measure and adjust: manager time spent on reviews, employee satisfaction with feedback, appeals after reviews." ] },
-      { "type": "h2", "text": "A practical example" },
-      { "type": "p", "text": "Hypothetical example: a retail chain with 40 stores reviews store managers quarterly. Area managers used to spend about two days gathering sales, conversion, operational audit results and mandatory training. With data in one system, AI produces a summary per store with strengths, improvement areas and suggested courses. The time saved goes into face-to-face conversations – the part no technology replaces." },
-      { "type": "h2", "text": "Mistakes to avoid" },
-      { "type": "ul", "items": [ "Auto-rating people from AI scores without human review.", "Sending entire HR records, including pay and health data, to an external AI service when unnecessary.", "Not telling employees that AI is used.", "Expecting AI to fix a badly designed KPI system." ] },
-      { "type": "h2", "text": "Questions to ask when choosing an AI tool for reviews" },
-      { "type": "ul", "items": [ "Which data is sent to the AI model, and can sensitive fields such as pay or health be excluded?", "Can the company choose its own AI provider, including in-country or self-hosted servers?", "Is every AI call logged – who, for what purpose and at what cost?", "Are there budgets, limits and an emergency stop for unusual cost or behaviour?", "Must AI proposals pass a human approver before they reach the record?" ] },
-      { "type": "p", "text": "If a software vendor cannot answer these clearly, the data and cost risks fall on the company." },
-      { "type": "h2", "text": "HROnline's approach to AI in evaluation" },
-      { "type": "p", "text": "HrOnline 2.0 includes AI agents for KPIs, OKRs, training and other HR processes. The design rule: agents only propose – they never approve, change pay or contracts or send anything externally; every proposal lands in a queue for an authorised person to accept or reject. All AI calls pass through the AI Gateway with logging, budgets and limits, using the AI provider key the company chooses. The competency review module likewise uses AI for suggestions only, never in place of the review panel's decision." }
+      {
+        "type": "p",
+        "text": "Every December, the sales manager of a distributor spends almost a week writing reviews for 25 people. He reopens sales sheets, scrolls through old chats and tries to remember who handled that complaint in March. In the end, 20 people get 3.5 out of 5 with near-identical comments. In February his two best performers resign: \"It doesn't matter how hard you work.\" When leadership proposes \"using AI for reviews\", HR feels both hope and worry. Is AI scoring fair, is it legal, and who answers for a wrong result?"
+      },
+      {
+        "type": "p",
+        "text": "The short answer: AI can help a lot with preparation and checking, but it should not make the decision."
+      },
+      {
+        "type": "h2",
+        "text": "Why traditional reviews fail"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Error",
+          "Symptom",
+          "Cause"
+        ],
+        "rows": [
+          [
+            "Recency bias",
+            "Only the last 1–2 months count",
+            "No record kept through the year"
+          ],
+          [
+            "Central tendency",
+            "Everyone gets 3 or 3.5",
+            "Avoiding conflict, no evidence"
+          ],
+          [
+            "Leniency gaps",
+            "Department A averages 4.2, B 3.1 for similar results",
+            "No calibration"
+          ],
+          [
+            "Halo effect",
+            "One strength lifts every criterion",
+            "Overall impression"
+          ],
+          [
+            "Vague comments",
+            "\"Needs to try harder\"",
+            "No time or data"
+          ],
+          [
+            "No feedback",
+            "Score without reasons",
+            "No real conversation"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most of these come from a lack of data and time, which is exactly where technology helps."
+      },
+      {
+        "type": "h2",
+        "text": "Where AI can help"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "ai-human-split",
+          "kind": "compare",
+          "title": "Dividing work between AI and reviewers",
+          "caption": "AI prepares data and suggestions; people decide scores, ratings and every consequence for pay or contracts.",
+          "alt": "Two-column comparison: AI consolidates data, drafts comments and flags anomalies; people decide scores, talk with employees and approve pay consequences.",
+          "left": {
+            "title": "What AI should do",
+            "items": [
+              "Consolidate KPI, OKR, work, training",
+              "Draft feedback",
+              "Flag score gaps, missing feedback",
+              "Suggest development courses"
+            ]
+          },
+          "right": {
+            "title": "What people decide",
+            "items": [
+              "Final scores and ratings",
+              "Face-to-face conversations",
+              "Raises, bonuses, discipline",
+              "Handling appeals"
+            ]
+          }
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Stage",
+          "What AI and automation can do",
+          "Precondition"
+        ],
+        "rows": [
+          [
+            "Consolidation",
+            "One summary of KPIs, OKRs, tasks, feedback and courses per person",
+            "Data in the system under one ID"
+          ],
+          [
+            "Draft comments",
+            "A draft from the summary, edited by the manager",
+            "The manager reads and edits, never sends it as is"
+          ],
+          [
+            "Anomaly flags",
+            "Scores that diverge from results, or uniform ratings",
+            "Clear check rules"
+          ],
+          [
+            "Language checks",
+            "Flags vague, personal or biased comments",
+            "A published comment guide"
+          ],
+          [
+            "Development",
+            "Courses matched to competency gaps",
+            "A framework and a course library"
+          ],
+          [
+            "360 summaries",
+            "Themes from open answers",
+            "Anonymity protected"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Limits and risks"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bad data means bad suggestions. People with more recorded data look better.",
+          "Historical bias: models trained on past ratings repeat past managers' bias.",
+          "Measuring what is easy to measure.",
+          "An illusion of objectivity.",
+          "Personal data sent to external tools without control."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Legal frame"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Issue",
+          "Requirement",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Employee personal data",
+            "Lawful basis, notified purpose and scope, security",
+            "Personal Data Protection Law 91/2025/QH15"
+          ],
+          [
+            "Non-discrimination",
+            "No criteria based on gender, age, pregnancy or other protected traits",
+            "Labour Code 2019 Art. 8"
+          ],
+          [
+            "Termination for poor performance",
+            "Must rest on the criteria in the employer's evaluation rules, issued after consultation",
+            "Art. 36(1)(a)"
+          ],
+          [
+            "Discipline",
+            "Proof of fault, minutes, right to defence",
+            "Art. 122"
+          ],
+          [
+            "Pregnant workers, parents of infants under 12 months",
+            "No discipline or termination on these grounds",
+            "Art. 137"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "A machine score does not replace your rules",
+        "text": "If results are used to terminate under Article 36(1)(a), the criteria must sit in properly issued evaluation rules. A tool-generated score that is not tied to those rules is hard to defend."
+      },
+      {
+        "type": "h2",
+        "text": "Bias checks"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Review when"
+        ],
+        "rows": [
+          [
+            "Manager deviation",
+            "Manager's average − company average",
+            "More than ±0.5 (5-point scale) with similar KPIs"
+          ],
+          [
+            "Concentration",
+            "People on one score ÷ people rated",
+            "Over 60%"
+          ],
+          [
+            "Score–KPI alignment",
+            "Rating rank vs KPI achievement rank",
+            "Many mismatches"
+          ],
+          [
+            "Group gaps",
+            "Averages by gender, age, location",
+            "Clear gaps for similar results"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In the opening case, 20 of 25 people got the same score (80% concentration), while sales achievement ranged from 62% to 138%. Calibrate before you finalise."
+      },
+      {
+        "type": "h2",
+        "text": "A four-step pilot"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Standardise data and rules",
+            "text": "Goals, KPIs and competencies in the system, plus published rules with behaviour-anchored scales."
+          },
+          {
+            "title": "Pilot assistance only",
+            "text": "One unit uses AI for summaries and draft comments, and managers still score by hand."
+          },
+          {
+            "title": "Measure against a control group",
+            "text": "Preparation time, comment quality, employee satisfaction, bias metrics."
+          },
+          {
+            "title": "Scale with governance",
+            "text": "A policy on what data goes in, who sees it, which decisions only people make, and how to appeal."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Governance checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Employees informed about the tool and the data it processes.",
+          "Sensitive data (health, pregnancy, union membership) kept out of score suggestions.",
+          "Final scores decided and signed by people.",
+          "A face-to-face conversation for every employee.",
+          "An appeal channel with a deadline.",
+          "Bias metrics run and archived each cycle."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example"
+      },
+      {
+        "type": "p",
+        "text": "A 150-person service company pilots the approach in customer care: 30 staff and 3 team leads. Each lead receives a one-page quarterly summary per person. Leads rewrote 40–60% of each draft comment. One lead gave 9 of 10 people a 4 while customer satisfaction lagged the other teams, and calibration changed four ratings. Afterwards, staff said comments felt \"more specific\". These figures illustrate how to measure, so measure on your own data."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Letting the tool score and send results directly.",
+          "Putting all personal data into an external tool with no data-processing agreement.",
+          "Using \"predicted performance\" for pay or discipline.",
+          "Not telling employees.",
+          "Skipping the conversation because \"the comment is automatic\"."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Questions for vendors"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Where is data stored and who can access it?",
+            "Data-law compliance"
+          ],
+          [
+            "Is our data used to train models for others?",
+            "Leak risk"
+          ],
+          [
+            "Can each suggestion be traced to its data?",
+            "Managers can check it and staff can understand it"
+          ],
+          [
+            "Can each function be switched off?",
+            "Pilot control"
+          ],
+          [
+            "Is there an audit log?",
+            "Evidence for appeals"
+          ],
+          [
+            "Are there group bias reports?",
+            "Early detection"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's KPI and performance module covers goals, criteria, scales, self and manager reviews, and result approval. Work, training and attendance data share one employee ID, so assessors have a full year of evidence rather than memory. Reports by department support calibration. You set the evaluation rules, and assessors remain accountable for every final score."
+      }
     ],
     "faq": [
-      { "q": "Can AI replace managers in evaluating employees?", "a": "It should not. AI is suited to consolidating data, drafting feedback and flagging anomalies. Scores, ratings and pay or contract decisions must be made by accountable people." },
-      { "q": "Is using AI on employee data legal?", "a": "Yes, if personal data rules are followed: a clear purpose, notice or consent as required, data minimisation and security. Check the 2025 Personal Data Protection Law and its guidance." },
-      { "q": "What should we prepare before using AI in reviews?", "a": "Standardise KPIs, OKRs and work data in one system, publish AI usage principles and choose a suitable AI provider and budget." },
-      { "q": "Does AI reduce bias?", "a": "It can help, for example by flagging unusual score distributions or generic comments. But AI can also inherit bias from data, so human review remains essential." }
+      {
+        "q": "Can AI score employees on its own?",
+        "a": "It should not. Use it to consolidate, suggest and flag. Scores, ratings, pay and discipline decisions belong to accountable people."
+      },
+      {
+        "q": "Must employees be told?",
+        "a": "Yes. Explain the purpose, the data processed and how to appeal, in line with Law 91/2025/QH15."
+      },
+      {
+        "q": "Can AI-assisted results justify termination?",
+        "a": "Only if the criteria are in evaluation rules issued under Article 36(1)(a) and a person is accountable."
+      },
+      {
+        "q": "Does a small company need AI for reviews?",
+        "a": "Usually not yet. Clear goals, scales, year-round feedback and calibration deliver most of the value."
+      },
+      {
+        "q": "How do we know reviews are biased?",
+        "a": "Track manager deviation, concentration, score–KPI alignment and group gaps."
+      }
     ]
   }
 }

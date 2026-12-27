@@ -23,6 +23,7 @@ export const pages: PagesContent = {
         leave: 'Leave request', approved: 'Approved', leaveWho: 'Nguyen Van B', leaveDetail: 'Annual · 2 days · 29–30 Dec',
         headcount: 'Active employees', headcountValue: '248', delta: '+12 this quarter',
         months: ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+        app: { hello: 'Hello', role: 'Team lead', profile: 'Profile', timesheet: 'Timesheet', payslip: 'Payslip', contacts: 'Contacts', tasksPre: 'You have', tasksPost: 'tasks to do', seeAll: 'See all', leave: 'Leave', addTime: 'Time fix', overtime: 'Overtime', trip: 'Trip', course: 'Courses', exam: 'Exams', report: 'Reports', more: 'More' },
       },
       points: ['Social insurance, PIT and regional minimum wage parameters with effective dates', 'Deploy On Cloud or On Premise', 'Mobile app for employees and managers'],
     },

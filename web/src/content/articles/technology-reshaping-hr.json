@@ -1,28 +1,35 @@
 {
   "key": "technology-reshaping-hr",
   "published": "2026-05-25",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "aiCenter",
   "modules": [
     "ai",
     "analytics"
   ],
   "related": [
-    "hr-40-ai-big-data",
-    "ai-employee-evaluation",
-    "digital-approval-workflows"
+    "hr-digital-skills",
+    "payroll-automation-benefits",
+    "no-code-hr-automation",
+    "hrbp-model",
+    "hr-manager-role",
+    "responsible-ai-in-hr"
   ],
   "vi": {
     "slug": "cong-nghe-dang-thay-the-hr-nhu-the-nao",
-    "title": "Công nghệ đang thay thế HR như thế nào – và điều gì không thể thay",
-    "description": "Công nghệ và AI đang tự động hóa việc nào của phòng nhân sự, việc nào chỉ được hỗ trợ, việc nào vẫn cần con người; kỹ năng HR cần có và lộ trình chuyển đổi.",
+    "title": "Công nghệ đang thay thế công việc HR như thế nào và điều gì không thể thay",
+    "description": "Việc HR nào đang được tự động hóa, việc nào chỉ được hỗ trợ, việc nào cần con người. Cách đo thời gian phòng nhân sự, kỹ năng mới và lộ trình chuyển đổi 3 giai đoạn.",
     "category": "future",
     "author": "Đội ngũ HROnline",
     "readingMinutes": 9,
     "body": [
       {
         "type": "p",
-        "text": "Mỗi khi một công cụ mới xuất hiện – máy chấm công khuôn mặt, phần mềm tính lương, rồi đến trí tuệ nhân tạo – câu hỏi lại được đặt ra: liệu công nghệ có thay thế phòng nhân sự? Câu trả lời thực tế là công nghệ đang thay thế nhiều công việc của HR, nhưng không thay thế được vai trò của HR. Phần việc giấy tờ, nhập liệu, đối chiếu đang thu hẹp nhanh; phần việc tư vấn, phân tích, xây dựng văn hóa và xử lý các tình huống con người ngày càng quan trọng. Bài viết phân tích cụ thể từng nhóm công việc và cách đội ngũ HR chuẩn bị cho sự dịch chuyển này."
+        "text": "Phòng nhân sự của một nhà máy may 450 công nhân có ba người. Mỗi tháng, chuyên viên C&B mất khoảng sáu ngày làm việc để gom dữ liệu máy chấm công, đối chiếu đơn nghỉ phép giấy, tính tăng ca, nhập vào bảng lương và trả lời công nhân hỏi vì sao lương thấp hơn tháng trước. Trưởng phòng muốn làm chương trình giảm nghỉ việc ở tổ may mới, nhưng không có thời gian. Khi ban giám đốc nói sẽ “đầu tư phần mềm để tự động hóa”, câu đầu tiên chuyên viên C&B hỏi là: “Vậy em có bị thay không?”"
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi đó chính đáng. Công nghệ đang thay thế một phần công việc HR, rất nhanh với việc lặp lại, chậm hơn với việc cần phán đoán, và gần như không thể với việc cần lòng tin. Bài viết phân loại các nhóm việc, đưa ra cách đo thời gian của chính phòng nhân sự, mô tả vai trò mới, kỹ năng cần bổ sung, lộ trình chuyển đổi, ví dụ một tháng trước và sau tự động hóa, và các rủi ro cần kiểm soát."
       },
       {
         "type": "h2",
@@ -30,17 +37,22 @@
       },
       {
         "type": "p",
-        "text": "Đây là các công việc có quy tắc rõ ràng, lặp lại và dựa trên dữ liệu có cấu trúc:"
+        "text": "Đây là những việc có quy tắc rõ ràng, lặp lại theo chu kỳ, dữ liệu đầu vào có cấu trúc."
       },
       {
         "type": "ul",
         "items": [
-          "Chấm công và tổng hợp công: dữ liệu từ máy chấm công, ứng dụng định vị được ghép với lịch ca, đơn nghỉ phép, tăng ca để ra bảng công mà không cần đối chiếu tay.",
-          "Tính lương, bảo hiểm, thuế: công thức và tham số pháp lý được cấu hình một lần, áp dụng cho hàng nghìn người.",
-          "Đơn từ và phê duyệt: nghỉ phép, tăng ca, công tác đi theo quy trình định sẵn trên điện thoại.",
-          "Nhắc việc định kỳ: hợp đồng sắp hết hạn, sinh nhật, hết thời gian thử việc, chứng chỉ sắp hết hiệu lực.",
-          "Báo cáo nhân sự định kỳ: biến động nhân sự, chi phí lương, tỷ lệ nghỉ việc được tạo tự động thay vì tổng hợp Excel."
+          "Tổng hợp công từ máy chấm công, ứng dụng di động, đối chiếu với lịch ca.",
+          "Tính lương, BHXH, thuế TNCN theo công thức đã cấu hình.",
+          "Luân chuyển đơn từ: nghỉ phép, tăng ca, công tác theo quy trình duyệt.",
+          "Nhắc việc: hợp đồng sắp hết hạn, kết thúc thử việc, sinh nhật, chứng chỉ hết hạn.",
+          "Phát hành phiếu lương điện tử, hợp đồng, phụ lục từ mẫu.",
+          "Lập báo cáo định kỳ: biến động nhân sự, chi phí nhân sự, tăng ca."
         ]
+      },
+      {
+        "type": "p",
+        "text": "Điều kiện để tự động hóa thành công không phải là phần mềm, mà là quy tắc được viết rõ. Nếu quy chế tăng ca nói “tùy trưởng bộ phận”, không công cụ nào tự động được."
       },
       {
         "type": "h2",
@@ -49,10 +61,11 @@
       {
         "type": "ul",
         "items": [
-          "Sàng lọc hồ sơ: hệ thống giúp lọc theo tiêu chí, phát hiện hồ sơ trùng, AI gợi ý mức độ phù hợp – nhưng quyết định mời phỏng vấn vẫn cần người.",
-          "Soạn thảo: mô tả công việc, thông báo nội bộ, bản nháp nhận xét đánh giá có thể được AI hỗ trợ, HR biên tập và chịu trách nhiệm.",
-          "Giải đáp chính sách: trợ lý tra cứu tài liệu nội bộ trả lời các câu hỏi lặp lại về phép năm, quy trình, biểu mẫu.",
-          "Phân tích nhân sự: hệ thống đưa ra số liệu và xu hướng; HR diễn giải và đề xuất hành động."
+          "Sàng lọc hồ sơ: công cụ lọc theo tiêu chí bắt buộc, người tuyển dụng quyết định ai được phỏng vấn.",
+          "Soạn thảo: bản nháp mô tả công việc, thông báo, nhận xét đánh giá, con người biên tập.",
+          "Phân tích nhân sự: hệ thống dựng báo cáo, HR diễn giải nguyên nhân và đề xuất hành động.",
+          "Trả lời câu hỏi thường gặp: câu hỏi về số ngày phép, lịch nghỉ lễ được trả lời tự động; câu hỏi nhạy cảm chuyển cho người.",
+          "Đào tạo: hệ thống giao khóa học, nhắc hoàn thành; người quyết định ai cần học gì."
         ]
       },
       {
@@ -62,11 +75,12 @@
       {
         "type": "ul",
         "items": [
-          "Xử lý mâu thuẫn, khiếu nại, kỷ luật – đòi hỏi lắng nghe, phán đoán và trách nhiệm pháp lý.",
-          "Đàm phán với ứng viên, nhân viên về lương thưởng, thay đổi công việc.",
-          "Thiết kế chính sách, văn hóa, chương trình phát triển lãnh đạo.",
-          "Hỗ trợ nhân viên trong giai đoạn khó khăn: ốm đau, mất người thân, tái cấu trúc.",
-          "Ra quyết định ảnh hưởng đến thu nhập, hợp đồng của người lao động."
+          "Lắng nghe và giải quyết khiếu nại, mâu thuẫn giữa nhân viên với quản lý.",
+          "Thương lượng với tổ chức đại diện người lao động, đối thoại tại nơi làm việc theo Điều 63 BLLĐ 2019.",
+          "Xử lý kỷ luật lao động: chứng minh lỗi, tổ chức họp có sự tham gia của tổ chức đại diện, cho người lao động bào chữa theo Điều 122.",
+          "Thông báo tin khó: cho thôi việc, không đạt thử việc, cắt giảm vì lý do kinh tế.",
+          "Huấn luyện quản lý, xây dựng văn hóa, giữ chân người giỏi.",
+          "Phán đoán trong tình huống chưa có tiền lệ."
         ]
       },
       {
@@ -123,47 +137,147 @@
       },
       {
         "type": "h2",
-        "text": "Vai trò mới của phòng nhân sự"
+        "text": "Đo thời gian của chính phòng nhân sự"
       },
       {
         "type": "p",
-        "text": "Khi thời gian nhập liệu giảm, đội ngũ HR có cơ hội chuyển sang các vai trò tạo giá trị cao hơn:"
+        "text": "Trước khi bàn về tự động hóa, hãy biết thời gian của phòng đang đi đâu. Mỗi thành viên ghi lại công việc theo nhóm trong hai tuần, mỗi ngày 5 phút."
       },
       {
-        "type": "ul",
-        "items": [
-          "Đối tác nhân sự (HR Business Partner): làm việc cùng lãnh đạo các khối về kế hoạch nhân lực, cơ cấu tổ chức, phát triển đội ngũ.",
-          "Chuyên gia phân tích nhân sự: đọc dữ liệu nghỉ việc, hiệu suất, chi phí để trả lời câu hỏi kinh doanh.",
-          "Người thiết kế trải nghiệm nhân viên: từ tuyển dụng, hội nhập đến nghỉ việc, trên cả kênh số và trực tiếp.",
-          "Người quản trị hệ thống HR: cấu hình quy trình, phân quyền, bảo đảm chất lượng dữ liệu và tuân thủ bảo vệ dữ liệu cá nhân."
+        "type": "p",
+        "text": "Tỷ lệ thời gian hành chính = Số giờ cho việc lặp lại có quy tắc ÷ Tổng số giờ làm việc × 100%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm việc",
+          "Giờ/tháng (3 người)",
+          "Loại"
+        ],
+        "rows": [
+          [
+            "Gom công, đối chiếu đơn từ",
+            "80",
+            "Lặp lại, có quy tắc"
+          ],
+          [
+            "Tính lương, BHXH, thuế",
+            "64",
+            "Lặp lại, có quy tắc"
+          ],
+          [
+            "Trả lời câu hỏi về lương, phép",
+            "40",
+            "Một phần tự động được"
+          ],
+          [
+            "Hợp đồng, quyết định, hồ sơ",
+            "48",
+            "Lặp lại, có quy tắc"
+          ],
+          [
+            "Tuyển dụng",
+            "120",
+            "Hỗ trợ được một phần"
+          ],
+          [
+            "Đào tạo, gắn kết, giải quyết vấn đề",
+            "48",
+            "Cần con người"
+          ],
+          [
+            "Tổng",
+            "400",
+            "—"
+          ]
         ]
+      },
+      {
+        "type": "p",
+        "text": "Với nhà máy ở đầu bài, các việc lặp lại có quy tắc chiếm 192 trên 400 giờ, tức 48%. Nếu tự động hóa giảm được 70% phần này, phòng có thêm khoảng 134 giờ mỗi tháng, tương đương gần một người làm việc toàn thời gian, cho những việc trước đây không có ai làm."
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò mới của phòng nhân sự"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vai trò cũ",
+          "Vai trò mới",
+          "Ví dụ việc làm"
+        ],
+        "rows": [
+          [
+            "Người nhập liệu, tính toán",
+            "Người thiết kế và kiểm soát quy trình",
+            "Viết quy tắc tăng ca, cấu hình công thức lương, kiểm tra ngoại lệ"
+          ],
+          [
+            "Người trả lời câu hỏi",
+            "Người xây kho tri thức",
+            "Viết câu hỏi thường gặp, sổ tay nhân viên, hướng dẫn trên ứng dụng"
+          ],
+          [
+            "Người lập báo cáo",
+            "Người phân tích, tư vấn",
+            "Giải thích vì sao nghỉ việc tăng, đề xuất hành động cho quản lý"
+          ],
+          [
+            "Người lưu hồ sơ",
+            "Người quản trị dữ liệu",
+            "Bảo đảm dữ liệu đúng, phân quyền, tuân thủ dữ liệu cá nhân"
+          ],
+          [
+            "Người tổ chức sự kiện",
+            "Đối tác của quản lý (HRBP)",
+            "Cùng quản lý giải bài toán con người của bộ phận"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chuyên viên C&B ở đầu bài không mất việc. Công việc của cô chuyển từ “tính lương” sang “bảo đảm lương đúng”: cấu hình quy tắc, kiểm tra các trường hợp ngoại lệ, giải thích cho công nhân, và cập nhật khi pháp luật thay đổi."
       },
       {
         "type": "h2",
         "text": "Kỹ năng HR cần bổ sung"
       },
       {
-        "type": "ol",
+        "type": "ul",
         "items": [
-          "Hiểu dữ liệu: đọc báo cáo, đặt câu hỏi đúng, nhận ra số liệu bất thường.",
-          "Tư duy quy trình: biết vẽ, rút gọn và chuẩn hóa quy trình trước khi đưa lên hệ thống.",
-          "Sử dụng AI có trách nhiệm: biết khi nào dùng, kiểm tra kết quả, không đưa dữ liệu nhạy cảm khi không cần thiết.",
-          "Hiểu pháp luật về dữ liệu: Luật Bảo vệ dữ liệu cá nhân 2025 có hiệu lực từ 01/01/2026 đặt ra yêu cầu mới với dữ liệu ứng viên và nhân viên.",
-          "Kỹ năng tư vấn và thay đổi: giúp quản lý và nhân viên thích ứng với cách làm mới."
+          "Tư duy quy trình: mô tả một nghiệp vụ thành các bước, điều kiện, ngoại lệ.",
+          "Đọc hiểu dữ liệu: tính được tỷ lệ, so sánh kỳ, nhận ra số liệu bất thường.",
+          "Cập nhật pháp luật: biết thay đổi nào ảnh hưởng đến cấu hình hệ thống.",
+          "Kỹ năng tư vấn: đặt câu hỏi, trình bày đề xuất với quản lý bằng số liệu.",
+          "Hiểu biết về dữ liệu cá nhân và an toàn thông tin."
         ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Thay đổi pháp luật là “bài kiểm tra” của tự động hóa",
+        "text": "Năm 2026 có nhiều thay đổi ảnh hưởng trực tiếp đến cấu hình hệ thống: giảm trừ gia cảnh 15,5 triệu và 6,2 triệu/người phụ thuộc (NQ 110/2025/UBTVQH15), biểu thuế 5 bậc và tiền lương làm thêm giờ, làm đêm được miễn thuế TNCN theo Luật 109/2025/QH15, kê khai thuế TNCN từ tiền lương chuyển sang theo quý từ 01/7/2026 theo hướng dẫn mới (cần đối chiếu Thông tư 89/2026/TT-BTC). Người cấu hình phải hiểu luật, không chỉ hiểu phần mềm."
       },
       {
         "type": "h2",
         "text": "Lộ trình chuyển đổi cho phòng nhân sự"
       },
       {
-        "type": "ol",
+        "type": "steps",
         "items": [
-          "Đo thời gian: ghi lại một tháng HR dành bao nhiêu giờ cho từng nhóm việc.",
-          "Chọn việc tự động hóa trước: thường là chấm công – tính lương – đơn từ, nơi tốn nhiều giờ và dễ sai.",
-          "Làm sạch dữ liệu gốc: hồ sơ nhân viên, cơ cấu tổ chức, hợp đồng phải chính xác trước khi tự động hóa.",
-          "Tái phân bổ thời gian tiết kiệm được cho phân tích, tư vấn và trải nghiệm nhân viên.",
-          "Đánh giá lại sau 6 tháng và mở rộng sang tuyển dụng, đào tạo, hiệu suất."
+          {
+            "title": "Giai đoạn 1 (tháng 1–3): Chuẩn hóa quy tắc và dữ liệu",
+            "text": "Viết lại quy chế tăng ca, nghỉ phép, phụ cấp thành quy tắc rõ; làm sạch hồ sơ nhân viên; chọn một nền tảng chung cho chấm công, đơn từ, lương."
+          },
+          {
+            "title": "Giai đoạn 2 (tháng 4–6): Tự động hóa việc lặp lại",
+            "text": "Chấm công trên thiết bị và ứng dụng, đơn từ điện tử, tính lương tự động, phiếu lương điện tử. Chạy song song với cách cũ ít nhất một kỳ lương."
+          },
+          {
+            "title": "Giai đoạn 3 (tháng 7–12): Dùng thời gian giải phóng",
+            "text": "Phân bổ giờ tiết kiệm được cho các dự án có mục tiêu: giảm nghỉ việc sớm, đào tạo quản lý, khảo sát gắn kết. Đo kết quả."
+          }
         ]
       },
       {
@@ -171,12 +285,61 @@
         "text": "Ví dụ: một tháng của phòng nhân sự trước và sau tự động hóa"
       },
       {
-        "type": "p",
-        "text": "Ví dụ giả định: một doanh nghiệp 400 nhân viên có ba chuyên viên nhân sự. Trước khi tự động hóa, mỗi tháng nhóm dành khoảng 120 giờ cho đối chiếu chấm công và đơn từ, 60 giờ cho tính lương và kiểm tra, 30 giờ cho báo cáo định kỳ và 40 giờ trả lời các câu hỏi lặp lại của nhân viên. Sau khi dữ liệu công, đơn từ, lương nằm trên một hệ thống và nhân viên tự xem phiếu lương, ngày phép trên điện thoại, tổng thời gian cho bốn nhóm việc này giảm còn khoảng một phần ba."
+        "type": "table",
+        "head": [
+          "Công việc",
+          "Trước",
+          "Sau",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Gom công, đối chiếu đơn từ",
+            "80 giờ",
+            "16 giờ",
+            "Chỉ xử lý ngoại lệ: quên chấm công, đơn trễ"
+          ],
+          [
+            "Tính lương, BHXH, thuế",
+            "64 giờ",
+            "20 giờ",
+            "Kiểm tra, đối chiếu, duyệt"
+          ],
+          [
+            "Trả lời câu hỏi về lương, phép",
+            "40 giờ",
+            "12 giờ",
+            "Nhân viên tự xem trên ứng dụng"
+          ],
+          [
+            "Hợp đồng, quyết định",
+            "48 giờ",
+            "18 giờ",
+            "Phát hành từ mẫu, ký điện tử"
+          ],
+          [
+            "Tuyển dụng",
+            "120 giờ",
+            "110 giờ",
+            "Ít thay đổi"
+          ],
+          [
+            "Đào tạo, gắn kết, giải quyết vấn đề",
+            "48 giờ",
+            "158 giờ",
+            "Có thời gian cho chương trình giữ chân"
+          ],
+          [
+            "Tổng",
+            "400 giờ",
+            "334 giờ + 66 giờ dự phòng",
+            "—"
+          ]
+        ]
       },
       {
         "type": "p",
-        "text": "Khoảng 160 giờ mỗi tháng được giải phóng. Nếu không có kế hoạch sử dụng, thời gian này sẽ tự lấp đầy bằng việc vụn. Doanh nghiệp nên chủ động giao cho đội HR các mục tiêu mới: phân tích nguyên nhân nghỉ việc theo bộ phận, xây dựng chương trình hội nhập, đào tạo quản lý cấp trung về phản hồi hiệu suất. Đó mới là lợi ích thật của chuyển đổi số nhân sự."
+        "text": "Số liệu là ví dụ giả định để minh họa cách lập bảng. Điểm quan trọng là cột “Sau” phải có kế hoạch sử dụng thời gian, nếu không thời gian tiết kiệm sẽ bị hấp thụ vào những việc không tạo giá trị."
       },
       {
         "type": "h2",
@@ -185,95 +348,107 @@
       {
         "type": "ul",
         "items": [
-          "Tự động hóa một quy trình sai chỉ làm sai nhanh hơn.",
-          "Phụ thuộc vào một nhà cung cấp mà không có cách xuất dữ liệu.",
-          "Để AI ra quyết định thay con người ở những việc ảnh hưởng đến quyền lợi người lao động.",
-          "Bỏ quên nhóm lao động ít tiếp cận công nghệ, như công nhân sản xuất."
+          "Tự động hóa một quy trình sai: lỗi được nhân lên nhanh hơn. Chuẩn hóa trước, tự động sau.",
+          "Mất năng lực hiểu nghiệp vụ: khi không ai còn tính lương bằng tay, không ai phát hiện công thức sai. Giữ quy trình đối chiếu mẫu mỗi kỳ.",
+          "Phụ thuộc một người cấu hình: cần tài liệu cấu hình và ít nhất hai người hiểu.",
+          "Rủi ro dữ liệu cá nhân: phân quyền, nhật ký truy cập, tuân thủ Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15.",
+          "Nhân viên lo lắng: truyền thông rõ rằng mục tiêu là chuyển vai trò, kèm kế hoạch đào tạo cụ thể."
         ]
       },
       {
         "type": "h2",
-        "text": "HROnline đồng hành trong quá trình chuyển đổi"
+        "text": "Làm việc này trên HrOnline"
       },
       {
         "type": "p",
-        "text": "HrOnline 2.0 tự động hóa chuỗi chấm công – đơn từ – bảng công – bảng lương – bảo hiểm – thuế TNCN trên một nền dữ liệu, có ứng dụng điện thoại cho nhân viên và quản lý. Trung tâm báo cáo, báo cáo động và dashboard kéo thả giúp HR tự phân tích không cần viết truy vấn; bộ máy tự động hóa theo quy tắc khi – nếu – thì đảm nhận nhắc việc và thông báo. 14 AI Agent hỗ trợ các nghiệp vụ nhưng chỉ đề xuất, việc duyệt luôn thuộc về con người, và mọi lời gọi AI đi qua AI Gateway có nhật ký và ngân sách."
+        "text": "HrOnline tập trung các nghiệp vụ lặp lại của phòng nhân sự trên một nền tảng: hồ sơ, hợp đồng, chấm công, ca, đơn từ, quy trình duyệt, tính lương, BHXH, thuế TNCN, báo cáo và ứng dụng di động cho nhân viên. HR cấu hình quy tắc tăng ca, phụ cấp, công thức lương theo quy chế của doanh nghiệp, xử lý các trường hợp ngoại lệ và dùng báo cáo để làm việc với quản lý. Việc lắng nghe, thương lượng, quyết định về con người vẫn là việc của HR và quản lý."
       }
     ],
     "faq": [
       {
-        "q": "AI có thay thế hoàn toàn phòng nhân sự không?",
-        "a": "Không. AI và phần mềm thay thế nhiều công việc lặp lại như nhập liệu, đối chiếu, tổng hợp báo cáo, nhưng các việc cần phán đoán, đối thoại và chịu trách nhiệm pháp lý vẫn cần con người."
+        "q": "Phần mềm nhân sự có thay thế được chuyên viên C&B không?",
+        "a": "Thay thế phần lớn việc tính toán lặp lại, nhưng vẫn cần người cấu hình quy tắc, kiểm tra ngoại lệ, giải thích cho nhân viên và cập nhật khi pháp luật thay đổi."
       },
       {
-        "q": "Nên tự động hóa công việc HR nào trước?",
-        "a": "Chấm công, đơn từ và tính lương, vì tốn nhiều giờ, lặp lại hằng tháng và sai sót ảnh hưởng trực tiếp đến người lao động."
+        "q": "Nên tự động hóa việc nào trước?",
+        "a": "Việc lặp lại nhiều, có quy tắc rõ, tốn nhiều giờ: gom công, đơn từ, tính lương, phiếu lương. Đo thời gian của phòng trong hai tuần để chọn đúng."
       },
       {
-        "q": "Nhân viên HR cần học thêm kỹ năng gì?",
-        "a": "Đọc hiểu dữ liệu, tư duy quy trình, sử dụng AI có trách nhiệm, hiểu quy định về bảo vệ dữ liệu cá nhân và kỹ năng tư vấn quản lý thay đổi."
+        "q": "Doanh nghiệp nhỏ có cần chuyển đổi số phòng nhân sự không?",
+        "a": "Ở mức phù hợp. Với 30–50 người, tự động hóa chấm công, đơn từ, tính lương đã giảm đáng kể thời gian và sai sót."
       },
       {
-        "q": "Doanh nghiệp nhỏ có cần chuyển đổi số HR không?",
-        "a": "Có, nhưng theo quy mô: bắt đầu từ hồ sơ nhân viên, chấm công và tính lương trên một hệ thống, sau đó mở rộng dần."
+        "q": "Kỹ năng nào quan trọng nhất cho HR trong vài năm tới?",
+        "a": "Tư duy quy trình, đọc hiểu dữ liệu, cập nhật pháp luật và kỹ năng tư vấn cho quản lý."
+      },
+      {
+        "q": "Có rủi ro gì khi tự động hóa tính lương?",
+        "a": "Lỗi công thức được nhân rộng, phụ thuộc một người cấu hình, và mất năng lực đối chiếu. Cần chạy song song và đối chiếu mẫu mỗi kỳ."
       }
     ]
   },
   "en": {
     "slug": "technology-reshaping-hr",
-    "title": "How technology is replacing HR work – and what it cannot replace",
-    "description": "Which HR tasks technology and AI are automating, which they only support and which still need people – plus the skills HR teams need and a transition roadmap.",
+    "title": "How technology is replacing HR work, and what it cannot replace",
+    "description": "Which HR tasks are being automated, which are only assisted and which need people. How to measure HR team time, new skills and a three-stage transition plan.",
     "category": "future",
     "author": "HROnline Team",
-    "readingMinutes": 8,
+    "readingMinutes": 4,
     "body": [
       {
         "type": "p",
-        "text": "Every new tool – facial-recognition time clocks, payroll software, now artificial intelligence – raises the same question: will technology replace HR? In practice, technology is replacing much of HR's work but not HR's role. Paperwork, data entry and reconciliation are shrinking fast; advice, analysis, culture building and handling human situations matter more than ever. This article looks at each type of work and how HR teams can prepare."
-      },
-      {
-        "type": "h2",
-        "text": "HR tasks being automated"
+        "text": "A garment factory with 450 workers has a three-person HR team. Every month the C&B specialist spends about six working days pulling time-clock data, matching paper leave forms, calculating overtime, keying it all into payroll and answering workers who ask why their pay is lower. The HR manager wants to run a programme to cut turnover on a new sewing line, but there is no time. When leadership announces \"software to automate HR\", the specialist's first question is: \"So will I be replaced?\""
       },
       {
         "type": "p",
-        "text": "These are rule-based, repetitive tasks built on structured data:"
+        "text": "It is a fair question. Technology is replacing part of HR work: quickly for repetitive tasks, more slowly for tasks that need judgement, and hardly at all for tasks that need trust."
+      },
+      {
+        "type": "h2",
+        "text": "Work being automated"
       },
       {
         "type": "ul",
         "items": [
-          "Time and attendance: clock and mobile location data matched with rosters, leave and overtime to produce timesheets without manual reconciliation.",
-          "Payroll, insurance and tax: formulas and statutory parameters configured once and applied to thousands of people.",
-          "Requests and approvals: leave, overtime and travel follow predefined mobile workflows.",
-          "Scheduled reminders: expiring contracts, birthdays, probation end dates, certificates about to lapse.",
-          "Routine HR reports: headcount movement, payroll cost and attrition generated automatically instead of compiled in Excel."
+          "Consolidating attendance from clocks and apps against shift plans.",
+          "Payroll, social insurance and PIT using configured formulas.",
+          "Routing leave, overtime and travel requests through approvals.",
+          "Reminders for contract expiry, probation end and certificate expiry.",
+          "Issuing e-payslips, contracts and annexes from templates.",
+          "Periodic reports."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Clear rules matter more than software. If the overtime policy says \"at the manager's discretion\", nothing can automate it."
+      },
+      {
+        "type": "h2",
+        "text": "Work assisted, not replaced"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "CV screening: tools filter on must-haves, and recruiters decide who to interview.",
+          "Drafting: people edit job descriptions, notices and review comments.",
+          "Analytics: systems build reports, and HR explains the causes.",
+          "FAQs: routine questions are answered automatically, and sensitive ones go to a person.",
+          "Training: systems assign courses, and people decide who needs what."
         ]
       },
       {
         "type": "h2",
-        "text": "Tasks technology supports but does not replace"
+        "text": "Work that still needs people"
       },
       {
         "type": "ul",
         "items": [
-          "Screening: systems filter by criteria, detect duplicates and AI suggests fit – but interview decisions remain human.",
-          "Drafting: job descriptions, announcements and review comments can be AI-assisted, with HR editing and owning the result.",
-          "Policy questions: an assistant searching internal documents answers repetitive questions on leave, processes and forms.",
-          "People analytics: systems produce numbers and trends; HR interprets them and recommends action."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "What still needs people"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Conflict, grievances and discipline – listening, judgement and legal accountability.",
-          "Negotiating pay and job changes with candidates and employees.",
-          "Designing policy, culture and leadership development.",
-          "Supporting employees through illness, bereavement or restructuring.",
-          "Decisions affecting employees' income or contracts."
+          "Hearing complaints and resolving conflict.",
+          "Negotiating with employee representatives and running workplace dialogue (Labour Code Art. 63).",
+          "Discipline: proving fault, holding a meeting with the representative and the right to defence (Art. 122).",
+          "Delivering hard news.",
+          "Coaching managers, shaping culture, keeping good people.",
+          "Judgement in situations without precedent."
         ]
       },
       {
@@ -330,99 +505,249 @@
       },
       {
         "type": "h2",
-        "text": "New roles for HR"
+        "text": "Measure your own HR team's time"
       },
       {
         "type": "p",
-        "text": "As data entry shrinks, HR teams can move to higher-value roles:"
+        "text": "Admin share = hours on rule-based repetitive work ÷ total hours."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Work",
+          "Hours per month (3 people)",
+          "Type"
+        ],
+        "rows": [
+          [
+            "Attendance and request matching",
+            "80",
+            "Rule-based"
+          ],
+          [
+            "Payroll, insurance, tax",
+            "64",
+            "Rule-based"
+          ],
+          [
+            "Pay and leave questions",
+            "40",
+            "Partly automatable"
+          ],
+          [
+            "Contracts, decisions, records",
+            "48",
+            "Rule-based"
+          ],
+          [
+            "Recruitment",
+            "120",
+            "Partly assisted"
+          ],
+          [
+            "Training, engagement, problem-solving",
+            "48",
+            "People"
+          ],
+          [
+            "Total",
+            "400",
+            "—"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Rule-based work is 192 of 400 hours (48%). Automating 70% of it frees about 134 hours a month, almost one full-time person."
+      },
+      {
+        "type": "h2",
+        "text": "HR's new roles"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Old",
+          "New",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Data entry, calculation",
+            "Process designer and controller",
+            "Write overtime rules, configure pay formulas, check exceptions"
+          ],
+          [
+            "Answering questions",
+            "Knowledge builder",
+            "FAQs, handbook, in-app guides"
+          ],
+          [
+            "Report maker",
+            "Analyst and adviser",
+            "Explain rising turnover, propose actions"
+          ],
+          [
+            "File keeper",
+            "Data steward",
+            "Accuracy, permissions, data-law compliance"
+          ],
+          [
+            "Event organiser",
+            "Partner to managers (HRBP)",
+            "Solve each unit's people problems"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The C&B specialist moves from \"calculating pay\" to \"making sure pay is right\"."
+      },
+      {
+        "type": "h2",
+        "text": "Skills to add"
       },
       {
         "type": "ul",
         "items": [
-          "HR business partner: working with division leaders on workforce plans, organisation design and team development.",
-          "People analyst: using attrition, performance and cost data to answer business questions.",
-          "Employee experience designer: from hiring and onboarding to exit, across digital and in-person channels.",
-          "HR systems owner: configuring workflows and permissions, ensuring data quality and personal data compliance."
+          "Process thinking: steps, conditions and exceptions.",
+          "Data literacy.",
+          "Following legal change.",
+          "Advising managers with evidence.",
+          "Personal data and information security."
         ]
       },
       {
-        "type": "h2",
-        "text": "Skills HR needs"
+        "type": "callout",
+        "tone": "law",
+        "title": "Legal change tests your automation",
+        "text": "2026 brought several changes that hit system configuration. Personal deductions rose to VND 15.5m, plus 6.2m per dependant (Resolution 110/2025/UBTVQH15). PIT now has 5 brackets, and overtime and night pay are exempt under Law 109/2025/QH15. From 1 July 2026, salary PIT is filed quarterly under new guidance (check Circular 89/2026/TT-BTC). Whoever configures the system must understand the law."
       },
       {
-        "type": "ol",
+        "type": "h2",
+        "text": "A three-stage transition"
+      },
+      {
+        "type": "steps",
         "items": [
-          "Data literacy: reading reports, asking the right questions, spotting anomalies.",
-          "Process thinking: mapping, simplifying and standardising processes before automating them.",
-          "Responsible AI use: knowing when to use it, checking outputs, not sharing sensitive data unnecessarily.",
-          "Data protection law: the 2025 Personal Data Protection Law, effective 1 January 2026, sets new requirements for candidate and employee data.",
-          "Advisory and change skills: helping managers and staff adapt."
+          {
+            "title": "Months 1–3: standardise rules and data",
+            "text": "Rewrite policies as clear rules, clean records and choose one platform."
+          },
+          {
+            "title": "Months 4–6: automate repetitive work",
+            "text": "Device and app clock-in, e-requests, automated payroll and e-payslips. Run in parallel for at least one cycle."
+          },
+          {
+            "title": "Months 7–12: use the time freed",
+            "text": "Assign the saved hours to goal-based projects such as early turnover, manager training and engagement, and measure them."
+          }
         ]
       },
       {
         "type": "h2",
-        "text": "A transition roadmap"
+        "text": "Example: one month before and after"
       },
       {
-        "type": "ol",
-        "items": [
-          "Measure time: log how many hours HR spends on each type of work for a month.",
-          "Automate first where hours and errors concentrate – usually attendance, payroll and requests.",
-          "Clean master data: employee records, organisation structure and contracts must be accurate first.",
-          "Reinvest the time saved in analysis, advice and employee experience.",
-          "Review after six months and extend to recruitment, training and performance."
+        "type": "table",
+        "head": [
+          "Work",
+          "Before",
+          "After",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Attendance, requests",
+            "80 h",
+            "16 h",
+            "Exceptions only"
+          ],
+          [
+            "Payroll",
+            "64 h",
+            "20 h",
+            "Checking and approval"
+          ],
+          [
+            "Questions",
+            "40 h",
+            "12 h",
+            "Self-service app"
+          ],
+          [
+            "Contracts",
+            "48 h",
+            "18 h",
+            "Templates and e-signing"
+          ],
+          [
+            "Recruitment",
+            "120 h",
+            "110 h",
+            "Little change"
+          ],
+          [
+            "Training, engagement",
+            "48 h",
+            "158 h",
+            "A retention programme"
+          ],
+          [
+            "Total",
+            "400 h",
+            "334 h + 66 h buffer",
+            "—"
+          ]
         ]
-      },
-      {
-        "type": "h2",
-        "text": "Example: an HR month before and after automation"
       },
       {
         "type": "p",
-        "text": "Hypothetical example: a 400-person company with three HR specialists. Before automation, the team spends about 120 hours a month reconciling attendance and requests, 60 hours on payroll and checks, 30 hours on routine reports and 40 hours answering repetitive questions. Once attendance, requests and payroll sit in one system and employees check payslips and leave balances on their phones, the time spent on these four areas falls to roughly a third."
-      },
-      {
-        "type": "p",
-        "text": "Around 160 hours a month are freed. Without a plan, they fill up with small tasks. Give the HR team new goals instead: analyse attrition causes by department, build an onboarding programme, train middle managers to give performance feedback. That is the real benefit of HR digital transformation."
+        "text": "These are hypothetical figures. The \"after\" column needs a plan, or the saved time disappears into low-value work."
       },
       {
         "type": "h2",
-        "text": "Risks to manage"
+        "text": "Risks to control"
       },
       {
         "type": "ul",
         "items": [
-          "Automating a broken process only makes mistakes faster.",
-          "Vendor lock-in without a way to export data.",
-          "Letting AI decide matters that affect employees' rights.",
-          "Leaving behind workers with limited access to technology, such as factory staff."
+          "Automating a bad process just multiplies the errors.",
+          "Losing know-how: keep a sample manual check every cycle.",
+          "Depending on one configurer: document the setup and train a second person.",
+          "Personal data: permissions and access logs under Law 91/2025/QH15.",
+          "Staff anxiety: communicate the role shift with a training plan."
         ]
       },
       {
         "type": "h2",
-        "text": "How HROnline supports the transition"
+        "text": "Doing this on HrOnline"
       },
       {
         "type": "p",
-        "text": "HrOnline 2.0 automates the chain from attendance and requests to timesheets, payroll, insurance and personal income tax on one data platform, with mobile apps for employees and managers. The report centre, dynamic reports and drag-and-drop dashboards let HR analyse without writing queries, while a when–if–then automation engine handles reminders and notifications. Fourteen AI agents support HR processes but only propose; approval always stays with people, and every AI call goes through the AI Gateway with logging and budgets."
+        "text": "HrOnline brings HR's repetitive work onto one platform: records, contracts, timekeeping, shifts, requests, approval workflows, payroll, social insurance, PIT, reports and an employee mobile app. HR configures overtime, allowance and pay rules to your policies, handles exceptions and uses reports to work with managers. Listening, negotiating and deciding about people remain HR's and managers' work."
       }
     ],
     "faq": [
       {
-        "q": "Will AI fully replace HR departments?",
-        "a": "No. AI and software replace much repetitive work such as data entry, reconciliation and reporting, but judgement, dialogue and legal accountability still require people."
+        "q": "Will HR software replace C&B specialists?",
+        "a": "It replaces most repetitive calculation. People are still needed to configure rules, check exceptions, explain pay and update for legal change."
       },
       {
-        "q": "Which HR tasks should be automated first?",
-        "a": "Attendance, requests and payroll, because they consume many hours every month and errors directly affect employees."
+        "q": "What should we automate first?",
+        "a": "High-volume, rule-based, time-consuming work: attendance, requests, payroll and payslips. Measure two weeks of HR time to choose."
       },
       {
-        "q": "What new skills do HR staff need?",
-        "a": "Data literacy, process thinking, responsible AI use, knowledge of personal data protection rules and change-management advisory skills."
+        "q": "Do small companies need this?",
+        "a": "At the right scale. At 30–50 staff, automating attendance, requests and payroll already cuts time and errors."
       },
       {
-        "q": "Do small companies need HR digitalisation?",
-        "a": "Yes, scaled to size: start with employee records, attendance and payroll in one system, then expand."
+        "q": "Which skills matter most for HR?",
+        "a": "Process thinking, data literacy, legal updating and advising managers."
+      },
+      {
+        "q": "What are the risks of automating payroll?",
+        "a": "Errors spread at scale, dependence on one configurer, and lost checking skills. Run in parallel and sample-check every cycle."
       }
     ]
   }

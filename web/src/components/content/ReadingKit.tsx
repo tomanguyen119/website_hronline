@@ -138,7 +138,7 @@ export function ShareBar({ path, title, labels, compact = false }: { path: strin
       <div className={`zalo-share-button ${btn} cursor-pointer`} role="button" tabIndex={0} data-href={url} data-oaid={site.contact.zaloOaId} data-layout="1" data-color="blue" data-customize="true"
         aria-label={`${labels.shareOn} Zalo`} title="Zalo" onClick={() => track('share', { method: 'zalo', link_url: path })}
         onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); (e.currentTarget as HTMLElement).click(); } }}>
-        <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" aria-hidden="true"><path fill="currentColor" d="M12 2C6.2 2 1.5 6 1.5 11c0 2.7 1.4 5.2 3.7 6.8-.2 1.3-.8 2.6-1.8 3.6 1.9-.1 3.6-.8 4.9-1.8 1.2.3 2.4.5 3.7.5 5.8 0 10.5-4 10.5-9S17.8 2 12 2z"/><path fill="#fff" d="M6.2 8.6h3.9v.9l-2.5 3.4h2.5v1.1H6v-.9l2.5-3.4H6.2zm4.6 2c.4-.4.9-.6 1.5-.6.4 0 .7.1 1 .3v-.2h1.1V14h-1.1v-.2c-.3.2-.6.3-1 .3-1.1 0-2-.9-2-1.9 0-.6.2-1.1.5-1.5zm1.6.4c-.5 0-1 .5-1 1s.5 1 1 1 1-.4 1-1-.5-1-1-1zm2.7-2.4h1.1V14h-1.1zm3.2 1.4c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm0 1c-.5 0-1 .5-1 1s.5 1 1 1 1-.4 1-1-.5-1-1-1z"/></svg>
+        <span className="font-display text-[11.5px] font-extrabold tracking-tight" aria-hidden="true">Zalo</span>
       </div>
       {native && (
         <button type="button" className={`${btn} lg:hidden`} aria-label={labels.share} title={labels.share}

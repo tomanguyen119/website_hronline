@@ -1,6 +1,5 @@
-import { CalendarCheck, Check, MapPin, ScanFace, TrendingUp, Wallet } from 'lucide-react';
+import { BarChart3, Bell, Briefcase, CalendarCheck, CalendarClock, CalendarDays, Check, CircleDollarSign, ClipboardList, Clock4, Contact, FileClock, FilePlus2, Globe, Home, Layers, LayoutGrid, MapPin, Menu, Plus, ScanLine, Settings, TrendingUp, UserRound, Wallet } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
-import { LogoMark } from '../Logo';
 
 /**
  * Home hero visual: an illustrative product scene composed in code (no screenshot), sample data only.
@@ -48,34 +47,62 @@ function PayslipCard({ s }: { s: Scene }) {
   );
 }
 
+/** Phone: mirrors the layout of the real HROnline mobile home screen (sample person, initials instead of a photo). */
 function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; pos?: string }) {
+  const a = s.app;
+  const quick = [
+    { Icon: UserRound, c: 'text-brand-500', t: a.profile },
+    { Icon: CalendarClock, c: 'text-amber-500', t: a.timesheet },
+    { Icon: CircleDollarSign, c: 'text-emerald-500', t: a.payslip },
+    { Icon: Contact, c: 'text-rose-500', t: a.contacts },
+  ];
+  const apps = [
+    { Icon: CalendarCheck, bg: 'bg-[#E3F8F3] text-accent-600', t: a.leave },
+    { Icon: FilePlus2, bg: 'bg-[#E8F5FC] text-brand-600', t: a.addTime },
+    { Icon: Clock4, bg: 'bg-[#E9F7EC] text-emerald-600', t: a.overtime },
+    { Icon: Briefcase, bg: 'bg-[#FDECEC] text-rose-500', t: a.trip },
+    { Icon: Layers, bg: 'bg-[#F1ECFD] text-violet-600', t: a.course },
+    { Icon: FileClock, bg: 'bg-[#E8F5FC] text-brand-600', t: a.exam },
+    { Icon: BarChart3, bg: 'bg-[#E9F7EC] text-emerald-600', t: a.report },
+    { Icon: Plus, bg: 'border border-dashed border-line text-ink-soft', t: a.more },
+  ];
   return (
     <div className={`${pos} w-[13.6em] rounded-[2.3em] bg-navy-900 p-[0.42em] shadow-[0_2.6em_4em_-1.6em_rgba(3,14,32,.7)] ring-1 ring-white/20`}>
-      <div className="relative overflow-hidden rounded-[1.95em] bg-white text-ink">
+      <div className="relative overflow-hidden rounded-[1.95em] bg-[#F7F9FC] text-ink">
         <span className="absolute left-1/2 top-[0.5em] z-10 h-[1.05em] w-[4.4em] -translate-x-1/2 rounded-full bg-navy-900" />
-        <div className="bg-[linear-gradient(135deg,#1E62A8_0%,#2878C8_55%,#00A99D_120%)] px-[1.05em] pb-[1.3em] pt-[2.1em] text-white">
-          <div className="flex items-center justify-between">
-            <LogoMark inverted className="h-[1.35em] w-[1.35em]" />
-            <span className="text-[0.7em] font-medium text-white/90">07:58</span>
+        <div className="relative overflow-hidden rounded-b-[1.2em] bg-[#2F6FE4] px-[0.9em] pb-[2.4em] pt-[2.1em] text-white">
+          <span className="absolute -bottom-[1.2em] -right-[2em] h-[3.2em] w-[12em] -rotate-12 rounded-full bg-[#6C63F0]/45" />
+          <div className="relative flex items-center justify-between">
+            <LayoutGrid className="h-[1.1em] w-[1.1em]" />
+            <span className="flex gap-[0.7em]"><ScanLine className="h-[1.1em] w-[1.1em]" /><Settings className="h-[1.1em] w-[1.1em]" /></span>
           </div>
-          <p className="mt-[0.9em] text-[0.72em] text-white/90">{s.greeting},</p>
-          <p className="text-[0.95em] font-semibold leading-tight">{s.employee}</p>
+          <div className="relative mt-[0.8em] flex items-center gap-[0.7em]">
+            <span className="relative flex h-[2.9em] w-[2.9em] shrink-0 items-center justify-center rounded-full bg-white text-[0.95em] font-bold text-brand-700 ring-[0.18em] ring-white/70">NA
+              <span className="absolute bottom-[0.05em] right-[0.05em] h-[0.7em] w-[0.7em] rounded-full bg-emerald-500 ring-2 ring-white" /></span>
+            <div className="min-w-0 border-l border-white/40 pl-[0.7em]">
+              <p className="text-[0.62em] text-white/90">{a.hello}</p>
+              <p className="text-[0.86em] font-semibold leading-tight">{s.employee}</p>
+              <span className="mt-[0.25em] inline-block whitespace-nowrap rounded-full bg-white/20 px-[0.6em] py-[0.1em] text-[0.55em]">{a.role}</span>
+            </div>
+          </div>
         </div>
-        <div className="-mt-[0.8em] rounded-t-[1.1em] bg-white px-[1.05em] pb-[1.1em] pt-[1.3em] text-center">
-          <span className="relative mx-auto flex h-[5.2em] w-[5.2em] items-center justify-center rounded-full bg-mint">
-            <span className="absolute inset-[0.55em] rounded-full bg-accent-500 shadow-[0_0.6em_1.2em_-0.4em_rgba(0,169,157,.8)]" />
-            <Check className="relative h-[2.3em] w-[2.3em] text-white" strokeWidth={3} />
-          </span>
-          <p className="mt-[0.8em] text-[0.74em] font-medium text-accent-700">{s.checkin}</p>
-          <p className="text-[2.2em] font-bold leading-none tracking-[-0.04em] tabular-nums">{s.checkinTime}</p>
-          <ul className="mt-[1em] space-y-[0.5em] text-left text-[0.72em] text-ink-muted">
-            <li className="flex items-center gap-[0.55em] rounded-[0.7em] bg-canvas px-[0.7em] py-[0.55em]"><MapPin className="h-[1.25em] w-[1.25em] shrink-0 text-brand-600" />{s.place}</li>
-            <li className="flex items-center gap-[0.55em] rounded-[0.7em] bg-canvas px-[0.7em] py-[0.55em]"><ScanFace className="h-[1.25em] w-[1.25em] shrink-0 text-brand-600" />{s.face}</li>
-          </ul>
-          <p className="mt-[0.8em] text-[0.66em] text-ink-soft">{s.shift}</p>
-          <div className="mt-[1em] flex justify-around border-t border-line pt-[0.7em]">
-            {[0, 1, 2, 3].map(i => <span key={i} className={`h-[0.5em] w-[1.6em] rounded-full ${i === 0 ? 'bg-brand-600' : 'bg-line'}`} />)}
-          </div>
+        <div className="relative mx-[0.6em] -mt-[1.6em] grid grid-cols-4 rounded-[0.8em] bg-white py-[0.55em] shadow-[0_0.3em_0.8em_rgba(11,37,69,.08)]">
+          {quick.map(({ Icon, c, t }) => <span key={t} className="flex flex-col items-center gap-[0.25em]"><Icon className={`h-[1.15em] w-[1.15em] ${c}`} /><span className="text-[0.5em] text-ink-muted">{t}</span></span>)}
+        </div>
+        <div className="mx-[0.6em] mt-[0.55em] flex items-center gap-[0.5em] rounded-[0.7em] border border-brand-100 bg-[#EEF4FD] px-[0.6em] py-[0.5em]">
+          <ClipboardList className="h-[1.05em] w-[1.05em] shrink-0 text-brand-600" />
+          <span className="flex-1 text-[0.55em] leading-snug">{a.tasksPre} <b className="text-rose-600">5</b> {a.tasksPost}</span>
+          <span className="text-[0.5em] font-semibold text-brand-700">{a.seeAll} ›</span>
+        </div>
+        <div className="mx-[0.6em] mt-[0.55em] flex items-center justify-between rounded-[0.7em] bg-[#13963D] px-[0.75em] py-[0.6em] text-white">
+          <span className="flex items-center gap-[0.45em] text-[0.78em] font-semibold"><MapPin className="h-[1.1em] w-[1.1em]" />Check In</span>
+          <span className="border-l border-white/50 pl-[0.6em] text-[0.7em] font-semibold tabular-nums">{s.checkinTime}</span>
+        </div>
+        <div className="grid grid-cols-4 gap-x-[0.3em] gap-y-[0.55em] px-[0.6em] pb-[0.7em] pt-[0.7em]">
+          {apps.map(({ Icon, bg, t }) => <span key={t} className="flex flex-col items-center gap-[0.25em]"><span className={`flex h-[2.1em] w-[2.1em] items-center justify-center rounded-[0.6em] ${bg}`}><Icon className="h-[1.05em] w-[1.05em]" /></span><span className="text-center text-[0.48em] leading-tight text-ink">{t}</span></span>)}
+        </div>
+        <div className="flex justify-around border-t border-line bg-white px-[0.4em] pb-[0.6em] pt-[0.45em] text-ink-soft">
+          {[Menu, Globe, Home, CalendarDays, Bell].map((I, i) => <I key={i} className={`h-[1em] w-[1em] ${i === 2 ? 'text-brand-600' : ''}`} />)}
         </div>
       </div>
     </div>

@@ -39,12 +39,12 @@ function TopicTabs({ cat, total, count }: { cat: CategoryKey | null; total: numb
   const { c, locale, path } = useLocale();
   const p = c.pages.insights;
   const t = editorial(locale);
-  const tab = (on: boolean) => `inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[14.5px] font-medium transition-colors ${on
+  const tab = (on: boolean) => `inline-flex min-h-[40px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-[14px] font-medium transition-colors ${on
     ? 'bg-navy text-white' : 'bg-white text-ink ring-1 ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`;
   const num = (on: boolean, n: number) => <span className={`text-[12.5px] tabular-nums ${on ? 'text-white/75' : 'text-ink-soft'}`}>{n}</span>;
   return (
     <nav aria-label={t.topicTabs} className="relative">
-      <ul className={`-mx-5 flex gap-2 overflow-x-auto px-5 py-1 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 ${hideScrollbar}`}>
+      <ul className={`-mx-5 flex gap-1.5 overflow-x-auto px-5 py-1 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 ${hideScrollbar}`}>
         <li><Link to={path('insights')} aria-current={!cat ? 'page' : undefined} className={tab(!cat)}>{t.allArticles}{num(!cat, total)}</Link></li>
         {categoryKeys.filter(x => count(x) > 0 || x === cat).map(x => (
           <li key={x}><Link to={path(`category:${x}`)} aria-current={cat === x ? 'page' : undefined} className={tab(cat === x)}>{p.categories[x].name}{num(cat === x, count(x))}</Link></li>
@@ -96,7 +96,7 @@ export function InsightsIndex({ page }: { page: PageDef }) {
             </div>
             <p className="text-[14px] text-ink-muted"><span className="font-display text-[22px] font-bold tabular-nums text-navy">{inCat.length}</span> {t.articles}</p>
           </div>
-          <div className="mt-8"><TopicTabs cat={cat} total={keys.length} count={count} /></div>
+          <div className="mt-7"><TopicTabs cat={cat} total={keys.length} count={count} /></div>
         </Container>
       </header>
 
@@ -271,28 +271,26 @@ function ArticleCtaCard({ module, articleKey }: { module?: SolutionKey; articleK
   const promo = c.pages.home.promo;
   const name = module ? c.solutions[module].name : 'HROnline';
   return (
-    <section className="relative mt-16 overflow-hidden rounded-3xl bg-navy p-6 text-white sm:p-9" aria-labelledby="h-article-cta">
-      <svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 w-full opacity-30">
-        <path d="M0 120 C150 60 300 160 600 90 V200 H0Z" fill="#00A99D" /><path d="M0 160 C200 110 380 190 600 140 V200 H0Z" fill="#2878C8" />
+    <section className="relative isolate mt-16 overflow-hidden rounded-3xl bg-[#F3F9FD] p-6 ring-1 ring-brand-100 sm:p-9" aria-labelledby="h-article-cta">
+      <svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-20 w-full">
+        <path d="M0 130 C150 80 300 170 600 100 V200 H0Z" fill="#E3F8F3" /><path d="M0 170 C200 130 380 200 600 150 V200 H0Z" fill="#D2F1EC" />
       </svg>
-      <div className="relative">
-        <p className="font-display text-[12.5px] font-semibold uppercase tracking-[0.14em] text-accent-300">{t.ctaEyebrow}</p>
-        <h2 id="h-article-cta" className="mt-2 max-w-[30ch] font-display text-[23px] font-bold leading-snug sm:text-[28px]">{t.ctaTitle.replace('{module}', name)}</h2>
-        <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-white/80">{t.ctaText}</p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <LinkButton to={`${path('consultation')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="light" size="md" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
-          <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="white" size="md" event="click_demo">{c.ui.cta.demo}</LinkButton>
-        </div>
-        {promoActive() && (
-          <div className="mt-7 flex flex-col gap-3 rounded-2xl bg-white/[0.07] p-4 ring-1 ring-inset ring-white/15 sm:flex-row sm:items-center sm:justify-between">
-            <p className="flex items-start gap-3 text-[15px] leading-snug">
-              <Gift className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />
-              <span><span className="block text-[12px] font-semibold uppercase tracking-[0.12em] text-white/70">{t.promoLabel}</span><span className="font-semibold">{promo.title}</span> <span className="text-white/80">· {promo.conditions.slice(0, 2).join(' · ')}</span></span>
-            </p>
-            <Link to={`${path('consultation')}?promo=free-1-year`} className="inline-flex min-h-[44px] shrink-0 items-center gap-1 text-[14.5px] font-semibold text-accent-300 hover:underline">{t.promoLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-          </div>
-        )}
+      <p className="font-display text-[12.5px] font-semibold uppercase tracking-[0.14em] text-accent-700">{t.ctaEyebrow}</p>
+      <h2 id="h-article-cta" className="mt-2 max-w-[30ch] font-display text-[23px] font-bold leading-snug text-navy sm:text-[28px]">{t.ctaTitle.replace('{module}', name)}</h2>
+      <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-ink-muted">{t.ctaText}</p>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <LinkButton to={`${path('consultation')}?source=article&article=${encodeURIComponent(articleKey)}`} size="md" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
+        <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="outline" size="md" event="click_demo">{c.ui.cta.demo}</LinkButton>
       </div>
+      {promoActive() && (
+        <div className="mt-7 rounded-2xl bg-white p-4 ring-1 ring-slate-200 sm:p-5">
+          <p className="flex items-start gap-3 text-[15px] leading-snug text-ink">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-50 text-accent-700"><Gift className="h-[18px] w-[18px]" aria-hidden="true" /></span>
+            <span><span className="block text-[12px] font-semibold uppercase tracking-[0.12em] text-ink-soft">{t.promoLabel}</span><span className="font-semibold text-navy">{promo.title}</span><span className="mt-0.5 block text-ink-muted">{promo.conditions.slice(0, 2).join(' · ')}</span></span>
+          </p>
+          <Link to={`${path('consultation')}?promo=free-1-year`} className="ml-12 mt-1 inline-flex min-h-[44px] items-center gap-1 text-[14.5px] font-semibold text-brand-700 hover:underline">{t.promoLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+        </div>
+      )}
     </section>
   );
 }

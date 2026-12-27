@@ -1,0 +1,1424 @@
+{
+  "key": "payroll-vietnam-guide",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "cover": "payrollSheet",
+  "modules": [
+    "payroll",
+    "attendance",
+    "insurance-tax"
+  ],
+  "related": [
+    "gross-to-net-salary",
+    "overtime-pay-calculation",
+    "thirteenth-month-salary",
+    "taxable-and-insurable-allowances",
+    "monthly-payroll-closing-process"
+  ],
+  "vi": {
+    "slug": "cam-nang-tinh-luong-tu-a-z-cho-doanh-nghiep",
+    "title": "Cẩm nang tính lương từ A–Z: gross–net, phụ cấp, tăng ca, lương tháng 13",
+    "description": "Cẩm nang tính lương cho HR Việt Nam: cấu trúc lương, gross–net, phụ cấp, tăng ca, ca đêm, BHXH, thuế TNCN, lương tháng 13 và lịch chốt lương, kèm ví dụ số.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 20,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày 25 hằng tháng, phòng nhân sự của rất nhiều doanh nghiệp vừa và nhỏ bước vào cùng một vòng lặp: gom bảng công từ máy chấm công, đối chiếu đơn nghỉ phép bằng giấy, hỏi lại trưởng bộ phận ai đã tăng ca ngày Chủ nhật, cập nhật phụ cấp mới cho người vừa lên chức, rồi chạy lại file Excel lần thứ ba vì một công thức tham chiếu sai ô. Đến ngày trả lương, chỉ cần một nhân viên hỏi “sao tháng này lương em thấp hơn tháng trước?” là HR phải mở lại toàn bộ chuỗi tính toán. Lương là khoản chi lớn nhất và nhạy cảm nhất của doanh nghiệp, nhưng lại thường được tính bằng những công thức không ai còn nhớ ai viết ra."
+      },
+      {
+        "type": "p",
+        "text": "Cẩm nang này đi qua toàn bộ quy trình tính lương ở Việt Nam theo đúng thứ tự HR thực hiện mỗi tháng: dựng cấu trúc lương, xác định ngày công, tính tăng ca và ca đêm, trích BHXH, khấu trừ thuế TNCN, quy đổi gross–net, xử lý lương tháng 13 và chốt lịch thanh toán. Mỗi phần có căn cứ pháp lý, ví dụ bằng số và danh sách lỗi thường gặp. Số liệu pháp lý cập nhật đến tháng 12/2026, áp dụng cho kỳ lương từ 01/01/2027."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Cách dùng cẩm nang",
+        "text": "Nếu bạn mới phụ trách lương, hãy đọc lần lượt từ chương 1. Nếu bạn đã có bảng lương đang chạy, hãy đi thẳng đến chương 9 (lỗi thường gặp) và chương 10 (checklist chốt lương) để rà soát quy trình hiện tại."
+      },
+      {
+        "type": "h2",
+        "text": "1. Bức tranh tổng thể: một kỳ lương gồm những gì"
+      },
+      {
+        "type": "p",
+        "text": "Một kỳ lương hoàn chỉnh không chỉ là phép nhân lương với ngày công. Về bản chất, HR phải trả lời đúng năm câu hỏi: người lao động được trả bao nhiêu theo thỏa thuận, thực tế đã làm bao nhiêu, có khoản nào cộng thêm, phải trích những khoản bắt buộc nào, và cuối cùng chuyển cho họ bao nhiêu tiền. Mỗi câu hỏi gắn với một nguồn dữ liệu khác nhau, và sai ở nguồn nào thì sai đến cuối bảng lương."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lớp",
+          "Câu hỏi",
+          "Nguồn dữ liệu",
+          "Ai chịu trách nhiệm"
+        ],
+        "rows": [
+          [
+            "Thỏa thuận",
+            "Mức lương, phụ cấp đã cam kết là bao nhiêu?",
+            "Hợp đồng lao động, phụ lục, quyết định điều chỉnh lương",
+            "HR, ban giám đốc"
+          ],
+          [
+            "Thực tế làm việc",
+            "Làm bao nhiêu ngày, giờ, ca?",
+            "Bảng chấm công, lịch ca, đơn nghỉ, đơn tăng ca",
+            "Quản lý trực tiếp, HR"
+          ],
+          [
+            "Khoản biến đổi",
+            "Có thưởng, hoa hồng, tăng ca, ca đêm không?",
+            "Kết quả KPI, doanh số, đơn tăng ca đã duyệt",
+            "Bộ phận chuyên môn, HR"
+          ],
+          [
+            "Khoản trích bắt buộc",
+            "Trích BHXH, BHYT, BHTN, thuế TNCN bao nhiêu?",
+            "Mức lương đóng bảo hiểm, đăng ký giảm trừ gia cảnh",
+            "HR, kế toán"
+          ],
+          [
+            "Thanh toán",
+            "Chuyển bao nhiêu, khi nào, cho tài khoản nào?",
+            "Bảng lương đã duyệt, thông tin ngân hàng",
+            "Kế toán"
+          ]
+        ],
+        "caption": "Năm lớp dữ liệu của một kỳ lương"
+      },
+      {
+        "type": "p",
+        "text": "Từ bảng trên có thể thấy, phần lớn sai sót tiền lương không nằm ở công thức thuế, mà nằm ở dữ liệu đầu vào: hợp đồng đã điều chỉnh nhưng bảng lương chưa cập nhật, đơn tăng ca được duyệt miệng, ngày nghỉ phép chưa trừ. Vì vậy cẩm nang này dành nhiều thời lượng cho việc chuẩn hóa đầu vào trước khi bàn đến cách tính."
+      },
+      {
+        "type": "h2",
+        "text": "2. Cấu trúc lương: lương cơ bản, phụ cấp và các khoản bổ sung"
+      },
+      {
+        "type": "p",
+        "text": "Theo Bộ luật Lao động 2019 Điều 90, tiền lương là số tiền người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác. Mức lương theo công việc hoặc chức danh cho thời giờ làm việc bình thường không được thấp hơn mức lương tối thiểu vùng."
+      },
+      {
+        "type": "h3",
+        "text": "2.1. Lương theo công việc hoặc chức danh"
+      },
+      {
+        "type": "p",
+        "text": "Đây là phần cố định, thường gọi là lương cơ bản hoặc lương chính. Doanh nghiệp xây dựng thang lương, bảng lương làm căn cứ thỏa thuận mức lương, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện (BLLĐ 2019 Điều 93). Thang bảng lương không phải nộp cho cơ quan nhà nước."
+      },
+      {
+        "type": "h3",
+        "text": "2.2. Phụ cấp lương"
+      },
+      {
+        "type": "p",
+        "text": "Phụ cấp bù đắp yếu tố về điều kiện lao động, tính chất phức tạp công việc, điều kiện sinh hoạt, mức độ thu hút lao động mà mức lương chưa tính đến đầy đủ: phụ cấp trách nhiệm, độc hại, khu vực, thâm niên, chức vụ. Những khoản phụ cấp ghi trong hợp đồng là căn cứ đóng BHXH."
+      },
+      {
+        "type": "h3",
+        "text": "2.3. Các khoản bổ sung khác"
+      },
+      {
+        "type": "p",
+        "text": "Gồm các khoản xác định được mức tiền cụ thể, trả thường xuyên cùng lương (ví dụ phụ cấp xăng xe cố định, hỗ trợ điện thoại cố định) và các khoản không cố định, gắn với kết quả hoặc phúc lợi (thưởng, hỗ trợ ma chay, cưới hỏi). Cách phân loại này quyết định khoản nào phải đóng BHXH, khoản nào chịu thuế TNCN, nên cần thống nhất ngay trong quy chế lương."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Lương tối thiểu vùng áp dụng từ 01/01/2027",
+        "text": "Theo Nghị định 399/2026/NĐ-CP (Điều 3), mức lương tối thiểu tháng: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng, Vùng IV 4.040.000 đồng; mức theo giờ lần lượt 27.400, 24.400, 21.400 và 19.400 đồng. Năm 2026 áp dụng Nghị định 293/2025/NĐ-CP. Nghị định 399/2026 mới được tổng hợp qua nguồn thứ cấp, nên hãy đối chiếu Công báo trước khi đưa vào hợp đồng."
+      },
+      {
+        "type": "p",
+        "text": "Quy định cũ “lao động qua đào tạo phải cao hơn ít nhất 7% lương tối thiểu vùng” đã bị bãi bỏ từ ngày 01/7/2022 theo Nghị định 38/2022/NĐ-CP. Nhiều mẫu hợp đồng cũ vẫn còn điều khoản này; nếu doanh nghiệp vẫn muốn giữ chênh lệch, đó là chính sách nội bộ chứ không còn là nghĩa vụ pháp lý."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Ví dụ",
+          "Tính vào lương đóng BHXH",
+          "Ghi chú thuế TNCN"
+        ],
+        "rows": [
+          [
+            "Lương theo chức danh",
+            "Lương chính 15.000.000",
+            "Có",
+            "Chịu thuế"
+          ],
+          [
+            "Phụ cấp lương ghi trong hợp đồng",
+            "Trách nhiệm, độc hại, thâm niên",
+            "Có",
+            "Chịu thuế, trừ khoản luật miễn"
+          ],
+          [
+            "Khoản bổ sung cố định trả cùng kỳ lương",
+            "Hỗ trợ xăng xe cố định hằng tháng",
+            "Có, nếu đã thỏa thuận trong hợp đồng",
+            "Kiểm tra từng loại"
+          ],
+          [
+            "Tiền làm thêm giờ, làm đêm",
+            "Tăng ca ngày thường, ca đêm",
+            "Không",
+            "Miễn thuế từ kỳ tính thuế 2026"
+          ],
+          [
+            "Thưởng theo kết quả",
+            "Thưởng KPI quý, lương tháng 13",
+            "Không",
+            "Chịu thuế"
+          ],
+          [
+            "Phúc lợi không gắn với công việc",
+            "Hỗ trợ hiếu hỷ, sinh nhật",
+            "Không",
+            "Kiểm tra từng loại"
+          ]
+        ],
+        "caption": "Bảng phân loại khoản thu nhập dùng khi dựng bảng lương"
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Đừng tách lương để né BHXH",
+        "text": "Luật BHXH 2024 Điều 31 xác định tiền lương đóng BHXH gồm mức lương, phụ cấp lương và các khoản bổ sung khác được thỏa thuận. Tách lương chính thấp, đẩy phần lớn thu nhập sang “hỗ trợ” để giảm mức đóng là rủi ro bị xác định trốn đóng hoặc chậm đóng BHXH, với tiền lãi 0,03%/ngày trên số tiền chưa đóng (Luật BHXH 2024 Điều 39–41)."
+      },
+      {
+        "type": "h2",
+        "text": "3. Ngày công chuẩn và lương thời gian"
+      },
+      {
+        "type": "p",
+        "text": "Lương theo tháng được trả cho số ngày làm việc bình thường trong tháng. Thời giờ làm việc bình thường không quá 8 giờ/ngày và 48 giờ/tuần; nếu doanh nghiệp quy định theo tuần thì không quá 10 giờ/ngày (BLLĐ 2019 Điều 105). Từ khung đó, doanh nghiệp tự chọn cách xác định ngày công chuẩn và ghi rõ trong quy chế lương."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách làm",
+          "Công thức lương tháng",
+          "Ưu điểm",
+          "Nhược điểm"
+        ],
+        "rows": [
+          [
+            "Ngày công chuẩn cố định (ví dụ 26 ngày)",
+            "Lương × ngày công thực tế / 26",
+            "Dễ hiểu, đơn giá ngày ổn định",
+            "Tháng có 27 ngày làm việc, người đi đủ vẫn nhận hơn 100%"
+          ],
+          [
+            "Ngày công chuẩn theo lịch thực tế của tháng",
+            "Lương × ngày công thực tế / số ngày làm việc của tháng",
+            "Đi đủ luôn nhận đúng 100%",
+            "Đơn giá ngày thay đổi theo tháng"
+          ]
+        ],
+        "caption": "Hai cách xác định ngày công chuẩn phổ biến"
+      },
+      {
+        "type": "p",
+        "text": "Hai cách đều hợp pháp nếu được công bố rõ. Điều quan trọng là áp dụng nhất quán, và tính ngày nghỉ lễ, nghỉ phép năm, nghỉ việc riêng có hưởng lương là ngày được trả lương. Bộ luật quy định 11 ngày nghỉ lễ, Tết hưởng nguyên lương (Điều 112), 12 ngày phép năm cho điều kiện bình thường (Điều 113) và các ngày nghỉ việc riêng có lương như kết hôn 3 ngày, con đẻ kết hôn 1 ngày, cha mẹ, vợ chồng, con chết 3 ngày (Điều 115)."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: lương thời gian khi có ngày nghỉ không lương"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên A có lương chức danh 12.000.000 đồng, phụ cấp trách nhiệm 1.000.000 đồng/tháng. Doanh nghiệp dùng ngày công chuẩn 26. Trong tháng, A làm 23 ngày, nghỉ phép năm 1 ngày và nghỉ không lương 2 ngày. Ngày được trả lương là 24 ngày."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đơn giá ngày = (12.000.000 + 1.000.000) / 26 = 500.000 đồng.",
+          "Lương thời gian = 500.000 × 24 = 12.000.000 đồng.",
+          "Nếu quy chế quy định phụ cấp trách nhiệm trả trọn tháng không phụ thuộc ngày công, thì lương = 12.000.000 × 24 / 26 + 1.000.000 = 12.076.923 đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hai kết quả khác nhau chỉ vì một dòng trong quy chế. Đây là lý do mỗi khoản phụ cấp cần ghi rõ “tính theo ngày công” hay “trả cố định”."
+      },
+      {
+        "type": "h2",
+        "text": "4. Làm thêm giờ, làm đêm và ngày lễ"
+      },
+      {
+        "type": "p",
+        "text": "Tăng ca là nơi phát sinh nhiều tranh chấp nhất vì vừa liên quan giới hạn giờ, vừa liên quan hệ số. Trước khi tính tiền, HR cần kiểm tra ba điều kiện: có sự đồng ý của người lao động, không vượt giới hạn, và có đơn tăng ca được duyệt."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Giới hạn và điều kiện làm thêm giờ",
+        "text": "BLLĐ 2019 Điều 107 và Nghị định 145/2020 Điều 59–62: làm thêm không quá 50% số giờ làm việc bình thường trong ngày (nếu áp dụng theo tuần thì tổng giờ làm việc bình thường và làm thêm không quá 12 giờ/ngày), không quá 40 giờ/tháng và không quá 200 giờ/năm; tối đa 300 giờ/năm với một số ngành như dệt may, da giày, điện tử, chế biến nông lâm thủy sản. Phải có sự đồng ý của người lao động; áp dụng chế độ 300 giờ phải thông báo cho cơ quan quản lý lao động."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời điểm làm thêm",
+          "Ban ngày",
+          "Ban đêm (22h–6h), không làm thêm ban ngày trước đó",
+          "Ban đêm, có làm thêm ban ngày trước đó"
+        ],
+        "rows": [
+          [
+            "Ngày thường",
+            "150%",
+            "200%",
+            "210%"
+          ],
+          [
+            "Ngày nghỉ hằng tuần",
+            "200%",
+            "270%",
+            "270%"
+          ],
+          [
+            "Ngày lễ, Tết, nghỉ có hưởng lương",
+            "300% (chưa kể lương ngày lễ)",
+            "390%",
+            "390%"
+          ]
+        ],
+        "caption": "Hệ số tiền lương làm thêm giờ (BLLĐ 2019 Điều 98, Nghị định 145/2020 Điều 57)"
+      },
+      {
+        "type": "p",
+        "text": "Làm việc vào ban đêm trong giờ làm việc bình thường (không phải tăng ca) được trả thêm ít nhất 30% tiền lương của công việc làm ban ngày (Điều 98 khoản 2). Ví dụ công nhân làm ca 22h–6h thì cả 8 giờ được cộng tối thiểu 30% so với đơn giá giờ ban ngày."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: tính tiền tăng ca trong một tháng"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên B có lương 10.400.000 đồng/tháng, ngày công chuẩn 26, 8 giờ/ngày. Đơn giá giờ = 10.400.000 / 26 / 8 = 50.000 đồng. Trong tháng B làm thêm 6 giờ ngày thường (ban ngày), 8 giờ Chủ nhật (ngày nghỉ hằng tuần) và 4 giờ đêm ngày thường không có tăng ca ban ngày trước đó."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại giờ",
+          "Số giờ",
+          "Hệ số",
+          "Thành tiền (đồng)"
+        ],
+        "rows": [
+          [
+            "Tăng ca ngày thường, ban ngày",
+            "6",
+            "150%",
+            "450.000"
+          ],
+          [
+            "Tăng ca ngày nghỉ hằng tuần",
+            "8",
+            "200%",
+            "800.000"
+          ],
+          [
+            "Tăng ca đêm ngày thường",
+            "4",
+            "200%",
+            "400.000"
+          ],
+          [
+            "Tổng",
+            "18",
+            "–",
+            "1.650.000"
+          ]
+        ],
+        "caption": "Bảng tính tiền tăng ca của nhân viên B"
+      },
+      {
+        "type": "p",
+        "text": "Tổng 18 giờ trong tháng, dưới giới hạn 40 giờ/tháng. Toàn bộ 1.650.000 đồng tiền làm thêm giờ, làm đêm được miễn thuế TNCN từ kỳ tính thuế 2026 theo Luật Thuế TNCN 2025 (Luật 109/2025/QH15, Điều 4 khoản 8). Phần tiền làm thêm vượt giới hạn luật cho phép có được miễn hay không còn cần đối chiếu Nghị định 253/2026, nên tốt nhất là không để phát sinh giờ vượt giới hạn."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Kiểm tra nhanh bằng công cụ",
+        "text": "Công cụ Tính tiền làm thêm giờ (tăng ca) trong mục Công cụ tính nhân sự cho phép nhập đơn giá giờ và số giờ từng loại để đối chiếu với bảng lương. Mẫu phiếu đề nghị làm thêm giờ trong thư viện Biểu mẫu nhân sự giúp lưu lại sự đồng ý của người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "5. Bảo hiểm bắt buộc và kinh phí công đoàn"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi có tổng thu nhập, HR xác định mức lương đóng bảo hiểm. Căn cứ là tiền lương tháng ghi trong hợp đồng (mức lương, phụ cấp lương, khoản bổ sung được thỏa thuận), không phải tổng thu nhập thực nhận."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Doanh nghiệp",
+          "Người lao động",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "BHXH (hưu trí – tử tuất, ốm đau – thai sản, TNLĐ – BNN)",
+            "17,5%",
+            "8%",
+            "Luật BHXH 2024 Điều 33–34"
+          ],
+          [
+            "BHYT",
+            "3%",
+            "1,5%",
+            "Luật BHYT"
+          ],
+          [
+            "BHTN",
+            "1%",
+            "1%",
+            "Luật Việc làm 2025 Điều 33"
+          ],
+          [
+            "Cộng",
+            "21,5%",
+            "10,5%",
+            "–"
+          ],
+          [
+            "Kinh phí công đoàn",
+            "2% quỹ lương đóng BHXH",
+            "–",
+            "Luật Công đoàn 2024 Điều 29–30"
+          ],
+          [
+            "Đoàn phí công đoàn",
+            "–",
+            "0,5% lương đóng BHXH, nếu là đoàn viên",
+            "Quyết định 61/QĐ-TLĐ"
+          ]
+        ],
+        "caption": "Tỷ lệ đóng bảo hiểm bắt buộc và kinh phí công đoàn"
+      },
+      {
+        "type": "p",
+        "text": "Mức lương đóng BHXH, BHYT không thấp hơn lương tối thiểu vùng và không cao hơn 20 lần mức tham chiếu; khi chưa có mức tham chiếu riêng thì dùng lương cơ sở, tức trần 50.600.000 đồng từ 01/7/2026 (Luật BHXH 2024 Điều 7, 31; Nghị định 161/2026/NĐ-CP). Trần BHTN là 20 lần lương tối thiểu vùng, ví dụ Vùng I năm 2027 là 114.000.000 đồng (Luật Việc làm 2025 Điều 34). Các mức trần này mới được xác nhận qua nguồn thứ cấp, cần kiểm tra lại khi có văn bản hướng dẫn mới."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Thời hạn nộp tiền bảo hiểm",
+        "text": "Doanh nghiệp đóng hằng tháng, chậm nhất ngày cuối cùng của tháng tiếp theo (Luật BHXH 2024 Điều 34; Nghị định 158/2025/NĐ-CP). Quá hạn sẽ phát sinh tiền lãi chậm đóng. Nên đặt lịch chuyển tiền bảo hiểm cùng lúc với lịch trả lương để không bỏ sót."
+      },
+      {
+        "type": "h2",
+        "text": "6. Thuế TNCN từ tiền lương"
+      },
+      {
+        "type": "p",
+        "text": "Từ kỳ tính thuế 2026, cá nhân cư trú có thu nhập từ tiền lương áp dụng biểu thuế lũy tiến 5 bậc theo Luật Thuế TNCN 2025 và mức giảm trừ gia cảnh mới theo Nghị quyết 110/2025/UBTVQH15: bản thân 15.500.000 đồng/tháng, mỗi người phụ thuộc 6.200.000 đồng/tháng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bậc",
+          "Thu nhập tính thuế/tháng",
+          "Thuế suất",
+          "Công thức rút gọn"
+        ],
+        "rows": [
+          [
+            "1",
+            "Đến 10 triệu",
+            "5%",
+            "5% × TNTT"
+          ],
+          [
+            "2",
+            "Trên 10 đến 30 triệu",
+            "10%",
+            "10% × TNTT − 0,5 triệu"
+          ],
+          [
+            "3",
+            "Trên 30 đến 60 triệu",
+            "20%",
+            "20% × TNTT − 3,5 triệu"
+          ],
+          [
+            "4",
+            "Trên 60 đến 100 triệu",
+            "30%",
+            "30% × TNTT − 9,5 triệu"
+          ],
+          [
+            "5",
+            "Trên 100 triệu",
+            "35%",
+            "35% × TNTT − 14,5 triệu"
+          ]
+        ],
+        "caption": "Biểu thuế lũy tiến 5 bậc và công thức rút gọn"
+      },
+      {
+        "type": "p",
+        "text": "Trình tự tính thuế mỗi tháng luôn là: tổng thu nhập chịu thuế, trừ các khoản miễn thuế (như tiền làm thêm giờ), trừ bảo hiểm bắt buộc người lao động đóng, trừ giảm trừ gia cảnh, ra thu nhập tính thuế, rồi áp biểu. Người không cư trú chịu thuế suất toàn phần 20% trên thu nhập từ tiền lương phát sinh tại Việt Nam."
+      },
+      {
+        "type": "p",
+        "text": "Về kê khai, từ 01/7/2026 tờ khai thuế TNCN theo tháng đối với tiền lương được bãi bỏ; tổ chức trả thu nhập khai theo quý, hạn nộp là ngày cuối cùng của tháng đầu quý tiếp theo (Thông tư 89/2026/TT-BTC). Đây là thông tin mức độ tin cậy trung bình, hãy kiểm tra với cơ quan thuế quản lý trực tiếp."
+      },
+      {
+        "type": "h2",
+        "text": "7. Ví dụ tính trọn một phiếu lương"
+      },
+      {
+        "type": "p",
+        "text": "Phần này ghép tất cả các bước thành một phiếu lương hoàn chỉnh để bạn đối chiếu với file của mình."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Dữ kiện ví dụ (giả định)",
+        "text": "Nhân viên C làm việc tại doanh nghiệp Vùng I, kỳ lương tháng 01/2027. Lương chức danh 30.000.000 đồng, phụ cấp trách nhiệm 2.000.000 đồng (đều ghi trong hợp đồng). Đi làm đủ ngày công. Tăng ca 8 giờ ban ngày vào ngày thường. Đăng ký 1 người phụ thuộc. Không phải đoàn viên công đoàn cơ sở."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tính đơn giá giờ",
+            "text": "(30.000.000 + 2.000.000) / 26 / 8 = 153.846 đồng/giờ."
+          },
+          {
+            "title": "Tính tiền tăng ca",
+            "text": "153.846 × 8 × 150% = 1.846.154 đồng."
+          },
+          {
+            "title": "Cộng tổng thu nhập",
+            "text": "32.000.000 + 1.846.154 = 33.846.154 đồng."
+          },
+          {
+            "title": "Trích bảo hiểm người lao động",
+            "text": "Lương đóng bảo hiểm 32.000.000 (dưới trần). BHXH 8% = 2.560.000; BHYT 1,5% = 480.000; BHTN 1% = 320.000; cộng 3.360.000 đồng."
+          },
+          {
+            "title": "Xác định thu nhập tính thuế",
+            "text": "33.846.154 − 1.846.154 (tăng ca miễn thuế) − 3.360.000 − 15.500.000 − 6.200.000 = 6.940.000 đồng."
+          },
+          {
+            "title": "Tính thuế TNCN",
+            "text": "Bậc 1: 6.940.000 × 5% = 347.000 đồng."
+          },
+          {
+            "title": "Ra lương thực nhận",
+            "text": "33.846.154 − 3.360.000 − 347.000 = 30.139.154 đồng."
+          },
+          {
+            "title": "Tính chi phí doanh nghiệp",
+            "text": "Bảo hiểm doanh nghiệp 21,5% × 32.000.000 = 6.880.000; kinh phí công đoàn 2% = 640.000. Tổng chi phí = 33.846.154 + 6.880.000 + 640.000 = 41.366.154 đồng."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Con số cuối cùng rất hữu ích cho ban giám đốc: một nhân viên có lương hợp đồng 32 triệu thực tế làm doanh nghiệp tốn hơn 41 triệu trong tháng có tăng ca. Bạn có thể kiểm tra lại bằng công cụ Tính tổng chi phí một nhân viên cho doanh nghiệp."
+      },
+      {
+        "type": "h3",
+        "text": "Gross sang net và net sang gross"
+      },
+      {
+        "type": "p",
+        "text": "Lương gross là tổng thu nhập trước khi trích bảo hiểm và thuế; lương net là số tiền thực nhận. Phép tính gross sang net đi xuôi như ví dụ trên. Khi tuyển dụng theo lương net (ví dụ cam kết nhận tay 25 triệu), HR phải tính ngược: tìm mức gross sao cho sau khi trừ bảo hiểm và thuế còn đúng 25 triệu. Vì thuế lũy tiến, phép tính ngược không thể chia đơn giản cho một tỷ lệ; cần thử từng bậc hoặc dùng công cụ Tính lương Net sang Gross 2027."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Rủi ro khi cam kết lương net",
+        "text": "Khi luật thay đổi (giảm trừ gia cảnh, tỷ lệ bảo hiểm, trần đóng), doanh nghiệp đã cam kết net phải tự gánh phần chênh lệch. Nếu bắt buộc phải tuyển theo net, hãy ghi trong hợp đồng mức gross tương ứng và nguyên tắc điều chỉnh khi chính sách thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "8. Lương tháng 13, thưởng và các khoản cuối năm"
+      },
+      {
+        "type": "p",
+        "text": "Pháp luật không bắt buộc trả lương tháng 13. BLLĐ 2019 Điều 104 quy định thưởng là khoản người sử dụng lao động thưởng căn cứ kết quả sản xuất kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do doanh nghiệp quyết định, công bố công khai sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có). Chỉ khi hợp đồng, thỏa ước hoặc quy chế đã cam kết, lương tháng 13 mới trở thành nghĩa vụ."
+      },
+      {
+        "type": "h3",
+        "text": "Cách tính lương tháng 13 thường dùng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trả theo tỷ lệ thời gian làm việc: lương tháng 13 = lương bình quân × số tháng làm việc trong năm / 12.",
+          "Trả theo kết quả: nhân thêm hệ số theo xếp loại đánh giá cuối năm (ví dụ A = 1,2; B = 1,0; C = 0,7).",
+          "Quy định rõ điều kiện: còn làm việc tại thời điểm chi trả, không trong thời gian xử lý kỷ luật, tháng lẻ tính thế nào."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ thuế khi nhận lương tháng 13"
+      },
+      {
+        "type": "p",
+        "text": "Tiếp ví dụ nhân viên C: nếu tháng 01/2027 C nhận thêm lương tháng 13 là 32.000.000 đồng, thu nhập tính thuế của tháng đó là 6.940.000 + 32.000.000 = 38.940.000 đồng. Thuế theo công thức rút gọn bậc 3: 20% × 38.940.000 − 3.500.000 = 4.288.000 đồng, cao hơn nhiều so với 347.000 đồng của tháng thường. Phần khấu trừ cao này không phải mất đi: khi quyết toán năm, thuế được tính lại trên tổng thu nhập cả năm và phần nộp thừa (nếu có) được bù trừ hoặc hoàn."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Giải thích trước cho nhân viên",
+        "text": "Hãy gửi kèm phiếu lương một dòng giải thích vì sao thuế tháng có thưởng cao hơn. Một câu giải thích đúng lúc tiết kiệm rất nhiều cuộc hỏi đáp sau ngày trả lương."
+      },
+      {
+        "type": "h2",
+        "text": "9. Kỳ hạn trả lương, khấu trừ và phiếu lương"
+      },
+      {
+        "type": "p",
+        "text": "Người lao động hưởng lương tháng được trả mỗi tháng một lần hoặc nửa tháng một lần, vào thời điểm đã thỏa thuận. Nếu vì lý do bất khả kháng mà trả chậm, không được chậm quá 30 ngày; chậm từ 15 ngày trở lên phải đền bù ít nhất bằng số tiền lãi của số tiền trả chậm (BLLĐ 2019 Điều 97). Mỗi lần trả lương, người sử dụng lao động phải thông báo bảng kê trả lương cho người lao động, ghi rõ tiền lương, tiền làm thêm giờ, làm đêm, nội dung và số tiền bị khấu trừ (Điều 95 khoản 3)."
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp chỉ được khấu trừ lương để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản; người lao động phải được biết lý do; mức khấu trừ hằng tháng không quá 30% tiền lương thực trả sau khi trích nộp bảo hiểm bắt buộc và thuế TNCN (Điều 102). Phạt tiền, cắt lương thay cho xử lý kỷ luật là hành vi bị cấm (Điều 127)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc",
+          "Tần suất",
+          "Hạn",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Trả lương tháng",
+            "Hằng tháng",
+            "Ngày đã thỏa thuận",
+            "BLLĐ 2019 Điều 97"
+          ],
+          [
+            "Nộp tiền BHXH, BHYT, BHTN",
+            "Hằng tháng",
+            "Ngày cuối tháng tiếp theo",
+            "Luật BHXH 2024 Điều 34"
+          ],
+          [
+            "Khai thuế TNCN khấu trừ từ tiền lương",
+            "Hằng quý (từ 01/7/2026)",
+            "Ngày cuối tháng đầu quý sau",
+            "Thông tư 89/2026/TT-BTC"
+          ],
+          [
+            "Quyết toán thuế TNCN của tổ chức",
+            "Hằng năm",
+            "Ngày cuối tháng thứ 3 sau năm (31/3/2027 cho năm 2026)",
+            "Luật Quản lý thuế"
+          ],
+          [
+            "Báo cáo tình hình sử dụng lao động",
+            "6 tháng và năm",
+            "Trước 05/6 và 05/12",
+            "BLLĐ 2019 Điều 12; NĐ 145/2020 Điều 4"
+          ]
+        ],
+        "caption": "Lịch nghĩa vụ định kỳ liên quan đến lương"
+      },
+      {
+        "type": "h2",
+        "text": "10. Mười lỗi tính lương thường gặp"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Hợp đồng hoặc phụ lục đã điều chỉnh lương nhưng bảng lương vẫn chạy mức cũ, hoặc ngược lại tăng lương mà không có phụ lục.",
+          "Áp dụng ngày công chuẩn khác nhau giữa các phòng ban mà không có quy định.",
+          "Không trả lương cho ngày nghỉ lễ, Tết rơi vào ngày làm việc, hoặc trừ ngày phép năm như ngày nghỉ không lương.",
+          "Tính tiền tăng ca theo lương tối thiểu thay vì đơn giá giờ của công việc đang làm.",
+          "Để giờ tăng ca vượt 40 giờ/tháng hoặc 200 giờ/năm mà không theo dõi lũy kế.",
+          "Tính thuế TNCN trên cả tiền tăng ca, trong khi từ năm 2026 khoản này được miễn.",
+          "Chưa cập nhật mức giảm trừ gia cảnh 15,5 triệu và 6,2 triệu, hoặc giảm trừ người phụ thuộc chưa đăng ký.",
+          "Đóng BHXH theo mức lương thấp hơn lương tối thiểu vùng mới sau ngày 01/01.",
+          "Khấu trừ lương để phạt đi muộn, làm sai, vi phạm Điều 127 Bộ luật Lao động.",
+          "Gửi phiếu lương thiếu chi tiết khiến nhân viên không tự đối chiếu được, kéo theo hàng chục câu hỏi mỗi kỳ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "11. Checklist chốt lương hằng tháng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cập nhật biến động nhân sự trong kỳ: người mới, nghỉ việc, thai sản, điều chuyển, điều chỉnh lương.",
+          "Khóa bảng công: đối chiếu dữ liệu chấm công với lịch ca, đơn nghỉ và đơn tăng ca đã duyệt.",
+          "Kiểm tra lũy kế giờ tăng ca theo tháng và theo năm của từng người.",
+          "Rà soát phụ cấp: khoản nào theo ngày công, khoản nào cố định.",
+          "Cập nhật mức lương đóng bảo hiểm, trần đóng và lương tối thiểu vùng áp dụng.",
+          "Cập nhật hồ sơ giảm trừ gia cảnh và người phụ thuộc mới đăng ký.",
+          "Tính thử, so sánh tổng quỹ lương với tháng trước; giải thích mọi chênh lệch trên 5%.",
+          "Gửi trưởng bộ phận xác nhận, trình phê duyệt, khóa bảng lương.",
+          "Gửi phiếu lương cho từng nhân viên, mở kênh phản hồi trong 2–3 ngày.",
+          "Lưu hồ sơ: bảng công, đơn từ, bảng lương đã duyệt, chứng từ chuyển khoản."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mẫu bảng lương Excel 2027 và Mẫu bảng chấm công tháng trong thư viện Biểu mẫu nhân sự đã có sẵn các cột theo đúng trình tự ở trên, phù hợp làm điểm khởi đầu cho doanh nghiệp chưa có hệ thống."
+      },
+      {
+        "type": "h2",
+        "text": "12. Thực hiện trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Khi bảng lương chạy bằng nhiều file rời, mỗi lần thay đổi chính sách là một lần sửa công thức thủ công. Trên HrOnline, các bước trong cẩm nang được thực hiện trên cùng một nền tảng: hồ sơ và hợp đồng lưu mức lương, phụ cấp đã thỏa thuận; module chấm công và ca làm cung cấp dữ liệu ngày công; đơn từ (nghỉ phép, tăng ca) được duyệt theo quy trình; module tính lương tổng hợp các dữ liệu này cùng phần BHXH và thuế TNCN; nhân viên xem phiếu lương trên mobile app; báo cáo giúp so sánh quỹ lương giữa các kỳ. Cách thiết lập cụ thể phụ thuộc quy chế lương của từng doanh nghiệp, vì vậy đội ngũ HROnline sẽ cùng bạn rà soát trong buổi demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Bước tiếp theo",
+        "text": "Đọc tiếp các bài chuyên sâu: cách tính lương gross sang net, cách tính lương làm thêm giờ ngày lễ, lương tháng 13 và các khoản phụ cấp chịu, không chịu thuế, BHXH. Thông tin trong cẩm nang mang tính tham khảo; khi áp dụng cho hợp đồng hoặc hồ sơ nộp cơ quan nhà nước, hãy đối chiếu văn bản gốc."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lương gross và lương net khác nhau thế nào?",
+        "a": "Lương gross là tổng thu nhập trước khi trừ bảo hiểm bắt buộc phần người lao động đóng (10,5%) và thuế TNCN; lương net là số tiền thực nhận sau các khoản trừ đó. Hợp đồng nên ghi lương gross để rõ nghĩa vụ của hai bên."
+      },
+      {
+        "q": "Doanh nghiệp có bắt buộc trả lương tháng 13 không?",
+        "a": "Không. Theo BLLĐ 2019 Điều 104, thưởng do doanh nghiệp quyết định theo kết quả kinh doanh và mức độ hoàn thành công việc. Lương tháng 13 chỉ bắt buộc khi đã được cam kết trong hợp đồng, thỏa ước lao động tập thể hoặc quy chế thưởng."
+      },
+      {
+        "q": "Tiền tăng ca có phải chịu thuế TNCN không?",
+        "a": "Từ kỳ tính thuế 2026, tiền lương làm thêm giờ và làm việc ban đêm được miễn thuế toàn bộ theo Luật Thuế TNCN 2025 (Luật 109/2025/QH15). Phần làm thêm vượt giới hạn luật định có được miễn hay không cần đối chiếu Nghị định 253/2026."
+      },
+      {
+        "q": "Đơn giá giờ để tính tăng ca lấy theo lương nào?",
+        "a": "Lấy theo tiền lương giờ thực trả của công việc đang làm, thường là lương theo chức danh cộng phụ cấp lương chia cho số giờ làm việc bình thường của tháng. Doanh nghiệp cần ghi rõ cách xác định trong quy chế lương và áp dụng nhất quán."
+      },
+      {
+        "q": "Mức lương đóng BHXH tối đa năm 2027 là bao nhiêu?",
+        "a": "BHXH, BHYT tối đa 20 lần mức tham chiếu; khi chưa có mức tham chiếu riêng thì bằng 20 lần lương cơ sở 2.530.000 đồng, tức 50.600.000 đồng. BHTN tối đa 20 lần lương tối thiểu vùng, Vùng I năm 2027 là 114.000.000 đồng. Đây là số liệu cần đối chiếu lại khi có văn bản mới."
+      },
+      {
+        "q": "Có được trừ lương khi nhân viên đi muộn không?",
+        "a": "Được trả lương theo thời gian thực tế làm việc, nhưng không được phạt tiền hay cắt lương như một hình thức kỷ luật (BLLĐ 2019 Điều 127). Đi muộn nhiều lần nên được xử lý theo nội quy lao động bằng các hình thức kỷ luật hợp pháp."
+      },
+      {
+        "q": "Trả lương chậm bao lâu thì phải trả lãi?",
+        "a": "Theo BLLĐ 2019 Điều 97, trường hợp bất khả kháng không được trả chậm quá 30 ngày; nếu chậm từ 15 ngày trở lên, doanh nghiệp phải đền bù cho người lao động một khoản ít nhất bằng tiền lãi của số tiền trả chậm."
+      },
+      {
+        "q": "Từ năm 2026 doanh nghiệp còn khai thuế TNCN theo tháng không?",
+        "a": "Theo Thông tư 89/2026/TT-BTC, từ 01/7/2026 tờ khai tháng đối với thuế TNCN từ tiền lương được bãi bỏ, tổ chức trả thu nhập khai theo quý. Đây là thông tin cần xác nhận với cơ quan thuế quản lý trực tiếp của doanh nghiệp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "vietnam-payroll-guide-gross-net-allowances-overtime-13th-month",
+    "title": "Vietnam payroll guide A–Z: gross–net, allowances, overtime, 13th month",
+    "description": "A payroll guide for HR in Vietnam: pay structure, gross–net, allowances, overtime and night work, insurance, PIT, 13th-month pay and the closing calendar, with worked numbers.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 14,
+    "body": [
+      {
+        "type": "p",
+        "text": "On the 25th of every month, HR teams in many small and mid-sized Vietnamese businesses enter the same loop: collect time-clock data, match paper leave forms, ask managers who worked overtime on Sunday, add a new allowance for someone just promoted, then rerun the spreadsheet for the third time because one formula points at the wrong cell. On payday, one question such as \"why is my pay lower than last month?\" sends HR back through the whole chain. Payroll is the largest and most sensitive cost a business has, yet it is often calculated with formulas nobody remembers writing."
+      },
+      {
+        "type": "p",
+        "text": "This guide walks through payroll in Vietnam in the order HR actually does it each month: pay structure, working days, overtime and night work, insurance, personal income tax (PIT), gross–net conversion, 13th-month pay and the payment calendar. Every chapter has its legal basis, a worked example and common mistakes. Legal figures are current to December 2026 and apply to pay periods from 1 January 2027."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "How to use this guide",
+        "text": "New to payroll? Read from chapter 1. Already running a payroll? Jump to chapter 10 (common mistakes) and chapter 11 (closing checklist) to audit your current process."
+      },
+      {
+        "type": "h2",
+        "text": "1. The big picture: what a pay period contains"
+      },
+      {
+        "type": "p",
+        "text": "A pay period is more than salary times days worked. HR must answer five questions: what was agreed, what was actually worked, what is added, what must be withheld, and what is finally transferred. Each answer comes from a different data source, and an error at any source flows to the bottom of the payroll."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Layer",
+          "Question",
+          "Data source",
+          "Owner"
+        ],
+        "rows": [
+          [
+            "Agreement",
+            "What pay and allowances were promised?",
+            "Labour contract, annexes, pay-change decisions",
+            "HR, management"
+          ],
+          [
+            "Actual work",
+            "How many days, hours, shifts?",
+            "Timesheet, roster, leave and overtime requests",
+            "Line manager, HR"
+          ],
+          [
+            "Variable items",
+            "Any bonus, commission, overtime, night work?",
+            "KPI results, sales, approved overtime",
+            "Business units, HR"
+          ],
+          [
+            "Mandatory deductions",
+            "How much insurance and PIT?",
+            "Insurable salary, dependant registrations",
+            "HR, accounting"
+          ],
+          [
+            "Payment",
+            "How much, when, to which account?",
+            "Approved payroll, bank details",
+            "Accounting"
+          ]
+        ],
+        "caption": "The five data layers of a pay period"
+      },
+      {
+        "type": "p",
+        "text": "Most payroll errors are not in the tax formula but in the inputs: a contract was amended but the payroll was not, overtime was approved verbally, leave was not deducted. That is why this guide spends time on clean inputs before calculations."
+      },
+      {
+        "type": "h2",
+        "text": "2. Pay structure: base pay, allowances and other supplements"
+      },
+      {
+        "type": "p",
+        "text": "Under the Labour Code 2019, Article 90, wages are what the employer pays under the agreement, comprising pay by job or title, wage allowances and other supplements. Pay for normal working hours may not be lower than the regional minimum wage."
+      },
+      {
+        "type": "h3",
+        "text": "2.1. Pay by job or title"
+      },
+      {
+        "type": "p",
+        "text": "The fixed part, usually called base pay. The employer builds the wage scale, consults the employee representative (if any) and publishes it at the workplace before use (Labour Code Article 93). It is not filed with any authority."
+      },
+      {
+        "type": "h3",
+        "text": "2.2. Wage allowances"
+      },
+      {
+        "type": "p",
+        "text": "Allowances compensate for working conditions, job complexity, living conditions or labour attraction not fully reflected in base pay: responsibility, hazard, regional, seniority, position. Allowances written in the contract form part of the insurable salary."
+      },
+      {
+        "type": "h3",
+        "text": "2.3. Other supplements"
+      },
+      {
+        "type": "p",
+        "text": "Fixed amounts paid regularly with salary (a fixed fuel or phone allowance) and non-fixed items linked to results or welfare (bonuses, wedding or funeral support). This classification decides what is insurable and what is taxable, so fix it in the pay policy."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Regional minimum wage from 1 January 2027",
+        "text": "Under Decree 399/2026/ND-CP (Article 3): Region I VND 5,700,000, Region II 5,080,000, Region III 4,450,000, Region IV 4,040,000 per month; hourly rates 27,400, 24,400, 21,400 and 19,400. 2026 used Decree 293/2025/ND-CP. Decree 399/2026 has been confirmed through secondary sources only, so check the official gazette before putting it into contracts."
+      },
+      {
+        "type": "p",
+        "text": "The old rule that trained workers must earn at least 7% above the regional minimum was abolished on 1 July 2022 (Decree 38/2022/ND-CP). Many old contracts still contain it; keeping the premium is now internal policy, not a legal duty."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Example",
+          "Insurable salary",
+          "PIT note"
+        ],
+        "rows": [
+          [
+            "Pay by title",
+            "Base pay 15,000,000",
+            "Yes",
+            "Taxable"
+          ],
+          [
+            "Contractual wage allowances",
+            "Responsibility, hazard, seniority",
+            "Yes",
+            "Taxable unless exempt by law"
+          ],
+          [
+            "Fixed supplements paid each period",
+            "Fixed monthly fuel allowance",
+            "Yes, if agreed in the contract",
+            "Check each type"
+          ],
+          [
+            "Overtime and night-work pay",
+            "Weekday overtime, night shift",
+            "No",
+            "Exempt from tax year 2026"
+          ],
+          [
+            "Performance bonus",
+            "Quarterly KPI bonus, 13th month",
+            "No",
+            "Taxable"
+          ],
+          [
+            "Welfare unrelated to work",
+            "Bereavement, birthday support",
+            "No",
+            "Check each type"
+          ]
+        ],
+        "caption": "Classifying income items when building the payroll"
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not split pay to avoid insurance",
+        "text": "The Social Insurance Law 2024, Article 31, defines the insurable salary as pay, wage allowances and other agreed supplements. Keeping base pay low and moving income into \"support\" items risks being treated as evasion or late payment, with interest of 0.03% per day on unpaid amounts (Articles 39–41)."
+      },
+      {
+        "type": "h2",
+        "text": "3. Standard working days and time-based pay"
+      },
+      {
+        "type": "p",
+        "text": "Monthly pay covers the normal working days of the month. Normal hours are at most 8 per day and 48 per week; with a weekly regime, at most 10 per day (Labour Code Article 105). Within that frame the employer chooses how to define standard days and writes it into the pay policy."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Monthly pay formula",
+          "Advantage",
+          "Drawback"
+        ],
+        "rows": [
+          [
+            "Fixed standard (e.g. 26 days)",
+            "Pay × days worked / 26",
+            "Simple, stable daily rate",
+            "In a 27-day month a full attender earns over 100%"
+          ],
+          [
+            "Actual calendar of the month",
+            "Pay × days worked / working days in the month",
+            "Full attendance always equals 100%",
+            "Daily rate changes monthly"
+          ]
+        ],
+        "caption": "Two common ways to define standard working days"
+      },
+      {
+        "type": "p",
+        "text": "Both are lawful if published. What matters is consistency, and treating public holidays, annual leave and paid personal leave as paid days. The Code provides 11 paid public holidays (Article 112), 12 days of annual leave under normal conditions (Article 113) and paid personal leave such as 3 days for one's own marriage, 1 day for a child's marriage and 3 days for the death of a parent, spouse or child (Article 115)."
+      },
+      {
+        "type": "h3",
+        "text": "Example: time-based pay with unpaid days"
+      },
+      {
+        "type": "p",
+        "text": "Employee A has title pay of VND 12,000,000 and a responsibility allowance of 1,000,000 per month. Standard days: 26. A worked 23 days, took 1 day of annual leave and 2 days of unpaid leave, so 24 days are paid."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Daily rate = (12,000,000 + 1,000,000) / 26 = 500,000.",
+          "Time-based pay = 500,000 × 24 = 12,000,000.",
+          "If the policy pays the allowance in full regardless of days: 12,000,000 × 24 / 26 + 1,000,000 = 12,076,923."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Two different results from one line in the policy. State for every allowance whether it is \"by days worked\" or \"fixed\"."
+      },
+      {
+        "type": "h2",
+        "text": "4. Overtime, night work and public holidays"
+      },
+      {
+        "type": "p",
+        "text": "Overtime generates the most disputes because it involves both hour limits and multipliers. Before calculating money, check three things: employee consent, limits respected, and an approved overtime request."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Overtime limits and conditions",
+        "text": "Labour Code Article 107 and Decree 145/2020 Articles 59–62: overtime may not exceed 50% of normal daily hours (with a weekly regime, normal plus overtime hours may not exceed 12 per day), 40 hours per month and 200 hours per year; up to 300 hours per year in listed sectors such as textiles, garments, footwear, electronics and agri-seafood processing. Employee consent is required; the 300-hour regime must be notified to the labour authority."
+      },
+      {
+        "type": "table",
+        "head": [
+          "When",
+          "Daytime",
+          "Night (22:00–06:00), no daytime overtime before",
+          "Night, after daytime overtime"
+        ],
+        "rows": [
+          [
+            "Normal day",
+            "150%",
+            "200%",
+            "210%"
+          ],
+          [
+            "Weekly rest day",
+            "200%",
+            "270%",
+            "270%"
+          ],
+          [
+            "Public holiday or paid leave day",
+            "300% (excluding holiday pay)",
+            "390%",
+            "390%"
+          ]
+        ],
+        "caption": "Overtime multipliers (Labour Code Article 98, Decree 145/2020 Article 57)"
+      },
+      {
+        "type": "p",
+        "text": "Night work within normal hours (not overtime) earns at least 30% more than the daytime wage (Article 98(2)). A worker on a 22:00–06:00 shift gets at least +30% on all 8 hours."
+      },
+      {
+        "type": "h3",
+        "text": "Example: a month of overtime"
+      },
+      {
+        "type": "p",
+        "text": "Employee B earns VND 10,400,000 per month, 26 standard days, 8 hours per day. Hourly rate = 10,400,000 / 26 / 8 = 50,000. B worked 6 daytime overtime hours on weekdays, 8 hours on Sunday (weekly rest day) and 4 night overtime hours on a weekday without prior daytime overtime."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Type",
+          "Hours",
+          "Multiplier",
+          "Amount (VND)"
+        ],
+        "rows": [
+          [
+            "Weekday daytime overtime",
+            "6",
+            "150%",
+            "450,000"
+          ],
+          [
+            "Weekly rest day overtime",
+            "8",
+            "200%",
+            "800,000"
+          ],
+          [
+            "Weekday night overtime",
+            "4",
+            "200%",
+            "400,000"
+          ],
+          [
+            "Total",
+            "18",
+            "–",
+            "1,650,000"
+          ]
+        ],
+        "caption": "Employee B's overtime pay"
+      },
+      {
+        "type": "p",
+        "text": "18 hours is below the 40-hour monthly cap. The full 1,650,000 of overtime and night pay is PIT-exempt from tax year 2026 under the PIT Law 2025 (Law 109/2025/QH15, Article 4(8)). Whether pay for hours beyond the legal limits is also exempt still needs checking against Decree 253/2026, so the safer course is not to exceed the limits."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Check with the calculator",
+        "text": "The Overtime pay calculator in the HR calculators section takes an hourly rate and hours by type, so you can cross-check the payroll. The Overtime request form in the HR templates library records employee consent."
+      },
+      {
+        "type": "h2",
+        "text": "5. Compulsory insurance and the union fund"
+      },
+      {
+        "type": "p",
+        "text": "With gross income known, HR determines the insurable salary: the monthly pay in the contract (pay, allowances and agreed supplements), not total take-home income."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Employer",
+          "Employee",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Social insurance (pension–survivorship, sickness–maternity, accident–occupational disease)",
+            "17.5%",
+            "8%",
+            "SI Law 2024 Articles 33–34"
+          ],
+          [
+            "Health insurance",
+            "3%",
+            "1.5%",
+            "Health Insurance Law"
+          ],
+          [
+            "Unemployment insurance",
+            "1%",
+            "1%",
+            "Employment Law 2025 Article 33"
+          ],
+          [
+            "Total",
+            "21.5%",
+            "10.5%",
+            "–"
+          ],
+          [
+            "Union fund",
+            "2% of insurable payroll",
+            "–",
+            "Trade Union Law 2024 Articles 29–30"
+          ],
+          [
+            "Union dues",
+            "–",
+            "0.5% of insurable salary, members only",
+            "Decision 61/QD-TLD"
+          ]
+        ],
+        "caption": "Compulsory insurance rates and union fund"
+      },
+      {
+        "type": "p",
+        "text": "The insurable salary for social and health insurance is not below the regional minimum wage and not above 20 times the reference level; until a separate reference level exists the base salary is used, giving a cap of VND 50,600,000 from 1 July 2026 (SI Law 2024 Articles 7, 31; Decree 161/2026/ND-CP). The unemployment insurance cap is 20 times the regional minimum wage, e.g. Region I in 2027: 114,000,000 (Employment Law 2025 Article 34). These caps are confirmed through secondary sources and should be rechecked when new guidance appears."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Insurance payment deadline",
+        "text": "Employers pay monthly, no later than the last day of the following month (SI Law 2024 Article 34; Decree 158/2025/ND-CP). Late payment accrues interest. Schedule the insurance transfer together with the payroll transfer."
+      },
+      {
+        "type": "h2",
+        "text": "6. PIT on employment income"
+      },
+      {
+        "type": "p",
+        "text": "From tax year 2026, residents with employment income use the 5-bracket progressive table of the PIT Law 2025 and the new family deductions under Resolution 110/2025/UBTVQH15: VND 15,500,000 per month for the taxpayer and 6,200,000 per dependant."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bracket",
+          "Monthly taxable income",
+          "Rate",
+          "Quick formula"
+        ],
+        "rows": [
+          [
+            "1",
+            "Up to 10 million",
+            "5%",
+            "5% × TI"
+          ],
+          [
+            "2",
+            "Over 10 to 30 million",
+            "10%",
+            "10% × TI − 0.5 million"
+          ],
+          [
+            "3",
+            "Over 30 to 60 million",
+            "20%",
+            "20% × TI − 3.5 million"
+          ],
+          [
+            "4",
+            "Over 60 to 100 million",
+            "30%",
+            "30% × TI − 9.5 million"
+          ],
+          [
+            "5",
+            "Over 100 million",
+            "35%",
+            "35% × TI − 14.5 million"
+          ]
+        ],
+        "caption": "The 5-bracket table and quick formulas"
+      },
+      {
+        "type": "p",
+        "text": "The monthly sequence is always: taxable income, minus exempt items (such as overtime pay), minus the employee's compulsory insurance, minus family deductions, giving taxable income (TI), then apply the table. Non-residents pay a flat 20% on Vietnam-sourced employment income."
+      },
+      {
+        "type": "p",
+        "text": "From 1 July 2026, monthly PIT returns for salary were abolished; payers file quarterly, by the last day of the first month of the next quarter (Circular 89/2026/TT-BTC). This is a medium-confidence item; confirm with your tax office."
+      },
+      {
+        "type": "h2",
+        "text": "7. A full payslip, worked end to end"
+      },
+      {
+        "type": "p",
+        "text": "This chapter combines every step into one payslip you can compare with your own file."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Example facts (hypothetical)",
+        "text": "Employee C works for a Region I business, pay period January 2027. Title pay VND 30,000,000, responsibility allowance 2,000,000 (both in the contract). Full attendance. 8 hours of weekday daytime overtime. One registered dependant. Not a grassroots union member."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Hourly rate",
+            "text": "(30,000,000 + 2,000,000) / 26 / 8 = 153,846 per hour."
+          },
+          {
+            "title": "Overtime pay",
+            "text": "153,846 × 8 × 150% = 1,846,154."
+          },
+          {
+            "title": "Gross income",
+            "text": "32,000,000 + 1,846,154 = 33,846,154."
+          },
+          {
+            "title": "Employee insurance",
+            "text": "Insurable salary 32,000,000 (below the cap). SI 8% = 2,560,000; HI 1.5% = 480,000; UI 1% = 320,000; total 3,360,000."
+          },
+          {
+            "title": "Taxable income",
+            "text": "33,846,154 − 1,846,154 (exempt overtime) − 3,360,000 − 15,500,000 − 6,200,000 = 6,940,000."
+          },
+          {
+            "title": "PIT",
+            "text": "Bracket 1: 6,940,000 × 5% = 347,000."
+          },
+          {
+            "title": "Net pay",
+            "text": "33,846,154 − 3,360,000 − 347,000 = 30,139,154."
+          },
+          {
+            "title": "Employer cost",
+            "text": "Employer insurance 21.5% × 32,000,000 = 6,880,000; union fund 2% = 640,000. Total = 33,846,154 + 6,880,000 + 640,000 = 41,366,154."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The last figure matters to management: an employee on a VND 32 million contract costs over 41 million in a month with overtime. Cross-check with the Total employer cost calculator."
+      },
+      {
+        "type": "h3",
+        "text": "Gross to net and net to gross"
+      },
+      {
+        "type": "p",
+        "text": "Gross is total income before insurance and tax; net is take-home pay. Gross to net runs forward as above. When hiring on a net promise (e.g. 25 million in hand), HR must work backwards to the gross that leaves exactly 25 million. Because tax is progressive, you cannot divide by a single rate; test bracket by bracket or use the Net to gross calculator 2027."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "The risk of net promises",
+        "text": "When the law changes (deductions, rates, caps), an employer who promised net absorbs the difference. If you must hire on net, write the corresponding gross into the contract and a rule for adjusting it when policy changes."
+      },
+      {
+        "type": "h2",
+        "text": "8. 13th-month pay, bonuses and year-end items"
+      },
+      {
+        "type": "p",
+        "text": "The law does not require a 13th-month salary. Labour Code Article 104 says bonuses are paid based on business results and job performance; the bonus policy is decided by the employer and published after consulting the employee representative (if any). It becomes an obligation only when promised in the contract, a collective agreement or the bonus policy."
+      },
+      {
+        "type": "h3",
+        "text": "Common ways to calculate the 13th month"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pro rata: 13th month = average pay × months worked in the year / 12.",
+          "By results: multiply by a rating factor (e.g. A = 1.2; B = 1.0; C = 0.7).",
+          "State conditions clearly: still employed on the payment date, not under disciplinary process, how partial months count."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example: tax in the month the 13th month is paid"
+      },
+      {
+        "type": "p",
+        "text": "Continuing with employee C: if C also receives a 13th month of VND 32,000,000 in January 2027, that month's taxable income is 6,940,000 + 32,000,000 = 38,940,000. Using bracket 3: 20% × 38,940,000 − 3,500,000 = 4,288,000, far more than the usual 347,000. This is not lost: at annual finalisation tax is recalculated on the full year, and any overpayment is offset or refunded."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Explain it in advance",
+        "text": "Add one line to the payslip explaining why tax is higher in a bonus month. A timely explanation saves many conversations after payday."
+      },
+      {
+        "type": "h2",
+        "text": "9. Payment timing, deductions and payslips"
+      },
+      {
+        "type": "p",
+        "text": "Monthly-paid employees are paid once a month or twice a month on the agreed date. If payment is delayed by force majeure it may not exceed 30 days; a delay of 15 days or more requires compensation at least equal to the interest on the late amount (Labour Code Article 97). With each payment the employer must give a pay statement showing wages, overtime, night pay, and the content and amount of any deduction (Article 95(3))."
+      },
+      {
+        "type": "p",
+        "text": "Deductions are allowed only to compensate for damage to tools, equipment or property; the employee must be told why; the monthly deduction may not exceed 30% of pay after compulsory insurance and PIT (Article 102). Fines or pay cuts in place of discipline are prohibited (Article 127)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "Frequency",
+          "Deadline",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Pay monthly wages",
+            "Monthly",
+            "Agreed date",
+            "Labour Code Article 97"
+          ],
+          [
+            "Pay social, health, unemployment insurance",
+            "Monthly",
+            "Last day of the following month",
+            "SI Law 2024 Article 34"
+          ],
+          [
+            "File PIT withheld from salary",
+            "Quarterly (from 1 July 2026)",
+            "Last day of the first month of the next quarter",
+            "Circular 89/2026/TT-BTC"
+          ],
+          [
+            "Employer annual PIT finalisation",
+            "Yearly",
+            "Last day of the 3rd month after year end (31 March 2027 for 2026)",
+            "Tax Administration Law"
+          ],
+          [
+            "Labour usage report",
+            "Half-yearly and yearly",
+            "Before 5 June and 5 December",
+            "Labour Code Article 12; Decree 145/2020 Article 4"
+          ]
+        ],
+        "caption": "Recurring obligations around payroll"
+      },
+      {
+        "type": "h2",
+        "text": "10. Ten common payroll mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "The contract or annex changed pay but the payroll still uses the old figure, or pay was raised without an annex.",
+          "Different standard days across departments without a written rule.",
+          "Not paying public holidays falling on workdays, or treating annual leave as unpaid leave.",
+          "Calculating overtime on the minimum wage instead of the job's hourly rate.",
+          "Letting overtime exceed 40 hours a month or 200 a year without tracking cumulative hours.",
+          "Taxing overtime pay, which has been exempt since 2026.",
+          "Not updating the 15.5 million and 6.2 million deductions, or deducting unregistered dependants.",
+          "Insuring below the new regional minimum wage after 1 January.",
+          "Deducting pay as a fine for lateness or mistakes, in breach of Labour Code Article 127.",
+          "Sending payslips without detail, so employees cannot check them and dozens of questions follow every period."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "11. Monthly payroll closing checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Update headcount changes: joiners, leavers, maternity, transfers, pay changes.",
+          "Lock the timesheet: match attendance with roster, leave and approved overtime.",
+          "Check cumulative overtime per month and per year for each person.",
+          "Review allowances: which are by days worked and which are fixed.",
+          "Update insurable salaries, caps and the applicable regional minimum wage.",
+          "Update family deductions and newly registered dependants.",
+          "Run a trial, compare total payroll with last month; explain any variance above 5%.",
+          "Have managers confirm, submit for approval, lock the payroll.",
+          "Send payslips, keep a feedback window of 2–3 days.",
+          "Archive: timesheet, requests, approved payroll, bank transfer records."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Payroll sheet template 2027 and the Monthly timesheet template in the HR templates library follow this order and are a reasonable starting point if you have no system yet."
+      },
+      {
+        "type": "h2",
+        "text": "12. Doing it in HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "When payroll runs on separate files, every policy change means editing formulas by hand. In HrOnline the steps in this guide happen on one platform: employee records and contracts hold the agreed pay and allowances; the attendance and shift modules supply working-day data; requests (leave, overtime) follow an approval workflow; the payroll module brings these together with social insurance and PIT; employees see payslips in the mobile app; reports compare payroll across periods. Exact setup depends on each company's pay policy, so the HROnline team will review it with you in a demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Next steps",
+        "text": "Read the in-depth articles on gross to net, overtime on public holidays, the 13th month and taxable versus insurable allowances. This guide is for reference; check the original legal texts before using it in contracts or filings."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between gross and net pay?",
+        "a": "Gross is total income before the employee's compulsory insurance (10.5%) and PIT; net is the amount received after those deductions. Contracts should state gross pay so both sides' obligations are clear."
+      },
+      {
+        "q": "Is a 13th-month salary mandatory?",
+        "a": "No. Under Labour Code Article 104, bonuses are decided by the employer based on results and performance. A 13th month is mandatory only if promised in the contract, a collective agreement or the bonus policy."
+      },
+      {
+        "q": "Is overtime pay subject to PIT?",
+        "a": "From tax year 2026, overtime and night-work pay is fully exempt under the PIT Law 2025 (Law 109/2025/QH15). Whether pay for overtime beyond the legal limits is exempt should be checked against Decree 253/2026."
+      },
+      {
+        "q": "Which pay is used for the overtime hourly rate?",
+        "a": "The actual hourly pay of the job, usually title pay plus wage allowances divided by normal hours in the month. Define it in the pay policy and apply it consistently."
+      },
+      {
+        "q": "What is the maximum insurable salary in 2027?",
+        "a": "For social and health insurance, 20 times the reference level; until a separate level is set, 20 times the base salary of VND 2,530,000, i.e. 50,600,000. For unemployment insurance, 20 times the regional minimum wage, i.e. 114,000,000 for Region I in 2027. Recheck when new texts are issued."
+      },
+      {
+        "q": "Can pay be cut for lateness?",
+        "a": "Pay follows actual time worked, but fines or pay cuts as discipline are prohibited (Labour Code Article 127). Repeated lateness should be handled under the work rules with lawful disciplinary forms."
+      },
+      {
+        "q": "When does late salary payment require interest?",
+        "a": "Under Labour Code Article 97, a force-majeure delay may not exceed 30 days; for a delay of 15 days or more the employer must compensate at least the interest on the late amount."
+      },
+      {
+        "q": "Do employers still file PIT monthly from 2026?",
+        "a": "Under Circular 89/2026/TT-BTC, monthly PIT returns on salary were abolished from 1 July 2026 and payers file quarterly. Confirm this with the tax office that manages your business."
+      }
+    ]
+  }
+}

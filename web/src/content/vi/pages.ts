@@ -28,6 +28,7 @@ export const pages = {
         leave: 'Đơn nghỉ phép', approved: 'Đã duyệt', leaveWho: 'Nguyễn Văn B', leaveDetail: 'Phép năm · 2 ngày · 29–30/12',
         headcount: 'Nhân sự đang làm việc', headcountValue: '248', delta: '+12 trong quý',
         months: ['T7', 'T8', 'T9', 'T10', 'T11', 'T12'],
+        app: { hello: 'Xin chào', role: 'Trưởng phòng', profile: 'Hồ sơ', timesheet: 'Bảng công', payslip: 'Phiếu lương', contacts: 'Danh bạ', tasksPre: 'Bạn có', tasksPost: 'công việc cần thực hiện', seeAll: 'Xem tất cả', leave: 'Nghỉ phép', addTime: 'Bổ sung công', overtime: 'Tăng ca', trip: 'Công tác', course: 'Khoá học', exam: 'Kỳ thi', report: 'Báo cáo', more: 'Thêm' },
       },
       points: ['Tham số BHXH, thuế TNCN, lương tối thiểu vùng có ngày hiệu lực', 'Triển khai On Cloud hoặc On Premise', 'App mobile cho nhân viên và quản lý'],
     },

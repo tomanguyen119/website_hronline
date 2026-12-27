@@ -1,90 +1,752 @@
 {
   "key": "hybrid-work-performance",
   "published": "2026-09-28",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "weeklyReport",
-  "modules": ["tasks", "attendance"],
-  "related": ["okr-implementation-mistakes", "timesheet-excel-template", "technology-reshaping-hr"],
+  "modules": [
+    "tasks",
+    "attendance"
+  ],
+  "related": [
+    "remote-work-attendance",
+    "remote-employee-management",
+    "okr-guide",
+    "task-management-software",
+    "burnout-prevention",
+    "performance-review-methods"
+  ],
   "vi": {
     "slug": "mo-hinh-lam-viec-hybrid-quan-ly-hieu-suat-khi-nhan-vien-khong-ngoi-tai-van-phong",
-    "title": "Làm việc hybrid: quản lý hiệu suất khi nhân viên không ở văn phòng",
-    "description": "Cách quản lý hiệu suất trong mô hình hybrid: quản lý theo kết quả, nhịp họp và báo cáo tuần, quy chế làm việc từ xa, lưu ý pháp lý và sai lầm cần tránh.",
+    "title": "Làm việc hybrid: quản lý hiệu suất khi nhân viên không ngồi ở văn phòng",
+    "description": "Quản lý hybrid không thấy ai làm gì, đánh giá thiên vị người lên văn phòng. Khung 4 tầng, nhịp họp tuần, quy chế, chỉ số kiểm tra thiên lệch, lưu ý luật.",
     "category": "future",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 11,
+    "readingMinutes": 10,
     "body": [
-      { "type": "p", "text": "Mô hình làm việc hybrid – kết hợp ngày làm tại văn phòng và ngày làm từ xa – đã trở thành lựa chọn của nhiều doanh nghiệp, nhất là ở khối văn phòng, công nghệ, marketing. Nhân viên đánh giá cao sự linh hoạt, doanh nghiệp tiết kiệm diện tích và mở rộng được nguồn tuyển dụng. Nhưng câu hỏi lớn nhất của quản lý là: khi không nhìn thấy nhân viên, làm sao biết họ đang làm gì và làm tốt đến đâu? Câu trả lời không nằm ở việc giám sát chặt hơn, mà ở việc chuyển từ quản lý theo sự hiện diện sang quản lý theo kết quả. Bài viết hướng dẫn cách thiết kế hệ thống quản lý hiệu suất cho mô hình hybrid." },
-      { "type": "h2", "text": "Những thách thức của quản lý hiệu suất hybrid" },
-      { "type": "ul", "items": [ "Thiên lệch sự hiện diện: người hay có mặt ở văn phòng dễ được đánh giá cao hơn dù kết quả tương đương.", "Mục tiêu không rõ khiến nhân viên làm từ xa không biết ưu tiên việc gì.", "Thông tin rời rạc giữa chat, email, file, khó theo dõi tiến độ chung.", "Phối hợp liên phòng ban chậm hơn, các quyết định nhỏ bị kéo dài.", "Nhân viên mới khó hòa nhập và học hỏi từ đồng nghiệp.", "Ranh giới công việc – cuộc sống mờ đi, dễ làm quá giờ hoặc bị kiệt sức." ] },
-      { "type": "h2", "text": "Khung quản lý hiệu suất cho mô hình hybrid" },
-      { "type": "figure", "figure": { "id": "hybrid-framework", "kind": "stack", "title": "Bốn tầng quản lý hiệu suất hybrid", "caption": "Tầng dưới là nền tảng: không có mục tiêu rõ và quy chế chung thì công cụ và nhịp họp cũng không phát huy tác dụng.", "alt": "Sơ đồ bốn tầng: đánh giá công bằng theo kết quả ở trên cùng, nhịp trao đổi và báo cáo, công cụ và dữ liệu, mục tiêu rõ ràng và quy chế làm việc ở nền tảng.", "layers": [ { "label": "Đánh giá công bằng", "detail": "Dựa trên kết quả, không dựa sự hiện diện" }, { "label": "Nhịp trao đổi", "detail": "1-1, họp nhóm, báo cáo tuần" }, { "label": "Công cụ và dữ liệu", "detail": "Việc, tiến độ, tài liệu ở một nơi" }, { "label": "Mục tiêu và quy chế", "detail": "OKR, KPI rõ; quy chế hybrid thành văn" } ] } },
-      { "type": "h3", "text": "Tầng 1: Mục tiêu rõ ràng và quy chế hybrid" },
-      { "type": "p", "text": "Mỗi người cần biết mình chịu trách nhiệm cho kết quả gì trong quý và trong tuần. Dùng OKR cho mục tiêu thay đổi, KPI cho hoạt động thường xuyên, và chuyển mục tiêu quý thành các đầu việc cụ thể có hạn hoàn thành. Song song, ban hành quy chế làm việc hybrid thành văn: đối tượng áp dụng, số ngày tại văn phòng, ngày “neo” cả nhóm cùng có mặt, khung giờ bắt buộc liên lạc được, thời gian phản hồi tin nhắn, cách xin làm từ xa đột xuất, trang thiết bị và bảo mật." },
-      { "type": "h3", "text": "Tầng 2: Công cụ và dữ liệu" },
-      { "type": "p", "text": "Mọi đầu việc, tiến độ, tài liệu nên nằm ở một hệ thống chung thay vì rải rác trong chat cá nhân. Nguyên tắc “nếu không có trên hệ thống thì coi như chưa có” giúp cả người ở văn phòng và người ở nhà cùng nhìn một bức tranh. Chấm công cho ngày làm từ xa cũng cần có quy định rõ: chấm công bằng điện thoại, xác nhận bằng đơn làm việc từ xa hoặc theo kết quả công việc." },
-      { "type": "h3", "text": "Tầng 3: Nhịp trao đổi" },
-      { "type": "ul", "items": [ "Họp nhóm đầu tuần 30 phút: thống nhất ưu tiên, vướng mắc.", "Báo cáo tuần ngắn gọn: việc đã hoàn thành, việc tuần tới, rủi ro cần hỗ trợ.", "Trao đổi 1-1 giữa quản lý và nhân viên 2 tuần một lần: tiến độ mục tiêu, phát triển, sức khỏe tinh thần.", "Rà soát OKR, KPI hằng tháng và đánh giá chính thức theo quý hoặc nửa năm." ] },
-      { "type": "h3", "text": "Tầng 4: Đánh giá công bằng" },
-      { "type": "p", "text": "Đánh giá dựa trên kết quả đo được và bằng chứng công việc, không dựa vào số giờ online hay số lần có mặt ở văn phòng. Kết hợp nhiều nguồn: tự đánh giá, quản lý, đồng nghiệp phối hợp. Quản lý nên tự kiểm tra thiên lệch bằng cách so sánh điểm trung bình của nhóm thường xuyên làm từ xa với nhóm thường ở văn phòng; nếu chênh lệch lớn mà kết quả tương đương, cần xem lại cách chấm." },
-      { "type": "h2", "text": "Ví dụ: nhóm marketing 8 người làm hybrid" },
-      { "type": "p", "text": "Giả định một nhóm marketing 8 người làm tại văn phòng thứ Hai và thứ Năm, ba ngày còn lại làm từ xa. Mục tiêu quý: tăng 30% khách hàng tiềm năng từ kênh tự nhiên. Trưởng nhóm chia thành 3 kết quả then chốt, mỗi kết quả gắn người phụ trách và 8–12 đầu việc trên hệ thống. Sáng thứ Hai họp ưu tiên; chiều thứ Sáu mỗi người gửi báo cáo tuần, hệ thống tự lấy các việc đã hoàn thành; trưởng nhóm nhận xét và chấm điểm 1–5 trước thứ Hai tuần sau. Sau 3 tháng, trưởng nhóm thấy hai thành viên thường xuyên trễ hạn ở cùng loại việc (thiết kế ảnh), từ đó phát hiện nút thắt nằm ở quy trình duyệt hình ảnh chứ không phải ở việc làm từ xa. Đây là ví dụ giả định." },
-      { "type": "h2", "text": "Chỉ số theo dõi sức khỏe mô hình hybrid" },
-      { "type": "ul", "items": [ "Tỷ lệ việc hoàn thành đúng hạn theo nhóm và theo cá nhân.", "Tỷ lệ báo cáo tuần được gửi và được nhận xét đúng hạn.", "Thời gian xử lý trung bình các việc cần phối hợp liên phòng ban.", "Mức độ hài lòng, gắn kết qua khảo sát ngắn hằng quý.", "Tỷ lệ nghỉ việc và tỷ lệ nhân viên mới đạt thử việc." ] },
-      { "type": "h2", "text": "Lưu ý pháp lý khi làm việc từ xa" },
-      { "type": "ul", "items": [ "Địa điểm làm việc là nội dung bắt buộc của hợp đồng lao động (Điều 21 Bộ luật Lao động 2019); nếu làm việc ở nhiều nơi, nên ghi rõ trong hợp đồng hoặc phụ lục.", "Quy định về thời giờ làm việc, làm thêm giờ vẫn áp dụng khi làm từ xa; yêu cầu làm ngoài giờ cần tuân thủ giới hạn và trả lương làm thêm theo luật.", "Theo dõi vị trí, ảnh chụp khi chấm công là xử lý dữ liệu cá nhân; cần thông báo mục đích, phạm vi và tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025.", "Quy chế làm việc hybrid nếu ảnh hưởng đến nội quy cần ban hành theo đúng thủ tục.", "Doanh nghiệp cần đối chiếu văn bản hiện hành khi xây dựng quy chế." ] },
-      { "type": "h2", "text": "Sai lầm thường gặp" },
-      { "type": "ul", "items": [ "Giám sát bằng phần mềm chụp màn hình liên tục, làm mất niềm tin và không đo được kết quả.", "Yêu cầu báo cáo quá nhiều, nhân viên mất thời gian viết báo cáo hơn làm việc.", "Họp trực tuyến kéo dài cả ngày thay cho trao đổi bất đồng bộ.", "Không có ngày neo, cả nhóm hiếm khi gặp nhau.", "Đánh giá cuối năm dựa trên ấn tượng thay vì dữ liệu tích lũy cả kỳ." ] },
-      { "type": "h2", "text": "HROnline hỗ trợ quản lý hybrid như thế nào" },
-      { "type": "p", "text": "Phân hệ công việc và dự án của HrOnline 2.0 có nhiều chế độ xem (danh sách, Kanban, Gantt, lịch, khối lượng công việc), vai trò rõ ràng trên từng việc và bình luận trực tiếp trên đầu việc. Báo cáo công việc tuần và ngày cho phép nhân viên lấy sẵn các việc đã hoàn thành, quản lý nhận xét và chấm điểm 1–5. Chấm công GPS trên điện thoại có kiểm tra bán kính, WiFi, thiết bị; OKR có check-in và KPI có đánh giá nhiều cấp giúp đánh giá dựa trên dữ liệu cả kỳ." },
-      { "type": "h2", "text": "Nguồn tham khảo" },
-      { "type": "ul", "items": [ "Bộ luật Lao động 2019 (Điều 21, 105, 107).", "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15." ] }
+      {
+        "type": "p",
+        "text": "Một công ty truyền thông 60 người cho nhân viên làm từ xa hai ngày mỗi tuần từ năm 2024. Sau kỳ đánh giá cuối năm, HR nhận ra một xu hướng khó chịu: nhóm thường xuyên lên văn phòng được xếp loại “Tốt” và “Xuất sắc” nhiều gấp đôi nhóm hay làm ở nhà, dù số dự án hoàn thành gần như ngang nhau. Một trưởng nhóm thừa nhận: “Người ngồi cạnh mình thì mình thấy họ làm việc. Người ở nhà thì mình chỉ thấy lúc họ không trả lời tin nhắn.” Cùng lúc đó, chính trưởng nhóm này làm việc đến 11 giờ đêm vì phải hỏi tiến độ từng người qua chat."
+      },
+      {
+        "type": "p",
+        "text": "Đó là hai mặt của cùng một vấn đề: mô hình hybrid được triển khai nhưng cách quản lý hiệu suất vẫn dựa vào sự hiện diện. Bài viết đưa ra khung bốn tầng, nhịp trao đổi hằng tuần, nội dung quy chế làm việc hybrid, các chỉ số theo dõi có công thức, cách kiểm tra thiên lệch trong đánh giá và các lưu ý pháp lý tại Việt Nam."
+      },
+      {
+        "type": "h2",
+        "text": "Những thách thức của quản lý hiệu suất hybrid"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thách thức",
+          "Biểu hiện",
+          "Hậu quả"
+        ],
+        "rows": [
+          [
+            "Thiên lệch do sự hiện diện",
+            "Người lên văn phòng được đánh giá cao hơn dù kết quả tương đương",
+            "Người làm từ xa mất động lực, người giỏi nghỉ việc"
+          ],
+          [
+            "Thiếu minh bạch tiến độ",
+            "Quản lý hỏi “đang làm gì” nhiều lần mỗi ngày",
+            "Mất thời gian, nhân viên cảm thấy bị giám sát"
+          ],
+          [
+            "Mục tiêu mơ hồ",
+            "Giao việc bằng tin nhắn, không có hạn và tiêu chí hoàn thành",
+            "Không có gì để đánh giá ngoài cảm nhận"
+          ],
+          [
+            "Họp quá nhiều",
+            "Mọi thứ đều thành cuộc gọi",
+            "Không còn thời gian làm việc tập trung"
+          ],
+          [
+            "Ranh giới thời gian bị xóa",
+            "Tin nhắn công việc lúc 22 giờ",
+            "Kiệt sức, tăng ca không được ghi nhận"
+          ],
+          [
+            "Gắn kết yếu",
+            "Nhân viên mới không biết hỏi ai",
+            "Hội nhập chậm, nghỉ việc sớm"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khung quản lý hiệu suất cho mô hình hybrid"
+      },
+      {
+        "type": "p",
+        "text": "Khung gồm bốn tầng, xây từ dưới lên. Thiếu tầng dưới, tầng trên không đứng được."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hybrid-framework",
+          "kind": "stack",
+          "title": "Bốn tầng quản lý hiệu suất hybrid",
+          "caption": "Tầng dưới là nền tảng: không có mục tiêu rõ và quy chế chung thì công cụ và nhịp họp cũng không phát huy tác dụng.",
+          "alt": "Sơ đồ bốn tầng: đánh giá công bằng theo kết quả ở trên cùng, nhịp trao đổi và báo cáo, công cụ và dữ liệu, mục tiêu rõ ràng và quy chế làm việc ở nền tảng.",
+          "layers": [
+            {
+              "label": "Đánh giá công bằng",
+              "detail": "Dựa trên kết quả, không dựa sự hiện diện"
+            },
+            {
+              "label": "Nhịp trao đổi",
+              "detail": "1-1, họp nhóm, báo cáo tuần"
+            },
+            {
+              "label": "Công cụ và dữ liệu",
+              "detail": "Việc, tiến độ, tài liệu ở một nơi"
+            },
+            {
+              "label": "Mục tiêu và quy chế",
+              "detail": "OKR, KPI rõ; quy chế hybrid thành văn"
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Tầng 1: Mục tiêu và quy chế thành văn"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi người có 3–5 mục tiêu quý (OKR hoặc KPI) đo được, và mỗi công việc giao đi có người chịu trách nhiệm, hạn hoàn thành, tiêu chí “xong”. Quy chế hybrid nói rõ ai được làm từ xa, bao nhiêu ngày, khung giờ phải liên lạc được."
+      },
+      {
+        "type": "h3",
+        "text": "Tầng 2: Công cụ và dữ liệu ở một nơi"
+      },
+      {
+        "type": "p",
+        "text": "Công việc, tiến độ, tài liệu nằm trên một hệ thống chung, không rải rác trong nhiều nhóm chat. Quản lý xem tiến độ trên bảng việc thay vì hỏi từng người."
+      },
+      {
+        "type": "h3",
+        "text": "Tầng 3: Nhịp trao đổi cố định"
+      },
+      {
+        "type": "p",
+        "text": "Nhịp cố định thay cho việc hỏi liên tục. Khi mọi người biết lúc nào sẽ được hỏi và lúc nào phải báo cáo, số tin nhắn “đang làm gì rồi” giảm hẳn."
+      },
+      {
+        "type": "h3",
+        "text": "Tầng 4: Đánh giá dựa trên kết quả"
+      },
+      {
+        "type": "p",
+        "text": "Điểm đánh giá đến từ mục tiêu đạt được, chất lượng sản phẩm và hành vi quan sát được, có bằng chứng, không đến từ số giờ ngồi ở văn phòng."
+      },
+      {
+        "type": "h2",
+        "text": "Nhịp trao đổi một tuần mẫu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời điểm",
+          "Hoạt động",
+          "Thời lượng",
+          "Đầu ra"
+        ],
+        "rows": [
+          [
+            "Thứ hai, 9h00",
+            "Họp nhóm đầu tuần (trực tuyến hoặc trực tiếp)",
+            "30 phút",
+            "Ưu tiên tuần, rủi ro, ai cần hỗ trợ"
+          ],
+          [
+            "Hằng ngày",
+            "Cập nhật tiến độ trên bảng việc",
+            "5 phút/người",
+            "Trạng thái từng việc"
+          ],
+          [
+            "Giữa tuần",
+            "1-1 giữa quản lý và từng người (2 tuần/lần)",
+            "20–30 phút",
+            "Vướng mắc, phản hồi, phát triển"
+          ],
+          [
+            "Thứ năm",
+            "Ngày có mặt tại văn phòng của cả nhóm",
+            "Cả ngày",
+            "Làm việc chung, brainstorm, gắn kết"
+          ],
+          [
+            "Thứ sáu",
+            "Báo cáo tuần ngắn",
+            "10 phút/người",
+            "Đã xong, chưa xong, kế hoạch tuần sau"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ngày có mặt chung quan trọng hơn số ngày có mặt",
+        "text": "Hai ngày lên văn phòng mà mỗi người chọn một ngày khác nhau thì gần như không ai gặp ai. Một ngày cố định cả nhóm cùng có mặt tạo nhiều giá trị hơn, nên dùng cho việc cần thảo luận, không dùng để ngồi trả lời email."
+      },
+      {
+        "type": "h2",
+        "text": "Quy chế làm việc hybrid nên có gì?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đối tượng áp dụng và điều kiện: vị trí nào được làm từ xa, nhân viên mới trong thời gian thử việc có áp dụng không.",
+          "Số ngày làm từ xa tối đa, ngày có mặt bắt buộc, cách đăng ký và phê duyệt.",
+          "Khung giờ làm việc và khung giờ phải phản hồi; quy tắc liên lạc ngoài giờ.",
+          "Cách ghi nhận thời gian làm việc và làm thêm giờ khi ở nhà.",
+          "Thiết bị được cấp, trách nhiệm bảo quản, bảo mật dữ liệu khi làm từ xa.",
+          "Cách đánh giá hiệu suất và nguyên tắc không phân biệt theo nơi làm việc.",
+          "Trường hợp tạm dừng làm từ xa: không đạt mục tiêu, vi phạm bảo mật."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp lý khi làm việc từ xa"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Lưu ý",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Địa điểm làm việc",
+            "Là nội dung bắt buộc của hợp đồng; nếu thay đổi lâu dài nên ký phụ lục hoặc ghi trong quy chế",
+            "BLLĐ 2019 Điều 21"
+          ],
+          [
+            "Thời giờ làm việc",
+            "Vẫn áp dụng tối đa 8 giờ/ngày, 48 giờ/tuần",
+            "BLLĐ 2019 Điều 105"
+          ],
+          [
+            "Làm thêm giờ",
+            "Phải có sự đồng ý của người lao động, trong giới hạn 40 giờ/tháng, 200 giờ/năm; trả ít nhất 150% ngày thường",
+            "BLLĐ 2019 Điều 98, 107"
+          ],
+          [
+            "Nội quy lao động",
+            "Nên bổ sung quy định về làm việc từ xa, bảo mật, sử dụng thiết bị",
+            "BLLĐ 2019 Điều 118"
+          ],
+          [
+            "Theo dõi, giám sát",
+            "Phần mềm theo dõi thiết bị, vị trí phải có cơ sở hợp pháp, thông báo rõ mục đích",
+            "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Tin nhắn lúc 22 giờ có thể là làm thêm giờ",
+        "text": "Nếu quản lý thường xuyên giao việc ngoài giờ và yêu cầu xử lý ngay, thời gian đó có thể bị xem là làm thêm giờ, phải trả lương theo Điều 98 và nằm trong giới hạn Điều 107. Quy chế nên quy định rõ khi nào được liên lạc ngoài giờ và cách ghi nhận."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: nhóm marketing 8 người làm hybrid"
+      },
+      {
+        "type": "p",
+        "text": "Nhóm marketing gồm 1 trưởng nhóm, 3 content, 2 thiết kế, 2 quảng cáo số. Mỗi người làm từ xa thứ hai, thứ tư; cả nhóm có mặt thứ năm."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mục tiêu quý của nhóm: tăng 30% số khách hàng tiềm năng từ kênh số so với quý trước, chi phí mỗi khách hàng tiềm năng không vượt 150.000 đồng.",
+          "Mỗi người có 3 mục tiêu cá nhân liên kết với mục tiêu nhóm, ví dụ content: 24 bài chuẩn SEO, 4 bài đạt top 10 từ khóa chính.",
+          "Mọi việc đều trên bảng việc với hạn và người duyệt; trưởng nhóm duyệt bài trên hệ thống thay vì qua chat.",
+          "1-1 hai tuần một lần, ghi chú lưu lại làm bằng chứng cho đánh giá cuối quý."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau một quý, số tin nhắn hỏi tiến độ của trưởng nhóm giảm rõ, và điểm đánh giá cuối quý được giải thích bằng số liệu trên bảng việc thay vì ấn tượng."
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số theo dõi sức khỏe mô hình hybrid"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Ngưỡng cần chú ý"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ việc đúng hạn",
+            "Số việc hoàn thành đúng hạn ÷ Tổng số việc đến hạn",
+            "Dưới 80%"
+          ],
+          [
+            "Tỷ lệ 1-1 được thực hiện",
+            "Số buổi 1-1 đã diễn ra ÷ Số buổi theo kế hoạch",
+            "Dưới 90%"
+          ],
+          [
+            "Chênh lệch điểm đánh giá theo nơi làm việc",
+            "Điểm trung bình nhóm chủ yếu ở văn phòng − Điểm trung bình nhóm chủ yếu làm từ xa",
+            "Trên 0,3 điểm (thang 5) khi kết quả tương đương"
+          ],
+          [
+            "Giờ làm ngoài khung",
+            "Số giờ có hoạt động công việc ngoài khung giờ ÷ Số người",
+            "Tăng liên tục 2 tháng"
+          ],
+          [
+            "Mức gắn kết",
+            "Điểm khảo sát nhanh hằng quý",
+            "Giảm từ 2 kỳ liên tiếp"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Kiểm tra thiên lệch do sự hiện diện"
+      },
+      {
+        "type": "p",
+        "text": "Quay lại tình huống đầu bài. Nhóm chủ yếu ở văn phòng có điểm trung bình 4,1; nhóm chủ yếu làm từ xa 3,5; chênh 0,6 điểm. Tỷ lệ việc đúng hạn của hai nhóm là 86% và 84%. Kết quả gần như nhau mà điểm chênh lớn là dấu hiệu thiên lệch. Cách xử lý: buổi hiệu chỉnh điểm (calibration) giữa các trưởng nhóm, yêu cầu mỗi điểm “Tốt” trở lên có bằng chứng kết quả, và đào tạo quản lý nhận diện thiên lệch."
+      },
+      {
+        "type": "h2",
+        "text": "Hội nhập nhân viên mới trong mô hình hybrid"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên mới chịu thiệt nhiều nhất khi mô hình hybrid thiếu cấu trúc: họ chưa biết ai làm gì, chưa quen quy trình, và ngại hỏi qua tin nhắn. Một lộ trình gợi ý:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tuần 1–2: có mặt tại văn phòng hằng ngày",
+            "text": "Gặp trực tiếp quản lý, người kèm cặp và các bộ phận liên quan; nhận thiết bị, tài khoản, đọc quy chế hybrid và nội quy."
+          },
+          {
+            "title": "Tuần 3–4: làm từ xa một ngày mỗi tuần",
+            "text": "Nhận việc đầu tiên có hạn rõ trên bảng việc, người kèm cặp kiểm tra cuối ngày làm từ xa."
+          },
+          {
+            "title": "Tháng 2: áp dụng nhịp chung của nhóm",
+            "text": "Tham gia đầy đủ 1-1, họp nhóm, báo cáo tuần như mọi người."
+          },
+          {
+            "title": "Cuối thử việc: đánh giá theo mục tiêu đã giao",
+            "text": "Kết quả dựa trên việc hoàn thành và phản hồi của người kèm cặp, không dựa trên số ngày có mặt."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò của phòng nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Trưởng nhóm là người vận hành nhịp hằng tuần, nhưng phòng nhân sự giữ ba việc mà không trưởng nhóm nào tự làm được: soạn và cập nhật quy chế hybrid thống nhất cho toàn công ty; theo dõi các chỉ số ở bảng trên theo từng bộ phận để phát hiện nhóm có vấn đề; và tổ chức buổi hiệu chỉnh điểm đánh giá giữa các trưởng nhóm trước khi chốt kết quả. HR cũng nên đưa nội dung “quản lý nhóm phân tán” vào chương trình đào tạo quản lý cấp trung, vì phần lớn trưởng nhóm được đề bạt từ chuyên môn và chưa từng được hướng dẫn cách giao việc, phản hồi khi không gặp mặt hằng ngày."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng phần mềm theo dõi màn hình thay cho mục tiêu rõ ràng: đo hoạt động, không đo kết quả, và tạo rủi ro về dữ liệu cá nhân.",
+          "Cho làm từ xa nhưng không có quy chế, mỗi trưởng nhóm áp dụng một kiểu.",
+          "Họp trực tuyến để báo cáo tiến độ thay vì cập nhật trên hệ thống.",
+          "Đánh giá cuối năm dựa trên trí nhớ của quản lý.",
+          "Bỏ quên nhân viên mới: người mới nên có mặt nhiều hơn trong tháng đầu và có người kèm cặp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có phân hệ quản lý công việc để giao việc có hạn, theo dõi tiến độ và báo cáo tuần; phân hệ chấm công và đơn từ để nhân viên đăng ký làm từ xa, chấm công trên ứng dụng di động và ghi nhận làm thêm giờ qua quy trình duyệt. Mục tiêu KPI/OKR và phiếu đánh giá nằm trong phân hệ đánh giá, giúp quản lý chấm điểm dựa trên dữ liệu công việc. Doanh nghiệp tự quyết định quy chế hybrid và mức độ theo dõi phù hợp với pháp luật về dữ liệu cá nhân."
+      }
     ],
     "faq": [
-      { "q": "Làm sao đo hiệu suất nhân viên làm từ xa?", "a": "Đo theo kết quả: mục tiêu OKR, KPI, tỷ lệ việc hoàn thành đúng hạn và chất lượng đầu ra, thay vì số giờ online hay sự hiện diện." },
-      { "q": "Bao lâu nên trao đổi 1-1 với nhân viên hybrid?", "a": "Thường hai tuần một lần, 20–30 phút, tập trung vào tiến độ mục tiêu, vướng mắc và phát triển cá nhân." },
-      { "q": "Có cần quy chế làm việc hybrid thành văn không?", "a": "Nên có, để thống nhất đối tượng, số ngày tại văn phòng, khung giờ liên lạc, cách chấm công và bảo mật, tránh hiểu khác nhau giữa các nhóm." },
-      { "q": "Chấm công làm việc từ xa thế nào?", "a": "Có thể dùng chấm công trên điện thoại, đơn làm việc từ xa được duyệt hoặc xác nhận theo kết quả công việc, kèm thông báo rõ về dữ liệu được thu thập." }
+      {
+        "q": "Có cần ký phụ lục hợp đồng khi cho nhân viên làm việc từ xa không?",
+        "a": "Địa điểm làm việc là nội dung của hợp đồng theo Điều 21 BLLĐ 2019. Nếu làm từ xa thường xuyên, lâu dài, nên ghi vào phụ lục hoặc quy chế được thông báo rõ."
+      },
+      {
+        "q": "Nhân viên làm ở nhà có được tính làm thêm giờ không?",
+        "a": "Có, nếu doanh nghiệp yêu cầu làm ngoài giờ bình thường và người lao động đồng ý. Phải trả theo Điều 98 và trong giới hạn Điều 107 BLLĐ 2019."
+      },
+      {
+        "q": "Có được cài phần mềm theo dõi máy tính của nhân viên làm từ xa không?",
+        "a": "Phải có cơ sở hợp pháp, thông báo mục đích và phạm vi theo Luật Bảo vệ dữ liệu cá nhân 2025. Chỉ nên thu thập dữ liệu cần thiết cho công việc."
+      },
+      {
+        "q": "Làm sao đánh giá công bằng giữa người lên văn phòng và người làm ở nhà?",
+        "a": "Đánh giá theo mục tiêu và bằng chứng kết quả, tổ chức buổi hiệu chỉnh điểm, theo dõi chênh lệch điểm trung bình giữa hai nhóm."
+      },
+      {
+        "q": "Nên cho làm từ xa bao nhiêu ngày một tuần?",
+        "a": "Không có con số chuẩn. Nhiều doanh nghiệp chọn 1–2 ngày, kèm một ngày cố định cả nhóm có mặt; quan trọng là phù hợp tính chất công việc."
+      }
     ]
   },
   "en": {
     "slug": "hybrid-work-performance",
     "title": "Hybrid work: managing performance when staff are not in the office",
-    "description": "How to manage performance in a hybrid model: manage by results, weekly rhythms and reports, a written hybrid policy, legal notes and mistakes to avoid.",
+    "description": "Hybrid managers cannot see who does what, and reviews favour office regulars. A four-layer framework, weekly cadence, policy, bias checks, legal notes.",
     "category": "future",
     "author": "HROnline Team",
-    "readingMinutes": 10,
+    "readingMinutes": 5,
     "body": [
-      { "type": "p", "text": "Hybrid work – combining office days with remote days – is now the choice of many companies, especially in office, technology and marketing functions. Employees value the flexibility and companies save space and widen their talent pool. But managers' biggest question is: when I cannot see people, how do I know what they are doing and how well? The answer is not tighter monitoring but a shift from managing presence to managing results. This article shows how to design performance management for hybrid teams." },
-      { "type": "h2", "text": "Challenges of hybrid performance management" },
-      { "type": "ul", "items": [ "Proximity bias: people seen in the office more often tend to be rated higher for similar results.", "Unclear goals leave remote staff unsure what to prioritise.", "Information scattered across chat, email and files makes progress hard to track.", "Cross-team coordination slows and small decisions drag on.", "New hires struggle to integrate and learn from colleagues.", "Blurred work-life boundaries lead to overwork and burnout." ] },
-      { "type": "h2", "text": "A framework for hybrid performance" },
-      { "type": "figure", "figure": { "id": "hybrid-framework", "kind": "stack", "title": "Four layers of hybrid performance management", "caption": "The bottom layer is the foundation: without clear goals and a shared policy, tools and meeting rhythms achieve little.", "alt": "Four-layer diagram: fair results-based evaluation at the top, communication rhythm and reporting, tools and data, clear goals and hybrid policy at the base.", "layers": [ { "label": "Fair evaluation", "detail": "Based on results, not presence" }, { "label": "Communication rhythm", "detail": "1:1s, team meetings, weekly reports" }, { "label": "Tools and data", "detail": "Tasks, progress, documents in one place" }, { "label": "Goals and policy", "detail": "Clear OKRs, KPIs; written hybrid policy" } ] } },
-      { "type": "h3", "text": "Layer 1: Clear goals and a hybrid policy" },
-      { "type": "p", "text": "Everyone needs to know which results they own this quarter and this week. Use OKRs for change goals and KPIs for ongoing work, and break quarterly goals into concrete tasks with due dates. Alongside, publish a written hybrid policy: who it covers, office days, “anchor” days when the whole team is present, core contact hours, response times, how to request ad hoc remote days, equipment and security." },
-      { "type": "h3", "text": "Layer 2: Tools and data" },
-      { "type": "p", "text": "Tasks, progress and documents should live in one shared system rather than private chats. The rule “if it is not in the system, it does not exist” gives office and home workers the same picture. Attendance on remote days also needs clear rules: mobile check-in, approved remote work requests or confirmation by output." },
-      { "type": "h3", "text": "Layer 3: Communication rhythm" },
-      { "type": "ul", "items": [ "A 30-minute Monday team meeting on priorities and blockers.", "A short weekly report: completed work, next week's plan, risks needing help.", "Fortnightly manager–employee 1:1s on goal progress, development and wellbeing.", "Monthly OKR and KPI reviews and formal evaluations quarterly or half-yearly." ] },
-      { "type": "h3", "text": "Layer 4: Fair evaluation" },
-      { "type": "p", "text": "Evaluate measurable results and evidence of work, not hours online or office attendance. Combine sources: self-assessment, manager and collaborating peers. Managers should check for bias by comparing average ratings for mostly-remote and mostly-office staff; a large gap with similar results calls for a scoring review." },
-      { "type": "h2", "text": "Example: an eight-person hybrid marketing team" },
-      { "type": "p", "text": "Assume an eight-person marketing team is in the office on Mondays and Thursdays and remote the other three days. The quarterly goal is 30% more organic leads. The lead splits it into three key results, each with an owner and 8–12 tasks in the system. Monday morning covers priorities; on Friday afternoon everyone submits a weekly report, with completed tasks pulled in automatically; the lead comments and scores 1–5 before the next Monday. After three months, the lead sees two members repeatedly late on the same task type (image design) and finds the bottleneck is the image approval process, not remote work. This is hypothetical." },
-      { "type": "h2", "text": "Metrics for a healthy hybrid model" },
-      { "type": "ul", "items": [ "On-time task completion by team and individual.", "Share of weekly reports submitted and reviewed on time.", "Average turnaround for cross-team tasks.", "Satisfaction and engagement from short quarterly pulse surveys.", "Attrition and the share of new hires passing probation." ] },
-      { "type": "h2", "text": "Legal notes on remote work in Vietnam" },
-      { "type": "ul", "items": [ "Place of work is a mandatory contract item (Article 21 of the 2019 Labour Code); where people work in several places, state this in the contract or an annex.", "Working time and overtime rules still apply remotely; out-of-hours requests must respect limits and overtime pay.", "Tracking location or photos at check-in is personal data processing; explain purpose and scope and comply with the 2025 Personal Data Protection Law.", "A hybrid policy that affects work rules should be issued through the proper procedure.", "Check current legislation when drafting the policy." ] },
-      { "type": "h2", "text": "Common mistakes" },
-      { "type": "ul", "items": [ "Constant screenshot-monitoring software that destroys trust and measures nothing useful.", "So much reporting that people spend more time writing reports than working.", "All-day video calls instead of asynchronous updates.", "No anchor days, so the team rarely meets.", "Year-end ratings based on impressions rather than data gathered over the period." ] },
-      { "type": "h2", "text": "How HROnline supports hybrid teams" },
-      { "type": "p", "text": "HrOnline 2.0's work and project module offers list, Kanban, Gantt, calendar and workload views, clear roles on each task and comments directly on tasks. Weekly and daily work reports pull in completed tasks, and managers comment and score 1–5. Mobile GPS check-in verifies radius, WiFi and device; OKR check-ins and multi-level KPI reviews support evaluation on a full period's data." },
-      { "type": "h2", "text": "References" },
-      { "type": "ul", "items": [ "2019 Labour Code (Articles 21, 105, 107).", "Personal Data Protection Law No. 91/2025/QH15." ] }
+      {
+        "type": "p",
+        "text": "A 60-person media company has let staff work remotely two days a week since 2024. After the year-end review, HR spots an uncomfortable pattern. People who come to the office most often are rated \"Good\" or \"Excellent\" twice as often as frequent home workers, even though both groups completed almost the same number of projects. One team lead admits: \"When someone sits next to me, I see them working. When they're at home, I only notice when they don't reply.\" The same team lead works until 11 pm chasing everyone for updates in chat."
+      },
+      {
+        "type": "p",
+        "text": "Hybrid was rolled out, but performance management still runs on presence."
+      },
+      {
+        "type": "h2",
+        "text": "The challenges"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Challenge",
+          "Symptom",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Proximity bias",
+            "Office regulars are rated higher for similar results",
+            "Remote staff disengage and good people leave"
+          ],
+          [
+            "No visible progress",
+            "\"What are you working on?\" several times a day",
+            "Wasted time, people feel watched"
+          ],
+          [
+            "Vague goals",
+            "Tasks given in chat with no deadline or definition of done",
+            "Nothing to assess but impressions"
+          ],
+          [
+            "Too many meetings",
+            "Everything becomes a call",
+            "No time for focused work"
+          ],
+          [
+            "Blurred time boundaries",
+            "Work messages at 10 pm",
+            "Burnout, unrecorded overtime"
+          ],
+          [
+            "Weak belonging",
+            "New hires do not know whom to ask",
+            "Slow onboarding, early exits"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A four-layer framework"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "hybrid-framework",
+          "kind": "stack",
+          "title": "Four layers of hybrid performance management",
+          "caption": "The bottom layer is the foundation: without clear goals and a shared policy, tools and meeting rhythms achieve little.",
+          "alt": "Four-layer diagram: fair results-based evaluation at the top, communication rhythm and reporting, tools and data, clear goals and hybrid policy at the base.",
+          "layers": [
+            {
+              "label": "Fair evaluation",
+              "detail": "Based on results, not presence"
+            },
+            {
+              "label": "Communication rhythm",
+              "detail": "1:1s, team meetings, weekly reports"
+            },
+            {
+              "label": "Tools and data",
+              "detail": "Tasks, progress, documents in one place"
+            },
+            {
+              "label": "Goals and policy",
+              "detail": "Clear OKRs, KPIs; written hybrid policy"
+            }
+          ]
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Goals and written policy: 3–5 measurable quarterly goals per person, and every task with an owner, a deadline and a definition of done.",
+          "One place for work and data: tasks, progress and documents in one system, not in many chats.",
+          "A fixed cadence: predictable check-ins replace constant chasing.",
+          "Results-based reviews: scores come from goals, quality and observed behaviour with evidence, not from office hours."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A sample week"
+      },
+      {
+        "type": "table",
+        "head": [
+          "When",
+          "Activity",
+          "Length",
+          "Output"
+        ],
+        "rows": [
+          [
+            "Monday 9:00",
+            "Team kick-off",
+            "30 min",
+            "Priorities, risks, who needs help"
+          ],
+          [
+            "Daily",
+            "Update the task board",
+            "5 min each",
+            "Status of each task"
+          ],
+          [
+            "Mid-week",
+            "1-to-1s (fortnightly)",
+            "20–30 min",
+            "Blockers, feedback, growth"
+          ],
+          [
+            "Thursday",
+            "Whole team in the office",
+            "Full day",
+            "Collaboration and connection"
+          ],
+          [
+            "Friday",
+            "Short weekly report",
+            "10 min each",
+            "Done, not done, next week"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "A shared office day beats more office days",
+        "text": "If everyone picks a different office day, nobody meets. One fixed day for the whole team is worth more."
+      },
+      {
+        "type": "h2",
+        "text": "What a hybrid policy should cover"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Eligibility, including whether people on probation qualify.",
+          "Maximum remote days, mandatory office days, and how to request them.",
+          "Working hours, response windows and rules on after-hours contact.",
+          "How time and overtime are recorded at home.",
+          "Equipment, its care, and data security.",
+          "Results-based reviews regardless of location.",
+          "When remote work can be paused."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Legal notes for Vietnam"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Issue",
+          "Note",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Workplace",
+            "A mandatory contract item; record long-term change in an annex or policy",
+            "Labour Code 2019 Art. 21"
+          ],
+          [
+            "Working hours",
+            "Up to 8 h/day and 48 h/week still apply",
+            "Art. 105"
+          ],
+          [
+            "Overtime",
+            "Needs consent, capped at 40 h/month and 200 h/year, paid at ≥150% on normal days",
+            "Arts. 98, 107"
+          ],
+          [
+            "Work rules",
+            "Add remote work, security and equipment rules",
+            "Art. 118"
+          ],
+          [
+            "Monitoring",
+            "Device or location tracking needs a lawful basis and a stated purpose",
+            "Personal Data Protection Law 91/2025/QH15"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "A 10 pm message may be overtime",
+        "text": "Regular after-hours assignments with an expectation of immediate action can count as overtime, payable under Article 98 and capped by Article 107."
+      },
+      {
+        "type": "h2",
+        "text": "Example: an eight-person marketing team"
+      },
+      {
+        "type": "p",
+        "text": "The team works from home on Mondays and Wednesdays and is together on Thursdays. The quarterly team goal is 30% more digital leads at no more than VND 150,000 per lead. Each person has three linked goals. Content writers, for instance, have 24 SEO articles, 4 of them ranking in the top 10. All work sits on the board with deadlines and reviewers, and fortnightly 1-to-1 notes become review evidence. After one quarter, the lead's progress-chasing messages dropped sharply and scores could be explained with data."
+      },
+      {
+        "type": "h2",
+        "text": "Metrics"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Watch when"
+        ],
+        "rows": [
+          [
+            "On-time rate",
+            "Tasks done on time ÷ tasks due",
+            "Under 80%"
+          ],
+          [
+            "1-to-1 completion",
+            "Held ÷ planned",
+            "Under 90%"
+          ],
+          [
+            "Rating gap by location",
+            "Office-heavy average − remote-heavy average",
+            "Over 0.3 (5-point scale) with similar results"
+          ],
+          [
+            "Out-of-hours activity",
+            "Hours outside the window ÷ headcount",
+            "Rising for 2 months"
+          ],
+          [
+            "Engagement",
+            "Quarterly pulse score",
+            "Two consecutive drops"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In the opening case the gap was 4.1 vs 3.5 (0.6 points), while on-time rates were 86% vs 84%. That points to bias. The fix is a calibration session, evidence for every \"Good\" or higher, and bias training for managers."
+      },
+      {
+        "type": "h2",
+        "text": "Onboarding new hires in a hybrid team"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Weeks 1–2: in the office daily",
+            "text": "Meet the manager, the buddy and key teams in person, and receive equipment and accounts."
+          },
+          {
+            "title": "Weeks 3–4: one remote day a week",
+            "text": "A first task with a clear deadline on the board, and a buddy check at the end of each remote day."
+          },
+          {
+            "title": "Month 2: the team's normal cadence",
+            "text": "Full 1-to-1s, meetings and weekly reports."
+          },
+          {
+            "title": "End of probation: assess against goals",
+            "text": "Based on delivery and buddy feedback, not days in the office."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HR's role"
+      },
+      {
+        "type": "p",
+        "text": "Team leads run the weekly cadence. HR owns the things no single lead can do. It keeps one company-wide hybrid policy and tracks the metrics above by department. It also runs calibration across leads before results are final. Add \"managing a distributed team\" to middle-manager training, because most leads were promoted for their expertise and were never taught to delegate and give feedback without daily contact."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Screen-monitoring software instead of clear goals.",
+          "Remote work with no policy.",
+          "Status meetings instead of board updates.",
+          "Year-end reviews from memory.",
+          "Neglecting new hires, who need more office time and a buddy."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's task module assigns work with deadlines, tracks progress and collects weekly reports. Timekeeping and requests let staff register remote days, clock in on the mobile app and log overtime through approval. KPI or OKR goals and review forms sit in the performance module, so scores rest on work data. You decide the hybrid policy and the level of monitoring the data law allows."
+      }
     ],
     "faq": [
-      { "q": "How do we measure remote employees' performance?", "a": "By results: OKRs, KPIs, on-time completion and output quality, rather than hours online or presence." },
-      { "q": "How often should hybrid 1:1s happen?", "a": "Usually every two weeks for 20–30 minutes, covering goal progress, blockers and development." },
-      { "q": "Do we need a written hybrid policy?", "a": "Yes, to align on eligibility, office days, contact hours, attendance and security, and avoid teams interpreting rules differently." },
-      { "q": "How should remote attendance be recorded?", "a": "Use mobile check-in, approved remote work requests or confirmation by output, with clear notice about the data collected." }
+      {
+        "q": "Do we need a contract annex for remote work?",
+        "a": "The workplace is a contract item under Article 21. For regular, long-term remote work, record it in an annex or a clearly communicated policy."
+      },
+      {
+        "q": "Does overtime at home count?",
+        "a": "Yes, if you require work outside normal hours and the employee agrees. Pay under Article 98 within the Article 107 caps."
+      },
+      {
+        "q": "Can we install monitoring software on remote laptops?",
+        "a": "Only with a lawful basis and a notified purpose and scope under the 2025 personal data law. Collect only what the work needs."
+      },
+      {
+        "q": "How do we review office and home workers fairly?",
+        "a": "Use goals and evidence, run calibration, and track the average rating gap."
+      },
+      {
+        "q": "How many remote days per week?",
+        "a": "There is no standard. Many firms choose 1–2 plus one fixed team day."
+      }
     ]
   }
 }
