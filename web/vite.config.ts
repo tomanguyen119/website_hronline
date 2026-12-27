@@ -88,6 +88,7 @@ function contentSplit(): Plugin {
 
 // Lead API (ASP.NET Core, ../api) runs on :5090 in development; same-origin /api in production (reverse proxy).
 export default defineConfig({
+  define: { __BUILD_DATE__: JSON.stringify(process.env.BUILD_DATE || new Date().toISOString().slice(0, 10)) },
   plugins: [react(), articleMeta(), contentSplit()],
   server: { port: 5175, proxy: { '/api': 'http://localhost:5090' } },
   build: {

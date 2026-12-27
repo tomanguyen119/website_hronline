@@ -20,8 +20,8 @@ export function BrandWaves({ className = '', tone = 'light', flip = false }: { c
     >
       <defs>
         <linearGradient id={`w${id}`} x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stopColor="#2563EB" />
-          <stop offset="1" stopColor="#00B3A4" />
+          <stop offset="0" stopColor="#2878C8" />
+          <stop offset="1" stopColor="#00A99D" />
         </linearGradient>
       </defs>
       <path fill={`url(#w${id})`} opacity={o[2]} d="M0 120C180 60 360 40 560 80s400 110 600 80 240-70 280-80v220H0Z" />
@@ -38,12 +38,12 @@ export function BrandSwoosh({ className = '', tone = 'light' }: { className?: st
     <svg viewBox="0 0 400 140" aria-hidden="true" focusable="false" className={`pointer-events-none block ${className}`}>
       <defs>
         <linearGradient id={`s${id}`} x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stopColor={tone === 'dark' ? '#93B8FD' : '#2563EB'} />
-          <stop offset="1" stopColor={tone === 'dark' ? '#4FD3C6' : '#00B3A4'} />
+          <stop offset="0" stopColor={tone === 'dark' ? '#93B8FD' : '#2878C8'} />
+          <stop offset="1" stopColor={tone === 'dark' ? '#14BBA6' : '#00A99D'} />
         </linearGradient>
       </defs>
       <path d="M12 96C110 132 250 120 388 54" fill="none" stroke={`url(#s${id})`} strokeWidth="14" strokeLinecap="round" />
-      <circle cx="78" cy="40" r="18" fill={tone === 'dark' ? '#4FD3C6' : '#00B3A4'} />
+      <circle cx="78" cy="40" r="18" fill={tone === 'dark' ? '#14BBA6' : '#00A99D'} />
     </svg>
   );
 }

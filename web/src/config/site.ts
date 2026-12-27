@@ -42,8 +42,24 @@ export const site = {
     metaPixelId: clean(env.VITE_META_PIXEL_ID),
   },
   /** Version of the privacy / consent text shown on the lead forms; stored with every lead. */
+  founder: {
+    name: 'Nguyễn Thành Danh',
+    title: { vi: 'CEO & Founder', en: 'CEO & Founder' },
+    photo: '/images/team/nguyen-thanh-danh-800.webp' as string | undefined,
+    quote: {
+      vi: 'Người làm nhân sự xứng đáng có thời gian cho con người, chứ không phải cho bảng tính. HROnline ra đời để gánh phần việc lặp lại – chấm công, tính lương, giấy tờ, thủ tục – và để mỗi người làm nhân sự ở Việt Nam có một nơi học hỏi, tra cứu luật và biểu mẫu mỗi ngày. Chúng tôi xây dựng từ thực tiễn doanh nghiệp Việt, với khát vọng đưa một nền tảng nhân sự Việt Nam ra thế giới.',
+      en: 'HR people deserve to spend their time on people, not spreadsheets. HROnline exists to carry the repetitive work – timekeeping, payroll, paperwork, procedures – and to give every HR professional in Vietnam a place to learn and look up laws and templates every day. We build from the reality of Vietnamese businesses, with the ambition of taking a Vietnamese HR platform to the world.',
+    },
+  },
+  reviewer: { name: 'Nguyễn Thành Danh', role: { vi: 'CEO & Founder HROnline', en: 'CEO & Founder, HROnline' } },
+  promo: { endsOn: '2027-03-31', maxEmployees: 100, freeMonths: 12 },
+  customersClaim: { vi: 'Hơn 1.000+ doanh nghiệp đã tin dùng', en: 'Trusted by 1,000+ businesses' },
   consentVersion: '2026-12-hr1',
 };
 
 export const telHref = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`;
 export const zaloHref = (z: string) => (z.startsWith('http') ? z : `https://zalo.me/${z.replace(/[^\d]/g, '')}`);
+
+declare const __BUILD_DATE__: string;
+export const buildDate: string = typeof __BUILD_DATE__ === 'string' ? __BUILD_DATE__ : new Date().toISOString().slice(0, 10);
+export const promoActive = (): boolean => buildDate <= site.promo.endsOn;
