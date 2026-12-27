@@ -72,9 +72,9 @@ export function CheckinScreen() {
           <p className="mt-[0.1em] text-[1.85em] font-bold leading-none tracking-[-0.04em] tabular-nums">07:56</p>
         </div>
         <ul className="flex-1 space-y-[0.3em] pl-[0.5em] text-[0.46em] font-semibold">
-          <li className="flex items-center gap-[0.35em] rounded-[0.6em] bg-[#E6F6EA] px-[0.5em] py-[0.35em] text-[#13863A]"><MapPin className="h-[1.3em] w-[1.3em]" />{t.hasLoc}</li>
+          <li className="flex items-center gap-[0.35em] rounded-[0.6em] bg-[#E6F6EA] px-[0.5em] py-[0.35em] text-[#0E6F2F]"><MapPin className="h-[1.3em] w-[1.3em]" />{t.hasLoc}</li>
           <li className="flex items-center gap-[0.35em] px-[0.5em] text-ink-muted"><Crosshair className="h-[1.3em] w-[1.3em]" />{t.acc}</li>
-          <li className="flex items-center gap-[0.35em] rounded-[0.6em] bg-[#E6F6EA] px-[0.5em] py-[0.35em] text-[#13863A]"><CircleCheck className="h-[1.3em] w-[1.3em]" />{t.anywhere}</li>
+          <li className="flex items-center gap-[0.35em] rounded-[0.6em] bg-[#E6F6EA] px-[0.5em] py-[0.35em] text-[#0E6F2F]"><CircleCheck className="h-[1.3em] w-[1.3em]" />{t.anywhere}</li>
         </ul>
       </div>
       <div className="relative mx-[0.55em] mt-[0.55em] h-[6em] overflow-hidden rounded-[0.8em] border border-line bg-[#EFEBE3]">

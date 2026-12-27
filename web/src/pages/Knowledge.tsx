@@ -84,7 +84,22 @@ export function KnowledgeHub({ page }: { page: PageDef }) {
   const painLink = (x: string) => path(x.includes(':') ? `kc-${x}` : x);
   return (
     <>
-      <KcHero page={page} title={h.title} lead={h.lead}>
+      <KcHero page={page} title={h.title} lead={h.lead} aside={
+        <div className="hidden rounded-3xl border border-line bg-white p-6 shadow-float sm:p-7 lg:block">
+          <p className="text-eyebrow font-semibold uppercase text-accent-700">{t.popular}</p>
+          <ul className="mt-4 divide-y divide-line">
+            {[...popular].sort((a, b) => Number(b.type === 'tool') - Number(a.type === 'tool')).slice(0, 6).map(x => (
+              <li key={`${x.type}-${x.key}`}>
+                <Link to={path(itemId(x.type, x.key))} className="group flex items-center gap-3 py-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-700" aria-hidden="true">{x.type === 'tool' ? <Calculator className="h-[18px] w-[18px]" /> : x.type === 'law' ? <Scale className="h-[18px] w-[18px]" /> : <FileText className="h-[18px] w-[18px]" />}</span>
+                  <span className="min-w-0 flex-1 text-[15px] font-medium leading-snug text-ink group-hover:text-brand-700">{x.title}</span>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-brand-600 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      }>
         <form role="search" className="mt-8 max-w-2xl" onSubmit={e => e.preventDefault()}>
           <label htmlFor="kc-search" className="sr-only">{t.search.label}</label>
           <div className="relative">

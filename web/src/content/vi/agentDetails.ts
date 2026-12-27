@@ -14,7 +14,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Tỷ lệ nghỉ việc tháng vượt ngưỡng',
       'Đơn vị có tỷ lệ nghỉ việc cao',
       'Tỷ lệ người nghỉ trong thời gian đầu vượt ngưỡng',
-      'Phát hiện tồn đọng của agent quá 7 ngày, đề xuất chờ duyệt quá 3 ngày, agent chạy lỗi',
+      'Phát hiện của các agent tồn đọng lâu, đề xuất chờ duyệt quá hạn, agent chạy lỗi',
     ],
     proposes: ['Báo quản lý về đơn vị có biến động bất thường', 'Nhắc người duyệt các đề xuất đang chờ quá hạn'],
     result: ['Báo cáo tổng hợp hằng ngày theo mức độ ưu tiên', 'Tuỳ chọn: bản tóm tắt bằng ngôn ngữ tự nhiên do AI viết từ số liệu tổng hợp, không có tên nhân viên'],
@@ -37,7 +37,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     reads: ['Hồ sơ nhân viên đang làm việc', 'Giấy tờ tuỳ thân và hạn hiệu lực', 'Ngày kết thúc thử việc'],
     checks: [
       'Hồ sơ thiếu trường bắt buộc',
-      'Giấy tờ đã hết hạn hoặc sẽ hết hạn trong 60 ngày',
+      'Giấy tờ đã hết hạn hoặc sắp hết hạn',
       'Hai hồ sơ trùng số CCCD',
       'Thử việc đã quá ngày kết thúc mà chưa có kết luận',
     ],
@@ -57,8 +57,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     who: 'Bộ phận nhân sự và quản lý trực tiếp',
     reads: ['Hợp đồng và phụ lục đang hiệu lực', 'Trạng thái làm việc của nhân viên', 'Hợp đồng đang ở trạng thái nháp'],
     checks: [
-      'Hợp đồng hết hạn trong 30 ngày tới',
-      'Hợp đồng đã hết hạn quá 7 ngày nhưng nhân viên vẫn đang làm việc',
+      'Hợp đồng hết hạn trong thời hạn cảnh báo',
+      'Hợp đồng đã hết hạn nhưng nhân viên vẫn đang làm việc',
       'Nhân viên đang làm việc không có hợp đồng',
       'Hợp đồng nháp đã đến ngày bắt đầu; hai hợp đồng chồng thời gian',
     ],
@@ -72,12 +72,12 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     ],
     faq: [
       { q: 'Agent có tự gia hạn hợp đồng không?', a: 'Không. Agent không tạo, sửa hay ký hợp đồng; chỉ báo cho người có trách nhiệm.' },
-      { q: 'Ngưỡng 30 ngày có đổi được không?', a: 'Có. Số ngày cảnh báo trước và số ngày ân hạn là tham số của agent do quản trị cấu hình.' },
+      { q: 'Thời hạn cảnh báo có đổi được không?', a: 'Có. Số ngày cảnh báo trước và số ngày ân hạn là tham số của agent do quản trị cấu hình.' },
     ],
   },
 
   'att.timesheet': {
-    summary: 'Rà dữ liệu chấm công 7 ngày gần nhất: thiếu giờ quét, vắng không đơn, có giờ quét nhưng không có lịch, làm ngày nghỉ chưa có phiếu tăng ca.',
+    summary: 'Rà dữ liệu chấm công của các ngày gần nhất: thiếu giờ quét, vắng không đơn, có giờ quét nhưng không có lịch, làm ngày nghỉ chưa có phiếu tăng ca.',
     who: 'Nhân viên, quản lý trực tiếp và bộ phận chấm công',
     reads: ['Lịch làm việc đã công bố', 'Giờ quét từ GPS, WiFi, máy chấm công', 'Đơn nghỉ, công tác, tăng ca đã duyệt'],
     checks: [
@@ -99,12 +99,12 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   'att.leave': {
     summary: 'Theo dõi nghỉ phép: đơn chờ duyệt lâu, đơn đã đến ngày nghỉ mà chưa duyệt, số dư phép âm, đơn vị vắng quá nhiều người cùng lúc.',
     who: 'Người duyệt đơn, quản lý đơn vị và bộ phận nhân sự',
-    reads: ['Đơn nghỉ phép và trạng thái duyệt', 'Số dư phép năm', 'Quân số đơn vị và lịch nghỉ 14 ngày tới'],
+    reads: ['Đơn nghỉ phép và trạng thái duyệt', 'Số dư phép năm', 'Quân số đơn vị và lịch nghỉ sắp tới'],
     checks: [
-      'Đơn chờ duyệt quá 2 ngày',
+      'Đơn chờ duyệt quá thời hạn',
       'Đơn đã đến ngày nghỉ nhưng chưa được duyệt',
       'Nhân viên có số dư phép âm',
-      'Đơn vị có từ 30% quân số trở lên nghỉ cùng ngày',
+      'Đơn vị có tỷ lệ người nghỉ cùng ngày vượt mức cho phép',
     ],
     proposes: ['Nhắc người duyệt xử lý đơn', 'Báo quản lý về ngày đơn vị thiếu người'],
     result: ['Danh sách đơn cần xử lý gấp', 'Cảnh báo các ngày đơn vị có nguy cơ thiếu người'],
@@ -124,8 +124,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Dòng có lỗi công thức hoặc lỗi dữ liệu',
       'Thực lĩnh âm',
       'Nhân viên chưa có tài khoản ngân hàng',
-      'Tổng thu nhập thay đổi trên 30% so với kỳ trước',
-      'Phản ánh phiếu lương chưa trả lời quá 3 ngày',
+      'Tổng thu nhập thay đổi vượt ngưỡng so với kỳ trước',
+      'Phản ánh phiếu lương chưa trả lời quá thời hạn',
     ],
     proposes: ['Báo người phụ trách tiền lương về các dòng cần kiểm tra', 'Nhắc trả lời phản ánh phiếu lương'],
     result: ['Danh sách dòng lương cần kiểm tra trước khi chốt', 'Thông báo không chứa số tiền'],
@@ -169,7 +169,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     checks: [
       'Thiếu hoặc sai mã số thuế, thiếu CCCD',
       'Người phụ thuộc thiếu thông tin hoặc khai trùng',
-      'Tờ khai đến hạn trong 10 ngày, đã quá hạn hoặc cần chú ý',
+      'Tờ khai sắp đến hạn, đã quá hạn hoặc cần chú ý',
       'Chính sách thuế đang ở trạng thái chưa xác minh',
     ],
     proposes: ['Nhắc nhân viên bổ sung MST hoặc thông tin người phụ thuộc', 'Báo người phụ trách về tờ khai sắp đến hạn'],
@@ -189,7 +189,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Vị trí đã quá hạn tuyển hoặc tiến độ chậm',
       'Hồ sơ quá thời hạn xử lý của bước hiện tại',
       'Phỏng vấn đã diễn ra nhưng chưa có kết quả',
-      'Offer hết hạn trong 2 ngày hoặc đã hết hạn; lỗi khi nhận hồ sơ từ email / feed',
+      'Offer sắp hết hạn hoặc đã hết hạn; lỗi khi nhận hồ sơ từ email / feed',
     ],
     proposes: ['Nhắc người tuyển dụng xử lý hồ sơ', 'Báo quản lý về vị trí chậm tiến độ'],
     result: ['Danh sách việc tuyển dụng cần xử lý – không dùng tên ứng viên', 'Tín hiệu chuyển sang agent Hồ sơ khi có người nhận việc'],
@@ -202,10 +202,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'el.training': {
-    summary: 'Theo dõi đào tạo: khoá học bắt buộc quá hạn, sắp đến hạn trong 3 ngày, học viên không hoạt động 14 ngày.',
+    summary: 'Theo dõi đào tạo: khoá học bắt buộc quá hạn, sắp đến hạn, học viên không hoạt động trong thời gian dài.',
     who: 'Nhân viên được giao học và quản lý trực tiếp',
     reads: ['Ghi danh và hạn hoàn thành khoá học', 'Tiến độ học', 'Lần hoạt động gần nhất của học viên'],
-    checks: ['Ghi danh đã quá hạn hoàn thành', 'Khoá học đến hạn trong 3 ngày', 'Học viên không hoạt động 14 ngày'],
+    checks: ['Ghi danh đã quá hạn hoàn thành', 'Khoá học sắp đến hạn', 'Học viên không hoạt động trong thời gian dài'],
     proposes: ['Nhắc nhân viên hoàn thành khoá học', 'Báo quản lý về nhân viên quá hạn'],
     result: ['Danh sách học viên cần nhắc theo khoá học', 'Tín hiệu chuyển sang agent KPI trong chuỗi agent'],
     example: [
@@ -252,7 +252,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     who: 'Bộ phận nhân sự và người được giao việc',
     reads: ['Phát hiện còn mở của các agent', 'Công việc HR do agent đề xuất', 'Trạng thái nguồn gốc của từng việc'],
     checks: [
-      'Phát hiện tồn quá 3 ngày cần thành công việc',
+      'Phát hiện tồn đọng quá thời hạn cần thành công việc',
       'Công việc HR đã quá hạn',
       'Công việc có nguồn gốc đã được xử lý xong hoặc không còn',
     ],

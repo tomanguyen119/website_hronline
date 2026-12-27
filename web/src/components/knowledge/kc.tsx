@@ -21,10 +21,10 @@ export function itemInfo(locale: 'vi' | 'en', type: ItemType, key: string) {
 }
 
 /** Hero with breadcrumbs for every knowledge-centre page. */
-export function KcHero({ page, title, lead, children, meta }: { page: PageDef; title: string; lead?: string; children?: ReactNode; meta?: ReactNode }) {
+export function KcHero({ page, title, lead, children, meta, aside }: { page: PageDef; title: string; lead?: string; children?: ReactNode; meta?: ReactNode; aside?: ReactNode }) {
   const { locale, t } = useKc();
   return (
-    <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={title} lead={lead} accent={0}>
+    <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={title} lead={lead} accent={0} aside={aside}>
       {meta && <div className="mt-6 flex flex-wrap gap-2">{meta}</div>}
       {children}
     </PageHero>

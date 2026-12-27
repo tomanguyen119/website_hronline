@@ -4,12 +4,13 @@
  */
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { Award, Brain, CheckCircle2, ClipboardCheck, GraduationCap, HeartHandshake, Lock, Printer, ShieldCheck, Timer } from 'lucide-react';
+import { ArrowRight, Award, Brain, CheckCircle2, ClipboardCheck, GraduationCap, HeartHandshake, Lock, Printer, ShieldCheck, Timer } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { pathOf } from '../i18n/routes';
 import { site } from '../config/site';
 import { Button, Callout, LinkButton, Section, Tag } from '../components/ui';
 import { KcFaq, KcHero, KcNav, SectionTitle } from '../components/knowledge/kc';
+import { CtaBand } from '../components/CtaBand';
 import { Choice, Progress, ResultBars, ShareBox, useQ } from '../components/quiz/parts';
 import type { ShareCard } from '../components/quiz/shareImage';
 import { registerKcHead } from '../knowledge/head';
@@ -623,7 +624,7 @@ export function QuizResultPage({ page }: { page: PageDef }) {
   const quizPath = path(`quiz:${key}`);
   return (
     <>
-      <KcHero page={page} title={r.name} lead={quiz[l].title} />
+      <KcHero page={page} title={`${quiz[l].title}: ${r.name}`} lead={q.resultPage.lead} />
       <KcNav current="quizzes" />
       <Section size="sm">
         <div className="mx-auto max-w-3xl space-y-8">
@@ -631,8 +632,7 @@ export function QuizResultPage({ page }: { page: PageDef }) {
             <p className="text-eyebrow font-semibold uppercase text-accent-700">{fmt(q.resultPage.youGot, { o: r.name })}</p>
             <h2 id="out" className="mt-2 text-h3 font-semibold text-ink">{quiz.kind === 'disc' ? quiz.styles[o][l].short : r.text}</h2>
             {quiz.kind === 'disc' && <p className="mt-3 text-[16px] leading-relaxed text-ink">{quiz.styles[o][l].text}</p>}
-            <p className="mt-5 text-[15.5px] text-ink-muted">{q.resultPage.lead}</p>
-            <LinkButton to={quizPath} className="mt-5" arrow>{q.resultPage.take}</LinkButton>
+            <LinkButton to={quizPath} className="mt-6" arrow>{q.resultPage.take}</LinkButton>
           </section>
           {quiz.kind === 'disc' && <StyleDetails s={quiz.styles[o][l]} />}
           {quiz.kind === 'eq' && (
@@ -643,7 +643,7 @@ export function QuizResultPage({ page }: { page: PageDef }) {
           )}
           {quiz.kind === 'knowledge' && (
             <section aria-labelledby="bands" className="rounded-2xl border border-line bg-white p-6">
-              <h2 id="bands" className="text-h4 font-semibold text-ink">{q.result.title}</h2>
+              <h2 id="bands" className="text-h4 font-semibold text-ink">{l === 'vi' ? 'Thang kết quả' : 'Result bands'}</h2>
               <ul className="mt-3 space-y-2">{BANDS.map(b => <li key={b} className={`text-[15px] ${b === o ? 'font-semibold text-brand-700' : 'text-ink'}`}>{q.bands[b][0]}: {b === 'xuat-sac' ? '≥ 90%' : b === 'vung-vang' ? '70–89%' : '< 70%'}</li>)}</ul>
             </section>
           )}

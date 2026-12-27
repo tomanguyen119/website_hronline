@@ -70,6 +70,7 @@ export function Footer() {
               <li><Link className={link} to={path('about')}>{c.ui.nav.about}</Link></li>
               <li><Link className={link} to={path('partners')}>{c.ui.nav.partners}</Link></li>
               <li><Link className={link} to={path('consultation')}>{c.ui.nav.contact}</Link></li>
+              <li><Link className={link} to={path('demo')}>{c.ui.cta.demo}</Link></li>
             </ul>
           </div>
         </div>

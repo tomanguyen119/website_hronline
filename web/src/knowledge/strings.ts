@@ -6,7 +6,7 @@ const vi = {
   updated: 'Cập nhật', asOf: 'Số liệu pháp lý cập nhật đến 12/2026, áp dụng cho năm 2027',
   disclaimer: 'Nội dung mang tính tham khảo nghiệp vụ, được HROnline đối chiếu với văn bản pháp luật hiện hành. Với tình huống cụ thể, hãy đối chiếu văn bản gốc hoặc hỏi ý kiến cơ quan quản lý / luật sư.',
   search: { label: 'Tìm trong kho kiến thức', placeholder: 'Ví dụ: hợp đồng thử việc, tăng ca, NĐ 399, BHTN…', results: '{n} kết quả', none: 'Chưa có kết quả. Thử từ khóa ngắn hơn hoặc xem các mục bên dưới.', types: { template: 'Biểu mẫu', law: 'Văn bản luật', tool: 'Công cụ', term: 'Thuật ngữ' } },
-  pillars: 'Các trụ cột kiến thức', popular: 'Được dùng nhiều nhất', latestBlog: 'Bài viết mới về quản trị nhân sự', allArticles: 'Xem tất cả bài viết',
+  pillars: 'Các trụ cột kiến thức', popular: 'Thường dùng', latestBlog: 'Bài viết mới về quản trị nhân sự', allArticles: 'Xem tất cả bài viết',
   comingSoon: 'Sắp ra mắt', open: 'Mở', viewAll: 'Xem tất cả',
   hub: {
     title: 'Kiến thức nhân sự cho người làm HR tại Việt Nam',
@@ -70,7 +70,7 @@ const en: Strings = {
   updated: 'Updated', asOf: 'Legal figures as of 12/2026, applicable in 2027',
   disclaimer: 'Practical guidance checked by HROnline against the legislation in force. For a specific case, check the original text or ask the authority or a lawyer.',
   search: { label: 'Search the knowledge centre', placeholder: 'e.g. probation contract, overtime, Decree 399, unemployment…', results: '{n} results', none: 'No results yet. Try a shorter keyword or browse the sections below.', types: { template: 'Template', law: 'Law', tool: 'Calculator', term: 'Term' } },
-  pillars: 'Knowledge pillars', popular: 'Most used', latestBlog: 'Latest HR management articles', allArticles: 'All articles',
+  pillars: 'Knowledge pillars', popular: 'Frequently used', latestBlog: 'Latest HR management articles', allArticles: 'All articles',
   comingSoon: 'Coming soon', open: 'Open', viewAll: 'View all',
   hub: {
     title: 'HR knowledge for people who run HR in Vietnam',

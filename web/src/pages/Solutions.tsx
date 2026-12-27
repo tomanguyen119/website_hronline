@@ -83,7 +83,7 @@ export function Product({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead}
-        aside={<div><HeroScene /><IllustrationNote light className="relative mt-10 justify-center" /></div>}>
+        aside={<div className="ph-scene"><style>{'.ph-scene p.text-white\\/90{color:#fff}.ph-scene .bg-\\[\\#13963D\\]{background-color:#0E7A31}'}</style><HeroScene /><IllustrationNote light className="relative mt-10 justify-center" /></div>}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={path('demo')} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('features')} variant="white" size="lg">{c.ui.nav.allFeatures}</LinkButton>

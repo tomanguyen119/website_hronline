@@ -76,6 +76,26 @@ const PRINT_CSS = `@page{size:A4 landscape;margin:0}
 @media print{html,body{margin:0!important;padding:0!important;background:#fff!important}body>*:not(#cert-print){display:none!important}#cert-print{display:block!important;width:297mm;height:210mm;overflow:hidden;break-inside:avoid;page-break-after:avoid}#cert-print svg{width:297mm!important;height:210mm!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 #cert-print{display:none}`;
 
+/** How certificates work (practice → exam → print and share), shown under the code forms so the pages are not a lone input. */
+function CertSteps() {
+  const { locale: l, path, q } = useQ();
+  return (
+    <section aria-labelledby="cert-how" className="mx-auto mt-14 max-w-site">
+      <h2 id="cert-how" className="text-[22px] font-bold leading-tight text-ink sm:text-[26px]">{q.index.how}</h2>
+      <ol className="mt-5 grid gap-4 md:grid-cols-3">
+        {q.index.steps.map(([title, text], i) => (
+          <li key={title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
+            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-brand-600 text-[14px] font-bold text-white" aria-hidden="true">{i + 1}</span>
+            <h3 className="mt-3 text-h4 font-semibold text-ink">{title}</h3>
+            <p className="mt-2 text-[14.5px] leading-relaxed text-ink-muted">{text}</p>
+          </li>
+        ))}
+      </ol>
+      <p className="mt-6"><LinkButton to={path('quizzes')} variant="outline" arrow>{kcPages[l]['kc-quizzes'].name}</LinkButton></p>
+    </section>
+  );
+}
+
 export function CertificatePage({ page }: { page: PageDef }) {
   const { locale: l, path, q } = useQ();
   const { state, run, initial } = useLookup();
@@ -104,7 +124,7 @@ export function CertificatePage({ page }: { page: PageDef }) {
       <KcHero page={page} title={kcPages[l]['kc-certificate'].name} lead={info ? info.fullName : q.cert.enterCode} />
       <KcNav current="quizzes" />
       <Section size="sm">
-        {state.s === 'idle' && <div className="mx-auto max-w-xl"><CodeForm id="cert-code" initial={initial} busy={false} onSubmit={c => { setQuery(c); void run(c); }} /></div>}
+        {state.s === 'idle' && <><div className="mx-auto max-w-xl"><CodeForm id="cert-code" initial={initial} busy={false} onSubmit={c => { setQuery(c); void run(c); }} /></div><CertSteps /></>}
         {state.s === 'loading' && <p role="status" className="text-center text-ink-muted">{q.cert.loading}</p>}
         {state.s === 'notFound' && (
           <div className="mx-auto max-w-xl space-y-5">
@@ -185,8 +205,8 @@ export function VerifyPage({ page }: { page: PageDef }) {
           </div>
           <p className="text-[13.5px] text-ink-muted">{v.note}</p>
           <p className="text-[13.5px] text-ink-muted">{q.cert.small}</p>
-          <p><Link to={path('quizzes')} className="font-semibold text-brand-700 underline underline-offset-2">{kcPages[l]['kc-quizzes'].name}</Link></p>
         </div>
+        <CertSteps />
       </Section>
     </>
   );

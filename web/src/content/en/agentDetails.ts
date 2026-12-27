@@ -1,17 +1,17 @@
 import type { AgentCode } from '../../i18n/routes';
 import type { AgentDetail } from '../types';
 
-/** English edition of the 14 AI agent details. Same structure as ../vi/agentDetails.ts. Examples use illustrative data. */
+/** English edition of the AI agent details. Same structure as ../vi/agentDetails.ts. Examples use illustrative data. */
 export const agentDetails: Record<AgentCode, AgentDetail> = {
   'hr.master': {
     summary: 'Summarises the people situation for leadership: turnover, hot-spot units, agent backlogs and proposals left waiting too long for approval.',
     who: 'The HR director / the agent’s designated owner',
     reads: ['Headcount and monthly turnover', 'Leavers by department and early leavers', 'Run history and proposals of the other agents'],
     checks: [
-      'Monthly turnover above the threshold (5% by default)',
+      'Monthly turnover above the threshold',
       'Units with high turnover',
-      'Share of early leavers above the threshold (30% by default)',
-      'Agent findings open for over 7 days, proposals pending for over 3 days, failed agent runs',
+      'Share of early leavers above the threshold',
+      'Agent findings left open, proposals pending past their deadline, failed agent runs',
     ],
     proposes: ['Notify managers of units with unusual movements', 'Remind approvers of overdue pending proposals'],
     result: ['A daily summary ranked by priority', 'Optional: a natural-language summary written by AI from aggregate figures, without employee names'],
@@ -34,7 +34,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     reads: ['Records of active employees', 'Identity documents and expiry dates', 'Probation end dates'],
     checks: [
       'Records missing mandatory fields',
-      'Documents expired or expiring within 60 days',
+      'Documents expired or nearing expiry',
       'Two records sharing the same national ID number',
       'Probation past its end date without an outcome',
     ],
@@ -54,8 +54,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     who: 'HR and line managers',
     reads: ['Contracts and annexes in force', 'Employment status', 'Contracts still in draft'],
     checks: [
-      'Contracts expiring in the next 30 days',
-      'Contracts expired for over 7 days while the employee is still working',
+      'Contracts nearing expiry',
+      'Contracts expired while the employee is still working',
       'Active employees with no contract',
       'Draft contracts past their start date; overlapping contracts',
     ],
@@ -69,12 +69,12 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     ],
     faq: [
       { q: 'Does the agent renew contracts automatically?', a: 'No. The agent never creates, edits or signs contracts; it only notifies the people responsible.' },
-      { q: 'Can the 30-day threshold be changed?', a: 'Yes. The warning period and grace period are agent parameters configured by the administrator.' },
+      { q: 'Can the warning period be changed?', a: 'Yes. The warning period and grace period are agent parameters configured by the administrator.' },
     ],
   },
 
   'att.timesheet': {
-    summary: 'Reviews the last 7 days of attendance: missing punches, absence without leave, punches without a schedule, work on days off without overtime.',
+    summary: 'Reviews recent attendance: missing punches, absence without leave, punches without a schedule, work on days off without overtime.',
     who: 'Employees, line managers and the timekeeping team',
     reads: ['Published schedules', 'GPS, WiFi and time clock punches', 'Approved leave, business trip and overtime requests'],
     checks: [
@@ -96,12 +96,12 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   'att.leave': {
     summary: 'Tracks leave: requests pending too long, requests whose start date has arrived unapproved, negative balances and units with too many people off at once.',
     who: 'Approvers, unit managers and HR',
-    reads: ['Leave requests and approval status', 'Annual leave balances', 'Unit headcount and leave over the next 14 days'],
+    reads: ['Leave requests and approval status', 'Annual leave balances', 'Unit headcount and upcoming leave'],
     checks: [
-      'Requests pending for over 2 days',
+      'Requests pending past their deadline',
       'Requests whose start date has arrived without approval',
       'Employees with a negative leave balance',
-      'Units with 30% or more of staff off on the same day',
+      'Units where too many people are off on the same day',
     ],
     proposes: ['Remind approvers to act', 'Notify managers of understaffed days'],
     result: ['Urgent requests to handle', 'Warnings for days a unit risks being understaffed'],
@@ -121,8 +121,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Lines with formula or data errors',
       'Negative net pay',
       'Employees without a bank account',
-      'Gross pay changing by more than 30% from the previous period',
-      'Payslip feedback unanswered for over 3 days',
+      'Gross pay changing beyond the threshold from the previous period',
+      'Payslip feedback unanswered past the deadline',
     ],
     proposes: ['Notify the payroll owner of lines to review', 'Remind them to answer payslip feedback'],
     result: ['Payroll lines to check before closing', 'Notifications contain no amounts'],
@@ -166,7 +166,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     checks: [
       'Missing or invalid tax codes, missing national IDs',
       'Dependants with missing information or duplicate claims',
-      'Returns due within 10 days, overdue or needing attention',
+      'Returns coming due, overdue or needing attention',
       'Tax policies still marked unverified',
     ],
     proposes: ['Remind employees to provide tax codes or dependant data', 'Notify the owner of upcoming return deadlines'],
@@ -186,7 +186,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Positions past their deadline or progressing slowly',
       'Applications past the SLA of their current stage',
       'Interviews held without a result',
-      'Offers expiring within 2 days or expired; errors receiving applications by email / feed',
+      'Offers nearing expiry or expired; errors receiving applications by email / feed',
     ],
     proposes: ['Remind recruiters to process applications', 'Notify managers of slow positions'],
     result: ['Recruitment items to act on – without candidate names', 'A signal to the Records agent when someone starts'],
@@ -199,10 +199,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'el.training': {
-    summary: 'Tracks training: overdue mandatory courses, courses due within 3 days and learners inactive for 14 days.',
+    summary: 'Tracks training: overdue mandatory courses, courses coming due and learners inactive for a long time.',
     who: 'Assigned learners and their line managers',
     reads: ['Enrolments and due dates', 'Learning progress', 'Learners’ last activity'],
-    checks: ['Enrolments past their due date', 'Courses due within 3 days', 'Learners inactive for 14 days'],
+    checks: ['Enrolments past their due date', 'Courses coming due', 'Learners inactive for a long time'],
     proposes: ['Remind employees to complete courses', 'Notify managers of overdue learners'],
     result: ['Learners to remind, by course', 'A signal to the KPI agent in the agent chain'],
     example: [
@@ -249,7 +249,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     who: 'HR and task assignees',
     reads: ['Open agent findings', 'HR tasks proposed by agents', 'The status of each task’s source'],
     checks: [
-      'Findings open for over 3 days that need a task',
+      'Findings left open that need a task',
       'Overdue HR tasks',
       'Tasks whose source has been resolved or no longer exists',
     ],

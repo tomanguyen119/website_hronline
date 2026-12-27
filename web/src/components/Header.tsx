@@ -29,7 +29,13 @@ export function Header() {
   useEffect(() => { setOpen(null); setMobile(false); }, [pathname, hash]);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { setOpen(null); setMobile(false); } };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      // Return focus to the trigger of the panel that was open, if focus was inside it.
+      const panel = (document.activeElement as HTMLElement | null)?.closest<HTMLElement>('[id^="menu-"]');
+      if (panel) document.querySelector<HTMLElement>(`[data-menu-trigger="${panel.id.slice(5)}"]`)?.focus();
+      setOpen(null); setMobile(false);
+    };
     const onClick = (e: MouseEvent) => { if (navRef.current && !navRef.current.contains(e.target as Node)) setOpen(null); };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -49,7 +55,13 @@ export function Header() {
   const navLink = (active: boolean) => `relative whitespace-nowrap rounded-lg px-2.5 py-2 text-[14.5px] font-medium tracking-[-0.01em] transition-colors xl:px-3 ${overHero ? 'text-white hover:bg-white/10' : `hover:bg-canvas hover:text-ink ${active ? 'text-brand-700' : 'text-ink/85'}`}`;
   const toggle = (m: MenuId) => setOpen(o => (o === m ? null : m));
   const trigger = (m: Exclude<MenuId, null>, label: string, active: boolean) => (
-    <button type="button" aria-expanded={open === m} aria-controls={`menu-${m}`} onClick={() => toggle(m)}
+    <button type="button" aria-expanded={open === m} aria-controls={`menu-${m}`} data-menu-trigger={m}
+      onClick={e => {
+        // Opened from the keyboard (Enter/Space give detail 0): the panel is rendered after the menu bar, so move focus into it.
+        const kb = e.detail === 0 && open !== m;
+        toggle(m);
+        if (kb) requestAnimationFrame(() => document.querySelector<HTMLElement>(`#menu-${m} a`)?.focus());
+      }}
       className={`inline-flex items-center gap-1 ${navLink(active || open === m)}`}>
       {label}<ChevronDown className={`h-4 w-4 opacity-70 transition-transform ${open === m ? 'rotate-180' : ''}`} aria-hidden="true" />
     </button>
@@ -74,8 +86,8 @@ export function Header() {
   const kHub = kLinks.find(k => k.key === 'hub');
   const kFuture = kLinks.find(k => k.key === 'future');
   const t = locale === 'vi'
-    ? { knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', promo: 'Tặng miễn phí 1 năm sử dụng HROnline cho doanh nghiệp dưới 100 nhân viên', promoUntil: 'Đến hết 31/03/2027', promoCta: 'Đăng ký ngay', promoLabel: 'Ưu đãi', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
-    : { knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', promo: '1 year of HROnline free for businesses with fewer than 100 employees', promoUntil: 'Until 31/03/2027', promoCta: 'Claim the offer', promoLabel: 'Offer', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
+    ? { knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', promo: 'Tặng miễn phí 1 năm sử dụng HROnline cho doanh nghiệp dưới 100 nhân viên', promoShort: 'Miễn phí 1 năm cho doanh nghiệp dưới 100 nhân viên', promoUntil: 'Đến hết 31/03/2027', promoCta: 'Đăng ký ngay', promoLabel: 'Ưu đãi', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
+    : { knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', promo: '1 year of HROnline free for businesses with fewer than 100 employees', promoShort: '1 year free under 100 employees', promoUntil: 'Until 31/03/2027', promoCta: 'Claim the offer', promoLabel: 'Offer', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
   const promoHref = `${path('consultation')}?promo=free-1-year`;
   const mega = 'absolute inset-x-0 top-full border-y border-line bg-white shadow-float';
   const colHead = 'mb-3 text-eyebrow font-semibold uppercase text-ink-soft';
@@ -87,9 +99,9 @@ export function Header() {
     <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-2 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:shadow">{c.ui.skip}</a>
     {promoActive() && (
       <aside aria-label={t.promoLabel} className="relative z-[51] bg-navy text-white">
-        <div className="mx-auto flex min-h-[40px] max-w-site flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2 text-center text-[13px] leading-snug sm:px-8 sm:text-[13.5px]">
+        <div className="mx-auto flex min-h-[40px] max-w-site flex-wrap items-center justify-center gap-x-2 gap-y-1 px-3 py-2 text-center sm:gap-x-3 sm:px-4 text-[13px] leading-snug sm:px-8 sm:text-[13.5px]">
           <Gift className="hidden h-4 w-4 shrink-0 text-accent-300 sm:block" aria-hidden="true" />
-          <span className="font-medium">{t.promo}</span>
+          <span className="font-medium"><span className="hidden sm:inline">{t.promo}</span><span className="sm:hidden">{t.promoShort}</span></span>
           <span className="hidden text-white/65 md:inline">· {t.promoUntil}</span>
           <Link to={promoHref} onClick={() => track('click_promo', { placement: 'promo_bar' })} className="inline-flex items-center gap-1 font-semibold text-accent-300 underline-offset-4 hover:underline">{t.promoCta}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
         </div>
@@ -101,7 +113,7 @@ export function Header() {
           <Logo height={26} inverted={overHero} />
         </Link>
 
-        <nav ref={navRef} aria-label={n.main} className="hidden lg:block">
+        <nav ref={navRef} aria-label={n.main} className="hidden lg:block" onBlur={e => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node)) setOpen(null); }}>
           <ul className="flex items-center">
             <li>{trigger('product', n.product, isActive('product', 'features', 'solution'))}</li>
             <li>{trigger('industries', n.industries, isActive('industries', 'industry'))}</li>
