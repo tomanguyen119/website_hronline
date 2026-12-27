@@ -1,5 +1,6 @@
 import type { SolutionKey } from '../../i18n/routes';
 import type { SolutionContent } from '../types';
+import { solutionStory } from './solutionStory';
 
 /**
  * 23 trang phân hệ của HROnline (HrOnline 2.0). Mọi chức năng đối chiếu với mã nguồn và tài liệu của HrOnline 2.0
@@ -1174,3 +1175,6 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     ],
   },
 };
+
+// v3: the page story (pains, process, capabilities, connections, FAQ, hero and card copy) overrides the v2 texts.
+for (const k of Object.keys(solutionStory) as SolutionKey[]) Object.assign(solutions[k], solutionStory[k]);

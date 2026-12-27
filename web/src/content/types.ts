@@ -35,6 +35,28 @@ export interface SolutionContent {
   notes?: string[]; // honest scope notes (what needs configuration, roadmap items…)
   related: SolutionKey[]; // 3
   faq?: Faq[]; // 3–5, shown on page + FAQPage JSON-LD
+  /** v3 page story (merged from solutionStory.ts). */
+  pains?: SolutionStory['pains'];
+  process?: SolutionStory['process'];
+  capabilities?: string[];
+  connections?: SolutionStory['connections'];
+}
+
+/** Module page v3 story (content/{vi,en}/solutionStory.ts), merged into SolutionContent. Module-level capability only. */
+export interface SolutionStory {
+  short: string;
+  metaDescription: string;
+  heroTitle: string;
+  heroLead: string;
+  /** 3 concrete pains. */
+  pains: { title: string; text: string }[];
+  /** Exactly 4 stages: input → processing → approval → output/report. */
+  process: { title: string; text: string }[];
+  /** 6 module-level capabilities. */
+  capabilities: string[];
+  /** 3–4 explicit relations: what flows between this module and another. */
+  connections: { k: SolutionKey; text: string }[];
+  faq: Faq[];
 }
 
 /** An industry page: /giai-phap-phan-mem-nhan-su-nganh-san-xuat … */

@@ -1,7 +1,7 @@
 {
   "key": "pay-and-bonus-problems",
   "published": "2026-03-16",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "payrollSheet",
   "modules": [
     "payroll"
@@ -9,19 +9,75 @@
   "related": [
     "pay-transparency-conflict",
     "3p-salary-structure",
-    "salary-increase-strategy"
+    "salary-increase-strategy",
+    "pay-competitiveness-internal-equity",
+    "electronic-payslips",
+    "salary-scale-design"
   ],
   "vi": {
     "slug": "7-van-de-ve-luong-thuong-va-cach-khac-phuc",
-    "title": "7 vấn đề về lương thưởng thường gặp và cách khắc phục",
-    "description": "7 vấn đề lương thưởng phổ biến ở doanh nghiệp Việt: thiếu thang bảng lương, bất công nội bộ, thưởng cảm tính, tính lương sai. Nguyên nhân và cách sửa.",
+    "title": "7 vấn đề về lương thưởng thường gặp trong doanh nghiệp và cách khắc phục",
+    "description": "7 vấn đề lương thưởng: thiếu thang lương, kém cạnh tranh, bất công nội bộ, thưởng cảm tính, tính lương sai, phiếu lương khó hiểu, đóng BHXH thấp. Cách sửa.",
     "category": "payroll",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 9,
+    "readingMinutes": 11,
     "body": [
       {
         "type": "p",
-        "text": "Lương thưởng là chủ đề nhạy cảm nhất trong quan hệ lao động. Chỉ một sai sót nhỏ trên phiếu lương hay một quyết định thưởng thiếu căn cứ cũng có thể làm giảm niềm tin của cả phòng ban. Qua làm việc với nhiều doanh nghiệp, có bảy vấn đề lặp đi lặp lại. Bài viết phân tích từng vấn đề theo cấu trúc: dấu hiệu nhận biết, nguyên nhân, cách khắc phục, kèm yêu cầu pháp lý liên quan theo Bộ luật Lao động 2019."
+        "text": "Tháng 3, kế toán lương của một công ty may 600 công nhân phát hiện bảng lương tháng 2 sai cho 47 người: phụ cấp chuyên cần bị trừ cả những người nghỉ phép năm có duyệt, vì đơn nghỉ được duyệt trên giấy sau ngày chốt công. Cùng tuần đó, đoàn thanh tra BHXH yêu cầu giải trình vì mức lương đóng bảo hiểm của 200 công nhân thấp hơn tổng lương và phụ cấp ghi trong hợp đồng. Còn ở văn phòng, hai trưởng chuyền cùng cấp, cùng thâm niên biết lương nhau qua nhóm chat và chênh nhau 2,5 triệu đồng mà không ai giải thích được vì sao."
+      },
+      {
+        "type": "p",
+        "text": "Ba sự việc không liên quan nhau, nhưng cùng một gốc: hệ thống lương thưởng được vá dần qua nhiều năm, không có cấu trúc, quy chế và kiểm soát. Bài viết đi qua bảy vấn đề thường gặp nhất, với dấu hiệu nhận biết, hậu quả, căn cứ pháp lý và cách khắc phục cụ thể, kèm checklist rà soát hệ thống lương thưởng."
+      },
+      {
+        "type": "h2",
+        "text": "Tổng quan bảy vấn đề"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Dấu hiệu nhận biết",
+          "Rủi ro chính"
+        ],
+        "rows": [
+          [
+            "1. Không có thang lương, bảng lương rõ",
+            "Lương do thỏa thuận từng người, không có bậc",
+            "Bất công, khó tăng lương, vi phạm Điều 93"
+          ],
+          [
+            "2. Lương kém cạnh tranh",
+            "Ứng viên từ chối offer, nghỉ việc sau 6–12 tháng",
+            "Mất người giỏi, chi phí tuyển lại"
+          ],
+          [
+            "3. Bất công nội bộ",
+            "Cùng vị trí chênh lớn không lý do",
+            "Khiếu nại, mất niềm tin"
+          ],
+          [
+            "4. Thưởng cảm tính",
+            "Không có quy chế thưởng bằng văn bản",
+            "Tranh chấp, nghi ngờ thiên vị"
+          ],
+          [
+            "5. Tính lương sai, chậm",
+            "Phải sửa sau khi trả, trả trễ",
+            "Vi phạm kỳ hạn trả lương, mất niềm tin"
+          ],
+          [
+            "6. Phiếu lương khó hiểu",
+            "Nhân viên hỏi HR mỗi kỳ lương",
+            "Tốn thời gian, nghi ngờ bị trừ sai"
+          ],
+          [
+            "7. Đóng BHXH trên mức thấp",
+            "Lương đóng thấp hơn lương hợp đồng",
+            "Truy thu, xử phạt, thiệt hại quyền lợi người lao động"
+          ]
+        ]
       },
       {
         "type": "h2",
@@ -29,15 +85,17 @@
       },
       {
         "type": "p",
-        "text": "Dấu hiệu: lương mỗi người được “thỏa thuận” lúc tuyển, hai người cùng vị trí chênh nhau nhiều mà không ai giải thích được. Điều 93 Bộ luật Lao động 2019 yêu cầu người sử dụng lao động xây dựng thang lương, bảng lương và định mức lao động làm cơ sở tuyển dụng, thỏa thuận mức lương và trả lương; khi xây dựng phải tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc."
+        "text": "Khi lương được quyết định theo từng cuộc đàm phán, mức lương phản ánh khả năng thương lượng và thời điểm tuyển dụng nhiều hơn giá trị công việc."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Xây dựng thang lương, bảng lương là nghĩa vụ",
+        "text": "Người sử dụng lao động phải xây dựng thang lương, bảng lương, định mức lao động làm cơ sở tuyển dụng, thỏa thuận lương và trả lương; phải tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện (BLLĐ 2019 Điều 93). Mức lương theo công việc, chức danh không được thấp hơn mức lương tối thiểu vùng: năm 2026 vùng I là 5,31 triệu đồng/tháng (NĐ 293/2025); từ 01/01/2027 vùng I là 5,7 triệu đồng/tháng (NĐ 399/2026)."
       },
       {
         "type": "p",
-        "text": "Cách khắc phục: phân nhóm vị trí theo giá trị công việc (ngạch), mỗi ngạch có dải lương tối thiểu – tối đa và các bậc. Mức thấp nhất không được thấp hơn lương tối thiểu vùng hiện hành (từ 01/01/2026 theo Nghị định 293/2025/NĐ-CP). Cấu trúc 3P (Position – Person – Performance) là khung phổ biến để làm việc này."
-      },
-      {
-        "type": "p",
-        "text": "Cập nhật mới: Nghị định 399/2026/NĐ-CP ngày 2/11/2026 quy định mức lương tối thiểu vùng mới áp dụng từ ngày 1/1/2027, thay thế Nghị định 293/2025/NĐ-CP: Vùng I 5.700.000 đồng, Vùng II 5.080.000 đồng, Vùng III 4.450.000 đồng và Vùng IV 4.040.000 đồng mỗi tháng. Doanh nghiệp nên rà soát thang bảng lương, hợp đồng lao động và mức lương đóng BHXH trước thời điểm này, đồng thời đối chiếu văn bản hiện hành."
+        "text": "Cách khắc phục: phân nhóm chức danh, đánh giá giá trị công việc, xây dải lương cho từng nhóm có mức tối thiểu, giữa, tối đa, rồi xếp từng người vào dải. Xem chi tiết trong bài về thiết kế thang bảng lương và cơ cấu lương 3P."
       },
       {
         "type": "h2",
@@ -45,11 +103,7 @@
       },
       {
         "type": "p",
-        "text": "Dấu hiệu: tỷ lệ từ chối offer cao, nhân viên giỏi nghỉ việc sau 1–2 năm với lý do “bên kia trả cao hơn”. Nguyên nhân là doanh nghiệp không cập nhật dữ liệu thị trường, chỉ tăng lương theo thói quen hằng năm."
-      },
-      {
-        "type": "p",
-        "text": "Cách khắc phục: tham khảo khảo sát lương theo ngành và khu vực ít nhất mỗi năm một lần, xác định chiến lược định vị (dẫn đầu, ngang bằng hay theo sau thị trường) cho từng nhóm vị trí. Không nhất thiết phải trả cao cho mọi vị trí; vị trí then chốt, khó tuyển nên được ưu tiên."
+        "text": "Dấu hiệu: tỷ lệ ứng viên từ chối offer tăng, nhân viên giỏi nghỉ việc với lý do “được trả cao hơn”. Cách khắc phục là so sánh dải lương với dữ liệu thị trường theo chức danh, khu vực, rồi chọn chiến lược định vị cho từng nhóm: không phải mọi vị trí đều cần trả trên thị trường. Phương pháp tính tỷ lệ so sánh (compa-ratio) và lộ trình điều chỉnh có trong bài về cạnh tranh bên ngoài và công bằng nội bộ."
       },
       {
         "type": "h2",
@@ -57,11 +111,36 @@
       },
       {
         "type": "p",
-        "text": "Dấu hiệu: nhân viên mới được trả cao hơn người cũ cùng vị trí do tuyển lúc thị trường khan hiếm; chênh lệch giữa các chi nhánh không có lý do. Điều 90 Bộ luật Lao động 2019 yêu cầu trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau."
+        "text": "Hai trưởng chuyền ở tình huống đầu bài chênh 2,5 triệu đồng mà không có lý do về kết quả, năng lực hay thâm niên. Khi thông tin lương bị lộ, câu hỏi không phải “làm sao giữ bí mật” mà là “có giải thích được chênh lệch hay không”."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bước",
+          "Việc cần làm"
+        ],
+        "rows": [
+          [
+            "Lập bảng",
+            "Liệt kê người cùng chức danh, cùng bậc: lương, thâm niên, xếp loại đánh giá"
+          ],
+          [
+            "Tìm chênh lệch không giải thích được",
+            "Chênh trên 10–15% mà không có lý do về kết quả, năng lực"
+          ],
+          [
+            "Lập kế hoạch điều chỉnh",
+            "Ưu tiên người dưới mức tối thiểu dải, điều chỉnh trong 1–2 kỳ tăng lương"
+          ],
+          [
+            "Ghi nguyên tắc",
+            "Ghi lý do được phép chênh lệch vào quy chế lương"
+          ]
+        ]
       },
       {
         "type": "p",
-        "text": "Cách khắc phục: định kỳ phân tích tỷ số so sánh (compa-ratio = lương hiện tại / điểm giữa dải lương). Người có tỷ số dưới 0,85 mà hiệu suất tốt là đối tượng ưu tiên điều chỉnh; người trên 1,15 cần xem xét lộ trình thăng tiến hoặc chậm tăng."
+        "text": "BLLĐ 2019 Điều 90 khoản 3 yêu cầu bảo đảm trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau. Cách xử lý xung đột khi lương bị lộ được trình bày trong bài về minh bạch lương."
       },
       {
         "type": "h2",
@@ -69,24 +148,30 @@
       },
       {
         "type": "p",
-        "text": "Dấu hiệu: thưởng Tết mỗi năm một kiểu, quản lý tự quyết theo cảm nhận. Điều 104 Bộ luật Lao động 2019 quy định quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có)."
+        "text": "Thưởng Tết “tùy tình hình” và thưởng dự án “theo đề xuất của trưởng phòng” là nguồn nghi ngờ thiên vị lớn nhất. Một quy chế thưởng tối thiểu cần có:"
       },
       {
         "type": "ul",
         "items": [
-          "Xác định quỹ thưởng theo kết quả kinh doanh (ví dụ tỷ lệ % lợi nhuận vượt kế hoạch).",
-          "Phân bổ theo hệ số: cấp bậc × kết quả đánh giá × số tháng làm việc thực tế.",
-          "Công bố điều kiện nhận thưởng (đang làm việc tại ngày chi, không vi phạm kỷ luật mức nào…).",
-          "Lưu hồ sơ phê duyệt để giải trình khi có thắc mắc."
+          "Các loại thưởng: thưởng năm, thưởng KPI, thưởng dự án, thưởng sáng kiến.",
+          "Điều kiện được xét: thời gian làm việc tối thiểu, không bị kỷ luật ở mức nhất định.",
+          "Công thức: quỹ thưởng, hệ số theo xếp loại, cách tính cho người làm không đủ năm.",
+          "Thời điểm chi trả và trường hợp nghỉ việc trước ngày chi."
         ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Quy chế thưởng phải được công bố",
+        "text": "Thưởng là khoản người sử dụng lao động thưởng cho người lao động căn cứ kết quả sản xuất, kinh doanh, mức độ hoàn thành công việc; quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động (BLLĐ 2019 Điều 104). Lương tháng 13 không phải khoản bắt buộc theo luật, trừ khi đã cam kết trong hợp đồng, thỏa ước, quy chế."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ công thức cho người làm không đủ năm: Thưởng năm = Lương cơ bản tháng × Hệ số xếp loại × Số tháng làm việc thực tế ÷ 12. Nhân viên lương 10 triệu, xếp loại Đạt (1,0), vào làm từ tháng 4: 10.000.000 × 1,0 × 9 ÷ 12 = 7.500.000 đồng."
       },
       {
         "type": "h2",
         "text": "Vấn đề 5: Tính lương sai, chậm"
-      },
-      {
-        "type": "p",
-        "text": "Dấu hiệu: cuối tháng phòng nhân sự làm thêm giờ, phiếu lương có sai sót phải điều chỉnh tháng sau. Nguyên nhân thường gặp: dữ liệu công lấy từ nhiều nguồn, công thức Excel bị sửa tay, tham số bảo hiểm – thuế không cập nhật khi có thay đổi (ví dụ lương cơ sở tăng lên 2.530.000 đồng từ 01/07/2026 theo Nghị định 161/2026/NĐ-CP làm thay đổi mức trần đóng BHXH, BHYT)."
       },
       {
         "type": "figure",
@@ -127,7 +212,38 @@
       },
       {
         "type": "p",
-        "text": "Cách khắc phục: chốt công trước khi tính lương; quản lý tham số pháp lý theo ngày hiệu lực; mọi sửa tay phải có lý do và lưu lịch sử; so sánh bảng lương với kỳ trước để phát hiện biến động bất thường trước khi chốt."
+        "text": "Phần lớn sai sót bảng lương bắt nguồn từ dữ liệu đầu vào và tham số, không phải từ bước chuyển khoản. Sai sót ở tình huống đầu bài là ví dụ điển hình: đơn nghỉ phép duyệt trên giấy sau ngày chốt công, nên hệ thống coi là vắng không phép."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chốt lịch dữ liệu",
+            "text": "Ngày chốt công, hạn duyệt đơn từ, hạn gửi phụ cấp, thưởng được công bố và áp dụng mọi tháng."
+          },
+          {
+            "title": "Duyệt đơn từ trên hệ thống",
+            "text": "Đơn nghỉ, làm thêm giờ, công tác được duyệt trước ngày chốt và tự cập nhật vào bảng công."
+          },
+          {
+            "title": "Kiểm tra tham số",
+            "text": "Lương tối thiểu vùng, lương cơ sở, giảm trừ gia cảnh, mức trần đóng BHXH được cập nhật khi luật thay đổi."
+          },
+          {
+            "title": "So sánh với kỳ trước",
+            "text": "Lọc những người có lương thực nhận chênh trên 10% so với kỳ trước và kiểm tra lý do."
+          },
+          {
+            "title": "Phân quyền, lưu lịch sử",
+            "text": "Ai được sửa, ai duyệt bảng lương; mọi thay đổi có lịch sử."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Kỳ hạn trả lương và khấu trừ",
+        "text": "Người hưởng lương tháng được trả mỗi tháng một lần hoặc nửa tháng một lần, thời điểm trả do hai bên thỏa thuận và được ấn định vào một thời điểm có tính chu kỳ (BLLĐ 2019 Điều 97). Trường hợp trả chậm không quá 30 ngày; nếu từ 15 ngày trở lên thì phải đền bù ít nhất bằng lãi tiền gửi không kỳ hạn của số tiền trả chậm. Khấu trừ lương chỉ trong trường hợp bồi thường thiệt hại theo quy định, và không quá 30% tiền lương thực trả hằng tháng sau khi trích nộp BHXH, BHYT, BHTN, thuế TNCN (Điều 102)."
       },
       {
         "type": "h2",
@@ -135,11 +251,40 @@
       },
       {
         "type": "p",
-        "text": "Điều 95 Bộ luật Lao động 2019 yêu cầu mỗi lần trả lương, người sử dụng lao động phải thông báo bảng kê trả lương cho người lao động, trong đó ghi rõ tiền lương, tiền lương làm thêm giờ, tiền lương làm việc vào ban đêm, nội dung và số tiền bị khấu trừ (nếu có). Phiếu lương chỉ có một con số “thực lĩnh” khiến nhân viên nghi ngờ và hỏi lại phòng nhân sự rất nhiều."
+        "text": "Phiếu lương chỉ ghi “Tổng thu nhập” và “Thực lĩnh” khiến nhân viên nghi ngờ mỗi khi con số thay đổi. Theo BLLĐ 2019 Điều 95 khoản 3, mỗi lần trả lương người sử dụng lao động phải thông báo bảng kê trả lương, ghi rõ tiền lương, tiền lương làm thêm giờ, làm việc ban đêm, nội dung và số tiền bị khấu trừ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần của phiếu lương",
+          "Nội dung nên có"
+        ],
+        "rows": [
+          [
+            "Ngày công",
+            "Công chuẩn, công thực tế, nghỉ phép, nghỉ không lương"
+          ],
+          [
+            "Thu nhập",
+            "Lương theo công, từng loại phụ cấp, làm thêm giờ theo hệ số, thưởng"
+          ],
+          [
+            "Khấu trừ",
+            "BHXH 8%, BHYT 1,5%, BHTN 1%, đoàn phí (nếu có), thuế TNCN, khấu trừ khác có lý do"
+          ],
+          [
+            "Thuế TNCN",
+            "Thu nhập chịu thuế, giảm trừ gia cảnh, thu nhập tính thuế"
+          ],
+          [
+            "Thực nhận",
+            "Số tiền chuyển khoản"
+          ]
+        ]
       },
       {
         "type": "p",
-        "text": "Cách khắc phục: phiếu lương nêu đủ các khoản thu nhập, khấu trừ bảo hiểm, thuế TNCN, giảm trừ gia cảnh; có kênh phản ánh và thời hạn trả lời rõ ràng."
+        "text": "Ví dụ phần khấu trừ: lương đóng BHXH 12 triệu, BHXH 960.000 đồng, BHYT 180.000 đồng, BHTN 120.000 đồng, tổng 1.260.000 đồng, tức 10,5%. Phiếu lương điện tử trên ứng dụng di động giúp nhân viên xem lại các kỳ trước mà không phải hỏi HR."
       },
       {
         "type": "h2",
@@ -147,141 +292,218 @@
       },
       {
         "type": "p",
-        "text": "Một số doanh nghiệp tách lương thành lương đóng bảo hiểm thấp và nhiều khoản phụ cấp. Theo Luật Bảo hiểm xã hội 2024, tiền lương làm căn cứ đóng gồm mức lương, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên, ổn định trong mỗi kỳ trả lương. Cách làm “tối ưu” sai nguyên tắc này có thể bị coi là đóng không đủ, dẫn đến truy thu, tiền chậm đóng và xử phạt; người lao động cũng thiệt quyền lợi khi hưởng chế độ."
+        "text": "Cách làm phổ biến: hợp đồng ghi lương 6 triệu, phần còn lại tách thành nhiều khoản “hỗ trợ” để không đóng BHXH. Rủi ro lớn hơn khoản tiết kiệm."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Tiền lương làm căn cứ đóng BHXH",
+        "text": "Tiền lương tháng đóng BHXH bắt buộc gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên, ổn định trong mỗi kỳ trả lương (Luật BHXH 2024 Điều 31; hướng dẫn tại NĐ 158/2025). Tỷ lệ đóng: người sử dụng lao động 21,5%, người lao động 10,5% (gồm BHTN theo Luật Việc làm và bảo hiểm tai nạn lao động – bệnh nghề nghiệp 0,5% theo NĐ 58/2020). Hành vi đóng không đủ số người, không đủ mức có thể bị truy thu và xử phạt."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: công nhân có lương 6 triệu, phụ cấp trách nhiệm 1 triệu và hỗ trợ đi lại cố định 800.000 đồng trả đều hằng tháng ghi trong hợp đồng. Nếu chỉ đóng trên 6 triệu thay vì trên 7,8 triệu (giả định cả hai khoản đều thuộc diện đóng), phần doanh nghiệp đóng thiếu mỗi tháng = 1,8 triệu × 21,5% = 387.000 đồng/người. Với 200 công nhân trong 24 tháng: 387.000 × 200 × 24 = 1,86 tỷ đồng phải truy đóng, chưa kể phần của người lao động, tiền chậm đóng và tiền phạt. Việc xác định khoản nào thuộc diện đóng phụ thuộc cách ghi trong hợp đồng và NĐ 158/2025, cần đối chiếu cụ thể."
       },
       {
         "type": "h2",
         "text": "Checklist rà soát hệ thống lương thưởng"
       },
       {
-        "type": "ol",
+        "type": "ul",
         "items": [
-          "Thang bảng lương đã xây dựng, tham khảo ý kiến và công bố; mức thấp nhất không dưới lương tối thiểu vùng.",
-          "Có dữ liệu thị trường cập nhật trong 12 tháng gần nhất.",
-          "Đã phân tích compa-ratio và chênh lệch giới tính theo vị trí.",
-          "Quy chế thưởng bằng văn bản, công bố công khai.",
-          "Tham số BHXH, thuế TNCN quản lý theo ngày hiệu lực.",
-          "Phiếu lương đủ thông tin theo Điều 95, có kênh phản ánh.",
-          "Tiền lương đóng bảo hiểm đúng cấu thành theo Luật BHXH 2024."
+          "Đã có thang lương, bảng lương ban hành, công bố theo Điều 93 chưa?",
+          "Mức lương thấp nhất có từ mức lương tối thiểu vùng hiện hành trở lên không, và đã chuẩn bị cho mức mới từ 01/01/2027 chưa?",
+          "Đã so sánh dải lương với thị trường trong 12 tháng qua chưa?",
+          "Có bảng rà soát chênh lệch nội bộ theo chức danh không?",
+          "Quy chế thưởng có bằng văn bản, công thức, điều kiện và đã công bố không?",
+          "Lịch chốt công, duyệt đơn từ có được tuân thủ mọi tháng không?",
+          "Tham số pháp lý trong bảng lương đã cập nhật chưa?",
+          "Phiếu lương có đủ nội dung theo Điều 95 không?",
+          "Lương đóng BHXH có khớp lương, phụ cấp và khoản bổ sung thường xuyên trong hợp đồng không?"
         ]
       },
       {
         "type": "h2",
-        "text": "HROnline hỗ trợ ra sao"
+        "text": "HrOnline hỗ trợ ra sao"
       },
       {
         "type": "p",
-        "text": "Phân hệ Tính lương của HrOnline 2.0 dùng bảng lương động với từ khóa và công thức theo mẫu, sửa ô có lý do và lịch sử, chốt bảng (có thể qua phê duyệt), so sánh kỳ để phát hiện biến động; tham số thuế TNCN, bảo hiểm và lương tối thiểu vùng có hiệu lực theo ngày. Nhân viên xem phiếu lương có mật khẩu, xác nhận hoặc phản ánh ngay trên ứng dụng. Thưởng từ KPI và khen thưởng được chuyển sang lương dưới dạng phiếu nháp có duyệt, không ghi đè kỳ đã chốt."
-      },
-      {
-        "type": "h2",
-        "text": "Nguồn tham khảo"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Bộ luật Lao động 2019 (Điều 90, 93, 95, 104).",
-          "Luật Bảo hiểm xã hội 2024 (Luật số 41/2024/QH15).",
-          "Nghị định 293/2025/NĐ-CP về lương tối thiểu vùng.",
-          "Nghị định 161/2026/NĐ-CP về mức lương cơ sở."
-        ]
+        "text": "HrOnline có phân hệ tính lương với công thức, phụ cấp, thưởng, BHXH, thuế TNCN và thang bảng lương; phân hệ chấm công, ca và đơn từ để đơn nghỉ, làm thêm giờ được duyệt trên hệ thống và tự cập nhật vào bảng công; quy trình duyệt bảng lương nhiều cấp có phân quyền và lịch sử thay đổi; phiếu lương điện tử trên ứng dụng di động. Báo cáo so sánh lương theo chức danh hỗ trợ rà soát chênh lệch. Thang lương, quy chế thưởng do doanh nghiệp ban hành."
       }
     ],
     "faq": [
       {
         "q": "Doanh nghiệp có bắt buộc xây dựng thang lương, bảng lương không?",
-        "a": "Có. Điều 93 Bộ luật Lao động 2019 yêu cầu người sử dụng lao động xây dựng thang lương, bảng lương, định mức lao động, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc."
+        "a": "Có. Theo Điều 93 BLLĐ 2019, người sử dụng lao động phải xây dựng thang lương, bảng lương, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc."
       },
       {
-        "q": "Thưởng Tết có bắt buộc không?",
-        "a": "Bộ luật Lao động 2019 không bắt buộc mức thưởng cụ thể. Thưởng do người sử dụng lao động quyết định theo kết quả sản xuất kinh doanh và mức độ hoàn thành công việc, theo quy chế thưởng được công bố công khai."
+        "q": "Lương tháng 13 có bắt buộc không?",
+        "a": "Không bắt buộc theo luật, trừ khi doanh nghiệp đã cam kết trong hợp đồng, thỏa ước hoặc quy chế. Thưởng do người sử dụng lao động quyết định theo quy chế công bố (Điều 104)."
       },
       {
-        "q": "Phiếu lương cần có những thông tin gì?",
-        "a": "Theo Điều 95, bảng kê trả lương phải ghi rõ tiền lương, tiền lương làm thêm giờ, làm việc ban đêm, nội dung và số tiền bị khấu trừ. Thực tế nên ghi thêm bảo hiểm, thuế TNCN và giảm trừ gia cảnh."
+        "q": "Trả lương chậm bao nhiêu ngày thì phải đền bù?",
+        "a": "Theo Điều 97, trả chậm không quá 30 ngày; nếu chậm từ 15 ngày trở lên phải đền bù ít nhất bằng lãi tiền gửi không kỳ hạn của số tiền trả chậm."
       },
       {
-        "q": "Có được tách lương thành nhiều phụ cấp để đóng bảo hiểm thấp?",
-        "a": "Rủi ro cao. Luật BHXH 2024 tính cả phụ cấp lương và các khoản bổ sung trả thường xuyên, ổn định vào tiền lương đóng. Đóng không đủ có thể bị truy thu và xử phạt."
+        "q": "Khoản hỗ trợ có phải đóng BHXH không?",
+        "a": "Khoản bổ sung có mức cụ thể, trả thường xuyên, ổn định theo thỏa thuận thì thuộc tiền lương đóng BHXH theo Điều 31 Luật BHXH 2024. Cách phân loại chi tiết cần đối chiếu NĐ 158/2025 và cách ghi trong hợp đồng."
+      },
+      {
+        "q": "Phiếu lương phải có những nội dung gì?",
+        "a": "Theo Điều 95 khoản 3 BLLĐ 2019: tiền lương, tiền lương làm thêm giờ, làm việc ban đêm, nội dung và số tiền bị khấu trừ. Nên ghi thêm ngày công, phụ cấp, thuế TNCN."
       }
     ]
   },
   "en": {
     "slug": "pay-and-bonus-problems",
-    "title": "7 common pay and bonus problems and how to fix them",
-    "description": "Seven pay and bonus problems in Vietnamese companies – no salary scale, internal inequity, ad-hoc bonuses, payroll errors – with causes, fixes and a checklist.",
+    "title": "7 common pay and bonus problems in companies and how to fix them",
+    "description": "Seven pay problems: no salary scale, weak competitiveness, internal inequity, ad-hoc bonuses, payroll errors, unclear payslips and underpaid insurance.",
     "category": "payroll",
     "author": "HROnline Team",
-    "readingMinutes": 8,
+    "readingMinutes": 4,
     "body": [
       {
         "type": "p",
-        "text": "Pay is the most sensitive topic in employment. One payslip error or an unexplained bonus decision can erode trust across a whole department. Working with many companies, we see seven problems again and again. Each is covered below: symptoms, causes, fixes and the relevant requirements of the 2019 Labour Code."
+        "text": "In March, the payroll accountant at a garment factory with 600 workers finds that February's payroll was wrong for 47 people. The attendance allowance had been deducted even for approved annual leave, because the paper approvals were signed after the timesheet cut-off. The same week, social insurance inspectors ask why 200 workers' insurable pay is lower than the salary and allowances in their contracts. In the office, two line supervisors of the same grade and tenure discover through a chat group that their pay differs by VND 2.5m, and nobody can explain why."
+      },
+      {
+        "type": "p",
+        "text": "Three unrelated events share one root: a pay system patched over years, without structure, rules or controls."
       },
       {
         "type": "h2",
-        "text": "Problem 1: No clear salary scale"
+        "text": "The seven problems at a glance"
       },
       {
-        "type": "p",
-        "text": "Symptom: every salary was negotiated at hiring and two people in the same role earn very different amounts with no explanation. Article 93 of the 2019 Labour Code requires employers to build salary scales, pay tables and labour norms as the basis for hiring, agreeing pay and paying wages, consulting the employee representative organisation (if any) and publishing them at the workplace."
-      },
-      {
-        "type": "p",
-        "text": "Fix: group roles by job value into grades, each with a minimum–maximum band and steps. The lowest level must not fall below the current regional minimum wage (from 1 January 2026 under Decree 293/2025/ND-CP). The 3P structure (Position – Person – Performance) is a common framework."
-      },
-      {
-        "type": "p",
-        "text": "Update: Decree 399/2026/ND-CP of 2 November 2026 sets new regional minimum wages from 1 January 2027, replacing Decree 293/2025/ND-CP: Region I VND 5,700,000, Region II VND 5,080,000, Region III VND 4,450,000 and Region IV VND 4,040,000 per month. Employers should review salary scales, employment contracts and insurable salaries before that date and check the current regulation."
-      },
-      {
-        "type": "h2",
-        "text": "Problem 2: Pay not competitive with the market"
-      },
-      {
-        "type": "p",
-        "text": "Symptom: high offer rejection and strong performers leaving after one or two years because another employer pays more. The cause is missing market data and habit-based annual increases."
-      },
-      {
-        "type": "p",
-        "text": "Fix: use industry and regional salary surveys at least once a year and set a positioning strategy (lead, match or lag) for each role family. Not every role needs top pay; prioritise critical, hard-to-fill roles."
-      },
-      {
-        "type": "h2",
-        "text": "Problem 3: Internal inequity"
-      },
-      {
-        "type": "p",
-        "text": "Symptom: new hires earn more than long-serving staff in the same role because they were hired in a tight market; branches differ without reason. Article 90 of the Labour Code requires equal pay without gender discrimination for work of equal value."
-      },
-      {
-        "type": "p",
-        "text": "Fix: analyse the compa-ratio (current pay divided by band midpoint) regularly. High performers below 0.85 are priorities for adjustment; those above 1.15 need a promotion path or slower increases."
-      },
-      {
-        "type": "h2",
-        "text": "Problem 4: Ad-hoc bonuses without a policy"
-      },
-      {
-        "type": "p",
-        "text": "Symptom: the Tet bonus changes every year and managers decide by feel. Article 104 of the Labour Code says the bonus policy is decided by the employer and published at the workplace after consulting the employee representative organisation (if any)."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Size the bonus pool from business results (for example a share of profit above plan).",
-          "Allocate by coefficient: grade × performance rating × months worked.",
-          "Publish eligibility (employed on the payment date, no disciplinary action above a set level, and so on).",
-          "Keep approval records to answer questions."
+        "type": "table",
+        "head": [
+          "Problem",
+          "Sign",
+          "Main risk"
+        ],
+        "rows": [
+          [
+            "1. No salary scale",
+            "Pay negotiated case by case",
+            "Inequity, Art. 93 breach"
+          ],
+          [
+            "2. Uncompetitive pay",
+            "Offers declined, exits at 6–12 months",
+            "Lost talent, rehiring costs"
+          ],
+          [
+            "3. Internal inequity",
+            "Unexplained gaps within a role",
+            "Complaints, distrust"
+          ],
+          [
+            "4. Ad-hoc bonuses",
+            "No written bonus rules",
+            "Disputes, suspicion of favouritism"
+          ],
+          [
+            "5. Payroll errors, delays",
+            "Corrections after payment, late pay",
+            "Pay-timing breaches"
+          ],
+          [
+            "6. Unclear payslips",
+            "Staff query HR every cycle",
+            "Wasted time, suspicion"
+          ],
+          [
+            "7. Underpaid insurance",
+            "Insurable pay below contract pay",
+            "Back payments, fines, lost worker benefits"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Problem 5: Late or incorrect payroll"
+        "text": "1. No salary scale"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Salary scales are mandatory",
+        "text": "Employers must build salary scales and labour norms, consult the employee representative body and publish them before use (Labour Code 2019 Art. 93). Pay may not be below the regional minimum: Region I is VND 5.31m in 2026 (Decree 293/2025) and 5.7m from 1 January 2027 (Decree 399/2026)."
       },
       {
         "type": "p",
-        "text": "Symptom: HR works late every month-end and payslip errors are corrected the following month. Typical causes: attendance from several sources, hand-edited Excel formulas, and statutory parameters not updated when rules change (for example the base salary rising to VND 2,530,000 from 1 July 2026 under Decree 161/2026/ND-CP, which changes the social and health insurance ceiling)."
+        "text": "Group the job titles, evaluate the jobs and build min–mid–max bands, then place each person in a band. See the articles on salary scale design and 3P pay."
+      },
+      {
+        "type": "h2",
+        "text": "2. Uncompetitive pay"
+      },
+      {
+        "type": "p",
+        "text": "Benchmark your bands by role and region, and choose a market position per job family, since not every role needs to pay above market. Compa-ratios and adjustment paths are covered in the external competitiveness article."
+      },
+      {
+        "type": "h2",
+        "text": "3. Internal inequity"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Tabulate",
+            "Same title and grade: pay, tenure, rating"
+          ],
+          [
+            "Find unexplained gaps",
+            "Over 10–15% with no performance or skill reason"
+          ],
+          [
+            "Plan adjustments",
+            "Start with anyone below band minimum, over 1–2 raise cycles"
+          ],
+          [
+            "Write principles",
+            "Valid reasons for differences go in the pay rules"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Article 90(3) requires equal pay, without gender discrimination, for work of equal value."
+      },
+      {
+        "type": "h2",
+        "text": "4. Ad-hoc bonuses"
+      },
+      {
+        "type": "p",
+        "text": "Minimum bonus rules cover:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The bonus types.",
+          "Eligibility.",
+          "The formula, including pro-rating.",
+          "Timing, and what happens to leavers."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Bonus rules must be published",
+        "text": "Bonus rules are set by the employer and published after consultation (Art. 104). A 13th-month salary is not mandatory unless you have committed to it."
+      },
+      {
+        "type": "p",
+        "text": "Pro-rated annual bonus = monthly base × multiplier × months worked ÷ 12. On VND 10m, a \"Meets\" rating (1.0) and a start in April, that gives 10m × 1.0 × 9 ÷ 12 = VND 7.5m."
+      },
+      {
+        "type": "h2",
+        "text": "5. Payroll errors and delays"
       },
       {
         "type": "figure",
@@ -321,83 +543,138 @@
         }
       },
       {
-        "type": "p",
-        "text": "Fix: lock attendance before payroll, manage statutory parameters by effective date, require a reason and history for every manual edit, and compare with the previous period before locking."
-      },
-      {
-        "type": "h2",
-        "text": "Problem 6: Confusing payslips"
-      },
-      {
-        "type": "p",
-        "text": "Article 95 requires the employer to give employees a pay statement every time wages are paid, showing wages, overtime pay, night-work pay and any deductions with amounts. A payslip that shows only “net pay” invites suspicion and repeated questions."
-      },
-      {
-        "type": "p",
-        "text": "Fix: itemise income, insurance deductions, personal income tax and family relief, and provide a feedback channel with a clear response time."
-      },
-      {
-        "type": "h2",
-        "text": "Problem 7: Paying insurance on an artificially low salary"
-      },
-      {
-        "type": "p",
-        "text": "Some employers split pay into a low insured salary plus many allowances. Under the 2024 Social Insurance Law, the contribution base includes the salary, salary allowances and other supplements agreed to be paid regularly and stably each pay period. Such “optimisation” may be treated as under-contribution, leading to back payments, late-payment charges and fines, and it reduces employees' benefits."
-      },
-      {
-        "type": "h2",
-        "text": "Pay system review checklist"
-      },
-      {
-        "type": "ol",
+        "type": "steps",
         "items": [
-          "Salary scales built, consulted and published; lowest level not below the regional minimum wage.",
-          "Market data updated within the last 12 months.",
-          "Compa-ratio and gender pay gaps analysed by role.",
-          "Written, published bonus policy.",
-          "Insurance and tax parameters managed by effective date.",
-          "Payslips meet Article 95, with a feedback channel.",
-          "Insurance base composed correctly under the 2024 Social Insurance Law."
+          {
+            "title": "Fix the data calendar",
+            "text": "Cut-off, request approval deadlines and allowance submission dates, every month."
+          },
+          {
+            "title": "Approve requests in the system",
+            "text": "Leave, overtime and travel approved before cut-off and posted automatically."
+          },
+          {
+            "title": "Check parameters",
+            "text": "Minimum wage, base salary, deductions and insurance cap."
+          },
+          {
+            "title": "Compare with last month",
+            "text": "Flag net pay changes over 10%."
+          },
+          {
+            "title": "Permissions and history",
+            "text": "Who edits, who approves, and every change logged."
+          }
         ]
       },
       {
+        "type": "callout",
+        "tone": "law",
+        "title": "Pay timing and deductions",
+        "text": "Monthly-paid staff are paid monthly or twice a month on a fixed cycle (Art. 97). Delays may not exceed 30 days, and from 15 days the employer owes at least demand-deposit interest. Deductions are allowed only for damage compensation and are capped at 30% of monthly net pay after insurance and PIT (Art. 102)."
+      },
+      {
         "type": "h2",
-        "text": "How HROnline helps"
+        "text": "6. Unclear payslips"
       },
       {
         "type": "p",
-        "text": "The HrOnline 2.0 payroll module uses dynamic pay sheets with keywords and template formulas, cell edits with reason and history, locking (optionally through approval) and period comparison to flag unusual changes. Tax, insurance and minimum-wage parameters carry effective dates. Employees open password-protected payslips and confirm or raise questions in the app. KPI and recognition bonuses flow into payroll as approved draft items and never overwrite a locked period."
+        "text": "Article 95(3) requires a pay statement each time: wages, overtime, night work and every deduction."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "Contents"
+        ],
+        "rows": [
+          [
+            "Days",
+            "Standard and actual days, leave, unpaid leave"
+          ],
+          [
+            "Earnings",
+            "Pay, each allowance, overtime by rate, bonuses"
+          ],
+          [
+            "Deductions",
+            "SI 8%, HI 1.5%, UI 1%, union dues, PIT, other deductions with reasons"
+          ],
+          [
+            "PIT",
+            "Taxable income, deductions, assessable income"
+          ],
+          [
+            "Net",
+            "Amount transferred"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "On VND 12m insurable pay, employee contributions are 960,000 + 180,000 + 120,000 = VND 1.26m (10.5%)."
       },
       {
         "type": "h2",
-        "text": "References"
+        "text": "7. Underpaid insurance"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Insurable pay",
+        "text": "Insurable pay includes wages, wage allowances and other regular, stable supplements agreed in the contract (SI Law 2024 Art. 31; Decree 158/2025). Rates are 21.5% employer and 10.5% employee. Underpayment can lead to back payments and fines."
+      },
+      {
+        "type": "p",
+        "text": "Example: VND 6m pay, a 1m responsibility allowance and an 800,000 fixed travel allowance, all paid monthly under the contract. Contributing on 6m instead of 7.8m, assuming both allowances are insurable, leaves the employer short 1.8m × 21.5% = VND 387,000 per worker per month. For 200 workers over 24 months, that is about VND 1.86bn, before the employee share, late interest and fines. Which items are insurable depends on the contract wording and Decree 158/2025."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
       },
       {
         "type": "ul",
         "items": [
-          "2019 Labour Code (Articles 90, 93, 95, 104).",
-          "2024 Law on Social Insurance (No. 41/2024/QH15).",
-          "Decree 293/2025/ND-CP on regional minimum wages.",
-          "Decree 161/2026/ND-CP on the base salary."
+          "Published salary scales (Art. 93)?",
+          "At or above the current minimum wage, and ready for 1 January 2027?",
+          "Market benchmark in the last 12 months?",
+          "Internal gap review?",
+          "Written, published bonus rules?",
+          "A cut-off calendar that is followed?",
+          "Updated legal parameters?",
+          "Payslips meeting Art. 95?",
+          "Insurable pay matching the contract?"
         ]
+      },
+      {
+        "type": "h2",
+        "text": "How HrOnline helps"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's payroll module covers formulas, allowances, bonuses, insurance, PIT and salary scales. Timekeeping, shifts and requests get leave and overtime approved in the system and posted to timesheets. Multi-level payroll approval comes with permissions and change history, and e-payslips are on the mobile app. Pay comparison reports by title support gap reviews. You issue the salary scales and bonus rules."
       }
     ],
     "faq": [
       {
-        "q": "Must companies build salary scales?",
-        "a": "Yes. Article 93 of the 2019 Labour Code requires salary scales, pay tables and labour norms, consultation with the employee representative organisation (if any) and publication at the workplace."
+        "q": "Are salary scales mandatory?",
+        "a": "Yes. Article 93 requires them, with consultation and publication."
       },
       {
-        "q": "Is a Tet bonus mandatory?",
-        "a": "The Labour Code does not mandate a specific amount. Bonuses are decided by the employer based on business results and performance, under a published bonus policy."
+        "q": "Is a 13th-month salary mandatory?",
+        "a": "No, unless you have committed to one. Bonuses follow published rules (Art. 104)."
+      },
+      {
+        "q": "When is late pay compensated?",
+        "a": "Delays are capped at 30 days, and from 15 days at least demand-deposit interest is owed (Art. 97)."
+      },
+      {
+        "q": "Are allowances insurable?",
+        "a": "Regular, stable supplements agreed in the contract are insurable (Art. 31). Check the detail against Decree 158/2025."
       },
       {
         "q": "What must a payslip show?",
-        "a": "Under Article 95, wages, overtime pay, night-work pay and deductions with amounts. In practice also show insurance, personal income tax and family relief."
-      },
-      {
-        "q": "Can we split pay into allowances to lower insurance?",
-        "a": "It is risky. The 2024 Social Insurance Law includes salary allowances and regular, stable supplements in the contribution base; under-contribution can lead to back payments and fines."
+        "a": "Wages, overtime, night work and every deduction (Art. 95(3)). Adding days, allowances and PIT is good practice."
       }
     ]
   }

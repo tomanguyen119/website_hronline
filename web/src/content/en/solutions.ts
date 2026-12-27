@@ -1,5 +1,6 @@
 import type { SolutionKey } from '../../i18n/routes';
 import type { SolutionContent } from '../types';
+import { solutionStory } from './solutionStory';
 
 /** English edition of the 23 HROnline module pages. Same structure as ../vi/solutions.ts. */
 export const solutions: Record<SolutionKey, SolutionContent> = {
@@ -1171,3 +1172,6 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     ],
   },
 };
+
+// v3: the page story (pains, process, capabilities, connections, FAQ, hero and card copy) overrides the v2 texts.
+for (const k of Object.keys(solutionStory) as SolutionKey[]) Object.assign(solutions[k], solutionStory[k]);

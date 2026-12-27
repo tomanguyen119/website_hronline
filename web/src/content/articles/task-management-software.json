@@ -1,7 +1,7 @@
 {
   "key": "task-management-software",
   "published": "2026-08-29",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "taskKanban",
   "modules": [
     "tasks"
@@ -9,97 +9,30 @@
   "related": [
     "project-management-kpi",
     "remote-employee-management",
-    "burnout-prevention"
+    "hybrid-work-performance",
+    "burnout-prevention",
+    "kpi-management-process",
+    "employee-offboarding"
   ],
   "vi": {
     "slug": "phan-mem-quan-ly-cong-viec-nhan-vien",
-    "title": "Phần mềm quản lý công việc nhân viên: chức năng và cách áp dụng",
-    "description": "Phần mềm quản lý công việc nhân viên: chức năng cần có, quy tắc giao việc, cân bằng khối lượng, lộ trình triển khai 4 tuần và chỉ số đo hiệu quả.",
+    "title": "Phần mềm quản lý công việc nhân viên: chức năng cần có và cách áp dụng",
+    "description": "Việc trôi trong nhóm chat, không rõ ai chịu trách nhiệm, không thấy ai quá tải. Chức năng cần có, quy tắc giao việc, RACI, lộ trình 6 tuần, chỉ số trễ hạn.",
     "category": "digital",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 6,
+    "readingMinutes": 10,
     "body": [
       {
         "type": "p",
-        "text": "“Việc này ai đang làm?”, “Đến đâu rồi?”, “Sao không ai nhắc?” – nếu những câu hỏi này xuất hiện hằng ngày trong nhóm chat của công ty, có thể doanh nghiệp đang quản lý công việc bằng trí nhớ và tin nhắn. Cách làm này chạy được khi đội ngũ nhỏ, nhưng khi số người và số việc tăng lên, việc bị giao trùng, bị quên, hạn chót trôi qua mà không ai biết, và quản lý mất nhiều thời gian hỏi tiến độ hơn là giải quyết vấn đề."
+        "text": "Trưởng phòng hành chính của một công ty phân phối 200 người có thói quen giao việc qua năm nhóm chat khác nhau. Một sáng thứ hai, giám đốc hỏi về hồ sơ gia hạn giấy phép kho đã giao ba tuần trước. Ba người cùng nghĩ việc đó là của người khác. Tin nhắn giao việc đã bị trôi mất dưới hàng trăm tin nhắn khác. Giấy phép hết hạn đúng tuần đó. Tháng sau, một chuyên viên nghỉ việc, và cùng với cô là toàn bộ lịch sử của 40 đầu việc đang dang dở mà không ai biết đang ở bước nào."
       },
       {
         "type": "p",
-        "text": "Phần mềm quản lý công việc nhân viên giúp mọi việc có người chịu trách nhiệm, có hạn, có trạng thái và có lịch sử trao đổi ở một nơi. Bài viết trình bày các chức năng cần có, quy tắc giao việc hiệu quả, lộ trình triển khai và các chỉ số để biết phần mềm đang thực sự giúp đội ngũ làm việc tốt hơn."
+        "text": "Phần mềm quản lý công việc không giải quyết được mọi vấn đề quản lý, nhưng nó giải quyết được ba điểm đau cụ thể: việc bị trôi, trách nhiệm mơ hồ và không ai nhìn thấy khối lượng công việc. Bài viết liệt kê các chức năng cần có, quy tắc giao việc để công cụ thực sự hiệu quả, cách phân vai theo RACI, lộ trình áp dụng sáu tuần, chỉ số đo và những lý do khiến nhân viên quay lại nhóm chat."
       },
       {
         "type": "h2",
-        "text": "Dấu hiệu doanh nghiệp cần phần mềm quản lý công việc"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Việc được giao qua nhiều kênh: lời nói, email, nhóm chat, sổ tay; không có danh sách tổng hợp.",
-          "Không rõ ai chịu trách nhiệm chính khi nhiều người cùng tham gia một việc.",
-          "Báo cáo tuần mất nhiều giờ tổng hợp mà vẫn thiếu thông tin.",
-          "Một số người luôn quá tải trong khi người khác còn thời gian.",
-          "Khi nhân viên nghỉ việc, không ai biết họ đang dở dang những việc gì."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Chức năng cần có của phần mềm quản lý công việc"
-      },
-      {
-        "type": "h3",
-        "text": "Giao việc rõ vai trò"
-      },
-      {
-        "type": "p",
-        "text": "Mỗi việc có người chịu trách nhiệm chính, người thực hiện, người phối hợp, người theo dõi và người nghiệm thu nếu cần. Giao được cho một người, nhiều người hoặc cả phòng ban; chia việc con và checklist."
-      },
-      {
-        "type": "h3",
-        "text": "Hạn chót, ưu tiên và phụ thuộc"
-      },
-      {
-        "type": "p",
-        "text": "Đặt ngày bắt đầu, hạn hoàn thành, mức ưu tiên; khai báo việc này phụ thuộc việc khác, khi việc trước trễ thì hệ thống đề xuất dời lịch các việc sau."
-      },
-      {
-        "type": "h3",
-        "text": "Nhiều chế độ xem trên cùng dữ liệu"
-      },
-      {
-        "type": "p",
-        "text": "Danh sách cho người thích chi tiết, Kanban cho nhóm làm theo quy trình, Gantt cho dự án có tiến độ, lịch cho việc theo ngày, và Workload để xem tải của từng người."
-      },
-      {
-        "type": "h3",
-        "text": "Trao đổi ngay trên công việc"
-      },
-      {
-        "type": "p",
-        "text": "Bình luận, nhắc tên đồng nghiệp, đính kèm tệp, lịch sử thay đổi. Mọi trao đổi gắn với việc, không thất lạc trong nhóm chat."
-      },
-      {
-        "type": "h3",
-        "text": "Việc lặp lại và quy trình"
-      },
-      {
-        "type": "p",
-        "text": "Việc định kỳ (báo cáo tháng, kiểm kê quý) tự tạo theo lịch; công việc theo quy trình có các bước, thời hạn từng bước (SLA)."
-      },
-      {
-        "type": "h3",
-        "text": "Nhắc nhở và tự động hóa"
-      },
-      {
-        "type": "p",
-        "text": "Nhắc trước hạn, cảnh báo quá hạn, tự giao việc khi có sự kiện (ví dụ nhân viên mới vào làm thì tạo checklist hội nhập)."
-      },
-      {
-        "type": "h3",
-        "text": "Báo cáo và bàn giao"
-      },
-      {
-        "type": "p",
-        "text": "Báo cáo theo người, phòng ban, dự án; khi nhân viên nghỉ việc, danh sách việc đang dở được bàn giao cho người khác mà không mất lịch sử."
+        "text": "Quản lý công việc bằng tin nhắn và bằng phần mềm"
       },
       {
         "type": "figure",
@@ -132,27 +65,185 @@
         }
       },
       {
-        "type": "h2",
-        "text": "Quy tắc giao việc hiệu quả"
+        "type": "p",
+        "text": "Nhóm chat là công cụ trao đổi nhanh rất tốt, nhưng là công cụ quản lý công việc rất tệ. Mỗi tin nhắn giao việc là một “việc ngầm”: không có trạng thái, không có hạn được nhắc, không có người chịu trách nhiệm được ghi nhận, và biến mất khi người giữ điện thoại rời công ty."
       },
       {
-        "type": "ol",
-        "items": [
-          "Mỗi việc chỉ có một người chịu trách nhiệm chính, dù nhiều người cùng làm.",
-          "Tên việc bắt đầu bằng động từ và kết quả cụ thể: “Gửi báo giá cho khách hàng X”, không phải “Khách hàng X”.",
-          "Có hạn chót thật; việc không có hạn sẽ luôn bị đẩy xuống cuối.",
-          "Mô tả tiêu chí hoàn thành: thế nào là xong, ai nghiệm thu.",
-          "Việc lớn hơn 2–3 ngày nên chia nhỏ để theo dõi được tiến độ.",
-          "Trước khi giao, xem Workload của người nhận."
+        "type": "h2",
+        "text": "Chức năng cần có của phần mềm quản lý công việc"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm chức năng",
+          "Chi tiết",
+          "Vì sao cần"
+        ],
+        "rows": [
+          [
+            "Thẻ công việc",
+            "Tiêu đề, mô tả, người chịu trách nhiệm, người phối hợp, hạn, mức ưu tiên, tệp đính kèm",
+            "Mỗi việc có một nơi duy nhất, có lịch sử"
+          ],
+          [
+            "Trạng thái và quy trình",
+            "Cần làm, đang làm, chờ duyệt, hoàn thành; tùy chỉnh theo bộ phận",
+            "Biết việc đang ở đâu mà không phải hỏi"
+          ],
+          [
+            "Nhiều cách xem",
+            "Danh sách, bảng Kanban, lịch, biểu đồ Gantt",
+            "Mỗi vai trò có góc nhìn phù hợp"
+          ],
+          [
+            "Việc lặp lại",
+            "Tạo tự động theo chu kỳ: báo cáo tuần, kiểm kê tháng, gia hạn năm",
+            "Không quên việc định kỳ như gia hạn giấy phép"
+          ],
+          [
+            "Nhắc hạn và cảnh báo",
+            "Nhắc trước hạn, báo quá hạn cho người giao",
+            "Phát hiện trễ trước khi quá muộn"
+          ],
+          [
+            "Khối lượng theo người",
+            "Số việc đang mở, việc quá hạn theo từng người",
+            "Phân bổ lại trước khi quá tải"
+          ],
+          [
+            "Bình luận trong việc",
+            "Trao đổi gắn với từng việc",
+            "Thông tin không bị trôi sang nhóm chat"
+          ],
+          [
+            "Báo cáo",
+            "Tỷ lệ đúng hạn, việc quá hạn theo bộ phận, theo người",
+            "Đánh giá dựa trên dữ liệu"
+          ],
+          [
+            "Ứng dụng di động",
+            "Cập nhật trạng thái, nhận việc trên điện thoại",
+            "Cho người làm hiện trường, làm từ xa"
+          ],
+          [
+            "Phân quyền",
+            "Ai xem, ai sửa việc của bộ phận nào",
+            "Bảo mật thông tin nội bộ"
+          ],
+          [
+            "Liên kết với nhân sự",
+            "Gắn với hồ sơ nhân viên, mục tiêu KPI, báo cáo tuần",
+            "Kết quả công việc làm bằng chứng đánh giá"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Ví dụ: đo hiệu quả sau 3 tháng áp dụng"
+        "text": "Quy tắc giao việc để công cụ thực sự hiệu quả"
       },
       {
         "type": "p",
-        "text": "Giả định phòng hành chính – nhân sự 8 người. Trước khi áp dụng, ghi nhận trong một tháng: 120 việc được giao, 30 việc trễ hạn (25%), trưởng phòng mất khoảng 5 giờ mỗi tuần hỏi tiến độ và tổng hợp báo cáo. Sau 3 tháng dùng phần mềm với quy tắc giao việc ở trên: 130 việc, 13 việc trễ hạn (10%), thời gian tổng hợp báo cáo còn khoảng 1 giờ mỗi tuần nhờ báo cáo có sẵn. Con số cụ thể tùy doanh nghiệp, nhưng nên đo trước và sau để đánh giá đúng."
+        "text": "Một phần mềm tốt với quy tắc giao việc mơ hồ vẫn cho ra kết quả mơ hồ. Năm quy tắc tối thiểu:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Một việc chỉ có một người chịu trách nhiệm chính, kể cả khi nhiều người phối hợp.",
+          "Mỗi việc có hạn cụ thể theo ngày, không dùng “sớm nhất có thể”.",
+          "Mô tả có tiêu chí hoàn thành: thế nào là “xong”, ai nghiệm thu.",
+          "Việc lớn hơn 3 ngày làm việc được chia thành các việc con.",
+          "Mọi trao đổi về việc nằm trong bình luận của thẻ việc, không nằm trong nhóm chat."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Mẫu một thẻ việc đúng chuẩn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiêu đề: Gia hạn giấy phép kho Bình Dương năm 2027.",
+          "Người chịu trách nhiệm: chuyên viên hành chính A. Người phối hợp: kế toán B (phí, hóa đơn).",
+          "Hạn: 15/01, nhắc trước 7 ngày và 2 ngày.",
+          "Tiêu chí hoàn thành: đã nộp hồ sơ, có biên nhận, tải bản scan biên nhận lên thẻ việc.",
+          "Người nghiệm thu: trưởng phòng hành chính.",
+          "Việc lặp lại: tự tạo lại vào tháng 12 năm sau."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân vai theo RACI"
+      },
+      {
+        "type": "p",
+        "text": "Với các việc liên phòng ban, mô hình RACI giúp tránh tình huống “ba người nghĩ là việc của người khác”."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vai trò",
+          "Ý nghĩa",
+          "Số người trên mỗi việc"
+        ],
+        "rows": [
+          [
+            "R – Thực hiện",
+            "Người trực tiếp làm",
+            "Một hoặc vài người"
+          ],
+          [
+            "A – Chịu trách nhiệm cuối",
+            "Người chịu trách nhiệm kết quả, nghiệm thu",
+            "Đúng một người"
+          ],
+          [
+            "C – Tham vấn",
+            "Người cần được hỏi ý kiến trước khi làm",
+            "Tùy việc"
+          ],
+          [
+            "I – Được thông báo",
+            "Người cần biết kết quả",
+            "Tùy việc"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ quy trình tuyển nhân viên kho: trưởng kho là A cho mô tả công việc, HR là R cho đăng tuyển và sàng lọc, kế toán là C cho ngân sách lương, giám đốc vận hành là I khi có người nhận việc."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình áp dụng trong 6 tuần"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tuần 1: Chọn bộ phận thí điểm và quy tắc",
+            "text": "Chọn một bộ phận nhiều việc liên phòng ban như hành chính, marketing. Ban hành năm quy tắc giao việc, mẫu thẻ việc."
+          },
+          {
+            "title": "Tuần 2: Đưa toàn bộ việc đang mở lên hệ thống",
+            "text": "Trưởng bộ phận cùng nhóm liệt kê mọi việc đang dang dở trong chat, email, sổ tay; mỗi việc một thẻ, có người và hạn."
+          },
+          {
+            "title": "Tuần 3: Tạo việc lặp lại và quy trình trạng thái",
+            "text": "Báo cáo định kỳ, gia hạn, kiểm kê được tạo tự động. Thống nhất các trạng thái của bộ phận."
+          },
+          {
+            "title": "Tuần 4: Họp nhóm trên bảng việc",
+            "text": "Họp đầu tuần mở bảng Kanban thay vì hỏi từng người; không nhận việc giao qua chat."
+          },
+          {
+            "title": "Tuần 5: Đo và điều chỉnh",
+            "text": "Xem tỷ lệ đúng hạn, việc quá hạn, khối lượng theo người; sửa quy tắc chưa phù hợp."
+          },
+          {
+            "title": "Tuần 6: Mở rộng sang bộ phận tiếp theo",
+            "text": "Người dùng tốt nhất của bộ phận thí điểm hướng dẫn bộ phận mới."
+          }
+        ]
       },
       {
         "type": "figure",
@@ -179,139 +270,184 @@
         }
       },
       {
-        "type": "h2",
-        "text": "Họp nhóm hằng tuần dựa trên bảng công việc"
-      },
-      {
         "type": "p",
-        "text": "Một buổi họp tuần 20–30 phút trên màn hình công việc hiệu quả hơn nhiều so với vòng báo cáo miệng. Gợi ý trình tự:"
+        "text": "Ví dụ trong biểu đồ: tỷ lệ việc trễ hạn giảm từ 25% xuống 10% sau ba tháng là một mức cải thiện có thể kỳ vọng khi quy tắc được tuân thủ, nhưng doanh nghiệp cần tự đo trên dữ liệu của mình."
       },
       {
-        "type": "ol",
-        "items": [
-          "Xem các việc quá hạn: nguyên nhân, cần ai hỗ trợ, hạn mới.",
-          "Xem các việc đến hạn trong tuần: có rủi ro trễ không.",
-          "Xem Workload: ai đang quá tải, ai còn trống để chia lại việc.",
-          "Thống nhất ba ưu tiên của nhóm trong tuần."
+        "type": "h2",
+        "text": "Chỉ số đo hiệu quả"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Cách dùng"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ việc đúng hạn",
+            "Số việc hoàn thành đúng hạn ÷ Số việc đến hạn trong kỳ",
+            "So sánh giữa bộ phận, theo dõi xu hướng"
+          ],
+          [
+            "Tỷ lệ việc trễ hạn",
+            "Số việc quá hạn chưa xong ÷ Số việc đến hạn",
+            "Cảnh báo hằng tuần"
+          ],
+          [
+            "Khối lượng theo người",
+            "Số việc đang mở ÷ Người",
+            "Phát hiện quá tải"
+          ],
+          [
+            "Thời gian hoàn thành trung bình",
+            "Tổng (ngày hoàn thành − ngày tạo) ÷ Số việc",
+            "Phát hiện điểm nghẽn"
+          ],
+          [
+            "Tỷ lệ việc có tiêu chí hoàn thành",
+            "Số thẻ có tiêu chí ÷ Tổng số thẻ",
+            "Chất lượng giao việc"
+          ]
         ]
       },
       {
         "type": "p",
-        "text": "Những vấn đề cần thảo luận sâu được tạo thành việc riêng có người chịu trách nhiệm, thay vì kéo dài cuộc họp."
+        "text": "Ví dụ: bộ phận hành chính có 80 việc đến hạn trong tháng, 68 việc xong đúng hạn, tỷ lệ 85%. Trung bình 7 việc mở/người, nhưng một chuyên viên có 19 việc, trong đó 6 việc quá hạn. Trưởng phòng chuyển 5 việc cho người khác và hoãn 3 việc ưu tiên thấp. Không có dữ liệu này, chuyên viên đó sẽ là người tiếp theo nghỉ việc vì quá tải."
       },
       {
         "type": "h2",
-        "text": "Lộ trình triển khai 4 tuần"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Tuần 1: chọn một phòng ban thí điểm, thống nhất quy tắc giao việc, trạng thái công việc, mẫu việc lặp lại.",
-          "Tuần 2: chuyển toàn bộ việc đang mở của phòng thí điểm vào phần mềm; quy định giao việc mới chỉ qua phần mềm.",
-          "Tuần 3: họp nhóm hằng tuần dùng màn hình Kanban hoặc danh sách thay cho báo cáo miệng.",
-          "Tuần 4: xem báo cáo, điều chỉnh quy tắc, mở rộng sang phòng ban khác."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Chỉ số theo dõi"
+        "text": "Dùng dữ liệu công việc cho đánh giá và quản trị nhân sự"
       },
       {
         "type": "ul",
         "items": [
-          "Tỷ lệ việc hoàn thành đúng hạn theo người, phòng ban.",
-          "Số việc quá hạn đang mở.",
-          "Thời gian trung bình hoàn thành theo loại việc.",
-          "Số việc đang mở trên mỗi người (tải công việc).",
-          "Tỷ lệ việc có người chịu trách nhiệm và hạn chót rõ ràng."
+          "Kết quả công việc trên hệ thống là bằng chứng khách quan cho đánh giá cuối kỳ, giảm thiên lệch do trí nhớ.",
+          "Khi nhân viên nghỉ việc, toàn bộ việc dang dở được chuyển cho người khác với đầy đủ lịch sử, bình luận, tệp đính kèm.",
+          "Khối lượng việc kéo dài vượt công suất là tín hiệu để xem lại định biên hoặc phân công, trước khi chuyển thành làm thêm giờ liên tục."
         ]
       },
       {
+        "type": "callout",
+        "tone": "law",
+        "title": "Dữ liệu công việc làm căn cứ đánh giá phải có quy chế",
+        "text": "Nếu doanh nghiệp dùng tỷ lệ hoàn thành công việc để đánh giá nhân viên “thường xuyên không hoàn thành công việc”, tiêu chí phải nằm trong quy chế đánh giá mức độ hoàn thành công việc đã ban hành (BLLĐ 2019 Điều 36 khoản 1 điểm a). Việc theo dõi công việc trên hệ thống cũng cần được thông báo cho nhân viên như một hoạt động xử lý dữ liệu, phù hợp Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15."
+      },
+      {
         "type": "h2",
-        "text": "Sai lầm khi áp dụng"
+        "text": "Câu hỏi khi chọn phần mềm"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi ký hợp đồng, hãy cho chính bộ phận thí điểm dùng thử hai tuần với việc thật và trả lời các câu hỏi sau:"
       },
       {
         "type": "ul",
         "items": [
-          "Vẫn giao việc qua nhóm chat song song, phần mềm thành nơi “ghi lại cho có”.",
-          "Tạo quá nhiều trạng thái, nhãn, trường bắt buộc, khiến nhân viên ngại dùng.",
-          "Dùng bộ đếm giờ trong phần mềm để chấm công hoặc giám sát từng phút, gây mất niềm tin.",
-          "Quản lý không dùng, chỉ yêu cầu nhân viên dùng."
+          "Tạo một thẻ việc đầy đủ trên điện thoại mất bao lâu? Nếu quá một phút, nhân viên hiện trường sẽ không dùng.",
+          "Có tạo được việc lặp lại theo tuần, tháng, năm và tự nhắc trước hạn không?",
+          "Quản lý có nhìn thấy khối lượng việc của từng người trên một màn hình không?",
+          "Khi một người nghỉ việc, chuyển toàn bộ việc đang mở cho người khác mất mấy bước?",
+          "Dữ liệu công việc có gắn với hồ sơ nhân viên, mục tiêu KPI, báo cáo tuần không, hay là một hệ thống riêng phải nhập lại?",
+          "Phân quyền có cho phép bộ phận nhân sự, tài chính giữ việc nhạy cảm chỉ trong nhóm mình không?",
+          "Xuất được báo cáo đúng hạn theo người, theo bộ phận cho buổi đánh giá cuối kỳ không?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Một công cụ đẹp nhưng tách rời dữ liệu nhân sự sẽ tạo thêm một nơi phải nhập liệu. Ưu tiên công cụ mà kết quả công việc có thể đi thẳng vào đánh giá và báo cáo nhân sự."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao nhân viên quay lại nhóm chat?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nguyên nhân",
+          "Dấu hiệu",
+          "Cách xử lý"
+        ],
+        "rows": [
+          [
+            "Quản lý vẫn giao việc qua chat",
+            "Thẻ việc được tạo sau khi đã làm xong",
+            "Quản lý cam kết không giao việc ngoài hệ thống"
+          ],
+          [
+            "Tạo thẻ việc mất quá nhiều thời gian",
+            "Thẻ thiếu thông tin, chỉ có tiêu đề",
+            "Mẫu thẻ ngắn, tạo nhanh từ điện thoại"
+          ],
+          [
+            "Quá nhiều trạng thái, quy trình phức tạp",
+            "Việc nằm ở “đang làm” mãi",
+            "Tối đa 4–5 trạng thái"
+          ],
+          [
+            "Không ai xem báo cáo",
+            "Nhân viên thấy cập nhật là vô ích",
+            "Họp tuần trên bảng việc, ghi nhận người cập nhật tốt"
+          ],
+          [
+            "Dùng hệ thống để “bắt lỗi”",
+            "Nhân viên giấu việc trễ",
+            "Dùng dữ liệu để hỗ trợ, phân bổ lại trước"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Quản lý công việc trên HrOnline 2.0"
+        "text": "Làm việc này trên HrOnline"
       },
       {
         "type": "p",
-        "text": "Phân hệ Công việc & dự án của HrOnline 2.0 dùng một nguồn dữ liệu cho mọi chế độ xem: Danh sách, Kanban, Gantt, Lịch và Workload (tính cả ca làm, nghỉ phép từ phân hệ nhân sự). Công việc có việc con, checklist, năm vai trò, việc lặp lại, phụ thuộc có đề xuất dời lịch, bình luận nhắc tên, tệp đính kèm, “Việc của tôi”, quy trình có SLA, tự động hóa khi – nếu – thì, dashboard và báo cáo xuất Excel, PDF. Khi nhân viên nghỉ việc, công việc được bàn giao chứ không bị xóa. Bộ đếm giờ trong công việc không dùng để tính công."
+        "text": "HrOnline có phân hệ quản lý công việc với thẻ việc, người chịu trách nhiệm, người phối hợp, hạn, việc lặp lại, nhiều cách xem và báo cáo đúng hạn theo người và bộ phận; nhân viên cập nhật trên ứng dụng di động. Phân hệ báo cáo tuần và KPI/đánh giá dùng chung dữ liệu nhân viên, nên kết quả công việc có thể làm bằng chứng khi đánh giá. Khi nhân viên nghỉ việc, việc dang dở được chuyển giao kèm lịch sử. Quy tắc giao việc do doanh nghiệp tự ban hành."
       }
     ],
     "faq": [
       {
+        "q": "Doanh nghiệp nhỏ có cần phần mềm quản lý công việc không?",
+        "a": "Từ khoảng 10–15 người có nhiều việc liên phòng ban, phần mềm giúp tránh việc bị trôi và thấy rõ khối lượng theo người. Quan trọng hơn công cụ là quy tắc giao việc."
+      },
+      {
         "q": "Phần mềm quản lý công việc khác phần mềm quản lý dự án thế nào?",
-        "a": "Quản lý công việc tập trung vào việc hằng ngày của từng người và nhóm; quản lý dự án thêm giai đoạn, mốc, ngân sách, rủi ro. Nhiều phần mềm kết hợp cả hai trên cùng dữ liệu."
+        "a": "Quản lý công việc tập trung vào việc hằng ngày, việc lặp lại, khối lượng theo người; quản lý dự án thêm kế hoạch, ngân sách, mốc, chỉ số tiến độ và chi phí."
       },
       {
-        "q": "Nhân viên có ngại dùng phần mềm không?",
-        "a": "Thường có lúc đầu. Giữ quy tắc đơn giản, quản lý dùng trước và thay báo cáo miệng bằng màn hình công việc giúp việc áp dụng nhanh hơn."
+        "q": "Làm sao để nhân viên chịu dùng phần mềm?",
+        "a": "Quản lý không giao việc ngoài hệ thống, mẫu thẻ ngắn, ít trạng thái, họp tuần trên bảng việc và dùng dữ liệu để hỗ trợ thay vì bắt lỗi."
       },
       {
-        "q": "Có nên dùng phần mềm công việc để giám sát thời gian làm việc?",
-        "a": "Không nên dùng để giám sát từng phút. Hãy đo kết quả: việc đúng hạn, chất lượng đầu ra, tải công việc hợp lý."
+        "q": "Có dùng dữ liệu công việc để đánh giá nhân viên được không?",
+        "a": "Được, nếu tiêu chí nằm trong quy chế đánh giá đã ban hành và nhân viên được thông báo về việc theo dõi công việc trên hệ thống."
       },
       {
-        "q": "Bao lâu thì thấy hiệu quả?",
-        "a": "Thường sau 1–3 tháng nếu mọi việc mới đều được giao qua phần mềm và có họp nhóm dựa trên dữ liệu công việc."
+        "q": "Khi nhân viên nghỉ việc thì xử lý việc dang dở thế nào?",
+        "a": "Chuyển các việc đang mở cho người tiếp nhận ngay trên hệ thống, giữ nguyên lịch sử, bình luận và tệp, đưa vào biên bản bàn giao công việc."
       }
     ]
   },
   "en": {
     "slug": "task-management-software",
-    "title": "Employee task management software: features and adoption",
-    "description": "Task software for assigning work, tracking progress and balancing workload: key features, assignment rules, a rollout plan and metrics to measure impact.",
+    "title": "Employee task management software: features you need and how to adopt it",
+    "description": "Tasks lost in chat, unclear ownership, invisible overload. Features you need, delegation rules, RACI roles, a six-week rollout and late-task metrics.",
     "category": "digital",
     "author": "HROnline Team",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "body": [
       {
         "type": "p",
-        "text": "“Who's on this?”, “Where are we?”, “Why did nobody remind me?” – if these questions appear daily in company chat groups, work is probably being managed through memory and messages. That works for small teams, but as people and tasks multiply, work gets duplicated or forgotten, deadlines pass unnoticed and managers spend more time chasing status than solving problems."
+        "text": "The admin manager of a 200-person distributor hands out work across five different chat groups. One Monday the director asks about the warehouse licence renewal assigned three weeks earlier. Three people each assumed it was someone else's job. The original message has scrolled away under hundreds of others, and the licence expires that week. The following month a specialist resigns, taking with her the history of 40 open tasks that nobody can trace."
       },
       {
         "type": "p",
-        "text": "Task management software gives every task an owner, a deadline, a status and a discussion history in one place. This article covers the features you need, rules for assigning work, a rollout plan and metrics that show whether the tool is really helping."
+        "text": "Task software does not fix every management problem. It does fix three specific ones: tasks that drift, unclear ownership and invisible workload."
       },
       {
         "type": "h2",
-        "text": "Signs you need task management software"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Work is assigned through many channels – verbal, email, chat, notebooks – with no consolidated list.",
-          "Nobody knows who is primarily responsible when several people are involved.",
-          "Weekly reports take hours and still miss information.",
-          "Some people are always overloaded while others have spare capacity.",
-          "When someone resigns, nobody knows what they left unfinished."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Features to look for"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Clear roles per task: accountable owner, doers, collaborators, followers and approver where needed; assign to one person, several or a whole department; subtasks and checklists.",
-          "Deadlines, priorities and dependencies: start and due dates, priority, and dependencies with rescheduling proposals when a predecessor slips.",
-          "Several views on the same data: list, Kanban, Gantt, calendar and a Workload view of each person's load.",
-          "Discussion on the task: comments, mentions, attachments and change history, so nothing gets lost in chat.",
-          "Recurring tasks and processes: periodic tasks created on schedule; process-based work with steps and per-step SLAs.",
-          "Reminders and automation: pre-deadline reminders, overdue alerts, tasks created by events (e.g. an onboarding checklist when someone joins).",
-          "Reports and handover: reports by person, department and project; open tasks handed over when someone leaves, with history intact."
-        ]
+        "text": "Chat vs task software"
       },
       {
         "type": "figure",
@@ -344,27 +480,177 @@
         }
       },
       {
-        "type": "h2",
-        "text": "Rules for assigning work"
+        "type": "p",
+        "text": "Chat is great for quick talk and terrible for managing work. Every task given in chat is hidden work: it has no status, no reminder and no recorded owner, and it disappears when the phone owner leaves."
       },
       {
-        "type": "ol",
-        "items": [
-          "One accountable owner per task, even when many contribute.",
-          "Start task names with a verb and a concrete outcome: “Send quote to client X”, not “Client X”.",
-          "Set a real deadline; tasks without one always sink to the bottom.",
-          "Describe the definition of done and who accepts it.",
-          "Break anything longer than 2–3 days into smaller tasks.",
-          "Check the assignee's workload before assigning."
+        "type": "h2",
+        "text": "Features you need"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Detail",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Task cards",
+            "Title, description, owner, collaborators, deadline, priority, files",
+            "One place per task, with history"
+          ],
+          [
+            "Status flow",
+            "To do, in progress, awaiting approval, done; customisable",
+            "Know where work is without asking"
+          ],
+          [
+            "Several views",
+            "List, Kanban, calendar, Gantt",
+            "The right view per role"
+          ],
+          [
+            "Recurring tasks",
+            "Weekly reports, monthly stock counts, yearly renewals",
+            "Never miss routine work"
+          ],
+          [
+            "Reminders",
+            "Before the deadline and when overdue",
+            "Catch delays early"
+          ],
+          [
+            "Workload by person",
+            "Open and overdue tasks per person",
+            "Rebalance before overload"
+          ],
+          [
+            "In-task comments",
+            "Discussion attached to the task",
+            "Nothing lost to chat"
+          ],
+          [
+            "Reports",
+            "On-time rate, overdue by unit and person",
+            "Data-based reviews"
+          ],
+          [
+            "Mobile app",
+            "Update status on the go",
+            "For field and remote staff"
+          ],
+          [
+            "Permissions",
+            "Who sees and edits which team's tasks",
+            "Confidentiality"
+          ],
+          [
+            "HR links",
+            "Employee records, KPI goals, weekly reports",
+            "Work results as review evidence"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Example: measuring impact after three months"
+        "text": "Delegation rules"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "One accountable owner per task.",
+          "A specific date, never \"ASAP\".",
+          "A definition of done and who accepts it.",
+          "Split anything longer than three working days.",
+          "Discussion stays in task comments, not chat."
+        ]
       },
       {
         "type": "p",
-        "text": "Assume an eight-person admin and HR team. In the month before adoption: 120 tasks assigned, 30 late (25%), and the manager spends about five hours a week chasing status and compiling reports. After three months with the software and the rules above: 130 tasks, 13 late (10%), and reporting takes about one hour a week thanks to ready-made reports. Your numbers will differ; measure before and after."
+        "text": "A model card:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Task: renew the Binh Duong warehouse licence for 2027.",
+          "Owner: admin specialist A. Collaborator: accountant B, for fees and invoices.",
+          "Deadline: 15 January, with reminders 7 and 2 days before.",
+          "Done means: the file is submitted and the receipt is scanned and attached.",
+          "Accepted by: the admin manager.",
+          "Recurs: every December."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "RACI for cross-team work"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Meaning",
+          "Per task"
+        ],
+        "rows": [
+          [
+            "R – Responsible",
+            "Does the work",
+            "One or a few"
+          ],
+          [
+            "A – Accountable",
+            "Owns the result and accepts it",
+            "Exactly one"
+          ],
+          [
+            "C – Consulted",
+            "Asked before work starts",
+            "As needed"
+          ],
+          [
+            "I – Informed",
+            "Told the result",
+            "As needed"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Example, hiring a warehouse worker: the warehouse head is A for the job description, HR is R for posting and screening, finance is C on the pay budget, and the operations director is I on the hire."
+      },
+      {
+        "type": "h2",
+        "text": "A six-week rollout"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Week 1: pick a pilot team and rules",
+            "text": "A team with lots of cross-team work. Issue the five rules and the card template."
+          },
+          {
+            "title": "Week 2: move all open work into the system",
+            "text": "Every unfinished task from chat, email and notebooks becomes a card with an owner and a deadline."
+          },
+          {
+            "title": "Week 3: recurring tasks and statuses",
+            "text": "Automate routine work and agree the statuses."
+          },
+          {
+            "title": "Week 4: run meetings on the board",
+            "text": "Monday meetings use the Kanban board, and nobody accepts tasks given in chat."
+          },
+          {
+            "title": "Week 5: measure and adjust",
+            "text": "On-time rate, overdue tasks, workload."
+          },
+          {
+            "title": "Week 6: extend",
+            "text": "The pilot's best users coach the next team."
+          }
+        ]
       },
       {
         "type": "figure",
@@ -391,91 +677,158 @@
         }
       },
       {
-        "type": "h2",
-        "text": "Weekly team meetings on the task board"
-      },
-      {
         "type": "p",
-        "text": "A 20–30 minute weekly meeting on the task board beats a round of verbal updates. A suggested agenda:"
+        "text": "The chart shows a hypothetical fall from 25% to 10% late tasks after three months. Measure on your own data."
       },
       {
-        "type": "ol",
-        "items": [
-          "Overdue tasks: cause, who can help, new deadline.",
-          "Tasks due this week: any risk of slipping?",
-          "Workload: who is overloaded and who has capacity to take work.",
-          "Agree the team's three priorities for the week."
+        "type": "h2",
+        "text": "Metrics"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Use"
+        ],
+        "rows": [
+          [
+            "On-time rate",
+            "Done on time ÷ due",
+            "Compare teams and trends"
+          ],
+          [
+            "Late rate",
+            "Overdue and open ÷ due",
+            "Weekly warning"
+          ],
+          [
+            "Workload",
+            "Open tasks ÷ person",
+            "Spot overload"
+          ],
+          [
+            "Average cycle time",
+            "Sum of (done − created) ÷ tasks",
+            "Find bottlenecks"
+          ],
+          [
+            "Cards with a definition of done",
+            "With criteria ÷ all",
+            "Delegation quality"
+          ]
         ]
       },
       {
         "type": "p",
-        "text": "Issues needing deeper discussion become separate tasks with an owner instead of extending the meeting."
+        "text": "Example: 68 of 80 tasks on time (85%). The average load is 7 open tasks, but one specialist has 19, six of them overdue. The manager reassigns five and defers three low-priority tasks. Without this data, that specialist would be the next to resign from overload."
       },
       {
         "type": "h2",
-        "text": "A four-week rollout"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Week 1: pick a pilot department; agree assignment rules, task statuses and recurring-task templates.",
-          "Week 2: move all the pilot team's open tasks into the software; new work is assigned only there.",
-          "Week 3: run weekly team meetings from the Kanban or list view instead of verbal updates.",
-          "Week 4: review reports, refine the rules and extend to other departments."
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Metrics to track"
+        "text": "Using task data in HR"
       },
       {
         "type": "ul",
         "items": [
-          "On-time completion by person and department.",
-          "Open overdue tasks.",
-          "Average completion time by task type.",
-          "Open tasks per person (workload).",
-          "Share of tasks with a clear owner and deadline."
+          "Results recorded in the system are objective review evidence, reducing memory bias.",
+          "On exit, open work is reassigned with its full history, comments and files.",
+          "Sustained over-capacity is a signal to revisit headcount before it turns into constant overtime."
         ]
       },
       {
+        "type": "callout",
+        "tone": "law",
+        "title": "Task data used in reviews needs written rules",
+        "text": "If you use completion rates to find that someone is \"regularly failing to complete work\", the criteria must be in your evaluation rules (Labour Code Art. 36(1)(a)). Tell employees that work tracking is a form of data processing under Law 91/2025/QH15."
+      },
+      {
         "type": "h2",
-        "text": "Adoption mistakes"
+        "text": "Questions when choosing a tool"
+      },
+      {
+        "type": "p",
+        "text": "Let the pilot team use it for two weeks on real work, then answer:"
       },
       {
         "type": "ul",
         "items": [
-          "Still assigning work in chat in parallel, so the software becomes a box-ticking log.",
-          "Too many statuses, labels and mandatory fields.",
-          "Using task timers to track attendance or monitor every minute, destroying trust.",
-          "Managers not using the tool themselves while requiring staff to."
+          "How long does a full card take on a phone? Field staff will not bother if it takes more than a minute.",
+          "Can it create recurring tasks with reminders?",
+          "Can managers see each person's workload on one screen?",
+          "How many steps does it take to move a leaver's open tasks?",
+          "Is task data linked to employee records, KPIs and weekly reports, or is it a separate system you re-key into?",
+          "Can HR and finance keep sensitive tasks inside their own team?",
+          "Can you export on-time reports by person and team for reviews?"
         ]
       },
       {
         "type": "h2",
-        "text": "Task management in HrOnline 2.0"
+        "text": "Why staff drift back to chat"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cause",
+          "Sign",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Managers still assign in chat",
+            "Cards created after the work is done",
+            "Managers commit to the system"
+          ],
+          [
+            "Cards take too long",
+            "Title-only cards",
+            "Short templates, quick mobile entry"
+          ],
+          [
+            "Too many statuses",
+            "Tasks stuck \"in progress\"",
+            "At most 4–5 statuses"
+          ],
+          [
+            "Nobody reads the reports",
+            "Updating feels pointless",
+            "Weekly meetings on the board"
+          ],
+          [
+            "The system is used to catch people out",
+            "People hide delays",
+            "Use the data to help and rebalance"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
       },
       {
         "type": "p",
-        "text": "HrOnline 2.0's Tasks & Projects module uses one data source for every view – List, Kanban, Gantt, Calendar and Workload (taking shifts and leave from HR into account). Tasks support subtasks, checklists, five roles, recurrence, dependencies with rescheduling proposals, mentions, attachments, a “My tasks” page, processes with SLAs, when-if-then automation, dashboards and Excel or PDF reports. When an employee leaves, tasks are handed over rather than deleted, and task timers are never used for attendance."
+        "text": "HrOnline's task module provides cards with owners, collaborators, deadlines, recurring tasks, several views and on-time reports by person and team. Staff update tasks on the mobile app. Weekly reports and the KPI and performance module share employee data, so work results can serve as review evidence. On exit, open tasks transfer with their history. You set the delegation rules."
       }
     ],
     "faq": [
       {
-        "q": "How is task management different from project management software?",
-        "a": "Task management focuses on daily work of individuals and teams; project management adds phases, milestones, budgets and risks. Many tools combine both on the same data."
+        "q": "Does a small company need task software?",
+        "a": "From about 10–15 people with cross-team work, it stops tasks drifting and shows workload. The rules matter more than the tool."
       },
       {
-        "q": "Will employees resist using it?",
-        "a": "Often at first. Simple rules, managers going first and replacing verbal updates with the task board speed up adoption."
+        "q": "How is task management different from project management?",
+        "a": "Task management covers daily and recurring work and workload per person. Project management adds plans, budgets, milestones, and schedule and cost metrics."
       },
       {
-        "q": "Should task software be used to monitor working time?",
-        "a": "Not minute by minute. Measure outcomes: on-time delivery, output quality and reasonable workload."
+        "q": "How do we get staff to use it?",
+        "a": "Managers assign only in the system, cards stay short, statuses stay few, meetings run on the board, and data is used to help."
       },
       {
-        "q": "How soon will we see results?",
-        "a": "Usually within one to three months, provided all new work goes through the software and team meetings use the task data."
+        "q": "Can task data be used in reviews?",
+        "a": "Yes, if the criteria are in your published evaluation rules and staff have been told about the tracking."
+      },
+      {
+        "q": "What happens to open tasks when someone leaves?",
+        "a": "Reassign them in the system with their history and record them in the handover record."
       }
     ]
   }

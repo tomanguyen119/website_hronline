@@ -38,3 +38,5 @@ export interface PlanContent {
 }
 /** A comparison cell: included, not included, or delivered as a service. */
 export type Cell = boolean | 'service';
+/** A group of rows in a plan comparison table (e.g. "People and time"). */
+export interface CompareGroup { group: string; rows: { label: string; plans: Cell[] }[] }

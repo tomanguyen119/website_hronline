@@ -1,0 +1,1379 @@
+{
+  "key": "performance-system-guide",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "cover": "kpiOverview",
+  "modules": [
+    "performance",
+    "analytics"
+  ],
+  "related": [
+    "kpi-guide",
+    "okr-guide",
+    "kpi-management-process",
+    "linking-performance-and-pay",
+    "year-end-kpi-evaluation"
+  ],
+  "vi": {
+    "slug": "cam-nang-xay-dung-he-thong-kpi-okr-tung-buoc",
+    "title": "Cẩm nang xây dựng hệ thống quản trị hiệu suất KPI và OKR từng bước",
+    "description": "Cẩm nang xây dựng hệ thống KPI và OKR: từ chiến lược đến cá nhân, chọn KPI hay OKR, công thức chấm điểm, nhịp check-in, hiệu chỉnh, gắn với thưởng và lộ trình 90 ngày.",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 16,
+    "body": [
+      {
+        "type": "p",
+        "text": "Năm nào cũng vậy: tháng 1 ban giám đốc giao chỉ tiêu, các phòng ban điền vào file KPI, rồi file nằm yên đến tháng 12. Cuối năm, mọi người cùng chấm điểm trong một tuần, kết quả hầu hết đều đạt “khá” hoặc “tốt”, trong khi doanh nghiệp không đạt mục tiêu doanh thu. Nhân viên giỏi thấy mình được thưởng gần bằng người làm cầm chừng; quản lý thấy KPI là thủ tục giấy tờ; HR thấy mình là người đi đòi file. Vấn đề không nằm ở KPI hay OKR, mà ở việc doanh nghiệp có công cụ đo lường nhưng chưa có một hệ thống quản trị hiệu suất."
+      },
+      {
+        "type": "p",
+        "text": "Cẩm nang này không giải thích lại KPI là gì hay OKR là gì, những nội dung đó đã có trong các bài hướng dẫn riêng. Thay vào đó, cẩm nang tập trung vào câu hỏi khó hơn: làm sao ghép KPI, OKR, nhịp trao đổi, hiệu chỉnh và chính sách thưởng thành một hệ thống vận hành được cho doanh nghiệp vừa và nhỏ. Bạn sẽ có quy trình 8 bước, công thức chấm điểm với ví dụ bằng số, mẫu nhịp vận hành, cách gắn với lương thưởng đúng luật và lộ trình triển khai 90 ngày."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Hệ thống tốt trả lời được ba câu hỏi",
+        "text": "Mỗi nhân viên có biết tuần này điều gì quan trọng nhất không? Quản lý có biết đội của mình đang lệch mục tiêu ở đâu trước khi quá muộn không? Người làm tốt có nhận được ghi nhận khác biệt rõ ràng không? Nếu câu trả lời là không, hãy bắt đầu từ chương 1."
+      },
+      {
+        "type": "h2",
+        "text": "1. Bốn thành phần của một hệ thống quản trị hiệu suất"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Câu hỏi",
+          "Công cụ"
+        ],
+        "rows": [
+          [
+            "Mục tiêu",
+            "Chúng ta cần đạt điều gì, đo bằng gì?",
+            "Bản đồ chiến lược, KPI, OKR"
+          ],
+          [
+            "Nhịp theo dõi",
+            "Chúng ta đang ở đâu so với mục tiêu?",
+            "Check-in tuần, review tháng, review quý"
+          ],
+          [
+            "Đánh giá",
+            "Mỗi người đã đóng góp ra sao?",
+            "Chấm điểm KPI, chấm OKR, đánh giá năng lực, hiệu chỉnh"
+          ],
+          [
+            "Hệ quả",
+            "Kết quả dẫn đến điều gì?",
+            "Thưởng, tăng lương, phát triển, kế hoạch cải thiện"
+          ]
+        ],
+        "caption": "Bốn thành phần và câu hỏi mỗi thành phần trả lời"
+      },
+      {
+        "type": "p",
+        "text": "Hầu hết doanh nghiệp làm tốt thành phần thứ nhất và bỏ trống thành phần thứ hai. Không có nhịp theo dõi, mục tiêu chỉ được nhìn lại vào cuối kỳ, khi không còn thời gian điều chỉnh. Không có thành phần thứ tư, nhân viên không có lý do để quan tâm đến ba thành phần còn lại."
+      },
+      {
+        "type": "h2",
+        "text": "2. KPI hay OKR: chọn theo bản chất công việc"
+      },
+      {
+        "type": "p",
+        "text": "KPI và OKR không thay thế nhau. KPI đo hiệu suất của hoạt động đang vận hành, ổn định, lặp lại; OKR dùng để tạo thay đổi, đạt bước tiến mới. Một doanh nghiệp thường cần cả hai."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "KPI",
+          "OKR"
+        ],
+        "rows": [
+          [
+            "Bản chất mục tiêu",
+            "Duy trì, tối ưu hoạt động thường xuyên",
+            "Thay đổi, đột phá, dự án mới"
+          ],
+          [
+            "Mức mục tiêu",
+            "Thực tế, có thể đạt 100%",
+            "Thách thức, đạt 70% đã là tốt"
+          ],
+          [
+            "Chu kỳ",
+            "Tháng, quý, năm",
+            "Thường là quý"
+          ],
+          [
+            "Gắn với thưởng",
+            "Thường gắn trực tiếp",
+            "Nên tách khỏi công thức thưởng trực tiếp"
+          ],
+          [
+            "Ví dụ",
+            "Tỷ lệ giao hàng đúng hạn, doanh số, tỷ lệ lỗi",
+            "Ra mắt kênh bán hàng mới, giảm một nửa thời gian tuyển"
+          ]
+        ],
+        "caption": "Khi nào dùng KPI, khi nào dùng OKR"
+      },
+      {
+        "type": "p",
+        "text": "Mô hình phổ biến cho SME: KPI cho vận hành và đánh giá hằng kỳ, OKR cho 2–3 ưu tiên thay đổi mỗi quý ở cấp công ty và phòng ban. Nhân viên có bộ KPI cá nhân, đồng thời tham gia một số kết quả then chốt của OKR phòng ban."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Dùng OKR để tính thưởng trực tiếp",
+        "text": "Khi OKR được nhân thẳng vào tiền thưởng, mọi người sẽ đặt mục tiêu an toàn, và OKR biến thành KPI đổi tên. Nếu muốn ghi nhận đóng góp vào OKR, hãy đưa vào phần đánh giá định tính hoặc năng lực, không dùng điểm OKR làm hệ số thưởng."
+      },
+      {
+        "type": "h2",
+        "text": "3. Quy trình xây dựng hệ thống 8 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Làm rõ chiến lược năm",
+            "text": "Ban giám đốc thống nhất 3–5 mục tiêu chiến lược, mỗi mục tiêu có thước đo và mức cần đạt."
+          },
+          {
+            "title": "Phân bổ xuống phòng ban",
+            "text": "Mỗi phòng ban xác định mình đóng góp vào mục tiêu nào, bằng chỉ số nào; tránh để phòng ban nào không gắn với mục tiêu chung."
+          },
+          {
+            "title": "Chọn KPI và OKR",
+            "text": "Phòng ban chọn 4–7 KPI vận hành và 1–3 OKR thay đổi cho quý; cá nhân có 3–6 KPI."
+          },
+          {
+            "title": "Định nghĩa từng chỉ số",
+            "text": "Công thức, nguồn dữ liệu, tần suất đo, người chịu trách nhiệm, chiều tốt (càng cao càng tốt hay càng thấp càng tốt), mức sàn và mức trần."
+          },
+          {
+            "title": "Đặt trọng số và chỉ tiêu",
+            "text": "Trọng số theo mức quan trọng; chỉ tiêu dựa trên dữ liệu kỳ trước và mục tiêu chiến lược."
+          },
+          {
+            "title": "Thiết lập nhịp vận hành",
+            "text": "Check-in tuần, review tháng, review quý, đánh giá năm; lịch cố định."
+          },
+          {
+            "title": "Ban hành quy chế",
+            "text": "Quy chế đánh giá và quy chế thưởng, tham khảo ý kiến tổ chức đại diện người lao động, công bố công khai."
+          },
+          {
+            "title": "Chạy thử và điều chỉnh",
+            "text": "Chạy thử một quý ở 1–2 phòng ban, sửa định nghĩa chỉ số, rồi mở rộng."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mẫu bảng KPI cá nhân (Excel) trong thư viện Biểu mẫu nhân sự có sẵn các cột định nghĩa chỉ số, trọng số, chỉ tiêu và kết quả."
+      },
+      {
+        "type": "h2",
+        "text": "4. Định nghĩa chỉ số: thẻ chỉ số chuẩn"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi KPI nên có một thẻ chỉ số. Thẻ chỉ số giúp mọi người hiểu giống nhau và tránh tranh cãi cuối kỳ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thuộc tính",
+          "Nội dung"
+        ],
+        "rows": [
+          [
+            "Tên chỉ số",
+            "Tỷ lệ đơn giao đúng hạn"
+          ],
+          [
+            "Công thức",
+            "Số đơn giao đúng hạn / tổng số đơn giao trong kỳ × 100%"
+          ],
+          [
+            "Nguồn dữ liệu",
+            "Hệ thống quản lý giao vận, xuất báo cáo ngày 1 hằng tháng"
+          ],
+          [
+            "Tần suất",
+            "Theo dõi tuần, chấm điểm tháng"
+          ],
+          [
+            "Chiều tốt",
+            "Càng cao càng tốt"
+          ],
+          [
+            "Chỉ tiêu",
+            "95%"
+          ],
+          [
+            "Mức sàn",
+            "Dưới 85% tính 0 điểm"
+          ],
+          [
+            "Mức trần",
+            "Tối đa tính 110%"
+          ],
+          [
+            "Người chịu trách nhiệm",
+            "Trưởng bộ phận giao vận"
+          ]
+        ],
+        "caption": "Ví dụ thẻ chỉ số: tỷ lệ giao hàng đúng hạn"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chỉ số càng thấp càng tốt cần công thức riêng",
+        "text": "Với các chỉ số như tỷ lệ lỗi, số khiếu nại, chi phí trên doanh thu, tỷ lệ hoàn thành được tính bằng chỉ tiêu chia kết quả thực tế. Ví dụ chỉ tiêu tỷ lệ khiếu nại tối đa 2%, thực tế 2,5%, tỷ lệ hoàn thành bằng 2 / 2,5 = 80%."
+      },
+      {
+        "type": "h2",
+        "text": "5. Ví dụ phân bổ từ mục tiêu công ty xuống phòng ban"
+      },
+      {
+        "type": "p",
+        "text": "Giả sử mục tiêu chiến lược năm của một doanh nghiệp phân phối là “tăng doanh thu 20% mà không tăng tỷ lệ chi phí vận hành”. Bảng dưới đây minh họa cách mỗi phòng ban chuyển mục tiêu đó thành KPI và OKR của mình. Các con số là giả định để minh họa."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phòng ban",
+          "KPI vận hành",
+          "OKR quý",
+          "Liên kết với mục tiêu công ty"
+        ],
+        "rows": [
+          [
+            "Kinh doanh",
+            "Doanh số, số khách hàng mới, tỷ lệ thu hồi công nợ đúng hạn",
+            "Mở kênh bán hàng trực tuyến cho khách doanh nghiệp",
+            "Trực tiếp tạo doanh thu"
+          ],
+          [
+            "Chăm sóc khách hàng",
+            "Thời gian phản hồi, tỷ lệ khiếu nại, tỷ lệ khách mua lại",
+            "Giảm một nửa thời gian xử lý khiếu nại",
+            "Giữ khách, tăng doanh thu lặp lại"
+          ],
+          [
+            "Kho vận",
+            "Tỷ lệ giao đúng hạn, chi phí giao hàng trên đơn, tỷ lệ sai sót",
+            "Chuẩn hóa quy trình nhận hàng tại hai kho mới",
+            "Kiểm soát chi phí khi doanh thu tăng"
+          ],
+          [
+            "Tài chính",
+            "Thời gian chốt sổ tháng, tỷ lệ chi phí vận hành trên doanh thu",
+            "Tự động hóa đối soát công nợ",
+            "Đo lường và kiểm soát chi phí"
+          ],
+          [
+            "Nhân sự",
+            "Thời gian tuyển, tỷ lệ qua thử việc, tỷ lệ nghỉ việc 6 tháng",
+            "Rút ngắn thời gian hội nhập nhân viên kinh doanh mới",
+            "Đủ người, đúng năng lực cho tăng trưởng"
+          ]
+        ],
+        "caption": "Phân bổ mục tiêu chiến lược xuống phòng ban (ví dụ)"
+      },
+      {
+        "type": "p",
+        "text": "Điểm mấu chốt là mỗi phòng ban thấy rõ mình đóng góp vào mục tiêu chung qua đường nào. Phòng nào không tìm được liên kết, hoặc bộ KPI chỉ đo hoạt động nội bộ không liên quan đến kết quả, cần được xem lại trước khi chốt."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đừng sao chép KPI mẫu nguyên xi",
+        "text": "KPI mẫu giúp có ý tưởng, nhưng chỉ số phù hợp phụ thuộc vào chiến lược, dữ liệu sẵn có và giai đoạn phát triển của doanh nghiệp. Một chỉ số không đo được từ dữ liệu hiện có nên được thay hoặc lên kế hoạch thu thập dữ liệu trước."
+      },
+      {
+        "type": "h2",
+        "text": "6. Công thức chấm điểm và ví dụ"
+      },
+      {
+        "type": "h3",
+        "text": "6.1. Chấm điểm KPI có trọng số"
+      },
+      {
+        "type": "p",
+        "text": "Điểm tổng = tổng của (tỷ lệ hoàn thành từng KPI sau khi áp sàn và trần × trọng số). Ví dụ một nhân viên kinh doanh có ba KPI:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Trọng số",
+          "Chỉ tiêu",
+          "Thực tế",
+          "Tỷ lệ hoàn thành",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Doanh số",
+            "40%",
+            "2,0 tỷ đồng",
+            "2,2 tỷ đồng",
+            "110%",
+            "44,0"
+          ],
+          [
+            "Tỷ lệ thu hồi công nợ đúng hạn",
+            "30%",
+            "95%",
+            "90%",
+            "94,7%",
+            "28,4"
+          ],
+          [
+            "Tỷ lệ khiếu nại của khách hàng (càng thấp càng tốt)",
+            "30%",
+            "Tối đa 2%",
+            "2,5%",
+            "80%",
+            "24,0"
+          ],
+          [
+            "Tổng",
+            "100%",
+            "–",
+            "–",
+            "–",
+            "96,4"
+          ]
+        ],
+        "caption": "Ví dụ chấm điểm KPI quý của nhân viên S"
+      },
+      {
+        "type": "p",
+        "text": "Điểm 96,4% có thể quy đổi sang xếp loại theo bảng của doanh nghiệp, ví dụ từ 110% trở lên là A, từ 95% đến dưới 110% là B, từ 80% đến dưới 95% là C, dưới 80% là D. Nhân viên S xếp loại B."
+      },
+      {
+        "type": "h3",
+        "text": "6.2. Chấm điểm OKR"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi kết quả then chốt chấm từ 0 đến 1,0 theo mức hoàn thành. Ví dụ mục tiêu “Mở kênh bán hàng trực tuyến cho khách doanh nghiệp” có ba kết quả then chốt đạt lần lượt 0,7; 0,5 và 1,0; điểm mục tiêu là trung bình (0,7 + 0,5 + 1,0) / 3 = 0,73. Với OKR, mức 0,6–0,7 thường được xem là đạt tốt vì mục tiêu đặt ở mức thách thức."
+      },
+      {
+        "type": "h3",
+        "text": "6.3. Kết hợp với đánh giá năng lực"
+      },
+      {
+        "type": "p",
+        "text": "Kết quả công việc chỉ trả lời “đạt được gì”, chưa trả lời “làm thế nào”. Nhiều doanh nghiệp dùng tỷ trọng 70% kết quả KPI và 30% đánh giá năng lực, hành vi theo khung năng lực. Tỷ trọng này nên được ghi trong quy chế và giữ ổn định ít nhất một năm. Phần năng lực nên dùng thang hành vi có mô tả cụ thể cho từng mức, ví dụ mức 3 là “tự hoàn thành công việc đúng quy trình”, mức 5 là “cải tiến quy trình và hướng dẫn được người khác”, để tránh chấm theo cảm tính hoặc theo mức độ thân quen."
+      },
+      {
+        "type": "h2",
+        "text": "7. Nhịp vận hành: phần quyết định hệ thống sống hay chết"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhịp",
+          "Thời lượng",
+          "Người tham gia",
+          "Nội dung"
+        ],
+        "rows": [
+          [
+            "Check-in tuần",
+            "15–30 phút",
+            "Quản lý và từng nhân viên hoặc cả đội",
+            "Tiến độ, trở ngại, ưu tiên tuần tới"
+          ],
+          [
+            "Review tháng",
+            "60 phút",
+            "Trưởng phòng và đội",
+            "Số liệu KPI tháng, hành động khắc phục"
+          ],
+          [
+            "Review quý",
+            "Nửa ngày",
+            "Ban giám đốc và trưởng phòng",
+            "Chấm điểm KPI quý, chấm OKR, đặt OKR quý mới"
+          ],
+          [
+            "Hiệu chỉnh",
+            "2–3 giờ mỗi phòng",
+            "Trưởng phòng, cấp trên, HR",
+            "So sánh mức đánh giá giữa các đội"
+          ],
+          [
+            "Đánh giá năm",
+            "1–2 tuần",
+            "Toàn doanh nghiệp",
+            "Tổng hợp 4 quý, năng lực, kế hoạch phát triển"
+          ]
+        ],
+        "caption": "Lịch vận hành mẫu cho một năm"
+      },
+      {
+        "type": "p",
+        "text": "Check-in tuần là phần hay bị bỏ nhất vì có vẻ tốn thời gian. Thực tế, 15 phút mỗi tuần thay thế cho hàng giờ tranh luận cuối kỳ, vì không có điều bất ngờ nào khi chấm điểm. Một quy tắc đơn giản: không có buổi đánh giá cuối kỳ nào được có thông tin mà nhân viên nghe lần đầu."
+      },
+      {
+        "type": "h3",
+        "text": "Hiệu chỉnh kết quả đánh giá"
+      },
+      {
+        "type": "p",
+        "text": "Hiệu chỉnh là buổi các quản lý cùng xem kết quả đánh giá của các đội để đảm bảo cùng một mức “B” ở phòng này tương đương với “B” ở phòng khác. Doanh nghiệp có thể dùng phân bổ tham khảo (ví dụ khoảng 10–20% xếp loại A) để làm điểm bắt đầu thảo luận, nhưng không nên áp cứng; mục tiêu là công bằng dựa trên bằng chứng, không phải lấp đủ tỷ lệ."
+      },
+      {
+        "type": "h3",
+        "text": "Báo cáo hiệu suất cần có gì"
+      },
+      {
+        "type": "p",
+        "text": "Một báo cáo hiệu suất hữu ích cho buổi review tháng không cần nhiều biểu đồ. Ba phần là đủ: bảng KPI của phòng với kết quả tháng, lũy kế và chỉ tiêu, tô màu theo mức đạt; danh sách ba chỉ số lệch nhiều nhất kèm nguyên nhân và hành động; tiến độ các kết quả then chốt của OKR quý. Nếu dữ liệu phải tổng hợp thủ công mất hơn một ngày, đó là dấu hiệu cần đơn giản hóa bộ chỉ số hoặc tự động hóa việc thu thập dữ liệu. Quản lý nên nhận báo cáo trước buổi họp ít nhất một ngày để thời gian họp dành cho thảo luận hành động, không phải đọc số."
+      },
+      {
+        "type": "h2",
+        "text": "8. Gắn kết quả với lương thưởng đúng luật"
+      },
+      {
+        "type": "h3",
+        "text": "8.1. Thưởng theo kết quả"
+      },
+      {
+        "type": "p",
+        "text": "BLLĐ 2019 Điều 104 quy định thưởng là số tiền hoặc tài sản hoặc hình thức khác mà người sử dụng lao động thưởng căn cứ vào kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có)."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: chia quỹ thưởng theo lương và xếp loại"
+      },
+      {
+        "type": "p",
+        "text": "Một phòng có quỹ thưởng quý 94.000.000 đồng, chia theo điểm = lương tháng × hệ số xếp loại (A = 1,2; B = 1,0; C = 0,8; D = 0)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Lương tháng",
+          "Xếp loại",
+          "Điểm",
+          "Thưởng"
+        ],
+        "rows": [
+          [
+            "T",
+            "20.000.000",
+            "A (1,2)",
+            "24.000.000",
+            "48.000.000"
+          ],
+          [
+            "U",
+            "15.000.000",
+            "B (1,0)",
+            "15.000.000",
+            "30.000.000"
+          ],
+          [
+            "V",
+            "10.000.000",
+            "C (0,8)",
+            "8.000.000",
+            "16.000.000"
+          ],
+          [
+            "Tổng",
+            "–",
+            "–",
+            "47.000.000",
+            "94.000.000"
+          ]
+        ],
+        "caption": "Ví dụ chia quỹ thưởng quý"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi nhân viên nhận thưởng = quỹ × điểm của mình / tổng điểm. Ví dụ T nhận 94.000.000 × 24 / 47 = 48.000.000 đồng. Tiền thưởng là thu nhập chịu thuế TNCN, tính vào tháng chi trả, và không tính vào tiền lương đóng BHXH khi là khoản thưởng theo kết quả không cố định."
+      },
+      {
+        "type": "h3",
+        "text": "8.2. Tăng lương và lộ trình"
+      },
+      {
+        "type": "p",
+        "text": "Kết quả đánh giá năm thường là căn cứ nâng bậc lương. Thang bảng lương và quy chế nâng lương do doanh nghiệp xây dựng, tham khảo ý kiến tổ chức đại diện người lao động và công bố trước khi thực hiện (BLLĐ 2019 Điều 93). Hình thức kỷ luật “kéo dài thời hạn nâng lương” (Điều 124) chỉ có ý nghĩa khi doanh nghiệp có chu kỳ nâng lương rõ ràng."
+      },
+      {
+        "type": "h3",
+        "text": "8.3. Khi kết quả kém kéo dài"
+      },
+      {
+        "type": "p",
+        "text": "BLLĐ 2019 Điều 36 khoản 1 điểm a cho phép người sử dụng lao động đơn phương chấm dứt hợp đồng khi người lao động thường xuyên không hoàn thành công việc theo hợp đồng, được xác định theo tiêu chí đánh giá mức độ hoàn thành công việc trong quy chế của doanh nghiệp. Quy chế này do doanh nghiệp ban hành nhưng phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có). Đây là lý do hệ thống KPI cần được ban hành thành quy chế chính thức, không chỉ là file Excel nội bộ. Trước khi đi đến chấm dứt, nên có kế hoạch cải thiện hiệu suất với mục tiêu, thời hạn và hỗ trợ cụ thể."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Mức độ chắc chắn",
+        "text": "Các nội dung về thưởng (Điều 104), thang bảng lương (Điều 93) và căn cứ chấm dứt do không hoàn thành công việc (Điều 36) là quy định ổn định của BLLĐ 2019. Cách xác định “thường xuyên không hoàn thành công việc” trong từng vụ việc phụ thuộc vào quy chế cụ thể và thực tiễn giải quyết tranh chấp; hãy tham vấn pháp lý trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "9. Vai trò của từng bên trong hệ thống"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vai trò",
+          "Trách nhiệm chính",
+          "Kỹ năng cần có"
+        ],
+        "rows": [
+          [
+            "Ban giám đốc",
+            "Đặt mục tiêu chiến lược, phê duyệt chỉ tiêu, chủ trì review quý",
+            "Truyền đạt ưu tiên rõ ràng"
+          ],
+          [
+            "Quản lý trực tiếp",
+            "Giao mục tiêu, check-in hằng tuần, đánh giá, phản hồi, đề xuất xếp loại",
+            "Đặt mục tiêu, phản hồi, huấn luyện"
+          ],
+          [
+            "Nhân viên",
+            "Cập nhật tiến độ, nêu trở ngại sớm, tự đánh giá có bằng chứng",
+            "Tự quản lý, minh bạch thông tin"
+          ],
+          [
+            "HR",
+            "Thiết kế quy trình và quy chế, đào tạo quản lý, điều phối hiệu chỉnh, phân tích dữ liệu",
+            "Thiết kế hệ thống, phân tích, điều phối"
+          ],
+          [
+            "Tài chính",
+            "Cung cấp số liệu, xác định quỹ thưởng",
+            "Dữ liệu chính xác, đúng hạn"
+          ]
+        ],
+        "caption": "Ai làm gì trong quản trị hiệu suất"
+      },
+      {
+        "type": "p",
+        "text": "Trong các vai trò trên, quản lý trực tiếp quyết định hệ thống có hiệu quả hay không. HR nên dành thời gian đào tạo quản lý về cách đặt mục tiêu theo tiêu chí cụ thể, đo lường được, cách tổ chức check-in 15 phút, và cách đưa phản hồi dựa trên hành vi và kết quả thay vì nhận xét về tính cách. Một buổi đào tạo ngắn trước kỳ đánh giá đầu tiên thường cải thiện rõ rệt chất lượng phản hồi."
+      },
+      {
+        "type": "h2",
+        "text": "10. Lộ trình triển khai 90 ngày cho SME"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Giai đoạn",
+          "Thời gian",
+          "Việc chính",
+          "Đầu ra"
+        ],
+        "rows": [
+          [
+            "Chuẩn bị",
+            "Ngày 1–20",
+            "Làm rõ chiến lược, chọn mô hình KPI và OKR, chọn phòng ban thí điểm",
+            "Bản đồ mục tiêu công ty"
+          ],
+          [
+            "Thiết kế",
+            "Ngày 21–45",
+            "Xây thẻ chỉ số, trọng số, chỉ tiêu cho phòng thí điểm; dự thảo quy chế",
+            "Bộ KPI phòng thí điểm, dự thảo quy chế"
+          ],
+          [
+            "Vận hành thử",
+            "Ngày 46–80",
+            "Chạy check-in tuần, review tháng; ghi nhận vướng mắc",
+            "Dữ liệu tháng đầu, danh sách điều chỉnh"
+          ],
+          [
+            "Hoàn thiện",
+            "Ngày 81–90",
+            "Sửa định nghĩa, tham khảo ý kiến, ban hành quy chế, kế hoạch mở rộng",
+            "Quy chế ban hành, lịch mở rộng"
+          ]
+        ],
+        "caption": "Lộ trình 90 ngày"
+      },
+      {
+        "type": "p",
+        "text": "Bắt đầu từ một hoặc hai phòng có dữ liệu sẵn, như kinh doanh, chăm sóc khách hàng hoặc sản xuất, giúp chứng minh giá trị nhanh. Phòng có công việc khó đo như hành chính, pháp chế nên làm sau, khi doanh nghiệp đã có kinh nghiệm định nghĩa chỉ số."
+      },
+      {
+        "type": "h2",
+        "text": "11. Mười lỗi thường gặp"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Quá nhiều KPI cho một người, trên 8 chỉ số khiến không có gì thực sự quan trọng.",
+          "Chỉ số không có công thức và nguồn dữ liệu, cuối kỳ tranh cãi.",
+          "Chỉ tiêu đặt từ trên xuống mà không có dữ liệu kỳ trước.",
+          "Không có mức trần, một chỉ số vượt 300% che lấp các chỉ số khác.",
+          "Dùng điểm OKR làm hệ số thưởng trực tiếp.",
+          "Không có check-in, chỉ nhìn KPI vào cuối năm.",
+          "Không hiệu chỉnh giữa các phòng, mỗi quản lý chấm một kiểu.",
+          "Không ban hành quy chế đánh giá và quy chế thưởng, thiếu tham khảo ý kiến tổ chức đại diện.",
+          "Kết quả đánh giá không dẫn đến hệ quả khác biệt.",
+          "Thay đổi bộ chỉ số liên tục giữa kỳ, không ai còn tin vào hệ thống."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "12. Checklist hệ thống quản trị hiệu suất"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có 3–5 mục tiêu chiến lược năm với thước đo rõ ràng.",
+          "Mỗi phòng ban có KPI vận hành và tối đa 3 OKR quý gắn với mục tiêu chung.",
+          "Mỗi KPI có thẻ chỉ số: công thức, nguồn dữ liệu, tần suất, chiều tốt, sàn, trần, người chịu trách nhiệm.",
+          "Trọng số và chỉ tiêu được thống nhất trước khi kỳ bắt đầu.",
+          "Lịch check-in tuần, review tháng, review quý được cố định.",
+          "Có buổi hiệu chỉnh trước khi chốt kết quả.",
+          "Quy chế đánh giá và quy chế thưởng đã ban hành, công bố, có tham khảo ý kiến.",
+          "Kết quả được gắn với thưởng, tăng lương, phát triển và kế hoạch cải thiện."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. Thực hiện trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Hệ thống hiệu suất cần dữ liệu cập nhật liên tục, không phải file tổng hợp cuối kỳ. Trên HrOnline, module KPI và đánh giá cho phép thiết lập thư viện chỉ số, giao mục tiêu theo phòng ban và cá nhân, ghi nhận kết quả và chấm điểm theo kỳ; module OKR hỗ trợ đặt mục tiêu và check-in; báo cáo cho phép quản lý xem tiến độ của đội; kết quả đánh giá có thể là dữ liệu đầu vào cho tính thưởng trong module tính lương. Cách áp dụng cho từng doanh nghiệp sẽ được trao đổi trong buổi demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đọc tiếp",
+        "text": "Các bài chuyên sâu: hướng dẫn xây dựng KPI cho SME, hướng dẫn triển khai OKR, quy trình quản lý KPI 6 bước, liên kết đánh giá hiệu suất với lương thưởng và đánh giá KPI cuối năm. Thông tin mang tính tham khảo; hãy tham vấn pháp lý khi dùng kết quả đánh giá làm căn cứ chấm dứt hợp đồng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nên dùng KPI hay OKR?",
+        "a": "Thường cần cả hai. KPI đo hiệu suất của hoạt động thường xuyên và có thể gắn trực tiếp với thưởng; OKR dùng cho 2–3 ưu tiên thay đổi mỗi quý, đặt mục tiêu thách thức và không nên dùng làm hệ số thưởng trực tiếp."
+      },
+      {
+        "q": "Mỗi nhân viên nên có bao nhiêu KPI?",
+        "a": "Thông thường 3–6 KPI cá nhân, mỗi KPI có trọng số từ 10% trở lên. Nhiều hơn 8 chỉ số thường làm loãng sự tập trung."
+      },
+      {
+        "q": "Tính tỷ lệ hoàn thành cho chỉ số càng thấp càng tốt thế nào?",
+        "a": "Lấy chỉ tiêu chia kết quả thực tế. Ví dụ chỉ tiêu tỷ lệ khiếu nại tối đa 2%, thực tế 2,5%, tỷ lệ hoàn thành là 2 / 2,5 = 80%."
+      },
+      {
+        "q": "Có cần ban hành quy chế KPI không?",
+        "a": "Nên ban hành. BLLĐ 2019 Điều 104 yêu cầu quy chế thưởng được công bố sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có), và Điều 36 khoản 1 điểm a dựa trên quy chế đánh giá mức độ hoàn thành công việc của doanh nghiệp."
+      },
+      {
+        "q": "Có được chấm dứt hợp đồng vì không đạt KPI không?",
+        "a": "Có thể, nếu người lao động thường xuyên không hoàn thành công việc theo tiêu chí trong quy chế đánh giá đã ban hành có tham khảo ý kiến tổ chức đại diện (BLLĐ 2019 Điều 36 khoản 1 điểm a), kèm thời hạn báo trước. Nên có kế hoạch cải thiện trước và tham vấn pháp lý."
+      },
+      {
+        "q": "Bao lâu nên check-in mục tiêu một lần?",
+        "a": "Check-in ngắn hằng tuần giữa quản lý và nhân viên, review số liệu hằng tháng, chấm điểm và đặt lại OKR hằng quý, tổng hợp đánh giá hằng năm."
+      },
+      {
+        "q": "Tiền thưởng KPI có phải đóng BHXH không?",
+        "a": "Thưởng theo kết quả, không cố định và không được thỏa thuận như một khoản bổ sung trả thường xuyên cùng lương trong hợp đồng thì không tính vào tiền lương đóng BHXH theo Luật BHXH 2024 Điều 31, nhưng là thu nhập chịu thuế TNCN."
+      }
+    ]
+  },
+  "en": {
+    "slug": "building-a-kpi-and-okr-performance-system-step-by-step",
+    "title": "Building a KPI and OKR performance management system step by step",
+    "description": "A guide to building a KPI and OKR system: cascading strategy, choosing KPI or OKR, scoring formulas, check-in cadence, calibration, linking to pay and a 90-day rollout.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Every year it is the same: in January management sets targets, departments fill in KPI files, and the files sit untouched until December. At year end everyone scores in one week, most results come out \"good\" or \"very good\", while the company missed its revenue target. Strong performers see themselves rewarded almost the same as those coasting; managers see KPIs as paperwork; HR sees itself as the person chasing files. The problem is not KPI or OKR but having measurement tools without a performance management system."
+      },
+      {
+        "type": "p",
+        "text": "This guide does not re-explain what KPIs or OKRs are; separate guides cover that. It tackles the harder question: how to combine KPIs, OKRs, conversation cadence, calibration and the bonus policy into a system an SME can actually run. You get an 8-step process, scoring formulas with worked numbers, a cadence template, how to link results to pay lawfully and a 90-day rollout plan."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "A good system answers three questions",
+        "text": "Does every employee know what matters most this week? Do managers know where their team is drifting before it is too late? Do strong performers get clearly different recognition? If not, start at chapter 1."
+      },
+      {
+        "type": "h2",
+        "text": "1. The four components of a performance system"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "Question",
+          "Tools"
+        ],
+        "rows": [
+          [
+            "Goals",
+            "What must we achieve, measured how?",
+            "Strategy map, KPIs, OKRs"
+          ],
+          [
+            "Cadence",
+            "Where are we against the goals?",
+            "Weekly check-ins, monthly and quarterly reviews"
+          ],
+          [
+            "Assessment",
+            "How did each person contribute?",
+            "KPI scoring, OKR scoring, competency review, calibration"
+          ],
+          [
+            "Consequences",
+            "What follows from results?",
+            "Bonuses, raises, development, improvement plans"
+          ]
+        ],
+        "caption": "Four components and the question each answers"
+      },
+      {
+        "type": "p",
+        "text": "Most companies do the first component well and leave the second blank. Without cadence, goals are only revisited at period end, when there is no time to adjust. Without the fourth, employees have no reason to care about the other three."
+      },
+      {
+        "type": "h2",
+        "text": "2. KPI or OKR: choose by the nature of the work"
+      },
+      {
+        "type": "p",
+        "text": "KPIs and OKRs do not replace each other. KPIs measure ongoing, stable, repeated operations; OKRs drive change and step improvements. Most companies need both."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "KPI",
+          "OKR"
+        ],
+        "rows": [
+          [
+            "Nature of goal",
+            "Maintain and optimise regular operations",
+            "Change, breakthroughs, new projects"
+          ],
+          [
+            "Target level",
+            "Realistic, 100% achievable",
+            "Stretching; 70% is good"
+          ],
+          [
+            "Cycle",
+            "Month, quarter, year",
+            "Usually a quarter"
+          ],
+          [
+            "Link to bonus",
+            "Often direct",
+            "Best kept out of the direct bonus formula"
+          ],
+          [
+            "Examples",
+            "On-time delivery, revenue, defect rate",
+            "Launch a new sales channel, halve time to hire"
+          ]
+        ],
+        "caption": "When to use KPIs and when to use OKRs"
+      },
+      {
+        "type": "p",
+        "text": "A common SME model: KPIs for operations and periodic assessment, OKRs for 2–3 change priorities per quarter at company and department level. Employees have personal KPIs and contribute to some key results of departmental OKRs."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Using OKRs to calculate bonuses directly",
+        "text": "When OKR scores multiply straight into bonuses, people set safe goals and OKRs become renamed KPIs. To recognise OKR contributions, use the qualitative or competency part of the review, not the OKR score as a bonus factor."
+      },
+      {
+        "type": "h2",
+        "text": "3. The 8-step build process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Clarify the annual strategy",
+            "text": "Management agrees 3–5 strategic goals, each with a measure and target level."
+          },
+          {
+            "title": "Cascade to departments",
+            "text": "Each department defines which goal it contributes to and with which indicator; no department left unconnected."
+          },
+          {
+            "title": "Choose KPIs and OKRs",
+            "text": "Departments pick 4–7 operating KPIs and 1–3 change OKRs per quarter; individuals have 3–6 KPIs."
+          },
+          {
+            "title": "Define each indicator",
+            "text": "Formula, data source, frequency, owner, direction (higher or lower is better), floor and cap."
+          },
+          {
+            "title": "Set weights and targets",
+            "text": "Weights by importance; targets from last period's data and strategic goals."
+          },
+          {
+            "title": "Set the cadence",
+            "text": "Weekly check-ins, monthly reviews, quarterly reviews, annual review, on a fixed calendar."
+          },
+          {
+            "title": "Issue the policies",
+            "text": "Evaluation and bonus policies, consulting the employee representative, published openly."
+          },
+          {
+            "title": "Pilot and adjust",
+            "text": "Pilot for a quarter in 1–2 departments, refine definitions, then scale."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Individual KPI template (Excel) in the HR templates library has columns for indicator definitions, weights, targets and results."
+      },
+      {
+        "type": "h2",
+        "text": "4. Defining indicators: the indicator card"
+      },
+      {
+        "type": "p",
+        "text": "Every KPI should have an indicator card so everyone understands it the same way and period-end disputes are avoided."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Attribute",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Name",
+            "On-time delivery rate"
+          ],
+          [
+            "Formula",
+            "Orders delivered on time / total orders delivered in the period × 100%"
+          ],
+          [
+            "Data source",
+            "Logistics system, report exported on the 1st of each month"
+          ],
+          [
+            "Frequency",
+            "Tracked weekly, scored monthly"
+          ],
+          [
+            "Direction",
+            "Higher is better"
+          ],
+          [
+            "Target",
+            "95%"
+          ],
+          [
+            "Floor",
+            "Below 85% scores 0"
+          ],
+          [
+            "Cap",
+            "Counted up to 110%"
+          ],
+          [
+            "Owner",
+            "Head of logistics"
+          ]
+        ],
+        "caption": "Example indicator card: on-time delivery rate"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Lower-is-better indicators need their own formula",
+        "text": "For defect rates, complaints or cost-to-revenue, completion is target divided by actual. For a complaint-rate target of at most 2% and an actual of 2.5%, completion is 2 / 2.5 = 80%."
+      },
+      {
+        "type": "h2",
+        "text": "5. Example: cascading company goals to departments"
+      },
+      {
+        "type": "p",
+        "text": "Suppose a distributor's annual strategic goal is \"grow revenue 20% without raising the operating cost ratio\". The table shows how each department turns it into its own KPIs and OKRs. Figures are hypothetical."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Department",
+          "Operating KPIs",
+          "Quarterly OKR",
+          "Link to company goal"
+        ],
+        "rows": [
+          [
+            "Sales",
+            "Revenue, new customers, on-time debt collection",
+            "Open an online sales channel for business customers",
+            "Directly creates revenue"
+          ],
+          [
+            "Customer service",
+            "Response time, complaint rate, repeat purchase rate",
+            "Halve complaint resolution time",
+            "Retention, repeat revenue"
+          ],
+          [
+            "Warehouse and logistics",
+            "On-time delivery, delivery cost per order, error rate",
+            "Standardise receiving at two new warehouses",
+            "Controls cost as revenue grows"
+          ],
+          [
+            "Finance",
+            "Month-end close time, operating cost to revenue",
+            "Automate receivables reconciliation",
+            "Measures and controls cost"
+          ],
+          [
+            "HR",
+            "Time to hire, probation pass rate, 6-month turnover",
+            "Shorten onboarding for new salespeople",
+            "Right people for growth"
+          ]
+        ],
+        "caption": "Cascading a strategic goal to departments (example)"
+      },
+      {
+        "type": "p",
+        "text": "The key is that every department can see its path to the common goal. Departments with no link, or whose KPIs only measure internal activity unrelated to results, should be reviewed before sign-off."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Do not copy sample KPIs wholesale",
+        "text": "Sample KPIs give ideas, but the right indicators depend on strategy, available data and the company's stage. An indicator that cannot be measured from current data should be replaced, or data collection planned first."
+      },
+      {
+        "type": "h2",
+        "text": "6. Scoring formulas and examples"
+      },
+      {
+        "type": "h3",
+        "text": "6.1. Weighted KPI scoring"
+      },
+      {
+        "type": "p",
+        "text": "Total score = sum of (each KPI's completion after floor and cap × weight). Example for a salesperson with three KPIs:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Weight",
+          "Target",
+          "Actual",
+          "Completion",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "Revenue",
+            "40%",
+            "VND 2.0 billion",
+            "VND 2.2 billion",
+            "110%",
+            "44.0"
+          ],
+          [
+            "On-time debt collection",
+            "30%",
+            "95%",
+            "90%",
+            "94.7%",
+            "28.4"
+          ],
+          [
+            "Customer complaint rate (lower is better)",
+            "30%",
+            "At most 2%",
+            "2.5%",
+            "80%",
+            "24.0"
+          ],
+          [
+            "Total",
+            "100%",
+            "–",
+            "–",
+            "–",
+            "96.4"
+          ]
+        ],
+        "caption": "Example quarterly KPI scoring for employee S"
+      },
+      {
+        "type": "p",
+        "text": "96.4% converts to a rating on the company's scale, e.g. 110% and above is A, 95% to below 110% is B, 80% to below 95% is C, below 80% is D. Employee S is rated B."
+      },
+      {
+        "type": "h3",
+        "text": "6.2. OKR scoring"
+      },
+      {
+        "type": "p",
+        "text": "Each key result is scored 0 to 1.0 by completion. For the objective \"Open an online sales channel for business customers\" with three key results at 0.7, 0.5 and 1.0, the objective scores (0.7 + 0.5 + 1.0) / 3 = 0.73. For OKRs, 0.6–0.7 is usually considered good because goals are stretching."
+      },
+      {
+        "type": "h3",
+        "text": "6.3. Combining with competency assessment"
+      },
+      {
+        "type": "p",
+        "text": "Results answer \"what was achieved\", not \"how\". Many companies weight KPI results 70% and competency or behaviour 30% under a competency framework. Write the weighting into the policy and keep it stable for at least a year. Use a behavioural scale with specific descriptions per level, e.g. level 3 \"completes work correctly to procedure\", level 5 \"improves the procedure and coaches others\", to avoid scoring by gut feel or familiarity."
+      },
+      {
+        "type": "h2",
+        "text": "7. Cadence: what keeps the system alive"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rhythm",
+          "Duration",
+          "Participants",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Weekly check-in",
+            "15–30 minutes",
+            "Manager with each employee or the team",
+            "Progress, blockers, next week's priorities"
+          ],
+          [
+            "Monthly review",
+            "60 minutes",
+            "Department head and team",
+            "Monthly KPI data, corrective actions"
+          ],
+          [
+            "Quarterly review",
+            "Half a day",
+            "Management and department heads",
+            "Quarterly KPI and OKR scoring, new OKRs"
+          ],
+          [
+            "Calibration",
+            "2–3 hours per department",
+            "Department head, their manager, HR",
+            "Compare ratings across teams"
+          ],
+          [
+            "Annual review",
+            "1–2 weeks",
+            "Whole company",
+            "Four quarters, competencies, development plans"
+          ]
+        ],
+        "caption": "Sample annual cadence"
+      },
+      {
+        "type": "p",
+        "text": "The weekly check-in is the most often dropped because it seems time-consuming. In practice 15 minutes a week replaces hours of period-end argument, because there are no surprises at scoring. A simple rule: no review may contain information the employee hears for the first time."
+      },
+      {
+        "type": "h3",
+        "text": "Calibrating ratings"
+      },
+      {
+        "type": "p",
+        "text": "Calibration is where managers review ratings across teams so a \"B\" in one department equals a \"B\" in another. A reference distribution (e.g. roughly 10–20% rated A) can start the discussion but should not be forced; the goal is evidence-based fairness, not filling quotas."
+      },
+      {
+        "type": "h3",
+        "text": "What a performance report needs"
+      },
+      {
+        "type": "p",
+        "text": "A useful monthly review report needs few charts. Three parts are enough: the department KPI table with monthly, cumulative and target figures, colour-coded by achievement; the three indicators furthest off track with causes and actions; progress on the quarter's key results. If compiling data by hand takes more than a day, simplify the indicator set or automate data collection. Managers should receive the report at least a day before the meeting so meeting time goes to actions, not reading numbers."
+      },
+      {
+        "type": "h2",
+        "text": "8. Linking results to pay lawfully"
+      },
+      {
+        "type": "h3",
+        "text": "8.1. Performance bonuses"
+      },
+      {
+        "type": "p",
+        "text": "Labour Code Article 104 defines a bonus as money, property or another form the employer awards based on business results and job performance; the bonus policy is decided by the employer and published at the workplace after consulting the grassroots employee representative (if any)."
+      },
+      {
+        "type": "h3",
+        "text": "Example: splitting a bonus pool by pay and rating"
+      },
+      {
+        "type": "p",
+        "text": "A department has a quarterly bonus pool of VND 94,000,000, split by points = monthly pay × rating factor (A = 1.2; B = 1.0; C = 0.8; D = 0)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Monthly pay",
+          "Rating",
+          "Points",
+          "Bonus"
+        ],
+        "rows": [
+          [
+            "T",
+            "20,000,000",
+            "A (1.2)",
+            "24,000,000",
+            "48,000,000"
+          ],
+          [
+            "U",
+            "15,000,000",
+            "B (1.0)",
+            "15,000,000",
+            "30,000,000"
+          ],
+          [
+            "V",
+            "10,000,000",
+            "C (0.8)",
+            "8,000,000",
+            "16,000,000"
+          ],
+          [
+            "Total",
+            "–",
+            "–",
+            "47,000,000",
+            "94,000,000"
+          ]
+        ],
+        "caption": "Example quarterly bonus split"
+      },
+      {
+        "type": "p",
+        "text": "Each bonus = pool × own points / total points; T receives 94,000,000 × 24 / 47 = 48,000,000. Bonuses are PIT-taxable in the month paid and, as non-fixed performance bonuses, not part of the insurable salary."
+      },
+      {
+        "type": "h3",
+        "text": "8.2. Pay rises and progression"
+      },
+      {
+        "type": "p",
+        "text": "Annual results usually drive pay-grade progression. The wage scale and raise policy are built by the employer, after consulting the employee representative, and published before use (Labour Code Article 93). The disciplinary form \"extending the pay-rise period\" (Article 124) only means something when raises follow a clear cycle."
+      },
+      {
+        "type": "h3",
+        "text": "8.3. Sustained poor performance"
+      },
+      {
+        "type": "p",
+        "text": "Labour Code Article 36(1)(a) allows the employer to terminate unilaterally when the employee frequently fails to complete work under the contract, as determined by the job-completion criteria in the employer's policy. The policy is issued by the employer after consulting the grassroots employee representative (if any). This is why the KPI system should be issued as a formal policy, not just an internal spreadsheet. Before termination, use an improvement plan with specific goals, timelines and support."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Degree of certainty",
+        "text": "The rules on bonuses (Article 104), wage scales (Article 93) and termination for failing to complete work (Article 36) are stable provisions of the Labour Code 2019. How \"frequently fails to complete work\" is established in a given case depends on the specific policy and dispute practice; take legal advice before relying on it."
+      },
+      {
+        "type": "h2",
+        "text": "9. Roles in the system"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Main responsibilities",
+          "Skills needed"
+        ],
+        "rows": [
+          [
+            "Management",
+            "Set strategic goals, approve targets, chair quarterly reviews",
+            "Communicating priorities clearly"
+          ],
+          [
+            "Line manager",
+            "Assign goals, weekly check-ins, assess, give feedback, propose ratings",
+            "Goal setting, feedback, coaching"
+          ],
+          [
+            "Employee",
+            "Update progress, raise blockers early, self-assess with evidence",
+            "Self-management, transparency"
+          ],
+          [
+            "HR",
+            "Design process and policies, train managers, run calibration, analyse data",
+            "System design, analysis, facilitation"
+          ],
+          [
+            "Finance",
+            "Provide data, set the bonus pool",
+            "Accurate, timely data"
+          ]
+        ],
+        "caption": "Who does what in performance management"
+      },
+      {
+        "type": "p",
+        "text": "Line managers decide whether the system works. HR should train managers to set specific, measurable goals, run 15-minute check-ins and give feedback based on behaviour and results rather than personality. A short session before the first review cycle usually improves feedback quality noticeably."
+      },
+      {
+        "type": "h2",
+        "text": "10. A 90-day rollout for SMEs"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phase",
+          "Days",
+          "Main work",
+          "Output"
+        ],
+        "rows": [
+          [
+            "Prepare",
+            "1–20",
+            "Clarify strategy, choose the KPI and OKR model, pick pilot departments",
+            "Company goal map"
+          ],
+          [
+            "Design",
+            "21–45",
+            "Build indicator cards, weights and targets for pilots; draft the policy",
+            "Pilot KPI set, draft policy"
+          ],
+          [
+            "Pilot",
+            "46–80",
+            "Run weekly check-ins and monthly reviews; log issues",
+            "First month's data, list of fixes"
+          ],
+          [
+            "Finalise",
+            "81–90",
+            "Refine definitions, consult, issue the policy, plan the rollout",
+            "Issued policy, rollout calendar"
+          ]
+        ],
+        "caption": "90-day roadmap"
+      },
+      {
+        "type": "p",
+        "text": "Starting with one or two departments that already have data, such as sales, customer service or production, proves value quickly. Hard-to-measure functions such as administration or legal come later, once the company has experience defining indicators."
+      },
+      {
+        "type": "h2",
+        "text": "11. Ten common mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Too many KPIs per person; more than 8 means nothing really matters.",
+          "Indicators without formulas or data sources, causing period-end disputes.",
+          "Targets set top-down without last period's data.",
+          "No cap, so one indicator at 300% hides all the others.",
+          "Using OKR scores as a direct bonus factor.",
+          "No check-ins; KPIs only looked at year end.",
+          "No calibration across departments; every manager scores differently.",
+          "No issued evaluation and bonus policies, or no consultation with the employee representative.",
+          "Ratings that lead to no different consequences.",
+          "Changing indicators mid-period until nobody trusts the system."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "12. Performance system checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "3–5 annual strategic goals with clear measures.",
+          "Each department has operating KPIs and at most 3 quarterly OKRs linked to company goals.",
+          "Each KPI has an indicator card: formula, data source, frequency, direction, floor, cap, owner.",
+          "Weights and targets agreed before the period starts.",
+          "Fixed calendar for weekly check-ins, monthly and quarterly reviews.",
+          "A calibration session before results are final.",
+          "Evaluation and bonus policies issued, published and consulted on.",
+          "Results linked to bonuses, raises, development and improvement plans."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. Doing it in HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "A performance system needs continuously updated data, not a period-end compilation. In HrOnline, the KPI and review module sets up an indicator library, assigns goals to departments and individuals, records results and scores by period; the OKR module supports goal setting and check-ins; reports let managers see team progress; review results can feed bonus calculation in the payroll module. How it applies to your company is discussed in a demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Read next",
+        "text": "In-depth articles: building KPIs for SMEs, implementing OKRs, the 6-step KPI management process, linking performance to pay and year-end KPI reviews. This guide is for reference; take legal advice before using review results as grounds for termination."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should we use KPIs or OKRs?",
+        "a": "Usually both. KPIs measure regular operations and can link directly to bonuses; OKRs cover 2–3 change priorities each quarter with stretching goals and should not be a direct bonus factor."
+      },
+      {
+        "q": "How many KPIs should an employee have?",
+        "a": "Usually 3–6 personal KPIs, each weighted at least 10%. More than 8 tends to dilute focus."
+      },
+      {
+        "q": "How is completion calculated for lower-is-better indicators?",
+        "a": "Divide the target by the actual. For a complaint-rate target of at most 2% and an actual of 2.5%, completion is 2 / 2.5 = 80%."
+      },
+      {
+        "q": "Do we need a formal KPI policy?",
+        "a": "It is advisable. Labour Code Article 104 requires the bonus policy to be published after consulting the employee representative (if any), and Article 36(1)(a) relies on the employer's job-completion evaluation policy."
+      },
+      {
+        "q": "Can a contract be terminated for missing KPIs?",
+        "a": "Possibly, if the employee frequently fails to complete work under the criteria of an issued evaluation policy consulted with the employee representative (Labour Code Article 36(1)(a)), with the required notice. Use an improvement plan first and take legal advice."
+      },
+      {
+        "q": "How often should goals be checked?",
+        "a": "Short weekly check-ins between manager and employee, monthly data reviews, quarterly scoring and OKR resets, and an annual consolidated review."
+      },
+      {
+        "q": "Are KPI bonuses subject to social insurance?",
+        "a": "Performance bonuses that are not fixed and not agreed in the contract as a regular supplement paid with salary are not part of the insurable salary under SI Law 2024 Article 31, but they are PIT-taxable."
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { Fragment, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { Check, Cloud, Info, KeyRound, Minus, Server, Users, Wrench } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
@@ -60,9 +60,9 @@ function CellMark({ v }: { v: Cell }) {
 }
 
 /** Scrollable, keyboard-focusable table wrapper with a sticky first column (set on the cells). */
-function ScrollTable({ labelledBy, hint, children, minW }: { labelledBy: string; hint: string; children: ReactNode; minW: string }) {
+function ScrollTable({ labelledBy, label, hint, children, minW }: { labelledBy: string; label?: string; hint: string; children: ReactNode; minW: string }) {
   return (
-    <div tabIndex={0} role="region" aria-labelledby={labelledBy} aria-describedby={`${labelledBy}-hint`}
+    <div tabIndex={0} role="region" aria-labelledby={label ? undefined : labelledBy} aria-label={label} aria-describedby={`${labelledBy}-hint`}
       className="relative overflow-x-auto rounded-2xl border border-line bg-white shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2">
       <span id={`${labelledBy}-hint`} className="sr-only">{hint}</span>
       <table className={`w-full ${minW} border-separate border-spacing-0 text-left text-[14.5px]`}>{children}</table>
@@ -88,11 +88,20 @@ function CompareTable({ model }: { model: DeploymentModel }) {
             </tr>
           </thead>
           <tbody>
-            {p.compare[model].map(row => (
-              <tr key={row.label}>
-                <th scope="row" className={`${stickyTh} border-t bg-white px-5 py-3.5 font-medium text-ink`}>{row.label}</th>
-                {row.plans.map((v, i) => <td key={i} className="border-t border-line px-4 py-3.5 text-center">{<CellMark v={v} />}</td>)}
-              </tr>
+            {p.compare[model].map(g => (
+              <Fragment key={g.group}>
+                <tr>
+                  <th scope="colgroup" colSpan={planKeysOf(model).length + 1} className="border-t border-line bg-canvas px-5 py-2.5 text-left text-[12px] font-semibold uppercase tracking-[0.08em] text-accent-800">
+                    <span className="sticky left-5">{g.group}</span>
+                  </th>
+                </tr>
+                {g.rows.map(row => (
+                  <tr key={row.label}>
+                    <th scope="row" className={`${stickyTh} border-t bg-white px-5 py-3.5 font-medium text-ink`}>{row.label}</th>
+                    {row.plans.map((v, i) => <td key={i} className="border-t border-line px-4 py-3.5 text-center">{<CellMark v={v} />}</td>)}
+                  </tr>
+                ))}
+              </Fragment>
             ))}
           </tbody>
         </ScrollTable>
@@ -127,6 +136,34 @@ function LicenceBox() {
   );
 }
 
+/** Hero aside: what every plan includes, so the hero is not an empty half and the plan ladder reads "start here, add modules". */
+function IncludedCard() {
+  const { c } = useLocale();
+  const x = c.pricing.included;
+  return (
+    <div className="relative rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8">
+      <p className="text-eyebrow font-semibold uppercase text-accent-700">{x.eyebrow}</p>
+      <p className="mt-2 text-[20px] font-bold leading-snug text-ink">{x.title}</p>
+      <ul className="mt-5 grid gap-x-5 gap-y-3 sm:grid-cols-2">
+        {x.items.map(it => (
+          <li key={it} className="flex gap-2.5 text-[14.5px] leading-snug text-ink">
+            <span aria-hidden="true" className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-600 text-white"><Check className="h-3 w-3" strokeWidth={3} /></span>{it}
+          </li>
+        ))}
+      </ul>
+      <div className="mt-6 grid grid-cols-2 gap-3 border-t border-line pt-5">
+        {deploymentModels.map(m => { const I = modeIcon[m]; return (
+          <div key={m} className="flex items-center gap-3 rounded-xl bg-canvas px-3 py-2.5">
+            <I className="h-5 w-5 shrink-0 text-brand-600" aria-hidden="true" />
+            <span className="min-w-0"><span className="block text-[14px] font-semibold text-ink">{c.pricing.modes[m].name}</span><span className="block text-[12.5px] leading-snug text-ink-muted">{x.plansCount[m]}</span></span>
+          </div>
+        ); })}
+      </div>
+      <p className="mt-4 text-[13px] leading-relaxed text-ink-muted">{x.note}</p>
+    </div>
+  );
+}
+
 /** On Cloud / On Premise switch: WAI-ARIA tabs (Left/Right/Home/End move and select; panels stay in the HTML for SEO). */
 function useDeploymentTabs() {
   const [model, setModel] = useState<DeploymentModel>('cloud');
@@ -156,7 +193,7 @@ export function Pricing({ page }: { page: PageDef }) {
   const { model, setModel, refs, onKey } = useDeploymentTabs();
   return (
     <>
-      <PageHero trail={trailFor(page, locale)} eyebrow={p.eyebrow} title={p.title} lead={p.lead}>
+      <PageHero trail={trailFor(page, locale)} eyebrow={p.eyebrow} title={p.title} lead={p.lead} aside={<IncludedCard />}>
         <div className="mt-8 flex flex-wrap gap-3">
           <LinkButton to={path('quote')} event="click_quote" arrow>{c.ui.cta.quote}</LinkButton>
           <LinkButton to={path('consultation')} variant="outline" event="click_consultation">{c.ui.cta.consult}</LinkButton>
@@ -210,7 +247,7 @@ export function Pricing({ page }: { page: PageDef }) {
 
       <Section tone="tint" labelledBy="h-vs">
         <SectionHead title={p.vsTitle} lead={p.vsLead} id="h-vs" />
-        <ScrollTable labelledBy="h-vs" hint={p.compareScroll} minW="min-w-[720px]">
+        <ScrollTable labelledBy="h-vs-table" label={`${p.vsTitle} – ${p.vsCriterion}`} hint={p.compareScroll} minW="min-w-[720px]">
           <thead>
             <tr className="bg-white">
               <th scope="col" className={`${stickyTh} border-b bg-white px-5 py-4 font-semibold text-ink`}>{p.vsCriterion}</th>
