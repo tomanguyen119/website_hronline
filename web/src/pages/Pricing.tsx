@@ -63,7 +63,7 @@ function CellMark({ v }: { v: Cell }) {
 function ScrollTable({ labelledBy, hint, children, minW }: { labelledBy: string; hint: string; children: ReactNode; minW: string }) {
   return (
     <div tabIndex={0} role="region" aria-labelledby={labelledBy} aria-describedby={`${labelledBy}-hint`}
-      className="overflow-x-auto rounded-2xl border border-line bg-white shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2">
+      className="relative overflow-x-auto rounded-2xl border border-line bg-white shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2">
       <span id={`${labelledBy}-hint`} className="sr-only">{hint}</span>
       <table className={`w-full ${minW} border-separate border-spacing-0 text-left text-[14.5px]`}>{children}</table>
     </div>
@@ -176,7 +176,7 @@ export function Pricing({ page }: { page: PageDef }) {
                 <I className={`hidden h-5 w-5 shrink-0 sm:block ${on ? 'text-white' : 'text-brand-600'}`} aria-hidden="true" />
                 <span className="min-w-0 sm:text-left">
                   <span className="block text-[15.5px] font-bold">{p.modes[m].name}</span>
-                  <span className={`block text-[12.5px] leading-snug ${on ? 'text-white/90' : 'text-ink-muted'}`}>{p.modes[m].hint}</span>
+                  <span className={`block text-[12.5px] leading-snug ${on ? 'text-white' : 'text-ink-muted'}`}>{p.modes[m].hint}</span>
                 </span>
               </button>
             );

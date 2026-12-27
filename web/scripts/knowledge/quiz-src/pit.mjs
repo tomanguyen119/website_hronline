@@ -125,4 +125,8 @@ export const bank = [
     2.5e6, [3e6, 1.5e6, 6e6], '10 triệu × 5% + 20 triệu × 10% = 2.500.000 đ.', '10 million × 5% + 20 million × 10% = VND 2,500,000.'),
   moneyItem('TNCN', 'Thu nhập tính thuế tháng là 100.000.000 đ. Thuế TNCN theo biểu 5 bậc là bao nhiêu?', 'Monthly taxable income is VND 100,000,000. What is the PIT under the 5-bracket table?',
     20.5e6, [30e6, 35e6, 18e6], '0,5 + 2 + 6 + 12 = 20,5 triệu đồng (hoặc 30% × 100 − 9,5).', '0.5 + 2 + 6 + 12 = VND 20.5 million (or 30% × 100 − 9.5).'),
+  taxItem(60e6, [12e6, 18e6, 6e6]),
+  taxItem(15e6, [1.5e6, 0.75e6, 0.5e6]),
+  ['NQ110', 'Người nộp thuế có 2 người phụ thuộc. Tổng giảm trừ gia cảnh mỗi tháng là bao nhiêu?', ['27.900.000 đ', '24.300.000 đ', '21.700.000 đ', '31.000.000 đ'], '15.500.000 + 2 × 6.200.000 = 27.900.000 đ.',
+    'A taxpayer has 2 dependants. What is the total monthly family deduction?', ['VND 27,900,000', 'VND 24,300,000', 'VND 21,700,000', 'VND 31,000,000'], '15,500,000 + 2 × 6,200,000 = VND 27,900,000.'],
 ];

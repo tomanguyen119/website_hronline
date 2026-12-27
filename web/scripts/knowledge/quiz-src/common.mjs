@@ -22,6 +22,7 @@ export const sources = {
   ND38: ['Nghị định 38/2022/NĐ-CP', 'Decree 38/2022/ND-CP'],
   ND135: ['Nghị định 135/2020/NĐ-CP', 'Decree 135/2020/ND-CP'],
   ND337: ['Nghị định 337/2025/NĐ-CP', 'Decree 337/2025/ND-CP'],
+  ND393: ['Nghị định 393/2026/NĐ-CP', 'Decree 393/2026/ND-CP'],
   ND12: ['Nghị định 12/2022/NĐ-CP', 'Decree 12/2022/ND-CP'],
   TT89: ['Thông tư 89/2026/TT-BTC', 'Circular 89/2026/TT-BTC'],
   QLT: ['Luật Quản lý thuế (quy định về thời hạn nộp hồ sơ quyết toán)', 'Law on Tax Administration (filing deadline rules)'],

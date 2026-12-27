@@ -123,4 +123,8 @@ export const bank = [
     'Before 1 July 2025, what was the union-dues rate for members?', ['1% of the insured salary', '0.5%', '2%', '1.5%'], 'Decision 61/QĐ-TLĐ lowered it from 1% to 0.5% from 1 July 2025.'],
   ['BHXH 33-34', 'Ai đóng phần 0,5% vào quỹ tai nạn lao động, bệnh nghề nghiệp?', ['Người sử dụng lao động', 'Người lao động', 'Chia đôi giữa hai bên', 'Ngân sách nhà nước'], 'Quỹ TNLĐ – BNN do người sử dụng lao động đóng; người lao động không đóng phần này.',
     'Who pays the 0.5% into the occupational accident and disease fund?', ['The employer', 'The employee', 'Both, half each', 'The state budget'], 'The occupational accident and disease fund is paid by the employer only.'],
+  ['BHXH 33-34; BHYT; VL 33', 'Tính cả phần người lao động và người sử dụng lao động, tổng tỷ lệ đóng BHXH, BHYT, BHTN bắt buộc là bao nhiêu?', ['32%', '30,5%', '34%', '21,5%'], 'Người sử dụng lao động 21,5% + người lao động 10,5% = 32% (chưa gồm kinh phí công đoàn).',
+    'Counting both employer and employee, what is the total compulsory social, health and unemployment insurance rate?', ['32%', '30.5%', '34%', '21.5%'], 'Employer 21.5% + employee 10.5% = 32% (excluding the union fund).'],
+  ['CD 29-30', 'Kinh phí công đoàn 2% do ai đóng?', ['Người sử dụng lao động', 'Người lao động', 'Mỗi bên 1%', 'Cơ quan BHXH'], 'Kinh phí công đoàn là nghĩa vụ của người sử dụng lao động; đoàn phí 0,5% mới là khoản đoàn viên đóng.',
+    'Who pays the 2% union fund?', ['The employer', 'The employee', '1% each', 'The social-insurance agency'], 'The union fund is the employer’s obligation; the 0.5% dues are what members pay.'],
 ];

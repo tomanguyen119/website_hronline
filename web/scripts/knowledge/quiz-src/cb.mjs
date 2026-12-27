@@ -79,7 +79,7 @@ export const bank = [
     12.75e6, [10.5e6, 12e6, 13.5e6], '15.000.000 × 85% = 12.750.000 đ.', '15,000,000 × 85% = VND 12,750,000.'),
   costItem(15e6),
   costItem(30e6),
-  netItem(15e6, 0),
+  netItem(30e6, 0),
   netItem(25e6, 1),
   netItem(40e6, 2),
   moneyItem('BLLD 98.1', 'Tiền lương giờ bình thường là 60.000 đ. Làm thêm 3 giờ ban ngày vào ngày thường được trả tối thiểu bao nhiêu?', 'The normal hourly wage is VND 60,000. What is the minimum pay for 3 hours of daytime overtime on a normal day?',
@@ -128,4 +128,7 @@ export const bank = [
     'When designing a 2026 overtime policy, what should HR note about PIT on overtime pay within the legal limits?', ['It is fully exempt, so net pay rises by the full overtime amount', 'It is fully taxable', 'Only 50% is exempt', 'A flat 10% must be withheld'], 'From tax year 2026 overtime and night-work pay are fully exempt.'],
   ['BHXH 7; BHXH 31; ND161', 'Với lương cơ sở 2.530.000 đ, trần tiền lương đóng BHXH, BHYT từ 01/7/2026 là bao nhiêu?', ['50.600.000 đ', '46.800.000 đ', '106.200.000 đ', '25.300.000 đ'], '20 × 2.530.000 = 50.600.000 đ (trước đó 46.800.000 đ).',
     'With a base salary of VND 2,530,000, what is the social and health insurance salary ceiling from 1 July 2026?', ['VND 50,600,000', 'VND 46,800,000', 'VND 106,200,000', 'VND 25,300,000'], '20 × 2,530,000 = VND 50,600,000 (previously 46,800,000).'],
+  costItem(25e6),
+  moneyItem('ND145 57', 'Tiền lương giờ bình thường là 40.000 đ. Người lao động đã làm thêm ban ngày, rồi làm thêm tiếp 2 giờ ban đêm ngày thường. Tiền 2 giờ làm thêm ban đêm tối thiểu là bao nhiêu?', 'The normal hourly wage is VND 40,000. After daytime overtime, an employee works 2 more overtime hours at night on a normal day. What is the minimum pay for those 2 night hours?',
+    168e3, [160e3, 120e3, 104e3], '40.000 × 210% × 2 = 168.000 đ (đã làm thêm ban ngày trước đó nên là 210%).', '40,000 × 210% × 2 = VND 168,000 (210% because daytime overtime came first).'),
 ];

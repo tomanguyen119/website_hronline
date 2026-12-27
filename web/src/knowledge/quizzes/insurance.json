@@ -1,0 +1,410 @@
+{
+ "key": "insurance",
+ "kind": "knowledge",
+ "order": 2,
+ "updated": "2026-12-27",
+ "vi": {
+  "slug": "bhxh-bhyt-bhtn",
+  "title": "BHXH – BHYT – BHTN",
+  "summary": "Tỷ lệ đóng, tiền lương đóng, mức trần, thai sản, bảo hiểm thất nghiệp và kinh phí công đoàn theo Luật BHXH 2024 và Luật Việc làm 2025.",
+  "pain": "Sai một tỷ lệ hay một mức trần là sai cả bảng lương và phải truy đóng kèm lãi. Từ 01/7/2025 Luật BHXH 2024 có hiệu lực, từ 01/01/2026 bảo hiểm thất nghiệp theo Luật Việc làm 2025: kiểm tra xem bạn đã cập nhật chưa."
+ },
+ "en": {
+  "slug": "social-insurance",
+  "title": "Social, health and unemployment insurance",
+  "summary": "Contribution rates, the salary base, ceilings, maternity, unemployment insurance and the union fund under the Social Insurance Law 2024 and the Employment Law 2025.",
+  "pain": "One wrong rate or ceiling breaks the whole payroll and leads to back-payments with interest. The Social Insurance Law 2024 applies from 1 July 2025 and unemployment insurance follows the Employment Law 2025 from 1 January 2026: check you are up to date."
+ },
+ "questions": [
+  {
+   "id": "ins-p01",
+   "answer": 2,
+   "vi": {
+    "q": "Tổng tỷ lệ người sử dụng lao động đóng BHXH, BHYT, BHTN bắt buộc là bao nhiêu?",
+    "options": [
+     "17,5%",
+     "20,5%",
+     "21,5%",
+     "23,5%"
+    ],
+    "explain": "BHXH 17,5% + BHYT 3% + BHTN 1% = 21,5% (chưa gồm kinh phí công đoàn 2%).",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 33–34; Luật Bảo hiểm y tế; Luật Việc làm 2025 (74/2025/QH15), Điều 33"
+   },
+   "en": {
+    "q": "What is the employer’s total compulsory social, health and unemployment insurance rate?",
+    "options": [
+     "17.5%",
+     "20.5%",
+     "21.5%",
+     "23.5%"
+    ],
+    "explain": "Social insurance 17.5% + health 3% + unemployment 1% = 21.5% (excluding the 2% union fund).",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 33–34; Law on Health Insurance; Law on Employment 2025 (74/2025/QH15), Article 33"
+   }
+  },
+  {
+   "id": "ins-p02",
+   "answer": 2,
+   "vi": {
+    "q": "Tổng tỷ lệ người lao động đóng BHXH, BHYT, BHTN là bao nhiêu?",
+    "options": [
+     "8%",
+     "9,5%",
+     "10,5%",
+     "11,5%"
+    ],
+    "explain": "BHXH 8% + BHYT 1,5% + BHTN 1% = 10,5%.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 33–34; Luật Bảo hiểm y tế; Luật Việc làm 2025 (74/2025/QH15), Điều 33"
+   },
+   "en": {
+    "q": "What is the employee’s total social, health and unemployment insurance rate?",
+    "options": [
+     "8%",
+     "9.5%",
+     "10.5%",
+     "11.5%"
+    ],
+    "explain": "Social insurance 8% + health 1.5% + unemployment 1% = 10.5%.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 33–34; Law on Health Insurance; Law on Employment 2025 (74/2025/QH15), Article 33"
+   }
+  },
+  {
+   "id": "ins-p03",
+   "answer": 1,
+   "vi": {
+    "q": "Người lao động đóng vào quỹ hưu trí và tử tuất bao nhiêu phần trăm tiền lương?",
+    "options": [
+     "6%",
+     "8%",
+     "10%",
+     "14%"
+    ],
+    "explain": "Phần BHXH người lao động đóng là 8%, toàn bộ vào quỹ hưu trí và tử tuất.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 33"
+   },
+   "en": {
+    "q": "What share of salary does the employee pay into the retirement and survivorship fund?",
+    "options": [
+     "6%",
+     "8%",
+     "10%",
+     "14%"
+    ],
+    "explain": "The employee’s 8% social insurance contribution goes entirely to the retirement and survivorship fund.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 33"
+   }
+  },
+  {
+   "id": "ins-p04",
+   "answer": 2,
+   "vi": {
+    "q": "Người sử dụng lao động đóng bảo hiểm y tế bao nhiêu phần trăm?",
+    "options": [
+     "1,5%",
+     "2%",
+     "3%",
+     "4,5%"
+    ],
+    "explain": "BHYT 4,5%: người sử dụng lao động 3%, người lao động 1,5%.",
+    "ref": "Luật Bảo hiểm y tế"
+   },
+   "en": {
+    "q": "What health-insurance rate does the employer pay?",
+    "options": [
+     "1.5%",
+     "2%",
+     "3%",
+     "4.5%"
+    ],
+    "explain": "Health insurance is 4.5% in total: 3% employer and 1.5% employee.",
+    "ref": "Law on Health Insurance"
+   }
+  },
+  {
+   "id": "ins-p05",
+   "answer": 2,
+   "vi": {
+    "q": "Kinh phí công đoàn doanh nghiệp phải đóng là bao nhiêu?",
+    "options": [
+     "Chỉ đóng khi có công đoàn cơ sở",
+     "0,5% quỹ tiền lương",
+     "2% quỹ tiền lương làm căn cứ đóng BHXH",
+     "1% quỹ tiền lương"
+    ],
+    "explain": "Luật Công đoàn 2024: 2% quỹ tiền lương đóng BHXH, dù doanh nghiệp có hay chưa có công đoàn cơ sở.",
+    "ref": "Luật Công đoàn 2024 (50/2024/QH15), Điều 29–30"
+   },
+   "en": {
+    "q": "What union fund contribution must the employer pay?",
+    "options": [
+     "Only if a grassroots union exists",
+     "0.5% of the salary fund",
+     "2% of the social-insurance salary fund",
+     "1% of the salary fund"
+    ],
+    "explain": "Trade Union Law 2024: 2% of the social-insurance salary fund, whether or not a grassroots union exists.",
+    "ref": "Law on Trade Unions 2024 (50/2024/QH15), Article 29–30"
+   }
+  },
+  {
+   "id": "ins-p06",
+   "answer": 0,
+   "vi": {
+    "q": "Từ 01/7/2025, đoàn viên công đoàn cơ sở đóng đoàn phí bao nhiêu?",
+    "options": [
+     "0,5% tiền lương đóng BHXH",
+     "1% tiền lương đóng BHXH",
+     "2% tiền lương đóng BHXH",
+     "Mức cố định 50.000 đ/tháng"
+    ],
+    "explain": "Quyết định 61/QĐ-TLĐ giảm đoàn phí từ 1% xuống 0,5% tiền lương làm căn cứ đóng BHXH.",
+    "ref": "Quyết định 61/QĐ-TLĐ ngày 29/07/2025"
+   },
+   "en": {
+    "q": "From 1 July 2025, what union dues does a grassroots union member pay?",
+    "options": [
+     "0.5% of the social-insurance salary",
+     "1% of the social-insurance salary",
+     "2% of the social-insurance salary",
+     "A flat VND 50,000 a month"
+    ],
+    "explain": "Decision 61/QĐ-TLĐ cut dues from 1% to 0.5% of the social-insurance salary.",
+    "ref": "Decision 61/QĐ-TLĐ of 29 July 2025"
+   }
+  },
+  {
+   "id": "ins-p07",
+   "answer": 1,
+   "vi": {
+    "q": "Theo Luật BHXH 2024, thời gian đóng BHXH tối thiểu để hưởng lương hưu là bao nhiêu năm?",
+    "options": [
+     "10 năm",
+     "15 năm",
+     "20 năm",
+     "25 năm"
+    ],
+    "explain": "Luật BHXH 2024 giảm điều kiện từ 20 năm xuống 15 năm.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 64"
+   },
+   "en": {
+    "q": "Under the Social Insurance Law 2024, what is the minimum contribution period for a pension?",
+    "options": [
+     "10 years",
+     "15 years",
+     "20 years",
+     "25 years"
+    ],
+    "explain": "The 2024 law lowered the requirement from 20 to 15 years.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 64"
+   }
+  },
+  {
+   "id": "ins-p08",
+   "answer": 2,
+   "vi": {
+    "q": "Lao động nữ sinh một con được nghỉ thai sản bao lâu?",
+    "options": [
+     "4 tháng",
+     "5 tháng",
+     "6 tháng",
+     "7 tháng"
+    ],
+    "explain": "Nghỉ sinh con 6 tháng; sinh đôi trở lên thì từ con thứ hai, mỗi con được nghỉ thêm 1 tháng. Thời gian nghỉ trước sinh không quá 2 tháng.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 53"
+   },
+   "en": {
+    "q": "How long is maternity leave for the birth of one child?",
+    "options": [
+     "4 months",
+     "5 months",
+     "6 months",
+     "7 months"
+    ],
+    "explain": "6 months; for multiple births, one extra month for each child from the second. Prenatal leave is up to 2 months of that.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 53"
+   }
+  },
+  {
+   "id": "ins-p09",
+   "answer": 2,
+   "vi": {
+    "q": "Mức hưởng chế độ thai sản một tháng bằng bao nhiêu?",
+    "options": [
+     "50% bình quân tiền lương 12 tháng",
+     "75% tiền lương tháng gần nhất",
+     "100% bình quân tiền lương đóng BHXH 6 tháng trước khi nghỉ",
+     "100% mức lương cơ sở"
+    ],
+    "explain": "Điều 59: 100% mức bình quân tiền lương làm căn cứ đóng BHXH của 6 tháng liền kề trước khi nghỉ.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 59"
+   },
+   "en": {
+    "q": "What is the monthly maternity benefit?",
+    "options": [
+     "50% of the 12-month average",
+     "75% of the last month’s salary",
+     "100% of the average insured salary of the 6 months before leave",
+     "100% of the base salary"
+    ],
+    "explain": "Article 59: 100% of the average insured salary of the 6 months before the leave.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 59"
+   }
+  },
+  {
+   "id": "ins-p10",
+   "answer": 1,
+   "vi": {
+    "q": "Lao động nam có vợ sinh con thường (một con) được nghỉ hưởng chế độ thai sản bao nhiêu ngày?",
+    "options": [
+     "3 ngày làm việc",
+     "5 ngày làm việc",
+     "7 ngày làm việc",
+     "10 ngày làm việc"
+    ],
+    "explain": "5 ngày làm việc khi vợ sinh thường; 7 ngày khi sinh mổ hoặc sinh con dưới 32 tuần; 10 ngày khi sinh đôi.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 53 khoản 5"
+   },
+   "en": {
+    "q": "How many days of paternity leave does a father get when his wife gives birth normally to one child?",
+    "options": [
+     "3 working days",
+     "5 working days",
+     "7 working days",
+     "10 working days"
+    ],
+    "explain": "5 working days for a normal birth; 7 for a caesarean or birth before 32 weeks; 10 for twins.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 53(5)"
+   }
+  },
+  {
+   "id": "ins-p11",
+   "answer": 1,
+   "vi": {
+    "q": "Điều kiện thời gian đóng để hưởng trợ cấp thất nghiệp là gì?",
+    "options": [
+     "Đủ 6 tháng trong 12 tháng",
+     "Đủ 12 tháng trở lên trong 24 tháng trước khi chấm dứt hợp đồng",
+     "Đủ 24 tháng trong 36 tháng",
+     "Đủ 36 tháng liên tục"
+    ],
+    "explain": "Luật Việc làm 2025 Điều 38: đóng BHTN từ đủ 12 tháng trở lên trong 24 tháng trước khi chấm dứt hợp đồng (chấm dứt hợp pháp).",
+    "ref": "Luật Việc làm 2025 (74/2025/QH15), Điều 38"
+   },
+   "en": {
+    "q": "What contribution period qualifies for unemployment benefit?",
+    "options": [
+     "6 months within 12 months",
+     "At least 12 months within the 24 months before termination",
+     "24 months within 36 months",
+     "36 consecutive months"
+    ],
+    "explain": "Employment Law 2025 Article 38: at least 12 months of contributions in the 24 months before a lawful termination.",
+    "ref": "Law on Employment 2025 (74/2025/QH15), Article 38"
+   }
+  },
+  {
+   "id": "ins-p12",
+   "answer": 1,
+   "vi": {
+    "q": "Mức trợ cấp thất nghiệp hằng tháng bằng bao nhiêu?",
+    "options": [
+     "50% tiền lương tháng cuối",
+     "60% bình quân tiền lương đóng BHTN của 6 tháng gần nhất",
+     "75% bình quân tiền lương 6 tháng",
+     "100% lương tối thiểu vùng"
+    ],
+    "explain": "Điều 39: 60% mức bình quân tiền lương tháng đóng BHTN của 6 tháng gần nhất, có mức trần.",
+    "ref": "Luật Việc làm 2025 (74/2025/QH15), Điều 39"
+   },
+   "en": {
+    "q": "What is the monthly unemployment benefit?",
+    "options": [
+     "50% of the last month’s salary",
+     "60% of the average insured salary of the last 6 months",
+     "75% of the 6-month average",
+     "100% of the regional minimum wage"
+    ],
+    "explain": "Article 39: 60% of the average monthly salary for unemployment insurance over the last 6 months, subject to a cap.",
+    "ref": "Law on Employment 2025 (74/2025/QH15), Article 39"
+   }
+  },
+  {
+   "id": "ins-p13",
+   "answer": 3,
+   "vi": {
+    "q": "Tiền lương tháng làm căn cứ đóng BHXH bắt buộc gồm những gì?",
+    "options": [
+     "Toàn bộ thu nhập kể cả thưởng Tết",
+     "Mức lương tối thiểu vùng",
+     "Chỉ mức lương cơ bản",
+     "Mức lương, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên"
+    ],
+    "explain": "Điều 31: tiền lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên, ổn định.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 31"
+   },
+   "en": {
+    "q": "What makes up the monthly salary on which compulsory social insurance is paid?",
+    "options": [
+     "All income including the Tết bonus",
+     "The regional minimum wage",
+     "The basic wage only",
+     "The wage, wage allowances and other agreed regular supplements"
+    ],
+    "explain": "Article 31: the wage for the job or title, wage allowances and other agreed supplements paid regularly.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 31"
+   }
+  },
+  {
+   "id": "ins-p14",
+   "answer": 1,
+   "vi": {
+    "q": "Tiền lương làm căn cứ đóng BHXH bắt buộc có thể thấp hơn mức lương tối thiểu vùng không?",
+    "options": [
+     "Được, nếu doanh nghiệp dưới 10 người",
+     "Không được thấp hơn lương tối thiểu vùng",
+     "Được, với lao động thử việc",
+     "Được, nếu người lao động đồng ý"
+    ],
+    "explain": "Điều 31: tiền lương đóng không thấp hơn mức lương tối thiểu vùng.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 31"
+   },
+   "en": {
+    "q": "Can the salary base for compulsory social insurance be below the regional minimum wage?",
+    "options": [
+     "Yes, for firms with fewer than 10 staff",
+     "No, it may not be below the regional minimum wage",
+     "Yes, for probationers",
+     "Yes, if the employee agrees"
+    ],
+    "explain": "Article 31: the insured salary may not be below the regional minimum wage.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 31"
+   }
+  },
+  {
+   "id": "ins-p15",
+   "answer": 1,
+   "vi": {
+    "q": "Trợ cấp một lần khi sinh con được tính bằng bao nhiêu?",
+    "options": [
+     "2 lần lương tối thiểu vùng",
+     "2 lần mức lương cơ sở cho mỗi con",
+     "1 tháng lương đóng BHXH",
+     "1 lần mức lương cơ sở"
+    ],
+    "explain": "Điều 58: 2 lần mức lương cơ sở cho mỗi con; với lương cơ sở 2.530.000 đ là 5.060.000 đ.",
+    "ref": "Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 58; Nghị định 161/2026/NĐ-CP"
+   },
+   "en": {
+    "q": "How is the lump-sum childbirth allowance calculated?",
+    "options": [
+     "2 times the regional minimum wage",
+     "2 times the base salary per child",
+     "One month of insured salary",
+     "1 times the base salary"
+    ],
+    "explain": "Article 58: twice the base salary per child; at VND 2,530,000 that is VND 5,060,000.",
+    "ref": "Law on Social Insurance 2024 (41/2024/QH15), Article 58; Decree 161/2026/ND-CP"
+   }
+  }
+ ]
+}

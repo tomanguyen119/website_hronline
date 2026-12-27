@@ -2,6 +2,7 @@ using System.Net;
 using System.Threading.RateLimiting;
 using HrOnlineWeb.Api.Admin;
 using HrOnlineWeb.Api.Articles;
+using HrOnlineWeb.Api.Certify;
 using HrOnlineWeb.Api.Data;
 using HrOnlineWeb.Api.Email;
 using HrOnlineWeb.Api.Leads;
@@ -17,6 +18,8 @@ var cfg = builder.Configuration;
 builder.WebHost.ConfigureKestrel(k => { k.AddServerHeader = false; k.Limits.MaxRequestBodySize = 64 * 1024; });
 builder.Services.AddSingleton<Db>();
 builder.Services.AddSingleton<IpHasher>();
+builder.Services.AddSingleton<EmailHasher>();
+builder.Services.AddSingleton<CertifyBank>();
 builder.Services.Configure<EmailOptions>(cfg.GetSection("Email"));
 builder.Services.AddSingleton<EmailOutboxWorker>();
 builder.Services.AddHostedService(sp => sp.GetRequiredService<EmailOutboxWorker>());
@@ -53,6 +56,10 @@ builder.Services.AddRateLimiter(o =>
     string Ip(HttpContext h) => ClientKey.For(h.Connection.RemoteIpAddress);
     o.AddPolicy("lead", h => RateLimitPartition.GetFixedWindowLimiter("lead:" + Ip(h), _ => new FixedWindowRateLimiterOptions { PermitLimit = Limit("LeadPerWindow", 5), Window = TimeSpan.FromMinutes(Limit("LeadWindowMinutes", 10)), QueueLimit = 0 }));
     o.AddPolicy("login", h => RateLimitPartition.GetFixedWindowLimiter("login:" + Ip(h), _ => new FixedWindowRateLimiterOptions { PermitLimit = Limit("LoginPerWindow", 10), Window = TimeSpan.FromMinutes(15), QueueLimit = 0 }));
+    // Certification exams: starting an attempt, submitting it and looking up a certificate.
+    o.AddPolicy("certify-start", h => RateLimitPartition.GetFixedWindowLimiter("cstart:" + Ip(h), _ => new FixedWindowRateLimiterOptions { PermitLimit = Limit("CertifyStartPerWindow", 10), Window = TimeSpan.FromMinutes(10), QueueLimit = 0 }));
+    o.AddPolicy("certify-submit", h => RateLimitPartition.GetFixedWindowLimiter("csubmit:" + Ip(h), _ => new FixedWindowRateLimiterOptions { PermitLimit = Limit("CertifySubmitPerWindow", 10), Window = TimeSpan.FromMinutes(10), QueueLimit = 0 }));
+    o.AddPolicy("certify-lookup", h => RateLimitPartition.GetFixedWindowLimiter("clookup:" + Ip(h), _ => new FixedWindowRateLimiterOptions { PermitLimit = Limit("CertifyLookupPerMinute", 30), Window = TimeSpan.FromMinutes(1), QueueLimit = 0 }));
     o.GlobalLimiter = PartitionedRateLimiter.Create<HttpContext, string>(h => RateLimitPartition.GetFixedWindowLimiter("all:" + Ip(h), _ => new FixedWindowRateLimiterOptions { PermitLimit = Limit("GlobalPerMinute", 300), Window = TimeSpan.FromMinutes(1), QueueLimit = 0 }));
 });
 
@@ -100,6 +107,7 @@ app.MapGet("/api/health", async (Db db) =>
 app.MapLeadEndpoints();
 app.MapAdminEndpoints();
 app.MapArticleEndpoints();
+app.MapCertifyEndpoints();
 app.MapPartnerEndpoints();
 app.MapFallback(() => Results.NotFound(new { success = false, error = "not_found" }));
 

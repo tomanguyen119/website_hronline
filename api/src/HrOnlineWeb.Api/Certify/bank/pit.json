@@ -1,0 +1,1079 @@
+{
+ "key": "pit",
+ "version": "2026-12-27.0a35f008",
+ "title": {
+  "vi": "Thuế TNCN cho HR",
+  "en": "Personal income tax for HR"
+ },
+ "passPercent": 80,
+ "questionsPerAttempt": 20,
+ "minutes": 30,
+ "questions": [
+  {
+   "id": "pit-b01",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 5.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "150.000 đ",
+     "250.000 đ",
+     "350.000 đ",
+     "500.000 đ"
+    ],
+    "explain": "5% × 5.000.000 đ = 250.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 5,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 150,000",
+     "VND 250,000",
+     "VND 350,000",
+     "VND 500,000"
+    ],
+    "explain": "5% × VND 5,000,000 = VND 250,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b02",
+   "answer": 2,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 9.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "270.000 đ",
+     "400.000 đ",
+     "450.000 đ",
+     "900.000 đ"
+    ],
+    "explain": "5% × 9.000.000 đ = 450.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 9,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 270,000",
+     "VND 400,000",
+     "VND 450,000",
+     "VND 900,000"
+    ],
+    "explain": "5% × VND 9,000,000 = VND 450,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b03",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 12.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "600.000 đ",
+     "700.000 đ",
+     "750.000 đ",
+     "1.200.000 đ"
+    ],
+    "explain": "10% × 12.000.000 đ − 0,5 triệu = 700.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 12,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 600,000",
+     "VND 700,000",
+     "VND 750,000",
+     "VND 1,200,000"
+    ],
+    "explain": "10% × VND 12,000,000 − 0.5 million = VND 700,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b04",
+   "answer": 2,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 25.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "1.250.000 đ",
+     "1.500.000 đ",
+     "2.000.000 đ",
+     "2.500.000 đ"
+    ],
+    "explain": "10% × 25.000.000 đ − 0,5 triệu = 2.000.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 25,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 1,250,000",
+     "VND 1,500,000",
+     "VND 2,000,000",
+     "VND 2,500,000"
+    ],
+    "explain": "10% × VND 25,000,000 − 0.5 million = VND 2,000,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b05",
+   "answer": 2,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 40.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "3.500.000 đ",
+     "4.000.000 đ",
+     "4.500.000 đ",
+     "8.000.000 đ"
+    ],
+    "explain": "20% × 40.000.000 đ − 3,5 triệu = 4.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 40,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 3,500,000",
+     "VND 4,000,000",
+     "VND 4,500,000",
+     "VND 8,000,000"
+    ],
+    "explain": "20% × VND 40,000,000 − 3.5 million = VND 4,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b06",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 50.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "5.000.000 đ",
+     "6.500.000 đ",
+     "7.000.000 đ",
+     "10.000.000 đ"
+    ],
+    "explain": "20% × 50.000.000 đ − 3,5 triệu = 6.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 50,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 5,000,000",
+     "VND 6,500,000",
+     "VND 7,000,000",
+     "VND 10,000,000"
+    ],
+    "explain": "20% × VND 50,000,000 − 3.5 million = VND 6,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b07",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 70.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "10.500.000 đ",
+     "11.500.000 đ",
+     "14.000.000 đ",
+     "21.000.000 đ"
+    ],
+    "explain": "30% × 70.000.000 đ − 9,5 triệu = 11.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 70,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 10,500,000",
+     "VND 11,500,000",
+     "VND 14,000,000",
+     "VND 21,000,000"
+    ],
+    "explain": "30% × VND 70,000,000 − 9.5 million = VND 11,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b08",
+   "answer": 0,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 90.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "17.500.000 đ",
+     "18.000.000 đ",
+     "20.500.000 đ",
+     "27.000.000 đ"
+    ],
+    "explain": "30% × 90.000.000 đ − 9,5 triệu = 17.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 90,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 17,500,000",
+     "VND 18,000,000",
+     "VND 20,500,000",
+     "VND 27,000,000"
+    ],
+    "explain": "30% × VND 90,000,000 − 9.5 million = VND 17,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b09",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 120.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "22.500.000 đ",
+     "27.500.000 đ",
+     "36.000.000 đ",
+     "42.000.000 đ"
+    ],
+    "explain": "35% × 120.000.000 đ − 14,5 triệu = 27.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 120,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 22,500,000",
+     "VND 27,500,000",
+     "VND 36,000,000",
+     "VND 42,000,000"
+    ],
+    "explain": "35% × VND 120,000,000 − 14.5 million = VND 27,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b10",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 150.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "30.000.000 đ",
+     "38.000.000 đ",
+     "45.000.000 đ",
+     "52.500.000 đ"
+    ],
+    "explain": "35% × 150.000.000 đ − 14,5 triệu = 38.000.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 150,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 30,000,000",
+     "VND 38,000,000",
+     "VND 45,000,000",
+     "VND 52,500,000"
+    ],
+    "explain": "35% × VND 150,000,000 − 14.5 million = VND 38,000,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b11",
+   "answer": 0,
+   "vi": {
+    "q": "Lương gross 25.000.000 đ/tháng (cũng là tiền lương đóng bảo hiểm, dưới mức trần), 0 người phụ thuộc đã đăng ký, không có thu nhập miễn thuế. Thu nhập tính thuế tháng là bao nhiêu?",
+    "options": [
+     "6.875.000 đ",
+     "9.500.000 đ",
+     "11.375.000 đ",
+     "22.375.000 đ"
+    ],
+    "explain": "25.000.000 đ − bảo hiểm 10,5% (2.625.000 đ) − giảm trừ bản thân 15.500.000 − 0 × 6.200.000 = 6.875.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "Gross pay is VND 25,000,000 a month (also the insured salary, below the ceiling), with 0 registered dependants and no exempt income. What is the monthly taxable income?",
+    "options": [
+     "VND 6,875,000",
+     "VND 9,500,000",
+     "VND 11,375,000",
+     "VND 22,375,000"
+    ],
+    "explain": "VND 25,000,000 − 10.5% insurance (VND 2,625,000) − personal deduction 15,500,000 − 0 × 6,200,000 = VND 6,875,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b12",
+   "answer": 0,
+   "vi": {
+    "q": "Lương gross 40.000.000 đ/tháng (cũng là tiền lương đóng bảo hiểm, dưới mức trần), 2 người phụ thuộc đã đăng ký, không có thu nhập miễn thuế. Thu nhập tính thuế tháng là bao nhiêu?",
+    "options": [
+     "7.900.000 đ",
+     "12.100.000 đ",
+     "14.100.000 đ",
+     "16.000.000 đ"
+    ],
+    "explain": "40.000.000 đ − bảo hiểm 10,5% (4.200.000 đ) − giảm trừ bản thân 15.500.000 − 2 × 6.200.000 = 7.900.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "Gross pay is VND 40,000,000 a month (also the insured salary, below the ceiling), with 2 registered dependants and no exempt income. What is the monthly taxable income?",
+    "options": [
+     "VND 7,900,000",
+     "VND 12,100,000",
+     "VND 14,100,000",
+     "VND 16,000,000"
+    ],
+    "explain": "VND 40,000,000 − 10.5% insurance (VND 4,200,000) − personal deduction 15,500,000 − 2 × 6,200,000 = VND 7,900,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b13",
+   "answer": 0,
+   "vi": {
+    "q": "Lương gross 35.000.000 đ/tháng (cũng là tiền lương đóng bảo hiểm, dưới mức trần), 1 người phụ thuộc đã đăng ký, không có thu nhập miễn thuế. Thu nhập tính thuế tháng là bao nhiêu?",
+    "options": [
+     "9.625.000 đ",
+     "13.300.000 đ",
+     "15.825.000 đ",
+     "15.925.000 đ"
+    ],
+    "explain": "35.000.000 đ − bảo hiểm 10,5% (3.675.000 đ) − giảm trừ bản thân 15.500.000 − 1 × 6.200.000 = 9.625.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "Gross pay is VND 35,000,000 a month (also the insured salary, below the ceiling), with 1 registered dependant and no exempt income. What is the monthly taxable income?",
+    "options": [
+     "VND 9,625,000",
+     "VND 13,300,000",
+     "VND 15,825,000",
+     "VND 15,925,000"
+    ],
+    "explain": "VND 35,000,000 − 10.5% insurance (VND 3,675,000) − personal deduction 15,500,000 − 1 × 6,200,000 = VND 9,625,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b14",
+   "answer": 0,
+   "vi": {
+    "q": "Lương gross 50.000.000 đ/tháng (cũng là tiền lương đóng bảo hiểm, dưới mức trần), 3 người phụ thuộc đã đăng ký, không có thu nhập miễn thuế. Thu nhập tính thuế tháng là bao nhiêu?",
+    "options": [
+     "10.650.000 đ",
+     "15.900.000 đ",
+     "16.850.000 đ",
+     "20.550.000 đ"
+    ],
+    "explain": "50.000.000 đ − bảo hiểm 10,5% (5.250.000 đ) − giảm trừ bản thân 15.500.000 − 3 × 6.200.000 = 10.650.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "Gross pay is VND 50,000,000 a month (also the insured salary, below the ceiling), with 3 registered dependants and no exempt income. What is the monthly taxable income?",
+    "options": [
+     "VND 10,650,000",
+     "VND 15,900,000",
+     "VND 16,850,000",
+     "VND 20,550,000"
+    ],
+    "explain": "VND 50,000,000 − 10.5% insurance (VND 5,250,000) − personal deduction 15,500,000 − 3 × 6,200,000 = VND 10,650,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b15",
+   "answer": 2,
+   "vi": {
+    "q": "Cá nhân không cư trú nhận tiền lương 50.000.000 đ/tháng cho công việc tại Việt Nam. Thuế TNCN phải khấu trừ là bao nhiêu?",
+    "options": [
+     "5.000.000 đ",
+     "6.500.000 đ",
+     "10.000.000 đ",
+     "17.500.000 đ"
+    ],
+    "explain": "Cá nhân không cư trú: 50.000.000 × 20% = 10.000.000 đ, không trừ gia cảnh.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A non-resident receives VND 50,000,000 a month for work in Vietnam. How much PIT must be withheld?",
+    "options": [
+     "VND 5,000,000",
+     "VND 6,500,000",
+     "VND 10,000,000",
+     "VND 17,500,000"
+    ],
+    "explain": "Non-resident: 50,000,000 × 20% = VND 10,000,000, with no family deductions.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b16",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng 45 triệu đồng thuộc bậc thuế có thuế suất nào?",
+    "options": [
+     "10%",
+     "20%",
+     "25%",
+     "30%"
+    ],
+    "explain": "Bậc 3 gồm phần trên 30 đến 60 triệu đồng, thuế suất 20%.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "Monthly taxable income of VND 45 million falls in which bracket rate?",
+    "options": [
+     "10%",
+     "20%",
+     "25%",
+     "30%"
+    ],
+    "explain": "Bracket 3 covers the part above 30 and up to 60 million, at 20%.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b17",
+   "answer": 2,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng 65 triệu đồng thuộc bậc thuế có thuế suất nào?",
+    "options": [
+     "20%",
+     "25%",
+     "30%",
+     "35%"
+    ],
+    "explain": "Bậc 4 gồm phần trên 60 đến 100 triệu đồng, thuế suất 30%.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "Monthly taxable income of VND 65 million falls in which bracket rate?",
+    "options": [
+     "20%",
+     "25%",
+     "30%",
+     "35%"
+    ],
+    "explain": "Bracket 4 covers the part above 60 and up to 100 million, at 30%.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b18",
+   "answer": 0,
+   "vi": {
+    "q": "Công thức tính nhanh cho bậc 2 (trên 10 đến 30 triệu đồng) là gì?",
+    "options": [
+     "10% × thu nhập tính thuế − 0,5 triệu đồng",
+     "10% × thu nhập tính thuế − 0,25 triệu đồng",
+     "10% × thu nhập tính thuế",
+     "10% × thu nhập tính thuế − 1 triệu đồng"
+    ],
+    "explain": "Thuế 10 triệu đầu là 0,5 triệu; 10% × 10 triệu = 1 triệu nên trừ 0,5 triệu.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "What is the quick formula for bracket 2 (above 10 and up to 30 million)?",
+    "options": [
+     "10% × taxable income − VND 0.5 million",
+     "10% × taxable income − VND 0.25 million",
+     "10% × taxable income",
+     "10% × taxable income − VND 1 million"
+    ],
+    "explain": "Tax on the first 10 million is 0.5 million; 10% × 10 million = 1 million, so 0.5 million is subtracted.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b19",
+   "answer": 0,
+   "vi": {
+    "q": "Công thức tính nhanh cho bậc 4 (trên 60 đến 100 triệu đồng) là gì?",
+    "options": [
+     "30% × thu nhập tính thuế − 9,5 triệu đồng",
+     "30% × thu nhập tính thuế − 5,85 triệu đồng",
+     "30% × thu nhập tính thuế − 3,5 triệu đồng",
+     "30% × thu nhập tính thuế"
+    ],
+    "explain": "Thuế đến 60 triệu là 8,5 triệu; 30% × 60 triệu = 18 triệu, nên trừ 9,5 triệu.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "What is the quick formula for bracket 4 (above 60 and up to 100 million)?",
+    "options": [
+     "30% × taxable income − VND 9.5 million",
+     "30% × taxable income − VND 5.85 million",
+     "30% × taxable income − VND 3.5 million",
+     "30% × taxable income"
+    ],
+    "explain": "Tax up to 60 million is 8.5 million; 30% × 60 million = 18 million, so 9.5 million is subtracted.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b20",
+   "answer": 0,
+   "vi": {
+    "q": "Công thức tính nhanh cho bậc 5 (trên 100 triệu đồng) là gì?",
+    "options": [
+     "35% × thu nhập tính thuế − 14,5 triệu đồng",
+     "35% × thu nhập tính thuế − 9,85 triệu đồng",
+     "35% × thu nhập tính thuế − 9,5 triệu đồng",
+     "35% × thu nhập tính thuế"
+    ],
+    "explain": "Thuế đến 100 triệu là 20,5 triệu; 35% × 100 triệu = 35 triệu, nên trừ 14,5 triệu.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "What is the quick formula for bracket 5 (above 100 million)?",
+    "options": [
+     "35% × taxable income − VND 14.5 million",
+     "35% × taxable income − VND 9.85 million",
+     "35% × taxable income − VND 9.5 million",
+     "35% × taxable income"
+    ],
+    "explain": "Tax up to 100 million is 20.5 million; 35% × 100 million = 35 million, so 14.5 million is subtracted.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b21",
+   "answer": 1,
+   "vi": {
+    "q": "Bậc thuế 30% của biểu mới áp dụng cho phần thu nhập tính thuế tháng nào?",
+    "options": [
+     "Trên 80 đến 120 triệu đồng",
+     "Trên 60 đến 100 triệu đồng",
+     "Trên 52 đến 80 triệu đồng",
+     "Trên 30 đến 60 triệu đồng"
+    ],
+    "explain": "Biểu 5 bậc: ≤10 (5%), 10–30 (10%), 30–60 (20%), 60–100 (30%), >100 (35%).",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "Which part of monthly taxable income does the 30% bracket cover in the new table?",
+    "options": [
+     "Above 80 and up to 120 million",
+     "Above 60 and up to 100 million",
+     "Above 52 and up to 80 million",
+     "Above 30 and up to 60 million"
+    ],
+    "explain": "5 brackets: ≤10 (5%), 10–30 (10%), 30–60 (20%), 60–100 (30%), >100 (35%).",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b22",
+   "answer": 2,
+   "vi": {
+    "q": "Giảm trừ gia cảnh cho bản thân người nộp thuế tính theo năm là bao nhiêu?",
+    "options": [
+     "132 triệu đồng",
+     "155 triệu đồng",
+     "186 triệu đồng",
+     "200 triệu đồng"
+    ],
+    "explain": "15,5 triệu × 12 tháng = 186 triệu đồng/năm.",
+    "ref": "Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "What is the personal deduction per year?",
+    "options": [
+     "VND 132 million",
+     "VND 155 million",
+     "VND 186 million",
+     "VND 200 million"
+    ],
+    "explain": "15.5 million × 12 months = VND 186 million a year.",
+    "ref": "Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b23",
+   "answer": 2,
+   "vi": {
+    "q": "Người nộp thuế có 2 người phụ thuộc được giảm trừ cho người phụ thuộc tổng cộng bao nhiêu mỗi tháng?",
+    "options": [
+     "6.200.000 đ",
+     "8.800.000 đ",
+     "12.400.000 đ",
+     "15.500.000 đ"
+    ],
+    "explain": "2 × 6.200.000 = 12.400.000 đ/tháng.",
+    "ref": "Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "A taxpayer with 2 dependants gets what total dependant deduction per month?",
+    "options": [
+     "VND 6,200,000",
+     "VND 8,800,000",
+     "VND 12,400,000",
+     "VND 15,500,000"
+    ],
+    "explain": "2 × 6,200,000 = VND 12,400,000 a month.",
+    "ref": "Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b24",
+   "answer": 1,
+   "vi": {
+    "q": "Từ kỳ tính thuế 2026, tiền lương trả cho giờ làm việc ban đêm được xử lý thế nào khi tính thuế TNCN?",
+    "options": [
+     "Chịu thuế toàn bộ",
+     "Được miễn thuế toàn bộ",
+     "Chỉ miễn phần trả thêm 30%",
+     "Chịu thuế suất 10% cố định"
+    ],
+    "explain": "Luật 109/2025 miễn toàn bộ tiền lương làm việc ban đêm và làm thêm giờ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15), Điều 4 khoản 8; Nghị định 253/2026/NĐ-CP"
+   },
+   "en": {
+    "q": "From tax year 2026, how is pay for night work treated for PIT?",
+    "options": [
+     "Fully taxable",
+     "Fully exempt",
+     "Only the 30% premium is exempt",
+     "Taxed at a flat 10%"
+    ],
+    "explain": "Law 109/2025 fully exempts pay for night work and overtime.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15), Article 4(8); Decree 253/2026/ND-CP"
+   }
+  },
+  {
+   "id": "pit-b25",
+   "answer": 3,
+   "vi": {
+    "q": "Theo kỳ khai quý mới, hạn nộp tờ khai thuế TNCN quý III/2026 là ngày nào?",
+    "options": [
+     "20/10/2026",
+     "30/9/2026",
+     "30/11/2026",
+     "31/10/2026"
+    ],
+    "explain": "Hạn khai quý là ngày cuối cùng của tháng đầu tiên của quý tiếp theo: quý III → 31/10/2026.",
+    "ref": "Thông tư 89/2026/TT-BTC"
+   },
+   "en": {
+    "q": "Under the new quarterly filing, when is the PIT return for Q3 2026 due?",
+    "options": [
+     "20 October 2026",
+     "30 September 2026",
+     "30 November 2026",
+     "31 October 2026"
+    ],
+    "explain": "Quarterly returns are due on the last day of the first month of the next quarter: Q3 → 31 October 2026.",
+    "ref": "Circular 89/2026/TT-BTC"
+   }
+  },
+  {
+   "id": "pit-b26",
+   "answer": 0,
+   "vi": {
+    "q": "Cá nhân tự quyết toán thuế TNCN năm 2026 phải nộp hồ sơ chậm nhất ngày nào?",
+    "options": [
+     "30/4/2027 (lùi sang ngày làm việc tiếp theo nếu trùng ngày nghỉ)",
+     "31/3/2027",
+     "31/5/2027",
+     "31/12/2027"
+    ],
+    "explain": "Cá nhân trực tiếp quyết toán chậm nhất ngày cuối cùng của tháng thứ 4 kể từ khi kết thúc năm.",
+    "ref": "Luật Quản lý thuế (quy định về thời hạn nộp hồ sơ quyết toán)"
+   },
+   "en": {
+    "q": "By when must an individual file their own 2026 PIT finalisation?",
+    "options": [
+     "30 April 2027 (next working day if it is a holiday)",
+     "31 March 2027",
+     "31 May 2027",
+     "31 December 2027"
+    ],
+    "explain": "Individuals finalise by the last day of the fourth month after year end.",
+    "ref": "Law on Tax Administration (filing deadline rules)"
+   }
+  },
+  {
+   "id": "pit-b27",
+   "answer": 0,
+   "vi": {
+    "q": "Mẫu giấy ủy quyền quyết toán thuế TNCN theo Thông tư 89/2026/TT-BTC là mẫu nào?",
+    "options": [
+     "Mẫu 08/UQ-QTT-TNCN",
+     "Mẫu 02/QTT-TNCN",
+     "Mẫu 20/ĐK-TCT",
+     "Mẫu 05/KK-TNCN"
+    ],
+    "explain": "Thông tư 89/2026/TT-BTC Phụ lục I: Mẫu 08/UQ-QTT-TNCN là giấy ủy quyền quyết toán.",
+    "ref": "Thông tư 89/2026/TT-BTC"
+   },
+   "en": {
+    "q": "Which form is the PIT finalisation authorisation under Circular 89/2026/TT-BTC?",
+    "options": [
+     "Form 08/UQ-QTT-TNCN",
+     "Form 02/QTT-TNCN",
+     "Form 20/ĐK-TCT",
+     "Form 05/KK-TNCN"
+    ],
+    "explain": "Circular 89/2026/TT-BTC Appendix I: Form 08/UQ-QTT-TNCN is the finalisation authorisation.",
+    "ref": "Circular 89/2026/TT-BTC"
+   }
+  },
+  {
+   "id": "pit-b28",
+   "answer": 2,
+   "vi": {
+    "q": "Biểu thuế lũy tiến áp dụng cho tiền lương trước Luật Thuế TNCN 2025 có bao nhiêu bậc?",
+    "options": [
+     "5 bậc",
+     "6 bậc",
+     "7 bậc",
+     "8 bậc"
+    ],
+    "explain": "Biểu cũ có 7 bậc (5% đến 35%); luật mới còn 5 bậc.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "How many brackets did the progressive table for salaries have before the PIT Law 2025?",
+    "options": [
+     "5 brackets",
+     "6 brackets",
+     "7 brackets",
+     "8 brackets"
+    ],
+    "explain": "The old table had 7 brackets (5% to 35%); the new law has 5.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b29",
+   "answer": 1,
+   "vi": {
+    "q": "Phần thu nhập tính thuế tháng từ trên 10 đến 30 triệu đồng chịu thuế suất bao nhiêu?",
+    "options": [
+     "5%",
+     "10%",
+     "15%",
+     "20%"
+    ],
+    "explain": "Bậc 2 của biểu 5 bậc: 10%.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "What rate applies to the part of monthly taxable income above 10 and up to 30 million?",
+    "options": [
+     "5%",
+     "10%",
+     "15%",
+     "20%"
+    ],
+    "explain": "Bracket 2 of the 5-bracket table: 10%.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b30",
+   "answer": 3,
+   "vi": {
+    "q": "Người lao động cư trú chỉ có thu nhập tiền lương, sau khi trừ bảo hiểm và giảm trừ gia cảnh thì thu nhập tính thuế bằng 0. Thuế TNCN phải khấu trừ là bao nhiêu?",
+    "options": [
+     "Mức tối thiểu 100.000 đ",
+     "10% trên tổng thu nhập",
+     "5% trên tổng thu nhập",
+     "Không phải khấu trừ"
+    ],
+    "explain": "Thuế chỉ tính trên thu nhập tính thuế dương; bằng 0 thì không phát sinh thuế.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident with only salary income has zero taxable income after insurance and family deductions. How much PIT is withheld?",
+    "options": [
+     "A VND 100,000 minimum",
+     "10% of total income",
+     "5% of total income",
+     "Nothing"
+    ],
+    "explain": "Tax applies only to positive taxable income; zero means no tax.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b31",
+   "answer": 3,
+   "vi": {
+    "q": "Thuế suất 20% đối với cá nhân không cư trú tính trên khoản nào?",
+    "options": [
+     "Phần thu nhập vượt 100 triệu đồng",
+     "Thu nhập sau khi trừ 15,5 triệu đồng",
+     "Thu nhập sau giảm trừ gia cảnh",
+     "Tổng thu nhập từ tiền lương, tiền công phát sinh tại Việt Nam"
+    ],
+    "explain": "Cá nhân không cư trú không được giảm trừ gia cảnh; thuế 20% tính trên thu nhập chịu thuế phát sinh tại Việt Nam.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "For a non-resident, what is the 20% rate applied to?",
+    "options": [
+     "Only the part above 100 million",
+     "Income after subtracting 15.5 million",
+     "Income after family deductions",
+     "Total Vietnam-sourced employment income"
+    ],
+    "explain": "Non-residents get no family deductions; the 20% applies to their Vietnam-sourced taxable income.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b32",
+   "answer": 3,
+   "vi": {
+    "q": "Một người có 1 người phụ thuộc. Tổng giảm trừ gia cảnh mỗi tháng (bản thân và người phụ thuộc) là bao nhiêu?",
+    "options": [
+     "15.400.000 đ",
+     "15.500.000 đ",
+     "20.000.000 đ",
+     "21.700.000 đ"
+    ],
+    "explain": "15.500.000 + 6.200.000 = 21.700.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "A taxpayer has one dependant. What is the total monthly family deduction (self plus dependant)?",
+    "options": [
+     "VND 15,400,000",
+     "VND 15,500,000",
+     "VND 20,000,000",
+     "VND 21,700,000"
+    ],
+    "explain": "15,500,000 + 6,200,000 = VND 21,700,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b33",
+   "answer": 0,
+   "vi": {
+    "q": "Từ 01/7/2026, tổ chức trả thu nhập còn phải nộp tờ khai thuế TNCN khấu trừ từ tiền lương theo tháng không?",
+    "options": [
+     "Không, chuyển sang khai theo quý",
+     "Chỉ khai theo năm",
+     "Có, vẫn khai theo tháng",
+     "Chỉ khai khi có người nghỉ việc"
+    ],
+    "explain": "Thông tư 89/2026/TT-BTC bỏ kỳ khai tháng đối với thuế TNCN từ tiền lương; tổ chức khai theo quý.",
+    "ref": "Thông tư 89/2026/TT-BTC"
+   },
+   "en": {
+    "q": "From 1 July 2026, must a payer still file monthly PIT returns for salaries?",
+    "options": [
+     "No, it files quarterly",
+     "Only yearly",
+     "Yes, still monthly",
+     "Only when someone leaves"
+    ],
+    "explain": "Circular 89/2026/TT-BTC removed monthly filing for PIT on salaries; payers file quarterly.",
+    "ref": "Circular 89/2026/TT-BTC"
+   }
+  },
+  {
+   "id": "pit-b34",
+   "answer": 1,
+   "vi": {
+    "q": "Lương gross 20.000.000 đ/tháng (cũng là lương đóng bảo hiểm), không có người phụ thuộc. Thuế TNCN tháng là bao nhiêu?",
+    "options": [
+     "0 đ",
+     "120.000 đ",
+     "225.000 đ",
+     "345.000 đ"
+    ],
+    "explain": "20.000.000 − 2.100.000 (10,5%) − 15.500.000 = 2.400.000 đ thu nhập tính thuế; × 5% = 120.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "Gross pay is VND 20,000,000 a month (also the insured salary) with no dependants. What is the monthly PIT?",
+    "options": [
+     "VND 0",
+     "VND 120,000",
+     "VND 225,000",
+     "VND 345,000"
+    ],
+    "explain": "20,000,000 − 2,100,000 (10.5%) − 15,500,000 = VND 2,400,000 taxable; × 5% = VND 120,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b35",
+   "answer": 1,
+   "vi": {
+    "q": "Lương gross 60.000.000 đ/tháng; bảo hiểm bắt buộc người lao động đóng 5.407.000 đ; 2 người phụ thuộc. Thu nhập tính thuế tháng là bao nhiêu?",
+    "options": [
+     "25.800.000 đ",
+     "26.693.000 đ",
+     "32.100.000 đ",
+     "32.893.000 đ"
+    ],
+    "explain": "60.000.000 − 5.407.000 − 15.500.000 − 12.400.000 = 26.693.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "Gross pay is VND 60,000,000 a month; the employee’s compulsory insurance is VND 5,407,000; 2 dependants. What is the monthly taxable income?",
+    "options": [
+     "VND 25,800,000",
+     "VND 26,693,000",
+     "VND 32,100,000",
+     "VND 32,893,000"
+    ],
+    "explain": "60,000,000 − 5,407,000 − 15,500,000 − 12,400,000 = VND 26,693,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b36",
+   "answer": 3,
+   "vi": {
+    "q": "Khi tính thu nhập tính thuế từ tiền lương, thứ tự đúng là gì?",
+    "options": [
+     "Lương cơ bản − giảm trừ bản thân",
+     "Thu nhập chịu thuế − giảm trừ gia cảnh, rồi cộng bảo hiểm",
+     "Tổng thu nhập × thuế suất − giảm trừ gia cảnh",
+     "Thu nhập chịu thuế − bảo hiểm bắt buộc − giảm trừ gia cảnh"
+    ],
+    "explain": "Thu nhập tính thuế = thu nhập chịu thuế − các khoản bảo hiểm bắt buộc − giảm trừ gia cảnh (và các khoản giảm trừ khác nếu có).",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15); Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "What is the correct order when computing taxable income from salary?",
+    "options": [
+     "Basic wage − personal deduction",
+     "Assessable income − family deductions, then add insurance",
+     "Total income × rate − family deductions",
+     "Assessable income − compulsory insurance − family deductions"
+    ],
+    "explain": "Taxable income = assessable income − compulsory insurance − family deductions (and any other allowed deductions).",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15"
+   }
+  },
+  {
+   "id": "pit-b37",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng là 30.000.000 đ. Thuế TNCN theo biểu 5 bậc là bao nhiêu?",
+    "options": [
+     "1.500.000 đ",
+     "2.500.000 đ",
+     "3.000.000 đ",
+     "6.000.000 đ"
+    ],
+    "explain": "10 triệu × 5% + 20 triệu × 10% = 2.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "Monthly taxable income is VND 30,000,000. What is the PIT under the 5-bracket table?",
+    "options": [
+     "VND 1,500,000",
+     "VND 2,500,000",
+     "VND 3,000,000",
+     "VND 6,000,000"
+    ],
+    "explain": "10 million × 5% + 20 million × 10% = VND 2,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b38",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng là 100.000.000 đ. Thuế TNCN theo biểu 5 bậc là bao nhiêu?",
+    "options": [
+     "18.000.000 đ",
+     "20.500.000 đ",
+     "30.000.000 đ",
+     "35.000.000 đ"
+    ],
+    "explain": "0,5 + 2 + 6 + 12 = 20,5 triệu đồng (hoặc 30% × 100 − 9,5).",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "Monthly taxable income is VND 100,000,000. What is the PIT under the 5-bracket table?",
+    "options": [
+     "VND 18,000,000",
+     "VND 20,500,000",
+     "VND 30,000,000",
+     "VND 35,000,000"
+    ],
+    "explain": "0.5 + 2 + 6 + 12 = VND 20.5 million (or 30% × 100 − 9.5).",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b39",
+   "answer": 1,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 60.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "6.000.000 đ",
+     "8.500.000 đ",
+     "12.000.000 đ",
+     "18.000.000 đ"
+    ],
+    "explain": "20% × 60.000.000 đ − 3,5 triệu = 8.500.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 60,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 6,000,000",
+     "VND 8,500,000",
+     "VND 12,000,000",
+     "VND 18,000,000"
+    ],
+    "explain": "20% × VND 60,000,000 − 3.5 million = VND 8,500,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b40",
+   "answer": 2,
+   "vi": {
+    "q": "Thu nhập tính thuế tháng của người lao động cư trú là 15.000.000 đ. Thuế TNCN phải khấu trừ trong tháng là bao nhiêu (biểu 5 bậc)?",
+    "options": [
+     "500.000 đ",
+     "750.000 đ",
+     "1.000.000 đ",
+     "1.500.000 đ"
+    ],
+    "explain": "10% × 15.000.000 đ − 0,5 triệu = 1.000.000 đ.",
+    "ref": "Luật Thuế thu nhập cá nhân 2025 (109/2025/QH15)"
+   },
+   "en": {
+    "q": "A resident employee’s monthly taxable income is VND 15,000,000. How much PIT must be withheld for the month (5-bracket table)?",
+    "options": [
+     "VND 500,000",
+     "VND 750,000",
+     "VND 1,000,000",
+     "VND 1,500,000"
+    ],
+    "explain": "10% × VND 15,000,000 − 0.5 million = VND 1,000,000.",
+    "ref": "Personal Income Tax Law 2025 (109/2025/QH15)"
+   }
+  },
+  {
+   "id": "pit-b41",
+   "answer": 2,
+   "vi": {
+    "q": "Người nộp thuế có 2 người phụ thuộc. Tổng giảm trừ gia cảnh mỗi tháng là bao nhiêu?",
+    "options": [
+     "21.700.000 đ",
+     "24.300.000 đ",
+     "27.900.000 đ",
+     "31.000.000 đ"
+    ],
+    "explain": "15.500.000 + 2 × 6.200.000 = 27.900.000 đ.",
+    "ref": "Nghị quyết 110/2025/UBTVQH15"
+   },
+   "en": {
+    "q": "A taxpayer has 2 dependants. What is the total monthly family deduction?",
+    "options": [
+     "VND 21,700,000",
+     "VND 24,300,000",
+     "VND 27,900,000",
+     "VND 31,000,000"
+    ],
+    "explain": "15,500,000 + 2 × 6,200,000 = VND 27,900,000.",
+    "ref": "Resolution 110/2025/UBTVQH15"
+   }
+  }
+ ]
+}
