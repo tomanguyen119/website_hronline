@@ -19,7 +19,7 @@ export const security: SecurityContent = {
   controlsEyebrow: 'Controls', controlsTitle: 'Six layers of control in daily operations',
   controlsLead: 'Each layer answers one question: who is signed in, what they may see, who decides and what happened.',
   controls: [
-    { icon: 'login', title: 'Controlled sign-in', text: 'One account per person; leavers’ accounts are locked as part of the offboarding process.', points: ['Password policy set by your company', 'Extra verification for key accounts (scope confirmed during evaluation)', 'Sign-in log'] },
+    { icon: 'login', title: 'Controlled sign-in', text: 'One account per person; leavers’ accounts are locked as part of the offboarding process.', points: ['Password policy set by your company', 'Two-factor authentication (2FA)', 'Single sign-on (SSO) with company accounts', 'Sign-in log'] },
     { icon: 'scope', title: 'Role and scope permissions', text: 'Permissions have two parts: which functions someone can use and which employees they can see.', points: ['Function rights: view, add, edit, approve, export', 'Data scope: self, managed unit, whole company', 'Pay visibility granted separately from record access'] },
     { icon: 'approval', title: 'Decisions go through approval', text: 'Requests, timesheets, payroll and key record changes need an authorised approver.', points: ['Multi-level approval along the org chart', 'No approving your own request', 'Payroll locked once closed'] },
     { icon: 'history', title: 'Change history', text: 'Changes to records, attendance, pay and settings are logged: who, when, before and after.', points: ['Traceability when complaints arise', 'Evidence for audits and inspections', 'Change reports by period'] },

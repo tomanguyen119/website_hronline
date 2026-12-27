@@ -447,7 +447,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Có giới hạn dung lượng lưu trữ không?', a: 'Dung lượng phụ thuộc gói và hình thức triển khai (cloud hay máy chủ riêng), được xác nhận trong báo giá.' },
       { q: 'Nhân viên đã nghỉ việc có còn xem được không?', a: 'Không. Khi tài khoản bị khoá, mọi quyền xem tài liệu cũng chấm dứt.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -483,7 +483,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Hợp đồng lao động ký điện tử có giá trị không?', a: 'Bộ luật Lao động 2019 (Điều 14) cho phép giao kết hợp đồng lao động bằng phương tiện điện tử dưới hình thức thông điệp dữ liệu theo pháp luật giao dịch điện tử. Loại chữ ký cần dùng cho từng loại văn bản do doanh nghiệp quyết định cùng tư vấn pháp lý.' },
       { q: 'Chữ ký số của doanh nghiệp dùng nhà cung cấp nào?', a: 'Việc kết nối với nhà cung cấp chữ ký số mà doanh nghiệp đang dùng được xác nhận khi triển khai.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -519,7 +519,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Có quản lý được đồng phục, bảo hộ lao động không?', a: 'Có. Mọi vật phẩm cấp cho nhân viên có thể được khai báo và theo dõi như tài sản cấp phát.' },
       { q: 'Có tính khấu hao không?', a: 'Phân hệ tập trung vào cấp phát và thu hồi; việc hạch toán khấu hao vẫn thuộc phần mềm kế toán của doanh nghiệp.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -556,7 +556,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Có thay thế được công cụ quản lý dự án chuyên dụng không?', a: 'Phân hệ tập trung vào giao việc và theo dõi trong nội bộ, gắn với dữ liệu nhân sự. Với dự án kỹ thuật phức tạp, doanh nghiệp có thể vẫn dùng công cụ chuyên dụng.' },
       { q: 'Nhân viên có thấy việc của người khác không?', a: 'Nhân viên thấy việc mình tham gia; quản lý thấy việc trong phạm vi quản lý.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -592,7 +592,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Mỗi phòng có mẫu báo cáo khác nhau được không?', a: 'Được. Mẫu được khai báo theo phòng ban hoặc nhóm công việc.' },
       { q: 'Báo cáo có dùng cho đánh giá không?', a: 'Doanh nghiệp quyết định. Nhận xét của quản lý có thể được xem lại trong kỳ đánh giá.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -628,7 +628,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Có thay thế hoàn toàn ứng dụng chat đang dùng không?', a: 'Phân hệ dành cho trao đổi công việc nội bộ gắn với dữ liệu HR; doanh nghiệp tự quyết định phạm vi sử dụng.' },
       { q: 'Ai đọc được nội dung trò chuyện?', a: 'Chỉ thành viên của cuộc trò chuyện. Việc truy xuất phục vụ kiểm tra nội bộ cần quyền riêng và được ghi nhật ký.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -664,7 +664,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Khảo sát ẩn danh có thật sự ẩn danh không?', a: 'Với khảo sát ẩn danh, kết quả chỉ hiển thị dạng tổng hợp; doanh nghiệp đặt ngưỡng tối thiểu để không suy ra được người trả lời.' },
       { q: 'Có gửi tin theo từng chi nhánh không?', a: 'Có. Đối tượng nhận được chọn theo pháp nhân, chi nhánh, phòng ban, chức danh.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -701,7 +701,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Có đồng bộ với lịch Google hay Outlook không?', a: 'Khả năng đồng bộ với lịch bên ngoài được xác nhận theo môi trường của doanh nghiệp khi triển khai.' },
       { q: 'Ai được thấy lịch nghỉ của người khác?', a: 'Theo phân quyền: thường là quản lý và thành viên cùng nhóm, không hiển thị lý do nghỉ.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 
@@ -774,7 +774,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Người không biết lập trình dùng được không?', a: 'Được. Công cụ dành cho HR và quản trị viên nghiệp vụ; đội triển khai hướng dẫn trong buổi đào tạo.' },
       { q: 'Biểu mẫu tự tạo có dùng trên điện thoại không?', a: 'Biểu mẫu đã kích hoạt hiển thị cho nhân viên trên ứng dụng di động theo quyền.' },
-      { q: 'Phân hệ này có trong mọi gói không?', a: 'Đây là phân hệ mở rộng; phạm vi và gói áp dụng được xác nhận khi tư vấn.' },
+      { q: 'Phân hệ này có trong mọi gói không?', a: 'Phân hệ có sẵn trên HROnline. Gói áp dụng xem tại trang Bảng giá; chuyên viên tư vấn sẽ gợi ý gói phù hợp với quy mô và cách vận hành của doanh nghiệp.' },
     ],
   },
 

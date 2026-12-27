@@ -259,7 +259,6 @@ export function FeaturesHub({ page }: { page: PageDef }) {
   );
 }
 
-const extendedModules = new Set<SolutionKey>(['documents', 'esign', 'assets', 'tasks', 'work-reports', 'teams', 'comms', 'calendar', 'nocode', 'rewards']);
 
 /** A module page, e.g. /tinh-nang-cham-cong.html: pain → 4-step process → capabilities → module relations → agents → FAQ. */
 export function Solution({ page }: { page: PageDef }) {
@@ -278,7 +277,6 @@ export function Solution({ page }: { page: PageDef }) {
           <LinkButton to={`${path('demo')}?module=${mod}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={`${path('quote')}?module=${mod}`} variant="outline" size="lg" event="click_quote">{t.quote}</LinkButton>
         </div>
-        {extendedModules.has(s.key) && <p className="mt-6 max-w-xl text-[14px] text-ink-muted">{t.extendedNote}</p>}
       </ProductHero>
 
       {s.pains?.length ? (

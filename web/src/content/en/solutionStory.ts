@@ -443,7 +443,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Is there a storage limit?', a: 'Storage depends on the plan and deployment (cloud or on-premise) and is confirmed in the quote.' },
       { q: 'Can leavers still see documents?', a: 'No. When the account is locked, all document access ends with it.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -479,7 +479,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Is an electronically signed labour contract valid?', a: 'Article 14 of the 2019 Labour Code allows labour contracts to be concluded electronically as data messages under the law on electronic transactions. Which signature type to use for each document is the company’s decision with its legal advisers.' },
       { q: 'Which digital-signature provider is supported?', a: 'Connection to the digital-signature provider you already use is confirmed during onboarding.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -515,7 +515,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Can uniforms and protective equipment be tracked?', a: 'Yes. Anything issued to employees can be registered and tracked as an issued asset.' },
       { q: 'Does it calculate depreciation?', a: 'The module focuses on issue and recovery; depreciation accounting stays in your accounting software.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -552,7 +552,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Does it replace a dedicated project tool?', a: 'The module focuses on internal assignment and follow-up linked to HR data. For complex engineering projects you may keep a specialised tool.' },
       { q: 'Can employees see others’ tasks?', a: 'Employees see tasks they take part in; managers see tasks within their scope.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -588,7 +588,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Can each department have its own template?', a: 'Yes. Templates are defined per department or work group.' },
       { q: 'Are reports used in reviews?', a: 'Your choice. Manager comments can be revisited during the review cycle.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -624,7 +624,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Does it fully replace our chat app?', a: 'The module is for internal work conversations linked to HR data; you decide how widely to use it.' },
       { q: 'Who can read conversations?', a: 'Only members of the conversation. Access for internal investigations needs a separate permission and is logged.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -660,7 +660,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Are anonymous surveys really anonymous?', a: 'For anonymous surveys, results are shown only in aggregate, with a minimum group size so respondents cannot be inferred.' },
       { q: 'Can we post to a single branch?', a: 'Yes. Audiences are chosen by legal entity, branch, department or job title.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -697,7 +697,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Does it sync with Google or Outlook calendars?', a: 'Sync with external calendars is confirmed for your environment during onboarding.' },
       { q: 'Who can see other people’s leave?', a: 'By permission: usually managers and team members, without the reason for leave.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -770,7 +770,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
     faq: [
       { q: 'Can non-developers use it?', a: 'Yes. It is built for HR and business administrators; the onboarding team covers it in training.' },
       { q: 'Do custom forms work on the phone?', a: 'Activated forms appear to employees in the mobile app according to permissions.' },
-      { q: 'Is this module in every plan?', a: 'This is an extended module; its scope and plan are confirmed during consultation.' },
+      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
