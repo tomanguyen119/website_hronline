@@ -24,7 +24,7 @@ export function coreOf(full: Dict): Dict {
     solutions: mapValues(full.solutions, s => pick(s, ['key', 'product', 'name', 'short', 'shots', 'related'])),
     industries: mapValues(full.industries, s => pick(s, ['key', 'name', 'short', 'shot', 'modules'])),
     agents: {
-      groups: full.agents.groups.map((g: Dict) => ({ title: g.title, lead: g.lead, agents: g.agents.map((a: Dict) => pick(a, ['code', 'icon', 'name', 'module', 'short'])) })),
+      groups: full.agents.groups.map((g: Dict) => ({ title: g.title, lead: g.lead, agents: g.agents.map((a: Dict) => pick(a, ['code', 'icon', 'name', 'module', 'short', 'status', 'statusNote'])) })),
     },
     // Story cards (home, customers hub, industry pages): the full case text is in the "stories" section.
     stories: mapValues(full.stories, s => pick(s, ['key', 'kind', 'title', 'customer', 'industry', 'industryKey', 'date', 'cover', 'logo', 'summary', 'modules'])),

@@ -102,7 +102,7 @@ export function FloatingShot({ id, title, text, icon, focus = '50% 0%', classNam
   );
 }
 
-/** Compact floating phone card (portrait mobile screenshot), e.g. GPS + face check-in in the home hero. */
+/** Compact floating phone card (portrait mobile screenshot), e.g. GPS check-in with a photo in the home hero. */
 export function FloatingPhone({ id, title, text, icon, focus = '50% 50%', className = '' }: {
   id: ShotId; title: string; text?: string; icon?: ReactNode; focus?: string; className?: string;
 }) {

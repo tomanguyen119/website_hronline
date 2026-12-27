@@ -68,7 +68,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     modules: ['core-hr', 'payroll', 'insurance-tax', 'workflow', 'analytics', 'performance'],
     shot: 'hrDashboard',
     faq: [
-      { q: 'HROnline có giao diện tiếng Anh cho quản lý người nước ngoài không?', a: 'Có. Người dùng chọn giao diện tiếng Việt hoặc tiếng Anh; dữ liệu nghiệp vụ dùng chung. Doanh nghiệp cần ngôn ngữ khác nên trao đổi khi demo để được tư vấn cụ thể.' },
+      { q: 'HROnline có giao diện tiếng Anh cho quản lý người nước ngoài không?', a: 'Có. Người dùng chọn giao diện tiếng Việt hoặc tiếng Anh; ứng dụng di động có thêm tiếng Nhật, tiếng Trung và tiếng Khmer. Dữ liệu nghiệp vụ dùng chung.' },
       { q: 'Lương của chuyên gia trả một phần ở nước ngoài thì tính thuế thế nào trên hệ thống?', a: 'Khoản chi trả ở nước ngoài vẫn là thu nhập chịu thuế tại Việt Nam nếu gắn với công việc tại Việt Nam. Bảng lương cho phép nhập khoản này để cộng vào thu nhập chịu thuế mà không đưa vào số tiền chi trả trong nước.' },
       { q: 'Có quản lý nhiều pháp nhân trong cùng tập đoàn được không?', a: 'Có. Mỗi pháp nhân có cây tổ chức, bảng lương và đơn vị tham gia BHXH riêng; ban điều hành xem báo cáo hợp nhất theo quyền.' },
       { q: 'Doanh nghiệp FDI có bắt buộc làm hợp đồng song ngữ không?', a: 'Luật không bắt buộc song ngữ, nhưng khi người lao động là người nước ngoài, hợp đồng song ngữ giúp tránh tranh chấp. Nên ghi rõ bản ngôn ngữ nào được ưu tiên khi có khác biệt.' },
@@ -88,7 +88,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { label: 'Ca và giờ làm', text: 'Hai hoặc ba ca xoay vòng, ca đêm, ca gãy khi chạy đơn hàng; tăng ca thường xuyên trước mùa xuất hàng.' },
       { label: 'Cấu trúc lương', text: 'Lương thời gian hoặc lương sản phẩm, phụ cấp chuyên cần, ca đêm, độc hại, nhà ở, đi lại, suất ăn; thưởng năng suất theo tổ.' },
       { label: 'Biến động', text: 'Cao sau Tết và khi khu công nghiệp lân cận tuyển dụng; tuyển bổ sung liên tục với số lượng lớn.' },
-      { label: 'Thiết bị', text: 'Máy chấm công vân tay hoặc khuôn mặt ở cổng và xưởng; nhiều công nhân không dùng email, chỉ dùng điện thoại.' },
+      { label: 'Thiết bị', text: 'Máy chấm công ở cổng và xưởng; nhiều công nhân không dùng email, chỉ dùng điện thoại.' },
     ],
     pains: [
       { title: 'Chốt công cuối tháng mất cả tuần', text: 'Dữ liệu từ nhiều máy chấm công được kéo về Excel, đối chiếu với lịch ca, đơn nghỉ, đơn tăng ca giấy. Quên chấm, chấm nhầm ca, đổi ca miệng với tổ trưởng: mỗi trường hợp là một dòng phải sửa tay.', answer: 'Dữ liệu máy chấm công đẩy về hệ thống, đối chiếu tự động với lịch ca; các trường hợp thiếu, lệch hiện thành danh sách ngoại lệ để tổ trưởng giải trình bằng đơn bổ sung công trên mobile.' },

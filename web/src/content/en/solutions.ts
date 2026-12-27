@@ -1,6 +1,7 @@
 import type { SolutionKey } from '../../i18n/routes';
 import type { SolutionContent } from '../types';
 import { solutionStory } from './solutionStory';
+import { solutionDetail } from './solutionDetail';
 
 /** English edition of the 23 HROnline module pages. Same structure as ../vi/solutions.ts. */
 export const solutions: Record<SolutionKey, SolutionContent> = {
@@ -109,27 +110,27 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
   },
 
   performance: {
-    key: 'performance', product: 'Talent', name: 'Performance management',
-    short: 'KPIs with a library and 7 scoring methods, multi-level OKRs with check-ins, ASK / 360° competency reviews and individual development plans.',
-    metaTitle: 'Performance management software: KPI, OKR, 360° | HROnline',
-    metaDescription: 'HROnline performance: KPI library and scorecards, cascading OKRs with check-ins, ASK / 360° competency reviews, IDPs, ratings and approved bonuses.',
-    eyebrow: 'KPI · OKR · Competency',
-    heroTitle: 'Fair, data-driven reviews – from company goals to each person’s development plan.',
-    heroLead: 'HROnline places KPIs, OKRs and ASK / 360° competencies on the same employee record. Goals cascade, scores use test-run formulas, review levels never overwrite each other, and competency gaps become IDPs linked to courses.',
+    key: 'performance', product: 'Talent', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
+    eyebrow: 'KPI · OKR · Talent',
+    heroTitle: 'Reviews backed by data – from company goals to each person’s result, and successors for key roles.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'The performance cycle',
-    shots: ['kpiScorecard', 'kpiOverview', 'okrMap', 'competency360', 'idp'],
+    shots: ['kpiScorecard', 'kpiOverview', 'okrMap', 'competency360'],
     related: ['training', 'rewards', 'analytics'],
   },
 
   rewards: {
-    key: 'rewards', product: 'Engagement & culture', name: 'Recognition & rewards',
-    short: '30-second peer recognition, nominations, committees and awards, points wallet, rewards store, budgets and approved cash rewards.',
-    metaTitle: 'Employee recognition and rewards software | HROnline',
-    metaDescription: 'HROnline peer recognition on mobile, nominations judged by committee, points wallet, rewards store, budgets and approved cash rewards via payroll.',
-    eyebrow: 'Recognition & rewards',
+    key: 'rewards', product: 'Engagement & culture', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
+    eyebrow: 'Rewards & violations',
     heroTitle: 'Timely recognition, transparent rewards and budgets that never overrun.',
-    heroLead: 'Employees recognise colleagues on their phone, tag company values and share it on the internal feed. HR manages nominations, committee judging, awards, points wallets and the rewards store; every cash reward is approved before it reaches payroll.',
-    flowTitle: 'From recognition to reward',
+    heroLead: '' /* solutionDetail.ts */,
+    flowTitle: 'From form to record and payroll',
     shots: ['recognition', 'rewardStore'],
     related: ['comms', 'performance', 'payroll'],
   },
@@ -161,13 +162,13 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
   },
 
   esign: {
-    key: 'esign', product: 'Digital office', name: 'E-signature – HROnline Sign',
-    short: 'Sequential or parallel signing, electronic and digital signatures, drag-and-drop fields, an evidence log and QR verification.',
-    metaTitle: 'E-signature and digital signature for HR documents | HROnline',
-    metaDescription: 'HROnline Sign: multi-signer requests, electronic and USB-token digital signatures for contracts, timesheets and payslips, evidence log and QR checks.',
+    key: 'esign', product: 'Digital office', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
     eyebrow: 'HROnline Sign',
-    heroTitle: 'Sign HR contracts and documents without printing – with complete evidence.',
-    heroLead: 'Create signing requests with sequential or parallel signers, place signature fields on the PDF and send to people inside or outside the company. Electronic and digital signatures are kept distinct, and every action is written to a hash-chained evidence log.',
+    heroTitle: 'Sign HR contracts and documents without printing, in the right signing order.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'A signing request',
     shots: ['signDocument', 'signRequests'],
     related: ['documents', 'core-hr', 'workflow'],
@@ -227,25 +228,25 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
   comms: {
     key: 'comms', product: 'Engagement & culture', name: 'Internal communications',
-    short: 'Internal social network, acknowledged announcements, anonymous surveys, events, recognition, knowledge base and engagement reports.',
-    metaTitle: 'Internal communications and employee social network | HROnline',
-    metaDescription: 'HROnline internal comms: news feed, groups, announcements with read acknowledgement, anonymous surveys, events, recognition and engagement reports.',
+    short: '' /* solutionDetail.ts */,
+    metaTitle: 'Internal communications and employee news feed | HROnline',
+    metaDescription: '' /* solutionDetail.ts */,
     eyebrow: 'Internal communications',
-    heroTitle: 'Announcements that reach the right people, proof of who read them, and one place to connect.',
-    heroLead: 'An internal feed with groups, events, birthdays, new joiners and recognition; company announcements with audiences, scheduling, mandatory acknowledgement and tracking by department; anonymous surveys that genuinely store no employee ID.',
+    heroTitle: 'News that reaches shift workers too, and one place for the whole company to connect.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Issuing a new policy',
     shots: ['socialFeed', 'announcements', 'events'],
     related: ['rewards', 'teams', 'calendar'],
   },
 
   calendar: {
-    key: 'calendar', product: 'Collaboration & work', name: 'Calendar & bookings',
-    short: 'Personal and meeting calendars, room, vehicle and resource booking, a combined agenda and Google Calendar sync.',
-    metaTitle: 'Meeting calendar, room and vehicle booking | HROnline',
-    metaDescription: 'HROnline calendar: meetings with RSVP, room and vehicle booking, shared resources, a combined agenda of shifts, leave and trips, Google Calendar sync.',
+    key: 'calendar', product: 'Collaboration & work', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
     eyebrow: 'Calendar',
     heroTitle: 'One calendar for everything: shifts, leave, meetings, interviews and training.',
-    heroLead: 'The combined agenda reads shifts, leave, business trips, interviews, events and exams directly – no re-entry. Rooms, vehicles and resources are booked with clash checks, and recurring events follow the international standard.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Organising a meeting',
     shots: ['calendar', 'meetingRooms'],
     related: ['tasks', 'assets', 'comms'],
@@ -306,3 +307,4 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
 // v3: the page story (pains, process, capabilities, connections, FAQ, hero and card copy) overrides the v2 texts.
 for (const k of Object.keys(solutionStory) as SolutionKey[]) Object.assign(solutions[k], solutionStory[k]);
+for (const k of Object.keys(solutionDetail) as SolutionKey[]) Object.assign(solutions[k], solutionDetail[k]);

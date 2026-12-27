@@ -67,7 +67,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     modules: ['core-hr', 'payroll', 'insurance-tax', 'workflow', 'analytics', 'performance'],
     shot: 'hrDashboard',
     faq: [
-      { q: 'Is there an English interface for foreign managers?', a: 'Yes. Users choose Vietnamese or English; business data is shared. If you need another language, raise it in the demo so we can advise specifically.' },
+      { q: 'Is there an English interface for foreign managers?', a: 'Yes. Users choose Vietnamese or English; the mobile app also offers Japanese, Chinese and Khmer. Business data is shared.' },
       { q: 'How is tax handled when part of an expat’s salary is paid offshore?', a: 'Offshore payments are still taxable in Vietnam when they relate to work in Vietnam. Payroll lets you enter them so they count towards taxable income without being part of the local payout.' },
       { q: 'Can several legal entities in one group be managed?', a: 'Yes. Each entity has its own organisation tree, payroll and social insurance unit; management sees consolidated reports according to their access.' },
       { q: 'Must FDI companies use bilingual contracts?', a: 'The law does not require bilingual contracts, but with foreign employees they help avoid disputes. State which language prevails if the versions differ.' },
@@ -87,7 +87,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { label: 'Shifts and hours', text: 'Two or three rotating shifts, night shifts, split shifts during rush orders; regular overtime before shipping season.' },
       { label: 'Pay structure', text: 'Time-based or piece-rate pay; attendance, night, hazard, housing, travel and meal allowances; team productivity bonuses.' },
       { label: 'Turnover', text: 'High after Tet and when nearby industrial parks hire; continuous volume hiring.' },
-      { label: 'Devices', text: 'Fingerprint or face clocks at gates and workshops; many workers have no email and only use a phone.' },
+      { label: 'Devices', text: 'Time clocks at gates and workshops; many workers have no email and only use a phone.' },
     ],
     pains: [
       { title: 'Month-end time close takes a week', text: 'Data from many clocks is pulled into Excel and matched against rosters, leave and paper overtime forms. Missed punches, wrong shifts, verbal swaps with team leaders – each one is a line to fix by hand.', answer: 'Clock data flows into the system and is matched to the roster automatically; gaps and mismatches become an exception list that team leaders resolve with correction requests on mobile.' },

@@ -49,7 +49,7 @@ export const resources = {
           'Đã xác định vai trò: quản trị, HR, quản lý trực tiếp, nhân viên.',
           'Mỗi vai trò chỉ xem dữ liệu trong phạm vi được giao (toàn công ty, phòng ban, cá nhân).',
           'Dữ liệu lương chỉ người có trách nhiệm được xem; việc xem được ghi nhật ký.',
-          'Tài khoản quản trị bật xác thực hai lớp.',
+          'Tài khoản quản trị bật OTP qua email.',
           'Có quy trình khóa tài khoản khi nhân viên nghỉ việc.',
           'Đã có kế hoạch sao lưu và khôi phục dữ liệu.',
         ] },

@@ -5,7 +5,7 @@ import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { promoActive } from '../config/site';
 import { deploymentModels, packageValue, planKeysOf, type Cell, type DeploymentModel, type PlanContent } from '../content/pricing-keys';
-import { CheckList, FaqList, LinkButton, Section, SectionHead } from '../components/ui';
+import { CheckList, FaqList, LinkButton, Section, SectionHead, StatusBadge } from '../components/ui';
 import { PageHero } from '../components/PageHero';
 import { CtaBand } from '../components/CtaBand';
 import { PromoCard } from '../components/PromoCard';
@@ -40,7 +40,7 @@ function PlanCard({ plan, model, k }: { plan: PlanContent; model: DeploymentMode
           return (
             <li key={it.text} className="flex gap-2.5 text-[14px] leading-relaxed text-ink">
               <span aria-hidden="true" className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${svc ? 'bg-accent-50 text-accent-700 ring-1 ring-accent-200' : 'bg-brand-600 text-white'}`}><I className="h-3 w-3" strokeWidth={3} /></span>
-              <span>{it.text}{svc && <span className="ml-1.5 inline-flex rounded bg-accent-50 px-1.5 py-px align-[1px] text-[11.5px] font-semibold text-accent-800">{p.serviceTag}</span>}</span>
+              <span>{it.text}{svc && <span className="ml-1.5 inline-flex rounded bg-accent-50 px-1.5 py-px align-[1px] text-[11.5px] font-semibold text-accent-800">{p.serviceTag}</span>}{it.note === 'setup' && <> <StatusBadge status="setup" /></>}</span>
             </li>
           );
         })}

@@ -60,14 +60,15 @@ export const pricing: PricingContent = {
       cta: 'Get a Standard quote', recommended: true,
     },
     professional: {
-      name: 'Professional', tagline: 'Add recruitment, training, KPIs – OKRs, talent and e-signing', headcount: 'Guide: 200–2,000 employees',
+      name: 'Professional', tagline: 'Add recruitment, training, KPIs – OKRs, talent and e-signature', headcount: 'Guide: 200–2,000 employees',
       audience: 'Growing businesses that want recruitment, training and reviews on the same platform as attendance and payroll.', includesPrev: 'Everything in Standard, plus:',
       items: [
         { text: 'Recruitment: requisitions, candidates, interviews' },
         { text: 'Training: courses, learning paths, tests' },
         { text: 'KPIs, OKRs and performance reviews' },
-        { text: 'Talent management: competency frameworks, succession, development plans' },
-        { text: 'E-signing of letters, decisions and contracts' },
+        { text: 'Talent: talent profiles, nominations, succession for key roles' },
+        { text: 'E-signature: signing requests, signing order, image signatures' },
+        { text: 'Certificate signing through a provider (for example Viettel MySign), needs a contract', note: 'setup' },
         { text: 'Consolidated reports by department and branch' },
         { text: 'User training by department', note: 'service' },
       ],
@@ -110,8 +111,9 @@ export const pricing: PricingContent = {
       items: [
         { text: 'Recruitment and training' },
         { text: 'KPIs, OKRs and performance reviews' },
-        { text: 'Talent management: competency frameworks, succession' },
-        { text: 'E-signing of letters and contracts' },
+        { text: 'Talent: talent profiles, nominations, succession for key roles' },
+        { text: 'E-signature: signing requests, signing order, image signatures' },
+        { text: 'Certificate signing through a provider (for example Viettel MySign), needs a contract', note: 'setup' },
         { text: 'Customised forms, reports and data fields', note: 'service' },
         { text: 'Time-clock and internal email integration', note: 'service' },
       ],
@@ -178,7 +180,7 @@ export const pricing: PricingContent = {
         { label: 'Training', plans: [false, false, true, true] },
         { label: 'KPIs, OKRs, reviews', plans: [false, false, true, true] },
         { label: 'Talent management', plans: [false, false, true, true] },
-        { label: 'E-signing', plans: [false, false, true, true] },
+        { label: 'E-signature', plans: [false, false, true, true] },
       ] },
       { group: 'Extensions and services', rows: [
         { label: 'No-code: forms, workflows, reports', plans: [false, false, false, true] },
@@ -197,7 +199,7 @@ export const pricing: PricingContent = {
         { label: 'Approval workflows, reports, mobile app', plans: [true, true, true, true] },
         { label: 'Recruitment, training', plans: [false, true, true, true] },
         { label: 'KPIs, OKRs, reviews, talent management', plans: [false, true, true, true] },
-        { label: 'E-signing', plans: [false, true, true, true] },
+        { label: 'E-signature', plans: [false, true, true, true] },
         { label: 'No-code', plans: [false, false, true, true] },
       ] },
       { group: 'Implementation services', rows: [

@@ -5,7 +5,8 @@ import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { moduleGroups } from '../content/moduleGroups';
 import { agentCard } from '../content/agentCard';
-import { Container, Eyebrow, FaqList, LinkButton, Section, TextLink } from '../components/ui';
+import { Container, Eyebrow, FaqList, FeatureText, LinkButton, Section, StatusBadge, TextLink, featureKey } from '../components/ui';
+import type { FeatureGroup } from '../content/types';
 import { CtaBand } from '../components/CtaBand';
 import { BrandWaves } from '../components/brand/Wave';
 import { SolutionIcon } from '../components/icons';
@@ -16,6 +17,25 @@ import { ChipNav, type NavItem } from '../components/product/InPageNav';
 import { BandHead, CapabilityList, ConnectionsBand, NumberedList, ProcessFlow, bandTitle } from '../components/product/bands';
 import { IllustrationNote, ModuleScene } from '../components/moduleScenes';
 import { HeroScene } from '../components/home/HeroScene';
+
+/** A small "extended modules" block (finance, purchasing, stock, sales): not a headline, no module pages of its own. */
+function ExtendedModules() {
+  const t = useCopy();
+  return (
+    <Section labelledBy="h-ext" size="lg">
+      <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+        <div>
+          <Eyebrow>{t.extEyebrow}</Eyebrow>
+          <h2 id="h-ext" className="mt-3 text-[26px] font-semibold tracking-[-0.02em] text-ink sm:text-[30px]">{t.extTitle}</h2>
+          <p className="mt-4 max-w-md text-[15.5px] leading-relaxed text-ink-muted">{t.extText}</p>
+        </div>
+        <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
+          {t.ext.map(x => <li key={x} className="bg-white p-5 text-[16px] font-semibold text-ink sm:p-6">{x}</li>)}
+        </ul>
+      </div>
+    </Section>
+  );
+}
 
 /** The data cycle: numbered steps, each a link to its module. */
 function CycleList({ items }: { items: { k: SolutionKey; text: string }[] }) {
@@ -131,6 +151,7 @@ export function Product({ page }: { page: PageDef }) {
         </div>
       </Section>
 
+      <ExtendedModules />
       <FoundationBand title={p.foundationTitle} items={p.foundation} />
       <AiBandLight eyebrow={p.aiEyebrow} title={p.aiTitle} text={p.aiText} />
 
@@ -253,6 +274,7 @@ export function FeaturesHub({ page }: { page: PageDef }) {
         <BandHead id="h-cycle" eyebrow={c.pages.product.cycleEyebrow} title={c.pages.product.cycleTitle} lead={c.pages.product.cycleLead} />
         <CycleList items={c.pages.product.cycle} />
       </Section>
+      <ExtendedModules />
       <AiBand eyebrow={c.pages.product.aiEyebrow} title={p.aiTitle} text={p.aiText} />
       <CtaBand />
     </>
@@ -306,6 +328,19 @@ export function Solution({ page }: { page: PageDef }) {
         </Section>
       ) : null}
 
+      {s.groups?.length ? (
+        <Section tone="tint" labelledBy="h-groups" size="lg">
+          <BandHead id="h-groups" eyebrow={t.groupsEyebrow} title={t.groupsTitle} lead={t.groupsLead} />
+          <FeatureGroups groups={s.groups} />
+          {s.notes?.length ? (
+            <aside aria-labelledby="h-notes" className="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-7">
+              <h3 id="h-notes" className="text-[15px] font-semibold text-ink">{t.notesTitle}</h3>
+              <ul className="mt-3 space-y-2">{s.notes.map(n => <li key={n} className="text-[15px] leading-relaxed text-ink-muted">{n}</li>)}</ul>
+            </aside>
+          ) : null}
+        </Section>
+      ) : null}
+
       {s.connections?.length ? <ConnectionsBand k={s.key} items={s.connections} eyebrow={t.connEyebrow} title={t.connTitle} lead={t.connLead} /> : null}
 
       {agents.length ? (
@@ -331,6 +366,26 @@ export function Solution({ page }: { page: PageDef }) {
   );
 }
 
+/** Detailed features of a module, grouped, with a status badge on items that need setup. */
+function FeatureGroups({ groups }: { groups: FeatureGroup[] }) {
+  return (
+    <div className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-16">
+      {groups.map(g => (
+        <div key={g.title} className="rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h3 className="flex flex-wrap items-center gap-2 text-[17px] font-semibold tracking-[-0.015em] text-ink">{g.title}{g.status && g.status !== 'live' && <StatusBadge status={g.status} />}</h3>
+          <ul className="mt-4 space-y-2.5">
+            {g.items.map(x => (
+              <li key={featureKey(x)} className="flex items-start gap-2.5 text-[15px] leading-snug text-ink">
+                <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent-500" aria-hidden="true" /><span className="min-w-0"><FeatureText item={x} /></span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 /** One agent with its input, proposal and the person who approves (module pages). */
 export function AgentBrief({ code }: { code: AgentCode }) {
   const { c, path } = useLocale();
@@ -343,8 +398,9 @@ export function AgentBrief({ code }: { code: AgentCode }) {
     <article className="grid gap-6 rounded-3xl border border-line bg-white p-6 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:gap-10">
       <div>
         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
-        <h3 className="mt-4 text-[20px] font-semibold tracking-[-0.02em] text-ink">{a.name}</h3>
+        <h3 className="mt-4 flex flex-wrap items-center gap-2 text-[20px] font-semibold tracking-[-0.02em] text-ink">{a.name}{a.status && a.status !== 'live' && <StatusBadge status={a.status} />}</h3>
         <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{a.short}</p>
+        {a.statusNote && <p className="mt-2 text-[14px] leading-relaxed text-ink-muted">{a.statusNote}</p>}
         <p className="mt-4"><TextLink to={path(`agent:${code}`)}>{c.ui.cta.details}</TextLink></p>
       </div>
       {cols.length > 0 && <dl className="grid gap-px overflow-hidden rounded-2xl bg-line sm:grid-cols-3">
@@ -368,8 +424,8 @@ export function AgentRow({ code }: { code: AgentCode }) {
     <Link to={path(`agent:${code}`)} className="group flex items-start gap-4 border-t border-line py-5">
       <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
       <span className="min-w-0 flex-1">
-        <span className="flex items-center gap-1.5 text-[17px] font-semibold text-ink group-hover:text-brand-700">{a.name}<ArrowRight className="h-4 w-4 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" /></span>
-        <span className="mt-1 block text-[15px] leading-relaxed text-ink-muted">{a.short}</span>
+        <span className="flex items-center gap-1.5 text-[17px] font-semibold text-ink group-hover:text-brand-700">{a.name}{a.status && a.status !== 'live' && <StatusBadge status={a.status} />}<ArrowRight className="h-4 w-4 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" /></span>
+        <span className="mt-1 block text-[15px] leading-relaxed text-ink-muted">{a.short}{a.statusNote && <> {a.statusNote}</>}</span>
       </span>
     </Link>
   );

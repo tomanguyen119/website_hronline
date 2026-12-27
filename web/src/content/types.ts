@@ -5,7 +5,8 @@ import type { ShotId } from './shots';
  * CONTENT CONTRACT (see docs/content-contract.md). VI files define the data; EN files must have the identical shape.
  * Only describe what HrOnline 2.0 (/home/user/hronline2) actually does. Never mark something "live" that the app does not do.
  */
-export type FeatureStatus = 'live' | 'partial' | 'roadmap';
+/** live = in the product today · setup = in the product, needs a contract, key, device or setting on the customer side · soon = planned. */
+export type FeatureStatus = 'live' | 'setup' | 'soon';
 
 export interface FeatureItem { text: string; status: FeatureStatus }
 export interface FeatureGroup { title: string; status?: FeatureStatus; items: (string | FeatureItem)[] }
@@ -24,11 +25,12 @@ export interface SolutionContent {
   eyebrow: string;
   heroTitle: string;
   heroLead: string;
-  highlights: string[]; // exactly 3 short proof points in the hero
-  groups: FeatureGroup[]; // 3–6 groups of real features
-  benefits: Benefit[]; // 3–4
+  highlights?: string[];
+  /** Detailed feature groups (content/{vi,en}/solutionDetail.ts), reconciled with the product's feature inventory. */
+  groups?: FeatureGroup[];
+  benefits?: Benefit[];
   flowTitle: string;
-  flow: string[]; // 4–7 steps of the business flow
+  flow?: string[];
   shots: ShotId[]; // 2–5 real screenshots; first = hero
   /** AI agents that work in this module (optional). */
   agents?: AgentCode[];
@@ -38,7 +40,7 @@ export interface SolutionContent {
   /** v3 page story (merged from solutionStory.ts). */
   pains?: SolutionStory['pains'];
   process?: SolutionStory['process'];
-  capabilities?: string[];
+  capabilities?: (string | FeatureItem)[];
   connections?: SolutionStory['connections'];
 }
 
@@ -51,11 +53,20 @@ export interface SolutionStory {
   /** 3 concrete pains. */
   pains: { title: string; text: string }[];
   /** Exactly 4 stages: input → processing → approval → output/report. */
-  process: { title: string; text: string }[];
-  /** 6 module-level capabilities. */
-  capabilities: string[];
+  process?: { title: string; text: string }[];
+  capabilities?: (string | FeatureItem)[];
   /** 3–4 explicit relations: what flows between this module and another. */
+  connections?: { k: SolutionKey; text: string }[];
+  faq?: Faq[];
+}
+
+/** Module page facts reconciled with the product's feature inventory (content/{vi,en}/solutionDetail.ts); merged last. */
+export interface SolutionDetail extends Partial<Pick<SolutionContent, 'name' | 'metaTitle' | 'short' | 'metaDescription' | 'heroTitle' | 'heroLead' | 'pains' | 'notes' | 'shots'>> {
+  process: { title: string; text: string }[];
+  capabilities: (string | FeatureItem)[];
+  groups: FeatureGroup[];
   connections: { k: SolutionKey; text: string }[];
+  agents?: AgentCode[];
   faq: Faq[];
 }
 
@@ -108,7 +119,8 @@ export interface IndustryContent {
  */
 export type AgentMode = 'off' | 'assist' | 'semi' | 'auto';
 export type AgentIcon = 'director' | 'profile' | 'contract' | 'clock' | 'leave' | 'payroll' | 'insurance' | 'tax' | 'recruit'
-  | 'training' | 'kpi' | 'okr' | 'task' | 'knowledge';
+  | 'training' | 'kpi' | 'okr' | 'task' | 'knowledge' | 'payslip' | 'shift' | 'chat' | 'request' | 'approval' | 'lifecycle'
+  | 'talent' | 'news' | 'report' | 'setup' | 'security';
 export interface AgentCard {
   code: AgentCode;
   icon: AgentIcon;
@@ -118,6 +130,9 @@ export interface AgentCard {
   trigger: string; // when it runs (schedule / event / on demand)
   does: string[]; // 2–4 things it checks / proposes
   never: string; // its hard limit in one sentence
+  /** Only when the agent is not simply available: 'setup' = needs the customer's AI key or configuration. */
+  status?: FeatureStatus;
+  statusNote?: string;
 }
 export interface AgentGroup { title: string; lead: string; agents: AgentCard[] }
 export interface AgentDetail {
@@ -130,6 +145,20 @@ export interface AgentDetail {
   example: string[]; // illustrative scenario with demo data, 3–5 steps
   shot?: ShotId;
   faq?: Faq[];
+  /** v3 agent pages (pages/Agents.tsx). */
+  metaTitle?: string; // unique <title>
+  pain?: { title: string; lead: string; points: { title: string; text: string }[] };
+  screen?: AgentScreen; // code-built illustration of the example (sample data)
+  guards?: string[]; // what this agent never does
+  modules?: SolutionKey[]; // related HROnline modules
+  related?: AgentCode[]; // related agents
+}
+/** Sample-data panel drawn in code next to an agent's example: the proposals waiting for a person. */
+export interface AgentScreen {
+  title: string;
+  context: string;
+  rows: { who: string; text: string; tag: string; tone: 'warn' | 'ok' | 'info'; source: string }[];
+  actions: [string, string];
 }
 export interface AgentsContent {
   groups: AgentGroup[];

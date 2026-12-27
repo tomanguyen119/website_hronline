@@ -27,7 +27,7 @@ export function StatusGlyph({ status, className = 'h-[18px] w-[18px]' }: { statu
   if (status === 'live') return (
     <svg viewBox="0 0 20 20" className={`${className} shrink-0 text-accent-600`} aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".14" /><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
   );
-  if (status === 'partial') return (
+  if (status === 'setup') return (
     <svg viewBox="0 0 20 20" className={`${className} shrink-0 text-amber-600`} aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" strokeWidth="1.8" /><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor" /></svg>
   );
   return (
@@ -37,8 +37,8 @@ export function StatusGlyph({ status, className = 'h-[18px] w-[18px]' }: { statu
 
 const pill: Record<FeatureStatus, string> = {
   live: 'bg-accent-50 text-accent-800 ring-accent-600/20',
-  partial: 'bg-amber-50 text-amber-800 ring-amber-600/25',
-  roadmap: 'bg-white text-slate-600 ring-slate-400/50 [background-image:repeating-linear-gradient(135deg,transparent_0_4px,rgba(100,116,139,.08)_4px_8px)]',
+  setup: 'bg-amber-50 text-amber-800 ring-amber-600/25',
+  soon: 'bg-white text-slate-600 ring-slate-400/50 [background-image:repeating-linear-gradient(135deg,transparent_0_4px,rgba(100,116,139,.08)_4px_8px)]',
 };
 export function StatusPill({ status }: { status: FeatureStatus }) {
   const { c } = useLocale();
@@ -48,7 +48,7 @@ export function StatusPill({ status }: { status: FeatureStatus }) {
 type Item = { text: string; status: FeatureStatus };
 export const flatItems = (g: FeatureGroup): Item[] => g.items.map(it => (typeof it === 'string' ? { text: it, status: g.status ?? 'live' } : it));
 export function statusCounts(groups: FeatureGroup[]) {
-  const n: Record<FeatureStatus, number> = { live: 0, partial: 0, roadmap: 0 };
+  const n: Record<FeatureStatus, number> = { live: 0, setup: 0, soon: 0 };
   for (const g of groups) for (const it of flatItems(g)) n[it.status]++;
   return n;
 }
@@ -57,7 +57,7 @@ export function statusCounts(groups: FeatureGroup[]) {
 export function StatusLegend({ groups }: { groups: FeatureGroup[] }) {
   const t = useCopy();
   const n = statusCounts(groups);
-  const order: FeatureStatus[] = ['live', 'partial', 'roadmap'];
+  const order: FeatureStatus[] = ['live', 'setup', 'soon'];
   return (
     <div className="mb-8 rounded-2xl bg-brand-gradient-soft p-1.5 ring-1 ring-brand-100">
       <p className="sr-only">{t.statusTitle}</p>
@@ -66,7 +66,7 @@ export function StatusLegend({ groups }: { groups: FeatureGroup[] }) {
           <li key={s} className="flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-card ring-1 ring-brand-100/70">
             <StatusGlyph status={s} className="h-5 w-5" />
             <span className="min-w-0 flex-1 text-[13.5px] leading-snug text-ink-muted">{t.statusLong[s]}</span>
-            <span className={`font-display text-[24px] font-extrabold tabular-nums ${s === 'roadmap' ? 'text-slate-600' : s === 'live' ? 'text-gradient' : 'text-ink'}`}>{n[s]}</span>
+            <span className={`font-display text-[24px] font-extrabold tabular-nums ${s === 'soon' ? 'text-slate-600' : s === 'live' ? 'text-gradient' : 'text-ink'}`}>{n[s]}</span>
           </li>
         ))}
       </ul>
@@ -95,7 +95,7 @@ export function FeatureGroupCard({ g, index }: { g: FeatureGroup; index: number 
         {items.map(it => (
           <li key={it.text} className="flex gap-3 text-[15px] leading-[1.6]">
             <StatusGlyph status={it.status} className="mt-[3px] h-[18px] w-[18px]" />
-            <span className={it.status === 'roadmap' ? 'text-ink-soft' : 'text-ink'}>
+            <span className={it.status === 'soon' ? 'text-ink-soft' : 'text-ink'}>
               {it.text}{it.status !== 'live' && <> <StatusPill status={it.status} /></>}
             </span>
           </li>

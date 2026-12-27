@@ -4,7 +4,7 @@ import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { CtaBand } from '../components/CtaBand';
-import { Container, Eyebrow, FaqList, LinkButton, Section, TextLink } from '../components/ui';
+import { Container, Eyebrow, FaqList, FeatureText, LinkButton, Section, StatusBadge, TextLink, featureKey } from '../components/ui';
 import { BrandWaves } from '../components/brand/Wave';
 import type { ControlIcon } from '../content/vi/tech';
 import { Kicker, ProductHero } from '../components/product/Hero';
@@ -63,7 +63,7 @@ export function Security({ page }: { page: PageDef }) {
               <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><I className="h-5 w-5" aria-hidden="true" /></span>
               <h3 className="mt-5 text-[19px] font-semibold tracking-[-0.015em] text-ink">{x.title}</h3>
               <p className="mt-2 text-[15.5px] leading-relaxed text-ink-muted">{x.text}</p>
-              <ul className="mt-5 space-y-2 border-t border-line pt-5">{x.points.map(p => <li key={p} className="flex gap-2.5 text-[14.5px] leading-snug text-ink"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />{p}</li>)}</ul>
+              <ul className="mt-5 space-y-2 border-t border-line pt-5">{x.points.map(p => <li key={featureKey(p)} className="flex gap-2.5 text-[14.5px] leading-snug text-ink"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" /><span className="min-w-0"><FeatureText item={p} /></span></li>)}</ul>
             </li>
           ); })}
         </ul>
@@ -184,7 +184,7 @@ export function Architecture({ page }: { page: PageDef }) {
       <Section tone="tint" labelledBy="h-connect" size="lg">
         <BandHead id="h-connect" eyebrow={a.connectEyebrow} title={a.connectTitle} lead={a.connectLead} />
         <ul className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:mt-16 lg:grid-cols-5">
-          {a.connects.map(x => <li key={x.title} className="bg-white p-6"><h3 className="text-[17px] font-semibold text-ink">{x.title}</h3><p className="mt-2 text-[14.5px] leading-relaxed text-ink-muted">{x.text}</p></li>)}
+          {a.connects.map(x => <li key={x.title} className="bg-white p-6"><h3 className="flex flex-wrap items-center gap-2 text-[17px] font-semibold text-ink">{x.title}{x.status && x.status !== 'live' && <StatusBadge status={x.status} />}</h3><p className="mt-2 text-[14.5px] leading-relaxed text-ink-muted">{x.text}</p></li>)}
         </ul>
         <p className="mt-6 text-[14px] text-ink-muted">{a.connectNote}</p>
       </Section>

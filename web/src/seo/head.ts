@@ -98,7 +98,7 @@ function meta(page: PageDef, locale: Locale): { title: string; description: stri
       const code = page.param as AgentCode;
       const card = agentCard(c, code);
       const d = c.agents.details?.[code];
-      return { title: `${card.name} – ${c.ui.agent.suffix}`, description: d?.summary ?? card.short, shot: d?.shot ?? 'aiAgents' };
+      return { title: d?.metaTitle ?? `${card.name} – ${c.ui.agent.suffix}`, description: d?.summary ?? card.short, shot: d?.shot ?? 'aiAgents' };
     }
     case 'about': return { title: p.about.metaTitle, description: p.about.metaDescription, shot: 'home' };
     case 'consultation': return { title: p.form.consultation.metaTitle, description: p.form.consultation.metaDescription, shot: 'home' };

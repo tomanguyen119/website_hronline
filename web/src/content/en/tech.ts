@@ -19,12 +19,12 @@ export const security: SecurityContent = {
   controlsEyebrow: 'Controls', controlsTitle: 'Six layers of control in daily operations',
   controlsLead: 'Each layer answers one question: who is signed in, what they may see, who decides and what happened.',
   controls: [
-    { icon: 'login', title: 'Controlled sign-in', text: 'One account per person; leavers’ accounts are locked as part of the offboarding process.', points: ['Password policy set by your company', 'Two-factor authentication (2FA)', 'Single sign-on (SSO) with company accounts', 'Sign-in log'] },
+    { icon: 'login', title: 'Controlled sign-in', text: 'One account per person; leavers’ accounts are locked as part of the offboarding process.', points: ['Password policy set by your company', 'Email OTP (optional)', 'QR sign-in from the phone', 'Sign in with Google (optional)', { text: 'Sign in with Microsoft', status: 'setup' }, 'Activity log and device management'] },
     { icon: 'scope', title: 'Role and scope permissions', text: 'Permissions have two parts: which functions someone can use and which employees they can see.', points: ['Function rights: view, add, edit, approve, export', 'Data scope: self, managed unit, whole company', 'Pay visibility granted separately from record access'] },
     { icon: 'approval', title: 'Decisions go through approval', text: 'Requests, timesheets, payroll and key record changes need an authorised approver.', points: ['Multi-level approval along the org chart', 'No approving your own request', 'Payroll locked once closed'] },
-    { icon: 'history', title: 'Change history', text: 'Changes to records, attendance, pay and settings are logged: who, when, before and after.', points: ['Traceability when complaints arise', 'Evidence for audits and inspections', 'Change reports by period'] },
-    { icon: 'files', title: 'Documents and attachments', text: 'IDs, certificates and contracts live in the employee record under the same permissions, not in shared folders.', points: ['Payslips viewed in the app, no files sent', 'Exports follow permissions', 'No sharing files outside the system'] },
-    { icon: 'ai', title: 'AI only proposes', text: 'AI Agents read data within their owner’s scope and create proposals for approval; they never approve, sign, pay or change pay.', points: ['Your company decides whether to enable AI', 'Every proposal has a reason and an approver', 'Runs and decisions are logged'] },
+    { icon: 'history', title: 'Change history', text: 'Changes to records, attendance, pay and settings are logged: who, when, before and after.', points: ['Traceability when complaints arise', 'Evidence for audits and inspections', 'Monitoring board with alerts by account and IP', 'IP blocking (optional, off by default)'] },
+    { icon: 'files', title: 'Documents and attachments', text: 'IDs, certificates and contracts live in the employee record under the same permissions, not in shared folders.', points: ['Payslips viewed in the app, no files sent', 'Exports follow permissions', 'Uploads checked for dangerous files'] },
+    { icon: 'ai', title: 'AI only proposes', text: '20 AI Agents read data within the user’s permissions and create proposals; people decide. No agent approves, signs, pays or changes pay by itself.', points: ['On or off per company; off by default', 'Every proposal links to its source record and is logged', 'The system calculates; AI only explains', 'ID and bank account numbers masked before anything goes to the AI service'] },
   ],
 
   scopeEyebrow: 'Who sees what', scopeTitle: 'One system, a different view for each role',
@@ -114,7 +114,7 @@ export const architecture: ArchitectureContent = {
   connectEyebrow: 'Connections', connectTitle: 'Connect the devices and systems you already use',
   connectLead: 'The exact connection scope is confirmed during the current-state survey.',
   connects: [
-    { title: 'Time clocks', text: 'Collect attendance from fingerprint or face devices, or import files.' },
+    { title: 'Time clocks', text: 'Collect punches from time clocks (depending on the device) or import files.', status: 'setup' },
     { title: 'Excel', text: 'Import initial data, export reports and spreadsheets.' },
     { title: 'Banks', text: 'Export salary payment files in your bank’s format.' },
     { title: 'E-mail and mobile app', text: 'Approval notices, payslips, reminders.' },

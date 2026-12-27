@@ -26,8 +26,8 @@ export function ModuleCard({ k, compact = false, withStatus = false, dense = fal
       {!compact && <span className={`mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-muted ${dense ? 'hidden sm:block' : ''}`}>{s.short}</span>}
       {!compact && n && (
         <span className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-brand-100 pt-4 text-[12.5px] font-medium text-ink-muted">
-          <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{n.live + n.partial} {t.features}</span>
-          {n.roadmap > 0 && <span className="inline-flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full ring-1 ring-slate-400" aria-hidden="true" />{n.roadmap} {t.roadmapItems}</span>}
+          <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{n.live + n.setup} {t.features}</span>
+          {n.soon > 0 && <span className="inline-flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full ring-1 ring-slate-400" aria-hidden="true" />{n.soon} {t.roadmapItems}</span>}
         </span>
       )}
     </Link>

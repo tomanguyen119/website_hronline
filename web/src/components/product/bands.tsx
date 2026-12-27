@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import type { SolutionKey } from '../../i18n/routes';
 import { useLocale } from '../../i18n/context';
-import { Container, Eyebrow } from '../ui';
+import { Container, Eyebrow, FeatureText, featureKey } from '../ui';
+import type { FeatureItem } from '../../content/types';
 import { SolutionIcon } from '../icons';
 import { BrandWaves } from '../brand/Wave';
 
@@ -64,12 +65,12 @@ export function ProcessFlow({ steps, labels }: { steps: { title: string; text: s
 }
 
 /** Capability checklist, two columns. */
-export function CapabilityList({ items }: { items: string[] }) {
+export function CapabilityList({ items }: { items: (string | FeatureItem)[] }) {
   return (
     <ul className="grid gap-x-10 sm:grid-cols-2">
       {items.map(x => (
-        <li key={x} className="flex items-start gap-3.5 border-t border-line py-4 text-[16px] leading-snug text-ink">
-          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mint text-accent-700"><Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" /></span>{x}
+        <li key={featureKey(x)} className="flex items-start gap-3.5 border-t border-line py-4 text-[16px] leading-snug text-ink">
+          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mint text-accent-700"><Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" /></span><span className="min-w-0"><FeatureText item={x} /></span>
         </li>
       ))}
     </ul>

@@ -27,8 +27,8 @@ export const normalisePackage = (v: string | null | undefined): string | undefin
 export const deploymentOfPackage = (pkg: string): 'SAAS' | 'ONPREM' | undefined =>
   pkg.startsWith('ONPREM') ? 'ONPREM' : pkg.startsWith('CLOUD') ? 'SAAS' : undefined;
 
-/** live = in the product · service = delivered by the HROnline team (implementation, training…). */
-export type ScopeNote = 'live' | 'service';
+/** live = in the product · service = delivered by the HROnline team (implementation, training…) · setup = needs a contract, device or account on the customer's side. */
+export type ScopeNote = 'live' | 'service' | 'setup';
 export interface PlanItem { text: string; note?: ScopeNote }
 export interface PlanContent {
   name: string; tagline: string; audience: string;

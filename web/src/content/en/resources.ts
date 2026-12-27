@@ -49,7 +49,7 @@ export const resources: ResourcesContent = {
           'Roles are defined: administrator, HR, line manager, employee.',
           'Each role only sees data within its scope (company, department, self).',
           'Only responsible people can see payroll data, and every view is logged.',
-          'Administrator accounts use two-factor authentication.',
+          'Administrator accounts use email OTP.',
           'There is a process to lock accounts when employees leave.',
           'A backup and restore plan exists.',
         ] },

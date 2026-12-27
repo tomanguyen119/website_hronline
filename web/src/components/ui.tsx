@@ -259,14 +259,26 @@ export function Chips({ items, label, selected, onToggle, light = false }: {
 
 const statusCls: Record<FeatureStatus, string> = {
   live: 'bg-emerald-50 text-emerald-800 ring-emerald-600/30',
-  partial: 'bg-amber-50 text-amber-900 ring-amber-600/35',
-  roadmap: 'bg-slate-100 text-slate-700 ring-slate-500/30',
+  setup: 'bg-amber-50 text-amber-900 ring-amber-600/35',
+  soon: 'bg-slate-100 text-slate-700 ring-slate-500/30',
 };
-const statusDot: Record<FeatureStatus, string> = { live: 'bg-emerald-500', partial: 'bg-amber-500', roadmap: 'bg-slate-400' };
-export function StatusBadge({ status }: { status: FeatureStatus }) {
+const statusDot: Record<FeatureStatus, string> = { live: 'bg-emerald-500', setup: 'bg-amber-500', soon: 'bg-slate-400' };
+/**
+ * The one status badge used on feature lists: "Có sẵn" / "Cần cấu hình" / "Sắp ra mắt" (Available / Needs setup / Coming soon).
+ * Lists show it on SETUP and SOON items only; LIVE items carry it only where a list mixes statuses.
+ */
+export function StatusBadge({ status, light = false, className = '' }: { status: FeatureStatus; light?: boolean; className?: string }) {
   const { c } = useLocale();
-  return <span className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-2 py-0.5 text-[11.5px] font-semibold ring-1 ring-inset ${statusCls[status]}`}><span className={`h-1.5 w-1.5 rounded-full ${statusDot[status]}`} aria-hidden="true" />{c.ui.status[status]}</span>;
+  const cls = light ? 'bg-white/10 text-white ring-white/30' : statusCls[status];
+  return <span className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-2 py-0.5 align-[1px] text-[11.5px] font-semibold leading-[1.45] ring-1 ring-inset ${cls} ${className}`}><span className={`h-1.5 w-1.5 rounded-full ${statusDot[status]}`} aria-hidden="true" />{c.ui.status[status]}</span>;
 }
+
+/** A feature line: plain text, or text plus its status badge when the item is not LIVE. */
+export function FeatureText({ item, light = false }: { item: string | { text: string; status: FeatureStatus }; light?: boolean }) {
+  if (typeof item === 'string') return <>{item}</>;
+  return <>{item.text}{item.status !== 'live' && <> <StatusBadge status={item.status} light={light} /></>}</>;
+}
+export const featureKey = (item: string | { text: string }) => (typeof item === 'string' ? item : item.text);
 
 /** Visible FAQ (the FAQPage JSON-LD in seo/head.ts is only emitted for pages that render one of these). */
 export function FaqList({ title, faq, id, light = false }: { title?: string; faq: { q: string; a: string }[]; id?: string; light?: boolean }) {

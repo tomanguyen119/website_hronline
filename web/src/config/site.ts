@@ -56,6 +56,9 @@ export const site = {
   },
   reviewer: { name: 'Nguyễn Thành Danh', role: { vi: 'CEO & Founder HROnline', en: 'CEO & Founder, HROnline' } },
   promo: { endsOn: '2027-03-31', maxEmployees: 100, freeMonths: 12 },
+  /** AI Agent availability (pages/Agents.tsx). 'live' = present tense, no badge; 'soon' = "Sắp ra mắt" badge + coming-soon hero line. */
+  /** Default 'live'. VITE_AI_AGENTS_STATUS=soon previews the coming-soon state without editing this file. */
+  aiAgents: { status: (env?.VITE_AI_AGENTS_STATUS === 'soon' ? 'soon' : 'live') as 'live' | 'soon' },
   /**
    * Partner programme (/doi-tac). Commission policy is the owner's decision: leave undefined until it is set, and the page
    * shows the generic wording from the partner content instead of numbers. Example: { referral: { vi: '…', en: '…' } }.

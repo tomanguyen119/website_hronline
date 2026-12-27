@@ -1,6 +1,7 @@
 import type { SolutionKey } from '../../i18n/routes';
 import type { SolutionContent } from '../types';
 import { solutionStory } from './solutionStory';
+import { solutionDetail } from './solutionDetail';
 
 /**
  * 23 trang phân hệ của HROnline (HrOnline 2.0). Mọi chức năng đối chiếu với mã nguồn và tài liệu của HrOnline 2.0
@@ -112,27 +113,27 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
   },
 
   performance: {
-    key: 'performance', product: 'Thu hút & phát triển nhân tài', name: 'Đánh giá hiệu suất',
-    short: 'KPI có thư viện và 7 cách tính điểm, OKR nhiều cấp có check-in, đánh giá năng lực ASK / 360° và kế hoạch phát triển cá nhân IDP.',
-    metaTitle: 'Phần mềm đánh giá KPI, OKR, năng lực 360° | HROnline',
-    metaDescription: 'HROnline đánh giá hiệu suất: thư viện KPI, KPI theo chức danh, OKR phân tầng có check-in, năng lực ASK / 360°, IDP, xếp loại và thưởng hiệu suất có duyệt.',
-    eyebrow: 'KPI · OKR · Năng lực',
-    heroTitle: 'Đánh giá công bằng, có dữ liệu – từ mục tiêu công ty đến kế hoạch phát triển của từng người.',
-    heroLead: 'HROnline đặt KPI, OKR và năng lực ASK / 360° trên cùng hồ sơ nhân viên. Mục tiêu phân tầng, điểm tính theo công thức đã chạy thử, nhiều cấp đánh giá không ghi đè nhau; khoảng thiếu năng lực chuyển thành IDP gắn khoá học.',
+    key: 'performance', product: 'Thu hút & phát triển nhân tài', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
+    eyebrow: 'KPI · OKR · Nhân tài',
+    heroTitle: 'Đánh giá có dữ liệu – từ mục tiêu công ty đến kết quả của từng người, và người kế nhiệm cho vị trí then chốt.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Chu kỳ hiệu suất',
-    shots: ['kpiScorecard', 'kpiOverview', 'okrMap', 'competency360', 'idp'],
+    shots: ['kpiScorecard', 'kpiOverview', 'okrMap', 'competency360'],
     related: ['training', 'rewards', 'analytics'],
   },
 
   rewards: {
-    key: 'rewards', product: 'Gắn kết & văn hoá', name: 'Ghi nhận & khen thưởng',
-    short: 'Ghi nhận đồng nghiệp trong 30 giây, đề cử – hội đồng – giải thưởng, ví điểm, cửa hàng quà, ngân sách và thưởng tiền qua duyệt.',
-    metaTitle: 'Phần mềm ghi nhận, khen thưởng nhân viên | HROnline',
-    metaDescription: 'HROnline ghi nhận đồng nghiệp trên điện thoại, đề cử và hội đồng chấm giải, ví điểm, cửa hàng quà, ngân sách và thưởng tiền có duyệt chuyển sang lương.',
-    eyebrow: 'Ghi nhận & khen thưởng',
+    key: 'rewards', product: 'Gắn kết & văn hoá', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
+    eyebrow: 'Khen thưởng & vi phạm',
     heroTitle: 'Ghi nhận kịp thời, khen thưởng minh bạch, ngân sách không vượt.',
-    heroLead: 'Nhân viên ghi nhận đồng nghiệp ngay trên điện thoại, gắn giá trị cốt lõi và đăng lên bảng tin nội bộ. HR quản lý đề cử, hội đồng chấm, giải thưởng, ví điểm và cửa hàng quà; mọi khoản thưởng tiền đều qua duyệt rồi mới vào lương.',
-    flowTitle: 'Từ ghi nhận đến phần thưởng',
+    heroLead: '' /* solutionDetail.ts */,
+    flowTitle: 'Từ phiếu đến hồ sơ và bảng lương',
     shots: ['recognition', 'rewardStore'],
     related: ['comms', 'performance', 'payroll'],
   },
@@ -164,13 +165,13 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
   },
 
   esign: {
-    key: 'esign', product: 'Văn phòng số', name: 'Ký số – HROnline Sign',
-    short: 'Trình ký nhiều người tuần tự / song song, chữ ký điện tử và chữ ký số, đặt vị trí ký kéo thả, nhật ký bằng chứng và xác minh bằng QR.',
-    metaTitle: 'Phần mềm ký số, chữ ký điện tử hợp đồng | HROnline',
-    metaDescription: 'HROnline Sign: trình ký nhiều người, chữ ký điện tử và chữ ký số USB Token, ký hợp đồng lao động, bảng công, phiếu lương, nhật ký bằng chứng, xác minh QR.',
+    key: 'esign', product: 'Văn phòng số', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
     eyebrow: 'HROnline Sign',
-    heroTitle: 'Ký hợp đồng và chứng từ nhân sự không cần in, có bằng chứng đầy đủ.',
-    heroLead: 'Tạo yêu cầu ký với nhiều người ký tuần tự hoặc song song, đặt vị trí ký trên PDF, gửi cho người trong và ngoài công ty. Chữ ký điện tử và chữ ký số được tách bạch; mọi thao tác ghi vào nhật ký bằng chứng nối chuỗi băm.',
+    heroTitle: 'Ký hợp đồng và chứng từ nhân sự không cần in, đúng thứ tự người ký.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Một yêu cầu ký',
     shots: ['signDocument', 'signRequests'],
     related: ['documents', 'core-hr', 'workflow'],
@@ -230,25 +231,25 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
   comms: {
     key: 'comms', product: 'Gắn kết & văn hoá', name: 'Truyền thông nội bộ',
-    short: 'Mạng xã hội nội bộ, thông báo bắt buộc xác nhận, khảo sát ẩn danh, sự kiện, vinh danh, tri thức nội bộ và báo cáo mức độ tham gia.',
+    short: '' /* solutionDetail.ts */,
     metaTitle: 'Mạng xã hội nội bộ, truyền thông nội bộ | HROnline',
-    metaDescription: 'HROnline truyền thông nội bộ: bảng tin, nhóm, thông báo bắt buộc xác nhận đọc, khảo sát ẩn danh, sự kiện, vinh danh, tri thức và báo cáo tham gia.',
+    metaDescription: '' /* solutionDetail.ts */,
     eyebrow: 'Truyền thông nội bộ',
-    heroTitle: 'Thông báo đến đúng người, biết ai đã đọc, và một nơi để cả công ty kết nối.',
-    heroLead: 'Bảng tin nội bộ với nhóm, sự kiện, sinh nhật, nhân viên mới, ghi nhận; thông báo doanh nghiệp có phạm vi nhận, hẹn giờ, bắt buộc xác nhận và theo dõi theo phòng ban; khảo sát ẩn danh thật sự không lưu mã nhân viên.',
+    heroTitle: 'Tin nội bộ đến cả người làm ca, và một nơi để cả công ty kết nối.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Ban hành một quy định mới',
     shots: ['socialFeed', 'announcements', 'events'],
     related: ['rewards', 'teams', 'calendar'],
   },
 
   calendar: {
-    key: 'calendar', product: 'Cộng tác & công việc', name: 'Lịch biểu & đặt phòng',
-    short: 'Lịch cá nhân và cuộc họp, đặt phòng họp, đặt xe, tài nguyên dùng chung, lịch tổng hợp ca – phép – công tác, đồng bộ Google Calendar.',
-    metaTitle: 'Lịch họp, đặt phòng họp, đặt xe công ty | HROnline',
-    metaDescription: 'HROnline lịch biểu: lịch họp có phản hồi, đặt phòng họp, đặt xe, lịch tổng hợp từ ca làm, nghỉ phép, công tác, phỏng vấn và đồng bộ Google Calendar.',
+    key: 'calendar', product: 'Cộng tác & công việc', name: '' /* solutionDetail.ts */,
+    short: '' /* solutionDetail.ts */,
+    metaTitle: '' /* solutionDetail.ts */,
+    metaDescription: '' /* solutionDetail.ts */,
     eyebrow: 'Lịch biểu',
     heroTitle: 'Một lịch cho mọi thứ: ca làm, nghỉ phép, họp, phỏng vấn, đào tạo.',
-    heroLead: 'Lịch tổng hợp đọc trực tiếp ca làm việc, nghỉ phép, công tác, phỏng vấn, sự kiện, kỳ thi – không nhập lại. Đặt phòng họp, xe và tài nguyên có kiểm tra trùng; lịch lặp lại theo chuẩn quốc tế.',
+    heroLead: '' /* solutionDetail.ts */,
     flowTitle: 'Tổ chức một cuộc họp',
     shots: ['calendar', 'meetingRooms'],
     related: ['tasks', 'assets', 'comms'],
@@ -309,3 +310,4 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
 // v3: the page story (pains, process, capabilities, connections, FAQ, hero and card copy) overrides the v2 texts.
 for (const k of Object.keys(solutionStory) as SolutionKey[]) Object.assign(solutions[k], solutionStory[k]);
+for (const k of Object.keys(solutionDetail) as SolutionKey[]) Object.assign(solutions[k], solutionDetail[k]);

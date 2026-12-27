@@ -263,9 +263,9 @@ function SceneBody({ k }: { k: SceneKey }) {
       return <>
         <Win crumb={L('Bảo hiểm & Thuế', 'Insurance & tax')} title={L('Biến động BHXH kỳ 12/2026', 'Insurance changes, December 2026')} className="left-0 top-[1.4em] w-[33em]">
           <List items={[
-            { who: N[4], t: L('Báo tăng · nhân viên mới', 'Register · new hire'), s: L('Hợp đồng từ 01/12', 'Contract from 01/12'), status: L('Chờ nộp', 'To submit'), tone: 'wait' },
-            { who: N[2], t: L('Điều chỉnh mức đóng', 'Adjust insured salary'), s: L('Phụ lục tăng lương 01/12', 'Pay-rise annex 01/12'), status: L('Chờ nộp', 'To submit'), tone: 'wait' },
-            { who: N[1], t: L('Báo giảm · nghỉ việc', 'De-register · leaver'), s: L('Nghỉ việc 30/11', 'Left 30/11'), status: L('Đã nộp', 'Submitted'), tone: 'ok' },
+            { who: N[4], t: L('Báo tăng · nhân viên mới', 'Register · new hire'), s: L('Hợp đồng từ 01/12', 'Contract from 01/12'), status: L('Chờ xuất file', 'To export'), tone: 'wait' },
+            { who: N[2], t: L('Điều chỉnh mức đóng', 'Adjust insured salary'), s: L('Phụ lục tăng lương 01/12', 'Pay-rise annex 01/12'), status: L('Chờ xuất file', 'To export'), tone: 'wait' },
+            { who: N[1], t: L('Báo giảm · nghỉ việc', 'De-register · leaver'), s: L('Nghỉ việc 30/11', 'Left 30/11'), status: L('Đã xuất file', 'Exported'), tone: 'ok' },
             { who: N[3], t: L('Thai sản', 'Maternity'), s: L('Từ 15/11', 'From 15/11'), status: L('Theo dõi', 'Tracking'), tone: 'info' },
           ]} />
         </Win>
@@ -378,12 +378,10 @@ function SceneBody({ k }: { k: SceneKey }) {
           <List items={[
             { who: N[1], t: L('Hoàn thành dự án trước hạn', 'Project delivered early'), s: L('2.000.000 đ · ngân sách phòng', '2,000,000 VND · team budget'), status: wait, tone: 'wait' },
             { who: N[2], t: L('Sáng kiến giảm thời gian chốt công', 'Idea that cut close time'), s: L('1.500.000 đ', '1,500,000 VND'), status: ok, tone: 'ok' },
-            { who: N[4], t: L('Khách hàng khen ngợi', 'Customer praise'), s: L('Ghi nhận công khai', 'Public recognition'), status: L('Đã đăng', 'Posted'), tone: 'info' },
+            { who: N[4], t: L('Khách hàng khen ngợi', 'Customer praise'), s: L('Đăng lên bảng tin', 'Posted to the news feed'), status: L('Đã đăng', 'Posted'), tone: 'info' },
           ]} />
         </Win>
-        <Float icon={<Wallet className="h-[1.1em] w-[1.1em]" />} title={L('Ngân sách quý 4', 'Q4 budget')} sub={L('Đã dùng 68% · dữ liệu mẫu', '68% used · sample')} className="right-0 top-[16.6em] w-[15em]">
-          <div className="mt-[0.6em] h-[0.45em] overflow-hidden rounded-full bg-canvas"><span className="block h-full w-[68%] rounded-full bg-accent-500" /></div>
-        </Float>
+        <Float icon={<Wallet className="h-[1.1em] w-[1.1em]" />} title={L('Chuyển sang bảng lương', 'Sent to payroll')} sub={L('Khoản cộng – trừ kỳ 12 · dữ liệu mẫu', 'December additions and deductions · sample')} className="right-0 top-[16.6em] w-[15em]" />
       </>;
     case 'documents':
     case 'esign': {
@@ -400,7 +398,7 @@ function SceneBody({ k }: { k: SceneKey }) {
             { icon: <FolderOpen className="h-[1em] w-[1em]" />, t: L('Biểu mẫu nhân viên', 'Employee forms'), s: L('Chỉ xem · tải về', 'View · download'), status: L('Công khai', 'Shared'), tone: 'info' },
           ]} />
         </Win>
-        <Float icon={sign ? <ShieldCheck className="h-[1.1em] w-[1.1em]" /> : <CheckCircle2 className="h-[1.1em] w-[1.1em]" />} title={sign ? L('Nhật ký ký', 'Signing log') : L('Xác nhận đã đọc', 'Read confirmations')} sub={sign ? L('Ai ký · lúc nào · từ thiết bị nào', 'Who signed · when · from which device') : L('412 / 450 nhân viên · dữ liệu mẫu', '412 / 450 employees · sample')} className="right-0 top-[16.4em] w-[15.5em]" />
+        <Float icon={sign ? <ShieldCheck className="h-[1.1em] w-[1.1em]" /> : <CheckCircle2 className="h-[1.1em] w-[1.1em]" />} title={sign ? L('Thứ tự ký', 'Signing order') : L('Phiên bản và thùng rác', 'Versions and recycle bin')} sub={sign ? L('Người ký lần lượt theo thứ tự đã đặt', 'Signers in the order set') : L('Mỗi lần sửa là một phiên bản · khôi phục được', 'Each edit is a version · restorable')} className="right-0 top-[16.4em] w-[15.5em]" />
       </>;
     }
     case 'assets':
@@ -435,9 +433,9 @@ function SceneBody({ k }: { k: SceneKey }) {
     case 'teams':
     case 'work-reports': {
       const posts = k === 'comms'
-        ? [{ a: L('Phòng Nhân sự', 'HR team'), t: L('Lịch nghỉ Tết Nguyên đán 2027 và lịch làm bù', 'Lunar New Year 2027 holiday schedule'), meta: L('Bắt buộc xác nhận · 380 đã đọc', 'Read confirmation required · 380 read'), tag: L('Thông báo', 'Notice'), tone: 'wait' as Tone },
+        ? [{ a: L('Phòng Nhân sự', 'HR team'), t: L('Lịch nghỉ Tết Nguyên đán 2027 và lịch làm bù', 'Lunar New Year 2027 holiday schedule'), meta: L('Thông báo · 12 bình luận', 'Announcement · 12 comments'), tag: L('Thông báo', 'Notice'), tone: 'wait' as Tone },
            { a: N[0], t: L('Cảm ơn nhóm kho đã hỗ trợ kiểm kê cuối năm!', 'Thanks to the warehouse team for the year-end count!'), meta: L('Ghi nhận · 42 lượt thích', 'Recognition · 42 likes'), tag: L('Ghi nhận', 'Kudos'), tone: 'ok' as Tone },
-           { a: L('Ban Giám đốc', 'Leadership'), t: L('Khảo sát mức độ hài lòng cuối năm', 'Year-end satisfaction survey'), meta: L('Ẩn danh · hạn 05/01', 'Anonymous · closes 05/01'), tag: L('Khảo sát', 'Survey'), tone: 'info' as Tone }]
+           { a: L('Ban Giám đốc', 'Leadership'), t: L('Bình chọn ngày tổ chức tiệc cuối năm', 'Vote on the year-end party date'), meta: L('Bình chọn · hạn 05/01', 'Poll · closes 05/01'), tag: L('Bình chọn', 'Poll'), tone: 'info' as Tone }]
         : k === 'teams'
         ? [{ a: N[0], t: L('Mọi người kiểm tra lịch ca tuần sau giúp mình nhé.', 'Please check next week’s roster.'), meta: L('Nhóm Cửa hàng Quận 1 · 09:12', 'Store District 1 group · 09:12') },
            { a: N[2], t: L('Đã nhận ca tối thứ Sáu, chờ quản lý duyệt.', 'Took the Friday evening shift, waiting for approval.'), meta: L('Gắn với yêu cầu đổi ca', 'Linked to swap request'), tag: L('Đổi ca', 'Swap'), tone: 'wait' as Tone },
@@ -450,8 +448,8 @@ function SceneBody({ k }: { k: SceneKey }) {
           <Feed posts={posts} />
         </Win>
         <Float icon={k === 'comms' ? <Megaphone className="h-[1.1em] w-[1.1em]" /> : k === 'teams' ? <MessageSquare className="h-[1.1em] w-[1.1em]" /> : <ClipboardList className="h-[1.1em] w-[1.1em]" />}
-          title={k === 'comms' ? L('Tỷ lệ đã đọc', 'Read rate') : k === 'teams' ? L('Nhóm theo phòng ban', 'Groups by department') : L('Chưa nộp hôm nay', 'Not submitted today')}
-          sub={k === 'comms' ? L('84% · nhắc lại người chưa đọc', '84% · reminding the rest') : k === 'teams' ? L('Thành viên cập nhật theo hồ sơ', 'Members follow the records') : L('2 người · đã nhắc', '2 people · reminded')} className="right-0 top-[19em] w-[15em]" />
+          title={k === 'comms' ? L('Sinh nhật tuần này', 'Birthdays this week') : k === 'teams' ? L('Nhóm theo phòng ban', 'Groups by department') : L('Chưa nộp hôm nay', 'Not submitted today')}
+          sub={k === 'comms' ? L('3 đồng nghiệp · dữ liệu mẫu', '3 colleagues · sample') : k === 'teams' ? L('Thành viên cập nhật theo hồ sơ', 'Members follow the records') : L('2 người · đã nhắc', '2 people · reminded')} className="right-0 top-[19em] w-[15em]" />
       </>;
     }
     case 'nocode':
@@ -465,9 +463,9 @@ function SceneBody({ k }: { k: SceneKey }) {
       return <>
         <Win crumb={L('AI Agent', 'AI Agent')} title={L('Đề xuất chờ duyệt · trước kỳ lương', 'Proposals to review · before payroll')} className="left-0 top-[1.4em] w-[32em]">
           <List items={[
-            { icon: <Bot className="h-[1em] w-[1em]" />, t: L('3 nhân viên thiếu công chưa có đơn', '3 employees with unexplained absences'), s: L('Agent Chấm công · nguồn: bảng công 12/2026', 'Attendance agent · source: Dec timesheet'), status: wait, tone: 'wait' },
-            { icon: <Bot className="h-[1em] w-[1em]" />, t: L('Phụ cấp tăng bất thường: 1 dòng', 'Unusual allowance increase: 1 line'), s: L('Agent Lương · so với 3 kỳ trước', 'Payroll agent · vs last 3 periods'), status: wait, tone: 'wait' },
-            { icon: <Bot className="h-[1em] w-[1em]" />, t: L('2 hợp đồng hết hạn trong 30 ngày', '2 contracts expire in 30 days'), s: L('Agent Hợp đồng', 'Contract agent'), status: L('Đã xử lý', 'Handled'), tone: 'ok' },
+            { icon: <Bot className="h-[1em] w-[1em]" />, t: L('3 nhân viên thiếu công chưa có đơn', '3 employees with unexplained absences'), s: L('Soát công · nguồn: bảng công 12/2026', 'Timesheet check · source: Dec timesheet'), status: wait, tone: 'wait' },
+            { icon: <Bot className="h-[1em] w-[1em]" />, t: L('Phụ cấp tăng bất thường: 1 dòng', 'Unusual allowance increase: 1 line'), s: L('Soát lương trước khi chốt · so với 3 kỳ trước', 'Pre-close payroll check · vs last 3 periods'), status: wait, tone: 'wait' },
+            { icon: <Bot className="h-[1em] w-[1em]" />, t: L('2 hợp đồng hết hạn trong 30 ngày', '2 contracts expire in 30 days'), s: L('Hợp đồng và hồ sơ', 'Contracts and records'), status: L('Đã xử lý', 'Handled'), tone: 'ok' },
           ]} />
         </Win>
         <Float icon={<ShieldCheck className="h-[1.1em] w-[1.1em]" />} title={L('Con người quyết định', 'A person decides')} sub={L('Agent không tự duyệt, ký hay sửa lương', 'Agents never approve, sign or change pay')} className="right-0 top-[17em] w-[15.5em]" />

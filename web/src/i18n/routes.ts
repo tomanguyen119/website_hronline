@@ -23,10 +23,21 @@ export const industryKeys = ['fdi', 'manufacturing', 'construction', 'real-estat
   'garment', 'finance', 'bpo', 'security', 'pharma', 'transport', 'soe'] as const;
 export type IndustryKey = (typeof industryKeys)[number];
 
-/** AI agents as implemented in HrOnline 2.0 (agent keys in the application). */
-export const agentKeys = ['hr.master', 'hr.profile', 'hr.contract', 'att.timesheet', 'att.leave', 'pay.payroll', 'ins.insurance', 'tax.pit',
-  'rec.recruitment', 'el.training', 'kpi.scorecard', 'okr.objective', 'wrk.hrtask', 'dms.knowledge'] as const;
+/** The 20 AI Agents of HROnline in 5 groups (content/{vi,en}/agents.ts). Codes of agents that kept their page keep their old key. */
+export const agentKeys = [
+  'att.timesheet', 'pay.payroll', 'pay.payslip', 'att.roster', 'ins.taxins',
+  'kb.assistant', 'req.compose', 'req.approval', 'hr.contract', 'hr.lifecycle',
+  'rec.recruitment', 'el.training', 'kpi.scorecard', 'tal.succession',
+  'wrk.hrtask', 'dms.knowledge', 'com.news',
+  'rpt.executive', 'sys.setup', 'sys.security',
+] as const;
 export type AgentCode = (typeof agentKeys)[number];
+/** Agent pages published before the 20-agent line-up → the closest current agent. The old URLs keep working: they render that
+ *  agent (canonical = its page, noindex) and the app moves the visitor there. */
+export const legacyAgents = {
+  'hr.master': 'rpt.executive', 'hr.profile': 'hr.contract', 'att.leave': 'req.approval', 'ins.insurance': 'ins.taxins',
+  'tax.pit': 'ins.taxins', 'okr.objective': 'kpi.scorecard',
+} as const satisfies Record<string, AgentCode>;
 
 /** Customer stories & news kept from the old site (same slugs). Content: src/content/{vi,en}/stories.ts */
 export const storyKeys = ['sushi-tei', 'pi-group', 'white-palace', 'coffee-chain', 'lucky-zone', 'jumbo-seafood', 'gas-south', 'vt-healthcare',
@@ -82,14 +93,37 @@ const industrySlugs: Record<IndustryKey, [string, string]> = {
   pharma: ['giai-phap-phan-mem-nhan-su-nganh-duoc-pham', 'pharma-distribution'], transport: ['giai-phap-phan-mem-nhan-su-nganh-van-tai', 'transport-and-fleets'],
   soe: ['giai-phap-phan-mem-nhan-su-doanh-nghiep-nha-nuoc', 'state-owned-enterprises'],
 };
+/** Agent detail slugs (v3, 27/12/2026): the agent's own name, no diacritics, under /agentic-ai and /en/ai-agents. */
 const agentSlugs: Record<AgentCode, [string, string]> = {
-  'hr.master': ['giam-doc-nhan-su-ai', 'ai-hr-director'], 'hr.profile': ['agent-ho-so-nhan-vien', 'employee-records-agent'],
-  'hr.contract': ['agent-hop-dong-lao-dong', 'employment-contract-agent'], 'att.timesheet': ['agent-cham-cong', 'attendance-agent'],
-  'att.leave': ['agent-nghi-phep', 'leave-agent'], 'pay.payroll': ['agent-luong-cb', 'payroll-cb-agent'], 'ins.insurance': ['agent-bao-hiem', 'social-insurance-agent'],
-  'tax.pit': ['agent-thue-tncn', 'personal-income-tax-agent'], 'rec.recruitment': ['agent-tuyen-dung', 'recruitment-agent'],
-  'el.training': ['agent-dao-tao', 'training-agent'], 'kpi.scorecard': ['agent-kpi', 'kpi-agent'], 'okr.objective': ['agent-okr', 'okr-agent'],
-  'wrk.hrtask': ['agent-cong-viec-hr', 'hr-task-agent'], 'dms.knowledge': ['agent-tai-lieu-tri-thuc', 'knowledge-agent'],
+  'att.timesheet': ['soat-cong', 'timesheet-check'], 'pay.payroll': ['soat-luong-truoc-khi-chot', 'pre-close-payroll-check'],
+  'pay.payslip': ['giai-thich-phieu-luong', 'payslip-explainer'], 'att.roster': ['xep-ca', 'shift-rostering'],
+  'ins.taxins': ['thue-va-bao-hiem', 'tax-and-insurance'], 'kb.assistant': ['hoi-dap-noi-bo', 'internal-qa'],
+  'req.compose': ['lap-don-bang-loi', 'requests-by-message'], 'req.approval': ['tro-ly-duyet-phieu', 'approval-assistant'],
+  'hr.contract': ['hop-dong-va-ho-so', 'contracts-and-records'], 'hr.lifecycle': ['nguoi-moi-nguoi-nghi', 'joiners-and-leavers'],
+  'rec.recruitment': ['tuyen-dung', 'recruitment'], 'el.training': ['dao-tao', 'training'],
+  'kpi.scorecard': ['kpi-okr-danh-gia', 'kpi-okr-and-reviews'], 'tal.succession': ['nhan-tai-ke-nhiem', 'talent-and-succession'],
+  'wrk.hrtask': ['cong-viec-du-an', 'tasks-and-projects'], 'dms.knowledge': ['van-ban-tai-lieu', 'letters-and-documents'],
+  'com.news': ['truyen-thong-noi-bo', 'internal-comms'], 'rpt.executive': ['bao-cao-dieu-hanh', 'executive-reports'],
+  'sys.setup': ['thiet-lap-trien-khai', 'setup-and-implementation'], 'sys.security': ['giam-sat-bao-mat', 'security-monitoring'],
 };
+/** Every agent URL published before the v3 slugs, with the current agent it now shows (noindex, canonical = that agent). */
+const legacyAgentSlugs: [vi: string, en: string, code: AgentCode][] = [
+  // first agent line-up
+  ['giam-doc-nhan-su-ai', 'ai-hr-director', legacyAgents['hr.master']], ['agent-ho-so-nhan-vien', 'employee-records-agent', legacyAgents['hr.profile']],
+  ['agent-nghi-phep', 'leave-agent', legacyAgents['att.leave']], ['agent-bao-hiem', 'social-insurance-agent', legacyAgents['ins.insurance']],
+  ['agent-thue-tncn', 'personal-income-tax-agent', legacyAgents['tax.pit']], ['agent-okr', 'okr-agent', legacyAgents['okr.objective']],
+  // 20-agent line-up, slugs before v3
+  ['agent-cham-cong', 'attendance-agent', 'att.timesheet'], ['agent-luong-cb', 'payroll-cb-agent', 'pay.payroll'],
+  ['agent-giai-thich-phieu-luong', 'payslip-explainer-agent', 'pay.payslip'], ['agent-xep-ca', 'shift-rostering-agent', 'att.roster'],
+  ['agent-thue-va-bao-hiem', 'tax-and-insurance-agent', 'ins.taxins'], ['tro-ly-hoi-dap-noi-bo', 'internal-qa-assistant', 'kb.assistant'],
+  ['agent-lap-don-bang-loi', 'request-by-message-agent', 'req.compose'], ['agent-tro-ly-duyet-phieu', 'approval-assistant-agent', 'req.approval'],
+  ['agent-hop-dong-lao-dong', 'employment-contract-agent', 'hr.contract'], ['agent-nguoi-moi-nguoi-nghi', 'joiners-and-leavers-agent', 'hr.lifecycle'],
+  ['agent-tuyen-dung', 'recruitment-agent', 'rec.recruitment'], ['agent-dao-tao', 'training-agent', 'el.training'],
+  ['agent-kpi', 'kpi-agent', 'kpi.scorecard'], ['agent-nhan-tai-ke-nhiem', 'talent-and-succession-agent', 'tal.succession'],
+  ['agent-cong-viec-hr', 'hr-task-agent', 'wrk.hrtask'], ['agent-tai-lieu-tri-thuc', 'knowledge-agent', 'dms.knowledge'],
+  ['agent-truyen-thong-noi-bo', 'internal-comms-agent', 'com.news'], ['agent-bao-cao-dieu-hanh', 'executive-reports-agent', 'rpt.executive'],
+  ['agent-thiet-lap-trien-khai', 'setup-and-implementation-agent', 'sys.setup'], ['agent-giam-sat-bao-mat', 'security-monitoring-agent', 'sys.security'],
+];
 const storySlugs: Record<StoryKey, [string, string]> = {
   'sushi-tei': ['giai-phap-quan-ly-cham-cong-hieu-qua-cho-sushi-tei-voi-phan-mem-hronline', 'sushi-tei-attendance'],
   'pi-group': ['hien-dai-hoa-quan-ly-dao-tao-pi-group-tim-kiem-giai-phap-cung-hronline', 'pi-group-training'],
@@ -129,6 +163,8 @@ export const pages: PageDef[] = [
   ...solutionKeys.map(k => ({ id: `solution:${k}`, kind: 'solution' as const, param: k, paths: { vi: solutionSlugs[k][0], en: `/en/features/${solutionSlugs[k][1]}` } })),
   { id: 'ai-agents', kind: 'agents', paths: { vi: '/agentic-ai', en: '/en/ai-agents' } },
   ...agentKeys.map(k => ({ id: `agent:${k}`, kind: 'agent' as const, param: k, paths: { vi: `/agentic-ai/${agentSlugs[k][0]}`, en: `/en/ai-agents/${agentSlugs[k][1]}` } })),
+  ...legacyAgentSlugs.map(([vi, en, k]) => ({ id: `agent-legacy:${vi}`, kind: 'agent' as const, param: k, noindex: true,
+    robots: 'noindex, follow', canonicalId: `agent:${k}`, paths: { vi: `/agentic-ai/${vi}`, en: `/en/ai-agents/${en}` } })),
   { id: 'industries', kind: 'industries', paths: { vi: '/giai-phap', en: '/en/solutions' } },
   ...industryKeys.map(k => ({ id: `industry:${k}`, kind: 'industry' as const, param: k, paths: { vi: `/${industrySlugs[k][0]}`, en: `/en/solutions/${industrySlugs[k][1]}` } })),
   { id: 'security', kind: 'security', paths: { vi: '/bao-mat-he-thong', en: '/en/security' } },

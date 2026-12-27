@@ -1,123 +1,248 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, Ban, Check, Eye, FileSearch, Inbox, Lightbulb, UserCheck } from 'lucide-react';
+import { useEffect, useState, type ReactNode } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import {
+  AlertTriangle, ArrowRight, Ban, Calculator, CheckCircle2, ChevronRight, Database, EyeOff, FileCheck2, History, Info, KeyRound,
+  Link2, ScanSearch, ToggleRight, UserCheck, type LucideIcon,
+} from 'lucide-react';
 import { type AgentCode, type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { agentCard } from '../content/agentCard';
-import type { AgentCard } from '../content/types';
-import { Container, Eyebrow, FaqList, LinkButton, Section, TextLink } from '../components/ui';
+import type { AgentCard, AgentScreen } from '../content/types';
+import { Eyebrow, FaqList, LinkButton, Section, StatusBadge, TextLink } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
-import { BrandWaves } from '../components/brand/Wave';
+import { site } from '../config/site';
 import { agentIcons } from '../components/agentIcons';
-import { SolutionIcon } from '../components/icons';
-import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
-import { BandHead, ProcessFlow, bandTitle } from '../components/product/bands';
-import { AgentScene, ModuleScene } from '../components/moduleScenes';
+import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
+import { ModuleCard } from '../components/product/ModuleCard';
+import { AgentScene } from '../components/moduleScenes';
 
-/** Navy band listing what agents never do (shared by the hub and every agent page). */
-function NeverBand({ eyebrow, title, lead, extra, points }: { eyebrow: string; title: string; lead?: string; extra?: string; points?: string[] }) {
-  const t = useCopy();
+/** Single availability switch (config/site.ts): 'soon' adds the badge and the coming-soon line; 'live' renders as is. */
+const soon = site.aiAgents.status === 'soon';
+function SoonLine() {
+  const h = useHub();
+  return soon ? <p className="mt-6 flex flex-wrap items-center gap-2.5 text-[15.5px] leading-relaxed text-white/85"><StatusBadge status="soon" />{h.soonLine}</p> : null;
+}
+
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k: string) => v[k] ?? '');
+const useHub = () => useLocale().c.pages.agentsHub;
+/** All 20 agents in list order (their number on the hub). */
+const useAllAgents = () => useLocale().c.agents.groups.flatMap(g => g.agents);
+
+/* ── Code-built illustration: an agent's proposals waiting for a person (sample data) ───────────────────────────── */
+const toneCls = { warn: 'bg-amber-50 text-amber-900 ring-amber-600/30', ok: 'bg-emerald-50 text-emerald-800 ring-emerald-600/30', info: 'bg-brand-50 text-brand-800 ring-brand-600/25' };
+const toneIcon = { warn: AlertTriangle, ok: CheckCircle2, info: Info };
+const toneIconCls = { warn: 'text-amber-600', ok: 'text-emerald-600', info: 'text-brand-600' };
+
+function AgentWindow({ crumb, screen, who, label, dark = false }: { crumb: string; screen: AgentScreen; who: string; label: string; dark?: boolean }) {
+  const d = useHub().detail;
   return (
-    <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby="h-never">
-      <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
-      <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
-      <Container className="relative">
-        <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
-          <div>
-            <Eyebrow light>{eyebrow}</Eyebrow>
-            <h2 id="h-never" className={`${bandTitle} text-white`}>{title}</h2>
-            {lead && <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-white/80">{lead}</p>}
-            {points?.length ? <ul className="mt-8 space-y-3">{points.map(p => <li key={p} className="flex gap-3 text-[15.5px] leading-relaxed text-white/85"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{p}</li>)}</ul> : null}
+    <figure className="min-w-0">
+      <div className="scene-wrap">
+        <div role="img" aria-label={label}
+          className="overflow-hidden rounded-[1.1em] border border-line bg-white text-[clamp(12px,2.5cqw,15px)] text-ink shadow-[0_0.2em_0.5em_rgba(11,37,69,.06),0_1.6em_3em_-1.2em_rgba(11,37,69,.35)]">
+          <div className="flex items-center gap-[0.4em] border-b border-line bg-canvas px-[0.9em] py-[0.6em]">
+            {['bg-rose-300', 'bg-amber-300', 'bg-emerald-300'].map(c => <span key={c} className={`h-[0.55em] w-[0.55em] shrink-0 rounded-full ${c}`} />)}
+            <span className="ml-[0.6em] flex min-w-0 items-center gap-[0.25em] truncate text-[0.78em] text-ink-muted">HROnline<ChevronRight className="h-[1em] w-[1em] shrink-0" />AI Agent<ChevronRight className="h-[1em] w-[1em] shrink-0" /><span className="truncate">{crumb}</span></span>
+            <span className="ml-auto shrink-0 rounded-full bg-amber-50 px-[0.6em] py-[0.15em] text-[0.7em] font-semibold text-amber-900 ring-1 ring-inset ring-amber-600/30">{d.sample}</span>
           </div>
-          <div>
-            <p className="text-eyebrow font-semibold uppercase text-accent-300">{t.neverTitle}</p>
-            <ul className="mt-5 grid gap-px overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10 sm:grid-cols-2">
-              {t.never.map(x => <li key={x} className="flex items-start gap-3 bg-navy/95 p-6 text-[16px] font-medium text-white"><Ban className="mt-0.5 h-5 w-5 shrink-0 text-rose-300" aria-hidden="true" />{x}</li>)}
+          <div className="p-[1.1em]">
+            <p className="text-[1.05em] font-bold tracking-[-0.01em]">{screen.title}</p>
+            <p className="mt-[0.2em] text-[0.82em] text-ink-muted">{screen.context}</p>
+            <ul className="mt-[0.9em] space-y-[0.55em]">
+              {screen.rows.map(r => {
+                const I = toneIcon[r.tone];
+                return (
+                  <li key={r.who + r.text} className="flex gap-[0.65em] rounded-[0.8em] border border-line bg-white p-[0.7em]">
+                    <I className={`mt-[0.1em] h-[1.05em] w-[1.05em] shrink-0 ${toneIconCls[r.tone]}`} />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center gap-x-[0.5em] gap-y-[0.2em]">
+                        <span className="text-[0.88em] font-semibold">{r.who}</span>
+                        <span className={`rounded-full px-[0.55em] py-[0.05em] text-[0.7em] font-semibold ring-1 ring-inset ${toneCls[r.tone]}`}>{r.tag}</span>
+                      </div>
+                      <p className="mt-[0.2em] text-[0.84em] leading-snug text-ink">{r.text}</p>
+                      <p className="mt-[0.3em] flex items-center gap-[0.3em] text-[0.72em] text-brand-700"><Link2 className="h-[1em] w-[1em] shrink-0" /><span className="min-w-0 truncate">{d.source}: {r.source}</span></p>
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
-            {extra && <p className="mt-6 flex gap-3 rounded-2xl bg-white/[0.06] p-5 text-[15px] leading-relaxed text-white/85 ring-1 ring-inset ring-white/15"><UserCheck className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />{extra}</p>}
+            <div className="mt-[0.9em] flex flex-wrap items-center gap-[0.6em] border-t border-line pt-[0.8em]">
+              <span className="flex min-w-0 flex-1 items-center gap-[0.35em] text-[0.78em] font-medium text-ink-muted"><UserCheck className="h-[1.1em] w-[1.1em] shrink-0 text-accent-700" />{fill(d.waiting, { who })}</span>
+              <span className="rounded-[0.6em] border border-line px-[0.8em] py-[0.35em] text-[0.78em] font-semibold text-ink">{screen.actions[1]}</span>
+              <span className="rounded-[0.6em] bg-brand-700 px-[0.8em] py-[0.35em] text-[0.78em] font-semibold text-white">{screen.actions[0]}</span>
+            </div>
           </div>
         </div>
-      </Container>
-    </section>
+      </div>
+      <figcaption className={`mt-3 text-center text-[13px] ${dark ? 'text-white/75' : 'text-ink-muted'}`}>{d.sample}</figcaption>
+    </figure>
   );
 }
 
-/** One agent as a directory row: name and module, then input → proposal → approver. */
-function AgentLine({ a }: { a: AgentCard }) {
+/* ── Agent card (hub list, related agents) ───────────────────────────────────────────────────────────────────── */
+function AgentTile({ a, n, level = 'h4' }: { a: AgentCard; n: number; level?: 'h3' | 'h4' }) {
   const { c, path } = useLocale();
-  const t = useCopy();
+  const h = useHub();
   const d = c.agents.details?.[a.code];
   const I = agentIcons[a.icon];
+  const H = level;
   return (
-    <li className="border-t border-line py-7">
-      <div className="grid gap-5 lg:grid-cols-[0.9fr_2.1fr] lg:gap-10">
-        <Link to={path(`agent:${a.code}`)} className="group flex items-start gap-4">
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
-          <span className="min-w-0">
-            <span className="flex items-center gap-1.5 text-[18px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{a.name}<ArrowRight className="h-4 w-4 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" /></span>
-            <span className="mt-1 flex items-center gap-1.5 text-[13.5px] text-ink-muted"><SolutionIcon k={a.module} className="h-3.5 w-3.5" />{c.solutions[a.module].name}</span>
-            <span className="mt-2 block text-[15px] leading-relaxed text-ink-muted">{a.short}</span>
-          </span>
-        </Link>
+    <li className="min-w-0">
+      <Link to={path(`agent:${a.code}`)} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-float motion-reduce:transform-none">
+        <span className="flex items-center justify-between gap-3">
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
+          <span className="text-[13px] font-semibold tabular-nums text-ink-soft" aria-hidden="true">{String(n).padStart(2, '0')}</span>
+        </span>
+        <H className="mt-5 flex items-center gap-1.5 text-[18px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">
+          {a.name}<ArrowRight className="h-4 w-4 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
+        </H>
+        <span className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-muted">{a.short}</span>
+        {soon && <span className="mt-3"><StatusBadge status="soon" /></span>}
+        {a.status && a.status !== 'live' && <span className="mt-3 flex flex-wrap items-center gap-2 text-[13px] text-ink-muted"><StatusBadge status={a.status} />{a.statusNote}</span>}
         {d && (
-          <dl className="grid gap-px overflow-hidden rounded-2xl bg-line text-[14.5px] sm:grid-cols-3">
-            {([[t.agentIn, d.reads.slice(0, 2)], [t.agentOut, d.proposes.slice(0, 2)], [t.agentWho, [d.who]]] as [string, string[]][]).map(([h, xs], i) => (
-              <div key={h} className={`p-4 sm:p-5 ${i === 2 ? 'bg-mint' : 'bg-canvas'}`}>
-                <dt className="text-eyebrow font-semibold uppercase text-accent-700">{h}</dt>
-                <dd className="mt-2.5"><ul className="space-y-1.5">{xs.map(x => <li key={x} className="leading-snug text-ink">{x}</li>)}</ul></dd>
-              </div>
-            ))}
-          </dl>
+          <span className="mt-5 flex items-start gap-2 border-t border-line pt-4 text-[14px] leading-snug">
+            <UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />
+            <span><span className="font-semibold text-ink">{h.decides}: </span><span className="text-ink-muted">{d.who}</span></span>
+          </span>
         )}
-      </div>
+      </Link>
     </li>
   );
 }
 
-/** /agentic-ai – the agents built into HROnline. */
+const principleIcons: LucideIcon[] = [UserCheck, Calculator, KeyRound, Link2, ToggleRight, EyeOff];
+const flowIcons: LucideIcon[] = [Database, ScanSearch, FileCheck2, UserCheck, History];
+
+/** Navy band: the things HROnline AI never does (hub) or one agent's limits (agent pages). */
+function NeverBand({ id, eyebrow, title, lead, items, children }: { id: string; eyebrow: string; title: string; lead?: string; items: { title?: string; text: string }[]; children?: ReactNode }) {
+  return (
+    <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby={id}>
+      <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
+      <div className="relative mx-auto w-full max-w-site px-5 sm:px-8">
+        <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <div>
+            <Eyebrow light>{eyebrow}</Eyebrow>
+            <h2 id={id} className={`${bandTitle} text-white`}>{title}</h2>
+            {lead && <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-white/80">{lead}</p>}
+            {children}
+          </div>
+          <ul className="grid gap-px self-start overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10 sm:grid-cols-2">
+            {items.map(x => (
+              <li key={x.text} className="flex items-start gap-3 bg-navy/95 p-6">
+                <Ban className="mt-0.5 h-5 w-5 shrink-0 text-rose-300" aria-hidden="true" />
+                <div>
+                  {x.title && <h3 className="text-[16px] font-semibold text-white">{x.title}</h3>}
+                  <p className={x.title ? 'mt-1.5 text-[15px] leading-relaxed text-white/75' : 'text-[16px] font-medium leading-relaxed text-white'}>{x.text}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** /agentic-ai – the 20 AI agents of HROnline. */
 export function Agents({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
-  const t = useCopy();
-  const h = c.pages.agentsHub;
+  const h = useHub();
+  const all = useAllAgents();
+  const [group, setGroup] = useState(-1);
+  const num = (code: AgentCode) => all.findIndex(a => a.code === code) + 1;
+  // Hero illustration: one proposal from three different agents.
+  const pick: [AgentCode, number][] = [['att.timesheet', 0], ['pay.payroll', 2], ['req.approval', 0]];
+  const heroScreen: AgentScreen = {
+    ...h.heroScreen,
+    rows: pick.map(([k, i]) => ({ ...c.agents.details[k].screen!.rows[i], who: agentCard(c, k).name })),
+    actions: c.agents.details['req.approval'].screen!.actions,
+  };
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{h.eyebrow}</Kicker>} title={h.title} lead={h.lead}
-        aside={<ModuleScene k="ai" light />}>
+        aside={<AgentWindow crumb={h.heroScreen.title} screen={heroScreen} who={c.agents.details['req.approval'].who} label={h.heroScreen.title + ' – ' + h.detail.sample} dark />}>
+        <SoonLine />
+        <ul className="mt-7 space-y-2.5">
+          {h.heroPoints.map(p => <li key={p} className="flex gap-2.5 text-[15.5px] text-white/85"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{p}</li>)}
+        </ul>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('solution:ai')} variant="white" size="lg">{c.solutions.ai.name}</LinkButton>
+          <LinkButton to={`${path('ai-agents')}#agents`} variant="white" size="lg">{h.ctaList}</LinkButton>
         </div>
       </ProductHero>
 
-      <Section labelledBy="h-flow" size="lg">
-        <BandHead id="h-flow" eyebrow={h.flowEyebrow} title={h.flowTitle} lead={h.flowLead} />
-        <ProcessFlow steps={h.flow} labels={t.stages} />
+      <Section tone="tint" labelledBy="h-principles" size="lg" id="principles" className="scroll-mt-[96px]">
+        <BandHead id="h-principles" eyebrow={h.principlesEyebrow} title={h.principlesTitle} lead={h.principlesLead} />
+        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+          {h.principles.map((p, i) => {
+            const I = principleIcons[i];
+            return (
+              <li key={p.title} className="rounded-2xl border border-line bg-white p-6 shadow-card sm:p-7">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><I className="h-5 w-5" aria-hidden="true" /></span>
+                <h3 className="mt-5 text-[18px] font-semibold tracking-[-0.015em] text-ink">{p.title}</h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{p.text}</p>
+              </li>
+            );
+          })}
+        </ul>
       </Section>
 
-      <NeverBand eyebrow={h.guardsEyebrow} title={h.guardsTitle} lead={h.guardsLead} points={h.guards} />
-
-      <Section tone="tint" labelledBy="h-groups" size="lg" className="scroll-mt-[96px]" id="agents">
+      <Section labelledBy="h-groups" size="lg" id="agents" className="scroll-mt-[96px]">
         <BandHead id="h-groups" eyebrow={h.groupsEyebrow} title={h.groupsTitle} lead={h.groupsLead} />
-        <div className="mt-12 space-y-16 lg:mt-16">
-          {c.agents.groups.map(g => (
-            <div key={g.title}>
+        <div role="group" aria-label={h.filterLabel} className="mt-10 flex flex-wrap gap-2 lg:mt-12">
+          {[{ title: h.filterAll, count: all.length }, ...c.agents.groups.map(g => ({ title: g.title, count: g.agents.length }))].map((g, i) => {
+            const on = group === i - 1;
+            return (
+              <button key={g.title} type="button" aria-pressed={on} onClick={() => setGroup(i - 1)}
+                className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-[14.5px] font-semibold ring-1 ring-inset transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:bg-tint'}`}>
+                {g.title}<span className={`text-[12.5px] tabular-nums ${on ? 'text-white/75' : 'text-ink-muted'}`}>{g.count}</span>
+              </button>
+            );
+          })}
+        </div>
+        <div className="mt-10 space-y-14">
+          {c.agents.groups.map((g, gi) => (
+            <div key={g.title} hidden={group !== -1 && group !== gi}>
               <h3 className="text-[22px] font-semibold tracking-[-0.02em] text-ink">{g.title}</h3>
               <p className="mt-2 max-w-2xl text-[15.5px] leading-relaxed text-ink-muted">{g.lead}</p>
-              <ul className="mt-6 border-b border-line">{g.agents.map(a => <AgentLine key={a.code} a={a} />)}</ul>
+              <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{g.agents.map(a => <AgentTile key={a.code} a={a} n={num(a.code)} />)}</ul>
             </div>
           ))}
         </div>
-        <p className="mt-10 max-w-3xl text-[15px] leading-relaxed text-ink-muted">{h.availability}</p>
       </Section>
+
+      <Section tone="tint" labelledBy="h-flow" size="lg">
+        <BandHead id="h-flow" eyebrow={h.flowEyebrow} title={h.flowTitle} lead={h.flowLead} />
+        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-5">
+          {h.flow.map((s, i) => {
+            const I = flowIcons[i];
+            const gate = i === 3;
+            return (
+              <li key={s.title} className={`relative flex flex-col rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
+                <span className="flex items-center gap-3">
+                  <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`}><I className="h-5 w-5" aria-hidden="true" /></span>
+                  <span className={`text-[13px] font-bold tabular-nums ${gate ? 'text-white/85' : 'text-accent-700'}`} aria-hidden="true">{i + 1}</span>
+                </span>
+                <h3 className={`mt-5 text-[17px] font-semibold leading-snug ${gate ? 'text-white' : 'text-ink'}`}>{s.title}</h3>
+                <p className={`mt-2 text-[14.5px] leading-relaxed ${gate ? 'text-white/85' : 'text-ink-muted'}`}>{s.text}</p>
+                {i < h.flow.length - 1 && <span className="absolute -right-3 top-1/2 z-10 hidden h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-white text-brand-700 lg:flex" aria-hidden="true"><ArrowRight className="h-3.5 w-3.5" /></span>}
+              </li>
+            );
+          })}
+        </ol>
+      </Section>
+
+      <NeverBand id="h-never" eyebrow={h.neverEyebrow} title={h.neverTitle} lead={h.neverLead} items={h.never} />
 
       <Section labelledBy="h-faq" size="lg">
         <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div><Eyebrow>{t.faqEyebrow}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{c.ui.agent.faq}</h2></div>
+          <div><Eyebrow>FAQ</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{h.detail.faqTitle}</h2></div>
           <FaqList faq={h.faq} />
         </div>
       </Section>
-      <CtaBand />
+      <CtaBand title={h.ctaTitle} text={h.ctaText} />
     </>
   );
 }
@@ -125,95 +250,117 @@ export function Agents({ page }: { page: PageDef }) {
 /** /agentic-ai/<agent> */
 export function AgentDetail({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
-  const t = useCopy();
+  const h = useHub();
+  const u = h.detail;
+  const all = useAllAgents();
   const code = page.param as AgentCode;
   const a = agentCard(c, code);
   const d = c.agents.details[code];
-  const u = c.ui.agent;
   const I = agentIcons[a.icon];
   const group = c.agents.groups.find(g => g.agents.some(x => x.code === code))!;
-  const stages = [
-    { title: u.reads, items: d.reads, Icon: Eye, label: t.stages[0] },
-    { title: t.detection, items: d.checks, Icon: FileSearch, label: t.stages[1] },
-    { title: u.proposes, items: d.proposes, Icon: Lightbulb, label: t.stages[2] },
-    { title: u.result, items: d.result, Icon: Inbox, label: t.stages[3] },
+  const name = a.name;
+  // An agent URL published before the v3 slugs renders its closest current agent; move the visitor to that URL.
+  const navigate = useNavigate();
+  const target = path(`agent:${code}`);
+  useEffect(() => { if (page.id.startsWith('agent-legacy:')) navigate(target, { replace: true }); }, [page.id, target, navigate]);
+  const related = (d.related ?? group.agents.filter(x => x.code !== code).map(x => x.code)).slice(0, 3);
+  const cols: { title: string; Icon: LucideIcon; items: string[]; gate?: boolean; lead?: string }[] = [
+    { title: u.reads, Icon: Database, items: d.reads },
+    { title: u.proposes, Icon: FileCheck2, items: [...d.proposes, ...d.checks].slice(0, 5) },
+    { title: u.decides, Icon: UserCheck, items: d.result, gate: true, lead: d.who },
   ];
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)}
-        kicker={<Kicker dark icon={<I className="h-3.5 w-3.5" aria-hidden="true" />}>{t.agentEyebrow}<span className="mx-1.5 text-white/40" aria-hidden="true">/</span>{c.solutions[a.module].name}</Kicker>}
-        title={a.name} lead={d.summary}
-        aside={<AgentScene name={a.name} findings={d.checks} who={d.who} />}>
+        kicker={<Kicker dark icon={<I className="h-3.5 w-3.5" aria-hidden="true" />}>AI Agent<span className="mx-1.5 text-white/40" aria-hidden="true">/</span>{group.title}</Kicker>}
+        title={fill(u.h1, { name })} lead={d.summary}
+        aside={<AgentScene name={name} findings={d.checks} who={d.who} />}>
+        <SoonLine />
+        {a.status && a.status !== 'live' && <p className="mt-6 flex flex-wrap items-center gap-2 text-[15px] text-white/85"><StatusBadge status={a.status} />{a.statusNote}</p>}
         <dl className="mt-8 grid gap-px overflow-hidden rounded-2xl bg-white/15 text-[15px] ring-1 ring-white/15 sm:grid-cols-2">
           <div className="bg-navy p-4"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/75">{u.module}</dt><dd className="mt-1"><Link to={path(`solution:${a.module}`)} className="font-semibold text-accent-300 underline-offset-4 hover:underline">{c.solutions[a.module].name}</Link></dd></div>
           <div className="bg-navy p-4"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/75">{u.trigger}</dt><dd className="mt-1 text-white">{a.trigger}</dd></div>
-          <div className="bg-navy p-4 sm:col-span-2"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/75">{t.agentWho}</dt><dd className="mt-1 flex gap-2 text-white"><UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{d.who}</dd></div>
+          <div className="bg-navy p-4 sm:col-span-2"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/75">{u.decides}</dt><dd className="mt-1 flex gap-2 text-white"><UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{d.who}</dd></div>
         </dl>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('ai-agents')} variant="white" size="lg">{c.ui.nav.allAgents}</LinkButton>
+          <LinkButton to={path('ai-agents')} variant="white" size="lg">{u.allAgents}</LinkButton>
         </div>
       </ProductHero>
 
-      <Section labelledBy="h-how" size="lg">
-        <BandHead id="h-how" eyebrow={t.agentFlow} title={locale === 'vi' ? 'Đầu vào, phân tích, đề xuất và kết quả' : 'Input, analysis, proposal and result'} lead={a.short} />
-        <ol className="mt-12 grid gap-4 md:grid-cols-2 lg:mt-16 lg:grid-cols-4">
-          {stages.map(({ title, items, Icon, label }, i) => {
-            const gate = i === 2;
-            return (
-              <li key={title} className={`flex flex-col rounded-3xl border p-6 sm:p-7 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
-                <div className="flex items-center gap-3">
-                  <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`}><Icon className="h-5 w-5" aria-hidden="true" /></span>
-                  <span className={`text-eyebrow font-semibold uppercase ${gate ? 'text-white' : 'text-accent-700'}`}>{i + 1} · {label}</span>
-                </div>
-                <h3 className={`mt-5 text-[19px] font-semibold leading-snug tracking-[-0.015em] ${gate ? 'text-white' : 'text-ink'}`}>{title}</h3>
-                {gate && <p className="mt-1.5 flex items-center gap-1.5 text-[13.5px] font-semibold text-white/90"><UserCheck className="h-4 w-4" aria-hidden="true" />{t.needsApproval}</p>}
-                <ul className="mt-4 space-y-2.5">
-                  {items.map(x => <li key={x} className={`flex gap-2.5 text-[15px] leading-[1.55] ${gate ? 'text-white/90' : 'text-ink'}`}><Check className={`mt-1 h-4 w-4 shrink-0 ${gate ? 'text-accent-200' : 'text-accent-700'}`} aria-hidden="true" /><span>{x}</span></li>)}
-                </ul>
-              </li>
-            );
-          })}
+      {d.pain && (
+        <Section labelledBy="h-pain" size="lg">
+          <BandHead id="h-pain" eyebrow={u.painEyebrow} title={d.pain.title} lead={d.pain.lead} />
+          <NumberedList items={d.pain.points} />
+        </Section>
+      )}
+
+      <Section tone="tint" labelledBy="h-band" size="lg">
+        <BandHead id="h-band" eyebrow={u.bandEyebrow} title={u.bandTitle} lead={a.short} />
+        <ol className="mt-12 grid gap-4 lg:mt-16 lg:grid-cols-3 lg:gap-6">
+          {cols.map(({ title, Icon, items, gate, lead }, i) => (
+            <li key={title} className={`relative flex flex-col rounded-3xl border p-6 sm:p-7 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
+              <span className="flex items-center gap-3">
+                <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`}><Icon className="h-5 w-5" aria-hidden="true" /></span>
+                <h3 className={`text-[19px] font-semibold tracking-[-0.015em] ${gate ? 'text-white' : 'text-ink'}`}>{title}</h3>
+              </span>
+              {lead && <p className="mt-5 text-[18px] font-semibold leading-snug text-white">{lead}</p>}
+              <ul className="mt-4 space-y-2.5">
+                {items.map(x => <li key={x} className={`flex gap-2.5 text-[15px] leading-[1.55] ${gate ? 'text-white/90' : 'text-ink'}`}><CheckCircle2 className={`mt-1 h-4 w-4 shrink-0 ${gate ? 'text-accent-200' : 'text-accent-700'}`} aria-hidden="true" /><span>{x}</span></li>)}
+              </ul>
+              {i < cols.length - 1 && <span className="absolute -right-[19px] top-1/2 z-10 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-white text-brand-700 lg:flex" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>}
+            </li>
+          ))}
         </ol>
       </Section>
 
-      <Section tone="tint" labelledBy="h-example" size="lg">
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div className="lg:sticky lg:top-[120px] lg:self-start">
-            <Eyebrow>{t.illustrative}</Eyebrow>
-            <h2 id="h-example" className={`${bandTitle} text-ink`}>{u.example}</h2>
-            <p className="mt-6 max-w-md text-[16px] leading-relaxed text-ink-muted">{u.exampleNote}</p>
+      <Section labelledBy="h-example" size="lg">
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-16">
+          <div className="min-w-0">
+            <Eyebrow>{u.scenarioEyebrow}</Eyebrow>
+            <h2 id="h-example" className={`${bandTitle} text-ink`}>{fill(u.scenarioTitle, { name })}</h2>
+            <p className="mt-5 max-w-md text-[15px] leading-relaxed text-ink-muted">{u.scenarioNote}</p>
+            <ol className="mt-8">
+              {d.example.map((s, i) => (
+                <li key={s} className="relative flex gap-5 pb-6 last:pb-0">
+                  {i < d.example.length - 1 && <span className="absolute left-[19px] top-11 h-[calc(100%-40px)] w-0.5 rounded-full bg-brand-200" aria-hidden="true" />}
+                  <span className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[15px] font-bold ${i === d.example.length - 1 ? 'bg-brand-700 text-white' : 'bg-white text-brand-700 ring-2 ring-brand-200'}`} aria-hidden="true">{i + 1}</span>
+                  <p className="min-w-0 flex-1 rounded-2xl border border-line bg-white px-5 py-4 text-[15.5px] leading-[1.6] text-ink">{s}</p>
+                </li>
+              ))}
+            </ol>
           </div>
-          <ol className="relative">
-            {d.example.map((s, i) => (
-              <li key={s} className="relative flex gap-5 pb-6 last:pb-0">
-                {i < d.example.length - 1 && <span className="absolute left-[19px] top-11 h-[calc(100%-40px)] w-0.5 rounded-full bg-brand-200" aria-hidden="true" />}
-                <span className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[15px] font-bold ${i === d.example.length - 1 ? 'bg-brand-600 text-white' : 'bg-white text-brand-700 ring-2 ring-brand-200'}`}>{i + 1}</span>
-                <p className="flex-1 rounded-2xl border border-line bg-white px-5 py-4 text-[15.5px] leading-[1.6] text-ink">{s}</p>
-              </li>
-            ))}
-          </ol>
+          {d.screen && <div className="min-w-0 lg:sticky lg:top-[120px] lg:self-start"><AgentWindow crumb={name} screen={d.screen} who={d.who} label={fill(u.screenLabel, { name })} /></div>}
         </div>
       </Section>
 
-      <NeverBand eyebrow={a.name} title={u.guardTitle} extra={a.never} />
+      {d.guards?.length ? (
+        <NeverBand id="h-guards" eyebrow={u.guardsEyebrow} title={fill(u.guardsTitle, { name })} items={d.guards.map(text => ({ text }))}>
+          <p className="mt-8"><TextLink to={`${path('ai-agents')}#principles`} light>{u.guardsLink}</TextLink></p>
+        </NeverBand>
+      ) : null}
+
+      {d.modules?.length ? (
+        <Section tone="tint" labelledBy="h-modules" size="lg">
+          <BandHead id="h-modules" eyebrow={u.modulesEyebrow} title={u.modulesTitle} />
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{d.modules.map(k => <li key={k} className="min-w-0"><ModuleCard k={k} /></li>)}</ul>
+        </Section>
+      ) : null}
+
+      <Section labelledBy="h-related" size="lg">
+        <BandHead id="h-related" eyebrow={u.relatedEyebrow} title={u.relatedTitle} aside={<p className="mt-1"><TextLink to={path('ai-agents')}>{u.allAgents}</TextLink></p>} />
+        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{related.map(k => <AgentTile key={k} a={agentCard(c, k)} n={all.findIndex(x => x.code === k) + 1} level="h3" />)}</ul>
+      </Section>
 
       {d.faq?.length ? (
-        <Section labelledBy="h-faq" size="lg">
+        <Section tone="tint" labelledBy="h-faq" size="lg">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-            <div><Eyebrow>{t.faqEyebrow}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{u.faq}</h2></div>
+            <div><Eyebrow>FAQ</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{u.faqTitle}</h2></div>
             <FaqList faq={d.faq} />
           </div>
         </Section>
       ) : null}
-
-      <Section tone="tint" labelledBy="h-same" size="lg">
-        <BandHead id="h-same" eyebrow={u.sameGroup} title={group.title} lead={group.lead} aside={<p className="mt-5"><TextLink to={path('ai-agents')}>{c.ui.nav.allAgents}</TextLink></p>} />
-        {group.agents.length > 1
-          ? <ul className="mt-10 border-b border-line">{group.agents.filter(x => x.code !== code).map(x => <AgentLine key={x.code} a={x} />)}</ul>
-          : null}
-      </Section>
-      <CtaBand />
+      <CtaBand title={fill(u.ctaTitle, { name })} text={h.ctaText} />
     </>
   );
 }

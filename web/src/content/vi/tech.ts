@@ -1,14 +1,16 @@
 // Trang “Bảo mật hệ thống” và “Kiến trúc công nghệ”.
 // Chỉ mô tả ở mức nguyên tắc và phân hệ (BRIEF_V3: danh mục tính năng của hệ thống thật đang được rà soát lại).
 // Không nêu chứng nhận (ISO, SOC 2), không nêu con số kỹ thuật, không công bố cấu hình / hạ tầng.
+import type { FeatureItem, FeatureStatus } from '../types';
 export type ControlIcon = 'login' | 'scope' | 'approval' | 'history' | 'files' | 'ai';
 export interface Faq { q: string; a: string }
 export interface TitledText { title: string; text: string }
+export interface StatusText extends TitledText { status?: FeatureStatus }
 
 export interface SecurityContent {
   metaTitle: string; metaDescription: string; eyebrow: string; title: string; lead: string; note: string;
   risksEyebrow: string; risksTitle: string; risksLead: string; risks: TitledText[];
-  controlsEyebrow: string; controlsTitle: string; controlsLead: string; controls: { icon: ControlIcon; title: string; text: string; points: string[] }[];
+  controlsEyebrow: string; controlsTitle: string; controlsLead: string; controls: { icon: ControlIcon; title: string; text: string; points: (string | FeatureItem)[] }[];
   scopeEyebrow: string; scopeTitle: string; scopeLead: string; scope: { role: string; sees: string; not: string }[];
   lawEyebrow: string; lawTitle: string; lawText: string; lawPoints: string[]; lawNote: string;
   sharedTitle: string; sharedLead: string; vendorTitle: string; vendor: string[]; customerTitle: string; customer: string[];
@@ -21,7 +23,7 @@ export interface ArchitectureContent {
   flowEyebrow: string; flowTitle: string; flowLead: string; flow: TitledText[];
   dataEyebrow: string; dataTitle: string; dataLead: string; data: TitledText[];
   deployEyebrow: string; deployTitle: string; deployLead: string; compareHead: [string, string, string]; compare: { label: string; cloud: string; prem: string }[];
-  connectEyebrow: string; connectTitle: string; connectLead: string; connects: TitledText[]; connectNote: string;
+  connectEyebrow: string; connectTitle: string; connectLead: string; connects: StatusText[]; connectNote: string;
   evalEyebrow: string; evalTitle: string; evalLead: string; evalSteps: TitledText[];
   securityLink: string; faqTitle: string; faq: Faq[];
 }
@@ -45,12 +47,12 @@ export const security: SecurityContent = {
   controlsEyebrow: 'Cơ chế bảo vệ', controlsTitle: 'Sáu lớp kiểm soát trong vận hành hằng ngày',
   controlsLead: 'Mỗi lớp trả lời một câu hỏi: ai đang đăng nhập, người đó được thấy gì, ai quyết định và chuyện gì đã xảy ra.',
   controls: [
-    { icon: 'login', title: 'Đăng nhập có kiểm soát', text: 'Mỗi người một tài khoản; tài khoản của người nghỉ việc được khóa theo quy trình thôi việc.', points: ['Chính sách mật khẩu do doanh nghiệp đặt', 'Xác thực hai lớp (2FA)', 'Đăng nhập một lần (SSO) với tài khoản công ty', 'Nhật ký đăng nhập'] },
+    { icon: 'login', title: 'Đăng nhập có kiểm soát', text: 'Mỗi người một tài khoản; tài khoản của người nghỉ việc được khóa theo quy trình thôi việc.', points: ['Chính sách mật khẩu do doanh nghiệp đặt', 'OTP qua email (tùy chọn)', 'Đăng nhập bằng QR từ điện thoại', 'Đăng nhập bằng Google (tùy chọn)', { text: 'Đăng nhập bằng Microsoft', status: 'setup' }, 'Nhật ký hoạt động và quản lý thiết bị'] },
     { icon: 'scope', title: 'Phân quyền theo vai trò và phạm vi', text: 'Quyền gồm hai phần: được làm chức năng gì và được thấy những nhân viên nào.', points: ['Quyền theo chức năng: xem, thêm, sửa, duyệt, xuất', 'Phạm vi dữ liệu: bản thân, đơn vị phụ trách, toàn công ty', 'Quyền xem lương tách riêng khỏi quyền xem hồ sơ'] },
     { icon: 'approval', title: 'Quyết định đi qua quy trình duyệt', text: 'Đơn từ, bảng công, bảng lương và thay đổi hồ sơ quan trọng cần người có thẩm quyền duyệt.', points: ['Quy trình duyệt nhiều cấp theo sơ đồ tổ chức', 'Không tự duyệt cho chính mình', 'Bảng lương được khóa sau khi chốt'] },
-    { icon: 'history', title: 'Lịch sử thay đổi', text: 'Thay đổi trên hồ sơ, công, lương và cấu hình được ghi lại: ai, lúc nào, trước và sau.', points: ['Truy vết khi có khiếu nại', 'Dữ liệu chứng minh khi kiểm tra, thanh tra', 'Báo cáo thay đổi theo kỳ'] },
-    { icon: 'files', title: 'Giấy tờ và tệp đính kèm', text: 'CCCD, bằng cấp, hợp đồng nằm trong hồ sơ nhân viên với cùng quy tắc phân quyền, thay vì thư mục dùng chung.', points: ['Phiếu lương xem trên ứng dụng, không cần gửi tệp', 'Xuất dữ liệu theo quyền', 'Không chia sẻ tệp ra ngoài hệ thống'] },
-    { icon: 'ai', title: 'AI chỉ đề xuất', text: 'AI Agent đọc dữ liệu trong phạm vi của người phụ trách và tạo đề xuất chờ duyệt; không tự duyệt, ký, chi tiền hay sửa lương.', points: ['Doanh nghiệp quyết định có bật AI hay không', 'Mỗi đề xuất có lý do và người duyệt', 'Lần chạy và quyết định được ghi lại'] },
+    { icon: 'history', title: 'Lịch sử thay đổi', text: 'Thay đổi trên hồ sơ, công, lương và cấu hình được ghi lại: ai, lúc nào, trước và sau.', points: ['Truy vết khi có khiếu nại', 'Dữ liệu chứng minh khi kiểm tra, thanh tra', 'Bảng giám sát có cảnh báo theo tài khoản và IP', 'Chặn IP (tùy chọn, mặc định tắt)'] },
+    { icon: 'files', title: 'Giấy tờ và tệp đính kèm', text: 'CCCD, bằng cấp, hợp đồng nằm trong hồ sơ nhân viên với cùng quy tắc phân quyền, thay vì thư mục dùng chung.', points: ['Phiếu lương xem trên ứng dụng, không cần gửi tệp', 'Xuất dữ liệu theo quyền', 'Tệp tải lên được kiểm tra tệp nguy hiểm'] },
+    { icon: 'ai', title: 'AI chỉ đề xuất', text: '20 AI Agent đọc dữ liệu trong quyền của người dùng và tạo đề xuất; con người quyết định. Không agent nào tự duyệt, ký, chi tiền hay sửa lương.', points: ['Bật, tắt theo từng công ty; mặc định tắt', 'Mỗi đề xuất dẫn về phiếu gốc và được ghi nhật ký', 'Phép tính do hệ thống làm, AI chỉ diễn giải', 'Số CCCD và số tài khoản được che trước khi gửi ra dịch vụ AI'] },
   ],
 
   scopeEyebrow: 'Ai thấy gì', scopeTitle: 'Cùng một hệ thống, mỗi vai trò một góc nhìn',
@@ -140,7 +142,7 @@ export const architecture: ArchitectureContent = {
   connectEyebrow: 'Kết nối', connectTitle: 'Kết nối với thiết bị và hệ thống đang dùng',
   connectLead: 'Phạm vi kết nối cụ thể được xác nhận khi khảo sát hiện trạng.',
   connects: [
-    { title: 'Máy chấm công', text: 'Lấy dữ liệu chấm công từ máy vân tay, khuôn mặt hoặc nhập tệp.' },
+    { title: 'Máy chấm công', text: 'Lấy dữ liệu từ máy chấm công (tuỳ thiết bị) hoặc nhập tệp.', status: 'setup' },
     { title: 'Excel', text: 'Nhập dữ liệu ban đầu, xuất báo cáo và bảng tính.' },
     { title: 'Ngân hàng', text: 'Xuất tệp chi lương theo mẫu ngân hàng của doanh nghiệp.' },
     { title: 'E-mail và ứng dụng di động', text: 'Thông báo phê duyệt, phiếu lương, nhắc việc.' },
