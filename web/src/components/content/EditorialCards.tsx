@@ -80,7 +80,7 @@ export function FeaturedArticle({ k }: { k: ArticleKey }) {
       <div className="relative flex flex-col justify-center p-6 sm:p-10 lg:p-12">
         <p className="flex flex-wrap items-center gap-2.5 font-display text-[12px] font-bold uppercase tracking-[0.12em]">
           <span className="rounded-full bg-brand-gradient px-3 py-1 text-white shadow-glow">{t.featured}</span>
-          <span className="text-accent-300">{cat}</span>
+          <span className="text-accent-200">{cat}</span>
         </p>
         <h2 className="mt-5 font-display text-[25px] font-extrabold leading-[1.18] tracking-tight text-white sm:text-[34px]">
           <Link to={path(`article:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-3xl focus-visible:after:ring-2 focus-visible:after:ring-accent-300 group-hover:text-brand-100">{a.title}</Link>

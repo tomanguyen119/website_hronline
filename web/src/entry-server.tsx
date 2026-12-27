@@ -21,12 +21,16 @@ import * as Customers from './pages/Customers';
 import * as Resources from './pages/Resources';
 import * as Technology from './pages/Technology';
 import * as Agents from './pages/Agents';
+import * as Knowledge from './pages/Knowledge';
+import * as KnowledgeTemplates from './pages/KnowledgeTemplates';
+import * as KnowledgeLaws from './pages/KnowledgeLaws';
+import * as KnowledgeTools from './pages/KnowledgeTools';
 import vi from './content/vi';
 import en from './content/en';
 
 registerContent('vi', vi);
 registerContent('en', en);
-registerPageModules({ Home, Solutions, Industries, Insights, Company, LeadForm, Thanks, Pricing, Customers, Resources, Technology, Agents });
+registerPageModules({ Home, Solutions, Industries, Insights, Company, LeadForm, Thanks, Pricing, Customers, Resources, Technology, Agents, Knowledge, KnowledgeTemplates, KnowledgeLaws, KnowledgeTools });
 
 // The prerender has every article body available synchronously (the browser loads them per article).
 registerArticleBodies(Object.values(import.meta.glob<ArticleRecord>('./content/articles/*.json', { eager: true, import: 'default' })));

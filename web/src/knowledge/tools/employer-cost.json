@@ -1,0 +1,79 @@
+{
+ "key": "employer-cost",
+ "calc": "employer-cost",
+ "order": 4,
+ "laws": [
+  "social-insurance-law-2024",
+  "trade-union-law-2024"
+ ],
+ "templates": [
+  "payroll-sheet",
+  "headcount-budget"
+ ],
+ "articles": [
+  "annual-workforce-planning",
+  "hr-software-pricing"
+ ],
+ "vi": {
+  "slug": "tinh-chi-phi-nhan-su-doanh-nghiep",
+  "title": "Tính tổng chi phí một nhân viên cho doanh nghiệp",
+  "summary": "Ngoài lương Gross, doanh nghiệp còn đóng 21,5% bảo hiểm và 2% kinh phí công đoàn. Biết chính xác chi phí trước khi duyệt định biên.",
+  "pain": "Kế hoạch ngân sách nhân sự thường chỉ cộng lương Gross, đến khi chạy lương mới phát hiện thiếu 20–24% cho bảo hiểm và công đoàn. Với đội ngũ lớn, sai số này đủ làm vỡ ngân sách quý.",
+  "how": [
+   "Tổng chi phí = Gross + phần doanh nghiệp đóng BHXH 17,5%, BHYT 3%, BHTN 1% (theo trần) + 2% kinh phí công đoàn.",
+   "Chưa gồm phúc lợi tự nguyện (bảo hiểm sức khỏe, thưởng, phụ cấp không đóng bảo hiểm) – cộng thêm nếu có."
+  ],
+  "example": "Gross 20.000.000 đ, đóng bảo hiểm trên toàn bộ: chi phí doanh nghiệp = 20.000.000 + 4.300.000 + 400.000 = 24.700.000 đ/tháng.",
+  "legal": [
+   {
+    "ref": "Luật BHXH 2024, Điều 33–34",
+    "text": "Phần đóng của người sử dụng lao động."
+   },
+   {
+    "ref": "Luật Công đoàn 2024, Điều 30",
+    "text": "Kinh phí công đoàn 2%."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Thưởng Tết có làm tăng chi phí bảo hiểm không?",
+    "a": "Thưởng theo kết quả kinh doanh, sáng kiến không thuộc tiền lương đóng BHXH, nên không làm tăng phần đóng bảo hiểm."
+   },
+   {
+    "q": "Có được thỏa thuận người lao động tự đóng phần của doanh nghiệp không?",
+    "a": "Không. Phần đóng của doanh nghiệp là nghĩa vụ bắt buộc, không chuyển cho người lao động."
+   }
+  ]
+ },
+ "en": {
+  "slug": "employer-cost-calculator",
+  "title": "Total employer cost of an employee (Vietnam)",
+  "summary": "On top of gross pay, the employer pays 21.5% insurance and the 2% union fund. Know the real cost before approving headcount.",
+  "pain": "Headcount budgets often add up gross salaries only, and payroll then reveals a 20–24% gap for insurance and the union fund. For a large team that gap can break a quarterly budget.",
+  "how": [
+   "Total cost = gross + employer social insurance 17.5%, health 3%, unemployment 1% (within the ceilings) + 2% union fund.",
+   "Voluntary benefits (health cover, bonuses, non-insurable allowances) are not included – add them if you pay them."
+  ],
+  "example": "Gross VND 20,000,000, insured on the full amount: employer cost = 20,000,000 + 4,300,000 + 400,000 = VND 24,700,000 a month.",
+  "legal": [
+   {
+    "ref": "Social Insurance Law 2024, Art. 33–34",
+    "text": "Employer contributions."
+   },
+   {
+    "ref": "Trade Union Law 2024, Art. 30",
+    "text": "Union fund 2%."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a Tết bonus raise insurance cost?",
+    "a": "Bonuses based on business results or initiatives are not part of the insurable salary, so they do not raise insurance contributions."
+   },
+   {
+    "q": "Can the employee agree to pay the employer’s share?",
+    "a": "No. The employer share is a compulsory obligation and cannot be shifted to the employee."
+   }
+  ]
+ }
+}

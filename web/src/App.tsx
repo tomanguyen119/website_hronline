@@ -34,6 +34,15 @@ function PageView({ page }: { page?: PageDef }) {
     case 'category': { const { InsightsIndex } = mod('Insights'); return <InsightsIndex page={page} />; }
     case 'article': { const { Article } = mod('Insights'); return <Article page={page} />; }
     case 'privacy': { const { Privacy } = mod('Company'); return <Privacy page={page} />; }
+    case 'kc-hub': { const { KnowledgeHub } = mod('Knowledge'); return <KnowledgeHub page={page} />; }
+    case 'kc-glossary': { const { Glossary } = mod('Knowledge'); return <Glossary page={page} />; }
+    case 'kc-calendar': { const { LegalCalendar } = mod('Knowledge'); return <LegalCalendar page={page} />; }
+    case 'kc-templates': { const { TemplatesIndex } = mod('KnowledgeTemplates'); return <TemplatesIndex page={page} />; }
+    case 'kc-template': { const { TemplateDetail } = mod('KnowledgeTemplates'); return <TemplateDetail page={page} />; }
+    case 'kc-laws': { const { LawsIndex } = mod('KnowledgeLaws'); return <LawsIndex page={page} />; }
+    case 'kc-law': { const { LawDetail } = mod('KnowledgeLaws'); return <LawDetail page={page} />; }
+    case 'kc-tools': { const { ToolsIndex } = mod('KnowledgeTools'); return <ToolsIndex page={page} />; }
+    case 'kc-tool': { const { ToolDetail } = mod('KnowledgeTools'); return <ToolDetail page={page} />; }
   }
 }
 

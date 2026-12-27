@@ -18,6 +18,10 @@ const loaders = {
   Resources: () => import('./Resources'),
   Technology: () => import('./Technology'),
   Agents: () => import('./Agents'),
+  Knowledge: () => import('./Knowledge'),
+  KnowledgeTemplates: () => import('./KnowledgeTemplates'),
+  KnowledgeLaws: () => import('./KnowledgeLaws'),
+  KnowledgeTools: () => import('./KnowledgeTools'),
 };
 export type PageModuleName = keyof typeof loaders;
 type Modules = { [K in PageModuleName]: Awaited<ReturnType<(typeof loaders)[K]>> };
@@ -27,6 +31,8 @@ const byKind: Record<PageKind, PageModuleName> = {
   about: 'Company', privacy: 'Company', consultation: 'LeadForm', demo: 'LeadForm', quote: 'LeadForm',
   thanks: 'Thanks', pricing: 'Pricing', customers: 'Customers', story: 'Customers', resources: 'Resources', security: 'Technology', architecture: 'Technology',
   agents: 'Agents', 'ai-hrm': 'Agents', agent: 'Agents', insights: 'Insights', category: 'Insights', article: 'Insights',
+  'kc-hub': 'Knowledge', 'kc-glossary': 'Knowledge', 'kc-calendar': 'Knowledge', 'kc-templates': 'KnowledgeTemplates', 'kc-template': 'KnowledgeTemplates',
+  'kc-laws': 'KnowledgeLaws', 'kc-law': 'KnowledgeLaws', 'kc-tools': 'KnowledgeTools', 'kc-tool': 'KnowledgeTools',
 };
 /** No route matched: the 404 page lives in Company. */
 export const pageModuleFor = (kind?: PageKind): PageModuleName => (kind ? byKind[kind] : 'Company');

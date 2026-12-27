@@ -11,7 +11,7 @@ export const pages = {
     metaDescription: 'HROnline quản lý hồ sơ, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI trên một nền tảng đúng luật Việt Nam. Triển khai On Cloud hoặc On Premise, có app mobile.',
     hero: {
       eyebrow: 'Made in Vietnam · Powered by xFlow AI',
-      title: 'Nền tảng quản lý nhân sự toàn diện cho doanh nghiệp Việt',
+      title: 'Nền tảng quản lý nhân sự toàn\u00A0diện cho doanh nghiệp Việt',
       accent: 'doanh nghiệp Việt',
       lead: 'Từ hồ sơ, hợp đồng, chấm công, tính lương, BHXH, thuế TNCN đến tuyển dụng, đào tạo và KPI – trên một dữ liệu duy nhất, theo đúng luật lao động Việt Nam. Bộ phận nhân sự bớt việc tay, nhân viên tự phục vụ trên điện thoại, ban lãnh đạo có số liệu thật mỗi ngày.',
       points: ['Tham số BHXH, thuế TNCN, lương tối thiểu vùng có ngày hiệu lực', 'Triển khai On Cloud hoặc On Premise', 'App mobile cho nhân viên và quản lý'],
@@ -166,9 +166,9 @@ export const pages = {
 
   industriesHub: {
     metaTitle: 'Giải pháp phần mềm nhân sự theo ngành | HROnline',
-    metaDescription: 'Giải pháp HROnline cho doanh nghiệp FDI, sản xuất, xây dựng, bất động sản, bán lẻ, F&B, công nghệ, giáo dục, nông nghiệp, y tế, dịch vụ, logistics, khách sạn, chuỗi nhiều chi nhánh.',
+    metaDescription: 'Nghiệp vụ nhân sự theo ngành: sản xuất, dệt may – da giày, xây dựng, nông nghiệp, dược, logistics, vận tải, bán lẻ, F&B, khách sạn, y tế, BPO, bảo vệ, tài chính – ngân hàng, công nghệ, giáo dục, FDI, doanh nghiệp nhà nước, tập đoàn nhiều pháp nhân.',
     eyebrow: 'Giải pháp ngành', title: 'Giải pháp quản trị nhân sự theo đặc thù từng ngành',
-    lead: 'Cùng một nền tảng, cấu hình khác nhau: ca kíp và lương sản phẩm cho nhà máy, xếp ca theo cửa hàng cho chuỗi bán lẻ, đa ngôn ngữ cho doanh nghiệp FDI, chấm công GPS cho công trường.',
+    lead: 'Mỗi ngành có nỗi đau nhân sự riêng: lương công đoạn ở nhà máy may, ca gãy ở nhà hàng, lịch trực ở bệnh viện, giấy phép lao động ở doanh nghiệp FDI. Chọn ngành để xem đặc điểm lao động, điểm pháp lý, checklist nghiệp vụ và chu trình HR hằng tháng.',
   },
 
   customers: {
@@ -187,9 +187,9 @@ export const pages = {
 
   about: {
     metaTitle: 'Giới thiệu HROnline – SoftOne | HROnline',
-    metaDescription: 'HROnline do Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne phát triển từ 2016; giải thưởng Sao Khuê 2022, Thương hiệu hàng đầu Việt Nam 2021. HrOnline 2.0 tích hợp AI.',
+    metaDescription: 'HROnline do Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne phát triển từ 2016; giải thưởng Sao Khuê 2022, Thương hiệu hàng đầu Việt Nam 2021. HrOnline 2.0 triển khai On Cloud hoặc On Premise.',
     eyebrow: 'Giới thiệu', title: 'HROnline – nền tảng quản trị nhân sự toàn diện do SoftOne phát triển',
-    lead: 'Từ năm 2016, HROnline đồng hành cùng doanh nghiệp Việt Nam số hóa quản trị nhân sự. HrOnline 2.0 là thế hệ mới: viết lại toàn bộ nền tảng, bổ sung AI Agent và giữ những gì khách hàng đã quen dùng.',
+    lead: 'Từ năm 2016, HROnline đồng hành cùng doanh nghiệp Việt Nam số hóa quản trị nhân sự. HrOnline 2.0 là thế hệ mới: viết lại toàn bộ nền tảng, mở rộng nghiệp vụ và giữ những gì khách hàng đã quen dùng.',
     storyTitle: 'Hành trình HROnline',
     timeline: [
       { year: '2016', title: 'Khởi đầu', text: 'HROnline ra đời từ nghiên cứu chuyên sâu về quy trình nghiệp vụ nhân sự đặc thù của doanh nghiệp Việt Nam.' },
@@ -197,7 +197,7 @@ export const pages = {
       { year: '2020', title: 'Top 10 thương hiệu uy tín', text: 'Nhận giải “Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng”.' },
       { year: '2021', title: 'Thương hiệu hàng đầu Việt Nam', text: 'SoftOne nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
       { year: '2022', title: 'Sao Khuê 2022', text: 'Nền tảng quản lý nhân sự HROnline nhận giải thưởng Sao Khuê 2022 của Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA).' },
-      { year: 'Nay', title: 'HrOnline 2.0', text: 'Nền tảng mới trên ASP.NET Core, React, SQL Server với AI Gateway và 14 AI Agent; chạy SaaS hoặc On-Premise.' },
+      { year: 'Nay', title: 'HrOnline 2.0', text: 'Nền tảng mới trên ASP.NET Core, React, SQL Server; triển khai On Cloud hoặc On Premise.' },
     ],
     visionTitle: 'Tầm nhìn', vision: 'Đưa một nền tảng nhân sự do người Việt xây dựng trở thành lựa chọn tin cậy của doanh nghiệp Việt Nam và vươn ra thế giới.',
     missionTitle: 'Sứ mệnh', mission: ['Mang đến nền móng công nghệ số vững chắc cho sự phát triển của doanh nghiệp', 'Cam kết sản phẩm chất lượng, đáp ứng sự hài lòng của khách hàng', 'Kiến tạo môi trường làm việc văn minh, tạo cơ hội cho mọi cá nhân phát triển'],

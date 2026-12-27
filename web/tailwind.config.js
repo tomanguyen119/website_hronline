@@ -24,7 +24,7 @@ export default {
       },
       // Type scale (size / line-height / tracking). Headings use font-bold (700) or font-semibold (600).
       fontSize: {
-        'display-xl': ['clamp(2.375rem, 1.6rem + 3.4vw, 4rem)', { lineHeight: '1.06', letterSpacing: '-0.035em' }],
+        'display-xl': ['clamp(2.125rem, 1.5rem + 3.4vw, 4rem)', { lineHeight: '1.06', letterSpacing: '-0.035em' }],
         display: ['clamp(2rem, 1.5rem + 2.2vw, 3rem)', { lineHeight: '1.1', letterSpacing: '-0.03em' }],
         h2: ['clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem)', { lineHeight: '1.15', letterSpacing: '-0.025em' }],
         h3: ['1.25rem', { lineHeight: '1.35', letterSpacing: '-0.015em' }],

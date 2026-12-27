@@ -1,0 +1,106 @@
+{
+ "key": "gross-net",
+ "calc": "gross-net",
+ "order": 1,
+ "popular": true,
+ "laws": [
+  "pit-law-2025",
+  "social-insurance-law-2024",
+  "min-wage-2027",
+  "base-salary-2026"
+ ],
+ "templates": [
+  "payroll-sheet",
+  "salary-scale"
+ ],
+ "articles": [
+  "gross-to-net-salary",
+  "pit-on-salary"
+ ],
+ "vi": {
+  "slug": "tinh-luong-gross-sang-net",
+  "title": "Tính lương Gross sang Net 2027",
+  "summary": "Từ lương Gross ra lương thực nhận: trừ BHXH, BHYT, BHTN theo trần 2027, giảm trừ gia cảnh 15,5 triệu và thuế TNCN biểu 5 bậc.",
+  "pain": "Ứng viên hỏi \"Net bao nhiêu?\", nhân viên thắc mắc phiếu lương tháng 1 thấp hơn tháng 12 – và HR phải giải thích từng dòng trừ. Từ kỳ tính thuế 2026, giảm trừ gia cảnh, biểu thuế và trần bảo hiểm đều đã đổi, nên bảng tính Excel cũ cho ra số sai.",
+  "how": [
+   "Bảo hiểm người lao động = 10,5% lương đóng bảo hiểm (8% BHXH, 1,5% BHYT, 1% BHTN); BHXH/BHYT tính tối đa trên 20 × lương cơ sở = 50.600.000 đ, BHTN tối đa 20 × lương tối thiểu vùng.",
+   "Lương đóng bảo hiểm không thấp hơn lương tối thiểu vùng (vùng I năm 2027: 5.700.000 đ).",
+   "Thu nhập chịu thuế = Gross − khoản miễn thuế (tiền làm thêm giờ, làm đêm được miễn toàn bộ).",
+   "Thu nhập tính thuế = thu nhập chịu thuế − bảo hiểm bắt buộc − 15.500.000 đ − 6.200.000 đ × số người phụ thuộc.",
+   "Thuế TNCN tính theo biểu lũy tiến 5 bậc: 5% / 10% / 20% / 30% / 35%.",
+   "Net = Gross − bảo hiểm người lao động − thuế TNCN."
+  ],
+  "example": "Gross 30.000.000 đ, vùng I, không người phụ thuộc: bảo hiểm 3.150.000 đ; thu nhập tính thuế 30.000.000 − 3.150.000 − 15.500.000 = 11.350.000 đ; thuế = 500.000 + 1.350.000 × 10% = 635.000 đ; Net = 26.215.000 đ.",
+  "legal": [
+   {
+    "ref": "Luật Thuế TNCN 2025 (109/2025/QH15); NQ 110/2025/UBTVQH15",
+    "text": "Biểu thuế 5 bậc; giảm trừ bản thân 15,5 triệu, người phụ thuộc 6,2 triệu/tháng từ kỳ tính thuế 2026."
+   },
+   {
+    "ref": "Luật BHXH 2024, Điều 31, 33, 34",
+    "text": "Tỷ lệ đóng, tiền lương làm căn cứ đóng và mức trần 20 lần mức tham chiếu."
+   },
+   {
+    "ref": "NĐ 399/2026/NĐ-CP",
+    "text": "Lương tối thiểu vùng từ 01/01/2027 – mức sàn đóng bảo hiểm."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Đoàn phí công đoàn có bị trừ vào Net không?",
+    "a": "Có, nếu người lao động là đoàn viên công đoàn cơ sở: 0,5% tiền lương đóng BHXH (QĐ 61/QĐ-TLĐ). Công cụ không trừ khoản này vì không phải ai cũng là đoàn viên; hãy trừ thêm trên phiếu lương nếu có."
+   },
+   {
+    "q": "Phụ cấp ăn trưa có bị tính thuế không?",
+    "a": "Tùy hình thức chi và quy định hướng dẫn hiện hành (NĐ 253/2026). Nếu khoản nào được miễn, nhập vào ô \"Thu nhập miễn thuế trong Gross\" để công cụ loại ra."
+   },
+   {
+    "q": "Tháng có thưởng thì tính thế nào?",
+    "a": "Cộng thưởng vào Gross của tháng chi trả. Thưởng không làm tăng lương đóng bảo hiểm nếu không phải khoản trả thường xuyên theo hợp đồng – nhập lương đóng bảo hiểm riêng."
+   }
+  ]
+ },
+ "en": {
+  "slug": "gross-to-net-salary-calculator",
+  "title": "Gross to net salary calculator (Vietnam 2027)",
+  "summary": "From gross to take-home pay: social, health and unemployment insurance with the 2027 ceilings, the 15.5 million personal deduction and the 5-bracket PIT.",
+  "pain": "Candidates ask “what is the net?”, employees ask why January’s payslip is lower than December’s – and HR has to explain every deduction. Since tax year 2026 the deductions, the tax table and the insurance ceiling have all changed, so old Excel sheets give wrong numbers.",
+  "how": [
+   "Employee insurance = 10.5% of the insurable salary (8% social, 1.5% health, 1% unemployment); social/health insurance on at most 20 × base salary = VND 50,600,000, unemployment on at most 20 × the regional minimum wage.",
+   "The insurable salary cannot be below the regional minimum wage (region I in 2027: VND 5,700,000).",
+   "Assessable income = gross − exempt income (overtime and night-work pay are fully exempt).",
+   "Taxable income = assessable income − compulsory insurance − VND 15,500,000 − VND 6,200,000 per dependant.",
+   "PIT uses the 5-bracket progressive table: 5% / 10% / 20% / 30% / 35%.",
+   "Net = gross − employee insurance − PIT."
+  ],
+  "example": "Gross VND 30,000,000, region I, no dependants: insurance 3,150,000; taxable income 30,000,000 − 3,150,000 − 15,500,000 = 11,350,000; tax = 500,000 + 1,350,000 × 10% = 635,000; net = VND 26,215,000.",
+  "legal": [
+   {
+    "ref": "PIT Law 2025 (109/2025/QH15); Resolution 110/2025/UBTVQH15",
+    "text": "5-bracket table; personal deduction 15.5 million and dependant deduction 6.2 million a month from tax year 2026."
+   },
+   {
+    "ref": "Social Insurance Law 2024, Art. 31, 33, 34",
+    "text": "Rates, contribution base and the 20 × reference-level ceiling."
+   },
+   {
+    "ref": "Decree 399/2026/ND-CP",
+    "text": "Regional minimum wage from 01/01/2027 – the contribution floor."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are union dues deducted from net pay?",
+    "a": "Yes, for members of a grassroots union: 0.5% of the insurable salary (Decision 61/QD-TLD). The calculator leaves it out because not everyone is a member; deduct it on the payslip if it applies."
+   },
+   {
+    "q": "Is a lunch allowance taxable?",
+    "a": "It depends on how it is paid and on the current guidance (Decree 253/2026). If an item is exempt, enter it as “tax-exempt income within gross”."
+   },
+   {
+    "q": "How do I handle a bonus month?",
+    "a": "Add the bonus to that month’s gross. A bonus does not raise the insurable salary unless it is a regular contractual payment – enter the insurable salary separately."
+   }
+  ]
+ }
+}

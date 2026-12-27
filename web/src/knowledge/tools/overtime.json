@@ -1,0 +1,94 @@
+{
+ "key": "overtime",
+ "calc": "overtime",
+ "order": 6,
+ "popular": true,
+ "laws": [
+  "labour-code-2019",
+  "decree-145-2020",
+  "pit-law-2025"
+ ],
+ "templates": [
+  "overtime-request",
+  "timesheet"
+ ],
+ "articles": [
+  "overtime-pay-calculation",
+  "overtime-limits-management",
+  "night-shift-pay-calculation"
+ ],
+ "vi": {
+  "slug": "tinh-tien-tang-ca",
+  "title": "Tính tiền làm thêm giờ (tăng ca)",
+  "summary": "Tiền tăng ca ngày thường 150%, ngày nghỉ 200%, ngày lễ 300%, tăng ca ban đêm 200% – 390%, kèm cảnh báo khi vượt 40 giờ/tháng.",
+  "pain": "Tranh chấp tăng ca thường đến từ hai chỗ: đơn giá giờ tính sai (chia cho 26 hay số ngày công thực tế?) và quên 20% phụ trội khi tăng ca ban đêm. Vượt giới hạn 40 giờ/tháng còn bị phạt hành chính.",
+  "how": [
+   "Đơn giá giờ = tiền lương tháng ÷ số ngày công chuẩn ÷ số giờ/ngày (theo quy chế lương của doanh nghiệp).",
+   "Ngày thường ≥ 150%, ngày nghỉ hằng tuần ≥ 200%, ngày lễ, Tết, nghỉ có hưởng lương ≥ 300% (chưa gồm tiền lương ngày lễ).",
+   "Tăng ca ban đêm = mức tăng ca + 30% + 20% × đơn giá ban ngày của ngày đó: ngày thường 200% (210% nếu đã tăng ca ban ngày), ngày nghỉ 270%, ngày lễ 390%.",
+   "Tiền làm thêm giờ, làm đêm được miễn thuế TNCN toàn bộ theo Luật Thuế TNCN 2025."
+  ],
+  "example": "Lương 10.400.000 đ, 26 ngày × 8 giờ → đơn giá 50.000 đ/giờ; 10 giờ ngày thường = 750.000 đ; 8 giờ chủ nhật = 800.000 đ.",
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 98",
+    "text": "Mức trả lương làm thêm giờ và làm việc ban đêm."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 107; NĐ 145/2020, Điều 59–62",
+    "text": "Giới hạn 40 giờ/tháng, 200 hoặc 300 giờ/năm và điều kiện làm thêm giờ."
+   },
+   {
+    "ref": "NĐ 145/2020, Điều 55–57",
+    "text": "Cách tính tiền lương làm thêm giờ, làm đêm."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Nhân viên tự nguyện ở lại có phải trả tăng ca không?",
+    "a": "Làm thêm giờ là thời gian làm việc ngoài giờ bình thường theo yêu cầu hoặc được người sử dụng lao động chấp thuận. Nên có quy trình đăng ký – duyệt tăng ca để tránh tranh chấp."
+   },
+   {
+    "q": "Có được trả tăng ca bằng nghỉ bù không?",
+    "a": "BLLĐ cho phép bố trí nghỉ bù với trường hợp làm thêm vượt giới hạn trong ngành được phép, nhưng vẫn phải trả phần chênh lệch. Không thay hoàn toàn tiền tăng ca bằng nghỉ bù nếu không có căn cứ."
+   }
+  ]
+ },
+ "en": {
+  "slug": "overtime-pay-calculator",
+  "title": "Overtime pay calculator (Vietnam)",
+  "summary": "Overtime at 150% on normal days, 200% on rest days, 300% on holidays and 200%–390% at night, with a warning above 40 hours a month.",
+  "pain": "Overtime disputes usually start in two places: a wrong hourly rate (divide by 26 or by actual working days?) and the forgotten extra 20% for night overtime. Exceeding 40 hours a month is also an administrative offence.",
+  "how": [
+   "Hourly rate = monthly wage ÷ standard working days ÷ hours per day (as set in your pay regulation).",
+   "Normal days ≥ 150%, weekly rest days ≥ 200%, public holidays and paid leave days ≥ 300% (on top of holiday pay).",
+   "Night overtime = overtime rate + 30% + 20% × that day’s daytime rate: normal day 200% (210% after daytime overtime), rest day 270%, holiday 390%.",
+   "Overtime and night-work pay are fully exempt from PIT under the 2025 PIT Law."
+  ],
+  "example": "Wage VND 10,400,000, 26 days × 8 hours → VND 50,000 an hour; 10 hours on normal days = 750,000; 8 hours on a Sunday = 800,000.",
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 98",
+    "text": "Overtime and night-work pay."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 107; Decree 145/2020, Art. 59–62",
+    "text": "Limits of 40 hours a month, 200 or 300 hours a year, and conditions."
+   },
+   {
+    "ref": "Decree 145/2020, Art. 55–57",
+    "text": "How overtime and night pay are calculated."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do we pay overtime when staff stay late voluntarily?",
+    "a": "Overtime is work outside normal hours requested or approved by the employer. Use a request–approval flow to avoid disputes."
+   },
+   {
+    "q": "Can overtime be compensated with time off only?",
+    "a": "Time off in lieu applies to limited cases; the pay difference is still owed. Do not replace overtime pay with time off without a legal basis."
+   }
+  ]
+ }
+}

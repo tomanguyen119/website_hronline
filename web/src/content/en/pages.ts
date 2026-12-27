@@ -161,9 +161,9 @@ export const pages: PagesContent = {
 
   industriesHub: {
     metaTitle: 'HR software solutions by industry | HROnline',
-    metaDescription: 'HROnline solutions for FDI, manufacturing, construction, real estate, retail, F&B, technology, education, agriculture, healthcare, services, logistics, hospitality and multi-branch chains.',
+    metaDescription: 'HR by industry in Vietnam: manufacturing, garment and footwear, construction, agriculture, pharma, logistics, transport, retail, F&B, hotels, healthcare, BPO, security, finance, technology, education, FDI, state-owned and multi-entity groups.',
     eyebrow: 'Industry solutions', title: 'HR solutions shaped around each industry',
-    lead: 'One platform, different configurations: shifts and piece-rate pay for factories, store rosters for retail chains, multilingual HR for FDI companies, GPS attendance for construction sites.',
+    lead: 'Every industry has its own HR pain: piece rates in garment plants, split shifts in restaurants, duty rosters in hospitals, work permits in FDI companies. Pick an industry to see the workforce profile, legal points, capability checklist and monthly HR cycle.',
   },
 
   customers: {
@@ -182,9 +182,9 @@ export const pages: PagesContent = {
 
   about: {
     metaTitle: 'About HROnline – SoftOne | HROnline',
-    metaDescription: 'HROnline has been developed by SoftOne Software Technology Solutions JSC since 2016; Sao Khue 2022 award, Vietnam Top Brand 2021. HrOnline 2.0 adds AI agents.',
+    metaDescription: 'HROnline has been developed by SoftOne Software Technology Solutions JSC since 2016; Sao Khue 2022 award, Vietnam Top Brand 2021. HrOnline 2.0 runs On Cloud or On Premise.',
     eyebrow: 'About us', title: 'HROnline – the all-in-one HR platform built by SoftOne',
-    lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. HrOnline 2.0 is the new generation: a complete rebuild with AI agents that keeps what customers already rely on.',
+    lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. HrOnline 2.0 is the new generation: a complete rebuild with broader HR coverage that keeps what customers already rely on.',
     storyTitle: 'The HROnline journey',
     timeline: [
       { year: '2016', title: 'The beginning', text: 'HROnline was born from in-depth research into the HR processes specific to Vietnamese businesses.' },
@@ -192,7 +192,7 @@ export const pages: PagesContent = {
       { year: '2020', title: 'Top 10 trusted brands', text: 'Recognised as one of the “Top 10 trusted brands – quality products – trusted services”.' },
       { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
       { year: '2022', title: 'Sao Khue 2022', text: 'The HROnline HR platform received the Sao Khue 2022 award from the Vietnam Software and IT Services Association (VINASA).' },
-      { year: 'Today', title: 'HrOnline 2.0', text: 'A new platform on ASP.NET Core, React and SQL Server with an AI gateway and 14 AI agents; SaaS or on-premise.' },
+      { year: 'Today', title: 'HrOnline 2.0', text: 'A new platform on ASP.NET Core, React and SQL Server; deployed On Cloud or On Premise.' },
     ],
     visionTitle: 'Vision', vision: 'To make an HR platform built by Vietnamese people the trusted choice of businesses in Vietnam – and to take it to the world.',
     missionTitle: 'Mission', mission: ['Provide solid digital foundations for business growth', 'Deliver quality products that satisfy customers', 'Build a respectful workplace where everyone can grow'],

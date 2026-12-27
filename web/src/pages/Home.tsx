@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { customerLogos } from '../content/customerLogos';
 import { ArrowRight, Award, Check, Cloud, GitBranch, Gift, Quote, Scale, Smartphone } from 'lucide-react';
 import { useLocale } from '../i18n/context';
 import { promoActive, site } from '../config/site';
@@ -31,7 +32,7 @@ function MobileShot({ id }: { id: ShotId }) {
 export function Home() {
   const { c, locale, path } = useLocale();
   const h = c.pages.home;
-  const logos = c.pages.customers.logos;
+  const logos = customerLogos;
   const stories = h.stories.keys.filter(k => c.stories?.[k]);
   const kLinks = knowledgeLinks(locale);
   const kHub = kLinks.find(k => k.key === 'hub');
@@ -71,10 +72,10 @@ export function Home() {
       <section className="border-y border-line bg-white py-14 sm:py-16" aria-labelledby="h-trusted">
         <Container>
           <h2 id="h-trusted" className="text-center text-[20px] font-semibold tracking-[-0.015em] text-ink sm:text-[22px]">{site.customersClaim[locale]}</h2>
-          <ul className="mx-auto mt-9 grid max-w-5xl grid-cols-2 gap-4 min-[480px]:grid-cols-3 lg:grid-cols-6">
+          <ul className="mx-auto mt-9 grid max-w-6xl grid-cols-2 gap-3 min-[480px]:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
             {logos.map(l => (
-              <li key={l.file} className="flex h-28 items-center justify-center rounded-2xl border border-line bg-white p-4 shadow-card">
-                <img src={`/images/customers/${l.file}`} width={240} height={240} alt={l.name} loading="lazy" className="h-20 w-20 object-contain" />
+              <li key={l.file} className="flex h-24 items-center justify-center rounded-xl border border-line bg-white px-3 py-2 sm:h-28">
+                <img src={`/images/customers/${l.file}`} width={480} height={240} alt={l.name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
               </li>
             ))}
           </ul>
@@ -148,7 +149,7 @@ export function Home() {
               <SectionHead eyebrow={h.knowledge.eyebrow} title={h.knowledge.title} lead={h.knowledge.lead} id="h-knowledge" className="!mb-8" />
               {kHub && <LinkButton to={path(kHub.id)} arrow>{h.knowledge.cta}</LinkButton>}
             </div>
-            <ul className="grid gap-4 sm:grid-cols-2">
+            <ul className="grid content-start gap-4 sm:grid-cols-2">
               {kLinks.map(({ key, id, label, desc, Icon }) => (
                 <li key={key}>
                   <Card to={path(id)} pad="sm" className="!flex-row items-start gap-4">

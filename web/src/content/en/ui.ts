@@ -11,7 +11,7 @@ export const ui: UiStrings = {
     features: 'Features', allFeatures: 'All features', industries: 'Solutions', allIndustries: 'All industry solutions',
     agents: 'Agentic AI', allAgents: 'All AI agents', pricing: 'Pricing', customers: 'Customers', resources: 'Resources',
     insights: 'HR insights', insightsDesc: 'Labour law, payroll, social insurance, KPIs', freeResources: 'Free resources', freeResourcesDesc: 'HR digital transformation checklists',
-    security: 'Security & compliance', securityDesc: 'Access control, data isolation, audit logs', architecture: 'Technology', architectureDesc: 'SaaS, on-premise, integrations',
+    security: 'Security & compliance', securityDesc: 'Access control, data isolation, audit logs', architecture: 'Technology', architectureDesc: 'On Cloud, On Premise, integrations',
     about: 'About us', aboutDesc: 'SoftOne and the HROnline journey since 2016', contact: 'Contact',
     menu: 'Open menu', close: 'Close menu', main: 'Main navigation', signIn: 'Sign in',
   },
@@ -46,7 +46,7 @@ export const ui: UiStrings = {
   ctaBand: {
     eyebrow: 'Get started with HROnline',
     title: 'Ready to run HR on one unified platform?',
-    text: 'An HROnline consultant reviews your current processes, proposes a SaaS or on-premise scope and demos a scenario close to your business.',
+    text: 'An HROnline consultant reviews your current processes, proposes an On Cloud or On Premise scope and demos a scenario close to your business.',
   },
   status: { live: 'Available', partial: 'Partial', roadmap: 'Roadmap' },
   statusLegend: 'Feature status is checked against the HrOnline 2.0 source code at publication. “Partial” = available but needs configuration or an integration partner; “Roadmap” = in development.',

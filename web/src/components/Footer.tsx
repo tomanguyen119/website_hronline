@@ -23,7 +23,7 @@ export function Footer() {
   const kTitle = locale === 'vi' ? 'Kiến thức' : 'Knowledge';
   const founderLine = locale === 'vi' ? 'Xây dựng từ thực tiễn nhân sự Việt Nam, hướng ra thế giới.' : 'Built from the reality of Vietnamese HR, for the world.';
   return (
-    <footer className="relative overflow-hidden bg-navy pb-28 pt-16 text-white sm:pt-20 lg:pb-10">
+    <footer className="relative overflow-hidden bg-navy-900 pb-28 pt-16 text-white sm:pt-20 lg:pb-10">
       <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 opacity-60" />
       <Container className="relative">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] lg:gap-8">

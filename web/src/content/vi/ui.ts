@@ -11,7 +11,7 @@ export const ui = {
     features: 'Tính năng', allFeatures: 'Tất cả tính năng', industries: 'Giải pháp', allIndustries: 'Tất cả giải pháp ngành',
     agents: 'Agentic AI', allAgents: 'Tất cả AI Agent', pricing: 'Bảng giá', customers: 'Khách hàng', resources: 'Tài nguyên',
     insights: 'Kiến thức nhân sự', insightsDesc: 'Luật lao động, tiền lương, BHXH, KPI', freeResources: 'Tài liệu miễn phí', freeResourcesDesc: 'Checklist chuyển đổi số nhân sự',
-    security: 'Bảo mật & tuân thủ', securityDesc: 'Phân quyền, cách ly dữ liệu, nhật ký', architecture: 'Kiến trúc công nghệ', architectureDesc: 'SaaS, On-Premise, tích hợp',
+    security: 'Bảo mật & tuân thủ', securityDesc: 'Phân quyền, cách ly dữ liệu, nhật ký', architecture: 'Kiến trúc công nghệ', architectureDesc: 'On Cloud, On Premise, tích hợp',
     about: 'Giới thiệu', aboutDesc: 'SoftOne và hành trình HROnline từ 2016', contact: 'Liên hệ',
     menu: 'Mở menu', close: 'Đóng menu', main: 'Điều hướng chính', signIn: 'Đăng nhập',
   },
@@ -46,7 +46,7 @@ export const ui = {
   ctaBand: {
     eyebrow: 'Bắt đầu với HROnline',
     title: 'Sẵn sàng đưa quản trị nhân sự lên một nền tảng thống nhất?',
-    text: 'Chuyên viên HROnline khảo sát quy trình hiện tại, đề xuất phạm vi triển khai SaaS hoặc On-Premise và demo trên kịch bản gần với doanh nghiệp của bạn.',
+    text: 'Chuyên viên HROnline khảo sát quy trình hiện tại, đề xuất phạm vi triển khai On Cloud hoặc On Premise và demo trên kịch bản gần với doanh nghiệp của bạn.',
   },
   status: { live: 'Đã có', partial: 'Một phần', roadmap: 'Lộ trình' },
   statusLegend: 'Trạng thái chức năng được đối chiếu với mã nguồn HrOnline 2.0 tại thời điểm xuất bản. “Một phần” = có chức năng nhưng cần cấu hình hoặc đối tác tích hợp; “Lộ trình” = đang phát triển.',

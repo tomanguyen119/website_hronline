@@ -12,7 +12,7 @@ import { Link } from 'react-router-dom';
 const all = Object.values(import.meta.glob<Law>('../knowledge/laws/*.json', { eager: true, import: 'default' }))
   .sort((a, b) => (a.order ?? 999) - (b.order ?? 999) || b.effective.localeCompare(a.effective));
 const byKey = new Map(all.map(l => [l.key, l]));
-const dmy = (iso: string) => iso.split('-').reverse().join('/');
+const dmy = (iso: string) => (iso ? iso.split('-').reverse().join('/') : '—');
 
 registerKcHead(['kc-law'], (page, locale) => {
   const l = byKey.get(page.param!)!;

@@ -44,7 +44,7 @@ const vi = {
   founded: 'Năm thành lập',
   developer: 'Đơn vị phát triển',
   deployment: 'Triển khai',
-  deploymentValue: 'SaaS · On‑Premise',
+  deploymentValue: 'On Cloud · On Premise',
   aiAgents: 'AI Agent',
 };
 export type EditorialStrings = typeof vi;
@@ -89,7 +89,7 @@ const en: EditorialStrings = {
   founded: 'Since',
   developer: 'Developed by',
   deployment: 'Deployment',
-  deploymentValue: 'SaaS · On‑Premise',
+  deploymentValue: 'On Cloud · On Premise',
   aiAgents: 'AI agents',
 };
 

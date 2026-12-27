@@ -1,0 +1,109 @@
+{
+ "key": "insurance",
+ "calc": "insurance",
+ "order": 3,
+ "popular": true,
+ "laws": [
+  "social-insurance-law-2024",
+  "decree-158-2025",
+  "employment-law-2025",
+  "trade-union-law-2024",
+  "min-wage-2027"
+ ],
+ "templates": [
+  "payroll-sheet",
+  "salary-scale"
+ ],
+ "articles": [
+  "social-insurance-contribution-rates",
+  "insurable-salary-components"
+ ],
+ "vi": {
+  "slug": "tinh-bao-hiem-xa-hoi",
+  "title": "Tính BHXH, BHYT, BHTN 2027",
+  "summary": "Số tiền người lao động và doanh nghiệp phải đóng mỗi tháng, gồm kinh phí công đoàn 2%, với mức sàn và trần áp dụng từ 01/01/2027.",
+  "pain": "Sai lương đóng bảo hiểm là lỗi bị truy thu nhiều nhất khi thanh tra: đóng thấp hơn lương tối thiểu vùng mới, bỏ sót phụ cấp phải đóng, hoặc quên áp trần khi lương cao. Mỗi ngày chậm đóng bị tính lãi 0,03%/ngày.",
+  "how": [
+   "Lương làm căn cứ đóng = mức lương + phụ cấp lương + các khoản bổ sung khác thỏa thuận trả thường xuyên (Luật BHXH 2024 Điều 31).",
+   "Sàn: lương tối thiểu vùng; trần BHXH/BHYT: 20 × 2.530.000 = 50.600.000 đ; trần BHTN: 20 × lương tối thiểu vùng.",
+   "Người lao động: 8% + 1,5% + 1% = 10,5%. Doanh nghiệp: 17,5% BHXH (14% hưu trí, 3% ốm đau – thai sản, 0,5% TNLĐ–BNN) + 3% BHYT + 1% BHTN = 21,5%, cộng 2% kinh phí công đoàn."
+  ],
+  "example": "Lương đóng 20.000.000 đ: người lao động đóng 2.100.000 đ; doanh nghiệp đóng 4.300.000 đ bảo hiểm + 400.000 đ kinh phí công đoàn.",
+  "legal": [
+   {
+    "ref": "Luật BHXH 2024 (41/2024/QH15), Điều 31, 33, 34",
+    "text": "Căn cứ đóng, tỷ lệ đóng và mức trần."
+   },
+   {
+    "ref": "Luật Việc làm 2025 (74/2025/QH15)",
+    "text": "Tỷ lệ và mức trần BHTN."
+   },
+   {
+    "ref": "Luật Công đoàn 2024, Điều 29–30",
+    "text": "Kinh phí công đoàn 2% quỹ lương đóng BHXH."
+   },
+   {
+    "ref": "NĐ 58/2020/NĐ-CP",
+    "text": "Tỷ lệ TNLĐ–BNN 0,5% (0,3% nếu đủ điều kiện)."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Thử việc có phải đóng BHXH không?",
+    "a": "Theo NĐ 158/2025, người làm việc theo hợp đồng thử việc riêng không thuộc diện đóng BHXH bắt buộc. Nếu thử việc ghi trong hợp đồng lao động thì đóng từ tháng giao kết."
+   },
+   {
+    "q": "Doanh nghiệp chưa có công đoàn có phải đóng 2% không?",
+    "a": "Có. Kinh phí công đoàn đóng theo quỹ lương đóng BHXH, không phụ thuộc việc đã thành lập công đoàn cơ sở."
+   },
+   {
+    "q": "Lương 60 triệu đóng BHXH trên mức nào?",
+    "a": "BHXH, BHYT tính trên 50.600.000 đ (trần); BHTN tính trên 60 triệu vì trần BHTN vùng I là 114 triệu."
+   }
+  ]
+ },
+ "en": {
+  "slug": "social-insurance-calculator",
+  "title": "Social, health and unemployment insurance calculator 2027",
+  "summary": "What the employee and the employer pay each month, including the 2% union fund, with the floor and ceilings from 01/01/2027.",
+  "pain": "The wrong insurable salary is the most common finding in inspections: below the new minimum wage, allowances left out, or no ceiling applied to high salaries. Late payment costs 0.03% interest per day.",
+  "how": [
+   "Contribution base = wage + wage allowances + other regular supplements agreed in the contract (Social Insurance Law 2024, Art. 31).",
+   "Floor: regional minimum wage; social/health ceiling: 20 × 2,530,000 = VND 50,600,000; unemployment ceiling: 20 × the regional minimum wage.",
+   "Employee: 8% + 1.5% + 1% = 10.5%. Employer: 17.5% social insurance (14% pension, 3% sickness–maternity, 0.5% accident–disease) + 3% health + 1% unemployment = 21.5%, plus 2% union fund."
+  ],
+  "example": "Insurable salary VND 20,000,000: the employee pays 2,100,000; the employer pays 4,300,000 insurance + 400,000 union fund.",
+  "legal": [
+   {
+    "ref": "Social Insurance Law 2024 (41/2024/QH15), Art. 31, 33, 34",
+    "text": "Contribution base, rates and ceiling."
+   },
+   {
+    "ref": "Employment Law 2025 (74/2025/QH15)",
+    "text": "Unemployment insurance rate and ceiling."
+   },
+   {
+    "ref": "Trade Union Law 2024, Art. 29–30",
+    "text": "Union fund: 2% of the insurable payroll."
+   },
+   {
+    "ref": "Decree 58/2020/ND-CP",
+    "text": "Accident–disease rate 0.5% (0.3% if eligible)."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do probationers pay social insurance?",
+    "a": "Under Decree 158/2025, people on a separate probation contract are not covered by compulsory social insurance. If probation is part of the labour contract, contributions start from the month it is signed."
+   },
+   {
+    "q": "Do we pay the 2% union fund without a union?",
+    "a": "Yes. The union fund is based on the insurable payroll whether or not a grassroots union exists."
+   },
+   {
+    "q": "What is the base for a 60 million salary?",
+    "a": "Social and health insurance use VND 50,600,000 (the ceiling); unemployment insurance uses 60 million because the region I ceiling is 114 million."
+   }
+  ]
+ }
+}
