@@ -224,7 +224,7 @@ export const pages: PagesContent = {
       { year: '2016', title: 'The beginning', text: 'HROnline was born from in-depth research into the HR processes specific to Vietnamese businesses.' },
       { year: '2018', title: 'Mobile app', text: 'Launch of the mobile app so employees can clock in, submit requests and look up information on their phones.' },
       { year: '2020', title: 'Top 10 trusted brands', text: 'Recognised as one of the “Top 10 trusted brands – quality products – trusted services”.' },
-      { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne (now xFlow) received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
+      { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
       { year: '2022', title: 'Sao Khue 2022', text: 'The HROnline HR platform received the Sao Khue 2022 award from the Vietnam Software and IT Services Association (VINASA).' },
       { year: 'Today', title: 'The new HROnline', text: 'A new generation covering every HR module, Workplace and the mobile app; deployed On Cloud or On Premise.' },
     ],

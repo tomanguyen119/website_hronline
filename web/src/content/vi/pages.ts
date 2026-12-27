@@ -227,7 +227,7 @@ export const pages = {
       { year: '2016', title: 'Khởi đầu', text: 'HROnline ra đời từ nghiên cứu chuyên sâu về quy trình nghiệp vụ nhân sự đặc thù của doanh nghiệp Việt Nam.' },
       { year: '2018', title: 'Ứng dụng di động', text: 'Ra mắt phiên bản App Mobile để nhân viên chấm công, gửi đơn và tra cứu thông tin trên điện thoại.' },
       { year: '2020', title: 'Top 10 thương hiệu uy tín', text: 'Nhận giải “Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng”.' },
-      { year: '2021', title: 'Thương hiệu hàng đầu Việt Nam', text: 'SoftOne (nay là xFlow) nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
+      { year: '2021', title: 'Thương hiệu hàng đầu Việt Nam', text: 'SoftOne nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
       { year: '2022', title: 'Sao Khuê 2022', text: 'Nền tảng quản lý nhân sự HROnline nhận giải thưởng Sao Khuê 2022 của Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA).' },
       { year: 'Nay', title: 'HROnline thế hệ mới', text: 'Thế hệ mới với đầy đủ phân hệ nhân sự, Workplace và ứng dụng di động; triển khai On Cloud hoặc On Premise.' },
     ],

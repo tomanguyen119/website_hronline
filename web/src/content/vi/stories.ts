@@ -193,7 +193,7 @@ export const stories: StoriesContent = {
     title: 'SoftOne nhận danh hiệu "Thương hiệu hàng đầu Việt Nam 2021"',
     metaDescription: 'Ngày 25/12/2021, SoftOne – đơn vị phát triển HROnline và CRM24 – nhận danh hiệu "Thương hiệu hàng đầu Việt Nam 2021".',
     customer: 'SoftOne', industry: 'Tin tức công ty', date: '2022-01-03',
-    summary: 'Ngày 25/12/2021, SoftOne (nay là xFlow) – đơn vị phát triển các sản phẩm HROnline và CRM24 – nhận danh hiệu "Thương hiệu hàng đầu Việt Nam 2021".',
+    summary: 'Ngày 25/12/2021, SoftOne – đơn vị phát triển các sản phẩm HROnline và CRM24 – nhận danh hiệu "Thương hiệu hàng đầu Việt Nam 2021".',
     challenge: [],
     solution: ['Các sản phẩm được giới thiệu: HROnline (quản trị nhân sự) và CRM24 (quản lý khách hàng).'],
     results: ['Theo công bố của SoftOne tại thời điểm nhận giải: hơn 3.000 khách hàng, hơn 150 ngành nghề và hơn 100 dự án.'],

@@ -16,19 +16,20 @@ export const site = {
   developer: 'xFlow AI',
   /** The company behind HROnline, as published on the old website. */
   legalEntity: {
-    // Renamed from SoftOne to xFlow. TODO: replace name/nameEn with the exact registered name once the owner confirms it.
-    name: 'xFlow',
-    nameEn: 'xFlow',
+    // Per the business registration certificate (MSDN 0319263941, first registered 13/11/2025).
+    name: 'Công ty TNHH Công nghệ xFlow',
+    nameEn: 'xFlow Technology Company Limited',
     short: 'xFlow',
-    formerName: 'Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne',
-    formerNameEn: 'SoftOne Software Technology Solutions JSC',
+    taxCode: '0319263941',
     addressCountry: 'VN',
     addressLocality: 'TP. Hồ Chí Minh',
-    streetAddress: 'Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh',
-    foundingDate: '2016',
+    streetAddress: 'Số 19, đường số 32, Rio Vista, Phường Phước Long',
+    foundingDate: '2025',
+    /** HROnline has served customers since 2016 (shown as the product's start year). */
+    productSince: '2016',
   },
   offices: [
-    { vi: 'Trụ sở: Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh, TP. Hồ Chí Minh', en: 'Head office: 8th floor, Pearl Plaza, 561A Dien Bien Phu, Ward 25, Binh Thanh District, Ho Chi Minh City' },
+    { vi: 'Trụ sở: Số 19, đường số 32, Rio Vista, Phường Phước Long, TP. Hồ Chí Minh', en: 'Head office: No. 19, Street 32, Rio Vista, Phuoc Long Ward, Ho Chi Minh City' },
     { vi: 'Văn phòng: Tầng 16, Tòa nhà S6.02, Vinhomes Grand Park, TP. Thủ Đức, TP. Hồ Chí Minh', en: 'Office: 16th floor, S6.02 building, Vinhomes Grand Park, Thu Duc City, Ho Chi Minh City' },
     { vi: 'Chi nhánh Hà Nội: Tầng 2, Tòa nhà 29T1 Hoàng Đạo Thúy, Trung Hòa, Cầu Giấy, Hà Nội', en: 'Hanoi branch: 2nd floor, 29T1 Hoang Dao Thuy, Trung Hoa, Cau Giay, Hanoi' },
   ],

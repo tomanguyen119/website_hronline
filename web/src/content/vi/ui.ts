@@ -78,7 +78,7 @@ export const ui = {
   footer: {
     tagline: 'Nền tảng quản trị nhân sự thông minh toàn diện cho doanh nghiệp Việt Nam.',
     product: 'Sản phẩm', features: 'Tính năng', industries: 'Giải pháp ngành', company: 'Công ty', contact: 'Liên hệ',
-    poweredBy: 'Powered by', rights: 'Bản quyền thuộc xFlow (trước đây là SoftOne).', privacy: 'Chính sách bảo mật',
+    poweredBy: 'Powered by', rights: 'Bản quyền thuộc Công ty TNHH Công nghệ xFlow · MSDN 0319263941.', privacy: 'Chính sách bảo mật',
     hotline: 'Hotline', tel: 'Tổng đài', email: 'Email', offices: 'Văn phòng',
   },
   notFound: { title: 'Không tìm thấy trang', text: 'Trang bạn tìm không tồn tại hoặc đã được chuyển.', meta: 'Không tìm thấy trang – HROnline', suggest: 'Có thể bạn đang tìm' },

@@ -24,7 +24,7 @@ export function About({ page }: { page: PageDef }) {
   const t = editorial(locale);
   const { phone, email } = site.contact;
   const facts = [
-    { icon: CalendarDays, value: site.legalEntity.foundingDate, label: t.founded },
+    { icon: CalendarDays, value: site.legalEntity.productSince, label: t.founded },
     { icon: Building2, value: site.developer, label: t.developer },
     { icon: Cloud, value: t.deploymentValue, label: t.deployment },
     { icon: MapPin, value: locale === 'vi' ? 'TP.HCM · Hà Nội' : 'HCMC · Hanoi', label: locale === 'vi' ? 'Văn phòng' : 'Offices' },

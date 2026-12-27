@@ -78,7 +78,7 @@ export const ui: UiStrings = {
   footer: {
     tagline: 'The intelligent, all-in-one HR management platform for businesses in Vietnam.',
     product: 'Product', features: 'Features', industries: 'Industry solutions', company: 'Company', contact: 'Contact',
-    poweredBy: 'Powered by', rights: 'Copyright xFlow (formerly SoftOne).', privacy: 'Privacy policy',
+    poweredBy: 'Powered by', rights: 'Copyright xFlow Technology Company Limited · Enterprise code 0319263941.', privacy: 'Privacy policy',
     hotline: 'Hotline', tel: 'Switchboard', email: 'Email', offices: 'Offices',
   },
   notFound: { title: 'Page not found', text: 'The page you are looking for does not exist or has moved.', meta: 'Page not found – HROnline', suggest: 'You may be looking for' },
