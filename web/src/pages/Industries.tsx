@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, ArrowUpRight, BedDouble, BookOpen, Building, Building2, Bus, Check, Code2, Factory, Gavel, Globe2, GraduationCap, Handshake,
+  AlertTriangle, ArrowRight, ArrowUpRight, BarChart3, BedDouble, BookOpen, Building, Building2, Bus, Check, Code2, Factory, Gavel, Globe2, GraduationCap, Handshake,
   Headset, Info, Landmark, Network, Pill, Shirt, ShieldCheck, Sprout, Stethoscope, Store, UtensilsCrossed, Warehouse,
-  HardHat, type LucideIcon,
+  HardHat, Scale, type LucideIcon,
 } from 'lucide-react';
 import { industryKeys, storyKeys, type CategoryKey, type IndustryKey, type Locale, type PageDef, type SolutionKey } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
@@ -14,9 +14,11 @@ import { StoryCard } from '../components/cards';
 import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
-import { BrandWaves } from '../components/brand/Wave';
-import { SolutionIcon } from '../components/icons';
-import { ModuleScene } from '../components/moduleScenes';
+import { IndustryGlyph, IndustryScene } from '../components/industry/IndustryScene';
+import { AgentsBand, KnowledgeResources, ModuleGrid, MonthFlow, QuickFacts } from '../components/industry/bands';
+import { PromoCard } from '../components/PromoCard';
+import { MigrationCard } from '../components/MigrationCard';
+import { promoActive } from '../config/site';
 import type { IndustryGroup, IndustryProcess } from '../content/types';
 
 export const industryIcons: Record<IndustryKey, LucideIcon> = {
@@ -52,6 +54,11 @@ const L = {
     metrics: 'Chỉ số nhân sự nên theo dõi', metricsLead: 'Lấy trực tiếp từ dữ liệu chấm công, lương, hồ sơ trên hệ thống thay vì tổng hợp tay.',
     modules: 'Phân hệ HROnline liên quan', stories: 'Câu chuyện khách hàng', faq: 'Câu hỏi thường gặp',
     related: 'Kiến thức liên quan', relatedLead: 'Bài viết chuyên sâu trong trung tâm kiến thức nhân sự.', hub: 'Trung tâm kiến thức nhân sự',
+    consult: 'Liên hệ tư vấn', demo: 'Đăng ký demo', flow: 'Luồng dữ liệu qua các phân hệ', cycle: 'Lịch việc trong tháng',
+    workflowLead2: 'Dữ liệu đi một chiều từ ca đến bảo hiểm: không nhập lại, không đối chiếu giữa nhiều file. Bấm từng bước để xem phân hệ.',
+    modulesLead: 'Các phân hệ ngành này dùng hằng tháng. Mục cần thiết bị hoặc tài khoản bên ngoài được ghi rõ là cần cấu hình.',
+    agents: 'AI Agent hỗ trợ HR của ngành', agentsLead: 'Agent đọc dữ liệu trong phạm vi được phép, kiểm tra và soạn đề xuất; người phụ trách xem và quyết định.',
+    resources: 'Công cụ và tài liệu cho HR', problem: 'Vấn đề',
   },
   en: {
     all: 'All', filter: 'Filter by industry group', showing: 'Showing', of: 'of', industries: 'industries', view: 'See the HR playbook', list: 'Industry solutions',
@@ -75,6 +82,11 @@ const L = {
     metrics: 'HR metrics to track', metricsLead: 'Taken straight from time, payroll and employee data in the system instead of manual spreadsheets.',
     modules: 'Related HROnline modules', stories: 'Customer stories', faq: 'Frequently asked questions',
     related: 'Related knowledge', relatedLead: 'In-depth articles from the HR knowledge centre.', hub: 'HR knowledge centre',
+    consult: 'Talk to an advisor', demo: 'Book a demo', flow: 'How data flows across modules', cycle: 'The month, day by day',
+    workflowLead2: 'Data moves one way from shifts to insurance: no re-keying, no reconciling several files. Open each step to see the module.',
+    modulesLead: 'The modules this industry uses every month. Items that need a device or an outside account are marked as needing setup.',
+    agents: 'AI agents for this industry’s HR work', agentsLead: 'Agents read data within their permitted scope, check it and draft proposals; the person in charge reviews and decides.',
+    resources: 'Tools and resources for HR', problem: 'Problem',
   },
 } satisfies Record<Locale, unknown>;
 
@@ -82,6 +94,27 @@ const L = {
 function IndustryIcon({ k, className = 'h-5 w-5' }: { k: IndustryKey; className?: string }) {
   const Icon = industryIcons[k];
   return <Icon className={className} aria-hidden="true" />;
+}
+
+const mosaic: IndustryKey[] = ['manufacturing', 'garment', 'construction', 'retail', 'healthcare', 'logistics'];
+/** Index hero aside: six industry scenes as small tiles (decorative glyphs, real links). */
+function IndexMosaic() {
+  const { c, locale, path } = useLocale();
+  return (
+    <div>
+      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+        {mosaic.map((k, i) => (
+          <li key={k} className={i % 3 === 1 ? 'sm:translate-y-6' : ''}>
+            <Link to={path(`industry:${k}`)} className="group block overflow-hidden rounded-2xl border border-line bg-white shadow-card transition-colors hover:border-brand-300">
+              <span className="block h-[84px] bg-canvas p-2.5"><IndustryGlyph k={k} /></span>
+              <span className="flex items-center gap-2 px-3 py-2.5 text-[13.5px] font-semibold leading-tight text-ink group-hover:text-brand-700"><IndustryIcon k={k} className="h-4 w-4 shrink-0 text-brand-700" /><span className="min-w-0">{c.industries[k].name}</span></span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-10 flex justify-center text-[13px] text-ink-muted">{locale === 'en' ? 'Illustration · sample data' : 'Minh hoạ · dữ liệu mẫu'}</p>
+    </div>
+  );
 }
 
 export function IndustriesIndex({ page }: { page: PageDef }) {
@@ -94,10 +127,10 @@ export function IndustriesIndex({ page }: { page: PageDef }) {
   const shown = industryKeys.filter(k => group === 'all' || groupOf(k) === group);
   return (
     <>
-      <ProductHero trail={trailFor(page, locale)} kicker={<Kicker icon={<Building2 className="h-3.5 w-3.5" aria-hidden="true" />}>{p.eyebrow} · {industryKeys.length} {t.industriesCount}</Kicker>} title={p.title} lead={p.lead} wideAside={false}>
+      <ProductHero trail={trailFor(page, locale)} kicker={<Kicker icon={<Building2 className="h-3.5 w-3.5" aria-hidden="true" />}>{p.eyebrow} · {industryKeys.length} {t.industriesCount}</Kicker>} title={p.title} lead={p.lead} wideAside={false} aside={<IndexMosaic />}>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={path('demo')} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('consultation')} variant="outline" size="lg" event="click_consultation">{t.talk}</LinkButton>
+          <LinkButton to={path('demo')} event="click_demo" size="lg" arrow>{l.demo}</LinkButton>
+          <LinkButton to={path('consultation')} variant="outline" size="lg" event="click_consultation">{l.consult}</LinkButton>
         </div>
       </ProductHero>
 
@@ -113,7 +146,7 @@ export function IndustriesIndex({ page }: { page: PageDef }) {
                 </button>
               ))}
             </div>
-            <p className="text-[14px] text-ink-muted" aria-live="polite">{l.showing} {shown.length} {l.of} {industryKeys.length} {l.industries}</p>
+            <p className="shrink-0 whitespace-nowrap text-[14px] text-ink-muted" aria-live="polite">{l.showing} {shown.length} {l.of} {industryKeys.length} {l.industries}</p>
           </div>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {shown.map(k => {
@@ -121,14 +154,17 @@ export function IndustriesIndex({ page }: { page: PageDef }) {
               const g = groupOf(k);
               return (
                 <li key={k}>
-                  <Link to={path(`industry:${k}`)} className="group flex h-full flex-col rounded-3xl border border-line bg-white p-7 transition-colors hover:border-brand-300">
-                    <span className="flex items-start justify-between gap-3">
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><IndustryIcon k={k} /></span>
-                      {g && <span className="rounded-full bg-surface px-2.5 py-1 text-[12px] font-semibold text-accent-800">{l.group[g]}</span>}
+                  <Link to={path(`industry:${k}`)} className="group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-white shadow-card transition-colors hover:border-brand-300">
+                    <span className="relative block h-[132px] border-b border-line bg-canvas p-4">
+                      <IndustryGlyph k={k} />
+                      <span className="absolute left-6 top-6 flex h-10 w-10 items-center justify-center rounded-xl bg-white text-brand-700 shadow-card ring-1 ring-line"><IndustryIcon k={k} /></span>
                     </span>
-                    <h3 className="mt-5 text-[19px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{s.name}</h3>
-                    <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</p>
-                    <span className="mt-5 inline-flex items-center gap-1.5 text-[14px] font-semibold text-brand-700">{l.view}<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></span>
+                    <span className="flex flex-1 flex-col p-6 sm:p-7">
+                      {g && <span className="self-start rounded-full bg-surface px-2.5 py-1 text-[12px] font-semibold text-accent-800">{l.group[g]}</span>}
+                      <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{s.name}</h3>
+                      <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</p>
+                      <span className="mt-5 inline-flex items-center gap-1.5 text-[14px] font-semibold text-brand-700">{l.view}<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></span>
+                    </span>
                   </Link>
                 </li>
               );
@@ -164,49 +200,41 @@ function spanLast(n: number) {
 
 export function Industry({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
-  const t = useCopy();
   const l = L[locale];
   const key = page.param as IndustryKey;
   const s = c.industries[key];
   const stories = storyKeys.filter(k => c.stories[k]?.industryKey === key);
   const caps = processes.filter(p => s.capabilities?.[p]?.length);
   const related = (s.related ?? []).map(id => ({ id, label: relatedLink(id, c) })).filter((x): x is { id: string; label: string } => !!x.label);
-  const sceneKey: SolutionKey = s.modules[0] ?? 'core-hr';
+  const promo = promoActive();
   return (
     <>
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<IndustryIcon k={key} className="h-3.5 w-3.5" />}>{c.pages.industriesHub.eyebrow}<span className="mx-1.5 text-ink-soft" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={<ModuleScene k={sceneKey} />}>
+        aside={<IndustryScene k={key} />}
+        below={<QuickFacts items={s.workforce} title={l.profile} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={`${path('demo')}?industry=${key}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={`${path('quote')}?industry=${key}`} variant="outline" size="lg" event="click_quote">{t.quote}</LinkButton>
+          <LinkButton to={`${path('demo')}?industry=${key}`} event="click_demo" size="lg" arrow>{l.demo}</LinkButton>
+          <LinkButton to={`${path('consultation')}?industry=${key}`} variant="outline" size="lg" event="click_consultation">{l.consult}</LinkButton>
         </div>
       </ProductHero>
 
-      <Section labelledBy="h-profile" size="lg">
-        <BandHead id="h-profile" eyebrow={s.name} title={l.profile} lead={s.short} />
-        <dl className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
-          {s.workforce.map((w, i) => (
-            <div key={w.label} className={`bg-white p-6 sm:p-7 ${i === s.workforce.length - 1 ? spanLast(s.workforce.length) : ''}`}>
-              <dt className="text-eyebrow font-semibold uppercase text-accent-700">{w.label}</dt>
-              <dd className="mt-3 text-[16px] leading-relaxed text-ink">{w.text}</dd>
-            </div>
-          ))}
-        </dl>
-      </Section>
-
-      <Section tone="tint" labelledBy="h-pains" size="lg" id="pains">
-        <BandHead id="h-pains" eyebrow={l.situation} title={l.pains} lead={l.painsLead} />
-        <ol className="mt-12 space-y-4 lg:mt-16">
+      <Section labelledBy="h-pains" size="lg" id="pains">
+        <BandHead id="h-pains" eyebrow={s.name} title={l.pains} lead={l.painsLead} />
+        <ol className="mt-12 space-y-5 lg:mt-16">
           {s.pains.map((p, i) => (
-            <li key={p.title} className="grid overflow-hidden rounded-3xl border border-line bg-white lg:grid-cols-[1.1fr_0.9fr]">
-              <div className="p-6 sm:p-8">
-                <span className="text-[28px] font-bold leading-none tracking-[-0.03em] text-brand-700" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <li key={p.title} className="relative grid overflow-hidden rounded-3xl border border-line bg-white shadow-card lg:grid-cols-2">
+              <div className="p-6 sm:p-8 lg:pr-12">
+                <p className="flex items-center gap-3 text-eyebrow font-semibold uppercase text-rose-700">
+                  <span className="text-[26px] font-bold leading-none tracking-[-0.03em] text-ink tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="inline-flex items-center gap-1.5"><AlertTriangle className="h-4 w-4" aria-hidden="true" />{l.problem}</span>
+                </p>
                 <h3 className="mt-4 text-[20px] font-semibold leading-snug tracking-[-0.015em] text-ink">{p.title}</h3>
                 <p className="mt-2.5 text-[15.5px] leading-[1.65] text-ink-muted">{p.text}</p>
               </div>
-              <div className="border-t border-line bg-mint p-6 sm:p-8 lg:border-l lg:border-t-0">
+              <div className="relative border-t border-line bg-mint p-6 sm:p-8 lg:border-l lg:border-t-0 lg:pl-12">
+                <span className="absolute -left-4 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-accent-600 text-white ring-4 ring-white lg:flex" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>
                 <p className="flex items-center gap-2 text-eyebrow font-semibold uppercase text-accent-800"><Check className="h-4 w-4" aria-hidden="true" />{l.handled}</p>
                 <p className="mt-3 text-[15.5px] leading-[1.65] text-ink">{p.answer}</p>
               </div>
@@ -215,47 +243,32 @@ export function Industry({ page }: { page: PageDef }) {
         </ol>
       </Section>
 
-      <Section labelledBy="h-legal" size="lg" id="legal">
+      <Section tone="tint" labelledBy="h-legal" size="lg" id="legal">
         <BandHead id="h-legal" eyebrow={s.name} title={l.legal} lead={l.legalLead} />
-        <ul className="mt-12 border-t-2 border-ink/80 lg:mt-16">
+        <ul className="mt-12 grid gap-4 md:grid-cols-2 lg:mt-16">
           {s.legal.map(g => (
-            <li key={g.topic} className="grid gap-2 border-b border-line py-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,2fr)_minmax(0,1fr)] md:gap-8">
-              <h3 className="text-[17px] font-semibold text-ink">{g.topic}</h3>
-              <p className="text-[15.5px] leading-[1.65] text-ink-muted">{g.rule}</p>
-              <p className="flex items-start gap-1.5 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
+            <li key={g.topic} className="flex flex-col rounded-3xl border border-line bg-white p-6 sm:p-7">
+              <h3 className="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><Scale className="h-[18px] w-[18px]" aria-hidden="true" /></span><span className="pt-1.5">{g.topic}</span></h3>
+              <p className="mt-4 flex-1 text-[15.5px] leading-[1.65] text-ink-muted">{g.rule}</p>
+              <p className="mt-5 flex items-start gap-1.5 border-t border-line pt-4 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
             </li>
           ))}
         </ul>
         <p className="mt-6 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{l.legalNote}</p>
       </Section>
 
-      <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby="h-workflow" id="workflow">
-        <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
-        <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
-        <Container className="relative">
-          <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-            <div className="lg:sticky lg:top-[120px] lg:self-start">
-              <Eyebrow light>{s.name}</Eyebrow>
-              <h2 id="h-workflow" className={`${bandTitle} text-white`}>{l.workflow}</h2>
-              <p className="mt-6 max-w-md text-[17px] leading-relaxed text-white/80">{l.workflowLead}</p>
-            </div>
-            <ol className="grid gap-px overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10">
-              {s.workflow.map((w, i) => (
-                <li key={w.when + i} className="grid gap-2 bg-navy/95 p-6 sm:grid-cols-[150px_1fr] sm:gap-6 sm:p-7">
-                  <p className="text-[14px] font-semibold text-accent-300">{w.when}</p>
-                  <p className="text-[15.5px] leading-[1.6] text-white/90">{w.text}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </Container>
-      </section>
+      <MonthFlow k={key} name={s.name} title={l.workflow} lead={l.workflowLead2} flowLabel={l.flow} cycleLabel={l.cycle} workflow={s.workflow} />
 
-      <Section labelledBy="h-caps" size="lg" id="capabilities">
+      <Section labelledBy="h-modules" size="lg" id="modules">
+        <BandHead id="h-modules" eyebrow={s.name} title={l.modules} lead={l.modulesLead} />
+        <ModuleGrid k={key} modules={s.modules} />
+      </Section>
+
+      <Section tone="tint" labelledBy="h-caps" size="lg" id="capabilities">
         <BandHead id="h-caps" eyebrow={s.name} title={l.caps} lead={l.capsLead} />
-        <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
           {caps.map((p, i) => (
-            <div key={p} className="border-t-2 border-brand-600 pt-5">
+            <div key={p} className="rounded-3xl border border-line bg-white p-6">
               <h3 className="flex items-baseline gap-2 text-[17px] font-semibold text-ink"><span className="text-[13px] tabular-nums text-brand-700">{String(i + 1).padStart(2, '0')}</span>{l.process[p]}</h3>
               <ul className="mt-4 space-y-2.5">
                 {s.capabilities[p]!.map(x => <li key={x} className="flex gap-2 text-[14.5px] leading-snug text-ink-muted"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-600" aria-hidden="true" />{x}</li>)}
@@ -265,29 +278,19 @@ export function Industry({ page }: { page: PageDef }) {
         </div>
       </Section>
 
+      <AgentsBand k={key} name={s.name} title={l.agents} lead={l.agentsLead} />
+
       <Section tone="tint" labelledBy="h-metrics" size="lg" id="metrics">
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
-          <div>
-            <Eyebrow>{s.name}</Eyebrow>
-            <h2 id="h-metrics" className={`${bandTitle} text-ink`}>{l.metrics}</h2>
-            <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-ink-muted">{l.metricsLead}</p>
-            <ul className="mt-10 border-t border-line">
-              {s.metrics.map(m => <li key={m.name} className="border-b border-line py-5"><h3 className="text-[16.5px] font-semibold text-ink">{m.name}</h3><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{m.why}</p></li>)}
-            </ul>
-          </div>
-          <div className="lg:pt-[52px]">
-            <h3 className="text-eyebrow font-semibold uppercase text-accent-700">{l.modules}</h3>
-            <ul className="mt-5 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line">
-              {s.modules.map(k => (
-                <li key={k}><Link to={path(`solution:${k}`)} className="group flex items-center gap-4 bg-white p-5 hover:bg-brand-50">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><SolutionIcon k={k} className="h-5 w-5" /></span>
-                  <span className="min-w-0 flex-1"><span className="block text-[16px] font-semibold text-ink group-hover:text-brand-700">{c.solutions[k].name}</span><span className="mt-0.5 block text-[14px] leading-snug text-ink-muted">{c.solutions[k].short}</span></span>
-                  <ArrowUpRight className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />
-                </Link></li>
-              ))}
-            </ul>
-          </div>
-        </div>
+        <BandHead id="h-metrics" eyebrow={s.name} title={l.metrics} lead={l.metricsLead} />
+        <ul className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+          {s.metrics.map((m, i) => (
+            <li key={m.name} className={`bg-white p-6 sm:p-7 ${i === s.metrics.length - 1 ? spanLast(s.metrics.length) : ''}`}>
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><BarChart3 className="h-[18px] w-[18px]" aria-hidden="true" /></span>
+              <h3 className="mt-4 text-[16.5px] font-semibold text-ink">{m.name}</h3>
+              <p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{m.why}</p>
+            </li>
+          ))}
+        </ul>
       </Section>
 
       {stories.length > 0 && (
@@ -297,14 +300,7 @@ export function Industry({ page }: { page: PageDef }) {
         </Section>
       )}
 
-      <Section tone={stories.length ? 'tint' : 'white'} labelledBy="h-faq" size="lg" id="faq">
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div><Eyebrow>{s.name}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{l.faq}</h2></div>
-          <FaqList faq={s.faq} />
-        </div>
-      </Section>
-
-      <Section tone={stories.length ? 'white' : 'tint'} labelledBy="h-related" size="lg" id="related">
+      <Section tone={stories.length ? 'tint' : 'white'} labelledBy="h-related" size="lg" id="related">
         <BandHead id="h-related" eyebrow={l.hub} title={l.related} lead={l.relatedLead} />
         <ul className="mt-12 grid gap-x-10 border-t border-line sm:grid-cols-2 lg:grid-cols-3">
           {related.map(r => (
@@ -318,8 +314,19 @@ export function Industry({ page }: { page: PageDef }) {
             <BookOpen className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="flex-1">{l.hub}</span><ArrowRight className="mt-0.5 h-4 w-4" aria-hidden="true" />
           </Link></li>
         </ul>
-        <p className="mt-10 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p>
+        <KnowledgeResources label={l.resources} />
       </Section>
+
+      <Section tone={stories.length ? 'white' : 'tint'} labelledBy="h-faq" size="lg" id="faq">
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div><Eyebrow>{s.name}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{l.faq}</h2>
+            <p className="mt-10 flex max-w-md items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p></div>
+          <FaqList faq={s.faq} />
+        </div>
+      </Section>
+
+      {promo && <PromoCard title={c.pages.home.promo.title} />}
+      <MigrationCard placement={`industry-${key}`} className={promo ? 'pb-16 sm:pb-20' : undefined} />
       <CtaBand />
     </>
   );
