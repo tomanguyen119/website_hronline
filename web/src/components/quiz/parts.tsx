@@ -1,5 +1,6 @@
 /** Shared pieces of the quiz pages: answer options, result bars, share box. */
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
+import { site } from '../../config/site';
 import { Check, Copy, Download, Facebook, Linkedin, MessageCircle, X } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
 import { quizStrings } from '../../knowledge/quizStrings';
@@ -53,7 +54,7 @@ export function ResultBars({ title, bars, highlight }: { title: string; bars: { 
 }
 
 /** Share links (Facebook, LinkedIn, Zalo, copy) for `url`, plus optional downloadable images. */
-export function ShareBox({ url, title, card, fileBase }: { url: string; title: string; card?: ShareCard; fileBase?: string }) {
+export function ShareBox({ url, card, fileBase }: { url: string; title: string; card?: ShareCard; fileBase?: string }) {
   const { q } = useQ();
   const [msg, setMsg] = useState('');
   const [busy, setBusy] = useState(false);
@@ -61,12 +62,12 @@ export function ShareBox({ url, title, card, fileBase }: { url: string; title: s
   const copy = async (m: string) => {
     try { await navigator.clipboard.writeText(url); setMsg(m); } catch { setMsg(url); }
   };
-  const zalo = async () => {
-    if (typeof navigator !== 'undefined' && 'share' in navigator && matchMedia('(pointer: coarse)').matches) {
-      try { await navigator.share({ title, url }); return; } catch { /* cancelled */ }
-    }
-    await copy(q.share.zaloCopied);
-  };
+  useEffect(() => {
+    // Official Zalo share SDK (sp.zalo.me), loaded once and only on pages with a share box.
+    if (typeof document === 'undefined' || document.getElementById('zalo-sdk')) { (window as unknown as { ZaloSocialSDK?: { reload?: () => void } }).ZaloSocialSDK?.reload?.(); return; }
+    const sc = document.createElement('script'); sc.id = 'zalo-sdk'; sc.async = true; sc.src = 'https://sp.zalo.me/plugins/sdk.js';
+    document.body.appendChild(sc);
+  }, [url]);
   const image = async (format: 'square' | 'story') => {
     if (!card) return;
     setBusy(true);
@@ -80,7 +81,7 @@ export function ShareBox({ url, title, card, fileBase }: { url: string; title: s
       <div className="mt-4 flex flex-wrap gap-2">
         <a className={btn} href={`https://www.facebook.com/sharer/sharer.php?u=${u}`} target="_blank" rel="noopener noreferrer"><Facebook className="h-4 w-4" aria-hidden="true" />{q.share.facebook}<span className="sr-only"> {q.share.newTab}</span></a>
         <a className={btn} href={`https://www.linkedin.com/sharing/share-offsite/?url=${u}`} target="_blank" rel="noopener noreferrer"><Linkedin className="h-4 w-4" aria-hidden="true" />{q.share.linkedin}<span className="sr-only"> {q.share.newTab}</span></a>
-        <button type="button" className={btn} onClick={zalo}><MessageCircle className="h-4 w-4" aria-hidden="true" />{q.share.zalo}</button>
+        <div className={`zalo-share-button ${btn} cursor-pointer`} role="button" tabIndex={0} data-href={url} data-oaid={site.contact.zaloOaId} data-layout="1" data-color="blue" data-customize="true"><MessageCircle className="h-4 w-4" aria-hidden="true" />{q.share.zalo}</div>
         <button type="button" className={btn} onClick={() => copy(q.share.copied)}><Copy className="h-4 w-4" aria-hidden="true" />{q.share.copy}</button>
       </div>
       {card && (

@@ -48,9 +48,9 @@ function PayslipCard({ s }: { s: Scene }) {
   );
 }
 
-function PhoneCheckin({ s }: { s: Scene }) {
+function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; pos?: string }) {
   return (
-    <div className="absolute right-[0.4em] top-0 w-[13.6em] rounded-[2.3em] bg-navy-900 p-[0.42em] shadow-[0_2.6em_4em_-1.6em_rgba(3,14,32,.7)] ring-1 ring-white/20">
+    <div className={`${pos} w-[13.6em] rounded-[2.3em] bg-navy-900 p-[0.42em] shadow-[0_2.6em_4em_-1.6em_rgba(3,14,32,.7)] ring-1 ring-white/20`}>
       <div className="relative overflow-hidden rounded-[1.95em] bg-white text-ink">
         <span className="absolute left-1/2 top-[0.5em] z-10 h-[1.05em] w-[4.4em] -translate-x-1/2 rounded-full bg-navy-900" />
         <div className="bg-[linear-gradient(135deg,#1E62A8_0%,#2878C8_55%,#00A99D_120%)] px-[1.05em] pb-[1.3em] pt-[2.1em] text-white">
@@ -137,12 +137,8 @@ export function HeroScene() {
   );
 }
 
-/** Stand-alone phone check-in (used by the promo band). */
+/** Stand-alone phone check-in (promo band). Font size sets the scale: 16px → about 218px wide. */
 export function CheckinPhoneVisual({ className = '' }: { className?: string }) {
   const s = useScene();
-  return (
-    <div className={`scene-wrap ${className}`} aria-hidden="true">
-      <div className="scene relative h-[28.6em]"><div className="absolute inset-0 [&>div]:!right-auto [&>div]:!left-1/2 [&>div]:-translate-x-1/2"><PhoneCheckin s={s} /></div></div>
-    </div>
-  );
+  return <div className={`text-[16px] ${className}`} aria-hidden="true"><PhoneCheckin s={s} pos="relative" /></div>;
 }
