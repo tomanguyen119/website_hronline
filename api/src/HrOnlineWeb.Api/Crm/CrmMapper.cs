@@ -87,12 +87,14 @@ public static partial class CrmMapper
     public static string? CampaignTag(string? campaign) => campaign switch
     {
         "data-migration" => "web-chuyen-doi-du-lieu",
+        "free-1-year" => "web-mien-phi-1-nam",
         _ => null,
     };
     public static string? CampaignLabel(string? campaign) => campaign switch
     {
         null or "" => null,
         "data-migration" => "Chuyển đổi dữ liệu miễn phí",
+        "free-1-year" => "Miễn phí 1 năm cho doanh nghiệp dưới 100 nhân sự",
         _ => campaign,
     };
 

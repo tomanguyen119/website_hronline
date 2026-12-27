@@ -63,6 +63,8 @@ export const site = {
    */
   campaigns: {
     dataMigration: { key: 'data-migration', endDate: null as string | null },
+    /** The 1-year-free promo (site.promo); links carry ?promo=free-1-year, recorded as this campaign. */
+    freeYear: { key: 'free-1-year', endDate: '2027-03-31' as string | null },
   },
   /** AI Agent availability (pages/Agents.tsx). 'live' = present tense, no badge; 'soon' = "Sắp ra mắt" badge + coming-soon hero line. */
   /** Default 'live'. VITE_AI_AGENTS_STATUS=soon previews the coming-soon state without editing this file. */

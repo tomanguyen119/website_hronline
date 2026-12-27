@@ -217,7 +217,7 @@ export const pricing: PricingContent = {
   compareNote: 'The exact scope of each plan is confirmed in the quote and contract after a needs assessment.',
   addonsTitle: 'Add-on services', addonsLead: 'Add them when you need them, On Cloud or On Premise. Each service is quoted by scope.',
   addons: [
-    { title: 'Data migration', text: 'Move records, contracts and pay history from spreadsheets or an old system into HROnline, reconciled before go-live.' },
+    { title: 'Data migration', text: 'Move records, contracts and pay history from spreadsheets or an old system into HROnline, reconciled before go-live. Free under the free data migration programme, within the scope agreed at the survey.' },
     { title: 'Set-up to your policies', text: 'Configure payroll, forms and approval workflows to your pay policy and delegation of authority.' },
     { title: 'Integration', text: 'Connect time clocks, email, accounting or internal systems, scoped in discovery.' },
     { title: 'Extra training', text: 'Training for new users, managers or new branches, online or on site.' },

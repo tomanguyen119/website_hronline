@@ -83,7 +83,7 @@ export function LeadForm({ page }: { page: PageDef }) {
       setFromPricing(true);
     }
     if (q.get('source') === 'pricing') setFromPricing(true);
-    const camp = campaignByKey(q.get('campaign'));
+    const camp = campaignByKey(q.get('campaign') ?? (q.get('promo') === 'free-1-year' ? 'free-1-year' : null));
     if (camp && kind === 'consultation') {
       setCampaign(camp.key);
       // Data migration starts from employee records: preselect Core HR unless a module came with the link.
@@ -204,7 +204,7 @@ export function LeadForm({ page }: { page: PageDef }) {
             <div ref={summaryRef} tabIndex={-1} role="alert" aria-live="assertive" className="outline-none">
               {formError && <p className="mb-5 rounded-lg bg-red-50 px-4 py-3 text-[14.5px] font-medium text-red-800 ring-1 ring-red-200">{formError}</p>}
             </div>
-            {campaign && (
+            {campaign === site.campaigns.dataMigration.key && (
               <div className="mb-5 rounded-xl border border-brand-100 bg-tint p-4" data-testid="lead-campaign">
                 <p className="text-[14px] font-semibold text-brand-800">{c.pages.home.migration.formTag}</p>
                 <p className="mt-1 text-[13.5px] leading-relaxed text-ink-muted">{c.pages.home.migration.formNote}</p>

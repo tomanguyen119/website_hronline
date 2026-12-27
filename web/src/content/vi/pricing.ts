@@ -219,7 +219,7 @@ export const pricing = {
   compareNote: 'Phạm vi chính xác của từng gói được xác nhận trong báo giá và hợp đồng sau khi khảo sát nhu cầu.',
   addonsTitle: 'Dịch vụ bổ sung', addonsLead: 'Chọn thêm khi cần, cho cả On Cloud và On Premise. Mỗi dịch vụ được báo giá theo phạm vi.',
   addons: [
-    { title: 'Chuyển dữ liệu', text: 'Đưa hồ sơ, hợp đồng, lịch sử lương từ Excel hoặc hệ thống cũ sang HROnline, có đối chiếu trước khi chạy chính thức.' },
+    { title: 'Chuyển dữ liệu', text: 'Đưa hồ sơ, hợp đồng, lịch sử lương từ Excel hoặc hệ thống cũ sang HROnline, có đối chiếu trước khi chạy chính thức. Miễn phí trong chương trình Chuyển đổi dữ liệu miễn phí, theo phạm vi thống nhất khi khảo sát.' },
     { title: 'Cấu hình theo quy chế', text: 'Thiết lập bảng lương, mẫu biểu, quy trình duyệt theo quy chế lương thưởng và phân cấp của doanh nghiệp.' },
     { title: 'Tích hợp', text: 'Kết nối máy chấm công, email, kế toán hoặc hệ thống nội bộ theo phạm vi khảo sát.' },
     { title: 'Đào tạo bổ sung', text: 'Đào tạo thêm cho người dùng mới, quản lý hoặc chi nhánh mới, trực tuyến hoặc tại doanh nghiệp.' },

@@ -27,7 +27,7 @@ public static partial class LeadRules
     public static readonly string[] LegalEntityCounts = ["1", "2-3", "4-10", "10+"];
     public static readonly string[] LeadSources = ["WEBSITE", "PRICING_PAGE"];
     /// <summary>Marketing campaigns a lead can be tagged with (web site.campaigns; landing page passes ?campaign=…). Optional on every form.</summary>
-    public static readonly string[] Campaigns = ["data-migration"];
+    public static readonly string[] Campaigns = ["data-migration", "free-1-year"];
     /// <summary>Set only by POST /api/partners/apply (never accepted from the public lead form).</summary>
     public const string PartnerLeadSource = "PARTNER";
     public static readonly string[] Statuses = ["NEW", "CONTACTED", "QUALIFIED", "DEMO_SCHEDULED", "PROPOSAL_SENT", "NEGOTIATION", "WON", "LOST"];
