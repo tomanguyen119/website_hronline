@@ -15,7 +15,7 @@ fs.mkdirSync(outDir, { recursive: true });
 
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
 const logo = `data:image/png;base64,${fs.readFileSync(path.join(root, 'public/images/branding/hronline-logo-white.png')).toString('base64')}`;
-const fontCss = ['@fontsource-variable/inter/index.css', '@fontsource-variable/montserrat/index.css']
+const fontCss = ['@fontsource-variable/inter/index.css']
   .map(f => {
     // Inline the latin + vietnamese subsets as data URIs (file:// URLs are blocked in setContent pages).
     const p = require.resolve(f);
@@ -36,7 +36,7 @@ try {
       const html = `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><style>${fontCss}
         @page { size: A4; margin: 18mm 16mm 20mm; }
         * { box-sizing: border-box; } body { font-family: 'Inter Variable', sans-serif; color: #0F172A; font-size: 10.5pt; line-height: 1.5; margin: 0; }
-        h1, h2, .tag { font-family: 'Montserrat Variable', sans-serif; }
+        h1, h2, .tag { font-family: 'Inter Variable', sans-serif; }
         /* Brand gradient #2563EB → teal, teal end darkened (#00857A) so white text stays ≥ 4.5:1. */
         .cover { background: linear-gradient(120deg, #1D4ED8 0%, #2563EB 45%, #00857A 100%); color: #fff; border-radius: 14px; padding: 26px 28px 34px; position: relative; overflow: hidden; }
         .cover > * { position: relative; z-index: 1; }

@@ -6,6 +6,7 @@ import { getArticleBody } from '../content/articles';
 import { figureImagePath } from '../components/diagrams/types';
 import { categoryKeys, matchPath, localeOfPath, pageById, pathOf, type Locale, type PageDef, type SolutionKey, type IndustryKey, type ArticleKey, type AgentCode, type CategoryKey, type StoryKey } from '../i18n/routes';
 import { agentCard } from '../content/agentCard';
+import { isKcKind, kcMeta, kcParent } from '../knowledge/head';
 
 export interface Crumb { name: string; path: string }
 export interface HeadData {
@@ -19,6 +20,7 @@ const isCategory = (k: string): k is CategoryKey => (categoryKeys as readonly st
 
 /** Page names for breadcrumbs, in the page's language. */
 function nameOf(page: PageDef, locale: Locale): string {
+  if (isKcKind(page.kind)) return kcMeta(page, locale).name;
   const c = content(locale);
   const n = c.ui.nav;
   switch (page.kind) {
@@ -49,6 +51,7 @@ function nameOf(page: PageDef, locale: Locale): string {
 }
 
 const parentOf = (page: PageDef, locale: Locale): string | undefined => {
+  if (isKcKind(page.kind)) return kcParent(page.kind);
   switch (page.kind) {
     case 'solution': return 'features';
     case 'industry': return 'industries';
@@ -78,6 +81,7 @@ export function trailFor(page: PageDef, locale: Locale): Crumb[] {
 }
 
 function meta(page: PageDef, locale: Locale): { title: string; description: string; shot: ShotId } {
+  if (isKcKind(page.kind)) { const k = kcMeta(page, locale); return { title: k.title, description: k.description, shot: 'reportCenter' }; }
   const c = content(locale);
   const p = c.pages;
   switch (page.kind) {
@@ -117,6 +121,7 @@ function meta(page: PageDef, locale: Locale): { title: string; description: stri
 
 /** FAQ shown on the page (FAQPage JSON-LD only where the FAQ is visible). Must match what the page components render. */
 export function visibleFaq(page: PageDef, locale: Locale): { q: string; a: string }[] {
+  if (isKcKind(page.kind)) return kcMeta(page, locale).faq;
   const c = content(locale);
   switch (page.kind) {
     case 'home': return c.pages.home.faq.items;
@@ -190,6 +195,7 @@ export function headFor(pathname: string): HeadData {
     const s = c.stories[page.param as StoryKey];
     jsonLd.push({ '@type': 'Article', headline: s.title, description: s.metaDescription, inLanguage: locale, datePublished: s.date, author: { '@id': `${site.url}/#organization` }, publisher: { '@id': `${site.url}/#organization` }, mainEntityOfPage: canonical, ...(s.cover ? { image: abs(shotSrc(s.cover)) } : {}) });
   }
+  if (isKcKind(page.kind)) jsonLd.push(...kcMeta(page, locale).jsonLd);
   const faq = visibleFaq(page, locale);
   if (faq.length) jsonLd.push({ '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
   return {

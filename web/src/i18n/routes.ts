@@ -1,4 +1,5 @@
 import { articleRecords } from '../content/articles';
+import knowledgeIndex from 'virtual:knowledge-index';
 
 export type Locale = 'vi' | 'en';
 export const locales: Locale[] = ['vi', 'en'];
@@ -16,7 +17,9 @@ export const solutionKeys = ['core-hr', 'attendance', 'shifts', 'requests', 'pay
 export type SolutionKey = (typeof solutionKeys)[number];
 
 export const industryKeys = ['fdi', 'manufacturing', 'construction', 'real-estate', 'retail', 'fnb', 'technology', 'education', 'agriculture',
-  'healthcare', 'services', 'logistics', 'hospitality', 'multi-branch'] as const;
+  'healthcare', 'services', 'logistics', 'hospitality', 'multi-branch',
+  // v3 additions
+  'garment', 'finance', 'bpo', 'security', 'pharma', 'transport', 'soe'] as const;
 export type IndustryKey = (typeof industryKeys)[number];
 
 /** AI agents as implemented in HrOnline 2.0 (agent keys in the application). */
@@ -30,8 +33,8 @@ export const storyKeys = ['sushi-tei', 'pi-group', 'white-palace', 'coffee-chain
   'softone-award-2021', 'seminar-digital-breakthrough', 'seminar-hcmc'] as const;
 export type StoryKey = (typeof storyKeys)[number];
 
-/** Knowledge-centre categories. The "hr" category keeps the legacy listing URL /kien-thuc-nhan-su. */
-export const categoryKeys = ['hr', 'payroll', 'attendance', 'recruitment', 'training', 'performance', 'labor-law', 'pit', 'social-insurance', 'digital', 'ai'] as const;
+/** Blog categories. The legacy URL /kien-thuc-nhan-su is now the knowledge-centre hub (kc-hub), which also lists the "hr" articles. */
+export const categoryKeys = ['hr', 'payroll', 'attendance', 'recruitment', 'training', 'performance', 'labor-law', 'pit', 'social-insurance', 'digital', 'ai', 'future'] as const;
 export type CategoryKey = (typeof categoryKeys)[number];
 
 export type ArticleKey = string;
@@ -41,7 +44,9 @@ export const featuredArticleKeys: ArticleKey[] = ['gross-to-net-salary', 'kpi-gu
 
 export type PageKind = 'home' | 'product' | 'solutions' | 'solution' | 'features' | 'industries' | 'industry' | 'ai-hrm' | 'agents' | 'agent'
   | 'about' | 'consultation' | 'demo' | 'thanks' | 'insights' | 'category' | 'article' | 'privacy' | 'pricing' | 'quote'
-  | 'customers' | 'story' | 'resources' | 'security' | 'architecture';
+  | 'customers' | 'story' | 'resources' | 'security' | 'architecture'
+  // Knowledge centre (src/knowledge, src/pages/Knowledge*.tsx)
+  | 'kc-hub' | 'kc-templates' | 'kc-template' | 'kc-laws' | 'kc-law' | 'kc-tools' | 'kc-tool' | 'kc-glossary' | 'kc-calendar';
 
 export interface PageDef { id: string; kind: PageKind; param?: string; paths: Record<Locale, string>; noindex?: boolean }
 
@@ -65,6 +70,10 @@ const industrySlugs: Record<IndustryKey, [string, string]> = {
   agriculture: ['giai-phap-phan-mem-nhan-su-nganh-nong-nghiep', 'agriculture'], healthcare: ['giai-phap-phan-mem-nhan-su-nganh-y-te', 'healthcare'],
   services: ['giai-phap-phan-mem-nhan-su-nganh-dich-vu', 'services'], logistics: ['giai-phap-phan-mem-nhan-su-nganh-logistics', 'logistics'],
   hospitality: ['giai-phap-phan-mem-nhan-su-nganh-khach-san', 'hospitality'], 'multi-branch': ['giai-phap-phan-mem-nhan-su-chuoi-da-chi-nhanh', 'multi-branch-enterprises'],
+  garment: ['giai-phap-phan-mem-nhan-su-nganh-det-may-da-giay', 'garment-and-footwear'], finance: ['giai-phap-phan-mem-nhan-su-nganh-tai-chinh-ngan-hang-bao-hiem', 'finance-banking-insurance'],
+  bpo: ['giai-phap-phan-mem-nhan-su-nganh-bpo-tong-dai', 'bpo-and-contact-centres'], security: ['giai-phap-phan-mem-nhan-su-dich-vu-bao-ve', 'security-services'],
+  pharma: ['giai-phap-phan-mem-nhan-su-nganh-duoc-pham', 'pharma-distribution'], transport: ['giai-phap-phan-mem-nhan-su-nganh-van-tai', 'transport-and-fleets'],
+  soe: ['giai-phap-phan-mem-nhan-su-doanh-nghiep-nha-nuoc', 'state-owned-enterprises'],
 };
 const agentSlugs: Record<AgentCode, [string, string]> = {
   'hr.master': ['giam-doc-nhan-su-ai', 'ai-hr-director'], 'hr.profile': ['agent-ho-so-nhan-vien', 'employee-records-agent'],
@@ -94,11 +103,16 @@ const storySlugs: Record<StoryKey, [string, string]> = {
   'seminar-hcmc': ['hoi-thao-chuyen-doi-so-cho-cac-doanh-nghiep-tai-tphcm', 'seminar-digital-transformation-hcmc'],
 };
 const categorySlugs: Record<CategoryKey, [string, string]> = {
-  hr: ['/kien-thuc-nhan-su', 'hr-management'], payroll: ['/blog/tien-luong', 'payroll'], attendance: ['/blog/cham-cong', 'time-attendance'],
+  hr: ['/blog/quan-tri-nhan-su', 'hr-management'], payroll: ['/blog/tien-luong', 'payroll'], attendance: ['/blog/cham-cong', 'time-attendance'],
   recruitment: ['/blog/tuyen-dung', 'recruitment'], training: ['/blog/dao-tao', 'training'], performance: ['/blog/danh-gia-hieu-suat', 'performance'],
   'labor-law': ['/blog/luat-lao-dong', 'labor-law'], pit: ['/blog/thue-tncn', 'personal-income-tax'], 'social-insurance': ['/blog/bao-hiem-xa-hoi', 'social-insurance'],
   digital: ['/blog/chuyen-doi-so-nhan-su', 'hr-digital-transformation'], ai: ['/blog/ai-quan-tri-nhan-su', 'ai-in-hr'],
+  future: ['/blog/tuong-lai-nganh-nhan-su', 'future-of-hr'],
 };
+const knowledgeSections: [string, string, string, string][] = [
+  ['template', 'kc-templates', '/bieu-mau-nhan-su', '/en/hr-templates'], ['law', 'kc-laws', '/van-ban-luat-nhan-su', '/en/hr-laws'],
+  ['tool', 'kc-tools', '/cong-cu-tinh-nhan-su', '/en/hr-calculators'],
+];
 const articleSlugs = new Map(articleRecords.map(a => [a.key, [a.vi, a.en] as const]));
 
 export const pages: PageDef[] = [
@@ -124,6 +138,14 @@ export const pages: PageDef[] = [
   { id: 'insights', kind: 'insights', paths: { vi: '/blog', en: '/en/insights' } },
   ...categoryKeys.map(k => ({ id: `category:${k}`, kind: 'category' as const, param: k, paths: { vi: categorySlugs[k][0], en: `/en/insights/topic/${categorySlugs[k][1]}` } })),
   ...articleKeys.map(k => ({ id: `article:${k}`, kind: 'article' as const, param: k, paths: { vi: `/${articleSlugs.get(k)![0]}`, en: `/en/insights/${articleSlugs.get(k)![1]}` } })),
+  // Knowledge centre: hub at the legacy /kien-thuc-nhan-su URL, then templates, laws, calculators, glossary and calendar.
+  { id: 'kc-hub', kind: 'kc-hub', paths: { vi: '/kien-thuc-nhan-su', en: '/en/hr-knowledge' } },
+  ...knowledgeSections.flatMap(([type, list, vi, en]) => [
+    { id: list, kind: list as PageKind, paths: { vi, en } },
+    ...knowledgeIndex.filter(k => k.type === type).map(k => ({ id: `kc-${type}:${k.key}`, kind: `kc-${type}` as PageKind, param: k.key, paths: { vi: `${vi}/${k.vi}`, en: `${en}/${k.en}` } })),
+  ]),
+  { id: 'kc-glossary', kind: 'kc-glossary', paths: { vi: '/tu-dien-nhan-su', en: '/en/hr-glossary' } },
+  { id: 'kc-calendar', kind: 'kc-calendar', paths: { vi: '/lich-phap-ly-nhan-su', en: '/en/hr-compliance-calendar' } },
   { id: 'privacy', kind: 'privacy', paths: { vi: '/chinh-sach-bao-mat-a1138', en: '/en/privacy-policy' } },
 ];
 

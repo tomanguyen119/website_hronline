@@ -24,9 +24,9 @@ function ShotImg({ id, priority = false, sizes, small = false, className = '' }:
 export function BrowserFrame({ children, dark = false, className = '' }: { children: ReactNode; dark?: boolean; className?: string }) {
   const { c } = useLocale();
   return (
-    <div className={`rounded-2xl p-[1.5px] shadow-shot ${dark ? 'bg-gradient-to-br from-brand-300/50 via-white/10 to-accent-300/50' : 'bg-gradient-to-br from-brand-300 via-brand-100 to-accent-300'} ${className}`}>
-      <div className={`overflow-hidden rounded-[calc(1rem-1.5px)] ${dark ? 'bg-navy-800' : 'bg-white'}`}>
-        <div className={`flex h-8 items-center gap-3 border-b px-3 sm:h-9 ${dark ? 'border-white/10 bg-navy-700' : 'border-slate-200/80 bg-gradient-to-r from-slate-50 via-white to-brand-50'}`} aria-hidden="true">
+    <div className={`rounded-2xl border shadow-shot ${dark ? 'border-white/15' : 'border-line'} ${className}`}>
+      <div className={`overflow-hidden rounded-[calc(1rem-1px)] ${dark ? 'bg-navy-800' : 'bg-white'}`}>
+        <div className={`flex h-8 items-center gap-3 border-b px-3 sm:h-9 ${dark ? 'border-white/10 bg-navy-700' : 'border-line bg-canvas'}`} aria-hidden="true">
           <span className="flex gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]" /><span className="h-2.5 w-2.5 rounded-full bg-[#FEBC2E]" /><span className="h-2.5 w-2.5 rounded-full bg-[#28C840]" /></span>
           {/* URL drawn with CSS content: decorative, so it never counts as text inside the zoom button's accessible name */}
           <span data-url={c.ui.browser.url} className={`mx-auto hidden h-5 min-w-0 max-w-[60%] flex-1 items-center justify-center gap-1.5 rounded-full text-[11px] font-medium after:content-[attr(data-url)] sm:flex ${dark ? 'bg-white/5 text-white/75 ring-1 ring-white/10' : 'bg-white text-ink-soft ring-1 ring-slate-200'}`}>
@@ -43,7 +43,7 @@ export function BrowserFrame({ children, dark = false, className = '' }: { child
 /** Phone frame for the mobile screenshots (780×1688). */
 export function PhoneFrame({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`mx-auto w-full max-w-[280px] rounded-[2.4rem] bg-gradient-to-br from-brand-400 via-navy-700 to-accent-500 p-[2px] shadow-shot ${className}`}>
+    <div className={`mx-auto w-full max-w-[280px] rounded-[2.4rem] bg-navy-600 p-[2px] shadow-shot ${className}`}>
       <div className="rounded-[calc(2.4rem-2px)] bg-navy p-[7px]">
         <div className="relative overflow-hidden rounded-[1.9rem] shot-ph">
           <span className="absolute left-1/2 top-2 z-10 h-[18px] w-[76px] -translate-x-1/2 rounded-full bg-navy" aria-hidden="true" />

@@ -1,7 +1,6 @@
 // Development-only: draws every article figure so scripts/render-article-figures.mjs can screenshot them.
 import { createRoot } from 'react-dom/client';
 import '@fontsource-variable/inter';
-import '@fontsource-variable/montserrat';
 import './index.css';
 import { Diagram } from './components/diagrams/Diagram';
 import type { FigureSpec } from './components/diagrams/types';

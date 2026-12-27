@@ -38,30 +38,46 @@ export interface SolutionContent {
 }
 
 /** An industry page: /giai-phap-phan-mem-nhan-su-nganh-san-xuat … */
+/** HR processes used to group an industry's capability checklist (labels live in pages/Industries.tsx). */
+export type IndustryProcess = 'recruit' | 'onboard' | 'time' | 'payroll' | 'insurance' | 'training' | 'performance' | 'offboard';
+/** Filter groups on the industries hub. */
+export type IndustryGroup = 'production' | 'commerce' | 'services' | 'knowledge' | 'enterprise';
+
 export interface IndustryContent {
   key: IndustryKey;
   name: string;
+  /** One-line pain point: shown on the hub grid, menus and cards. */
   short: string;
   metaTitle: string;
   metaDescription: string;
   heroTitle: string;
   heroLead: string;
-  /** Workforce characteristics of the industry (2–4 short paragraphs/bullets). */
-  context: string[];
-  /** Pain points, each paired with how HROnline handles it (3–5). */
+  group: IndustryGroup;
+  /** Workforce profile: headcount mix, shift pattern, wage structure, turnover (qualitative, no invented stats). */
+  workforce: { label: string; text: string }[];
+  /** Real pain points with a concrete situation, each paired with how it is handled at module level (5–6). */
   pains: { title: string; text: string; answer: string }[];
-  /** Industry-specific HR operations HROnline supports (e.g. 3-shift rosters, piece-rate pay) (3–6). */
-  operations: Benefit[];
-  /** Short paragraph(s) describing the overall solution. */
-  solution: string[];
+  /** Industry-specific legal points; `cite` names the law/decree and article. */
+  legal: { topic: string; rule: string; cite: string }[];
+  /** HR capability checklist grouped by process (generic module level only). */
+  capabilities: Partial<Record<IndustryProcess, string[]>>;
+  /** Typical monthly HR cycle. */
+  workflow: { when: string; text: string }[];
+  /** HR metrics worth tracking. */
+  metrics: { name: string; why: string }[];
+  /** Page ids (category:*, solution:*, article:*) for related knowledge. */
+  related: string[];
   modules: SolutionKey[]; // 4–8 relevant modules
-  agents?: AgentCode[];
-  benefits: Benefit[]; // 3–4
-  /** Questions management can answer from HROnline data – no customer claims. */
-  questions: string[];
   shot: ShotId; // hero
-  gallery: ShotId[]; // 3 other real screenshots
-  faq?: Faq[];
+  faq: Faq[];
+  /** Legacy v2 fields, no longer rendered. */
+  context?: string[];
+  operations?: Benefit[];
+  solution?: string[];
+  agents?: AgentCode[];
+  benefits?: Benefit[];
+  questions?: string[];
+  gallery?: ShotId[];
 }
 
 /**

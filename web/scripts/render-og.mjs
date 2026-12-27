@@ -19,7 +19,7 @@ const shotsSrc = fs.readFileSync(path.join(root, 'src/content/shots.ts'), 'utf8'
 const shotFiles = Object.fromEntries([...shotsSrc.matchAll(/(\w+): '([\w/-]+)'/g)].map(m => [m[1], m[2]]));
 const dataUri = (file, mime) => `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`;
 const logo = dataUri(path.join(root, 'public/images/branding/hronline-logo-white.png'), 'image/png');
-const fontCss = ['@fontsource-variable/inter/index.css', '@fontsource-variable/montserrat/index.css']
+const fontCss = ['@fontsource-variable/inter/index.css']
   .map(f => {
     // Inline the latin + vietnamese subsets as data URIs (file:// URLs are blocked in setContent pages).
     const p = require.resolve(f);
@@ -61,9 +61,9 @@ try {
         .swoosh { position: absolute; left: -40px; top: 430px; width: 720px; height: 230px; opacity: .16; }
         .left { position: absolute; left: 64px; top: 56px; bottom: 60px; width: 600px; display: flex; flex-direction: column; }
         .logo { height: 46px; width: auto; align-self: flex-start; }
-        .cat { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border-radius: 999px; background: rgba(15,23,42,.38); border: 1px solid rgba(255,255,255,.22); font-family: 'Montserrat Variable', sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 17px; }
+        .cat { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border-radius: 999px; background: rgba(15,23,42,.38); border: 1px solid rgba(255,255,255,.22); font-family: 'Inter Variable', sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 17px; }
         .cat i { width: 12px; height: 12px; border-radius: 50%; background: #2DD4BF; box-shadow: 0 0 0 4px rgba(45,212,191,.25); }
-        h1 { font-family: 'Montserrat Variable', sans-serif; font-weight: 800; font-size: ${size}px; line-height: 1.16; letter-spacing: -.01em; margin-top: 18px; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; text-shadow: 0 2px 18px rgba(15,23,42,.25); }
+        h1 { font-family: 'Inter Variable', sans-serif; font-weight: 800; font-size: ${size}px; line-height: 1.16; letter-spacing: -.01em; margin-top: 18px; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; text-shadow: 0 2px 18px rgba(15,23,42,.25); }
         .site { margin-top: 24px; font-size: 19px; font-weight: 600; color: rgba(255,255,255,.92); display: flex; align-items: center; gap: 12px; }
         .site b { width: 40px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #fff, #5EEAD4); }
         .shot { position: absolute; left: 712px; top: 70px; width: 760px; border-radius: 16px; box-shadow: 0 36px 70px rgba(15,23,42,.5), 0 0 0 1px rgba(255,255,255,.25); border: 6px solid rgba(255,255,255,.18); }

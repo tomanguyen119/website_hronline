@@ -4,6 +4,7 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { build as esbuild } from 'esbuild';
 import { coreOf, sectionNames, sectionOf } from './src/content/split';
+import { knowledgeIndex } from './src/knowledge/vitePlugin';
 
 /**
  * Knowledge-centre article data from src/content/articles/*.json, split so the main bundle stays small:
@@ -89,7 +90,7 @@ function contentSplit(): Plugin {
 // Lead API (ASP.NET Core, ../api) runs on :5090 in development; same-origin /api in production (reverse proxy).
 export default defineConfig({
   define: { __BUILD_DATE__: JSON.stringify(process.env.BUILD_DATE || new Date().toISOString().slice(0, 10)) },
-  plugins: [react(), articleMeta(), contentSplit()],
+  plugins: [react(), articleMeta(), contentSplit(), knowledgeIndex(__dirname)],
   server: { port: 5175, proxy: { '/api': 'http://localhost:5090' } },
   build: {
     sourcemap: false, manifest: true, cssCodeSplit: false, // one stylesheet, inlined into every prerendered page (scripts/prerender.mjs); split CSS made the JS re-fetch it assetsInlineLimit: 2048,

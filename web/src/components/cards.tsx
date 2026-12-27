@@ -8,14 +8,14 @@ import { SolutionIcon } from './icons';
 import { agentIcons } from './agentIcons';
 
 /** Cards used on several pages; kept here so a page does not pull another page's code. */
-const card = 'group relative flex h-full flex-col rounded-2xl border border-slate-200 bg-white shadow-card transition duration-200 hover:-translate-y-1 hover:border-brand-300 hover:shadow-float motion-reduce:transition-none motion-reduce:hover:translate-y-0';
-/** Thin gradient bar revealed along the top edge on hover. */
-const topBar = <span className="pointer-events-none absolute inset-x-0 top-0 h-1 origin-left scale-x-0 rounded-t-2xl bg-brand-gradient-vivid transition-transform duration-300 group-hover:scale-x-100 motion-reduce:transition-none" aria-hidden="true" />;
+const card = 'group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card transition duration-200 hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift motion-reduce:transition-none motion-reduce:hover:translate-y-0';
+/** Kept for markup compatibility; brand v2 cards are flat (no hover bar). */
+const topBar = null;
 
 function Thumb({ id, className = '' }: { id: ShotId; className?: string }) {
   const { width, height } = shotSize(id);
   return (
-    <div className={`shot-ph overflow-hidden rounded-t-2xl border-b border-slate-200 ${className}`}>
+    <div className={`shot-ph overflow-hidden rounded-t-2xl border-b border-line ${className}`}>
       <img data-shot="" src={shotSrc(id, true)} width={width} height={height} alt="" loading="lazy" decoding="async"
         onError={e => { e.currentTarget.style.visibility = 'hidden'; }}
         className="aspect-[16/9] w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.02]" />
@@ -30,8 +30,8 @@ export function SolutionCard({ k, compact = false }: { k: SolutionKey; compact?:
     <Link to={path(`solution:${k}`)} className={`${card} p-5 sm:p-6`}>
       {topBar}
       <span className="flex items-center gap-3.5">
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-gradient-vivid text-white shadow-glow transition-transform duration-200 group-hover:scale-105 motion-reduce:transition-none"><SolutionIcon k={k} className="h-5 w-5" /></span>
-        <span className="font-display text-[17px] font-bold leading-snug text-ink transition-colors group-hover:text-brand-700">{s.name}</span>
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700 transition-colors duration-200 group-hover:bg-brand-600 group-hover:text-white motion-reduce:transition-none"><SolutionIcon k={k} className="h-5 w-5" /></span>
+        <span className="text-[17px] font-semibold tracking-[-0.01em] leading-snug text-ink transition-colors group-hover:text-brand-700">{s.name}</span>
       </span>
       {!compact && <span className="mt-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</span>}
       <span className="mt-4 inline-flex items-center gap-1 font-display text-[13.5px] font-semibold text-brand-700">{c.ui.cta.details}<ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>
@@ -47,7 +47,7 @@ export function IndustryCard({ k }: { k: IndustryKey }) {
       {topBar}
       {s.shot && <Thumb id={s.shot} />}
       <span className="flex flex-1 flex-col p-5">
-        <span className="font-display text-[17px] font-bold text-ink transition-colors group-hover:text-brand-700">{s.name}</span>
+        <span className="text-[17px] font-semibold tracking-[-0.01em] text-ink transition-colors group-hover:text-brand-700">{s.name}</span>
         <span className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</span>
         <span className="mt-4 inline-flex items-center gap-1 font-display text-[13.5px] font-semibold text-brand-700">{c.ui.cta.details}<ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>
       </span>
@@ -63,7 +63,7 @@ export function AgentCardLink({ code, dark = false }: { code: AgentCode; dark?: 
     <Link to={path(`agent:${code}`)} className={dark ? 'group flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.05] p-5 transition duration-200 hover:-translate-y-0.5 hover:border-accent-300/50 hover:bg-white/[0.09] motion-reduce:transition-none motion-reduce:hover:translate-y-0' : `${card} p-5`}>
       {!dark && topBar}
       <span className="flex items-center gap-3">
-        <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${dark ? 'bg-gradient-to-br from-brand-500/40 to-accent-500/40 text-white ring-1 ring-white/15' : 'bg-navy text-accent-300 ring-1 ring-navy-700 transition group-hover:bg-brand-gradient-vivid group-hover:text-white'}`}><I className="h-5 w-5" aria-hidden="true" /></span>
+        <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${dark ? 'bg-gradient-to-br from-brand-500/40 to-accent-500/40 text-white ring-1 ring-white/15' : 'bg-navy text-accent-300 ring-1 ring-navy-700 transition group-hover:bg-brand-600 group-hover:text-white'}`}><I className="h-5 w-5" aria-hidden="true" /></span>
         <span className={`font-display text-[16px] font-bold leading-snug ${dark ? 'text-white' : 'text-ink transition-colors group-hover:text-brand-700'}`}>{a.name}</span>
       </span>
       <span className={`mt-3 flex-1 text-[14px] leading-relaxed ${dark ? 'text-white/75' : 'text-ink-muted'}`}>{a.short}</span>
@@ -88,7 +88,7 @@ export function StoryCard({ k }: { k: StoryKey }) {
             <span className="block truncate text-[14px] font-semibold text-ink">{s.customer}</span>
           </span>
         </span>
-        <span className="mt-3 font-display text-[17px] font-bold leading-snug text-ink transition-colors group-hover:text-brand-700">{s.title}</span>
+        <span className="mt-3 text-[17px] font-semibold tracking-[-0.01em] leading-snug text-ink transition-colors group-hover:text-brand-700">{s.title}</span>
         <span className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.summary}</span>
         <span className="mt-4 text-[13px] text-ink-soft">{formatDate(s.date, locale)}</span>
       </span>
@@ -106,8 +106,8 @@ export function ArticleCard({ k }: { k: ArticleKey }) {
       {topBar}
       <Thumb id={a.cover} />
       <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <span className="inline-flex self-start rounded-full bg-accent-50 px-2.5 py-0.5 font-display text-[11.5px] font-bold uppercase tracking-[0.1em] text-accent-700 ring-1 ring-inset ring-accent-100">{cat}</span>
-        <h3 className="mt-3 font-display text-[17px] font-bold leading-snug text-ink transition-colors group-hover:text-brand-700">{a.title}</h3>
+        <span className="inline-flex self-start rounded-full bg-mint px-2.5 py-0.5 font-display text-[11.5px] font-bold uppercase tracking-[0.1em] text-accent-700 ">{cat}</span>
+        <h3 className="mt-3 text-[17px] font-semibold tracking-[-0.01em] leading-snug text-ink transition-colors group-hover:text-brand-700">{a.title}</h3>
         <p className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{a.description}</p>
         <p className="mt-4 text-[13px] text-ink-soft">{formatDate(a.published, locale)} · {a.readingMinutes} {c.ui.article.minutes}</p>
       </div>

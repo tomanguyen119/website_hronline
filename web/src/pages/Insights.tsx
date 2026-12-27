@@ -86,7 +86,7 @@ export function InsightsIndex({ page }: { page: PageDef }) {
                 <span className="h-1 w-8 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{p.eyebrow}
               </p>
               <h1 className="font-display text-[34px] font-extrabold leading-[1.1] tracking-tight text-navy sm:text-[52px]"><AccentTail text={meta ? meta.name : p.title} words={meta ? (meta.name.trim().split(/\s+/).length >= 3 ? 2 : 1) : locale === 'vi' ? 3 : 2} /></h1>
-              <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink-muted sm:text-[19px]">{meta ? meta.desc : p.lead}</p>
+              <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink-muted sm:text-[19px]">{meta ? (meta.intro ?? meta.desc) : p.lead}</p>
             </div>
             <p className="inline-flex w-fit items-center gap-2.5 self-start rounded-2xl bg-white/90 px-4 py-2.5 text-[14px] font-semibold text-ink shadow-card ring-1 ring-brand-100 backdrop-blur lg:self-end">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-gradient-vivid text-white"><BookOpen className="h-4 w-4" aria-hidden="true" /></span>

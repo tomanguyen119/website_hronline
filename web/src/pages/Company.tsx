@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Award, Building2, CalendarDays, Check, Cloud, Flame, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Scale, Sparkles, Target } from 'lucide-react';
-import { agentKeys, type PageDef } from '../i18n/routes';
+import { ArrowRight, Award, Building2, CalendarDays, Check, Cloud, Flame, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target } from 'lucide-react';
+import { type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { site, telHref } from '../config/site';
@@ -26,33 +26,50 @@ export function About({ page }: { page: PageDef }) {
     { icon: CalendarDays, value: site.legalEntity.foundingDate, label: t.founded },
     { icon: Building2, value: site.legalEntity.short, label: t.developer },
     { icon: Cloud, value: t.deploymentValue, label: t.deployment },
-    { icon: Sparkles, value: String(agentKeys.length), label: t.aiAgents },
+    { icon: MapPin, value: locale === 'vi' ? 'TP.HCM · Hà Nội' : 'HCMC · Hanoi', label: locale === 'vi' ? 'Văn phòng' : 'Offices' },
   ];
   return (
     <>
       <PageHero trail={trailFor(page, locale)} eyebrow={a.eyebrow} title={a.title} lead={a.lead}
         aside={<ShotFrame id="home" priority sizes="(min-width: 1024px) 640px, 100vw" />}>
         <div className="mt-8 flex flex-wrap gap-3">
-          <LinkButton to={path('product')} arrow className="btn-gradient rounded-xl font-display shadow-glow">{c.ui.nav.productOverview}</LinkButton>
-          <LinkButton to={path('customers')} variant="outline" className="rounded-xl border-brand-300 font-display text-brand-700 hover:bg-brand-50">{c.ui.nav.customers}</LinkButton>
+          <LinkButton to={path('product')} arrow >{c.ui.nav.productOverview}</LinkButton>
+          <LinkButton to={path('customers')} variant="outline" >{c.ui.nav.customers}</LinkButton>
         </div>
       </PageHero>
 
       <section aria-label={t.facts} className="relative bg-white py-8 sm:py-10">
         <Container>
-          <ul className="grid grid-cols-2 gap-3 rounded-2xl bg-white p-2 shadow-float ring-1 ring-brand-100 sm:gap-0 sm:p-0 lg:grid-cols-4 lg:divide-x lg:divide-brand-100">
+          <ul className="grid grid-cols-2 gap-3 rounded-2xl bg-white p-2 shadow-card ring-1 ring-line sm:gap-0 sm:p-0 lg:grid-cols-4 lg:divide-x lg:divide-line">
             {facts.map(({ icon: I, value, label }) => (
               <li key={label} className={`flex items-center gap-4 px-3 py-5 sm:px-6 sm:py-7 lg:px-7`}>
-                <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-gradient-vivid text-white shadow-glow sm:flex"><I className="h-5 w-5" aria-hidden="true" /></span>
+                <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700 sm:flex"><I className="h-5 w-5" aria-hidden="true" /></span>
                 <div className="flex min-w-0 flex-col-reverse">
                   <span className="mt-0.5 text-[13px] font-medium text-ink-muted">{label}</span>
-                  <span className="break-words font-display text-[20px] font-extrabold leading-tight tracking-tight sm:text-[24px]"><span className="text-gradient">{value}</span></span>
+                  <span className="break-words text-[20px] font-bold leading-tight tracking-tight text-ink sm:text-[22px]">{value}</span>
                 </div>
               </li>
             ))}
           </ul>
         </Container>
       </section>
+
+      {site.founder.photo && (
+        <Section tone="tint" labelledBy="h-founder">
+          <div className="grid items-center gap-10 lg:grid-cols-[400px_1fr] lg:gap-16">
+            <img src={site.founder.photo} srcSet={`${site.founder.photo.replace('-800.webp', '-400.webp')} 400w, ${site.founder.photo} 800w`} sizes="(min-width: 1024px) 400px, 90vw" width={800} height={800} alt={site.founder.name} loading="lazy"
+              className="mx-auto aspect-square w-full max-w-[400px] rounded-3xl border border-line object-cover shadow-lift" />
+            <figure>
+              <p className="mb-4 inline-flex items-center gap-2 text-eyebrow font-semibold uppercase text-accent-700"><span className="h-1.5 w-1.5 rounded-full bg-accent-500" aria-hidden="true" />{locale === 'vi' ? 'Nhà sáng lập' : 'Founder'}</p>
+              <h2 id="h-founder" className="text-h2 font-bold text-ink">{site.founder.name}</h2>
+              <p className="mt-1 text-[16px] font-medium text-ink-muted">{site.founder.title[locale]} · HROnline</p>
+              <Quote className="mt-8 h-8 w-8 text-brand-300" aria-hidden="true" />
+              <blockquote className="mt-3 text-[19px] font-medium leading-[1.6] tracking-[-0.01em] text-ink sm:text-[22px]">{site.founder.quote[locale]}</blockquote>
+              <figcaption className="sr-only">{site.founder.name} – {site.founder.title[locale]}</figcaption>
+            </figure>
+          </div>
+        </Section>
+      )}
 
       <Section labelledBy="h-story">
         <SectionHead title={a.storyTitle} id="h-story" />
@@ -64,8 +81,8 @@ export function About({ page }: { page: PageDef }) {
             return (
               <li key={s.year} className="relative pb-8 pl-10 last:pb-0 lg:pb-0 lg:pl-0 lg:pt-10">
                 <span className={`absolute left-0 top-0.5 h-[23px] w-[23px] rounded-full border-[5px] ring-4 ring-white lg:top-0 ${now ? 'border-accent-500 bg-white shadow-glow' : 'border-brand-100 bg-brand-600'}`} aria-hidden="true" />
-                <p className={`font-display text-[26px] font-extrabold leading-none tracking-tight ${now ? 'text-accent-700' : 'text-brand-600'}`}>{s.year}</p>
-                <h3 className="mt-2 font-display text-[16.5px] font-bold leading-snug text-ink">{s.title}</h3>
+                <p className={`text-[26px] font-extrabold leading-none tracking-tight ${now ? 'text-accent-700' : 'text-brand-600'}`}>{s.year}</p>
+                <h3 className="mt-2 text-[16.5px] font-bold leading-snug text-ink">{s.title}</h3>
                 <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{s.text}</p>
               </li>
             );
@@ -81,18 +98,18 @@ export function About({ page }: { page: PageDef }) {
             <BrandSwoosh tone="dark" className="absolute -right-8 top-4 w-40 opacity-30" />
             <div className="relative">
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25"><Target className="h-6 w-6 text-accent-200" aria-hidden="true" /></span>
-              <h2 id="h-vision" className="mt-5 font-display text-[26px] font-bold tracking-tight sm:text-[30px]">{a.visionTitle}</h2>
-              <p className="mt-4 font-display text-[19px] font-semibold leading-relaxed text-white/90 sm:text-[21px]">{a.vision}</p>
+              <h2 id="h-vision" className="mt-5 text-[26px] font-bold tracking-tight sm:text-[30px]">{a.visionTitle}</h2>
+              <p className="mt-4 text-[19px] font-semibold leading-relaxed text-white/90 sm:text-[21px]">{a.vision}</p>
             </div>
           </div>
           <div className="relative overflow-hidden rounded-3xl bg-white p-8 shadow-card ring-1 ring-brand-100 sm:p-10">
             <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-brand-gradient-vivid" />
             <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-gradient-vivid text-white shadow-glow"><Check className="h-6 w-6" strokeWidth={3} aria-hidden="true" /></span>
-            <h2 className="mt-5 font-display text-[26px] font-bold tracking-tight text-ink sm:text-[30px]">{a.missionTitle}</h2>
+            <h2 className="mt-5 text-[26px] font-bold tracking-tight text-ink sm:text-[30px]">{a.missionTitle}</h2>
             <ul className="mt-5 space-y-3">
               {a.mission.map((m, i) => (
                 <li key={m} className="flex gap-4 rounded-xl bg-canvas px-4 py-3.5 text-[16px] leading-relaxed text-ink ring-1 ring-brand-100/70">
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-gradient font-display text-[12px] font-extrabold tabular-nums text-white" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>{m}
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-gradient text-[12px] font-extrabold tabular-nums text-white" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>{m}
                 </li>
               ))}
             </ul>
@@ -109,7 +126,7 @@ export function About({ page }: { page: PageDef }) {
             return (
               <li key={v.title} className="group h-full rounded-2xl bg-white p-6 shadow-card ring-1 ring-brand-100 transition duration-300 hover:-translate-y-1 hover:shadow-float hover:ring-brand-300 motion-reduce:transform-none">
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-gradient-vivid text-white shadow-glow"><I className="h-5 w-5" aria-hidden="true" /></span>
-                <h3 className="mt-5 font-display text-[18px] font-bold text-ink">{v.title}</h3>
+                <h3 className="mt-5 text-[18px] font-bold text-ink">{v.title}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{v.text}</p>
               </li>
             );
@@ -122,7 +139,7 @@ export function About({ page }: { page: PageDef }) {
         <Container className="relative">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
-              <h2 id="h-awards" className="font-display text-[28px] font-bold tracking-tight sm:text-[36px]"><AccentTail text={a.awardsTitle} words={2} light /></h2>
+              <h2 id="h-awards" className="text-[28px] font-bold tracking-tight sm:text-[36px]"><AccentTail text={a.awardsTitle} words={2} light /></h2>
               <ul className="mt-8 space-y-3">
                 {a.awards.map(w => (
                   <li key={w} className="flex items-center gap-4 rounded-2xl bg-white/[0.06] p-4 ring-1 ring-white/15 backdrop-blur-sm transition hover:ring-accent-300/50 sm:p-5">
@@ -133,12 +150,12 @@ export function About({ page }: { page: PageDef }) {
               </ul>
             </div>
             <div>
-              <h2 className="font-display text-[28px] font-bold tracking-tight sm:text-[36px]"><AccentTail text={a.companyTitle} words={2} light /></h2>
-              <p className="mt-8 font-display text-[18px] font-bold">{locale === 'vi' ? site.legalEntity.name : site.legalEntity.nameEn}</p>
+              <h2 className="text-[28px] font-bold tracking-tight sm:text-[36px]"><AccentTail text={a.companyTitle} words={2} light /></h2>
+              <p className="mt-8 text-[18px] font-bold">{locale === 'vi' ? site.legalEntity.name : site.legalEntity.nameEn}</p>
               <ul className="mt-5 space-y-3.5">{site.offices.map(o => <li key={o.vi} className="flex gap-3 text-[15px] leading-relaxed text-white/75"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{o[locale]}</li>)}</ul>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href={telHref(phone)} className="inline-flex h-11 items-center gap-2 rounded-xl bg-white px-5 font-display text-[15px] font-semibold text-brand-800 shadow-glow hover:bg-brand-50"><Phone className="h-4 w-4" aria-hidden="true" />{t.hotline} {phone}</a>
-                <a href={`mailto:${email}`} className="inline-flex h-11 items-center gap-2 rounded-xl px-5 font-display text-[15px] font-semibold text-white ring-1 ring-white/30 hover:bg-white/10"><Mail className="h-4 w-4" aria-hidden="true" />{email}</a>
+                <a href={telHref(phone)} className="inline-flex h-11 items-center gap-2 rounded-xl bg-white px-5 text-[15px] font-semibold text-brand-800 shadow-glow hover:bg-brand-50"><Phone className="h-4 w-4" aria-hidden="true" />{t.hotline} {phone}</a>
+                <a href={`mailto:${email}`} className="inline-flex h-11 items-center gap-2 rounded-xl px-5 text-[15px] font-semibold text-white ring-1 ring-white/30 hover:bg-white/10"><Mail className="h-4 w-4" aria-hidden="true" />{email}</a>
               </div>
               <p className="mt-8 text-[14px] text-white/70">{c.ui.footer.poweredBy} <span className="font-semibold text-white">{site.developer}</span></p>
             </div>
@@ -166,7 +183,7 @@ export function Privacy({ page }: { page: PageDef }) {
         <BrandWaves className="absolute inset-x-0 bottom-0 h-14 sm:h-20" />
         <Container className="relative">
           <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-          <h1 className="max-w-[22ch] font-display text-[30px] font-extrabold leading-[1.15] tracking-tight text-ink sm:text-[44px]">{l.title}</h1>
+          <h1 className="max-w-[22ch] text-[30px] font-extrabold leading-[1.15] tracking-tight text-ink sm:text-[44px]">{l.title}</h1>
           <p className="mt-5 max-w-3xl text-[17px] leading-relaxed text-ink-muted sm:text-[18px]">{l.intro}</p>
           <p className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[13px] font-medium text-ink-muted shadow-sm ring-1 ring-brand-100">
             <CalendarDays className="h-4 w-4 text-brand-600" aria-hidden="true" />{l.updatedLabel}: <span className="font-mono text-ink">{site.consentVersion}</span>
@@ -182,7 +199,7 @@ export function Privacy({ page }: { page: PageDef }) {
             <div className="mb-10"><TocMobile items={toc} title={t.contents} count={locale === 'vi' ? `${toc.length} mục` : `${toc.length} sections`} /></div>
             {l.sections.map((s, i) => (
               <section key={s.title} aria-labelledby={ids[i]} className="border-t border-slate-200 py-9 first:border-t-0 first:pt-0">
-                <h2 id={ids[i]} className="flex scroll-mt-28 gap-3 font-display text-[21px] font-bold leading-snug text-ink sm:text-[24px]">
+                <h2 id={ids[i]} className="flex scroll-mt-28 gap-3 text-[21px] font-bold leading-snug text-ink sm:text-[24px]">
                   <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-gradient text-[14px] font-extrabold tabular-nums text-white" aria-hidden="true">{i + 1}</span>
                   <span>{titles[i]}</span>
                 </h2>
@@ -197,12 +214,12 @@ export function Privacy({ page }: { page: PageDef }) {
               </section>
             ))}
             <aside className="mt-6 rounded-2xl bg-brand-gradient-soft p-6 ring-1 ring-brand-100 sm:p-8" aria-label={t.legalContact}>
-              <p className="font-display text-[18px] font-bold text-ink">{t.legalContact}</p>
+              <p className="text-[18px] font-bold text-ink">{t.legalContact}</p>
               <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{t.legalContactText}</p>
               <p className="mt-1 text-[14px] text-ink-soft">{locale === 'vi' ? site.legalEntity.name : site.legalEntity.nameEn}</p>
               <div className="mt-5 flex flex-wrap gap-3">
-                <a href={telHref(phone)} className="inline-flex h-11 items-center gap-2 btn-gradient rounded-xl px-5 font-display text-[15px] font-semibold text-white shadow-glow"><Phone className="h-4 w-4" aria-hidden="true" />{t.hotline} {phone}</a>
-                <a href={`mailto:${email}`} className="inline-flex h-11 items-center gap-2 rounded-xl border border-brand-300 bg-white px-5 font-display text-[15px] font-semibold text-brand-700 hover:bg-brand-50"><Mail className="h-4 w-4" aria-hidden="true" />{email}</a>
+                <a href={telHref(phone)} className="inline-flex h-11 items-center gap-2 btn-gradient rounded-xl px-5 text-[15px] font-semibold text-white shadow-glow"><Phone className="h-4 w-4" aria-hidden="true" />{t.hotline} {phone}</a>
+                <a href={`mailto:${email}`} className="inline-flex h-11 items-center gap-2 rounded-xl border border-brand-300 bg-white px-5 text-[15px] font-semibold text-brand-700 hover:bg-brand-50"><Mail className="h-4 w-4" aria-hidden="true" />{email}</a>
               </div>
             </aside>
           </div>
@@ -221,11 +238,11 @@ export function NotFound() {
       <BrandGlow />
       <BrandWaves className="absolute inset-x-0 bottom-0 h-20 sm:h-28" />
       <Container className="relative py-20 pb-28 text-center sm:py-28 sm:pb-36">
-        <p className="font-display text-[88px] font-extrabold leading-none tracking-tight sm:text-[120px]"><span className="text-gradient">404</span></p>
-        <h1 className="mt-4 font-display text-[28px] font-bold text-ink sm:text-[36px]">{c.ui.notFound.title}</h1>
+        <p className="text-[88px] font-extrabold leading-none tracking-tight sm:text-[120px]"><span className="text-gradient">404</span></p>
+        <h1 className="mt-4 text-[28px] font-bold text-ink sm:text-[36px]">{c.ui.notFound.title}</h1>
         <p className="mx-auto mt-3 max-w-xl text-[17px] text-ink-muted">{c.ui.notFound.text}</p>
-        <div className="mt-8"><LinkButton to={path('home')} size="lg" className="btn-gradient rounded-xl font-display shadow-glow">{c.ui.cta.backHome}</LinkButton></div>
-        <p className="mt-12 font-display text-[12.5px] font-bold uppercase tracking-[0.14em] text-accent-700">{c.ui.notFound.suggest}</p>
+        <div className="mt-8"><LinkButton to={path('home')} size="lg" >{c.ui.cta.backHome}</LinkButton></div>
+        <p className="mt-12 text-[12.5px] font-bold uppercase tracking-[0.14em] text-accent-700">{c.ui.notFound.suggest}</p>
         <ul className="mx-auto mt-4 grid max-w-2xl gap-3 sm:grid-cols-2">
           {links.map(id => (
             <li key={id}>
