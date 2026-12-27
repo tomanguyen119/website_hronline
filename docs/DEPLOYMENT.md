@@ -228,6 +228,12 @@ sudo certbot certonly --webroot -w /var/www/letsencrypt -d hronline.vn -d hronli
   --email <email quản trị thật> --agree-tos --no-eff-email
 ```
 
+Bản đồ chuyển hướng có URL dài khoảng 170 byte, nên cần tăng `map_hash_bucket_size` trước khi bật cấu hình (nếu thiếu, `nginx -t` báo lỗi):
+
+```bash
+sudo cp /srv/hronline/repo/deploy/nginx/hronline-00-http.conf /etc/nginx/conf.d/
+```
+
 Bật cấu hình chính thức:
 
 ```bash

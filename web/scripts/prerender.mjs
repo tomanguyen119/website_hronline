@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
+import { writeAliasRedirects } from './alias-redirects.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -65,8 +66,12 @@ if (!textChunk('vi', 'core') || !textChunk('en', 'core')) throw new Error('conte
 const siteUrl = (process.env.VITE_SITE_URL || 'https://hronline.vn').replace(/\/$/, '');
 
 const partialErrors = [];
+/** URL path → the page's own date (JSON-LD dateModified, else datePublished) for the sitemap's <lastmod>. */
+const lastmodOf = new Map();
 function write(url, file) {
   const { html, head, lang, partialError } = render(url);
+  const date = head.match(/"dateModified":"(\d{4}-\d{2}-\d{2})/)?.[1] ?? head.match(/"datePublished":"(\d{4}-\d{2}-\d{2})/)?.[1];
+  if (date) lastmodOf.set(url, date);
   // Each page must render the same with only the texts the browser loads for it (src/content/split.ts).
   if (partialError) partialErrors.push(`${url}: ${partialError}`);
   // The page's texts (core + its sections, src/content/split.ts) and page code, preloaded by the boot script.
@@ -97,12 +102,18 @@ if (partialErrors.length) {
   process.exit(1);
 }
 
-const today = new Date().toISOString().slice(0, 10);
-const urls = pages.filter(p => !p.noindex).flatMap(p => locales.map(l => {
+// Only indexable canonical URLs (no noindex, no alias, no canonicalId pointing elsewhere). <lastmod> only where the page
+// carries its own date: a build date on every URL would tell search engines nothing (and they learn to ignore it).
+// (Detail pages only: a hub's JSON-LD can carry the date of an item it lists.)
+const datedKinds = new Set(['article', 'story', 'kc-law', 'kc-template', 'kc-tool']);
+const urls = pages.filter(p => !p.noindex && !p.alias && !p.canonicalId).flatMap(p => locales.map(l => {
+  const lm = datedKinds.has(p.kind) && lastmodOf.get(p.paths[l]);
   const alts = locales.map(a => `    <xhtml:link rel="alternate" hreflang="${a === 'vi' ? 'vi-VN' : 'en'}" href="${siteUrl}${p.paths[a]}"/>`).join('\n');
-  return `  <url>\n    <loc>${siteUrl}${p.paths[l]}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}${p.paths.vi}"/>\n  </url>`;
+  return `  <url>\n    <loc>${siteUrl}${p.paths[l]}</loc>\n${lm ? `    <lastmod>${lm}</lastmod>\n` : ''}${alts}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}${p.paths.vi}"/>\n  </url>`;
 }));
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nDisallow: /cam-on\nDisallow: /en/thank-you\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
+// Server-side 301s for the alias routes (old AI agent slugs) in deploy/ and docs/seo-redirect-map.csv.
+const aliasCount = writeAliasRedirects(pages, locales, path.resolve(root, '..'));
 fs.rmSync(path.join(root, 'dist-ssr'), { recursive: true, force: true });
-console.log(`prerendered ${n} pages, sitemap with ${urls.length} URLs`);
+console.log(`prerendered ${n} pages, sitemap with ${urls.length} URLs, ${aliasCount} alias 301s in deploy/`);
