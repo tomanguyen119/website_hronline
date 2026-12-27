@@ -31,7 +31,7 @@ export const ui = {
   callback: {
     title: 'Bận? Để lại số điện thoại, chuyên viên HROnline sẽ gọi lại.',
     name: 'Họ và tên', phone: 'Số điện thoại', submit: 'Gọi lại cho tôi',
-    consent: 'Tôi đồng ý để SoftOne dùng thông tin này để gọi lại tư vấn theo',
+    consent: 'Tôi đồng ý để xFlow dùng thông tin này để gọi lại tư vấn theo',
     done: 'Đã nhận yêu cầu gọi lại. Mã yêu cầu:', doneNote: 'Chuyên viên HROnline sẽ liên hệ với bạn qua số điện thoại vừa để lại.',
   },
   articleCta: {
@@ -40,7 +40,7 @@ export const ui = {
   },
   resourceForm: {
     title: 'Nhận tài liệu', name: 'Họ và tên', email: 'Email công việc', company: 'Tên công ty',
-    consent: 'Tôi đồng ý để SoftOne lưu thông tin trên để gửi tài liệu và có thể liên hệ tư vấn theo',
+    consent: 'Tôi đồng ý để xFlow lưu thông tin trên để gửi tài liệu và có thể liên hệ tư vấn theo',
     submit: 'Tải tài liệu (PDF)', done: 'Cảm ơn bạn. Tài liệu đã sẵn sàng:', download: 'Tải PDF', pages: 'PDF · tiếng Việt',
   },
   ctaBand: {
@@ -78,7 +78,7 @@ export const ui = {
   footer: {
     tagline: 'Nền tảng quản trị nhân sự thông minh toàn diện cho doanh nghiệp Việt Nam.',
     product: 'Sản phẩm', features: 'Tính năng', industries: 'Giải pháp ngành', company: 'Công ty', contact: 'Liên hệ',
-    poweredBy: 'Powered by', rights: 'Bản quyền thuộc Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne.', privacy: 'Chính sách bảo mật',
+    poweredBy: 'Powered by', rights: 'Bản quyền thuộc xFlow (trước đây là SoftOne).', privacy: 'Chính sách bảo mật',
     hotline: 'Hotline', tel: 'Tổng đài', email: 'Email', offices: 'Văn phòng',
   },
   notFound: { title: 'Không tìm thấy trang', text: 'Trang bạn tìm không tồn tại hoặc đã được chuyển.', meta: 'Không tìm thấy trang – HROnline', suggest: 'Có thể bạn đang tìm' },

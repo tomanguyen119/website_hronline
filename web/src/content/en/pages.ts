@@ -202,7 +202,7 @@ export const pages: PagesContent = {
 
   customers: {
     metaTitle: 'Customers & HR digital transformation with HROnline | HROnline',
-    metaDescription: 'HROnline implementation stories at Sushi Tei, Gas South, VT Healthcare, PI Group, White Palace, Jumbo Seafood, TTCL Vietnam, QL Vietnam and news from SoftOne.',
+    metaDescription: 'HROnline implementation stories at Sushi Tei, Gas South, VT Healthcare, PI Group, White Palace, Jumbo Seafood, TTCL Vietnam, QL Vietnam and news from xFlow.',
     eyebrow: 'Customers', title: 'HR digital transformation with HROnline',
     lead: 'Trusted by 1,000+ businesses. Below are customer stories and news previously shared on the HROnline website.',
     logosTitle: 'Selected customers',
@@ -224,7 +224,7 @@ export const pages: PagesContent = {
       { year: '2016', title: 'The beginning', text: 'HROnline was born from in-depth research into the HR processes specific to Vietnamese businesses.' },
       { year: '2018', title: 'Mobile app', text: 'Launch of the mobile app so employees can clock in, submit requests and look up information on their phones.' },
       { year: '2020', title: 'Top 10 trusted brands', text: 'Recognised as one of the “Top 10 trusted brands – quality products – trusted services”.' },
-      { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
+      { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne (now xFlow) received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
       { year: '2022', title: 'Sao Khue 2022', text: 'The HROnline HR platform received the Sao Khue 2022 award from the Vietnam Software and IT Services Association (VINASA).' },
       { year: 'Today', title: 'The new HROnline', text: 'A new generation covering every HR module, Workplace and the mobile app; deployed On Cloud or On Premise.' },
     ],
@@ -270,7 +270,7 @@ export const pages: PagesContent = {
       modules: 'Features of interest', requirements: 'Your needs', quoteRequirements: 'Specific requirements (customisation, integration, data migration…)',
       requirementsPlaceholder: 'For example: 3 factories, 1,200 workers on 3 shifts, piece-rate pay and fingerprint time clocks…',
       preferredDate: 'Preferred demo date', select: '– Select –', requiredHint: 'Required', honeypot: 'Leave this field empty',
-      consent: 'I agree that SoftOne may store and use this information to contact me, under the', consentLink: 'Privacy policy',
+      consent: 'I agree that xFlow may store and use this information to contact me, under the', consentLink: 'Privacy policy',
     },
     options: {
       industry: [['FDI', 'FDI enterprise'], ['MANUFACTURING', 'Manufacturing'], ['CONSTRUCTION', 'Construction'], ['REAL_ESTATE', 'Real estate'], ['RETAIL', 'Retail'], ['FNB', 'Food & beverage'], ['TECHNOLOGY', 'Technology'], ['EDUCATION', 'Education'], ['AGRICULTURE', 'Agriculture'], ['HEALTHCARE', 'Healthcare'], ['SERVICES', 'Services'], ['LOGISTICS', 'Logistics'], ['HOSPITALITY', 'Hospitality'], ['MULTI_BRANCH', 'Multi-branch chain'], ['GARMENT', 'Garment & footwear'], ['FINANCE', 'Finance, banking & insurance'], ['BPO', 'BPO & contact centres'], ['SECURITY', 'Security services'], ['PHARMA', 'Pharma distribution'], ['TRANSPORT', 'Transport & fleets'], ['SOE', 'State-owned enterprise'], ['OTHER', 'Other']],

@@ -189,7 +189,7 @@ export const stories: StoriesContent = {
     title: 'SoftOne named a "Leading Brand of Vietnam 2021"',
     metaDescription: 'On 25 December 2021, SoftOne – the developer of HROnline and CRM24 – received the "Leading Brand of Vietnam 2021" title.',
     customer: 'SoftOne', industry: 'Company news', date: '2022-01-03',
-    summary: 'On 25 December 2021, SoftOne – the developer of HROnline and CRM24 – received the "Leading Brand of Vietnam 2021" title.',
+    summary: 'On 25 December 2021, SoftOne (now xFlow) – the developer of HROnline and CRM24 – received the "Leading Brand of Vietnam 2021" title.',
     challenge: [],
     solution: ['Products presented: HROnline (HR management) and CRM24 (customer management).'],
     results: ['As stated by SoftOne at the time of the award: more than 3,000 customers, more than 150 industries and more than 100 projects.'],

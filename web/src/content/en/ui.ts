@@ -31,7 +31,7 @@ export const ui: UiStrings = {
   callback: {
     title: 'Busy? Leave your number and an HROnline consultant will call you back.',
     name: 'Full name', phone: 'Phone number', submit: 'Call me back',
-    consent: 'I agree that SoftOne may use this information to call me back, under the',
+    consent: 'I agree that xFlow may use this information to call me back, under the',
     done: 'Call-back request received. Reference:', doneNote: 'An HROnline consultant will call you on the number you left.',
   },
   articleCta: {
@@ -40,7 +40,7 @@ export const ui: UiStrings = {
   },
   resourceForm: {
     title: 'Get the resource', name: 'Full name', email: 'Work email', company: 'Company name',
-    consent: 'I agree that SoftOne may store this information to send the resource and may contact me, under the',
+    consent: 'I agree that xFlow may store this information to send the resource and may contact me, under the',
     submit: 'Download (PDF)', done: 'Thank you. Your resource is ready:', download: 'Download PDF', pages: 'PDF · English',
   },
   ctaBand: {
@@ -78,7 +78,7 @@ export const ui: UiStrings = {
   footer: {
     tagline: 'The intelligent, all-in-one HR management platform for businesses in Vietnam.',
     product: 'Product', features: 'Features', industries: 'Industry solutions', company: 'Company', contact: 'Contact',
-    poweredBy: 'Powered by', rights: 'Copyright SoftOne Software Technology Solutions JSC.', privacy: 'Privacy policy',
+    poweredBy: 'Powered by', rights: 'Copyright xFlow (formerly SoftOne).', privacy: 'Privacy policy',
     hotline: 'Hotline', tel: 'Switchboard', email: 'Email', offices: 'Offices',
   },
   notFound: { title: 'Page not found', text: 'The page you are looking for does not exist or has moved.', meta: 'Page not found – HROnline', suggest: 'You may be looking for' },

@@ -2,12 +2,12 @@ export interface LegalSection { title: string; paragraphs?: string[]; items?: st
 
 export const legal = {
   metaTitle: 'Chính sách bảo mật và bảo vệ dữ liệu cá nhân | HROnline',
-  metaDescription: 'Cách HROnline (SoftOne) thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân bạn cung cấp qua website hronline.vn, theo Nghị định 13/2023/NĐ-CP.',
+  metaDescription: 'Cách HROnline (xFlow) thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân bạn cung cấp qua website hronline.vn, theo Nghị định 13/2023/NĐ-CP.',
   title: 'Chính sách bảo mật và bảo vệ dữ liệu cá nhân',
   updatedLabel: 'Phiên bản',
-  intro: 'Chính sách này giải thích cách Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne – đơn vị cung cấp HROnline – xử lý dữ liệu cá nhân bạn cung cấp khi sử dụng website này, phù hợp với Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và các quy định pháp luật Việt Nam liên quan.',
+  intro: 'Chính sách này giải thích cách xFlow (trước đây là Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne) – đơn vị cung cấp HROnline – xử lý dữ liệu cá nhân bạn cung cấp khi sử dụng website này, phù hợp với Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và các quy định pháp luật Việt Nam liên quan.',
   sections: [
-    { title: '1. Bên kiểm soát và xử lý dữ liệu', paragraphs: ['Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne (SoftOne) – trụ sở: Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh, TP. Hồ Chí Minh – là đơn vị cung cấp HROnline, đồng thời là bên kiểm soát và xử lý dữ liệu cá nhân thu thập qua website này.', 'Website này không thu thập dữ liệu nhân sự bên trong phần mềm HROnline của khách hàng. Dữ liệu trong phần mềm được xử lý theo hợp đồng dịch vụ giữa SoftOne và doanh nghiệp khách hàng.'] },
+    { title: '1. Bên kiểm soát và xử lý dữ liệu', paragraphs: ['xFlow (trước đây là Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne) – trụ sở: Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh, TP. Hồ Chí Minh – là đơn vị cung cấp HROnline, đồng thời là bên kiểm soát và xử lý dữ liệu cá nhân thu thập qua website này.', 'Website này không thu thập dữ liệu nhân sự bên trong phần mềm HROnline của khách hàng. Dữ liệu trong phần mềm được xử lý theo hợp đồng dịch vụ giữa SoftOne và doanh nghiệp khách hàng.'] },
     { title: '2. Dữ liệu chúng tôi thu thập', items: [
       'Dữ liệu bạn chủ động nhập vào biểu mẫu đăng ký tư vấn / đặt lịch demo / nhận báo giá: họ tên, tên doanh nghiệp, chức vụ, số điện thoại, email, ngành nghề, quy mô, số chi nhánh, hình thức triển khai (SaaS / On-Premise), gói quan tâm, phân hệ quan tâm, nhu cầu, thời gian mong muốn liên hệ.',
       'Biểu mẫu “Gọi lại cho tôi”: chỉ họ tên và số điện thoại.',

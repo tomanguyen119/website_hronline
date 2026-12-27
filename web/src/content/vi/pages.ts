@@ -205,7 +205,7 @@ export const pages = {
 
   customers: {
     metaTitle: 'Khách hàng & chuyển đổi số nhân sự cùng HROnline | HROnline',
-    metaDescription: 'Câu chuyện triển khai HROnline tại Sushi Tei, Gas South, VT Healthcare, PI Group, White Palace, Jumbo Seafood, TTCL Việt Nam, QL Vietnam và tin tức từ SoftOne.',
+    metaDescription: 'Câu chuyện triển khai HROnline tại Sushi Tei, Gas South, VT Healthcare, PI Group, White Palace, Jumbo Seafood, TTCL Việt Nam, QL Vietnam và tin tức từ xFlow.',
     eyebrow: 'Khách hàng', title: 'Chuyển đổi số nhân sự cùng HROnline',
     lead: 'Hơn 1.000+ doanh nghiệp đã tin dùng HROnline. Dưới đây là những câu chuyện khách hàng và tin tức đã được chia sẻ trên website HROnline.',
     logosTitle: 'Một số khách hàng tiêu biểu',
@@ -227,7 +227,7 @@ export const pages = {
       { year: '2016', title: 'Khởi đầu', text: 'HROnline ra đời từ nghiên cứu chuyên sâu về quy trình nghiệp vụ nhân sự đặc thù của doanh nghiệp Việt Nam.' },
       { year: '2018', title: 'Ứng dụng di động', text: 'Ra mắt phiên bản App Mobile để nhân viên chấm công, gửi đơn và tra cứu thông tin trên điện thoại.' },
       { year: '2020', title: 'Top 10 thương hiệu uy tín', text: 'Nhận giải “Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng”.' },
-      { year: '2021', title: 'Thương hiệu hàng đầu Việt Nam', text: 'SoftOne nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
+      { year: '2021', title: 'Thương hiệu hàng đầu Việt Nam', text: 'SoftOne (nay là xFlow) nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
       { year: '2022', title: 'Sao Khuê 2022', text: 'Nền tảng quản lý nhân sự HROnline nhận giải thưởng Sao Khuê 2022 của Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA).' },
       { year: 'Nay', title: 'HROnline thế hệ mới', text: 'Thế hệ mới với đầy đủ phân hệ nhân sự, Workplace và ứng dụng di động; triển khai On Cloud hoặc On Premise.' },
     ],
@@ -273,7 +273,7 @@ export const pages = {
       modules: 'Tính năng quan tâm', requirements: 'Nhu cầu cụ thể', quoteRequirements: 'Yêu cầu đặc thù (tùy chỉnh, tích hợp, chuyển dữ liệu…)',
       requirementsPlaceholder: 'Ví dụ: 3 nhà máy, 1.200 công nhân làm 3 ca, cần tính lương sản phẩm và chấm công bằng máy vân tay…',
       preferredDate: 'Ngày demo mong muốn', select: '– Chọn –', requiredHint: 'Thông tin bắt buộc', honeypot: 'Để trống ô này',
-      consent: 'Tôi đồng ý để SoftOne lưu và sử dụng thông tin trên để liên hệ tư vấn theo', consentLink: 'Chính sách bảo mật',
+      consent: 'Tôi đồng ý để xFlow lưu và sử dụng thông tin trên để liên hệ tư vấn theo', consentLink: 'Chính sách bảo mật',
     },
     options: {
       industry: [['FDI', 'Doanh nghiệp FDI'], ['MANUFACTURING', 'Sản xuất'], ['CONSTRUCTION', 'Xây dựng'], ['REAL_ESTATE', 'Bất động sản'], ['RETAIL', 'Bán lẻ'], ['FNB', 'F&B – Nhà hàng'], ['TECHNOLOGY', 'Công nghệ'], ['EDUCATION', 'Giáo dục'], ['AGRICULTURE', 'Nông nghiệp'], ['HEALTHCARE', 'Y tế'], ['SERVICES', 'Dịch vụ'], ['LOGISTICS', 'Logistics'], ['HOSPITALITY', 'Khách sạn'], ['MULTI_BRANCH', 'Chuỗi nhiều chi nhánh'], ['GARMENT', 'Dệt may – da giày'], ['FINANCE', 'Tài chính – ngân hàng – bảo hiểm'], ['BPO', 'BPO – tổng đài'], ['SECURITY', 'Dịch vụ bảo vệ'], ['PHARMA', 'Dược phẩm'], ['TRANSPORT', 'Vận tải'], ['SOE', 'Doanh nghiệp nhà nước'], ['OTHER', 'Khác']] as [string, string][],

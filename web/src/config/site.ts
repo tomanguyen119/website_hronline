@@ -16,9 +16,12 @@ export const site = {
   developer: 'xFlow AI',
   /** The company behind HROnline, as published on the old website. */
   legalEntity: {
-    name: 'Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne',
-    nameEn: 'SoftOne Software Technology Solutions JSC',
-    short: 'SoftOne',
+    // Renamed from SoftOne to xFlow. TODO: replace name/nameEn with the exact registered name once the owner confirms it.
+    name: 'xFlow',
+    nameEn: 'xFlow',
+    short: 'xFlow',
+    formerName: 'Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne',
+    formerNameEn: 'SoftOne Software Technology Solutions JSC',
     addressCountry: 'VN',
     addressLocality: 'TP. Hồ Chí Minh',
     streetAddress: 'Tầng 08, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh',

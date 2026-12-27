@@ -2,12 +2,12 @@ import type { LegalContent, LegalSection } from '../vi/legal';
 
 export const legal: LegalContent = {
   metaTitle: 'Privacy and personal data protection policy | HROnline',
-  metaDescription: 'How HROnline (SoftOne) collects, uses, stores and protects the personal data you provide through hronline.vn, in line with Vietnam Decree 13/2023/ND-CP.',
+  metaDescription: 'How HROnline (xFlow) collects, uses, stores and protects the personal data you provide through hronline.vn, in line with Vietnam Decree 13/2023/ND-CP.',
   title: 'Privacy and personal data protection policy',
   updatedLabel: 'Version',
-  intro: 'This policy explains how SoftOne Software Technology Solutions JSC – the provider of HROnline – processes the personal data you provide when using this website, in line with Vietnam Decree 13/2023/ND-CP on personal data protection and related Vietnamese law.',
+  intro: 'This policy explains how xFlow (formerly SoftOne Software Technology Solutions JSC) – the provider of HROnline – processes the personal data you provide when using this website, in line with Vietnam Decree 13/2023/ND-CP on personal data protection and related Vietnamese law.',
   sections: [
-    { title: '1. Data controller and processor', paragraphs: ['SoftOne Software Technology Solutions JSC (SoftOne) – head office: 8th floor, Pearl Plaza, 561A Dien Bien Phu, Ward 25, Binh Thanh District, Ho Chi Minh City – provides HROnline and is the controller and processor of personal data collected through this website.', 'This website does not collect the HR data held inside customers’ HROnline software. Data in the software is processed under the service contract between SoftOne and the customer company.'] },
+    { title: '1. Data controller and processor', paragraphs: ['xFlow (formerly SoftOne Software Technology Solutions JSC) – head office: 8th floor, Pearl Plaza, 561A Dien Bien Phu, Ward 25, Binh Thanh District, Ho Chi Minh City – provides HROnline and is the controller and processor of personal data collected through this website.', 'This website does not collect the HR data held inside customers’ HROnline software. Data in the software is processed under the service contract between SoftOne and the customer company.'] },
     { title: '2. Data we collect', items: [
       'Data you enter in the consultation / demo / quote forms: full name, company, job title, phone, email, industry, company size, number of branches, deployment model (SaaS / On-Premise), package of interest, modules of interest, requirements and preferred contact time.',
       '“Call me back” form: only your name and phone number.',
