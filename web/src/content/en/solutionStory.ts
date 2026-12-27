@@ -13,31 +13,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Contracts expire unnoticed', text: 'Fixed-term contracts, probation and annexes are tracked from memory. If someone keeps working after expiry, the contract can become indefinite-term under Article 20 of the 2019 Labour Code.' },
       { title: 'Decisions signed, records unchanged', text: 'A transfer or pay rise takes effect on the 1st but the record is updated on the 20th, so the wrong manager approves requests and the wrong salary is paid.' },
     ],
-    process: [
-      { title: 'Capture the data', text: 'A hired candidate becomes a record, or HR enters or imports it from Excel. Employees add their own documents, dependants and bank details.' },
-      { title: 'Draft contracts and decisions', text: 'Contracts, annexes and decisions are generated from your own templates with data from the record – no retyping names, titles or salaries.' },
-      { title: 'Approve changes', text: 'Every material change – transfer, promotion, pay adjustment, termination – goes through approval and carries an effective date.' },
-      { title: 'Apply and report', text: 'On the effective date the record and employment history update; expiring contracts and headcount movements are always at hand.' },
-    ],
-    capabilities: [
-      'Employee records: personal, job, documents, education, dependants',
-      'Labour contracts, annexes and expiry alerts',
-      'HR decisions with approval and effective dates',
-      'Org structure: legal entities, branches, departments, job titles',
-      'Record access scoped by management line',
-      'Change history and employment history per person',
-    ],
-    connections: [
-      { k: 'attendance', text: 'Department, work location and start date decide where someone clocks in and when leave accrual begins.' },
-      { k: 'payroll', text: 'The contract, salary and allowances in force feed each pay run.' },
-      { k: 'insurance-tax', text: 'Contract, salary and termination changes drive social insurance registrations and adjustments.' },
-      { k: 'workflow', text: 'Decisions and record edits go through the shared approval workflow.' },
-    ],
-    faq: [
-      { q: 'Can a manager see another department’s records?', a: 'Only if granted. Record access is scoped: the whole company, the departments someone manages, or only their own record.' },
-      { q: 'Can we bring over our current Excel data?', a: 'Yes. During onboarding, records and contracts are imported from your files, validated before they are written, and counts are reconciled with HR.' },
-      { q: 'Whose contract templates are used?', a: 'Yours. HROnline fills your templates with data; the legal content of a template remains the company’s responsibility.' },
-    ],
   },
 
   attendance: {
@@ -49,31 +24,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Checking timesheets by hand every month', text: 'Time-clock data, paper leave forms and rosters sit in three places. Each period HR spends days reconciling, and one wrong cell means a wrong payslip.' },
       { title: 'Buddy punching and wrong locations', text: 'Staff in stores, on sites or in the field have no time clock; clocking in by text message cannot be verified.' },
       { title: 'Disputes over hours', text: 'Employees cannot see their own attendance until payday. Every complaint means digging through the raw data again.' },
-    ],
-    process: [
-      { title: 'Record in and out', text: 'Employees clock in on the mobile app inside an allowed area, on office Wi-Fi or on a time clock on site.' },
-      { title: 'Match shifts and requests', text: 'Punches are compared with the published shift, public holidays and approved leave, overtime and travel to produce daily attendance and an exception list.' },
-      { title: 'Resolve and close', text: 'Employees explain missing days, managers confirm, HR clears exceptions and closes the period; reopening a closed period needs permission and a reason.' },
-      { title: 'Hand over to payroll', text: 'The closed timesheet is the input to payroll; lateness, absence and overtime reports by department are ready.' },
-    ],
-    capabilities: [
-      'Mobile clock-in with location and photo',
-      'Time-clock connection or data import',
-      'Summary and daily detail timesheets',
-      'Exception list: missing punches, unexcused absence, lateness',
-      'Period close by company or department, with reopen history',
-      'Employees view their own timesheet and raise queries',
-    ],
-    connections: [
-      { k: 'shifts', text: 'The published shift says when each person should be present – the basis for lateness, early leave and overtime.' },
-      { k: 'requests', text: 'Approved leave, overtime, travel and attendance corrections flow into the timesheet with no re-entry.' },
-      { k: 'payroll', text: 'Closed attendance, overtime hours and paid leave days are the input to payroll.' },
-      { k: 'mobile', text: 'Employees clock in, check attendance and send explanations on their phone.' },
-    ],
-    faq: [
-      { q: 'Does HROnline work with our existing time clocks?', a: 'Time-clock data can be connected or imported. The method depends on the device model; the onboarding team checks your devices before proposing an approach.' },
-      { q: 'How do off-site staff clock in?', a: 'On the mobile app inside an allowed location, optionally with a photo. Punches outside the area are flagged for the manager to review.' },
-      { q: 'Can a closed period be changed?', a: 'A closed period stays as it is. To change it, someone with permission reopens it and records a reason; the action is logged.' },
     ],
   },
 
@@ -87,31 +37,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Night and split shifts miscounted', text: 'Shifts that cross midnight, split shifts and 12-hour shifts tangle spreadsheet formulas and miscount night and overtime hours.' },
       { title: 'Excess hours with no warning', text: 'In peak season one person is rostered on long shifts back to back. The business only finds out when overtime passes the limits in Article 107 of the 2019 Labour Code.' },
     ],
-    process: [
-      { title: 'Define shifts and demand', text: 'HR defines standard shifts (start, end, breaks, night hours); location managers set how many people each shift needs.' },
-      { title: 'Build the roster', text: 'Managers roster by week or month, copy last week, roster by team. The system warns about overlaps, short rest and hours over the threshold.' },
-      { title: 'Publish and swap', text: 'The roster is published to employees’ phones; swap and pick-up requests go to the manager for approval and affected people are notified.' },
-      { title: 'Reconcile attendance', text: 'The published roster is the standard for the timesheet; hours by person and by location are reported.' },
-    ],
-    capabilities: [
-      'Shift types: office, rotating, split, overnight',
-      'Weekly or monthly rosters by department or location',
-      'Overlap, rest and hours warnings before saving',
-      'Roster published to the mobile app',
-      'Swap and pick-up requests with approval',
-      'Hours reports by person and location',
-    ],
-    connections: [
-      { k: 'attendance', text: 'The published shift is the reference for lateness, early leave, absence and overtime.' },
-      { k: 'requests', text: 'Approved leave shows on the roster so nobody on leave is rostered by mistake.' },
-      { k: 'payroll', text: 'Night hours, holiday shifts and overtime are the basis for shift allowances in payroll.' },
-      { k: 'mobile', text: 'Employees see their roster, get shift reminders and request swaps on their phone.' },
-    ],
-    faq: [
-      { q: 'Can shifts cross midnight?', a: 'Yes. An overnight shift counts towards the day chosen by your rule, and night hours are separated for allowance calculations.' },
-      { q: 'Can employees swap shifts with each other?', a: 'They request a swap on their phone; it only takes effect once the manager approves, so roster and timesheet stay in line.' },
-      { q: 'What if each store rosters differently?', a: 'Each location has its own shift set and roster owner; head office still sees rosters and hours for the whole chain.' },
-    ],
   },
 
   requests: {
@@ -123,31 +48,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Requests detour through chat and email', text: 'Leave is requested by text and approved with an emoji. There is no history, nobody knows who it is waiting for, and at month-end HR chases confirmations.' },
       { title: 'Nobody knows the leave balance', text: 'Employees ask HR, HR opens a spreadsheet. A request over the balance is only noticed after the leave is taken.' },
       { title: 'Overtime without prior approval', text: 'Overtime is declared after the fact with no approver, leading to payroll disputes and weak control of overtime limits.' },
-    ],
-    process: [
-      { title: 'Employee creates a request', text: 'Choose the type (leave, overtime, travel, attendance correction…), dates and reason on phone or computer, attaching documents if needed.' },
-      { title: 'Automatic checks', text: 'The system checks remaining balance, overlapping requests, the day’s shift and your notice rules before the request can be sent.' },
-      { title: 'Approval by workflow', text: 'The request reaches the right approvers (line manager, head of department, HR); approvers see the team calendar and approve or return with a reason.' },
-      { title: 'Attendance and balance update', text: 'Approved requests flow into the timesheet and reduce the balance; leave and overtime reports by department stay current.' },
-    ],
-    capabilities: [
-      'Request types: annual leave, unpaid leave, overtime, travel, attendance correction',
-      'Balance and overlap checks on creation',
-      'Multi-level approval by your workflow',
-      'Send and approve on the mobile app',
-      'Team leave calendar for approvers',
-      'Leave and overtime reports by person and department',
-    ],
-    connections: [
-      { k: 'workflow', text: 'Each request type uses an approval workflow: approvers, order and conditions on days or hours.' },
-      { k: 'attendance', text: 'Approved requests update the timesheet and annual leave balance, so no blank day goes unexplained.' },
-      { k: 'payroll', text: 'Approved overtime hours and unpaid days go straight into the pay period.' },
-      { k: 'mobile', text: 'Create, track and approve requests on a phone, with a notification on every status change.' },
-    ],
-    faq: [
-      { q: 'What happens when the approver is away?', a: 'The workflow can name a substitute or allow delegation while someone is away, and it reminds approvers about requests waiting too long.' },
-      { q: 'Can we add our own request types?', a: 'Common types are ready; company-specific types are configured during onboarding with their own approval workflow.' },
-      { q: 'How is the leave balance calculated?', a: 'By the leave policy you configure, by default following Articles 113 and 114 of the 2019 Labour Code (annual leave and seniority days).' },
     ],
   },
 
@@ -161,31 +61,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'The law changes, the file does not', text: 'Regional minimum wages, insurance contributions and family deductions change with new regulations. The old formula keeps running until an inspection finds it.' },
       { title: 'Salaries leak', text: 'Payroll is emailed around and printed for signature. Anyone can forward it; nobody knows who has seen it.' },
     ],
-    process: [
-      { title: 'Collect pay-period data', text: 'Closed attendance, overtime, the contract and salary in force, allowances, bonuses and deductions, and one-off items for the period.' },
-      { title: 'Calculate', text: 'Apply your pay structure, compute the employee’s insurance share, PIT and net pay; the system flags unusual lines for review.' },
-      { title: 'Review and approve', text: 'Finance / C&B reviews and compares with the last period; the authorised person approves and the period is closed. Reopening needs a reason.' },
-      { title: 'Payslips and payment', text: 'Employees get e-payslips on their phone; export the payment file and payroll cost reports by department or project.' },
-    ],
-    capabilities: [
-      'Pay structure and formulas following your pay policy',
-      'Time-based pay, piece rates, allowances, bonuses, deductions',
-      'Insurance, PIT and minimum-wage parameters by effective date',
-      'Review, approval and period close with reopen history',
-      'Electronic payslips on the mobile app',
-      'Payroll cost reports and period comparison',
-    ],
-    connections: [
-      { k: 'attendance', text: 'The closed timesheet supplies working days, overtime hours and paid leave for the period.' },
-      { k: 'core-hr', text: 'The contract, salary and allowances in force decide which structure applies to each person.' },
-      { k: 'insurance-tax', text: 'The closed payroll is the basis for insurance contributions and PIT withheld.' },
-      { k: 'performance', text: 'Approved KPI results can become a bonus line in the pay run.' },
-    ],
-    faq: [
-      { q: 'Can our own pay formulas be handled?', a: 'The pay structure and formulas are built from your pay policy during onboarding; the team runs them in parallel with your current method before go-live.' },
-      { q: 'What happens when the regional minimum wage changes?', a: 'Parameters carry an effective date. Each pay period uses the parameters in force for that period; past periods are not recalculated.' },
-      { q: 'Who can see payroll?', a: 'Only people with permission. Employees see only their own payslip.' },
-    ],
   },
 
   'insurance-tax': {
@@ -197,31 +72,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Leavers not de-registered', text: 'People who have left stay on the contribution list for a month or two; the company overpays and has to claim it back.' },
       { title: 'Contributions do not match payroll', text: 'The insured salary is updated by hand and drifts from the new contract; it is only noticed at reconciliation with the insurance agency.' },
       { title: 'Tax finalisation piles up in March', text: 'Dependants, monthly income and tax withheld are scattered. At finalisation time HR rebuilds the whole year from payroll files.' },
-    ],
-    process: [
-      { title: 'Capture changes', text: 'New hires, pay changes, contract suspension, maternity and terminations come from the Core HR module.' },
-      { title: 'Prepare lists', text: 'The system proposes the period’s registrations, de-registrations and adjustments; HR checks them and fills in missing data.' },
-      { title: 'Approve and submit', text: 'The owner approves the list and exports the data for submission through the company’s channel. HROnline does not submit to government agencies on its own.' },
-      { title: 'Track and finalise', text: 'Each person’s participation history, monthly tax withheld and dependants are gathered for periodic filing and the annual finalisation.' },
-    ],
-    capabilities: [
-      'Social, health and unemployment insurance history per person',
-      'Registration, de-registration and adjustment lists by period',
-      'Sickness and maternity benefit tracking',
-      'PIT records and dependants',
-      'Tax withheld taken from the closed payroll',
-      'Data for periodic filing and annual finalisation',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'Contract, salary and termination changes are the source for registrations and de-registrations.' },
-      { k: 'payroll', text: 'The employee contribution and PIT withheld are calculated in payroll; closed figures are read-only.' },
-      { k: 'requests', text: 'Approved sick and maternity leave is the basis for benefit tracking.' },
-      { k: 'analytics', text: 'Insurance cost reports by department and period.' },
-    ],
-    faq: [
-      { q: 'Does HROnline submit insurance filings itself?', a: 'No. HROnline prepares the lists and data; the company submits through its own channel and then records the outcome.' },
-      { q: 'Do contribution rates update when the law changes?', a: 'Rates and caps are parameters with an effective date; when a new regulation applies, the new parameters are added and used only from that date.' },
-      { q: 'Where are dependants managed?', a: 'In the employee’s tax record, with start and end dates for each deduction, so payroll applies it correctly each month.' },
     ],
   },
 
@@ -235,31 +85,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Interviews scheduled by phone', text: 'HR calls each person to agree a time with the panel; managers forget, candidates wait, paper scorecards go missing.' },
       { title: 'Retyping data on day one', text: 'The information was there at application, but on the first day HR retypes it into the employee record and contract.' },
     ],
-    process: [
-      { title: 'Request and post', text: 'A department head requests a role, headcount and reason; once approved, HR opens the job posting.' },
-      { title: 'Receive and screen', text: 'Applications from every channel land in one candidate list per role; HR screens and moves them through the stages.' },
-      { title: 'Interview and decide', text: 'The panel gets interview invitations and fills scorecards; the hiring decision and offer go to the authorised approver.' },
-      { title: 'Hire and report', text: 'Candidates who accept become employee records; reports cover sources, time to hire and stage conversion.' },
-    ],
-    capabilities: [
-      'Headcount requests with approval',
-      'Job postings and applications from several channels',
-      'Candidate lists by stage',
-      'Interview scheduling and scorecards',
-      'Approved offers and conversion to employee',
-      'Source, time-to-hire and conversion reports',
-    ],
-    connections: [
-      { k: 'workflow', text: 'Headcount requests and offers use the shared approval workflow.' },
-      { k: 'core-hr', text: 'A hired candidate becomes an employee record with the data given at application.' },
-      { k: 'training', text: 'New hires are assigned onboarding courses by job title.' },
-      { k: 'calendar', text: 'Interviews show on the interviewer’s calendar.' },
-    ],
-    faq: [
-      { q: 'Can jobs be posted to external job boards?', a: 'Postings can be shared to your channels; integration with specific job boards is confirmed during onboarding.' },
-      { q: 'How do hiring managers take part?', a: 'They raise requests, see candidates for their roles, receive interview invitations and fill in scorecards.' },
-      { q: 'What happens to unsuccessful candidates’ data?', a: 'It stays in the talent pool under your personal-data retention policy and can be searched for later roles.' },
-    ],
   },
 
   training: {
@@ -271,31 +96,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'No proof of who was trained', text: 'Paper attendance sheets and hand-marked tests. At an audit or a review, nobody can show who passed.' },
       { title: 'Mandatory certificates expire', text: 'Safety training and trade certificates have expiry dates; the business finds out when the inspectors arrive.' },
       { title: 'New hires learn by word of mouth', text: 'With every hiring wave, managers explain the same basics again because there is no standard onboarding course.' },
-    ],
-    process: [
-      { title: 'Plan and build courses', text: 'HR sets the annual training plan, creates online courses (video, documents) or classroom sessions, with budget by department.' },
-      { title: 'Assign and learn', text: 'Courses are assigned by job title, department or to new hires; employees learn on their phones, classroom sessions take attendance.' },
-      { title: 'Test and confirm', text: 'End-of-course tests record results; requests for unplanned training go to the manager for approval.' },
-      { title: 'Certify and report', text: 'Certificates are stored in the record with expiry reminders; completion and cost reports by department.' },
-    ],
-    capabilities: [
-      'Annual training plan and budget',
-      'Online courses and classroom sessions',
-      'Assignment by job title, department, new hires',
-      'Question bank and tests',
-      'Certificates and mandatory-certificate reminders',
-      'Completion and training cost reports',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'Job title and department decide which courses are assigned; results and certificates are stored in the record.' },
-      { k: 'performance', text: 'Competency gaps from a review become course suggestions.' },
-      { k: 'recruitment', text: 'New hires get onboarding courses as soon as their record is created.' },
-      { k: 'mobile', text: 'Employees learn and take tests on their phone.' },
-    ],
-    faq: [
-      { q: 'Can occupational safety training be tracked?', a: 'Courses, results and certificate expiry can be tracked by target group; the training content required by the Law on Occupational Safety and Health is provided by the company or its training provider.' },
-      { q: 'Can people learn on their phone?', a: 'Yes. Employees open assigned courses, follow lessons and take tests in the mobile app.' },
-      { q: 'Can we use our existing training material?', a: 'Yes. Your videos, documents and question sets become courses.' },
     ],
   },
 
@@ -309,31 +109,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Goals not linked to strategy', text: 'Individual KPIs are set in isolation; nobody can see how company and department goals cascade down.' },
       { title: 'Results that go nowhere', text: 'Scores sit in a file and never reach bonuses, raises or training, so employees see reviews as a formality.' },
     ],
-    process: [
-      { title: 'Set goals', text: 'Company goals cascade to departments and individuals; each KPI has a weight, a target and a measure.' },
-      { title: 'Update results', text: 'Results are updated during the period, by hand or from other modules; manager and employee check in regularly.' },
-      { title: 'Review and calibrate', text: 'Employees self-assess, line managers score and comment, a senior manager or panel calibrates and approves.' },
-      { title: 'Use the results', text: 'Approved results inform bonuses, pay rises and development plans; rating distribution by department is reported.' },
-    ],
-    capabilities: [
-      'KPI library and goals by period',
-      'Goals cascaded from company to department and individual',
-      'In-period result updates',
-      'Self-review, manager review, calibration',
-      'Approval and publication of results',
-      'Rating reports and review history',
-    ],
-    connections: [
-      { k: 'tasks', text: 'Completion of assigned work is one data source for in-period results.' },
-      { k: 'payroll', text: 'Approved results become a performance bonus in the pay run.' },
-      { k: 'training', text: 'Competencies to improve become suggested courses for each person.' },
-      { k: 'analytics', text: 'Rating distribution and performance trends for leadership.' },
-    ],
-    faq: [
-      { q: 'Can we keep our current KPI set?', a: 'Yes. Your KPIs, weights and scales are loaded during onboarding; HROnline does not impose a fixed framework.' },
-      { q: 'Is the review cycle yearly or quarterly?', a: 'You choose: monthly, quarterly, half-yearly or yearly, and several cycles can run in parallel for different groups.' },
-      { q: 'Can employees see other people’s results?', a: 'No. Employees see their own; managers see the people they manage.' },
-    ],
   },
 
   rewards: {
@@ -345,31 +120,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Rewards saved for year end', text: 'Good work in March is mentioned in December, when the person has forgotten – or left.' },
       { title: 'No idea how much was spent', text: 'Each department rewards in its own way with no shared budget; finance adds it up at year end.' },
       { title: 'Reward lists retyped into payroll', text: 'Reward decisions sit in one place and payroll in another; finance retypes them and people get missed.' },
-    ],
-    process: [
-      { title: 'Recognise or propose', text: 'Employees send recognition to colleagues; managers propose a reward with reason, type and amount.' },
-      { title: 'Check the budget', text: 'The proposal is checked against the remaining reward budget for the department or programme.' },
-      { title: 'Approve', text: 'The proposal goes to the authorised approver; the reward decision is stored in the employee record.' },
-      { title: 'Pay and report', text: 'Approved cash rewards move into the pay run; reward reports by department and programme.' },
-    ],
-    capabilities: [
-      'Peer recognition on the company feed',
-      'Reward proposals with approval',
-      'Reward budgets by department or programme',
-      'Rewards stored in the employee record',
-      'Approved cash rewards moved into payroll',
-      'Reward reports by period',
-    ],
-    connections: [
-      { k: 'comms', text: 'Recognition and awards appear on the internal feed.' },
-      { k: 'payroll', text: 'Approved cash rewards enter the pay run as income, taxed as required.' },
-      { k: 'performance', text: 'Review results are a basis for periodic rewards.' },
-      { k: 'core-hr', text: 'Reward decisions are kept in the employment history.' },
-    ],
-    faq: [
-      { q: 'Are rewards paid through payroll automatically?', a: 'Approved cash rewards are added to the chosen pay period; calculation and close still follow the payroll approval process.' },
-      { q: 'Can we limit who may propose rewards?', a: 'Yes. Who can propose, the amounts and the approval levels follow your reward policy.' },
-      { q: 'Is peer recognition mandatory?', a: 'No. You decide whether to turn it on and who can send recognition.' },
     ],
   },
 
@@ -383,31 +133,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Workflows tied to people', text: 'Workflows name specific people; when a manager leaves, requests pile up and must be rerouted by hand.' },
       { title: 'No approval trail', text: 'Approvals happen by chat or word of mouth; in a dispute nobody can prove who agreed, or when.' },
     ],
-    process: [
-      { title: 'Design the workflow', text: 'An administrator defines the steps, approvers by role (line manager, head of department, HR, director) and branching conditions.' },
-      { title: 'A request is sent', text: 'When an employee submits, the system resolves each step’s approver from the record and the request’s values.' },
-      { title: 'Step-by-step approval', text: 'Approvers are notified and approve or return with a reason, on computer or phone; when away, they delegate.' },
-      { title: 'Outcome and log', text: 'An approved request updates its source module; each step logs who, when and the comment; overdue requests are reported.' },
-    ],
-    capabilities: [
-      'Multi-step workflows, sequential or parallel',
-      'Approvers by role, job title, department',
-      'Branching on request data',
-      'Delegation and substitute approvers',
-      'Reminders for overdue requests',
-      'Log of every approval step',
-    ],
-    connections: [
-      { k: 'requests', text: 'Each request type is linked to an approval workflow.' },
-      { k: 'core-hr', text: 'The org chart and line manager in the record decide who approves.' },
-      { k: 'payroll', text: 'Payroll is approved before it is closed.' },
-      { k: 'mobile', text: 'Approvers review and act on requests from their phone.' },
-    ],
-    faq: [
-      { q: 'Can a workflow be conditional, e.g. leave over 3 days needs a director?', a: 'Yes. A step can appear only when the request meets a condition, such as days of leave, overtime hours or department.' },
-      { q: 'What if an approver is on leave?', a: 'They delegate to someone else for the period, or the workflow routes to the substitute you configured.' },
-      { q: 'Can we see who a request is waiting for?', a: 'Yes. The requester and HR see the current step, who it is waiting for and for how long.' },
-    ],
   },
 
   documents: {
@@ -419,31 +144,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Three copies of a policy, which one is current?', text: 'Pay policies and work rules are emailed several times; employees open an old version and apply it.' },
       { title: 'Sensitive files open to everyone', text: 'Shared drives have unclear permissions; contracts and disciplinary decisions sit next to general documents.' },
       { title: 'No proof of communication', text: 'In a dispute the company cannot show employees were told about the work rules or a new policy.' },
-    ],
-    process: [
-      { title: 'Draft and upload', text: 'The owner uploads the document to a folder, tagging its type and the departments it applies to.' },
-      { title: 'Permissions and versions', text: 'Access inherits from the folder; each update creates a new version and old versions remain searchable.' },
-      { title: 'Approve for publication', text: 'Documents to be published go through approval before employees see them.' },
-      { title: 'Publish and confirm', text: 'Employees are notified, read and confirm; HR sees who has and has not read it.' },
-    ],
-    capabilities: [
-      'Permissioned document folders',
-      'Versions and change history',
-      'Approval before publication',
-      'Read confirmation for mandatory documents',
-      'Search by name and content',
-      'Forms for employees to download',
-    ],
-    connections: [
-      { k: 'workflow', text: 'Published documents go through the shared approval workflow.' },
-      { k: 'comms', text: 'New documents are announced on the feed with a read-confirmation request.' },
-      { k: 'esign', text: 'Documents that need signatures move to e-signature.' },
-      { k: 'core-hr', text: 'Each employee’s documents are attached to their record.' },
-    ],
-    faq: [
-      { q: 'Is there a storage limit?', a: 'Storage depends on the plan and deployment (cloud or on-premise) and is confirmed in the quote.' },
-      { q: 'Can leavers still see documents?', a: 'No. When the account is locked, all document access ends with it.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -457,30 +157,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Where is the contract?', text: 'The paper copy is on someone’s desk; HR calls around to find it.' },
       { title: 'Signed copies go missing', text: 'Originals are in a filing cabinet; finding one for a check takes half a day.' },
     ],
-    process: [
-      { title: 'Create the document', text: 'Contracts, annexes and decisions are generated from templates and record data, or an existing file is uploaded.' },
-      { title: 'Set up signers', text: 'Choose signers, signing order, signature positions and a deadline.' },
-      { title: 'Sign', text: 'Signers are notified, review and sign; reminders go out near the deadline and a signer can decline with a reason.' },
-      { title: 'Store and find', text: 'The signed copy and its log (who signed, when) are saved to the employee record and the document library.' },
-    ],
-    capabilities: [
-      'Multi-signer, ordered signing',
-      'Signature placement on the document',
-      'Reminders and deadlines',
-      'Mobile signing for employees',
-      'Signed copy and signing log stored',
-      'Status of documents out for signature',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'Contracts and decisions are generated from the record, and the signed copy returns to it.' },
-      { k: 'documents', text: 'Signed documents are kept in the permissioned library.' },
-      { k: 'workflow', text: 'A document may need internal approval before it goes out for signature.' },
-    ],
-    faq: [
-      { q: 'Is an electronically signed labour contract valid?', a: 'Article 14 of the 2019 Labour Code allows labour contracts to be concluded electronically as data messages under the law on electronic transactions. Which signature type to use for each document is the company’s decision with its legal advisers.' },
-      { q: 'Which digital-signature provider is supported?', a: 'Connection to the digital-signature provider you already use is confirmed during onboarding.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
-    ],
   },
 
   assets: {
@@ -492,30 +168,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'People leave, equipment does not come back', text: 'Laptops, SIM cards and uniforms are not recovered because nobody has a full list of what was issued.' },
       { title: 'Handover without confirmation', text: 'Equipment is handed over verbally; when it breaks or goes missing, responsibility is unclear.' },
       { title: 'Stock-takes take a week', text: 'Walking every office with an outdated spreadsheet.' },
-    ],
-    process: [
-      { title: 'Register assets', text: 'Assets are entered by type, code, location, value and condition.' },
-      { title: 'Request and issue', text: 'An employee or manager requests an item; the owner issues it and creates a handover record.' },
-      { title: 'Confirm', text: 'The recipient confirms in the system; requests above the allowance go through approval.' },
-      { title: 'Recover and count', text: 'On transfer or exit, a recovery list is created; periodic stock-takes and asset reports by department.' },
-    ],
-    capabilities: [
-      'Asset and equipment register',
-      'Issue with a handover record',
-      'Recipient confirmation in the system',
-      'Recovery on transfer or exit',
-      'Periodic stock-takes',
-      'Asset reports by person and department',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'A termination decision in the record creates the list of items to recover.' },
-      { k: 'workflow', text: 'Requests above the allowance go through the approval workflow.' },
-      { k: 'requests', text: 'Employees request equipment or report damage as a request type.' },
-    ],
-    faq: [
-      { q: 'Can uniforms and protective equipment be tracked?', a: 'Yes. Anything issued to employees can be registered and tracked as an issued asset.' },
-      { q: 'Does it calculate depreciation?', a: 'The module focuses on issue and recovery; depreciation accounting stays in your accounting software.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -529,31 +181,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'No view of who is overloaded', text: 'Strong performers keep getting more while others wait; managers lack a picture of workload.' },
       { title: 'Leavers take open work with them', text: 'When someone leaves, nobody knows what they were holding.' },
     ],
-    process: [
-      { title: 'Create and assign', text: 'A manager creates a task or project with owner, collaborators, due date and priority.' },
-      { title: 'Work and update', text: 'The owner updates progress, discusses and attaches results on the task itself.' },
-      { title: 'Accept', text: 'The assigner confirms completion or sends it back with comments.' },
-      { title: 'Report and hand over', text: 'Overdue and workload reports by person; a leaver’s tasks are reassigned.' },
-    ],
-    capabilities: [
-      'Tasks with owner, collaborators and due date',
-      'Projects with phases and milestones',
-      'Status board and due-date lists',
-      'Reminders and overdue tracking',
-      'Handover on transfer or exit',
-      'Workload reports by person',
-    ],
-    connections: [
-      { k: 'work-reports', text: 'Completed tasks are suggested into daily and weekly reports.' },
-      { k: 'performance', text: 'On-time completion is one data source for reviews.' },
-      { k: 'core-hr', text: 'A termination decision creates a list of tasks to hand over.' },
-      { k: 'requests', text: 'Approved leave helps managers avoid assigning work while someone is away.' },
-    ],
-    faq: [
-      { q: 'Does it replace a dedicated project tool?', a: 'The module focuses on internal assignment and follow-up linked to HR data. For complex engineering projects you may keep a specialised tool.' },
-      { q: 'Can employees see others’ tasks?', a: 'Employees see tasks they take part in; managers see tasks within their scope.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
-    ],
   },
 
   'work-reports': {
@@ -565,30 +192,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Email reports nobody reads in full', text: 'Each person uses a different format; managers get dozens of emails a week and miss important blockers.' },
       { title: 'Retyping what was done', text: 'Employees spend time recalling and retyping work already recorded elsewhere.' },
       { title: 'No roll-up', text: 'To see what the team is stuck on, a manager reads every report.' },
-    ],
-    process: [
-      { title: 'Choose a template', text: 'The company defines daily / weekly templates per department.' },
-      { title: 'Fill in', text: 'Employees enter what they did (suggested from completed tasks), next steps and blockers.' },
-      { title: 'Manager comments', text: 'The manager reads, comments and rates; commented reports are locked.' },
-      { title: 'Roll up', text: 'Department roll-ups and a list of who has not submitted.' },
-    ],
-    capabilities: [
-      'Daily and weekly templates by department',
-      'Suggestions from completed tasks',
-      'Manager comments and ratings',
-      'Reminders for missing reports',
-      'Department roll-ups',
-      'Report history per person',
-    ],
-    connections: [
-      { k: 'tasks', text: 'Tasks completed in the day or week are pulled into the report.' },
-      { k: 'performance', text: 'Manager comments are material for the review cycle.' },
-      { k: 'mobile', text: 'Field staff submit reports on their phone.' },
-    ],
-    faq: [
-      { q: 'Can each department have its own template?', a: 'Yes. Templates are defined per department or work group.' },
-      { q: 'Are reports used in reviews?', a: 'Your choice. Manager comments can be revisited during the review cycle.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -602,30 +205,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Leavers still in the group', text: 'Nobody remembers to remove leavers from groups, so information keeps reaching them.' },
       { title: 'Discussion detached from work', text: 'A request or task is discussed in chat, but opening the item shows no history of the conversation.' },
     ],
-    process: [
-      { title: 'Create groups', text: 'Groups are created by department, project or need; members come from the org structure.' },
-      { title: 'Talk', text: 'Message, share files and discuss right on the related request or task.' },
-      { title: 'Govern', text: 'Administrators set retention and who can create groups; accessing content requires permission and is logged.' },
-      { title: 'Leave groups', text: 'On transfer or exit, membership updates from the record.' },
-    ],
-    capabilities: [
-      'One-to-one and group chat',
-      'Groups by department and project',
-      'Discussion attached to requests and tasks',
-      'File sharing inside the system',
-      'Governance and retention policies',
-      'Access removed on exit',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'Group membership follows department and employment status in the record.' },
-      { k: 'tasks', text: 'Discussion about a task lives on the task.' },
-      { k: 'mobile', text: 'Messages and notifications on the phone.' },
-    ],
-    faq: [
-      { q: 'Does it fully replace our chat app?', a: 'The module is for internal work conversations linked to HR data; you decide how widely to use it.' },
-      { q: 'Who can read conversations?', a: 'Only members of the conversation. Access for internal investigations needs a separate permission and is logged.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
-    ],
   },
 
   comms: {
@@ -637,30 +216,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Factory and store staff miss the news', text: 'Email reaches only office staff; shift and field workers hear by word of mouth.' },
       { title: 'No idea who has read it', text: 'A policy change is announced but there is no way to know who has read it.' },
       { title: 'Paper surveys', text: 'Satisfaction surveys on paper take weeks to tally and people hesitate to answer honestly.' },
-    ],
-    process: [
-      { title: 'Write the post', text: 'HR or communications drafts a post and targets it by department, location or job title.' },
-      { title: 'Approve', text: 'Posts that need approval go to the owner before publishing.' },
-      { title: 'Publish and confirm', text: 'Employees are notified on their phone; mandatory notices require read confirmation and are re-sent.' },
-      { title: 'Measure', text: 'Read, confirmation and survey response rates by department.' },
-    ],
-    capabilities: [
-      'Company and group feeds',
-      'Notices requiring read confirmation',
-      'Employee surveys, optionally anonymous',
-      'Events and registration',
-      'Recognition, birthdays and anniversaries',
-      'Engagement reports',
-    ],
-    connections: [
-      { k: 'rewards', text: 'Recognition and awards appear on the feed.' },
-      { k: 'documents', text: 'New policies are published with a read-confirmation request.' },
-      { k: 'mobile', text: 'People without a computer get news and answer surveys on their phone.' },
-    ],
-    faq: [
-      { q: 'Are anonymous surveys really anonymous?', a: 'For anonymous surveys, results are shown only in aggregate, with a minimum group size so respondents cannot be inferred.' },
-      { q: 'Can we post to a single branch?', a: 'Yes. Audiences are chosen by legal entity, branch, department or job title.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
     ],
   },
 
@@ -674,31 +229,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Double-booked rooms', text: 'Rooms are booked in a notebook or a chat group and two teams turn up together.' },
       { title: 'Calendars everywhere', text: 'Rosters in one file, leave in another, training in email.' },
     ],
-    process: [
-      { title: 'Bring calendars together', text: 'Shifts, approved leave, interviews and classes appear on the calendar.' },
-      { title: 'Create events', text: 'Users create meetings, invite attendees and pick a room or resource.' },
-      { title: 'Check clashes and approve', text: 'The system checks room and people clashes; resources needing approval (vehicles, halls) go to their owner.' },
-      { title: 'Remind and report', text: 'Attendees get reminders; room and resource usage is reported.' },
-    ],
-    capabilities: [
-      'Personal and team calendars',
-      'Layers for shifts, leave, interviews, training',
-      'Meeting-room booking with clash checks',
-      'Shared resources with approval',
-      'Invitations and reminders',
-      'Room usage reports',
-    ],
-    connections: [
-      { k: 'shifts', text: 'Published shifts appear on the calendar.' },
-      { k: 'requests', text: 'Approved leave appears on the team calendar.' },
-      { k: 'recruitment', text: 'Interviews appear on interviewers’ calendars.' },
-      { k: 'training', text: 'Classroom sessions appear on learners’ calendars.' },
-    ],
-    faq: [
-      { q: 'Does it sync with Google or Outlook calendars?', a: 'Sync with external calendars is confirmed for your environment during onboarding.' },
-      { q: 'Who can see other people’s leave?', a: 'By permission: usually managers and team members, without the reason for leave.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
-    ],
   },
 
   analytics: {
@@ -710,31 +240,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Leadership asks, HR “builds a report”', text: 'Headcount movement, payroll cost, turnover – each question is a manual roll-up that takes days.' },
       { title: 'Every report, a different number', text: 'Reports come from different files closed at different times, so HR and finance headcounts disagree.' },
       { title: 'Sending a report leaks data', text: 'Roll-up files with individual salaries are emailed to several levels.' },
-    ],
-    process: [
-      { title: 'Data from every module', text: 'Records, attendance, payroll, recruitment, training and reviews share one database.' },
-      { title: 'Aggregate by period', text: 'Reports use closed periods, with comparison to the previous period and the same period last year.' },
-      { title: 'Scope by permission', text: 'Each person sees only their scope: company, branch or department; sensitive data such as pay has its own permission.' },
-      { title: 'Share and follow up', text: 'Leadership dashboards, exports when needed, scheduled delivery to the right people.' },
-    ],
-    capabilities: [
-      'HR dashboard for leadership',
-      'Headcount, turnover and workforce structure reports',
-      'Payroll and insurance cost reports',
-      'Attendance, overtime and leave reports',
-      'Comparison by period, department and branch',
-      'Permission-scoped viewing and export',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'Headcount, structure and movement come from the records.' },
-      { k: 'payroll', text: 'Payroll cost comes from the closed payroll.' },
-      { k: 'attendance', text: 'Lateness, absence and overtime come from the timesheet.' },
-      { k: 'recruitment', text: 'Time to hire and sources come from recruitment data.' },
-    ],
-    faq: [
-      { q: 'Can we build our own reports?', a: 'Standard reports are included; custom reports are built during onboarding or with the in-system report tool, according to permissions.' },
-      { q: 'Are the numbers real-time?', a: 'HR data updates immediately; payroll and attendance figures follow closed periods so reports stay stable.' },
-      { q: 'Can we export to Excel?', a: 'Yes, subject to the user’s export permission; exports are logged.' },
     ],
   },
 
@@ -748,30 +253,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Scattered forms, scattered data', text: 'Outside forms do not know who manages whom, are not linked to records and are approved by email.' },
       { title: 'Reminders kept in someone’s head', text: 'Birthdays, end of probation, expiring documents – HR sets reminders on a personal phone.' },
     ],
-    process: [
-      { title: 'Build the form', text: 'HR drags in the fields needed and picks fields pre-filled from the employee record.' },
-      { title: 'Attach a workflow', text: 'Choose the approval workflow and any branching conditions.' },
-      { title: 'Test and activate', text: 'Pilot with one group; a permitted user activates it company-wide.' },
-      { title: 'Track and automate', text: 'Form data is reportable; reminder rules run on events such as end of probation or contract expiry.' },
-    ],
-    capabilities: [
-      'Drag-and-drop form builder',
-      'Fields pre-filled from the employee record',
-      'Approval workflow attached to forms',
-      'Reminder rules on HR events',
-      'Permission-controlled activation',
-      'Reports on form data',
-    ],
-    connections: [
-      { k: 'workflow', text: 'Custom forms use the shared approval workflows.' },
-      { k: 'core-hr', text: 'Fields and reminder events come from the employee record.' },
-      { k: 'analytics', text: 'Form data feeds reports.' },
-    ],
-    faq: [
-      { q: 'Can non-developers use it?', a: 'Yes. It is built for HR and business administrators; the onboarding team covers it in training.' },
-      { q: 'Do custom forms work on the phone?', a: 'Activated forms appear to employees in the mobile app according to permissions.' },
-      { q: 'Is this module in every plan?', a: 'The module is available in HROnline. See the Pricing page for the plans that include it; a consultant will suggest the right plan for your size and way of working.' },
-    ],
   },
 
   mobile: {
@@ -784,31 +265,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Managers on site cannot approve', text: 'Requests wait until the manager is back at a computer.' },
       { title: 'People without computers are left out', text: 'Factory workers, store staff and drivers do not use email, so they miss digital processes.' },
     ],
-    process: [
-      { title: 'Sign in', text: 'Employees sign in with their company account; features appear according to role.' },
-      { title: 'Self-service', text: 'Clock in, send requests, view timesheet, payslip and roster, take assigned courses.' },
-      { title: 'Approve on the phone', text: 'Managers are notified, see the details and approve or return requests on their phone.' },
-      { title: 'Notifications', text: 'Employees are notified when a request is approved, a new payslip is out or the company posts a notice.' },
-    ],
-    capabilities: [
-      'Clock-in with location and photo',
-      'Send and track requests',
-      'Approvals for managers',
-      'Personal timesheet and payslip',
-      'Roster and shift reminders',
-      'Company notices and online learning',
-    ],
-    connections: [
-      { k: 'attendance', text: 'Phone punches go straight into attendance data.' },
-      { k: 'requests', text: 'Requests from the phone use the same approval workflow as on desktop.' },
-      { k: 'payroll', text: 'Approved payslips appear for each person in the app.' },
-      { k: 'comms', text: 'Company notices reach people who never use a computer.' },
-    ],
-    faq: [
-      { q: 'Is the app on iOS and Android?', a: 'Yes. Employees install it from the app store and sign in with the account the company provides.' },
-      { q: 'Is it safe on personal phones?', a: 'Data is shown according to each person’s permissions; when someone leaves, the account is locked and access ends.' },
-      { q: 'Does clocking in need a connection?', a: 'Yes. Clock-in needs a connection so the server records the time and location.' },
-    ],
   },
 
   ai: {
@@ -820,31 +276,6 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
       { title: 'Manual checks take days', text: 'Before payroll, HR scans every line for missing attendance, wrong allowances, new hires without contracts. It repeats monthly and still misses things.' },
       { title: 'Due dates slip through', text: 'Contracts, probation, documents and training certificates expire throughout the year; nobody has time to watch them all.' },
       { title: 'Fear of AI acting on its own', text: 'Companies want AI but will not accept a system that changes pay or contracts by itself.' },
-    ],
-    process: [
-      { title: 'Read data within scope', text: 'An agent reads the data of the module it serves, under the permissions granted, on a schedule or when asked.' },
-      { title: 'Analyse and detect', text: 'The agent finds missing data, unusual values and items coming due, and explains why in plain language.' },
-      { title: 'A person approves', text: 'The result is a proposal waiting for approval. The owner reviews, edits, accepts or dismisses it; nothing runs on its own.' },
-      { title: 'Log and report', text: 'Every run, proposal and human decision is logged for later review.' },
-    ],
-    capabilities: [
-      'AI Agents attached to each business module',
-      'Checks for missing and unusual data',
-      'Reminders for items coming due',
-      'Proposals waiting for human approval',
-      'Permission control over what agents read',
-      'Log of every run and decision',
-    ],
-    connections: [
-      { k: 'core-hr', text: 'Records and contract agents review missing data and expiring contracts.' },
-      { k: 'attendance', text: 'The attendance agent finds missing days and unapproved requests before close.' },
-      { k: 'payroll', text: 'The payroll agent flags unusual changes before payroll is approved.' },
-      { k: 'analytics', text: 'Workforce summaries for leadership, within their viewing permissions.' },
-    ],
-    faq: [
-      { q: 'Does AI change data by itself?', a: 'No. Agents only create proposals; every change is accepted and made by an authorised person.' },
-      { q: 'Is our HR data used to train AI?', a: 'How data is handled with the AI model provider is stated in the contract and configured to your requirements; you can switch AI off.' },
-      { q: 'Which agents are available for my company?', a: 'The agent scope and when each is switched on are confirmed by plan and onboarding schedule during consultation.' },
     ],
   },
 };
