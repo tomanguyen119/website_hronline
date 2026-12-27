@@ -1,10 +1,22 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
-import { AlertTriangle, Download, LogOut, RefreshCw, Search } from 'lucide-react';
+import { AlertTriangle, Download, LogOut, RefreshCw, Search, Send } from 'lucide-react';
 import { LogoMark } from '../components/Logo';
-import { api, ApiError, CERT_BANDS, CERT_EXAMS, type CertificateRow, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
+import { api, ApiError, CERT_BANDS, CERT_EXAMS, type CertificateRow, CRM_SOURCES, CRM_STATUSES, type CrmConfig, type CrmOutboxRow, type CrmPing, type CrmStatus, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
 
 const prioCls: Record<string, string> = { HIGH: 'bg-red-50 text-red-800 ring-red-200', MEDIUM: 'bg-amber-50 text-amber-800 ring-amber-200', LOW: 'bg-slate-50 text-slate-600 ring-slate-200' };
 const PriorityBadge = ({ score }: { score?: number }) => { const p = priorityOf(score); return <span title={`Điểm ${score ?? 0}/100`} className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${prioCls[p]}`}>{PRIORITIES.find(x => x[0] === p)?.[1]} · {score ?? 0}</span>; };
+
+const crmCls: Record<CrmStatus, string> = { SENT: 'bg-emerald-50 text-emerald-800 ring-emerald-200', PENDING: 'bg-amber-50 text-amber-800 ring-amber-200', FAILED: 'bg-red-50 text-red-800 ring-red-200', SKIPPED: 'bg-slate-50 text-slate-600 ring-slate-200' };
+/** CRM sync status of a lead: Đã gửi CRM / Đang chờ / Lỗi (+ error on hover and, with `showError`, inline). */
+const CrmBadge = ({ status, error, showError }: { status?: CrmStatus | null; error?: string | null; showError?: boolean }) => {
+  if (!status) return null;
+  return (
+    <span className="inline-flex flex-col items-start gap-0.5" data-testid="crm-badge">
+      <span title={error ?? undefined} className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${crmCls[status]}`}>{CRM_STATUSES.find(x => x[0] === status)?.[1] ?? status}</span>
+      {showError && status !== 'SENT' && error && <span className="max-w-[260px] break-words text-[11px] text-red-700">{error}</span>}
+    </span>
+  );
+};
 
 const fmt = (d?: string | null) => (d ? new Date(d.endsWith('Z') ? d : d + 'Z').toLocaleString('vi-VN') : '');
 const input = 'rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20';
@@ -97,6 +109,12 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
         </ol>
       </div>
       {d.emails.length > 0 && <p className="text-xs text-ink-muted">Email: {d.emails.map(e => `${e.kind} ${e.status}`).join(' · ')}</p>}
+      {d.crm && d.crm.length > 0 && (
+        <div className="text-xs text-ink-muted" data-testid="lead-crm">
+          <span className="font-semibold text-ink">Đồng bộ CRM: </span>
+          {d.crm.map(x => <span key={x.id} className="mr-2 inline-flex items-center gap-1"><CrmBadge status={x.status} error={x.lastError} /> {x.endpoint} · {x.externalRef}{x.crmLeadCode ? ` · ${x.crmLeadCode}` : ''}{x.status === 'PENDING' && x.attempts > 0 ? ` · ${x.attempts} lần thử` : ''}{x.status !== 'SENT' && x.lastError ? ` · ${x.lastError}` : ''}</span>)}
+        </div>
+      )}
     </div>
   );
 }
@@ -109,7 +127,7 @@ export function AdminApp() {
   const [data, setData] = useState<{ total: number; pageSize: number; items: LeadRow[]; counts: { status: string; count: number }[]; overdue: number } | null>(null);
   const [users, setUsers] = useState<{ id: number; name: string }[]>([]);
   const [sel, setSel] = useState<number | null>(null);
-  const [tab, setTab] = useState<'leads' | 'partners' | 'certificates'>('leads');
+  const [tab, setTab] = useState<'leads' | 'partners' | 'certificates' | 'crm'>('leads');
 
   useEffect(() => { api<Me>('/api/admin/auth/me').then(setMe).catch(() => setMe(null)); }, []);
   const load = useCallback(() => {
@@ -139,11 +157,11 @@ export function AdminApp() {
         <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 bg-brand-gradient-vivid" />
         <div className="flex items-center gap-4"><span className="flex items-center gap-2"><LogoMark className="h-7 w-7" inverted /><span className="font-display font-bold tracking-tight">Quản lý lead</span></span>
           <nav aria-label="Khu vực quản lý" className="flex gap-1 text-sm">
-            {([['leads', 'Lead'], ['partners', 'Đối tác'], ['certificates', 'Chứng nhận']] as const).map(([k, l]) => <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)} data-testid={`tab-${k}`} className={`rounded-lg px-3 py-1.5 font-semibold ${tab === k ? 'bg-white text-navy' : 'text-white ring-1 ring-white/25 hover:bg-white/10'}`}>{l}</button>)}
+            {([['leads', 'Lead'], ['partners', 'Đối tác'], ['certificates', 'Chứng nhận'], ...(me.role === 'ADMIN' ? [['crm', 'Đồng bộ CRM']] as const : [])] as const).map(([k, l]) => <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)} data-testid={`tab-${k}`} className={`rounded-lg px-3 py-1.5 font-semibold ${tab === k ? 'bg-white text-navy' : 'text-white ring-1 ring-white/25 hover:bg-white/10'}`}>{l}</button>)}
           </nav></div>
         <div className="flex items-center gap-3 text-sm"><span className="text-slate-300">{me.name}</span><button onClick={logout} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 font-semibold text-white ring-1 ring-white/25 hover:bg-white/10"><LogOut className="h-4 w-4" />Đăng xuất</button></div>
       </header>
-      {tab === 'certificates' ? <CertificatesAdmin me={me} onUnauthorized={() => setMe(null)} /> : tab === 'partners' ? <PartnersAdmin onUnauthorized={() => setMe(null)} /> : (
+      {tab === 'crm' && me.role === 'ADMIN' ? <CrmAdmin onUnauthorized={() => setMe(null)} /> : tab === 'certificates' ? <CertificatesAdmin me={me} onUnauthorized={() => setMe(null)} /> : tab === 'partners' ? <PartnersAdmin onUnauthorized={() => setMe(null)} /> : (
       <div className="grid lg:grid-cols-[1fr_480px]">
         <section className="p-6">
           <div className="flex flex-wrap gap-2">
@@ -167,7 +185,7 @@ export function AdminApp() {
           </form>
           <div className="mt-4 overflow-x-auto rounded-xl bg-white shadow-card ring-1 ring-slate-200">
             <table className="w-full text-left text-sm">
-              <thead className="bg-brand-50 font-display text-xs uppercase tracking-wide text-brand-800"><tr><th className="px-3 py-2">Mã</th><th className="px-3 py-2">Khách hàng</th><th className="px-3 py-2">Yêu cầu / phân hệ</th><th className="px-3 py-2">Ưu tiên</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Phụ trách</th><th className="px-3 py-2">Ngày</th></tr></thead>
+              <thead className="bg-brand-50 font-display text-xs uppercase tracking-wide text-brand-800"><tr><th className="px-3 py-2">Mã</th><th className="px-3 py-2">Khách hàng</th><th className="px-3 py-2">Yêu cầu / phân hệ</th><th className="px-3 py-2">Ưu tiên</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Phụ trách</th><th className="px-3 py-2">CRM</th><th className="px-3 py-2">Ngày</th></tr></thead>
               <tbody>
                 {data?.items.map(l => (
                   <tr key={l.id} onClick={() => setSel(l.id)} className={`cursor-pointer border-t border-slate-100 hover:bg-brand-50 ${sel === l.id ? 'bg-brand-50' : ''}`}>
@@ -177,10 +195,11 @@ export function AdminApp() {
                     <td className="px-3 py-2"><PriorityBadge score={l.score} /></td>
                     <td className="px-3 py-2">{statusLabel(l.status)}{l.overdue && <span className="mt-0.5 flex items-center gap-1 text-[11px] font-semibold text-red-700" data-testid="overdue-flag"><AlertTriangle className="h-3 w-3" aria-hidden="true" />Quá 24h</span>}</td>
                     <td className="px-3 py-2 text-xs">{l.assignedToName ?? '—'}</td>
+                    <td className="px-3 py-2"><CrmBadge status={l.crmStatus} error={l.crmError} showError /></td>
                     <td className="px-3 py-2 text-xs">{fmt(l.createdAt)}</td>
                   </tr>
                 ))}
-                {data && data.items.length === 0 && <tr><td colSpan={7} className="px-3 py-8 text-center text-ink-muted">Không có lead.</td></tr>}
+                {data && data.items.length === 0 && <tr><td colSpan={8} className="px-3 py-8 text-center text-ink-muted">Không có lead.</td></tr>}
               </tbody>
             </table>
           </div>
@@ -366,5 +385,81 @@ function CertificatesAdmin({ me, onUnauthorized }: { me: Me; onUnauthorized: () 
         )}
       </aside>
     </div>
+  );
+}
+
+/** "Đồng bộ CRM" tab (ADMIN): xFlow CRM outbox with filters, retry of failed items and a connection check. */
+function CrmAdmin({ onUnauthorized }: { onUnauthorized: () => void }) {
+  const [status, setStatus] = useState(''); const [source, setSource] = useState(''); const [q, setQ] = useState(''); const [page, setPage] = useState(1);
+  const [data, setData] = useState<{ total: number; pageSize: number; items: CrmOutboxRow[]; counts: { status: string; count: number }[]; config: CrmConfig } | null>(null);
+  const [msg, setMsg] = useState(''); const [ping, setPing] = useState<CrmPing | null>(null); const [pinging, setPinging] = useState(false);
+  const load = useCallback(() => {
+    const p = new URLSearchParams({ page: String(page), pageSize: '25' });
+    if (status) p.set('status', status); if (source) p.set('source', source); if (q.trim()) p.set('q', q.trim());
+    api<typeof data>(`/api/admin/crm/outbox?${p}`).then(setData).catch(e => { if (e instanceof ApiError && e.status === 401) onUnauthorized(); else setMsg('Không tải được hàng đợi CRM.'); });
+  }, [status, source, q, page, onUnauthorized]);
+  useEffect(() => { load(); }, [load]);
+  const count = (s: string) => data?.counts.find(c => c.status === s)?.count ?? 0;
+  const retry = async (id: number) => {
+    setMsg('');
+    try { await api(`/api/admin/crm/outbox/${id}/retry`, { method: 'POST' }); setMsg(`Đã đưa mục #${id} vào hàng chờ gửi lại.`); load(); }
+    catch (e) { setMsg(e instanceof ApiError && e.status === 409 ? 'Chỉ gửi lại được mục đang lỗi.' : 'Không gửi lại được.'); }
+  };
+  const doPing = async () => {
+    setPinging(true); setPing(null);
+    try { setPing(await api<CrmPing>('/api/admin/crm/ping', { method: 'POST' })); } catch { setPing({ ok: false, enabled: false, configured: false, error: 'Không gọi được API.' }); }
+    finally { setPinging(false); }
+  };
+  const cfg = data?.config;
+  return (
+    <section className="p-6" data-testid="crm-admin">
+      <div className="flex flex-wrap items-center gap-3 rounded-xl bg-white p-4 text-sm shadow-card ring-1 ring-slate-200">
+        <span className="font-semibold">Kết nối CRM:</span>
+        {cfg && (cfg.active
+          ? <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[12px] font-semibold text-emerald-800 ring-1 ring-emerald-200">Đang bật · {cfg.host}</span>
+          : <span className="rounded-full bg-amber-50 px-2 py-0.5 text-[12px] font-semibold text-amber-800 ring-1 ring-amber-200">{cfg.reason === 'disabled' ? 'Đang tắt (XFLOW_CRM_ENABLED)' : 'Chưa cấu hình key'} – lead vẫn lưu và chờ gửi</span>)}
+        <button type="button" onClick={doPing} disabled={pinging} className={`${btn} ml-auto`} data-testid="crm-ping"><Send className="h-4 w-4" aria-hidden="true" />{pinging ? 'Đang kiểm tra…' : 'Ping CRM'}</button>
+        {ping && <p role="status" className={`w-full text-[13px] ${ping.ok ? 'text-emerald-800' : 'text-red-700'}`}>
+          {ping.ok ? `Kết nối tốt (HTTP ${ping.httpStatus}, ${ping.latencyMs} ms${ping.response?.application ? ` · ứng dụng ${String(ping.response.application)}` : ''}).` : `Lỗi: ${ping.error ?? `HTTP ${ping.httpStatus}`}`}
+        </p>}
+      </div>
+      <div className="mt-4 flex flex-wrap gap-2">
+        <button onClick={() => { setStatus(''); setPage(1); }} className={chip(status === '')}>Tất cả</button>
+        {CRM_STATUSES.map(([v, l]) => <button key={v} onClick={() => { setStatus(v); setPage(1); }} className={chip(status === v)}>{l} ({count(v)})</button>)}
+      </div>
+      <form className="mt-4 flex flex-wrap items-center gap-2 text-sm" onSubmit={e => { e.preventDefault(); setPage(1); load(); }}>
+        <select value={source} onChange={e => { setSource(e.target.value); setPage(1); }} className={input} aria-label="Nguồn"><option value="">Mọi nguồn</option>{CRM_SOURCES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+        <input value={q} onChange={e => setQ(e.target.value)} placeholder="Mã lead, tên, externalRef…" className={`${input} min-w-[220px]`} aria-label="Tìm trong hàng đợi CRM" />
+        <button type="submit" className={btn}><RefreshCw className="h-4 w-4" />Tải lại</button>
+      </form>
+      {msg && <p role="status" className="mt-2 text-sm text-ink-muted">{msg}</p>}
+      <div className="mt-4 overflow-x-auto rounded-xl bg-white shadow-card ring-1 ring-slate-200">
+        <table className="w-full text-left text-sm">
+          <thead className="bg-brand-50 font-display text-xs uppercase tracking-wide text-brand-800"><tr><th className="px-3 py-2">#</th><th className="px-3 py-2">Nguồn</th><th className="px-3 py-2">Endpoint</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Lần thử</th><th className="px-3 py-2">Lỗi gần nhất</th><th className="px-3 py-2">Thời gian</th><th className="px-3 py-2"></th></tr></thead>
+          <tbody>
+            {data?.items.map(x => (
+              <tr key={x.id} className="border-t border-slate-100 align-top">
+                <td className="px-3 py-2 font-mono text-xs">{x.id}</td>
+                <td className="px-3 py-2"><span className="font-semibold">{x.fullName ?? '—'}</span><span className="block font-mono text-[11px] text-ink-muted">{x.leadCode ?? ''} · {x.externalRef}</span></td>
+                <td className="px-3 py-2 text-xs">{x.endpoint}{x.crmLeadCode && <span className="block font-mono text-[11px] text-ink-muted">CRM: {x.crmLeadCode}</span>}</td>
+                <td className="px-3 py-2"><CrmBadge status={x.status} /></td>
+                <td className="px-3 py-2 text-xs">{x.attempts}{x.status === 'PENDING' && <span className="block text-[11px] text-ink-muted">lần tới: {fmt(x.nextAttemptAt)}</span>}</td>
+                <td className="max-w-[320px] break-words px-3 py-2 text-xs text-red-700">{x.lastHttpStatus ? `[${x.lastHttpStatus}] ` : ''}{x.lastError}</td>
+                <td className="px-3 py-2 text-xs">{fmt(x.createdAt)}{x.sentAt && <span className="block text-[11px] text-emerald-800">gửi: {fmt(x.sentAt)}</span>}</td>
+                <td className="px-3 py-2">{x.status === 'FAILED' && <button type="button" onClick={() => retry(x.id)} className="rounded-lg px-2.5 py-1 text-xs font-semibold text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50" data-testid="crm-retry">Gửi lại</button>}</td>
+              </tr>
+            ))}
+            {data && data.items.length === 0 && <tr><td colSpan={8} className="px-3 py-8 text-center text-ink-muted">Hàng đợi trống.</td></tr>}
+          </tbody>
+        </table>
+      </div>
+      {data && data.total > data.pageSize && (
+        <div className="mt-3 flex items-center gap-3 text-sm">
+          <button disabled={page <= 1} onClick={() => setPage(p => p - 1)} className="rounded border px-2 py-1 disabled:opacity-40">‹</button>
+          <span>Trang {page} / {Math.ceil(data.total / data.pageSize)}</span>
+          <button disabled={page >= Math.ceil(data.total / data.pageSize)} onClick={() => setPage(p => p + 1)} className="rounded border px-2 py-1 disabled:opacity-40">›</button>
+        </div>
+      )}
+    </section>
   );
 }

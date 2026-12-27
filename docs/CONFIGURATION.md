@@ -44,6 +44,7 @@ Nếu dùng analytics, CSP trong `scripts/serve.mjs` / cấu hình reverse proxy
 | `Email__PickupDirectory` | khi `Pickup` | thư mục ghi file .eml |
 | `Email__CustomerPerAddressPerDay` | | `3` (mặc định) – số email xác nhận tối đa gửi tới một địa chỉ trong 24 giờ, để form không bị lợi dụng gửi thư hàng loạt |
 | `Email__AdminUrl` | | ví dụ `https://hronline.vn/admin` – link trong email gửi đội kinh doanh |
+| `XFLOW_CRM_ENABLED`, `XFLOW_CRM_BASE_URL`, `XFLOW_CRM_API_KEY`, `XFLOW_CRM_HMAC_SECRET` | khi đồng bộ CRM | đẩy mọi lead sang xFlow CRM (hoặc mục `XFlowCrm` trong appsettings). Thiếu một giá trị thì không gửi gì, lead nằm chờ (PENDING). Xem [deploy/CRM_INTEGRATION.md](deploy/CRM_INTEGRATION.md) |
 | `RateLimit__LeadPerWindow`, `RateLimit__LeadWindowMinutes`, `RateLimit__LoginPerWindow`, `RateLimit__GlobalPerMinute` | | mặc định 5 / 10 / 10 / 300 |
 
 Khi email chưa cấu hình, lead **vẫn được lưu**; log cảnh báo "E-mail sending is disabled".

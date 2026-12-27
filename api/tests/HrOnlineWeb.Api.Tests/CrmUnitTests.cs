@@ -1,3 +1,4 @@
+using Microsoft.Extensions.Configuration;
 using System.Text;
 using System.Text.Json;
 using HrOnlineWeb.Api.Crm;
@@ -181,7 +182,7 @@ public sealed class CrmUnitTests
     [Fact]
     public void Options_read_flat_environment_variables_and_need_all_three_values()
     {
-        var cfg = new Microsoft.Extensions.Configuration.ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string, string?>
+        var cfg = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string, string?>
         {
             ["XFLOW_CRM_ENABLED"] = "true", ["XFLOW_CRM_BASE_URL"] = "https://crm.example.test", ["XFLOW_CRM_API_KEY"] = "k",
         }).Build();

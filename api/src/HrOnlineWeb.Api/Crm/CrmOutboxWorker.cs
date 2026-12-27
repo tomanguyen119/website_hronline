@@ -104,19 +104,19 @@ public sealed class CrmOutboxWorker(Db db, IOptions<CrmOptions> options, IHttpCl
             {
                 var (requestId, leadCode) = ParseAccepted(body);
                 await c.ExecuteAsync("""
-                    UPDATE web.CrmOutbox SET Status = 'SENT', Attempts = @attempts, LastHttpStatus = @status, LastError = NULL, CrmRequestId = @requestId,
+                    UPDATE web.CrmOutbox SET Status = 'SENT', Attempts = @attempts, LastHttpStatus = @httpStatus, LastError = NULL, CrmRequestId = @requestId,
                       CrmLeadCode = @leadCode, SentAt = SYSUTCDATETIME(), UpdatedAt = SYSUTCDATETIME() WHERE Id = @Id
-                    """, new { r.Id, attempts, status, requestId, leadCode });
+                    """, new { r.Id, attempts, httpStatus = status, requestId, leadCode });
                 log.LogInformation("CRM item {Id} sent to {Endpoint} (HTTP {Status}, CRM request {RequestId})", r.Id, r.Endpoint, status, requestId);
             }
             else
             {
                 var err = Sanitize(error ?? "Lỗi không xác định", o);
                 await c.ExecuteAsync("""
-                    UPDATE web.CrmOutbox SET Status = @Status, Attempts = @attempts, LastHttpStatus = @status, LastError = @err,
+                    UPDATE web.CrmOutbox SET Status = @newStatus, Attempts = @attempts, LastHttpStatus = @httpStatus, LastError = @err,
                       NextAttemptAt = CASE WHEN @delay IS NULL THEN SYSUTCDATETIME() ELSE DATEADD(SECOND, @delay, SYSUTCDATETIME()) END, UpdatedAt = SYSUTCDATETIME()
                     WHERE Id = @Id
-                    """, new { r.Id, d.Status, attempts, status, err, delay = d.Delay is { } t ? (int?)Math.Ceiling(t.TotalSeconds) : null });
+                    """, new { r.Id, newStatus = d.Status, attempts, httpStatus = status, err, delay = d.Delay is { } t ? (int?)Math.Ceiling(t.TotalSeconds) : null });
                 if (d.Status == "FAILED")
                     log.LogError("CRM item {Id} FAILED after {Attempts} attempt(s){Kind}: {Error}", r.Id, attempts, d.Permanent ? " (permanent)" : "", err);
                 else

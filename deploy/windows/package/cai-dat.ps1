@@ -147,9 +147,12 @@ IF @u <> N'dbo' EXEC sp_addrolemember N'db_owner', @u;
             Security = [ordered]@{ IpHashSalt = [Convert]::ToBase64String($bytes) }
             Admin    = [ordered]@{ SeedEmail = $AdminEmail; SeedPassword = $AdminPassword }
             Email    = [ordered]@{ Mode = 'Disabled'; From = ''; FromName = 'HROnline'; SmtpHost = ''; SmtpPort = 587; SmtpSsl = $true; SmtpUser = ''; SmtpPassword = ''; SalesRecipients = @(); AdminUrl = "https://$SiteHost/admin" }
+            # xFlow CRM sync (same as env XFLOW_CRM_ENABLED / XFLOW_CRM_BASE_URL / XFLOW_CRM_API_KEY / XFLOW_CRM_HMAC_SECRET).
+            # Off and empty until filled in: leads stay queued (PENDING) and are sent once the key is set. See docs/deploy/CRM_INTEGRATION.md.
+            XFlowCrm = [ordered]@{ Enabled = $false; BaseUrl = ''; ApiKey = ''; HmacSecret = '' }
         }
         [IO.File]::WriteAllText($secretSettings, ($settings | ConvertTo-Json -Depth 5), (New-Object Text.UTF8Encoding $false))
-        Write-Log "API settings created in $secretSettings (e-mail notifications off until SMTP is filled in)"
+        Write-Log "API settings created in $secretSettings (e-mail notifications off until SMTP is filled in; CRM sync off until XFlowCrm is filled in)"
     }
 
     # 8. Lead API: stop, keep the current version as 'previous', copy the new one, start, check health

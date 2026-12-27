@@ -234,7 +234,7 @@ public sealed class CrmOutboxTests(ApiFactory f)
         await OnlyDue(row.Id);
         var fake = new FakeCrmHandler
         {
-            Respond = _ => FakeCrmHandler.Json(400, $$"""{"status":400,"title":"One or more fields are invalid.","code":"validation_failed","errors":{"phone":["invalid phone {{TestKey}}"]}}"""),
+            Respond = _ => FakeCrmHandler.Json(400, "{\"status\":400,\"title\":\"One or more fields are invalid.\",\"code\":\"validation_failed\",\"errors\":{\"phone\":[\"invalid phone " + TestKey + "\"]}}"),
         };
         await using var host = CrmHost(fake);
         var worker = host.Services.GetRequiredService<CrmOutboxWorker>();

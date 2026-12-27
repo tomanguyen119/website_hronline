@@ -16,11 +16,13 @@ export interface Me { id: number; email: string; name: string; role: string }
 export interface LeadRow {
   id: number; code: string; type: string; status: string; fullName: string; companyName?: string; phone?: string; email?: string; industry?: string;
   modules?: string; package?: string; leadSource?: string; resource?: string; score?: number; overdue?: boolean; locale: string; utmSource?: string; utmCampaign?: string; createdAt: string; assignedToId?: number; assignedToName?: string;
+  crmStatus?: CrmStatus | null; crmError?: string | null; crmSentAt?: string | null;
 }
 export interface LeadDetail {
   lead: LeadRow & Record<string, string | number | null | undefined>;
   activities: { id: number; type: string; note?: string; fromStatus?: string; toStatus?: string; createdAt: string; actorName?: string }[];
   emails: { kind: string; status: string; attempts: number; createdAt: string; sentAt?: string }[];
+  crm?: { id: number; endpoint: string; externalRef: string; status: CrmStatus; attempts: number; lastError?: string | null; crmLeadCode?: string | null; nextAttemptAt: string; sentAt?: string | null }[];
 }
 export const STATUSES: [string, string][] = [
   ['NEW', 'Mới'], ['CONTACTED', 'Đã liên hệ'], ['QUALIFIED', 'Đủ điều kiện'], ['DEMO_SCHEDULED', 'Đã hẹn demo'], ['PROPOSAL_SENT', 'Đã gửi đề xuất'],
@@ -75,3 +77,15 @@ export interface CertificateRow {
 }
 export const CERT_EXAMS: [string, string][] = [['labour-law', 'Luật lao động 2026'], ['insurance', 'BHXH – BHYT – BHTN'], ['pit', 'Thuế TNCN cho HR'], ['cb', 'Tiền lương & C&B'], ['recruitment', 'Tuyển dụng & hội nhập']];
 export const CERT_BANDS: Record<string, string> = { 'xuat-sac': 'Xuất sắc', 'vung-vang': 'Vững vàng' };
+
+/** xFlow CRM sync (web.CrmOutbox). List / retry / ping: /api/admin/crm/* – ADMIN only. */
+export type CrmStatus = 'PENDING' | 'SENT' | 'FAILED' | 'SKIPPED';
+export const CRM_STATUSES: [CrmStatus, string][] = [['SENT', 'Đã gửi CRM'], ['PENDING', 'Đang chờ'], ['FAILED', 'Lỗi'], ['SKIPPED', 'Bỏ qua']];
+export const CRM_SOURCES: [string, string][] = [['LEAD', 'Lead'], ['PARTNER', 'Đối tác'], ['CERTIFY', 'Chứng nhận']];
+export interface CrmOutboxRow {
+  id: number; sourceKind: string; sourceId: string; leadId?: number | null; leadCode?: string | null; fullName?: string | null; endpoint: string; externalRef: string;
+  status: CrmStatus; attempts: number; nextAttemptAt: string; lastHttpStatus?: number | null; lastError?: string | null; crmRequestId?: number | null; crmLeadCode?: string | null;
+  createdAt: string; updatedAt: string; sentAt?: string | null;
+}
+export interface CrmConfig { enabled: boolean; configured: boolean; active: boolean; reason?: string | null; host?: string | null }
+export interface CrmPing { ok: boolean; enabled: boolean; configured: boolean; httpStatus?: number; latencyMs?: number; response?: Record<string, unknown> | null; error?: string | null }
