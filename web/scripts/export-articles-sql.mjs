@@ -33,7 +33,7 @@ for (const { data: a } of loadArticles()) {
   for (const loc of ['vi', 'en']) {
     const l = a[loc];
     const body = JSON.stringify(l.body.map(b => (b.type === 'figure' ? { ...b, image: `/images/articles/${a.key}-${b.figure.id}-${loc}.webp` } : b))), faq = JSON.stringify(l.faq ?? []);
-    const wc = l.body.reduce((n, b) => n + words(b.text ?? (b.items ?? []).join(' ')), 0);
+    const wc = l.body.reduce((n, b) => n + words(b.type === 'table' ? [...b.head, ...b.rows.flat()].join(' ') : b.type === 'steps' ? b.items.map(s => s.title + ' ' + s.text).join(' ') : `${b.title ?? ''} ${b.text ?? (b.items ?? []).join(' ')}`), 0);
     const fields = {
       ArticleKey: a.key, Locale: loc, Slug: l.slug, Title: l.title, Description: l.description, Category: l.category, Author: l.author,
       CoverImage: `/images/product/${shotFiles[a.cover]}.webp`, Modules: a.modules.join(','), RelatedKeys: a.related.join(','),

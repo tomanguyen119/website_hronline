@@ -1,45 +1,56 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Clock, Plus, RefreshCw } from 'lucide-react';
+import { AlertTriangle, ArrowLeft, ArrowRight, BookOpen, Clock, Gift, Lightbulb, Plus, RefreshCw, Scale } from 'lucide-react';
 import { articleKeys, categoryKeys, featuredArticleKeys, type ArticleKey, type CategoryKey, type PageDef, type SolutionKey } from '../i18n/routes';
 import { formatDate, useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import type { ArticleBlock } from '../content/types';
 import { useArticleBody } from '../content/articles';
+import { promoActive, site } from '../config/site';
 import { Container, LinkButton } from '../components/ui';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CtaBand } from '../components/CtaBand';
-import { LogoMark } from '../components/Logo';
 import { SolutionIcon } from '../components/icons';
-import { BrandGlow, BrandWaves } from '../components/brand/Wave';
-import { AccentTail } from '../components/brand/Highlight';
 import { ArticleFigure } from '../components/content/ArticleFigure';
+import { ArticleCover } from '../components/content/Cover';
 import { ArticleRow, ArticleTile, FeaturedArticle, categoryName } from '../components/content/EditorialCards';
-import { FramedShot } from '../components/content/Media';
 import { ReadingProgress, ShareBar, TocDesktop, TocMobile, type TocItem } from '../components/content/ReadingKit';
 import { editorial, headingIds } from '../components/content/strings';
 
 const PAGE_SIZE = 12;
 const hideScrollbar = '[scrollbar-width:none] [&::-webkit-scrollbar]:hidden';
 
+/** Soft wave bands in the top-right corner of the editorial headers (decorative). */
+function HeroWaves() {
+  return (
+    <svg viewBox="0 0 720 420" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" focusable="false" className="pointer-events-none absolute right-0 top-0 -z-10 h-[300px] w-[55%] min-w-[420px] sm:h-[420px]">
+      <path d="M260 0 C 360 120 520 170 720 150 V0Z" fill="#E3F8F3" />
+      <path d="M380 0 C 460 80 590 110 720 96 V0Z" fill="#D2F1EC" opacity=".8" />
+      <path d="M120 0 C 220 190 470 300 720 270" fill="none" stroke="#C8E2F5" strokeWidth="2" />
+      <path d="M200 0 C 300 150 500 230 720 210" fill="none" stroke="#FFFFFF" strokeWidth="3" />
+    </svg>
+  );
+}
+
 /* ───────────────────────────── Blog hub + topic pages ───────────────────────────── */
 
-/** Topic chips: one row that scrolls sideways on phones (with edge fade), wraps on desktop. Links = crawlable topic pages. */
-function TopicChips({ cat, total, count }: { cat: CategoryKey | null; total: number; count: (k: CategoryKey) => number }) {
-  const { c, path } = useLocale();
+/** Topic tabs: one row that scrolls sideways on phones (edge fade), wraps on desktop. Links = crawlable topic pages (legacy URLs). */
+function TopicTabs({ cat, total, count }: { cat: CategoryKey | null; total: number; count: (k: CategoryKey) => number }) {
+  const { c, locale, path } = useLocale();
   const p = c.pages.insights;
-  const chip = (on: boolean) => `inline-flex h-11 shrink-0 snap-start items-center gap-2 whitespace-nowrap rounded-full px-4 font-display text-[14px] font-semibold transition ${on
-    ? 'bg-brand-gradient text-white shadow-glow' : 'bg-white text-ink shadow-sm ring-1 ring-brand-100 hover:-translate-y-px hover:text-brand-700 hover:ring-brand-300 motion-reduce:hover:translate-y-0'}`;
-  const num = (on: boolean, n: number) => <span className={`rounded-full px-1.5 text-[12px] font-bold tabular-nums ${on ? 'bg-white/20 text-white' : 'bg-brand-50 text-brand-700'}`}>{n}</span>;
+  const t = editorial(locale);
+  const tab = (on: boolean) => `inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[14.5px] font-medium transition-colors ${on
+    ? 'bg-navy text-white' : 'bg-white text-ink ring-1 ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`;
+  const num = (on: boolean, n: number) => <span className={`text-[12.5px] tabular-nums ${on ? 'text-white/75' : 'text-ink-soft'}`}>{n}</span>;
   return (
-    <nav aria-label={c.ui.article.categories} className="relative">
-      <ul className={`-mx-5 flex snap-x gap-2 overflow-x-auto px-5 pb-1 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 ${hideScrollbar}`}>
-        <li><Link to={path('insights')} aria-current={!cat ? 'page' : undefined} className={chip(!cat)}>{p.allTopics}{num(!cat, total)}</Link></li>
+    <nav aria-label={t.topicTabs} className="relative">
+      <ul className={`-mx-5 flex gap-2 overflow-x-auto px-5 py-1 sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 ${hideScrollbar}`}>
+        <li><Link to={path('insights')} aria-current={!cat ? 'page' : undefined} className={tab(!cat)}>{t.allArticles}{num(!cat, total)}</Link></li>
         {categoryKeys.filter(x => count(x) > 0 || x === cat).map(x => (
-          <li key={x}><Link to={path(`category:${x}`)} aria-current={cat === x ? 'page' : undefined} className={chip(cat === x)}>{p.categories[x].name}{num(cat === x, count(x))}</Link></li>
+          <li key={x}><Link to={path(`category:${x}`)} aria-current={cat === x ? 'page' : undefined} className={tab(cat === x)}>{p.categories[x].name}{num(cat === x, count(x))}</Link></li>
         ))}
       </ul>
-      <span className="pointer-events-none absolute inset-y-0 -right-5 w-10 bg-gradient-to-l from-[#EAF6F7] sm:-right-8 lg:hidden" aria-hidden="true" />
+      <span className="pointer-events-none absolute inset-y-0 -right-5 w-10 bg-gradient-to-l from-white sm:-right-8 lg:hidden" aria-hidden="true" />
     </nav>
   );
 }
@@ -56,12 +67,11 @@ export function InsightsIndex({ page }: { page: PageDef }) {
   const keys = articleKeys.filter(k => c.articles[k]);
   const count = (x: CategoryKey) => keys.filter(k => c.articles[k].category === x).length;
   const inCat = keys.filter(k => !cat || c.articles[k].category === cat);
-  // Featured: an editor's pick on the hub (first existing featured key); the newest article on a topic page with enough articles.
-  const featured: ArticleKey | undefined = cat
-    ? (inCat.length >= 4 ? inCat[0] : undefined)
-    : featuredArticleKeys.find(k => c.articles[k]) ?? keys[0];
-  const side = cat ? [] : [...featuredArticleKeys.filter(k => k !== featured && c.articles[k]), ...keys.filter(k => k !== featured && !featuredArticleKeys.includes(k))].slice(0, 4);
-  const list = inCat.filter(k => k !== featured);
+  // Lead story: an editor's pick on the hub; the newest article on a topic page. Secondary: the next 4.
+  const featured: ArticleKey | undefined = cat ? inCat[0] : featuredArticleKeys.find(k => c.articles[k]) ?? keys[0];
+  const pool = cat ? inCat : [...featuredArticleKeys.filter(k => c.articles[k]), ...keys.filter(k => !featuredArticleKeys.includes(k))];
+  const side = inCat.length >= 6 ? pool.filter(k => k !== featured).slice(0, 4) : [];
+  const list = inCat.filter(k => k !== featured && !side.includes(k));
   useEffect(() => setShown(PAGE_SIZE), [cat]);
   // After "show more", move focus to the first newly revealed card so keyboard and screen-reader users continue from there.
   useEffect(() => {
@@ -74,42 +84,34 @@ export function InsightsIndex({ page }: { page: PageDef }) {
 
   return (
     <>
-      <header className="relative isolate overflow-hidden bg-brand-gradient-soft pb-16 pt-8 sm:pb-24 sm:pt-10">
-        <BrandGlow className="-z-10 opacity-80" />
-        <div className="pointer-events-none absolute inset-0 -z-10 bg-grid opacity-60 [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
-        <BrandWaves className="absolute inset-x-0 bottom-0 -z-10 h-16 sm:h-24 lg:h-28" />
+      <header className="relative isolate overflow-hidden border-b border-slate-200 bg-gradient-to-b from-[#F3F9FD] to-white pb-8 pt-8 sm:pt-10">
+        <HeroWaves />
         <Container className="relative">
           <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-          <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
+          <div className="flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-3xl">
-              <p className="mb-4 inline-flex items-center gap-2.5 font-display text-[12.5px] font-bold uppercase tracking-[0.16em] text-accent-700">
-                <span className="h-1 w-8 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{p.eyebrow}
-              </p>
-              <h1 className="font-display text-[34px] font-extrabold leading-[1.1] tracking-tight text-navy sm:text-[52px]"><AccentTail text={meta ? meta.name : p.title} words={meta ? (meta.name.trim().split(/\s+/).length >= 3 ? 2 : 1) : locale === 'vi' ? 3 : 2} /></h1>
-              <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink-muted sm:text-[19px]">{meta ? (meta.intro ?? meta.desc) : p.lead}</p>
+              <p className="mb-3 inline-flex items-center gap-2 font-display text-[12.5px] font-semibold uppercase tracking-[0.16em] text-accent-700"><BookOpen className="h-4 w-4" aria-hidden="true" />{p.eyebrow}</p>
+              <h1 className="font-display text-[34px] font-bold leading-[1.1] tracking-tight text-navy [text-wrap:balance] sm:text-[48px]">{meta ? meta.name : p.title}</h1>
+              <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-muted sm:text-[18.5px]">{meta ? (meta.intro ?? meta.desc) : p.lead}</p>
             </div>
-            <p className="inline-flex w-fit items-center gap-2.5 self-start rounded-2xl bg-white/90 px-4 py-2.5 text-[14px] font-semibold text-ink shadow-card ring-1 ring-brand-100 backdrop-blur lg:self-end">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-gradient-vivid text-white"><BookOpen className="h-4 w-4" aria-hidden="true" /></span>
-              <span><span className="font-display text-[18px] font-bold text-brand-700">{inCat.length}</span> {t.articles}</span>
-            </p>
+            <p className="text-[14px] text-ink-muted"><span className="font-display text-[22px] font-bold tabular-nums text-navy">{inCat.length}</span> {t.articles}</p>
           </div>
-          <div className="mt-9"><TopicChips cat={cat} total={keys.length} count={count} /></div>
+          <div className="mt-8"><TopicTabs cat={cat} total={keys.length} count={count} /></div>
         </Container>
       </header>
 
       {featured && (
-        <section className="bg-white pt-10 sm:pt-12" aria-label={t.featured}>
+        <section className="bg-white pt-10 sm:pt-14" aria-label={t.leadStory}>
           <Container>
             {side.length > 0 ? (
-              <div className="grid gap-8 xl:grid-cols-[minmax(0,1fr)_340px]">
+              <div className="grid gap-8 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-10">
                 <FeaturedArticle k={featured} />
-                <div className="relative overflow-hidden rounded-3xl bg-white px-5 py-2 shadow-card ring-1 ring-brand-100 sm:px-6">
-                  <span className="absolute inset-x-0 top-0 h-1 bg-brand-gradient-vivid" aria-hidden="true" />
-                  <p className="inline-flex items-center gap-2 pt-5 font-display text-[12.5px] font-bold uppercase tracking-[0.14em] text-brand-700"><span className="h-2 w-2 rounded-full bg-accent-500" aria-hidden="true" />{t.editorsPick}</p>
-                  <div className="divide-y divide-brand-100">{side.map((k, i) => <ArticleRow key={k} k={k} index={i} />)}</div>
+                <div>
+                  <h2 className="border-b border-slate-200 pb-3 font-display text-[13px] font-bold uppercase tracking-[0.14em] text-brand-700">{t.editorsPick}</h2>
+                  <div className="divide-y divide-slate-100">{side.map(k => <ArticleRow key={k} k={k} />)}</div>
                 </div>
               </div>
-            ) : <FeaturedArticle k={featured} />}
+            ) : <div className="max-w-4xl"><FeaturedArticle k={featured} /></div>}
           </Container>
         </section>
       )}
@@ -117,22 +119,19 @@ export function InsightsIndex({ page }: { page: PageDef }) {
       <section className="bg-white py-12 sm:py-16" aria-labelledby="h-list">
         <Container>
           <div className="mb-8 flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-b border-slate-200 pb-4">
-            <div>
-              <span className="mb-3 block h-1 w-10 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />
-              <h2 id="h-list" className="font-display text-[26px] font-bold tracking-tight text-navy sm:text-[32px]">{meta ? t.inThisTopic : t.latest}</h2>
-            </div>
+            <h2 id="h-list" className="font-display text-[24px] font-bold tracking-tight text-navy sm:text-[30px]">{meta ? t.inThisTopic : t.latest}</h2>
             <p className="text-[14px] text-ink-soft" aria-live="polite" data-testid="article-count">{u.showing.replace('{n}', String(Math.min(shown, list.length))).replace('{total}', String(list.length))}</p>
           </div>
-          {list.length === 0 ? <p className="rounded-2xl bg-brand-gradient-soft p-10 text-center text-ink-muted ring-1 ring-brand-100">{u.empty}</p> : (
+          {list.length === 0 ? <p className="rounded-2xl bg-brand-50 p-10 text-center text-ink-muted ring-1 ring-brand-100">{u.empty}</p> : (
             <>
-              {/* Every card stays in the prerendered HTML (crawlable links); cards past the limit are only hidden. */}
-              <ul ref={listRef} id="article-list" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+              {/* Every card stays in the prerendered HTML (crawlable links, same URLs); cards past the limit are only hidden. */}
+              <ul ref={listRef} id="article-list" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-7 lg:gap-y-9">
                 {list.map((k, i) => <li key={k} hidden={i >= shown}><ArticleTile k={k} showCategory={!cat} /></li>)}
               </ul>
               {shown < list.length && (
                 <div className="mt-12 flex justify-center">
                   <button type="button" onClick={more} aria-controls="article-list" data-testid="article-more"
-                    className="inline-flex h-12 items-center gap-2 rounded-xl border-2 border-brand-600 bg-white px-7 font-display text-[15px] font-semibold text-brand-700 transition hover:bg-brand-50 hover:shadow-glow">
+                    className="inline-flex h-12 items-center gap-2 rounded-xl border border-slate-300 bg-white px-7 font-display text-[15px] font-semibold text-navy transition hover:border-brand-400 hover:text-brand-700">
                     <Plus className="h-4 w-4" aria-hidden="true" />{u.more} ({Math.min(PAGE_SIZE, list.length - shown)})
                   </button>
                 </div>
@@ -142,22 +141,19 @@ export function InsightsIndex({ page }: { page: PageDef }) {
         </Container>
       </section>
 
-      <section className="relative isolate overflow-hidden bg-brand-gradient-soft py-14 sm:py-20" aria-labelledby="h-topics">
-        <BrandWaves flip className="absolute inset-x-0 top-0 -z-10 h-12 opacity-70 sm:h-16" />
+      <section className="border-t border-slate-200 bg-[#F3F9FD] py-14 sm:py-20" aria-labelledby="h-topics">
         <Container>
-          <span className="mb-3 block h-1 w-10 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />
-          <h2 id="h-topics" className="font-display text-[26px] font-bold tracking-tight text-navy sm:text-[32px]">{cat ? t.otherTopics : <AccentTail text={t.browseTopics} words={2} />}</h2>
+          <h2 id="h-topics" className="font-display text-[24px] font-bold tracking-tight text-navy sm:text-[30px]">{cat ? t.otherTopics : t.browseTopics}</h2>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {categoryKeys.filter(x => x !== cat && count(x) > 0).map(x => (
               <li key={x}>
-                <Link to={path(`category:${x}`)} className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white p-5 shadow-card ring-1 ring-brand-100 transition duration-300 hover:-translate-y-1 hover:shadow-float hover:ring-brand-300 motion-reduce:hover:translate-y-0">
-                  <span className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-brand-gradient-vivid transition-transform duration-300 group-hover:scale-x-100" aria-hidden="true" />
+                <Link to={path(`category:${x}`)} className="group flex h-full flex-col rounded-2xl bg-white p-5 shadow-card ring-1 ring-slate-200 transition hover:ring-brand-300">
                   <span className="flex items-center justify-between gap-3">
-                    <span className="font-display text-[16.5px] font-bold text-navy group-hover:text-brand-700">{p.categories[x].name}</span>
-                    <span className="rounded-full bg-brand-50 px-2 py-0.5 text-[12px] font-bold tabular-nums text-brand-700">{count(x)}</span>
+                    <span className="font-display text-[16.5px] font-semibold text-navy group-hover:text-brand-700">{p.categories[x].name}</span>
+                    <span className="text-[13px] tabular-nums text-ink-soft">{count(x)}</span>
                   </span>
                   <span className="mt-2 flex-1 text-[14px] leading-relaxed text-ink-muted">{p.categories[x].desc}</span>
-                  <ArrowRight className="mt-4 h-4 w-4 text-brand transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true" />
+                  <ArrowRight className="mt-4 h-4 w-4 text-brand-700 transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
               </li>
             ))}
@@ -172,37 +168,76 @@ export function InsightsIndex({ page }: { page: PageDef }) {
 /* ───────────────────────────────── Article page ───────────────────────────────── */
 
 const bodyText = 'text-[17px] leading-[1.8] text-slate-800 sm:text-[18px]';
+const h2Class = 'mt-14 scroll-mt-28 border-t border-slate-200 pt-10 font-display text-[24px] font-bold leading-[1.28] tracking-tight text-navy [text-wrap:pretty] sm:mt-16 sm:pt-12 sm:text-[30px]';
 
-/** Article h1 accent: the phrase after the colon ("…: cách áp dụng") when short, otherwise the last two words. */
-const titleAccent = (title: string) => {
-  const i = title.lastIndexOf(': ');
-  const tail = i > 0 ? title.slice(i + 2).trim() : '';
-  return tail && tail.length <= 48 ? { accent: tail } : { words: 2 };
-};
+const calloutStyle = {
+  tip: { box: 'bg-accent-50/70 ring-accent-100', icon: 'bg-white text-accent-700 ring-accent-100', Icon: Lightbulb },
+  warning: { box: 'bg-[#FFF8EB] ring-[#F5DFB3]', icon: 'bg-white text-[#9A5B00] ring-[#F5DFB3]', Icon: AlertTriangle },
+  law: { box: 'bg-brand-50 ring-brand-100', icon: 'bg-white text-brand-700 ring-brand-200', Icon: Scale },
+} as const;
 
-function Block({ b, id, first, figureNo, locale }: { b: ArticleBlock; id?: string; first?: boolean; figureNo: number; locale: 'vi' | 'en' }) {
+function Block({ b, id, first, figureNo, locale, n }: { b: ArticleBlock; id?: string; first?: boolean; figureNo: number; locale: 'vi' | 'en'; n: number }) {
+  const t = editorial(locale);
   switch (b.type) {
-    case 'figure': return b.figure ? <ArticleFigure spec={b.figure} locale={locale} n={figureNo} label={editorial(locale).figure} /> : null;
-    case 'h2': return <h2 id={id} className="mt-14 scroll-mt-28 [text-wrap:pretty] font-display text-[24px] font-bold leading-[1.3] tracking-tight text-navy before:mb-4 before:block before:h-1 before:w-10 before:rounded-full before:bg-brand-gradient-vivid before:content-[''] sm:mt-16 sm:text-[30px]">{b.text}</h2>;
-    case 'h3': return <h3 className="mt-10 [text-wrap:pretty] font-display text-[19px] font-bold leading-snug text-brand-800 sm:text-[22px]">{b.text}</h3>;
+    case 'figure': return b.figure ? <ArticleFigure spec={b.figure} locale={locale} n={figureNo} label={t.figure} /> : null;
+    case 'h2': return <h2 id={id} className={h2Class}>{b.text}</h2>;
+    case 'h3': return <h3 className="mt-10 font-display text-[19px] font-semibold leading-snug text-navy [text-wrap:pretty] sm:text-[22px]">{b.text}</h3>;
     case 'ul': return (
       <ul className={`mt-6 space-y-3 ${bodyText}`}>
-        {b.items?.map(i => <li key={i} className="relative pl-7"><span className="absolute left-1 top-[0.68em] h-2 w-2 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{i}</li>)}
+        {b.items?.map(i => <li key={i} className="relative pl-7"><span className="absolute left-1.5 top-[0.72em] h-1.5 w-1.5 rounded-full bg-accent-500" aria-hidden="true" />{i}</li>)}
       </ul>
     );
     case 'ol': return (
       <ol className={`mt-6 space-y-3.5 ${bodyText}`}>
-        {b.items?.map((i, n) => <li key={i} className="relative pl-11"><span className="absolute left-0 top-[0.15em] flex h-7 w-7 items-center justify-center rounded-full bg-brand-gradient font-display text-[13px] font-bold text-white shadow-glow" aria-hidden="true">{n + 1}</span>{i}</li>)}
+        {b.items?.map((i, k) => <li key={i} className="relative pl-10"><span className="absolute left-0 top-[0.2em] flex h-7 w-7 items-center justify-center rounded-full bg-brand-50 font-display text-[13px] font-bold text-brand-700 ring-1 ring-brand-200" aria-hidden="true">{k + 1}</span>{i}</li>)}
       </ol>
     );
     case 'quote': return (
-      <blockquote className="relative my-12 overflow-hidden rounded-2xl bg-brand-gradient-soft py-8 pl-14 pr-6 ring-1 ring-brand-100 sm:py-10 sm:pl-20 sm:pr-10">
-        <span className="absolute inset-y-0 left-0 w-1.5 bg-brand-gradient-vivid" aria-hidden="true" />
-        <svg viewBox="0 0 32 32" className="absolute left-5 top-8 h-7 w-7 text-accent-500 sm:left-7 sm:top-10 sm:h-9 sm:w-9" fill="currentColor" aria-hidden="true"><path d="M13 7C7.5 8.4 4 12.6 4 18.4V25h9v-9H8.4c.3-3.4 2.2-5.6 5.4-6.6L13 7zm15 0c-5.5 1.4-9 5.6-9 11.4V25h9v-9h-4.6c.3-3.4 2.2-5.6 5.4-6.6L28 7z" /></svg>
-        <p className="font-display text-[21px] font-semibold leading-[1.5] text-navy sm:text-[25px]">{b.text}</p>
+      <blockquote className="my-10 border-l-4 border-accent-500 pl-6 sm:pl-8">
+        <p className="font-display text-[20px] font-medium leading-[1.55] text-navy sm:text-[23px]">{b.text}</p>
       </blockquote>
     );
-    default: return <p className={first ? 'text-[18px] leading-[1.75] text-navy sm:text-[21px]' : `mt-6 ${bodyText}`}>{b.text}</p>;
+    case 'table': return (
+      <figure className="my-10">
+        <div className="overflow-x-auto rounded-2xl ring-1 ring-slate-200" role="region" aria-label={b.caption ?? `${locale === 'vi' ? 'Bảng' : 'Table'} ${n}`} tabIndex={0}>
+          <table className="w-full min-w-[520px] border-collapse text-left text-[15px] leading-relaxed">
+            <thead className="bg-[#F3F9FD]"><tr>{b.head.map(h => <th key={h} scope="col" className="border-b border-slate-200 px-4 py-3 font-display text-[14px] font-semibold text-navy">{h}</th>)}</tr></thead>
+            <tbody>{b.rows.map((r, i) => <tr key={i} className="even:bg-slate-50/60">{r.map((cell, j) => j === 0
+              ? <th key={j} scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-navy">{cell}</th>
+              : <td key={j} className="border-b border-slate-100 px-4 py-3 align-top text-slate-700">{cell}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        {b.caption && <figcaption className="mt-3 text-[14px] text-ink-soft">{b.caption}</figcaption>}
+      </figure>
+    );
+    case 'callout': {
+      const st = calloutStyle[b.tone] ?? calloutStyle.tip;
+      return (
+        <aside className={`my-10 flex gap-4 rounded-2xl p-5 ring-1 sm:p-7 ${st.box}`} aria-label={b.title ?? t[b.tone]}>
+          <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full ring-1 ${st.icon}`}><st.Icon className="h-[18px] w-[18px]" aria-hidden="true" /></span>
+          <div className="min-w-0">
+            <p className="font-display text-[12.5px] font-bold uppercase tracking-[0.12em] text-ink-muted">{t[b.tone]}</p>
+            {b.title && <p className="mt-1 font-display text-[17px] font-semibold leading-snug text-navy">{b.title}</p>}
+            <p className="mt-1.5 text-[16.5px] leading-[1.7] text-slate-800">{b.text}</p>
+          </div>
+        </aside>
+      );
+    }
+    case 'steps': return (
+      <ol className="my-10 space-y-0">
+        {b.items.map((st, i) => (
+          <li key={st.title} className="relative flex gap-5 pb-8 last:pb-0">
+            {i < b.items.length - 1 && <span className="absolute left-[19px] top-11 bottom-1 w-px bg-brand-200" aria-hidden="true" />}
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-600 font-display text-[15px] font-bold text-white" aria-hidden="true">{i + 1}</span>
+            <div className="min-w-0 pt-1.5">
+              <p className="font-display text-[17.5px] font-semibold leading-snug text-navy">{st.title}</p>
+              <p className="mt-1.5 text-[16.5px] leading-[1.7] text-slate-700">{st.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    );
+    default: return <p className={first ? 'text-[19px] leading-[1.75] text-navy sm:text-[21px]' : `mt-6 ${bodyText}`}>{b.text}</p>;
   }
 }
 
@@ -212,17 +247,16 @@ function InlineCta({ modules, articleKey }: { modules: SolutionKey[]; articleKey
   const t = c.ui.articleCta;
   const m = modules[0];
   return (
-    <aside className="relative my-12 overflow-hidden rounded-2xl bg-brand-gradient-soft shadow-card ring-1 ring-brand-100" data-testid="article-cta" aria-label={t.eyebrow}>
-      <span className="absolute inset-x-0 top-0 h-1 bg-brand-gradient-vivid" aria-hidden="true" />
-      <div className="flex flex-col gap-4 p-5 sm:flex-row sm:items-start sm:gap-5 sm:p-6">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-gradient-vivid text-white shadow-glow"><SolutionIcon k={m} className="h-6 w-6" /></span>
+    <aside className="my-12 rounded-2xl bg-white p-5 shadow-card ring-1 ring-slate-200 sm:p-6" data-testid="article-cta" aria-label={t.eyebrow}>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-5">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100"><SolutionIcon k={m} className="h-5 w-5" /></span>
         <div className="min-w-0 flex-1">
           <p className="font-display text-[12px] font-bold uppercase tracking-[0.14em] text-accent-700">{t.eyebrow}</p>
           <p className="mt-1 font-display text-[16.5px] font-semibold leading-snug text-navy">{editorial(locale).inlineCtaText.replace('{module}', c.solutions[m].name)}</p>
           <div className="mt-2 flex flex-wrap gap-x-6 text-[14.5px] font-semibold">
             <Link to={path(`solution:${m}`)} className="inline-flex min-h-[44px] items-center gap-1 text-brand-700 hover:underline">{t.module}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-            <Link to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand">{t.demo}</Link>
-            <Link to={path('quote')} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand">{t.quote}</Link>
+            <Link to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand-700">{t.demo}</Link>
+            <Link to={path('quote')} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand-700">{t.quote}</Link>
           </div>
         </div>
       </div>
@@ -230,23 +264,75 @@ function InlineCta({ modules, articleKey }: { modules: SolutionKey[]; articleKey
   );
 }
 
+/** Contextual closing CTA: consultation or demo for the article's module, plus the real promotion while it runs. */
+function ArticleCtaCard({ module, articleKey }: { module?: SolutionKey; articleKey: string }) {
+  const { c, locale, path } = useLocale();
+  const t = editorial(locale);
+  const promo = c.pages.home.promo;
+  const name = module ? c.solutions[module].name : 'HROnline';
+  return (
+    <section className="relative mt-16 overflow-hidden rounded-3xl bg-navy p-6 text-white sm:p-9" aria-labelledby="h-article-cta">
+      <svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 w-full opacity-30">
+        <path d="M0 120 C150 60 300 160 600 90 V200 H0Z" fill="#00A99D" /><path d="M0 160 C200 110 380 190 600 140 V200 H0Z" fill="#2878C8" />
+      </svg>
+      <div className="relative">
+        <p className="font-display text-[12.5px] font-semibold uppercase tracking-[0.14em] text-accent-300">{t.ctaEyebrow}</p>
+        <h2 id="h-article-cta" className="mt-2 max-w-[30ch] font-display text-[23px] font-bold leading-snug sm:text-[28px]">{t.ctaTitle.replace('{module}', name)}</h2>
+        <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-white/80">{t.ctaText}</p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <LinkButton to={`${path('consultation')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="light" size="md" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="white" size="md" event="click_demo">{c.ui.cta.demo}</LinkButton>
+        </div>
+        {promoActive() && (
+          <div className="mt-7 flex flex-col gap-3 rounded-2xl bg-white/[0.07] p-4 ring-1 ring-inset ring-white/15 sm:flex-row sm:items-center sm:justify-between">
+            <p className="flex items-start gap-3 text-[15px] leading-snug">
+              <Gift className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />
+              <span><span className="block text-[12px] font-semibold uppercase tracking-[0.12em] text-white/70">{t.promoLabel}</span><span className="font-semibold">{promo.title}</span> <span className="text-white/80">· {promo.conditions.slice(0, 2).join(' · ')}</span></span>
+            </p>
+            <Link to={`${path('consultation')}?promo=free-1-year`} className="inline-flex min-h-[44px] shrink-0 items-center gap-1 text-[14.5px] font-semibold text-accent-300 hover:underline">{t.promoLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
 /** FAQ accordion (native details: works before hydration; same Q/A as the FAQPage JSON-LD). */
 function ArticleFaq({ faq, title }: { faq: { q: string; a: string }[]; title: string }) {
   return (
-    <section aria-labelledby="h-faq" className="mt-16">
-      <h2 id="h-faq" className="scroll-mt-28 font-display text-[24px] font-bold tracking-tight text-navy before:mb-4 before:block before:h-1 before:w-10 before:rounded-full before:bg-brand-gradient-vivid before:content-[''] sm:text-[30px]">{title}</h2>
-      <div className="mt-6 divide-y divide-brand-100 overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-brand-100">
+    <section aria-labelledby="h-faq" className="mt-4">
+      <h2 id="h-faq" className={h2Class}>{title}</h2>
+      <div className="mt-6 space-y-3">
         {faq.map(f => (
-          <details key={f.q} className="group open:bg-brand-50/50">
-            <summary className="flex min-h-[56px] cursor-pointer list-none items-start justify-between gap-4 px-5 py-4 font-display text-[16px] font-semibold leading-snug text-navy hover:text-brand-700 group-open:text-brand-800 sm:px-6">
+          <details key={f.q} className="group rounded-2xl bg-white ring-1 ring-slate-200 transition-colors open:bg-[#F7FBFE] open:ring-brand-200">
+            <summary className="flex min-h-[56px] cursor-pointer list-none items-start justify-between gap-4 px-5 py-4 font-display text-[16.5px] font-semibold leading-snug text-navy hover:text-brand-700 sm:px-6 [&::-webkit-details-marker]:hidden">
               {f.q}
-              <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition-transform group-open:rotate-45 group-open:bg-brand-gradient group-open:text-white group-open:ring-0 motion-reduce:transition-none"><Plus className="h-4 w-4" aria-hidden="true" /></span>
+              <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition-transform group-open:rotate-45 motion-reduce:transition-none"><Plus className="h-4 w-4" aria-hidden="true" /></span>
             </summary>
             <p className="px-5 pb-5 text-[16px] leading-[1.75] text-slate-700 sm:px-6">{f.a}</p>
           </details>
         ))}
       </div>
     </section>
+  );
+}
+
+/** Reviewer (site.reviewer) with photo when the reviewer is the founder (real photo in /images/team). */
+function Reviewer() {
+  const { locale } = useLocale();
+  const t = editorial(locale);
+  const r = site.reviewer;
+  const photo = r.name === site.founder.name ? '/images/team/nguyen-thanh-danh-400.webp' : undefined;
+  return (
+    <div className="flex items-center gap-3">
+      {photo
+        ? <img src={photo} width={48} height={48} alt="" className="h-12 w-12 rounded-full object-cover ring-2 ring-white shadow-sm" />
+        : <span className="h-12 w-12 rounded-full bg-brand-50 ring-2 ring-white" aria-hidden="true" />}
+      <p className="leading-tight">
+        <span className="block text-[13px] text-ink-soft">{t.reviewedBy}</span>
+        <span className="text-[15px] font-semibold text-navy">{r.name}</span> <span className="text-[14px] text-ink-muted">– {r.role[locale]}</span>
+      </p>
+    </div>
   );
 }
 
@@ -273,60 +359,59 @@ export function Article({ page }: { page: PageDef }) {
     .filter(k => k !== a.key).slice(0, 3) as ArticleKey[];
   const shareLabels = { share: t.share, copy: t.copy, copied: t.copied, shareOn: t.shareOn };
   const pagePath = path(`article:${a.key}`);
-  const updated = a.updated && a.updated !== a.published ? a.updated : undefined;
-  let h2n = 0, fig = 0;
+  const updated = a.updated ?? a.published;
+  let h2n = 0, fig = 0, tables = 0;
 
   return (
     <>
       <ReadingProgress targetId="article-body" />
       <article>
-        <header className="relative isolate overflow-hidden bg-brand-gradient-soft pb-28 pt-8 sm:pb-44 sm:pt-10">
-          <BrandGlow className="-z-10 opacity-80" />
-          <div className="pointer-events-none absolute inset-0 -z-10 bg-grid opacity-60 [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" aria-hidden="true" />
-          <BrandWaves className="absolute inset-x-0 bottom-0 -z-10 h-20 sm:h-28 lg:h-32" />
-          <Container className="relative max-w-[1120px]">
+        <header className="relative isolate overflow-hidden bg-gradient-to-b from-[#F3F9FD] to-white pb-10 pt-8 sm:pb-16 sm:pt-10">
+          <HeroWaves />
+          <Container className="relative">
             <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-            <Link to={path(`category:${a.category}`)} className="inline-flex min-h-[32px] items-center gap-2 rounded-full bg-white px-3.5 font-display text-[12.5px] font-bold uppercase tracking-[0.12em] text-accent-700 shadow-sm ring-1 ring-accent-200 transition hover:bg-accent-50 hover:ring-accent-300"><span className="h-1.5 w-1.5 rounded-full bg-accent-500" aria-hidden="true" />{cat}</Link>
-            <h1 className="mt-5 max-w-[24ch] font-display text-[30px] font-extrabold leading-[1.16] tracking-tight text-navy sm:text-[44px] lg:text-[50px]"><AccentTail text={a.title} {...titleAccent(a.title)} /></h1>
-            <p className="mt-5 max-w-3xl text-[17.5px] leading-relaxed text-ink-muted sm:text-[20px]">{a.description}</p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-[14px] text-ink-muted">
-              <span className="flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-card ring-2 ring-brand-100"><LogoMark className="h-6 w-6" /></span>
-                <span className="leading-tight"><span className="sr-only">{u.by}: </span><span className="block font-semibold text-ink">{a.author}</span>
-                  <span className="text-[13px] text-ink-soft">HROnline</span></span>
-              </span>
-              <span className="hidden h-8 w-px bg-brand-200 sm:block" aria-hidden="true" />
-              <span className="inline-flex items-center gap-1.5"><CalendarDays className="h-4 w-4 text-brand" aria-hidden="true" /><span className="sr-only">{u.published}: </span><time dateTime={a.published}>{formatDate(a.published, locale)}</time></span>
-              {updated && <span className="inline-flex items-center gap-1.5"><RefreshCw className="h-4 w-4 text-brand" aria-hidden="true" />{u.updated}: <time dateTime={updated}>{formatDate(updated, locale)}</time></span>}
-              <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4 text-brand" aria-hidden="true" />{a.readingMinutes} {u.minutes}</span>
+            <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-14">
+              <div className="min-w-0">
+                <Link to={path(`category:${a.category}`)} className="inline-flex min-h-[34px] items-center gap-2 rounded-full bg-white px-3.5 font-display text-[12.5px] font-semibold uppercase tracking-[0.12em] text-accent-700 shadow-sm ring-1 ring-accent-100 transition hover:ring-accent-300">
+                  <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />{cat}
+                </Link>
+                <h1 className="mt-5 font-display text-[32px] font-bold leading-[1.12] tracking-tight text-navy [text-wrap:balance] sm:text-[44px] lg:text-[50px]">{a.title}</h1>
+                <p className="mt-5 max-w-[60ch] text-[17.5px] leading-relaxed text-ink-muted sm:text-[19px]">{a.description}</p>
+                <div className="mt-7"><Reviewer /></div>
+                <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[14.5px] text-ink-muted">
+                  <span className="inline-flex items-center gap-1.5"><RefreshCw className="h-4 w-4 text-brand-700" aria-hidden="true" />{t.updatedOn}: <time dateTime={updated}>{formatDate(updated, locale)}</time></span>
+                  <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4 text-brand-700" aria-hidden="true" />{a.readingMinutes} {t.minRead}</span>
+                </p>
+                <p className="mt-2 text-[14px] text-ink-soft">{t.compiledBy}: {a.author}{a.updated && a.updated !== a.published && <> · {u.published}: <time dateTime={a.published}>{formatDate(a.published, locale)}</time></>}</p>
+              </div>
+              <div className="overflow-hidden rounded-3xl bg-white shadow-shot ring-1 ring-slate-200">
+                <ArticleCover k={a.key} priority zoom={false} sizes="(min-width: 1024px) 560px, 100vw" />
+              </div>
             </div>
           </Container>
         </header>
 
-        <Container className="relative -mt-20 max-w-[1120px] sm:-mt-36">
-          <FramedShot id={a.cover} label={cat} priority caption={c.shots[a.cover]?.caption ?? t.coverNote} sizes="(min-width: 1120px) 1056px, 100vw" />
-        </Container>
-
-        <Container className="pb-16 pt-10 sm:pb-20 sm:pt-16">
-          <div className="grid gap-10 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-12 xl:grid-cols-[240px_minmax(0,720px)_240px] xl:justify-between">
+        <Container className="pb-16 pt-8 sm:pb-20 sm:pt-12">
+          <div className="grid gap-10 lg:grid-cols-[230px_minmax(0,1fr)] lg:gap-12 xl:grid-cols-[230px_minmax(0,68ch)_260px] xl:justify-between">
             <aside className="hidden lg:block">
               <div className="sticky top-28 max-h-[calc(100vh-8rem)] space-y-8 overflow-y-auto pb-6 pr-1">
                 <TocDesktop items={toc} title={t.onThisPage} />
-                <div className="border-t border-brand-100 pt-6"><ShareBar path={pagePath} title={a.title} labels={shareLabels} /></div>
+                <div className="border-t border-slate-200 pt-6"><ShareBar path={pagePath} title={a.title} labels={shareLabels} /></div>
               </div>
             </aside>
 
-            <div id="article-body" className="min-w-0 max-w-[720px]">
+            <div id="article-body" className="min-w-0 max-w-[68ch]">
               <div className="mb-10 lg:hidden"><TocMobile items={toc} title={t.toc} count={locale === 'vi' ? `${toc.length} mục` : `${toc.length} sections`} /></div>
               {body ? (
                 <div>
                   {blocks.map((b, i) => {
                     const id = b.type === 'h2' ? toc[h2n++]?.id : undefined;
                     const n = b.type === 'figure' ? ++fig : fig;
+                    const tn = b.type === 'table' ? ++tables : tables;
                     return (
                       <Fragment key={i}>
                         {i === ctaAt && <InlineCta modules={a.modules} articleKey={a.key} />}
-                        <Block b={b} id={id} first={i === 0 && b.type === 'p'} figureNo={n} locale={locale} />
+                        <Block b={b} id={id} first={i === 0 && b.type === 'p'} figureNo={n} locale={locale} n={tn} />
                       </Fragment>
                     );
                   })}
@@ -336,7 +421,9 @@ export function Article({ page }: { page: PageDef }) {
 
               {body && body.faq.length > 0 && <ArticleFaq faq={body.faq} title={u.faq} />}
 
-              <footer className="mt-14 flex flex-col gap-5 border-t border-brand-100 pt-8 sm:flex-row sm:items-center sm:justify-between">
+              <ArticleCtaCard module={a.modules[0]} articleKey={a.key} />
+
+              <footer className="mt-12 flex flex-col gap-5 border-t border-slate-200 pt-8 sm:flex-row sm:items-center sm:justify-between">
                 <Link to={path(`category:${a.category}`)} className="inline-flex min-h-[44px] items-center gap-2 font-display text-[15px] font-semibold text-brand-700 hover:underline">
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />{cat}
                 </Link>
@@ -346,14 +433,13 @@ export function Article({ page }: { page: PageDef }) {
 
             {a.modules.length > 0 && (
               <aside className="hidden xl:block" aria-label={u.modules}>
-                <div className="sticky top-28 overflow-hidden rounded-2xl bg-brand-gradient-soft p-5 shadow-card ring-1 ring-brand-100">
-                  <span className="absolute inset-x-0 top-0 h-1 bg-brand-gradient-vivid" aria-hidden="true" />
-                  <p className="font-display text-[12px] font-bold uppercase tracking-[0.14em] text-brand-700">{u.modules}</p>
+                <div className="sticky top-28 rounded-2xl bg-white p-5 shadow-card ring-1 ring-slate-200">
+                  <p className="font-display text-[12px] font-bold uppercase tracking-[0.14em] text-accent-700">{u.modules}</p>
                   <ul className="mt-3 space-y-1">
                     {a.modules.map(k => (
                       <li key={k}>
-                        <Link to={path(`solution:${k}`)} className="group flex min-h-[44px] items-center gap-3 rounded-lg px-2 py-1.5 text-[14.5px] font-semibold leading-snug text-navy hover:bg-white hover:text-brand-700">
-                          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-brand shadow-sm ring-1 ring-brand-100 transition group-hover:bg-brand-gradient-vivid group-hover:text-white group-hover:ring-0"><SolutionIcon k={k} className="h-4 w-4" /></span>
+                        <Link to={path(`solution:${k}`)} className="group flex min-h-[44px] items-center gap-3 rounded-lg px-2 py-1.5 text-[14.5px] font-semibold leading-snug text-navy hover:bg-brand-50 hover:text-brand-700">
+                          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-700 ring-1 ring-brand-100"><SolutionIcon k={k} className="h-4 w-4" /></span>
                           {c.solutions[k].name}
                         </Link>
                       </li>
@@ -368,11 +454,10 @@ export function Article({ page }: { page: PageDef }) {
       </article>
 
       {related.length > 0 && (
-        <section className="relative isolate overflow-hidden bg-canvas py-14 sm:py-20" aria-labelledby="h-related">
-          <BrandWaves flip className="absolute inset-x-0 top-0 -z-10 h-12 opacity-70 sm:h-16" />
+        <section className="border-t border-slate-200 bg-[#F3F9FD] py-14 sm:py-20" aria-labelledby="h-related">
           <Container>
             <div className="mb-8 flex items-end justify-between gap-4">
-              <h2 id="h-related" className="font-display text-[26px] font-bold tracking-tight text-navy before:mb-3 before:block before:h-1 before:w-10 before:rounded-full before:bg-brand-gradient-vivid before:content-[''] sm:text-[32px]">{u.related}</h2>
+              <h2 id="h-related" className="font-display text-[24px] font-bold tracking-tight text-navy sm:text-[30px]">{u.related}</h2>
               <Link to={path('insights')} className="hidden min-h-[44px] items-center gap-1.5 font-display text-[15px] font-semibold text-brand-700 hover:underline sm:inline-flex">{t.backToBlog}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
             <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{related.map(k => <li key={k}><ArticleTile k={k} /></li>)}</ul>

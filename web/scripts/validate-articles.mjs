@@ -67,11 +67,12 @@ export function validate() {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(a.published ?? '')) e('published must be YYYY-MM-DD');
     if (a.updated && !/^\d{4}-\d{2}-\d{2}$/.test(a.updated)) e('updated must be YYYY-MM-DD');
     if (!shotIds.has(a.cover)) e(`unknown cover "${a.cover}"`);
+    if (!process.env.SKIP_FIGURE_IMAGES && !['', '-800'].every(x => fs.existsSync(path.join(root, `public/images/covers/${a.key}${x}.webp`)))) e('no illustrated cover – run npm run articles:covers');
     if (!Array.isArray(a.modules) || !a.modules.length || a.modules.some(m => !modules.has(m))) e(`invalid modules ${JSON.stringify(a.modules)}`);
     if (!Array.isArray(a.related) || !a.related.length) e('related is empty');
     for (const r of a.related ?? []) { if (r === a.key) e('related contains itself'); else if (!keys.has(r)) e(`related "${r}" does not exist`); }
     for (const loc of ['vi', 'en']) {
-      if (!process.env.SKIP_FIGURE_IMAGES && !fs.existsSync(path.join(root, `public/images/og/${a.key}-${loc}.jpg`))) e(`${loc}: no Open Graph image – run npm run articles:og`);
+      if (!process.env.SKIP_FIGURE_IMAGES && !fs.existsSync(path.join(root, `public/images/covers/og/${a.key}-${loc}.jpg`))) e(`${loc}: no Open Graph cover – run npm run articles:covers`);
     }
     const ids = loc => (a[loc]?.body ?? []).filter(b => b.type === 'figure').map(b => b.figure?.id).join(',');
     if (ids('vi') !== ids('en')) e(`figures differ between vi (${ids('vi')}) and en (${ids('en')})`);
@@ -95,6 +96,25 @@ export function validate() {
           for (const m of checkFigure(b.figure ?? {})) e(`${loc}: figure "${b.figure?.id}": ${m}`);
           const img = `/images/articles/${a.key}-${b.figure?.id}-${loc}.webp`;
           if (!process.env.SKIP_FIGURE_IMAGES && !figureSizes[img]) e(`${loc}: figure "${b.figure?.id}" has no rendered image – run npm run articles:figures`);
+        }
+        else if (b.type === 'table') {
+          const cols = Array.isArray(b.head) ? b.head.length : 0;
+          if (cols < 2 || cols > 6 || b.head.some(h => typeof h !== 'string' || !h.trim())) e(`${loc}: table.head must be 2–6 non-empty strings`);
+          if (!Array.isArray(b.rows) || !b.rows.length || b.rows.length > 30) e(`${loc}: table.rows must have 1–30 rows`);
+          (b.rows ?? []).forEach((r, i) => { if (!Array.isArray(r) || r.length !== cols || r.some(x => typeof x !== 'string')) e(`${loc}: table.rows[${i}] must be ${cols} strings`); });
+          if (b.caption !== undefined && (typeof b.caption !== 'string' || !b.caption.trim())) e(`${loc}: table.caption empty`);
+          n += words([...(b.head ?? []), ...(b.rows ?? []).flat()].join(' '));
+        }
+        else if (b.type === 'callout') {
+          if (!['tip', 'warning', 'law'].includes(b.tone)) e(`${loc}: callout.tone must be tip|warning|law`);
+          if (typeof b.text !== 'string' || !b.text.trim()) e(`${loc}: callout without text`);
+          if (b.title !== undefined && (typeof b.title !== 'string' || !b.title.trim() || b.title.length > 90)) e(`${loc}: callout.title must be 1–90 chars`);
+          n += words(`${b.title ?? ''} ${b.text ?? ''}`);
+        }
+        else if (b.type === 'steps') {
+          if (!Array.isArray(b.items) || b.items.length < 2 || b.items.length > 12) e(`${loc}: steps.items must have 2–12 entries`);
+          (b.items ?? []).forEach((s, i) => { if (typeof s?.title !== 'string' || !s.title.trim() || s.title.length > 90 || typeof s?.text !== 'string' || !s.text.trim()) e(`${loc}: steps.items[${i}] needs title (≤90 chars) and text`); });
+          n += words((b.items ?? []).map(s => `${s?.title ?? ''} ${s?.text ?? ''}`).join(' '));
         }
         else e(`${loc}: unknown block type "${b.type}"`);
         if (b.type === 'h2') h2++;

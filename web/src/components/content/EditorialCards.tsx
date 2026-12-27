@@ -1,98 +1,91 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Clock, Megaphone } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BadgeCheck, Clock, Megaphone } from 'lucide-react';
+import { site } from '../../config/site';
+import { ArticleCover } from './Cover';
 import type { ArticleKey, CategoryKey, StoryKey } from '../../i18n/routes';
 import { formatDate, useLocale } from '../../i18n/context';
 import { ShotThumb } from './Media';
 import { editorial } from './strings';
 
-const tile = 'group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-brand-100 transition duration-300 hover:-translate-y-1 hover:shadow-float hover:ring-brand-300 motion-reduce:transition-none motion-reduce:hover:translate-y-0';
+const tile = 'group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-float hover:ring-brand-200 motion-reduce:transition-none motion-reduce:hover:translate-y-0';
 /** Brand gradient rule that grows in on card hover (decorative). */
 const hoverRule = <span className="pointer-events-none absolute inset-x-0 top-0 z-10 h-1 origin-left scale-x-0 bg-brand-gradient-vivid transition-transform duration-300 group-hover:scale-x-100 motion-reduce:transition-none" aria-hidden="true" />;
 const kicker = 'inline-flex items-center gap-1.5 font-display text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700';
 
 export const categoryName = (c: ReturnType<typeof useLocale>['c'], k: string) => c.pages.insights.categories[k as CategoryKey]?.name ?? k;
 
-/** Article card for the blog grid. The title is the link; the whole card is clickable through a stretched pseudo-element. */
+/** Date · reading time · reviewer (one quiet line under a card). */
+function MetaLine({ k, reviewer = true, className = '' }: { k: ArticleKey; reviewer?: boolean; className?: string }) {
+  const { c, locale } = useLocale();
+  const a = c.articles[k];
+  const t = editorial(locale);
+  return (
+    <p className={`flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] text-ink-soft ${className}`}>
+      <time dateTime={a.updated ?? a.published}>{formatDate(a.updated ?? a.published, locale)}</time>
+      <span className="h-1 w-1 rounded-full bg-slate-300" aria-hidden="true" />
+      <span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5" aria-hidden="true" />{a.readingMinutes} {t.minRead}</span>
+      {reviewer && <><span className="h-1 w-1 rounded-full bg-slate-300" aria-hidden="true" /><span className="inline-flex items-center gap-1"><BadgeCheck className="h-3.5 w-3.5 text-accent-700" aria-hidden="true" />{t.reviewer}: {site.reviewer.name}</span></>}
+    </p>
+  );
+}
+
+/** Article card for the blog grid: illustrated cover with the category chip, title (the link; whole card clickable), summary, meta. */
 export function ArticleTile({ k, headingLevel = 3, showCategory = true }: { k: ArticleKey; headingLevel?: 2 | 3; showCategory?: boolean }) {
-  const { c, locale, path } = useLocale();
+  const { c, path } = useLocale();
   const a = c.articles[k];
   if (!a) return null;
   const H = headingLevel === 2 ? 'h2' : 'h3';
-  const cat = categoryName(c, a.category);
   return (
     <article className={tile}>
-      {hoverRule}
-      <ShotThumb id={a.cover} label={cat} className="border-b border-brand-100" />
+      <ArticleCover k={k} chip={showCategory ? categoryName(c, a.category) : undefined} className="border-b border-slate-100" />
       <div className="flex flex-1 flex-col p-5 sm:p-6">
-        {showCategory && <p className={kicker}><span className="h-1.5 w-1.5 rounded-full bg-accent-500" aria-hidden="true" />{cat}</p>}
-        <H className="mt-2 font-display text-[18px] font-bold leading-[1.35] tracking-tight text-navy">
+        <H className="font-display text-[18px] font-semibold leading-[1.4] tracking-tight text-navy [text-wrap:pretty]">
           <Link to={path(`article:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-accent group-hover:text-brand-700">{a.title}</Link>
         </H>
-        <p className="mt-2.5 line-clamp-3 flex-1 text-[15px] leading-relaxed text-ink-muted">{a.description}</p>
-        <p className="mt-5 flex items-center gap-3 border-t border-slate-100 pt-4 text-[13px] text-ink-soft">
-          <time dateTime={a.updated ?? a.published}>{formatDate(a.updated ?? a.published, locale)}</time>
-          <span className="h-1 w-1 rounded-full bg-brand-300" aria-hidden="true" />
-          <span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5 text-brand" aria-hidden="true" />{a.readingMinutes} {c.ui.article.minutes}</span>
-        </p>
+        <p className="mt-2.5 line-clamp-2 flex-1 text-[15px] leading-relaxed text-ink-muted">{a.description}</p>
+        <MetaLine k={k} reviewer={false} className="mt-5 border-t border-slate-100 pt-4" />
       </div>
     </article>
   );
 }
 
-/** Compact row (title + meta) used in the featured side list and topic rails. */
-export function ArticleRow({ k, index }: { k: ArticleKey; index?: number }) {
-  const { c, locale, path } = useLocale();
+/** Compact row with a small cover (secondary stories next to the lead story). */
+export function ArticleRow({ k }: { k: ArticleKey; index?: number }) {
+  const { c, path } = useLocale();
   const a = c.articles[k];
   if (!a) return null;
   return (
-    <article className="group relative flex gap-4 py-4">
-      {index !== undefined && <span className="text-gradient mt-0.5 w-7 shrink-0 font-display text-[18px] font-extrabold leading-none tabular-nums" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>}
+    <article className="group relative grid grid-cols-[112px_minmax(0,1fr)] items-start gap-4 py-4 sm:grid-cols-[148px_minmax(0,1fr)]">
+      <ArticleCover k={k} className="rounded-xl ring-1 ring-slate-200" />
       <div className="min-w-0">
         <p className={kicker}>{categoryName(c, a.category)}</p>
-        <h3 className="mt-1 font-display text-[16px] font-bold leading-snug text-navy">
+        <h3 className="mt-1 font-display text-[15.5px] font-semibold leading-snug text-navy [text-wrap:pretty]">
           <Link to={path(`article:${k}`)} className="outline-none after:absolute after:inset-0 focus-visible:after:rounded-lg focus-visible:after:ring-2 focus-visible:after:ring-accent group-hover:text-brand-700">{a.title}</Link>
         </h3>
-        <p className="mt-1.5 text-[12.5px] text-ink-soft">{formatDate(a.updated ?? a.published, locale)} · {a.readingMinutes} {c.ui.article.minutes}</p>
+        <MetaLine k={k} reviewer={false} className="mt-1.5 !text-[12.5px]" />
       </div>
     </article>
   );
 }
 
-/** Large featured article (blog hub hero). */
+/** Lead story: large cover, category chip, title, summary, meta with the reviewer. */
 export function FeaturedArticle({ k }: { k: ArticleKey }) {
   const { c, locale, path } = useLocale();
   const t = editorial(locale);
   const a = c.articles[k];
   if (!a) return null;
-  const cat = categoryName(c, a.category);
   return (
-    <article className="group relative isolate grid overflow-hidden rounded-3xl bg-navy shadow-shot ring-1 ring-navy-700 transition duration-300 hover:shadow-float lg:grid-cols-[1fr_1.1fr]">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -left-24 -top-28 h-80 w-80 rounded-full bg-brand-600/40 blur-3xl" />
-        <div className="absolute -bottom-32 left-1/3 h-72 w-72 rounded-full bg-accent-500/25 blur-3xl" />
-      </div>
-      <div className="relative lg:order-2">
-        <ShotThumb id={a.cover} label={cat} priority sizes="(min-width: 1024px) 680px, 100vw" className="lg:aspect-auto lg:h-full lg:min-h-[400px]" />
-        {/* Navy gradient overlay blends the screenshot into the text panel; a brand rule marks the seam. */}
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#0F172A_0%,rgba(15,23,42,0)_45%)] lg:bg-[linear-gradient(to_right,#0F172A_0%,rgba(15,23,42,.2)_10%,rgba(15,23,42,0)_22%)]" />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 hidden w-1 bg-brand-gradient-vivid opacity-80 lg:block" />
-      </div>
-      <div className="relative flex flex-col justify-center p-6 sm:p-10 lg:p-12">
-        <p className="flex flex-wrap items-center gap-2.5 font-display text-[12px] font-bold uppercase tracking-[0.12em]">
-          <span className="rounded-full bg-brand-gradient px-3 py-1 text-white shadow-glow">{t.featured}</span>
-          <span className="text-accent-200">{cat}</span>
-        </p>
-        <h2 className="mt-5 font-display text-[25px] font-extrabold leading-[1.18] tracking-tight text-white sm:text-[34px]">
-          <Link to={path(`article:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-3xl focus-visible:after:ring-2 focus-visible:after:ring-accent-300 group-hover:text-brand-100">{a.title}</Link>
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-card ring-1 ring-slate-200 transition duration-300 hover:shadow-float hover:ring-brand-200">
+      <ArticleCover k={k} priority chip={categoryName(c, a.category)} sizes="(min-width: 1280px) 760px, (min-width: 1024px) 60vw, 100vw" className="border-b border-slate-100" />
+      <div className="flex flex-1 flex-col p-6 sm:p-8">
+        <p className="font-display text-[12px] font-bold uppercase tracking-[0.14em] text-brand-700">{t.leadStory}</p>
+        <h2 className="mt-3 font-display text-[24px] font-bold leading-[1.22] tracking-tight text-navy [text-wrap:balance] sm:text-[32px]">
+          <Link to={path(`article:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-3xl focus-visible:after:ring-2 focus-visible:after:ring-accent group-hover:text-brand-700">{a.title}</Link>
         </h2>
-        <p className="mt-4 line-clamp-4 text-[16px] leading-relaxed text-slate-300 sm:text-[17px]">{a.description}</p>
-        <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 text-[13.5px] text-slate-300">
-          <span className="btn-gradient inline-flex h-11 items-center gap-1.5 rounded-xl px-5 font-display text-[14.5px] font-semibold text-white shadow-glow">{t.read}<ArrowRight className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true" /></span>
-          <span className="inline-flex items-center gap-2 whitespace-nowrap">
-            <time dateTime={a.updated ?? a.published}>{formatDate(a.updated ?? a.published, locale)}</time>
-            <span className="h-1 w-1 rounded-full bg-accent-400" aria-hidden="true" />
-            <span>{a.readingMinutes} {c.ui.article.minutes}</span>
-          </span>
+        <p className="mt-3 line-clamp-3 max-w-[62ch] text-[16px] leading-relaxed text-ink-muted sm:text-[17px]">{a.description}</p>
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
+          <MetaLine k={k} />
+          <span className="inline-flex items-center gap-1.5 font-display text-[14.5px] font-semibold text-brand-700">{t.read}<ArrowRight className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true" /></span>
         </div>
       </div>
     </article>

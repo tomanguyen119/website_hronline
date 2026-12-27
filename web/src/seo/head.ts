@@ -2,8 +2,9 @@ import { site } from '../config/site';
 import { content } from '../content';
 import type { ShotId } from '../content/shots';
 import { shotSrc } from '../content/shots';
-import { getArticleBody } from '../content/articles';
+import { blockText, getArticleBody } from '../content/articles';
 import { figureImagePath } from '../components/diagrams/types';
+import { coverOg, coverSrc } from '../components/content/Cover';
 import { categoryKeys, matchPath, localeOfPath, pageById, pathOf, type Locale, type PageDef, type SolutionKey, type IndustryKey, type ArticleKey, type AgentCode, type CategoryKey, type StoryKey } from '../i18n/routes';
 import { agentCard } from '../content/agentCard';
 import { isKcKind, kcMeta, kcParent } from '../knowledge/head';
@@ -189,9 +190,9 @@ export function headFor(pathname: string): HeadData {
     jsonLd.push({
       '@type': 'Article', headline: a.title, description: a.description, inLanguage: locale, datePublished: a.published, dateModified: a.updated ?? a.published,
       author: { '@type': 'Organization', name: a.author }, publisher: { '@id': `${site.url}/#organization` },
-      image: [abs(shotSrc(a.cover)), ...(body?.body ?? []).filter(b => b.type === 'figure' && b.figure).map(b => abs(figureImagePath(a.key, b.figure!.id, locale)))],
+      image: [abs(coverSrc(a.key)), ...(body?.body ?? []).filter(b => b.type === 'figure' && b.figure).map(b => abs(figureImagePath(a.key, b.figure!.id, locale)))],
       mainEntityOfPage: canonical, articleSection: isCategory(a.category) ? c.pages.insights.categories[a.category].name : a.category,
-      ...(body && { wordCount: body.body.reduce((n, b) => n + (b.text ?? b.items?.join(' ') ?? '').split(/\s+/).filter(Boolean).length, 0) }),
+      ...(body && { wordCount: body.body.reduce((n, b) => n + blockText(b).split(/\s+/).filter(Boolean).length, 0) }),
     });
   }
   if (page.kind === 'story') {
@@ -208,11 +209,11 @@ export function headFor(pathname: string): HeadData {
     ...(page.canonicalId ? { ogUrl: canonical } : {}),
     robots: page.robots ?? (page.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'),
     alternates, ogType: page.kind === 'article' || page.kind === 'story' ? 'article' : 'website', jsonLd,
-    // Articles get their own 1200×630 card (scripts/render-og.mjs); other pages use a real screenshot.
+    // Articles get their illustrated 1200×630 cover card (scripts/render-covers.mjs); other pages use a real screenshot.
     ...(isKcKind(page.kind) && kcMeta(page, locale).ogImage
       ? { ogImage: abs(kcMeta(page, locale).ogImage!), ogImageAlt: kcMeta(page, locale).ogImageAlt ?? title, ogImageSize: kcMeta(page, locale).ogImageSize ?? [1200, 630] as [number, number] }
       : page.kind === 'article'
-      ? { ogImage: abs(`/images/og/${page.param}-${locale}.jpg`), ogImageAlt: title, ogImageSize: [1200, 630] as [number, number] }
+      ? { ogImage: abs(coverOg(page.param as string, locale)), ogImageAlt: title, ogImageSize: [1200, 630] as [number, number] }
       : { ogImage: abs(shotSrc(shot)), ogImageAlt: c.shots[shot]?.alt ?? title }),
   };
 }

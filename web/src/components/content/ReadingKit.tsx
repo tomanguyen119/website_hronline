@@ -104,6 +104,13 @@ export function ShareBar({ path, title, labels, compact = false }: { path: strin
   const [native, setNative] = useState(false);
   useEffect(() => { setNative(typeof navigator !== 'undefined' && typeof navigator.share === 'function'); }, []);
   const url = site.url + path;
+  // Official Zalo share SDK (same pattern as the quiz share box): loaded once, re-scanned when the URL changes.
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    if (document.getElementById('zalo-sdk')) { (window as unknown as { ZaloSocialSDK?: { reload?: () => void } }).ZaloSocialSDK?.reload?.(); return; }
+    const sc = document.createElement('script'); sc.id = 'zalo-sdk'; sc.async = true; sc.src = 'https://sp.zalo.me/plugins/sdk.js';
+    document.body.appendChild(sc);
+  }, [url]);
   const copy = async () => {
     try { await navigator.clipboard.writeText(url); } catch {
       const t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select();
@@ -128,6 +135,11 @@ export function ShareBar({ path, title, labels, compact = false }: { path: strin
         onClick={() => track('share', { method: 'facebook', link_url: path })}>
         <svg viewBox="0 0 24 24" className="h-[17px] w-[17px]" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.03 4.39 11.02 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z" /></svg>
       </a>
+      <div className={`zalo-share-button ${btn} cursor-pointer`} role="button" tabIndex={0} data-href={url} data-oaid={site.contact.zaloOaId} data-layout="1" data-color="blue" data-customize="true"
+        aria-label={`${labels.shareOn} Zalo`} title="Zalo" onClick={() => track('share', { method: 'zalo', link_url: path })}
+        onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); (e.currentTarget as HTMLElement).click(); } }}>
+        <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" aria-hidden="true"><path fill="currentColor" d="M12 2C6.2 2 1.5 6 1.5 11c0 2.7 1.4 5.2 3.7 6.8-.2 1.3-.8 2.6-1.8 3.6 1.9-.1 3.6-.8 4.9-1.8 1.2.3 2.4.5 3.7.5 5.8 0 10.5-4 10.5-9S17.8 2 12 2z"/><path fill="#fff" d="M6.2 8.6h3.9v.9l-2.5 3.4h2.5v1.1H6v-.9l2.5-3.4H6.2zm4.6 2c.4-.4.9-.6 1.5-.6.4 0 .7.1 1 .3v-.2h1.1V14h-1.1v-.2c-.3.2-.6.3-1 .3-1.1 0-2-.9-2-1.9 0-.6.2-1.1.5-1.5zm1.6.4c-.5 0-1 .5-1 1s.5 1 1 1 1-.4 1-1-.5-1-1-1zm2.7-2.4h1.1V14h-1.1zm3.2 1.4c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm0 1c-.5 0-1 .5-1 1s.5 1 1 1 1-.4 1-1-.5-1-1-1z"/></svg>
+      </div>
       {native && (
         <button type="button" className={`${btn} lg:hidden`} aria-label={labels.share} title={labels.share}
           onClick={() => { navigator.share({ title, url }).then(() => track('share', { method: 'native', link_url: path })).catch(() => undefined); }}>

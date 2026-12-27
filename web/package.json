@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/validate-articles.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "build": "node scripts/render-covers.mjs && node scripts/validate-articles.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "node scripts/serve.mjs",
     "typecheck": "tsc -b",
     "articles:check": "node scripts/validate-articles.mjs",
@@ -15,6 +15,7 @@
     "screenshots": "node scripts/capture-screenshots.cjs",
     "resources:pdf": "node scripts/build-resources.mjs",
     "articles:og": "node scripts/render-og.mjs",
+    "articles:covers": "node scripts/render-covers.mjs",
     "test:smoke": "node e2e/smoke-browsers.mjs"
   },
   "dependencies": {

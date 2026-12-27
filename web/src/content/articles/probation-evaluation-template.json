@@ -1,60 +1,150 @@
 {
   "key": "probation-evaluation-template",
   "published": "2026-08-31",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "cover": "competencyCycle",
   "modules": [
     "performance",
     "core-hr"
   ],
   "related": [
+    "probation-rules",
+    "employee-onboarding-30-60-90",
+    "reducing-early-turnover",
+    "new-hire-orientation-training",
     "employment-contract-types",
-    "effective-recruitment",
     "kpi-guide"
   ],
   "vi": {
     "slug": "mau-danh-gia-nhan-vien-thu-viec-chuan-nhat",
-    "title": "Mẫu đánh giá nhân viên thử việc: tiêu chí, thang điểm và quy trình",
-    "description": "Hướng dẫn xây dựng mẫu đánh giá thử việc: 5 nhóm tiêu chí, thang điểm, đánh giá giữa kỳ, ví dụ chấm điểm và quy định thử việc theo Bộ luật Lao động 2019.",
+    "title": "Mẫu đánh giá nhân viên thử việc: tiêu chí, thang điểm và quy trình 3 mốc",
+    "description": "Mẫu đánh giá thử việc có tiêu chí, thang điểm 1–5, quy trình 3 mốc, ví dụ chấm điểm và căn cứ Điều 24–27 BLLĐ 2019 để kết luận đạt/không đạt có bằng chứng.",
     "category": "performance",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 11,
+    "readingMinutes": 10,
     "body": [
       {
         "type": "p",
-        "text": "Thời gian thử việc là giai đoạn cả doanh nghiệp và người lao động kiểm chứng sự phù hợp. Nhưng ở nhiều nơi, đánh giá thử việc chỉ là một tờ giấy quản lý ký “đạt” vào ngày cuối cùng, không có tiêu chí, không có phản hồi giữa kỳ. Hệ quả là người không phù hợp vẫn được ký hợp đồng chính thức, còn người bị đánh giá “không đạt” cảm thấy bất ngờ và có thể khiếu nại. Bài viết hướng dẫn xây dựng mẫu đánh giá thử việc gồm tiêu chí, thang điểm, quy trình ba mốc, ví dụ chấm điểm và các quy định pháp lý cần tuân thủ."
+        "text": "Ngày 58 của kỳ thử việc 60 ngày, trưởng phòng kế toán nhắn HR: “Bạn này không ổn, cho nghỉ nhé.” HR hỏi lại có biên bản nhận xét nào không thì không có. Trong hai tháng, chưa ai nói với nhân viên rằng báo cáo của cô thường trễ hạn hay sai số liệu. Khi nhận thông báo không đạt, nhân viên phản ứng: “Không ai góp ý gì, sao lại đánh giá em không đạt?”. Ở chiều ngược lại, một doanh nghiệp khác quên thông báo kết quả, nhân viên tiếp tục đi làm sau ngày hết thử việc và trên thực tế đã trở thành nhân viên chính thức, dù quản lý đang định cho nghỉ."
+      },
+      {
+        "type": "p",
+        "text": "Hai tình huống có chung một gốc: đánh giá thử việc chỉ là một chữ ký vào ngày cuối, không có tiêu chí từ ngày đầu, không có phản hồi giữa kỳ, không có bằng chứng. Bài viết này cung cấp khung pháp lý cần nắm, năm nhóm tiêu chí, thang điểm có mô tả hành vi, quy trình ba mốc, ví dụ chấm điểm và nội dung một mẫu phiếu dùng được ngay."
       },
       {
         "type": "h2",
         "text": "Quy định pháp lý về thử việc cần nắm"
       },
       {
-        "type": "ul",
-        "items": [
-          "Thử việc được thỏa thuận trong hợp đồng lao động hoặc giao kết hợp đồng thử việc riêng; không áp dụng thử việc với hợp đồng lao động dưới 1 tháng (Điều 24 Bộ luật Lao động 2019).",
-          "Chỉ được thử việc một lần đối với một công việc; thời gian tối đa 180 ngày với người quản lý doanh nghiệp, 60 ngày với chức danh cần trình độ cao đẳng trở lên, 30 ngày với trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ, 6 ngày làm việc với công việc khác (Điều 25).",
-          "Tiền lương thử việc do hai bên thỏa thuận, ít nhất bằng 85% mức lương của công việc đó (Điều 26).",
-          "Khi kết thúc thử việc, người sử dụng lao động phải thông báo kết quả cho người lao động. Đạt yêu cầu thì tiếp tục thực hiện hợp đồng đã giao kết hoặc giao kết hợp đồng lao động; không đạt thì chấm dứt (Điều 27).",
-          "Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường (Điều 27)."
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Hình thức",
+            "Thỏa thuận trong hợp đồng lao động hoặc ký hợp đồng thử việc riêng; không thử việc với hợp đồng dưới 1 tháng",
+            "BLLĐ 2019 Điều 24"
+          ],
+          [
+            "Số lần",
+            "Chỉ thử việc một lần đối với một công việc",
+            "Điều 25"
+          ],
+          [
+            "Thời gian tối đa",
+            "180 ngày: người quản lý doanh nghiệp · 60 ngày: chức danh cần trình độ cao đẳng trở lên · 30 ngày: trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ · 6 ngày làm việc: công việc khác",
+            "Điều 25"
+          ],
+          [
+            "Lương thử việc",
+            "Do hai bên thỏa thuận, ít nhất bằng 85% mức lương của công việc đó",
+            "Điều 26"
+          ],
+          [
+            "Kết thúc thử việc",
+            "Người sử dụng lao động phải thông báo kết quả; đạt thì tiếp tục hợp đồng hoặc ký hợp đồng lao động, không đạt thì chấm dứt",
+            "Điều 27 khoản 1"
+          ],
+          [
+            "Hủy bỏ trong thời gian thử việc",
+            "Mỗi bên được hủy bỏ mà không cần báo trước, không phải bồi thường",
+            "Điều 27 khoản 2"
+          ]
         ]
       },
       {
+        "type": "callout",
+        "tone": "law",
+        "title": "BHXH trong thời gian thử việc",
+        "text": "Theo Nghị định 158/2025/NĐ-CP hướng dẫn Luật BHXH 2024, người thử việc theo hợp đồng thử việc riêng không thuộc đối tượng đóng BHXH bắt buộc. Nếu thử việc được thỏa thuận ngay trong hợp đồng lao động từ 1 tháng trở lên, doanh nghiệp cần xem xét nghĩa vụ đóng từ đầu. Hãy đối chiếu văn bản gốc khi áp dụng cho trường hợp cụ thể."
+      },
+      {
         "type": "p",
-        "text": "Vì luật yêu cầu thông báo kết quả, doanh nghiệp nên có văn bản đánh giá với tiêu chí cụ thể và lưu lại. Đây là bằng chứng quan trọng khi người lao động thắc mắc về kết luận “không đạt”. Doanh nghiệp cần đối chiếu văn bản hiện hành về thời gian, tiền lương thử việc trước khi ban hành mẫu."
+        "text": "Từ góc độ đánh giá, điểm quan trọng nhất là Điều 27: doanh nghiệp phải thông báo kết quả. Không có hạn cụ thể bao nhiêu ngày trước khi hết thử việc, nhưng thực tế nên thông báo bằng văn bản trước hoặc đúng ngày kết thúc. Nếu để nhân viên tiếp tục làm việc sau ngày đó mà không có kết luận, rủi ro tranh chấp thuộc về doanh nghiệp."
       },
       {
         "type": "h2",
         "text": "5 nhóm tiêu chí đánh giá thử việc"
       },
       {
-        "type": "ol",
-        "items": [
-          "Kết quả công việc (35–45%): mức hoàn thành các mục tiêu thử việc đã giao từ ngày đầu, ví dụ số hồ sơ xử lý, số khách hàng tiếp cận, chất lượng sản phẩm.",
-          "Kiến thức, kỹ năng chuyên môn (20–25%): mức thành thạo công cụ, quy trình, nghiệp vụ so với yêu cầu vị trí.",
-          "Khả năng học hỏi, thích nghi (10–15%): tốc độ tiếp thu, chủ động hỏi, cải thiện sau góp ý.",
-          "Thái độ, tác phong, tuân thủ (10–15%): đúng giờ, tuân thủ nội quy, an toàn, bảo mật.",
-          "Phù hợp văn hóa, phối hợp (10%): giao tiếp, làm việc nhóm, hành vi theo giá trị cốt lõi."
+        "type": "p",
+        "text": "Tiêu chí phải được giao ngay ngày đầu tiên, gắn với bản mô tả công việc, để nhân viên biết mình được chấm theo điều gì. Năm nhóm sau áp dụng được cho hầu hết vị trí văn phòng; với công nhân sản xuất, có thể gộp nhóm 2 và 3."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm tiêu chí",
+          "Đo cái gì",
+          "Trọng số gợi ý",
+          "Bằng chứng"
+        ],
+        "rows": [
+          [
+            "Kết quả công việc",
+            "Mức hoàn thành mục tiêu giao trong kỳ",
+            "40%",
+            "Báo cáo, số liệu, sản phẩm bàn giao"
+          ],
+          [
+            "Kỹ năng chuyên môn",
+            "Khả năng làm độc lập nghiệp vụ chính",
+            "20%",
+            "Quan sát của quản lý, bài kiểm tra"
+          ],
+          [
+            "Học hỏi và thích nghi",
+            "Tốc độ nắm quy trình, công cụ, sản phẩm",
+            "15%",
+            "Kết quả đào tạo hội nhập, số lỗi lặp lại"
+          ],
+          [
+            "Phối hợp và giao tiếp",
+            "Làm việc với đồng nghiệp, khách hàng",
+            "10%",
+            "Nhận xét của đồng nghiệp, phản hồi khách"
+          ],
+          [
+            "Thái độ và tuân thủ",
+            "Đúng giờ, nội quy, bảo mật, trách nhiệm",
+            "15%",
+            "Dữ liệu chấm công, ghi nhận vi phạm"
+          ]
         ]
+      },
+      {
+        "type": "p",
+        "text": "Với vị trí quản lý thử việc 180 ngày, thêm tiêu chí năng lực dẫn dắt nhóm, ví dụ tỷ lệ giữ chân nhân viên trong nhóm, tiến độ các mục tiêu của nhóm, và giảm trọng số kỹ năng chuyên môn."
+      },
+      {
+        "type": "h2",
+        "text": "Thang điểm có mô tả hành vi"
+      },
+      {
+        "type": "p",
+        "text": "Thang 1–5 chỉ có ý nghĩa khi mỗi mức có mô tả cụ thể. Nếu không, quản lý dễ dãi cho 4, quản lý khó tính cho 3, và kết quả không so sánh được giữa các phòng."
       },
       {
         "type": "figure",
@@ -99,32 +189,47 @@
         }
       },
       {
+        "type": "p",
+        "text": "Ngưỡng kết luận gợi ý: điểm tổng từ 3,0 trở lên và không có tiêu chí nào dưới 2 thì đạt; từ 2,5 đến dưới 3,0 thì cân nhắc, cần ý kiến của cấp trên quản lý trực tiếp; dưới 2,5 hoặc có vi phạm nghiêm trọng về bảo mật, trung thực thì không đạt."
+      },
+      {
         "type": "h2",
         "text": "Quy trình đánh giá ba mốc"
       },
       {
-        "type": "h3",
-        "text": "Mốc 1: Ngày đầu – giao mục tiêu"
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ngày 1: Giao mục tiêu và tiêu chí",
+            "text": "Quản lý và nhân viên ký xác nhận 3–5 mục tiêu đo được, tiêu chí đánh giá và lịch hai lần review. Gửi kèm bản mô tả công việc."
+          },
+          {
+            "title": "Giữa kỳ: Phản hồi có ghi nhận",
+            "text": "Với thử việc 60 ngày là khoảng ngày 30; với 30 ngày là ngày 15. Chấm thử theo thang điểm, ghi rõ điểm mạnh, điểm cần cải thiện và hành động cụ thể. Nhân viên ký nhận."
+          },
+          {
+            "title": "Trước khi kết thúc 5–7 ngày: Đánh giá cuối kỳ",
+            "text": "Quản lý chấm điểm chính thức, nhân viên tự đánh giá song song. Họp 30 phút để thống nhất."
+          },
+          {
+            "title": "Ngày kết thúc: Thông báo kết quả bằng văn bản",
+            "text": "HR phát hành thông báo đạt hoặc không đạt theo Điều 27. Nếu đạt, ký hợp đồng lao động hoặc tiếp tục hợp đồng đã ký; cập nhật lương chính thức và BHXH."
+          }
+        ]
       },
       {
         "type": "p",
-        "text": "Quản lý trực tiếp gặp nhân viên mới, thống nhất 3–5 mục tiêu thử việc đo lường được, tiêu chí đánh giá, thang điểm và ngày đánh giá. Nhân viên ký xác nhận đã nhận mục tiêu. Đây là bước hay bị bỏ qua nhất nhưng quyết định tính công bằng của kết quả."
-      },
-      {
-        "type": "h3",
-        "text": "Mốc 2: Giữa kỳ – phản hồi"
+        "text": "Với thử việc 6 ngày làm việc của lao động phổ thông, có thể rút gọn thành hai mốc: giao việc ngày 1 và đánh giá ngày 5."
       },
       {
         "type": "p",
-        "text": "Với thử việc 60 ngày, đánh giá giữa kỳ vào khoảng ngày 30. Quản lý chấm sơ bộ, chỉ rõ điểm tốt và điểm cần cải thiện, thống nhất hành động cụ thể. Nếu có nguy cơ không đạt, cần nói thẳng ở mốc này để nhân viên có cơ hội thay đổi."
+        "text": "HR nên giữ vai trò điều phối chứ không chấm thay quản lý: tạo lịch nhắc cho từng mốc, kiểm tra phiếu giữa kỳ đã có chữ ký chưa, và chặn việc kết luận “không đạt” nếu hồ sơ thiếu phản hồi giữa kỳ. Một cuộc gọi năm phút với quản lý ở ngày 25 thường tiết kiệm cả một buổi xử lý khiếu nại ở ngày 60. Với doanh nghiệp tuyển nhiều đợt, lập bảng theo dõi chung có cột ngày bắt đầu, ngày review giữa kỳ, ngày kết thúc và trạng thái từng mốc để không ai bị bỏ sót."
       },
       {
-        "type": "h3",
-        "text": "Mốc 3: Cuối kỳ – kết luận"
-      },
-      {
-        "type": "p",
-        "text": "Trước ngày kết thúc thử việc vài ngày, nhân viên tự đánh giá, quản lý chấm điểm, phòng nhân sự rà soát và trình phê duyệt. Kết quả được thông báo bằng văn bản cho nhân viên; nếu đạt, chuẩn bị hợp đồng lao động hoặc xác nhận tiếp tục hợp đồng đã ký, kèm mức lương chính thức."
+        "type": "callout",
+        "tone": "tip",
+        "title": "Phản hồi giữa kỳ là “bảo hiểm” cho cả hai bên",
+        "text": "Nhân viên có cơ hội sửa trước khi quá muộn. Doanh nghiệp có bằng chứng rằng đã góp ý cụ thể nếu cuối cùng phải kết luận không đạt. Trong tình huống đầu bài, chỉ một buổi phản hồi ngày 30 có biên bản đã đủ thay đổi kết cục."
       },
       {
         "type": "h2",
@@ -132,120 +237,289 @@
       },
       {
         "type": "p",
-        "text": "Giả định anh Tuấn thử việc vị trí chuyên viên chăm sóc khách hàng 60 ngày. Trọng số: kết quả công việc 40%, kỹ năng 25%, học hỏi 15%, thái độ 10%, phối hợp 10%. Điểm cuối kỳ (thang 5): kết quả 3,5; kỹ năng 3; học hỏi 4; thái độ 4; phối hợp 3,5. Điểm tổng = 3,5 × 40% + 3 × 25% + 4 × 15% + 4 × 10% + 3,5 × 10% = 1,4 + 0,75 + 0,6 + 0,4 + 0,35 = 3,5. Quy chế quy định đạt khi điểm tổng từ 3,0 và không tiêu chí nào dưới 2, nên anh Tuấn đạt. Kế hoạch phát triển ba tháng đầu tập trung vào kỹ năng xử lý khiếu nại. Đây là ví dụ giả định."
+        "text": "Nhân viên kinh doanh thử việc 60 ngày, mục tiêu doanh số 200 triệu đồng, đạt 170 triệu (85%)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Trọng số",
+          "Điểm (1–5)",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Kết quả công việc (85% mục tiêu)",
+            "40%",
+            "3",
+            "1,20"
+          ],
+          [
+            "Kỹ năng chuyên môn",
+            "20%",
+            "3",
+            "0,60"
+          ],
+          [
+            "Học hỏi và thích nghi",
+            "15%",
+            "4",
+            "0,60"
+          ],
+          [
+            "Phối hợp và giao tiếp",
+            "10%",
+            "4",
+            "0,40"
+          ],
+          [
+            "Thái độ và tuân thủ",
+            "15%",
+            "4",
+            "0,60"
+          ],
+          [
+            "Tổng",
+            "100%",
+            "—",
+            "3,40"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Công thức: Điểm tổng = Σ (Điểm tiêu chí × Trọng số). Kết quả 3,40, không tiêu chí nào dưới 2, kết luận đạt. Quản lý ghi đề xuất: tập trung kỹ năng chốt đơn trong ba tháng đầu chính thức. Nếu cùng nhân viên đó chỉ đạt 55% doanh số (điểm 2) và đi muộn nhiều lần (điểm 2), điểm tổng còn 2,65, rơi vào vùng cân nhắc và cần cấp trên tham gia quyết định."
+      },
+      {
+        "type": "h3",
+        "text": "Lương thử việc và lương chính thức"
+      },
+      {
+        "type": "p",
+        "text": "Nếu lương chính thức là 12.000.000 đồng, lương thử việc tối thiểu là 12.000.000 × 85% = 10.200.000 đồng (Điều 26). Mức này còn phải không thấp hơn lương tối thiểu vùng theo Nghị định 293/2025/NĐ-CP trong năm 2026, ví dụ vùng I là 5.310.000 đồng. Từ 01/01/2027, mức lương tối thiểu vùng mới theo Nghị định 399/2026/NĐ-CP được áp dụng; doanh nghiệp nên kiểm tra lại các hợp đồng thử việc ký cuối năm."
       },
       {
         "type": "h2",
-        "text": "Nội dung một mẫu đánh giá thử việc"
+        "text": "Nội dung một mẫu phiếu đánh giá thử việc"
       },
       {
         "type": "ul",
         "items": [
-          "Thông tin chung: họ tên, vị trí, bộ phận, quản lý trực tiếp, thời gian thử việc từ – đến.",
-          "Mục tiêu thử việc đã giao và kết quả thực tế từng mục tiêu.",
-          "Bảng tiêu chí, trọng số, điểm tự đánh giá, điểm quản lý, nhận xét.",
-          "Điểm tổng và ngưỡng đạt.",
-          "Kết luận: đạt / không đạt; đề xuất mức lương chính thức, vị trí, kế hoạch phát triển.",
-          "Ý kiến của nhân viên.",
-          "Chữ ký và ngày: nhân viên, quản lý, phòng nhân sự, người phê duyệt."
+          "Thông tin chung: họ tên, chức danh, phòng ban, quản lý trực tiếp, ngày bắt đầu, ngày kết thúc thử việc.",
+          "Mục tiêu đã giao ngày đầu và mức độ hoàn thành của từng mục tiêu.",
+          "Bảng tiêu chí, trọng số, điểm quản lý chấm và điểm nhân viên tự chấm.",
+          "Nhận xét giữa kỳ đã ghi nhận và hành động cải thiện đã thực hiện.",
+          "Kết luận: đạt, không đạt, hoặc đạt có điều kiện kèm kế hoạch phát triển.",
+          "Đề xuất: chức danh, mức lương chính thức, loại hợp đồng lao động sẽ ký.",
+          "Chữ ký nhân viên, quản lý trực tiếp, trưởng bộ phận và HR, kèm ngày ký."
         ]
+      },
+      {
+        "type": "p",
+        "text": "Thư viện biểu mẫu của HROnline có Mẫu phiếu đánh giá kết quả thử việc và Mẫu hợp đồng thử việc để doanh nghiệp tải về, điều chỉnh tiêu chí theo vị trí."
       },
       {
         "type": "h2",
         "text": "Sai lầm thường gặp"
       },
       {
-        "type": "ul",
-        "items": [
-          "Không giao mục tiêu từ đầu, đánh giá dựa vào cảm nhận cuối kỳ.",
-          "Bỏ qua đánh giá giữa kỳ, khiến kết quả “không đạt” gây bất ngờ.",
-          "Kéo dài thử việc quá thời gian luật cho phép hoặc cho thử việc lần hai cùng công việc.",
-          "Trả lương thử việc dưới 85% mức lương của công việc.",
-          "Không thông báo kết quả bằng văn bản và không lưu hồ sơ.",
-          "Dùng một mẫu chung cho mọi vị trí, không có mục tiêu đặc thù."
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Rủi ro",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Không giao tiêu chí ngày đầu",
+            "Nhân viên cho rằng bị đánh giá cảm tính",
+            "Ký xác nhận mục tiêu, tiêu chí ngày 1"
+          ],
+          [
+            "Bỏ qua phản hồi giữa kỳ",
+            "Không có bằng chứng góp ý, nhân viên bất ngờ",
+            "Review giữa kỳ có biên bản"
+          ],
+          [
+            "Quên thông báo kết quả",
+            "Nhân viên tiếp tục làm, quan hệ lao động được xác lập",
+            "Nhắc hạn tự động trước 7 ngày"
+          ],
+          [
+            "Kéo dài thử việc lần hai cho cùng công việc",
+            "Vi phạm Điều 25",
+            "Kết luận rõ trong thời hạn đã thỏa thuận"
+          ],
+          [
+            "Lương thử việc dưới 85%",
+            "Vi phạm Điều 26, phải truy lĩnh",
+            "Kiểm tra mức lương khi lập hợp đồng"
+          ],
+          [
+            "Chỉ một người chấm",
+            "Thiên lệch cá nhân",
+            "Có tự đánh giá và duyệt của cấp trên"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Thực hiện đánh giá thử việc trên HROnline"
+        "text": "Làm việc này trên HrOnline"
       },
       {
         "type": "p",
-        "text": "Với HrOnline 2.0, doanh nghiệp có thể giao khóa học hội nhập tự động theo ngày vào làm, theo dõi hợp đồng thử việc trong phân hệ hợp đồng, và dùng đợt đánh giá năng lực hoặc bộ KPI theo chức danh với nhiều cấp đánh giá để chấm thử việc. Kết quả lưu trong tab Đánh giá & Phát triển của hồ sơ nhân viên, làm căn cứ cho quyết định ký hợp đồng chính thức."
-      },
-      {
-        "type": "h2",
-        "text": "Nguồn tham khảo"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Bộ luật Lao động 2019 (Điều 24, 25, 26, 27)."
-        ]
+        "text": "Trên HrOnline, hồ sơ nhân viên lưu ngày bắt đầu và kết thúc thử việc, gửi nhắc trước hạn cho quản lý và HR. Phân hệ đánh giá cho phép tạo phiếu theo tiêu chí và trọng số của từng vị trí, lưu điểm giữa kỳ, cuối kỳ và tự đánh giá. Quy trình duyệt chuyển kết quả qua quản lý, trưởng bộ phận, HR; khi đạt, hợp đồng lao động được lập từ mẫu và mức lương chính thức đi vào kỳ tính lương phù hợp."
       }
     ],
     "faq": [
       {
-        "q": "Thời gian thử việc tối đa là bao lâu?",
-        "a": "Theo Điều 25 Bộ luật Lao động 2019: 180 ngày với người quản lý doanh nghiệp, 60 ngày với vị trí cần trình độ cao đẳng trở lên, 30 ngày với trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ, 6 ngày làm việc với công việc khác."
+        "q": "Có được kéo dài thời gian thử việc không?",
+        "a": "Không được thử việc quá thời hạn tối đa theo Điều 25 BLLĐ 2019 và chỉ được thử việc một lần cho một công việc. Nếu chưa đủ căn cứ, doanh nghiệp phải kết luận trong thời hạn đã thỏa thuận."
       },
       {
-        "q": "Có được gia hạn thử việc không?",
-        "a": "Luật quy định chỉ được thử việc một lần đối với một công việc và trong giới hạn thời gian tối đa. Doanh nghiệp không nên kéo dài hoặc cho thử việc lại cùng công việc."
+        "q": "Hết thử việc mà công ty không thông báo kết quả thì sao?",
+        "a": "Điều 27 yêu cầu thông báo kết quả. Nếu nhân viên tiếp tục làm việc sau ngày kết thúc thử việc mà không có kết luận, thực tế quan hệ lao động tiếp tục và doanh nghiệp khó chấm dứt theo lý do không đạt thử việc."
       },
       {
-        "q": "Không đạt thử việc có phải báo trước không?",
-        "a": "Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng mà không cần báo trước và không phải bồi thường. Khi kết thúc thử việc, doanh nghiệp phải thông báo kết quả cho người lao động."
+        "q": "Cho nhân viên nghỉ trong thời gian thử việc có phải báo trước không?",
+        "a": "Không. Điều 27 khoản 2 cho phép mỗi bên hủy bỏ thỏa thuận thử việc mà không cần báo trước và không phải bồi thường. Vẫn nên thông báo bằng văn bản và thanh toán đủ lương những ngày đã làm."
       },
       {
-        "q": "Đánh giá thử việc nên có những tiêu chí nào?",
-        "a": "Thường gồm kết quả công việc, kỹ năng chuyên môn, khả năng học hỏi, thái độ và tuân thủ, phù hợp văn hóa; trọng số lớn nhất cho kết quả công việc so với mục tiêu đã giao."
+        "q": "Lương thử việc tối thiểu là bao nhiêu?",
+        "a": "Ít nhất 85% mức lương của công việc đó (Điều 26) và không thấp hơn lương tối thiểu vùng đang áp dụng."
+      },
+      {
+        "q": "Có cần ký biên bản đánh giá thử việc với nhân viên không?",
+        "a": "Pháp luật không bắt buộc mẫu biên bản, nhưng phiếu đánh giá có chữ ký của nhân viên là bằng chứng quan trọng nếu xảy ra tranh chấp."
       }
     ]
   },
   "en": {
     "slug": "probation-evaluation-template",
-    "title": "Probation evaluation template: criteria, scoring and process",
-    "description": "How to build a probation evaluation: five criteria groups, a rating scale, a mid-point review, a scoring example and probation rules under the 2019 Labour Code.",
+    "title": "Probation evaluation template: criteria, scoring and a three-checkpoint process",
+    "description": "Probation review template: criteria, a 1–5 behaviour scale, three checkpoints, a worked score and Labour Code Arts. 24–27 so decisions hold up.",
     "category": "performance",
     "author": "HROnline Team",
-    "readingMinutes": 10,
+    "readingMinutes": 4,
     "body": [
       {
         "type": "p",
-        "text": "Probation is when both employer and employee test the fit. Yet in many companies the probation review is a form the manager signs “passed” on the last day, with no criteria and no mid-point feedback. Unsuitable hires get permanent contracts, while those marked “failed” are surprised and may complain. This article shows how to build a probation evaluation with criteria, a rating scale, a three-checkpoint process, a scoring example and the legal rules to follow in Vietnam."
+        "text": "On day 58 of a 60-day probation, the head of accounting messages HR: \"She's not working out, let her go.\" HR asks for any written feedback. There is none. Nobody ever told the employee that her reports were late or wrong. She reacts: \"No one gave me any feedback, how can I fail?\" At another company, HR simply forgot to send the result. The employee kept working past the end date and in practice became permanent, even though her manager had planned to let her go."
+      },
+      {
+        "type": "p",
+        "text": "Both cases share one root cause: probation review is a signature on the last day, with no criteria from day one, no mid-point feedback and no evidence. This guide gives you the legal frame, five criteria groups, a behaviour-anchored scale, a three-checkpoint process, a worked score and a usable form."
       },
       {
         "type": "h2",
-        "text": "Probation rules to know"
+        "text": "Legal rules on probation"
       },
       {
-        "type": "ul",
-        "items": [
-          "Probation is agreed in the employment contract or in a separate probation contract; it does not apply to contracts under one month (Article 24 of the 2019 Labour Code).",
-          "Only one probation per job; maximum periods are 180 days for enterprise managers, 60 days for roles requiring college level or above, 30 days for intermediate level, technical workers and professional staff, and 6 working days for other jobs (Article 25).",
-          "Probation pay is agreed by the parties and must be at least 85% of the job's pay (Article 26).",
-          "At the end of probation the employer must notify the employee of the result. If satisfactory, the signed contract continues or an employment contract is concluded; if not, it ends (Article 27).",
-          "During probation either party may cancel the probation or employment contract without notice or compensation (Article 27)."
+        "type": "table",
+        "head": [
+          "Topic",
+          "Rule",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Form",
+            "In the labour contract or a separate probation contract; none for contracts under 1 month",
+            "Labour Code 2019 Art. 24"
+          ],
+          [
+            "How often",
+            "Once per job",
+            "Art. 25"
+          ],
+          [
+            "Maximum length",
+            "180 days for enterprise managers · 60 days for college degree or above · 30 days for intermediate or technical roles · 6 working days for others",
+            "Art. 25"
+          ],
+          [
+            "Pay",
+            "At least 85% of the job's wage",
+            "Art. 26"
+          ],
+          [
+            "End of probation",
+            "Employer must notify the result; pass means continue or sign a labour contract, fail means it ends",
+            "Art. 27(1)"
+          ],
+          [
+            "Cancellation during probation",
+            "Either side may cancel without notice or compensation",
+            "Art. 27(2)"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Social insurance during probation",
+        "text": "Under Decree 158/2025/ND-CP, people on a separate probation contract are not covered by compulsory social insurance. If probation sits inside a labour contract of one month or more, review your contribution duty from the start. Check the source text for specific cases."
+      },
+      {
+        "type": "p",
+        "text": "The key point is Article 27, which says the employer must notify the result. Notify in writing before or on the end date. Letting someone keep working with no decision puts the dispute risk on you."
+      },
+      {
+        "type": "h2",
+        "text": "Five criteria groups"
+      },
+      {
+        "type": "p",
+        "text": "Give the criteria on day one, linked to the job description."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Measures",
+          "Suggested weight",
+          "Evidence"
+        ],
+        "rows": [
+          [
+            "Results",
+            "Achievement of set targets",
+            "40%",
+            "Reports, data, deliverables"
+          ],
+          [
+            "Job skills",
+            "Independent handling of core tasks",
+            "20%",
+            "Manager observation, tests"
+          ],
+          [
+            "Learning and adaptation",
+            "Speed of picking up processes and tools",
+            "15%",
+            "Onboarding results, repeated errors"
+          ],
+          [
+            "Collaboration and communication",
+            "Work with colleagues and customers",
+            "10%",
+            "Peer and customer feedback"
+          ],
+          [
+            "Attitude and compliance",
+            "Punctuality, rules, confidentiality",
+            "15%",
+            "Attendance data, recorded breaches"
+          ]
         ]
       },
       {
         "type": "p",
-        "text": "Because the law requires notification of the result, keep a written evaluation with specific criteria. It is key evidence if an employee questions a “not passed” outcome. Check current legislation on probation periods and pay before issuing your template."
+        "text": "For 180-day manager probations, add team leadership and reduce the weight of job skills."
       },
       {
         "type": "h2",
-        "text": "Five groups of probation criteria"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Job results (35–45%): achievement of the probation goals set on day one, such as cases handled, customers reached or output quality.",
-          "Professional knowledge and skills (20–25%): proficiency with tools, processes and tasks against role requirements.",
-          "Learning agility (10–15%): speed of learning, asking questions, improving after feedback.",
-          "Attitude, conduct and compliance (10–15%): punctuality, work rules, safety and confidentiality.",
-          "Cultural fit and collaboration (10%): communication, teamwork and behaviour aligned with core values."
-        ]
+        "text": "A behaviour-anchored scale"
       },
       {
         "type": "figure",
@@ -290,40 +564,110 @@
         }
       },
       {
-        "type": "h2",
-        "text": "A three-checkpoint process"
-      },
-      {
-        "type": "h3",
-        "text": "Checkpoint 1: Day one – set goals"
-      },
-      {
         "type": "p",
-        "text": "The line manager meets the new hire to agree three to five measurable probation goals, the criteria, rating scale and review date. The employee confirms receipt in writing. This is the most skipped step but determines fairness."
+        "text": "Suggested thresholds:"
       },
       {
-        "type": "h3",
-        "text": "Checkpoint 2: Mid-point – feedback"
-      },
-      {
-        "type": "p",
-        "text": "For a 60-day probation, hold a mid-point review around day 30. The manager gives a provisional score, highlights strengths and improvement areas, and agrees concrete actions. If there is a risk of failing, say so clearly now so the employee has a chance to change."
-      },
-      {
-        "type": "h3",
-        "text": "Checkpoint 3: End – conclusion"
-      },
-      {
-        "type": "p",
-        "text": "A few days before probation ends, the employee self-assesses, the manager scores, HR reviews and submits for approval. The result is communicated in writing; if passed, prepare the employment contract or confirm continuation of the signed contract with the permanent salary."
+        "type": "ul",
+        "items": [
+          "Pass: an overall score of 3.0 or more, with no criterion below 2.",
+          "Borderline: 2.5–2.99. The manager's own superior joins the decision.",
+          "Fail: below 2.5, or any serious breach of integrity or confidentiality."
+        ]
       },
       {
         "type": "h2",
-        "text": "Scoring example"
+        "text": "Three checkpoints"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Day 1: set targets and criteria",
+            "text": "Manager and employee sign 3–5 measurable targets, the criteria and the review dates."
+          },
+          {
+            "title": "Mid-point: recorded feedback",
+            "text": "Around day 30 of 60. Trial-score, note strengths, gaps and actions; the employee signs."
+          },
+          {
+            "title": "5–7 days before the end: final review",
+            "text": "The manager scores and the employee self-assesses. A 30-minute meeting aligns the two."
+          },
+          {
+            "title": "End date: written result",
+            "text": "HR issues the pass or fail notice under Article 27. On a pass, sign or continue the contract and update pay and insurance."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Mid-point feedback protects both sides",
+        "text": "The employee can still improve, and the company has evidence that specific feedback was given."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example"
       },
       {
         "type": "p",
-        "text": "Assume Tuan is on a 60-day probation as a customer care specialist. Weights: results 40%, skills 25%, learning 15%, attitude 10%, collaboration 10%. Final scores (out of 5): results 3.5; skills 3; learning 4; attitude 4; collaboration 3.5. Total = 3.5 × 40% + 3 × 25% + 4 × 15% + 4 × 10% + 3.5 × 10% = 1.4 + 0.75 + 0.6 + 0.4 + 0.35 = 3.5. The policy sets a pass at 3.0 overall with no criterion below 2, so Tuan passes. His first three-month development plan focuses on complaint handling. This is hypothetical."
+        "text": "A salesperson on 60-day probation hits VND 170m of a VND 200m target (85%)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Weight",
+          "Score",
+          "Weighted"
+        ],
+        "rows": [
+          [
+            "Results",
+            "40%",
+            "3",
+            "1.20"
+          ],
+          [
+            "Job skills",
+            "20%",
+            "3",
+            "0.60"
+          ],
+          [
+            "Learning",
+            "15%",
+            "4",
+            "0.60"
+          ],
+          [
+            "Collaboration",
+            "10%",
+            "4",
+            "0.40"
+          ],
+          [
+            "Attitude",
+            "15%",
+            "4",
+            "0.60"
+          ],
+          [
+            "Total",
+            "100%",
+            "—",
+            "3.40"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The total is the sum of each score × its weight. A score of 3.40 is a pass. At 55% of target (2) with repeated lateness (2), the total falls to 2.65, which is borderline."
+      },
+      {
+        "type": "p",
+        "text": "If the full salary is VND 12,000,000, probation pay must be at least VND 10,200,000 (85%). It must also be no lower than the regional minimum wage: Region I is VND 5,310,000 in 2026 under Decree 293/2025. New rates under Decree 399/2026 apply from 1 January 2027."
       },
       {
         "type": "h2",
@@ -332,65 +676,92 @@
       {
         "type": "ul",
         "items": [
-          "General details: name, role, department, line manager, probation dates.",
-          "Probation goals set and actual results for each.",
-          "Criteria table with weights, self-score, manager score and comments.",
-          "Total score and pass threshold.",
-          "Conclusion: passed or not; proposed permanent pay, role and development plan.",
-          "Employee comments.",
-          "Signatures and dates: employee, manager, HR and approver."
+          "Employee, title, department, manager, start and end dates.",
+          "Day-one targets and how far each was achieved.",
+          "Criteria, weights, manager score and self-score.",
+          "Mid-point notes and the actions taken.",
+          "Conclusion: pass, fail, or pass with a development plan.",
+          "Proposed title, salary and contract type.",
+          "Signatures with dates."
         ]
+      },
+      {
+        "type": "p",
+        "text": "The HROnline template library has a probation evaluation form and a probation contract template that you can adapt."
       },
       {
         "type": "h2",
         "text": "Common mistakes"
       },
       {
-        "type": "ul",
-        "items": [
-          "No goals set at the start, so the review relies on end-of-period impressions.",
-          "Skipping the mid-point review, so a “not passed” result comes as a shock.",
-          "Extending probation beyond the legal maximum or repeating probation for the same job.",
-          "Paying probationers below 85% of the job's pay.",
-          "Not notifying the result in writing or keeping records.",
-          "One generic form for every role with no role-specific goals."
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Risk",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "No criteria on day one",
+            "Review seen as arbitrary",
+            "Sign targets on day 1"
+          ],
+          [
+            "No mid-point review",
+            "No evidence of feedback",
+            "A recorded mid-point"
+          ],
+          [
+            "Forgetting to notify",
+            "Employment continues by default",
+            "An automatic reminder 7 days before"
+          ],
+          [
+            "A second probation for the same job",
+            "Breach of Art. 25",
+            "Decide within the agreed term"
+          ],
+          [
+            "Pay below 85%",
+            "Breach of Art. 26 and back pay owed",
+            "Check when drafting"
+          ],
+          [
+            "A single assessor",
+            "Bias",
+            "Add a self-review and the superior's approval"
+          ]
         ]
       },
       {
         "type": "h2",
-        "text": "Running probation reviews in HROnline"
+        "text": "Doing this on HrOnline"
       },
       {
         "type": "p",
-        "text": "With HrOnline 2.0, companies can auto-assign onboarding courses by start date, track probation contracts in the contracts module, and use a competency review cycle or title-based KPI set with multi-level reviews to score probation. Results are stored in the Evaluation & Development tab of the employee profile as the basis for the permanent contract decision."
-      },
-      {
-        "type": "h2",
-        "text": "References"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "2019 Labour Code (Articles 24, 25, 26, 27)."
-        ]
+        "text": "HrOnline's employee records hold probation dates and remind managers and HR before the deadline. The performance module builds forms with criteria and weights per role and stores mid-point, final and self scores. Approval workflows route the result. On a pass, the labour contract is generated from a template and the new salary flows into the right payroll period."
       }
     ],
     "faq": [
       {
-        "q": "What is the maximum probation period?",
-        "a": "Under Article 25 of the 2019 Labour Code: 180 days for enterprise managers, 60 days for roles requiring college level or above, 30 days for intermediate level and technical or professional staff, and 6 working days for other jobs."
-      },
-      {
         "q": "Can probation be extended?",
-        "a": "The law allows only one probation per job within the maximum period. Companies should not extend it or repeat probation for the same job."
+        "a": "No. It cannot exceed the Article 25 maximum and only one probation is allowed per job."
       },
       {
-        "q": "Is notice required if probation is not passed?",
-        "a": "During probation either party may cancel without notice or compensation. At the end of probation the employer must notify the employee of the result."
+        "q": "What if we forget to notify the result?",
+        "a": "Article 27 requires notice. If the employee keeps working past the end date, employment effectively continues and \"failed probation\" is hard to rely on."
       },
       {
-        "q": "Which criteria should a probation review include?",
-        "a": "Typically job results, professional skills, learning agility, attitude and compliance, and cultural fit, with the largest weight on results against agreed goals."
+        "q": "Is notice required to end probation early?",
+        "a": "No. Article 27(2) lets either side cancel without notice or compensation. Still confirm in writing and pay days worked."
+      },
+      {
+        "q": "What is the minimum probation pay?",
+        "a": "At least 85% of the job's wage and no lower than the applicable regional minimum wage."
+      },
+      {
+        "q": "Must the employee sign the evaluation?",
+        "a": "It is not mandatory, but a signed form is strong evidence in a dispute."
       }
     ]
   }

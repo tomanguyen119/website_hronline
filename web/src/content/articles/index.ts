@@ -13,7 +13,23 @@ import type { FigureSpec } from '../../components/diagrams/types';
  * (content/{vi,en}/articles.ts); bodies + FAQ are loaded per article:
  * eagerly in the prerender (entry-server.tsx), lazily (one small chunk each) in the browser.
  */
-export interface ArticleBlock { type: 'p' | 'h2' | 'h3' | 'ul' | 'ol' | 'quote' | 'figure'; text?: string; items?: string[]; figure?: FigureSpec }
+export interface StepItem { title: string; text: string }
+export type CalloutTone = 'tip' | 'warning' | 'law';
+/** Body blocks. Shapes of table / callout / steps: docs/briefs/BLOCKS.md (checked by scripts/validate-articles.mjs). */
+export type ArticleBlock =
+  | { type: 'p' | 'h2' | 'h3' | 'ul' | 'ol' | 'quote' | 'figure'; text?: string; items?: string[]; figure?: FigureSpec }
+  | { type: 'table'; head: string[]; rows: string[][]; caption?: string; text?: undefined; items?: undefined; figure?: undefined }
+  | { type: 'callout'; tone: CalloutTone; title?: string; text: string; items?: undefined; figure?: undefined }
+  | { type: 'steps'; items: StepItem[]; text?: undefined; figure?: undefined };
+/** Plain text of a block (word counts, search). */
+export const blockText = (b: ArticleBlock): string => {
+  switch (b.type) {
+    case 'table': return [...b.head, ...b.rows.flat(), b.caption ?? ''].join(' ');
+    case 'callout': return `${b.title ?? ''} ${b.text}`;
+    case 'steps': return b.items.map(i => `${i.title} ${i.text}`).join(' ');
+    default: return b.text ?? b.items?.join(' ') ?? '';
+  }
+};
 export interface ArticleFaq { q: string; a: string }
 export interface ArticleLocaleMeta { slug: string; title: string; description: string; category: string; author: string; readingMinutes: number }
 export interface ArticleLocaleData extends ArticleLocaleMeta { body: ArticleBlock[]; faq?: ArticleFaq[] }
