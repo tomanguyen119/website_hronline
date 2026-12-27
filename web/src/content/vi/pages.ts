@@ -25,7 +25,7 @@ export const pages = {
         net: 'Thực nhận', netValue: '19.480.500 đ', sample: 'Số liệu mẫu',
         greeting: 'Chào buổi sáng', checkin: 'Đã chấm công', checkinTime: '07:56',
         place: 'Văn phòng Quận 1 · GPS', face: 'Đã xác thực khuôn mặt', shift: 'Ca hành chính 08:00 – 17:00',
-        leave: 'Đơn nghỉ phép', approved: 'Đã duyệt', leaveWho: 'Nguyễn Văn B', leaveDetail: 'Nghỉ phép năm · 2 ngày · 29–30/12',
+        leave: 'Đơn nghỉ phép', approved: 'Đã duyệt', leaveWho: 'Nguyễn Văn B', leaveDetail: 'Phép năm · 2 ngày · 29–30/12',
         headcount: 'Nhân sự đang làm việc', headcountValue: '248', delta: '+12 trong quý',
         months: ['T7', 'T8', 'T9', 'T10', 'T11', 'T12'],
       },

@@ -44,7 +44,9 @@ export function Header() {
 
   const current = matchPath(pathname)?.page;
   const isActive = (...kinds: string[]) => !!current && kinds.includes(current.kind);
-  const navLink = (active: boolean) => `relative whitespace-nowrap rounded-lg px-2.5 py-2 text-[14.5px] font-medium tracking-[-0.01em] transition-colors hover:bg-canvas hover:text-ink xl:px-3 ${active ? 'text-brand-700' : 'text-ink/85'}`;
+  // Home: the header sits transparently over the dark hero until the page scrolls or a menu opens.
+  const overHero = current?.kind === 'home' && !scrolled && !open && !mobile;
+  const navLink = (active: boolean) => `relative whitespace-nowrap rounded-lg px-2.5 py-2 text-[14.5px] font-medium tracking-[-0.01em] transition-colors xl:px-3 ${overHero ? 'text-white hover:bg-white/10' : `hover:bg-canvas hover:text-ink ${active ? 'text-brand-700' : 'text-ink/85'}`}`;
   const toggle = (m: MenuId) => setOpen(o => (o === m ? null : m));
   const trigger = (m: Exclude<MenuId, null>, label: string, active: boolean) => (
     <button type="button" aria-expanded={open === m} aria-controls={`menu-${m}`} onClick={() => toggle(m)}
@@ -57,7 +59,7 @@ export function Header() {
     <Link to={alternatePath(pathname, other)} hrefLang={other} title={c.ui.switchLabel}
       onClick={() => track('switch_language', { to: other })}
       onMouseEnter={preloadOther} onFocus={preloadOther} onTouchStart={preloadOther}
-      className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[13px] font-semibold text-ink-muted ring-1 ring-slate-200 transition-colors hover:text-brand-700 hover:ring-brand-300">
+      className={`inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[13px] font-semibold ring-1 transition-colors ${overHero ? 'text-white ring-white/35 hover:ring-white/70' : 'text-ink-muted ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`}>
       <Globe className="h-4 w-4" aria-hidden="true" />{other.toUpperCase()}<span className="sr-only" lang={other}> – {c.ui.switchTo}</span>
     </Link>
   );
@@ -92,10 +94,10 @@ export function Header() {
         </div>
       </aside>
     )}
-    <header ref={headerRef} className={`sticky top-0 z-50 border-b transition-[box-shadow,background-color] ${mobile || open ? 'bg-white' : 'bg-white/90 backdrop-blur-lg backdrop-saturate-150'} ${scrolled || open ? 'border-line shadow-[0_8px_24px_-18px_rgba(11,37,69,0.35)]' : 'border-transparent'}`}>
+    <header ref={headerRef} className={`sticky top-0 z-50 border-b transition-[box-shadow,background-color] ${overHero ? 'bg-transparent' : mobile || open ? 'bg-white' : 'bg-white/90 backdrop-blur-lg backdrop-saturate-150'} ${scrolled || open ? 'border-line shadow-[0_8px_24px_-18px_rgba(11,37,69,0.35)]' : 'border-transparent'}`}>
       <div className="mx-auto flex h-[68px] max-w-site items-center justify-between gap-3 px-4 sm:px-8 xl:gap-6">
         <Link to={path('home')} className="shrink-0 rounded" aria-label={`HROnline – ${n.home}`}>
-          <Logo height={26} />
+          <Logo height={26} inverted={overHero} />
         </Link>
 
         <nav ref={navRef} aria-label={n.main} className="hidden lg:block">
@@ -194,15 +196,15 @@ export function Header() {
 
         <div className="hidden shrink-0 items-center gap-1 lg:flex xl:gap-1.5">
           <span className="hidden xl:inline-flex">{langLink}</span>
-          {site.appUrl && <a href={site.appUrl} className="hidden px-2 text-[14px] font-semibold text-ink-muted hover:text-brand-700 xl:inline" rel="noopener">{n.signIn}</a>}
-          <LinkButton to={path('demo')} variant="outline" size="sm" event="click_demo" className="hidden whitespace-nowrap xl:inline-flex">{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('consultation')} variant="primary" size="sm" event="click_consultation" className="whitespace-nowrap">{c.ui.cta.consult}</LinkButton>
+          {site.appUrl && <a href={site.appUrl} className={`hidden px-2 text-[14px] font-semibold xl:inline ${overHero ? 'text-white hover:underline' : 'text-ink-muted hover:text-brand-700'}`} rel="noopener">{n.signIn}</a>}
+          <LinkButton to={path('demo')} variant={overHero ? 'white' : 'outline'} size="sm" event="click_demo" className="hidden whitespace-nowrap xl:inline-flex">{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={path('consultation')} variant={overHero ? 'light' : 'primary'} size="sm" event="click_consultation" className="whitespace-nowrap">{c.ui.cta.consult}</LinkButton>
         </div>
 
         <div className="flex shrink-0 items-center gap-1 lg:hidden">
           {langLink}
-          <LinkButton to={path('consultation')} variant="primary" size="sm" event="click_consultation" className="ml-1 hidden whitespace-nowrap md:inline-flex">{c.ui.cta.consult}</LinkButton>
-          <button type="button" onClick={() => setMobile(m => !m)} aria-expanded={mobile} aria-controls="mobile-menu" aria-label={mobile ? n.close : n.menu} className="rounded-lg p-1.5 text-ink ring-1 ring-slate-200 transition-colors hover:text-brand-700 hover:ring-brand-300">
+          <LinkButton to={path('consultation')} variant={overHero ? 'light' : 'primary'} size="sm" event="click_consultation" className="ml-1 hidden whitespace-nowrap md:inline-flex">{c.ui.cta.consult}</LinkButton>
+          <button type="button" onClick={() => setMobile(m => !m)} aria-expanded={mobile} aria-controls="mobile-menu" aria-label={mobile ? n.close : n.menu} className={`rounded-lg p-1.5 ring-1 transition-colors ${overHero ? 'text-white ring-white/35 hover:ring-white/70' : 'text-ink ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`}>
             {mobile ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
           </button>
         </div>

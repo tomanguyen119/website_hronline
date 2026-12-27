@@ -84,11 +84,12 @@ function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; p
 
 function ApprovalCard({ s }: { s: Scene }) {
   return (
-    <div className={`${card} left-[3.4em] top-[25.4em] flex w-[20em] items-center gap-[0.8em] p-[1em]`}>
+    <div className={`${card} left-[2.6em] top-[25.2em] flex w-[21.5em] items-center gap-[0.8em] p-[1em]`}>
       <span className="flex h-[2.6em] w-[2.6em] shrink-0 items-center justify-center rounded-[0.75em] bg-mint text-accent-700"><CalendarCheck className="h-[1.35em] w-[1.35em]" /></span>
       <span className="min-w-0 flex-1 leading-tight">
-        <span className="block text-[0.9em] font-semibold">{s.leave} – {s.leaveWho}</span>
-        <span className="mt-[0.2em] block truncate text-[0.74em] text-ink-soft">{s.leaveDetail}</span>
+        <span className="block text-[0.9em] font-semibold">{s.leave}</span>
+        <span className="mt-[0.2em] block text-[0.74em] font-medium text-ink-muted">{s.leaveWho}</span>
+        <span className="block text-[0.74em] text-ink-soft">{s.leaveDetail}</span>
       </span>
       <span className="inline-flex shrink-0 items-center gap-[0.3em] rounded-full bg-accent-50 px-[0.65em] py-[0.32em] text-[0.72em] font-semibold text-accent-700 ring-1 ring-accent-200"><Check className="h-[1.1em] w-[1.1em]" strokeWidth={3} />{s.approved}</span>
     </div>
@@ -115,7 +116,7 @@ function HeadcountCard({ s }: { s: Scene }) {
 export function HeroScene() {
   const s = useScene();
   return (
-    <div className="scene-wrap relative mx-auto w-full max-w-[600px]" role="img" aria-label={s.label}>
+    <div className="scene-wrap relative mx-auto w-full max-w-[660px]" role="img" aria-label={s.label}>
       <div className="scene relative h-[31.6em]" aria-hidden="true">
         {/* App-window silhouette for depth */}
         <div className="absolute left-[2.4em] top-[2.2em] h-[24em] w-[27em] rounded-[1.4em] bg-white/[0.07] ring-1 ring-inset ring-white/15">
