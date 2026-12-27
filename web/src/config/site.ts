@@ -30,8 +30,6 @@ export const site = {
   },
   offices: [
     { vi: 'Trụ sở: Số 19, đường số 32, Rio Vista, Phường Phước Long, TP. Hồ Chí Minh', en: 'Head office: No. 19, Street 32, Rio Vista, Phuoc Long Ward, Ho Chi Minh City' },
-    { vi: 'Văn phòng: Tầng 16, Tòa nhà S6.02, Vinhomes Grand Park, TP. Thủ Đức, TP. Hồ Chí Minh', en: 'Office: 16th floor, S6.02 building, Vinhomes Grand Park, Thu Duc City, Ho Chi Minh City' },
-    { vi: 'Chi nhánh Hà Nội: Tầng 2, Tòa nhà 29T1 Hoàng Đạo Thúy, Trung Hòa, Cầu Giấy, Hà Nội', en: 'Hanoi branch: 2nd floor, 29T1 Hoang Dao Thuy, Trung Hoa, Cau Giay, Hanoi' },
   ],
   contact: {
     phone: clean(env.VITE_CONTACT_PHONE) ?? '0988 849 119', // hotline
