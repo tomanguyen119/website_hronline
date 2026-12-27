@@ -44,6 +44,7 @@ export const pages: PagesContent = {
         { key: 'mobile', title: 'Mobile app', text: 'Employees check in, submit requests and view payslips on their phones.' },
         { key: 'tasks', title: 'Tasks & projects', text: 'Assign work, track progress and run projects in one shared Workplace.' },
         { key: 'documents', title: 'Letters & documents', text: 'Incoming and outgoing letters and a document library with department-level access.' },
+        { key: 'assets', title: 'Assets & allocation', text: 'Allocate, transfer and recover assets on exit; periodic stock-takes.' },
         { key: 'esign', title: 'Digital signing', text: 'Sign contracts, decisions and documents digitally in the system.' },
         { key: 'calendar', title: 'Calendar', text: 'Meeting and work calendars and meeting-room booking for the whole company.' },
         { key: 'nocode', title: 'No-code', text: 'Design your own forms, workflows and reports without programming.' },

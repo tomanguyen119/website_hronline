@@ -49,6 +49,7 @@ export const pages = {
         { key: 'mobile', title: 'Mobile app', text: 'Nhân viên chấm công, gửi đơn, xem phiếu lương trên điện thoại.' },
         { key: 'tasks', title: 'Công việc & dự án', text: 'Giao việc, theo dõi tiến độ, quản lý dự án trên một Workplace chung.' },
         { key: 'documents', title: 'Văn bản & tài liệu', text: 'Văn bản đến – đi, kho tài liệu phân quyền theo phòng ban.' },
+        { key: 'assets', title: 'Tài sản & cấp phát', text: 'Cấp phát, điều chuyển, thu hồi khi nghỉ việc; kiểm kê tài sản định kỳ.' },
         { key: 'esign', title: 'Ký số', text: 'Ký số hợp đồng, quyết định, văn bản ngay trên hệ thống.' },
         { key: 'calendar', title: 'Lịch biểu', text: 'Lịch họp, lịch làm việc, đặt phòng họp cho cả công ty.' },
         { key: 'nocode', title: 'No-code', text: 'Tự thiết kế biểu mẫu, quy trình, báo cáo không cần lập trình.' },
