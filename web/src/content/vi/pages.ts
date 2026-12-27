@@ -218,10 +218,10 @@ export const pages = {
   },
 
   about: {
-    metaTitle: 'Giới thiệu HROnline – SoftOne | HROnline',
-    metaDescription: 'HROnline do Công ty Cổ phần Giải pháp Công nghệ Phần mềm SoftOne phát triển từ 2016; giải thưởng Sao Khuê 2022, Thương hiệu hàng đầu Việt Nam 2021. HROnline triển khai On Cloud hoặc On Premise.',
+    metaTitle: 'Giới thiệu HROnline – phát triển bởi xFlow AI | HROnline',
+    metaDescription: 'HROnline – nền tảng nhân sự đồng hành cùng doanh nghiệp Việt từ 2016, đơn vị phát triển xFlow AI; giải thưởng Sao Khuê 2022, Thương hiệu hàng đầu Việt Nam 2021. HROnline triển khai On Cloud hoặc On Premise.',
     eyebrow: 'Giới thiệu', title: 'HROnline – nền tảng nhân sự xây dựng tại Việt Nam, sẵn sàng vươn ra thế giới',
-    lead: 'Từ năm 2016, HROnline đồng hành cùng doanh nghiệp Việt Nam số hóa quản trị nhân sự. HROnline thế hệ mới: viết lại toàn bộ nền tảng, mở rộng nghiệp vụ và giữ những gì khách hàng đã quen dùng.',
+    lead: 'Từ năm 2016, HROnline đồng hành cùng doanh nghiệp Việt Nam số hóa quản trị nhân sự. HROnline thế hệ mới do xFlow AI phát triển: viết lại toàn bộ nền tảng, mở rộng nghiệp vụ và giữ những gì khách hàng đã quen dùng.',
     storyTitle: 'Hành trình HROnline',
     timeline: [
       { year: '2016', title: 'Khởi đầu', text: 'HROnline ra đời từ nghiên cứu chuyên sâu về quy trình nghiệp vụ nhân sự đặc thù của doanh nghiệp Việt Nam.' },

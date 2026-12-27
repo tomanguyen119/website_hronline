@@ -215,10 +215,10 @@ export const pages: PagesContent = {
   },
 
   about: {
-    metaTitle: 'About HROnline – SoftOne | HROnline',
-    metaDescription: 'HROnline has been developed by SoftOne Software Technology Solutions JSC since 2016; Sao Khue 2022 award, Vietnam Top Brand 2021. HROnline runs On Cloud or On Premise.',
+    metaTitle: 'About HROnline – developed by xFlow AI | HROnline',
+    metaDescription: 'HROnline – the HR platform serving Vietnamese businesses since 2016, developed by xFlow AI; Sao Khue 2022 award, Vietnam Top Brand 2021. HROnline runs On Cloud or On Premise.',
     eyebrow: 'About us', title: 'HROnline – an HR platform built in Vietnam, ready for the world',
-    lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. The new HROnline is a new generation: a complete rebuild with broader HR coverage that keeps what customers already rely on.',
+    lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. The new HROnline, developed by xFlow AI, is a new generation: a complete rebuild with broader HR coverage that keeps what customers already rely on.',
     storyTitle: 'The HROnline journey',
     timeline: [
       { year: '2016', title: 'The beginning', text: 'HROnline was born from in-depth research into the HR processes specific to Vietnamese businesses.' },

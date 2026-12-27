@@ -12,7 +12,7 @@ export const ui: UiStrings = {
     agents: 'Agentic AI', allAgents: 'All AI agents', pricing: 'Pricing', customers: 'Customers', resources: 'Resources',
     insights: 'HR insights', insightsDesc: 'Labour law, payroll, social insurance, KPIs', freeResources: 'Free resources', freeResourcesDesc: 'HR digital transformation checklists',
     security: 'Security & compliance', securityDesc: 'Access control, data isolation, audit logs', architecture: 'Technology', architectureDesc: 'On Cloud, On Premise, integrations',
-    about: 'About us', aboutDesc: 'SoftOne and the HROnline journey since 2016', partners: 'Partner programme', partnersDesc: 'Referral, sales associate, reseller', contact: 'Contact',
+    about: 'About us', aboutDesc: 'xFlow AI and the HROnline journey since 2016', partners: 'Partner programme', partnersDesc: 'Referral, sales associate, reseller', contact: 'Contact',
     menu: 'Open menu', close: 'Close menu', main: 'Main navigation', signIn: 'Sign in',
   },
   groups: {
