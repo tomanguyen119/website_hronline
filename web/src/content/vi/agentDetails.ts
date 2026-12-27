@@ -557,7 +557,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'tal.succession': {
-    metaTitle: 'AI Agent Nhân tài và kế nhiệm – vị trí then chốt, khoảng cách năng lực | HROnline',
+    metaTitle: 'AI Agent Nhân tài và kế nhiệm – chuẩn bị người kế nhiệm | HROnline',
     summary: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực của ứng viên kế nhiệm và khoá học nên học. Ban giám đốc và nhân sự quyết định.',
     who: 'Ban giám đốc, nhân sự',
     reads: ['Hồ sơ năng lực', 'Kết quả đánh giá các kỳ', 'Khoá học đã hoàn thành', 'Danh sách vị trí then chốt'],
