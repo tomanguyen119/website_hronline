@@ -14,9 +14,9 @@ export function Footer() {
   const { c, locale, path } = useLocale();
   const f = c.ui.footer;
   const { phone, tel, email } = site.contact;
-  const link = 'text-[14px] text-white/70 transition-colors hover:text-white';
-  const head = 'mb-4 text-eyebrow font-semibold uppercase text-white/55';
-  const more = 'text-[14px] font-semibold text-accent-300 transition-colors hover:text-white';
+  const link = 'inline-flex min-h-[44px] items-center lg:min-h-0 text-[14px] text-white/70 transition-colors hover:text-white';
+  const head = 'mb-2 lg:mb-4 text-eyebrow font-semibold uppercase text-white/55';
+  const more = 'inline-flex min-h-[44px] items-center lg:min-h-0 text-[14px] font-semibold text-accent-300 transition-colors hover:text-white';
   const features = moduleGroups.flatMap(g => g.keys).slice(0, 10);
   const kLinks = navKnowledgeLinks(locale);
   const fd = site.founder;
@@ -31,36 +31,36 @@ export function Footer() {
             <Logo inverted height={30} />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-white/75">{f.tagline}</p>
             <p className="mt-2 text-[14px] font-semibold text-accent-300">{site.tagline}</p>
-            <ul className="mt-6 space-y-2.5 text-[14px]">
-              {phone && <li><a href={telHref(phone)} onClick={() => track('click_phone', { placement: 'footer' })} className="inline-flex items-center gap-2 text-white/80 transition-colors hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{f.hotline}: <strong className="font-semibold text-white">{phone}</strong></a></li>}
-              {tel && <li><a href={telHref(tel)} className="inline-flex items-center gap-2 text-white/80 transition-colors hover:text-accent-300"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{f.tel}: {tel}</a></li>}
-              {email && <li><a href={`mailto:${email}`} onClick={() => track('click_email', { placement: 'footer' })} className="inline-flex items-center gap-2 text-white/80 transition-colors hover:text-accent-300"><Mail className="h-4 w-4 text-accent-300" aria-hidden="true" />{email}</a></li>}
+            <ul className="mt-5 text-[14px] lg:mt-6 lg:space-y-2.5">
+              {phone && <li><a href={telHref(phone)} onClick={() => track('click_phone', { placement: 'footer' })} className="inline-flex min-h-[44px] items-center gap-2 text-white/80 lg:min-h-0 transition-colors hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{f.hotline}: <strong className="font-semibold text-white">{phone}</strong></a></li>}
+              {tel && <li><a href={telHref(tel)} className="inline-flex min-h-[44px] items-center gap-2 text-white/80 lg:min-h-0 transition-colors hover:text-accent-300"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{f.tel}: {tel}</a></li>}
+              {email && <li><a href={`mailto:${email}`} onClick={() => track('click_email', { placement: 'footer' })} className="inline-flex min-h-[44px] items-center gap-2 text-white/80 lg:min-h-0 transition-colors hover:text-accent-300"><Mail className="h-4 w-4 text-accent-300" aria-hidden="true" />{email}</a></li>}
             </ul>
           </div>
           <div>
             <h2 className={head}>{f.features}</h2>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-2.5">
               {features.map(k => <li key={k}><Link className={link} to={path(`solution:${k}`)}>{c.solutions[k].name}</Link></li>)}
               <li><Link className={more} to={path('features')}>{c.ui.nav.allFeatures} →</Link></li>
             </ul>
           </div>
           <div>
             <h2 className={head}>{f.industries}</h2>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-2.5">
               {industryKeys.slice(0, 8).map(k => <li key={k}><Link className={link} to={path(`industry:${k}`)}>{c.industries[k].name}</Link></li>)}
               <li><Link className={more} to={path('industries')}>{c.ui.nav.allIndustries} →</Link></li>
             </ul>
           </div>
           <div>
             <h2 className={head}>{kTitle}</h2>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-2.5">
               {kLinks.map(k => <li key={k.key}><Link className={link} to={path(k.id) + k.hash}>{k.label}</Link></li>)}
               <li><Link className={link} to={path('resources')}>{c.ui.nav.freeResources}</Link></li>
             </ul>
           </div>
           <div>
             <h2 className={head}>{f.company}</h2>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-2.5">
               <li><Link className={link} to={path('product')}>{c.ui.nav.productOverview}</Link></li>
               <li><Link className={link} to={path('ai-agents')}>{c.ui.nav.agents}</Link></li>
               <li><Link className={link} to={path('pricing')}>{c.ui.nav.pricing}</Link></li>
@@ -77,7 +77,7 @@ export function Footer() {
         <div className="mt-12 flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:flex-row sm:items-center">
           {fd.photo && <img src={fd.photo.replace('-800.webp', '-400.webp')} width={56} height={56} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-full object-cover ring-2 ring-white/15" />}
           <p className="text-[14px] leading-relaxed text-white/75"><span className="font-semibold text-white">{fd.name} – {fd.title[locale]}</span><span className="mx-2 hidden text-white/30 sm:inline">·</span><span className="block sm:inline">{founderLine}</span></p>
-          <Link to={path('about')} className="text-[14px] font-semibold text-accent-300 hover:text-white sm:ml-auto">{c.ui.nav.about} →</Link>
+          <Link to={path('about')} className="inline-flex min-h-[44px] items-center text-[14px] font-semibold text-accent-300 hover:text-white sm:ml-auto">{c.ui.nav.about} →</Link>
         </div>
         <div className="mt-10 grid gap-4 border-t border-white/10 pt-8 md:grid-cols-3">
           {site.offices.map(o => (
@@ -88,7 +88,7 @@ export function Footer() {
           <p>© {new Date().getFullYear()} HROnline. {f.rights}</p>
           <p className="flex items-center gap-5">
             <span>{f.poweredBy} <span className="font-semibold text-white/80">{site.developer}</span></span>
-            <Link to={path('privacy')} className="transition-colors hover:text-accent-300">{f.privacy}</Link>
+            <Link to={path('privacy')} className="inline-flex min-h-[44px] items-center transition-colors hover:text-accent-300">{f.privacy}</Link>
           </p>
         </div>
       </Container>

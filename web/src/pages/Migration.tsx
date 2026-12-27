@@ -18,17 +18,55 @@ export function Migration({ page }: { page: PageDef }) {
   const camp = site.campaigns.dataMigration;
   const until = campaignActive(camp) ? campaignUntil(camp, locale) : '';
   const formHref = `${path('consultation')}?campaign=${camp.key}`;
+  // Short labels for the hero visual only (the full wording is in the sections below).
+  const v = locale === 'vi'
+    ? { from: 'Dữ liệu đang ở', to: 'Sang HROnline', steps: ['Khảo sát', 'Xuất file', 'Ghép & làm sạch', 'Đối chiếu', 'Chuyển hẳn'], sources: ['Phần mềm nhân sự khác', 'Excel / Google Sheets', 'HROnline phiên bản cũ'] }
+    : { from: 'Your data today', to: 'Into HROnline', steps: ['Review', 'Export', 'Map & clean', 'Reconcile', 'Go live'], sources: ['Another HR software', 'Excel / Google Sheets', 'Older HROnline version'] };
+  const sources = v.sources.map((label, i) => ({ label, I: forIcons[i] ?? RefreshCw }));
   return (
     <>
       <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={t.title} lead={t.lead} accent={0}
         aside={
-          <div className="rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8">
+          <div className="relative rounded-3xl border border-line bg-white p-5 shadow-float sm:p-7" data-testid="migration-visual">
             <h2 className="text-eyebrow font-semibold uppercase text-accent-700">{t.asideTitle}</h2>
-            <ul className="mt-5 space-y-3">
+            {/* From → to: the three starting points of the programme flow into one HROnline data set. */}
+            <div className="mt-5 grid items-center gap-3 sm:grid-cols-[1fr_auto_1.1fr]">
+              <div>
+                <p className="mb-2 text-[12px] font-semibold uppercase tracking-[0.1em] text-ink-soft">{v.from}</p>
+                <ul className="space-y-2">
+                  {sources.map(({ I, label }) => (
+                    <li key={label} className="flex items-center gap-2.5 rounded-xl border border-line bg-canvas px-3 py-2.5 text-[13.5px] font-medium leading-snug text-ink">
+                      <I className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{label}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <span className="mx-auto flex h-9 w-9 rotate-90 items-center justify-center rounded-full bg-brand-600 text-white shadow-glow sm:rotate-0" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>
+              <div className="rounded-2xl bg-navy p-4 text-white">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-accent-300">{v.to}</p>
+                <ul className="mt-2.5 space-y-1.5">
+                  {t.scope.slice(0, 6).map(x => (
+                    <li key={x.title} className="flex items-center gap-2 text-[13.5px] leading-snug text-white/90"><CheckCircle2 className="h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{x.title}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            {/* The five steps as a rail: every step is confirmed before the next one. */}
+            <div className="mt-6 rounded-2xl border border-line bg-tint/60 p-4">
+              <p className="text-[13px] font-semibold text-ink">{t.stepsTitle}</p>
+              <ol className="relative mt-3 grid grid-cols-5 gap-1">
+                <span className="absolute left-[10%] right-[10%] top-[13px] h-[2px] rounded-full bg-gradient-to-r from-brand-600 to-accent-500" aria-hidden="true" />
+                {t.steps.map((st, i) => (
+                  <li key={st.title} className="relative flex flex-col items-center text-center">
+                    <span className={`flex h-7 w-7 items-center justify-center rounded-full text-[12.5px] font-bold ring-4 ring-white ${i === t.steps.length - 1 ? 'bg-accent-600 text-white' : 'bg-brand-600 text-white'}`} aria-hidden="true">{i + 1}</span>
+                    <span className="mt-2 text-[11.5px] font-medium leading-tight text-ink-muted">{v.steps[i] ?? st.title}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <ul className="mt-5 grid gap-2">
               {t.aside.map(a => (
-                <li key={a} className="flex gap-3 rounded-2xl border border-line bg-canvas p-4 text-[15px] leading-snug text-ink">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-700" aria-hidden="true" />{a}
-                </li>
+                <li key={a} className="flex gap-2.5 text-[14px] leading-snug text-ink"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />{a}</li>
               ))}
             </ul>
             {until && <p className="mt-5 border-t border-line pt-4 text-[14px] text-ink-muted"><span className="font-semibold text-ink">{t.untilLabel}:</span> {until}</p>}

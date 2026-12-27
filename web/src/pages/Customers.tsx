@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Building2, CalendarDays, Check, In
 import { industryKeys, storyKeys, type IndustryKey, type PageDef, type StoryKey } from '../i18n/routes';
 import { formatDate, useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { Container, Eyebrow } from '../components/ui';
+import { Container, Eyebrow, LinkButton } from '../components/ui';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CtaBand } from '../components/CtaBand';
 import { SolutionIcon } from '../components/icons';
@@ -31,8 +31,8 @@ function StoryTile({ k }: { k: StoryKey }) {
         <h3 className="mt-5 text-[18px] font-semibold leading-[1.35] tracking-[-0.015em] text-ink">
           <Link to={path(`story:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-3xl focus-visible:after:ring-2 focus-visible:after:ring-brand group-hover:text-brand-700">{s.title}</Link>
         </h3>
-        <p className="mt-2.5 line-clamp-3 flex-1 text-[15px] leading-relaxed text-ink-muted">{s.summary}</p>
-        <span className="mt-5 inline-flex items-center gap-1.5 text-[14px] font-semibold text-brand-700">{t.readStory}<ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+        <p className="mt-2.5 line-clamp-3 text-[15px] leading-relaxed text-ink-muted">{s.summary}</p>
+        <span className="mt-auto inline-flex pt-5 items-center gap-1.5 text-[14px] font-semibold text-brand-700">{t.readStory}<ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
       </div>
     </article>
   );
@@ -58,7 +58,10 @@ const hideScrollbar = '[scrollbar-width:none] [&::-webkit-scrollbar]:hidden';
 
 /** /Chuyen-doi-so – customer stories and company news kept from the old site (only what it published). */
 export function Customers({ page }: { page: PageDef }) {
-  const { c, locale } = useLocale();
+  const { c, locale, path } = useLocale();
+  const next = locale === 'vi'
+    ? { eyebrow: 'Câu chuyện tiếp theo', title: 'Doanh nghiệp của bạn đang gặp bài toán tương tự?', text: 'Kể cho chúng tôi cách đội nhân sự đang vận hành hôm nay. Chuyên viên HROnline sẽ demo trên kịch bản gần với doanh nghiệp của bạn – từ chấm công, tính lương đến quy trình duyệt.' }
+    : { eyebrow: 'The next story', title: 'Facing a similar challenge in your business?', text: 'Tell us how your HR team works today. An HROnline specialist will run the demo on a scenario close to your business – from attendance and payroll to approval workflows.' };
   const p = c.pages.customers;
   const t = editorial(locale);
   const cases = storyKeys.filter(k => c.stories[k]?.kind === 'case');
@@ -129,6 +132,21 @@ export function Customers({ page }: { page: PageDef }) {
           {/* All stories stay in the HTML (crawlable); the filter only hides cards. */}
           <ul className="mt-2 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 [&>li]:min-w-0">
             {cases.map(k => <li key={k} hidden={!visible(k)}><StoryTile k={k} /></li>)}
+            {/* Closing tile: fills the last row so the grid never ends on a lone card. */}
+            <li className={`${['sm:col-span-2', 'sm:col-span-1'][n % 2]} ${['lg:col-span-3', 'lg:col-span-2', 'lg:col-span-1'][n % 3]}`}>
+              <div className="relative flex h-full flex-col justify-center overflow-hidden rounded-2xl border border-brand-100 bg-tint p-7 sm:p-8">
+                <BrandWaves className="pointer-events-none absolute inset-x-0 bottom-0 h-14 opacity-70" />
+                <div className="relative">
+                  <Eyebrow>{next.eyebrow}</Eyebrow>
+                  <h3 className="max-w-xl text-[22px] font-bold leading-snug tracking-tight text-ink sm:text-[24px]">{next.title}</h3>
+                  <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-ink-muted">{next.text}</p>
+                  <div className="mt-6 flex flex-wrap gap-3 pb-6">
+                    <LinkButton to={path('demo')} event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
+                    <LinkButton to={path('consultation')} variant="outline" event="click_consultation">{c.ui.cta.consult}</LinkButton>
+                  </div>
+                </div>
+              </div>
+            </li>
           </ul>
         </Container>
       </section>

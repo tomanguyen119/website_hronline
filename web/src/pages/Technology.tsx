@@ -71,7 +71,7 @@ export function Security({ page }: { page: PageDef }) {
 
       <Section labelledBy="h-scope" size="lg">
         <BandHead id="h-scope" eyebrow={s.scopeEyebrow} title={s.scopeTitle} lead={s.scopeLead} />
-        <div className="mt-12 overflow-x-auto lg:mt-16">
+        <div role="region" aria-labelledby="h-scope" tabIndex={0} className="mt-12 overflow-x-auto rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-600 lg:mt-16">
           <table className="w-full min-w-[560px] border-collapse text-left text-[15px]">
             <thead><tr className="border-b-2 border-ink/80 text-eyebrow font-semibold uppercase text-ink-muted">
               <th scope="col" className="py-3 pr-6">{vi ? 'Vai trò' : 'Role'}</th><th scope="col" className="py-3 pr-6">{vi ? 'Thấy và làm' : 'Sees and does'}</th><th scope="col" className="py-3">{vi ? 'Không thấy' : 'Does not see'}</th>
@@ -162,7 +162,7 @@ export function Architecture({ page }: { page: PageDef }) {
 
       <Section labelledBy="h-deploy" size="lg">
         <BandHead id="h-deploy" eyebrow={a.deployEyebrow} title={a.deployTitle} lead={a.deployLead} />
-        <div className="mt-12 overflow-x-auto lg:mt-16">
+        <div role="region" aria-labelledby="h-deploy" tabIndex={0} className="mt-12 overflow-x-auto rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-600 lg:mt-16">
           <table className="w-full min-w-[560px] border-collapse text-left text-[15px]">
             <thead><tr className="border-b-2 border-ink/80">
               <td className="py-3 pr-6" />

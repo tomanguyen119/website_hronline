@@ -100,7 +100,7 @@ export function Button({ children, variant = 'primary', size = 'md', className =
 }
 
 export function TextLink({ to, children, light = false }: { to: string; children: ReactNode; light?: boolean }) {
-  return <Link to={to} className={`group/tl inline-flex items-center gap-1.5 text-[15px] font-semibold underline-offset-4 hover:underline ${light ? 'text-accent-300' : 'text-brand-700'}`}>{children}<ArrowRight className="h-4 w-4 transition-transform group-hover/tl:translate-x-0.5" aria-hidden="true" /></Link>;
+  return <Link to={to} className={`group/tl -my-[10.5px] inline-flex min-h-[44px] items-center gap-1.5 text-[15px] font-semibold underline-offset-4 hover:underline ${light ? 'text-accent-300' : 'text-brand-700'}`}>{children}<ArrowRight className="h-4 w-4 transition-transform group-hover/tl:translate-x-0.5" aria-hidden="true" /></Link>;
 }
 
 /** Flat card: 1px border, soft shadow. With `to` it becomes a link with a hover lift. */
@@ -236,7 +236,7 @@ export const Prose = ({ children, className = '' }: { children: ReactNode; class
 export function Chips({ items, label, selected, onToggle, light = false }: {
   items: { id: string; label: string; to?: string }[]; label: string; selected?: string[]; onToggle?: (id: string) => void; light?: boolean;
 }) {
-  const base = `inline-flex min-h-[36px] items-center rounded-full px-3.5 text-[14px] font-medium transition-colors`;
+  const base = `inline-flex min-h-[44px] items-center rounded-full sm:min-h-[36px] px-3.5 text-[14px] font-medium transition-colors`;
   const idle = light ? 'bg-white/[0.06] text-white/85 ring-1 ring-inset ring-white/15 hover:bg-white/10' : 'bg-white text-ink ring-1 ring-inset ring-line hover:text-brand-700 hover:ring-brand-300';
   const on = 'bg-navy text-white ring-1 ring-inset ring-navy';
   if (onToggle) {
@@ -288,7 +288,7 @@ export function FaqList({ title, faq, id, light = false }: { title?: string; faq
       <div className={`divide-y overflow-hidden rounded-2xl border ${light ? 'divide-white/10 border-white/15 bg-white/[0.03]' : 'divide-line border-line bg-white shadow-card'}`}>
         {faq.map(f => (
           <details key={f.q} className={`group px-5 py-4 transition-colors sm:px-6 ${light ? 'open:bg-white/[0.04]' : 'open:bg-canvas'}`}>
-            <summary className={`flex cursor-pointer list-none items-start justify-between gap-4 py-1 text-[16px] font-semibold ${light ? 'text-white' : 'text-ink'}`}>
+            <summary className={`-my-[5px] flex cursor-pointer list-none items-start justify-between gap-4 py-[9px] text-[16px] font-semibold ${light ? 'text-white' : 'text-ink'}`}>
               {f.q}<span className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full transition ${light ? 'bg-white/10 text-accent-300' : 'bg-brand-100 text-brand-700 group-open:bg-navy group-open:text-white'}`}><Plus className="h-4 w-4 transition-transform group-open:rotate-45" aria-hidden="true" /></span>
             </summary>
             <p className={`mt-2 pb-1 text-[15px] leading-relaxed ${light ? 'text-white/75' : 'text-ink-muted'}`}>{f.a}</p>

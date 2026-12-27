@@ -45,7 +45,7 @@ export function LogoMarquee({ moreLabel }: { moreLabel: string }) {
           {customerLogos.map(l => <li key={l.file} className={`${tile} !w-auto`}>{img(l)}</li>)}
         </ul>
       </Container>
-      <p className="mt-9 text-center"><Link to={path('customers')} className="inline-flex items-center gap-1.5 text-[14.5px] font-semibold text-brand-700 hover:underline">{moreLabel}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></p>
+      <p className="mt-9 text-center"><Link to={path('customers')} className="-my-[11px] inline-flex min-h-[44px] items-center gap-1.5 text-[14.5px] font-semibold text-brand-700 hover:underline">{moreLabel}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></p>
     </section>
   );
 }

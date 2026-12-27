@@ -25,7 +25,7 @@ export function TemplatesIndex({ page }: { page: PageDef }) {
   const { locale, path, t } = useKc();
   const [group, setGroup] = useState<TemplateGroup | 'all'>('all');
   const list = all.filter(x => group === 'all' || x.group === group);
-  const chip = (on: boolean) => `inline-flex min-h-[40px] items-center rounded-full px-4 text-[14px] font-semibold ring-1 transition-colors ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:ring-brand-300'}`;
+  const chip = (on: boolean) => `inline-flex min-h-[44px] items-center rounded-full px-4 text-[14px] font-semibold ring-1 sm:min-h-[40px] transition-colors ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:ring-brand-300'}`;
   return (
     <>
       <KcHero page={page} title={kcPages[locale]['kc-templates'].name} lead={t.templates.lead} meta={<Tag tone="accent">{fmt(t.templates.count, all.length)}</Tag>} />

@@ -8,16 +8,16 @@ import { useLocale } from '../../i18n/context';
 type Scene = ReturnType<typeof useScene>;
 function useScene() { return useLocale().c.pages.home.hero.scene; }
 
-const card = 'absolute rounded-[1.1em] border border-white/70 bg-white text-ink shadow-[0_0.2em_0.5em_rgba(11,37,69,.08),0_2.2em_3.6em_-1.4em_rgba(5,20,45,.55)]';
+const card = 'rounded-[1.1em] border border-white/70 bg-white text-ink shadow-[0_0.2em_0.5em_rgba(11,37,69,.08),0_2.2em_3.6em_-1.4em_rgba(5,20,45,.55)]';
 
-function PayslipCard({ s }: { s: Scene }) {
+function PayslipCard({ s, pos = 'absolute left-0 top-[6.2em] w-[20.5em]' }: { s: Scene; pos?: string }) {
   const rows = [
     { label: s.gross, value: s.grossValue, tone: 'text-ink' },
     { label: s.insurance, value: s.insuranceValue, tone: 'text-ink-muted' },
     { label: s.pit, value: s.pitValue, tone: 'text-ink-muted' },
   ];
   return (
-    <div className={`${card} left-0 top-[6.2em] w-[20.5em] p-[1.25em]`}>
+    <div className={`${card} ${pos} p-[1.25em]`}>
       <div className="flex items-center gap-[0.7em]">
         <span className="flex h-[2.4em] w-[2.4em] items-center justify-center rounded-full bg-brand-100 text-[0.95em] font-semibold text-brand-700">NA</span>
         <span className="min-w-0 flex-1 leading-tight">
@@ -109,9 +109,9 @@ function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; p
   );
 }
 
-function ApprovalCard({ s }: { s: Scene }) {
+function ApprovalCard({ s, pos = 'absolute left-[2.6em] top-[25.2em] w-[21.5em]' }: { s: Scene; pos?: string }) {
   return (
-    <div className={`${card} left-[2.6em] top-[25.2em] flex w-[21.5em] items-center gap-[0.8em] p-[1em]`}>
+    <div className={`${card} ${pos} flex items-center gap-[0.8em] p-[1em]`}>
       <span className="flex h-[2.6em] w-[2.6em] shrink-0 items-center justify-center rounded-[0.75em] bg-mint text-accent-700"><CalendarCheck className="h-[1.35em] w-[1.35em]" /></span>
       <span className="min-w-0 flex-1 leading-tight">
         <span className="block text-[0.9em] font-semibold">{s.leave}</span>
@@ -126,7 +126,7 @@ function ApprovalCard({ s }: { s: Scene }) {
 function HeadcountCard({ s }: { s: Scene }) {
   const bars = [52, 58, 63, 70, 82, 100];
   return (
-    <div className={`${card} right-0 top-[22.6em] w-[15.2em] p-[1.05em]`}>
+    <div className={`${card} absolute right-0 top-[22.6em] w-[15.2em] p-[1.05em]`}>
       <p className="text-[0.74em] font-medium text-ink-soft">{s.headcount}</p>
       <div className="mt-[0.2em] flex items-center gap-[0.6em]">
         <span className="text-[1.75em] font-bold leading-none tracking-[-0.03em] tabular-nums">{s.headcountValue}</span>
@@ -143,7 +143,15 @@ function HeadcountCard({ s }: { s: Scene }) {
 export function HeroScene() {
   const s = useScene();
   return (
-    <div className="scene-wrap relative mx-auto w-full max-w-[660px]" role="img" aria-label={s.label}>
+    <>
+    {/* Phones: the full scene would shrink below readable size, so show two cards at a fixed, legible scale instead. */}
+    <div className="relative mx-auto w-full max-w-[420px] pb-2 text-[15px] min-[380px]:text-[16px] sm:hidden" role="img" aria-label={s.label}>
+      <div aria-hidden="true">
+        <PayslipCard s={s} pos="relative w-full" />
+        <ApprovalCard s={s} pos="relative -mt-[0.6em] ml-[1.2em] w-[calc(100%-1.2em)]" />
+      </div>
+    </div>
+    <div className="scene-wrap relative mx-auto hidden w-full max-w-[660px] sm:block" role="img" aria-label={s.label}>
       <div className="scene relative h-[31.6em]" aria-hidden="true">
         {/* App-window silhouette for depth */}
         <div className="absolute left-[2.4em] top-[2.2em] h-[24em] w-[27em] rounded-[1.4em] bg-white/[0.07] ring-1 ring-inset ring-white/15">
@@ -162,6 +170,7 @@ export function HeroScene() {
         <div className="float-slow"><ApprovalCard s={s} /></div>
       </div>
     </div>
+    </>
   );
 }
 

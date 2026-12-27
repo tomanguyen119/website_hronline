@@ -71,7 +71,7 @@ export function Header() {
     <Link to={alternatePath(pathname, other)} hrefLang={other} title={c.ui.switchLabel}
       onClick={() => track('switch_language', { to: other })}
       onMouseEnter={preloadOther} onFocus={preloadOther} onTouchStart={preloadOther}
-      className={`inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[13px] font-semibold ring-1 transition-colors ${overHero ? 'text-white ring-white/35 hover:ring-white/70' : 'text-ink-muted ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`}>
+      className={`inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[13px] max-lg:min-h-[44px] max-lg:px-2.5 max-[359px]:px-2 font-semibold ring-1 transition-colors ${overHero ? 'text-white ring-white/35 hover:ring-white/70' : 'text-ink-muted ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`}>
       <Globe className="h-4 w-4" aria-hidden="true" />{other.toUpperCase()}<span className="sr-only" lang={other}> – {c.ui.switchTo}</span>
     </Link>
   );
@@ -103,9 +103,9 @@ export function Header() {
         <div className="mx-auto flex min-h-[40px] max-w-site flex-wrap items-center justify-center gap-x-2 gap-y-1 px-3 py-2 text-center sm:gap-x-3 sm:px-4 text-[13px] leading-snug sm:px-8 sm:text-[13.5px]">
           {promoActive() && (<>
             <Gift className="hidden h-4 w-4 shrink-0 text-accent-300 sm:block" aria-hidden="true" />
-            <span className="font-medium"><span className="hidden sm:inline">{t.promo}</span><span className="sm:hidden">{t.promoShort}</span></span>
+            <span className="font-medium [text-wrap:balance]"><span className="hidden sm:inline">{t.promo}</span><span className="sm:hidden">{t.promoShort}</span></span>
             <span className="hidden text-white/65 md:inline">· {t.promoUntil}</span>
-            <Link to={promoHref} onClick={() => track('click_promo', { placement: 'promo_bar' })} className="inline-flex items-center gap-1 font-semibold text-accent-300 underline-offset-4 hover:underline">{t.promoCta}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
+            <Link to={promoHref} onClick={() => track('click_promo', { placement: 'promo_bar' })} className="-my-[13px] inline-flex items-center gap-1 py-[13px] font-semibold text-accent-300 underline-offset-4 hover:underline">{t.promoCta}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
           </>)}
           {migration && (
             <Link to={path('migration')} onClick={() => track('click_campaign_header', { placement: 'promo_bar' })}
@@ -117,8 +117,8 @@ export function Header() {
       </aside>
     )}
     <header ref={headerRef} className={`sticky top-0 z-50 border-b transition-[box-shadow,background-color] ${overHero ? 'bg-transparent' : mobile || open ? 'bg-white' : 'bg-white/90 backdrop-blur-lg backdrop-saturate-150'} ${scrolled || open ? 'border-line shadow-[0_8px_24px_-18px_rgba(11,37,69,0.35)]' : 'border-transparent'}`}>
-      <div className="mx-auto flex h-[68px] max-w-site items-center justify-between gap-3 px-4 sm:px-8 xl:gap-6">
-        <Link to={path('home')} className="shrink-0 rounded" aria-label={`HROnline – ${n.home}`}>
+      <div className="mx-auto flex h-[68px] max-w-site items-center justify-between gap-2 px-4 min-[360px]:gap-3 sm:px-8 xl:gap-6">
+        <Link to={path('home')} className="flex min-h-[44px] shrink-0 items-center rounded max-[359px]:[&>svg]:h-[22px] max-[359px]:[&>svg]:w-auto" aria-label={`HROnline – ${n.home}`}>
           <Logo height={26} inverted={overHero} />
         </Link>
 
@@ -232,7 +232,7 @@ export function Header() {
         <div className="flex shrink-0 items-center gap-1 lg:hidden">
           {langLink}
           <LinkButton to={path('consultation')} variant={overHero ? 'light' : 'primary'} size="sm" event="click_consultation" className="ml-1 hidden whitespace-nowrap md:inline-flex">{c.ui.cta.consult}</LinkButton>
-          <button type="button" onClick={() => setMobile(m => !m)} aria-expanded={mobile} aria-controls="mobile-menu" aria-label={mobile ? n.close : n.menu} className={`rounded-lg p-1.5 ring-1 transition-colors ${overHero ? 'text-white ring-white/35 hover:ring-white/70' : 'text-ink ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`}>
+          <button type="button" onClick={() => setMobile(m => !m)} aria-expanded={mobile} aria-controls="mobile-menu" aria-label={mobile ? n.close : n.menu} className={`flex h-11 w-11 items-center justify-center rounded-lg ring-1 transition-colors ${overHero ? 'text-white ring-white/35 hover:ring-white/70' : 'text-ink ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`}>
             {mobile ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
           </button>
         </div>
@@ -247,23 +247,23 @@ export function Header() {
               <div key={g.id} className="pb-2">
                 <p className="px-1 pb-1 pt-2 text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{c.ui.groups[g.id].title}</p>
                 <ul className="grid grid-cols-2 gap-0.5">
-                  {g.keys.map(k => <li key={k}><Link to={path(`solution:${k}`)} className="flex items-center gap-2 rounded-md px-1 py-2 text-[14.5px] text-ink"><SolutionIcon k={k} className="h-4 w-4 shrink-0 text-brand-600" />{c.solutions[k].name}</Link></li>)}
+                  {g.keys.map(k => <li key={k}><Link to={path(`solution:${k}`)} className="flex min-h-[44px] items-center gap-2 rounded-md px-1 py-1.5 text-[14.5px] leading-snug text-ink"><SolutionIcon k={k} className="h-4 w-4 shrink-0 text-brand-600" />{c.solutions[k].name}</Link></li>)}
                 </ul>
               </div>
             ))}
-            <Link to={path('features')} className="block px-1 pb-3 text-[14.5px] font-semibold text-brand-700">{n.allFeatures} →</Link>
+            <Link to={path('features')} className="mb-2 flex min-h-[44px] items-center px-1 text-[14.5px] font-semibold text-brand-700">{n.allFeatures} →</Link>
           </details>
           <details className="group border-b border-slate-100 py-1">
             <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-[16px] font-semibold text-ink group-open:text-brand-700">{n.industries}<ChevronDown className="h-5 w-5 text-brand-600 transition-transform group-open:rotate-180" aria-hidden="true" /></summary>
             <ul className="grid grid-cols-1 gap-0.5 pb-3 sm:grid-cols-2">
-              {industryKeys.map(k => <li key={k}><Link to={path(`industry:${k}`)} className="block rounded-md px-1 py-2 text-[14.5px] text-ink">{c.industries[k].name}</Link></li>)}
-              <li><Link to={path('industries')} className="block px-1 py-2 text-[14.5px] font-semibold text-brand-700">{n.allIndustries} →</Link></li>
+              {industryKeys.map(k => <li key={k}><Link to={path(`industry:${k}`)} className="flex min-h-[44px] items-center rounded-md px-1 py-1.5 text-[14.5px] text-ink">{c.industries[k].name}</Link></li>)}
+              <li><Link to={path('industries')} className="flex min-h-[44px] items-center px-1 text-[14.5px] font-semibold text-brand-700">{n.allIndustries} →</Link></li>
             </ul>
           </details>
           <details className="group border-b border-slate-100 py-1">
             <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-[16px] font-semibold text-ink group-open:text-brand-700">{t.knowledge}<ChevronDown className="h-5 w-5 text-brand-600 transition-transform group-open:rotate-180" aria-hidden="true" /></summary>
             <ul className="grid gap-0.5 pb-3 sm:grid-cols-2">
-              {kLinks.map(({ key, id, hash, label, Icon }) => <li key={key}><Link to={path(id) + hash} className="flex items-center gap-2.5 rounded-md px-1 py-2 text-[15px] text-ink"><Icon className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{label}</Link></li>)}
+              {kLinks.map(({ key, id, hash, label, Icon }) => <li key={key}><Link to={path(id) + hash} className="flex min-h-[44px] items-center gap-2.5 rounded-md px-1 py-1.5 text-[15px] text-ink"><Icon className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{label}</Link></li>)}
             </ul>
           </details>
           <ul className="border-b border-slate-100 py-1">
@@ -272,7 +272,7 @@ export function Header() {
           </ul>
           <p className="px-1 pb-1 pt-4 text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{n.resources}</p>
           <ul>
-            {resourceLinks.map(({ id, label, Icon }) => <li key={id}><Link to={path(id)} className="flex items-center gap-2.5 py-2.5 text-[15px] text-ink"><Icon className="h-4 w-4 text-brand-600" aria-hidden="true" />{label}</Link></li>)}
+            {resourceLinks.map(({ id, label, Icon }) => <li key={id}><Link to={path(id)} className="flex min-h-[44px] items-center gap-2.5 py-1.5 text-[15px] text-ink"><Icon className="h-4 w-4 text-brand-600" aria-hidden="true" />{label}</Link></li>)}
           </ul>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             <LinkButton to={path('consultation')} variant="primary" event="click_consultation">{c.ui.cta.consult}</LinkButton>
@@ -281,11 +281,11 @@ export function Header() {
           <div className="mt-6 rounded-2xl bg-tint p-4 ring-1 ring-brand-100">
             <p className="text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{c.ui.mobileBar.contact}</p>
             <ul className="mt-2 space-y-1">
-              {site.contact.phone && <li><a href={telHref(site.contact.phone)} className="flex items-center gap-2.5 py-1.5 text-[15px] font-semibold text-ink"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white"><Phone className="h-4 w-4" aria-hidden="true" /></span>{site.contact.phone}</a></li>}
-              <li><a href={`mailto:${site.contact.email}`} className="flex items-center gap-2.5 py-1.5 text-[15px] font-medium text-ink"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-brand-600 ring-1 ring-brand-100"><Mail className="h-4 w-4" aria-hidden="true" /></span><span className="min-w-0 break-all">{site.contact.email}</span></a></li>
+              {site.contact.phone && <li><a href={telHref(site.contact.phone)} className="flex min-h-[44px] items-center gap-2.5 py-1.5 text-[15px] font-semibold text-ink"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white"><Phone className="h-4 w-4" aria-hidden="true" /></span>{site.contact.phone}</a></li>}
+              <li><a href={`mailto:${site.contact.email}`} className="flex min-h-[44px] items-center gap-2.5 py-1.5 text-[15px] font-medium text-ink"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-brand-600 ring-1 ring-brand-100"><Mail className="h-4 w-4" aria-hidden="true" /></span><span className="min-w-0 break-all">{site.contact.email}</span></a></li>
             </ul>
           </div>
-          {site.appUrl && <a href={site.appUrl} className="mt-4 block text-center text-[15px] font-medium text-ink-muted" rel="noopener">{n.signIn}</a>}
+          {site.appUrl && <a href={site.appUrl} className="mt-4 flex min-h-[44px] items-center justify-center text-[15px] font-medium text-ink-muted" rel="noopener">{n.signIn}</a>}
         </nav>
       )}
     </header>

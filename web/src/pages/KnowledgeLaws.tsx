@@ -27,7 +27,7 @@ export function LawsIndex({ page }: { page: PageDef }) {
   const s = t.laws;
   const [status, setStatus] = useState<LawStatus | 'all'>('all');
   const list = all.filter(l => status === 'all' || l.status === status);
-  const chip = (on: boolean) => `inline-flex min-h-[40px] items-center rounded-full px-4 text-[14px] font-semibold ring-1 transition-colors ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:ring-brand-300'}`;
+  const chip = (on: boolean) => `inline-flex min-h-[44px] items-center rounded-full px-4 text-[14px] font-semibold ring-1 sm:min-h-[40px] transition-colors ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:ring-brand-300'}`;
   return (
     <>
       <KcHero page={page} title={kcPages[locale]['kc-laws'].name} lead={s.lead} meta={<Tag tone="accent">{fmt(s.count, all.length)}</Tag>} />

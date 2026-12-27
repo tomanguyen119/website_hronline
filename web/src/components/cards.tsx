@@ -47,7 +47,7 @@ export function IndustryCard({ k }: { k: IndustryKey }) {
       {topBar}
       <span className="flex flex-1 flex-col p-5">
         <span className="text-[17px] font-semibold tracking-[-0.01em] text-ink transition-colors group-hover:text-brand-700">{s.name}</span>
-        <span className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</span>
+        <span className="mt-2 line-clamp-3 mb-auto text-[14.5px] leading-relaxed text-ink-muted">{s.short}</span>
         <span className="mt-4 inline-flex items-center gap-1 font-display text-[13.5px] font-semibold text-brand-700">{c.ui.cta.details}<ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>
       </span>
     </Link>
@@ -89,7 +89,7 @@ export function StoryCard({ k }: { k: StoryKey }) {
           </span>
         </span>
         <span className="mt-3 text-[17px] font-semibold tracking-[-0.01em] leading-snug text-ink transition-colors group-hover:text-brand-700">{s.title}</span>
-        <span className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.summary}</span>
+        <span className="mt-2 line-clamp-3 mb-auto text-[14.5px] leading-relaxed text-ink-muted">{s.summary}</span>
         <span className="mt-4 text-[13px] text-ink-soft">{formatDate(s.date, locale)}</span>
       </span>
     </Link>
@@ -108,7 +108,7 @@ export function ArticleCard({ k }: { k: ArticleKey }) {
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <span className="inline-flex self-start rounded-full bg-mint px-2.5 py-0.5 font-display text-[11.5px] font-bold uppercase tracking-[0.1em] text-accent-700 ">{cat}</span>
         <h3 className="mt-3 text-[17px] font-semibold tracking-[-0.01em] leading-snug text-ink transition-colors group-hover:text-brand-700">{a.title}</h3>
-        <p className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{a.description}</p>
+        <p className="mt-2 line-clamp-3 mb-auto text-[14.5px] leading-relaxed text-ink-muted">{a.description}</p>
         <p className="mt-4 text-[13px] text-ink-soft">{formatDate(a.published, locale)} · {a.readingMinutes} {c.ui.article.minutes}</p>
       </div>
     </Link>

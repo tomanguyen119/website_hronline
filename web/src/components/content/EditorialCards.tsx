@@ -42,7 +42,7 @@ export function ArticleTile({ k, headingLevel = 3, showCategory = true }: { k: A
         <H className="font-display text-[18px] font-semibold leading-[1.4] tracking-tight text-navy [text-wrap:pretty]">
           <Link to={path(`article:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-accent group-hover:text-brand-700">{a.title}</Link>
         </H>
-        <p className="mt-2.5 line-clamp-2 flex-1 text-[15px] leading-relaxed text-ink-muted">{a.description}</p>
+        <p className="mt-2.5 line-clamp-2 mb-auto text-[15px] leading-relaxed text-ink-muted">{a.description}</p>
         <MetaLine k={k} reviewer={false} className="mt-5 border-t border-slate-100 pt-4" />
       </div>
     </article>
@@ -116,7 +116,7 @@ export function StoryTile({ k, headingLevel = 3 }: { k: StoryKey; headingLevel?:
         <H className="mt-2 font-display text-[18px] font-bold leading-[1.35] tracking-tight text-navy">
           <Link to={path(`story:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-accent group-hover:text-brand-700">{s.title}</Link>
         </H>
-        <p className="mt-2.5 line-clamp-3 flex-1 text-[15px] leading-relaxed text-ink-muted">{s.summary}</p>
+        <p className="mt-2.5 line-clamp-3 mb-auto text-[15px] leading-relaxed text-ink-muted">{s.summary}</p>
         {s.modules.length > 0 && (
           <ul className="mt-4 flex flex-wrap gap-1.5" aria-label={t.modulesUsed}>
             {s.modules.slice(0, 3).map(m => <li key={m} className="rounded-md bg-brand-50 px-2 py-1 text-[12px] font-medium text-brand-800 ring-1 ring-brand-100">{c.solutions[m]?.name}</li>)}

@@ -131,7 +131,7 @@ export function LeadForm({ page }: { page: PageDef }) {
   }
 
   const fld = f.fields;
-  const input = (k: keyof Values) => `mt-1.5 block w-full rounded-xl border bg-white px-3.5 py-2.5 text-[15px] text-ink shadow-sm outline-none transition hover:border-brand-300 focus:border-brand-600 focus:ring-4 focus:ring-brand-500/20 ${errors[k] ? 'border-red-500' : 'border-slate-300'}`;
+  const input = (k: keyof Values) => `mt-1.5 block min-h-[44px] w-full rounded-xl border bg-white px-3.5 py-2.5 text-[15px] text-ink shadow-sm outline-none transition hover:border-brand-300 focus:border-brand-600 focus:ring-4 focus:ring-brand-500/20 ${errors[k] ? 'border-red-500' : 'border-slate-300'}`;
   const aria = (k: keyof Values) => ({ 'aria-invalid': errors[k] ? true : undefined, 'aria-describedby': errors[k] ? `err-${k}` : undefined });
   const Err = ({ k }: { k: keyof Values }) => (errors[k] ? <p id={`err-${k}`} className="mt-1 text-[13px] font-medium text-red-700">{errors[k]}</p> : null);
   const Label = ({ k, text, req }: { k: string; text: string; req?: boolean }) => (

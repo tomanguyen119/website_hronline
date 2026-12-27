@@ -39,7 +39,7 @@ function TopicTabs({ cat, total, count }: { cat: CategoryKey | null; total: numb
   const { c, locale, path } = useLocale();
   const p = c.pages.insights;
   const t = editorial(locale);
-  const tab = (on: boolean) => `inline-flex min-h-[40px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-[14px] font-medium transition-colors ${on
+  const tab = (on: boolean) => `inline-flex min-h-[44px] sm:min-h-[40px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-[14px] font-medium transition-colors ${on
     ? 'bg-navy text-white' : 'bg-white text-ink ring-1 ring-slate-200 hover:text-brand-700 hover:ring-brand-300'}`;
   const num = (on: boolean, n: number) => <span className={`text-[12.5px] tabular-nums ${on ? 'text-white/75' : 'text-ink-soft'}`}>{n}</span>;
   return (

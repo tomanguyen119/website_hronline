@@ -225,7 +225,7 @@ export function Glossary({ page }: { page: PageDef }) {
           </div>
           <nav aria-label={t.glossary.letters}>
             <ul className="flex flex-wrap gap-1">
-              {letters.map(L => <li key={L}><a href={`#letter-${L}`} className="inline-flex h-9 min-w-[36px] items-center justify-center rounded-lg text-[14px] font-semibold text-brand-700 ring-1 ring-line hover:bg-brand-50">{L}</a></li>)}
+              {letters.map(L => <li key={L}><a href={`#letter-${L}`} className="inline-flex h-11 min-w-[44px] items-center justify-center rounded-lg text-[14px] font-semibold text-brand-700 ring-1 ring-line hover:bg-brand-50 sm:h-9 sm:min-w-[36px]">{L}</a></li>)}
             </ul>
           </nav>
         </div>
@@ -261,7 +261,7 @@ export function LegalCalendar({ page }: { page: PageDef }) {
   const s = t.calendar;
   const [area, setArea] = useState<CalendarItem['area'] | 'all'>('all');
   const months = s.months.map((name, i) => [name, i, calendar.dated.filter(d => Number(d.date.slice(5, 7)) === i + 1 && (area === 'all' || d.area === area)).sort((a, b) => a.date.localeCompare(b.date))] as const);
-  const chip = (on: boolean) => `inline-flex min-h-[40px] items-center rounded-full px-4 text-[14px] font-semibold ring-1 transition-colors ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:ring-brand-300'}`;
+  const chip = (on: boolean) => `inline-flex min-h-[44px] items-center rounded-full px-4 text-[14px] font-semibold ring-1 sm:min-h-[40px] transition-colors ${on ? 'bg-navy text-white ring-navy' : 'bg-white text-ink ring-line hover:ring-brand-300'}`;
   const Item = ({ d }: { d: CalendarItem }) => (
     <li className="grid gap-3 rounded-xl border border-line bg-white p-4 sm:grid-cols-[88px_1fr]">
       <p className="text-[14px] font-bold text-brand-700">{d.date.length === 10 ? `${d.date.slice(8)}/${d.date.slice(5, 7)}` : s.during}</p>
