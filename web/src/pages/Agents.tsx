@@ -1,8 +1,8 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  AlertTriangle, ArrowRight, Ban, Calculator, CheckCircle2, ChevronRight, Database, EyeOff, FileCheck2, History, Info, KeyRound,
-  Link2, ScanSearch, ToggleRight, UserCheck, type LucideIcon,
+  AlertTriangle, ArrowDown, ArrowRight, Ban, Bot, CheckCircle2, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2, FileText,
+  History, Info, KeyRound, Link2, MessageCircleQuestion, PenLine, ShieldCheck, ToggleRight, UserCheck, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { type AgentCode, type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
@@ -16,7 +16,6 @@ import { agentIcons } from '../components/agentIcons';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
 import { ModuleCard } from '../components/product/ModuleCard';
-import { AgentScene } from '../components/moduleScenes';
 
 /** Single availability switch (config/site.ts): 'soon' adds the badge and the coming-soon line; 'live' renders as is. */
 const soon = site.aiAgents.status === 'soon';
@@ -112,8 +111,90 @@ function AgentTile({ a, n, level = 'h4' }: { a: AgentCard; n: number; level?: 'h
   );
 }
 
-const principleIcons: LucideIcon[] = [UserCheck, Calculator, KeyRound, Link2, ToggleRight, EyeOff];
-const flowIcons: LucideIcon[] = [Database, ScanSearch, FileCheck2, UserCheck, History];
+/* ── Code-built illustration: a sample question and the agent's answer (detail hero) ─────────────────────────────── */
+function ChatWindow({ name, chat, who }: { name: string; chat: { q: string; a: string }; who: string }) {
+  const d = useHub().detail;
+  return (
+    <figure className="min-w-0" aria-label={fill(d.chatLabel, { name })}>
+      <div className="scene-wrap">
+        <div className="overflow-hidden rounded-[1.1em] border border-line bg-white text-[clamp(13px,2.6cqw,15.5px)] text-ink shadow-[0_0.2em_0.5em_rgba(11,37,69,.06),0_1.6em_3em_-1.2em_rgba(11,37,69,.35)]">
+          <div className="flex items-center gap-[0.4em] border-b border-line bg-canvas px-[0.9em] py-[0.6em]" aria-hidden="true">
+            {['bg-rose-300', 'bg-amber-300', 'bg-emerald-300'].map(c => <span key={c} className={`h-[0.55em] w-[0.55em] shrink-0 rounded-full ${c}`} />)}
+            <span className="ml-[0.6em] flex min-w-0 items-center gap-[0.25em] truncate text-[0.78em] text-ink-muted">HROnline<ChevronRight className="h-[1em] w-[1em] shrink-0" />AI Agent<ChevronRight className="h-[1em] w-[1em] shrink-0" /><span className="truncate">{name}</span></span>
+          </div>
+          <div className="p-[1.1em]">
+            <div className="flex flex-wrap items-center justify-between gap-[0.5em]">
+              <p className="text-[1.05em] font-bold tracking-[-0.01em]">{d.chatTitle}</p>
+              <span className="rounded-full bg-amber-50 px-[0.6em] py-[0.15em] text-[0.72em] font-semibold text-amber-900 ring-1 ring-inset ring-amber-600/30">{d.sample}</span>
+            </div>
+            <div className="mt-[1em] flex flex-col items-end">
+              <span className="text-[0.75em] font-semibold text-ink-muted">{d.chatYou}</span>
+              <p className="mt-[0.3em] max-w-[88%] rounded-[1em] rounded-tr-[0.3em] bg-brand-700 px-[0.9em] py-[0.6em] text-[0.92em] leading-snug text-white"><span className="sr-only">{d.chatYou}: </span>{chat.q}</p>
+            </div>
+            <div className="mt-[0.9em] flex gap-[0.6em]">
+              <span className="flex h-[2.1em] w-[2.1em] shrink-0 items-center justify-center rounded-full bg-navy text-accent-300" aria-hidden="true"><Bot className="h-[1.1em] w-[1.1em]" /></span>
+              <div className="min-w-0 max-w-[88%]">
+                <span className="flex flex-wrap items-center gap-[0.4em] text-[0.75em] font-semibold text-ink-muted">{name}<span className="rounded-full bg-navy px-[0.5em] py-[0.05em] text-[0.9em] font-bold text-white">{d.chatAi}</span></span>
+                <p className="mt-[0.3em] rounded-[1em] rounded-tl-[0.3em] border border-line bg-canvas px-[0.9em] py-[0.6em] text-[0.92em] leading-snug text-ink"><span className="sr-only">{name} ({d.chatAi}): </span>{chat.a}</p>
+              </div>
+            </div>
+            <p className="mt-[1em] flex items-center gap-[0.35em] border-t border-line pt-[0.8em] text-[0.78em] font-medium text-ink-muted"><UserCheck className="h-[1.1em] w-[1.1em] shrink-0 text-accent-700" aria-hidden="true" />{fill(d.waiting, { who })}</p>
+          </div>
+        </div>
+      </div>
+      <figcaption className="mt-3 text-center text-[13px] text-white/75">{d.sample}</figcaption>
+    </figure>
+  );
+}
+
+/* ── How it works: user → permissions → data and rules → AI → user confirms (code-built diagram) ───────────────── */
+const diagramIcons: LucideIcon[] = [UserRound, KeyRound, Database, Bot, UserCheck];
+function HowDiagram() {
+  const g = useHub().diagram;
+  const last = g.boxes.length - 1;
+  return (
+    <figure className="mt-12 rounded-3xl border border-line bg-white p-5 shadow-card sm:p-8 lg:mt-14" aria-label={g.label}>
+      <ol className="grid gap-0 lg:grid-cols-5 lg:gap-8">
+        {g.boxes.map((b, i) => {
+          const I = diagramIcons[i];
+          const ai = i === 3;
+          const gate = i === last;
+          return (
+            <li key={b} className="relative flex min-w-0 flex-col">
+              <span className={`${ai ? 'flex' : 'hidden lg:flex'} mb-2 h-auto items-end justify-center lg:h-9`}>
+                {ai && <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-2.5 py-1 text-center text-[12.5px] font-semibold leading-tight text-amber-900 ring-1 ring-inset ring-amber-600/30"><EyeOff className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.maskTag}</span>}
+              </span>
+              <span className={`flex flex-1 items-center gap-3 rounded-2xl border p-4 lg:flex-col lg:justify-center lg:text-center ${gate ? 'border-brand-700 bg-brand-700 text-white' : ai ? 'border-brand-300 bg-brand-50 text-ink' : 'border-line bg-canvas text-ink'}`}>
+                <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${gate ? 'bg-white text-brand-700' : ai ? 'bg-navy text-accent-300' : 'bg-brand-100 text-brand-700'}`}><I className="h-5 w-5" aria-hidden="true" /></span>
+                <span className="text-[15.5px] font-semibold leading-snug">{b}</span>
+              </span>
+              {i < last && <>
+                <span className="flex justify-center py-1.5 text-brand-700 lg:hidden" aria-hidden="true"><ArrowDown className="h-5 w-5" /></span>
+                <span className="absolute -right-[1.6rem] bottom-0 z-10 hidden h-[calc(100%-2.75rem)] w-6 items-center justify-center text-brand-700 lg:flex" aria-hidden="true"><ArrowRight className="h-5 w-5" /></span>
+              </>}
+            </li>
+          );
+        })}
+      </ol>
+      {/* Return arrow from the last box back to box 3: a bracket under boxes 3–5 on wide screens, a line under the last box on phones. */}
+      <div className="hidden lg:grid lg:grid-cols-5 lg:gap-8" aria-hidden="true">
+        <div className="relative col-span-3 col-start-3 mx-[calc((100%-4rem)/6)] h-10 rounded-b-2xl border-x-2 border-b-2 border-dashed border-brand-400">
+          <ArrowDown className="absolute -left-[11px] -top-1 h-5 w-5 rotate-180 text-brand-600" />
+        </div>
+      </div>
+      <p className="mt-3 flex items-center justify-center gap-2 text-center text-[14px] font-semibold text-brand-800 lg:-mt-3">
+        <CornerDownLeft className="h-4 w-4 shrink-0 lg:hidden" aria-hidden="true" />
+        <span className="rounded-full bg-white px-3 lg:ml-[calc(40%+1.6rem)]">{g.returnLabel}</span>
+      </p>
+      <p className="mt-5 flex items-center justify-center gap-2 rounded-2xl border border-dashed border-line bg-canvas px-4 py-3 text-center text-[14.5px] font-medium text-ink">
+        <History className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />{g.logLine}
+      </p>
+      <figcaption className="mt-4 text-center text-[13px] text-ink-muted">{g.caption}</figcaption>
+    </figure>
+  );
+}
+
+const safetyIcons: LucideIcon[] = [KeyRound, PenLine, Ban, ShieldCheck, Link2, MessageCircleQuestion, EyeOff, ToggleRight, History, Bot];
 
 /** Navy band: the things HROnline AI never does (hub) or one agent's limits (agent pages). */
 function NeverBand({ id, eyebrow, title, lead, items, children }: { id: string; eyebrow: string; title: string; lead?: string; items: { title?: string; text: string }[]; children?: ReactNode }) {
@@ -128,7 +209,7 @@ function NeverBand({ id, eyebrow, title, lead, items, children }: { id: string; 
             {lead && <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-white/80">{lead}</p>}
             {children}
           </div>
-          <ul className="grid gap-px self-start overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10 sm:grid-cols-2">
+          <ul className={`grid gap-px self-start overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10 ${items.length > 3 ? 'sm:grid-cols-2' : ''}`}>
             {items.map(x => (
               <li key={x.text} className="flex items-start gap-3 bg-navy/95 p-6">
                 <Ban className="mt-0.5 h-5 w-5 shrink-0 text-rose-300" aria-hidden="true" />

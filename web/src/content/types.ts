@@ -152,6 +152,8 @@ export interface AgentDetail {
   guards?: string[]; // what this agent never does
   modules?: SolutionKey[]; // related HROnline modules
   related?: AgentCode[]; // related agents
+  /** "Ví dụ trao đổi": one sample question and the agent's answer (illustration, sample data). */
+  chat?: { q: string; a: string };
 }
 /** Sample-data panel drawn in code next to an agent's example: the proposals waiting for a person. */
 export interface AgentScreen {

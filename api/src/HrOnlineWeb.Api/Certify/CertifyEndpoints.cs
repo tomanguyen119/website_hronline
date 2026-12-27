@@ -2,6 +2,7 @@ using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
+using HrOnlineWeb.Api.Crm;
 using HrOnlineWeb.Api.Data;
 using HrOnlineWeb.Api.Email;
 using HrOnlineWeb.Api.Leads;
@@ -84,7 +85,7 @@ public static class CertifyEndpoints
     }
 
     private static async Task<IResult> SubmitAsync(Guid id, SubmitRequest? r, HttpContext http, CertifyBank bank, Db db, EmailHasher emailHasher, IpHasher ipHasher,
-        IOptions<EmailOptions> emailOptions, IConfiguration cfg, ILogger<CertifyBank> log, CancellationToken ct)
+        IOptions<EmailOptions> emailOptions, IOptions<CrmOptions> crmOptions, IConfiguration cfg, ILogger<CertifyBank> log, CancellationToken ct)
     {
         if (r is null) return Results.BadRequest(new { success = false, errors = new { form = "invalid" } });
         if (!string.IsNullOrEmpty(r.Website)) { log.LogInformation("Certify submit rejected by honeypot"); return Results.BadRequest(new { success = false, errors = new { form = "rejected" } }); }
@@ -156,6 +157,10 @@ public static class CertifyEndpoints
             }, tx);
             await c.ExecuteAsync("INSERT INTO web.LeadActivity (LeadId, Type, ToStatus, Note) VALUES (@leadId, 'CREATED', 'NEW', @note)",
                 new { leadId, note = $"CERTIFY · {a.ExamKey} · {percent}%" }, tx);
+            // CRM only with the optional marketing checkbox ticked (this branch); externalRef certify-<attempt id>.
+            var crm = CrmMapper.FromCertify(new CrmCertifyInput(a.Id, a.ExamKey, exam.Title.For(locale), fullName!, email!, locale, percent, passed, r.ConsentMarketing,
+                locale == "en" ? "/en/hr-quizzes" : "/trac-nghiem-nhan-su", now), crmOptions.Value.SiteUrl);
+            if (crm is not null) await CrmOutbox.EnqueueAsync(c, tx, CrmOutbox.Certify, a.Id.ToString("D"), leadId, crm);
         }
 
         object? certificate = null;

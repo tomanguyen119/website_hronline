@@ -117,8 +117,10 @@ public static class AdminEndpoints
             SELECT l.Id AS id, l.Code AS code, l.Type AS type, l.Status AS status, l.FullName AS fullName, l.CompanyName AS companyName, l.Phone AS phone, l.Email AS email,
                    l.Industry AS industry, l.Modules AS modules, l.Package AS package, l.LeadSource AS leadSource, l.Resource AS resource, l.Locale AS locale,
                    l.UtmSource AS utmSource, l.UtmCampaign AS utmCampaign, l.CreatedAt AS createdAt,
-                   l.AssignedToId AS assignedToId, u.DisplayName AS assignedToName, {ScoreSql} AS score, CAST({OverdueSql} AS bit) AS overdue
-            FROM web.Lead l LEFT JOIN web.AdminUser u ON u.Id = l.AssignedToId {FilterWhere}
+                   l.AssignedToId AS assignedToId, u.DisplayName AS assignedToName, {ScoreSql} AS score, CAST({OverdueSql} AS bit) AS overdue,
+                   crm.Status AS crmStatus, crm.LastError AS crmError, crm.SentAt AS crmSentAt
+            FROM web.Lead l LEFT JOIN web.AdminUser u ON u.Id = l.AssignedToId
+            OUTER APPLY (SELECT TOP (1) o.Status, o.LastError, o.SentAt FROM web.CrmOutbox o WHERE o.LeadId = l.Id ORDER BY o.Id DESC) crm {FilterWhere}
             ORDER BY l.CreatedAt DESC, l.Id DESC OFFSET @skip ROWS FETCH NEXT @take ROWS ONLY
             """, args);
         var counts = await c.QueryAsync("SELECT Status AS status, COUNT(*) AS count FROM web.Lead GROUP BY Status");
@@ -182,7 +184,12 @@ public static class AdminEndpoints
             FROM web.LeadActivity a LEFT JOIN web.AdminUser u ON u.Id = a.ActorId WHERE a.LeadId = @id ORDER BY a.CreatedAt DESC, a.Id DESC
             """, new { id });
         var emails = await c.QueryAsync("SELECT Kind AS kind, Status AS status, Attempts AS attempts, CreatedAt AS createdAt, SentAt AS sentAt FROM web.EmailOutbox WHERE LeadId = @id ORDER BY Id", new { id });
-        return Results.Ok(new { success = true, data = new { lead, activities, emails } });
+        var crm = await c.QueryAsync("""
+            SELECT Id AS id, Endpoint AS endpoint, ExternalRef AS externalRef, Status AS status, Attempts AS attempts, LastError AS lastError,
+                   CrmLeadCode AS crmLeadCode, NextAttemptAt AS nextAttemptAt, SentAt AS sentAt
+            FROM web.CrmOutbox WHERE LeadId = @id ORDER BY Id
+            """, new { id });
+        return Results.Ok(new { success = true, data = new { lead, activities, emails, crm } });
     }
 
     private static async Task<IResult> PatchLeadAsync(long id, LeadPatch p, ClaimsPrincipal user, Db db)

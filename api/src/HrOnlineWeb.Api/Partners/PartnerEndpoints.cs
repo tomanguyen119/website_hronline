@@ -1,4 +1,5 @@
 using System.Security.Claims;
+using HrOnlineWeb.Api.Crm;
 using HrOnlineWeb.Api.Data;
 using HrOnlineWeb.Api.Email;
 using HrOnlineWeb.Api.Leads;
@@ -23,7 +24,7 @@ public static class PartnerEndpoints
         g.MapPost("/{id:long}/status", SetStatusAsync);
     }
 
-    private static async Task<IResult> ApplyAsync(PartnerRequest? r, HttpContext http, Db db, IpHasher ipHasher, IOptions<EmailOptions> emailOptions, ILogger<PartnerRequest> log, CancellationToken ct)
+    private static async Task<IResult> ApplyAsync(PartnerRequest? r, HttpContext http, Db db, IpHasher ipHasher, IOptions<EmailOptions> emailOptions, IOptions<CrmOptions> crmOptions, ILogger<PartnerRequest> log, CancellationToken ct)
     {
         if (r is null) return Results.BadRequest(new { success = false, errors = new { form = "invalid" } });
         if (!string.IsNullOrEmpty(r.Website) || r.ElapsedMs < LeadRules.MinFillMs)
@@ -70,15 +71,22 @@ public static class PartnerEndpoints
 
         var seq = await c.ExecuteScalarAsync<int>("SELECT NEXT VALUE FOR web.PartnerCodeSeq", transaction: tx);
         var code = $"DT-{now:yyyy}-{seq:D6}";
-        await c.ExecuteAsync("""
+        var appId = await c.ExecuteScalarAsync<long>("""
             INSERT INTO web.PartnerApplication (Code, Type, FullName, Phone, Email, Province, CompanyName, TaxCode, Occupation, Experience, ExpectedCustomers,
               Targets, Source, Note, LeadId, Locale, SourcePage, LandingPage, Referrer, UtmSource, UtmMedium, UtmCampaign, ConsentVersion, ConsentAt, IpHash, UserAgent, CreatedAt, UpdatedAt)
+            OUTPUT INSERTED.Id
             VALUES (@code, @type, @fullName, @phone, @email, @province, @companyName, @taxCode, @occupation, @experience, @expectedCustomers,
               @targets, @source, @note, @leadId, @locale, @sourcePage, @landingPage, @referrer, @utmSource, @utmMedium, @utmCampaign, @consentVersion, @consentAt, @ipHash, @userAgent, @createdAt, @createdAt)
             """, new { code, p.type, p.fullName, p.phone, p.email, p.province, p.companyName, p.taxCode, p.occupation, p.experience, p.expectedCustomers,
                 p.targets, p.source, p.note, leadId, p.locale, p.sourcePage, p.landingPage, p.referrer, p.utmSource, p.utmMedium, p.utmCampaign, p.consentVersion, p.consentAt, p.ipHash, p.userAgent, p.createdAt }, tx);
         await c.ExecuteAsync("INSERT INTO web.LeadActivity (LeadId, Type, ToStatus, Note) VALUES (@leadId, 'CREATED', 'NEW', @note)",
             new { leadId, note = $"PARTNER · {p.type} · {code}" }, tx);
+
+        // One CRM item per application (externalRef partner-<id>), linked to the partner lead so its badge shows the sync status.
+        var crm = CrmMapper.FromPartner(new CrmPartnerInput(appId, code, p.type!, p.fullName, p.phone, p.email, p.province, p.companyName, p.taxCode, p.occupation,
+            p.experience, p.expectedCustomers, p.targets, p.source, p.note, p.locale!, p.sourcePage, p.landingPage, p.referrer, p.utmSource, p.utmMedium,
+            p.utmCampaign, p.utmTerm, p.utmContent, p.consentVersion, now), crmOptions.Value.SiteUrl);
+        await CrmOutbox.EnqueueAsync(c, tx, CrmOutbox.Partner, appId.ToString(), leadId, crm);
 
         // Sales are notified; the applicant gets the on-page confirmation (the customer lead e-mail would not fit a partner).
         var o = emailOptions.Value;

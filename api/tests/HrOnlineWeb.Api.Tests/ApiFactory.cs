@@ -26,6 +26,7 @@ public sealed class ApiFactory : WebApplicationFactory<Program>
         c.Execute("""
             IF OBJECT_ID('web.Certificate','U') IS NOT NULL DELETE FROM web.Certificate;
             IF OBJECT_ID('web.CertifyAttempt','U') IS NOT NULL DELETE FROM web.CertifyAttempt;
+            IF OBJECT_ID('web.CrmOutbox','U') IS NOT NULL DELETE FROM web.CrmOutbox;
             IF OBJECT_ID('web.EmailOutbox','U') IS NOT NULL DELETE FROM web.EmailOutbox;
             IF OBJECT_ID('web.PartnerApplication','U') IS NOT NULL DELETE FROM web.PartnerApplication;
             IF OBJECT_ID('web.LeadActivity','U') IS NOT NULL DELETE FROM web.LeadActivity;

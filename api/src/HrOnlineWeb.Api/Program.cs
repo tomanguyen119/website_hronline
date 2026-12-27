@@ -3,6 +3,7 @@ using System.Threading.RateLimiting;
 using HrOnlineWeb.Api.Admin;
 using HrOnlineWeb.Api.Articles;
 using HrOnlineWeb.Api.Certify;
+using HrOnlineWeb.Api.Crm;
 using HrOnlineWeb.Api.Data;
 using HrOnlineWeb.Api.Email;
 using HrOnlineWeb.Api.Leads;
@@ -23,6 +24,11 @@ builder.Services.AddSingleton<CertifyBank>();
 builder.Services.Configure<EmailOptions>(cfg.GetSection("Email"));
 builder.Services.AddSingleton<EmailOutboxWorker>();
 builder.Services.AddHostedService(sp => sp.GetRequiredService<EmailOutboxWorker>());
+// xFlow CRM sync: leads are queued in web.CrmOutbox with the lead and pushed by CrmOutboxWorker (off until XFLOW_CRM_* are set).
+builder.Services.AddOptions<CrmOptions>().Configure<IConfiguration>((o, c) => CrmOptions.Bind(o, c));
+builder.Services.AddHttpClient(CrmOutboxWorker.HttpClientName);
+builder.Services.AddSingleton<CrmOutboxWorker>();
+builder.Services.AddHostedService(sp => sp.GetRequiredService<CrmOutboxWorker>());
 builder.Services.AddProblemDetails();
 
 // Reverse proxy (IIS / nginx) in front: trust X-Forwarded-For only from configured proxies (loopback by default).
@@ -109,6 +115,7 @@ app.MapAdminEndpoints();
 app.MapArticleEndpoints();
 app.MapCertifyEndpoints();
 app.MapPartnerEndpoints();
+app.MapCrmEndpoints();
 app.MapFallback(() => Results.NotFound(new { success = false, error = "not_found" }));
 
 if (cfg.GetValue("Database:RunMigrations", true))

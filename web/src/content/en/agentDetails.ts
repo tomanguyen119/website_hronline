@@ -12,7 +12,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'Timesheet check AI agent – review attendance before cut-off | HROnline',
     summary: 'The Timesheet check agent finds missing punches, wrong shifts and overtime without a request, and drafts a reminder for each person before the attendance cut-off.',
     who: 'The HR person in charge of attendance',
-    reads: ['Punches from the app, Wi-Fi or time clocks', 'Published shifts and schedules', 'Requests sent and approved', 'The system’s suspicious check-in results'],
+    reads: ['Punches from the app, Wi-Fi or time clocks', 'Published shifts and schedules', 'Requests sent and approved', 'Results of the attendance warning rules'],
     checks: ['Missing clock-in or clock-out', 'Punches that do not match the scheduled shift', 'Overtime hours with no overtime request'],
     proposes: ['A list of people to sort out before the cut-off', 'A drafted reminder for each person, naming the request they need to file'],
     result: ['Review each line, send the reminder or dismiss it', 'Attendance only changes when a correction request is approved'],
@@ -43,6 +43,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never creates, edits or deletes punches', 'Never closes the timesheet', 'Never reads emotions or judges people from check-in photos', 'Never sends a reminder until HR presses send'],
     modules: ['attendance', 'shifts', 'requests'],
     related: ['att.roster', 'req.compose', 'pay.payroll'],
+    chat: { q: 'Who is still missing a punch this week?', a: 'Three people. Lan is missing her clock-out on Tuesday and has not sent a correction request. I have drafted 3 reminders for you to review before sending.' },
     faq: [
       { q: 'Does the Timesheet check agent change attendance?', a: 'No. It only lists cases and drafts reminders. Attendance changes only when a correction request is approved in the company’s workflow.' },
       { q: 'Where do the punches come from?', a: 'From attendance data already in HROnline: app check-in (with a photo and the phone’s biometrics), Wi-Fi or connected time clocks.' },
@@ -70,7 +71,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     },
     example: [
       'December payroll has been calculated by the system’s formulas and is waiting to be closed.',
-      'The agent compares it with the last three periods and reads approved slips and unusual-pay warnings.',
+      'The agent compares it with the last three periods and reads approved slips and the results of the payroll warning rules.',
       'Each large variance comes with its reason and a link to the source slip; one case with no reason found is set apart.',
       'The payroll officer checks that case and corrects the input; the chief accountant reviews the list and approves the payroll.',
     ],
@@ -86,9 +87,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never calculates money or changes payroll formulas', 'Never closes or pays a payroll', 'Never alters payroll figures for an inspection', 'Only reads payrolls the account may see'],
     modules: ['payroll', 'attendance', 'requests'],
     related: ['att.timesheet', 'pay.payslip', 'ins.taxins'],
+    chat: { q: 'Why did Minh’s pay go up so much?', a: 'His overtime is higher than last period, backed by 4 approved slips. His allowance also went up, but no slip explains it, so it is on the list to check.' },
     faq: [
       { q: 'Does AI calculate pay?', a: 'No. Pay, attendance and tax still run on the system’s formulas. The agent only explains variances and their reasons.' },
-      { q: 'What counts as a “large” variance?', a: 'The agent uses the unusual-pay warnings and the rules the company has set in the system, compared with the same person’s earlier periods.' },
+      { q: 'What counts as a “large” variance?', a: 'The agent uses the payroll warning rules the company has set in the system, compared with the same person’s earlier periods.' },
       { q: 'Who sees this list?', a: 'Only accounts that may see that payroll, usually the payroll officer and the chief accountant.' },
     ],
   },
@@ -128,6 +130,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Only reads the payslip of the person asking', 'Never changes amounts or promises adjustments', 'Never guesses without data: passes the question to HR', 'Never sends a question until the employee presses send'],
     modules: ['payroll', 'mobile', 'insurance-tax'],
     related: ['pay.payroll', 'kb.assistant', 'req.compose'],
+    chat: { q: 'Why is my pay lower this month?', a: 'Two items changed: 1 day of unpaid leave and an advance repayment. Would you like to send a question to HR?' },
     faq: [
       { q: 'Can employees ask about other people’s pay?', a: 'No. The agent only reads the payslip of the person asking.' },
       { q: 'Does the explanation change the figures?', a: 'No. Amounts are still calculated by the system. The agent explains in words and points to the payslip item.' },
@@ -155,13 +158,13 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     example: [
       'On Thursday, the store manager prepares next week’s roster for the floor team.',
       'The agent drafts it from each shift’s staffing level, sign-ups and approved leave.',
-      'The draft marks Friday evening as understaffed and one person as over the weekly hour limit.',
-      'The manager swaps one shift, adds someone to Friday evening and publishes the roster.',
+      'The draft marks Saturday evening as understaffed and one person as over the weekly hour limit.',
+      'The manager swaps one shift, adds someone to Saturday evening and publishes the roster.',
     ],
     screen: {
       title: 'Draft roster · week 01/2027', context: 'Sample store · floor team',
       rows: [
-        { who: 'Friday evening', text: 'One person short of the shift’s staffing level', tag: 'Understaffed', tone: 'warn', source: 'Evening shift staffing level' },
+        { who: 'Saturday evening', text: 'One person short of the shift’s staffing level', tag: 'Understaffed', tone: 'warn', source: 'Evening shift staffing level' },
         { who: 'Le Van C', text: 'Scheduled over the weekly hour limit', tag: 'Over hours', tone: 'warn', source: 'Company hour limit' },
         { who: 'Pham Thi D', text: 'Removed from Tuesday: approved leave', tag: 'Handled', tone: 'ok', source: 'Leave request NP-2291' },
       ],
@@ -170,6 +173,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never publishes a roster by itself', 'Never schedules someone on approved leave without a warning', 'Never changes staffing levels or hour limits', 'Only uses data of departments the manager may see'],
     modules: ['shifts', 'attendance', 'requests'],
     related: ['att.timesheet', 'req.compose', 'req.approval'],
+    chat: { q: 'Draft next week’s roster, giving priority to people who signed up.', a: 'The draft is ready. Saturday evening is still 1 person short.' },
     faq: [
       { q: 'Is the roster published automatically?', a: 'No. The agent only drafts; the department head reviews, edits and publishes.' },
       { q: 'Where do hour limits come from?', a: 'From the shift and working-hour settings the company has entered in HROnline. The agent never sets limits itself.' },
@@ -209,9 +213,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
       actions: ['Open notice list', 'Export file'],
     },
-    guards: ['Never prepares, signs or submits filings for the company', 'Never changes contribution rates or deductions', 'Never concludes on tax obligations for accounting', 'ID card numbers are masked before anything is sent to the AI service'],
+    guards: ['Never prepares, signs or submits filings for the company', 'Never changes contribution rates or deductions', 'Never concludes on tax obligations for accounting and gives no legal advice', 'ID card numbers are masked before anything is sent to the AI service'],
     modules: ['insurance-tax', 'payroll', 'core-hr'],
     related: ['pay.payroll', 'hr.contract', 'hr.lifecycle'],
+    chat: { q: 'Who needs an insurance enrolment this month?', a: 'Two people have just signed contracts. Phuc’s file is still missing 1 document.' },
     faq: [
       { q: 'Does the agent submit insurance or tax filings?', a: 'No. It only lists what to do. HROnline exports files for the company to submit through the channel it already uses.' },
       { q: 'Where do rates and tax rules come from?', a: 'From the settings and formulas running in HROnline. The agent never calculates or changes rates.' },
@@ -223,7 +228,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'Internal Q&A AI agent – answers with the source document | HROnline',
     summary: 'The Internal Q&A agent answers employees from the policies and documents they may see, with the source; with no data, it says it does not know and passes the question to HR.',
     who: 'The employee',
-    reads: ['Policies and regulations in the knowledge base', 'Documents the employee may see', 'The employee’s own leave balance and requests'],
+    reads: ['Policies and regulations the company has loaded into the knowledge base', 'Documents the employee may see', 'The employee’s own leave balance and requests'],
     checks: ['Which document answers the question', 'Whether the person may see that document', 'Whether there is enough data to answer'],
     proposes: ['A short answer with a link to the source document', 'Unanswered questions passed to HR'],
     result: ['The employee reads the answer and opens the source', 'HR receives the questions the documents do not cover'],
@@ -254,8 +259,9 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never answers beyond the documents and data the person may see', 'Never guesses: with no data, it says so and passes the question to HR', 'Never reads private messages or confidential notes', 'Never makes commitments about benefits on HR’s behalf'],
     modules: ['ai', 'documents', 'mobile'],
     related: ['req.compose', 'pay.payslip', 'hr.lifecycle'],
+    chat: { q: 'How many days off do I get for my wedding?', a: 'Under the Company rules, Personal leave section, you get 3 days. Click here to open the source document.' },
     faq: [
-      { q: 'What is needed to use Internal Q&A?', a: 'The company’s own AI key or configuration, and documents added to the knowledge base with viewing permissions.' },
+      { q: 'What is needed to use Internal Q&A?', a: 'The company’s own AI key, and policies and documents loaded into the knowledge base with viewing permissions. The agent only answers from the documents that have been loaded.' },
       { q: 'Does it answer questions the documents do not cover?', a: 'No. With no data, the agent says it does not know and passes the question to HR.' },
       { q: 'Can employees see another department’s documents?', a: 'No. The agent only uses documents the person asking may see.' },
       { q: 'Who keeps the documents up to date?', a: 'HR or whoever manages the knowledge base. Answers always use the current version of a document.' },
@@ -280,16 +286,16 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
     },
     example: [
-      'Employee Pham Thi D types: “Leave on Thursday morning this week for a doctor’s visit”.',
-      'The agent reads her roster and leave balance and picks a half-day annual leave request for the morning shift.',
+      'Employee Pham Thi D types: “I need Thursday off for a doctor’s appointment”.',
+      'The agent reads her roster and leave balance and picks a 1-day annual leave request for this Thursday.',
       'The filled-in request appears with a note on her remaining leave; nothing has been sent.',
       'She reviews it, edits the reason and presses send; her manager approves it in the usual workflow.',
     ],
     screen: {
-      title: 'Request by message · Pham Thi D', context: '“Leave on Thursday morning this week for a doctor’s visit”',
+      title: 'Request by message · Pham Thi D', context: '“I need Thursday off for a doctor’s appointment”',
       rows: [
-        { who: 'Request type', text: 'Annual leave · half day', tag: 'Filled in', tone: 'ok', source: 'Request types' },
-        { who: 'When', text: 'Thursday 31/12/2026 · morning shift', tag: 'Filled in', tone: 'ok', source: 'Roster week 53' },
+        { who: 'Request type', text: 'Annual leave · 1 day · reason: doctor’s appointment', tag: 'Filled in', tone: 'ok', source: 'Request types' },
+        { who: 'When', text: 'Thursday 31/12/2026 · full day', tag: 'Filled in', tone: 'ok', source: 'Roster week 53' },
         { who: 'Note', text: 'Remaining annual leave covers this request', tag: 'Check', tone: 'info', source: 'Leave balance 2026' },
       ],
       actions: ['Review and send', 'Cancel'],
@@ -297,6 +303,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never sends a request on the employee’s behalf', 'Never approves a request', 'Only reads the roster and leave of the person writing', 'Never changes the company’s approval workflow'],
     modules: ['requests', 'workflow', 'mobile'],
     related: ['req.approval', 'kb.assistant', 'att.timesheet'],
+    chat: { q: 'I need Thursday off for a doctor’s appointment.', a: 'I have filled in a 1-day leave request for this Thursday, reason: doctor’s appointment. Check it, then press Send.' },
     faq: [
       { q: 'Does the agent send the request?', a: 'No. It only fills it in; the employee reviews and sends it.' },
       { q: 'What if the message is unclear?', a: 'The agent asks back or leaves the unclear field for the employee to choose, rather than guessing.' },
@@ -336,9 +343,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
       actions: ['Open request', 'Approve / Reject'],
     },
-    guards: ['Never approves or rejects a request', 'Never changes a request’s content', 'Only reads requests the approver may see', 'Never ranks or scores the people sending requests'],
+    guards: ['Never approves or rejects a request', 'Never advises approving or rejecting; it only points out what to look at', 'Never changes a request’s content', 'Only reads requests the approver may see', 'Never ranks or scores the people sending requests'],
     modules: ['workflow', 'requests', 'mobile'],
     related: ['req.compose', 'att.timesheet', 'pay.payroll'],
+    chat: { q: 'Anything I should look at?', a: '5 requests are waiting. Hoa’s leave request overlaps with 2 people in the same team. The other 4 show nothing unusual.' },
     faq: [
       { q: 'Does the agent approve or reject requests?', a: 'No. It only summarises and flags unusual points; the approver decides.' },
       { q: 'What makes something “unusual”?', a: 'The policies, limits, budgets and team leave the company has set in HROnline, with links to the data used.' },
@@ -381,6 +389,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never signs, renews or ends a contract', 'Never changes pay terms in a draft without a decision', 'Never sends a contract to the employee by itself', 'ID card and bank account numbers are masked before anything is sent to the AI service'],
     modules: ['core-hr', 'esign', 'documents'],
     related: ['hr.lifecycle', 'ins.taxins', 'kpi.scorecard'],
+    chat: { q: 'Which contracts expire next month?', a: 'Four contracts. I have drafted addenda for 3 people. Tuan has no review result yet, so I have not drafted his.' },
     faq: [
       { q: 'Does the agent renew contracts?', a: 'No. It only prepares drafts; HR and the authorised signatory decide and sign.' },
       { q: 'Whose templates do drafts use?', a: 'The contract and annex templates the company has set up in HROnline.' },
@@ -423,6 +432,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never closes other people’s tasks', 'Never dismisses anyone or decides a leaving date', 'Exit interviews are summarised for HR only', 'Never scores individuals for “attrition risk”'],
     modules: ['core-hr', 'tasks', 'assets'],
     related: ['hr.contract', 'kb.assistant', 'el.training'],
+    chat: { q: 'Thao starts on Monday. What is still missing?', a: 'Two tasks: issuing a laptop and creating an email account. Both belong to IT.' },
     faq: [
       { q: 'Can anyone else see exit interviews?', a: 'No. Exit interviews are for HR only, and so is the summary.' },
       { q: 'Does the agent predict who will leave?', a: 'No. HROnline does not score individuals for attrition risk.' },
@@ -465,6 +475,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never rejects or selects a candidate', 'Never emails candidates by itself', 'Never considers age, gender, hometown or photos when summarising CVs', 'Never ranks candidates on the recruiter’s behalf'],
     modules: ['recruitment', 'calendar', 'core-hr'],
     related: ['hr.lifecycle', 'el.training', 'hr.contract'],
+    chat: { q: 'Summarise this CV against the job requirements.', a: 'It states 3 years as a general accountant. It says nothing about accounting software. Suggested follow-up question: which software have you used?' },
     faq: [
       { q: 'Does the agent reject candidates?', a: 'No. It only summarises and suggests; every decision to select or reject is the recruiter’s.' },
       { q: 'What are CV summaries based on?', a: 'On the job requirements the company has entered. Each point links to the matching passage in the CV so the recruiter can check.' },
@@ -507,6 +518,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never grades essay answers by itself', 'Never issues certificates by itself', 'Draft questions are used only after the owner approves them', 'Never assesses individual capability for the manager'],
     modules: ['training', 'core-hr', 'performance'],
     related: ['tal.succession', 'hr.lifecycle', 'kpi.scorecard'],
+    chat: { q: 'Write 5 questions from the Workplace safety lesson.', a: 'I have drafted 5 questions, each citing the part of the material it comes from. Please approve them before they go into the test.' },
     faq: [
       { q: 'Are AI-drafted questions used straight away?', a: 'No. They are drafts; the training owner approves them before they enter the question bank.' },
       { q: 'How does the agent know which courses are mandatory?', a: 'From the training requirements by job the company has set up in HROnline.' },
@@ -549,6 +561,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never scores or rates for the manager', 'Never decides pay or bonuses from reviews', 'Never reads private messages or confidential notes', 'Only reads data of employees the manager may see'],
     modules: ['performance', 'tasks', 'work-reports'],
     related: ['tal.succession', 'wrk.hrtask', 'el.training'],
+    chat: { q: 'Rewrite the goal ‘serve customers better’ so it can be measured.', a: 'Suggestion: respond to customer requests within the working day, measured by the number of requests answered on time.' },
     faq: [
       { q: 'Does the agent score employees?', a: 'No. It only summarises and shows differences; the line manager scores and decides.' },
       { q: 'KPI or OKR?', a: 'Both, following how the company sets goals and reviews in HROnline.' },
@@ -559,7 +572,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   'tal.succession': {
     metaTitle: 'Talent and succession AI agent – key positions, capability gaps | HROnline',
     summary: 'The Talent and succession agent shows key positions with no successor, each candidate’s capability gaps and courses to close them, and proposes a draft development plan for the manager to review and edit. The board, managers and HR decide.',
-    who: 'The board and HR',
+    who: 'The board, managers and HR',
     reads: ['Talent profiles', 'Review results across periods', 'Courses completed', 'The list of key positions'],
     checks: ['Key positions with no successor', 'Capability gaps against the position’s requirements', 'Courses that could close the gaps'],
     proposes: ['Positions that need a successor', 'A capability-gap table for each succession candidate', 'Suggested courses to discuss with the employee', 'A draft development plan for the manager to review and edit'],
@@ -593,6 +606,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never nominates or appoints anyone', 'Never applies a development plan itself; the manager or HR edits and decides', 'Never reads confidential talent notes', 'Never scores individuals for “attrition risk”', 'Only the assigned board members and HR see the results'],
     modules: ['performance', 'training', 'core-hr'],
     related: ['kpi.scorecard', 'el.training', 'rpt.executive'],
+    chat: { q: 'Which positions have no successor?', a: 'Two: Shift lead and Chief accountant. I can draft a development plan for the person you choose.' },
     faq: [
       { q: 'Does the agent read confidential talent notes?', a: 'No. Confidential notes have their own viewing permission and are never given to the agent.' },
       { q: 'Does the agent pick successors?', a: 'No. It shows gaps, suggests courses and proposes a draft development plan; the board, managers and HR decide.' },
@@ -635,6 +649,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never assigns tasks, moves deadlines or closes tasks', 'Never scores individual productivity', 'Never reads private messages outside tasks', 'Only reads tasks the user may see'],
     modules: ['tasks', 'work-reports', 'teams'],
     related: ['kpi.scorecard', 'dms.knowledge', 'rpt.executive'],
+    chat: { q: 'Which tasks are at risk of running late?', a: '‘Print conference materials’ is waiting on ‘Approve design’, which is already 2 days overdue.' },
     faq: [
       { q: 'Does the agent assign tasks or move deadlines?', a: 'No. It only suggests and warns; people assign tasks, change deadlines and close tasks.' },
       { q: 'Is the weekly report sent automatically?', a: 'No. The report is a draft; the owner edits and sends it.' },
@@ -677,6 +692,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never forwards, issues or deletes documents by itself', 'Never sends replies by itself', 'Only reads letters and documents the user may see', 'Never reads documents marked confidential'],
     modules: ['documents', 'esign', 'workflow'],
     related: ['kb.assistant', 'wrk.hrtask', 'com.news'],
+    chat: { q: 'What is different between these two versions of the policy?', a: 'Two things: the request deadline changes from 2 days to 3 days, and a section on remote work is added.' },
     faq: [
       { q: 'Does the agent see documents beyond my permissions?', a: 'No. It only reads letters and documents you may see.' },
       { q: 'Does the agent forward letters?', a: 'No. It only suggests recipients; the clerk decides and forwards.' },
@@ -719,6 +735,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never posts to the feed by itself', 'Never puts full birth dates, phone numbers or sensitive details in posts', 'Only uses approved awards', 'Never posts photos the owner has not chosen'],
     modules: ['comms', 'rewards', 'core-hr'],
     related: ['hr.lifecycle', 'dms.knowledge', 'kb.assistant'],
+    chat: { q: 'Write a welcome post for the 2 new people in Sales.', a: 'The draft is ready. Add photos and check with both of them before posting.' },
     faq: [
       { q: 'Are posts published automatically?', a: 'No. The agent only drafts and suggests a schedule; the communications owner publishes.' },
       { q: 'Does the agent use employees’ photos?', a: 'It never picks photos. The owner chooses and attaches photos before posting.' },
@@ -761,6 +778,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never uses reports beyond the person’s permissions', 'Never changes figures or report formulas', 'Never makes management decisions', 'Never builds individual scores; trends only for large enough departments'],
     modules: ['analytics', 'payroll', 'attendance'],
     related: ['pay.payroll', 'tal.succession', 'wrk.hrtask'],
+    chat: { q: 'Where did overtime costs go up this month?', a: 'Mostly in the Warehouse team. The details are in the Overtime by department report; click to open it.' },
     faq: [
       { q: 'Where do the numbers come from?', a: 'From HROnline’s own reports and self-designed dashboards; every answer links to the source numbers so you can check.' },
       { q: 'Can department heads ask about other departments?', a: 'No. The agent only uses reports within the permissions of the person asking.' },
@@ -803,6 +821,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Never writes data to the system by itself', 'Never applies a workflow or form before the admin approves', 'Never changes user permissions', 'ID card and bank account numbers are masked before anything is sent to the AI service'],
     modules: ['nocode', 'workflow', 'core-hr'],
     related: ['sys.security', 'req.approval', 'hr.contract'],
+    chat: { q: 'Leave requests over 3 days also need the director’s approval.', a: 'I have drafted a 2-step workflow: department head, then the director when a request is over 3 days. Check it, then switch it on.' },
     faq: [
       { q: 'Does the agent import data by itself?', a: 'No. It only maps columns and reports errors; the administrator checks and imports.' },
       { q: 'Does a draft workflow run straight away?', a: 'No. A workflow only applies once the administrator approves it.' },
@@ -814,7 +833,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'Security monitoring AI agent – grouped alerts, risk explained | HROnline',
     summary: 'The Security monitoring agent groups related alerts and explains how serious they are and what to do. It never locks accounts; the system administrator decides.',
     who: 'The system administrator',
-    reads: ['The system’s security alerts', 'Sign-in logs', 'Permission change logs'],
+    reads: ['Results of the security warning rules', 'Sign-in logs', 'Permission change logs'],
     checks: ['Alerts that belong together', 'How serious each group is', 'Unusual permission changes'],
     proposes: ['Groups of related alerts with an explanation', 'Next steps for each level'],
     result: ['The admin reviews the group and opens the source logs', 'The admin locks, changes permissions or dismisses'],
@@ -842,9 +861,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
       actions: ['Open log', 'Lock account'],
     },
-    guards: ['Never locks accounts by itself', 'Never changes permissions or passwords by itself', 'Never reads business data beyond the logs', 'Every admin action is logged'],
+    guards: ['Never locks accounts by itself; it only suggests what to do', 'Never changes permissions or passwords by itself', 'Never reads business data beyond the logs', 'Every admin action is logged'],
     modules: ['ai', 'nocode', 'analytics'],
     related: ['sys.setup', 'rpt.executive', 'kb.assistant'],
+    chat: { q: 'What does this alert mean?', a: 'Someone entered the wrong password for one account many times in a short period. Call the user first, then decide whether to reset the password.' },
     faq: [
       { q: 'Does the agent lock accounts when it sees a risk?', a: 'No. It only groups alerts and suggests; the system administrator decides.' },
       { q: 'What does the agent read?', a: 'Security alerts, sign-in logs and permission change logs; never records, payroll or documents.' },

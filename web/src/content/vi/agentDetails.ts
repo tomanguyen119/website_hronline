@@ -12,7 +12,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'AI Agent Soát công – rà soát chấm công trước ngày chốt | HROnline',
     summary: 'Agent Soát công tìm người thiếu lượt chấm, sai ca, tăng ca chưa có đơn và soạn sẵn tin nhắc từng người trước ngày chốt công. Nhân sự phụ trách công quyết định.',
     who: 'Nhân sự phụ trách công',
-    reads: ['Lượt chấm từ ứng dụng, WiFi hoặc máy chấm công', 'Ca và lịch làm việc đã công bố', 'Đơn từ đã gửi và đã duyệt', 'Kết quả công nghi vấn của hệ thống'],
+    reads: ['Lượt chấm từ ứng dụng, WiFi hoặc máy chấm công', 'Ca và lịch làm việc đã công bố', 'Đơn từ đã gửi và đã duyệt', 'Kết quả quy tắc cảnh báo chấm công'],
     checks: ['Người thiếu lượt chấm vào hoặc ra', 'Lượt chấm lệch ca đã xếp', 'Giờ tăng ca chưa có đơn'],
     proposes: ['Danh sách người cần xử lý trước ngày chốt công', 'Tin nhắc soạn sẵn cho từng người, kèm loại đơn cần bổ sung'],
     result: ['Xem từng dòng, gửi nhắc hoặc bỏ qua', 'Công chỉ đổi khi đơn bổ sung được duyệt theo quy trình'],
@@ -43,6 +43,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tạo, sửa hay xoá lượt chấm', 'Không tự chốt công', 'Không đoán cảm xúc hay đánh giá qua ảnh chấm công', 'Không gửi tin nhắc khi nhân sự chưa bấm gửi'],
     modules: ['attendance', 'shifts', 'requests'],
     related: ['att.roster', 'req.compose', 'pay.payroll'],
+    chat: { q: 'Tuần này còn ai thiếu lượt chấm?', a: 'Có 3 người. Chị Lan thiếu lượt ra ngày thứ Ba và chưa có đơn bổ sung. Tôi đã soạn sẵn 3 tin nhắc, chị xem trước khi gửi.' },
     faq: [
       { q: 'Agent Soát công có sửa giờ công không?', a: 'Không. Agent chỉ liệt kê và soạn tin nhắc. Công chỉ thay đổi khi đơn bổ sung được duyệt theo quy trình của doanh nghiệp.' },
       { q: 'Agent lấy lượt chấm từ đâu?', a: 'Từ dữ liệu chấm công đã có trên HROnline: chấm công trên ứng dụng (kèm ảnh và sinh trắc học của điện thoại), WiFi hoặc máy chấm công đã kết nối.' },
@@ -55,7 +56,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'AI Agent Soát lương trước khi chốt – tìm chênh lệch và lý do | HROnline',
     summary: 'Agent Soát lương so bảng lương kỳ này với các kỳ trước, chỉ ra người có lương lệch nhiều kèm lý do và tách riêng trường hợp chưa rõ lý do trước khi chốt.',
     who: 'Người tính lương, kế toán trưởng',
-    reads: ['Bảng lương kỳ này và các kỳ trước', 'Phiếu đã duyệt: tăng ca, điều chỉnh lương, tạm ứng, nghỉ không lương', 'Cảnh báo lương bất thường của hệ thống'],
+    reads: ['Bảng lương kỳ này và các kỳ trước', 'Phiếu đã duyệt: tăng ca, điều chỉnh lương, tạm ứng, nghỉ không lương', 'Kết quả quy tắc cảnh báo lương'],
     checks: ['Người có lương lệch nhiều so với các kỳ trước', 'Lý do khả dĩ từ các phiếu đã duyệt', 'Trường hợp chưa tìm ra lý do'],
     proposes: ['Danh sách người lệch nhiều kèm lý do', 'Nhóm riêng các trường hợp chưa rõ lý do để kiểm tra'],
     result: ['Người tính lương kiểm tra, sửa đầu vào nếu cần', 'Kế toán trưởng xem trước khi duyệt bảng lương'],
@@ -70,7 +71,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     },
     example: [
       'Bảng lương tháng 12 đã tính xong theo công thức của hệ thống và đang chờ chốt.',
-      'Agent so với ba kỳ trước, đọc các phiếu đã duyệt và cảnh báo lương bất thường.',
+      'Agent so với ba kỳ trước, đọc các phiếu đã duyệt và kết quả quy tắc cảnh báo lương.',
       'Mỗi người lệch nhiều có lý do đi kèm và đường dẫn về phiếu gốc; một trường hợp chưa tìm ra lý do được tách riêng.',
       'Người tính lương kiểm tra trường hợp đó và sửa đầu vào; kế toán trưởng xem danh sách rồi duyệt bảng lương.',
     ],
@@ -86,9 +87,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự tính tiền hay đổi công thức lương', 'Không chốt, không chi lương', 'Không sửa số liệu lương để phục vụ kiểm tra', 'Chỉ đọc bảng lương mà tài khoản được xem'],
     modules: ['payroll', 'attendance', 'requests'],
     related: ['att.timesheet', 'pay.payslip', 'ins.taxins'],
+    chat: { q: 'Vì sao lương anh Minh tăng nhiều?', a: 'Khoản tăng ca tăng so với kỳ trước, có 4 phiếu đã duyệt. Phụ cấp cũng tăng nhưng chưa thấy phiếu nào giải thích, nên đã đưa vào danh sách cần kiểm tra.' },
     faq: [
       { q: 'AI có tự tính lương không?', a: 'Không. Lương, công và thuế vẫn chạy bằng công thức của hệ thống. Agent chỉ diễn giải chênh lệch và lý do.' },
-      { q: 'Thế nào là “lệch nhiều”?', a: 'Agent dựa trên cảnh báo lương bất thường và quy tắc doanh nghiệp đã khai báo trên hệ thống, so với các kỳ trước của chính người đó.' },
+      { q: 'Thế nào là “lệch nhiều”?', a: 'Agent dựa trên quy tắc cảnh báo lương doanh nghiệp đã thiết lập trên hệ thống, so với các kỳ trước của chính người đó.' },
       { q: 'Ai thấy danh sách này?', a: 'Chỉ những tài khoản được xem bảng lương đó, thường là người tính lương và kế toán trưởng.' },
     ],
   },
@@ -128,6 +130,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Chỉ đọc phiếu lương của chính người hỏi', 'Không sửa số tiền, không hứa điều chỉnh', 'Không đoán khi không có dữ liệu: chuyển câu hỏi cho nhân sự', 'Không tự gửi câu hỏi khi nhân viên chưa bấm gửi'],
     modules: ['payroll', 'mobile', 'insurance-tax'],
     related: ['pay.payroll', 'kb.assistant', 'req.compose'],
+    chat: { q: 'Sao tháng này em nhận ít hơn?', a: 'Có hai khoản thay đổi: 1 ngày nghỉ không lương và một khoản trừ tạm ứng. Bạn muốn gửi câu hỏi cho nhân sự không?' },
     faq: [
       { q: 'Nhân viên có hỏi được về lương người khác không?', a: 'Không. Agent chỉ đọc phiếu lương của chính người đang hỏi.' },
       { q: 'Lời giải thích có thay số trên phiếu lương không?', a: 'Không. Số tiền vẫn do hệ thống tính. Agent chỉ diễn giải bằng lời và dẫn về mục trên phiếu.' },
@@ -155,13 +158,13 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     example: [
       'Thứ Năm, trưởng cửa hàng chuẩn bị lịch ca tuần tới cho đội phục vụ.',
       'Agent lập bản nháp từ định mức từng ca, đăng ký ca và đơn nghỉ đã duyệt.',
-      'Bản nháp đánh dấu ca tối thứ Sáu thiếu người và một nhân viên bị xếp vượt giới hạn giờ trong tuần.',
-      'Trưởng cửa hàng đổi ca cho một người, thêm một người vào ca tối, rồi bấm công bố lịch.',
+      'Bản nháp đánh dấu ca tối thứ Bảy thiếu người và một nhân viên bị xếp vượt giới hạn giờ trong tuần.',
+      'Trưởng cửa hàng đổi ca cho một người, thêm một người vào ca tối thứ Bảy, rồi bấm công bố lịch.',
     ],
     screen: {
       title: 'Lịch ca nháp · tuần 01/2027', context: 'Cửa hàng mẫu · đội phục vụ',
       rows: [
-        { who: 'Ca tối thứ Sáu', text: 'Thiếu 1 người so với định mức ca', tag: 'Thiếu người', tone: 'warn', source: 'Định mức ca tối' },
+        { who: 'Ca tối thứ Bảy', text: 'Thiếu 1 người so với định mức ca', tag: 'Thiếu người', tone: 'warn', source: 'Định mức ca tối' },
         { who: 'Lê Văn C', text: 'Được xếp vượt giới hạn giờ làm trong tuần', tag: 'Quá giờ', tone: 'warn', source: 'Giới hạn giờ làm đã khai báo' },
         { who: 'Phạm Thị D', text: 'Đã bỏ khỏi ca thứ Ba vì có đơn nghỉ đã duyệt', tag: 'Đã xử lý', tone: 'ok', source: 'Đơn nghỉ phép NP-2291' },
       ],
@@ -170,6 +173,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự công bố lịch ca', 'Không xếp người vào ngày đã có đơn nghỉ được duyệt mà không cảnh báo', 'Không đổi định mức hay giới hạn giờ làm', 'Chỉ dùng dữ liệu bộ phận mà trưởng bộ phận được xem'],
     modules: ['shifts', 'attendance', 'requests'],
     related: ['att.timesheet', 'req.compose', 'req.approval'],
+    chat: { q: 'Xếp ca tuần sau, ưu tiên người đã đăng ký.', a: 'Bản nháp đã sẵn sàng. Ca tối thứ Bảy còn thiếu 1 người.' },
     faq: [
       { q: 'Lịch ca có được công bố tự động không?', a: 'Không. Agent chỉ lập bản nháp; trưởng bộ phận xem, sửa và công bố.' },
       { q: 'Giới hạn giờ làm lấy ở đâu?', a: 'Từ thiết lập ca và giới hạn giờ làm doanh nghiệp đã khai báo trên HROnline. Agent không tự đặt giới hạn.' },
@@ -209,9 +213,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
       actions: ['Mở danh sách báo tăng, giảm', 'Xuất file'],
     },
-    guards: ['Không lập, ký hay nộp hồ sơ thay doanh nghiệp', 'Không tự đổi mức đóng hay mức giảm trừ', 'Không kết luận thay kế toán về nghĩa vụ thuế', 'Số CCCD được che trước khi gửi ra dịch vụ AI'],
+    guards: ['Không lập, ký hay nộp hồ sơ thay doanh nghiệp', 'Không tự đổi mức đóng hay mức giảm trừ', 'Không kết luận thay kế toán về nghĩa vụ thuế, không đưa ra tư vấn pháp lý', 'Số CCCD được che trước khi gửi ra dịch vụ AI'],
     modules: ['insurance-tax', 'payroll', 'core-hr'],
     related: ['pay.payroll', 'hr.contract', 'hr.lifecycle'],
+    chat: { q: 'Tháng này cần báo tăng cho ai?', a: 'Có 2 người vừa ký hợp đồng. Hồ sơ của anh Phúc còn thiếu 1 giấy tờ.' },
     faq: [
       { q: 'Agent có nộp hồ sơ bảo hiểm, thuế không?', a: 'Không. Agent chỉ liệt kê việc cần làm. HROnline xuất file để doanh nghiệp nộp qua kênh mình đang dùng.' },
       { q: 'Mức đóng và cách tính thuế lấy ở đâu?', a: 'Từ thiết lập và công thức đang chạy trên HROnline. Agent không tự tính và không thay đổi mức đóng.' },
@@ -223,7 +228,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'AI Agent Hỏi đáp nội bộ – trả lời nhân viên kèm tài liệu gốc | HROnline',
     summary: 'Agent Hỏi đáp nội bộ trả lời câu hỏi của nhân viên từ quy định và tài liệu được phép xem, kèm tài liệu gốc; không có dữ liệu thì nói không biết và chuyển nhân sự.',
     who: 'Nhân viên',
-    reads: ['Quy định, quy chế trong kho tri thức', 'Tài liệu nhân viên được phép xem', 'Phép còn lại và đơn của chính mình'],
+    reads: ['Quy định, quy chế công ty đã nạp vào kho tri thức', 'Tài liệu nhân viên được phép xem', 'Phép còn lại và đơn của chính mình'],
     checks: ['Câu hỏi thuộc tài liệu nào', 'Người hỏi có quyền xem tài liệu đó không', 'Có đủ dữ liệu để trả lời không'],
     proposes: ['Câu trả lời ngắn kèm đường dẫn tài liệu gốc', 'Chuyển câu hỏi chưa có dữ liệu cho nhân sự'],
     result: ['Nhân viên đọc câu trả lời và mở tài liệu gốc', 'Nhân sự nhận các câu hỏi chưa có trong tài liệu'],
@@ -254,8 +259,9 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không trả lời ngoài tài liệu và dữ liệu người hỏi được xem', 'Không đoán: thiếu dữ liệu thì nói không biết và chuyển nhân sự', 'Không đọc tin nhắn riêng hay ghi chú mật', 'Không thay nhân sự đưa ra cam kết về chế độ'],
     modules: ['ai', 'documents', 'mobile'],
     related: ['req.compose', 'pay.payslip', 'hr.lifecycle'],
+    chat: { q: 'Em nghỉ cưới được mấy ngày?', a: 'Theo Nội quy công ty, mục Nghỉ việc riêng, bạn được nghỉ 3 ngày. Bấm vào đây để mở tài liệu gốc.' },
     faq: [
-      { q: 'Cần gì để dùng Hỏi đáp nội bộ?', a: 'Doanh nghiệp cần khoá AI hoặc cấu hình riêng của công ty, và tài liệu được đưa vào kho tri thức với phân quyền xem.' },
+      { q: 'Cần gì để dùng Hỏi đáp nội bộ?', a: 'Công ty cần khoá AI của chính mình và nạp quy định, tài liệu vào kho tri thức kèm phân quyền xem. Agent chỉ trả lời từ những tài liệu đã nạp.' },
       { q: 'Agent có trả lời những gì không có trong tài liệu không?', a: 'Không. Khi không có dữ liệu, agent nói không biết và chuyển câu hỏi cho nhân sự.' },
       { q: 'Nhân viên có xem được tài liệu của phòng khác không?', a: 'Không. Agent chỉ dùng tài liệu mà chính người hỏi được phép xem.' },
       { q: 'Ai cập nhật tài liệu cho agent?', a: 'Nhân sự hoặc người được giao quản lý kho tri thức. Câu trả lời luôn dựa trên phiên bản tài liệu hiện hành.' },
@@ -264,7 +270,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
 
   'req.compose': {
     metaTitle: 'AI Agent Lập đơn bằng lời – nhắn một câu, có sẵn đơn | HROnline',
-    summary: 'Agent Lập đơn bằng lời: nhân viên nhắn “xin nghỉ thứ Năm đi khám”, agent điền sẵn đơn đúng loại, đúng ngày; nhân viên xem lại rồi tự gửi, quản lý duyệt.',
+    summary: 'Agent Lập đơn bằng lời: nhân viên nhắn “cho em nghỉ thứ Năm đi khám”, agent điền sẵn đơn đúng loại, đúng ngày; nhân viên xem lại rồi tự gửi, quản lý duyệt.',
     who: 'Nhân viên gửi, quản lý duyệt',
     reads: ['Phép còn lại của nhân viên', 'Lịch ca của nhân viên', 'Các loại đơn và quy trình duyệt của doanh nghiệp'],
     checks: ['Loại đơn phù hợp với lời nhắn', 'Ngày, ca và số giờ tương ứng', 'Phép còn lại có đủ không'],
@@ -280,16 +286,16 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
     },
     example: [
-      'Nhân viên Phạm Thị D nhắn: “Xin nghỉ sáng thứ Năm tuần này đi khám”.',
-      'Agent đọc lịch ca và phép còn lại của chị D, chọn loại đơn nghỉ phép nửa ngày cho ca sáng.',
+      'Nhân viên Phạm Thị D nhắn: “Cho em nghỉ thứ Năm đi khám”.',
+      'Agent đọc lịch ca và phép còn lại của chị D, chọn loại đơn nghỉ phép năm 1 ngày cho thứ Năm tuần này.',
       'Đơn điền sẵn hiện ra kèm lưu ý về số phép còn lại; chưa có gì được gửi.',
       'Chị D xem lại, sửa lý do rồi bấm gửi; quản lý duyệt theo quy trình như thường lệ.',
     ],
     screen: {
-      title: 'Lập đơn bằng lời · Phạm Thị D', context: '“Xin nghỉ sáng thứ Năm tuần này đi khám”',
+      title: 'Lập đơn bằng lời · Phạm Thị D', context: '“Cho em nghỉ thứ Năm đi khám”',
       rows: [
-        { who: 'Loại đơn', text: 'Nghỉ phép năm · nửa ngày', tag: 'Đã điền', tone: 'ok', source: 'Danh mục loại đơn' },
-        { who: 'Thời gian', text: 'Thứ Năm 31/12/2026 · ca sáng', tag: 'Đã điền', tone: 'ok', source: 'Lịch ca tuần 53' },
+        { who: 'Loại đơn', text: 'Nghỉ phép năm · 1 ngày · lý do: đi khám', tag: 'Đã điền', tone: 'ok', source: 'Danh mục loại đơn' },
+        { who: 'Thời gian', text: 'Thứ Năm 31/12/2026 · cả ngày', tag: 'Đã điền', tone: 'ok', source: 'Lịch ca tuần 53' },
         { who: 'Lưu ý', text: 'Phép năm còn lại đủ cho đơn này', tag: 'Kiểm tra', tone: 'info', source: 'Quỹ phép 2026' },
       ],
       actions: ['Xem lại và gửi', 'Huỷ'],
@@ -297,6 +303,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự gửi đơn thay nhân viên', 'Không tự duyệt đơn', 'Chỉ đọc lịch ca và phép của chính người nhắn', 'Không đổi quy trình duyệt của doanh nghiệp'],
     modules: ['requests', 'workflow', 'mobile'],
     related: ['req.approval', 'kb.assistant', 'att.timesheet'],
+    chat: { q: 'Cho em nghỉ thứ Năm đi khám.', a: 'Tôi đã điền đơn nghỉ 1 ngày, thứ Năm tuần này, lý do đi khám. Bạn xem lại rồi bấm Gửi.' },
     faq: [
       { q: 'Agent có tự gửi đơn không?', a: 'Không. Agent chỉ điền sẵn; nhân viên xem lại và tự gửi.' },
       { q: 'Nếu lời nhắn không rõ thì sao?', a: 'Agent hỏi lại hoặc để trống phần chưa rõ cho nhân viên tự chọn, không đoán thay.' },
@@ -336,9 +343,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
       actions: ['Mở phiếu', 'Duyệt / Từ chối'],
     },
-    guards: ['Không tự duyệt hay từ chối phiếu', 'Không đổi nội dung phiếu', 'Chỉ đọc phiếu mà người duyệt có quyền xem', 'Không xếp hạng hay chấm điểm người gửi phiếu'],
+    guards: ['Không tự duyệt hay từ chối phiếu', 'Không khuyên nên duyệt hay từ chối; chỉ nêu điểm cần chú ý', 'Không đổi nội dung phiếu', 'Chỉ đọc phiếu mà người duyệt có quyền xem', 'Không xếp hạng hay chấm điểm người gửi phiếu'],
     modules: ['workflow', 'requests', 'mobile'],
     related: ['req.compose', 'att.timesheet', 'pay.payroll'],
+    chat: { q: 'Có gì cần chú ý không?', a: 'Có 5 phiếu chờ. Đơn nghỉ của chị Hoa trùng ngày với 2 người cùng nhóm. 4 phiếu còn lại không có điểm khác thường.' },
     faq: [
       { q: 'Agent có duyệt hay từ chối phiếu không?', a: 'Không. Agent chỉ tóm tắt và nêu điểm khác thường; người duyệt quyết định.' },
       { q: '“Điểm khác thường” dựa trên gì?', a: 'Trên quy định, mức ứng, ngân sách và lịch nghỉ doanh nghiệp đã khai báo trên HROnline, kèm đường dẫn về dữ liệu đã dùng.' },
@@ -381,6 +389,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không ký, gia hạn hay chấm dứt hợp đồng', 'Không đổi điều khoản lương trong bản nháp khi chưa có quyết định', 'Không tự gửi hợp đồng cho người lao động', 'Số CCCD và số tài khoản được che trước khi gửi ra dịch vụ AI'],
     modules: ['core-hr', 'esign', 'documents'],
     related: ['hr.lifecycle', 'ins.taxins', 'kpi.scorecard'],
+    chat: { q: 'Hợp đồng nào hết hạn trong tháng tới?', a: 'Có 4 hợp đồng. Tôi đã điền nháp phụ lục cho 3 người. Anh Tuấn chưa có kết quả đánh giá nên tôi chưa soạn.' },
     faq: [
       { q: 'Agent có tự gia hạn hợp đồng không?', a: 'Không. Agent chỉ chuẩn bị bản nháp; nhân sự và người có thẩm quyền quyết định và ký.' },
       { q: 'Bản nháp dùng mẫu của ai?', a: 'Mẫu hợp đồng và phụ lục doanh nghiệp đã thiết lập trên HROnline.' },
@@ -423,6 +432,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự đóng việc của người khác', 'Không cho nghỉ việc hay quyết định ngày nghỉ', 'Phỏng vấn nghỉ việc chỉ tổng hợp cho nhân sự', 'Không chấm điểm “nguy cơ nghỉ việc” cho từng người'],
     modules: ['core-hr', 'tasks', 'assets'],
     related: ['hr.contract', 'kb.assistant', 'el.training'],
+    chat: { q: 'Bạn Thảo vào làm thứ Hai, còn thiếu gì?', a: 'Còn 2 việc: cấp máy tính và tạo email. Cả hai do bộ phận IT phụ trách.' },
     faq: [
       { q: 'Phỏng vấn nghỉ việc có ai khác xem được không?', a: 'Không. Phỏng vấn nghỉ việc chỉ nhân sự xem; bản tổng hợp cũng chỉ gửi cho nhân sự.' },
       { q: 'Agent có dự đoán ai sắp nghỉ việc không?', a: 'Không. HROnline không chấm điểm nguy cơ nghỉ việc cho từng người.' },
@@ -465,6 +475,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự loại hay chọn ứng viên', 'Không tự gửi thư cho ứng viên', 'Không xét tuổi, giới tính, quê quán hay ảnh chân dung khi tóm tắt CV', 'Không chấm điểm xếp hạng ứng viên thay người tuyển dụng'],
     modules: ['recruitment', 'calendar', 'core-hr'],
     related: ['hr.lifecycle', 'el.training', 'hr.contract'],
+    chat: { q: 'Tóm tắt CV này theo yêu cầu công việc.', a: 'Có nêu 3 năm làm kế toán tổng hợp. Chưa thấy thông tin về phần mềm kế toán. Gợi ý hỏi thêm: bạn đã dùng phần mềm nào?' },
     faq: [
       { q: 'Agent có tự loại ứng viên không?', a: 'Không. Agent chỉ tóm tắt và gợi ý; mọi quyết định chọn hay loại do người tuyển dụng thực hiện.' },
       { q: 'Tóm tắt CV dựa trên gì?', a: 'Trên yêu cầu chức danh doanh nghiệp đã khai báo. Mỗi nhận xét dẫn về đoạn tương ứng trong CV để người tuyển dụng kiểm tra.' },
@@ -507,6 +518,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự chấm điểm bài thi tự luận', 'Không tự cấp chứng chỉ', 'Câu hỏi nháp chỉ dùng khi người phụ trách đã duyệt', 'Không đánh giá năng lực cá nhân thay quản lý'],
     modules: ['training', 'core-hr', 'performance'],
     related: ['tal.succession', 'hr.lifecycle', 'kpi.scorecard'],
+    chat: { q: 'Soạn 5 câu hỏi từ bài An toàn lao động.', a: 'Đã soạn 5 câu, mỗi câu có dẫn phần tài liệu tương ứng. Anh duyệt trước khi đưa vào bài thi.' },
     faq: [
       { q: 'Câu hỏi thi do AI soạn có dùng ngay không?', a: 'Không. Câu hỏi là bản nháp; người phụ trách đào tạo duyệt rồi mới đưa vào ngân hàng câu hỏi.' },
       { q: 'Agent biết khoá nào là bắt buộc thế nào?', a: 'Từ yêu cầu đào tạo theo chức danh doanh nghiệp đã thiết lập trên HROnline.' },
@@ -549,6 +561,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không chấm điểm hay xếp loại thay quản lý', 'Không quyết định lương, thưởng từ kết quả đánh giá', 'Không đọc tin nhắn riêng hay ghi chú mật', 'Chỉ đọc dữ liệu nhân viên mà quản lý được xem'],
     modules: ['performance', 'tasks', 'work-reports'],
     related: ['tal.succession', 'wrk.hrtask', 'el.training'],
+    chat: { q: 'Viết lại mục tiêu ‘phục vụ khách tốt hơn’ cho đo được.', a: 'Gợi ý: phản hồi yêu cầu của khách trong ngày làm việc, đo bằng số yêu cầu trả lời đúng hạn.' },
     faq: [
       { q: 'Agent có chấm điểm nhân viên không?', a: 'Không. Agent chỉ tóm tắt và chỉ ra chỗ lệch; quản lý trực tiếp chấm và quyết định.' },
       { q: 'Dùng cho KPI hay OKR?', a: 'Cả hai, theo cách doanh nghiệp đang thiết lập mục tiêu và đánh giá trên HROnline.' },
@@ -559,7 +572,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   'tal.succession': {
     metaTitle: 'AI Agent Nhân tài và kế nhiệm – chuẩn bị người kế nhiệm | HROnline',
     summary: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực của ứng viên kế nhiệm, khoá học nên học và đề xuất kế hoạch phát triển nháp để quản lý xem và chỉnh. Ban giám đốc, quản lý và nhân sự quyết định.',
-    who: 'Ban giám đốc, nhân sự',
+    who: 'Ban giám đốc, quản lý và nhân sự',
     reads: ['Hồ sơ năng lực', 'Kết quả đánh giá các kỳ', 'Khoá học đã hoàn thành', 'Danh sách vị trí then chốt'],
     checks: ['Vị trí then chốt chưa có người kế nhiệm', 'Khoảng cách năng lực so với yêu cầu vị trí', 'Khoá học có thể thu hẹp khoảng cách'],
     proposes: ['Danh sách vị trí cần chuẩn bị người kế nhiệm', 'Bảng khoảng cách năng lực của từng ứng viên kế nhiệm', 'Khoá học gợi ý để trao đổi với nhân viên', 'Kế hoạch phát triển nháp để quản lý xem và chỉnh'],
@@ -593,6 +606,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự đề cử hay bổ nhiệm', 'Không tự áp dụng kế hoạch phát triển; quản lý hoặc nhân sự chỉnh và quyết định', 'Không đọc ghi chú mật về nhân tài', 'Không chấm điểm “nguy cơ nghỉ việc” cho từng người', 'Chỉ ban giám đốc và nhân sự được giao mới thấy kết quả'],
     modules: ['performance', 'training', 'core-hr'],
     related: ['kpi.scorecard', 'el.training', 'rpt.executive'],
+    chat: { q: 'Vị trí nào chưa có người kế nhiệm?', a: 'Có 2 vị trí: Trưởng ca và Kế toán trưởng. Tôi có thể soạn nháp kế hoạch phát triển cho người anh chọn.' },
     faq: [
       { q: 'Agent có đọc ghi chú mật về nhân tài không?', a: 'Không. Ghi chú mật có quyền xem riêng và không được đưa cho agent.' },
       { q: 'Agent có chọn người kế nhiệm không?', a: 'Không. Agent chỉ ra khoảng cách, gợi ý khoá học và đề xuất kế hoạch phát triển nháp; ban giám đốc, quản lý và nhân sự quyết định.' },
@@ -635,6 +649,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự giao việc, đổi hạn hay đóng việc', 'Không chấm điểm năng suất từng người', 'Không đọc tin nhắn riêng ngoài việc', 'Chỉ đọc việc mà người dùng được xem'],
     modules: ['tasks', 'work-reports', 'teams'],
     related: ['kpi.scorecard', 'dms.knowledge', 'rpt.executive'],
+    chat: { q: 'Việc nào có nguy cơ trễ?', a: 'Việc ‘In tài liệu hội thảo’ đang chờ ‘Duyệt thiết kế’, mà việc đó đã quá hạn 2 ngày.' },
     faq: [
       { q: 'Agent có tự giao việc hay đổi hạn không?', a: 'Không. Agent chỉ gợi ý và cảnh báo; con người giao việc, đổi hạn và đóng việc.' },
       { q: 'Báo cáo tuần có tự gửi không?', a: 'Không. Báo cáo là bản nháp; người làm sửa và tự gửi.' },
@@ -677,6 +692,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự chuyển, phát hành hay xoá văn bản', 'Không tự gửi thư trả lời', 'Chỉ đọc văn bản và tài liệu người dùng được phép xem', 'Không đọc tài liệu có phân quyền mật'],
     modules: ['documents', 'esign', 'workflow'],
     related: ['kb.assistant', 'wrk.hrtask', 'com.news'],
+    chat: { q: 'Hai bản quy chế này khác nhau chỗ nào?', a: 'Có 2 điểm: thời hạn nộp đơn đổi từ 2 ngày thành 3 ngày, và thêm mục về làm việc từ xa.' },
     faq: [
       { q: 'Agent có xem tài liệu ngoài quyền của tôi không?', a: 'Không. Agent chỉ đọc văn bản và tài liệu bạn được phép xem.' },
       { q: 'Agent có tự chuyển văn bản không?', a: 'Không. Agent chỉ gợi ý nơi nhận; văn thư quyết định và chuyển.' },
@@ -719,6 +735,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự đăng bài lên bảng tin', 'Không đưa ngày sinh đầy đủ, số điện thoại hay thông tin nhạy cảm vào bài', 'Chỉ dùng khen thưởng đã được duyệt', 'Không đăng ảnh khi người phụ trách chưa chọn'],
     modules: ['comms', 'rewards', 'core-hr'],
     related: ['hr.lifecycle', 'dms.knowledge', 'kb.assistant'],
+    chat: { q: 'Viết bài chào mừng 2 bạn mới của phòng Kinh doanh.', a: 'Bản nháp đã sẵn sàng. Anh bổ sung ảnh và xác nhận với hai bạn trước khi đăng.' },
     faq: [
       { q: 'Bài viết có được đăng tự động không?', a: 'Không. Agent chỉ soạn nháp và gợi ý lịch; người phụ trách truyền thông đăng.' },
       { q: 'Agent có dùng ảnh của nhân viên không?', a: 'Không tự chọn ảnh. Người phụ trách tự chọn và gắn ảnh trước khi đăng.' },
@@ -761,6 +778,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không dùng báo cáo ngoài quyền của người hỏi', 'Không thay đổi số liệu hay công thức báo cáo', 'Không đưa ra quyết định điều hành', 'Không làm điểm số cá nhân; xu hướng chỉ theo bộ phận đủ đông'],
     modules: ['analytics', 'payroll', 'attendance'],
     related: ['pay.payroll', 'tal.succession', 'wrk.hrtask'],
+    chat: { q: 'Chi phí tăng ca tháng này tăng ở đâu?', a: 'Tăng chủ yếu ở bộ phận Kho. Số chi tiết nằm trong báo cáo Tăng ca theo phòng ban, bấm để mở.' },
     faq: [
       { q: 'Con số trong câu trả lời lấy từ đâu?', a: 'Từ chính báo cáo và Dashboard tự thiết kế trên HROnline; mỗi câu trả lời có đường dẫn tới số gốc để kiểm tra.' },
       { q: 'Trưởng bộ phận có hỏi được về bộ phận khác không?', a: 'Không. Agent chỉ dùng báo cáo trong quyền của người hỏi.' },
@@ -803,6 +821,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     guards: ['Không tự ghi dữ liệu vào hệ thống', 'Không áp dụng quy trình hay biểu mẫu khi quản trị chưa duyệt', 'Không đổi phân quyền người dùng', 'Số CCCD và số tài khoản được che trước khi gửi ra dịch vụ AI'],
     modules: ['nocode', 'workflow', 'core-hr'],
     related: ['sys.security', 'req.approval', 'hr.contract'],
+    chat: { q: 'Đơn nghỉ trên 3 ngày thì giám đốc duyệt thêm.', a: 'Tôi đã dựng nháp quy trình 2 cấp: trưởng bộ phận, rồi giám đốc khi đơn trên 3 ngày. Anh kiểm tra rồi bật.' },
     faq: [
       { q: 'Agent có tự nhập dữ liệu vào hệ thống không?', a: 'Không. Agent chỉ ghép cột và báo lỗi; quản trị hệ thống kiểm tra và nhập.' },
       { q: 'Quy trình nháp có chạy ngay không?', a: 'Không. Quy trình chỉ áp dụng khi quản trị hệ thống duyệt.' },
@@ -814,7 +833,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     metaTitle: 'AI Agent Giám sát bảo mật – gom cảnh báo, giải thích mức nguy hiểm | HROnline',
     summary: 'Agent Giám sát bảo mật gom các cảnh báo liên quan, giải thích mức nguy hiểm và việc nên làm. Không tự khoá tài khoản; quản trị hệ thống quyết định.',
     who: 'Quản trị hệ thống',
-    reads: ['Cảnh báo bảo mật của hệ thống', 'Nhật ký đăng nhập', 'Nhật ký thay đổi quyền'],
+    reads: ['Kết quả quy tắc cảnh báo bảo mật', 'Nhật ký đăng nhập', 'Nhật ký thay đổi quyền'],
     checks: ['Cảnh báo có liên quan đến nhau', 'Mức nguy hiểm của từng nhóm cảnh báo', 'Thay đổi quyền khác thường'],
     proposes: ['Nhóm cảnh báo liên quan kèm giải thích', 'Việc nên làm theo từng mức'],
     result: ['Quản trị xem nhóm cảnh báo, mở nhật ký gốc', 'Quản trị tự khoá, đổi quyền hoặc bỏ qua'],
@@ -842,9 +861,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       ],
       actions: ['Mở nhật ký', 'Khoá tạm tài khoản'],
     },
-    guards: ['Không tự khoá tài khoản', 'Không tự đổi quyền hay mật khẩu', 'Không đọc nội dung dữ liệu nghiệp vụ ngoài nhật ký', 'Mọi thao tác của quản trị đều được ghi nhật ký'],
+    guards: ['Không tự khoá tài khoản; chỉ gợi ý việc nên làm', 'Không tự đổi quyền hay mật khẩu', 'Không đọc nội dung dữ liệu nghiệp vụ ngoài nhật ký', 'Mọi thao tác của quản trị đều được ghi nhật ký'],
     modules: ['ai', 'nocode', 'analytics'],
     related: ['sys.setup', 'rpt.executive', 'kb.assistant'],
+    chat: { q: 'Cảnh báo này nghĩa là gì?', a: 'Có nhiều lần nhập sai mật khẩu vào một tài khoản trong thời gian ngắn. Nên gọi hỏi người dùng trước, rồi quyết định có đổi mật khẩu hay không.' },
     faq: [
       { q: 'Agent có tự khoá tài khoản khi thấy nguy hiểm không?', a: 'Không. Agent chỉ gom cảnh báo và gợi ý; quản trị hệ thống quyết định.' },
       { q: 'Agent đọc những gì?', a: 'Cảnh báo bảo mật, nhật ký đăng nhập và nhật ký thay đổi quyền; không đọc nội dung hồ sơ, lương hay tài liệu.' },

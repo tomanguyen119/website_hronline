@@ -1,3 +1,4 @@
+using HrOnlineWeb.Api.Crm;
 using HrOnlineWeb.Api.Data;
 using HrOnlineWeb.Api.Email;
 using HrOnlineWeb.Api.Security;
@@ -13,7 +14,7 @@ public static class LeadEndpoints
         app.MapPost("/api/leads", CreateAsync).RequireRateLimiting("lead").DisableAntiforgery();
     }
 
-    private static async Task<IResult> CreateAsync(LeadRequest? r, HttpContext http, Db db, IpHasher ipHasher, IOptions<EmailOptions> emailOptions, ILogger<LeadRequest> log, CancellationToken ct)
+    private static async Task<IResult> CreateAsync(LeadRequest? r, HttpContext http, Db db, IpHasher ipHasher, IOptions<EmailOptions> emailOptions, IOptions<CrmOptions> crmOptions, ILogger<LeadRequest> log, CancellationToken ct)
     {
         if (r is null) return Results.BadRequest(new { success = false, errors = new { form = "invalid" } });
         // Anti-spam: honeypot field must be empty and the form must not be submitted implausibly fast.
@@ -76,6 +77,11 @@ public static class LeadEndpoints
                 await c.ExecuteAsync("INSERT INTO web.EmailOutbox (LeadId, Kind, ToAddress, Subject, BodyHtml) VALUES (@id, @Kind, @To, @Subject, @Html)",
                     new { id, m.Kind, m.To, m.Subject, m.Html }, tx);
         }
+        // Queued with the lead (same transaction): CrmOutboxWorker pushes it to the xFlow CRM, retrying until accepted.
+        var crm = CrmMapper.FromLead(new CrmLeadInput(id, code, r.Type!, p.fullName, p.companyName, p.jobTitle, p.phone, p.email, p.industry, p.companySize, modules,
+            p.requirements, p.contactTime, r.PreferredDate, p.locale!, p.sourcePage, p.landingPage, p.referrer, p.utmSource, p.utmMedium, p.utmCampaign, p.utmTerm,
+            p.utmContent, p.consentVersion, now, p.package, p.legalEntities, p.leadSource, p.resource, p.branches, p.deployment, p.activeProjects), crmOptions.Value.SiteUrl);
+        await CrmOutbox.EnqueueAsync(c, tx, CrmOutbox.Lead, id.ToString(), id, crm);
         await tx.CommitAsync(ct);
         log.LogInformation("Lead {Code} created ({Type})", code, r.Type);
         return Results.Ok(new { success = true, data = new { code } });
