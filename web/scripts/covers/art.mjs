@@ -191,16 +191,18 @@ export function trophy() {
   return `<g filter="url(#shs)"><path d="M-70 -110 H70 V-40 a70 70 0 0 1 -140 0Z" fill="${C.gold}"/><path d="M-70 -90 h-36 a36 40 0 0 0 40 60 M70 -90 h36 a36 40 0 0 1 -40 60" fill="none" stroke="${C.goldDark}" stroke-width="12"/>` +
     `<rect x="-16" y="28" width="32" height="44" fill="${C.goldDark}"/><rect x="-66" y="70" width="132" height="34" rx="8" fill="${C.navy}"/></g><path d="M-30 -86 v40" stroke="${C.white}" stroke-width="10" stroke-linecap="round" opacity=".6"/>`;
 }
-export function network(tone = C.blue) {
-  const nodes = [[0, 0, 46], [-190, -110, 26], [180, -130, 30], [-210, 110, 30], [200, 100, 26], [-20, -200, 22], [20, 200, 22], [-330, -10, 18], [330, 0, 18]];
+export function network(tone = C.blue, seed = 0) {
+  const j = i => Math.sin((i + 1) * 12.9898 + seed * 78.233) * 30;
+  const nodes = [[0, 0, 46], [-190, -110, 26], [180, -130, 30], [-210, 110, 30], [200, 100, 26], [-20, -200, 22], [20, 200, 22], [-330, -10, 18], [330, 0, 18]].map(([x, y, r], i) => i ? [x + j(i), y + j(i + 9), r] : [x, y, r]);
   const edges = [[0, 1], [0, 2], [0, 3], [0, 4], [1, 5], [2, 5], [3, 6], [4, 6], [1, 7], [3, 7], [2, 8], [4, 8]];
   return edges.map(([a, b]) => `<line x1="${nodes[a][0]}" y1="${nodes[a][1]}" x2="${nodes[b][0]}" y2="${nodes[b][1]}" stroke="${tone}" stroke-opacity=".35" stroke-width="5"/>`).join('') +
     nodes.map(([x, y, r], i) => `<g filter="url(#shs)"><circle cx="${x}" cy="${y}" r="${r}" fill="${i === 0 ? tone : i % 3 === 0 ? C.teal : C.white}" stroke="${i === 0 ? 'none' : i % 3 === 0 ? 'none' : tone}" stroke-width="6"/></g>` + (i === 0 ? `<circle cx="0" cy="0" r="18" fill="${C.white}"/>` : '')).join('');
 }
-export function horizon(tone = C.blue) {
+export function horizon(tone = C.blue, seed = 0) {
   const k = id('hz');
+  const sx = -120 + (seed % 5) * 60, sun = seed % 2 ? C.gold : C.tealSoft;
   return `<clipPath id="${k}"><rect x="-300" y="-220" width="600" height="400" rx="34"/></clipPath><g filter="url(#sh)"><rect x="-300" y="-220" width="600" height="400" rx="34" fill="${C.white}"/></g><g clip-path="url(#${k})">` +
-    `<rect x="-300" y="-220" width="600" height="400" fill="${C.sky}"/><circle cx="60" cy="40" r="110" fill="${C.gold}" opacity=".85"/>` +
+    `<rect x="-300" y="-220" width="600" height="400" fill="${C.sky}"/><circle cx="${sx}" cy="40" r="110" fill="${sun}" opacity=".85"/>` +
     `<path d="M-300 60 C-200 20 -120 30 -40 60 S140 90 300 30 V180 H-300Z" fill="${C.tealSoft}"/><path d="M-300 110 C-180 70 -60 100 40 120 S220 120 300 90 V180 H-300Z" fill="${C.teal}"/>` +
     `<path d="M-300 150 C-150 120 0 160 300 140 V180 H-300Z" fill="${tone}"/><path d="M-40 180 C-10 140 30 110 60 96" stroke="${C.white}" stroke-width="10" stroke-dasharray="18 14" fill="none" stroke-linecap="round"/></g>` +
     `<rect x="-300" y="-220" width="600" height="400" rx="34" fill="none" stroke="${C.line}" stroke-width="2"/>`;

@@ -39,8 +39,8 @@ const scenes = {
   folderFlow: (P, S) => [[A.contract(S), 560, 470, 0.55, -6], [A.folder(P), 950, 480, 0.95], [A.gear(C.teal), 1110, 270, 0.85], [A.gear(S), 1180, 360, 0.45], [A.pill(170, C.teal, true), 920, 720]],
   esign: (P, S) => [[A.contract(P), 760, 450, 0.95], [A.phone(C.navy, 'list'), 1040, 520, 0.6], [A.pen(), 900, 560, 0.7, 30], [A.pill(160, C.teal), 520, 330]],
   chip: (P, S) => [[A.aiChip(P), 780, 450, 1.05], [A.chat(C.teal, 240), 1080, 300, 0.85], [A.chat(S, 190), 520, 620, 0.8], [A.pill(160, C.teal), 1060, 680]],
-  network: (P, S) => [[A.network(P), 800, 450, 1.1], [A.sparkle(2.2, C.accent), 1180, 250], [A.pill(160, C.teal), 1150, 700], [A.pill(130, S, true), 460, 250]],
-  horizon: (P, S) => [[A.horizon(P), 800, 460, 1], [A.star(C.gold), 1100, 220, 0.5], [A.pill(170, C.teal), 1110, 700], [A.badgeCheck(S, 30), 500, 260]],
+  network: (P, S, z) => [[A.network(P, z), 800, 450, 1.1], [A.sparkle(2.2, C.accent), 1180, 250], [A.pill(160, C.teal), 1150, 700], [A.pill(130, S, true), 460, 250]],
+  horizon: (P, S, z) => [[A.horizon(P, z), 800, 460, 1], [A.star(C.gold), 1100, 220, 0.5], [A.pill(170, C.teal), 1110, 700], [A.badgeCheck(S, 30), 500, 260]],
   org: (P, S) => [[A.orgChart(P), 820, 470, 1.05], [A.pill(160, C.teal), 1150, 300], [A.sparkle(1.6, S), 480, 260]],
   clipPhone: (P, S) => [[A.clipboard(P), 700, 470, 0.95], [A.phone(C.navy, 'profile'), 990, 490, 0.72], [A.badgeCheck(C.teal, 32), 880, 250], [A.pill(160, S), 1110, 720]],
   culture: (P, S) => [[A.chat(P, 300), 720, 360, 1.05], [A.chat(C.teal, 240), 960, 560, 1], [A.heartBadge(), 1110, 330, 1.3], ...[[560, 600, C.blue], [640, 680, C.teal], [500, 470, C.accent]].map(([x, y, t]) => [`<g filter="url(#shs)">${A.avatar(40, t, C.white)}</g>`, x, y]), [A.pill(150, S), 1100, 740]],
@@ -66,7 +66,9 @@ const keyword = [
 const sceneFor = (key, category, r) => {
   const list = byCategory[category] ?? byCategory.hr;
   const hit = keyword.find(([re, s]) => re.test(key) && (list.includes(s) || ['hr', 'digital', 'payroll'].includes(category)));
-  return hit ? hit[1] : list[Math.floor(r() * list.length)];
+  const pick = list[Math.floor(r() * list.length)];
+  // a keyword match wins most of the time; sometimes the category's other motif, so neighbouring topics differ
+  return hit && r() < 0.65 ? hit[1] : pick;
 };
 
 /** Full 1600×900 cover SVG for one article (deterministic). */
@@ -78,9 +80,15 @@ export function coverSvg(key, category) {
   const name = sceneFor(key, category, r);
   const mirror = r() < 0.5;
   const dx = (r() - 0.5) * 60, dy = (r() - 0.5) * 24, k = 1.14 + r() * 0.08;
-  const items = scenes[name](P, S).map(([svg, x, y, s = 1, rot = 0]) => {
-    const X = (mirror ? W - x : x) - 800, Y = y - 450;
-    return A.place(800 + dx + X * k, 450 + dy + Y * k, s * k, svg, mirror ? -rot : rot);
+  const list = scenes[name](P, S, Math.floor(r() * 1000));
+  // One extra accessory in a free corner (seeded), so articles sharing a motif still differ.
+  const pool = [A.coinFace(), A.badgeCheck(C.teal, 30), A.heartBadge(), A.star(C.gold), A.gear(S), A.plant(), A.chat(S, 160), A.pill(150, P, true), A.sparkle(2, C.accent)];
+  const slots = [[470, 240], [1150, 230], [1190, 700], [430, 690], [1240, 450], [360, 460]].filter(([x, y]) => list.every(([, ix, iy]) => Math.hypot(ix - x, iy - y) > 170));
+  if (slots.length) { const [x, y] = slots[Math.floor(r() * slots.length)]; list.push([pool[Math.floor(r() * pool.length)], x, y, 0.75 + r() * 0.3]); }
+  const items = list.map(([svg, x, y, s = 1, rot = 0]) => {
+    const jx = (r() - 0.5) * 40, jy = (r() - 0.5) * 30, js = 0.95 + r() * 0.1;
+    const X = (mirror ? W - x : x) - 800 + jx, Y = y - 450 + jy;
+    return A.place(800 + dx + X * k, 450 + dy + Y * k, s * k * js, svg, mirror ? -rot : rot);
   }).join('');
   const bx = 800 + dx + (r() - 0.5) * 80, by = 450 + (r() - 0.5) * 40;
   const tint = r() < 0.5 ? C.sky : C.mint;

@@ -69,7 +69,7 @@ try {
     if (!force && [big, small, ...ogs].every(f => fs.existsSync(f))) { skipped++; continue; }
     const svg = coverSvg(a.key, a.vi.category);
     await page.setViewportSize({ width: 1600, height: 900 });
-    await page.evaluate(s => { document.getElementById('og').style.display = 'none'; const c = document.getElementById('cover'); c.style.display = 'block'; c.innerHTML = s; }, svg);
+    await page.evaluate(s => { document.getElementById('og').style.display = 'none'; document.getElementById('ogart').innerHTML = ''; const c = document.getElementById('cover'); c.style.display = 'block'; c.innerHTML = s; }, svg);
     const png = await page.locator('#cover svg').screenshot({ type: 'png' });
     fs.writeFileSync(big, await toWebp(png, 1600, 0.84));
     fs.writeFileSync(small, await toWebp(png, 800, 0.8));
@@ -78,7 +78,7 @@ try {
     const ogSvg = svg.replace(/viewBox="0 0 1600 900" width="1600" height="900"/, 'viewBox="0 30 1600 840" preserveAspectRatio="xMidYMid slice"');
     for (const [i, l] of ['vi', 'en'].entries()) {
       await page.evaluate(([s, cat]) => {
-        document.getElementById('cover').style.display = 'none'; document.getElementById('og').style.display = 'block';
+        const cv = document.getElementById('cover'); cv.style.display = 'none'; cv.innerHTML = ''; document.getElementById('og').style.display = 'block'; // ids (#sh, #bg…) must be unique in the page
         document.getElementById('ogart').innerHTML = s; document.getElementById('cat').textContent = cat;
       }, [ogSvg, catNames[l][a[l].category] ?? a[l].category]);
       fs.writeFileSync(ogs[i], await page.locator('#og').screenshot({ type: 'jpeg', quality: 84 }));
