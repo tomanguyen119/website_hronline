@@ -1,8 +1,8 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  AlertTriangle, ArrowDown, ArrowRight, Ban, Bot, CheckCircle2, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2,
-  History, Info, KeyRound, Link2, MessageCircleQuestion, PenLine, ShieldCheck, ToggleRight, UserCheck, UserRound, type LucideIcon,
+  AlertTriangle, ArrowDown, ArrowRight, Ban, BellRing, Bot, CalendarClock, Clock3, CheckCircle2, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2,
+  History, Info, KeyRound, Layers, Link2, MessageCircleQuestion, PenLine, ScanSearch, ShieldCheck, ToggleRight, UserCheck, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { type AgentCode, type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
@@ -226,6 +226,122 @@ function NeverBand({ id, eyebrow, title, lead, items, children }: { id: string; 
   );
 }
 
+/* ── Proactive AI: a shared layer for all 20 agents (rules detect, AI explains and drafts, a person decides) ─────── */
+const proStepIcons: LucideIcon[] = [ScanSearch, Layers, PenLine, UserCheck];
+const proSampleIcons: LucideIcon[] = [Clock3, CalendarClock, AlertTriangle];
+
+/** Code-built "Needs attention today" card in the app-screen style; the action buttons are visual only. */
+function AttentionCard() {
+  const p = useHub().proactive.sample;
+  return (
+    <figure className="min-w-0" aria-label={p.figLabel}>
+      <div className="mx-auto max-w-[460px] overflow-hidden rounded-[1.4rem] bg-[#F3F6FC] text-ink shadow-[0_2rem_3.5rem_-1.8rem_rgba(3,14,32,.45)] ring-1 ring-line">
+        <div className="relative overflow-hidden bg-[#2F6FE4] px-4 py-3.5 text-white">
+          <span className="absolute -right-8 -top-4 h-16 w-32 rounded-full bg-white/10" aria-hidden="true" />
+          <div className="relative flex flex-wrap items-center gap-x-3 gap-y-2">
+            <BellRing className="h-5 w-5 shrink-0" aria-hidden="true" />
+            <p className="min-w-0 flex-1 text-[16px] font-semibold">{p.title}</p>
+            <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[12px] font-semibold text-amber-900 ring-1 ring-inset ring-amber-600/30">{p.label}</span>
+          </div>
+        </div>
+        <ul className="space-y-2.5 p-3 sm:p-4">
+          {p.rows.map((r, i) => {
+            const I = proSampleIcons[i];
+            return (
+              <li key={r.text} className="rounded-2xl bg-white p-3.5 shadow-[0_0.3em_0.8em_rgba(11,37,69,.06)]">
+                <div className="flex gap-3">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-amber-50 text-amber-700"><I className="h-4 w-4" aria-hidden="true" /></span>
+                  <p className="min-w-0 flex-1 pt-1 text-[14.5px] leading-snug text-ink">{r.text}</p>
+                </div>
+                <span className="ml-11 mt-2.5 inline-flex rounded-lg bg-brand-50 px-3 py-1.5 text-[13px] font-semibold text-brand-800 ring-1 ring-inset ring-brand-600/25">{r.action}</span>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+      <figcaption className="mt-3 text-center text-[13px] text-ink-muted">{p.label}</figcaption>
+    </figure>
+  );
+}
+
+function ProactiveBand() {
+  const p = useHub().proactive;
+  const last = p.steps.length - 1;
+  return (
+    <Section tone="tint" labelledBy="h-proactive" size="lg" id="proactive" className="scroll-mt-[96px]">
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
+        <div className="min-w-0">
+          <Eyebrow>{p.eyebrow}</Eyebrow>
+          <h2 id="h-proactive" className={`${bandTitle} text-ink`}>{p.title}</h2>
+          {soon && <p className="mt-4"><StatusBadge status="soon" /></p>}
+          <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink-muted">{p.lead}</p>
+          <p className="mt-3 max-w-xl text-[15px] font-medium leading-relaxed text-ink">{p.shared}</p>
+          <ol className="mt-8 space-y-2.5" aria-label={p.stepsLabel}>
+            {p.steps.map((st, i) => {
+              const I = proStepIcons[i];
+              const gate = i === last;
+              return (
+                <li key={st} className={`flex items-start gap-3.5 rounded-2xl border p-4 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white text-ink'}`}>
+                  <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`}><I className="h-[18px] w-[18px]" aria-hidden="true" /></span>
+                  <div className="min-w-0 flex-1 pt-1.5">
+                    <p className="text-[15.5px] font-semibold leading-snug"><span className={`mr-1.5 tabular-nums ${gate ? 'text-white' : 'text-ink-muted'}`}>{i + 1}.</span>{st}{gate && ':'}</p>
+                    {gate && (
+                      <ul className="mt-2.5 flex flex-wrap gap-2">
+                        {p.choices.map(ch => <li key={ch} className="rounded-full bg-white px-3 py-1 text-[13.5px] font-semibold text-brand-800">{ch}</li>)}
+                      </ul>
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="mt-4 flex max-w-xl gap-2.5 text-[14.5px] leading-relaxed text-ink-muted">
+            <Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />{p.note}
+          </p>
+        </div>
+        <div className="min-w-0 lg:pt-10"><AttentionCard /></div>
+      </div>
+
+      <h3 className="mt-16 text-[22px] font-semibold tracking-[-0.02em] text-ink">{p.tableTitle}</h3>
+      {/* Wide screens: a three-column table. Phones: one card per row. */}
+      <div className="mt-6 hidden overflow-hidden rounded-3xl border border-line bg-white shadow-card md:block">
+        <table className="w-full border-collapse text-left text-[15px] leading-relaxed">
+          <thead className="bg-canvas text-[13px] font-semibold uppercase tracking-wider text-ink-muted">
+            <tr>{p.cols.map(c => <th key={c} scope="col" className="px-5 py-3.5">{c}</th>)}</tr>
+          </thead>
+          <tbody>
+            {p.rows.map(([who, what, sug]) => (
+              <tr key={who + what} className="border-t border-line align-top">
+                <th scope="row" className="w-[19%] px-5 py-4 font-semibold text-ink">{who}</th>
+                <td className="w-[40%] px-5 py-4 text-ink">{what}</td>
+                <td className="px-5 py-4 text-ink-muted">{sug}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <ul className="mt-6 grid gap-3 md:hidden">
+        {p.rows.map(([who, what, sug]) => (
+          <li key={who + what} className="min-w-0 rounded-2xl border border-line bg-white p-5 shadow-card">
+            <p className="text-[16px] font-semibold text-ink"><span className="sr-only">{p.cols[0]}: </span>{who}</p>
+            <dl className="mt-3 space-y-3 text-[15px] leading-relaxed">
+              <div><dt className="text-[12.5px] font-semibold uppercase tracking-wider text-ink-muted">{p.cols[1]}</dt><dd className="mt-0.5 text-ink">{what}</dd></div>
+              <div><dt className="text-[12.5px] font-semibold uppercase tracking-wider text-ink-muted">{p.cols[2]}</dt><dd className="mt-0.5 text-ink">{sug}</dd></div>
+            </dl>
+          </li>
+        ))}
+      </ul>
+
+      <div className="mt-10 rounded-3xl border border-brand-200 bg-white p-5 sm:p-6">
+        <h3 className="flex items-center gap-2 text-[17px] font-semibold text-ink"><ShieldCheck className="h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />{p.limitsTitle}</h3>
+        <ul className="mt-4 grid gap-3 md:grid-cols-3">
+          {p.limits.map(t => <li key={t} className="flex gap-2.5 text-[15px] leading-relaxed text-ink"><CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />{t}</li>)}
+        </ul>
+      </div>
+    </Section>
+  );
+}
+
 /** /agentic-ai – the 20 AI agents of HROnline. */
 export function Agents({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
@@ -255,6 +371,8 @@ export function Agents({ page }: { page: PageDef }) {
         </div>
         <p className="mt-6"><TextLink to={`${path('ai-agents')}#agents`} light>{h.ctaList}</TextLink></p>
       </ProductHero>
+
+      <ProactiveBand />
 
       <Section labelledBy="h-groups" size="lg" id="agents" className="scroll-mt-[96px]">
         <BandHead id="h-groups" eyebrow={h.groupsEyebrow} title={h.groupsTitle} lead={h.groupsLead} />
