@@ -695,7 +695,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     groups: [
       { title: 'Nhân viên', items: ['Chấm công GPS, ảnh tuỳ chọn', 'Gửi đơn', 'Phiếu lương có xác nhận', 'Lịch', 'Công việc', 'Bảng tin', 'Trò chuyện'] },
       { title: 'Quản lý', items: ['Duyệt đơn', 'Công việc của nhóm'] },
-      { title: 'Ngôn ngữ và đăng nhập', items: ['Tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Trung, tiếng Khmer', 'Xác thực sinh trắc học trên điện thoại', 'Quét QR để đăng nhập web', 'Dùng được qua ứng dụng hoặc web trên điện thoại'] },
+      { title: 'Ngôn ngữ và đăng nhập', items: ['Tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Trung, tiếng Khmer', 'Xác thực sinh trắc học trên điện thoại', 'Đăng nhập bằng mã OTP gửi qua email hoặc tài khoản Google', setup('Đăng nhập bằng tài khoản Microsoft'), 'Quét QR để đăng nhập web', 'Dùng được qua ứng dụng hoặc web trên điện thoại'] },
     ],
     connections: [
       { k: 'attendance', text: 'Chấm công GPS và xác nhận công trên điện thoại.' },

@@ -695,7 +695,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     groups: [
       { title: 'Employees', items: ['GPS check-in, optional photo', 'Requests', 'Payslips with confirmation', 'Calendar', 'Tasks', 'News feed', 'Chat'] },
       { title: 'Managers', items: ['Request approval', 'Team tasks'] },
-      { title: 'Languages and sign-in', items: ['Vietnamese, English, Japanese, Chinese, Khmer', 'Biometric verification on the phone', 'QR scan to sign in on the web', 'Use the app or the phone web'] },
+      { title: 'Languages and sign-in', items: ['Vietnamese, English, Japanese, Chinese, Khmer', 'Biometric verification on the phone', 'Sign in with a one-time code by email or a Google account', setup('Sign in with a Microsoft account'), 'QR scan to sign in on the web', 'Use the app or the phone web'] },
     ],
     connections: [
       { k: 'attendance', text: 'GPS check-in and timesheet confirmation on the phone.' },

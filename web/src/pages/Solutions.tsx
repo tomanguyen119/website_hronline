@@ -5,8 +5,7 @@ import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { moduleGroups } from '../content/moduleGroups';
 import { agentCard } from '../content/agentCard';
-import { Container, Eyebrow, FaqList, FeatureText, LinkButton, Section, StatusBadge, TextLink, featureKey } from '../components/ui';
-import type { FeatureGroup } from '../content/types';
+import { Container, Eyebrow, FaqList, LinkButton, Section, StatusBadge, TextLink } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { MigrationCard } from '../components/MigrationCard';
 import { BrandWaves } from '../components/brand/Wave';
@@ -15,7 +14,14 @@ import { agentIcons } from '../components/agentIcons';
 import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { ChipNav, type NavItem } from '../components/product/InPageNav';
-import { BandHead, CapabilityList, ConnectionsBand, NumberedList, ProcessFlow, bandTitle } from '../components/product/bands';
+import { BandHead, bandTitle } from '../components/product/bands';
+import { BeforeAfter, ConnectionsDiagram, FeatureTabs, MobileBand, RelatedReads, WorkflowSteps } from '../components/product/moduleBands';
+import { ModuleHeroScene } from '../components/product/scenes/moduleHero';
+import { moduleStory } from '../components/product/moduleStory';
+import { ScreenshotGallery } from '../components/gallery/ScreenshotGallery';
+import { shotsFor } from '../content/shots-manifest';
+import { PromoCard } from '../components/PromoCard';
+import { promoActive } from '../config/site';
 import { IllustrationNote, ModuleScene } from '../components/moduleScenes';
 import { HeroScene } from '../components/home/HeroScene';
 
@@ -283,58 +289,60 @@ export function FeaturesHub({ page }: { page: PageDef }) {
 }
 
 
-/** A module page, e.g. /tinh-nang-cham-cong.html: pain → 4-step process → capabilities → module relations → agents → FAQ. */
+/** A module page, e.g. /tinh-nang-cham-cong.html (v3.1): hero scene → before / with HROnline → 4-step workflow → screenshots
+ *  (when available) → tabbed feature groups → module connections → AI agents → mobile → reading → FAQ → promo, migration, CTA. */
 export function Solution({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const t = useCopy();
+  const m = t.m;
   const s = c.solutions[page.param as SolutionKey];
   const mod = s.key.toUpperCase().replace(/-/g, '_');
   const agents = s.agents ?? [];
+  const story = moduleStory[locale === 'en' ? 'en' : 'vi'][s.key];
+  const pains = s.pains ?? [];
+  const mobile = s.key !== 'mobile' ? story?.mobile ?? [] : [];
+  const hasShots = shotsFor(s.key).length > 0;
+  const nav: NavItem[] = [
+    pains.length ? { id: 'compare', label: m.nav.compare } : null,
+    s.process?.length ? { id: 'process', label: m.nav.process } : null,
+    hasShots ? { id: 'shots', label: m.nav.shots } : null,
+    s.groups?.length ? { id: 'features', label: m.nav.features } : null,
+    s.connections?.length ? { id: 'connections', label: m.nav.connections } : null,
+    agents.length ? { id: 'agents', label: m.nav.agents } : null,
+    mobile.length ? { id: 'mobile', label: m.nav.mobile } : null,
+    { id: 'reads', label: m.nav.reads },
+    s.faq?.length ? { id: 'faq', label: m.nav.faq } : null,
+  ].filter((x): x is NavItem => !!x);
   return (
     <>
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<SolutionIcon k={s.key} className="h-3.5 w-3.5" />}>{s.product}<span className="mx-1.5 opacity-60" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={<ModuleScene k={s.key} />}>
+        aside={<ModuleHeroScene k={s.key} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?module=${mod}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={`${path('quote')}?module=${mod}`} variant="outline" size="lg" event="click_quote">{t.quote}</LinkButton>
+          <LinkButton to={`${path('consultation')}?module=${mod}`} variant="outline" size="lg" event="click_consultation">{c.ui.cta.consult}</LinkButton>
         </div>
       </ProductHero>
+      <ChipNav items={nav} always />
 
-      {s.pains?.length ? (
-        <Section labelledBy="h-pains" size="lg">
-          <BandHead id="h-pains" eyebrow={t.painEyebrow} title={t.painTitle} lead={s.short} />
-          <NumberedList items={s.pains} />
-        </Section>
-      ) : null}
+      {pains.length ? <BeforeAfter pains={pains} fixes={story?.fixes ?? []} /> : null}
 
       {s.process?.length ? (
-        <Section tone="tint" labelledBy="h-process" size="lg">
+        <Section tone="tint" labelledBy="h-process" size="lg" id="process" className="scroll-mt-[124px]">
           <BandHead id="h-process" eyebrow={t.processEyebrow} title={s.flowTitle} lead={t.processLead} />
-          <ProcessFlow steps={s.process} labels={t.stages} />
+          <WorkflowSteps steps={s.process} labels={t.stages} />
         </Section>
       ) : null}
 
-      {s.capabilities?.length ? (
-        <Section labelledBy="h-caps" size="lg">
-          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-            <div>
-              <Eyebrow>{t.capEyebrow}</Eyebrow>
-              <h2 id="h-caps" className={`${bandTitle} text-ink`}>{t.capTitle}</h2>
-              <p className="mt-6 max-w-md text-[15.5px] leading-relaxed text-ink-muted">{t.capNote}</p>
-            </div>
-            <CapabilityList items={s.capabilities} />
-          </div>
-        </Section>
-      ) : null}
+      <ScreenshotGallery k={s.key} />
 
       {s.groups?.length ? (
-        <Section tone="tint" labelledBy="h-groups" size="lg">
-          <BandHead id="h-groups" eyebrow={t.groupsEyebrow} title={t.groupsTitle} lead={t.groupsLead} />
-          <FeatureGroups groups={s.groups} />
+        <Section tone={hasShots ? 'tint' : 'white'} labelledBy="h-features" size="lg" id="features" className="scroll-mt-[124px]">
+          <BandHead id="h-features" eyebrow={t.groupsEyebrow} title={t.groupsTitle} lead={t.groupsLead} />
+          <FeatureTabs groups={s.groups} overview={s.capabilities} />
           {s.notes?.length ? (
-            <aside aria-labelledby="h-notes" className="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <aside aria-labelledby="h-notes" className="mt-8 rounded-2xl border border-amber-200 bg-amber-50/60 p-6 sm:p-7">
               <h3 id="h-notes" className="text-[15px] font-semibold text-ink">{t.notesTitle}</h3>
               <ul className="mt-3 space-y-2">{s.notes.map(n => <li key={n} className="text-[15px] leading-relaxed text-ink-muted">{n}</li>)}</ul>
             </aside>
@@ -342,10 +350,10 @@ export function Solution({ page }: { page: PageDef }) {
         </Section>
       ) : null}
 
-      {s.connections?.length ? <ConnectionsBand k={s.key} items={s.connections} eyebrow={t.connEyebrow} title={t.connTitle} lead={t.connLead} /> : null}
+      {s.connections?.length ? <ConnectionsDiagram k={s.key} items={s.connections} eyebrow={t.connEyebrow} title={t.connTitle} lead={t.connLead} /> : null}
 
       {agents.length ? (
-        <Section labelledBy="h-agents" size="lg">
+        <Section labelledBy="h-agents" size="lg" id="agents" className="scroll-mt-[124px]">
           <BandHead id="h-agents" eyebrow={t.agentEyebrow} title={t.agentTitle} lead={t.agentLead} aside={<p className="mt-5"><TextLink to={path('ai-agents')}>{c.ui.nav.allAgents}</TextLink></p>} />
           {s.key === 'ai'
             ? <ul className="mt-12 grid gap-x-10 border-b border-line md:grid-cols-2">{agents.map(code => <li key={code}><AgentRow code={code} /></li>)}</ul>
@@ -353,11 +361,12 @@ export function Solution({ page }: { page: PageDef }) {
         </Section>
       ) : null}
 
-      {/* Moving from another HR system is the first question on the records page: the data-migration campaign. */}
-      {s.key === 'core-hr' && <MigrationCard placement="core-hr" />}
+      {mobile.length ? <MobileBand k={s.key} items={mobile} /> : null}
+
+      <RelatedReads k={s.key} />
 
       {s.faq?.length ? (
-        <Section tone="tint" labelledBy="h-faq" size="lg">
+        <Section tone="tint" labelledBy="h-faq" size="lg" id="faq" className="scroll-mt-[124px]">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <div><Eyebrow>{t.faqEyebrow}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{c.ui.solution.faq}</h2>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3"><TextLink to={path('features')}>{c.ui.nav.allFeatures}</TextLink></div></div>
@@ -365,28 +374,11 @@ export function Solution({ page }: { page: PageDef }) {
           </div>
         </Section>
       ) : null}
+
+      {promoActive() && <PromoCard title={c.pages.home.promo.title} />}
+      <MigrationCard placement={s.key === 'core-hr' ? 'core-hr' : `module-${s.key}`} className={promoActive() ? 'pb-16 pt-0 sm:pb-20' : undefined} />
       <CtaBand title={t.ctaTitle(s.name)} text={t.ctaText} />
     </>
-  );
-}
-
-/** Detailed features of a module, grouped, with a status badge on items that need setup. */
-function FeatureGroups({ groups }: { groups: FeatureGroup[] }) {
-  return (
-    <div className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-16">
-      {groups.map(g => (
-        <div key={g.title} className="rounded-2xl border border-line bg-white p-6 sm:p-7">
-          <h3 className="flex flex-wrap items-center gap-2 text-[17px] font-semibold tracking-[-0.015em] text-ink">{g.title}{g.status && g.status !== 'live' && <StatusBadge status={g.status} />}</h3>
-          <ul className="mt-4 space-y-2.5">
-            {g.items.map(x => (
-              <li key={featureKey(x)} className="flex items-start gap-2.5 text-[15px] leading-snug text-ink">
-                <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent-500" aria-hidden="true" /><span className="min-w-0"><FeatureText item={x} /></span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
   );
 }
 
