@@ -1,5 +1,6 @@
 import { articleRecords } from '../content/articles';
 import knowledgeIndex from 'virtual:knowledge-index';
+import quizIndex from '../knowledge/quizIndex.json';
 
 export type Locale = 'vi' | 'en';
 export const locales: Locale[] = ['vi', 'en'];
@@ -46,9 +47,15 @@ export type PageKind = 'home' | 'product' | 'solutions' | 'solution' | 'features
   | 'about' | 'consultation' | 'demo' | 'thanks' | 'insights' | 'category' | 'article' | 'privacy' | 'pricing' | 'quote'
   | 'customers' | 'story' | 'resources' | 'security' | 'architecture' | 'partners'
   // Knowledge centre (src/knowledge, src/pages/Knowledge*.tsx)
-  | 'kc-hub' | 'kc-templates' | 'kc-template' | 'kc-laws' | 'kc-law' | 'kc-tools' | 'kc-tool' | 'kc-glossary' | 'kc-calendar';
+  | 'kc-hub' | 'kc-templates' | 'kc-template' | 'kc-laws' | 'kc-law' | 'kc-tools' | 'kc-tool' | 'kc-glossary' | 'kc-calendar'
+  // Quizzes, assessments and certificates (src/pages/Quizzes.tsx, src/pages/Certificate.tsx)
+  | 'kc-quizzes' | 'kc-quiz' | 'kc-quiz-result' | 'kc-certificate' | 'kc-verify';
 
-export interface PageDef { id: string; kind: PageKind; param?: string; paths: Record<Locale, string>; noindex?: boolean }
+export interface PageDef {
+  id: string; kind: PageKind; param?: string; paths: Record<Locale, string>; noindex?: boolean;
+  /** Robots value overriding the noindex default (e.g. 'noindex, follow'). */ robots?: string;
+  /** Page id whose URL is the canonical of this page (shareable quiz result pages point at their quiz). */ canonicalId?: string;
+}
 
 const solutionSlugs: Record<SolutionKey, [string, string]> = {
   'core-hr': ['/tinh-nang-nhan-su.html', 'core-hr'], attendance: ['/tinh-nang-cham-cong.html', 'time-attendance'], shifts: ['/quan-ly-ca.html', 'shift-scheduling'],
@@ -147,6 +154,15 @@ export const pages: PageDef[] = [
   ]),
   { id: 'kc-glossary', kind: 'kc-glossary', paths: { vi: '/tu-dien-nhan-su', en: '/en/hr-glossary' } },
   { id: 'kc-calendar', kind: 'kc-calendar', paths: { vi: '/lich-phap-ly-nhan-su', en: '/en/hr-compliance-calendar' } },
+  // Quizzes: index, one page per quiz, a shareable static page per outcome (noindex, follow; canonical = the quiz), certificate and verification.
+  { id: 'quizzes', kind: 'kc-quizzes', paths: { vi: '/trac-nghiem-nhan-su', en: '/en/hr-quizzes' } },
+  ...quizIndex.flatMap(q => [
+    { id: `quiz:${q.key}`, kind: 'kc-quiz' as const, param: q.key, paths: { vi: `/trac-nghiem-nhan-su/${q.vi.slug}`, en: `/en/hr-quizzes/${q.en.slug}` } },
+    ...q.outcomes.map(o => ({ id: `quiz-result:${q.key}:${o.key}`, kind: 'kc-quiz-result' as const, param: `${q.key}:${o.key}`, noindex: true, robots: 'noindex, follow', canonicalId: `quiz:${q.key}`,
+      paths: { vi: `/trac-nghiem-nhan-su/${q.vi.slug}/ket-qua/${o.vi}`, en: `/en/hr-quizzes/${q.en.slug}/result/${o.en}` } })),
+  ]),
+  { id: 'certificate', kind: 'kc-certificate', noindex: true, paths: { vi: '/chung-nhan', en: '/en/certificate' } },
+  { id: 'verify-certificate', kind: 'kc-verify', noindex: true, paths: { vi: '/xac-thuc-chung-nhan', en: '/en/verify-certificate' } },
   { id: 'privacy', kind: 'privacy', paths: { vi: '/chinh-sach-bao-mat-a1138', en: '/en/privacy-policy' } },
 ];
 

@@ -41,6 +41,8 @@ function build(item, id) {
 }
 
 const allPractice = [], allBank = [];
+const index = [];
+const bands = [{ key: 'xuat-sac', vi: 'xuat-sac', en: 'excellent' }, { key: 'vung-vang', vi: 'vung-vang', en: 'proficient' }, { key: 'can-on-them', vi: 'can-on-them', en: 'keep-learning' }];
 const problems = [];
 for (const key of exams) {
   const { meta, practice, bank } = await import(`./quiz-src/${key}.mjs`);
@@ -51,6 +53,7 @@ for (const key of exams) {
   allPractice.push(...p.map(x => ({ key, x }))); allBank.push(...b.map(x => ({ key, x })));
   const practiceJson = { key, kind: 'knowledge', order: meta.order, updated: UPDATED, vi: meta.vi, en: meta.en, questions: p };
   fs.writeFileSync(path.join(outWeb, `${key}.json`), JSON.stringify(practiceJson, null, 1) + '\n');
+  index.push({ key, kind: 'knowledge', order: meta.order, count: p.length, vi: { slug: meta.vi.slug, title: meta.vi.title }, en: { slug: meta.en.slug, title: meta.en.title }, outcomes: bands });
   const body = JSON.stringify(b);
   const version = `${UPDATED}.${crypto.createHash('sha256').update(body).digest('hex').slice(0, 8)}`;
   const bankJson = { key, version, title: { vi: meta.vi.title, en: meta.en.title }, passPercent: 80, questionsPerAttempt: 20, minutes: 30, questions: b };
@@ -76,5 +79,11 @@ for (const d of dims) if (eq.items.filter(x => x[0] === d).length !== 5) problem
 fs.writeFileSync(path.join(outWeb, 'eq.json'), JSON.stringify({ key: 'eq', kind: 'eq', order: eq.order, updated: UPDATED, vi: eq.vi, en: eq.en, scale: eq.scale, dims: eq.dims,
   items: eq.items.map(([d, r, v, e], i) => ({ id: `eq-${String(i + 1).padStart(2, '0')}`, dim: d, reverse: !!r, vi: v, en: e })) }, null, 1) + '\n');
 
+index.push({ key: 'disc', kind: 'disc', order: disc.order, count: disc.items.length, vi: { slug: disc.vi.slug, title: disc.vi.title }, en: { slug: disc.en.slug, title: disc.en.title },
+  outcomes: Object.entries(disc.styles).map(([k, x]) => ({ key: k, vi: x.vi.slug, en: x.en.slug })) });
+index.push({ key: 'eq', kind: 'eq', order: eq.order, count: eq.items.length, vi: { slug: eq.vi.slug, title: eq.vi.title }, en: { slug: eq.en.slug, title: eq.en.title },
+  outcomes: Object.entries(eq.dims).map(([k, x]) => ({ key: k, vi: x.vi.slug, en: x.en.slug })) });
+// Small index for the router (main bundle): keys, slugs and outcome slugs only.
+fs.writeFileSync(path.join(web, 'src/knowledge/quizIndex.json'), JSON.stringify(index) + '\n');
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 console.log('quizzes OK');

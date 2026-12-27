@@ -18,7 +18,7 @@ const vi = {
       tools: ['Công cụ tính', 'Gross – Net, BHXH, thuế TNCN 5 bậc, tăng ca, thôi việc, phép năm, thai sản.'],
       glossary: ['Từ điển nhân sự', 'Thuật ngữ HR Việt – Anh, định nghĩa ngắn gọn, đúng ngữ cảnh pháp lý Việt Nam.'],
       calendar: ['Lịch pháp lý 2027', 'Hạn khai thuế theo quý, quyết toán, BHXH, báo cáo lao động theo từng tháng.'],
-      quizzes: ['Trắc nghiệm & chứng nhận', 'Bài kiểm tra nghiệp vụ C&B, luật lao động và trắc nghiệm tính cách DISC – có chứng nhận chia sẻ được.'],
+      quizzes: ['Trắc nghiệm & chứng nhận', 'Luật lao động, BHXH, thuế TNCN, C&B, tuyển dụng; DISC và EQ tự đánh giá; thi lấy chứng nhận in được vào hồ sơ.'],
       future: ['Tương lai ngành nhân sự', 'AI trong HR, làm việc hybrid, people analytics và kỹ năng mới của người làm nhân sự.'],
     },
     pains: {
@@ -82,7 +82,7 @@ const en: Strings = {
       tools: ['Calculators', 'Gross to net, social insurance, 5-bracket PIT, overtime, severance, annual leave, maternity.'],
       glossary: ['HR glossary', 'Vietnamese–English HR terms with short definitions in Vietnam’s legal context.'],
       calendar: ['Compliance calendar 2027', 'Quarterly PIT returns, finalisation, social insurance and labour reports month by month.'],
-      quizzes: ['Quizzes & certificates', 'C&B and labour-law knowledge tests and a DISC personality quiz, with a shareable certificate.'],
+      quizzes: ['Quizzes & certificates', 'Labour law, social insurance, PIT, C&B and recruitment; DISC and EQ self-assessments; exams with a printable certificate.'],
       future: ['Future of HR', 'AI in HR, hybrid work, people analytics and the new skills HR needs.'],
     },
     pains: {

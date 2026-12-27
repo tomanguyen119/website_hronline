@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, Calculator, CalendarDays, FileText, Scale, Languages } from 'lucide-react';
+import { ArrowRight, BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Scale, Languages } from 'lucide-react';
 import type { ReactNode } from 'react';
 import search from 'virtual:knowledge-search';
 import type { PageDef } from '../../i18n/routes';
@@ -34,6 +34,7 @@ export function KcHero({ page, title, lead, children, meta }: { page: PageDef; t
 const sections = [
   { id: 'kc-hub', icon: BookOpen }, { id: 'kc-templates', icon: FileText }, { id: 'kc-laws', icon: Scale },
   { id: 'kc-tools', icon: Calculator }, { id: 'kc-glossary', icon: Languages }, { id: 'kc-calendar', icon: CalendarDays },
+  { id: 'quizzes', kind: 'kc-quizzes', icon: GraduationCap },
 ] as const;
 
 /** Section switcher shown under the hero of every knowledge page. */
@@ -42,13 +43,14 @@ export function KcNav({ current }: { current: string }) {
   return (
     <nav aria-label={t.pillars} className="border-b border-line bg-white">
       <ul className="mx-auto flex w-full max-w-site gap-1 overflow-x-auto px-5 py-2 sm:px-8 [scrollbar-width:thin]">
-        {sections.map(({ id, icon: I }) => {
+        {sections.map(s => {
+          const { id, icon: I } = s;
           const on = current === id;
           return (
             <li key={id} className="shrink-0">
               <Link to={path(id)} aria-current={on ? 'page' : undefined}
                 className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-3 text-[14px] font-semibold transition-colors ${on ? 'bg-brand-50 text-brand-700' : 'text-ink-muted hover:bg-canvas hover:text-ink'}`}>
-                <I className="h-4 w-4" aria-hidden="true" />{kcPages[locale][id].name}
+                <I className="h-4 w-4" aria-hidden="true" />{kcPages[locale]['kind' in s ? s.kind : id].name}
               </Link>
             </li>
           );

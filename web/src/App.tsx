@@ -44,6 +44,11 @@ function PageView({ page }: { page?: PageDef }) {
     case 'kc-law': { const { LawDetail } = mod('KnowledgeLaws'); return <LawDetail page={page} />; }
     case 'kc-tools': { const { ToolsIndex } = mod('KnowledgeTools'); return <ToolsIndex page={page} />; }
     case 'kc-tool': { const { ToolDetail } = mod('KnowledgeTools'); return <ToolDetail page={page} />; }
+    case 'kc-quizzes': { const { QuizzesIndex } = mod('Quizzes'); return <QuizzesIndex page={page} />; }
+    case 'kc-quiz': { const { QuizPage } = mod('Quizzes'); return <QuizPage page={page} />; }
+    case 'kc-quiz-result': { const { QuizResultPage } = mod('Quizzes'); return <QuizResultPage page={page} />; }
+    case 'kc-certificate': { const { CertificatePage } = mod('Certificate'); return <CertificatePage page={page} />; }
+    case 'kc-verify': { const { VerifyPage } = mod('Certificate'); return <VerifyPage page={page} />; }
   }
 }
 

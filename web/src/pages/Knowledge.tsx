@@ -46,7 +46,7 @@ export function KnowledgeHub({ page }: { page: PageDef }) {
     { id: 'insights', icon: BookOpen, text: h.pillars.blog }, { id: 'kc-templates', icon: FileText, text: h.pillars.templates },
     { id: 'kc-laws', icon: Scale, text: h.pillars.laws }, { id: 'kc-tools', icon: Calculator, text: h.pillars.tools },
     { id: 'kc-glossary', icon: Languages, text: h.pillars.glossary }, { id: 'kc-calendar', icon: CalendarDays, text: h.pillars.calendar },
-    { id: 'category:future', icon: Sparkles, text: h.pillars.future }, { id: '', icon: GraduationCap, text: h.pillars.quizzes, soon: true },
+    { id: 'category:future', icon: Sparkles, text: h.pillars.future }, { id: 'quizzes', icon: GraduationCap, text: h.pillars.quizzes },
   ];
   const popular = search[locale].filter(s => s.popular);
   const latest = articleKeys.filter(k => c.articles[k]).sort((a, b) => c.articles[b].published.localeCompare(c.articles[a].published)).slice(0, 6);

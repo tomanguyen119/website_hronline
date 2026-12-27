@@ -38,4 +38,4 @@ export function knowledgeLinks(locale: Locale): KnowledgeLink[] {
   return out;
 }
 /** Route ids/kinds that count as "Kiến thức" for the active nav state. */
-export const knowledgeKinds = ['insights', 'category', 'article', 'resources', 'knowledge', 'templates', 'template', 'laws', 'law', 'tools', 'tool', 'glossary', 'term', 'quiz', 'quizzes', 'future', 'kc-hub', 'kc-templates', 'kc-template', 'kc-laws', 'kc-law', 'kc-tools', 'kc-tool', 'kc-glossary', 'kc-calendar'];
+export const knowledgeKinds = ['insights', 'category', 'article', 'resources', 'knowledge', 'templates', 'template', 'laws', 'law', 'tools', 'tool', 'glossary', 'term', 'quiz', 'quizzes', 'future', 'kc-hub', 'kc-templates', 'kc-template', 'kc-laws', 'kc-law', 'kc-tools', 'kc-tool', 'kc-glossary', 'kc-calendar', 'kc-quizzes', 'kc-quiz', 'kc-quiz-result', 'kc-certificate', 'kc-verify'];

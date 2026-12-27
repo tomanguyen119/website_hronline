@@ -10,7 +10,7 @@ import { isKcKind, kcMeta, kcParent } from '../knowledge/head';
 
 export interface Crumb { name: string; path: string }
 export interface HeadData {
-  lang: Locale; title: string; description: string; canonical?: string; robots: string;
+  lang: Locale; title: string; description: string; canonical?: string; robots: string; ogUrl?: string;
   alternates: { hreflang: string; href: string }[]; ogType: 'website' | 'article'; ogImage: string; ogImageAlt: string; ogImageSize?: [number, number]; jsonLd: object[];
 }
 
@@ -202,11 +202,16 @@ export function headFor(pathname: string): HeadData {
   const faq = visibleFaq(page, locale);
   if (faq.length) jsonLd.push({ '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
   return {
-    lang: locale, title, description, canonical: page.noindex ? undefined : canonical,
-    robots: page.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large',
+    // A page with canonicalId (shareable quiz results) points its canonical at that page but keeps its own og:url, so a
+    // shared link previews the page's own card.
+    lang: locale, title, description, canonical: page.canonicalId ? abs(pathOf(page.canonicalId, locale)) : page.noindex ? undefined : canonical,
+    ...(page.canonicalId ? { ogUrl: canonical } : {}),
+    robots: page.robots ?? (page.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'),
     alternates, ogType: page.kind === 'article' || page.kind === 'story' ? 'article' : 'website', jsonLd,
     // Articles get their own 1200×630 card (scripts/render-og.mjs); other pages use a real screenshot.
-    ...(page.kind === 'article'
+    ...(isKcKind(page.kind) && kcMeta(page, locale).ogImage
+      ? { ogImage: abs(kcMeta(page, locale).ogImage!), ogImageAlt: kcMeta(page, locale).ogImageAlt ?? title, ogImageSize: kcMeta(page, locale).ogImageSize ?? [1200, 630] as [number, number] }
+      : page.kind === 'article'
       ? { ogImage: abs(`/images/og/${page.param}-${locale}.jpg`), ogImageAlt: title, ogImageSize: [1200, 630] as [number, number] }
       : { ogImage: abs(shotSrc(shot)), ogImageAlt: c.shots[shot]?.alt ?? title }),
   };
@@ -227,7 +232,7 @@ export function renderHeadHtml(h: HeadData): string {
     ['og:type', h.ogType], ['og:site_name', site.brand], ['og:title', h.title], ['og:description', h.description], ['og:locale', h.lang === 'vi' ? 'vi_VN' : 'en_US'],
     ['og:image', h.ogImage], ['og:image:width', String(h.ogImageSize?.[0] ?? 1600)], ['og:image:height', String(h.ogImageSize?.[1] ?? 1000)], ['og:image:alt', h.ogImageAlt],
   ];
-  if (h.canonical) og.push(['og:url', h.canonical]);
+  if (h.ogUrl ?? h.canonical) og.push(['og:url', (h.ogUrl ?? h.canonical)!]);
   for (const [k, v] of og) t.push(`<meta data-head property="${k}" content="${esc(v)}">`);
   for (const [k, v] of [['twitter:card', 'summary_large_image'], ['twitter:title', h.title], ['twitter:description', h.description], ['twitter:image', h.ogImage]] as const) t.push(`<meta data-head name="${k}" content="${esc(v)}">`);
   if (h.jsonLd.length) t.push(`<script data-head type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': h.jsonLd }).replace(/</g, '\\u003c')}</script>`);
