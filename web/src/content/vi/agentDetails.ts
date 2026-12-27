@@ -9,11 +9,11 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   'hr.master': {
     summary: 'Tổng hợp tình hình nhân sự cho ban giám đốc: biến động nghỉ việc, đơn vị nóng, việc tồn của các agent và đề xuất chờ duyệt quá hạn.',
     who: 'Giám đốc nhân sự / người phụ trách agent được chỉ định',
-    reads: ['Quân số và biến động nghỉ việc theo tháng', 'Nghỉ việc theo phòng ban, người nghỉ sớm trong thời gian đầu', 'Lịch sử chạy và đề xuất của 13 agent còn lại'],
+    reads: ['Quân số và biến động nghỉ việc theo tháng', 'Nghỉ việc theo phòng ban, người nghỉ sớm trong thời gian đầu', 'Lịch sử chạy và đề xuất của các agent khác'],
     checks: [
-      'Tỷ lệ nghỉ việc tháng vượt ngưỡng (mặc định 5%)',
-      'Đơn vị có tỷ lệ nghỉ việc cao (đơn vị từ 10 người trở lên)',
-      'Tỷ lệ người nghỉ trong thời gian đầu vượt ngưỡng (mặc định 30%)',
+      'Tỷ lệ nghỉ việc tháng vượt ngưỡng',
+      'Đơn vị có tỷ lệ nghỉ việc cao',
+      'Tỷ lệ người nghỉ trong thời gian đầu vượt ngưỡng',
       'Phát hiện tồn đọng của agent quá 7 ngày, đề xuất chờ duyệt quá 3 ngày, agent chạy lỗi',
     ],
     proposes: ['Báo quản lý về đơn vị có biến động bất thường', 'Nhắc người duyệt các đề xuất đang chờ quá hạn'],
@@ -42,7 +42,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Thử việc đã quá ngày kết thúc mà chưa có kết luận',
     ],
     proposes: ['Nhắc nhân viên bổ sung thông tin hoặc giấy tờ', 'Báo quản lý trực tiếp về thử việc quá hạn'],
-    result: ['Danh sách hồ sơ cần xử lý theo loại vấn đề', 'Đề xuất nhắc việc chờ duyệt (hoặc tự gửi ở chế độ Tự động)'],
+    result: ['Danh sách hồ sơ cần xử lý theo loại vấn đề', 'Đề xuất nhắc việc chờ duyệt'],
     example: [
       'Dữ liệu minh hoạ: agent Tuyển dụng báo có 3 người mới vừa nhận việc.',
       'Agent Hồ sơ chạy tiếp và thấy 2 người chưa có số tài khoản ngân hàng và ngày cấp CCCD.',
@@ -91,7 +91,6 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     example: [
       'Dữ liệu minh hoạ: tuần qua có 12 ngày công thiếu giờ ra ở một cửa hàng.',
       'Agent Chấm công nhóm theo nhân viên và tạo đề xuất nhắc bổ sung công.',
-      'Ở chế độ Tự động, nhắc nhân viên được gửi ngay vì là hành động nội bộ rủi ro thấp.',
       'Nhân viên tạo đơn bổ sung công trên điện thoại; quản lý duyệt; bảng công tự cập nhật.',
     ],
     shot: 'timesheet',
@@ -105,7 +104,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Đơn chờ duyệt quá 2 ngày',
       'Đơn đã đến ngày nghỉ nhưng chưa được duyệt',
       'Nhân viên có số dư phép âm',
-      'Đơn vị có từ 30% quân số trở lên nghỉ cùng ngày (đơn vị từ 4 người)',
+      'Đơn vị có từ 30% quân số trở lên nghỉ cùng ngày',
     ],
     proposes: ['Nhắc người duyệt xử lý đơn', 'Báo quản lý về ngày đơn vị thiếu người'],
     result: ['Danh sách đơn cần xử lý gấp', 'Cảnh báo các ngày đơn vị có nguy cơ thiếu người'],
@@ -211,7 +210,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     result: ['Danh sách học viên cần nhắc theo khoá học', 'Tín hiệu chuyển sang agent KPI trong chuỗi agent'],
     example: [
       'Dữ liệu minh hoạ: khoá an toàn lao động bắt buộc còn 3 ngày đến hạn, 15 người chưa hoàn thành.',
-      'Agent Đào tạo tạo đề xuất nhắc 15 người; ở chế độ Tự động nhắc được gửi ngay.',
+      'Agent Đào tạo tạo đề xuất nhắc 15 người.',
       'Sau hạn, những người còn lại được báo cho quản lý trực tiếp.',
     ],
     shot: 'trainingReport',
@@ -257,7 +256,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Công việc HR đã quá hạn',
       'Công việc có nguồn gốc đã được xử lý xong hoặc không còn',
     ],
-    proposes: ['Tạo công việc (tối đa 20 việc mỗi lần chạy) – luôn chờ người duyệt, kể cả ở chế độ Tự động', 'Nhắc người được giao việc quá hạn'],
+    proposes: ['Tạo công việc – luôn chờ người duyệt', 'Nhắc người được giao việc quá hạn'],
     result: ['Công việc có người phụ trách và hạn xử lý trong phân hệ Công việc', 'Danh sách việc có thể đóng'],
     example: [
       'Dữ liệu minh hoạ: 8 phát hiện về hợp đồng và hồ sơ đã mở 4 ngày chưa ai xử lý.',

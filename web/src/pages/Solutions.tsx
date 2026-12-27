@@ -1,78 +1,143 @@
 import { Link } from 'react-router-dom';
-import { AgeGenderScreen, CheckinScreen, TimesheetScreen } from '../components/appScreens';
-import { ArrowRight, Bot, CalendarCheck, Check, Cloud, Info, Server } from 'lucide-react';
-import { agentKeys, solutionKeys, type PageDef, type SolutionKey } from '../i18n/routes';
+import { ArrowRight, ArrowUpRight, Cloud, Server } from 'lucide-react';
+import { type AgentCode, type PageDef, type SolutionKey } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { moduleGroups } from '../content/moduleGroups';
-import { Container, FaqList, IconTile, LinkButton, Section, SectionHead, TextLink } from '../components/ui';
-import { useLightbox } from '../components/Shot';
+import { agentCard } from '../content/agentCard';
+import { Container, Eyebrow, FaqList, LinkButton, Section, TextLink } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
-import { AgentCardLink } from '../components/cards';
-import { BrandGlow, BrandWaves } from '../components/brand/Wave';
+import { BrandWaves } from '../components/brand/Wave';
 import { SolutionIcon } from '../components/icons';
+import { agentIcons } from '../components/agentIcons';
 import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
-import { ProductShot, ShotProvenance } from '../components/product/ProductShot';
-import { ShotCarousel } from '../components/product/ShotCarousel';
-import { ChipNav, SideNav, type NavItem } from '../components/product/InPageNav';
-import { FeatureGroupCard, Heading, StatusLegend, Stepper, statusCounts } from '../components/product/blocks';
-import { ModuleCard } from '../components/product/ModuleCard';
-import { AnalyticsShowcase, ApprovalShowcase, DevicePair, DeviceShowcase, ModuleDevices, pairFor, useShowcaseCopy } from '../components/product/Showcase';
+import { ChipNav, type NavItem } from '../components/product/InPageNav';
+import { BandHead, CapabilityList, ConnectionsBand, NumberedList, ProcessFlow, bandTitle } from '../components/product/bands';
+import { IllustrationNote, ModuleScene } from '../components/moduleScenes';
+import { HeroScene } from '../components/home/HeroScene';
+
+/** The data cycle: numbered steps, each a link to its module. */
+function CycleList({ items }: { items: { k: SolutionKey; text: string }[] }) {
+  const { c, path } = useLocale();
+  return (
+    <ol className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+      {items.map((it, i) => (
+        <li key={it.k} className="bg-white">
+          <Link to={path(`solution:${it.k}`)} className="group flex h-full flex-col p-6 transition-colors hover:bg-canvas sm:p-7">
+            <span className="flex items-center justify-between">
+              <span className="text-[13px] font-semibold tabular-nums text-accent-700" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><SolutionIcon k={it.k} className="h-[18px] w-[18px]" /></span>
+            </span>
+            <span className="mt-5 flex items-center gap-1 text-[17px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{c.solutions[it.k].name}<ArrowUpRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" /></span>
+            <span className="mt-2 text-[14.5px] leading-relaxed text-ink-muted">{it.text}</span>
+          </Link>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** Module directory row: icon, name, one line, link. */
+function ModuleRow({ k }: { k: SolutionKey }) {
+  const { c, path } = useLocale();
+  const s = c.solutions[k];
+  return (
+    <Link to={path(`solution:${k}`)} className="group flex items-start gap-4 border-t border-line py-5">
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700 transition-colors group-hover:bg-brand-600 group-hover:text-white"><SolutionIcon k={k} className="h-5 w-5" /></span>
+      <span className="min-w-0 flex-1">
+        <span className="flex items-center gap-1.5 text-[17px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{s.name}<ArrowRight className="h-4 w-4 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" /></span>
+        <span className="mt-1 block text-[15px] leading-relaxed text-ink-muted">{s.short}</span>
+      </span>
+    </Link>
+  );
+}
+
+/** Navy AI band shared by the product and features pages. */
+function AiBand({ eyebrow, title, text }: { eyebrow: string; title: string; text: string }) {
+  const { c, path } = useLocale();
+  return (
+    <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby="h-ai-band">
+      <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
+      <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
+      <Container className="relative grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        <div>
+          <Eyebrow light>{eyebrow}</Eyebrow>
+          <h2 id="h-ai-band" className={`${bandTitle} text-white`}>{title}</h2>
+          <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-white/80">{text}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <LinkButton to={path('ai-agents')} variant="light" size="lg" arrow>{c.ui.nav.allAgents}</LinkButton>
+            <LinkButton to={path('solution:ai')} variant="white" size="lg">{c.solutions.ai.name}</LinkButton>
+          </div>
+        </div>
+        <ModuleScene k="ai" light />
+      </Container>
+    </section>
+  );
+}
 
 /** /san-pham – product overview. */
 export function Product({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const p = c.pages.product;
-  const hero = useLightbox(['appLauncher']);
   return (
     <>
-      <ProductHero trail={trailFor(page, locale)} kicker={<Kicker>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead}
-        aside={<><ProductShot id="appLauncher" priority onOpen={() => hero.openAt(0)} /><ShotProvenance className="mt-4" />{hero.node}</>}>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={path('demo')} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('features')} variant="outline" size="lg">{c.ui.nav.allFeatures}</LinkButton>
+      <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead}
+        aside={<div><HeroScene /><IllustrationNote light className="relative mt-10 justify-center" /></div>}>
+        <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <LinkButton to={path('demo')} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={path('features')} variant="white" size="lg">{c.ui.nav.allFeatures}</LinkButton>
         </div>
       </ProductHero>
 
-      <Section labelledBy="h-pillars">
-        <SectionHead title={p.pillarsTitle} lead={p.pillarsLead} id="h-pillars" accent={2} />
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
-          {moduleGroups.map(g => (
-            <div key={g.id} className={`relative overflow-hidden rounded-2xl border p-5 shadow-card transition duration-200 hover:-translate-y-0.5 hover:shadow-float motion-reduce:transform-none ${g.id === 'data' ? 'border-navy bg-navy text-white' : 'border-slate-200 bg-white hover:border-brand-300'}`}>
-              <span className="absolute inset-x-0 top-0 h-1 bg-brand-gradient-vivid" aria-hidden="true" />
-              {g.id === 'data' && <BrandGlow className="opacity-40" />}
-              <h3 className="relative font-display text-[16px] font-bold">{c.ui.groups[g.id].title}</h3>
-              <p className={`relative mt-1 text-[13px] ${g.id === 'data' ? 'text-white/75' : 'text-ink-muted'}`}>{c.ui.groups[g.id].desc}</p>
-              <ul className="relative mt-4 space-y-0.5">
-                {g.keys.map(k => <li key={k}><Link to={path(`solution:${k}`)} className={`-mx-2 flex min-h-[40px] items-center gap-2.5 rounded-lg px-2 text-[14px] font-medium transition-colors ${g.id === 'data' ? 'text-white/90 hover:bg-white/10' : 'text-ink hover:bg-brand-50 hover:text-brand-700'}`}>
-                  <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md ${g.id === 'data' ? 'bg-white/10 text-accent-300' : 'bg-brand-gradient-vivid text-white'}`}><SolutionIcon k={k} className="h-3.5 w-3.5" /></span>{c.solutions[k].name}</Link></li>)}
+      <Section labelledBy="h-cycle" size="lg">
+        <BandHead id="h-cycle" eyebrow={p.cycleEyebrow} title={p.cycleTitle} lead={p.cycleLead} />
+        <CycleList items={p.cycle} />
+      </Section>
+
+      <Section tone="tint" labelledBy="h-roles" size="lg">
+        <BandHead id="h-roles" eyebrow={p.rolesEyebrow} title={p.rolesTitle} />
+        <ul className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
+          {p.roles.map(r => (
+            <li key={r.title} className="flex flex-col overflow-hidden rounded-3xl border border-brand-100 bg-white">
+              <div className="flex h-[300px] items-center justify-center overflow-hidden border-b border-line bg-canvas px-5"><ModuleScene k={r.k} caption={false} single className="w-full" /></div>
+              <div className="flex flex-1 flex-col p-7">
+                <h3 className="text-[21px] font-semibold tracking-[-0.02em] text-ink">{r.title}</h3>
+                <p className="mt-3 flex-1 text-[15.5px] leading-relaxed text-ink-muted">{r.text}</p>
+                <p className="mt-5"><TextLink to={path(`solution:${r.k}`)}>{c.solutions[r.k].name}</TextLink></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <IllustrationNote className="mt-8 justify-center" />
+      </Section>
+
+      <Section labelledBy="h-pillars" size="lg">
+        <BandHead id="h-pillars" eyebrow={c.ui.nav.allFeatures} title={p.pillarsTitle} lead={p.pillarsLead} aside={<div className="mt-6"><LinkButton to={path('features')} variant="outline" arrow>{c.ui.nav.allFeatures}</LinkButton></div>} />
+        <div className="mt-12 divide-y divide-line border-y border-line lg:mt-16">
+          {moduleGroups.map((g, i) => (
+            <div key={g.id} className="grid gap-4 py-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-12">
+              <div>
+                <p className="text-[13px] font-semibold tabular-nums text-accent-700" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
+                <h3 className="mt-2 text-[22px] font-semibold tracking-[-0.02em] text-ink">{c.ui.groups[g.id].title}</h3>
+                <p className="mt-2 max-w-sm text-[15px] leading-relaxed text-ink-muted">{c.ui.groups[g.id].desc}</p>
+              </div>
+              <ul className="grid content-start gap-2 sm:grid-cols-2 xl:grid-cols-3">
+                {g.keys.map(k => <li key={k}><Link to={path(`solution:${k}`)} className="group flex min-h-[48px] items-center gap-3 rounded-xl px-3 py-2 text-[15px] font-medium text-ink transition-colors hover:bg-tint hover:text-brand-700">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-700"><SolutionIcon k={k} className="h-4 w-4" /></span>{c.solutions[k].name}</Link></li>)}
               </ul>
             </div>
           ))}
         </div>
       </Section>
 
-      <Section tone="soft" labelledBy="h-foundation">
-        <SectionHead title={p.foundationTitle} id="h-foundation" accent={2} />
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {p.foundation.map(f => <li key={f.title}><IconTile icon={<Check className="h-5 w-5" aria-hidden="true" />} title={f.title} text={f.text} /></li>)}
-        </ul>
-      </Section>
+      <FoundationBand title={p.foundationTitle} items={p.foundation} />
+      <AiBandLight eyebrow={p.aiEyebrow} title={p.aiTitle} text={p.aiText} />
 
-      <Section labelledBy="h-tour">
-        <SectionHead title={p.tourTitle} lead={p.tourLead} id="h-tour" accent={2} />
-        <ShotCarousel ids={p.tour} />
-      </Section>
-
-      <ApprovalShowcase tone="canvas" />
-      <AnalyticsShowcase dark />
-      <DeviceShowcase tone="white" />
-
-      <Section tone="canvas" labelledBy="h-deploy">
-        <SectionHead title={p.deployTitle} id="h-deploy" accent={2} />
+      <Section tone="tint" labelledBy="h-deploy" size="lg">
+        <BandHead id="h-deploy" eyebrow={c.ui.nav.architecture} title={p.deployTitle} />
         <DeployPair />
-        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+        <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
           <TextLink to={path('pricing')}>{c.ui.nav.pricing}</TextLink>
           <TextLink to={path('security')}>{c.ui.nav.security}</TextLink>
           <TextLink to={path('architecture')}>{c.ui.nav.architecture}</TextLink>
@@ -83,93 +148,112 @@ export function Product({ page }: { page: PageDef }) {
   );
 }
 
+/** Navy numbered foundation band (Home "Why" pattern). */
+function FoundationBand({ title, items }: { title: string; items: { title: string; text: string }[] }) {
+  const t = useCopy();
+  return (
+    <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby="h-foundation">
+      <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
+      <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
+      <Container className="relative">
+        <div className="max-w-3xl"><Eyebrow light>{t.overview}</Eyebrow><h2 id="h-foundation" className={`${bandTitle} text-white`}>{title}</h2></div>
+        <ul className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+          {items.map((it, i) => (
+            <li key={it.title} className="bg-navy/95 p-7 sm:p-8">
+              <span className="text-[13px] font-semibold tabular-nums text-accent-300" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <h3 className="mt-4 text-[19px] font-semibold leading-snug tracking-[-0.02em] text-white">{it.title}</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-white/75">{it.text}</p>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </section>
+  );
+}
+
+/** Light AI band (product page; the navy band is used on the features page). */
+function AiBandLight({ eyebrow, title, text }: { eyebrow: string; title: string; text: string }) {
+  const { c, path } = useLocale();
+  return (
+    <Section labelledBy="h-ai" size="lg">
+      <div className="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        <div>
+          <Eyebrow>{eyebrow}</Eyebrow>
+          <h2 id="h-ai" className={`${bandTitle} text-ink`}>{title}</h2>
+          <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-ink-muted">{text}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <LinkButton to={path('ai-agents')} arrow>{c.ui.nav.allAgents}</LinkButton>
+            <LinkButton to={path('solution:ai')} variant="outline">{c.solutions.ai.name}</LinkButton>
+          </div>
+        </div>
+        <ModuleScene k="ai" />
+      </div>
+    </Section>
+  );
+}
+
 function DeployPair() {
   const { c } = useLocale();
   return (
-    <div className="grid gap-5 md:grid-cols-2">
+    <div className="mt-12 grid gap-5 md:grid-cols-2">
       {c.pages.product.deploy.map((d, i) => (
-        <div key={d.title} className={`relative isolate overflow-hidden rounded-3xl p-7 sm:p-9 ${i === 0 ? 'border border-brand-200 bg-white shadow-float' : 'bg-navy text-white shadow-shot'}`}>
-          {i === 0
-            ? <div className="pointer-events-none absolute -right-16 -top-16 -z-10 h-56 w-56 rounded-full bg-brand-gradient-vivid opacity-[0.12] blur-2xl" aria-hidden="true" />
-            : <><BrandGlow className="-z-10 opacity-50" /><BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 -z-10 h-20" /></>}
-          <span className="absolute inset-x-0 top-0 h-1 bg-brand-gradient-vivid" aria-hidden="true" />
-          <span className={`flex h-14 w-14 items-center justify-center rounded-2xl ${i === 0 ? 'bg-brand-gradient-vivid text-white shadow-glow' : 'bg-white/10 text-accent-300 ring-1 ring-white/20'}`}>
-            {i === 0 ? <Cloud className="h-7 w-7" aria-hidden="true" /> : <Server className="h-7 w-7" aria-hidden="true" />}
+        <div key={d.title} className="rounded-3xl border border-brand-100 bg-white p-7 sm:p-9">
+          <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${i === 0 ? 'bg-brand-100 text-brand-700' : 'bg-mint text-accent-700'}`}>
+            {i === 0 ? <Cloud className="h-6 w-6" aria-hidden="true" /> : <Server className="h-6 w-6" aria-hidden="true" />}
           </span>
-          <h3 className={`mt-5 font-display text-[24px] font-extrabold tracking-[-0.01em] sm:text-[28px] ${i === 0 ? 'text-gradient' : 'text-gradient-light'}`}>{d.title}</h3>
-          <p className={`mt-2 text-[15.5px] leading-relaxed ${i === 0 ? 'text-ink-muted' : 'text-white/80'}`}>{d.text}</p>
+          <h3 className="mt-5 text-[24px] font-bold tracking-[-0.02em] text-ink">{d.title}</h3>
+          <p className="mt-2 text-[15.5px] leading-relaxed text-ink-muted">{d.text}</p>
         </div>
       ))}
     </div>
   );
 }
 
-/** /tinh-nang – all modules grouped by pillar. */
+/** /tinh-nang – all modules grouped by area. */
 export function FeaturesHub({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const t = useCopy();
   const p = c.pages.features;
   const nav: NavItem[] = moduleGroups.map(g => ({ id: `g-${g.id}`, label: c.ui.groups[g.id].title }));
-  const stats = [
-    { v: solutionKeys.length, l: t.modulesCount },
-    { v: moduleGroups.length, l: locale === 'vi' ? 'trụ cột' : 'pillars' },
-    { v: agentKeys.length, l: t.allAgentsCount },
-  ];
   return (
     <>
       <ProductHero trail={trailFor(page, locale)} kicker={<Kicker>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead} wideAside={false}
         aside={
-          <ol className="hidden rounded-2xl border border-brand-100 bg-white/95 p-2 shadow-shot backdrop-blur lg:block">
+          <ol className="hidden rounded-3xl border border-brand-100 bg-white p-2 lg:block">
             {moduleGroups.map((g, i) => (
-              <li key={g.id}><a href={`#g-${g.id}`} className="group flex min-h-[56px] items-center gap-4 rounded-xl px-4 py-2.5 transition-colors hover:bg-brand-50">
-                <span className="font-display text-[13px] font-bold text-accent-700">{String(i + 1).padStart(2, '0')}</span>
-                <span className="min-w-0 flex-1"><span className="block font-display text-[15.5px] font-bold text-ink group-hover:text-brand-700">{c.ui.groups[g.id].title}</span><span className="block truncate text-[13px] text-ink-muted">{c.ui.groups[g.id].desc}</span></span>
-                <span className="flex -space-x-1.5" aria-hidden="true">{g.keys.slice(0, 3).map(k => <span key={k} className="flex h-7 w-7 items-center justify-center rounded-full bg-brand-gradient-vivid text-white ring-2 ring-white"><SolutionIcon k={k} className="h-3.5 w-3.5" /></span>)}</span>
-                <span className="w-6 text-right font-display text-[14px] font-bold text-brand-700">{g.keys.length}</span>
+              <li key={g.id}><a href={`#g-${g.id}`} className="group flex min-h-[60px] items-center gap-4 rounded-2xl px-4 py-2.5 transition-colors hover:bg-tint">
+                <span className="text-[13px] font-semibold tabular-nums text-accent-700">{String(i + 1).padStart(2, '0')}</span>
+                <span className="min-w-0 flex-1"><span className="block text-[16px] font-semibold text-ink group-hover:text-brand-700">{c.ui.groups[g.id].title}</span><span className="block truncate text-[13.5px] text-ink-muted">{c.ui.groups[g.id].desc}</span></span>
+                <ArrowRight className="h-4 w-4 text-ink-soft group-hover:text-brand-700" aria-hidden="true" />
               </a></li>
             ))}
           </ol>
-        }
-        below={
-          <dl className="relative mt-10 grid max-w-2xl grid-cols-3 divide-x divide-brand-100 overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-card">
-            {stats.map(s => <div key={s.l} className="px-4 py-4 sm:px-6"><dt className="sr-only">{s.l}</dt><dd><span className="block font-display text-[30px] font-extrabold leading-none sm:text-[38px]"><span className="text-gradient">{s.v}</span></span><span className="mt-1.5 block text-[13px] font-medium text-ink-muted">{s.l}</span></dd></div>)}
-          </dl>
         }>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+        <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={path('demo')} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('quote')} variant="outline" size="lg" event="click_quote">{t.quote}</LinkButton>
         </div>
       </ProductHero>
       <ChipNav items={nav} always />
       {moduleGroups.map((g, i) => (
-        <section key={g.id} id={`g-${g.id}`} aria-labelledby={`h-g-${g.id}`} className={`scroll-mt-[124px] py-16 sm:py-20 ${i % 2 ? 'bg-brand-gradient-soft' : 'bg-white'}`}>
+        <section key={g.id} id={`g-${g.id}`} aria-labelledby={`h-g-${g.id}`} className={`scroll-mt-[124px] py-20 sm:py-24 ${i % 2 ? 'bg-tint' : 'bg-white'}`}>
           <Container>
-            <div className="grid gap-8 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-14">
+            <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
               <div className="lg:sticky lg:top-[148px] lg:self-start">
-                <p className="flex items-center gap-2.5 font-display text-[13px] font-bold tracking-[0.08em] text-accent-700"><span className="h-[3px] w-7 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{String(i + 1).padStart(2, '0')} <span className="font-medium text-ink-soft">/ {String(moduleGroups.length).padStart(2, '0')}</span></p>
-                <h2 id={`h-g-${g.id}`} className="mt-2 font-display text-[26px] font-bold leading-tight tracking-[-0.02em] text-ink sm:text-[32px]">{c.ui.groups[g.id].title}</h2>
-                <p className="mt-3 max-w-[40ch] text-[15.5px] leading-relaxed text-ink-muted">{c.ui.groups[g.id].desc}</p>
-                <p className="mt-4 inline-flex items-center rounded-full bg-brand-50 px-3 py-1 font-display text-[13px] font-semibold text-brand-700 ring-1 ring-brand-100">{g.keys.length} {t.modulesCount}</p>
+                <Eyebrow>{String(i + 1).padStart(2, '0')} / {String(moduleGroups.length).padStart(2, '0')}</Eyebrow>
+                <h2 id={`h-g-${g.id}`} className={`${bandTitle} text-ink`}>{c.ui.groups[g.id].title}</h2>
+                <p className="mt-5 max-w-md text-[16.5px] leading-relaxed text-ink-muted">{c.ui.groups[g.id].desc}</p>
               </div>
-              <ul className="grid gap-4 sm:grid-cols-2">{g.keys.map((k, j) => <li key={k} className={g.keys.length % 2 && j === g.keys.length - 1 ? 'sm:col-span-2' : ''}><ModuleCard k={k} /></li>)}</ul>
+              <ul className="border-b border-line">{g.keys.map(k => <li key={k}><ModuleRow k={k} /></li>)}</ul>
             </div>
           </Container>
         </section>
       ))}
-      <ApprovalShowcase tone="white" />
-      <AnalyticsShowcase dark />
-      <DeviceShowcase tone="canvas" />
-      <section className="relative isolate overflow-hidden bg-navy py-16 text-white sm:py-20" aria-labelledby="h-ai-band">
-        <BrandGlow className="-z-10 opacity-40" />
-        <div className="pointer-events-none absolute inset-0 -z-10 bg-grid-dark [mask-image:radial-gradient(ellipse_at_left,black,transparent_70%)]" aria-hidden="true" />
-        <Container className="relative flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-          <div className="flex gap-5">
-            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-brand-gradient-vivid shadow-glow"><Bot className="h-7 w-7 text-white" aria-hidden="true" /></span>
-            <div><h2 id="h-ai-band" className="font-display text-[22px] font-bold sm:text-[26px]">{p.aiTitle}</h2><p className="mt-2 max-w-[65ch] text-[15.5px] leading-relaxed text-white/90">{p.aiText}</p></div>
-          </div>
-          <LinkButton to={path('ai-agents')} variant="light" size="lg" arrow className="shrink-0">{c.ui.nav.allAgents}</LinkButton>
-        </Container>
-      </section>
+      <Section labelledBy="h-cycle" size="lg">
+        <BandHead id="h-cycle" eyebrow={c.pages.product.cycleEyebrow} title={c.pages.product.cycleTitle} lead={c.pages.product.cycleLead} />
+        <CycleList items={c.pages.product.cycle} />
+      </Section>
+      <AiBand eyebrow={c.pages.product.aiEyebrow} title={p.aiTitle} text={p.aiText} />
       <CtaBand />
     </>
   );
@@ -183,7 +267,7 @@ export function Solution({ page }: { page: PageDef }) {
   const t = useCopy();
   const s = c.solutions[page.param as SolutionKey];
   const mod = s.key.toUpperCase().replace(/-/g, '_');
-  const agents = s.key === 'ai' ? s.agents ?? [] : s.agents ?? [];
+  const agents = s.agents ?? [];
   return (
     <>
       <ProductHero trail={trailFor(page, locale)}
@@ -229,9 +313,9 @@ export function Solution({ page }: { page: PageDef }) {
       {agents.length ? (
         <Section labelledBy="h-agents" size="lg">
           <BandHead id="h-agents" eyebrow={t.agentEyebrow} title={t.agentTitle} lead={t.agentLead} aside={<p className="mt-5"><TextLink to={path('ai-agents')}>{c.ui.nav.allAgents}</TextLink></p>} />
-          <ul className={`mt-12 grid gap-x-10 ${agents.length > 2 ? 'md:grid-cols-2' : 'md:grid-cols-2'}`}>
-            {agents.map(code => <li key={code}><AgentRow code={code} /></li>)}
-          </ul>
+          {s.key === 'ai'
+            ? <ul className="mt-12 grid gap-x-10 border-b border-line md:grid-cols-2">{agents.map(code => <li key={code}><AgentRow code={code} /></li>)}</ul>
+            : <div className="mt-12 grid gap-5 lg:mt-16">{agents.map(code => <AgentBrief key={code} code={code} />)}</div>}
         </Section>
       ) : null}
 
@@ -246,6 +330,34 @@ export function Solution({ page }: { page: PageDef }) {
       ) : null}
       <CtaBand title={t.ctaTitle(s.name)} text={t.ctaText} />
     </>
+  );
+}
+
+/** One agent with its input, proposal and the person who approves (module pages). */
+export function AgentBrief({ code }: { code: AgentCode }) {
+  const { c, path } = useLocale();
+  const t = useCopy();
+  const a = agentCard(c, code);
+  const d = c.agents.details?.[code];
+  const I = agentIcons[a.icon];
+  const cols: [string, string[]][] = d ? [[t.agentIn, d.reads.slice(0, 3)], [t.agentOut, d.proposes.slice(0, 2)], [t.agentWho, [d.who]]] : [];
+  return (
+    <article className="grid gap-6 rounded-3xl border border-line bg-white p-6 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:gap-10">
+      <div>
+        <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
+        <h3 className="mt-4 text-[20px] font-semibold tracking-[-0.02em] text-ink">{a.name}</h3>
+        <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{a.short}</p>
+        <p className="mt-4"><TextLink to={path(`agent:${code}`)}>{c.ui.cta.details}</TextLink></p>
+      </div>
+      {cols.length > 0 && <dl className="grid gap-px overflow-hidden rounded-2xl bg-line sm:grid-cols-3">
+        {cols.map(([h, xs], i) => (
+          <div key={h} className={`p-5 ${i === 2 ? 'bg-mint' : 'bg-canvas'}`}>
+            <dt className="text-eyebrow font-semibold uppercase text-accent-700">{h}</dt>
+            <dd className="mt-3"><ul className="space-y-2">{xs.map(x => <li key={x} className="text-[14.5px] leading-snug text-ink">{x}</li>)}</ul></dd>
+          </div>
+        ))}
+      </dl>}
+    </article>
   );
 }
 

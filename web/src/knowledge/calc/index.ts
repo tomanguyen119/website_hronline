@@ -19,7 +19,7 @@ export function insurance(insurable: number, region: R.Region = 'I', opts: { acc
   const e = { bhxh: round(baseBhxh * R.employeeRates.bhxh), bhyt: round(baseBhxh * R.employeeRates.bhyt), bhtn: round(baseBhtn * R.employeeRates.bhtn) };
   const acc = opts.accidentRate ?? R.employerRates.accident;
   const pension = round(baseBhxh * R.employerRates.pension), sickness = round(baseBhxh * R.employerRates.sickness), accident = round(baseBhxh * acc);
-  const er = { pension, sickness, accident, bhxh: pension + sickness + accident, bhyt: round(baseBhxh * R.employerRates.bhyt), bhtn: round(baseBhtn * R.employerRates.bhtn), union: opts.unionFund === false ? 0 : round(base * R.UNION_FUND) };
+  const er = { pension, sickness, accident, bhxh: pension + sickness + accident, bhyt: round(baseBhxh * R.employerRates.bhyt), bhtn: round(baseBhtn * R.employerRates.bhtn), union: opts.unionFund === false ? 0 : round(baseBhxh * R.UNION_FUND) };
   return { base, baseBhxh, baseBhtn, employee: { ...e, total: e.bhxh + e.bhyt + e.bhtn }, employer: { ...er, total: er.bhxh + er.bhyt + er.bhtn + er.union } };
 }
 

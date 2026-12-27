@@ -1,18 +1,59 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Building2, CalendarDays, Check, Info, Layers, Megaphone, Tag } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Building2, CalendarDays, Check, Info, Layers, Megaphone, Tag } from 'lucide-react';
 import { industryKeys, storyKeys, type IndustryKey, type PageDef, type StoryKey } from '../i18n/routes';
 import { formatDate, useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { Container } from '../components/ui';
+import { Container, Eyebrow, Section } from '../components/ui';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CtaBand } from '../components/CtaBand';
 import { SolutionIcon } from '../components/icons';
-import { FramedShot } from '../components/content/Media';
-import { NewsItem, StoryTile } from '../components/content/EditorialCards';
+
 import { editorial } from '../components/content/strings';
-import { BrandGlow, BrandWaves } from '../components/brand/Wave';
-import { AccentTail } from '../components/brand/Highlight';
+import { BrandWaves } from '../components/brand/Wave';
+import { bandTitle } from '../components/product/bands';
+
+
+/** Story card: real customer logo header, no product screenshot. */
+function StoryTile({ k }: { k: StoryKey }) {
+  const { c, path } = useLocale();
+  const t = editorial(useLocale().locale);
+  const s = c.stories[k];
+  return (
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-white transition-colors hover:border-brand-300">
+      <div className="flex h-32 items-center justify-center border-b border-line bg-tint px-6">
+        {s.logo
+          ? <img src={`/images/customers/${s.logo}`} width={160} height={64} alt="" loading="lazy" className="max-h-16 w-auto max-w-[55%] object-contain" />
+          : <span className="text-[20px] font-semibold tracking-[-0.02em] text-ink">{s.customer}</span>}
+      </div>
+      <div className="flex flex-1 flex-col p-6">
+        <p className="text-eyebrow font-semibold uppercase text-accent-700">{s.industry}</p>
+        <p className="mt-1 text-[14px] font-medium text-ink-muted">{s.customer}</p>
+        <h3 className="mt-3 text-[18px] font-semibold leading-[1.35] tracking-[-0.015em] text-ink">
+          <Link to={path(`story:${k}`)} className="outline-none after:absolute after:inset-0 after:rounded-3xl focus-visible:after:ring-2 focus-visible:after:ring-brand group-hover:text-brand-700">{s.title}</Link>
+        </h3>
+        <p className="mt-2.5 line-clamp-3 flex-1 text-[15px] leading-relaxed text-ink-muted">{s.summary}</p>
+        <span className="mt-5 inline-flex items-center gap-1.5 text-[14px] font-semibold text-brand-700">{t.readStory}<ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+      </div>
+    </article>
+  );
+}
+
+function NewsItem({ k }: { k: StoryKey }) {
+  const { c, locale, path } = useLocale();
+  const t = editorial(locale);
+  const s = c.stories[k];
+  return (
+    <article className="group relative flex h-full flex-col border-b border-line py-6">
+      <p className="flex items-center gap-2 text-[13.5px] text-ink-muted"><Megaphone className="h-3.5 w-3.5 text-accent-700" aria-hidden="true" /><time dateTime={s.date}>{formatDate(s.date, locale)}</time><span aria-hidden="true">·</span>{s.industry}</p>
+      <h3 className="mt-2 text-[18px] font-semibold leading-snug tracking-[-0.015em] text-ink">
+        <Link to={path(`story:${k}`)} className="outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-brand group-hover:text-brand-700">{s.title}</Link>
+      </h3>
+      <p className="mt-2 line-clamp-2 text-[15px] leading-relaxed text-ink-muted">{s.summary}</p>
+      <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-semibold text-brand-700">{t.readNews}<ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" /></span>
+    </article>
+  );
+}
 
 const hideScrollbar = '[scrollbar-width:none] [&::-webkit-scrollbar]:hidden';
 
@@ -29,50 +70,49 @@ export function Customers({ page }: { page: PageDef }) {
   const visible = (k: StoryKey) => !filter || c.stories[k].industryKey === filter;
   const n = cases.filter(visible).length;
   const chip = (on: boolean) => `inline-flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[14px] font-semibold ring-1 transition ${on
-    ? 'bg-brand-gradient text-white ring-transparent shadow-glow' : 'bg-white text-ink ring-brand-100 hover:text-brand-700 hover:ring-brand-300'}`;
+    ? 'bg-brand-700 text-white ring-brand-700' : 'bg-white text-ink ring-line hover:text-brand-700 hover:ring-brand-300'}`;
   const countOf = (i: IndustryKey | null) => cases.filter(k => !i || c.stories[k].industryKey === i).length;
 
   return (
     <>
-      <header className="relative overflow-hidden bg-brand-gradient-soft pb-20 pt-8 sm:pb-28 sm:pt-10">
-        <BrandGlow />
+      <header className="relative overflow-hidden bg-tint pb-24 pt-8 sm:pb-32 sm:pt-10">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-white to-transparent" aria-hidden="true" />
         <BrandWaves className="absolute inset-x-0 bottom-0 h-16 sm:h-24" />
         <Container className="relative">
           <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-          <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-14">
+          <div className="mt-6 grid items-center gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
             <div>
-              <p className="mb-3 inline-flex items-center gap-2 font-display text-[12.5px] font-bold uppercase tracking-[0.16em] text-accent-700"><span className="h-1 w-6 rounded-full bg-brand-gradient-vivid" aria-hidden="true" />{p.eyebrow}</p>
-              <h1 className="font-display text-[32px] font-extrabold leading-[1.12] tracking-tight text-ink sm:text-[48px]"><AccentTail text={p.title} words={2} /></h1>
-              <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink-muted sm:text-lg">{p.lead}</p>
-              <div className="mt-8 flex flex-wrap gap-3 text-[14px]">
-                <a href="#h-cases" className="inline-flex h-11 flex-1 items-center justify-center gap-2 whitespace-nowrap btn-gradient rounded-xl px-5 font-display font-semibold text-white shadow-glow sm:flex-none">{p.casesTitle}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
-                {news.length > 0 && <a href="#h-news" className="inline-flex h-11 flex-1 items-center justify-center whitespace-nowrap rounded-xl border border-brand-300 bg-white px-5 font-display font-semibold text-brand-700 hover:bg-brand-50 sm:flex-none">{p.newsTitle}</a>}
+              <Eyebrow>{p.eyebrow}</Eyebrow>
+              <h1 className="text-[clamp(2rem,1.4rem+2.2vw,3rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">{p.title}</h1>
+              <p className="mt-6 max-w-xl text-[18px] leading-relaxed text-ink-muted">{p.lead}</p>
+              <div className="mt-9 flex flex-wrap gap-3 text-[15px]">
+                <a href="#h-cases" className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-brand-600 px-6 font-semibold text-white hover:bg-brand-700">{p.casesTitle}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
+                {news.length > 0 && <a href="#h-news" className="inline-flex h-12 items-center justify-center whitespace-nowrap rounded-xl border border-line bg-white px-6 font-semibold text-ink hover:border-brand-300 hover:text-brand-700">{p.newsTitle}</a>}
               </div>
             </div>
-            <section aria-labelledby="h-logos" className="relative overflow-hidden rounded-3xl bg-white p-6 shadow-float ring-1 ring-brand-100 sm:p-8">
-              <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-brand-gradient-vivid" />
-              <h2 id="h-logos" className="font-display text-[12px] font-bold uppercase tracking-[0.14em] text-brand-700">{p.logosTitle}</h2>
-              <ul className="mt-5 grid grid-cols-3 gap-3">
+            <section aria-labelledby="h-logos" className="rounded-3xl border border-line bg-white p-6 sm:p-8">
+              <h2 id="h-logos" className="text-eyebrow font-semibold uppercase text-accent-700">{p.logosTitle}</h2>
+              <ul className="mt-5 grid grid-cols-3 gap-px overflow-hidden rounded-2xl bg-line ring-1 ring-line">
                 {p.logos.map(l => (
-                  <li key={l.file} className="flex aspect-[4/3] flex-col items-center justify-center gap-1.5 rounded-xl bg-white p-2 ring-1 ring-brand-100 transition hover:shadow-card hover:ring-brand-300">
+                  <li key={l.file} className="flex aspect-[4/3] flex-col items-center justify-center gap-1.5 bg-white p-2">
                     <img src={`/images/customers/${l.file}`} width={240} height={240} alt={l.name} loading="lazy" decoding="async" className="h-12 w-12 object-contain sm:h-14 sm:w-14" />
-                    <span className="line-clamp-1 text-center text-[11.5px] font-medium text-ink-soft" aria-hidden="true">{l.name}</span>
+                    <span className="line-clamp-1 text-center text-[12px] font-medium text-ink-muted" aria-hidden="true">{l.name}</span>
                   </li>
                 ))}
               </ul>
-              <ul className="mt-5 flex flex-wrap gap-x-2 gap-y-2 border-t border-brand-100 pt-5">
-                {p.names.map(nm => <li key={nm} className="rounded-full bg-brand-50 px-3 py-1 text-[13px] font-semibold text-brand-800 ring-1 ring-brand-100">{nm}</li>)}
+              <ul className="mt-6 flex flex-wrap gap-2">
+                {p.names.map(nm => <li key={nm} className="rounded-full border border-line px-3 py-1 text-[13px] font-medium text-ink">{nm}</li>)}
               </ul>
             </section>
           </div>
         </Container>
       </header>
 
-      <section className="bg-white py-14 sm:py-20" aria-labelledby="h-cases">
+      <section className="bg-white py-20 sm:py-28" aria-labelledby="h-cases">
         <Container>
           <div className="mb-8 flex flex-col gap-6">
             <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
-              <h2 id="h-cases" className="scroll-mt-28 font-display text-[26px] font-bold tracking-tight text-ink sm:text-[34px]"><AccentTail text={p.casesTitle} words={2} /></h2>
+              <div><Eyebrow>{p.eyebrow}</Eyebrow><h2 id="h-cases" className={`scroll-mt-28 ${bandTitle} text-ink`}>{p.casesTitle}</h2></div>
               <p className="text-[14px] font-medium text-ink-muted" aria-live="polite">{t.storiesCount.replace('{n}', String(n))}</p>
             </div>
             <div className="relative">
@@ -88,17 +128,18 @@ export function Customers({ page }: { page: PageDef }) {
             </div>
           </div>
           {/* All stories stay in the HTML (crawlable); the filter only hides cards. */}
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+          <ul className="mt-2 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {cases.map(k => <li key={k} hidden={!visible(k)}><StoryTile k={k} /></li>)}
           </ul>
         </Container>
       </section>
 
       {news.length > 0 && (
-        <section className="bg-canvas py-14 sm:py-20" aria-labelledby="h-news">
+        <section className="bg-tint py-20 sm:py-28" aria-labelledby="h-news">
           <Container>
-            <h2 id="h-news" className="mb-8 scroll-mt-28 font-display text-[26px] font-bold tracking-tight text-ink sm:text-[34px]"><AccentTail text={p.newsTitle} words={2} /></h2>
-            <ul className="grid gap-4 lg:grid-cols-2 lg:gap-5">{news.map(k => <li key={k}><NewsItem k={k} /></li>)}</ul>
+            <Eyebrow>{locale === 'vi' ? 'Tin tức' : 'News'}</Eyebrow>
+            <h2 id="h-news" className={`scroll-mt-28 ${bandTitle} text-ink`}>{p.newsTitle}</h2>
+            <ul className="mt-10 grid gap-x-10 border-t border-line lg:grid-cols-2">{news.map(k => <li key={k}><NewsItem k={k} /></li>)}</ul>
           </Container>
         </section>
       )}

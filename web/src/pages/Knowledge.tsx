@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Languages, Scale, Search, Sparkles } from 'lucide-react';
 import search from 'virtual:knowledge-search';
 import type { PageDef } from '../i18n/routes';
-import { articleKeys } from '../i18n/routes';
+import { articleKeys, pageById } from '../i18n/routes';
 import { site } from '../config/site';
 import { Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
@@ -11,6 +11,7 @@ import { Disclaimer, ItemCard, KcHero, KcNav, SectionTitle, itemId, useKc } from
 import { registerKcHead } from '../knowledge/head';
 import type { CalendarItem, Term } from '../knowledge/types';
 import { fmt } from '../knowledge/strings';
+import { coverSrc } from '../components/content/Cover';
 import { kcPages } from '../knowledge/ui';
 import glossaryData from '../knowledge/glossary.json';
 import calendarData from '../knowledge/calendar.json';
@@ -32,6 +33,33 @@ registerKcHead(['kc-glossary'], (_page, locale) => ({
 
 /* ------------------------------------------------------------------ hub */
 
+/** In-depth guides (cẩm nang) featured on the hub: article keys only; URLs come from the article registry. */
+const guideKeys = ['payroll-vietnam-guide', 'social-insurance-guide', 'pit-employee-guide', 'labour-contract-guide', 'discipline-dismissal-guide', 'work-rules-guide',
+  'recruitment-process-guide', 'onboarding-offboarding-guide', 'shift-attendance-design-guide', 'performance-system-guide', 'salary-structure-3p-guide', 'hr-digital-roadmap-guide'];
+const moreGuideKeys = ['kpi-guide', 'okr-guide', 'maternity-benefits-guide', 'offer-letter-guide', 'payroll-software-guide', 'regional-minimum-wage-guide'];
+const guideText = {
+  vi: { title: 'Cẩm nang chuyên sâu', lead: 'Mỗi cẩm nang đi từ vấn đề thực tế của bộ phận nhân sự đến quy trình, căn cứ pháp lý và biểu mẫu đi kèm. Đọc theo thứ tự hoặc chọn đúng chủ đề bạn đang xử lý.', chip: 'Cẩm nang', minutes: (n: number) => `${n} phút đọc`, more: 'Cẩm nang khác' },
+  en: { title: 'In-depth guides', lead: 'Each guide starts from a real problem HR teams face and works through the process, the legal basis and the templates that go with it. Read them in order or pick the topic you are handling now.', chip: 'Guide', minutes: (n: number) => `${n} min read`, more: 'More guides' },
+};
+
+function GuideCard({ k, small = false }: { k: string; small?: boolean }) {
+  const { locale, path, c } = useKc();
+  const a = c.articles[k];
+  const g = guideText[locale];
+  return (
+    <Link to={path(`article:${k}`)} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift motion-reduce:hover:translate-y-0">
+      <img src={coverSrc(k, true)} width={800} height={450} alt="" loading="lazy" decoding="async" className="aspect-[16/9] w-full border-b border-line object-cover" />
+      <span className={`flex flex-1 flex-col ${small ? 'p-4' : 'p-5'}`}>
+        <span className="flex flex-wrap items-center gap-2 text-[12.5px] text-ink-muted">
+          <span className="inline-flex items-center rounded-full bg-accent-50 px-2 py-0.5 text-[12px] font-semibold text-accent-800 ring-1 ring-accent-200">{g.chip}</span>
+          <span>{g.minutes(a.readingMinutes)}</span>
+        </span>
+        <span className={`mt-2.5 font-semibold leading-snug text-ink group-hover:text-brand-700 ${small ? 'text-[15px]' : 'text-[16.5px]'}`}>{a.title}</span>
+      </span>
+    </Link>
+  );
+}
+
 export function KnowledgeHub({ page }: { page: PageDef }) {
   const { locale, path, c, t } = useKc();
   const h = t.hub;
@@ -50,6 +78,9 @@ export function KnowledgeHub({ page }: { page: PageDef }) {
   ];
   const popular = search[locale].filter(s => s.popular);
   const latest = articleKeys.filter(k => c.articles[k]).sort((a, b) => c.articles[b].published.localeCompare(c.articles[a].published)).slice(0, 6);
+  const isLive = (k: string) => !!c.articles[k] && !!pageById(`article:${k}`);
+  const guides = guideKeys.filter(isLive);
+  const moreGuides = moreGuideKeys.filter(isLive);
   const painLink = (x: string) => path(x.includes(':') ? `kc-${x}` : x);
   return (
     <>
@@ -104,6 +135,23 @@ export function KnowledgeHub({ page }: { page: PageDef }) {
           })}
         </ul>
       </Section>
+
+      {guides.length > 0 && (
+        <Section size="sm" tone="canvas" labelledBy="guides">
+          <div className="max-w-3xl"><SectionTitle id="guides" sub={guideText[locale].lead}>{guideText[locale].title}</SectionTitle></div>
+          <ul className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {guides.map(k => <li key={k}><GuideCard k={k} /></li>)}
+          </ul>
+          {moreGuides.length > 0 && (
+            <>
+              <h3 className="mb-4 mt-12 text-[18px] font-semibold text-ink">{guideText[locale].more}</h3>
+              <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+                {moreGuides.map(k => <li key={k}><GuideCard k={k} small /></li>)}
+              </ul>
+            </>
+          )}
+        </Section>
+      )}
 
       <Section size="sm" tone="tint" labelledBy="pains">
         <SectionTitle id="pains">{h.pains.title}</SectionTitle>

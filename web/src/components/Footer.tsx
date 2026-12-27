@@ -6,7 +6,7 @@ import { useLocale } from '../i18n/context';
 import { site, telHref } from '../config/site';
 import { track } from '../lib/analytics';
 import { Logo } from './Logo';
-import { knowledgeLinks } from './knowledgeLinks';
+import { navKnowledgeLinks } from './knowledgeLinks';
 import { Container } from './ui';
 import { BrandWaves } from './brand/Wave';
 
@@ -18,7 +18,7 @@ export function Footer() {
   const head = 'mb-4 text-eyebrow font-semibold uppercase text-white/55';
   const more = 'text-[14px] font-semibold text-accent-300 transition-colors hover:text-white';
   const features = moduleGroups.flatMap(g => g.keys).slice(0, 10);
-  const kLinks = knowledgeLinks(locale);
+  const kLinks = navKnowledgeLinks(locale);
   const fd = site.founder;
   const kTitle = locale === 'vi' ? 'Kiến thức' : 'Knowledge';
   const founderLine = locale === 'vi' ? 'Xây dựng từ thực tiễn nhân sự Việt Nam, hướng ra thế giới.' : 'Built from the reality of Vietnamese HR, for the world.';
@@ -54,7 +54,7 @@ export function Footer() {
           <div>
             <h2 className={head}>{kTitle}</h2>
             <ul className="space-y-2.5">
-              {kLinks.map(k => <li key={k.key}><Link className={link} to={path(k.id)}>{k.label}</Link></li>)}
+              {kLinks.map(k => <li key={k.key}><Link className={link} to={path(k.id) + k.hash}>{k.label}</Link></li>)}
               <li><Link className={link} to={path('resources')}>{c.ui.nav.freeResources}</Link></li>
             </ul>
           </div>

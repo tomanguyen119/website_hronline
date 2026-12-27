@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, CheckCircle2, GraduationCap, Handshake, Lock, Mail, MonitorPlay, Palette, Phone, PhoneCall, UserPlus, Users } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, GraduationCap, Handshake, Lock, Mail, MonitorPlay, Palette, Phone, PhoneCall, UserPlus, Users } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
@@ -43,7 +43,27 @@ export function Partners({ page }: { page: PageDef }) {
   const commissionRows = commission ? ([['referral', commission.referral], ['collaborator', commission.collaborator], ['reseller', commission.reseller], ['paymentTerms', commission.paymentTerms]] as const).filter(([, v]) => v) : [];
   return (
     <>
-      <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={t.title} lead={t.lead}>
+      <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={t.title} lead={t.lead}
+        aside={
+          <div className="rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8">
+            <p className="text-eyebrow font-semibold uppercase text-accent-700">{t.typesTitle}</p>
+            <ol className="mt-5 space-y-3">
+              {partnerTypes.map((k, i) => { const I = typeIcon[k]; return (
+                <li key={k}>
+                  <button type="button" onClick={() => choose(k)} className="group flex w-full items-start gap-4 rounded-2xl border border-line bg-canvas p-4 text-left transition-colors hover:border-brand-300 hover:bg-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-brand-700 ring-1 ring-brand-100" aria-hidden="true"><I className="h-5 w-5" /></span>
+                    <span className="min-w-0 flex-1">
+                      <span className="flex items-center gap-2 text-[15.5px] font-semibold text-ink group-hover:text-brand-700"><span className="text-[12px] font-bold tabular-nums text-accent-700" aria-hidden="true">0{i + 1}</span>{t.types[k].name}</span>
+                      <span className="mt-1 block text-[13.5px] leading-snug text-ink-muted">{t.types[k].commitment}</span>
+                    </span>
+                    <ArrowRight className="mt-2.5 h-4 w-4 shrink-0 text-brand-600 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  </button>
+                </li>
+              ); })}
+            </ol>
+            {site.contact.phone && <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 border-t border-line pt-4 text-[13.5px] leading-relaxed text-ink-muted"><PhoneCall className="h-4 w-4 shrink-0 text-accent-600" aria-hidden="true" />{t.form.contactLead}<a href={telHref(site.contact.phone)} onClick={() => track('click_phone', { placement: 'partner_hero' })} className="font-semibold text-brand-700 hover:underline">{site.contact.phone}</a></p>}
+          </div>
+        }>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="#partner-form" className="inline-flex h-11 items-center justify-center rounded-xl bg-brand-600 px-5 text-[15px] font-semibold text-white transition-colors hover:bg-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2" onClick={() => track('click_partner_apply', { placement: 'hero' })}>{t.heroCta}</a>
           <a href="#h-partner-steps" className="inline-flex h-11 items-center justify-center rounded-xl border border-brand-300 bg-white px-5 text-[15px] font-semibold text-brand-700 transition-colors hover:bg-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2">{t.heroSecondary}</a>
@@ -86,6 +106,12 @@ export function Partners({ page }: { page: PageDef }) {
               <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{s.text}</p>
             </li>
           ))}
+          {t.steps.length % 4 !== 0 && (
+            <li className="relative flex flex-col justify-between overflow-hidden rounded-2xl bg-navy p-5 text-white shadow-card sm:col-span-1">
+              <p className="text-[16px] font-semibold leading-snug">{t.form.title}</p>
+              <a href="#partner-form" onClick={() => track('click_partner_apply', { placement: 'steps' })} className="mt-4 inline-flex h-11 items-center justify-center gap-2 self-start rounded-xl bg-white px-4 text-[15px] font-semibold text-navy transition-colors hover:bg-accent-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-navy">{t.heroCta}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
+            </li>
+          )}
         </ol>
       </Section>
 
@@ -229,7 +255,7 @@ function PartnerForm({ type, onType }: { type: string; onType: (t: string) => vo
     <section className="bg-tint py-16 sm:py-24" aria-labelledby="h-partner-form">
       <Container>
         <div className="grid items-start gap-8 lg:grid-cols-[1fr_1.6fr] lg:gap-10">
-          <div className="rounded-2xl bg-navy p-7 text-white shadow-card sm:p-9">
+          <div className="rounded-2xl bg-navy p-7 text-white shadow-card sm:p-9 lg:sticky lg:top-24">
             <h2 id="h-partner-form" className="text-h2 font-bold text-white">{pf.title}</h2>
             <p className="mt-4 text-[16px] leading-relaxed text-white/85">{pf.lead}</p>
             <p className="mt-6 flex gap-2.5 rounded-xl bg-white/10 p-4 text-[14px] leading-relaxed text-white/85 ring-1 ring-white/20"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{f.privacyNote}</p>

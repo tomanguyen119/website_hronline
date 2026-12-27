@@ -24,7 +24,7 @@ export const agents: AgentsContent = {
           short: 'Biến phát hiện tồn đọng của các agent thành công việc có người phụ trách và hạn xử lý.',
           trigger: 'Hằng ngày theo lịch, hoặc chạy tay',
           does: ['Đề xuất tạo công việc cho phát hiện tồn quá 3 ngày', 'Nhắc việc HR quá hạn', 'Báo việc có nguồn gốc đã được xử lý xong'],
-          never: 'Không tự tạo công việc: đề xuất tạo việc luôn chờ người duyệt, kể cả ở chế độ Tự động.',
+          never: 'Không tự tạo công việc: đề xuất tạo việc luôn chờ người duyệt.',
         },
       ],
     },

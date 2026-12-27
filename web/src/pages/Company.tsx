@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Award, Building2, CalendarDays, Check, Cloud, Flame, Handshake, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target } from 'lucide-react';
+import { ArrowRight, Award, Building2, LayoutGrid, Library, Users, CalendarDays, Check, Cloud, Flame, Handshake, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target } from 'lucide-react';
 import { type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
@@ -12,6 +12,7 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { TocDesktop, TocMobile } from '../components/content/ReadingKit';
 import { editorial, headingIds } from '../components/content/strings';
 import { BrandGlow, BrandSwoosh, BrandWaves } from '../components/brand/Wave';
+import { knowledgeLinks } from '../components/knowledgeLinks';
 import { AccentTail } from '../components/brand/Highlight';
 
 const valueIcons = [Flame, HeartHandshake, Scale, Lightbulb];
@@ -30,7 +31,7 @@ export function About({ page }: { page: PageDef }) {
   ];
   return (
     <>
-      <PageHero trail={trailFor(page, locale)} eyebrow={a.eyebrow} title={a.title} lead={a.lead}
+      <PageHero trail={trailFor(page, locale)} eyebrow={a.eyebrow} title={a.title} lead={a.lead} accent={locale === 'vi' ? 'vươn ra thế giới' : 'ready for the world'}
         aside={<ShotFrame id="home" priority sizes="(min-width: 1024px) 640px, 100vw" />}>
         <div className="mt-8 flex flex-wrap gap-3">
           <LinkButton to={path('product')} arrow >{c.ui.nav.productOverview}</LinkButton>
@@ -89,6 +90,8 @@ export function About({ page }: { page: PageDef }) {
           })}
         </ol>
       </Section>
+
+      <WhatWeBuild />
 
       <section className="bg-brand-gradient-soft py-16 sm:py-24" aria-labelledby="h-vision">
         <Container>
@@ -165,6 +168,40 @@ export function About({ page }: { page: PageDef }) {
       <PartnerBand />
       <CtaBand />
     </>
+  );
+}
+
+/** What HROnline builds: the platform, the knowledge centre and the implementation team. Texts inline (About only). */
+function WhatWeBuild() {
+  const { locale, path } = useLocale();
+  const vi = locale === 'vi';
+  const pillars = [
+    { Icon: LayoutGrid, title: vi ? 'Nền tảng nhân sự' : 'The HR platform',
+      text: vi ? 'Hồ sơ, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI và quy trình duyệt trên một dữ liệu, có ứng dụng di động cho nhân viên.' : 'Records, contracts, attendance, shifts, requests, payroll, social insurance, PIT, recruitment, training, KPIs and approvals on one data set, with a mobile app for employees.',
+      links: [[vi ? 'Tổng quan sản phẩm' : 'Product overview', path('product')], [vi ? 'Tất cả tính năng' : 'All features', path('features')]] },
+    { Icon: Library, title: vi ? 'Trung tâm kiến thức' : 'The knowledge centre',
+      text: vi ? 'Nơi người làm nhân sự học mỗi ngày: cẩm nang chuyên sâu, biểu mẫu tải về, văn bản luật, công cụ tính và trắc nghiệm, cập nhật theo quy định hiện hành.' : 'Where HR people learn every day: in-depth guides, downloadable templates, the law, calculators and quizzes, kept current with regulations.',
+      links: [[vi ? 'Kiến thức nhân sự' : 'HR knowledge hub', path('kc-hub')], [vi ? 'Biểu mẫu' : 'Templates', path('kc-templates')], [vi ? 'Công cụ tính' : 'Calculators', path('kc-tools')]] },
+    { Icon: Users, title: vi ? 'Đội ngũ triển khai' : 'The implementation team',
+      text: vi ? 'Chuyên viên khảo sát quy trình, cấu hình theo quy chế lương thưởng, chuyển dữ liệu và đào tạo người dùng; triển khai On Cloud hoặc On Premise.' : 'Consultants who map your processes, configure pay policies, migrate data and train users; deployed On Cloud or On Premise.',
+      links: [[vi ? 'Bảng giá' : 'Pricing', path('pricing')], [vi ? 'Đặt lịch demo' : 'Book a demo', path('demo')]] },
+  ] as const;
+  return (
+    <Section tone="canvas" labelledBy="h-build">
+      <SectionHead eyebrow={vi ? 'Chúng tôi xây dựng gì' : 'What we build'} title={vi ? 'Một nền tảng, một nơi học và một đội ngũ đồng hành' : 'One platform, one place to learn, one team beside you'} id="h-build" />
+      <ul className="grid gap-5 lg:grid-cols-3">
+        {pillars.map(({ Icon, title, text, links }, i) => (
+          <li key={title} className={`flex h-full flex-col rounded-2xl border p-7 shadow-card ${i === 1 ? 'border-navy bg-navy text-white' : 'border-line bg-white'}`}>
+            <span className={`flex h-12 w-12 items-center justify-center rounded-xl ${i === 1 ? 'bg-white/10 text-accent-300 ring-1 ring-white/20' : 'bg-brand-100 text-brand-700'}`} aria-hidden="true"><Icon className="h-6 w-6" /></span>
+            <h3 className={`mt-5 text-[20px] font-bold ${i === 1 ? 'text-white' : 'text-ink'}`}>{title}</h3>
+            <p className={`mt-2 flex-1 text-[15px] leading-relaxed ${i === 1 ? 'text-white/80' : 'text-ink-muted'}`}>{text}</p>
+            <ul className={`mt-6 flex flex-wrap gap-x-5 gap-y-2 border-t pt-4 ${i === 1 ? 'border-white/15' : 'border-line'}`}>
+              {links.map(([label, to]) => <li key={to}><Link to={to} className={`inline-flex min-h-[32px] items-center gap-1 text-[14.5px] font-semibold underline-offset-4 hover:underline ${i === 1 ? 'text-accent-300' : 'text-brand-700'}`}>{label}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link></li>)}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </Section>
   );
 }
 
@@ -253,20 +290,22 @@ export function Privacy({ page }: { page: PageDef }) {
 }
 
 export function NotFound() {
-  const { c, path } = useLocale();
-  const links = c.pages.notFoundLinks;
-  const label = (id: string) => (id === 'features' ? c.ui.nav.allFeatures : id === 'pricing' ? c.ui.nav.pricing : id === 'insights' ? c.ui.nav.insights : c.ui.nav.contact);
+  const { c, locale, path } = useLocale();
+  // The content list plus the two most-used knowledge sections (templates, calculators), so the grid is 3 × 2.
+  const kc = knowledgeLinks(locale).filter(k => k.key === 'templates' || k.key === 'tools');
+  const links = [...c.pages.notFoundLinks, ...kc.map(k => k.id)];
+  const label = (id: string) => kc.find(k => k.id === id)?.label ?? (id === 'features' ? c.ui.nav.allFeatures : id === 'pricing' ? c.ui.nav.pricing : id === 'insights' ? c.ui.nav.insights : c.ui.nav.contact);
   return (
     <section className="relative overflow-hidden bg-brand-gradient-soft">
       <BrandGlow />
       <BrandWaves className="absolute inset-x-0 bottom-0 h-20 sm:h-28" />
       <Container className="relative py-20 pb-28 text-center sm:py-28 sm:pb-36">
-        <p className="text-[88px] font-extrabold leading-none tracking-tight sm:text-[120px]"><span className="text-gradient">404</span></p>
+        <p className="text-[88px] font-extrabold leading-none tracking-tight sm:text-[120px]"><span className="text-brand-600">404</span></p>
         <h1 className="mt-4 text-[28px] font-bold text-ink sm:text-[36px]">{c.ui.notFound.title}</h1>
         <p className="mx-auto mt-3 max-w-xl text-[17px] text-ink-muted">{c.ui.notFound.text}</p>
         <div className="mt-8"><LinkButton to={path('home')} size="lg" >{c.ui.cta.backHome}</LinkButton></div>
         <p className="mt-12 text-[12.5px] font-bold uppercase tracking-[0.14em] text-accent-700">{c.ui.notFound.suggest}</p>
-        <ul className="mx-auto mt-4 grid max-w-2xl gap-3 sm:grid-cols-2">
+        <ul className="mx-auto mt-4 grid max-w-3xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {links.map(id => (
             <li key={id}>
               <Link to={path(id)} className="group flex min-h-[56px] items-center justify-between rounded-xl bg-white px-5 text-left text-[15.5px] font-semibold text-ink shadow-card ring-1 ring-brand-100 transition hover:text-brand-700 hover:ring-brand-300">

@@ -18,7 +18,7 @@ const badge: Record<Tone, string> = {
   muted: 'bg-slate-100 text-ink-muted ring-slate-200',
 };
 const Badge = ({ tone, children }: { tone: Tone; children: ReactNode }) => (
-  <span className={`inline-flex shrink-0 items-center whitespace-nowrap rounded-full px-[0.6em] py-[0.15em] text-[0.62em] font-semibold ring-1 ring-inset ${badge[tone]}`}>{children}</span>
+  <span style={{ fontSize: 'calc(100cqw / 40 * 0.6)' }} className={`inline-flex shrink-0 items-center whitespace-nowrap rounded-full px-[0.6em] py-[0.15em] font-semibold ring-1 ring-inset ${badge[tone]}`}>{children}</span>
 );
 const avatarTone = ['bg-brand-100 text-brand-800', 'bg-mint text-accent-800', 'bg-amber-100 text-amber-900', 'bg-violet-100 text-violet-800', 'bg-rose-100 text-rose-800'];
 const Av = ({ n, i = 0, size = '1.9em' }: { n: string; i?: number; size?: string }) => (
@@ -307,7 +307,7 @@ function SceneBody({ k }: { k: SceneKey }) {
       const days = L('T2 T3 T4 T5 T6 T7 CN', 'Mo Tu We Th Fr Sa Su').split(' ');
       const cal = k === 'calendar';
       return <>
-        <Win crumb={cal ? L('Lịch biểu', 'Calendar') : L('Xếp ca', 'Rostering')} title={cal ? L('Lịch nhóm · tuần 52', 'Team calendar · week 52') : L('Lịch ca · Cửa hàng Quận 1 · tuần 52', 'Roster · Store District 1 · week 52')} className="left-0 top-[1.4em] w-[33em]">
+        <Win crumb={cal ? L('Lịch biểu', 'Calendar') : L('Xếp ca', 'Rostering')} title={cal ? L('Lịch nhóm · tuần 52', 'Team calendar · week 52') : L('Lịch ca · Tổ 1 · tuần 52', 'Roster · Team 1 · week 52')} className="left-0 top-[1.4em] w-[33em]">
           <Roster days={days}
             rows={cal
               ? [{ who: N[0], cells: ['H', 'S', 'S', 'I', 'S', '-', '-'] }, { who: N[1], cells: ['L', 'L', 'S', 'S', 'T', '-', '-'] }, { who: N[2], cells: ['S', 'H', 'S', 'S', 'S', '-', '-'] }, { who: N[3], cells: ['S', 'S', 'T', 'T', 'S', '-', '-'] }]
@@ -323,10 +323,10 @@ function SceneBody({ k }: { k: SceneKey }) {
       return <>
         <Win crumb={L('Tuyển dụng', 'Recruitment')} title={L('Nhân viên bán hàng · 3 vị trí', 'Sales associate · 3 openings')} className="left-0 top-[1.4em] w-[34em]">
           <Kanban cols={[
-            { t: L('Ứng tuyển', 'Applied'), cards: [{ a: L('Ứng viên F', 'Candidate F'), t: L('Ứng viên F', 'Candidate F'), s: 'Web', tone: 'muted' }, { a: L('Ứng viên G', 'Candidate G'), t: L('Ứng viên G', 'Candidate G'), s: L('Giới thiệu', 'Referral'), tone: 'info' }] },
-            { t: L('Sàng lọc', 'Screening'), cards: [{ a: L('Ứng viên H', 'Candidate H'), t: L('Ứng viên H', 'Candidate H'), s: L('Phù hợp', 'Fit'), tone: 'ok' }] },
-            { t: L('Phỏng vấn', 'Interview'), cards: [{ a: L('Ứng viên K', 'Candidate K'), t: L('Ứng viên K', 'Candidate K'), s: '28/12', tone: 'wait' }, { a: L('Ứng viên M', 'Candidate M'), t: L('Ứng viên M', 'Candidate M'), s: '29/12', tone: 'wait' }] },
-            { t: 'Offer', cards: [{ a: L('Ứng viên P', 'Candidate P'), t: L('Ứng viên P', 'Candidate P'), s: wait, tone: 'wait' }] },
+            { t: L('Ứng tuyển', 'Applied'), cards: [{ a: L('Võ Thị F', 'Vo Thi F'), t: L('Võ Thị F · 2 năm KN', 'Vo Thi F · 2 yrs exp.'), s: 'Web', tone: 'muted' }, { a: L('Đặng Văn G', 'Dang Van G'), t: L('Đặng Văn G · mới ra trường', 'Dang Van G · graduate'), s: L('Giới thiệu', 'Referral'), tone: 'info' }] },
+            { t: L('Sàng lọc', 'Screening'), cards: [{ a: L('Bùi Thị H', 'Bui Thi H'), t: L('Bùi Thị H · 3 năm KN', 'Bui Thi H · 3 yrs exp.'), s: L('Phù hợp', 'Fit'), tone: 'ok' }] },
+            { t: L('Phỏng vấn', 'Interview'), cards: [{ a: L('Đỗ Văn K', 'Do Van K'), t: L('Đỗ Văn K · vòng 1', 'Do Van K · round 1'), s: '28/12', tone: 'wait' }, { a: L('Ngô Thị M', 'Ngo Thi M'), t: L('Ngô Thị M · vòng 2', 'Ngo Thi M · round 2'), s: '29/12', tone: 'wait' }] },
+            { t: 'Offer', cards: [{ a: L('Lý Văn P', 'Ly Van P'), t: L('Lý Văn P · offer', 'Ly Van P · offer'), s: wait, tone: 'wait' }] },
           ]} />
         </Win>
         <Float icon={<Users className="h-[1.1em] w-[1.1em]" />} title={L('Nhận việc 02/01', 'Starts 02/01')} sub={L('Chuyển thành hồ sơ nhân viên', 'Becomes an employee record')} className="right-0 top-[18.6em] w-[15em]" />
@@ -429,7 +429,7 @@ function SceneBody({ k }: { k: SceneKey }) {
           <Dash kpis={[[L('Nhân sự', 'Headcount'), '526', L('+12 so với T11', '+12 vs Nov')], [L('Nghỉ việc', 'Turnover'), '1,9%', L('−0,4 điểm', '−0.4 pts')], [L('Chi phí lương', 'Payroll cost'), '8,4 tỷ', L('đã chốt', 'closed')]]}
             bars={[62, 66, 70, 74, 81, 100]} months={['07', '08', '09', '10', '11', '12']} chart={L('Quy mô nhân sự theo tháng', 'Headcount by month')} />
         </Win>
-        <div className="absolute right-0 top-0 hidden text-[0.86em] sm:block"><AgeGenderScreen /></div>
+        <div className="absolute right-0 top-[0.4em] text-[0.8em]"><AgeGenderScreen /></div>
       </>;
     case 'comms':
     case 'teams':
@@ -490,15 +490,15 @@ export function IllustrationNote({ light = false, className = '' }: { light?: bo
 }
 
 /** Module scene: phones for attendance / mobile, a code-built desktop scene for the rest. */
-export function ModuleScene({ k, caption = true, light = false, className = '' }: { k: SceneKey; caption?: boolean; light?: boolean; className?: string }) {
+export function ModuleScene({ k, caption = true, light = false, single = false, className = '' }: { k: SceneKey; caption?: boolean; light?: boolean; single?: boolean; className?: string }) {
   const { c, locale } = useLocale();
   const label = sceneLabel[locale === 'en' ? 'en' : 'vi'](c.solutions[k]?.name ?? k);
   const phones = k === 'attendance' || k === 'mobile';
   return (
     <figure className={className}>
       {phones ? (
-        <div role="img" aria-label={label} className="flex justify-center gap-[1em] text-[12px] sm:text-[15px]">
-          <div aria-hidden="true" className="contents"><CheckinScreen /><div className="hidden translate-y-[1.5em] min-[420px]:block"><TimesheetScreen /></div></div>
+        <div role="img" aria-label={label} className={`flex justify-center gap-[1em] ${single ? 'text-[11px]' : 'text-[12px] sm:text-[15px]'}`}>
+          <div aria-hidden="true" className="contents"><CheckinScreen />{!single && <div className="hidden translate-y-[1.5em] min-[420px]:block"><TimesheetScreen /></div>}</div>
         </div>
       ) : (
         <div className="scene-wrap relative mx-auto w-full max-w-[640px]" role="img" aria-label={label}>
@@ -506,6 +506,26 @@ export function ModuleScene({ k, caption = true, light = false, className = '' }
         </div>
       )}
       {caption && <figcaption className="mt-5 flex justify-center"><IllustrationNote light={light} /></figcaption>}
+    </figure>
+  );
+}
+
+/** Agent page scene: the agent's findings as proposals waiting for a person (texts from the agent's own content). */
+export function AgentScene({ name, findings, who }: { name: string; findings: string[]; who: string }) {
+  const { L } = useData();
+  const { locale } = useLocale();
+  const label = locale === 'en' ? `Illustration: proposals from ${name} waiting for approval, sample data` : `Minh hoạ: đề xuất của ${name} chờ duyệt, dữ liệu mẫu`;
+  return (
+    <figure>
+      <div className="scene-wrap relative mx-auto w-full max-w-[640px]" role="img" aria-label={label}>
+        <div className="scene relative h-[24em]" aria-hidden="true">
+          <Win crumb="AI Agent" title={`${name} · ${L('đề xuất chờ duyệt', 'proposals to review')}`} className="left-0 top-[1.4em] w-[32em]">
+            <List items={findings.slice(0, 3).map((f, i) => ({ icon: <Bot className="h-[1em] w-[1em]" />, t: f, s: L('Nguồn: dữ liệu trong phạm vi được phép', 'Source: data within permitted scope'), status: i === 2 ? L('Đã xử lý', 'Handled') : L('Chờ duyệt', 'Pending'), tone: (i === 2 ? 'ok' : 'wait') as Tone }))} />
+          </Win>
+          <Float icon={<ShieldCheck className="h-[1.1em] w-[1.1em]" />} title={L('Người xem và duyệt', 'Who reviews and approves')} sub={who} className="right-0 top-[16.6em] w-[16em]" />
+        </div>
+      </div>
+      <figcaption className="mt-5 flex justify-center"><IllustrationNote light /></figcaption>
     </figure>
   );
 }

@@ -28,7 +28,7 @@ export function ProductHero({ trail, kicker, title, lead, children, aside, below
         <div className={aside ? `grid items-center gap-12 lg:gap-14 ${wideAside ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)]' : 'lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]'}` : 'max-w-[54rem]'}>
           <div className="min-w-0">
             {kicker}
-            <h1 className={`text-[clamp(2rem,1.35rem+2.5vw,3.25rem)] font-bold leading-[1.1] tracking-[-0.03em] ${dark ? 'text-white' : 'text-ink'}`}>{title}</h1>
+            <h1 className={`text-[clamp(2rem,1.4rem+2.2vw,3rem)] font-bold leading-[1.1] tracking-[-0.03em] ${dark ? 'text-white' : 'text-ink'}`}>{title}</h1>
             {lead && <p className={`mt-6 max-w-[60ch] text-[17px] leading-relaxed sm:text-[18px] ${dark ? 'text-white/80' : 'text-ink-muted'}`}>{lead}</p>}
             {children}
           </div>

@@ -222,7 +222,7 @@ function Severance() {
   const [kind, setKind] = useState<'severance' | 'job-loss'>('severance');
   const r = C.severance(avg ?? 0, months, Math.min(bhtn, months), kind);
   const rows: Row[] = r.eligible
-    ? [[s.r.years, String(r.years)], [s.r.monthsPay, String(r.months)], [s.r.amount, vnd(r.amount, l), 'total']]
+    ? [[s.r.years, r.years.toLocaleString(l === 'vi' ? 'vi-VN' : 'en-US')], [s.r.monthsPay, r.months.toLocaleString(l === 'vi' ? 'vi-VN' : 'en-US')], [s.r.amount, vnd(r.amount, l), 'total']]
     : [[s.r.notEligible, '', 'note']];
   return <Shell result={<Result title={title} rows={rows} />} inputs={<>
     <Select label={s.kind} value={kind} onChange={setKind} options={[['severance', s.severance], ['job-loss', s.jobLoss]]} />

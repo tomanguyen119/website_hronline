@@ -98,6 +98,7 @@ const vi = {
   ctaTitle: (name: string) => `Xem phân hệ ${name} trên quy trình của bạn`,
   ctaText: 'Chuyên viên HROnline demo theo kịch bản gần với doanh nghiệp của bạn và báo giá theo phân hệ cần dùng.',
   extendedNote: 'Phân hệ mở rộng – phạm vi và gói áp dụng được xác nhận khi tư vấn.',
+  agentIn: 'Dữ liệu đọc', agentOut: 'Đề xuất tạo ra', agentWho: 'Người xem và duyệt',
 };
 
 const en: typeof vi = {
@@ -188,6 +189,7 @@ const en: typeof vi = {
   ctaTitle: (name: string) => `See ${name} run on your own process`,
   ctaText: 'An HROnline specialist demos a scenario close to your company and quotes for the modules you need.',
   extendedNote: 'Extended module – scope and plan are confirmed during consultation.',
+  agentIn: 'Data it reads', agentOut: 'Proposals it creates', agentWho: 'Who reviews and approves',
 };
 
 const dict: Record<Locale, typeof vi> = { vi, en };

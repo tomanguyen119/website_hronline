@@ -1,4 +1,4 @@
-import { BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Landmark, Library, Newspaper, Telescope, type LucideIcon } from 'lucide-react';
+import { BookMarked, BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Landmark, Library, Newspaper, Telescope, type LucideIcon } from 'lucide-react';
 import { pageById, type Locale } from '../i18n/routes';
 
 /**
@@ -6,7 +6,7 @@ import { pageById, type Locale } from '../i18n/routes';
  * Some pages are built in parallel: each entry lists candidate route ids (first one that exists wins);
  * entries whose route does not exist yet are hidden, so nothing links to a 404.
  */
-type Entry = { key: string; ids: string[]; Icon: LucideIcon; label: Record<Locale, string>; desc: Record<Locale, string> };
+type Entry = { key: string; ids: string[]; hash?: string; Icon: LucideIcon; label: Record<Locale, string>; desc: Record<Locale, string> };
 const entries: Entry[] = [
   { key: 'hub', ids: ['kc-hub'], Icon: Library,
     label: { vi: 'Kiến thức nhân sự', en: 'HR knowledge hub' }, desc: { vi: 'Toàn bộ chủ đề C&B, luật, tuyển dụng, đào tạo', en: 'C&B, labour law, hiring and training topics' } },
@@ -28,14 +28,24 @@ const entries: Entry[] = [
     label: { vi: 'Tương lai ngành nhân sự', en: 'The future of HR' }, desc: { vi: 'Xu hướng, kỹ năng và vai trò HR mới', en: 'Trends, skills and new HR roles' } },
 ];
 
-export type KnowledgeLink = { key: string; id: string; Icon: LucideIcon; label: string; desc: string };
+export type KnowledgeLink = { key: string; id: string; hash: string; Icon: LucideIcon; label: string; desc: string };
 export function knowledgeLinks(locale: Locale): KnowledgeLink[] {
   const out: KnowledgeLink[] = [];
   for (const e of entries) {
     const id = e.ids.find(i => pageById(i));
-    if (id) out.push({ key: e.key, id, Icon: e.Icon, label: e.label[locale], desc: e.desc[locale] });
+    if (id) out.push({ key: e.key, id, hash: e.hash ?? '', Icon: e.Icon, label: e.label[locale], desc: e.desc[locale] });
   }
   return out;
+}
+/** Header and footer only (the home page keeps the list above): the hub's "In-depth guides" section, placed right after the hub. */
+const guides: Entry = { key: 'guides', ids: ['kc-hub'], hash: '#guides', Icon: BookMarked,
+  label: { vi: 'Cẩm nang chuyên sâu', en: 'In-depth guides' }, desc: { vi: 'Lương, BHXH, hợp đồng, kỷ luật, tuyển dụng từ A–Z', en: 'Payroll, insurance, contracts, discipline, hiring end to end' } };
+export function navKnowledgeLinks(locale: Locale): KnowledgeLink[] {
+  const list = knowledgeLinks(locale);
+  const i = list.findIndex(k => k.key === 'hub');
+  if (i < 0) return list;
+  const g: KnowledgeLink = { key: guides.key, id: list[i].id, hash: guides.hash!, Icon: guides.Icon, label: guides.label[locale], desc: guides.desc[locale] };
+  return [...list.slice(0, i + 1), g, ...list.slice(i + 1)];
 }
 /** Route ids/kinds that count as "Kiến thức" for the active nav state. */
 export const knowledgeKinds = ['insights', 'category', 'article', 'resources', 'knowledge', 'templates', 'template', 'laws', 'law', 'tools', 'tool', 'glossary', 'term', 'quiz', 'quizzes', 'future', 'kc-hub', 'kc-templates', 'kc-template', 'kc-laws', 'kc-law', 'kc-tools', 'kc-tool', 'kc-glossary', 'kc-calendar', 'kc-quizzes', 'kc-quiz', 'kc-quiz-result', 'kc-certificate', 'kc-verify'];

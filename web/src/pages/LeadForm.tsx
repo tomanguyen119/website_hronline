@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { CheckCircle2, Lock, Mail, MapPin, Phone, PhoneCall } from 'lucide-react';
 import { solutionKeys, type PageDef, type SolutionKey } from '../i18n/routes';
+import { moduleGroups } from '../content/moduleGroups';
 import { cloudPlanKeys, deploymentOfPackage, normalisePackage, onpremPlanKeys, packageValue } from '../content/pricing-keys';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
@@ -155,7 +156,7 @@ export function LeadForm({ page }: { page: PageDef }) {
       <Container className="relative">
         <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
         <div className="grid items-start gap-8 lg:grid-cols-[1fr_1.55fr] lg:gap-10">
-          <div className="relative overflow-hidden rounded-3xl bg-brand-gradient-dark p-7 pb-24 text-white shadow-float sm:p-9 sm:pb-28">
+          <div className="relative overflow-hidden rounded-3xl bg-brand-gradient-dark p-7 pb-24 text-white shadow-float sm:p-9 sm:pb-28 lg:sticky lg:top-24">
             <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-20 sm:h-24" />
             <div className="relative">
             <p className="mb-3 flex items-center gap-2.5 font-display text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-200"><span aria-hidden="true" className="h-1 w-6 rounded-full bg-accent-300" />{t.eyebrow}</p>
@@ -163,7 +164,15 @@ export function LeadForm({ page }: { page: PageDef }) {
             <p className="mt-5 text-[17px] leading-relaxed text-white/85">{t.lead}</p>
             <h2 className="mt-9 font-display text-lg font-bold text-white">{f.asideTitle}</h2>
             <ul className="mt-4 space-y-3">{aside.map(a => <li key={a} className="flex gap-2.5 text-[15px] text-white/90"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />{a}</li>)}</ul>
-            <p className="mt-8 flex gap-2.5 rounded-xl bg-white/10 p-4 text-[14px] leading-relaxed text-white/85 ring-1 ring-white/20 backdrop-blur-sm"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{f.privacyNote}</p>
+            <h2 className="mt-9 font-display text-lg font-bold text-white">{f.nextTitle}</h2>
+            <ol className="mt-4 space-y-3">{f.next.map((a, i) => <li key={a} className="flex gap-3 text-[15px] leading-relaxed text-white/90"><span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/15 text-[12.5px] font-bold text-accent-200 ring-1 ring-white/25" aria-hidden="true">{i + 1}</span>{a}</li>)}</ol>
+            {kind !== 'consultation' && site.contact.phone && (
+              <a href={telHref(site.contact.phone)} onClick={() => track('click_phone', { placement: `form_${kind}` })} className="mt-7 flex items-center gap-3 rounded-xl bg-white/10 p-4 ring-1 ring-white/20 transition-colors hover:bg-white/15">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-brand-700"><PhoneCall className="h-5 w-5" aria-hidden="true" /></span>
+                <span><span className="block text-[13.5px] text-white/75">{f.callNow}</span><span className="block text-[17px] font-bold tracking-tight">{site.contact.phone}</span></span>
+              </a>
+            )}
+            <p className="mt-6 flex gap-2.5 rounded-xl bg-white/10 p-4 text-[14px] leading-relaxed text-white/85 ring-1 ring-white/20 backdrop-blur-sm"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{f.privacyNote}</p>
             {kind === 'consultation' && (
               <div className="mt-6 rounded-xl bg-navy-900/40 p-6 text-white ring-1 ring-white/15" data-testid="contact-info">
                 <h2 className="font-display text-lg font-bold">{f.contactTitle}</h2>
@@ -210,11 +219,19 @@ export function LeadForm({ page }: { page: PageDef }) {
 
             <fieldset className="mt-6" aria-describedby={errors.modules ? 'err-modules' : undefined}>
               <legend className="text-[14px] font-semibold text-ink">{fld.modules}<span className="text-red-600" aria-hidden="true"> *</span></legend>
-              <div className="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-3">
-                {moduleOptions.map(([val, label]) => (
-                  <label key={val} className={`flex cursor-pointer items-center gap-2 rounded-xl border px-3 py-2.5 text-[14px] transition focus-within:ring-4 focus-within:ring-brand-500/20 ${v.modules.includes(val) ? 'border-brand-600 bg-brand-50 font-semibold text-brand-800 shadow-sm' : 'border-slate-300 text-ink hover:border-brand-300 hover:bg-brand-50/50'}`}>
-                    <input type="checkbox" name="modules" value={val} checked={v.modules.includes(val)} onChange={() => toggleModule(val)} className="h-4 w-4 shrink-0 accent-brand-600" />{label}
-                  </label>
+              <p className="mt-1 text-[13px] text-ink-soft">{f.groupedHint}</p>
+              <div className="mt-3 space-y-4">
+                {moduleGroups.map(g => (
+                  <div key={g.id} role="group" aria-labelledby={`mg-${g.id}`}>
+                    <p id={`mg-${g.id}`} className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-accent-800">{c.ui.groups[g.id].title}</p>
+                    <div className="grid grid-cols-1 gap-2 min-[400px]:grid-cols-2 sm:grid-cols-3">
+                      {g.keys.map(k => { const val = moduleValue(k); const label = c.solutions[k].name; return (
+                        <label key={val} className={`flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-[14px] leading-snug transition focus-within:ring-4 focus-within:ring-brand-500/20 ${v.modules.includes(val) ? 'border-brand-600 bg-brand-50 font-semibold text-brand-800 shadow-sm' : 'border-slate-300 text-ink hover:border-brand-300 hover:bg-brand-50/50'}`}>
+                          <input type="checkbox" name="modules" value={val} checked={v.modules.includes(val)} onChange={() => toggleModule(val)} className="h-4 w-4 shrink-0 accent-brand-600" />{label}
+                        </label>
+                      ); })}
+                    </div>
+                  </div>
                 ))}
               </div>
               <Err k="modules" />

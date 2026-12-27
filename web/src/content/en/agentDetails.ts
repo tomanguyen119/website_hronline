@@ -6,10 +6,10 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   'hr.master': {
     summary: 'Summarises the people situation for leadership: turnover, hot-spot units, agent backlogs and proposals left waiting too long for approval.',
     who: 'The HR director / the agent’s designated owner',
-    reads: ['Headcount and monthly turnover', 'Leavers by department and early leavers', 'Run history and proposals of the other 13 agents'],
+    reads: ['Headcount and monthly turnover', 'Leavers by department and early leavers', 'Run history and proposals of the other agents'],
     checks: [
       'Monthly turnover above the threshold (5% by default)',
-      'Units with high turnover (units of 10 people or more)',
+      'Units with high turnover',
       'Share of early leavers above the threshold (30% by default)',
       'Agent findings open for over 7 days, proposals pending for over 3 days, failed agent runs',
     ],
@@ -39,7 +39,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Probation past its end date without an outcome',
     ],
     proposes: ['Remind employees to complete data or documents', 'Notify the line manager of overdue probation'],
-    result: ['Records to fix, grouped by issue type', 'Reminder proposals awaiting approval (or sent directly in Automatic mode)'],
+    result: ['Records to fix, grouped by issue type', 'Reminder proposals awaiting approval'],
     example: [
       'Illustrative data: the Recruitment agent signals 3 new starters.',
       'The Records agent runs next and finds 2 of them without bank account or ID issue date.',
@@ -88,7 +88,6 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     example: [
       'Illustrative data: last week one store had 12 days missing a clock-out.',
       'The Timesheet agent groups them by employee and proposes punch-correction reminders.',
-      'In Automatic mode the reminders go out immediately, as low-risk internal actions.',
       'Employees submit corrections on their phones; the manager approves; the timesheet updates.',
     ],
     shot: 'timesheet',
@@ -102,7 +101,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Requests pending for over 2 days',
       'Requests whose start date has arrived without approval',
       'Employees with a negative leave balance',
-      'Units with 30% or more of staff off on the same day (units of 4 or more)',
+      'Units with 30% or more of staff off on the same day',
     ],
     proposes: ['Remind approvers to act', 'Notify managers of understaffed days'],
     result: ['Urgent requests to handle', 'Warnings for days a unit risks being understaffed'],
@@ -208,7 +207,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
     result: ['Learners to remind, by course', 'A signal to the KPI agent in the agent chain'],
     example: [
       'Illustrative data: a mandatory safety course is due in 3 days and 15 people have not finished.',
-      'The Training agent proposes reminding the 15 people; in Automatic mode the reminders go out immediately.',
+      'The Training agent proposes reminding the 15 people.',
       'After the deadline, the remaining learners are reported to their line managers.',
     ],
     shot: 'trainingReport',
@@ -254,7 +253,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
       'Overdue HR tasks',
       'Tasks whose source has been resolved or no longer exists',
     ],
-    proposes: ['Create tasks (up to 20 per run) – always awaiting approval, even in Automatic mode', 'Remind assignees of overdue tasks'],
+    proposes: ['Create tasks – always awaiting approval', 'Remind assignees of overdue tasks'],
     result: ['Owned tasks with due dates in the Tasks module', 'Tasks that can be closed'],
     example: [
       'Illustrative data: 8 contract and records findings have been open for 4 days without action.',

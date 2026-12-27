@@ -9,14 +9,14 @@ import { promoActive, site, telHref } from '../config/site';
 import { track } from '../lib/analytics';
 import { Logo } from './Logo';
 import { LinkButton, TextLink } from './ui';
-import { knowledgeKinds, knowledgeLinks } from './knowledgeLinks';
+import { knowledgeKinds, navKnowledgeLinks } from './knowledgeLinks';
 import { SolutionIcon } from './icons';
 
 type MenuId = 'product' | 'industries' | 'knowledge' | 'resources' | null;
 
 export function Header() {
   const { c, locale, path } = useLocale();
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const [open, setOpen] = useState<MenuId>(null);
   const [mobile, setMobile] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -26,7 +26,7 @@ export function Header() {
   const other = locale === 'vi' ? 'en' : 'vi';
   const n = c.ui.nav;
 
-  useEffect(() => { setOpen(null); setMobile(false); }, [pathname]);
+  useEffect(() => { setOpen(null); setMobile(false); }, [pathname, hash]);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { setOpen(null); setMobile(false); } };
@@ -70,8 +70,9 @@ export function Header() {
     { id: 'about', label: n.about, desc: n.aboutDesc, Icon: Building2 },
     { id: 'partners', label: n.partners, desc: n.partnersDesc, Icon: Handshake },
   ];
-  const kLinks = knowledgeLinks(locale);
+  const kLinks = navKnowledgeLinks(locale);
   const kHub = kLinks.find(k => k.key === 'hub');
+  const kFuture = kLinks.find(k => k.key === 'future');
   const t = locale === 'vi'
     ? { knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', promo: 'Tặng miễn phí 1 năm sử dụng HROnline cho doanh nghiệp dưới 100 nhân viên', promoUntil: 'Đến hết 31/03/2027', promoCta: 'Đăng ký ngay', promoLabel: 'Ưu đãi', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
     : { knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', promo: '1 year of HROnline free for businesses with fewer than 100 employees', promoUntil: 'Until 31/03/2027', promoCta: 'Claim the offer', promoLabel: 'Offer', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
@@ -167,11 +168,17 @@ export function Header() {
                   <p className="text-eyebrow font-semibold uppercase text-accent-700">{t.knowledge}</p>
                   <p className="mt-3 text-[18px] font-semibold leading-snug text-ink">{t.kTitle}</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-ink-muted">{t.kText}</p>
+                  {kFuture && (
+                    <Link to={path(kFuture.id)} className="group mt-5 flex items-start gap-3 rounded-xl bg-white p-3 ring-1 ring-brand-100 transition-colors hover:ring-brand-300">
+                      <span className={itemIcon}><kFuture.Icon className="h-[18px] w-[18px]" aria-hidden="true" /></span>
+                      <span><span className="block text-[14.5px] font-semibold text-ink group-hover:text-brand-700">{kFuture.label}</span><span className="block text-[13px] leading-snug text-ink-muted">{kFuture.desc}</span></span>
+                    </Link>
+                  )}
                   {kHub && <div className="mt-auto pt-5"><TextLink to={path(kHub.id)}>{t.kCta}</TextLink></div>}
                 </div>
                 <ul className="grid grid-cols-2 content-start gap-1 xl:grid-cols-3">
-                  {kLinks.map(({ key, id, label, desc, Icon }) => (
-                    <li key={key}><Link to={path(id)} className={item}>
+                  {kLinks.filter(k => k !== kFuture).map(({ key, id, hash, label, desc, Icon }) => (
+                    <li key={key}><Link to={path(id) + hash} className={item}>
                       <span className={itemIcon}><Icon className="h-[18px] w-[18px]" aria-hidden="true" /></span>
                       <span><span className="block text-[14.5px] font-semibold text-ink group-hover:text-brand-700">{label}</span><span className="block text-[13px] leading-snug text-ink-muted">{desc}</span></span>
                     </Link></li>
@@ -182,7 +189,7 @@ export function Header() {
           )}
           {open === 'resources' && (
             <div id="menu-resources" className={mega}>
-              <ul className="mx-auto grid max-w-site grid-cols-4 gap-2 px-8 py-6">
+              <ul className="mx-auto grid max-w-site grid-cols-3 gap-2 px-8 py-6 xl:grid-cols-5">
                 {resourceLinks.map(({ id, label, desc, Icon }) => (
                   <li key={id}><Link to={path(id)} className={item}>
                     <span className={itemIcon}><Icon className="h-[18px] w-[18px]" aria-hidden="true" /></span>
@@ -235,7 +242,7 @@ export function Header() {
           <details className="group border-b border-slate-100 py-1">
             <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-[16px] font-semibold text-ink group-open:text-brand-700">{t.knowledge}<ChevronDown className="h-5 w-5 text-brand-600 transition-transform group-open:rotate-180" aria-hidden="true" /></summary>
             <ul className="grid gap-0.5 pb-3 sm:grid-cols-2">
-              {kLinks.map(({ key, id, label, Icon }) => <li key={key}><Link to={path(id)} className="flex items-center gap-2.5 rounded-md px-1 py-2 text-[15px] text-ink"><Icon className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{label}</Link></li>)}
+              {kLinks.map(({ key, id, hash, label, Icon }) => <li key={key}><Link to={path(id) + hash} className="flex items-center gap-2.5 rounded-md px-1 py-2 text-[15px] text-ink"><Icon className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{label}</Link></li>)}
             </ul>
           </details>
           <ul className="border-b border-slate-100 py-1">

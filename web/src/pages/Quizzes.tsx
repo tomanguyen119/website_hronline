@@ -99,7 +99,7 @@ export function QuizzesIndex({ page }: { page: PageDef }) {
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {knowledge.map(x => (
               <li key={x.key} className="flex">
-                <Link to={path(`quiz:${x.key}`)} className="group flex w-full flex-col rounded-2xl border border-line bg-white p-6 transition-colors hover:border-brand-300">
+                <Link to={path(`quiz:${x.key}`)} className="group flex w-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift motion-reduce:hover:translate-y-0">
                   <GraduationCap className="h-6 w-6 text-brand-600" aria-hidden="true" />
                   <h3 className="mt-3 text-h4 font-semibold text-ink group-hover:text-brand-700">{x[l].title}</h3>
                   <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{x[l].summary}</p>
@@ -107,6 +107,16 @@ export function QuizzesIndex({ page }: { page: PageDef }) {
                 </Link>
               </li>
             ))}
+            {knowledge.length % 3 !== 0 && (
+              <li className="flex sm:col-span-2 lg:col-span-1">
+                <div className="flex w-full flex-col rounded-2xl bg-navy p-6 text-white shadow-card">
+                  <ShieldCheck className="h-6 w-6 text-accent-300" aria-hidden="true" />
+                  <h3 className="mt-3 text-h4 font-semibold">{q.index.steps[1][0]}</h3>
+                  <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-white/80">{q.index.steps[1][1]}</p>
+                  <Link to={path('verify-certificate')} className="mt-5 inline-flex min-h-[44px] items-center gap-2 self-start rounded-xl bg-white px-4 text-[14.5px] font-semibold text-navy transition-colors hover:bg-accent-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-navy">{q.index.verifyCta}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+                </div>
+              </li>
+            )}
           </ul>
         </section>
         <section aria-labelledby="pq" className="mt-14">
@@ -114,7 +124,7 @@ export function QuizzesIndex({ page }: { page: PageDef }) {
           <ul className="grid gap-4 sm:grid-cols-2">
             {personal.map(x => { const I = personalIcon[x.key]; return (
               <li key={x.key} className="flex">
-                <Link to={path(`quiz:${x.key}`)} className="group flex w-full flex-col rounded-2xl border border-line bg-white p-6 transition-colors hover:border-brand-300">
+                <Link to={path(`quiz:${x.key}`)} className="group flex w-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift motion-reduce:hover:translate-y-0">
                   <I className="h-6 w-6 text-accent-700" aria-hidden="true" />
                   <h3 className="mt-3 text-h4 font-semibold text-ink group-hover:text-brand-700">{x[l].title}</h3>
                   <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{x[l].summary}</p>
@@ -139,6 +149,7 @@ export function QuizzesIndex({ page }: { page: PageDef }) {
         </section>
         <KcFaq faq={q.faq} />
       </Section>
+      <CtaBand />
     </>
   );
 }

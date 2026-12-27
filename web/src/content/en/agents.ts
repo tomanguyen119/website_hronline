@@ -20,7 +20,7 @@ export const agents: AgentsContent = {
           short: 'Turns open agent findings into tasks with an owner and a due date.',
           trigger: 'Daily on schedule, or on demand',
           does: ['Proposes tasks for findings open over 3 days', 'Reminds assignees of overdue HR tasks', 'Flags tasks whose source has been resolved'],
-          never: 'Never creates tasks on its own: task proposals always await approval, even in Automatic mode.',
+          never: 'Never creates tasks on its own: task proposals always await approval.',
         },
       ],
     },

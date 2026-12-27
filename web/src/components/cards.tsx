@@ -45,7 +45,6 @@ export function IndustryCard({ k }: { k: IndustryKey }) {
   return (
     <Link to={path(`industry:${k}`)} className={card}>
       {topBar}
-      {s.shot && <Thumb id={s.shot} />}
       <span className="flex flex-1 flex-col p-5">
         <span className="text-[17px] font-semibold tracking-[-0.01em] text-ink transition-colors group-hover:text-brand-700">{s.name}</span>
         <span className="mt-2 line-clamp-3 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</span>
@@ -79,10 +78,11 @@ export function StoryCard({ k }: { k: StoryKey }) {
   return (
     <Link to={path(`story:${k}`)} className={card}>
       {topBar}
-      {s.cover ? <Thumb id={s.cover} /> : null}
+      {s.logo
+        ? <span className="flex h-28 items-center justify-center border-b border-line bg-tint px-6"><img src={`/images/customers/${s.logo}`} width={160} height={64} alt="" loading="lazy" className="max-h-16 w-auto max-w-[60%] object-contain" /></span>
+        : null}
       <span className="flex flex-1 flex-col p-5 sm:p-6">
         <span className="flex items-center gap-3">
-          {s.logo && <img src={`/images/customers/${s.logo}`} width={40} height={40} alt="" loading="lazy" className="h-10 w-10 rounded-md object-contain ring-1 ring-slate-200" />}
           <span className="min-w-0">
             <span className="block font-display text-[11.5px] font-bold uppercase tracking-[0.12em] text-accent-700">{s.kind === 'news' ? c.ui.story.news : s.industry}</span>
             <span className="block truncate text-[14px] font-semibold text-ink">{s.customer}</span>

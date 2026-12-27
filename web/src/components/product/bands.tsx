@@ -26,9 +26,9 @@ export function BandHead({ eyebrow, title, lead, id, light = false, aside, class
 }
 
 /** Numbered pains (Home "PainsBand" pattern). */
-export function NumberedList({ items, cols = 3 }: { items: { title: string; text: string }[]; cols?: 2 | 3 }) {
+export function NumberedList({ items, cols = 3 }: { items: { title: string; text: string }[]; cols?: 2 | 3 | 4 }) {
   return (
-    <ol className={`mt-12 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:mt-16 ${cols === 3 ? 'lg:grid-cols-3' : ''}`}>
+    <ol className={`mt-12 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:mt-16 ${cols === 3 ? 'lg:grid-cols-3' : cols === 4 ? 'lg:grid-cols-4' : ''}`}>
       {items.map((it, i) => (
         <li key={it.title} className="relative border-t-2 border-brand-200 pt-7">
           <span className="absolute -top-[2px] left-0 h-[2px] w-16 bg-brand-600" aria-hidden="true" />

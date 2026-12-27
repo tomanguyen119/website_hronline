@@ -53,7 +53,7 @@ function PageView({ page }: { page?: PageDef }) {
 }
 
 export function App() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const m = matchPath(pathname);
   const locale = m?.locale ?? localeOfPath(pathname);
   const first = useRef(true);
@@ -79,6 +79,13 @@ export function App() {
     track('page_view', { page_path: pathname, page_location: window.location.href, page_title: document.title, language: locale });
     if (m?.page.kind === 'solution') track('view_solution', { solution: m.page.param, language: locale });
   }, [pathname, ready]); // eslint-disable-line react-hooks/exhaustive-deps
+  // In-page anchors reached through client-side links (e.g. the header's "In-depth guides" → hub#guides).
+  useEffect(() => {
+    if (!ready || !hash) return;
+    const id = decodeURIComponent(hash.slice(1));
+    const t = window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ block: 'start' }), 60);
+    return () => window.clearTimeout(t);
+  }, [pathname, hash, ready]);
 
   if (!ready) return last.current;
   const isForm = m?.page.kind === 'consultation' || m?.page.kind === 'demo' || m?.page.kind === 'quote';

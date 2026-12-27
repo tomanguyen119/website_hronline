@@ -2,22 +2,21 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, ArrowUpRight, BedDouble, BookOpen, Building, Building2, Bus, Check, Code2, Factory, Gavel, Globe2, GraduationCap, Handshake,
-  Headset, Info, Landmark, Network, Pill, Shirt, ShieldCheck, Sprout, Stethoscope, Store, TriangleAlert, UtensilsCrossed, Warehouse,
+  Headset, Info, Landmark, Network, Pill, Shirt, ShieldCheck, Sprout, Stethoscope, Store, UtensilsCrossed, Warehouse,
   HardHat, type LucideIcon,
 } from 'lucide-react';
 import { industryKeys, storyKeys, type CategoryKey, type IndustryKey, type Locale, type PageDef, type SolutionKey } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { Container, FaqList, LinkButton } from '../components/ui';
-import { useLightbox } from '../components/Shot';
+import { Container, Eyebrow, FaqList, LinkButton, Section } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { StoryCard } from '../components/cards';
 import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
-import { ProductShot, ShotProvenance } from '../components/product/ProductShot';
-import { ChipNav, type NavItem } from '../components/product/InPageNav';
-import { Heading } from '../components/product/blocks';
-import { ModuleCard } from '../components/product/ModuleCard';
+import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
+import { BrandWaves } from '../components/brand/Wave';
+import { SolutionIcon } from '../components/icons';
+import { ModuleScene } from '../components/moduleScenes';
 import type { IndustryGroup, IndustryProcess } from '../content/types';
 
 export const industryIcons: Record<IndustryKey, LucideIcon> = {
@@ -79,7 +78,6 @@ const L = {
   },
 } satisfies Record<Locale, unknown>;
 
-const card = 'rounded-2xl border border-slate-200 bg-white shadow-card';
 
 function IndustryIcon({ k, className = 'h-5 w-5' }: { k: IndustryKey; className?: string }) {
   const Icon = industryIcons[k];
@@ -103,7 +101,7 @@ export function IndustriesIndex({ page }: { page: PageDef }) {
         </div>
       </ProductHero>
 
-      <section className="bg-canvas py-14 sm:py-20" aria-labelledby="h-ind-list">
+      <section className="bg-tint py-16 sm:py-24" aria-labelledby="h-ind-list">
         <Container>
           <h2 id="h-ind-list" className="sr-only">{l.list}</h2>
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
@@ -123,12 +121,12 @@ export function IndustriesIndex({ page }: { page: PageDef }) {
               const g = groupOf(k);
               return (
                 <li key={k}>
-                  <Link to={path(`industry:${k}`)} className={`group flex h-full flex-col p-6 transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-float motion-reduce:transform-none ${card}`}>
+                  <Link to={path(`industry:${k}`)} className="group flex h-full flex-col rounded-3xl border border-line bg-white p-7 transition-colors hover:border-brand-300">
                     <span className="flex items-start justify-between gap-3">
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100"><IndustryIcon k={k} /></span>
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><IndustryIcon k={k} /></span>
                       {g && <span className="rounded-full bg-surface px-2.5 py-1 text-[12px] font-semibold text-accent-800">{l.group[g]}</span>}
                     </span>
-                    <h3 className="mt-4 text-[18px] font-bold text-ink group-hover:text-brand-700">{s.name}</h3>
+                    <h3 className="mt-5 text-[19px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{s.name}</h3>
                     <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{s.short}</p>
                     <span className="mt-5 inline-flex items-center gap-1.5 text-[14px] font-semibold text-brand-700">{l.view}<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></span>
                   </Link>
@@ -139,27 +137,15 @@ export function IndustriesIndex({ page }: { page: PageDef }) {
         </Container>
       </section>
 
-      <section className="bg-white py-16 sm:py-20" aria-labelledby="h-ind-inside">
-        <Container>
-          <Heading id="h-ind-inside" title={l.insideTitle} lead={l.insideLead} />
-          <ol className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
-            {l.inside.map(([title, text], i) => (
-              <li key={title} className="border-t border-slate-200 pt-5">
-                <span className="text-[13px] font-bold tabular-nums text-brand-700">{String(i + 1).padStart(2, '0')}</span>
-                <h3 className="mt-1 text-[16.5px] font-bold text-ink">{title}</h3>
-                <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{text}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-12 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p>
-        </Container>
-      </section>
+      <Section labelledBy="h-ind-inside" size="lg">
+        <BandHead id="h-ind-inside" eyebrow={p.eyebrow} title={l.insideTitle} lead={l.insideLead} />
+        <NumberedList items={l.inside.map(([title, text]) => ({ title, text }))} />
+        <p className="mt-14 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p>
+      </Section>
       <CtaBand />
     </>
   );
 }
-
-const band = 'scroll-mt-[124px] py-16 sm:py-24';
 
 function relatedLink(id: string, c: ReturnType<typeof useLocale>['c']): string | undefined {
   const [kind, key] = id.split(':') as [string, string];
@@ -169,116 +155,95 @@ function relatedLink(id: string, c: ReturnType<typeof useLocale>['c']): string |
   return undefined;
 }
 
+/** Last cell of a gap-px grid spans the leftover columns so no empty tinted cell shows. */
+function spanLast(n: number) {
+  const sm = n % 2 === 1 ? 'sm:col-span-2' : '';
+  const lg = n % 3 === 1 ? 'lg:col-span-3' : n % 3 === 2 ? 'lg:col-span-2' : sm ? 'lg:col-span-1' : '';
+  return `${sm} ${lg}`;
+}
+
 export function Industry({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const t = useCopy();
   const l = L[locale];
   const key = page.param as IndustryKey;
   const s = c.industries[key];
-  const hero = useLightbox([s.shot]);
   const stories = storyKeys.filter(k => c.stories[k]?.industryKey === key);
   const caps = processes.filter(p => s.capabilities?.[p]?.length);
   const related = (s.related ?? []).map(id => ({ id, label: relatedLink(id, c) })).filter((x): x is { id: string; label: string } => !!x.label);
-  const nav: NavItem[] = [
-    { id: 'pains', label: l.pains },
-    { id: 'legal', label: l.legal },
-    { id: 'capabilities', label: l.caps.split(' ').slice(0, 2).join(' ') },
-    { id: 'workflow', label: l.workflow.split(' ').slice(0, 3).join(' ') },
-    { id: 'metrics', label: l.metrics.split(' ').slice(0, 2).join(' ') },
-    ...(stories.length ? [{ id: 'stories', label: l.stories }] : []),
-    { id: 'faq', label: l.faq },
-    { id: 'related', label: l.related },
-  ];
+  const sceneKey: SolutionKey = s.modules[0] ?? 'core-hr';
   return (
     <>
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<IndustryIcon k={key} className="h-3.5 w-3.5" />}>{c.pages.industriesHub.eyebrow}<span className="mx-1.5 text-ink-soft" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={<><ProductShot id={s.shot} priority onOpen={() => hero.openAt(0)} /><ShotProvenance className="mt-4" />{hero.node}</>}
-        below={
-          <div className={`mt-12 p-5 sm:p-7 lg:mt-16 ${card}`}>
-            <h2 className="text-[13px] font-bold uppercase tracking-[0.12em] text-brand-700">{l.profile}</h2>
-            <dl className="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
-              {s.workforce.map(w => (
-                <div key={w.label} className="border-l-2 border-accent-400 pl-4">
-                  <dt className="text-[14px] font-bold text-ink">{w.label}</dt>
-                  <dd className="mt-1 text-[14.5px] leading-relaxed text-ink-muted">{w.text}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        }>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+        aside={<ModuleScene k={sceneKey} />}>
+        <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?industry=${key}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={`${path('quote')}?industry=${key}`} variant="outline" size="lg" event="click_quote">{t.quote}</LinkButton>
         </div>
       </ProductHero>
 
-      <ChipNav items={nav} always />
+      <Section labelledBy="h-profile" size="lg">
+        <BandHead id="h-profile" eyebrow={s.name} title={l.profile} lead={s.short} />
+        <dl className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+          {s.workforce.map((w, i) => (
+            <div key={w.label} className={`bg-white p-6 sm:p-7 ${i === s.workforce.length - 1 ? spanLast(s.workforce.length) : ''}`}>
+              <dt className="text-eyebrow font-semibold uppercase text-accent-700">{w.label}</dt>
+              <dd className="mt-3 text-[16px] leading-relaxed text-ink">{w.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
 
-      <section id="pains" aria-labelledby="h-pains" className={`${band} bg-white`}>
-        <Container>
-          <Heading id="h-pains" eyebrow={s.name} title={l.pains} lead={l.painsLead} />
-          <ol className="grid gap-5 lg:grid-cols-2">
-            {s.pains.map((p, i) => (
-              <li key={p.title} className={`flex flex-col p-6 sm:p-7 ${card}`}>
-                <p className="flex items-center gap-2 text-[12.5px] font-bold uppercase tracking-[0.1em] text-amber-800"><TriangleAlert className="h-4 w-4" aria-hidden="true" />{l.situation} {String(i + 1).padStart(2, '0')}</p>
-                <h3 className="mt-3 text-[18px] font-bold leading-snug text-ink">{p.title}</h3>
-                <p className="mt-2 text-[15px] leading-[1.65] text-ink-muted">{p.text}</p>
-                <div className="mt-5 rounded-xl bg-surface p-4 sm:p-5">
-                  <p className="flex items-center gap-2 text-[12.5px] font-bold uppercase tracking-[0.1em] text-accent-800"><Check className="h-4 w-4" aria-hidden="true" />{l.handled}</p>
-                  <p className="mt-2 text-[15px] leading-[1.6] text-ink">{p.answer}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </Container>
-      </section>
+      <Section tone="tint" labelledBy="h-pains" size="lg" id="pains">
+        <BandHead id="h-pains" eyebrow={l.situation} title={l.pains} lead={l.painsLead} />
+        <ol className="mt-12 space-y-4 lg:mt-16">
+          {s.pains.map((p, i) => (
+            <li key={p.title} className="grid overflow-hidden rounded-3xl border border-line bg-white lg:grid-cols-[1.1fr_0.9fr]">
+              <div className="p-6 sm:p-8">
+                <span className="text-[28px] font-bold leading-none tracking-[-0.03em] text-brand-700" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <h3 className="mt-4 text-[20px] font-semibold leading-snug tracking-[-0.015em] text-ink">{p.title}</h3>
+                <p className="mt-2.5 text-[15.5px] leading-[1.65] text-ink-muted">{p.text}</p>
+              </div>
+              <div className="border-t border-line bg-mint p-6 sm:p-8 lg:border-l lg:border-t-0">
+                <p className="flex items-center gap-2 text-eyebrow font-semibold uppercase text-accent-800"><Check className="h-4 w-4" aria-hidden="true" />{l.handled}</p>
+                <p className="mt-3 text-[15.5px] leading-[1.65] text-ink">{p.answer}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </Section>
 
-      <section id="legal" aria-labelledby="h-legal" className={`${band} bg-canvas`}>
-        <Container>
-          <Heading id="h-legal" eyebrow={s.name} title={l.legal} lead={l.legalLead} />
-          <ul className={`divide-y divide-slate-200 ${card}`}>
-            {s.legal.map(g => (
-              <li key={g.topic} className="grid gap-2 p-5 sm:p-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,2fr)_minmax(0,1fr)] md:gap-6">
-                <h3 className="text-[16px] font-bold text-ink">{g.topic}</h3>
-                <p className="text-[15px] leading-[1.65] text-ink-muted">{g.rule}</p>
-                <p className="flex items-start gap-1.5 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-5 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{l.legalNote}</p>
-        </Container>
-      </section>
+      <Section labelledBy="h-legal" size="lg" id="legal">
+        <BandHead id="h-legal" eyebrow={s.name} title={l.legal} lead={l.legalLead} />
+        <ul className="mt-12 border-t-2 border-ink/80 lg:mt-16">
+          {s.legal.map(g => (
+            <li key={g.topic} className="grid gap-2 border-b border-line py-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,2fr)_minmax(0,1fr)] md:gap-8">
+              <h3 className="text-[17px] font-semibold text-ink">{g.topic}</h3>
+              <p className="text-[15.5px] leading-[1.65] text-ink-muted">{g.rule}</p>
+              <p className="flex items-start gap-1.5 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{l.legalNote}</p>
+      </Section>
 
-      <section id="capabilities" aria-labelledby="h-caps" className={`${band} bg-white`}>
-        <Container>
-          <Heading id="h-caps" title={l.caps} lead={l.capsLead} />
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {caps.map((p, i) => (
-              <li key={p} className={`p-5 sm:p-6 ${card}`}>
-                <h3 className="flex items-baseline gap-2 text-[16px] font-bold text-ink"><span className="text-[13px] tabular-nums text-brand-700">{String(i + 1).padStart(2, '0')}</span>{l.process[p]}</h3>
-                <ul className="mt-3 space-y-2.5">
-                  {s.capabilities[p]!.map(x => <li key={x} className="flex gap-2 text-[14.5px] leading-snug text-ink-muted"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-600" aria-hidden="true" />{x}</li>)}
-                </ul>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
-
-      <section id="workflow" aria-labelledby="h-workflow" className={`${band} bg-canvas`}>
-        <Container>
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.5fr)] lg:gap-16">
-            <div className="lg:sticky lg:top-[148px] lg:self-start"><Heading id="h-workflow" title={l.workflow} lead={l.workflowLead} /></div>
-            <ol className="relative space-y-4 border-l-2 border-brand-100 pl-6 sm:pl-8">
+      <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby="h-workflow" id="workflow">
+        <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
+        <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
+        <Container className="relative">
+          <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <div className="lg:sticky lg:top-[120px] lg:self-start">
+              <Eyebrow light>{s.name}</Eyebrow>
+              <h2 id="h-workflow" className={`${bandTitle} text-white`}>{l.workflow}</h2>
+              <p className="mt-6 max-w-md text-[17px] leading-relaxed text-white/80">{l.workflowLead}</p>
+            </div>
+            <ol className="grid gap-px overflow-hidden rounded-3xl bg-white/10 ring-1 ring-white/10">
               {s.workflow.map((w, i) => (
-                <li key={w.when + i} className="relative">
-                  <span className="absolute -left-[33px] top-5 flex h-4 w-4 items-center justify-center rounded-full border-2 border-brand bg-white sm:-left-[41px]" aria-hidden="true" />
-                  <div className={`p-5 ${card}`}>
-                    <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-brand-700">{w.when}</p>
-                    <p className="mt-1.5 text-[15px] leading-[1.65] text-ink">{w.text}</p>
-                  </div>
+                <li key={w.when + i} className="grid gap-2 bg-navy/95 p-6 sm:grid-cols-[150px_1fr] sm:gap-6 sm:p-7">
+                  <p className="text-[14px] font-semibold text-accent-300">{w.when}</p>
+                  <p className="text-[15.5px] leading-[1.6] text-white/90">{w.text}</p>
                 </li>
               ))}
             </ol>
@@ -286,53 +251,75 @@ export function Industry({ page }: { page: PageDef }) {
         </Container>
       </section>
 
-      <section id="metrics" aria-labelledby="h-metrics" className={`${band} bg-white`}>
-        <Container>
-          <Heading id="h-metrics" title={l.metrics} lead={l.metricsLead} />
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {s.metrics.map(m => (
-              <li key={m.name} className={`p-5 sm:p-6 ${card}`}>
-                <h3 className="text-[16px] font-bold text-ink">{m.name}</h3>
-                <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{m.why}</p>
-              </li>
-            ))}
-          </ul>
-          <h3 className="mb-5 mt-16 text-[13px] font-bold uppercase tracking-[0.12em] text-brand-700">{l.modules}</h3>
-          <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">{s.modules.map(k => <li key={k}><ModuleCard k={k} dense /></li>)}</ul>
-        </Container>
-      </section>
+      <Section labelledBy="h-caps" size="lg" id="capabilities">
+        <BandHead id="h-caps" eyebrow={s.name} title={l.caps} lead={l.capsLead} />
+        <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+          {caps.map((p, i) => (
+            <div key={p} className="border-t-2 border-brand-600 pt-5">
+              <h3 className="flex items-baseline gap-2 text-[17px] font-semibold text-ink"><span className="text-[13px] tabular-nums text-brand-700">{String(i + 1).padStart(2, '0')}</span>{l.process[p]}</h3>
+              <ul className="mt-4 space-y-2.5">
+                {s.capabilities[p]!.map(x => <li key={x} className="flex gap-2 text-[14.5px] leading-snug text-ink-muted"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-600" aria-hidden="true" />{x}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="tint" labelledBy="h-metrics" size="lg" id="metrics">
+        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+          <div>
+            <Eyebrow>{s.name}</Eyebrow>
+            <h2 id="h-metrics" className={`${bandTitle} text-ink`}>{l.metrics}</h2>
+            <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-ink-muted">{l.metricsLead}</p>
+            <ul className="mt-10 border-t border-line">
+              {s.metrics.map(m => <li key={m.name} className="border-b border-line py-5"><h3 className="text-[16.5px] font-semibold text-ink">{m.name}</h3><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{m.why}</p></li>)}
+            </ul>
+          </div>
+          <div className="lg:pt-[52px]">
+            <h3 className="text-eyebrow font-semibold uppercase text-accent-700">{l.modules}</h3>
+            <ul className="mt-5 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line">
+              {s.modules.map(k => (
+                <li key={k}><Link to={path(`solution:${k}`)} className="group flex items-center gap-4 bg-white p-5 hover:bg-brand-50">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><SolutionIcon k={k} className="h-5 w-5" /></span>
+                  <span className="min-w-0 flex-1"><span className="block text-[16px] font-semibold text-ink group-hover:text-brand-700">{c.solutions[k].name}</span><span className="mt-0.5 block text-[14px] leading-snug text-ink-muted">{c.solutions[k].short}</span></span>
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />
+                </Link></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </Section>
 
       {stories.length > 0 && (
-        <section id="stories" aria-labelledby="h-stories" className={`${band} bg-canvas`}>
-          <Container>
-            <Heading id="h-stories" title={l.stories} />
-            <ul className="grid gap-5 md:grid-cols-3">{stories.slice(0, 3).map(k => <li key={k}><StoryCard k={k} /></li>)}</ul>
-          </Container>
-        </section>
+        <Section labelledBy="h-stories" size="lg" id="stories">
+          <BandHead id="h-stories" eyebrow={s.name} title={l.stories} />
+          <ul className="mt-12 grid gap-5 md:grid-cols-3">{stories.slice(0, 3).map(k => <li key={k}><StoryCard k={k} /></li>)}</ul>
+        </Section>
       )}
 
-      <section id="faq" aria-labelledby="h-faq" className={`${band} bg-white`}>
-        <Container><div className="mx-auto max-w-3xl"><FaqList title={l.faq} faq={s.faq} id="h-faq" /></div></Container>
-      </section>
+      <Section tone={stories.length ? 'tint' : 'white'} labelledBy="h-faq" size="lg" id="faq">
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div><Eyebrow>{s.name}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{l.faq}</h2></div>
+          <FaqList faq={s.faq} />
+        </div>
+      </Section>
 
-      <section id="related" aria-labelledby="h-related" className={`${band} border-t border-slate-200 bg-canvas`}>
-        <Container>
-          <Heading id="h-related" title={l.related} lead={l.relatedLead} />
-          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {related.map(r => (
-              <li key={r.id}><Link to={path(r.id)} className={`group flex h-full items-start gap-3 p-4 hover:border-brand-300 ${card}`}>
-                <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
-                <span className="flex-1 text-[15px] font-semibold leading-snug text-ink group-hover:text-brand-700">{r.label}</span>
-                <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
-              </Link></li>
-            ))}
-            <li><Link to={path('category:hr')} className="flex h-full items-center gap-3 rounded-2xl border border-brand bg-brand p-4 text-[15px] font-semibold text-white hover:bg-brand-700">
-              <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" /><span className="flex-1">{l.hub}</span><ArrowRight className="h-4 w-4" aria-hidden="true" />
+      <Section tone={stories.length ? 'white' : 'tint'} labelledBy="h-related" size="lg" id="related">
+        <BandHead id="h-related" eyebrow={l.hub} title={l.related} lead={l.relatedLead} />
+        <ul className="mt-12 grid gap-x-10 border-t border-line sm:grid-cols-2 lg:grid-cols-3">
+          {related.map(r => (
+            <li key={r.id}><Link to={path(r.id)} className="group flex h-full items-start gap-3 border-b border-line py-5">
+              <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
+              <span className="flex-1 text-[15.5px] font-semibold leading-snug text-ink group-hover:text-brand-700">{r.label}</span>
+              <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
             </Link></li>
-          </ul>
-          <p className="mt-10 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p>
-        </Container>
-      </section>
+          ))}
+          <li><Link to={path('category:hr')} className="group flex h-full items-start gap-3 border-b border-line py-5 text-[15.5px] font-semibold text-brand-700">
+            <BookOpen className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="flex-1">{l.hub}</span><ArrowRight className="mt-0.5 h-4 w-4" aria-hidden="true" />
+          </Link></li>
+        </ul>
+        <p className="mt-10 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p>
+      </Section>
       <CtaBand />
     </>
   );

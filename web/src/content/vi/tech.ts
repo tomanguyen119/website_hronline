@@ -1,236 +1,167 @@
 // Trang “Bảo mật hệ thống” và “Kiến trúc công nghệ”.
-// Nguồn: mã nguồn và tài liệu HrOnline 2.0 (nhánh claude/hronline-unified): docs/RaSoatBaoMat.md, BaoMat-VanHanh.md,
-// TrienKhai-NhieuMay.md, SanSangProduction.md, TrungTamAI.md. Chỉ nêu cơ chế đã có trong mã; phần đang làm ghi rõ.
-// Không nêu chứng nhận chưa có (ISO, SOC 2), không công bố cấu hình / bí mật / địa chỉ hạ tầng.
-import type { ShotId } from '../shots';
-export type LayerIcon = 'identity' | 'access' | 'data' | 'app' | 'monitor' | 'ai' | 'workflow' | 'ops';
-export interface SecurityLayer { icon: LayerIcon; title: string; summary: string; plain: string; items: string[] }
-export interface Stat { value: string; label: string }
+// Chỉ mô tả ở mức nguyên tắc và phân hệ (BRIEF_V3: danh mục tính năng của hệ thống thật đang được rà soát lại).
+// Không nêu chứng nhận (ISO, SOC 2), không nêu con số kỹ thuật, không công bố cấu hình / hạ tầng.
+export type ControlIcon = 'login' | 'scope' | 'approval' | 'history' | 'files' | 'ai';
 export interface Faq { q: string; a: string }
+export interface TitledText { title: string; text: string }
 
 export interface SecurityContent {
-  metaTitle: string; metaDescription: string; eyebrow: string; title: string; lead: string;
-  principlesTitle: string; principles: { title: string; text: string }[];
-  layersEyebrow: string; layersTitle: string; layersLead: string; techDetails: string; layers: SecurityLayer[];
-  verifyTitle: string; verifyLead: string; verifyStats: Stat[]; verifyItems: string[]; verifyNote: string;
-  openTitle: string; open: string[];
-  sharedTitle: string; sharedLead: string; shared: string[];
-  architectureLink: string; privacyLink: string; shots: ShotId[];
-  faqTitle: string; faq: Faq[];
+  metaTitle: string; metaDescription: string; eyebrow: string; title: string; lead: string; note: string;
+  risksEyebrow: string; risksTitle: string; risksLead: string; risks: TitledText[];
+  controlsEyebrow: string; controlsTitle: string; controlsLead: string; controls: { icon: ControlIcon; title: string; text: string; points: string[] }[];
+  scopeEyebrow: string; scopeTitle: string; scopeLead: string; scope: { role: string; sees: string; not: string }[];
+  lawEyebrow: string; lawTitle: string; lawText: string; lawPoints: string[]; lawNote: string;
+  sharedTitle: string; sharedLead: string; vendorTitle: string; vendor: string[]; customerTitle: string; customer: string[];
+  checklistEyebrow: string; checklistTitle: string; checklistLead: string; checklist: string[];
+  architectureLink: string; privacyLink: string; faqTitle: string; faq: Faq[];
 }
-
-export type ArchIcon = 'users' | 'gate' | 'server' | 'database' | 'log' | 'radar' | 'backup' | 'test' | 'home' | 'eye' | 'key' | 'ai';
-export interface ArchBlock { icon: ArchIcon; step: string; title: string; text: string; tech: string }
 
 export interface ArchitectureContent {
   metaTitle: string; metaDescription: string; eyebrow: string; title: string; lead: string;
-  diagramTitle: string; diagramLead: string; diagramAria: string;
-  blocks: ArchBlock[];
-  shieldTitle: string; shield: { icon: ArchIcon; text: string }[];
-  connectTitle: string; connects: { title: string; text: string }[];
-  assurancesTitle: string; assurancesLead: string; assurances: { icon: ArchIcon; title: string; text: string }[];
-  numbersTitle: string; numbersNote: string; numbers: Stat[];
-  stackTitle: string; stackLead: string; stack: { label: string; items: string }[];
-  notesTitle: string; notes: string[];
-  securityLink: string; shots: ShotId[];
-  faqTitle: string; faq: Faq[];
+  flowEyebrow: string; flowTitle: string; flowLead: string; flow: TitledText[];
+  dataEyebrow: string; dataTitle: string; dataLead: string; data: TitledText[];
+  deployEyebrow: string; deployTitle: string; deployLead: string; compareHead: [string, string, string]; compare: { label: string; cloud: string; prem: string }[];
+  connectEyebrow: string; connectTitle: string; connectLead: string; connects: TitledText[]; connectNote: string;
+  evalEyebrow: string; evalTitle: string; evalLead: string; evalSteps: TitledText[];
+  securityLink: string; faqTitle: string; faq: Faq[];
 }
 
 export const security: SecurityContent = {
-  metaTitle: 'Bảo mật dữ liệu nhân sự HROnline – 2FA, phân quyền, RLS, nhật ký | HROnline',
-  metaDescription: 'Cách HROnline bảo vệ dữ liệu nhân sự và tiền lương: xác thực hai lớp, SSO, phân quyền theo phạm vi dữ liệu, cách ly doanh nghiệp bằng Row-Level Security, nhật ký xem dữ liệu nhạy cảm, mã hóa bí mật và giới hạn cho AI.',
+  metaTitle: 'Bảo mật dữ liệu nhân sự – phân quyền, phê duyệt, lịch sử thay đổi | HROnline',
+  metaDescription: 'Cách HROnline bảo vệ hồ sơ, hợp đồng và bảng lương: phân quyền theo vai trò và phạm vi dữ liệu, quy trình duyệt, lịch sử thay đổi, AI chỉ đề xuất. Kèm danh sách câu hỏi bộ phận CNTT nên hỏi.',
   eyebrow: 'Bảo mật hệ thống',
-  title: 'Dữ liệu nhân sự được bảo vệ nhiều lớp, kiểm tra ở máy chủ và có dấu vết.',
-  lead: 'Hồ sơ, hợp đồng, bảng lương và giấy tờ tùy thân là dữ liệu nhạy cảm nhất của doanh nghiệp. HROnline bảo vệ chúng từ đăng nhập, phân quyền, cách ly doanh nghiệp trong cơ sở dữ liệu đến nhật ký và giới hạn cho AI.',
+  title: 'Dữ liệu nhân sự chỉ đến đúng người, mỗi thay đổi đều có dấu vết',
+  lead: 'Bảng lương, hợp đồng và giấy tờ tùy thân là dữ liệu nhạy cảm nhất của doanh nghiệp. HROnline giới hạn ai được xem, ai được sửa, ai được duyệt – và ghi lại những gì đã xảy ra.',
+  note: 'Trang này mô tả nguyên tắc và cơ chế ở mức phân hệ. Tài liệu kỹ thuật chi tiết được cung cấp cho bộ phận CNTT của doanh nghiệp trong quá trình đánh giá. HROnline không công bố chứng nhận bảo mật của bên thứ ba trên trang này.',
 
-  principlesTitle: 'Bốn nguyên tắc thiết kế',
-  principles: [
-    { title: 'Máy chủ quyết định', text: 'Quyền theo chức năng và phạm vi dữ liệu được kiểm tra ở máy chủ cho mọi API; ẩn nút trên giao diện chỉ để dễ dùng.' },
-    { title: 'Cách ly ở tầng dữ liệu', text: 'Mỗi doanh nghiệp được tách bằng Row-Level Security của SQL Server, nên một lỗi ở tầng ứng dụng cũng không làm lộ dữ liệu công ty khác.' },
-    { title: 'Ít quyền nhất có thể', text: 'Nhân viên chỉ thấy dữ liệu của mình, quản lý thấy đơn vị mình phụ trách, HR thấy phạm vi được giao.' },
-    { title: 'Có dấu vết', text: 'Xem dữ liệu nhạy cảm, đổi cấu hình, sửa ô lương đều được ghi lại; nhật ký xem dữ liệu chỉ ghi thêm.' },
-  ],
-
-  layersEyebrow: 'Các lớp bảo vệ',
-  layersTitle: 'Bảy lớp bảo vệ trong HROnline',
-  layersLead: 'Các cơ chế dưới đây có trong mã nguồn HrOnline 2.0. Mục nào cần doanh nghiệp bật hoặc cấu hình được ghi rõ.',
-  techDetails: 'Chi tiết kỹ thuật (dành cho bộ phận CNTT)',
-  layers: [
-    { icon: 'identity', title: 'Danh tính & đăng nhập', summary: 'Xác thực hai lớp, SSO, giới hạn nơi và giờ đăng nhập.', plain: 'Có mật khẩu của nhân viên, kẻ gian vẫn khó đăng nhập.', items: [
-      'Mật khẩu băm PBKDF2 210.000 vòng; giới hạn tần suất và khóa tài khoản khi đăng nhập sai nhiều lần',
-      'Xác thực hai lớp bằng ứng dụng TOTP, có thể bắt buộc theo nhóm người dùng; OTP qua e-mail',
-      'Đăng nhập máy tính bằng mã QR quét từ điện thoại: mã dùng một lần, hiệu lực 30–600 giây, máy chủ chỉ lưu mã băm',
-      'Đăng nhập một lần (SSO) bằng tài khoản Google hoặc Microsoft',
-      'Giới hạn đăng nhập theo địa chỉ IP và khung giờ; quản lý phiên và nhật ký đăng nhập',
-      'Mã truy cập sống tối đa 15 phút; mã làm mới nằm trong cookie HttpOnly, SameSite=Strict và được xoay vòng',
-      'Khóa tài khoản hoặc cho thôi việc làm mất quyền truy cập trong khoảng 30 giây',
-    ] },
-    { icon: 'access', title: 'Phân quyền theo phạm vi dữ liệu', summary: 'Đúng người, đúng chức năng, đúng nhân viên.', plain: 'Mỗi người chỉ thấy những nhân viên và chức năng được giao.', items: [
-      'Phân quyền theo menu và thao tác (xem, thêm, sửa, xóa, duyệt, xuất…) cho từng nhóm người dùng',
-      'Phạm vi dữ liệu: Toàn quyền / Quản lý / Cá nhân, áp dụng thống nhất qua một hàm lọc nhân viên ở cơ sở dữ liệu',
-      'Mọi điểm truy cập có mã bản ghi đều lọc theo doanh nghiệp và phạm vi nhân viên',
-      'Báo cáo tổng hợp tự che số tiền khi nhóm có dưới 3 người, tránh suy ra lương cá nhân',
-      'Quyền thay đổi có hiệu lực ngay nhờ cơ chế phiên bản quyền',
-    ] },
-    { icon: 'data', title: 'Cách ly doanh nghiệp trong cơ sở dữ liệu', summary: 'Row-Level Security trên mọi bảng có dữ liệu doanh nghiệp.', plain: 'Dữ liệu công ty này không thể đọc hay ghi sang công ty khác.', items: [
-      'SQL Server Row-Level Security với cả FILTER và BLOCK predicate trên mọi bảng có mã doanh nghiệp (727 bảng tại lần rà soát gần nhất)',
-      'Kiểm thử tự động mỗi lần build bảo đảm bảng mới không quên chính sách RLS',
-      'Mã doanh nghiệp lấy từ phiên đăng nhập đã ký, không lấy từ tham số trình duyệt gửi lên',
-      'Truy vấn dùng tham số; khóa lạc quan (row version) chống ghi đè khi hai người cùng sửa',
-      'Bản On Cloud: mỗi doanh nghiệp truy cập qua tên miền riêng dạng congty.hronline.vn',
-    ] },
-    { icon: 'monitor', title: 'Nhật ký & kiểm soát', summary: 'Ai xem gì, ai đổi gì đều được ghi lại.', plain: 'Xem bảng lương hay giấy tờ tùy thân đều để lại dấu vết.', items: [
-      'Nhật ký xem dữ liệu nhạy cảm, chỉ ghi thêm, không sửa được',
-      'Nhật ký thay đổi cấu hình hệ thống',
-      'Lịch sử chỉnh sửa từng ô trên bảng lương: ai sửa, lúc nào, giá trị trước và sau',
-      'Phê duyệt nhiều cấp cho đơn từ, bảng lương và các nghiệp vụ quan trọng',
-    ] },
-    { icon: 'app', title: 'Ứng dụng, API & tệp', summary: 'Chặn các lỗi phổ biến của ứng dụng web.', plain: 'Tệp độc hại và các kiểu tấn công web phổ biến bị chặn trước khi vào hệ thống.', items: [
-      'Content-Security-Policy và các tiêu đề bảo mật; giới hạn tần suất cho API',
-      'Tệp tải lên tối đa 20 MB, chặn SVG và HTML; liên kết tải có chữ ký và hết hạn sau 1 giờ',
-      'Quét virus bằng ClamAV cho tệp tải lên (khi doanh nghiệp cài dịch vụ ClamAV)',
-      'Chặn gọi ra mạng nội bộ (SSRF) cho các kết nối đi ra',
-      'Khóa API của đối tác và nhà cung cấp AI được mã hóa khi lưu',
-      'Webhook gửi đi có chữ ký HMAC để hệ thống nhận kiểm tra nguồn gốc',
-    ] },
-    { icon: 'ai', title: 'Giới hạn cho AI', summary: 'AI đề xuất, con người quyết định.', plain: 'AI không bao giờ tự duyệt, ký, chi tiền hay đổi lương.', items: [
-      'Bốn mức chạy cho mỗi Agent: Tắt / Hỗ trợ / Bán tự động / Tự động; mặc định cần người duyệt',
-      'Ở mức Tự động, Agent chỉ tự gửi nhắc việc nội bộ rủi ro thấp; đề xuất tạo công việc luôn chờ người duyệt',
-      'Phát hiện vấn đề chạy bằng quy tắc, không cần khóa AI; AI chỉ viết tóm tắt (tùy chọn) từ số liệu tổng hợp',
-      'Agent chạy bằng phạm vi dữ liệu của người phụ trách; mở lại sau dừng khẩn cấp phải xác thực lại',
-      'Agent không phê duyệt, ký, thanh toán, đổi lương hay hợp đồng, xóa dữ liệu hoặc gửi ra bên ngoài',
-      'Nút dừng khẩn cấp tắt toàn bộ Agent ngay lập tức',
-      'AI Gateway: doanh nghiệp tự chọn nhà cung cấp và dùng khóa riêng (BYOK), đặt ngân sách và hạn mức; nhật ký cuộc gọi không lưu nội dung',
-    ] },
-    { icon: 'ops', title: 'Vận hành & phát triển an toàn', summary: 'Quét bảo mật tự động, sao lưu có kế hoạch.', plain: 'Mỗi thay đổi mã nguồn được quét bảo mật trước khi phát hành.', items: [
-      'Quy trình CI chạy kiểm thử, CodeQL, Semgrep, gitleaks, kiểm tra gói phụ thuộc và ZAP baseline',
-      'Khuyến nghị vận hành: sao lưu SQL Server hằng ngày, giữ 35 ngày, mã hóa bản sao lưu và diễn tập khôi phục mỗi quý',
-      'Quy trình ứng phó sự cố có tài liệu: khoanh vùng, khóa tài khoản, thu hồi phiên, xoay khóa',
-      'Bản On Premise chạy trên Windows Server và IIS của doanh nghiệp; dữ liệu nằm trên máy chủ doanh nghiệp quản lý',
-    ] },
+  risksEyebrow: 'Rủi ro thường gặp', risksTitle: 'Dữ liệu nhân sự thường lộ ở những chỗ rất đời thường',
+  risksLead: 'Phần lớn sự cố không đến từ tấn công phức tạp mà từ cách dữ liệu được chia sẻ hằng ngày.',
+  risks: [
+    { title: 'Bảng lương gửi qua e-mail và Excel', text: 'Một tệp lương gửi nhầm người hoặc lưu trên máy cá nhân là đủ để cả công ty biết thu nhập của nhau.' },
+    { title: 'Quyền rộng hơn công việc', text: 'Quản lý xem được hồ sơ của phòng khác, nhân viên đã nghỉ vẫn đăng nhập được vì không ai thu hồi tài khoản.' },
+    { title: 'Không biết ai đã sửa', text: 'Một ô lương, một ngày công bị đổi mà không có lịch sử – khi có khiếu nại, không ai chứng minh được điều gì.' },
   ],
 
-  verifyTitle: 'Đã kiểm chứng như thế nào',
-  verifyLead: 'Bảo mật được rà soát bằng đọc mã, công cụ quét tĩnh và kiểm thử hồi quy trên mã nguồn HrOnline 2.0.',
-  verifyStats: [
-    { value: '727', label: 'bảng có dữ liệu doanh nghiệp, 100% có chính sách Row-Level Security' },
-    { value: '4', label: 'mức chạy cho AI Agent, mặc định chờ con người duyệt' },
-    { value: '15′', label: 'thời gian sống tối đa của mã truy cập' },
-    { value: '6', label: 'công cụ kiểm tra bảo mật trong quy trình CI' },
-  ],
-  verifyItems: [
-    'Rà soát bảo mật theo mô hình STRIDE cho các ranh giới tin cậy: Internet, trình duyệt, API, cơ sở dữ liệu, đối tác',
-    'Kiểm thử tự động bảo đảm mọi bảng có mã doanh nghiệp đều có RLS',
-    'Quét endpoint thiếu xác thực, chuỗi SQL nội suy và HTML thô',
-    'Các phát hiện được xếp mức độ và theo dõi đến khi sửa xong',
-  ],
-  verifyNote: 'Đây là rà soát nội bộ, không phải chứng nhận của bên thứ ba. HROnline chưa công bố chứng nhận ISO 27001 hay SOC 2.',
-
-  openTitle: 'Những điểm chúng tôi công khai còn hạn chế',
-  open: [
-    'Chưa có kiểm thử xâm nhập độc lập do bên thứ ba thực hiện.',
-    'Quét virus tệp tải lên cần doanh nghiệp cài dịch vụ ClamAV trên máy chủ.',
-    'Chat thời gian thực khi chạy nhiều máy chủ cần cấu hình sticky session.',
-    'Xác thực hai lớp là tùy chọn theo nhóm; chúng tôi khuyến nghị bắt buộc cho quản trị viên và HR tiền lương.',
+  controlsEyebrow: 'Cơ chế bảo vệ', controlsTitle: 'Sáu lớp kiểm soát trong vận hành hằng ngày',
+  controlsLead: 'Mỗi lớp trả lời một câu hỏi: ai đang đăng nhập, người đó được thấy gì, ai quyết định và chuyện gì đã xảy ra.',
+  controls: [
+    { icon: 'login', title: 'Đăng nhập có kiểm soát', text: 'Mỗi người một tài khoản; tài khoản của người nghỉ việc được khóa theo quy trình thôi việc.', points: ['Chính sách mật khẩu do doanh nghiệp đặt', 'Xác thực bổ sung cho tài khoản quan trọng (phạm vi xác nhận khi đánh giá)', 'Nhật ký đăng nhập'] },
+    { icon: 'scope', title: 'Phân quyền theo vai trò và phạm vi', text: 'Quyền gồm hai phần: được làm chức năng gì và được thấy những nhân viên nào.', points: ['Quyền theo chức năng: xem, thêm, sửa, duyệt, xuất', 'Phạm vi dữ liệu: bản thân, đơn vị phụ trách, toàn công ty', 'Quyền xem lương tách riêng khỏi quyền xem hồ sơ'] },
+    { icon: 'approval', title: 'Quyết định đi qua quy trình duyệt', text: 'Đơn từ, bảng công, bảng lương và thay đổi hồ sơ quan trọng cần người có thẩm quyền duyệt.', points: ['Quy trình duyệt nhiều cấp theo sơ đồ tổ chức', 'Không tự duyệt cho chính mình', 'Bảng lương được khóa sau khi chốt'] },
+    { icon: 'history', title: 'Lịch sử thay đổi', text: 'Thay đổi trên hồ sơ, công, lương và cấu hình được ghi lại: ai, lúc nào, trước và sau.', points: ['Truy vết khi có khiếu nại', 'Dữ liệu chứng minh khi kiểm tra, thanh tra', 'Báo cáo thay đổi theo kỳ'] },
+    { icon: 'files', title: 'Giấy tờ và tệp đính kèm', text: 'CCCD, bằng cấp, hợp đồng nằm trong hồ sơ nhân viên với cùng quy tắc phân quyền, thay vì thư mục dùng chung.', points: ['Phiếu lương xem trên ứng dụng, không cần gửi tệp', 'Xuất dữ liệu theo quyền', 'Không chia sẻ tệp ra ngoài hệ thống'] },
+    { icon: 'ai', title: 'AI chỉ đề xuất', text: 'AI Agent đọc dữ liệu trong phạm vi của người phụ trách và tạo đề xuất chờ duyệt; không tự duyệt, ký, chi tiền hay sửa lương.', points: ['Doanh nghiệp quyết định có bật AI hay không', 'Mỗi đề xuất có lý do và người duyệt', 'Lần chạy và quyết định được ghi lại'] },
   ],
 
-  sharedTitle: 'Trách nhiệm của doanh nghiệp khi chạy On Premise',
-  sharedLead: 'Với bản cài trên máy chủ riêng, một số lớp bảo vệ thuộc về đội vận hành của doanh nghiệp. Đội HROnline hướng dẫn và kiểm tra cùng khi triển khai.',
-  shared: [
-    'Tường lửa, cập nhật hệ điều hành, chứng chỉ TLS và quyền truy cập máy chủ',
-    'Lịch sao lưu, nơi lưu bản sao lưu và diễn tập khôi phục định kỳ',
-    'Quản lý khóa bí mật của hệ thống và tài khoản quản trị',
-    'Chính sách mật khẩu, xác thực hai lớp và rà soát quyền người dùng định kỳ',
+  scopeEyebrow: 'Ai thấy gì', scopeTitle: 'Cùng một hệ thống, mỗi vai trò một góc nhìn',
+  scopeLead: 'Ví dụ một cấu hình phổ biến; doanh nghiệp tự điều chỉnh theo sơ đồ tổ chức của mình.',
+  scope: [
+    { role: 'Nhân viên', sees: 'Hồ sơ, công, phép và phiếu lương của chính mình', not: 'Dữ liệu của đồng nghiệp' },
+    { role: 'Quản lý trực tiếp', sees: 'Công, đơn từ, đánh giá của đơn vị mình phụ trách', not: 'Lương của nhân viên, trừ khi được cấp riêng' },
+    { role: 'Chuyên viên nhân sự', sees: 'Hồ sơ, hợp đồng, bảo hiểm trong phạm vi được giao', not: 'Đơn vị ngoài phạm vi, cấu hình hệ thống' },
+    { role: 'Phụ trách tiền lương', sees: 'Bảng lương và báo cáo lương được giao', not: 'Thay đổi bảng lương đã khóa' },
   ],
-  architectureLink: 'Xem kiến trúc công nghệ',
+
+  lawEyebrow: 'Dữ liệu cá nhân', lawTitle: 'Dữ liệu người lao động là dữ liệu cá nhân',
+  lawText: 'Luật Bảo vệ dữ liệu cá nhân 2025 (Luật số 91/2025/QH15) có hiệu lực từ 01/01/2026. Doanh nghiệp – bên quyết định mục đích xử lý dữ liệu nhân viên – cần biết dữ liệu nằm ở đâu, ai được tiếp cận và vì sao.',
+  lawPoints: [
+    'Gom dữ liệu nhân sự về một nơi thay vì nhiều tệp và hộp thư',
+    'Giới hạn tiếp cận theo vai trò, đúng mục đích công việc',
+    'Có lịch sử để trả lời câu hỏi “ai đã xem, ai đã sửa”',
+  ],
+  lawNote: 'Thông tin tham khảo, không thay thế tư vấn pháp lý. Nghĩa vụ cụ thể của doanh nghiệp cần đối chiếu văn bản hướng dẫn hiện hành.',
+
+  sharedTitle: 'Trách nhiệm hai bên',
+  sharedLead: 'Bảo mật là việc của cả nhà cung cấp và doanh nghiệp. Phân chia cụ thể khác nhau giữa On Cloud và On Premise và được ghi trong hợp đồng.',
+  vendorTitle: 'HROnline',
+  vendor: ['Phát triển và cập nhật phần mềm, sửa lỗi bảo mật', 'Vận hành hạ tầng và sao lưu với bản On Cloud', 'Hướng dẫn cấu hình phân quyền khi triển khai', 'Hỗ trợ khi có sự cố'],
+  customerTitle: 'Doanh nghiệp',
+  customer: ['Cấp và thu hồi tài khoản đúng người, đúng lúc', 'Rà soát quyền định kỳ, nhất là quyền xem lương', 'Bảo vệ thiết bị và mật khẩu của người dùng', 'Với On Premise: máy chủ, mạng, sao lưu và cập nhật hệ điều hành'],
+
+  checklistEyebrow: 'Dành cho bộ phận CNTT', checklistTitle: 'Những câu nên hỏi bất kỳ nhà cung cấp phần mềm nhân sự nào',
+  checklistLead: 'Chúng tôi trả lời từng câu bằng văn bản trong quá trình đánh giá. Bạn cũng có thể dùng danh sách này để so sánh các nhà cung cấp.',
+  checklist: [
+    'Dữ liệu được lưu ở đâu, ai trong phía nhà cung cấp được tiếp cận?',
+    'Phân quyền có tách được “thấy chức năng” và “thấy nhân viên nào” không?',
+    'Quyền xem lương có tách riêng được không?',
+    'Thay đổi nào được ghi lịch sử, lưu bao lâu, ai xem được?',
+    'Sao lưu bao lâu một lần, khôi phục thế nào, đã diễn tập chưa?',
+    'Khi chấm dứt hợp đồng, dữ liệu được xuất trả và xoá thế nào?',
+    'AI (nếu có) đọc dữ liệu gì, gửi đi đâu, có tắt được không?',
+    'Quy trình thông báo và xử lý khi có sự cố là gì?',
+  ],
+  architectureLink: 'Xem kiến trúc và cách triển khai',
   privacyLink: 'Chính sách bảo mật thông tin của website',
-  shots: ['securitySettings', 'roles', 'auditLog'],
-
   faqTitle: 'Câu hỏi thường gặp về bảo mật',
   faq: [
-    { q: 'Dữ liệu của doanh nghiệp được lưu ở đâu?', a: 'Với On Cloud, dữ liệu nằm trên hạ tầng HROnline và được cách ly theo doanh nghiệp bằng Row-Level Security. Với On Premise, cơ sở dữ liệu và tệp nằm trên máy chủ do doanh nghiệp quản lý.' },
-    { q: 'Quản lý có xem được lương của nhân viên ngoài đơn vị mình không?', a: 'Không. Phạm vi dữ liệu Toàn quyền / Quản lý / Cá nhân được áp dụng ở máy chủ; việc xem dữ liệu nhạy cảm được ghi nhật ký.' },
-    { q: 'AI có tự duyệt đơn hay đổi lương được không?', a: 'Không. AI Agent chỉ đề xuất; phê duyệt, ký, thanh toán, đổi lương hay hợp đồng luôn do con người. Có nút dừng khẩn cấp cho toàn bộ Agent.' },
-    { q: 'HROnline đã có chứng nhận bảo mật chưa?', a: 'Chưa. Các nội dung trên trang này đến từ mã nguồn và rà soát nội bộ. Khi có chứng nhận hoặc kiểm thử độc lập, chúng tôi sẽ công bố tại đây.' },
+    { q: 'Quản lý có xem được lương của nhân viên không?', a: 'Chỉ khi được cấp quyền. Quyền xem lương được cấu hình riêng với quyền xem hồ sơ hay duyệt đơn, và giới hạn theo phạm vi đơn vị.' },
+    { q: 'Dữ liệu của doanh nghiệp được lưu ở đâu?', a: 'Với On Cloud, dữ liệu nằm trên hạ tầng do HROnline vận hành. Với On Premise, dữ liệu nằm trên máy chủ do doanh nghiệp quản lý. Chi tiết được trình bày trong buổi đánh giá kỹ thuật.' },
+    { q: 'AI có tự đổi dữ liệu nhân sự không?', a: 'Không. AI Agent chỉ tạo đề xuất; phê duyệt, ký, thanh toán, đổi lương hay hợp đồng luôn do con người. Doanh nghiệp có thể không bật AI.' },
+    { q: 'HROnline có chứng nhận bảo mật không?', a: 'Trang này không công bố chứng nhận của bên thứ ba. Bộ phận CNTT của bạn có thể yêu cầu tài liệu kỹ thuật và trao đổi trực tiếp với đội kỹ thuật trong quá trình đánh giá.' },
   ],
 };
 
 export const architecture: ArchitectureContent = {
-  metaTitle: 'Kiến trúc công nghệ HROnline – .NET 8, SQL Server, On Cloud & On Premise | HROnline',
-  metaDescription: 'Kiến trúc HROnline: React, ASP.NET Core 8, SQL Server với Row-Level Security, triển khai On Cloud đa doanh nghiệp hoặc On Premise trên IIS, AI Gateway và tích hợp qua webhook / API.',
+  metaTitle: 'Kiến trúc HROnline – một nguồn dữ liệu, On Cloud hoặc On Premise | HROnline',
+  metaDescription: 'Cách HROnline tổ chức dữ liệu nhân sự: mọi phân hệ dùng chung một nguồn dữ liệu, kiểm tra quyền ở mọi thao tác, triển khai On Cloud hoặc On Premise, kết nối máy chấm công và hệ thống khác.',
   eyebrow: 'Kiến trúc công nghệ',
-  title: 'Một nền tảng, một cơ sở dữ liệu, hai cách triển khai.',
-  lead: 'HROnline dùng các công nghệ phổ biến, được hỗ trợ lâu dài của Microsoft và React. Doanh nghiệp chọn On Cloud hoặc cài On Premise trên máy chủ riêng – cùng một mã nguồn, cùng tính năng.',
+  title: 'Một nguồn dữ liệu cho mọi nghiệp vụ nhân sự, hai cách triển khai',
+  lead: 'Hồ sơ nhập một lần được dùng cho chấm công, tính lương, bảo hiểm, thuế và báo cáo. Doanh nghiệp chọn dùng On Cloud hoặc cài On Premise trên máy chủ riêng.',
 
-  diagramTitle: 'Yêu cầu đi qua hệ thống như thế nào',
-  diagramLead: 'Bốn chặng, mỗi chặng có kiểm soát riêng.',
-  diagramAria: 'Sơ đồ bốn chặng: người dùng, cổng vào, máy chủ ứng dụng, cơ sở dữ liệu',
-  blocks: [
-    { icon: 'users', step: '1', title: 'Người dùng', text: 'Nhân viên, quản lý, HR trên trình duyệt máy tính hoặc giao diện điện thoại.', tech: 'React, TypeScript' },
-    { icon: 'gate', step: '2', title: 'Cổng vào', text: 'Kết nối mã hóa HTTPS, tiêu đề bảo mật, giới hạn tần suất.', tech: 'IIS / reverse proxy, TLS' },
-    { icon: 'server', step: '3', title: 'Máy chủ HROnline', text: 'Kiểm tra quyền theo chức năng và phạm vi nhân viên ở mọi thao tác.', tech: 'ASP.NET Core 8, Dapper' },
-    { icon: 'database', step: '4', title: 'Dữ liệu', text: 'Một cơ sở dữ liệu thống nhất cho mọi phân hệ, cách ly doanh nghiệp bằng RLS.', tech: 'Microsoft SQL Server' },
+  flowEyebrow: 'Luồng xử lý', flowTitle: 'Một thao tác đi qua hệ thống như thế nào',
+  flowLead: 'Ví dụ: nhân viên gửi đơn nghỉ phép trên điện thoại.',
+  flow: [
+    { title: 'Người dùng thao tác', text: 'Trên trình duyệt máy tính hoặc ứng dụng di động; kết nối được mã hóa.' },
+    { title: 'Kiểm tra quyền', text: 'Hệ thống kiểm tra người này được làm thao tác này, trên nhân viên này.' },
+    { title: 'Quy trình duyệt', text: 'Đơn đi theo luồng duyệt đã cấu hình; quản lý nhận thông báo và quyết định.' },
+    { title: 'Cập nhật dữ liệu chung', text: 'Đơn đã duyệt cập nhật bảng công, số dư phép và dữ liệu tính lương; lịch sử được ghi lại.' },
   ],
-  shieldTitle: 'Lớp bảo vệ bao quanh cả 4 chặng',
-  shield: [
-    { icon: 'log', text: 'Nhật ký xem dữ liệu nhạy cảm, đổi cấu hình và sửa bảng lương' },
-    { icon: 'key', text: 'Xác thực hai lớp, SSO, giới hạn IP và khung giờ' },
-    { icon: 'backup', text: 'Kế hoạch sao lưu hằng ngày và diễn tập khôi phục' },
-    { icon: 'test', text: 'Kiểm thử và quét bảo mật tự động trong CI' },
+
+  dataEyebrow: 'Một nguồn dữ liệu', dataTitle: 'Nhập một lần, các phân hệ dùng chung',
+  dataLead: 'Khi các phân hệ đọc cùng một dữ liệu, con số trên báo cáo khớp với con số trên bảng lương.',
+  data: [
+    { title: 'Hồ sơ và hợp đồng', text: 'Là gốc cho mọi phân hệ: phòng ban, chức danh, mức lương, người phụ thuộc.' },
+    { title: 'Công, ca và đơn từ', text: 'Dữ liệu máy chấm công và đơn đã duyệt cùng đổ vào bảng công.' },
+    { title: 'Lương, BHXH và thuế', text: 'Tính từ bảng công đã chốt và hồ sơ, không nhập lại từ Excel.' },
+    { title: 'Báo cáo', text: 'Đọc trực tiếp từ dữ liệu vận hành, theo phạm vi quyền của người xem.' },
   ],
-  connectTitle: 'Kết nối với hệ thống khác',
+
+  deployEyebrow: 'Triển khai', deployTitle: 'On Cloud hay On Premise',
+  deployLead: 'Cùng các phân hệ nghiệp vụ; khác nhau ở nơi đặt dữ liệu và ai vận hành máy chủ.',
+  compareHead: ['', 'On Cloud', 'On Premise'],
+  compare: [
+    { label: 'Dữ liệu nằm ở', cloud: 'Hạ tầng do HROnline vận hành', prem: 'Máy chủ do doanh nghiệp quản lý' },
+    { label: 'Vận hành máy chủ, sao lưu', cloud: 'HROnline', prem: 'Đội CNTT doanh nghiệp, HROnline hướng dẫn' },
+    { label: 'Cập nhật phiên bản', cloud: 'HROnline cập nhật', prem: 'Theo lịch thống nhất với doanh nghiệp' },
+    { label: 'Phù hợp khi', cloud: 'Muốn bắt đầu nhanh, không có đội vận hành máy chủ', prem: 'Có quy định giữ dữ liệu nội bộ hoặc đội CNTT riêng' },
+    { label: 'Báo giá', cloud: 'Liên hệ báo giá', prem: 'Liên hệ báo giá' },
+  ],
+
+  connectEyebrow: 'Kết nối', connectTitle: 'Kết nối với thiết bị và hệ thống đang dùng',
+  connectLead: 'Phạm vi kết nối cụ thể được xác nhận khi khảo sát hiện trạng.',
   connects: [
-    { title: 'Máy chấm công ZKTeco', text: 'Đẩy dữ liệu tự động (ADMS) hoặc nhập tệp' },
-    { title: 'Excel, Word, PDF', text: 'Nhập / xuất dữ liệu, mẫu in, tệp chuyển khoản ngân hàng' },
-    { title: 'Google, Microsoft', text: 'Đăng nhập một lần, Google Calendar, e-mail SMTP' },
-    { title: 'Webhook & REST API', text: 'Có chữ ký HMAC để hệ thống nhận kiểm tra nguồn gốc' },
-    { title: 'AI: OpenAI, Anthropic, Gemini, Azure OpenAI', text: 'Do doanh nghiệp chọn và cấp khóa' },
+    { title: 'Máy chấm công', text: 'Lấy dữ liệu chấm công từ máy vân tay, khuôn mặt hoặc nhập tệp.' },
+    { title: 'Excel', text: 'Nhập dữ liệu ban đầu, xuất báo cáo và bảng tính.' },
+    { title: 'Ngân hàng', text: 'Xuất tệp chi lương theo mẫu ngân hàng của doanh nghiệp.' },
+    { title: 'E-mail và ứng dụng di động', text: 'Thông báo phê duyệt, phiếu lương, nhắc việc.' },
+    { title: 'Hệ thống khác', text: 'Kế toán, ERP: trao đổi dữ liệu theo phương án được thống nhất khi triển khai.' },
   ],
+  connectNote: 'Danh sách thiết bị và hệ thống tương thích được xác nhận trong buổi khảo sát.',
 
-  assurancesTitle: '6 điều giúp bạn yên tâm',
-  assurancesLead: 'Tóm tắt những gì kiến trúc HROnline đảm bảo – chi tiết ở trang Bảo mật hệ thống.',
-  assurances: [
-    { icon: 'home', title: 'Chọn nơi đặt dữ liệu', text: 'On Cloud trên hạ tầng HROnline hoặc cài On Premise trên máy chủ của doanh nghiệp.' },
-    { icon: 'eye', title: 'Ai thấy gì, đã định rõ', text: 'Quyền theo chức năng và phạm vi Toàn quyền / Quản lý / Cá nhân.' },
-    { icon: 'key', title: 'Đăng nhập an toàn', text: 'Xác thực hai lớp, SSO Google / Microsoft, đăng nhập bằng mã QR dùng một lần.' },
-    { icon: 'log', title: 'Thay đổi có dấu vết', text: 'Lịch sử sửa từng ô lương, nhật ký cấu hình và nhật ký xem dữ liệu.' },
-    { icon: 'radar', title: 'Đa ngôn ngữ, đa pháp nhân', text: 'Giao diện tiếng Việt, Anh, Nhật, Trung, Khmer; nhiều công ty trên một hệ thống.' },
-    { icon: 'ai', title: 'AI không tự quyết', text: 'Agent chỉ đề xuất; con người duyệt, ký và chi tiền.' },
-  ],
-
-  numbersTitle: 'Nền tảng trong con số',
-  numbersNote: 'Đếm trên mã nguồn HrOnline 2.0.',
-  numbers: [
-    { value: '23', label: 'phân hệ trên một cơ sở dữ liệu' },
-    { value: '14', label: 'AI Agent nghiệp vụ nhân sự' },
-    { value: '85', label: 'mẫu tự động hóa dựng sẵn' },
-    { value: '5', label: 'ngôn ngữ giao diện' },
-  ],
-
-  stackTitle: 'Nền tảng công nghệ',
-  stackLead: 'Công nghệ phổ biến, được hỗ trợ lâu dài – doanh nghiệp dễ tìm người vận hành.',
-  stack: [
-    { label: 'Giao diện', items: 'React, TypeScript – trình duyệt máy tính và giao diện điện thoại riêng' },
-    { label: 'Máy chủ ứng dụng', items: 'Microsoft ASP.NET Core 8, Dapper' },
-    { label: 'Cơ sở dữ liệu', items: 'Microsoft SQL Server, Row-Level Security theo doanh nghiệp' },
-    { label: 'On Cloud', items: 'Đa doanh nghiệp, mỗi công ty một tên miền riêng' },
-    { label: 'On Premise', items: 'Windows Server 2016 trở lên, IIS; hỗ trợ chạy nhiều máy chủ' },
-    { label: 'AI', items: 'AI Gateway: OpenAI, Anthropic, Gemini, Azure OpenAI hoặc máy chủ AI riêng được cho phép' },
-  ],
-
-  notesTitle: 'Lưu ý',
-  notes: [
-    'Thông báo đẩy (FCM) đã có bộ gửi nhưng tắt mặc định.',
-    'Ký số hỗ trợ USB token và bộ chuyển đổi ký từ xa; chưa tích hợp sẵn nhà cung cấp chữ ký số (CA).',
-    'Nộp hồ sơ BHXH, thuế qua iVAN / T-VAN đang trong lộ trình.',
+  evalEyebrow: 'Đánh giá kỹ thuật', evalTitle: 'Đội CNTT của bạn đánh giá thế nào',
+  evalLead: 'Một quy trình ngắn để bộ phận CNTT có đủ thông tin trước khi doanh nghiệp quyết định.',
+  evalSteps: [
+    { title: 'Khảo sát hiện trạng', text: 'Số nhân viên, máy chấm công, hệ thống đang dùng, yêu cầu về nơi đặt dữ liệu.' },
+    { title: 'Tài liệu kỹ thuật', text: 'HROnline gửi mô tả kiến trúc, yêu cầu hạ tầng (với On Premise) và trả lời bảng câu hỏi bảo mật.' },
+    { title: 'Dùng thử với dữ liệu mẫu', text: 'Cấu hình phân quyền, quy trình duyệt và xem thử báo cáo trên môi trường demo.' },
+    { title: 'Kế hoạch triển khai', text: 'Thống nhất phạm vi, lịch chuyển dữ liệu và trách nhiệm hai bên trong hợp đồng.' },
   ],
   securityLink: 'Xem chi tiết bảo mật hệ thống',
-  shots: ['appLauncher', 'aiGateway', 'automation'],
-
   faqTitle: 'Câu hỏi thường gặp',
   faq: [
-    { q: 'Doanh nghiệp cần chuẩn bị hạ tầng gì cho On Premise?', a: 'Máy chủ Windows Server 2016 trở lên với IIS và SQL Server. Đội HROnline khảo sát và đề xuất cấu hình trước khi triển khai.' },
-    { q: 'On Cloud và On Premise có khác tính năng không?', a: 'Không. Hai hình thức dùng cùng một mã nguồn; khác nhau ở nơi đặt dữ liệu, cách thanh toán và trách nhiệm vận hành máy chủ.' },
-    { q: 'Có kết nối được phần mềm khác không?', a: 'Có, qua REST API và webhook có chữ ký HMAC, cùng nhập / xuất Excel. Phạm vi tích hợp được báo giá theo từng hệ thống.' },
+    { q: 'On Cloud và On Premise có khác tính năng không?', a: 'Hai hình thức dùng cùng các phân hệ nghiệp vụ; khác nhau ở nơi đặt dữ liệu, cách vận hành và cập nhật. Phạm vi cụ thể được ghi trong báo giá.' },
+    { q: 'Doanh nghiệp cần chuẩn bị gì cho On Premise?', a: 'Máy chủ và đội vận hành nội bộ. Yêu cầu hạ tầng cụ thể được HROnline gửi sau khảo sát, tùy quy mô nhân sự.' },
+    { q: 'Có kết nối được với phần mềm kế toán hoặc ERP không?', a: 'Có thể, theo phương án được thống nhất khi triển khai (tệp trao đổi hoặc kết nối trực tiếp). Phạm vi tích hợp được báo giá theo từng hệ thống.' },
+    { q: 'Chuyển dữ liệu từ Excel hoặc phần mềm cũ thế nào?', a: 'Đội triển khai cung cấp mẫu nhập, hỗ trợ làm sạch và đối chiếu dữ liệu trước khi chạy chính thức.' },
   ],
 };
