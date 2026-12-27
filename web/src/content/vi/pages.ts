@@ -324,7 +324,7 @@ export const pages = {
     },
     options: {
       industry: [['FDI', 'Doanh nghiệp FDI'], ['MANUFACTURING', 'Sản xuất'], ['CONSTRUCTION', 'Xây dựng'], ['REAL_ESTATE', 'Bất động sản'], ['RETAIL', 'Bán lẻ'], ['FNB', 'F&B – Nhà hàng'], ['TECHNOLOGY', 'Công nghệ'], ['EDUCATION', 'Giáo dục'], ['AGRICULTURE', 'Nông nghiệp'], ['HEALTHCARE', 'Y tế'], ['SERVICES', 'Dịch vụ'], ['LOGISTICS', 'Logistics'], ['HOSPITALITY', 'Khách sạn'], ['MULTI_BRANCH', 'Chuỗi nhiều chi nhánh'], ['GARMENT', 'Dệt may – da giày'], ['FINANCE', 'Tài chính – ngân hàng – bảo hiểm'], ['BPO', 'BPO – tổng đài'], ['SECURITY', 'Dịch vụ bảo vệ'], ['PHARMA', 'Dược phẩm'], ['TRANSPORT', 'Vận tải'], ['SOE', 'Doanh nghiệp nhà nước'], ['OTHER', 'Khác']] as [string, string][],
-      companySize: [['1-50', 'Dưới 50 nhân viên'], ['51-200', '51 – 200'], ['201-500', '201 – 500'], ['501-1000', '501 – 1.000'], ['1001-3000', '1.001 – 3.000'], ['3000+', 'Trên 3.000']] as [string, string][],
+      companySize: [['1-10', '1 – 10 nhân viên'], ['11-50', '11 – 50'], ['51-200', '51 – 200'], ['201-500', '201 – 500'], ['501-1000', '501 – 1.000'], ['1000+', 'Trên 1.000']] as [string, string][],
       branches: [['1', '1 địa điểm'], ['2-5', '2 – 5'], ['6-20', '6 – 20'], ['20+', 'Trên 20']] as [string, string][],
       deployment: [['SAAS', 'On Cloud – HROnline vận hành hạ tầng'], ['ONPREM', 'On Premise – Cài trên máy chủ của doanh nghiệp'], ['UNSURE', 'Cần tư vấn']] as [string, string][],
       contactTime: [['ANY', 'Bất kỳ lúc nào'], ['MORNING', 'Buổi sáng'], ['AFTERNOON', 'Buổi chiều'], ['EVENING', 'Buổi tối']] as [string, string][],

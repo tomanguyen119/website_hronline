@@ -83,6 +83,9 @@ public sealed class CrmUnitTests
 
     [Theory]
     [InlineData("1-50", null)]
+    [InlineData("1-10", "1-10")]
+    [InlineData("11-50", "11-50")]
+    [InlineData("1000+", "1000+")]
     [InlineData("51-200", "51-200")]
     [InlineData("201-500", "201-500")]
     [InlineData("501-1000", "501-1000")]

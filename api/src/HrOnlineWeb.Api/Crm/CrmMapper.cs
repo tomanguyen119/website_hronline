@@ -103,6 +103,9 @@ public static partial class CrmMapper
     /// </summary>
     public static string? CompanySize(string? websiteSize) => websiteSize switch
     {
+        "1-10" => "1-10",
+        "11-50" => "11-50",
+        "1000+" => "1000+",
         "51-200" => "51-200",
         "201-500" => "201-500",
         "501-1000" => "501-1000",

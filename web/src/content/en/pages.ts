@@ -321,7 +321,7 @@ export const pages: PagesContent = {
     },
     options: {
       industry: [['FDI', 'FDI enterprise'], ['MANUFACTURING', 'Manufacturing'], ['CONSTRUCTION', 'Construction'], ['REAL_ESTATE', 'Real estate'], ['RETAIL', 'Retail'], ['FNB', 'Food & beverage'], ['TECHNOLOGY', 'Technology'], ['EDUCATION', 'Education'], ['AGRICULTURE', 'Agriculture'], ['HEALTHCARE', 'Healthcare'], ['SERVICES', 'Services'], ['LOGISTICS', 'Logistics'], ['HOSPITALITY', 'Hospitality'], ['MULTI_BRANCH', 'Multi-branch chain'], ['GARMENT', 'Garment & footwear'], ['FINANCE', 'Finance, banking & insurance'], ['BPO', 'BPO & contact centres'], ['SECURITY', 'Security services'], ['PHARMA', 'Pharma distribution'], ['TRANSPORT', 'Transport & fleets'], ['SOE', 'State-owned enterprise'], ['OTHER', 'Other']],
-      companySize: [['1-50', 'Under 50 employees'], ['51-200', '51 – 200'], ['201-500', '201 – 500'], ['501-1000', '501 – 1,000'], ['1001-3000', '1,001 – 3,000'], ['3000+', 'Over 3,000']],
+      companySize: [['1-10', '1 – 10 employees'], ['11-50', '11 – 50'], ['51-200', '51 – 200'], ['201-500', '201 – 500'], ['501-1000', '501 – 1,000'], ['1000+', 'Over 1,000']],
       branches: [['1', '1 location'], ['2-5', '2 – 5'], ['6-20', '6 – 20'], ['20+', 'Over 20']],
       deployment: [['SAAS', 'On Cloud – HROnline runs the infrastructure'], ['ONPREM', 'On Premise – installed on your own servers'], ['UNSURE', 'Need advice']],
       contactTime: [['ANY', 'Any time'], ['MORNING', 'Morning'], ['AFTERNOON', 'Afternoon'], ['EVENING', 'Evening']],
