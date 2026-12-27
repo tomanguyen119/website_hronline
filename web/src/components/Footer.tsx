@@ -84,10 +84,10 @@ export function Footer() {
               <li><Link className={link} to={path('demo')}>{c.ui.cta.demo}</Link></li>
           </FooterCol>
         </div>
-        <div className="mt-8 flex flex-row items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 sm:p-5 lg:mt-12">
+        <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-2xl border border-white/10 bg-white/[0.04] p-4 sm:flex-nowrap sm:gap-4 sm:p-5 lg:mt-12">
           {fd.photo && <img src={fd.photo.replace('-800.webp', '-400.webp')} width={56} height={56} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-full object-cover ring-2 ring-white/15" />}
-          <p className="text-[14px] leading-relaxed text-white/75"><span className="font-semibold text-white">{fd.name} – {fd.title[locale]}</span><span className="mx-2 hidden text-white/30 sm:inline">·</span><span className="block sm:inline">{founderLine}</span></p>
-          <Link to={path('about')} className="inline-flex min-h-[44px] items-center text-[14px] font-semibold text-accent-300 hover:text-white sm:ml-auto">{c.ui.nav.about} →</Link>
+          <p className="min-w-0 flex-1 text-[14px] leading-relaxed text-white/75"><span className="font-semibold text-white">{fd.name} – {fd.title[locale]}</span><span className="mx-2 hidden text-white/30 sm:inline">·</span><span className="block sm:inline">{founderLine}</span></p>
+          <Link to={path('about')} className="inline-flex min-h-[44px] basis-full items-center pl-[72px] text-[14px] font-semibold text-accent-300 hover:text-white sm:ml-auto sm:basis-auto sm:pl-0">{c.ui.nav.about} →</Link>
         </div>
         <div className="mt-6 grid gap-4 border-t border-white/10 pt-6 md:grid-cols-3 lg:mt-10 lg:pt-8">
           {site.offices.map(o => (
