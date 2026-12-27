@@ -70,7 +70,7 @@ function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; p
     <div className={`${pos} w-[13.6em] rounded-[2.3em] bg-navy-900 p-[0.42em] shadow-[0_2.6em_4em_-1.6em_rgba(3,14,32,.7)] ring-1 ring-white/20`}>
       <div className="relative overflow-hidden rounded-[1.95em] bg-[#F7F9FC] text-ink">
         <span className="absolute left-1/2 top-[0.5em] z-10 h-[1.05em] w-[4.4em] -translate-x-1/2 rounded-full bg-navy-900" />
-        <div className="relative overflow-hidden rounded-b-[1.2em] bg-[#2F6FE4] px-[0.9em] pb-[2.4em] pt-[2.1em] text-white">
+        <div className="relative overflow-hidden rounded-b-[1.2em] bg-[#2563D6] px-[0.9em] pb-[2.4em] pt-[2.1em] text-white">
           <span className="absolute -bottom-[1.2em] -right-[2em] h-[3.2em] w-[12em] -rotate-12 rounded-full bg-[#6C63F0]/45" />
           <div className="relative flex items-center justify-between">
             <LayoutGrid className="h-[1.1em] w-[1.1em]" />
@@ -80,7 +80,7 @@ function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; p
             <span className="relative flex h-[2.9em] w-[2.9em] shrink-0 items-center justify-center rounded-full bg-white text-[0.95em] font-bold text-brand-700 ring-[0.18em] ring-white/70">NA
               <span className="absolute bottom-[0.05em] right-[0.05em] h-[0.7em] w-[0.7em] rounded-full bg-emerald-500 ring-2 ring-white" /></span>
             <div className="min-w-0 border-l border-white/40 pl-[0.7em]">
-              <p className="text-[0.62em] text-white/90">{a.hello}</p>
+              <p className="text-[0.62em] text-white">{a.hello}</p>
               <p className="text-[0.86em] font-semibold leading-tight">{s.employee}</p>
               <span className="mt-[0.25em] inline-block whitespace-nowrap rounded-full bg-white/20 px-[0.6em] py-[0.1em] text-[0.55em]">{a.role}</span>
             </div>
@@ -94,7 +94,7 @@ function PhoneCheckin({ s, pos = 'absolute right-[0.4em] top-0' }: { s: Scene; p
           <span className="flex-1 text-[0.55em] leading-snug">{a.tasksPre} <b className="text-rose-600">5</b> {a.tasksPost}</span>
           <span className="text-[0.5em] font-semibold text-brand-700">{a.seeAll} ›</span>
         </div>
-        <div className="mx-[0.6em] mt-[0.55em] flex items-center justify-between rounded-[0.7em] bg-[#13963D] px-[0.75em] py-[0.6em] text-white">
+        <div className="mx-[0.6em] mt-[0.55em] flex items-center justify-between rounded-[0.7em] bg-[#0E7A33] px-[0.75em] py-[0.6em] text-white">
           <span className="flex items-center gap-[0.45em] text-[0.78em] font-semibold"><MapPin className="h-[1.1em] w-[1.1em]" />Check In</span>
           <span className="border-l border-white/50 pl-[0.6em] text-[0.7em] font-semibold tabular-nums">{s.checkinTime}</span>
         </div>

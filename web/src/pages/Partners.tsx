@@ -45,7 +45,7 @@ export function Partners({ page }: { page: PageDef }) {
     <>
       <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={t.title} lead={t.lead}
         aside={
-          <div className="rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8">
+          <div className="hidden rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8 lg:block">
             <p className="text-eyebrow font-semibold uppercase text-accent-700">{t.typesTitle}</p>
             <ol className="mt-5 space-y-3">
               {partnerTypes.map((k, i) => { const I = typeIcon[k]; return (

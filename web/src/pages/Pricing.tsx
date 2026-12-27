@@ -141,7 +141,7 @@ function IncludedCard() {
   const { c } = useLocale();
   const x = c.pricing.included;
   return (
-    <div className="relative rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8">
+    <div className="relative hidden rounded-3xl border border-line bg-white p-6 shadow-float sm:p-8 lg:block">
       <p className="text-eyebrow font-semibold uppercase text-accent-700">{x.eyebrow}</p>
       <p className="mt-2 text-[20px] font-bold leading-snug text-ink">{x.title}</p>
       <ul className="mt-5 grid gap-x-5 gap-y-3 sm:grid-cols-2">
