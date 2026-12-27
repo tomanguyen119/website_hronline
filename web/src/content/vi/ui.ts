@@ -49,17 +49,17 @@ export const ui = {
     text: 'Chuyên viên HROnline khảo sát quy trình hiện tại, đề xuất phạm vi triển khai On Cloud hoặc On Premise và demo trên kịch bản gần với doanh nghiệp của bạn.',
   },
   status: { live: 'Đã có', partial: 'Một phần', roadmap: 'Lộ trình' },
-  statusLegend: 'Trạng thái chức năng được đối chiếu với mã nguồn HrOnline 2.0 tại thời điểm xuất bản. “Một phần” = có chức năng nhưng cần cấu hình hoặc đối tác tích hợp; “Lộ trình” = đang phát triển.',
+  statusLegend: 'Trạng thái chức năng được đối chiếu với hệ thống HROnline tại thời điểm xuất bản. “Một phần” = có chức năng nhưng cần cấu hình hoặc đối tác tích hợp; “Lộ trình” = đang phát triển.',
   solution: {
     features: 'Chức năng chính', benefits: 'Giá trị mang lại', flow: 'Quy trình trên HROnline', gallery: 'Giao diện thực tế', agents: 'AI Agent làm việc trong phân hệ này',
-    galleryNote: 'Ảnh chụp trực tiếp từ HrOnline 2.0 với dữ liệu demo giả lập – không phải ảnh minh họa.', scope: 'Phạm vi & lưu ý', related: 'Tính năng liên quan', faq: 'Câu hỏi thường gặp',
+    galleryNote: 'Minh hoạ giao diện HROnline với dữ liệu mẫu.', scope: 'Phạm vi & lưu ý', related: 'Tính năng liên quan', faq: 'Câu hỏi thường gặp',
     step: 'Bước',
   },
   industry: {
     context: 'Đặc thù nhân sự của ngành', pains: 'Bài toán thường gặp', problem: 'Bài toán', answer: 'Trên HROnline', operations: 'Nghiệp vụ đặc thù HROnline hỗ trợ',
     solution: 'Giải pháp tổng thể', modules: 'Tính năng sử dụng', agents: 'AI Agent phù hợp', benefits: 'Lợi ích', questionsEyebrow: 'Cho ban điều hành',
     questionsTitle: 'Những câu hỏi trả lời được ngay trên HROnline', questionsLead: 'Số liệu lấy từ chính dữ liệu chấm công, lương, hồ sơ đã duyệt – không tổng hợp thủ công.',
-    galleryTitle: 'Xem trên hệ thống HrOnline 2.0', faq: 'Câu hỏi thường gặp',
+    galleryTitle: 'Xem trên hệ thống HROnline', faq: 'Câu hỏi thường gặp',
     note: 'Nội dung mô tả cách HROnline đáp ứng đặc thù vận hành của loại hình doanh nghiệp này; không phải danh sách khách hàng.',
   },
   agent: {
@@ -88,9 +88,9 @@ export const ui = {
 };
 export type UiStrings = typeof ui;
 
-/** Alt text + caption of every screenshot of HrOnline 2.0 (what the screen really shows; demo data is fictional). */
+/** Alt text + caption of every screenshot of HROnline (what the screen really shows; demo data is fictional). */
 export const shotText: Record<ShotId, { alt: string; caption: string }> = {
-  home: { alt: 'Trang chủ HrOnline 2.0: lối tắt, ứng dụng của tôi, lịch tuần, việc cần làm, sinh nhật và thông báo', caption: 'Trang chủ – lối tắt, ứng dụng, lịch tuần, việc cần làm và thông báo mới trên một màn hình.' },
+  home: { alt: 'Trang chủ HROnline: lối tắt, ứng dụng của tôi, lịch tuần, việc cần làm, sinh nhật và thông báo', caption: 'Trang chủ – lối tắt, ứng dụng, lịch tuần, việc cần làm và thông báo mới trên một màn hình.' },
   employee360: { alt: 'Trang nhân viên 360 độ với các tab hồ sơ, hợp đồng, lương, chấm công, đánh giá', caption: 'Nhân viên 360° – 9 tab từ hồ sơ, hợp đồng, lương – phúc lợi đến đánh giá và lịch sử, theo quyền người xem.' },
   appLauncher: { alt: 'Bảng chọn phân hệ của HrOnline theo nhóm Workplace, HRM, System', caption: 'Bảng chọn phân hệ – Workplace, HRM, System, lối tắt và ứng dụng yêu thích.' },
   employees: { alt: 'Danh sách hồ sơ nhân sự với bộ lọc phòng ban, chức danh, trạng thái', caption: 'Hồ sơ nhân sự – lọc theo phòng ban, chức danh, pháp nhân, chọn cột, xuất Excel.' },
@@ -203,7 +203,7 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   users: { alt: 'Danh sách người dùng và nhóm quyền', caption: 'Người dùng – đang hoạt động / đã ngưng, gán nhóm quyền.' },
   securitySettings: { alt: 'Cấu hình bảo mật và đăng nhập', caption: 'Bảo mật & đăng nhập – mật khẩu, OTP, xác thực 2 lớp, IP / khung giờ, SSO, phiên.' },
   auditLog: { alt: 'Nhật ký xem dữ liệu nhạy cảm', caption: 'Nhật ký – ai xem dữ liệu nhạy cảm, lúc nào; chỉ ghi thêm.' },
-  login: { alt: 'Màn hình đăng nhập HrOnline 2.0', caption: 'Đăng nhập – theo tên miền công ty, hỗ trợ QR và xác thực 2 lớp.' },
+  login: { alt: 'Màn hình đăng nhập HROnline', caption: 'Đăng nhập – theo tên miền công ty, hỗ trợ QR và xác thực 2 lớp.' },
   mobileHome: { alt: 'Trang chủ ứng dụng HrOnline trên điện thoại', caption: 'Di động – lối tắt hồ sơ, bảng công, phiếu lương, chấm công vào / ra.' },
   mobileCheckin: { alt: 'Chấm công GPS trên điện thoại', caption: 'Chấm công GPS trên điện thoại – vị trí, ảnh, giờ máy chủ.' },
   mobileFaceCheckin: { alt: 'Chụp ảnh khuôn mặt khi chấm công GPS trên điện thoại', caption: 'Chấm công GPS kèm ảnh khuôn mặt chụp trực tiếp bằng camera trước (ảnh minh hoạ, không phải nhân viên thật).' },

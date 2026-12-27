@@ -49,17 +49,17 @@ export const ui: UiStrings = {
     text: 'An HROnline consultant reviews your current processes, proposes an On Cloud or On Premise scope and demos a scenario close to your business.',
   },
   status: { live: 'Available', partial: 'Partial', roadmap: 'Roadmap' },
-  statusLegend: 'Feature status is checked against the HrOnline 2.0 source code at publication. “Partial” = available but needs configuration or an integration partner; “Roadmap” = in development.',
+  statusLegend: 'Feature status is checked against the HROnline system at publication. “Partial” = available but needs configuration or an integration partner; “Roadmap” = in development.',
   solution: {
     features: 'Key capabilities', benefits: 'Business value', flow: 'How it works in HROnline', gallery: 'Real product screens', agents: 'AI agents working in this module',
-    galleryNote: 'Captured directly from HrOnline 2.0 with fictional demo data – not mock-ups. The product UI is shown in Vietnamese.', scope: 'Scope & notes', related: 'Related features', faq: 'Frequently asked questions',
+    galleryNote: 'Illustrations of the HROnline interface with sample data.', scope: 'Scope & notes', related: 'Related features', faq: 'Frequently asked questions',
     step: 'Step',
   },
   industry: {
     context: 'Workforce characteristics', pains: 'Typical challenges', problem: 'Challenge', answer: 'In HROnline', operations: 'Industry-specific operations HROnline supports',
     solution: 'The overall solution', modules: 'Features used', agents: 'Relevant AI agents', benefits: 'Benefits', questionsEyebrow: 'For leadership',
     questionsTitle: 'Questions HROnline answers right away', questionsLead: 'Figures come from approved attendance, payroll and HR records – no manual consolidation.',
-    galleryTitle: 'See it in HrOnline 2.0', faq: 'Frequently asked questions',
+    galleryTitle: 'See it in HROnline', faq: 'Frequently asked questions',
     note: 'This page describes how HROnline fits the operations of this type of business; it is not a customer list.',
   },
   agent: {
@@ -88,7 +88,7 @@ export const ui: UiStrings = {
 };
 
 export const shotText: Record<ShotId, { alt: string; caption: string }> = {
-  home: { alt: 'HrOnline 2.0 home: shortcuts, my apps, weekly calendar, to-dos, birthdays and notifications', caption: 'Home – shortcuts, apps, weekly calendar, to-dos and latest notifications on one screen.' },
+  home: { alt: 'HROnline home: shortcuts, my apps, weekly calendar, to-dos, birthdays and notifications', caption: 'Home – shortcuts, apps, weekly calendar, to-dos and latest notifications on one screen.' },
   employee360: { alt: 'Employee 360 page with tabs for profile, contracts, pay, attendance and reviews', caption: 'Employee 360° – nine tabs from profile, contracts and pay to reviews and history, filtered by the viewer’s rights.' },
   appLauncher: { alt: 'HrOnline module launcher grouped into Workplace, HRM and System', caption: 'Module launcher – Workplace, HRM, System, shortcuts and favourites.' },
   employees: { alt: 'Employee records list with department, job title and status filters', caption: 'Employee records – filter by department, title, legal entity; choose columns; export to Excel.' },
@@ -201,7 +201,7 @@ export const shotText: Record<ShotId, { alt: string; caption: string }> = {
   users: { alt: 'Users and permission groups', caption: 'Users – active / disabled, permission group assignment.' },
   securitySettings: { alt: 'Security and sign-in settings', caption: 'Security & sign-in – password policy, OTP, two-factor, IP / time windows, SSO, sessions.' },
   auditLog: { alt: 'Sensitive data access log', caption: 'Audit log – who viewed sensitive data and when; append-only.' },
-  login: { alt: 'HrOnline 2.0 sign-in screen', caption: 'Sign-in – per company domain, QR sign-in and two-factor authentication.' },
+  login: { alt: 'HROnline sign-in screen', caption: 'Sign-in – per company domain, QR sign-in and two-factor authentication.' },
   mobileHome: { alt: 'HrOnline mobile home', caption: 'Mobile – shortcuts to profile, timesheet, payslip, clock in / out.' },
   mobileCheckin: { alt: 'GPS clock-in on a phone', caption: 'GPS clock-in on mobile – location, photo, server time.' },
   mobileFaceCheckin: { alt: 'Taking a face photo during GPS clock-in on a phone', caption: 'GPS clock-in with a live front-camera face photo (illustrated stand-in, not a real employee).' },

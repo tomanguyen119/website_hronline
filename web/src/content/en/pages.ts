@@ -216,9 +216,9 @@ export const pages: PagesContent = {
 
   about: {
     metaTitle: 'About HROnline – SoftOne | HROnline',
-    metaDescription: 'HROnline has been developed by SoftOne Software Technology Solutions JSC since 2016; Sao Khue 2022 award, Vietnam Top Brand 2021. HrOnline 2.0 runs On Cloud or On Premise.',
+    metaDescription: 'HROnline has been developed by SoftOne Software Technology Solutions JSC since 2016; Sao Khue 2022 award, Vietnam Top Brand 2021. HROnline runs On Cloud or On Premise.',
     eyebrow: 'About us', title: 'HROnline – an HR platform built in Vietnam, ready for the world',
-    lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. HrOnline 2.0 is the new generation: a complete rebuild with broader HR coverage that keeps what customers already rely on.',
+    lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. The new HROnline is a new generation: a complete rebuild with broader HR coverage that keeps what customers already rely on.',
     storyTitle: 'The HROnline journey',
     timeline: [
       { year: '2016', title: 'The beginning', text: 'HROnline was born from in-depth research into the HR processes specific to Vietnamese businesses.' },
@@ -226,7 +226,7 @@ export const pages: PagesContent = {
       { year: '2020', title: 'Top 10 trusted brands', text: 'Recognised as one of the “Top 10 trusted brands – quality products – trusted services”.' },
       { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
       { year: '2022', title: 'Sao Khue 2022', text: 'The HROnline HR platform received the Sao Khue 2022 award from the Vietnam Software and IT Services Association (VINASA).' },
-      { year: 'Today', title: 'HrOnline 2.0', text: 'A new platform on ASP.NET Core, React and SQL Server; deployed On Cloud or On Premise.' },
+      { year: 'Today', title: 'The new HROnline', text: 'A new generation covering every HR module, Workplace and the mobile app; deployed On Cloud or On Premise.' },
     ],
     visionTitle: 'Vision', vision: 'To make an HR platform built by Vietnamese people the trusted choice of businesses in Vietnam – and to take it to the world.',
     missionTitle: 'Mission', mission: ['Provide solid digital foundations for business growth', 'Deliver quality products that satisfy customers', 'Build a respectful workplace where everyone can grow'],
@@ -251,7 +251,7 @@ export const pages: PagesContent = {
     },
     demo: {
       metaTitle: 'Book an HROnline HR software demo | HROnline',
-      metaDescription: 'Book a live HrOnline 2.0 demo: attendance, shifts, payroll, recruitment, KPIs and approval workflows on a scenario close to your business.',
+      metaDescription: 'Book a live HROnline demo: attendance, shifts, payroll, recruitment, KPIs and approval workflows on a scenario close to your business.',
       eyebrow: 'Book a demo', title: 'Book an HROnline demo', lead: 'A 45–60 minute online demo focused on the features you care about, using demo data close to your industry.',
       submit: 'Book my demo',
     },
