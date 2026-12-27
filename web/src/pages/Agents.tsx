@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  AlertTriangle, ArrowDown, ArrowRight, Ban, Bot, CheckCircle2, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2, FileText,
+  AlertTriangle, ArrowDown, ArrowRight, Ban, Bot, CheckCircle2, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2,
   History, Info, KeyRound, Link2, MessageCircleQuestion, PenLine, ShieldCheck, ToggleRight, UserCheck, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { type AgentCode, type PageDef } from '../i18n/routes';
@@ -177,14 +177,14 @@ function HowDiagram() {
         })}
       </ol>
       {/* Return arrow from the last box back to box 3: a bracket under boxes 3–5 on wide screens, a line under the last box on phones. */}
-      <div className="hidden lg:grid lg:grid-cols-5 lg:gap-8" aria-hidden="true">
+      <div className="hidden lg:grid lg:grid-cols-5 lg:gap-8">
         <div className="relative col-span-3 col-start-3 mx-[calc((100%-4rem)/6)] h-10 rounded-b-2xl border-x-2 border-b-2 border-dashed border-brand-400">
-          <ArrowDown className="absolute -left-[11px] -top-1 h-5 w-5 rotate-180 text-brand-600" />
+          <ArrowDown className="absolute -left-[11px] -top-1.5 h-5 w-5 rotate-180 text-brand-600" aria-hidden="true" />
+          <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap bg-white px-3 text-[14px] font-semibold text-brand-800">{g.returnLabel}</span>
         </div>
       </div>
-      <p className="mt-3 flex items-center justify-center gap-2 text-center text-[14px] font-semibold text-brand-800 lg:-mt-3">
-        <CornerDownLeft className="h-4 w-4 shrink-0 lg:hidden" aria-hidden="true" />
-        <span className="rounded-full bg-white px-3 lg:ml-[calc(40%+1.6rem)]">{g.returnLabel}</span>
+      <p className="mt-3 flex items-center justify-center gap-2 text-center text-[14px] font-semibold text-brand-800 lg:hidden">
+        <CornerDownLeft className="h-4 w-4 shrink-0" aria-hidden="true" />{g.returnLabel}
       </p>
       <p className="mt-5 flex items-center justify-center gap-2 rounded-2xl border border-dashed border-line bg-canvas px-4 py-3 text-center text-[14.5px] font-medium text-ink">
         <History className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />{g.logLine}
@@ -244,31 +244,17 @@ export function Agents({ page }: { page: PageDef }) {
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{h.eyebrow}</Kicker>} title={h.title} lead={h.lead}
         aside={<AgentWindow crumb={h.heroScreen.title} screen={heroScreen} who={c.agents.details['req.approval'].who} label={h.heroScreen.title + ' – ' + h.detail.sample} dark />}>
+        <p className="mt-5 max-w-xl text-[15.5px] leading-relaxed text-white/80">{h.define}</p>
         <SoonLine />
         <ul className="mt-7 space-y-2.5">
-          {h.heroPoints.map(p => <li key={p} className="flex gap-2.5 text-[15.5px] text-white/85"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{p}</li>)}
+          {h.heroPoints.map(p => <li key={p} className="flex gap-2.5 text-[15.5px] font-medium text-white/90"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{p}</li>)}
         </ul>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={`${path('ai-agents')}#agents`} variant="white" size="lg">{h.ctaList}</LinkButton>
+          <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{h.ctaDemo}</LinkButton>
+          <LinkButton to={path('consultation')} variant="white" size="lg" event="click_consultation">{h.ctaConsult}</LinkButton>
         </div>
+        <p className="mt-6"><TextLink to={`${path('ai-agents')}#agents`} light>{h.ctaList}</TextLink></p>
       </ProductHero>
-
-      <Section tone="tint" labelledBy="h-principles" size="lg" id="principles" className="scroll-mt-[96px]">
-        <BandHead id="h-principles" eyebrow={h.principlesEyebrow} title={h.principlesTitle} lead={h.principlesLead} />
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
-          {h.principles.map((p, i) => {
-            const I = principleIcons[i];
-            return (
-              <li key={p.title} className="rounded-2xl border border-line bg-white p-6 shadow-card sm:p-7">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><I className="h-5 w-5" aria-hidden="true" /></span>
-                <h3 className="mt-5 text-[18px] font-semibold tracking-[-0.015em] text-ink">{p.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{p.text}</p>
-              </li>
-            );
-          })}
-        </ul>
-      </Section>
 
       <Section labelledBy="h-groups" size="lg" id="agents" className="scroll-mt-[96px]">
         <BandHead id="h-groups" eyebrow={h.groupsEyebrow} title={h.groupsTitle} lead={h.groupsLead} />
@@ -294,28 +280,44 @@ export function Agents({ page }: { page: PageDef }) {
         </div>
       </Section>
 
-      <Section tone="tint" labelledBy="h-flow" size="lg">
+      <Section tone="tint" labelledBy="h-flow" size="lg" id="how" className="scroll-mt-[96px]">
         <BandHead id="h-flow" eyebrow={h.flowEyebrow} title={h.flowTitle} lead={h.flowLead} />
-        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-5">
-          {h.flow.map((s, i) => {
-            const I = flowIcons[i];
-            const gate = i === 3;
+        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-5">
+          {h.flow.map((st, i) => {
+            const gate = i === h.flow.length - 1;
             return (
-              <li key={s.title} className={`relative flex flex-col rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
-                <span className="flex items-center gap-3">
-                  <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`}><I className="h-5 w-5" aria-hidden="true" /></span>
-                  <span className={`text-[13px] font-bold tabular-nums ${gate ? 'text-white/85' : 'text-accent-700'}`} aria-hidden="true">{i + 1}</span>
-                </span>
-                <h3 className={`mt-5 text-[17px] font-semibold leading-snug ${gate ? 'text-white' : 'text-ink'}`}>{s.title}</h3>
-                <p className={`mt-2 text-[14.5px] leading-relaxed ${gate ? 'text-white/85' : 'text-ink-muted'}`}>{s.text}</p>
-                {i < h.flow.length - 1 && <span className="absolute -right-3 top-1/2 z-10 hidden h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-white text-brand-700 lg:flex" aria-hidden="true"><ArrowRight className="h-3.5 w-3.5" /></span>}
+              <li key={st.title} className={`flex flex-col rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
+                <span className={`flex h-9 w-9 items-center justify-center rounded-full text-[15px] font-bold tabular-nums ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`} aria-hidden="true">{i + 1}</span>
+                <h3 className={`mt-4 text-[17px] font-semibold leading-snug ${gate ? 'text-white' : 'text-ink'}`}>{st.title}</h3>
+                {st.text && <p className={`mt-2 text-[14.5px] leading-relaxed ${gate ? 'text-white/85' : 'text-ink-muted'}`}>{st.text}</p>}
               </li>
             );
           })}
         </ol>
+        <p className="mt-8 flex max-w-3xl gap-3 rounded-2xl border border-brand-200 bg-white p-5 text-[16px] font-medium leading-relaxed text-ink">
+          <Info className="mt-1 h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />{h.flowNote}
+        </p>
+        <HowDiagram />
       </Section>
 
-      <NeverBand id="h-never" eyebrow={h.neverEyebrow} title={h.neverTitle} lead={h.neverLead} items={h.never} />
+      <Section labelledBy="h-principles" size="lg" id="principles" className="scroll-mt-[96px]">
+        <BandHead id="h-principles" eyebrow={h.safetyEyebrow} title={h.safetyTitle} lead={h.safetyLead} />
+        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-14">
+          {h.safety.map((t, i) => {
+            const I = safetyIcons[i];
+            return (
+              <li key={t} className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-card">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><I className="h-5 w-5" aria-hidden="true" /></span>
+                <p className="pt-2 text-[15.5px] leading-relaxed text-ink">{t}</p>
+              </li>
+            );
+          })}
+        </ul>
+      </Section>
+
+      <NeverBand id="h-never" eyebrow={h.neverEyebrow} title={h.neverTitle} lead={h.neverLead} items={h.never}>
+        <p className="mt-8 flex max-w-lg gap-3 rounded-2xl bg-white/[0.06] p-5 text-[15.5px] leading-relaxed text-white/85 ring-1 ring-inset ring-white/15"><Info className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />{h.rulesNote}</p>
+      </NeverBand>
 
       <Section labelledBy="h-faq" size="lg">
         <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
@@ -355,7 +357,7 @@ export function AgentDetail({ page }: { page: PageDef }) {
       <ProductHero dark trail={trailFor(page, locale)}
         kicker={<Kicker dark icon={<I className="h-3.5 w-3.5" aria-hidden="true" />}>AI Agent<span className="mx-1.5 text-white/40" aria-hidden="true">/</span>{group.title}</Kicker>}
         title={fill(u.h1, { name })} lead={d.summary}
-        aside={<AgentScene name={name} findings={d.checks} who={d.who} />}>
+        aside={d.chat ? <ChatWindow name={name} chat={d.chat} who={d.who} /> : undefined}>
         <SoonLine />
         {a.status && a.status !== 'live' && <p className="mt-6 flex flex-wrap items-center gap-2 text-[15px] text-white/85"><StatusBadge status={a.status} />{a.statusNote}</p>}
         <dl className="mt-8 grid gap-px overflow-hidden rounded-2xl bg-white/15 text-[15px] ring-1 ring-white/15 sm:grid-cols-2">
@@ -364,8 +366,8 @@ export function AgentDetail({ page }: { page: PageDef }) {
           <div className="bg-navy p-4 sm:col-span-2"><dt className="text-[12px] font-semibold uppercase tracking-wider text-white/75">{u.decides}</dt><dd className="mt-1 flex gap-2 text-white"><UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{d.who}</dd></div>
         </dl>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('ai-agents')} variant="white" size="lg">{u.allAgents}</LinkButton>
+          <LinkButton to={`${path('demo')}?module=AI`} variant="light" size="lg" event="click_demo" arrow>{h.ctaDemo}</LinkButton>
+          <LinkButton to={path('consultation')} variant="white" size="lg" event="click_consultation">{h.ctaConsult}</LinkButton>
         </div>
       </ProductHero>
 
