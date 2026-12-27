@@ -42,7 +42,7 @@ export function KnowledgeHub({ page }: { page: PageDef }) {
   ].map(x => ({ ...x, hay: fold(`${x.title} ${x.number ?? ''} ${x.summary}`) })), [locale]); // eslint-disable-line react-hooks/exhaustive-deps
   const words = fold(q).split(/\s+/).filter(Boolean);
   const hits = words.length ? pool.filter(x => words.every(w => x.hay.includes(w))).sort((a, b) => Number(fold(b.title).includes(words[0])) - Number(fold(a.title).includes(words[0]))).slice(0, 12) : [];
-  const pillars: { id: string; icon: typeof BookOpen; text: [string, string]; soon?: boolean }[] = [
+  const pillars: { id: string; icon: typeof BookOpen; text: readonly string[]; soon?: boolean }[] = [
     { id: 'insights', icon: BookOpen, text: h.pillars.blog }, { id: 'kc-templates', icon: FileText, text: h.pillars.templates },
     { id: 'kc-laws', icon: Scale, text: h.pillars.laws }, { id: 'kc-tools', icon: Calculator, text: h.pillars.tools },
     { id: 'kc-glossary', icon: Languages, text: h.pillars.glossary }, { id: 'kc-calendar', icon: CalendarDays, text: h.pillars.calendar },

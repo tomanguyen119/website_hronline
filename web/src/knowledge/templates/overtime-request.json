@@ -1,0 +1,231 @@
+{
+ "key": "overtime-request",
+ "group": "time",
+ "format": "docx",
+ "order": 42,
+ "laws": [
+  "labour-code-2019",
+  "decree-145-2020",
+  "pit-law-2025"
+ ],
+ "tools": [
+  "overtime"
+ ],
+ "articles": [
+  "overtime-pay-calculation",
+  "overtime-limits-management"
+ ],
+ "vi": {
+  "slug": "mau-phieu-dang-ky-lam-them-gio",
+  "title": "Mẫu phiếu đề nghị làm thêm giờ (tăng ca)",
+  "summary": "Đề nghị và xác nhận làm thêm giờ có sự đồng ý của người lao động, ghi số giờ theo loại ngày và lũy kế tháng/năm để không vượt giới hạn.",
+  "pain": "Tăng ca không có văn bản đồng ý là vi phạm; lũy kế vượt 40 giờ/tháng hoặc 200/300 giờ/năm thường chỉ bị phát hiện khi thanh tra hoặc khi công nhân khiếu nại.",
+  "purpose": [
+   "Chứng minh có sự đồng ý của người lao động.",
+   "Kiểm soát lũy kế giờ làm thêm.",
+   "Làm căn cứ tính tiền tăng ca và miễn thuế TNCN."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 107",
+    "text": "Làm thêm giờ cần sự đồng ý của người lao động; tối đa 40 giờ/tháng, 200 hoặc 300 giờ/năm."
+   },
+   {
+    "ref": "NĐ 145/2020, Điều 59–62",
+    "text": "Giới hạn theo ngày, trường hợp 300 giờ và nghĩa vụ thông báo."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Lý do, thời gian",
+    "note": "Ngày, giờ bắt đầu – kết thúc."
+   },
+   {
+    "name": "Loại ngày",
+    "note": "Ngày thường / nghỉ hằng tuần / lễ / ban đêm."
+   },
+   {
+    "name": "Lũy kế",
+    "note": "Giờ đã làm thêm trong tháng và năm trước phiếu này."
+   },
+   {
+    "name": "Đồng ý của NLĐ",
+    "note": "Chữ ký từng người (hoặc xác nhận điện tử)."
+   }
+  ],
+  "mistakes": [
+   "Một chữ ký trưởng ca thay cho cả tổ.",
+   "Không cộng lũy kế, vượt giới hạn mà không biết – phần vượt giới hạn có thể không được miễn thuế TNCN.",
+   "Không tách giờ ban đêm."
+  ],
+  "faq": [
+   {
+    "q": "Có cần thông báo Sở khi làm thêm trên 200 giờ/năm?",
+    "a": "Có. Khi tổ chức làm thêm từ trên 200 đến 300 giờ/năm (ngành được phép), phải thông báo bằng văn bản cho cơ quan chuyên môn về lao động cấp tỉnh."
+   }
+  ],
+  "doc": {
+   "title": "PHIẾU ĐỀ NGHỊ LÀM THÊM GIỜ",
+   "blocks": [
+    {
+     "h": "Thông tin",
+     "fields": [
+      "Bộ phận",
+      "Người đề nghị",
+      "Lý do làm thêm"
+     ]
+    },
+    {
+     "h": "Danh sách làm thêm",
+     "table": {
+      "cols": [
+       "Họ tên",
+       "Ngày",
+       "Từ – đến",
+       "Loại ngày",
+       "Số giờ",
+       "Lũy kế tháng",
+       "NLĐ đồng ý (ký)"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[dd/mm]",
+        "17:30 – 20:30",
+        "Ngày thường",
+        "3",
+        "[...]",
+        ""
+       ],
+       [
+        "[...]",
+        "[dd/mm]",
+        "08:00 – 12:00",
+        "Nghỉ hằng tuần",
+        "4",
+        "[...]",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "Tổng giờ làm thêm của mỗi người không vượt 40 giờ/tháng và 200 (hoặc 300) giờ/năm."
+     ],
+     "sign": [
+      "NGƯỜI ĐỀ NGHỊ",
+      "NGƯỜI DUYỆT"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "overtime-request-form",
+  "title": "Overtime request form",
+  "summary": "Requests and confirms overtime with each employee’s consent, recording hours by day type and the month/year running total so limits are not exceeded.",
+  "pain": "Overtime without written consent is an offence; totals above 40 hours a month or 200/300 a year are usually spotted only by inspectors or when workers complain.",
+  "purpose": [
+   "Prove employee consent.",
+   "Control running overtime totals.",
+   "Provide the basis for overtime pay and the PIT exemption."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 107",
+    "text": "Overtime requires consent; at most 40 hours a month, 200 or 300 a year."
+   },
+   {
+    "ref": "Decree 145/2020, Art. 59–62",
+    "text": "Daily limits, the 300-hour regime and notification."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Reason, time",
+    "note": "Date, start and end time."
+   },
+   {
+    "name": "Day type",
+    "note": "Normal / weekly rest / holiday / night."
+   },
+   {
+    "name": "Running total",
+    "note": "Overtime already worked in the month and year."
+   },
+   {
+    "name": "Consent",
+    "note": "Each employee’s signature (or e-confirmation)."
+   }
+  ],
+  "mistakes": [
+   "One supervisor signature for the whole team.",
+   "No running total, so limits are exceeded unnoticed – pay for hours beyond the limits may not be PIT-exempt.",
+   "Night hours not separated."
+  ],
+  "faq": [
+   {
+    "q": "Must we notify the authority above 200 hours a year?",
+    "a": "Yes. Using more than 200 and up to 300 hours a year (permitted sectors) requires written notice to the provincial labour authority."
+   }
+  ],
+  "doc": {
+   "title": "OVERTIME REQUEST",
+   "blocks": [
+    {
+     "h": "Details",
+     "fields": [
+      "Department",
+      "Requested by",
+      "Reason"
+     ]
+    },
+    {
+     "h": "Overtime list",
+     "table": {
+      "cols": [
+       "Name",
+       "Date",
+       "From – to",
+       "Day type",
+       "Hours",
+       "Month total",
+       "Employee consent (sign)"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[dd/mm]",
+        "17:30 – 20:30",
+        "Normal",
+        "3",
+        "[...]",
+        ""
+       ],
+       [
+        "[...]",
+        "[dd/mm]",
+        "08:00 – 12:00",
+        "Weekly rest",
+        "4",
+        "[...]",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "Each employee’s overtime stays within 40 hours a month and 200 (or 300) hours a year."
+     ],
+     "sign": [
+      "REQUESTED BY",
+      "APPROVED BY"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

@@ -1,0 +1,224 @@
+{
+ "key": "business-trip-request",
+ "group": "time",
+ "format": "docx",
+ "order": 43,
+ "laws": [
+  "labour-code-2019"
+ ],
+ "tools": [],
+ "articles": [
+  "leave-and-business-trip-requests"
+ ],
+ "vi": {
+  "slug": "mau-giay-de-nghi-cong-tac",
+  "title": "Mẫu giấy đề nghị đi công tác",
+  "summary": "Đề nghị công tác với mục đích, lịch trình, chi phí dự kiến và tạm ứng – căn cứ chấm công và quyết toán công tác phí.",
+  "pain": "Đi công tác không có giấy tờ khiến ngày công bị chấm vắng, chi phí không có chứng từ hợp lệ để hạch toán và có thể bị loại khi quyết toán thuế doanh nghiệp.",
+  "purpose": [
+   "Phê duyệt chuyến công tác và ngân sách trước khi đi.",
+   "Làm căn cứ chấm công đi công tác.",
+   "Làm chứng từ quyết toán tạm ứng, công tác phí."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 105",
+    "text": "Thời gian đi công tác được bố trí theo thời giờ làm việc; giờ vượt có thể là làm thêm nếu được yêu cầu."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Mục đích, địa điểm",
+    "note": "Ghi cụ thể đối tác, công việc."
+   },
+   {
+    "name": "Thời gian",
+    "note": "Ngày đi – về; phương tiện."
+   },
+   {
+    "name": "Chi phí dự kiến",
+    "note": "Đi lại, lưu trú, phụ cấp theo quy chế công tác phí."
+   },
+   {
+    "name": "Tạm ứng",
+    "note": "Số tiền, hạn hoàn ứng."
+   }
+  ],
+  "mistakes": [
+   "Không ghi ngày về, khó chấm công.",
+   "Phụ cấp công tác vượt quy chế mà không có phê duyệt."
+  ],
+  "faq": [
+   {
+    "q": "Phụ cấp công tác có chịu thuế TNCN không?",
+    "a": "Khoản chi công tác phí theo quy chế, có chứng từ thường không tính vào thu nhập chịu thuế; khoản khoán vượt quy chế có thể bị tính. Kiểm tra hướng dẫn của NĐ 253/2026."
+   }
+  ],
+  "doc": {
+   "title": "GIẤY ĐỀ NGHỊ ĐI CÔNG TÁC",
+   "blocks": [
+    {
+     "h": "Thông tin",
+     "fields": [
+      "Họ và tên",
+      "Bộ phận",
+      "Chức danh"
+     ]
+    },
+    {
+     "h": "Nội dung công tác",
+     "fields": [
+      "Mục đích",
+      "Địa điểm",
+      "Thời gian đi – về",
+      "Phương tiện"
+     ]
+    },
+    {
+     "h": "Chi phí dự kiến",
+     "table": {
+      "cols": [
+       "Khoản mục",
+       "Số tiền"
+      ],
+      "rows": [
+       [
+        "Đi lại",
+        "[...]"
+       ],
+       [
+        "Lưu trú",
+        "[...]"
+       ],
+       [
+        "Phụ cấp công tác",
+        "[...]"
+       ],
+       [
+        "Tổng",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "fields": [
+      "Đề nghị tạm ứng"
+     ]
+    },
+    {
+     "sign": [
+      "NGƯỜI ĐỀ NGHỊ",
+      "NGƯỜI DUYỆT"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "business-trip-request-form",
+  "title": "Business trip request form",
+  "summary": "A trip request with purpose, itinerary, estimated costs and advance – the basis for attendance and expense settlement.",
+  "pain": "Trips without paperwork get marked as absences, and expenses lack valid documents for accounting and may be disallowed in the corporate tax return.",
+  "purpose": [
+   "Approve the trip and budget beforehand.",
+   "Support attendance records for the trip.",
+   "Serve as the document for settling advances and per diems."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 105",
+    "text": "Trip time follows working hours; extra hours may be overtime if requested."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Purpose, place",
+    "note": "Partner and task."
+   },
+   {
+    "name": "Dates",
+    "note": "Departure and return; transport."
+   },
+   {
+    "name": "Estimated cost",
+    "note": "Travel, lodging, per diem per policy."
+   },
+   {
+    "name": "Advance",
+    "note": "Amount and settlement deadline."
+   }
+  ],
+  "mistakes": [
+   "No return date, so attendance is unclear.",
+   "Per diem above policy without approval."
+  ],
+  "faq": [
+   {
+    "q": "Is a travel allowance taxable?",
+    "a": "Trip costs paid per policy with documents are usually not taxable; lump sums above policy may be. Check Decree 253/2026."
+   }
+  ],
+  "doc": {
+   "title": "BUSINESS TRIP REQUEST",
+   "blocks": [
+    {
+     "h": "Details",
+     "fields": [
+      "Full name",
+      "Department",
+      "Title"
+     ]
+    },
+    {
+     "h": "Trip",
+     "fields": [
+      "Purpose",
+      "Destination",
+      "Dates",
+      "Transport"
+     ]
+    },
+    {
+     "h": "Estimated cost",
+     "table": {
+      "cols": [
+       "Item",
+       "Amount"
+      ],
+      "rows": [
+       [
+        "Travel",
+        "[...]"
+       ],
+       [
+        "Lodging",
+        "[...]"
+       ],
+       [
+        "Per diem",
+        "[...]"
+       ],
+       [
+        "Total",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "fields": [
+      "Advance requested"
+     ]
+    },
+    {
+     "sign": [
+      "REQUESTED BY",
+      "APPROVED BY"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

@@ -1,4 +1,4 @@
-import { BookOpen, Calculator, FileText, GraduationCap, Landmark, Library, Newspaper, Telescope, type LucideIcon } from 'lucide-react';
+import { BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Landmark, Library, Newspaper, Telescope, type LucideIcon } from 'lucide-react';
 import { pageById, type Locale } from '../i18n/routes';
 
 /**
@@ -8,21 +8,23 @@ import { pageById, type Locale } from '../i18n/routes';
  */
 type Entry = { key: string; ids: string[]; Icon: LucideIcon; label: Record<Locale, string>; desc: Record<Locale, string> };
 const entries: Entry[] = [
-  { key: 'hub', ids: ['knowledge', 'knowledge-hub', 'category:hr'], Icon: Library,
+  { key: 'hub', ids: ['kc-hub'], Icon: Library,
     label: { vi: 'Kiến thức nhân sự', en: 'HR knowledge hub' }, desc: { vi: 'Toàn bộ chủ đề C&B, luật, tuyển dụng, đào tạo', en: 'C&B, labour law, hiring and training topics' } },
   { key: 'blog', ids: ['insights'], Icon: Newspaper,
     label: { vi: 'Blog', en: 'Blog' }, desc: { vi: 'Bài phân tích chuyên sâu cho người làm nhân sự', en: 'In-depth articles for HR people' } },
-  { key: 'templates', ids: ['templates', 'knowledge:templates', 'forms'], Icon: FileText,
+  { key: 'templates', ids: ['kc-templates'], Icon: FileText,
     label: { vi: 'Biểu mẫu', en: 'Templates & forms' }, desc: { vi: 'Hợp đồng, quyết định, quy chế tải về dùng ngay', en: 'Contracts, decisions and policies to download' } },
-  { key: 'laws', ids: ['laws', 'legal-docs', 'knowledge:laws'], Icon: Landmark,
+  { key: 'laws', ids: ['kc-laws'], Icon: Landmark,
     label: { vi: 'Văn bản luật', en: 'Labour law library' }, desc: { vi: 'Bộ luật, nghị định, thông tư còn hiệu lực', en: 'Codes, decrees and circulars in force' } },
-  { key: 'tools', ids: ['tools', 'calculators', 'knowledge:tools'], Icon: Calculator,
+  { key: 'tools', ids: ['kc-tools'], Icon: Calculator,
     label: { vi: 'Công cụ tính', en: 'HR calculators' }, desc: { vi: 'Lương gross–net, BHXH, thuế TNCN, phép năm', en: 'Gross–net, social insurance, PIT, leave' } },
-  { key: 'glossary', ids: ['glossary', 'knowledge:glossary'], Icon: BookOpen,
+  { key: 'glossary', ids: ['kc-glossary'], Icon: BookOpen,
     label: { vi: 'Từ điển nhân sự', en: 'HR glossary' }, desc: { vi: 'Thuật ngữ nhân sự giải thích dễ hiểu', en: 'HR terms explained simply' } },
+  { key: 'calendar', ids: ['kc-calendar'], Icon: CalendarDays,
+    label: { vi: 'Lịch pháp lý 2027', en: 'Compliance calendar 2027' }, desc: { vi: 'Hạn nộp BHXH, thuế, báo cáo lao động', en: 'Insurance, tax and labour report deadlines' } },
   { key: 'quiz', ids: ['quizzes', 'quiz', 'tests', 'knowledge:quizzes'], Icon: GraduationCap,
     label: { vi: 'Trắc nghiệm', en: 'Quizzes & assessments' }, desc: { vi: 'Kiểm tra kiến thức, nhận chứng nhận', en: 'Test yourself and earn a certificate' } },
-  { key: 'future', ids: ['hr-future', 'future-of-hr', 'knowledge:future'], Icon: Telescope,
+  { key: 'future', ids: ['category:future'], Icon: Telescope,
     label: { vi: 'Tương lai ngành nhân sự', en: 'The future of HR' }, desc: { vi: 'Xu hướng, kỹ năng và vai trò HR mới', en: 'Trends, skills and new HR roles' } },
 ];
 
@@ -36,4 +38,4 @@ export function knowledgeLinks(locale: Locale): KnowledgeLink[] {
   return out;
 }
 /** Route ids/kinds that count as "Kiến thức" for the active nav state. */
-export const knowledgeKinds = ['insights', 'category', 'article', 'resources', 'knowledge', 'templates', 'template', 'laws', 'law', 'tools', 'tool', 'glossary', 'term', 'quiz', 'quizzes', 'future'];
+export const knowledgeKinds = ['insights', 'category', 'article', 'resources', 'knowledge', 'templates', 'template', 'laws', 'law', 'tools', 'tool', 'glossary', 'term', 'quiz', 'quizzes', 'future', 'kc-hub', 'kc-templates', 'kc-template', 'kc-laws', 'kc-law', 'kc-tools', 'kc-tool', 'kc-glossary', 'kc-calendar'];

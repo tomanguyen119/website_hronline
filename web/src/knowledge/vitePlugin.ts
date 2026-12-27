@@ -23,7 +23,8 @@ export function knowledgeIndex(root: string): Plugin {
         return fs.readdirSync(d).filter(f => f.endsWith('.json')).sort().map(f => {
           const file = path.join(d, f);
           this.addWatchFile(file);
-          return { type, ...JSON.parse(fs.readFileSync(file, 'utf8')) };
+          const j = JSON.parse(fs.readFileSync(file, 'utf8'));
+          return { ...j, lawType: j.type, type };
         });
       }).sort((a, b) => (a.order ?? 999) - (b.order ?? 999) || a.key.localeCompare(b.key));
       if (id === 'virtual:knowledge-index') {

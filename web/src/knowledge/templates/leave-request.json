@@ -1,0 +1,207 @@
+{
+ "key": "leave-request",
+ "group": "time",
+ "format": "docx",
+ "order": 41,
+ "laws": [
+  "labour-code-2019",
+  "social-insurance-law-2024"
+ ],
+ "tools": [
+  "annual-leave",
+  "maternity"
+ ],
+ "articles": [
+  "leave-and-business-trip-requests",
+  "annual-leave-rules-2026",
+  "public-holidays-paid-leave"
+ ],
+ "vi": {
+  "slug": "mau-don-xin-nghi-phep",
+  "title": "Mẫu đơn xin nghỉ phép",
+  "summary": "Đơn nghỉ phép năm, nghỉ việc riêng có lương, nghỉ không lương hoặc nghỉ ốm – có số ngày phép còn lại, người bàn giao và phê duyệt.",
+  "pain": "Nghỉ phép báo miệng khiến cuối năm không ai khớp được số ngày phép còn lại; nhân viên nghỉ việc đòi thanh toán phép chưa nghỉ mà doanh nghiệp không có số liệu đối chiếu.",
+  "purpose": [
+   "Ghi nhận loại nghỉ để tính lương đúng (có lương, không lương, BHXH chi trả).",
+   "Cập nhật số dư phép năm.",
+   "Bảo đảm bàn giao công việc khi vắng mặt."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 113",
+    "text": "Phép năm; người sử dụng lao động quy định lịch nghỉ sau khi tham khảo ý kiến người lao động."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 115",
+    "text": "Nghỉ việc riêng có lương (kết hôn 3 ngày, con kết hôn 1 ngày, tang 3 ngày) và nghỉ không lương."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Loại nghỉ",
+    "note": "Phép năm / việc riêng có lương / không lương / ốm / thai sản."
+   },
+   {
+    "name": "Số ngày",
+    "note": "Tính theo ngày làm việc; nửa ngày ghi 0,5."
+   },
+   {
+    "name": "Phép còn lại",
+    "note": "HR điền từ dữ liệu phép."
+   },
+   {
+    "name": "Người nhận bàn giao",
+    "note": "Bắt buộc với nghỉ từ 2 ngày."
+   }
+  ],
+  "mistakes": [
+   "Trừ ngày nghỉ việc riêng có lương vào phép năm.",
+   "Không ghi loại nghỉ, cuối tháng không biết tính lương thế nào.",
+   "Duyệt nghỉ ốm nhưng không thu giấy chứng nhận nghỉ việc hưởng BHXH."
+  ],
+  "faq": [
+   {
+    "q": "Doanh nghiệp có được từ chối đơn nghỉ phép không?",
+    "a": "Doanh nghiệp quy định lịch nghỉ phép sau khi tham khảo ý kiến người lao động và phải thông báo trước; có thể sắp xếp lại thời điểm nhưng không được cắt quyền nghỉ phép."
+   }
+  ],
+  "doc": {
+   "title": "ĐƠN XIN NGHỈ PHÉP",
+   "blocks": [
+    {
+     "p": [
+      "Kính gửi: [Quản lý trực tiếp], Phòng Nhân sự"
+     ]
+    },
+    {
+     "h": "Thông tin",
+     "fields": [
+      "Họ và tên",
+      "Mã nhân viên",
+      "Bộ phận"
+     ]
+    },
+    {
+     "h": "Nội dung",
+     "p": [
+      "☐ Phép năm   ☐ Việc riêng có lương (kết hôn/tang)   ☐ Không lương   ☐ Ốm (kèm giấy chứng nhận)"
+     ],
+     "fields": [
+      "Từ ngày – đến ngày",
+      "Số ngày nghỉ",
+      "Lý do",
+      "Người nhận bàn giao công việc",
+      "Số điện thoại liên hệ khi cần"
+     ]
+    },
+    {
+     "h": "Dành cho HR",
+     "fields": [
+      "Số ngày phép năm còn lại trước khi nghỉ"
+     ]
+    },
+    {
+     "sign": [
+      "NGƯỜI LÀM ĐƠN",
+      "QUẢN LÝ DUYỆT"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "leave-request-form",
+  "title": "Leave request form",
+  "summary": "A request for annual leave, paid personal leave, unpaid leave or sick leave – with the remaining balance, the handover person and approval.",
+  "pain": "Verbal leave requests mean nobody can reconcile balances at year-end, and leavers claim pay for untaken leave that the company cannot verify.",
+  "purpose": [
+   "Record the leave type to pay correctly (paid, unpaid, social insurance).",
+   "Update the leave balance.",
+   "Ensure handover during absence."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 113",
+    "text": "Annual leave; the employer sets the schedule after consulting employees."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 115",
+    "text": "Paid personal leave (own marriage 3 days, child’s marriage 1, bereavement 3) and unpaid leave."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Leave type",
+    "note": "Annual / paid personal / unpaid / sick / maternity."
+   },
+   {
+    "name": "Days",
+    "note": "In working days; half day = 0.5."
+   },
+   {
+    "name": "Balance",
+    "note": "Filled in by HR."
+   },
+   {
+    "name": "Handover to",
+    "note": "Required for 2 days or more."
+   }
+  ],
+  "mistakes": [
+   "Deducting paid personal leave from annual leave.",
+   "No leave type, so payroll cannot be computed.",
+   "Approving sick leave without the social-insurance sick-leave certificate."
+  ],
+  "faq": [
+   {
+    "q": "Can the employer refuse a leave request?",
+    "a": "The employer sets the leave schedule after consulting employees and must give notice; it may reschedule but cannot remove the entitlement."
+   }
+  ],
+  "doc": {
+   "title": "LEAVE REQUEST",
+   "blocks": [
+    {
+     "p": [
+      "To: [Line manager], HR"
+     ]
+    },
+    {
+     "h": "Details",
+     "fields": [
+      "Full name",
+      "Employee ID",
+      "Department"
+     ]
+    },
+    {
+     "h": "Request",
+     "p": [
+      "☐ Annual leave   ☐ Paid personal leave (marriage/bereavement)   ☐ Unpaid   ☐ Sick (certificate attached)"
+     ],
+     "fields": [
+      "From – to",
+      "Number of days",
+      "Reason",
+      "Handover to",
+      "Contact phone if needed"
+     ]
+    },
+    {
+     "h": "For HR",
+     "fields": [
+      "Annual leave balance before this leave"
+     ]
+    },
+    {
+     "sign": [
+      "APPLICANT",
+      "APPROVED BY"
+     ]
+    }
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

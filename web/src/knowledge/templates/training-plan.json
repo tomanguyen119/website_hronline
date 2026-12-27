@@ -1,0 +1,202 @@
+{
+ "key": "training-plan",
+ "group": "performance",
+ "format": "xlsx",
+ "order": 62,
+ "laws": [
+  "labour-code-2019",
+  "osh-law-2015"
+ ],
+ "tools": [],
+ "articles": [
+  "training-needs-analysis",
+  "training-policy-template"
+ ],
+ "vi": {
+  "slug": "mau-ke-hoach-dao-tao-nam",
+  "title": "Mẫu kế hoạch đào tạo năm (Excel)",
+  "summary": "Kế hoạch đào tạo theo nhu cầu: khóa học, đối tượng, hình thức, thời gian, chi phí, người phụ trách – gồm huấn luyện an toàn bắt buộc.",
+  "pain": "Ngân sách đào tạo bị cắt đầu tiên vì không chứng minh được hiệu quả; huấn luyện an toàn định kỳ bị quên đến khi thanh tra yêu cầu hồ sơ.",
+  "purpose": [
+   "Gắn đào tạo với nhu cầu năng lực và mục tiêu kinh doanh.",
+   "Không bỏ sót đào tạo bắt buộc (an toàn lao động).",
+   "Theo dõi chi phí và kết quả."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 60",
+    "text": "Trách nhiệm đào tạo, bồi dưỡng của người sử dụng lao động; báo cáo kết quả đào tạo hằng năm."
+   },
+   {
+    "ref": "Luật ATVSLĐ 2015, Điều 14",
+    "text": "Huấn luyện an toàn, vệ sinh lao động."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Khóa học",
+    "note": "Gắn với khoảng trống năng lực."
+   },
+   {
+    "name": "Đối tượng, số người",
+    "note": "Bộ phận, vị trí."
+   },
+   {
+    "name": "Chi phí",
+    "note": "Chi phí/người và tổng."
+   },
+   {
+    "name": "Đánh giá",
+    "note": "Cách đo hiệu quả sau đào tạo."
+   }
+  ],
+  "mistakes": [
+   "Không có cột đánh giá hiệu quả.",
+   "Không đánh dấu khóa bắt buộc."
+  ],
+  "faq": [
+   {
+    "q": "Đào tạo tốn chi phí có ràng buộc thời gian làm việc được không?",
+    "a": "Có, bằng hợp đồng đào tạo theo Điều 62 BLLĐ."
+   }
+  ],
+  "sheet": {
+   "name": "Đào tạo 2027",
+   "cols": [
+    "Khóa học",
+    "Bắt buộc?",
+    "Đối tượng",
+    "Số người",
+    "Hình thức",
+    "Quý",
+    "Chi phí/người",
+    "Tổng chi phí",
+    "Phụ trách",
+    "Đo hiệu quả"
+   ],
+   "rows": [
+    [
+     "Huấn luyện an toàn định kỳ",
+     "Có",
+     "Toàn bộ",
+     50,
+     "Nội bộ",
+     "Q1",
+     200000,
+     10000000,
+     "HSE",
+     "Bài kiểm tra"
+    ],
+    [
+     "Kỹ năng quản lý cấp trung",
+     "Không",
+     "Trưởng nhóm",
+     8,
+     "Bên ngoài",
+     "Q2",
+     5000000,
+     40000000,
+     "HR",
+     "Đánh giá 360 sau 6 tháng"
+    ]
+   ],
+   "notes": [
+    "Ví dụ giả định."
+   ]
+  }
+ },
+ "en": {
+  "slug": "annual-training-plan-template",
+  "title": "Annual training plan template (Excel)",
+  "summary": "A needs-based training plan: course, audience, format, timing, cost, owner – including mandatory safety training.",
+  "pain": "Training budgets are cut first because impact cannot be shown; periodic safety training is forgotten until inspectors ask for records.",
+  "purpose": [
+   "Link training to competency gaps and business goals.",
+   "Never miss mandatory training (OSH).",
+   "Track cost and results."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 60",
+    "text": "Employer’s training duties; annual training report."
+   },
+   {
+    "ref": "OSH Law 2015, Art. 14",
+    "text": "Safety and health training."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Course",
+    "note": "Linked to a competency gap."
+   },
+   {
+    "name": "Audience, headcount",
+    "note": "Department, role."
+   },
+   {
+    "name": "Cost",
+    "note": "Per person and total."
+   },
+   {
+    "name": "Evaluation",
+    "note": "How impact is measured."
+   }
+  ],
+  "mistakes": [
+   "No impact-evaluation column.",
+   "Mandatory courses not flagged."
+  ],
+  "faq": [
+   {
+    "q": "Can funded training tie the employee to the company?",
+    "a": "Yes, through a training contract under Art. 62."
+   }
+  ],
+  "sheet": {
+   "name": "Training 2027",
+   "cols": [
+    "Course",
+    "Mandatory?",
+    "Audience",
+    "Headcount",
+    "Format",
+    "Quarter",
+    "Cost/person",
+    "Total cost",
+    "Owner",
+    "Evaluation"
+   ],
+   "rows": [
+    [
+     "Periodic safety training",
+     "Yes",
+     "All",
+     50,
+     "In-house",
+     "Q1",
+     200000,
+     10000000,
+     "HSE",
+     "Test"
+    ],
+    [
+     "Middle-manager skills",
+     "No",
+     "Team leads",
+     8,
+     "External",
+     "Q2",
+     5000000,
+     40000000,
+     "HR",
+     "360 review after 6 months"
+    ]
+   ],
+   "notes": [
+    "Fictitious example."
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

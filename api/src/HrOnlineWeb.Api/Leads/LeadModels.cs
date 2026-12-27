@@ -21,7 +21,7 @@ public static partial class LeadRules
     public static readonly string[] LegalEntityCounts = ["1", "2-3", "4-10", "10+"];
     public static readonly string[] LeadSources = ["WEBSITE", "PRICING_PAGE"];
     public static readonly string[] Statuses = ["NEW", "CONTACTED", "QUALIFIED", "DEMO_SCHEDULED", "PROPOSAL_SENT", "NEGOTIATION", "WON", "LOST"];
-    public static readonly string[] Industries = ["FDI", "MANUFACTURING", "CONSTRUCTION", "REAL_ESTATE", "RETAIL", "FNB", "TECHNOLOGY", "EDUCATION", "AGRICULTURE", "HEALTHCARE", "SERVICES", "LOGISTICS", "HOSPITALITY", "MULTI_BRANCH", "OTHER"];
+    public static readonly string[] Industries = ["FDI", "MANUFACTURING", "CONSTRUCTION", "REAL_ESTATE", "RETAIL", "FNB", "TECHNOLOGY", "EDUCATION", "AGRICULTURE", "HEALTHCARE", "SERVICES", "LOGISTICS", "HOSPITALITY", "MULTI_BRANCH", "GARMENT", "FINANCE", "BPO", "SECURITY", "PHARMA", "TRANSPORT", "SOE", "OTHER"];
     public static readonly string[] Sizes = ["1-50", "51-200", "201-500", "501-1000", "1001-3000", "3000+"];
     public static readonly string[] BranchCounts = ["1", "2-5", "6-20", "20+"];
     public static readonly string[] Deployments = ["SAAS", "ONPREM", "UNSURE"];

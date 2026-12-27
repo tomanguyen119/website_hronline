@@ -66,7 +66,7 @@ Luật BHXH 2024 (41/2024/QH15) in force 01/7/2025; Luật Việc làm 2025 (74/
 | I2 | Employee rates | BHXH 8% + BHYT 1,5% + BHTN 1% = **10,5%** | same | High |
 | I3 | TNLĐ–BNN 0,3% option | eligible high-safety employers may apply 0,3% instead of 0,5% | NĐ 58/2020/NĐ-CP Điều 4 | Medium |
 | I4 | Union fund (kinh phí công đoàn) | employer 2% of the BHXH salary fund (with or without a grassroots union) | Luật Công đoàn 2024 Điều 29–30 | High |
-| I5 | Union dues (đoàn phí) | member 0,5% of BHXH salary (was 1%), from 01/7/2025, for members of grassroots unions | QĐ 61/QĐ-TLĐ (29/7/2025) | High |
+| I5 | Union dues (đoàn phí) | member 0,5% of BHXH salary (was 1%), from 01/7/2025, for members of grassroots unions | QĐ 61/QĐ-TLĐ (29/07/2025) | High (coordinator-confirmed) |
 | I6 | BHXH/BHYT salary base | wage + allowances + other regular supplements agreed in the contract | Luật BHXH 2024 Điều 31 | High |
 | I7 | BHXH/BHYT ceiling | 20 × mức tham chiếu; until a reference level is set it equals the base salary → 20 × 2.530.000 = **50.600.000** from 01/7/2026 (46.800.000 before) | Luật BHXH 2024 Điều 7, 31; NĐ 161/2026 | Medium |
 | I8 | BHTN ceiling | 20 × regional minimum wage → Vùng I 2027: 114.000.000 | Luật Việc làm 2025 Điều 34 | Medium |
@@ -110,7 +110,7 @@ Luật Thuế TNCN 2025 (109/2025/QH15), passed 10/12/2025, effective 01/7/2026;
 | P3 | Deduction applies from | tax year 2026 (01/01/2026) | NQ 110/2025/UBTVQH15 | High |
 | P4 | Progressive table (monthly taxable income) | ≤ 10 tr: 5% · 10–30: 10% · 30–60: 20% · 60–100: 30% · > 100: 35% (5 brackets, was 7) | Luật 109/2025 Điều 22 (biểu thuế lũy tiến) | High (rates) / Medium (article no.) |
 | P5 | Quick formula | 5%·TI; 10%·TI − 0,5 tr; 20%·TI − 3,5 tr; 30%·TI − 9,5 tr; 35%·TI − 14,5 tr | derived from P4 | High |
-| P6 | Overtime / night-work pay | **fully exempt** (old law: only the premium over normal pay) | Luật 109/2025 Điều 4 khoản 8; NĐ 253/2026 | Medium (start date 01/01 vs 01/7/2026 disputed by sources; tax-year-2026 reading prevails) |
+| P6 | Overtime / night-work pay | **fully exempt** from tax year 2026 (old law: only the premium over normal pay) | Luật 109/2025/QH15 khoản 8 Điều 4; NĐ 253/2026 | High (coordinator-confirmed). Sub-point – pay for overtime **beyond the legal limits** is not exempt: Medium |
 | P7 | Pay for untaken annual leave | listed with exempt items in the new law | Luật 109/2025 Điều 4 | Low – check NĐ 253 wording before publishing |
 | P8 | Insurance contributions | compulsory BHXH/BHYT/BHTN deducted before tax | Luật 109/2025 | High |
 | P9 | Non-resident | 20% flat on Vietnam-sourced employment income | Luật 109/2025 | High |
@@ -125,12 +125,12 @@ Luật Thuế TNCN 2025 (109/2025/QH15), passed 10/12/2025, effective 01/7/2026;
 
 | # | Fact | Value | Source | Conf. |
 |---|---|---|---|---|
-| F1 | Decree in force 12/2026 | **NĐ 393/2026/NĐ-CP** (20/10/2026), effective **05/12/2026**, replaces NĐ 219/2025/NĐ-CP (which had replaced NĐ 152/2020 and 70/2023 from 07/8/2025) | NĐ 393/2026 | Medium |
-| F2 | Work permit term | max 2 years; extended once for up to 2 years | NĐ 393/2026 | Low |
+| F1 | Decree in force 12/2026 | **NĐ 393/2026/NĐ-CP** (20/10/2026), effective **05/12/2026**, replaces NĐ 219/2025/NĐ-CP (which had replaced NĐ 152/2020 and 70/2023 from 07/8/2025) | NĐ 393/2026 | Medium-High (confirmed by several consultancy/government sources, re-verified 27/12/2026) |
+| F2 | Work permit term | max 2 years; extended **once**, for up to 2 years | BLLĐ 2019 Điều 155; NĐ 393/2026 Điều 30 | Medium (re-verified 27/12/2026; one secondary source cites Điều 30 – gazette not read) |
 | F3 | Exemptions | Điều 8 lists the cases not requiring a work permit (18 cases, incl. AI-talent programme approved by the Prime Minister) | NĐ 393/2026 Điều 8 | Medium |
 | F4 | Health certificate | not required in extension files | NĐ 393/2026 | Medium |
 | F5 | Competent authority | provincial People's Committee (decentralised since 01/7/2025) | NĐ 219/2025 → NĐ 393/2026 | Medium |
-| F6 | Work permits granted under NĐ 219 | remain valid until expiry | NĐ 393/2026 transitional | Medium |
+| F6 | Work permits granted under NĐ 219 | remain valid until expiry; extension file submitted 10 working days to 90 days before expiry | NĐ 393/2026 Điều 35 khoản 1; Điều 30 | Medium |
 | F7 | Foreign employees & BHXH | compulsory when holding work permit and contract ≥ 12 months (exceptions: intra-company transferees, retirement age) | Luật BHXH 2024 Điều 2; NĐ 143/2018 → successor decree | Medium |
 
 ## 7. Other

@@ -33,7 +33,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { title: 'Tăng ca vượt giới hạn khi chạy đơn hàng gấp', text: 'Đơn hàng từ tập đoàn dồn về cuối quý, nhà máy tăng ca liên tục. Không ai tổng hợp kịp số giờ tăng ca lũy kế theo tháng và theo năm cho từng công nhân.', answer: 'Đơn tăng ca đối chiếu số giờ đã làm trong tháng, trong năm với ngưỡng doanh nghiệp cấu hình và cảnh báo trước khi duyệt.' },
     ],
     legal: [
-      { topic: 'Giấy phép lao động', rule: 'Người nước ngoài làm việc tại Việt Nam phải có giấy phép lao động, trừ trường hợp được xác nhận không thuộc diện cấp. Thời hạn giấy phép tối đa 2 năm, gia hạn một lần tối đa 2 năm.', cite: 'BLLĐ 2019, Điều 151, 153–155; Nghị định 219/2025/NĐ-CP (hiệu lực 07/8/2025)' },
+      { topic: 'Giấy phép lao động', rule: 'Người nước ngoài làm việc tại Việt Nam phải có giấy phép lao động, trừ trường hợp được xác nhận không thuộc diện cấp. Thời hạn giấy phép tối đa 2 năm, gia hạn một lần tối đa 2 năm.', cite: 'BLLĐ 2019, Điều 151, 153–155; Nghị định 393/2026/NĐ-CP (hiệu lực 05/12/2026)' },
       { topic: 'Thuế TNCN cư trú và không cư trú', rule: 'Cá nhân có mặt tại Việt Nam từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục là cá nhân cư trú, áp dụng biểu lũy tiến; cá nhân không cư trú chịu thuế suất toàn phần trên thu nhập từ tiền lương phát sinh tại Việt Nam.', cite: 'Luật Thuế TNCN (hợp nhất), Điều 2; Thông tư 111/2013/TT-BTC' },
       { topic: 'BHXH cho người nước ngoài', rule: 'Lao động nước ngoài có giấy phép lao động và hợp đồng lao động thuộc diện BHXH bắt buộc theo quy định của Chính phủ; có trường hợp loại trừ như di chuyển nội bộ doanh nghiệp, đã đủ tuổi nghỉ hưu.', cite: 'Luật BHXH 2024, Điều 2 và văn bản hướng dẫn' },
       { topic: 'Ngôn ngữ của hợp đồng và nội quy', rule: 'Nội quy lao động phải bằng văn bản khi sử dụng từ 10 người; hợp đồng với người nước ngoài có thể song ngữ nhưng cần thống nhất ngôn ngữ ưu tiên khi có khác biệt.', cite: 'BLLĐ 2019, Điều 118–119' },
@@ -738,7 +738,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { topic: 'Làm việc ngày lễ', rule: 'Làm việc vào ngày lễ, tết, ngày nghỉ có hưởng lương được trả ít nhất 300%, chưa kể tiền lương ngày lễ.', cite: 'BLLĐ 2019, Điều 98, 112' },
       { topic: 'Làm đêm', rule: 'Giờ làm đêm từ 22h đến 6h, trả thêm ít nhất 30%; ca đêm được nghỉ giữa giờ ít nhất 45 phút.', cite: 'BLLĐ 2019, Điều 98, 106, 109' },
       { topic: 'Thuế TNCN trên phí phục vụ', rule: 'Phí phục vụ chia cho người lao động là thu nhập từ tiền lương, tiền công chịu thuế TNCN.', cite: 'Luật Thuế TNCN, Điều 3' },
-      { topic: 'Lao động nước ngoài', rule: 'Quản lý, chuyên gia người nước ngoài cần giấy phép lao động hoặc xác nhận không thuộc diện cấp.', cite: 'BLLĐ 2019, Điều 151–155; Nghị định 219/2025/NĐ-CP' },
+      { topic: 'Lao động nước ngoài', rule: 'Quản lý, chuyên gia người nước ngoài cần giấy phép lao động hoặc xác nhận không thuộc diện cấp.', cite: 'BLLĐ 2019, Điều 151–155; Nghị định 393/2026/NĐ-CP' },
     ],
     capabilities: {
       recruit: ['Tuyển theo bộ phận và mùa du lịch', 'Kiểm tra ngoại ngữ, kỹ năng nghề khi tuyển'],
@@ -1233,7 +1233,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     ],
     legal: [
       { topic: 'Luật Nhà giáo', rule: 'Luật Nhà giáo quy định chuẩn, quyền, nghĩa vụ, chế độ làm việc của nhà giáo, áp dụng cả cơ sở giáo dục ngoài công lập ở nhiều nội dung.', cite: 'Luật Nhà giáo 2025 (73/2025/QH15), hiệu lực 01/01/2026 – cần đối chiếu văn bản hướng dẫn' },
-      { topic: 'Giáo viên nước ngoài', rule: 'Giáo viên người nước ngoài cần giấy phép lao động hoặc xác nhận không thuộc diện cấp, đáp ứng điều kiện chuyên môn.', cite: 'BLLĐ 2019, Điều 151–155; Nghị định 219/2025/NĐ-CP' },
+      { topic: 'Giáo viên nước ngoài', rule: 'Giáo viên người nước ngoài cần giấy phép lao động hoặc xác nhận không thuộc diện cấp, đáp ứng điều kiện chuyên môn.', cite: 'BLLĐ 2019, Điều 151–155; Nghị định 393/2026/NĐ-CP' },
       { topic: 'Hình thức trả lương', rule: 'Lương theo thời gian, sản phẩm hoặc khoán; lương theo tiết là thỏa thuận của hai bên, không thấp hơn lương tối thiểu khi làm đủ thời giờ.', cite: 'BLLĐ 2019, Điều 90, 96' },
       { topic: 'Khấu trừ thuế thỉnh giảng', rule: 'Thù lao cho cá nhân không ký hợp đồng lao động hoặc hợp đồng dưới 3 tháng khấu trừ 10% khi mỗi lần chi từ 2 triệu đồng.', cite: 'Thông tư 111/2013/TT-BTC, Điều 25 (cần đối chiếu Luật Thuế TNCN sửa đổi)' },
     ],

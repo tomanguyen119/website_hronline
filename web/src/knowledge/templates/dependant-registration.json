@@ -1,0 +1,205 @@
+{
+ "key": "dependant-registration",
+ "group": "payroll",
+ "format": "docx",
+ "order": 53,
+ "laws": [
+  "pit-law-2025",
+  "resolution-110-2025",
+  "decree-253-2026"
+ ],
+ "tools": [
+  "pit",
+  "gross-net"
+ ],
+ "articles": [
+  "family-deductions-dependants"
+ ],
+ "vi": {
+  "slug": "mau-phieu-thu-thap-thong-tin-nguoi-phu-thuoc",
+  "title": "Phiếu thu thập thông tin người phụ thuộc (nội bộ)",
+  "summary": "Phiếu nội bộ để nhân viên khai người phụ thuộc trước khi HR lập tờ khai đăng ký giảm trừ gia cảnh theo mẫu của cơ quan thuế – mức 6,2 triệu/người/tháng từ năm 2026.",
+  "pain": "Đăng ký người phụ thuộc thiếu mã số định danh, sai thời điểm bắt đầu giảm trừ hoặc khai trùng ở hai nơi làm việc khiến quyết toán thuế cuối năm phải truy thu, phạt chậm nộp.",
+  "purpose": [
+   "Thu thập đủ thông tin trước khi nộp tờ khai đăng ký người phụ thuộc theo mẫu hiện hành.",
+   "Xác định thời điểm tính giảm trừ.",
+   "Tránh một người phụ thuộc được giảm trừ ở hai nơi."
+  ],
+  "legal": [
+   {
+    "ref": "Luật Thuế TNCN 2025; NQ 110/2025/UBTVQH15",
+    "text": "Giảm trừ 6,2 triệu đồng/người phụ thuộc/tháng từ kỳ tính thuế 2026."
+   },
+   {
+    "ref": "NĐ 253/2026/NĐ-CP",
+    "text": "Hướng dẫn điều kiện người phụ thuộc. Tờ khai chính thức dùng mẫu theo thông tư hướng dẫn hiện hành của Bộ Tài chính."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Quan hệ",
+    "note": "Con, vợ/chồng, cha mẹ, người khác mình trực tiếp nuôi dưỡng."
+   },
+   {
+    "name": "Số định danh cá nhân",
+    "note": "Bắt buộc với người phụ thuộc có số định danh."
+   },
+   {
+    "name": "Thời điểm bắt đầu",
+    "note": "Tháng phát sinh nghĩa vụ nuôi dưỡng."
+   },
+   {
+    "name": "Cam kết",
+    "note": "Không đăng ký giảm trừ người này ở nơi khác."
+   }
+  ],
+  "mistakes": [
+   "Đăng ký con đã đi làm có thu nhập vượt ngưỡng.",
+   "Quên kết thúc giảm trừ khi người phụ thuộc không còn đủ điều kiện."
+  ],
+  "faq": [
+   {
+    "q": "Đây có phải mẫu nộp cơ quan thuế không?",
+    "a": "Không. Đây là phiếu nội bộ; HR dùng thông tin để lập tờ khai theo mẫu chính thức của cơ quan thuế."
+   }
+  ],
+  "doc": {
+   "title": "PHIẾU THÔNG TIN NGƯỜI PHỤ THUỘC",
+   "blocks": [
+    {
+     "h": "Người nộp thuế",
+     "fields": [
+      "Họ và tên",
+      "Mã số thuế",
+      "Bộ phận"
+     ]
+    },
+    {
+     "h": "Danh sách người phụ thuộc",
+     "table": {
+      "cols": [
+       "Họ tên",
+       "Ngày sinh",
+       "Số định danh",
+       "Quan hệ",
+       "Từ tháng"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]",
+        "Con",
+        "[mm/yyyy]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Cam kết",
+     "p": [
+      "Tôi cam kết thông tin trên là đúng và chưa đăng ký giảm trừ cho những người này tại tổ chức khác."
+     ],
+     "sign": [
+      "NGƯỜI KHAI",
+      "PHÒNG NHÂN SỰ"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "dependant-information-form",
+  "title": "Dependant information form (internal)",
+  "summary": "An internal form employees use to declare dependants before HR files the official dependant registration with the tax authority – VND 6.2 million per dependant a month from 2026.",
+  "pain": "Registrations missing the personal ID number, the wrong start month or a dependant claimed at two employers lead to back taxes and late-payment penalties at finalisation.",
+  "purpose": [
+   "Collect complete data before filing the official dependant registration form.",
+   "Fix the start month of the deduction.",
+   "Prevent the same dependant being claimed twice."
+  ],
+  "legal": [
+   {
+    "ref": "PIT Law 2025; Resolution 110/2025/UBTVQH15",
+    "text": "VND 6.2 million per dependant a month from tax year 2026."
+   },
+   {
+    "ref": "Decree 253/2026/ND-CP",
+    "text": "Conditions for dependants. File on the official form under the current Ministry of Finance circular."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Relationship",
+    "note": "Child, spouse, parent, other person you support."
+   },
+   {
+    "name": "Personal ID number",
+    "note": "Required where the dependant has one."
+   },
+   {
+    "name": "Start month",
+    "note": "Month the support obligation begins."
+   },
+   {
+    "name": "Undertaking",
+    "note": "Not claimed elsewhere."
+   }
+  ],
+  "mistakes": [
+   "Claiming a working child with income above the threshold.",
+   "Not ending the deduction when conditions lapse."
+  ],
+  "faq": [
+   {
+    "q": "Is this the tax authority form?",
+    "a": "No. It is internal; HR uses it to prepare the official registration."
+   }
+  ],
+  "doc": {
+   "title": "DEPENDANT INFORMATION FORM",
+   "blocks": [
+    {
+     "h": "Taxpayer",
+     "fields": [
+      "Full name",
+      "Tax code",
+      "Department"
+     ]
+    },
+    {
+     "h": "Dependants",
+     "table": {
+      "cols": [
+       "Name",
+       "Date of birth",
+       "Personal ID",
+       "Relationship",
+       "From month"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]",
+        "Child",
+        "[mm/yyyy]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Undertaking",
+     "p": [
+      "I confirm the information is correct and these dependants are not claimed with another organisation."
+     ],
+     "sign": [
+      "DECLARANT",
+      "HR"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

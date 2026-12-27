@@ -1,0 +1,291 @@
+{
+ "key": "handover-record",
+ "group": "offboarding",
+ "format": "docx",
+ "order": 82,
+ "laws": [
+  "labour-code-2019"
+ ],
+ "tools": [],
+ "articles": [
+  "employee-offboarding",
+  "employee-asset-management"
+ ],
+ "vi": {
+  "slug": "mau-bien-ban-ban-giao-cong-viec",
+  "title": "Mẫu biên bản bàn giao công việc, tài sản",
+  "summary": "Biên bản bàn giao công việc đang làm, hồ sơ, tài khoản, thiết bị và tài sản khi nghỉ việc hoặc điều chuyển – có xác nhận của người nhận.",
+  "pain": "Người nghỉ việc đi rồi mới phát hiện mật khẩu hệ thống chỉ mình họ biết, hợp đồng khách hàng nằm trong email cá nhân, laptop chưa thu hồi.",
+  "purpose": [
+   "Bảo đảm công việc liên tục.",
+   "Thu hồi tài sản, thu hồi quyền truy cập.",
+   "Lưu bằng chứng đã bàn giao."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 48",
+    "text": "Thanh toán khi chấm dứt hợp đồng – bàn giao không là điều kiện để giữ lương, giữ giấy tờ."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Công việc",
+    "note": "Đang làm, tiến độ, đầu mối liên hệ."
+   },
+   {
+    "name": "Hồ sơ, dữ liệu",
+    "note": "Vị trí lưu trữ."
+   },
+   {
+    "name": "Tài khoản",
+    "note": "Danh sách cần khóa/chuyển quyền."
+   },
+   {
+    "name": "Tài sản",
+    "note": "Mã tài sản, tình trạng."
+   }
+  ],
+  "mistakes": [
+   "Bàn giao miệng.",
+   "Không khóa tài khoản ngày cuối."
+  ],
+  "faq": [
+   {
+    "q": "Thất lạc tài sản thì xử lý thế nào?",
+    "a": "Theo quy định trách nhiệm vật chất trong nội quy và Điều 129 BLLĐ; không tự ý khấu trừ quá mức cho phép tại Điều 102."
+   }
+  ],
+  "doc": {
+   "title": "BIÊN BẢN BÀN GIAO CÔNG VIỆC, TÀI SẢN",
+   "blocks": [
+    {
+     "h": "Các bên",
+     "fields": [
+      "Người bàn giao",
+      "Người nhận bàn giao",
+      "Người chứng kiến (quản lý)"
+     ]
+    },
+    {
+     "h": "1. Công việc",
+     "table": {
+      "cols": [
+       "Công việc",
+       "Tiến độ",
+       "Ghi chú"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Hồ sơ, dữ liệu",
+     "table": {
+      "cols": [
+       "Tài liệu",
+       "Nơi lưu"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Tài khoản, quyền truy cập",
+     "table": {
+      "cols": [
+       "Hệ thống",
+       "Xử lý (khóa/chuyển)"
+      ],
+      "rows": [
+       [
+        "Email",
+        "[...]"
+       ],
+       [
+        "Phần mềm",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Tài sản",
+     "table": {
+      "cols": [
+       "Tài sản",
+       "Mã",
+       "Tình trạng"
+      ],
+      "rows": [
+       [
+        "Laptop",
+        "[...]",
+        "[...]"
+       ],
+       [
+        "Thẻ ra vào",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "sign": [
+      "NGƯỜI BÀN GIAO",
+      "NGƯỜI NHẬN",
+      "QUẢN LÝ"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "handover-record-template",
+  "title": "Handover record template (work and assets)",
+  "summary": "Hands over work in progress, files, accounts, devices and assets on exit or transfer – confirmed by the recipient.",
+  "pain": "After a leaver has gone you find system passwords only they knew, client contracts in a personal mailbox and an unreturned laptop.",
+  "purpose": [
+   "Keep work continuous.",
+   "Recover assets and revoke access.",
+   "Keep evidence of the handover."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 48",
+    "text": "Final settlement – handover is not a condition for withholding pay or documents."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Work",
+    "note": "In progress, status, contacts."
+   },
+   {
+    "name": "Files, data",
+    "note": "Storage location."
+   },
+   {
+    "name": "Accounts",
+    "note": "To lock or transfer."
+   },
+   {
+    "name": "Assets",
+    "note": "Asset ID, condition."
+   }
+  ],
+  "mistakes": [
+   "Verbal handover.",
+   "Accounts not locked on the last day."
+  ],
+  "faq": [
+   {
+    "q": "What if assets are lost?",
+    "a": "Apply material liability under the work rules and Art. 129; do not deduct beyond the limit in Art. 102."
+   }
+  ],
+  "doc": {
+   "title": "HANDOVER RECORD",
+   "blocks": [
+    {
+     "h": "Parties",
+     "fields": [
+      "Handed over by",
+      "Received by",
+      "Witness (manager)"
+     ]
+    },
+    {
+     "h": "1. Work",
+     "table": {
+      "cols": [
+       "Task",
+       "Status",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Files and data",
+     "table": {
+      "cols": [
+       "Document",
+       "Location"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Accounts and access",
+     "table": {
+      "cols": [
+       "System",
+       "Action (lock/transfer)"
+      ],
+      "rows": [
+       [
+        "Email",
+        "[...]"
+       ],
+       [
+        "Software",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Assets",
+     "table": {
+      "cols": [
+       "Asset",
+       "ID",
+       "Condition"
+      ],
+      "rows": [
+       [
+        "Laptop",
+        "[...]",
+        "[...]"
+       ],
+       [
+        "Access card",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "sign": [
+      "HANDED OVER BY",
+      "RECEIVED BY",
+      "MANAGER"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

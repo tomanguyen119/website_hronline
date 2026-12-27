@@ -103,15 +103,14 @@ function Result({ rows, title }: { rows: Row[]; title: string }) {
     <div className="rounded-2xl border border-line bg-white shadow-card" aria-live="polite">
       <h3 className="border-b border-line px-5 py-3 text-[15px] font-semibold text-ink">{title}</h3>
       <dl className="divide-y divide-line">
-        {rows.map(([k, v, s], i) => s === 'note'
-          ? <p key={i} className="px-5 py-3 text-[13.5px] leading-snug text-ink-muted">{k}</p>
-          : (
-            <div key={i} className={`flex items-baseline justify-between gap-4 px-5 py-3 ${s === 'total' ? 'bg-brand-50' : ''}`}>
-              <dt className={`text-[14.5px] ${s === 'muted' ? 'pl-3 text-ink-muted' : s === 'total' ? 'font-semibold text-ink' : 'text-ink'}`}>{k}</dt>
-              <dd className={`whitespace-nowrap text-right tabular-nums ${s === 'total' ? 'text-[18px] font-bold text-brand-700' : 'text-[15px] font-medium text-ink'}`}>{v}</dd>
-            </div>
-          ))}
+        {rows.filter(r => r[2] !== 'note').map(([k, v, s], i) => (
+          <div key={i} className={`flex items-baseline justify-between gap-4 px-5 py-3 ${s === 'total' ? 'bg-brand-50' : ''}`}>
+            <dt className={`text-[14.5px] ${s === 'muted' ? 'pl-3 text-ink-muted' : s === 'total' ? 'font-semibold text-ink' : 'text-ink'}`}>{k}</dt>
+            <dd className={`whitespace-nowrap text-right tabular-nums ${s === 'total' ? 'text-[18px] font-bold text-brand-700' : 'text-[15px] font-medium text-ink'}`}>{v}</dd>
+          </div>
+        ))}
       </dl>
+      {rows.filter(r => r[2] === 'note').map(([k], i) => <p key={i} className="border-t border-line px-5 py-3 text-[13.5px] leading-snug text-ink-muted">{k}</p>)}
     </div>
   );
 }

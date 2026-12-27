@@ -1,0 +1,265 @@
+{
+ "key": "salary-scale",
+ "group": "payroll",
+ "format": "xlsx",
+ "order": 51,
+ "laws": [
+  "labour-code-2019",
+  "min-wage-2027",
+  "decree-145-2020"
+ ],
+ "tools": [
+  "insurance"
+ ],
+ "articles": [
+  "salary-scale-design",
+  "3p-salary-structure",
+  "pay-regulation"
+ ],
+ "vi": {
+  "slug": "mau-thang-bang-luong-2027",
+  "title": "Mẫu thang bảng lương 2027",
+  "summary": "Thang lương theo nhóm chức danh và bậc, bậc 1 không thấp hơn lương tối thiểu vùng 2027, kèm hệ số giãn cách và quy định nâng bậc.",
+  "pain": "Thang bảng lương cũ dựng theo lương tối thiểu 2026 sẽ có bậc 1 thấp hơn mức mới từ 01/01/2027. Không có thang bảng lương công khai là vi phạm và khiến việc tăng lương thiếu căn cứ, dễ mất công bằng nội bộ.",
+  "purpose": [
+   "Đáp ứng nghĩa vụ xây dựng thang lương, bảng lương theo Điều 93 BLLĐ.",
+   "Làm căn cứ thỏa thuận lương trong hợp đồng và đóng BHXH.",
+   "Minh bạch lộ trình nâng bậc, giữ chân nhân sự."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 93",
+    "text": "Xây dựng thang lương, bảng lương, định mức lao động; tham khảo ý kiến tổ chức đại diện người lao động; công bố công khai trước khi thực hiện."
+   },
+   {
+    "ref": "NĐ 399/2026/NĐ-CP",
+    "text": "Lương tối thiểu vùng 2027 – mức sàn của bậc thấp nhất."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Nhóm chức danh",
+    "note": "Quản lý / chuyên môn / nghiệp vụ / lao động trực tiếp."
+   },
+   {
+    "name": "Bậc 1",
+    "note": "≥ lương tối thiểu vùng của địa bàn (vùng I: 5.700.000 đ)."
+   },
+   {
+    "name": "Giãn cách bậc",
+    "note": "Thường 5–10%; do doanh nghiệp quyết định."
+   },
+   {
+    "name": "Điều kiện nâng bậc",
+    "note": "Thời gian giữ bậc, kết quả đánh giá."
+   }
+  ],
+  "mistakes": [
+   "Bậc 1 thấp hơn lương tối thiểu vùng mới.",
+   "Không công bố tại nơi làm việc.",
+   "Một thang chung cho mọi chi nhánh ở các vùng khác nhau."
+  ],
+  "faq": [
+   {
+    "q": "Có phải nộp thang bảng lương cho Sở không?",
+    "a": "Không còn nghĩa vụ gửi cơ quan lao động; doanh nghiệp tự xây dựng, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai."
+   },
+   {
+    "q": "Còn phải cộng 7% cho lao động qua đào tạo không?",
+    "a": "Không; quy định này đã bỏ từ 2022."
+   }
+  ],
+  "sheet": {
+   "name": "Thang lương 2027 – Vùng I",
+   "cols": [
+    "Nhóm chức danh",
+    "Bậc 1",
+    "Bậc 2",
+    "Bậc 3",
+    "Bậc 4",
+    "Bậc 5",
+    "Bậc 6",
+    "Giãn cách"
+   ],
+   "rows": [
+    [
+     "Lao động phổ thông",
+     5700000,
+     6000000,
+     6300000,
+     6620000,
+     6950000,
+     7300000,
+     "5%"
+    ],
+    [
+     "Nhân viên nghiệp vụ",
+     7500000,
+     7950000,
+     8430000,
+     8930000,
+     9470000,
+     10040000,
+     "6%"
+    ],
+    [
+     "Chuyên viên",
+     11000000,
+     11770000,
+     12590000,
+     13470000,
+     14420000,
+     15430000,
+     "7%"
+    ],
+    [
+     "Trưởng nhóm",
+     16000000,
+     17280000,
+     18660000,
+     20150000,
+     21770000,
+     23510000,
+     "8%"
+    ],
+    [
+     "Trưởng phòng",
+     25000000,
+     27250000,
+     29700000,
+     32380000,
+     35290000,
+     38470000,
+     "9%"
+    ]
+   ],
+   "notes": [
+    "Ví dụ cho địa bàn vùng I từ 01/01/2027 (NĐ 399/2026). Bậc 1 của nhóm thấp nhất không thấp hơn 5.700.000 đ. Doanh nghiệp tự xác định mức theo thị trường và khả năng chi trả."
+   ]
+  }
+ },
+ "en": {
+  "slug": "salary-scale-template-2027",
+  "title": "Salary scale template 2027",
+  "summary": "A wage scale by job family and grade, with grade 1 at or above the 2027 regional minimum wage, grade spacing and progression rules.",
+  "pain": "A scale built on the 2026 minimum wage has grade 1 below the new level from 01/01/2027. Having no published scale is an offence and leaves raises without a basis, hurting internal equity.",
+  "purpose": [
+   "Meet the duty to build a wage scale under Art. 93 of the Labour Code.",
+   "Provide the basis for contract wages and insurance.",
+   "Make progression transparent and retain staff."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 93",
+    "text": "Build wage scales and labour norms; consult the employee representative; publish before use."
+   },
+   {
+    "ref": "Decree 399/2026/ND-CP",
+    "text": "2027 regional minimum wage – the floor for the lowest grade."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Job family",
+    "note": "Management / professional / support / direct labour."
+   },
+   {
+    "name": "Grade 1",
+    "note": "≥ the regional minimum of the location (region I: VND 5,700,000)."
+   },
+   {
+    "name": "Grade spacing",
+    "note": "Usually 5–10%; employer’s choice."
+   },
+   {
+    "name": "Progression",
+    "note": "Time in grade, review results."
+   }
+  ],
+  "mistakes": [
+   "Grade 1 below the new minimum wage.",
+   "Not published at the workplace.",
+   "One scale for branches in different regions."
+  ],
+  "faq": [
+   {
+    "q": "Must the scale be filed with the authority?",
+    "a": "No longer; the employer builds it, consults the employee representative (if any) and publishes it."
+   },
+   {
+    "q": "Is the +7% for trained workers still required?",
+    "a": "No; it was removed in 2022."
+   }
+  ],
+  "sheet": {
+   "name": "Salary scale 2027 – Region I",
+   "cols": [
+    "Job family",
+    "Grade 1",
+    "Grade 2",
+    "Grade 3",
+    "Grade 4",
+    "Grade 5",
+    "Grade 6",
+    "Spacing"
+   ],
+   "rows": [
+    [
+     "General labour",
+     5700000,
+     6000000,
+     6300000,
+     6620000,
+     6950000,
+     7300000,
+     "5%"
+    ],
+    [
+     "Support staff",
+     7500000,
+     7950000,
+     8430000,
+     8930000,
+     9470000,
+     10040000,
+     "6%"
+    ],
+    [
+     "Specialist",
+     11000000,
+     11770000,
+     12590000,
+     13470000,
+     14420000,
+     15430000,
+     "7%"
+    ],
+    [
+     "Team lead",
+     16000000,
+     17280000,
+     18660000,
+     20150000,
+     21770000,
+     23510000,
+     "8%"
+    ],
+    [
+     "Head of department",
+     25000000,
+     27250000,
+     29700000,
+     32380000,
+     35290000,
+     38470000,
+     "9%"
+    ]
+   ],
+   "notes": [
+    "Example for region I from 01/01/2027 (Decree 399/2026). Grade 1 of the lowest family is not below VND 5,700,000. Set your own levels from market data and budget."
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

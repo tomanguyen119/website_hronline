@@ -93,8 +93,8 @@ export function TemplateDetail({ page }: { page: PageDef }) {
         <section aria-labelledby="mistakes" className="mt-12"><SectionTitle id="mistakes">{s.mistakes}</SectionTitle><Bullets items={x.mistakes} tone="warn" /></section>
         <section aria-labelledby="preview" className="mt-12">
           <SectionTitle id="preview" sub={s.previewNote}>{s.preview}</SectionTitle>
-          {x.doc && <DocPreview title={x.doc.title} subtitle={x.doc.subtitle} blocks={x.doc.blocks} label={s.preview} />}
-          {x.sheet && <SheetPreview sheet={x.sheet} label={s.preview} />}
+          {x.doc && <DocPreview title={x.doc.title} subtitle={x.doc.subtitle} blocks={x.doc.blocks} label={`${s.preview}: ${x.doc.title}`} />}
+          {x.sheet && <SheetPreview sheet={x.sheet} label={`${s.preview}: ${x.sheet.name}`} />}
         </section>
         <KcFaq faq={x.faq} />
         <div className="mt-12"><Disclaimer /></div>

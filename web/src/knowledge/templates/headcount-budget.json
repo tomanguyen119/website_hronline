@@ -1,0 +1,190 @@
+{
+ "key": "headcount-budget",
+ "group": "payroll",
+ "format": "xlsx",
+ "order": 54,
+ "laws": [
+  "social-insurance-law-2024",
+  "min-wage-2027",
+  "trade-union-law-2024"
+ ],
+ "tools": [
+  "employer-cost"
+ ],
+ "articles": [
+  "pay-competitiveness-internal-equity"
+ ],
+ "vi": {
+  "slug": "mau-ke-hoach-ngan-sach-nhan-su",
+  "title": "Mẫu kế hoạch định biên và ngân sách nhân sự năm",
+  "summary": "Bảng định biên theo bộ phận, tuyển mới, lương bình quân và chi phí người sử dụng lao động (BHXH 21,5%, KPCĐ 2%) để lập ngân sách năm.",
+  "pain": "Ngân sách nhân sự thường chỉ tính lương Gross, quên phần BHXH, KPCĐ, thưởng tháng 13 và tăng lương tối thiểu vùng – đến giữa năm thì vượt ngân sách.",
+  "purpose": [
+   "Lập định biên và kế hoạch tuyển theo bộ phận.",
+   "Tính đủ chi phí thực của doanh nghiệp.",
+   "Theo dõi ngân sách – thực tế hằng quý."
+  ],
+  "legal": [
+   {
+    "ref": "Luật BHXH 2024",
+    "text": "Tỷ lệ đóng của người sử dụng lao động 21,5%."
+   },
+   {
+    "ref": "Luật Công đoàn 2024",
+    "text": "Kinh phí công đoàn 2% quỹ lương đóng BHXH."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Định biên",
+    "note": "Hiện có / kế hoạch cuối năm."
+   },
+   {
+    "name": "Lương bình quân",
+    "note": "Gross theo bộ phận."
+   },
+   {
+    "name": "Chi phí DN",
+    "note": "Lương + 21,5% BH + 2% KPCĐ (trên lương đóng BH, có trần) + thưởng."
+   }
+  ],
+  "mistakes": [
+   "Bỏ qua tăng lương tối thiểu vùng từ 01/01/2027.",
+   "Không tính trần BHXH khi lương cao."
+  ],
+  "faq": [
+   {
+    "q": "Vì sao chi phí thực cao hơn lương Gross khoảng 23,5%?",
+    "a": "Vì doanh nghiệp đóng thêm 21,5% bảo hiểm và 2% kinh phí công đoàn trên lương đóng BHXH (trong mức trần)."
+   }
+  ],
+  "sheet": {
+   "name": "Ngân sách 2027",
+   "cols": [
+    "Bộ phận",
+    "Định biên hiện có",
+    "Tuyển mới",
+    "Định biên cuối năm",
+    "Lương Gross BQ",
+    "Quỹ lương năm",
+    "BH + KPCĐ 23,5%",
+    "Thưởng tháng 13",
+    "Tổng chi phí"
+   ],
+   "rows": [
+    [
+     "Kinh doanh",
+     10,
+     3,
+     13,
+     18000000,
+     2808000000,
+     659880000,
+     234000000,
+     3701880000
+    ],
+    [
+     "Vận hành",
+     20,
+     2,
+     22,
+     10000000,
+     2640000000,
+     620400000,
+     220000000,
+     3480400000
+    ]
+   ],
+   "notes": [
+    "Ví dụ giả định; giả sử lương đóng BH bằng lương Gross, dưới trần. Tuyển mới tính đủ 12 tháng để đơn giản."
+   ]
+  }
+ },
+ "en": {
+  "slug": "headcount-and-hr-budget-template",
+  "title": "Annual headcount and HR budget template",
+  "summary": "Headcount by department, new hires, average pay and employer cost (21.5% insurance, 2% union fee) for the annual budget.",
+  "pain": "HR budgets often count gross pay only, forgetting insurance, union fees, the 13th-month bonus and the minimum-wage increase – and overrun by mid-year.",
+  "purpose": [
+   "Plan headcount and hiring by department.",
+   "Count the full employer cost.",
+   "Track budget vs actual quarterly."
+  ],
+  "legal": [
+   {
+    "ref": "Social Insurance Law 2024",
+    "text": "Employer rate 21.5%."
+   },
+   {
+    "ref": "Trade Union Law 2024",
+    "text": "Union fee 2% of the insurable payroll."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Headcount",
+    "note": "Current / planned year-end."
+   },
+   {
+    "name": "Average pay",
+    "note": "Gross by department."
+   },
+   {
+    "name": "Employer cost",
+    "note": "Pay + 21.5% insurance + 2% union fee (on capped insurable pay) + bonus."
+   }
+  ],
+  "mistakes": [
+   "Ignoring the minimum-wage increase from 01/01/2027.",
+   "No insurance ceiling for high salaries."
+  ],
+  "faq": [
+   {
+    "q": "Why is cost about 23.5% above gross?",
+    "a": "The employer adds 21.5% insurance and the 2% union fee on insurable pay (within the ceiling)."
+   }
+  ],
+  "sheet": {
+   "name": "Budget 2027",
+   "cols": [
+    "Department",
+    "Current headcount",
+    "New hires",
+    "Year-end headcount",
+    "Avg gross pay",
+    "Annual payroll",
+    "Insurance + union 23.5%",
+    "13th month",
+    "Total cost"
+   ],
+   "rows": [
+    [
+     "Sales",
+     10,
+     3,
+     13,
+     18000000,
+     2808000000,
+     659880000,
+     234000000,
+     3701880000
+    ],
+    [
+     "Operations",
+     20,
+     2,
+     22,
+     10000000,
+     2640000000,
+     620400000,
+     220000000,
+     3480400000
+    ]
+   ],
+   "notes": [
+    "Fictitious example; insurable pay assumed equal to gross and below the ceiling. New hires counted for 12 months for simplicity."
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

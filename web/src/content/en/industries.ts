@@ -32,7 +32,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { title: 'Overtime overshoots during rush orders', text: 'Group orders pile up at quarter end and the plant runs overtime continuously. Nobody keeps up with each worker’s monthly and yearly cumulative hours.', answer: 'Overtime requests are checked against monthly and yearly hours and your configured limits, with a warning before approval.' },
     ],
     legal: [
-      { topic: 'Work permits', rule: 'Foreigners working in Vietnam need a work permit unless confirmed as exempt. A permit lasts up to 2 years and can be extended once for up to 2 years.', cite: 'LC 2019, Art. 151, 153–155; Decree 219/2025/ND-CP (effective 7 Aug 2025)' },
+      { topic: 'Work permits', rule: 'Foreigners working in Vietnam need a work permit unless confirmed as exempt. A permit lasts up to 2 years and can be extended once for up to 2 years.', cite: 'LC 2019, Art. 151, 153–155; Decree 393/2026/ND-CP (effective 7 Aug 2025)' },
       { topic: 'Resident and non-resident PIT', rule: 'Individuals present 183 days or more in a calendar year or 12 consecutive months are residents taxed at progressive rates; non-residents pay a flat rate on Vietnam-sourced employment income.', cite: 'PIT Law (consolidated), Art. 2; Circular 111/2013/TT-BTC' },
       { topic: 'Social insurance for foreigners', rule: 'Foreign employees with a work permit and a labour contract are covered by compulsory social insurance as regulated by the Government, with exclusions such as intra-company transferees and those past retirement age.', cite: 'SI Law 2024, Art. 2 and guiding regulations' },
       { topic: 'Language of contracts and work rules', rule: 'Employers with 10 or more employees must have written work rules; contracts with foreigners can be bilingual but should state which language prevails.', cite: 'LC 2019, Art. 118–119' },
@@ -737,7 +737,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { topic: 'Holiday work', rule: 'Work on public holidays, Tet and paid days off is paid at least 300%, not counting holiday pay.', cite: 'LC 2019, Art. 98, 112' },
       { topic: 'Night work', rule: 'Night hours 22:00–06:00 with at least 30% extra; night shifts get at least 45 minutes’ break.', cite: 'LC 2019, Art. 98, 106, 109' },
       { topic: 'PIT on service charge', rule: 'Service charge shared with employees is employment income subject to PIT.', cite: 'PIT Law, Art. 3' },
-      { topic: 'Foreign workers', rule: 'Expatriate managers and experts need a work permit or an exemption confirmation.', cite: 'LC 2019, Art. 151–155; Decree 219/2025/ND-CP' },
+      { topic: 'Foreign workers', rule: 'Expatriate managers and experts need a work permit or an exemption confirmation.', cite: 'LC 2019, Art. 151–155; Decree 393/2026/ND-CP' },
     ],
     capabilities: {
       recruit: ['Hiring by department and tourist season', 'Language and skill checks at hiring'],
@@ -1232,7 +1232,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     ],
     legal: [
       { topic: 'Law on Teachers', rule: 'The Law on Teachers sets standards, rights, duties and working arrangements for teachers, applying to non-public institutions in many respects.', cite: 'Law on Teachers 2025 (73/2025/QH15), effective 1 Jan 2026 – check guiding regulations' },
-      { topic: 'Foreign teachers', rule: 'Foreign teachers need a work permit or exemption confirmation and must meet professional requirements.', cite: 'LC 2019, Art. 151–155; Decree 219/2025/ND-CP' },
+      { topic: 'Foreign teachers', rule: 'Foreign teachers need a work permit or exemption confirmation and must meet professional requirements.', cite: 'LC 2019, Art. 151–155; Decree 393/2026/ND-CP' },
       { topic: 'Pay methods', rule: 'Time-based, piece-rate or lump-sum; pay per period is agreed by the parties and may not fall below the minimum wage for full working time.', cite: 'LC 2019, Art. 90, 96' },
       { topic: 'Withholding for visiting teachers', rule: 'Fees to individuals without a labour contract or with contracts under 3 months are withheld at 10% when each payment is VND 2 million or more.', cite: 'Circular 111/2013/TT-BTC, Art. 25 (check against the amended PIT Law)' },
     ],

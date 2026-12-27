@@ -38,6 +38,7 @@ export function LawsIndex({ page }: { page: PageDef }) {
             <button key={x} type="button" aria-pressed={status === x} className={chip(status === x)} onClick={() => setStatus(x)}>{x === 'all' ? s.all : s.statuses[x]}</button>
           ))}
         </div>
+        <h2 className="sr-only">{kcPages[locale]['kc-laws'].name}</h2>
         <ul className="grid gap-4 md:grid-cols-2">
           {list.map(l => (
             <li key={l.key}>

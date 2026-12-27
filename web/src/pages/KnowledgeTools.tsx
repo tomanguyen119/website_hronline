@@ -28,6 +28,7 @@ export function ToolsIndex({ page }: { page: PageDef }) {
       <KcHero page={page} title={kcPages[locale]['kc-tools'].name} lead={t.tools.lead} />
       <KcNav current="kc-tools" />
       <Section size="sm">
+        <h2 className="sr-only">{kcPages[locale]['kc-tools'].name}</h2>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {all.map(x => (
             <li key={x.key}><ItemCard to={path(itemId('tool', x.key))} title={x[locale].title} summary={x[locale].summary} cta={t.open} tags={x.popular ? <Tag tone="accent">{t.popular}</Tag> : undefined} /></li>
