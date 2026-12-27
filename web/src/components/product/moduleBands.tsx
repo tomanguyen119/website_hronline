@@ -20,21 +20,23 @@ import { useCopy } from './copy';
 import { Phone, PhoneCard } from './scenes/kit';
 import { IllustrationNote } from '../moduleScenes';
 import { defaultKc, moduleArticles, moduleKc } from './moduleStory';
+import { MoreButton, Swipe, swipeItem, swipeList, tightPy, useMore } from '../industry/mobile';
 
 /* ── Before / with HROnline ───────────────────────────────────────────────── */
 export function BeforeAfter({ pains, fixes, id = 'compare' }: { pains: { title: string; text: string }[]; fixes: string[]; id?: string }) {
   const t = useCopy().m;
   return (
-    <Section labelledBy={`h-${id}`} size="lg" id={id} className="scroll-mt-[124px]">
+    <Section labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <BandHead id={`h-${id}`} eyebrow={t.compareEyebrow} title={t.compareTitle} lead={t.compareLead} />
-      <div className="mt-12 overflow-hidden rounded-3xl border border-line lg:mt-16">
+      <Swipe label={t.compareTitle} count={pains.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+      <div className="overflow-hidden rounded-3xl border border-line max-sm:overflow-visible max-sm:rounded-none max-sm:border-0">
         <div className="hidden grid-cols-2 border-b border-line text-eyebrow font-semibold uppercase lg:grid" aria-hidden="true">
           <p className="flex items-center gap-2 bg-canvas px-8 py-4 text-ink-muted"><X className="h-4 w-4 text-rose-600" />{t.before}</p>
           <p className="flex items-center gap-2 bg-mint px-8 py-4 text-accent-800"><Check className="h-4 w-4" strokeWidth={3} />{t.after}</p>
         </div>
-        <ol>
+        <ol className={swipeList}>
           {pains.map((p, i) => (
-            <li key={p.title} className="grid border-b border-line last:border-0 lg:grid-cols-2">
+            <li key={p.title} className={`grid border-b border-line last:border-0 max-sm:content-start max-sm:overflow-hidden max-sm:rounded-3xl max-sm:border lg:grid-cols-2 ${swipeItem}`}>
               <div className="relative bg-white p-6 sm:p-8">
                 <p className="mb-3 flex items-center gap-2 text-eyebrow font-semibold uppercase text-ink-muted lg:hidden"><X className="h-4 w-4 text-rose-600" aria-hidden="true" />{t.before}</p>
                 <div className="flex gap-4">
@@ -53,21 +55,23 @@ export function BeforeAfter({ pains, fixes, id = 'compare' }: { pains: { title: 
           ))}
         </ol>
       </div>
+      </Swipe>
     </Section>
   );
 }
 
 /* ── Workflow: four stages on a track ─────────────────────────────────────── */
 const stageIcons = [FileInput, Cog, ShieldCheck, BarChart3];
-export function WorkflowSteps({ steps, labels }: { steps: { title: string; text: string }[]; labels: string[] }) {
+export function WorkflowSteps({ steps, labels, label }: { steps: { title: string; text: string }[]; labels: string[]; label: string }) {
   return (
-    <ol className="relative mt-12 grid gap-6 md:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-5">
+    <Swipe label={label} count={steps.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+    <ol className={`relative grid gap-6 md:grid-cols-2 lg:grid-cols-4 lg:gap-5 ${swipeList}`}>
       <span className="absolute left-[12.5%] right-[12.5%] top-7 hidden h-[2px] bg-gradient-to-r from-brand-200 via-brand-500 to-accent-500 lg:block" aria-hidden="true" />
       {steps.map((s, i) => {
         const I = stageIcons[i] ?? Clock4;
         const gate = i === 2;
         return (
-          <li key={s.title} className="relative flex flex-col items-start lg:items-center lg:text-center">
+          <li key={s.title} className={`relative flex flex-col items-start lg:items-center lg:text-center ${swipeItem}`}>
             <span className={`relative z-10 flex h-14 w-14 items-center justify-center rounded-2xl ring-8 ring-tint ${gate ? 'bg-brand-700 text-white' : 'bg-white text-brand-700 shadow-card'}`} aria-hidden="true"><I className="h-6 w-6" /></span>
             <div className={`mt-5 w-full flex-1 rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
               <p className={`text-eyebrow font-semibold uppercase ${gate ? 'text-white' : 'text-accent-700'}`}><span className="tabular-nums">{String(i + 1).padStart(2, '0')}</span> · {labels[i]}</p>
@@ -78,6 +82,7 @@ export function WorkflowSteps({ steps, labels }: { steps: { title: string; text:
         );
       })}
     </ol>
+    </Swipe>
   );
 }
 
@@ -96,7 +101,7 @@ export function FeatureTabs({ groups, overview }: { groups: FeatureGroup[]; over
     e.preventDefault(); setCur(n); refs.current[n]?.focus();
   };
   return (
-    <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.6fr)] lg:gap-10">
+    <div className="mt-12 grid gap-6 max-sm:mt-8 max-sm:gap-4 lg:mt-16 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.6fr)] lg:gap-10">
       <div role="tablist" aria-label={t.featuresTabsLabel} aria-orientation="vertical"
         className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0 [&::-webkit-scrollbar]:hidden">
         {tabs.map((g, i) => {
@@ -114,20 +119,26 @@ export function FeatureTabs({ groups, overview }: { groups: FeatureGroup[]; over
           );
         })}
       </div>
-      {tabs.map((g, i) => (
-        <div key={g.title} role="tabpanel" id={`${uid}-p${i}`} aria-labelledby={`${uid}-t${i}`} hidden={cur !== i} tabIndex={0}
-          className="rounded-3xl border border-line bg-white p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 sm:p-9">
-          <h3 className="flex flex-wrap items-center gap-2 text-[22px] font-semibold tracking-[-0.02em] text-ink">{g.title}{g.status && g.status !== 'live' && <StatusBadge status={g.status} />}</h3>
-          <ul className="mt-6 grid gap-x-8 sm:grid-cols-2">
-            {g.items.map(x => (
-              <li key={featureKey(x)} className="flex items-start gap-3 border-t border-line py-3.5 text-[15.5px] leading-snug text-ink">
-                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mint text-accent-700" aria-hidden="true"><Check className="h-3.5 w-3.5" strokeWidth={3} /></span>
-                <span className="min-w-0"><FeatureText item={x} /></span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+      {tabs.map((g, i) => <FeaturePanel key={g.title} g={g} id={`${uid}-p${i}`} tab={`${uid}-t${i}`} hidden={cur !== i} />)}
+    </div>
+  );
+}
+
+function FeaturePanel({ g, id, tab, hidden }: { g: FeatureGroup; id: string; tab: string; hidden: boolean }) {
+  const more = useMore(g.items.length, 5);
+  return (
+    <div role="tabpanel" id={id} aria-labelledby={tab} hidden={hidden} tabIndex={0}
+      className="rounded-3xl border border-line bg-white p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 max-sm:p-5 sm:p-9">
+      <h3 className="flex flex-wrap items-center gap-2 text-[22px] font-semibold tracking-[-0.02em] text-ink">{g.title}{g.status && g.status !== 'live' && <StatusBadge status={g.status} />}</h3>
+      <ul id={more.id} className="mt-6 grid gap-x-8 max-sm:mt-4 sm:grid-cols-2">
+        {g.items.map((x, j) => (
+          <li key={featureKey(x)} className={`flex items-start gap-3 border-t border-line py-3.5 text-[15.5px] leading-snug text-ink ${more.hide(j)}`}>
+            <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mint text-accent-700" aria-hidden="true"><Check className="h-3.5 w-3.5" strokeWidth={3} /></span>
+            <span className="min-w-0"><FeatureText item={x} /></span>
+          </li>
+        ))}
+      </ul>
+      <MoreButton m={more} />
     </div>
   );
 }
@@ -137,8 +148,8 @@ export function ConnectionsDiagram({ k, items, eyebrow, title, lead, id = 'conne
   const { c, path } = useLocale();
   const t = useCopy().m;
   const left = items.filter((_, i) => i % 2 === 0), right = items.filter((_, i) => i % 2 === 1);
-  const Node = ({ it }: { it: { k: SolutionKey; text: string } }) => (
-    <li className="relative">
+  const Node = ({ it, n }: { it: { k: SolutionKey; text: string }; n: number }) => (
+    <li className={`relative ${more.hide(n)}`}>
       <Link to={path(`solution:${it.k}`)} className="group flex h-full flex-col rounded-2xl bg-white/[0.06] p-5 ring-1 ring-inset ring-white/15 transition-colors hover:bg-white/[0.1]">
         <span className="flex items-center gap-3">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10 text-accent-300"><SolutionIcon k={it.k} className="h-[18px] w-[18px]" /></span>
@@ -150,14 +161,15 @@ export function ConnectionsDiagram({ k, items, eyebrow, title, lead, id = 'conne
     </li>
   );
   const rows = Math.max(left.length, right.length);
+  const more = useMore(items.length, 3);
   return (
-    <section id={id} className="relative scroll-mt-[124px] overflow-hidden bg-navy py-20 text-white sm:py-28" aria-labelledby={`h-${id}`}>
+    <section id={id} className="relative scroll-mt-[124px] overflow-hidden bg-navy py-20 text-white max-sm:pb-24 max-sm:pt-12 sm:py-28" aria-labelledby={`h-${id}`}>
       <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
       <div className="pointer-events-none absolute -right-40 -top-40 h-[36rem] w-[36rem] rounded-full bg-[radial-gradient(closest-side,rgba(20,187,166,.2),transparent)]" aria-hidden="true" />
       <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
       <Container className="relative">
         <BandHead id={`h-${id}`} eyebrow={eyebrow} title={title} lead={lead} light />
-        <div className="relative mt-12 grid gap-4 lg:mt-16 lg:grid-cols-[minmax(0,1fr)_15rem_minmax(0,1fr)] lg:items-center lg:gap-0">
+        <div className="relative mt-12 grid gap-4 max-sm:mt-8 lg:mt-16 lg:grid-cols-[minmax(0,1fr)_15rem_minmax(0,1fr)] lg:items-center lg:gap-0">
           {/* Connector lines (desktop): from the hub to the middle of each card row. */}
           <svg className="pointer-events-none absolute inset-0 hidden h-full w-full lg:block" preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true">
             {[...left.map((_, i) => ['L', i] as const), ...right.map((_, i) => ['R', i] as const)].map(([side, i]) => {
@@ -166,7 +178,7 @@ export function ConnectionsDiagram({ k, items, eyebrow, title, lead, id = 'conne
               return <path key={`${side}${i}`} d={side === 'L' ? `M50 50 C44 50 42 ${y} 36 ${y}` : `M50 50 C56 50 58 ${y} 64 ${y}`} stroke="rgba(94,234,212,.55)" strokeWidth="0.25" fill="none" strokeDasharray="1 1" vectorEffect="non-scaling-stroke" />;
             })}
           </svg>
-          <ul className="relative grid gap-4 lg:pr-10">{left.map(it => <Node key={it.k} it={it} />)}</ul>
+          <ul id={more.id} className="relative grid gap-4 lg:pr-10">{left.map((it, i) => <Node key={it.k} it={it} n={i * 2} />)}</ul>
           <div className="relative order-first flex justify-center py-2 lg:order-none lg:py-0">
             <div className="flex flex-col items-center rounded-3xl bg-white px-6 py-6 text-center text-ink shadow-[0_0_0_10px_rgba(20,187,166,.15),0_30px_60px_-30px_rgba(0,0,0,.6)]">
               <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-white"><SolutionIcon k={k} className="h-7 w-7" /></span>
@@ -174,8 +186,9 @@ export function ConnectionsDiagram({ k, items, eyebrow, title, lead, id = 'conne
               <span className="mt-1 max-w-[11rem] text-[17px] font-bold leading-snug tracking-[-0.015em]">{c.solutions[k].name}</span>
             </div>
           </div>
-          <ul className="relative grid gap-4 lg:pl-10">{right.map(it => <Node key={it.k} it={it} />)}</ul>
+          <ul className="relative grid gap-4 lg:pl-10">{right.map((it, i) => <Node key={it.k} it={it} n={i * 2 + 1} />)}</ul>
         </div>
+        <MoreButton m={more} light />
       </Container>
     </section>
   );
@@ -187,23 +200,25 @@ export function MobileBand({ k, items, id = 'mobile' }: { k: SolutionKey; items:
   const t = useCopy().m;
   const name = c.solutions[k].name;
   const label = locale === 'en' ? `Illustration: ${name} in the HROnline mobile app, sample data` : `Minh hoạ: ${name} trên ứng dụng HROnline, dữ liệu mẫu`;
+  const more = useMore(items.length, 3);
   return (
-    <Section tone="tint" labelledBy={`h-${id}`} size="lg" id={id} className="scroll-mt-[124px]">
-      <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+    <Section tone="tint" labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
+      <div className="grid items-center gap-12 max-sm:gap-0 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
           <Eyebrow>{t.mobileEyebrow}</Eyebrow>
           <h2 id={`h-${id}`} className={`${bandTitle} text-ink`}>{t.mobileTitle(name)}</h2>
           <p className="mt-6 max-w-lg text-[17px] leading-relaxed text-ink-muted">{t.mobileLead}</p>
-          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-            {items.map(x => (
-              <li key={x} className="flex items-start gap-3 rounded-2xl border border-brand-100 bg-white p-4 text-[15.5px] font-medium leading-snug text-ink">
+          <ul id={more.id} className="mt-8 grid gap-3 max-sm:mt-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+            {items.map((x, i) => (
+              <li key={x} className={`${more.hide(i)} flex items-start gap-3 rounded-2xl border border-brand-100 bg-white p-4 text-[15.5px] font-medium leading-snug text-ink`}>
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-700" aria-hidden="true"><Smartphone className="h-4 w-4" /></span><span className="pt-1">{x}</span>
               </li>
             ))}
           </ul>
-          <div className="mt-8"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{t.mobileMore}</LinkButton></div>
+          <MoreButton m={more} />
+          <div className="mt-8 max-sm:mt-6"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{t.mobileMore}</LinkButton></div>
         </div>
-        <figure>
+        <figure className="max-sm:hidden">
           {k === 'attendance'
             ? <div role="img" aria-label={label} className="flex justify-center text-[13px] sm:text-[15px]"><div aria-hidden="true"><CheckinScreen /></div></div>
             : (
@@ -232,14 +247,15 @@ export function RelatedReads({ k, id = 'reads' }: { k: SolutionKey; id?: string 
   const kc = kcIds.map(id => all.find(x => x.id === id)).filter((x): x is NonNullable<typeof x> => !!x).slice(0, 2);
   if (!arts.length && !kc.length) return null;
   return (
-    <Section labelledBy={`h-${id}`} size="lg" id={id} className="scroll-mt-[124px]">
+    <Section labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <BandHead id={`h-${id}`} eyebrow={t.readsEyebrow} title={t.readsTitle} lead={t.readsLead} />
-      <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
-        <ul className="grid gap-5 sm:grid-cols-2">
+      <div className="mt-12 grid gap-6 max-sm:mt-8 lg:mt-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+        <Swipe label={t.readsTitle} count={arts.length} className="min-w-0">
+        <ul className={`grid gap-5 sm:grid-cols-2 ${swipeList}`}>
           {arts.map(a => {
             const m = c.articles[a];
             return (
-              <li key={a}>
+              <li key={a} className={swipeItem}>
                 <Link to={path(`article:${a}`)} className="group flex h-full flex-col rounded-3xl border border-line bg-white p-6 transition-shadow hover:shadow-card sm:p-7">
                   <span className="text-eyebrow font-semibold uppercase text-accent-700">{c.pages.insights?.categories?.[m.category as CategoryKey]?.name ?? c.ui.cta.readArticle}</span>
                   <span className="mt-3 text-[18px] font-semibold leading-snug tracking-[-0.015em] text-ink group-hover:text-brand-700">{m.title}</span>
@@ -250,6 +266,7 @@ export function RelatedReads({ k, id = 'reads' }: { k: SolutionKey; id?: string 
             );
           })}
         </ul>
+        </Swipe>
         {kc.length > 0 && (
           <aside aria-labelledby={`h-${id}-kc`} className="rounded-3xl border border-brand-100 bg-tint p-6 sm:p-7">
             <h3 id={`h-${id}-kc`} className="text-[17px] font-semibold text-ink">{t.toolsTitle}</h3>

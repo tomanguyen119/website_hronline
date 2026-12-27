@@ -24,6 +24,7 @@ import { PromoCard } from '../components/PromoCard';
 import { promoActive } from '../config/site';
 import { IllustrationNote, ModuleScene } from '../components/moduleScenes';
 import { HeroScene } from '../components/home/HeroScene';
+import { Swipe, swipeItem, swipeList, tightPy } from '../components/industry/mobile';
 
 /** A small "extended modules" block (finance, purchasing, stock, sales): not a headline, no module pages of its own. */
 function ExtendedModules() {
@@ -329,16 +330,16 @@ export function Solution({ page }: { page: PageDef }) {
       {pains.length ? <BeforeAfter pains={pains} fixes={story?.fixes ?? []} /> : null}
 
       {s.process?.length ? (
-        <Section tone="tint" labelledBy="h-process" size="lg" id="process" className="scroll-mt-[124px]">
+        <Section tone="tint" labelledBy="h-process" size="lg" id="process" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-process" eyebrow={t.processEyebrow} title={s.flowTitle} lead={t.processLead} />
-          <WorkflowSteps steps={s.process} labels={t.stages} />
+          <WorkflowSteps steps={s.process} labels={t.stages} label={s.flowTitle} />
         </Section>
       ) : null}
 
       <ScreenshotGallery k={s.key} />
 
       {s.groups?.length ? (
-        <Section tone={hasShots ? 'tint' : 'white'} labelledBy="h-features" size="lg" id="features" className="scroll-mt-[124px]">
+        <Section tone={hasShots ? 'tint' : 'white'} labelledBy="h-features" size="lg" id="features" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-features" eyebrow={t.groupsEyebrow} title={t.groupsTitle} lead={t.groupsLead} />
           <FeatureTabs groups={s.groups} overview={s.capabilities} />
           {s.notes?.length ? (
@@ -353,11 +354,11 @@ export function Solution({ page }: { page: PageDef }) {
       {s.connections?.length ? <ConnectionsDiagram k={s.key} items={s.connections} eyebrow={t.connEyebrow} title={t.connTitle} lead={t.connLead} /> : null}
 
       {agents.length ? (
-        <Section labelledBy="h-agents" size="lg" id="agents" className="scroll-mt-[124px]">
+        <Section labelledBy="h-agents" size="lg" id="agents" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-agents" eyebrow={t.agentEyebrow} title={t.agentTitle} lead={t.agentLead} aside={<p className="mt-5"><TextLink to={path('ai-agents')}>{c.ui.nav.allAgents}</TextLink></p>} />
           {s.key === 'ai'
             ? <ul className="mt-12 grid gap-x-10 border-b border-line md:grid-cols-2">{agents.map(code => <li key={code}><AgentRow code={code} /></li>)}</ul>
-            : <div className="mt-12 grid gap-5 lg:mt-16">{agents.map(code => <AgentBrief key={code} code={code} />)}</div>}
+            : <Swipe label={t.agentTitle} count={agents.length} className="mt-12 max-sm:mt-8 lg:mt-16"><div className={`grid gap-5 ${swipeList}`}>{agents.map(code => <div key={code} className={swipeItem}><AgentBrief code={code} /></div>)}</div></Swipe>}
         </Section>
       ) : null}
 
@@ -366,7 +367,7 @@ export function Solution({ page }: { page: PageDef }) {
       <RelatedReads k={s.key} />
 
       {s.faq?.length ? (
-        <Section tone="tint" labelledBy="h-faq" size="lg" id="faq" className="scroll-mt-[124px]">
+        <Section tone="tint" labelledBy="h-faq" size="lg" id="faq" className={`scroll-mt-[124px] ${tightPy}`}>
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <div><Eyebrow>{t.faqEyebrow}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{c.ui.solution.faq}</h2>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3"><TextLink to={path('features')}>{c.ui.nav.allFeatures}</TextLink></div></div>
@@ -391,7 +392,7 @@ export function AgentBrief({ code }: { code: AgentCode }) {
   const I = agentIcons[a.icon];
   const cols: [string, string[]][] = d ? [[t.agentIn, d.reads.slice(0, 3)], [t.agentOut, d.proposes.slice(0, 2)], [t.agentWho, [d.who]]] : [];
   return (
-    <article className="grid gap-6 rounded-3xl border border-line bg-white p-6 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:gap-10">
+    <article className="grid h-full gap-6 rounded-3xl border border-line bg-white p-6 max-sm:content-start max-sm:gap-4 max-sm:p-5 sm:p-8 lg:grid-cols-[0.8fr_2.2fr] lg:gap-10">
       <div>
         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
         <h3 className="mt-4 flex flex-wrap items-center gap-2 text-[20px] font-semibold tracking-[-0.02em] text-ink">{a.name}{a.status && a.status !== 'live' && <StatusBadge status={a.status} />}</h3>

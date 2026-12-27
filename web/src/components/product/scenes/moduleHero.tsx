@@ -13,6 +13,7 @@ import type { SolutionKey } from '../../../i18n/routes';
 import { useLocale } from '../../../i18n/context';
 import { CheckinScreen } from '../../appScreens';
 import { IllustrationNote, ModuleScene } from '../../moduleScenes';
+import { ModuleMobileScene } from './moduleMobile';
 import { Av, Badge, Bar, Float, Phone, PhoneCard, Win, fs, type Tone } from './kit';
 
 const NAMES = { vi: ['Nguyễn Văn A', 'Trần Thị B', 'Lê Văn C', 'Phạm Thị D', 'Hoàng Văn E', 'Võ Thị F'], en: ['Nguyen Van A', 'Tran Thi B', 'Le Van C', 'Pham Thi D', 'Hoang Van E', 'Vo Thi F'] };
@@ -588,10 +589,20 @@ const label = {
 /** Hero illustration of a module page: its own code-built scene, labelled "illustration · sample data". */
 export function ModuleHeroScene({ k, className = '' }: { k: SolutionKey; className?: string }) {
   const { c, locale } = useLocale();
-  if (k === 'mobile' || k === 'ai') return <ModuleScene k={k} className={className} />;
+  const name = label[locale === 'en' ? 'en' : 'vi'](c.solutions[k]?.name ?? k);
+  if (k === 'ai') return <ModuleScene k={k} className={className} />;
+  const phone = <div className="sm:hidden" role="img" aria-label={name}><div aria-hidden="true"><ModuleMobileScene k={k} /></div></div>;
+  if (k === 'mobile') return (
+    <figure className={className}>
+      {phone}
+      <div className="hidden sm:block"><ModuleScene k={k} /></div>
+      <figcaption className="mt-5 flex justify-center sm:hidden"><IllustrationNote /></figcaption>
+    </figure>
+  );
   return (
     <figure className={className}>
-      <div className="scene-wrap relative mx-auto w-full max-w-[660px]" role="img" aria-label={label[locale === 'en' ? 'en' : 'vi'](c.solutions[k]?.name ?? k)}>
+      {phone}
+      <div className="scene-wrap relative mx-auto hidden w-full max-w-[660px] sm:block" role="img" aria-label={name}>
         <div className="scene relative" style={{ height: `${tall[k] ?? 23}em` }} aria-hidden="true"><Body k={k} /></div>
       </div>
       <figcaption className="mt-5 flex justify-center"><IllustrationNote /></figcaption>

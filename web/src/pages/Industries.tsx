@@ -19,6 +19,7 @@ import { AgentsBand, KnowledgeResources, ModuleGrid, MonthFlow, QuickFacts } fro
 import { PromoCard } from '../components/PromoCard';
 import { MigrationCard } from '../components/MigrationCard';
 import { promoActive } from '../config/site';
+import { MoreButton, Swipe, swipeItem, swipeList, tightPy, useMore } from '../components/industry/mobile';
 import type { IndustryGroup, IndustryProcess } from '../content/types';
 
 export const industryIcons: Record<IndustryKey, LucideIcon> = {
@@ -207,6 +208,7 @@ export function Industry({ page }: { page: PageDef }) {
   const caps = processes.filter(p => s.capabilities?.[p]?.length);
   const related = (s.related ?? []).map(id => ({ id, label: relatedLink(id, c) })).filter((x): x is { id: string; label: string } => !!x.label);
   const promo = promoActive();
+  const more = useMore(related.length, 3);
   return (
     <>
       <ProductHero trail={trailFor(page, locale)}
@@ -220,11 +222,12 @@ export function Industry({ page }: { page: PageDef }) {
         </div>
       </ProductHero>
 
-      <Section labelledBy="h-pains" size="lg" id="pains">
+      <Section labelledBy="h-pains" size="lg" id="pains" className={tightPy}>
         <BandHead id="h-pains" eyebrow={s.name} title={l.pains} lead={l.painsLead} />
-        <ol className="mt-12 space-y-5 lg:mt-16">
+        <Swipe label={l.pains} count={s.pains.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+        <ol className={`space-y-5 ${swipeList}`}>
           {s.pains.map((p, i) => (
-            <li key={p.title} className="relative grid overflow-hidden rounded-3xl border border-line bg-white shadow-card lg:grid-cols-2">
+            <li key={p.title} className={`relative grid overflow-hidden rounded-3xl border border-line bg-white shadow-card max-sm:content-start lg:grid-cols-2 ${swipeItem}`}>
               <div className="p-6 sm:p-8 lg:pr-12">
                 <p className="flex items-center gap-3 text-eyebrow font-semibold uppercase text-rose-700">
                   <span className="text-[26px] font-bold leading-none tracking-[-0.03em] text-ink tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
@@ -241,34 +244,38 @@ export function Industry({ page }: { page: PageDef }) {
             </li>
           ))}
         </ol>
+        </Swipe>
       </Section>
 
-      <Section tone="tint" labelledBy="h-legal" size="lg" id="legal">
+      <Section tone="tint" labelledBy="h-legal" size="lg" id="legal" className={tightPy}>
         <BandHead id="h-legal" eyebrow={s.name} title={l.legal} lead={l.legalLead} />
-        <ul className="mt-12 grid gap-4 md:grid-cols-2 lg:mt-16">
+        <Swipe label={l.legal} count={s.legal.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+        <ul className={`grid gap-4 md:grid-cols-2 ${swipeList}`}>
           {s.legal.map(g => (
-            <li key={g.topic} className="flex flex-col rounded-3xl border border-line bg-white p-6 sm:p-7">
+            <li key={g.topic} className={`flex flex-col rounded-3xl border border-line bg-white p-6 sm:p-7 ${swipeItem}`}>
               <h3 className="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><Scale className="h-[18px] w-[18px]" aria-hidden="true" /></span><span className="pt-1.5">{g.topic}</span></h3>
               <p className="mt-4 flex-1 text-[15.5px] leading-[1.65] text-ink-muted">{g.rule}</p>
               <p className="mt-5 flex items-start gap-1.5 border-t border-line pt-4 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
             </li>
           ))}
         </ul>
+        </Swipe>
         <p className="mt-6 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{l.legalNote}</p>
       </Section>
 
       <MonthFlow k={key} name={s.name} title={l.workflow} lead={l.workflowLead2} flowLabel={l.flow} cycleLabel={l.cycle} workflow={s.workflow} />
 
-      <Section labelledBy="h-modules" size="lg" id="modules">
+      <Section labelledBy="h-modules" size="lg" id="modules" className={tightPy}>
         <BandHead id="h-modules" eyebrow={s.name} title={l.modules} lead={l.modulesLead} />
-        <ModuleGrid k={key} modules={s.modules} />
+        <ModuleGrid k={key} modules={s.modules} label={l.modules} />
       </Section>
 
-      <Section tone="tint" labelledBy="h-caps" size="lg" id="capabilities">
+      <Section tone="tint" labelledBy="h-caps" size="lg" id="capabilities" className={tightPy}>
         <BandHead id="h-caps" eyebrow={s.name} title={l.caps} lead={l.capsLead} />
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+        <Swipe label={l.caps} count={caps.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+        <div className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-4 ${swipeList}`}>
           {caps.map((p, i) => (
-            <div key={p} className="rounded-3xl border border-line bg-white p-6">
+            <div key={p} className={`rounded-3xl border border-line bg-white p-6 ${swipeItem}`}>
               <h3 className="flex items-baseline gap-2 text-[17px] font-semibold text-ink"><span className="text-[13px] tabular-nums text-brand-700">{String(i + 1).padStart(2, '0')}</span>{l.process[p]}</h3>
               <ul className="mt-4 space-y-2.5">
                 {s.capabilities[p]!.map(x => <li key={x} className="flex gap-2 text-[14.5px] leading-snug text-ink-muted"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-600" aria-hidden="true" />{x}</li>)}
@@ -276,35 +283,38 @@ export function Industry({ page }: { page: PageDef }) {
             </div>
           ))}
         </div>
+        </Swipe>
       </Section>
 
       <AgentsBand k={key} name={s.name} title={l.agents} lead={l.agentsLead} />
 
-      <Section tone="tint" labelledBy="h-metrics" size="lg" id="metrics">
+      <Section tone="tint" labelledBy="h-metrics" size="lg" id="metrics" className={tightPy}>
         <BandHead id="h-metrics" eyebrow={s.name} title={l.metrics} lead={l.metricsLead} />
-        <ul className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+        <Swipe label={l.metrics} count={s.metrics.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+        <ul className={`grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:grid-cols-3 max-sm:overflow-visible max-sm:rounded-none max-sm:bg-transparent max-sm:ring-0 ${swipeList}`}>
           {s.metrics.map((m, i) => (
-            <li key={m.name} className={`bg-white p-6 sm:p-7 ${i === s.metrics.length - 1 ? spanLast(s.metrics.length) : ''}`}>
+            <li key={m.name} className={`bg-white p-6 sm:p-7 max-sm:rounded-2xl max-sm:border max-sm:border-line ${swipeItem} ${i === s.metrics.length - 1 ? spanLast(s.metrics.length) : ''}`}>
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><BarChart3 className="h-[18px] w-[18px]" aria-hidden="true" /></span>
               <h3 className="mt-4 text-[16.5px] font-semibold text-ink">{m.name}</h3>
               <p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{m.why}</p>
             </li>
           ))}
         </ul>
+        </Swipe>
       </Section>
 
       {stories.length > 0 && (
-        <Section labelledBy="h-stories" size="lg" id="stories">
+        <Section labelledBy="h-stories" size="lg" id="stories" className={tightPy}>
           <BandHead id="h-stories" eyebrow={s.name} title={l.stories} />
-          <ul className="mt-12 grid gap-5 md:grid-cols-3">{stories.slice(0, 3).map(k => <li key={k}><StoryCard k={k} /></li>)}</ul>
+          <Swipe label={l.stories} count={Math.min(3, stories.length)} className="mt-12 max-sm:mt-8"><ul className={`grid gap-5 md:grid-cols-3 ${swipeList}`}>{stories.slice(0, 3).map(k => <li key={k} className={swipeItem}><StoryCard k={k} /></li>)}</ul></Swipe>
         </Section>
       )}
 
-      <Section tone={stories.length ? 'tint' : 'white'} labelledBy="h-related" size="lg" id="related">
+      <Section tone={stories.length ? 'tint' : 'white'} labelledBy="h-related" size="lg" id="related" className={tightPy}>
         <BandHead id="h-related" eyebrow={l.hub} title={l.related} lead={l.relatedLead} />
-        <ul className="mt-12 grid gap-x-10 border-t border-line sm:grid-cols-2 lg:grid-cols-3">
-          {related.map(r => (
-            <li key={r.id}><Link to={path(r.id)} className="group flex h-full items-start gap-3 border-b border-line py-5">
+        <ul id={more.id} className="mt-12 grid gap-x-10 border-t border-line max-sm:mt-8 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((r, i) => (
+            <li key={r.id} className={more.hide(i)}><Link to={path(r.id)} className="group flex h-full items-start gap-3 border-b border-line py-5">
               <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
               <span className="flex-1 text-[15.5px] font-semibold leading-snug text-ink group-hover:text-brand-700">{r.label}</span>
               <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
@@ -314,10 +324,11 @@ export function Industry({ page }: { page: PageDef }) {
             <BookOpen className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="flex-1">{l.hub}</span><ArrowRight className="mt-0.5 h-4 w-4" aria-hidden="true" />
           </Link></li>
         </ul>
+        <MoreButton m={more} />
         <KnowledgeResources label={l.resources} />
       </Section>
 
-      <Section tone={stories.length ? 'white' : 'tint'} labelledBy="h-faq" size="lg" id="faq">
+      <Section tone={stories.length ? 'white' : 'tint'} labelledBy="h-faq" size="lg" id="faq" className={tightPy}>
         <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <div><Eyebrow>{s.name}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{l.faq}</h2>
             <p className="mt-10 flex max-w-md items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p></div>

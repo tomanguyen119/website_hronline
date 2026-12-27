@@ -7,6 +7,7 @@ import type { ReactNode } from 'react';
 import { AlertTriangle, BarChart3, Bell, Camera, Check, ChevronRight, Clock4, FileText, Home, LayoutGrid, MapPin, Search, ShieldCheck, Users, Wallet } from 'lucide-react';
 import type { IndustryKey } from '../../i18n/routes';
 import { useLocale } from '../../i18n/context';
+import { MobileScene, type MRow } from '../product/scenes/mobileKit';
 import { industryView, weekDays, type Accent, type FloatIcon, type SceneFloat, type SceneSpec, type T, type Tone } from './data';
 
 export const accentCls: Record<Accent, { soft: string; solid: string; text: string; tint: string; hex: string; ring: string }> = {
@@ -55,6 +56,8 @@ function Win({ crumb, title, children }: { crumb: string; title: string; childre
     </div>
   );
 }
+
+const FIcon = ({ i }: { i: FloatIcon }) => { const I = floatIcons[i]; return <I />; };
 
 function Float({ f, a, L, className }: { f: SceneFloat; a: A; L: (t: T) => string; className: string }) {
   const I = floatIcons[f.icon];
@@ -254,6 +257,24 @@ function Body({ s, a, L }: { s: SceneSpec; a: A; L: (t: T) => string }) {
   }
 }
 
+
+/** Phone variant (below `sm`): the same scene as a few px-sized rows and one floating card (text >= 12 px). */
+function mobileRows(s: SceneSpec, a: A, L: (t: T) => string): MRow[] {
+  switch (s.kind) {
+    case 'board': {
+      const codes = s.legend.map(l => l[0]);
+      const cell = (c: string) => c === codes[0] ? a.soft : c === codes[1] ? 'bg-white text-ink ring-1 ring-inset ring-slate-300' : c === 'Đ' ? 'bg-navy text-white' : c === codes[3] ? 'bg-amber-100 text-amber-900' : codes.includes(c) ? 'bg-slate-200 text-ink' : 'bg-slate-50 text-ink-muted';
+      return s.rows.slice(0, 3).map(([t, cells]) => ({ t: L(t), chips: [...cells].map(c => ({ c: c === '-' ? '·' : c, cls: cell(c) })) }));
+    }
+    case 'line': return s.rows.slice(0, 3).map(r => ({ t: L(r.t), s: `${fmt(r.done)} / ${fmt(r.target)} ${L(s.unit)} · ${r.rate} đ`, p: (r.done / r.target) * 100 }));
+    case 'map': return s.sites.slice(0, 3).map(p => ({ t: L(p.t), v: `${p.on}/${p.plan}`, p: (p.on / p.plan) * 100, tone: p.on < p.plan ? 'warn' as const : 'ok' as const, hl: p.on < p.plan }));
+    case 'route': return s.stops.slice(0, 3).map(st => ({ t: L(st.t), s: st.time, badge: st.ok ? `GPS + ${L(['ảnh', 'photo'])}` : L(['Chưa đến', 'Upcoming']), tone: st.ok ? 'ok' as const : 'wait' as const }));
+    case 'hours': return s.rows.slice(0, 3).map(r => ({ who: r.who, t: r.who, s: `${L(r.role)} · ${r.bars.map(([f, t]) => `${f}h–${t}h`).join(', ')}` }));
+    case 'tree': return [{ t: L(s.root), s: [L(['Hợp đồng', 'Contracts']), L(['Bảng lương', 'Payroll']), L(['BHXH · thuế', 'Insurance · tax'])].join(' · ') }, ...s.nodes.slice(0, 2).map(n => ({ t: L(n.t), s: L(n.sub), v: `${n.n} ${L(['người', 'people'])}` }))];
+    case 'kpi': return s.rows.slice(0, 3).map(r => ({ who: r.who, t: r.who, s: L(r.t), v: `${r.v}%`, p: r.v, tone: r.v >= 100 ? 'ok' as const : r.v < 70 ? 'wait' as const : undefined }));
+  }
+}
+
 export const sceneCaption = { vi: 'Minh hoạ · dữ liệu mẫu', en: 'Illustration · sample data' };
 
 export function IndustryScene({ k }: { k: IndustryKey }) {
@@ -264,7 +285,13 @@ export function IndustryScene({ k }: { k: IndustryKey }) {
   const label = locale === 'en' ? `Illustration: ${L(v.scene.title)}, sample data` : `Minh hoạ: ${L(v.scene.title)}, dữ liệu mẫu`;
   return (
     <figure>
-      <div className="scene-wrap relative mx-auto w-full max-w-[640px]" role="img" aria-label={label}>
+      <div className="sm:hidden" role="img" aria-label={label}>
+        <div aria-hidden="true">
+          <MobileScene crumb={L(v.scene.crumb)} title={L(v.scene.title)} rows={mobileRows(v.scene, a, L)} foot={v.scene.kind === 'board' ? v.scene.legend.map(([c, x]) => `${c} = ${L(x)}`).join(' · ') : undefined} glow={a.tint} bar={a.solid}
+            float={{ icon: <FIcon i={v.floats[0].icon} />, t: L(v.floats[0].t), s: L(v.floats[0].s), badge: v.floats[0].badge && L(v.floats[0].badge), tone: v.floats[0].tone ?? 'info' }} />
+        </div>
+      </div>
+      <div className="scene-wrap relative mx-auto hidden w-full max-w-[640px] sm:block" role="img" aria-label={label}>
         <div className="scene relative h-[29.5em]" aria-hidden="true">
           <div className={`absolute -right-[1em] top-[3em] h-[20em] w-[20em] rounded-full opacity-60 blur-[2.5em] ${a.tint}`} />
           <Win crumb={L(v.scene.crumb)} title={L(v.scene.title)}><Body s={v.scene} a={a} L={L} /></Win>
