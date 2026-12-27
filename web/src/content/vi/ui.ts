@@ -12,7 +12,7 @@ export const ui = {
     agents: 'Agentic AI', allAgents: 'Tất cả AI Agent', pricing: 'Bảng giá', customers: 'Khách hàng', resources: 'Tài nguyên',
     insights: 'Kiến thức nhân sự', insightsDesc: 'Luật lao động, tiền lương, BHXH, KPI', freeResources: 'Tài liệu miễn phí', freeResourcesDesc: 'Checklist chuyển đổi số nhân sự',
     security: 'Bảo mật & tuân thủ', securityDesc: 'Phân quyền, cách ly dữ liệu, nhật ký', architecture: 'Kiến trúc công nghệ', architectureDesc: 'On Cloud, On Premise, tích hợp',
-    about: 'Giới thiệu', aboutDesc: 'SoftOne và hành trình HROnline từ 2016', contact: 'Liên hệ',
+    about: 'Giới thiệu', aboutDesc: 'SoftOne và hành trình HROnline từ 2016', partners: 'Chương trình đối tác', partnersDesc: 'Giới thiệu khách hàng, cộng tác viên, đại lý', contact: 'Liên hệ',
     menu: 'Mở menu', close: 'Đóng menu', main: 'Điều hướng chính', signIn: 'Đăng nhập',
   },
   groups: {

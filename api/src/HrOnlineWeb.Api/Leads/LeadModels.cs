@@ -17,9 +17,17 @@ public static partial class LeadRules
     /// <summary>Full forms ask for company, industry, size and modules; CALLBACK (name + phone) and RESOURCE (name + email + company) are short.</summary>
     public static bool IsFullForm(string? type) => type is "CONSULTATION" or "DEMO" or "QUOTE";
     public static readonly string[] Resources = ["hr-digital-checklist", "payroll-compliance-checklist"];
-    public static readonly string[] Packages = ["STARTER", "BUSINESS", "PROFESSIONAL", "ENTERPRISE", "ONPREM_STANDARD", "ONPREM_PROFESSIONAL", "ONPREM_ENTERPRISE", "ONPREM_CUSTOM", "UNSURE"];
+    /// <summary>
+    /// On Cloud (CLOUD_*) and On Premise (ONPREM_*) plans. The pre-split codes STARTER, BUSINESS, PROFESSIONAL and ENTERPRISE stay valid
+    /// (old links, stored leads); the website maps them to CLOUD_STARTER, CLOUD_STANDARD, CLOUD_PROFESSIONAL and CLOUD_ENTERPRISE.
+    /// </summary>
+    public static readonly string[] Packages = ["CLOUD_STARTER", "CLOUD_STANDARD", "CLOUD_PROFESSIONAL", "CLOUD_ENTERPRISE",
+        "ONPREM_STANDARD", "ONPREM_PROFESSIONAL", "ONPREM_ENTERPRISE", "ONPREM_CUSTOM", "UNSURE",
+        "STARTER", "BUSINESS", "PROFESSIONAL", "ENTERPRISE"];
     public static readonly string[] LegalEntityCounts = ["1", "2-3", "4-10", "10+"];
     public static readonly string[] LeadSources = ["WEBSITE", "PRICING_PAGE"];
+    /// <summary>Set only by POST /api/partners/apply (never accepted from the public lead form).</summary>
+    public const string PartnerLeadSource = "PARTNER";
     public static readonly string[] Statuses = ["NEW", "CONTACTED", "QUALIFIED", "DEMO_SCHEDULED", "PROPOSAL_SENT", "NEGOTIATION", "WON", "LOST"];
     public static readonly string[] Industries = ["FDI", "MANUFACTURING", "CONSTRUCTION", "REAL_ESTATE", "RETAIL", "FNB", "TECHNOLOGY", "EDUCATION", "AGRICULTURE", "HEALTHCARE", "SERVICES", "LOGISTICS", "HOSPITALITY", "MULTI_BRANCH", "GARMENT", "FINANCE", "BPO", "SECURITY", "PHARMA", "TRANSPORT", "SOE", "OTHER"];
     public static readonly string[] Sizes = ["1-50", "51-200", "201-500", "501-1000", "1001-3000", "3000+"];

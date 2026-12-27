@@ -72,7 +72,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { q: 'Lương của chuyên gia trả một phần ở nước ngoài thì tính thuế thế nào trên hệ thống?', a: 'Khoản chi trả ở nước ngoài vẫn là thu nhập chịu thuế tại Việt Nam nếu gắn với công việc tại Việt Nam. Bảng lương cho phép nhập khoản này để cộng vào thu nhập chịu thuế mà không đưa vào số tiền chi trả trong nước.' },
       { q: 'Có quản lý nhiều pháp nhân trong cùng tập đoàn được không?', a: 'Có. Mỗi pháp nhân có cây tổ chức, bảng lương và đơn vị tham gia BHXH riêng; ban điều hành xem báo cáo hợp nhất theo quyền.' },
       { q: 'Doanh nghiệp FDI có bắt buộc làm hợp đồng song ngữ không?', a: 'Luật không bắt buộc song ngữ, nhưng khi người lao động là người nước ngoài, hợp đồng song ngữ giúp tránh tranh chấp. Nên ghi rõ bản ngôn ngữ nào được ưu tiên khi có khác biệt.' },
-      { q: 'Có thể triển khai trên máy chủ riêng theo yêu cầu bảo mật của tập đoàn không?', a: 'Có. HROnline có hình thức thuê trên cloud và cài đặt tại hạ tầng của doanh nghiệp (On-Premise). Lựa chọn phụ thuộc chính sách dữ liệu của tập đoàn.' },
+      { q: 'Có thể triển khai trên máy chủ riêng theo yêu cầu bảo mật của tập đoàn không?', a: 'Có. HROnline có hình thức On Cloud và On Premise (cài đặt tại hạ tầng của doanh nghiệp). Lựa chọn phụ thuộc chính sách dữ liệu của tập đoàn.' },
     ],
   },
 
@@ -710,7 +710,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { q: 'Điều chuyển người giữa hai công ty có giữ thâm niên không?', a: 'Về pháp lý là hai người sử dụng lao động khác nhau; việc công nhận thâm niên cho phép năm, phúc lợi do thỏa thuận và quy chế của tập đoàn. Hệ thống giữ lịch sử làm việc liên tục để áp dụng quy chế.' },
       { q: 'Giám đốc công ty con có xem được lương của công ty khác không?', a: 'Không, nếu không được cấp quyền. Phạm vi xem dữ liệu cấu hình theo đơn vị.' },
       { q: 'Có triển khai dần từng đơn vị được không?', a: 'Được, và thường nên làm vậy: bắt đầu từ một đơn vị mẫu, chuẩn hóa danh mục, rồi nhân rộng.' },
-      { q: 'Có chọn được hình thức On-Premise cho tập đoàn không?', a: 'Có. HROnline có hình thức cloud và On-Premise; lựa chọn tùy chính sách dữ liệu của tập đoàn.' },
+      { q: 'Có chọn được hình thức On Premise cho tập đoàn không?', a: 'Có. HROnline có hình thức On Cloud và On Premise; lựa chọn tùy chính sách dữ liệu của tập đoàn.' },
     ],
   },
 
@@ -1143,7 +1143,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     faq: [
       { q: 'Phân quyền dữ liệu lương có đủ chi tiết không?', a: 'Phân quyền theo phạm vi đơn vị và theo loại dữ liệu; người không có quyền không thấy lương. Mọi thao tác được ghi nhật ký.' },
       { q: 'Có quản lý đại lý bảo hiểm không?', a: 'Có, như một nhóm riêng với hợp đồng đại lý, chứng chỉ và hoa hồng; không trộn với bảng lương nhân viên.' },
-      { q: 'Có chạy trên hạ tầng riêng theo yêu cầu an toàn thông tin không?', a: 'Có hình thức On-Premise cài trên hạ tầng của doanh nghiệp. Yêu cầu cụ thể của cơ quan quản lý nên được đánh giá khi tư vấn.' },
+      { q: 'Có chạy trên hạ tầng riêng theo yêu cầu an toàn thông tin không?', a: 'Có hình thức On Premise cài trên hạ tầng của doanh nghiệp. Yêu cầu cụ thể của cơ quan quản lý nên được đánh giá khi tư vấn.' },
       { q: 'Thưởng năm lớn tính thuế thế nào?', a: 'Thưởng là thu nhập từ tiền lương, tiền công, khấu trừ theo biểu lũy tiến trong tháng chi trả; cuối năm quyết toán.' },
       { q: 'Có hỗ trợ luân chuyển cán bộ không?', a: 'Có. Quyết định điều chuyển có quy trình duyệt và lịch sử vị trí.' },
     ],
@@ -1276,7 +1276,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     key: 'soe', name: 'Doanh nghiệp nhà nước', group: 'enterprise',
     short: 'Quỹ lương gắn kế hoạch sản xuất kinh doanh, thang bảng lương theo quy định, báo cáo cho chủ sở hữu và quy trình phê duyệt nhiều tầng.',
     metaTitle: 'Phần mềm nhân sự doanh nghiệp nhà nước: quỹ lương, thang bảng lương | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự doanh nghiệp nhà nước: kế hoạch lao động và quỹ tiền lương, thang bảng lương, người quản lý doanh nghiệp, quy hoạch cán bộ, nâng lương, báo cáo chủ sở hữu, cài đặt On-Premise.',
+    metaDescription: 'Nghiệp vụ nhân sự doanh nghiệp nhà nước: kế hoạch lao động và quỹ tiền lương, thang bảng lương, người quản lý doanh nghiệp, quy hoạch cán bộ, nâng lương, báo cáo chủ sở hữu, cài đặt On Premise.',
     heroTitle: 'Doanh nghiệp nhà nước: quỹ lương đúng kế hoạch, hồ sơ cán bộ đầy đủ.',
     heroLead: 'Doanh nghiệp nhà nước và doanh nghiệp có vốn nhà nước xây dựng kế hoạch lao động, quỹ lương gắn với chỉ tiêu sản xuất kinh doanh, báo cáo cho cơ quan đại diện chủ sở hữu. Hồ sơ cán bộ, quy hoạch, bổ nhiệm, nâng lương theo niên hạn cần chính xác tuyệt đối. HROnline giúp chuẩn hóa hồ sơ, tính lương theo thang bảng lương và theo dõi quỹ lương thực hiện so với kế hoạch.',
     workforce: [
@@ -1290,7 +1290,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { title: 'Nâng lương theo niên hạn bị sót', text: 'Mỗi người một mốc nâng bậc; theo dõi bằng sổ nên có người bị chậm, phải truy lĩnh.', answer: 'Hồ sơ lưu bậc, hệ số, ngày hưởng; danh sách đến hạn nâng lương theo kỳ; quyết định có duyệt.' },
       { title: 'Hồ sơ cán bộ, quy hoạch, bổ nhiệm', text: 'Lý lịch, quá trình công tác, đào tạo, khen thưởng, kỷ luật cần đầy đủ để quy hoạch, bổ nhiệm; hồ sơ giấy khó tra cứu.', answer: 'Hồ sơ điện tử với quá trình công tác, đào tạo, khen thưởng, kỷ luật; quyết định gắn với hồ sơ.' },
       { title: 'Nghỉ hưu theo lộ trình', text: 'Tuổi nghỉ hưu tăng theo năm; tính sai mốc dẫn đến thông báo nghỉ hưu sai thời điểm.', answer: 'Hệ thống tính mốc nghỉ hưu theo lộ trình, ngày sinh và giới tính; danh sách sắp đến tuổi.' },
-      { title: 'Yêu cầu dữ liệu ở hạ tầng nội bộ', text: 'Quy định nội bộ yêu cầu dữ liệu nhân sự lưu trên hạ tầng của doanh nghiệp.', answer: 'Hình thức On-Premise cài trên máy chủ của doanh nghiệp.' },
+      { title: 'Yêu cầu dữ liệu ở hạ tầng nội bộ', text: 'Quy định nội bộ yêu cầu dữ liệu nhân sự lưu trên hạ tầng của doanh nghiệp.', answer: 'Hình thức On Premise cài trên máy chủ của doanh nghiệp.' },
     ],
     legal: [
       { topic: 'Lao động, tiền lương trong DNNN', rule: 'Quản lý lao động, tiền lương, thù lao, tiền thưởng trong doanh nghiệp nhà nước theo nghị định riêng; quỹ lương gắn với năng suất lao động và lợi nhuận.', cite: 'Nghị định 44/2025/NĐ-CP (thay thế NĐ 51, 52/2016) – cần đối chiếu' },
@@ -1326,7 +1326,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     shot: 'payrollOverview',
     faq: [
       { q: 'Có tính lương theo hệ số, thang bảng lương không?', a: 'Có. Bậc, hệ số, phụ cấp theo hệ số là dữ liệu của hồ sơ; bảng lương tính theo công thức doanh nghiệp cấu hình.' },
-      { q: 'Có cài đặt trên máy chủ nội bộ không?', a: 'Có. HROnline có hình thức On-Premise trên hạ tầng của doanh nghiệp.' },
+      { q: 'Có cài đặt trên máy chủ nội bộ không?', a: 'Có. HROnline có hình thức On Premise trên hạ tầng của doanh nghiệp.' },
       { q: 'Có tính mốc nghỉ hưu theo lộ trình không?', a: 'Có thể tính theo ngày sinh, giới tính và lộ trình tại Nghị định 135/2020/NĐ-CP; các trường hợp nghỉ hưu sớm, muộn đặc thù cần HR xác nhận.' },
       { q: 'Có báo cáo quỹ lương thực hiện so với kế hoạch không?', a: 'Có, khi kế hoạch được nhập theo đơn vị; báo cáo so sánh thực hiện theo tháng.' },
       { q: 'Hồ sơ cán bộ có lưu quá trình công tác không?', a: 'Có. Quá trình công tác, đào tạo, khen thưởng, kỷ luật gắn với quyết định và lưu lịch sử.' },

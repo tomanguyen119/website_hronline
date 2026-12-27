@@ -92,7 +92,7 @@ export const pages = {
 
   product: {
     metaTitle: 'Sản phẩm HROnline – Nền tảng HRM tích hợp AI | HROnline',
-    metaDescription: 'Tổng quan HROnline 2.0: nhân sự cốt lõi, chấm công – tiền lương, tuyển dụng – phát triển, cộng tác, dữ liệu và AI trên một nền tảng; chạy SaaS hoặc On-Premise.',
+    metaDescription: 'Tổng quan HROnline 2.0: nhân sự cốt lõi, chấm công – tiền lương, tuyển dụng – phát triển, cộng tác, dữ liệu và AI trên một nền tảng; chạy On Cloud hoặc On Premise.',
     eyebrow: 'Sản phẩm', title: 'HROnline – một nền tảng, toàn bộ nghiệp vụ nhân sự',
     lead: 'HrOnline 2.0 được viết lại hoàn toàn trên ASP.NET Core, React và SQL Server: nhanh hơn, bảo mật hơn, cấu hình sâu hơn – và có AI Agent làm việc cùng phòng nhân sự.',
     pillarsTitle: 'Năm trụ cột của nền tảng', pillarsLead: 'Mỗi trụ cột là một nhóm tính năng dùng chung hồ sơ nhân viên, phân quyền và quy trình duyệt.',
@@ -107,8 +107,8 @@ export const pages = {
     ] as Item[],
     deployTitle: 'Triển khai theo cách của doanh nghiệp',
     deploy: [
-      { title: 'SaaS', text: 'Mỗi công ty một tên miền riêng (congty.hronline.vn), dữ liệu cách ly bằng Row-Level Security, cập nhật phiên bản thường xuyên.' },
-      { title: 'On-Premise', text: 'Cài trên Windows Server 2016 trở lên với IIS và SQL Server của doanh nghiệp; có tài liệu vận hành, sao lưu và nâng cấp.' },
+      { title: 'On Cloud', text: 'Mỗi công ty một tên miền riêng (congty.hronline.vn), dữ liệu cách ly bằng Row-Level Security, cập nhật phiên bản thường xuyên.' },
+      { title: 'On Premise', text: 'Cài trên Windows Server 2016 trở lên với IIS và SQL Server của doanh nghiệp; có tài liệu vận hành, sao lưu và nâng cấp.' },
     ] as Item[],
     tourTitle: 'Một vòng sản phẩm', tourLead: 'Ảnh chụp thật từ HrOnline 2.0 với dữ liệu demo giả lập.',
     tour: ['home', 'employee360', 'timesheet', 'payrollSheet', 'kpiResults', 'hrDashboard'] as ShotId[],
@@ -160,7 +160,7 @@ export const pages = {
       { q: 'AI Agent có cần kết nối Internet hay khóa AI không?', a: 'Phần phát hiện vấn đề chạy bằng quy tắc trên dữ liệu HROnline. Chỉ khi bật “viết báo cáo bằng AI” mới cần khóa API của nhà cung cấp AI do doanh nghiệp tự đăng ký.' },
       { q: 'Agent có xem được lương của mọi người không?', a: 'Agent chạy bằng quyền và phạm vi dữ liệu của người phụ trách nó. Người phụ trách không xem được lương phòng nào thì agent cũng không đọc được.' },
       { q: 'Nếu agent đề xuất sai thì sao?', a: 'Đề xuất chỉ được thực hiện khi có người duyệt. Người duyệt có thể từ chối; vấn đề được “bỏ qua” sẽ không bị báo lại cho tới khi dữ liệu thay đổi.' },
-      { q: 'Có dùng được AI tự host trong mạng nội bộ không?', a: 'Có với bản On-Premise: quản trị máy chủ khai báo địa chỉ máy AI nội bộ trong danh sách cho phép; mặc định chỉ cho phép địa chỉ HTTPS công cộng.' },
+      { q: 'Có dùng được AI tự host trong mạng nội bộ không?', a: 'Có với bản On Premise: quản trị máy chủ khai báo địa chỉ máy AI nội bộ trong danh sách cho phép; mặc định chỉ cho phép địa chỉ HTTPS công cộng.' },
     ] as Faq[],
   },
 
@@ -228,7 +228,7 @@ export const pages = {
     },
     contactTitle: 'Liên hệ trực tiếp', contactLead: 'Đội ngũ tư vấn HROnline làm việc giờ hành chính, thứ Hai – thứ Sáu.',
     asideTitle: 'Bạn sẽ nhận được',
-    aside: ['Khảo sát nhanh quy trình nhân sự hiện tại', 'Đề xuất tính năng và lộ trình triển khai theo giai đoạn', 'Tư vấn SaaS hay On-Premise phù hợp', 'Báo giá theo quy mô nhân sự và phạm vi'],
+    aside: ['Khảo sát nhanh quy trình nhân sự hiện tại', 'Đề xuất tính năng và lộ trình triển khai theo giai đoạn', 'Tư vấn On Cloud hay On Premise phù hợp', 'Báo giá theo quy mô nhân sự và phạm vi'],
     privacyNote: 'Thông tin chỉ dùng để liên hệ tư vấn, không chia sẻ cho bên thứ ba vì mục đích quảng cáo.',
     sending: 'Đang gửi…',
     fields: {
@@ -243,7 +243,7 @@ export const pages = {
       industry: [['FDI', 'Doanh nghiệp FDI'], ['MANUFACTURING', 'Sản xuất'], ['CONSTRUCTION', 'Xây dựng'], ['REAL_ESTATE', 'Bất động sản'], ['RETAIL', 'Bán lẻ'], ['FNB', 'F&B – Nhà hàng'], ['TECHNOLOGY', 'Công nghệ'], ['EDUCATION', 'Giáo dục'], ['AGRICULTURE', 'Nông nghiệp'], ['HEALTHCARE', 'Y tế'], ['SERVICES', 'Dịch vụ'], ['LOGISTICS', 'Logistics'], ['HOSPITALITY', 'Khách sạn'], ['MULTI_BRANCH', 'Chuỗi nhiều chi nhánh'], ['GARMENT', 'Dệt may – da giày'], ['FINANCE', 'Tài chính – ngân hàng – bảo hiểm'], ['BPO', 'BPO – tổng đài'], ['SECURITY', 'Dịch vụ bảo vệ'], ['PHARMA', 'Dược phẩm'], ['TRANSPORT', 'Vận tải'], ['SOE', 'Doanh nghiệp nhà nước'], ['OTHER', 'Khác']] as [string, string][],
       companySize: [['1-50', 'Dưới 50 nhân viên'], ['51-200', '51 – 200'], ['201-500', '201 – 500'], ['501-1000', '501 – 1.000'], ['1001-3000', '1.001 – 3.000'], ['3000+', 'Trên 3.000']] as [string, string][],
       branches: [['1', '1 địa điểm'], ['2-5', '2 – 5'], ['6-20', '6 – 20'], ['20+', 'Trên 20']] as [string, string][],
-      deployment: [['SAAS', 'SaaS – Thuê theo năm'], ['ONPREM', 'On-Premise – Cài máy chủ riêng'], ['UNSURE', 'Cần tư vấn']] as [string, string][],
+      deployment: [['SAAS', 'On Cloud – HROnline vận hành hạ tầng'], ['ONPREM', 'On Premise – Cài trên máy chủ của doanh nghiệp'], ['UNSURE', 'Cần tư vấn']] as [string, string][],
       contactTime: [['ANY', 'Bất kỳ lúc nào'], ['MORNING', 'Buổi sáng'], ['AFTERNOON', 'Buổi chiều'], ['EVENING', 'Buổi tối']] as [string, string][],
     },
     errors: {

@@ -25,6 +25,7 @@ public sealed class ApiFactory : WebApplicationFactory<Program>
         using var c = new SqlConnection(ConnectionString);
         c.Execute("""
             IF OBJECT_ID('web.EmailOutbox','U') IS NOT NULL DELETE FROM web.EmailOutbox;
+            IF OBJECT_ID('web.PartnerApplication','U') IS NOT NULL DELETE FROM web.PartnerApplication;
             IF OBJECT_ID('web.LeadActivity','U') IS NOT NULL DELETE FROM web.LeadActivity;
             IF OBJECT_ID('web.Lead','U') IS NOT NULL DELETE FROM web.Lead;
             IF OBJECT_ID('web.AdminUser','U') IS NOT NULL DELETE FROM web.AdminUser;

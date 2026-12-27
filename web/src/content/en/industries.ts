@@ -71,7 +71,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { q: 'How is tax handled when part of an expat’s salary is paid offshore?', a: 'Offshore payments are still taxable in Vietnam when they relate to work in Vietnam. Payroll lets you enter them so they count towards taxable income without being part of the local payout.' },
       { q: 'Can several legal entities in one group be managed?', a: 'Yes. Each entity has its own organisation tree, payroll and social insurance unit; management sees consolidated reports according to their access.' },
       { q: 'Must FDI companies use bilingual contracts?', a: 'The law does not require bilingual contracts, but with foreign employees they help avoid disputes. State which language prevails if the versions differ.' },
-      { q: 'Can it run on our own servers to meet group security policy?', a: 'Yes. HROnline is available on the cloud or installed on your own infrastructure (on-premise). The choice depends on the group’s data policy.' },
+      { q: 'Can it run on our own servers to meet group security policy?', a: 'Yes. HROnline is available On Cloud or On Premise (installed on your own infrastructure). The choice depends on the group’s data policy.' },
     ],
   },
 
@@ -709,7 +709,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { q: 'Is seniority kept when someone moves between two companies?', a: 'Legally they are two different employers; recognising seniority for leave and benefits is a matter of agreement and group policy. The system keeps a continuous work history so the policy can be applied.' },
       { q: 'Can a subsidiary director see another company’s pay?', a: 'Not without being granted access. Data scope is configured by unit.' },
       { q: 'Can we roll out unit by unit?', a: 'Yes, and it is usually advisable: start with a pilot unit, standardise catalogues, then scale.' },
-      { q: 'Is on-premise available for groups?', a: 'Yes. HROnline is available on the cloud and on-premise; the choice depends on the group’s data policy.' },
+      { q: 'Is On Premise available for groups?', a: 'Yes. HROnline is available On Cloud and On Premise; the choice depends on the group’s data policy.' },
     ],
   },
 
@@ -1142,7 +1142,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     faq: [
       { q: 'Is payroll access control granular enough?', a: 'Access is scoped by unit and data type; people without rights don’t see pay. Every action is logged.' },
       { q: 'Can insurance agents be managed?', a: 'Yes, as a separate group with agency contracts, certificates and commission, kept apart from employee payroll.' },
-      { q: 'Can it run on our own infrastructure for information security?', a: 'On-premise installation on your infrastructure is available. Specific regulator requirements should be assessed during consultation.' },
+      { q: 'Can it run on our own infrastructure for information security?', a: 'On Premise installation on your infrastructure is available. Specific regulator requirements should be assessed during consultation.' },
       { q: 'How is tax handled on large annual bonuses?', a: 'Bonuses are employment income, withheld at progressive rates in the month paid and finalised at year end.' },
       { q: 'Is job rotation supported?', a: 'Yes. Transfer decisions go through approval and position history is kept.' },
     ],
@@ -1275,7 +1275,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     key: 'soe', name: 'State-owned enterprises', group: 'enterprise',
     short: 'Payroll funds tied to business plans, regulated pay scales, reporting to the owner and multi-layer approvals.',
     metaTitle: 'HR software for state-owned enterprises in Vietnam: payroll fund, pay scales | HROnline',
-    metaDescription: 'HR for state-owned enterprises in Vietnam: labour plans and payroll funds, pay scales, enterprise managers, succession planning, grade increments, owner reporting and on-premise deployment.',
+    metaDescription: 'HR for state-owned enterprises in Vietnam: labour plans and payroll funds, pay scales, enterprise managers, succession planning, grade increments, owner reporting and On Premise deployment.',
     heroTitle: 'State-owned enterprises: payroll fund on plan, complete staff records.',
     heroLead: 'State-owned enterprises and companies with state capital plan labour and payroll funds against business targets and report to the owner’s representative agency. Staff records, succession plans, appointments and seniority-based increments must be exact. HROnline standardises records, runs payroll on pay scales and tracks the actual payroll fund against plan.',
     workforce: [
@@ -1289,7 +1289,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
       { title: 'Missed seniority increments', text: 'Everyone has a different increment date; tracking in books means some are late and back pay is owed.', answer: 'Records hold grade, coefficient and effective date; lists of people due for increments by period; approved decisions.' },
       { title: 'Staff records, succession and appointments', text: 'Background, work history, training, awards and discipline must be complete for succession and appointments; paper files are hard to search.', answer: 'Electronic records with work history, training, awards and discipline; decisions linked to the record.' },
       { title: 'Phased retirement age', text: 'Retirement age rises each year; wrong dates mean retirement notices at the wrong time.', answer: 'Retirement dates calculated from the phased schedule, date of birth and gender; lists of people approaching retirement.' },
-      { title: 'Data must stay on internal infrastructure', text: 'Internal rules require HR data to be stored on the company’s own infrastructure.', answer: 'On-premise installation on the company’s servers.' },
+      { title: 'Data must stay on internal infrastructure', text: 'Internal rules require HR data to be stored on the company’s own infrastructure.', answer: 'On Premise installation on the company’s servers.' },
     ],
     legal: [
       { topic: 'Labour and pay in SOEs', rule: 'Labour, pay, remuneration and bonuses in state-owned enterprises follow a dedicated decree; payroll funds are linked to labour productivity and profit.', cite: 'Decree 44/2025/ND-CP (replacing Decrees 51 and 52/2016) – to be verified' },
@@ -1325,7 +1325,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
     shot: 'payrollOverview',
     faq: [
       { q: 'Can payroll run on coefficients and pay scales?', a: 'Yes. Grade, coefficient and coefficient-based allowances are record data; payroll uses the formulas you configure.' },
-      { q: 'Can it be installed on internal servers?', a: 'Yes. HROnline offers on-premise installation on the company’s infrastructure.' },
+      { q: 'Can it be installed on internal servers?', a: 'Yes. HROnline offers On Premise installation on the company’s infrastructure.' },
       { q: 'Are retirement dates calculated on the phased schedule?', a: 'They can be calculated from date of birth, gender and the schedule in Decree 135/2020/ND-CP; special early or late retirement cases need HR confirmation.' },
       { q: 'Is there a report of actual vs. planned payroll fund?', a: 'Yes, once the plan is entered by unit; the report compares actuals by month.' },
       { q: 'Do staff records keep the work history?', a: 'Yes. Work history, training, awards and discipline are linked to decisions and kept as history.' },

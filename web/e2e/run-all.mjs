@@ -206,20 +206,31 @@ await run('forms', async () => {
   await ctx.close();
 });
 
-// 4. Pricing: SaaS + On-Premise packages, no fixed prices, card CTA preselects the package on the quote form.
+// 4. Pricing: On Cloud + On Premise packages, no fixed prices, keyboard switch, card CTA preselects the package on the quote form.
 await run('pricing', async () => {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   const page = await ctx.newPage();
   await page.goto(BASE + '/bang-gia', { waitUntil: 'networkidle' });
   const quoteLinks = await page.locator('main a[href*="/bang-gia/nhan-bao-gia?package="]').evaluateAll(as => as.map(a => a.getAttribute('href')));
   const pk = quoteLinks.map(h => h.split('package=')[1]);
-  record('pricing', 'pricing page lists SaaS and On-Premise packages with quote CTAs', pk.some(p => !p.startsWith('ONPREM')) && pk.some(p => p.startsWith('ONPREM')), pk.join(', '));
+  record('pricing', 'pricing page lists On Cloud and On Premise packages with quote CTAs', pk.filter(p => p.startsWith('CLOUD_')).length === 4 && pk.filter(p => p.startsWith('ONPREM_')).length === 4, pk.join(', '));
+  const tabs = page.getByRole('tab');
+  record('pricing', 'deployment switch is labelled On Cloud / On Premise', (await tabs.count()) === 2 && /On Cloud/.test(await tabs.nth(0).innerText()) && /On Premise/.test(await tabs.nth(1).innerText()));
+  await tabs.nth(0).focus(); await page.keyboard.press('End');
+  const endOk = await tabs.nth(1).getAttribute('aria-selected') === 'true' && await page.locator('[data-panel=onprem]').isVisible();
+  await page.keyboard.press('Home');
+  const homeOk = await tabs.nth(0).getAttribute('aria-selected') === 'true';
+  await page.keyboard.press('ArrowRight');
+  record('pricing', 'switch works with Home / End / arrow keys', endOk && homeOk && await tabs.nth(1).getAttribute('aria-selected') === 'true');
   const text = await page.locator('main').innerText();
   record('pricing', 'no fixed prices on the pricing page', !/\d{1,3}([.,]\d{3})+\s*(đ|₫|VNĐ|VND)/.test(text));
   const onprem = quoteLinks.find(h => h.includes('ONPREM')) || quoteLinks[0];
   await page.goto(BASE + onprem, { waitUntil: 'networkidle' });
   const pkg = await page.locator('#f-package').inputValue(), dep = await page.locator('#f-deployment').inputValue();
   record('pricing', 'package CTA preselects package + deployment on the quote form', pkg === onprem.split('package=')[1] && dep === (pkg.startsWith('ONPREM') ? 'ONPREM' : 'SAAS'), `${pkg}/${dep}`);
+  await page.goto(BASE + '/bang-gia/nhan-bao-gia?package=BUSINESS', { waitUntil: 'networkidle' });
+  record('pricing', 'legacy package code maps to the On Cloud plan', await page.locator('#f-package').inputValue() === 'CLOUD_STANDARD' && await page.locator('#f-deployment').inputValue() === 'SAAS');
+  await page.goto(BASE + onprem, { waitUntil: 'networkidle' });
   await page.waitForTimeout(3200);
   await fillLead(page, { name: 'Trần Thị Báo Giá', email: 'e2e-quote@example.com', quote: true });
   await page.getByTestId('lead-form').locator('button[type=submit]').click();
@@ -234,6 +245,32 @@ await run('pricing', async () => {
 });
 
 // 5. Admin: login, leads from this run visible, filters, CSV export.
+// 4b. Partner programme: page, conditional reseller fields, application submits to our API and shows a code.
+await run('partners', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const page = await ctx.newPage();
+  await page.goto(BASE + '/doi-tac', { waitUntil: 'networkidle' });
+  const text = await page.locator('main').innerText();
+  record('partners', 'three partner types and the generic commission wording', /Giới thiệu khách hàng/.test(text) && /Cộng tác viên/.test(text) && /Đại lý/.test(text) && /quy định rõ trong hợp đồng đối tác/.test(text));
+  record('partners', 'no commission percentages on the page', !/\d+\s?%/.test(await page.getByTestId('partner-commission').innerText()));
+  const form = page.getByTestId('partner-form');
+  await form.locator('button[type=submit]').click();
+  record('partners', 'empty submit shows validation', (await form.locator('[aria-invalid=true]').count()) >= 4);
+  await page.locator('#pt-RESELLER').check();
+  await form.locator('button[type=submit]').click();
+  record('partners', 'reseller requires company name and tax code', (await page.locator('#p-companyName[aria-invalid=true]').count()) === 1 && (await page.locator('#p-taxCode[aria-invalid=true]').count()) === 1);
+  await page.locator('#pt-REFERRAL').check();
+  await page.fill('#p-fullName', 'Lê Văn Đối Tác'); await page.fill('#p-phone', '0912345678'); await page.fill('#p-email', 'e2e-partner@example.com');
+  await page.fill('#p-province', 'Hà Nội'); await page.selectOption('#p-occupation', 'HR'); await page.check('#p-consent');
+  await page.waitForTimeout(2200);
+  await form.locator('button[type=submit]').click();
+  const code = (await page.getByTestId('partner-code').innerText({ timeout: 15000 }).catch(() => '')).trim();
+  record('partners', 'application submits and shows a DT- code', /^DT-\d{4}-\d{6}$/.test(code), code);
+  await page.goto(BASE + '/en/partners', { waitUntil: 'networkidle' });
+  record('partners', 'EN partner page renders', /Partner programme/i.test(await page.locator('main').innerText()));
+  await ctx.close();
+});
+
 await run('admin', async () => {
   if (!process.env.ADMIN_EMAIL || !process.env.ADMIN_PASSWORD) { record('admin', 'skipped (set ADMIN_EMAIL / ADMIN_PASSWORD)', true); return; }
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, acceptDownloads: true });

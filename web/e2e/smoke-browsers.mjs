@@ -41,7 +41,7 @@ await page.goto(BASE + '/lien-he', { waitUntil: 'networkidle' });
 await page.getByTestId('lead-form').locator('button[type=submit]').click();
 record('lead form: empty submit shows validation', (await page.locator('[aria-invalid=true]').count()) >= 3);
 await page.goto(BASE + '/en/pricing', { waitUntil: 'networkidle' });
-record('pricing: a quote CTA per SaaS and On-Premise package', (await page.locator('main a[href*="request-a-quote?package="]').count()) >= 8);
+record('pricing: a quote CTA per On Cloud and On Premise package', (await page.locator('main a[href*="request-a-quote?package=CLOUD_"]').count()) === 4 && (await page.locator('main a[href*="request-a-quote?package=ONPREM_"]').count()) === 4);
 await browser.close();
 console.log(failed ? `${failed} check(s) failed` : 'all smoke checks passed');
 process.exit(failed ? 1 : 0);

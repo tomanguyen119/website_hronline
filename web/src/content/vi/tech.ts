@@ -77,7 +77,7 @@ export const security: SecurityContent = {
       'Kiểm thử tự động mỗi lần build bảo đảm bảng mới không quên chính sách RLS',
       'Mã doanh nghiệp lấy từ phiên đăng nhập đã ký, không lấy từ tham số trình duyệt gửi lên',
       'Truy vấn dùng tham số; khóa lạc quan (row version) chống ghi đè khi hai người cùng sửa',
-      'Bản SaaS: mỗi doanh nghiệp truy cập qua tên miền riêng dạng congty.hronline.vn',
+      'Bản On Cloud: mỗi doanh nghiệp truy cập qua tên miền riêng dạng congty.hronline.vn',
     ] },
     { icon: 'monitor', title: 'Nhật ký & kiểm soát', summary: 'Ai xem gì, ai đổi gì đều được ghi lại.', plain: 'Xem bảng lương hay giấy tờ tùy thân đều để lại dấu vết.', items: [
       'Nhật ký xem dữ liệu nhạy cảm, chỉ ghi thêm, không sửa được',
@@ -106,7 +106,7 @@ export const security: SecurityContent = {
       'Quy trình CI chạy kiểm thử, CodeQL, Semgrep, gitleaks, kiểm tra gói phụ thuộc và ZAP baseline',
       'Khuyến nghị vận hành: sao lưu SQL Server hằng ngày, giữ 35 ngày, mã hóa bản sao lưu và diễn tập khôi phục mỗi quý',
       'Quy trình ứng phó sự cố có tài liệu: khoanh vùng, khóa tài khoản, thu hồi phiên, xoay khóa',
-      'Bản On-Premise chạy trên Windows Server và IIS của doanh nghiệp; dữ liệu nằm trên máy chủ doanh nghiệp quản lý',
+      'Bản On Premise chạy trên Windows Server và IIS của doanh nghiệp; dữ liệu nằm trên máy chủ doanh nghiệp quản lý',
     ] },
   ],
 
@@ -134,7 +134,7 @@ export const security: SecurityContent = {
     'Xác thực hai lớp là tùy chọn theo nhóm; chúng tôi khuyến nghị bắt buộc cho quản trị viên và HR tiền lương.',
   ],
 
-  sharedTitle: 'Trách nhiệm của doanh nghiệp khi chạy On-Premise',
+  sharedTitle: 'Trách nhiệm của doanh nghiệp khi chạy On Premise',
   sharedLead: 'Với bản cài trên máy chủ riêng, một số lớp bảo vệ thuộc về đội vận hành của doanh nghiệp. Đội HROnline hướng dẫn và kiểm tra cùng khi triển khai.',
   shared: [
     'Tường lửa, cập nhật hệ điều hành, chứng chỉ TLS và quyền truy cập máy chủ',
@@ -148,7 +148,7 @@ export const security: SecurityContent = {
 
   faqTitle: 'Câu hỏi thường gặp về bảo mật',
   faq: [
-    { q: 'Dữ liệu của doanh nghiệp được lưu ở đâu?', a: 'Với SaaS, dữ liệu nằm trên hạ tầng HROnline và được cách ly theo doanh nghiệp bằng Row-Level Security. Với On-Premise, cơ sở dữ liệu và tệp nằm trên máy chủ do doanh nghiệp quản lý.' },
+    { q: 'Dữ liệu của doanh nghiệp được lưu ở đâu?', a: 'Với On Cloud, dữ liệu nằm trên hạ tầng HROnline và được cách ly theo doanh nghiệp bằng Row-Level Security. Với On Premise, cơ sở dữ liệu và tệp nằm trên máy chủ do doanh nghiệp quản lý.' },
     { q: 'Quản lý có xem được lương của nhân viên ngoài đơn vị mình không?', a: 'Không. Phạm vi dữ liệu Toàn quyền / Quản lý / Cá nhân được áp dụng ở máy chủ; việc xem dữ liệu nhạy cảm được ghi nhật ký.' },
     { q: 'AI có tự duyệt đơn hay đổi lương được không?', a: 'Không. AI Agent chỉ đề xuất; phê duyệt, ký, thanh toán, đổi lương hay hợp đồng luôn do con người. Có nút dừng khẩn cấp cho toàn bộ Agent.' },
     { q: 'HROnline đã có chứng nhận bảo mật chưa?', a: 'Chưa. Các nội dung trên trang này đến từ mã nguồn và rà soát nội bộ. Khi có chứng nhận hoặc kiểm thử độc lập, chúng tôi sẽ công bố tại đây.' },
@@ -156,11 +156,11 @@ export const security: SecurityContent = {
 };
 
 export const architecture: ArchitectureContent = {
-  metaTitle: 'Kiến trúc công nghệ HROnline – .NET 8, SQL Server, SaaS & On-Premise | HROnline',
-  metaDescription: 'Kiến trúc HROnline: React, ASP.NET Core 8, SQL Server với Row-Level Security, triển khai SaaS đa doanh nghiệp hoặc On-Premise trên IIS, AI Gateway và tích hợp qua webhook / API.',
+  metaTitle: 'Kiến trúc công nghệ HROnline – .NET 8, SQL Server, On Cloud & On Premise | HROnline',
+  metaDescription: 'Kiến trúc HROnline: React, ASP.NET Core 8, SQL Server với Row-Level Security, triển khai On Cloud đa doanh nghiệp hoặc On Premise trên IIS, AI Gateway và tích hợp qua webhook / API.',
   eyebrow: 'Kiến trúc công nghệ',
   title: 'Một nền tảng, một cơ sở dữ liệu, hai cách triển khai.',
-  lead: 'HROnline dùng các công nghệ phổ biến, được hỗ trợ lâu dài của Microsoft và React. Doanh nghiệp chọn thuê SaaS hoặc cài trên máy chủ riêng – cùng một mã nguồn, cùng tính năng.',
+  lead: 'HROnline dùng các công nghệ phổ biến, được hỗ trợ lâu dài của Microsoft và React. Doanh nghiệp chọn On Cloud hoặc cài On Premise trên máy chủ riêng – cùng một mã nguồn, cùng tính năng.',
 
   diagramTitle: 'Yêu cầu đi qua hệ thống như thế nào',
   diagramLead: 'Bốn chặng, mỗi chặng có kiểm soát riêng.',
@@ -190,7 +190,7 @@ export const architecture: ArchitectureContent = {
   assurancesTitle: '6 điều giúp bạn yên tâm',
   assurancesLead: 'Tóm tắt những gì kiến trúc HROnline đảm bảo – chi tiết ở trang Bảo mật hệ thống.',
   assurances: [
-    { icon: 'home', title: 'Chọn nơi đặt dữ liệu', text: 'Thuê SaaS trên hạ tầng HROnline hoặc cài On-Premise trên máy chủ của doanh nghiệp.' },
+    { icon: 'home', title: 'Chọn nơi đặt dữ liệu', text: 'On Cloud trên hạ tầng HROnline hoặc cài On Premise trên máy chủ của doanh nghiệp.' },
     { icon: 'eye', title: 'Ai thấy gì, đã định rõ', text: 'Quyền theo chức năng và phạm vi Toàn quyền / Quản lý / Cá nhân.' },
     { icon: 'key', title: 'Đăng nhập an toàn', text: 'Xác thực hai lớp, SSO Google / Microsoft, đăng nhập bằng mã QR dùng một lần.' },
     { icon: 'log', title: 'Thay đổi có dấu vết', text: 'Lịch sử sửa từng ô lương, nhật ký cấu hình và nhật ký xem dữ liệu.' },
@@ -213,8 +213,8 @@ export const architecture: ArchitectureContent = {
     { label: 'Giao diện', items: 'React, TypeScript – trình duyệt máy tính và giao diện điện thoại riêng' },
     { label: 'Máy chủ ứng dụng', items: 'Microsoft ASP.NET Core 8, Dapper' },
     { label: 'Cơ sở dữ liệu', items: 'Microsoft SQL Server, Row-Level Security theo doanh nghiệp' },
-    { label: 'SaaS', items: 'Đa doanh nghiệp, mỗi công ty một tên miền riêng' },
-    { label: 'On-Premise', items: 'Windows Server 2016 trở lên, IIS; hỗ trợ chạy nhiều máy chủ' },
+    { label: 'On Cloud', items: 'Đa doanh nghiệp, mỗi công ty một tên miền riêng' },
+    { label: 'On Premise', items: 'Windows Server 2016 trở lên, IIS; hỗ trợ chạy nhiều máy chủ' },
     { label: 'AI', items: 'AI Gateway: OpenAI, Anthropic, Gemini, Azure OpenAI hoặc máy chủ AI riêng được cho phép' },
   ],
 
@@ -229,8 +229,8 @@ export const architecture: ArchitectureContent = {
 
   faqTitle: 'Câu hỏi thường gặp',
   faq: [
-    { q: 'Doanh nghiệp cần chuẩn bị hạ tầng gì cho On-Premise?', a: 'Máy chủ Windows Server 2016 trở lên với IIS và SQL Server. Đội HROnline khảo sát và đề xuất cấu hình trước khi triển khai.' },
-    { q: 'SaaS và On-Premise có khác tính năng không?', a: 'Không. Hai hình thức dùng cùng một mã nguồn; khác nhau ở nơi đặt dữ liệu, cách thanh toán và trách nhiệm vận hành máy chủ.' },
+    { q: 'Doanh nghiệp cần chuẩn bị hạ tầng gì cho On Premise?', a: 'Máy chủ Windows Server 2016 trở lên với IIS và SQL Server. Đội HROnline khảo sát và đề xuất cấu hình trước khi triển khai.' },
+    { q: 'On Cloud và On Premise có khác tính năng không?', a: 'Không. Hai hình thức dùng cùng một mã nguồn; khác nhau ở nơi đặt dữ liệu, cách thanh toán và trách nhiệm vận hành máy chủ.' },
     { q: 'Có kết nối được phần mềm khác không?', a: 'Có, qua REST API và webhook có chữ ký HMAC, cùng nhập / xuất Excel. Phạm vi tích hợp được báo giá theo từng hệ thống.' },
   ],
 };

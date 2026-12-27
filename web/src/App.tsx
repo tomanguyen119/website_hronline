@@ -26,6 +26,7 @@ function PageView({ page }: { page?: PageDef }) {
     case 'about': { const { About } = mod('Company'); return <About page={page} />; }
     case 'consultation': case 'demo': case 'quote': { const { LeadForm } = mod('LeadForm'); return <LeadForm page={page} />; }
     case 'pricing': { const { Pricing } = mod('Pricing'); return <Pricing page={page} />; }
+    case 'partners': { const { Partners } = mod('Pricing'); return <Partners page={page} />; }
     case 'resources': { const { Resources } = mod('Resources'); return <Resources page={page} />; }
     case 'security': { const { Security } = mod('Technology'); return <Security page={page} />; }
     case 'architecture': { const { Architecture } = mod('Technology'); return <Architecture page={page} />; }

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { CheckCircle2, Lock, Mail, MapPin, Phone, PhoneCall } from 'lucide-react';
 import { solutionKeys, type PageDef, type SolutionKey } from '../i18n/routes';
-import { onpremPlanKeys, packageValue, packageValues, saasPlanKeys } from '../content/pricing-keys';
+import { cloudPlanKeys, deploymentOfPackage, normalisePackage, onpremPlanKeys, packageValue } from '../content/pricing-keys';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { site, telHref } from '../config/site';
@@ -51,11 +51,12 @@ export function LeadForm({ page }: { page: PageDef }) {
   const [fromPricing, setFromPricing] = useState(quote);
   const moduleOptions: [string, string][] = solutionKeys.map(k => [moduleValue(k), c.solutions[k].name]);
   const pr = c.pricing;
-  const packageOptions: [string, string][] = [
-    ...saasPlanKeys.map(k => [packageValue('saas', k), `SaaS · ${pr.saas[k].name}`] as [string, string]),
-    ...onpremPlanKeys.map(k => [packageValue('onprem', k), `On-Premise · ${pr.onprem[k].name}`] as [string, string]),
-    ['UNSURE', pr.quote.unsure],
+  // Grouped by deployment option (On Cloud / On Premise); option labels repeat the option for screen readers that skip <optgroup>.
+  const packageGroups: { label: string; options: [string, string][] }[] = [
+    { label: pr.modes.cloud.name, options: cloudPlanKeys.map(k => [packageValue('cloud', k), `${pr.modes.cloud.name} · ${pr.cloud[k].name}`]) },
+    { label: pr.modes.onprem.name, options: onpremPlanKeys.map(k => [packageValue('onprem', k), `${pr.modes.onprem.name} · ${pr.onprem[k].name}`]) },
   ];
+  const packageOptions: [string, string][] = [...packageGroups.flatMap(g => g.options), ['UNSURE', pr.quote.unsure]];
   const navigate = useNavigate();
   const [v, setV] = useState<Values>(empty);
   const [errors, setErrors] = useState<Partial<Record<keyof Values, string>>>({});
@@ -71,10 +72,11 @@ export function LeadForm({ page }: { page: PageDef }) {
     if (m && moduleOptions.some(([val]) => val === m)) setV(x => ({ ...x, modules: [m] }));
     const ind = (q.get('industry') || '').toUpperCase().replace(/-/g, '_');
     if (ind && f.options.industry.some(([val]) => val === ind)) setV(x => ({ ...x, industry: ind }));
-    // Pricing-card CTAs pass ?package=ONPREM_ENTERPRISE: preselect package and deployment on the quote form.
-    const pk = (q.get('package') || '').toUpperCase();
-    if (quote && (packageValues as string[]).includes(pk)) {
-      setV(x => ({ ...x, package: pk, deployment: pk === 'UNSURE' ? x.deployment : pk.startsWith('ONPREM') ? 'ONPREM' : 'SAAS' }));
+    // Pricing-card CTAs pass ?package=CLOUD_STANDARD / ONPREM_ENTERPRISE (legacy STARTER… map to the Cloud plans):
+    // preselect the package and its deployment option on the quote form.
+    const pk = normalisePackage(q.get('package'));
+    if (quote && pk) {
+      setV(x => ({ ...x, package: pk, deployment: deploymentOfPackage(pk) ?? x.deployment }));
       setFromPricing(true);
     }
     if (q.get('source') === 'pricing') setFromPricing(true);
@@ -130,9 +132,11 @@ export function LeadForm({ page }: { page: PageDef }) {
   const select = (k: 'industry' | 'companySize' | 'branches' | 'deployment' | 'contactTime' | 'package', req = false, label: string = k === 'package' ? pr.quote.package : fld[k]) => (
     <div>
       <Label k={k} text={label} req={req} />
-      <select id={`f-${k}`} name={k} value={v[k]} required={req} onChange={e => set(k, e.target.value)} className={input(k)} {...aria(k)}>
+      <select id={`f-${k}`} name={k} value={v[k]} required={req} onChange={e => { set(k, e.target.value); const d = k === 'package' ? deploymentOfPackage(e.target.value) : undefined; if (d) set('deployment', d); }} className={input(k)} {...aria(k)}>
         <option value="">{fld.select}</option>
-        {options(k).map(([val, label]) => <option key={val} value={val}>{label}</option>)}
+        {k === 'package'
+          ? <>{packageGroups.map(g => <optgroup key={g.label} label={g.label}>{g.options.map(([val, label]) => <option key={val} value={val}>{label}</option>)}</optgroup>)}<option value="UNSURE">{pr.quote.unsure}</option></>
+          : options(k).map(([val, label]) => <option key={val} value={val}>{label}</option>)}
       </select>
       <Err k={k} />
     </div>

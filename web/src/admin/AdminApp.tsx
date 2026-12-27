@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { AlertTriangle, Download, LogOut, RefreshCw, Search } from 'lucide-react';
 import { LogoMark } from '../components/Logo';
-import { api, ApiError, downloadCsv, PACKAGES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me } from './api';
+import { api, ApiError, deploymentLabel, downloadCsv, label, leadSourceLabel, PACKAGE_LABELS, packageLabel, PARTNER_OCCUPATIONS, PARTNER_STATUSES, PARTNER_TYPES, PRIORITIES, priorityOf, STATUSES, statusLabel, TYPES, typeLabel, type LeadDetail, type LeadRow, type Me, type PartnerRow } from './api';
 
 const prioCls: Record<string, string> = { HIGH: 'bg-red-50 text-red-800 ring-red-200', MEDIUM: 'bg-amber-50 text-amber-800 ring-amber-200', LOW: 'bg-slate-50 text-slate-600 ring-slate-200' };
 const PriorityBadge = ({ score }: { score?: number }) => { const p = priorityOf(score); return <span title={`Điểm ${score ?? 0}/100`} className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${prioCls[p]}`}>{PRIORITIES.find(x => x[0] === p)?.[1]} · {score ?? 0}</span>; };
@@ -47,7 +47,7 @@ function Detail({ id, users, onChanged }: { id: number; users: { id: number; nam
     try { setD(await api<LeadDetail>(`/api/admin/leads/${id}/activities`, { method: 'POST', body: JSON.stringify({ type, note }) })); setNote(''); } catch { setErr('Không lưu được hoạt động.'); }
   };
   const rows: [string, unknown][] = [
-    ['Loại yêu cầu', typeLabel(String(L.type))], ['Điểm ưu tiên', `${L.score ?? 0}/100 (${PRIORITIES.find(x => x[0] === priorityOf(Number(L.score)))?.[1]})`], ['Tài liệu', L.resource], ['Gói quan tâm', L.package], ['Triển khai', L.deployment], ['Số chi nhánh', L.branches], ['Nguồn lead', L.leadSource === 'PRICING_PAGE' ? 'Pricing Page' : L.leadSource],
+    ['Loại yêu cầu', typeLabel(String(L.type))], ['Điểm ưu tiên', `${L.score ?? 0}/100 (${PRIORITIES.find(x => x[0] === priorityOf(Number(L.score)))?.[1]})`], ['Tài liệu', L.resource], ['Gói quan tâm', packageLabel(L.package as string)], ['Triển khai', deploymentLabel(L.deployment as string)], ['Số chi nhánh', L.branches], ['Nguồn lead', leadSourceLabel(L.leadSource as string)],
     ['Doanh nghiệp', L.companyName], ['Chức vụ', L.jobTitle], ['Điện thoại', L.phone], ['Email', L.email], ['Ngành', L.industry], ['Quy mô', L.companySize],
     ['Phân hệ', L.modules], ['Liên hệ lúc', L.contactTime], ['Ngày demo', L.preferredDate], ['Ngôn ngữ', L.locale],
     ['Trang gửi', L.sourcePage], ['Landing page', L.landingPage], ['Referrer', L.referrer], ['UTM', [L.utmSource, L.utmMedium, L.utmCampaign, L.utmTerm, L.utmContent].filter(Boolean).join(' / ')],
@@ -109,6 +109,7 @@ export function AdminApp() {
   const [data, setData] = useState<{ total: number; pageSize: number; items: LeadRow[]; counts: { status: string; count: number }[]; overdue: number } | null>(null);
   const [users, setUsers] = useState<{ id: number; name: string }[]>([]);
   const [sel, setSel] = useState<number | null>(null);
+  const [tab, setTab] = useState<'leads' | 'partners'>('leads');
 
   useEffect(() => { api<Me>('/api/admin/auth/me').then(setMe).catch(() => setMe(null)); }, []);
   const load = useCallback(() => {
@@ -136,9 +137,13 @@ export function AdminApp() {
     <div className="min-h-screen bg-canvas">
       <header className="relative flex items-center justify-between bg-navy px-6 py-3 text-white">
         <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 bg-brand-gradient-vivid" />
-        <div className="flex items-center gap-2"><LogoMark className="h-7 w-7" inverted /><span className="font-display font-bold tracking-tight">Quản lý lead</span></div>
+        <div className="flex items-center gap-4"><span className="flex items-center gap-2"><LogoMark className="h-7 w-7" inverted /><span className="font-display font-bold tracking-tight">Quản lý lead</span></span>
+          <nav aria-label="Khu vực quản lý" className="flex gap-1 text-sm">
+            {([['leads', 'Lead'], ['partners', 'Đối tác']] as const).map(([k, l]) => <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => setTab(k)} data-testid={`tab-${k}`} className={`rounded-lg px-3 py-1.5 font-semibold ${tab === k ? 'bg-white text-navy' : 'text-white ring-1 ring-white/25 hover:bg-white/10'}`}>{l}</button>)}
+          </nav></div>
         <div className="flex items-center gap-3 text-sm"><span className="text-slate-300">{me.name}</span><button onClick={logout} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 font-semibold text-white ring-1 ring-white/25 hover:bg-white/10"><LogOut className="h-4 w-4" />Đăng xuất</button></div>
       </header>
+      {tab === 'partners' ? <PartnersAdmin onUnauthorized={() => setMe(null)} /> : (
       <div className="grid lg:grid-cols-[1fr_480px]">
         <section className="p-6">
           <div className="flex flex-wrap gap-2">
@@ -147,7 +152,7 @@ export function AdminApp() {
           </div>
           <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
             <select value={type} onChange={e => { setType(e.target.value); setPage(1); }} className={input} aria-label="Loại yêu cầu"><option value="">Mọi loại yêu cầu</option>{TYPES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
-            <select value={pkg} onChange={e => { setPkg(e.target.value); setPage(1); }} className={input} aria-label="Gói"><option value="">Mọi gói</option>{PACKAGES.map(v => <option key={v} value={v}>{v}</option>)}</select>
+            <select value={pkg} onChange={e => { setPkg(e.target.value); setPage(1); }} className={input} aria-label="Gói"><option value="">Mọi gói</option>{PACKAGE_LABELS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
             <select value={prio} onChange={e => { setPrio(e.target.value); setPage(1); }} className={input} aria-label="Mức ưu tiên"><option value="">Mọi mức ưu tiên</option>{PRIORITIES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
             <button type="button" onClick={() => { setOverdue(o => !o); setPage(1); }} aria-pressed={overdue} data-testid="filter-overdue"
               className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-semibold ${overdue ? 'bg-red-600 text-white' : 'bg-white text-red-700 ring-1 ring-red-200'}`}>
@@ -168,7 +173,7 @@ export function AdminApp() {
                   <tr key={l.id} onClick={() => setSel(l.id)} className={`cursor-pointer border-t border-slate-100 hover:bg-brand-50 ${sel === l.id ? 'bg-brand-50' : ''}`}>
                     <td className="px-3 py-2 font-mono text-xs"><button className="font-semibold text-brand-700 underline-offset-2 hover:underline" onClick={() => setSel(l.id)}>{l.code}</button></td>
                     <td className="px-3 py-2"><span className="font-semibold">{l.fullName}</span><span className="block text-xs text-ink-muted">{l.companyName ?? l.phone}</span></td>
-                    <td className="px-3 py-2 text-xs"><span className={`mb-0.5 block font-semibold ${l.type === 'QUOTE' ? 'text-accent-700' : 'text-ink'}`}>{typeLabel(l.type)}{l.package ? ` · ${l.package}` : ''}{l.resource ? ` · ${l.resource}` : ''}</span>{l.modules}</td>
+                    <td className="px-3 py-2 text-xs"><span className={`mb-0.5 block font-semibold ${l.type === 'QUOTE' ? 'text-accent-700' : 'text-ink'}`}>{typeLabel(l.type)}{l.leadSource === 'PARTNER' ? ' · Đối tác' : ''}{l.package ? ` · ${packageLabel(l.package)}` : ''}{l.resource ? ` · ${l.resource}` : ''}</span>{l.modules}</td>
                     <td className="px-3 py-2"><PriorityBadge score={l.score} /></td>
                     <td className="px-3 py-2">{statusLabel(l.status)}{l.overdue && <span className="mt-0.5 flex items-center gap-1 text-[11px] font-semibold text-red-700" data-testid="overdue-flag"><AlertTriangle className="h-3 w-3" aria-hidden="true" />Quá 24h</span>}</td>
                     <td className="px-3 py-2 text-xs">{l.assignedToName ?? '—'}</td>
@@ -189,6 +194,93 @@ export function AdminApp() {
         </section>
         <aside className="border-l border-slate-200 bg-white lg:min-h-[calc(100vh-3.25rem)]">{sel ? <Detail id={sel} users={users} onChanged={load} /> : <p className="p-6 text-sm text-ink-muted">Chọn một lead để xem chi tiết.</p>}</aside>
       </div>
+      )}
+    </div>
+  );
+}
+
+/** "Đối tác" tab: partner programme applications (GET /api/admin/partners, POST /api/admin/partners/{id}/status). */
+function PartnersAdmin({ onUnauthorized }: { onUnauthorized: () => void }) {
+  const [type, setType] = useState(''); const [status, setStatus] = useState(''); const [page, setPage] = useState(1);
+  const [data, setData] = useState<{ total: number; pageSize: number; items: PartnerRow[]; counts: { status: string; count: number }[] } | null>(null);
+  const [sel, setSel] = useState<PartnerRow | null>(null);
+  const [next, setNext] = useState(''); const [note, setNote] = useState(''); const [msg, setMsg] = useState('');
+  const load = useCallback(() => {
+    const p = new URLSearchParams({ page: String(page), pageSize: '25' });
+    if (type) p.set('type', type); if (status) p.set('status', status);
+    api<typeof data>(`/api/admin/partners?${p}`).then(d => { setData(d); setSel(s => (s ? d?.items.find(x => x.id === s.id) ?? s : s)); }).catch(e => { if (e instanceof ApiError && e.status === 401) onUnauthorized(); });
+  }, [type, status, page, onUnauthorized]);
+  useEffect(() => { load(); }, [load]);
+  useEffect(() => { setNext(sel?.status ?? ''); setNote(''); setMsg(''); }, [sel?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const count = (s: string) => data?.counts.find(c => c.status === s)?.count ?? 0;
+  const save = async (e: FormEvent) => {
+    e.preventDefault(); if (!sel || !next) return;
+    try { await api(`/api/admin/partners/${sel.id}/status`, { method: 'POST', body: JSON.stringify({ status: next, note: note.trim() || undefined }) }); setMsg('Đã lưu.'); setNote(''); load(); }
+    catch { setMsg('Không lưu được trạng thái.'); }
+  };
+  const rows: [string, unknown][] = sel ? [
+    ['Hình thức', label(PARTNER_TYPES, sel.type)], ['Trạng thái', label(PARTNER_STATUSES, sel.status)], ['Điện thoại', sel.phone], ['Email', sel.email], ['Tỉnh / thành', sel.province],
+    ['Doanh nghiệp', sel.companyName], ['Mã số thuế', sel.taxCode], ['Nghề nghiệp', PARTNER_OCCUPATIONS[sel.occupation] ?? sel.occupation], ['Kinh nghiệm', sel.experience],
+    ['KH dự kiến / năm', sel.expectedCustomers], ['Mục tiêu', sel.targets], ['Nguồn', sel.source], ['Lead CRM', sel.leadCode], ['Ngôn ngữ', sel.locale], ['Gửi lúc', fmt(sel.createdAt)],
+    ['Ghi chú trạng thái', sel.statusNote], ['Cập nhật', sel.statusChangedAt ? `${fmt(sel.statusChangedAt)}${sel.statusChangedBy ? ` · ${sel.statusChangedBy}` : ''}` : ''],
+  ] : [];
+  return (
+    <div className="grid lg:grid-cols-[1fr_440px]" data-testid="partners-admin">
+      <section className="p-6">
+        <div className="flex flex-wrap gap-2">
+          <button onClick={() => { setStatus(''); setPage(1); }} className={chip(status === '')}>Tất cả</button>
+          {PARTNER_STATUSES.map(([v, l]) => <button key={v} onClick={() => { setStatus(v); setPage(1); }} className={chip(status === v)}>{l} ({count(v)})</button>)}
+        </div>
+        <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
+          <select value={type} onChange={e => { setType(e.target.value); setPage(1); }} className={input} aria-label="Hình thức đối tác"><option value="">Mọi hình thức</option>{PARTNER_TYPES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+          <button type="button" onClick={load} className={btn}><RefreshCw className="h-4 w-4" />Tải lại</button>
+        </div>
+        <div className="mt-4 overflow-x-auto rounded-xl bg-white shadow-card ring-1 ring-slate-200">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-brand-50 font-display text-xs uppercase tracking-wide text-brand-800"><tr><th className="px-3 py-2">Mã</th><th className="px-3 py-2">Người đăng ký</th><th className="px-3 py-2">Hình thức</th><th className="px-3 py-2">Tỉnh / thành</th><th className="px-3 py-2">Trạng thái</th><th className="px-3 py-2">Ngày</th></tr></thead>
+            <tbody>
+              {data?.items.map(p => (
+                <tr key={p.id} onClick={() => setSel(p)} className={`cursor-pointer border-t border-slate-100 hover:bg-brand-50 ${sel?.id === p.id ? 'bg-brand-50' : ''}`}>
+                  <td className="px-3 py-2 font-mono text-xs"><button className="font-semibold text-brand-700 underline-offset-2 hover:underline" onClick={() => setSel(p)}>{p.code}</button></td>
+                  <td className="px-3 py-2"><span className="font-semibold">{p.fullName}</span><span className="block text-xs text-ink-muted">{p.companyName ?? p.phone}</span></td>
+                  <td className="px-3 py-2 text-xs">{label(PARTNER_TYPES, p.type)}</td>
+                  <td className="px-3 py-2 text-xs">{p.province}</td>
+                  <td className="px-3 py-2">{label(PARTNER_STATUSES, p.status)}</td>
+                  <td className="px-3 py-2 text-xs">{fmt(p.createdAt)}</td>
+                </tr>
+              ))}
+              {data && data.items.length === 0 && <tr><td colSpan={6} className="px-3 py-8 text-center text-ink-muted">Chưa có đăng ký đối tác.</td></tr>}
+            </tbody>
+          </table>
+        </div>
+        {data && data.total > data.pageSize && (
+          <div className="mt-3 flex items-center gap-3 text-sm">
+            <button disabled={page <= 1} onClick={() => setPage(p => p - 1)} className="rounded border px-2 py-1 disabled:opacity-40">‹</button>
+            <span>Trang {page} / {Math.ceil(data.total / data.pageSize)}</span>
+            <button disabled={page >= Math.ceil(data.total / data.pageSize)} onClick={() => setPage(p => p + 1)} className="rounded border px-2 py-1 disabled:opacity-40">›</button>
+          </div>
+        )}
+      </section>
+      <aside className="border-l border-slate-200 bg-white lg:min-h-[calc(100vh-3.25rem)]">
+        {!sel ? <p className="p-6 text-sm text-ink-muted">Chọn một đăng ký để xem chi tiết.</p> : (
+          <div className="space-y-6 p-6">
+            <div><p className="font-mono text-sm text-brand-700">{sel.code} · {label(PARTNER_TYPES, sel.type)}</p><h2 className="font-display text-xl font-bold">{sel.fullName}</h2></div>
+            <form onSubmit={save} className="rounded-xl border border-brand-100 bg-brand-50/40 p-4">
+              <h3 className="text-sm font-semibold">Cập nhật trạng thái</h3>
+              <div className="mt-2 flex flex-wrap gap-2">
+                <select value={next} onChange={e => setNext(e.target.value)} className={input} aria-label="Trạng thái mới">{PARTNER_STATUSES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+                <input value={note} onChange={e => setNote(e.target.value)} maxLength={2000} placeholder="Ghi chú…" className={`${input} min-w-0 flex-1`} aria-label="Ghi chú" />
+                <button type="submit" className={btn}>Lưu</button>
+              </div>
+              {msg && <p role="status" className="mt-2 text-sm text-ink-muted">{msg}</p>}
+            </form>
+            <dl className="grid grid-cols-[140px_1fr] gap-x-4 gap-y-1.5 text-sm">
+              {rows.filter(([, v]) => v).map(([k, v]) => <div key={k} className="contents"><dt className="text-ink-muted">{k}</dt><dd className="break-words">{String(v)}</dd></div>)}
+            </dl>
+            {sel.note && <div><h3 className="text-sm font-semibold">Ghi chú của người đăng ký</h3><p className="mt-1 whitespace-pre-wrap rounded-lg bg-canvas p-3 text-sm">{sel.note}</p></div>}
+          </div>
+        )}
+      </aside>
     </div>
   );
 }

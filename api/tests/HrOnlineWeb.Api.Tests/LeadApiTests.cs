@@ -84,8 +84,26 @@ public sealed class LeadApiTests(ApiFactory f)
     }
 
     [Theory]
+    [InlineData("CLOUD_STARTER", "SAAS")]
+    [InlineData("CLOUD_STANDARD", "SAAS")]
+    [InlineData("CLOUD_PROFESSIONAL", "SAAS")]
+    [InlineData("CLOUD_ENTERPRISE", "SAAS")]
+    [InlineData("ONPREM_CUSTOM", "ONPREM")]
+    [InlineData("BUSINESS", "SAAS")] // pre-split code: still accepted (old links)
+    public async Task On_cloud_on_premise_and_legacy_packages_are_stored(string package, string deployment)
+    {
+        var body = ValidLead("Gói " + package); body["type"] = "QUOTE"; body["package"] = package; body["deployment"] = deployment; body["leadSource"] = "PRICING_PAGE";
+        var res = await f.Https().PostAsJsonAsync("/api/leads", body);
+        Assert.Equal(HttpStatusCode.OK, res.StatusCode);
+        var code = (await Json(res)).GetProperty("data").GetProperty("code").GetString()!;
+        await using var c = f.Sql();
+        Assert.Equal(package, await c.ExecuteScalarAsync<string>("SELECT Package FROM web.Lead WHERE Code = @code", new { code }));
+    }
+
+    [Theory]
     [InlineData(null, "required")]
     [InlineData("PLATINUM", "invalid")]
+    [InlineData("CLOUD_CUSTOM", "invalid")]
     public async Task Quote_lead_requires_a_known_package(string? package, string error)
     {
         var body = ValidLead(); body["type"] = "QUOTE"; body["deployment"] = "SAAS"; body["package"] = package;

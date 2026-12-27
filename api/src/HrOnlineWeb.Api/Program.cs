@@ -5,6 +5,7 @@ using HrOnlineWeb.Api.Articles;
 using HrOnlineWeb.Api.Data;
 using HrOnlineWeb.Api.Email;
 using HrOnlineWeb.Api.Leads;
+using HrOnlineWeb.Api.Partners;
 using HrOnlineWeb.Api.Security;
 using Dapper;
 using Microsoft.AspNetCore.Authentication.Cookies;
@@ -99,6 +100,7 @@ app.MapGet("/api/health", async (Db db) =>
 app.MapLeadEndpoints();
 app.MapAdminEndpoints();
 app.MapArticleEndpoints();
+app.MapPartnerEndpoints();
 app.MapFallback(() => Results.NotFound(new { success = false, error = "not_found" }));
 
 if (cfg.GetValue("Database:RunMigrations", true))

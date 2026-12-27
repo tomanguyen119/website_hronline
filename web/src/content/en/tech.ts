@@ -41,7 +41,7 @@ export const security: SecurityContent = {
       'An automated test on every build ensures new tables never miss the RLS policy',
       'The tenant ID comes from the signed session, never from browser parameters',
       'Parameterised queries; optimistic concurrency (row version) prevents overwrites when two people edit',
-      'SaaS: each company signs in through its own domain such as company.hronline.vn',
+      'On Cloud: each company signs in through its own domain such as company.hronline.vn',
     ] },
     { icon: 'monitor', title: 'Logs & control', summary: 'Who viewed what and who changed what is recorded.', plain: 'Opening a payroll or an ID document leaves a trace.', items: [
       'Append-only log of sensitive-data views',
@@ -70,7 +70,7 @@ export const security: SecurityContent = {
       'CI runs tests, CodeQL, Semgrep, gitleaks, dependency checks and a ZAP baseline',
       'Operations guidance: daily SQL Server backups kept 35 days, encrypted backups and quarterly restore drills',
       'Documented incident response: contain, lock accounts, revoke sessions, rotate keys',
-      'On-Premise runs on your Windows Server and IIS; data stays on servers you manage',
+      'On Premise runs on your Windows Server and IIS; data stays on servers you manage',
     ] },
   ],
 
@@ -98,7 +98,7 @@ export const security: SecurityContent = {
     'Two-factor authentication is optional per group; we recommend enforcing it for administrators and payroll HR.',
   ],
 
-  sharedTitle: 'Your responsibilities when running On-Premise',
+  sharedTitle: 'Your responsibilities when running On Premise',
   sharedLead: 'With a self-hosted installation, some layers of protection belong to your operations team. The HROnline team guides and checks them with you during implementation.',
   shared: [
     'Firewall, operating system updates, TLS certificates and server access',
@@ -112,7 +112,7 @@ export const security: SecurityContent = {
 
   faqTitle: 'Security FAQ',
   faq: [
-    { q: 'Where is our data stored?', a: 'With SaaS, data lives on HROnline infrastructure, isolated per company with Row-Level Security. With On-Premise, the database and files sit on servers you manage.' },
+    { q: 'Where is our data stored?', a: 'With On Cloud, data lives on HROnline infrastructure, isolated per company with Row-Level Security. With On Premise, the database and files sit on servers you manage.' },
     { q: 'Can a manager see the pay of employees outside their unit?', a: 'No. The Full / Manager / Self data scope is enforced on the server, and viewing sensitive data is logged.' },
     { q: 'Can AI approve requests or change salaries by itself?', a: 'No. AI agents only propose; approving, signing, paying and changing salaries or contracts always stay with people. An emergency stop switches off all agents.' },
     { q: 'Does HROnline have a security certification?', a: 'Not yet. The content on this page comes from the source code and internal review. When a certification or independent test is completed, we will publish it here.' },
@@ -120,11 +120,11 @@ export const security: SecurityContent = {
 };
 
 export const architecture: ArchitectureContent = {
-  metaTitle: 'HROnline technology architecture – .NET 8, SQL Server, SaaS & On-Premise | HROnline',
-  metaDescription: 'HROnline architecture: React, ASP.NET Core 8, SQL Server with Row-Level Security, multi-tenant SaaS or On-Premise on IIS, AI Gateway and integration through webhooks / API.',
+  metaTitle: 'HROnline technology architecture – .NET 8, SQL Server, On Cloud & On Premise | HROnline',
+  metaDescription: 'HROnline architecture: React, ASP.NET Core 8, SQL Server with Row-Level Security, multi-tenant On Cloud or On Premise on IIS, AI Gateway and integration through webhooks / API.',
   eyebrow: 'Architecture',
   title: 'One platform, one database, two ways to deploy.',
-  lead: 'HROnline is built on widely used, long-term supported Microsoft and React technologies. Choose a SaaS subscription or install it on your own servers – same code base, same features.',
+  lead: 'HROnline is built on widely used, long-term supported Microsoft and React technologies. Choose On Cloud or install it On Premise on your own servers – same code base, same features.',
 
   diagramTitle: 'How a request flows through the system',
   diagramLead: 'Four stages, each with its own controls.',
@@ -154,7 +154,7 @@ export const architecture: ArchitectureContent = {
   assurancesTitle: '6 reasons to feel confident',
   assurancesLead: 'A summary of what the HROnline architecture guarantees – details on the Security page.',
   assurances: [
-    { icon: 'home', title: 'Choose where data lives', text: 'SaaS on HROnline infrastructure or On-Premise on your own servers.' },
+    { icon: 'home', title: 'Choose where data lives', text: 'On Cloud on HROnline infrastructure or On Premise on your own servers.' },
     { icon: 'eye', title: 'Clear visibility rules', text: 'Function permissions plus Full / Manager / Self data scope.' },
     { icon: 'key', title: 'Secure sign-in', text: 'Two-factor authentication, Google / Microsoft SSO, one-time QR sign-in.' },
     { icon: 'log', title: 'Every change is traceable', text: 'Per-cell payroll history, configuration log and data view log.' },
@@ -177,8 +177,8 @@ export const architecture: ArchitectureContent = {
     { label: 'Front end', items: 'React, TypeScript – desktop browsers and a dedicated phone interface' },
     { label: 'Application server', items: 'Microsoft ASP.NET Core 8, Dapper' },
     { label: 'Database', items: 'Microsoft SQL Server, Row-Level Security per company' },
-    { label: 'SaaS', items: 'Multi-tenant, a dedicated domain per company' },
-    { label: 'On-Premise', items: 'Windows Server 2016 or later, IIS; multi-server deployment supported' },
+    { label: 'On Cloud', items: 'Multi-tenant, a dedicated domain per company' },
+    { label: 'On Premise', items: 'Windows Server 2016 or later, IIS; multi-server deployment supported' },
     { label: 'AI', items: 'AI Gateway: OpenAI, Anthropic, Gemini, Azure OpenAI or an allow-listed private AI server' },
   ],
 
@@ -193,8 +193,8 @@ export const architecture: ArchitectureContent = {
 
   faqTitle: 'Frequently asked questions',
   faq: [
-    { q: 'What infrastructure do we need for On-Premise?', a: 'A Windows Server 2016 or later machine with IIS and SQL Server. The HROnline team surveys your environment and proposes a configuration before implementation.' },
-    { q: 'Do SaaS and On-Premise have different features?', a: 'No. Both use the same code base; they differ in where data lives, how you pay and who runs the servers.' },
+    { q: 'What infrastructure do we need for On Premise?', a: 'A Windows Server 2016 or later machine with IIS and SQL Server. The HROnline team surveys your environment and proposes a configuration before implementation.' },
+    { q: 'Do On Cloud and On Premise have different features?', a: 'No. Both use the same code base; they differ in where data lives, how you pay and who runs the servers.' },
     { q: 'Can it connect to other software?', a: 'Yes, through a REST API and HMAC-signed webhooks, plus Excel import / export. Integration scope is quoted per system.' },
   ],
 };

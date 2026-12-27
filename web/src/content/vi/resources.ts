@@ -18,7 +18,7 @@ export const resources = {
           'Đã chọn các nghiệp vụ triển khai trước và các nghiệp vụ để giai đoạn sau.',
           'Có chỉ số đo được kết quả (thời gian chốt công, số lần sửa bảng lương, thời gian duyệt đơn).',
           'Ban giám đốc đồng ý phạm vi, ngân sách và mốc thời gian.',
-          'Đã chọn hình thức triển khai: thuê theo năm (SaaS) hay cài trên máy chủ riêng.',
+          'Đã chọn hình thức triển khai: On Cloud (HROnline vận hành hạ tầng) hay On Premise (cài trên máy chủ riêng).',
           'Có người chủ trì phía doanh nghiệp đủ quyền ra quyết định.',
         ] },
         { title: '2. Dữ liệu nhân sự', items: [

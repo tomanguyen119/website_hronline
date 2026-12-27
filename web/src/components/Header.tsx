@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, Building2, ChevronDown, Cloud, Download, Gift, Globe, LayoutGrid, Mail, Menu, Network, Phone, Server, ShieldCheck, X } from 'lucide-react';
+import { ArrowRight, Building2, ChevronDown, Cloud, Download, Gift, Globe, Handshake, LayoutGrid, Mail, Menu, Network, Phone, Server, ShieldCheck, X } from 'lucide-react';
 import { industryKeys, alternatePath, matchPath } from '../i18n/routes';
 import { moduleGroups } from '../content/moduleGroups';
 import { useLocale } from '../i18n/context';
@@ -66,6 +66,7 @@ export function Header() {
     { id: 'security', label: n.security, desc: n.securityDesc, Icon: ShieldCheck },
     { id: 'architecture', label: n.architecture, desc: n.architectureDesc, Icon: Network },
     { id: 'about', label: n.about, desc: n.aboutDesc, Icon: Building2 },
+    { id: 'partners', label: n.partners, desc: n.partnersDesc, Icon: Handshake },
   ];
   const kLinks = knowledgeLinks(locale);
   const kHub = kLinks.find(k => k.key === 'hub');
@@ -104,7 +105,7 @@ export function Header() {
             <li>{trigger('knowledge', t.knowledge, isActive(...knowledgeKinds))}</li>
             <li><Link to={path('pricing')} onClick={() => track('click_pricing', { placement: 'header' })} className={navLink(isActive('pricing', 'quote'))}>{n.pricing}</Link></li>
             <li><Link to={path('customers')} className={navLink(isActive('customers', 'story'))}>{n.customers}</Link></li>
-            <li>{trigger('resources', n.resources, isActive('security', 'architecture', 'about'))}</li>
+            <li>{trigger('resources', n.resources, isActive('security', 'architecture', 'about', 'partners'))}</li>
           </ul>
 
           {open === 'product' && (

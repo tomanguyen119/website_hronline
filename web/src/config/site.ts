@@ -53,9 +53,20 @@ export const site = {
   },
   reviewer: { name: 'Nguyễn Thành Danh', role: { vi: 'CEO & Founder HROnline', en: 'CEO & Founder, HROnline' } },
   promo: { endsOn: '2027-03-31', maxEmployees: 100, freeMonths: 12 },
+  /**
+   * Partner programme (/doi-tac). Commission policy is the owner's decision: leave undefined until it is set, and the page
+   * shows the generic wording from the partner content instead of numbers. Example: { referral: { vi: '…', en: '…' } }.
+   */
+  partner: {
+    commission: undefined as PartnerCommission | undefined,
+  },
   customersClaim: { vi: 'Hơn 1.000+ doanh nghiệp đã tin dùng', en: 'Trusted by 1,000+ businesses' },
   consentVersion: '2026-12-hr1',
 };
+
+/** Localised text per partner type, shown only when set. */
+export type LocalText = { vi: string; en: string };
+export interface PartnerCommission { referral?: LocalText; collaborator?: LocalText; reseller?: LocalText; paymentTerms?: LocalText }
 
 export const telHref = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`;
 export const zaloHref = (z: string) => (z.startsWith('http') ? z : `https://zalo.me/${z.replace(/[^\d]/g, '')}`);

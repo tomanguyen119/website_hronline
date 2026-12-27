@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Award, Building2, CalendarDays, Check, Cloud, Flame, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target } from 'lucide-react';
+import { ArrowRight, Award, Building2, CalendarDays, Check, Cloud, Flame, Handshake, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target } from 'lucide-react';
 import { type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
@@ -162,8 +162,31 @@ export function About({ page }: { page: PageDef }) {
           </div>
         </Container>
       </section>
+      <PartnerBand />
       <CtaBand />
     </>
+  );
+}
+
+/** Small band pointing to the partner programme (/doi-tac). Texts inline: About does not load the pricing section. */
+function PartnerBand() {
+  const { locale, path } = useLocale();
+  const t = locale === 'vi'
+    ? { title: 'Trở thành đối tác của HROnline', text: 'Giới thiệu khách hàng, làm cộng tác viên hoặc đại lý triển khai – có đào tạo, tài khoản demo và đội ngũ HROnline hỗ trợ.', cta: 'Tìm hiểu chương trình đối tác' }
+    : { title: 'Become an HROnline partner', text: 'Refer customers, work as a sales associate or become an implementation partner – with training, a demo account and the HROnline team behind you.', cta: 'Explore the partner programme' };
+  return (
+    <section className="bg-white py-12 sm:py-16" aria-labelledby="h-partner-band">
+      <Container>
+        <div className="flex flex-col gap-6 rounded-2xl border border-line bg-tint p-6 shadow-card sm:p-8 md:flex-row md:items-center">
+          <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-brand-700 ring-1 ring-brand-100 md:flex" aria-hidden="true"><Handshake className="h-6 w-6" /></span>
+          <div className="min-w-0 flex-1">
+            <h2 id="h-partner-band" className="text-h3 font-bold text-ink">{t.title}</h2>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{t.text}</p>
+          </div>
+          <LinkButton to={path('partners')} variant="outline" arrow className="shrink-0">{t.cta}</LinkButton>
+        </div>
+      </Container>
+    </section>
   );
 }
 

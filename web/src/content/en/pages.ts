@@ -87,7 +87,7 @@ export const pages: PagesContent = {
 
   product: {
     metaTitle: 'HROnline product – AI-powered HRM platform | HROnline',
-    metaDescription: 'HROnline 2.0 overview: core HR, time & payroll, talent, collaboration, data and AI on one platform; runs as SaaS or on-premise.',
+    metaDescription: 'HROnline 2.0 overview: core HR, time & payroll, talent, collaboration, data and AI on one platform; runs On Cloud or On Premise.',
     eyebrow: 'Product', title: 'HROnline – one platform for every HR process',
     lead: 'HrOnline 2.0 is a full rewrite on ASP.NET Core, React and SQL Server: faster, more secure, more configurable – with AI agents working alongside HR.',
     pillarsTitle: 'Five platform pillars', pillarsLead: 'Each pillar is a group of features sharing the employee record, permissions and approval workflows.',
@@ -102,8 +102,8 @@ export const pages: PagesContent = {
     ],
     deployTitle: 'Deploy your way',
     deploy: [
-      { title: 'SaaS', text: 'Each company gets its own sub-domain (company.hronline.vn), data isolated by Row-Level Security, frequent updates.' },
-      { title: 'On-premise', text: 'Installed on Windows Server 2016+ with your IIS and SQL Server; operations, backup and upgrade guides included.' },
+      { title: 'On Cloud', text: 'Each company gets its own sub-domain (company.hronline.vn), data isolated by Row-Level Security, frequent updates.' },
+      { title: 'On Premise', text: 'Installed on Windows Server 2016+ with your IIS and SQL Server; operations, backup and upgrade guides included.' },
     ],
     tourTitle: 'A quick product tour', tourLead: 'Real screens from HrOnline 2.0 with fictional demo data.',
     tour: ['home', 'employee360', 'timesheet', 'payrollSheet', 'kpiResults', 'hrDashboard'],
@@ -155,7 +155,7 @@ export const pages: PagesContent = {
       { q: 'Do AI agents need internet access or an AI key?', a: 'Issue detection runs as rules on HROnline data. Only “write reports with AI” needs an API key from an AI provider, registered by the company itself.' },
       { q: 'Can an agent see everyone’s salary?', a: 'An agent runs with the permissions and data scope of its owner. If the owner cannot see a department’s pay, neither can the agent.' },
       { q: 'What if an agent proposes something wrong?', a: 'Proposals only run after approval. The approver can reject; a dismissed issue is not raised again until the data changes.' },
-      { q: 'Can we use a self-hosted AI model on our network?', a: 'Yes, on-premise: the server administrator allow-lists the internal AI host; by default only public HTTPS endpoints are allowed.' },
+      { q: 'Can we use a self-hosted AI model on our network?', a: 'Yes, On Premise: the server administrator allow-lists the internal AI host; by default only public HTTPS endpoints are allowed.' },
     ],
   },
 
@@ -223,7 +223,7 @@ export const pages: PagesContent = {
     },
     contactTitle: 'Contact us directly', contactLead: 'The HROnline team works office hours, Monday to Friday (Vietnam time).',
     asideTitle: 'What you get',
-    aside: ['A quick review of your current HR processes', 'Recommended features and a phased roll-out plan', 'Advice on SaaS versus on-premise', 'A quote based on headcount and scope'],
+    aside: ['A quick review of your current HR processes', 'Recommended features and a phased roll-out plan', 'Advice on On Cloud versus On Premise', 'A quote based on headcount and scope'],
     privacyNote: 'Your information is only used to follow up on your request and is never shared with third parties for advertising.',
     sending: 'Sending…',
     fields: {
@@ -238,7 +238,7 @@ export const pages: PagesContent = {
       industry: [['FDI', 'FDI enterprise'], ['MANUFACTURING', 'Manufacturing'], ['CONSTRUCTION', 'Construction'], ['REAL_ESTATE', 'Real estate'], ['RETAIL', 'Retail'], ['FNB', 'Food & beverage'], ['TECHNOLOGY', 'Technology'], ['EDUCATION', 'Education'], ['AGRICULTURE', 'Agriculture'], ['HEALTHCARE', 'Healthcare'], ['SERVICES', 'Services'], ['LOGISTICS', 'Logistics'], ['HOSPITALITY', 'Hospitality'], ['MULTI_BRANCH', 'Multi-branch chain'], ['GARMENT', 'Garment & footwear'], ['FINANCE', 'Finance, banking & insurance'], ['BPO', 'BPO & contact centres'], ['SECURITY', 'Security services'], ['PHARMA', 'Pharma distribution'], ['TRANSPORT', 'Transport & fleets'], ['SOE', 'State-owned enterprise'], ['OTHER', 'Other']],
       companySize: [['1-50', 'Under 50 employees'], ['51-200', '51 – 200'], ['201-500', '201 – 500'], ['501-1000', '501 – 1,000'], ['1001-3000', '1,001 – 3,000'], ['3000+', 'Over 3,000']],
       branches: [['1', '1 location'], ['2-5', '2 – 5'], ['6-20', '6 – 20'], ['20+', 'Over 20']],
-      deployment: [['SAAS', 'SaaS – annual subscription'], ['ONPREM', 'On-premise – own servers'], ['UNSURE', 'Need advice']],
+      deployment: [['SAAS', 'On Cloud – HROnline runs the infrastructure'], ['ONPREM', 'On Premise – installed on your own servers'], ['UNSURE', 'Need advice']],
       contactTime: [['ANY', 'Any time'], ['MORNING', 'Morning'], ['AFTERNOON', 'Afternoon'], ['EVENING', 'Evening']],
     },
     errors: {

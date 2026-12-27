@@ -18,7 +18,7 @@ export const resources: ResourcesContent = {
           'You have chosen which processes go first and which come in later phases.',
           'There are measurable indicators (time to close attendance, payroll corrections, approval time).',
           'Management has agreed on scope, budget and timeline.',
-          'You have chosen a deployment model: annual subscription (SaaS) or your own servers.',
+          'You have chosen a deployment model: On Cloud (HROnline runs the infrastructure) or On Premise (your own servers).',
           'A project owner on your side has the authority to make decisions.',
         ] },
         { title: '2. Employee data', items: [
