@@ -262,10 +262,10 @@ function PartnerForm({ type, onType }: { type: string; onType: (t: string) => vo
             <div className="mt-8 border-t border-white/15 pt-6" data-testid="partner-contact">
               <h3 className="text-h4 font-semibold">{pf.contactTitle}</h3>
               <p className="mt-1 text-[14px] text-white/75">{pf.contactLead}</p>
-              <ul className="mt-4 space-y-3 text-[15px]">
-                {phone && <li><a href={telHref(phone)} onClick={() => track('click_phone', { placement: 'partners' })} className="flex items-center gap-2.5 font-semibold hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.hotline}: {phone}</a></li>}
-                {tel && <li><a href={telHref(tel)} className="flex items-center gap-2.5 text-white/85 hover:text-white"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.tel}: {tel}</a></li>}
-                {email && <li><a href={`mailto:${email}`} onClick={() => track('click_email', { placement: 'partners' })} className="flex items-center gap-2.5 break-all text-white/85 hover:text-white"><Mail className="h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{email}</a></li>}
+              <ul className="mt-3 space-y-0 text-[15px] lg:mt-4">
+                {phone && <li><a href={telHref(phone)} onClick={() => track('click_phone', { placement: 'partners' })} className="flex min-h-[44px] items-center gap-2.5 font-semibold hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.hotline}: {phone}</a></li>}
+                {tel && <li><a href={telHref(tel)} className="flex min-h-[44px] items-center gap-2.5 text-white/85 hover:text-white"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.tel}: {tel}</a></li>}
+                {email && <li><a href={`mailto:${email}`} onClick={() => track('click_email', { placement: 'partners' })} className="flex min-h-[44px] items-center gap-2.5 break-all text-white/85 hover:text-white"><Mail className="h-4 w-4 shrink-0 text-accent-300" aria-hidden="true" />{email}</a></li>}
               </ul>
             </div>
           </div>

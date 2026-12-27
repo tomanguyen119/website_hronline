@@ -185,10 +185,10 @@ export function LeadForm({ page }: { page: PageDef }) {
               <div className="mt-6 rounded-xl bg-navy-900/40 p-6 text-white ring-1 ring-white/15" data-testid="contact-info">
                 <h2 className="font-display text-lg font-bold">{f.contactTitle}</h2>
                 <p className="mt-1 text-[14px] text-white/75">{f.contactLead}</p>
-                <ul className="mt-5 space-y-3 text-[15px]">
-                  <li><a href={telHref(site.contact.phone)} onClick={() => track('click_phone', { placement: 'contact' })} className="flex items-center gap-2.5 font-semibold hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.hotline}: {site.contact.phone}</a></li>
-                  {site.contact.tel && <li><a href={telHref(site.contact.tel)} className="flex items-center gap-2.5 text-white/85 hover:text-white"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.tel}: {site.contact.tel}</a></li>}
-                  <li><a href={`mailto:${site.contact.email}`} onClick={() => track('click_email', { placement: 'contact' })} className="flex items-center gap-2.5 text-white/85 hover:text-white"><Mail className="h-4 w-4 text-accent-300" aria-hidden="true" />{site.contact.email}</a></li>
+                <ul className="mt-4 space-y-0 text-[15px] lg:mt-5">
+                  <li><a href={telHref(site.contact.phone)} onClick={() => track('click_phone', { placement: 'contact' })} className="flex min-h-[44px] items-center gap-2.5 font-semibold hover:text-accent-300"><PhoneCall className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.hotline}: {site.contact.phone}</a></li>
+                  {site.contact.tel && <li><a href={telHref(site.contact.tel)} className="flex min-h-[44px] items-center gap-2.5 text-white/85 hover:text-white"><Phone className="h-4 w-4 text-accent-300" aria-hidden="true" />{c.ui.footer.tel}: {site.contact.tel}</a></li>}
+                  <li><a href={`mailto:${site.contact.email}`} onClick={() => track('click_email', { placement: 'contact' })} className="flex min-h-[44px] items-center gap-2.5 text-white/85 hover:text-white"><Mail className="h-4 w-4 text-accent-300" aria-hidden="true" />{site.contact.email}</a></li>
                 </ul>
                 <ul className="mt-5 space-y-2.5 border-t border-white/15 pt-5">
                   {site.offices.map(o => <li key={o.vi} className="flex gap-2 text-[13.5px] leading-relaxed text-white/75"><MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{o[locale]}</li>)}

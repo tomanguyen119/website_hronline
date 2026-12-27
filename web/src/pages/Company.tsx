@@ -196,7 +196,7 @@ function WhatWeBuild() {
             <h3 className={`mt-5 text-[20px] font-bold ${i === 1 ? 'text-white' : 'text-ink'}`}>{title}</h3>
             <p className={`mt-2 flex-1 text-[15px] leading-relaxed ${i === 1 ? 'text-white/80' : 'text-ink-muted'}`}>{text}</p>
             <ul className={`mt-6 flex flex-wrap gap-x-5 gap-y-2 border-t pt-4 ${i === 1 ? 'border-white/15' : 'border-line'}`}>
-              {links.map(([label, to]) => <li key={to}><Link to={to} className={`inline-flex min-h-[32px] items-center gap-1 text-[14.5px] font-semibold underline-offset-4 hover:underline ${i === 1 ? 'text-accent-300' : 'text-brand-700'}`}>{label}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link></li>)}
+              {links.map(([label, to]) => <li key={to}><Link to={to} className={`inline-flex min-h-[44px] items-center gap-1 text-[14.5px] font-semibold underline-offset-4 hover:underline ${i === 1 ? 'text-accent-300' : 'text-brand-700'}`}>{label}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link></li>)}
             </ul>
           </li>
         ))}

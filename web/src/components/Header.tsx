@@ -105,7 +105,7 @@ export function Header() {
             <Gift className="hidden h-4 w-4 shrink-0 text-accent-300 sm:block" aria-hidden="true" />
             <span className="font-medium [text-wrap:balance]"><span className="hidden sm:inline">{t.promo}</span><span className="sm:hidden">{t.promoShort}</span></span>
             <span className="hidden text-white/65 md:inline">· {t.promoUntil}</span>
-            <Link to={promoHref} onClick={() => track('click_promo', { placement: 'promo_bar' })} className="-my-[13px] inline-flex items-center gap-1 py-[13px] font-semibold text-accent-300 underline-offset-4 hover:underline">{t.promoCta}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
+            <Link to={promoHref} onClick={() => track('click_promo', { placement: 'promo_bar' })} className="-my-[14px] inline-flex items-center gap-1 py-[14px] font-semibold text-accent-300 underline-offset-4 hover:underline">{t.promoCta}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
           </>)}
           {migration && (
             <Link to={path('migration')} onClick={() => track('click_campaign_header', { placement: 'promo_bar' })}

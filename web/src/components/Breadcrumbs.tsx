@@ -11,7 +11,7 @@ export function Breadcrumbs({ trail, light = false, label }: { trail: Crumb[]; l
             {i > 0 && <ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden="true" />}
             {i === trail.length - 1
               ? <span aria-current="page" className={`font-semibold ${light ? 'text-white' : 'text-brand-700'}`}>{b.name}</span>
-              : <Link to={b.path} className={`-my-1.5 inline-flex min-h-[44px] items-center underline-offset-4 hover:underline ${light ? 'hover:text-white' : 'hover:text-brand-700'}`}>{b.name}</Link>}
+              : <Link to={b.path} className={`-my-1.5 inline-flex min-h-[44px] min-w-[44px] items-center underline-offset-4 hover:underline ${light ? 'hover:text-white' : 'hover:text-brand-700'}`}>{b.name}</Link>}
           </li>
         ))}
       </ol>
