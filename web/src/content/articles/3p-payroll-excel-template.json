@@ -200,7 +200,7 @@
           [
             "J",
             "Hệ số P3",
-            "=IF(I2<ThamSo!$B$2,0,MIN(I2,ThamSo!$B$3))"
+            "=IF(I2< ThamSo!$B$2,0,MIN(I2,ThamSo!$B$3))"
           ],
           [
             "K",
@@ -421,7 +421,7 @@
       },
       {
         "type": "p",
-        "text": "Excel phù hợp khi doanh nghiệp dưới vài chục người và một người lập lương. Khi điểm KPI đến từ nhiều quản lý, bậc lương thay đổi thường xuyên và cần lưu lịch sử, rủi ro nhập sai tăng nhanh. Phân hệ tính lương của HROnline cho phép cấu hình bảng lương và công thức, phụ cấp, khoản cộng, khoản trừ; kết quả KPI có thể lấy từ phiếu KPI trên hệ thống, và nhân viên xem phiếu lương trên ứng dụng di động."
+        "text": "Excel phù hợp khi doanh nghiệp dưới vài chục người và một người lập lương. Khi điểm KPI đến từ nhiều quản lý, bậc lương thay đổi thường xuyên và cần lưu lịch sử, rủi ro nhập sai tăng nhanh. Phân hệ tính lương của HROnline cho phép cấu hình bảng lương và công thức, phụ cấp, khoản cộng, khoản trừ; kết quả KPI được ghi nhận trên phiếu KPI, và nhân viên xem phiếu lương trên ứng dụng di động."
       }
     ],
     "faq": [
@@ -637,7 +637,7 @@
           [
             "J",
             "P3 factor",
-            "=IF(I2<Params!$B$2,0,MIN(I2,Params!$B$3))"
+            "=IF(I2< Params!$B$2,0,MIN(I2,Params!$B$3))"
           ],
           [
             "K",
@@ -858,7 +858,7 @@
       },
       {
         "type": "p",
-        "text": "Excel works for a few dozen people and one preparer. When KPI scores come from many managers, steps change often and history must be kept, the risk of input errors grows fast. HROnline payroll lets you configure salary tables and formulas, allowances, additions and deductions; KPI results can come from KPI slips in the system, and employees see their payslips on mobile."
+        "text": "Excel works for a few dozen people and one preparer. When KPI scores come from many managers, steps change often and history must be kept, the risk of input errors grows fast. HROnline payroll lets you configure salary tables and formulas, allowances, additions and deductions; KPI results are recorded on KPI slips, and employees see their payslips on mobile."
       }
     ],
     "faq": [

@@ -1,0 +1,640 @@
+{
+  "key": "kpi-vs-okr",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "okrMap",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "kpi-guide",
+    "okr-guide",
+    "okr-implementation-mistakes",
+    "kpi-cascading",
+    "how-to-write-smart-kpis"
+  ],
+  "vi": {
+    "slug": "kpi-va-okr-khac-nhau",
+    "title": "KPI và OKR khác nhau thế nào và khi nào dùng cả hai",
+    "description": "So sánh KPI và OKR theo mục đích, mức mục tiêu, chu kỳ và liên kết lương thưởng, mô hình kết hợp KPI cho vận hành, OKR cho thay đổi và một ví dụ cụ thể.",
+    "metaTitle": "KPI và OKR khác nhau thế nào, khi nào nên dùng cả hai",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Sau một hội thảo về OKR, ban giám đốc quyết định “bỏ KPI, chuyển sang OKR” ngay từ quý sau. Ba tháng trôi qua, các mục tiêu đầy cảm hứng được đặt ra, nhưng tỷ lệ giao hàng đúng hạn tụt, công nợ quá hạn tăng, vì không ai còn theo dõi những con số vận hành hằng ngày. Ở chiều ngược lại, nhiều doanh nghiệp gọi tên là OKR nhưng thực chất vẫn là KPI giao 100% và trừ thưởng nếu không đạt, khiến nhân viên chỉ dám đặt mục tiêu an toàn. Cả hai sai lầm đều bắt nguồn từ việc coi KPI và OKR là hai lựa chọn thay thế nhau, trong khi chúng giải quyết hai bài toán khác nhau."
+      },
+      {
+        "type": "h2",
+        "text": "Hai công cụ, hai câu hỏi"
+      },
+      {
+        "type": "p",
+        "text": "KPI (chỉ số hiệu suất chính) trả lời câu hỏi “hoạt động hiện tại có đang chạy tốt không?”. Đó là những chỉ số sức khỏe cần duy trì ổn định: doanh thu, chi phí, chất lượng, đúng hạn. OKR (mục tiêu và kết quả then chốt) trả lời câu hỏi “chúng ta cần thay đổi điều gì trong quý này?”. Đó là những bước tiến mới, thường có độ khó cao và chưa chắc đạt trọn vẹn."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "KPI",
+          "OKR"
+        ],
+        "rows": [
+          [
+            "Mục đích",
+            "Đo và duy trì hiệu suất vận hành",
+            "Tạo thay đổi, cải tiến, tăng trưởng mới"
+          ],
+          [
+            "Mức mục tiêu",
+            "Đạt được, kỳ vọng 100%",
+            "Thách thức, đạt 60–70% đã là tốt"
+          ],
+          [
+            "Thời gian sống",
+            "Dài, có thể giữ nhiều năm",
+            "Theo chu kỳ, thường một quý"
+          ],
+          [
+            "Số lượng",
+            "Mỗi người 3–7 chỉ số",
+            "Mỗi nhóm 1–3 mục tiêu, mỗi mục tiêu 2–4 kết quả then chốt"
+          ],
+          [
+            "Cách đặt",
+            "Chủ yếu từ trên xuống",
+            "Kết hợp trên xuống và dưới lên"
+          ],
+          [
+            "Liên kết lương thưởng",
+            "Thường gắn với P3 bằng công thức",
+            "Không nên gắn trực tiếp bằng công thức"
+          ],
+          [
+            "Theo dõi",
+            "Theo tháng hoặc quý, báo cáo số liệu",
+            "Check-in hằng tuần, trao đổi trở ngại"
+          ],
+          [
+            "Khi không đạt",
+            "Cần giải thích và khắc phục",
+            "Rút kinh nghiệm, điều chỉnh quý sau"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào dùng KPI, khi nào dùng OKR, khi nào dùng cả hai"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ KPI: hoạt động ổn định, ít thay đổi chiến lược, ví dụ một xưởng gia công có khách hàng cố định. Ưu tiên kỷ luật vận hành.",
+          "Chỉ OKR: doanh nghiệp rất mới hoặc đang tìm mô hình kinh doanh, chưa có quy trình ổn định để đo. Ưu tiên học nhanh.",
+          "Cả hai: phần lớn doanh nghiệp đang tăng trưởng. Vừa phải giữ vận hành không xấu đi, vừa phải tạo ra vài thay đổi lớn mỗi quý."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mô hình kết hợp: KPI giữ nền, OKR tạo bước tiến"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lập bộ KPI sức khỏe trước",
+            "text": "Mỗi cấp xác định 5–7 KPI phản ánh sức khỏe vận hành, có ngưỡng cảnh báo. Đây là phần không được phép xấu đi."
+          },
+          {
+            "title": "Chọn 1–3 vấn đề cần thay đổi cho OKR",
+            "text": "Nhìn vào KPI đang đỏ hoặc cơ hội chiến lược, chọn vài điều thật sự cần thay đổi trong quý."
+          },
+          {
+            "title": "Dùng KPI làm giới hạn bảo vệ cho OKR",
+            "text": "Mỗi OKR ghi kèm 1–2 KPI không được giảm, để việc theo đuổi thay đổi không làm hỏng vận hành."
+          },
+          {
+            "title": "Tách liên kết lương thưởng",
+            "text": "KPI đi vào P3 theo công thức; OKR được dùng trong trao đổi hiệu suất, đánh giá năng lực và xét thăng tiến."
+          },
+          {
+            "title": "Đặt nhịp theo dõi riêng",
+            "text": "KPI xem theo tháng trong họp vận hành; OKR check-in ngắn hằng tuần trong họp nhóm."
+          },
+          {
+            "title": "Chuyển OKR thành KPI khi đã ổn định",
+            "text": "Khi một thay đổi đã thành quy trình, kết quả then chốt của nó trở thành KPI để duy trì."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: một công ty phân phối thiết bị điện"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định: một công ty phân phối khoảng 120 người, bán qua mạng lưới đại lý. Đơn hàng chủ yếu nhận qua điện thoại và tin nhắn, nhân viên nhập tay nên chậm và hay sai. Ban giám đốc giữ bộ KPI vận hành và đặt một OKR quý để chuyển đại lý sang đặt hàng trực tuyến."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại",
+          "Nội dung",
+          "Mục tiêu"
+        ],
+        "rows": [
+          [
+            "KPI",
+            "Doanh thu thuần tháng",
+            "Theo kế hoạch năm"
+          ],
+          [
+            "KPI",
+            "Biên lợi nhuận gộp",
+            "Từ 18% trở lên"
+          ],
+          [
+            "KPI",
+            "Tỷ lệ giao hàng đúng hạn",
+            "Từ 95% trở lên"
+          ],
+          [
+            "KPI",
+            "Công nợ quá hạn trên tổng công nợ",
+            "Không quá 8%"
+          ],
+          [
+            "KPI",
+            "Số ngày tồn kho",
+            "Không quá 45 ngày"
+          ],
+          [
+            "Objective",
+            "Đại lý tự đặt hàng trực tuyến một cách chủ động",
+            "Quý này"
+          ],
+          [
+            "KR1",
+            "Tỷ lệ đơn đại lý qua cổng đặt hàng trực tuyến",
+            "Từ 5% lên 35%"
+          ],
+          [
+            "KR2",
+            "Thời gian từ khi nhận đơn đến khi xác nhận",
+            "Từ 24 giờ xuống 4 giờ"
+          ],
+          [
+            "KR3",
+            "Số đại lý đặt hàng trực tuyến ít nhất mỗi tuần một lần",
+            "60 đại lý"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Giới hạn bảo vệ của OKR này là tỷ lệ giao hàng đúng hạn và công nợ quá hạn: nếu đội kinh doanh khuyến khích đại lý đặt online bằng cách nới điều kiện công nợ, KPI công nợ sẽ báo động ngay. Cuối quý, giả sử KR1 đạt 28%, KR2 đạt 6 giờ, KR3 đạt 48 đại lý. Điểm OKR khoảng 0,7, là kết quả tốt với một mục tiêu thách thức. Quý sau, “tỷ lệ đơn trực tuyến” được đưa vào bộ KPI của phòng kinh doanh với mục tiêu duy trì từ 30% trở lên, còn OKR mới chuyển sang bài toán khác."
+      },
+      {
+        "type": "h2",
+        "text": "Cách tính điểm khác nhau"
+      },
+      {
+        "type": "p",
+        "text": "KPI được chấm theo tỷ lệ hoàn thành so với mục tiêu, có trọng số, và kỳ vọng mỗi người đạt khoảng 100%. Điểm KPI dưới 100% là tín hiệu cần khắc phục. OKR được chấm theo thang 0 đến 1 cho từng kết quả then chốt; điểm trung bình 0,6–0,7 cho thấy mục tiêu được đặt đủ thách thức. Nếu OKR liên tục đạt 1,0, mục tiêu đang được đặt quá an toàn. Vì cách hiểu điểm khác nhau, đừng cộng điểm KPI và điểm OKR vào cùng một công thức thưởng."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "Hỏi: “Nếu không đạt, chúng ta coi đó là sự cố hay là bài học?” Nếu là sự cố, đó là KPI. Nếu là bài học, đó là OKR.",
+        "title": "Một câu hỏi để phân loại"
+      },
+      {
+        "type": "h2",
+        "text": "Lịch vận hành trong năm"
+      },
+      {
+        "type": "p",
+        "text": "Hai công cụ chỉ phối hợp được khi có lịch chung. Lịch dưới đây là một cách sắp xếp phổ biến cho doanh nghiệp vừa và nhỏ; mỗi cuộc họp có đầu ra rõ ràng để không trở thành buổi báo cáo hình thức."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời điểm",
+          "Hoạt động KPI",
+          "Hoạt động OKR",
+          "Đầu ra"
+        ],
+        "rows": [
+          [
+            "Tháng 12",
+            "Rà soát và chốt bộ KPI năm, mục tiêu từng chỉ số",
+            "Chọn chủ đề thay đổi lớn của năm",
+            "Thẻ KPI năm, danh sách chủ đề OKR"
+          ],
+          [
+            "Tuần đầu mỗi quý",
+            "Điều chỉnh mục tiêu quý nếu cần",
+            "Đặt OKR quý cho công ty và phòng ban",
+            "Bộ OKR quý đã thống nhất"
+          ],
+          [
+            "Hằng tuần",
+            "Không bắt buộc",
+            "Check-in 15 phút: tiến độ, trở ngại, cần hỗ trợ",
+            "Danh sách việc gỡ vướng"
+          ],
+          [
+            "Hằng tháng",
+            "Họp vận hành, xem KPI đỏ và hành động khắc phục",
+            "Rà soát nhanh OKR có nguy cơ không đạt",
+            "Kế hoạch khắc phục KPI"
+          ],
+          [
+            "Cuối quý",
+            "Chấm điểm KPI, tính P3",
+            "Chấm điểm OKR, rút kinh nghiệm",
+            "Kết quả P3, bài học cho quý sau"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Để ý rằng chấm điểm KPI và chấm điểm OKR diễn ra cùng thời điểm nhưng là hai hoạt động riêng. Trong buổi trao đổi hiệu suất cuối quý, quản lý nên nói về KPI trước, vì nó quyết định P3, sau đó mới nói về OKR như một cuộc trò chuyện về học hỏi và thử thách. Tách thứ tự như vậy giúp nhân viên không lo rằng một OKR thách thức không đạt sẽ làm giảm thu nhập."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bỏ KPI khi chuyển sang OKR, khiến vận hành xuống cấp mà không ai phát hiện kịp.",
+          "Gắn OKR vào công thức thưởng, khiến mọi người đặt mục tiêu an toàn.",
+          "Viết OKR là danh sách công việc, ví dụ “triển khai phần mềm đặt hàng”, thay vì kết quả đo được.",
+          "Đặt quá nhiều OKR, mỗi phòng 5–6 mục tiêu, nên không có thay đổi nào được làm đến nơi.",
+          "Không có giới hạn bảo vệ, OKR đạt nhưng làm hỏng một KPI quan trọng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi dùng cả KPI và OKR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi cấp có bộ KPI sức khỏe với ngưỡng cảnh báo.",
+          "Mỗi nhóm có tối đa 3 OKR trong quý, mỗi OKR có 2–4 kết quả then chốt đo được.",
+          "Mỗi OKR ghi rõ KPI giới hạn bảo vệ.",
+          "Quy chế ghi rõ KPI liên kết với P3, OKR không gắn công thức thưởng.",
+          "KPI xem theo tháng, OKR check-in hằng tuần.",
+          "Cuối quý rà soát: OKR nào đã ổn định để chuyển thành KPI."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi chạy song song hai hệ thống, dữ liệu dễ bị phân tán. HROnline quản lý kế hoạch KPI, phiếu KPI với tiêu chí và kết quả, đồng thời hỗ trợ chu kỳ OKR với mục tiêu và theo dõi tiến độ, để quản lý xem được cả chỉ số vận hành và các bước tiến của quý ở cùng một nơi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI và OKR khác nhau thế nào?",
+        "a": "KPI đo và duy trì hiệu suất vận hành với mục tiêu kỳ vọng đạt 100%. OKR tạo thay đổi với mục tiêu thách thức, đạt 60–70% đã là tốt, và thường theo chu kỳ quý."
+      },
+      {
+        "q": "Có nên thay KPI bằng OKR?",
+        "a": "Phần lớn doanh nghiệp không nên thay hoàn toàn. Giữ KPI cho vận hành và dùng OKR cho vài thay đổi quan trọng mỗi quý."
+      },
+      {
+        "q": "OKR có nên gắn với thưởng?",
+        "a": "Không nên gắn bằng công thức. OKR có thể là một nguồn thông tin khi đánh giá năng lực, thăng tiến, nhưng thưởng theo công thức nên dựa vào KPI."
+      },
+      {
+        "q": "Một kết quả then chốt có thể đồng thời là KPI không?",
+        "a": "Có thể, khi đó là chỉ số cần cải thiện mạnh trong quý. Sau khi đạt mức mới và ổn định, chỉ số đó nên quay về bộ KPI để duy trì."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có cần cả hai?",
+        "a": "Doanh nghiệp nhỏ có thể bắt đầu với bộ KPI gọn và một OKR cấp công ty mỗi quý. Không cần OKR cho từng cá nhân ngay từ đầu."
+      },
+      {
+        "q": "Bao lâu thì rà soát bộ KPI?",
+        "a": "Thường mỗi năm một lần khi lập kế hoạch, hoặc khi chiến lược thay đổi. OKR thì được đặt lại mỗi quý."
+      }
+    ]
+  },
+  "en": {
+    "slug": "kpi-vs-okr",
+    "title": "KPI vs OKR: how they differ and when to use both",
+    "description": "KPI and OKR compared on purpose, target level, cycle and pay link, plus a combined model with KPIs for operations, OKRs for change and one worked example.",
+    "metaTitle": "KPI vs OKR: key differences and when to use both",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "After an OKR workshop, leadership decides to “drop KPIs and move to OKRs” from next quarter. Three months later there are inspiring objectives, but on-time delivery has slipped and overdue receivables have grown, because nobody is watching the daily operating numbers any more. In the opposite case, many companies call it OKR but it is really KPI at 100% with bonus cuts for misses, so people only set safe goals. Both mistakes come from treating KPI and OKR as substitutes, when they solve different problems."
+      },
+      {
+        "type": "h2",
+        "text": "Two tools, two questions"
+      },
+      {
+        "type": "p",
+        "text": "KPIs (key performance indicators) answer “is the current business running well?” They are health metrics to keep stable: revenue, cost, quality, timeliness. OKRs (objectives and key results) answer “what must we change this quarter?” They are new steps forward, usually ambitious and not certain to be fully achieved."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "KPI",
+          "OKR"
+        ],
+        "rows": [
+          [
+            "Purpose",
+            "Measure and sustain operating performance",
+            "Drive change, improvement and new growth"
+          ],
+          [
+            "Target level",
+            "Achievable, 100% expected",
+            "Ambitious, 60–70% is good"
+          ],
+          [
+            "Lifespan",
+            "Long, can last years",
+            "Per cycle, usually a quarter"
+          ],
+          [
+            "Number",
+            "3–7 indicators per person",
+            "1–3 objectives per team, 2–4 key results each"
+          ],
+          [
+            "How set",
+            "Mostly top-down",
+            "Mix of top-down and bottom-up"
+          ],
+          [
+            "Pay link",
+            "Usually tied to P3 by formula",
+            "Should not be tied by formula"
+          ],
+          [
+            "Tracking",
+            "Monthly or quarterly data reports",
+            "Weekly check-ins on obstacles"
+          ],
+          [
+            "When missed",
+            "Explain and fix",
+            "Learn and adjust next quarter"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to use KPI, OKR or both"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "KPI only: stable operations with little strategic change, such as a contract workshop with fixed customers. Operational discipline comes first.",
+          "OKR only: a very young business still searching for its model, without stable processes to measure. Fast learning comes first.",
+          "Both: most growing businesses. They must keep operations from slipping while making a few big changes each quarter."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The combined model: KPIs hold the floor, OKRs move forward"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Build the health KPI set first",
+            "text": "Each level defines 5–7 KPIs reflecting operating health, with warning thresholds. These must not deteriorate."
+          },
+          {
+            "title": "Pick 1–3 problems to change with OKRs",
+            "text": "Look at red KPIs or strategic opportunities and choose the few things that truly must change this quarter."
+          },
+          {
+            "title": "Use KPIs as guardrails for OKRs",
+            "text": "Each OKR lists 1–2 KPIs that must not fall, so pursuing change does not break operations."
+          },
+          {
+            "title": "Separate the pay link",
+            "text": "KPIs feed P3 by formula; OKRs inform performance conversations, competence assessment and promotion."
+          },
+          {
+            "title": "Set separate rhythms",
+            "text": "Review KPIs monthly in operations meetings; check in on OKRs briefly every week in team meetings."
+          },
+          {
+            "title": "Turn OKRs into KPIs once stable",
+            "text": "When a change becomes routine, its key result becomes a KPI to sustain."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: an electrical equipment distributor"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical example: a distributor with about 120 staff sells through a dealer network. Orders arrive mostly by phone and chat and are keyed in by hand, so they are slow and error-prone. Leadership keeps its operating KPIs and sets one quarterly OKR to move dealers to online ordering."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Type",
+          "Content",
+          "Target"
+        ],
+        "rows": [
+          [
+            "KPI",
+            "Monthly net revenue",
+            "Per annual plan"
+          ],
+          [
+            "KPI",
+            "Gross margin",
+            "18% or more"
+          ],
+          [
+            "KPI",
+            "On-time delivery rate",
+            "95% or more"
+          ],
+          [
+            "KPI",
+            "Overdue share of receivables",
+            "8% or less"
+          ],
+          [
+            "KPI",
+            "Days of inventory",
+            "45 days or less"
+          ],
+          [
+            "Objective",
+            "Dealers order online on their own initiative",
+            "This quarter"
+          ],
+          [
+            "KR1",
+            "Share of dealer orders via the online portal",
+            "From 5% to 35%"
+          ],
+          [
+            "KR2",
+            "Time from order to confirmation",
+            "From 24 hours to 4 hours"
+          ],
+          [
+            "KR3",
+            "Dealers ordering online at least weekly",
+            "60 dealers"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "p",
+        "text": "This OKR's guardrails are on-time delivery and overdue receivables: if sales push online ordering by loosening credit terms, the receivables KPI flags it at once. At quarter end, suppose KR1 reached 28%, KR2 6 hours and KR3 48 dealers. The OKR scores about 0.7, a good result for an ambitious objective. Next quarter, “online order share” joins the sales KPI set with a target of at least 30%, and the new OKR tackles a different problem."
+      },
+      {
+        "type": "h2",
+        "text": "How scoring differs"
+      },
+      {
+        "type": "p",
+        "text": "KPIs are scored as weighted achievement against target, and about 100% is expected; below 100% signals a fix is needed. OKRs are scored 0 to 1 per key result; an average of 0.6–0.7 shows the objective was ambitious enough. If OKRs keep scoring 1.0, goals are too safe. Because the scores mean different things, never add KPI and OKR scores into one bonus formula."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "Ask: “If we miss it, is that an incident or a lesson?” An incident means KPI. A lesson means OKR.",
+        "title": "One question to classify a goal"
+      },
+      {
+        "type": "h2",
+        "text": "The annual operating calendar"
+      },
+      {
+        "type": "p",
+        "text": "The two tools only work together with a shared calendar. The one below is a common arrangement for small and mid-sized businesses; each meeting has a clear output so it does not become a ritual."
+      },
+      {
+        "type": "table",
+        "head": [
+          "When",
+          "KPI activity",
+          "OKR activity",
+          "Output"
+        ],
+        "rows": [
+          [
+            "December",
+            "Review and agree the annual KPI set and targets",
+            "Pick the year's big change themes",
+            "Annual KPI cards, OKR theme list"
+          ],
+          [
+            "First week of each quarter",
+            "Adjust quarterly targets if needed",
+            "Set company and department OKRs",
+            "Agreed quarterly OKRs"
+          ],
+          [
+            "Weekly",
+            "Optional",
+            "15-minute check-in: progress, obstacles, help needed",
+            "List of blockers to clear"
+          ],
+          [
+            "Monthly",
+            "Operations meeting on red KPIs and fixes",
+            "Quick review of at-risk OKRs",
+            "KPI action plan"
+          ],
+          [
+            "Quarter end",
+            "Score KPIs, calculate P3",
+            "Score OKRs, capture lessons",
+            "P3 results, lessons for next quarter"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Note that KPI scoring and OKR scoring happen at the same time but are separate activities. In the quarter-end conversation, managers should cover KPIs first, since they decide P3, then OKRs as a conversation about learning and stretch. This order reassures people that missing an ambitious OKR will not cut their pay."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dropping KPIs when adopting OKRs, so operations decline unnoticed.",
+          "Tying OKRs to the bonus formula, so people set safe goals.",
+          "Writing OKRs as task lists, such as “roll out ordering software”, instead of measurable outcomes.",
+          "Too many OKRs, 5–6 per department, so no change is finished.",
+          "No guardrails, so an OKR is achieved at the cost of a key KPI."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for running both"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each level has health KPIs with warning thresholds.",
+          "Each team has at most 3 OKRs per quarter with 2–4 measurable key results.",
+          "Each OKR names its guardrail KPIs.",
+          "The regulation states KPIs feed P3 and OKRs carry no bonus formula.",
+          "KPIs reviewed monthly, OKRs checked in weekly.",
+          "At quarter end, decide which OKRs are stable enough to become KPIs."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Running two systems side by side scatters data easily. HROnline manages KPI plans and KPI slips with criteria and results, and also supports OKR cycles with objectives and progress tracking, so managers see operating indicators and the quarter's progress in one place."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do KPI and OKR differ?",
+        "a": "KPIs measure and sustain operating performance with 100% expected. OKRs drive change with ambitious goals where 60–70% is good, usually per quarter."
+      },
+      {
+        "q": "Should OKRs replace KPIs?",
+        "a": "For most businesses, no. Keep KPIs for operations and use OKRs for a few important changes each quarter."
+      },
+      {
+        "q": "Should OKRs be tied to bonuses?",
+        "a": "Not by formula. OKRs can inform competence and promotion reviews, but formula bonuses should rest on KPIs."
+      },
+      {
+        "q": "Can a key result also be a KPI?",
+        "a": "Yes, when it is a metric that must improve sharply this quarter. Once it reaches the new level and stabilises, it returns to the KPI set."
+      },
+      {
+        "q": "Does a small business need both?",
+        "a": "A small business can start with a lean KPI set and one company OKR per quarter. Individual OKRs are not needed at first."
+      },
+      {
+        "q": "How often should KPIs be reviewed?",
+        "a": "Usually once a year at planning time, or when strategy changes. OKRs are reset each quarter."
+      }
+    ]
+  }
+}

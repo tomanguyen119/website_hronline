@@ -1,0 +1,777 @@
+{
+  "key": "ask-gap-training-needs",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "courses",
+  "modules": [
+    "training",
+    "performance"
+  ],
+  "related": [
+    "training-needs-analysis",
+    "ask-competency-model",
+    "ask-assessment-form",
+    "on-the-job-training",
+    "training-effectiveness-kirkpatrick"
+  ],
+  "vi": {
+    "slug": "xac-dinh-nhu-cau-dao-tao-theo-ask",
+    "title": "Xác định nhu cầu đào tạo từ khoảng trống ASK",
+    "description": "Xác định nhu cầu đào tạo từ khoảng cách năng lực ASK: ma trận yêu cầu – thực tế, chấm ưu tiên, chọn hình thức theo kiến thức, kỹ năng, thái độ.",
+    "metaTitle": "Xác định nhu cầu đào tạo từ khoảng cách năng lực ASK",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuối năm, phòng nhân sự gửi phiếu khảo sát nhu cầu đào tạo. Các phòng ban đăng ký theo cảm hứng: kỹ năng giao tiếp, Excel nâng cao, quản lý thời gian, tiếng Anh. Kế hoạch đào tạo năm sau vì vậy là một danh sách khoá học phổ biến, ngân sách dàn đều, và cuối năm không ai nói được đào tạo đã giải quyết vấn đề năng lực nào. Khi doanh nghiệp đã có đánh giá năng lực theo ASK, nhu cầu đào tạo không cần đoán: nó nằm ngay trong khoảng cách giữa mức yêu cầu và mức thực tế. Bài viết hướng dẫn lập ma trận yêu cầu – thực tế, chấm điểm ưu tiên các khoảng trống, chọn hình thức đào tạo theo từng thành phần kiến thức, kỹ năng, thái độ, và một ví dụ hoàn chỉnh cho một phòng ban."
+      },
+      {
+        "type": "h2",
+        "text": "Từ khoảng cách năng lực đến nhu cầu đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Khoảng cách năng lực bằng mức yêu cầu của vị trí trừ mức thực tế sau đánh giá. Không phải khoảng cách nào cũng là nhu cầu đào tạo: một số do công cụ, quy trình hoặc bố trí công việc chưa phù hợp. Vì vậy trước khi đưa vào kế hoạch đào tạo, cần lọc qua hai câu hỏi: khoảng cách này có ảnh hưởng đến kết quả công việc không, và đào tạo có phải cách xử lý phù hợp không."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dấu hiệu",
+          "Có phải nhu cầu đào tạo?",
+          "Cách xử lý khác"
+        ],
+        "rows": [
+          [
+            "Người làm chưa biết quy trình mới",
+            "Có, kiến thức",
+            "–"
+          ],
+          [
+            "Biết quy trình nhưng thiếu công cụ để làm",
+            "Không",
+            "Bổ sung công cụ, phân quyền hệ thống"
+          ],
+          [
+            "Biết và có công cụ nhưng làm chưa thành thạo",
+            "Có, kỹ năng",
+            "–"
+          ],
+          [
+            "Làm được nhưng không làm vì quy trình phức tạp",
+            "Thường không",
+            "Đơn giản hoá quy trình"
+          ],
+          [
+            "Làm được nhưng thái độ hợp tác kém",
+            "Có thể, thái độ",
+            "Kết hợp huấn luyện, phản hồi và xem lại môi trường làm việc"
+          ]
+        ],
+        "caption": "Phân biệt khoảng cách cần đào tạo và không cần đào tạo"
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Lập ma trận yêu cầu – thực tế"
+      },
+      {
+        "type": "p",
+        "text": "Ma trận đặt nhân viên theo hàng, năng lực theo cột. Mỗi ô ghi mức thực tế, kèm mức yêu cầu ở dòng đầu. Tô màu những ô thấp hơn yêu cầu để nhìn ra nhóm năng lực thiếu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Kiến thức sản phẩm (yêu cầu 3)",
+          "Kỹ năng tư vấn (yêu cầu 3)",
+          "Đàm phán (yêu cầu 3)",
+          "Định hướng khách hàng (yêu cầu 3)"
+        ],
+        "rows": [
+          [
+            "Nhân viên A",
+            "3",
+            "2",
+            "2",
+            "4"
+          ],
+          [
+            "Nhân viên B",
+            "2",
+            "2",
+            "3",
+            "3"
+          ],
+          [
+            "Nhân viên C",
+            "4",
+            "3",
+            "2",
+            "3"
+          ],
+          [
+            "Nhân viên D",
+            "2",
+            "3",
+            "2",
+            "2"
+          ],
+          [
+            "Nhân viên E",
+            "3",
+            "2",
+            "3",
+            "3"
+          ],
+          [
+            "Nhân viên F",
+            "2",
+            "3",
+            "2",
+            "3"
+          ],
+          [
+            "Số người thiếu",
+            "3",
+            "3",
+            "4",
+            "1"
+          ]
+        ],
+        "caption": "Ma trận năng lực của nhóm kinh doanh 6 người (giả định)"
+      },
+      {
+        "type": "p",
+        "text": "Đọc theo cột cho biết năng lực nào nhiều người thiếu; đọc theo hàng cho biết từng người cần gì. Ví dụ trên cho thấy đàm phán là năng lực bị thiếu rộng nhất, trong khi định hướng khách hàng chỉ có một người cần hỗ trợ."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Chấm điểm ưu tiên khoảng trống"
+      },
+      {
+        "type": "p",
+        "text": "Ngân sách và thời gian có hạn, nên cần chọn khoảng trống nào xử lý trước. Một cách đơn giản là chấm ba tiêu chí theo thang 1–3, rồi nhân lại."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "1 điểm",
+          "2 điểm",
+          "3 điểm"
+        ],
+        "rows": [
+          [
+            "Mức độ khoảng cách",
+            "Thiếu 1 cấp ở ít người",
+            "Thiếu 1 cấp ở nhiều người hoặc 2 cấp ở ít người",
+            "Thiếu 2 cấp trở lên ở nhiều người"
+          ],
+          [
+            "Ảnh hưởng đến kết quả",
+            "Ảnh hưởng gián tiếp",
+            "Ảnh hưởng đến một KPI của nhóm",
+            "Ảnh hưởng trực tiếp đến mục tiêu chính của công ty"
+          ],
+          [
+            "Mức khẩn cấp",
+            "Có thể đợi sang năm",
+            "Cần xử lý trong năm",
+            "Cần xử lý trong quý vì có dự án hoặc thay đổi sắp tới"
+          ]
+        ],
+        "caption": "Tiêu chí chấm ưu tiên"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Năng lực",
+          "Khoảng cách",
+          "Ảnh hưởng",
+          "Khẩn cấp",
+          "Điểm ưu tiên"
+        ],
+        "rows": [
+          [
+            "Đàm phán",
+            "2",
+            "3",
+            "2",
+            "12"
+          ],
+          [
+            "Kiến thức sản phẩm",
+            "2",
+            "2",
+            "3",
+            "12"
+          ],
+          [
+            "Kỹ năng tư vấn",
+            "2",
+            "3",
+            "1",
+            "6"
+          ],
+          [
+            "Định hướng khách hàng",
+            "1",
+            "2",
+            "1",
+            "2"
+          ]
+        ],
+        "caption": "Áp dụng cho nhóm kinh doanh trong ví dụ"
+      },
+      {
+        "type": "p",
+        "text": "Trong ví dụ, kiến thức sản phẩm được chấm khẩn cấp vì công ty sắp ra dòng sản phẩm mới. Hai năng lực đứng đầu sẽ vào kế hoạch đào tạo của quý; định hướng khách hàng xử lý bằng kèm cặp riêng cho nhân viên D. Kỹ năng tư vấn được ghi nhận và chuyển sang kế hoạch quý sau, khi nhóm đã hoàn thành đợt đào tạo sản phẩm mới và có thời gian thực hành."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Giữ số lượng ưu tiên nhỏ",
+        "text": "Mỗi nhóm nên chọn hai đến ba khoảng trống ưu tiên mỗi kỳ. Đào tạo dàn trải cho mười năng lực cùng lúc hiếm khi tạo ra thay đổi rõ rệt ở năng lực nào."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 3: Chọn hình thức theo thành phần ASK"
+      },
+      {
+        "type": "p",
+        "text": "Đây là điểm khác biệt chính của cách tiếp cận ASK. Mỗi thành phần cần một cách phát triển khác nhau; đưa người thiếu kỹ năng vào lớp lý thuyết hoặc đưa người thiếu kiến thức đi kèm cặp đều lãng phí."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần thiếu",
+          "Hình thức phù hợp",
+          "Cách kiểm tra sau đào tạo",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Kiến thức",
+            "Khoá học trên lớp hoặc trực tuyến, tài liệu, tự học có bài kiểm tra",
+            "Bài kiểm tra, câu hỏi tình huống",
+            "Khoá về tính năng và chính sách giá của dòng sản phẩm mới"
+          ],
+          [
+            "Kỹ năng",
+            "Thực hành có hướng dẫn, đóng vai, kèm cặp tại chỗ, giao việc tăng dần",
+            "Quan sát làm việc thực tế, chấm theo tiêu chí",
+            "Đóng vai đàm phán hằng tuần, quản lý đi cùng hai cuộc gặp khách"
+          ],
+          [
+            "Thái độ",
+            "Huấn luyện một-một, phản hồi định kỳ, thay đổi môi trường, gương từ quản lý",
+            "Hành vi lặp lại qua thời gian, phản hồi đồng nghiệp",
+            "Buổi huấn luyện hai tuần một lần, thống nhất hai hành vi cần thay đổi"
+          ]
+        ],
+        "caption": "Gợi ý hình thức phát triển theo thành phần"
+      },
+      {
+        "type": "p",
+        "text": "Một năng lực thường có cả ba thành phần. Với \"Đàm phán\", người thiếu có thể cần kiến thức về các kỹ thuật cơ bản (một buổi học ngắn), sau đó là kỹ năng áp dụng (đóng vai, đi cùng quản lý), và thái độ tự tin khi bị phản đối (huấn luyện và phản hồi). Kế hoạch tốt kết hợp đúng tỷ lệ thay vì chọn một hình thức."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 4: Lập kế hoạch đào tạo từ khoảng trống"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoảng trống",
+          "Người tham gia",
+          "Hình thức",
+          "Thời gian",
+          "Cách đo kết quả"
+        ],
+        "rows": [
+          [
+            "Kiến thức sản phẩm mới",
+            "B, D, F",
+            "Khoá học nội bộ 2 buổi và bài kiểm tra",
+            "Tuần 2–3",
+            "Đạt từ 80% bài kiểm tra; đánh giá lại lên cấp 3"
+          ],
+          [
+            "Đàm phán – kỹ thuật",
+            "A, C, D, F",
+            "Buổi học 3 giờ",
+            "Tuần 4",
+            "Bài kiểm tra tình huống"
+          ],
+          [
+            "Đàm phán – thực hành",
+            "A, C, D, F",
+            "Đóng vai hằng tuần, quản lý đi cùng 2 cuộc gặp",
+            "Tuần 5–12",
+            "Quản lý chấm theo tiêu chí sau mỗi cuộc gặp"
+          ],
+          [
+            "Định hướng khách hàng",
+            "D",
+            "Huấn luyện một-một hai tuần một lần",
+            "Tuần 2–12",
+            "Hành vi quan sát được, phản hồi khách hàng"
+          ]
+        ],
+        "caption": "Kế hoạch đào tạo quý cho nhóm kinh doanh (giả định)"
+      },
+      {
+        "type": "p",
+        "text": "Sau kỳ đào tạo, đánh giá lại các năng lực liên quan cho những người tham gia. Nếu khoảng cách không thu hẹp, xem lại hình thức hoặc nguyên nhân không phải do đào tạo."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 5: Đo hiệu quả"
+      },
+      {
+        "type": "p",
+        "text": "Đào tạo dựa trên khoảng trống năng lực có lợi thế lớn khi đo hiệu quả: đã có mức trước đào tạo và mục tiêu rõ ràng. Có thể đo theo bốn tầng: phản ứng của học viên, kết quả học (bài kiểm tra), thay đổi hành vi (điểm năng lực đánh giá lại), và kết quả công việc (KPI liên quan, như tỷ lệ chốt đơn)."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Khảo sát nhu cầu đào tạo theo mong muốn, không dựa trên đánh giá năng lực.",
+          "Coi mọi khoảng cách là nhu cầu đào tạo, bỏ qua nguyên nhân về công cụ, quy trình.",
+          "Dùng khoá học lý thuyết cho khoảng trống kỹ năng và thái độ.",
+          "Ưu tiên quá nhiều năng lực cùng lúc, nguồn lực dàn mỏng.",
+          "Không đánh giá lại sau đào tạo, không biết khoảng cách có thu hẹp không."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist xác định nhu cầu đào tạo từ ASK"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có kết quả đánh giá năng lực đã hiệu chỉnh và mức yêu cầu theo vị trí.",
+          "Ma trận yêu cầu – thực tế được lập cho từng nhóm.",
+          "Khoảng cách được lọc: đào tạo hay nguyên nhân khác.",
+          "Ưu tiên được chấm theo mức khoảng cách, ảnh hưởng và khẩn cấp.",
+          "Hình thức đào tạo khớp với thành phần thiếu: kiến thức, kỹ năng, thái độ.",
+          "Mỗi hoạt động có cách đo kết quả và lịch đánh giá lại."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Từ khoảng trống ASK đến khoá học trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, kết quả từ kế hoạch đánh giá năng lực ASK và kho nhân tài cho thấy khoảng cách so với yêu cầu vị trí. Từ đó, HR tạo khoá đào tạo và ghi danh đúng nhóm nhân viên cần phát triển, rồi theo dõi kết quả trên dashboard tự thiết kế."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chưa có đánh giá năng lực thì xác định nhu cầu đào tạo thế nào?",
+        "a": "Có thể bắt đầu bằng phân tích KPI chưa đạt, phỏng vấn quản lý về khó khăn của nhóm và mô tả công việc. Song song, xây đánh giá ASK cho vài vị trí quan trọng để kỳ sau có dữ liệu chắc chắn hơn."
+      },
+      {
+        "q": "Khoảng cách 1 cấp có cần đào tạo không?",
+        "a": "Tuỳ ảnh hưởng. Khoảng cách 1 cấp ở năng lực then chốt của nhiều người có thể đáng ưu tiên hơn khoảng cách 2 cấp ở năng lực ít ảnh hưởng. Đó là lý do nên chấm ưu tiên theo nhiều tiêu chí."
+      },
+      {
+        "q": "Đào tạo thái độ có hiệu quả không?",
+        "a": "Thái độ khó thay đổi bằng lớp học. Huấn luyện một-một, phản hồi cụ thể, thay đổi môi trường làm việc và gương từ quản lý thường hiệu quả hơn. Cũng cần xem lại liệu thái độ có bắt nguồn từ chính sách hay cách quản lý không."
+      },
+      {
+        "q": "Nhân viên có điểm cao hơn yêu cầu thì sao?",
+        "a": "Đó là điểm mạnh nên tận dụng: giao vai trò hướng dẫn, kèm cặp người khác, tham gia thiết kế nội dung đào tạo, hoặc xem xét cho lộ trình phát triển và kế thừa."
+      },
+      {
+        "q": "Bao lâu nên đánh giá lại sau đào tạo?",
+        "a": "Với kiến thức, có thể kiểm tra ngay sau khoá học. Với kỹ năng và thái độ, nên đánh giá lại sau 2–3 tháng áp dụng thực tế để thấy thay đổi hành vi bền vững."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ask-gap-training-needs",
+    "title": "Identifying training needs from ASK competency gaps",
+    "description": "Turning ASK competency gaps into training needs: a required-vs-actual matrix, priority scoring and formats matched to knowledge, skills and attitude.",
+    "metaTitle": "Training needs from ASK competency gaps: matrix and priorities",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "At year end, HR sends a training needs survey. Departments sign up by instinct: communication skills, advanced Excel, time management, English. Next year's training plan becomes a list of popular courses with an evenly spread budget, and at year end nobody can say which competency problem training solved. Once a company has ASK competency assessments, training needs do not have to be guessed: they sit in the gap between required and actual levels. This article shows how to build a required-vs-actual matrix, score gap priorities, match training formats to knowledge, skills and attitude, and gives a full example for one department."
+      },
+      {
+        "type": "h2",
+        "text": "From competency gaps to training needs"
+      },
+      {
+        "type": "p",
+        "text": "A competency gap is the role's required level minus the assessed level. Not every gap is a training need: some come from tools, processes or job design. Before a gap goes into the training plan, ask two questions: does this gap affect work results, and is training the right fix?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sign",
+          "Training need?",
+          "Other fix"
+        ],
+        "rows": [
+          [
+            "Does not know the new process",
+            "Yes, knowledge",
+            "–"
+          ],
+          [
+            "Knows the process but lacks the tools",
+            "No",
+            "Provide tools, system access"
+          ],
+          [
+            "Knows it and has the tools, but is not yet fluent",
+            "Yes, skill",
+            "–"
+          ],
+          [
+            "Can do it but does not, because the process is complicated",
+            "Usually not",
+            "Simplify the process"
+          ],
+          [
+            "Can do it but cooperates poorly",
+            "Possibly, attitude",
+            "Combine coaching, feedback and a look at the work environment"
+          ]
+        ],
+        "caption": "Gaps that need training and gaps that do not"
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Build the required-vs-actual matrix"
+      },
+      {
+        "type": "p",
+        "text": "Put employees in rows and competencies in columns. Each cell holds the actual level, with the required level in the header. Shade cells below requirement to see where gaps cluster."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Product knowledge (req. 3)",
+          "Consultative selling (req. 3)",
+          "Negotiation (req. 3)",
+          "Customer focus (req. 3)"
+        ],
+        "rows": [
+          [
+            "Employee A",
+            "3",
+            "2",
+            "2",
+            "4"
+          ],
+          [
+            "Employee B",
+            "2",
+            "2",
+            "3",
+            "3"
+          ],
+          [
+            "Employee C",
+            "4",
+            "3",
+            "2",
+            "3"
+          ],
+          [
+            "Employee D",
+            "2",
+            "3",
+            "2",
+            "2"
+          ],
+          [
+            "Employee E",
+            "3",
+            "2",
+            "3",
+            "3"
+          ],
+          [
+            "Employee F",
+            "2",
+            "3",
+            "2",
+            "3"
+          ],
+          [
+            "Number below",
+            "3",
+            "3",
+            "4",
+            "1"
+          ]
+        ],
+        "caption": "Competency matrix for a 6-person sales team (hypothetical)"
+      },
+      {
+        "type": "p",
+        "text": "Reading down a column shows which competency many people lack; reading across a row shows what each person needs. Here negotiation is the widest gap, while only one person needs help with customer focus."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Score gap priorities"
+      },
+      {
+        "type": "p",
+        "text": "Budget and time are limited, so choose which gaps to address first. A simple method scores three criteria from 1 to 3 and multiplies them."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "1 point",
+          "2 points",
+          "3 points"
+        ],
+        "rows": [
+          [
+            "Size of gap",
+            "1 level short for few people",
+            "1 level for many, or 2 levels for few",
+            "2+ levels for many"
+          ],
+          [
+            "Impact on results",
+            "Indirect",
+            "Affects a team KPI",
+            "Directly affects a main company goal"
+          ],
+          [
+            "Urgency",
+            "Can wait until next year",
+            "Needed this year",
+            "Needed this quarter due to an upcoming project or change"
+          ]
+        ],
+        "caption": "Priority criteria"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Competency",
+          "Gap",
+          "Impact",
+          "Urgency",
+          "Priority score"
+        ],
+        "rows": [
+          [
+            "Negotiation",
+            "2",
+            "3",
+            "2",
+            "12"
+          ],
+          [
+            "Product knowledge",
+            "2",
+            "2",
+            "3",
+            "12"
+          ],
+          [
+            "Consultative selling",
+            "2",
+            "3",
+            "1",
+            "6"
+          ],
+          [
+            "Customer focus",
+            "1",
+            "2",
+            "1",
+            "2"
+          ]
+        ],
+        "caption": "Applied to the sales team example"
+      },
+      {
+        "type": "p",
+        "text": "Product knowledge is urgent because a new product line is about to launch. The top two go into this quarter's training plan; customer focus is handled through individual coaching for employee D. Consultative selling is logged and moved to next quarter's plan, once the product training is done and there is time to practise."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Keep priorities few",
+        "text": "Each team should pick two or three priority gaps per cycle. Training spread over ten competencies at once rarely produces visible change in any of them."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Choose formats by ASK component"
+      },
+      {
+        "type": "p",
+        "text": "This is the main advantage of the ASK approach. Each component develops differently; sending someone with a skill gap to a theory class, or someone with a knowledge gap to mentoring, wastes effort."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Missing component",
+          "Suitable format",
+          "How to check afterwards",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Knowledge",
+            "Classroom or online course, materials, self-study with a test",
+            "Test, scenario questions",
+            "Course on the new product line's features and pricing"
+          ],
+          [
+            "Skill",
+            "Guided practice, role play, on-the-job coaching, progressively harder assignments",
+            "Observation of real work, scored against criteria",
+            "Weekly negotiation role plays, manager joins two client meetings"
+          ],
+          [
+            "Attitude",
+            "One-to-one coaching, regular feedback, changes to environment, manager's example",
+            "Repeated behaviour over time, peer feedback",
+            "Fortnightly coaching, two agreed behaviours to change"
+          ]
+        ],
+        "caption": "Development formats by component"
+      },
+      {
+        "type": "p",
+        "text": "A competency usually has all three components. For negotiation, someone may need knowledge of basic techniques (a short class), then skill in applying them (role play, joining the manager) and the confidence to handle pushback (coaching and feedback). A good plan combines them in the right proportion rather than picking one format."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Build the training plan from gaps"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Gap",
+          "Participants",
+          "Format",
+          "Timing",
+          "How results are measured"
+        ],
+        "rows": [
+          [
+            "New product knowledge",
+            "B, D, F",
+            "2-session internal course and test",
+            "Weeks 2–3",
+            "80%+ on the test; reassessed at level 3"
+          ],
+          [
+            "Negotiation – techniques",
+            "A, C, D, F",
+            "3-hour class",
+            "Week 4",
+            "Scenario test"
+          ],
+          [
+            "Negotiation – practice",
+            "A, C, D, F",
+            "Weekly role play, manager joins 2 meetings",
+            "Weeks 5–12",
+            "Manager scores against criteria after each meeting"
+          ],
+          [
+            "Customer focus",
+            "D",
+            "Fortnightly one-to-one coaching",
+            "Weeks 2–12",
+            "Observable behaviour, customer feedback"
+          ]
+        ],
+        "caption": "Quarterly training plan for the sales team (hypothetical)"
+      },
+      {
+        "type": "p",
+        "text": "After the cycle, reassess the related competencies for participants. If the gap has not narrowed, revisit the format or look for causes outside training."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: Measure effectiveness"
+      },
+      {
+        "type": "p",
+        "text": "Gap-based training has a big advantage in measurement: there is a pre-training level and a clear goal. Measure at four levels: learner reaction, learning (tests), behaviour change (reassessed competency scores) and work results (related KPIs such as win rate)."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Surveying training wishes instead of using competency assessments.",
+          "Treating every gap as a training need, ignoring tool and process causes.",
+          "Using theory courses for skill and attitude gaps.",
+          "Prioritising too many competencies at once, spreading resources thin.",
+          "Not reassessing after training, so nobody knows if the gap narrowed."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist: training needs from ASK"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Calibrated competency results and required levels by role exist.",
+          "A required-vs-actual matrix is built for each team.",
+          "Gaps are filtered: training, or another cause.",
+          "Priorities are scored on gap size, impact and urgency.",
+          "Formats match the missing component: knowledge, skill or attitude.",
+          "Every activity has a measure and a reassessment date."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "From ASK gaps to courses in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, results from ASK assessment plans and the talent pool show gaps against job requirements. HR can then create training courses, enrol the right group of employees and track results on self-designed dashboards."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I identify training needs without competency assessments?",
+        "a": "Start by analysing missed KPIs, interviewing managers about team difficulties and reviewing job descriptions. In parallel, build ASK assessments for a few key roles so the next cycle has firmer data."
+      },
+      {
+        "q": "Does a one-level gap need training?",
+        "a": "It depends on impact. A one-level gap in a key competency across many people may matter more than a two-level gap in a minor one. That is why priority scoring uses several criteria."
+      },
+      {
+        "q": "Does attitude training work?",
+        "a": "Attitude is hard to change in a classroom. One-to-one coaching, specific feedback, changes to the work environment and the manager's example usually work better. Also check whether the attitude stems from policy or management style."
+      },
+      {
+        "q": "What about employees above the required level?",
+        "a": "That is a strength to use: mentoring roles, coaching others, helping design training content, or consideration for development paths and succession."
+      },
+      {
+        "q": "How soon should people be reassessed after training?",
+        "a": "Knowledge can be tested right after the course. For skills and attitude, reassess after 2–3 months of real application to see lasting behaviour change."
+      }
+    ]
+  }
+}
