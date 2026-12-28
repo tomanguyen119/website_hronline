@@ -7,7 +7,7 @@ import { Container, Eyebrow, LinkButton, Section } from '../ui';
 import { SolutionIcon } from '../icons';
 import { BrandSwoosh, BrandWaves } from '../brand/Wave';
 import { knowledgeLinks } from '../knowledgeLinks';
-import { AppScreensTrio } from '../appScreens';
+import { PhoneRow } from '../shots/RealShot';
 
 /* ── Pains: bold numbered statements ─────────────────────────────────────────── */
 export function PainsBand() {
@@ -241,7 +241,7 @@ export function FounderEditorial() {
   );
 }
 
-/* ── Mobile app: three screens built after the real app layout ───────────────── */
+/* ── Mobile app: three real app screens ───────────────── */
 export function MobileAppBand() {
   const { locale, path } = useLocale();
   const vi = locale === 'vi';
@@ -251,11 +251,11 @@ export function MobileAppBand() {
         <div className="mx-auto max-w-2xl text-center">
           <Eyebrow>{vi ? 'Ứng dụng di động' : 'Mobile app'}</Eyebrow>
           <h2 id="h-app" className="text-[clamp(1.9rem,1.3rem+2vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">{vi ? 'Nhân viên tự phục vụ, quản lý nắm số liệu ngay trên điện thoại' : 'Self-service for employees, live numbers for managers – on the phone'}</h2>
-          <p className="mt-4 text-[17px] leading-relaxed text-ink-muted">{vi ? 'Chấm công GPS kèm ảnh theo đúng ca đang áp dụng, bảng công cá nhân tô màu từng ngày đủ công, đi trễ hay quên chấm, báo cáo độ tuổi và giới tính cho ban lãnh đạo.' : 'GPS check-in with a photo against the active shift, a colour-coded personal timesheet, and age and gender reports for leadership.'}</p>
+          <p className="mt-4 text-[17px] leading-relaxed text-ink-muted">{vi ? 'Chấm công GPS kèm ảnh theo đúng ca đang áp dụng, trang chủ gom bảng công, phiếu lương và đơn từ, báo cáo độ tuổi và giới tính cho ban lãnh đạo.' : 'GPS check-in with a photo against the active shift, a home screen with timesheet, payslips and requests, and age and gender reports for leadership.'}</p>
         </div>
-        <AppScreensTrio className="mt-14 text-[15px] sm:text-[16px] lg:text-[19px]" />
+        <PhoneRow shots={['attendance/gps-checkin/01-cham-cong', 'mobile/home/01-trang-chu', 'core-hr/reports/02-tuoi-gioi-tinh']} note={false} className="mt-14" />
         <p className="mt-10 text-center"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{vi ? 'Xem ứng dụng di động' : 'See the mobile app'}</LinkButton></p>
-        <p className="mt-3 text-center text-[13px] text-ink-soft">{vi ? 'Minh hoạ theo giao diện ứng dụng HROnline, dữ liệu mẫu.' : 'Illustration based on the HROnline app interface, sample data.'}</p>
+        <p className="mt-3 text-center text-[13px] text-ink-soft">{vi ? 'Ảnh chụp ứng dụng HROnline · dữ liệu mẫu · Bản đồ © OpenStreetMap contributors' : 'HROnline app screens · sample data · Map © OpenStreetMap contributors'}</p>
       </Container>
     </section>
   );

@@ -20,9 +20,22 @@ import { ModuleHeroScene } from '../components/product/scenes/moduleHero';
 import { moduleStory } from '../components/product/moduleStory';
 import { ScreenshotGallery } from '../components/gallery/ScreenshotGallery';
 import { shotsFor } from '../content/shots-manifest';
-import { IllustrationNote, ModuleScene } from '../components/moduleScenes';
-import { HeroScene } from '../components/home/HeroScene';
+import { ModuleScene } from '../components/moduleScenes';
+import { BrowserShot, PhoneRow, PhoneShot, ShotDuo, ShotNote } from '../components/shots/RealShot';
+import { heroShots, mobileModuleShots, productHeroShots } from '../components/shots/heroShots';
 import { Swipe, swipeItem, swipeList, tightPy } from '../components/industry/mobile';
+
+/** Product page role card visual: the top of one real screen (phone for the mobile app), cropped and framed. */
+function RoleShot({ k }: { k: SolutionKey }) {
+  const spec = heroShots[k];
+  return (
+    <div aria-hidden="true" className="relative h-[300px] overflow-hidden border-b border-line bg-[linear-gradient(180deg,#F3F9FD_0%,#E8F5FC_100%)]">
+      {k === 'mobile' || !spec
+        ? <PhoneShot shot={mobileModuleShots[1]} decorative className="absolute left-1/2 top-8 w-[210px] -translate-x-1/2" />
+        : <BrowserShot shot={spec.desktop} decorative className="absolute left-7 top-8 w-[560px] max-w-none" />}
+    </div>
+  );
+}
 
 /** A small "extended modules" block (finance, purchasing, stock, sales): not a headline, no module pages of its own. */
 function ExtendedModules() {
@@ -109,7 +122,7 @@ export function Product({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead}
-        aside={<div className="ph-scene"><style>{'.ph-scene p.text-white\\/90{color:#fff}.ph-scene .bg-\\[\\#13963D\\]{background-color:#0E7A31}'}</style><HeroScene /><IllustrationNote light className="relative mt-10 justify-center" /></div>}>
+        aside={<ShotDuo spec={productHeroShots} priority dark />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={path('demo')} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('features')} variant="white" size="lg">{c.ui.nav.allFeatures}</LinkButton>
@@ -126,7 +139,7 @@ export function Product({ page }: { page: PageDef }) {
         <ul className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
           {p.roles.map(r => (
             <li key={r.title} className="flex flex-col overflow-hidden rounded-3xl border border-brand-100 bg-white">
-              <div className="flex h-[300px] items-center justify-center overflow-hidden border-b border-line bg-canvas px-5"><ModuleScene k={r.k} caption={false} single className="w-full" /></div>
+              <RoleShot k={r.k} />
               <div className="flex flex-1 flex-col p-7">
                 <h3 className="text-[21px] font-semibold tracking-[-0.02em] text-ink">{r.title}</h3>
                 <p className="mt-3 flex-1 text-[15.5px] leading-relaxed text-ink-muted">{r.text}</p>
@@ -135,7 +148,7 @@ export function Product({ page }: { page: PageDef }) {
             </li>
           ))}
         </ul>
-        <IllustrationNote className="mt-8 justify-center" />
+        <ShotNote className="mt-8" />
       </Section>
 
       <Section labelledBy="h-pillars" size="lg">
@@ -317,7 +330,9 @@ export function Solution({ page }: { page: PageDef }) {
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<SolutionIcon k={s.key} className="h-3.5 w-3.5" />}>{s.product}<span className="mx-1.5 opacity-60" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={<ModuleHeroScene k={s.key} />}>
+        aside={heroShots[s.key] ? <ShotDuo spec={heroShots[s.key]!} priority />
+          : s.key === 'mobile' ? <PhoneRow shots={mobileModuleShots} priority phoneClass="w-[min(62vw,230px)] sm:w-[176px] xl:w-[196px]" />
+          : <ModuleHeroScene k={s.key} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?module=${mod}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={`${path('consultation')}?module=${mod}`} variant="outline" size="lg" event="click_consultation">{c.ui.cta.consult}</LinkButton>

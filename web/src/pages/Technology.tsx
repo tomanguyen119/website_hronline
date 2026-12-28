@@ -9,7 +9,7 @@ import { BrandWaves } from '../components/brand/Wave';
 import type { ControlIcon } from '../content/vi/tech';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { BandHead, NumberedList, ProcessFlow, bandTitle } from '../components/product/bands';
-import { ModuleScene } from '../components/moduleScenes';
+import { SingleShot } from '../components/shots/RealShot';
 
 const controlIcons: Record<ControlIcon, LucideIcon> = { login: KeyRound, scope: Users, approval: ListChecks, history: History, files: FileLock2, ai: Bot };
 
@@ -42,7 +42,7 @@ export function Security({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{s.eyebrow}</Kicker>} title={s.title} lead={s.lead}
-        aside={<ModuleScene k="core-hr" light />}>
+        aside={<SingleShot shot="nocode/permissions/01-nhom-quyen" priority dark />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('consultation')}?source=security`} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
           <LinkButton to={path('architecture')} variant="white" size="lg">{s.architectureLink}</LinkButton>
@@ -135,7 +135,7 @@ export function Architecture({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero trail={trailFor(page, locale)} kicker={<Kicker>{a.eyebrow}</Kicker>} title={a.title} lead={a.lead}
-        aside={<ModuleScene k="analytics" />}>
+        aside={<SingleShot shot="analytics/dashboards/01-dashboard" priority />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?source=architecture`} size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('security')} variant="outline" size="lg">{a.securityLink}</LinkButton>

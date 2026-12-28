@@ -1,8 +1,9 @@
-import { Check } from 'lucide-react';
+import { Check, MapPin } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
 import { Container, LinkButton } from '../ui';
 import { AccentTail } from '../brand/Highlight';
-import { HeroScene } from './HeroScene';
+import { ShotDuo } from '../shots/RealShot';
+import { homeHeroShots } from '../shots/heroShots';
 
 /** Layered brand field: navy → primary blue → teal, soft wave swooshes (brand sheet motif). Decorative only. */
 function HeroBackdrop() {
@@ -49,7 +50,12 @@ export function HomeHero() {
             {h.points.map(p => <li key={p} className="flex items-start gap-2.5"><span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-accent-300/25 text-accent-300"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
           </ul>
         </div>
-        <div className="min-w-0 lg:-mr-10 xl:-mr-20"><HeroScene /></div>
+        <div className="min-w-0 lg:-mr-6 xl:-mr-12">
+          <ShotDuo spec={homeHeroShots} priority dark chips={
+            <p aria-hidden="true" className="absolute -left-4 bottom-[3%] hidden items-center gap-2 rounded-full bg-white/95 py-1.5 pl-1.5 pr-3.5 text-[12.5px] font-semibold text-ink shadow-[0_10px_30px_-10px_rgba(3,14,32,.6)] ring-1 ring-black/5 lg:inline-flex xl:-left-8">
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-mint text-accent-700"><MapPin className="h-3.5 w-3.5" /></span>{h.chip}
+            </p>} />
+        </div>
       </Container>
       {/* Wave hand-off into the white logo band */}
       <svg aria-hidden="true" focusable="false" viewBox="0 0 1440 80" preserveAspectRatio="none" className="absolute inset-x-0 bottom-[-1px] block h-12 w-full sm:h-16">

@@ -14,7 +14,8 @@ import { Container, Eyebrow, FeatureText, LinkButton, Section, StatusBadge, Text
 import { SolutionIcon } from '../icons';
 import { BrandWaves } from '../brand/Wave';
 import { knowledgeLinks } from '../knowledgeLinks';
-import { CheckinScreen } from '../appScreens';
+import { PhoneShot, ShotNote, findShot } from '../shots/RealShot';
+import { heroShots } from '../shots/heroShots';
 import { BandHead, bandTitle } from './bands';
 import { useCopy } from './copy';
 import { Phone, PhoneCard } from './scenes/kit';
@@ -201,6 +202,8 @@ export function MobileBand({ k, items, id = 'mobile' }: { k: SolutionKey; items:
   const name = c.solutions[k].name;
   const label = locale === 'en' ? `Illustration: ${name} in the HROnline mobile app, sample data` : `Minh hoạ: ${name} trên ứng dụng HROnline, dữ liệu mẫu`;
   const more = useMore(items.length, 3);
+  const pick = heroShots[k]?.band ?? heroShots[k]?.mobile;
+  const real = pick && findShot(pick, 'mobile') ? pick : undefined;
   return (
     <Section tone="tint" labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <div className="grid items-center gap-12 max-sm:gap-0 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
@@ -218,20 +221,26 @@ export function MobileBand({ k, items, id = 'mobile' }: { k: SolutionKey; items:
           <MoreButton m={more} />
           <div className="mt-8 max-sm:mt-6"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{t.mobileMore}</LinkButton></div>
         </div>
-        <figure className="max-sm:hidden">
-          {k === 'attendance'
-            ? <div role="img" aria-label={label} className="flex justify-center text-[13px] sm:text-[15px]"><div aria-hidden="true"><CheckinScreen /></div></div>
-            : (
-              <div className="scene-wrap relative mx-auto w-full max-w-[300px]" role="img" aria-label={label}>
-                <div className="scene relative h-[22.4em]" aria-hidden="true" style={{ fontSize: 'calc(100cqw / 13)' }}>
-                  <Phone title={name} sub="HROnline" className="left-1/2 top-0 -translate-x-1/2">
-                    {items.map(x => <PhoneCard key={x} className="flex items-center gap-[0.5em]"><span className="flex h-[1.8em] w-[1.8em] shrink-0 items-center justify-center rounded-[0.5em] bg-mint text-accent-700"><Check className="h-[0.9em] w-[0.9em]" strokeWidth={3} /></span><span className="text-[0.6em] font-semibold leading-snug">{x}</span></PhoneCard>)}
-                  </Phone>
-                </div>
+        {real ? (
+          <figure className="max-sm:hidden">
+            <div className="relative isolate mx-auto w-[248px] lg:w-[264px]">
+              <div aria-hidden="true" className="pointer-events-none absolute -inset-16 -z-10 bg-[radial-gradient(closest-side,rgba(40,120,200,.16),transparent)]" />
+              <PhoneShot shot={real} />
+            </div>
+            <figcaption><ShotNote map={real.startsWith('attendance/gps-checkin/')} className="mt-7" /></figcaption>
+          </figure>
+        ) : (
+          <figure className="max-sm:hidden">
+            <div className="scene-wrap relative mx-auto w-full max-w-[300px]" role="img" aria-label={label}>
+              <div className="scene relative h-[22.4em]" aria-hidden="true" style={{ fontSize: 'calc(100cqw / 13)' }}>
+                <Phone title={name} sub="HROnline" className="left-1/2 top-0 -translate-x-1/2">
+                  {items.map(x => <PhoneCard key={x} className="flex items-center gap-[0.5em]"><span className="flex h-[1.8em] w-[1.8em] shrink-0 items-center justify-center rounded-[0.5em] bg-mint text-accent-700"><Check className="h-[0.9em] w-[0.9em]" strokeWidth={3} /></span><span className="text-[0.6em] font-semibold leading-snug">{x}</span></PhoneCard>)}
+                </Phone>
               </div>
-            )}
-          <figcaption className="mt-5 flex justify-center"><IllustrationNote /></figcaption>
-        </figure>
+            </div>
+            <figcaption className="mt-5 flex justify-center"><IllustrationNote /></figcaption>
+          </figure>
+        )}
       </div>
     </Section>
   );

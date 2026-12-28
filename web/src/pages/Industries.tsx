@@ -14,7 +14,9 @@ import { StoryCard } from '../components/cards';
 import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
-import { IndustryGlyph, IndustryScene } from '../components/industry/IndustryScene';
+import { IndustryGlyph } from '../components/industry/IndustryScene';
+import { ShotDuo } from '../components/shots/RealShot';
+import { industryShots } from '../components/shots/heroShots';
 import { AgentsBand, KnowledgeResources, ModuleGrid, MonthFlow, QuickFacts } from '../components/industry/bands';
 import { MigrationCard } from '../components/MigrationCard';
 import { MoreButton, Swipe, swipeItem, swipeList, tightPy, useMore } from '../components/industry/mobile';
@@ -211,7 +213,7 @@ export function Industry({ page }: { page: PageDef }) {
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<IndustryIcon k={key} className="h-3.5 w-3.5" />}>{c.pages.industriesHub.eyebrow}<span className="mx-1.5 text-ink-soft" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={<IndustryScene k={key} />}
+        aside={<ShotDuo spec={industryShots[key]} priority />}
         below={<QuickFacts items={s.workforce} title={l.profile} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?industry=${key}`} event="click_demo" size="lg" arrow>{l.demo}</LinkButton>
