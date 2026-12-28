@@ -1051,6 +1051,21 @@ export const shotsManifest: ShotEntry[] = [
   },
   {
     module: "mobile",
+    feature: "home",
+    order: 1,
+    title_vi: "Trang chủ trên điện thoại",
+    title_en: "Mobile home",
+    caption_vi: "Trang chủ gọn trên điện thoại, mở nhanh việc hay dùng.",
+    caption_en: "A compact mobile home with quick access to daily tasks.",
+    mobile: "/images/shots/mobile/home/01-trang-chu-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "mobile",
     feature: "schedule",
     order: 1,
     title_vi: "Lịch làm việc",
