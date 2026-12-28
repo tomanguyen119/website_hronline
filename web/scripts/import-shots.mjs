@@ -45,8 +45,8 @@ const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const errors = [];
 // Module names the capture team uses that live on another module page.
 const ALIAS = { onboarding: 'core-hr', offboarding: 'core-hr', leave: 'requests', overtime: 'requests', okr: 'performance', kpi: 'performance', talent: 'performance', projects: 'tasks', letters: 'documents', security: 'nocode', 'insurance': 'insurance-tax', tax: 'insurance-tax' };
-// Left off the website on the owner's instructions: any face photo, timesheet screens, and the app home (it shows a Power BI tile).
-const EXCLUDE = new Set(['attendance/summary', 'mobile/attendance']);
+// Screens left off the website on the owner's instructions (module/feature).
+const EXCLUDE = new Set([]);
 const READY = new Set(['ready', 'LIVE', 'SETUP', 'live', 'setup']);
 const entries = list.filter(e => !EXCLUDE.has(`${e.module}/${e.feature}`)).map((e0, i) => {
   const e = { ...e0, module: ALIAS[e0.module] ?? e0.module };

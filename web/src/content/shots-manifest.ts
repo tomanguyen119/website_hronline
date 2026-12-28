@@ -136,6 +136,46 @@ export const shotsManifest: ShotEntry[] = [
   },
   {
     module: "attendance",
+    feature: "summary",
+    order: 1,
+    title_vi: "Tổng hợp công tháng",
+    title_en: "Monthly attendance summary",
+    caption_vi: "Công của từng nhân viên trong tháng, tổng hợp theo phòng ban.",
+    caption_en: "Monthly attendance for every employee, grouped by department.",
+    desktop: "/images/shots/attendance/summary/01-bang-tong-hop-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/attendance/summary/01-bang-tong-hop-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "attendance",
+    feature: "summary",
+    order: 2,
+    title_vi: "Bảng công chi tiết từng ngày",
+    title_en: "Daily attendance details",
+    caption_vi: "Công, giờ vào ra và đơn từ của từng ngày.",
+    caption_en: "Day-by-day attendance, clock times and requests.",
+    desktop: "/images/shots/attendance/summary/02-bang-cong-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/attendance/summary/02-bang-cong-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "attendance",
     feature: "raw-data",
     order: 1,
     title_vi: "Giờ chấm công từng người",
@@ -1073,6 +1113,21 @@ export const shotsManifest: ShotEntry[] = [
     caption_vi: "Lịch làm việc cá nhân theo ngày.",
     caption_en: "Personal work schedule by day.",
     mobile: "/images/shots/mobile/schedule/01-lich-lam-viec-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "mobile",
+    feature: "attendance",
+    order: 1,
+    title_vi: "Bảng công cá nhân",
+    title_en: "My attendance",
+    caption_vi: "Nhân viên tự xem bảng công của mình.",
+    caption_en: "Employees check their own attendance.",
+    mobile: "/images/shots/mobile/attendance/01-bang-cong-mobile.webp",
     mobileSize: [
       780,
       1688
