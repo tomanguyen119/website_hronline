@@ -62,9 +62,16 @@ export function Header() {
   const overHero = current?.kind === 'home' && !scrolled && !open && !mobile;
   const navLink = (active: boolean) => `relative whitespace-nowrap rounded-lg px-2.5 py-2 text-[14.5px] font-medium tracking-[-0.01em] transition-colors xl:px-3 ${overHero ? 'text-white hover:bg-white/10' : `hover:bg-canvas hover:text-ink ${active ? 'text-brand-700' : 'text-ink/85'}`}`;
   const toggle = (m: MenuId) => setOpen(o => (o === m ? null : m));
+  // Mouse hover opens a menu after a short intent delay; leaving the menu bar and panel closes it. Touch and keyboard keep click/Enter.
+  const hoverT = useRef<number | undefined>(undefined);
+  const hoverOpen = (m: Exclude<MenuId, null>) => { window.clearTimeout(hoverT.current); hoverT.current = window.setTimeout(() => setOpen(m), open ? 0 : 90); };
+  const hoverClose = () => { window.clearTimeout(hoverT.current); hoverT.current = window.setTimeout(() => setOpen(null), 160); };
   const trigger = (m: Exclude<MenuId, null>, label: string, active: boolean) => (
     <button type="button" aria-expanded={open === m} aria-controls={`menu-${m}`} data-menu-trigger={m}
+      onPointerEnter={e => { if (e.pointerType === 'mouse') hoverOpen(m); }}
       onClick={e => {
+        window.clearTimeout(hoverT.current);
+        if (e.detail > 0 && open === m && (e.nativeEvent as PointerEvent).pointerType === 'mouse') return; // already opened by hover
         // Opened from the keyboard (Enter/Space give detail 0): the panel is rendered after the menu bar, so move focus into it.
         const kb = e.detail === 0 && open !== m;
         toggle(m);
@@ -126,7 +133,7 @@ export function Header() {
         </Link>
 
         {open && <div aria-hidden="true" onClick={() => setOpen(null)} style={{ top: menuTop }} className="fixed inset-x-0 bottom-0 -z-10 hidden bg-slate-900/25 backdrop-blur-[2px] motion-safe:animate-[menuIn_.18s_ease-out] lg:block" />}
-        <nav ref={navRef} aria-label={n.main} className="hidden lg:block" onBlur={e => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node)) setOpen(null); }}>
+        <nav ref={navRef} aria-label={n.main} className="hidden lg:block" onPointerLeave={e => { if (e.pointerType === 'mouse') hoverClose(); }} onPointerEnter={e => { if (e.pointerType === 'mouse' && open) window.clearTimeout(hoverT.current); }} onBlur={e => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node)) setOpen(null); }}>
           <ul className="flex items-center">
             <li>{trigger('product', n.product, isActive('product', 'features', 'solution'))}</li>
             <li>{trigger('industries', n.industries, isActive('industries', 'industry'))}</li>
