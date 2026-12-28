@@ -23,7 +23,403 @@ export interface ShotEntry {
   status: ShotStatus;
 }
 
-export const shotsManifest: ShotEntry[] = [];
+export const shotsManifest: ShotEntry[] = [
+  {
+    module: "core-hr",
+    feature: "employees",
+    order: 1,
+    title_vi: "Danh sách nhân viên",
+    title_en: "Employee directory",
+    caption_vi: "Toàn bộ nhân viên trên một danh sách, lọc theo trạng thái và phòng ban.",
+    caption_en: "Every employee in one list, filtered by status and department.",
+    desktop: "/images/shots/core-hr/employees/01-danh-sach-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/employees/01-danh-sach-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "employees",
+    order: 2,
+    title_vi: "Thêm nhân viên mới",
+    title_en: "Add a new employee",
+    caption_vi: "Thêm nhân viên chỉ với vài ô thông tin, mã nhân viên tự sinh.",
+    caption_en: "Add an employee with a few fields; the employee code is generated for you.",
+    desktop: "/images/shots/core-hr/employees/02-them-nhan-vien-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/employees/02-them-nhan-vien-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "employees",
+    order: 3,
+    title_vi: "Hồ sơ nhân viên",
+    title_en: "Employee profile",
+    caption_vi: "Thông tin cá nhân, công việc, lương và quá trình làm việc nằm chung một hồ sơ.",
+    caption_en: "Personal details, job, pay and work history in one profile.",
+    desktop: "/images/shots/core-hr/employees/03-ho-so-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/employees/03-ho-so-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "employee-360",
+    order: 1,
+    title_vi: "Toàn cảnh 360 về một nhân viên",
+    title_en: "360° employee overview",
+    caption_vi: "Thâm niên, lương, phép, đánh giá và đào tạo của một người trên một màn hình.",
+    caption_en: "Tenure, pay, leave, reviews and training for one person on a single screen.",
+    desktop: "/images/shots/core-hr/employee-360/01-toan-canh-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/employee-360/01-toan-canh-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "org-chart",
+    order: 1,
+    title_vi: "Sơ đồ tổ chức",
+    title_en: "Organization chart",
+    caption_vi: "Sơ đồ công ty kèm số nhân viên từng phòng ban.",
+    caption_en: "Company structure with headcount per department.",
+    desktop: "/images/shots/core-hr/org-chart/01-so-do-phong-ban-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "contracts",
+    order: 1,
+    title_vi: "Hợp đồng lao động",
+    title_en: "Labor contracts",
+    caption_vi: "Theo dõi hợp đồng theo loại, hợp đồng sắp hết hạn và chưa ký.",
+    caption_en: "Track contracts by type, including those expiring or not yet signed.",
+    desktop: "/images/shots/core-hr/contracts/01-danh-sach-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/contracts/01-danh-sach-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "contracts",
+    order: 2,
+    title_vi: "Chi tiết hợp đồng",
+    title_en: "Contract details",
+    caption_vi: "Đầy đủ điều khoản hợp đồng, in và gửi ký ngay trên phiếu.",
+    caption_en: "Full contract terms, ready to print or send for signing.",
+    desktop: "/images/shots/core-hr/contracts/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/contracts/02-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "career-path",
+    order: 1,
+    title_vi: "Lộ trình công danh của tôi",
+    title_en: "My career path",
+    caption_vi: "Nhân viên thấy bậc hiện tại, bậc kế tiếp và điều kiện cần đạt.",
+    caption_en: "Employees see their current level, the next one and what it takes to get there.",
+    desktop: "/images/shots/core-hr/career-path/01-lo-trinh-cua-toi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/career-path/01-lo-trinh-cua-toi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "decisions",
+    order: 1,
+    title_vi: "Điều chuyển và bổ nhiệm",
+    title_en: "Transfers and appointments",
+    caption_vi: "Quản lý quyết định điều chuyển, bổ nhiệm và trạng thái duyệt.",
+    caption_en: "Manage transfers and appointments with their approval status.",
+    desktop: "/images/shots/core-hr/decisions/01-dieu-chuyen-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/decisions/01-dieu-chuyen-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "decisions",
+    order: 2,
+    title_vi: "Duyệt quyết định điều chuyển",
+    title_en: "Approve a transfer decision",
+    caption_vi: "Duyệt, trả lại hoặc từ chối quyết định trên máy tính và điện thoại.",
+    caption_en: "Approve, return or reject a decision on desktop or phone.",
+    desktop: "/images/shots/core-hr/decisions/02-dieu-chuyen-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/decisions/02-dieu-chuyen-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "salary-adjustment",
+    order: 1,
+    title_vi: "Điều chỉnh lương",
+    title_en: "Salary adjustments",
+    caption_vi: "Điều chỉnh lương từng người hoặc theo đợt cho nhiều nhân viên.",
+    caption_en: "Adjust pay for one person or for many employees in a batch.",
+    desktop: "/images/shots/core-hr/salary-adjustment/01-danh-sach-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/salary-adjustment/01-danh-sach-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo tổng quan nhân sự",
+    title_en: "HR overview report",
+    caption_vi: "Quy mô, biến động và cơ cấu nhân sự 12 tháng.",
+    caption_en: "Headcount, turnover and workforce structure over 12 months.",
+    desktop: "/images/shots/core-hr/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "reports",
+    order: 2,
+    title_vi: "Báo cáo độ tuổi và giới tính",
+    title_en: "Age and gender report",
+    caption_vi: "Tháp tuổi và tỷ lệ nam nữ của toàn công ty.",
+    caption_en: "Age pyramid and gender split across the company.",
+    desktop: "/images/shots/core-hr/reports/02-tuoi-gioi-tinh-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/reports/02-tuoi-gioi-tinh-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "tracker",
+    order: 1,
+    title_vi: "Theo dõi nhận việc",
+    title_en: "Onboarding tracker",
+    caption_vi: "Tiến độ nhận việc của từng người mới và việc quá hạn.",
+    caption_en: "Progress of every new hire, with overdue tasks highlighted.",
+    desktop: "/images/shots/core-hr/tracker/01-nhan-viec-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/tracker/01-nhan-viec-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "tracker",
+    order: 2,
+    title_vi: "Danh sách việc cho người mới",
+    title_en: "New hire checklist",
+    caption_vi: "Danh sách việc cho người mới, chia theo giai đoạn, tự cập nhật khi việc xong.",
+    caption_en: "New hire tasks by stage, updated automatically as work gets done.",
+    desktop: "/images/shots/core-hr/tracker/02-danh-sach-viec-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/tracker/02-danh-sach-viec-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "tracker",
+    order: 3,
+    title_vi: "Theo dõi nghỉ việc",
+    title_en: "Offboarding tracker",
+    caption_vi: "Theo dõi thủ tục của nhân viên sắp nghỉ.",
+    caption_en: "Follow the exit process of employees who are leaving.",
+    desktop: "/images/shots/core-hr/tracker/03-nghi-viec-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/tracker/03-nghi-viec-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "tracker",
+    order: 4,
+    title_vi: "Danh sách việc khi nghỉ việc",
+    title_en: "Offboarding checklist",
+    caption_vi: "Tài sản, phiếu chờ duyệt và nhân viên cấp dưới cần bàn giao trước ngày nghỉ.",
+    caption_en: "Assets, pending approvals and direct reports to hand over before the last day.",
+    desktop: "/images/shots/core-hr/tracker/04-ban-giao-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/tracker/04-ban-giao-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "setup",
+    order: 1,
+    title_vi: "Danh mục việc mẫu",
+    title_en: "Checklist templates",
+    caption_vi: "Bộ việc mẫu có sẵn cho nhận việc và nghỉ việc, chỉnh theo công ty.",
+    caption_en: "Ready-made onboarding and offboarding tasks you can adapt.",
+    desktop: "/images/shots/core-hr/setup/01-viec-mau-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/setup/01-viec-mau-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "employee-page",
+    order: 1,
+    title_vi: "Trang riêng cho nhân viên mới",
+    title_en: "Personal page for new hires",
+    caption_vi: "Trang riêng chào đón người mới, kèm việc cần làm và người đồng hành.",
+    caption_en: "A personal welcome page with next steps and people who can help.",
+    desktop: "/images/shots/core-hr/employee-page/01-trang-nguoi-moi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/employee-page/01-trang-nguoi-moi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "core-hr",
+    feature: "employee-page",
+    order: 2,
+    title_vi: "Trang riêng cho nhân viên nghỉ việc",
+    title_en: "Personal page for leavers",
+    caption_vi: "Trang cảm ơn, nhìn lại chặng đường và những việc còn lại.",
+    caption_en: "A thank-you page that looks back on the journey and lists what remains.",
+    desktop: "/images/shots/core-hr/employee-page/02-trang-nguoi-nghi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/core-hr/employee-page/02-trang-nguoi-nghi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  }
+];
 
 /** Ready screenshots of one module, in manifest order (the import script sorts by feature, then `order`). */
 export const shotsFor = (k: SolutionKey): ShotEntry[] =>

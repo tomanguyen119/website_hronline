@@ -43,7 +43,11 @@ const modules = new Set([...keysSrc.matchAll(/'([^']+)'/g)].map(m => m[1]));
 
 const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
 const errors = [];
-const entries = list.map((e, i) => {
+// Module names the capture team uses that live on another module page.
+const ALIAS = { onboarding: 'core-hr', offboarding: 'core-hr', leave: 'requests', overtime: 'requests', okr: 'performance', kpi: 'performance', talent: 'performance', projects: 'tasks', letters: 'documents', 'insurance': 'insurance-tax', tax: 'insurance-tax' };
+const READY = new Set(['ready', 'LIVE', 'SETUP', 'live', 'setup']);
+const entries = list.map((e0, i) => {
+  const e = { ...e0, module: ALIAS[e0.module] ?? e0.module };
   const where = `entry ${i + 1} (${e.module}/${e.feature} #${e.order})`;
   if (!modules.has(e.module)) errors.push(`${where}: unknown module "${e.module}"`);
   for (const f of ['feature', 'title_vi', 'title_en']) if (!e[f]) errors.push(`${where}: missing ${f}`);
@@ -56,7 +60,7 @@ const entries = list.map((e, i) => {
     if (!hit) errors.push(`${where}: file not found: ${rel}`);
     return hit;
   };
-  return { ...e, feature: slug(e.feature), order: Number(e.order), status: e.status === 'ready' ? 'ready' : 'draft', desktopFile: file(e.desktop), mobileFile: file(e.mobile) };
+  return { ...e, feature: slug(e.feature), order: Number(e.order), status: READY.has(e.status) ? 'ready' : 'draft', desktopFile: file(e.desktop), mobileFile: file(e.mobile) };
 });
 if (errors.length) fail(`\n  ${errors.join('\n  ')}`);
 
