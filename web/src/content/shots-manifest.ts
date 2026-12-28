@@ -121,6 +121,21 @@ export const shotsManifest: ShotEntry[] = [
   },
   {
     module: "attendance",
+    feature: "gps-checkin",
+    order: 1,
+    title_vi: "Chấm công GPS trên điện thoại",
+    title_en: "GPS check-in on mobile",
+    caption_vi: "Chấm công bằng GPS ngay trên điện thoại, thấy điểm chấm công trên bản đồ. Vị trí trên bản đồ là vị trí mẫu. Bản đồ © OpenStreetMap contributors.",
+    caption_en: "GPS check-in from the phone, with the check-in point shown on the map. The map location is a sample. Map © OpenStreetMap contributors.",
+    mobile: "/images/shots/attendance/gps-checkin/01-cham-cong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "attendance",
     feature: "raw-data",
     order: 1,
     title_vi: "Giờ chấm công từng người",
