@@ -25,7 +25,6 @@ export const shotFiles = {
   // attendance & shifts
   roster: 'attendance/hronline-roster', // /cham-cong/xep-lich
   shiftSetup: 'attendance/hronline-shift-setup', // /cham-cong/quan-ly-ca
-  timesheet: 'timesheet/hronline-timesheet', // /cham-cong/bang-cong
   gpsAttendance: 'attendance/hronline-gps-attendance', // /cham-cong/gps
   timeClocks: 'attendance/hronline-time-clocks', // /cham-cong/may-cham-cong
   attendanceAudit: 'attendance/hronline-attendance-audit', // /cham-cong/kiem-toan
@@ -144,7 +143,6 @@ export const shotFiles = {
   mobilePayslip: 'mobile/hronline-mobile-payslip',
   mobileApprovals: 'mobile/hronline-mobile-approvals',
   mobileApprovalDetail: 'mobile/hronline-mobile-approval-detail',
-  mobileTimesheet: 'mobile/hronline-mobile-timesheet',
   mobileOvertime: 'mobile/hronline-mobile-overtime',
   mobileProfile: 'mobile/hronline-mobile-profile',
   mobileNotifications: 'mobile/hronline-mobile-notifications',

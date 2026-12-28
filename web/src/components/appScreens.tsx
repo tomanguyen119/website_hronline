@@ -3,7 +3,7 @@
  * (GPS check-in, personal timesheet, age & gender analytics). Sample data only: no real people, photos or IDs.
  * Everything is sized in `em`; set the font-size on the wrapper to scale (16px ≈ 218px wide).
  */
-import { ArrowLeft, CalendarDays, Camera, CircleCheck, CircleHelp, Crosshair, LogIn, MapPin, MessageSquareText, Navigation, Percent, RefreshCw, SlidersHorizontal, UserRound, Cake } from 'lucide-react';
+import { ArrowLeft, CalendarDays, Camera, CircleCheck, CircleHelp, Crosshair, LogIn, MapPin, Navigation, Percent, RefreshCw, SlidersHorizontal, UserRound, Cake } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useLocale } from '../i18n/context';
 
@@ -104,60 +104,6 @@ export function CheckinScreen() {
   );
 }
 
-/* ── Personal timesheet ───────────────────────────────────────────────────── */
-type Cell = { d: number; k: 'ok' | 'late' | 'miss' | 'ua' | 'wo' | 'none'; a?: string; b?: string };
-function month(): Cell[] {
-  const late = new Set([14, 19]); const miss = new Set([23]);
-  const ins = ['08:09', '08:10', '08:18', '08:22', '08:05', '08:15', '08:12', '08:20', '08:17', '08:09', '08:19', '08:11'];
-  const outs = ['17:45', '17:51', '17:36', '17:50', '17:42', '17:46', '17:35', '17:40', '17:49', '17:46', '17:38', '17:42'];
-  const cells: Cell[] = [{ d: 0, k: 'none' }];
-  for (let d = 1; d <= 31; d++) {
-    const dow = (d + 0) % 7; // 1 Dec 2026 is a Tuesday: index 1 in a Monday-first week
-    if (dow === 6) { cells.push({ d, k: 'wo' }); continue; }
-    if (d >= 26) { cells.push({ d, k: 'ua' }); continue; }
-    if (miss.has(d)) { cells.push({ d, k: 'miss', a: '08:14' }); continue; }
-    if (late.has(d)) { cells.push({ d, k: 'late', a: d === 14 ? '08:41' : '08:17', b: d === 14 ? '17:40' : '17:05' }); continue; }
-    cells.push({ d, k: 'ok', a: ins[d % 12], b: outs[d % 12] });
-  }
-  return cells;
-}
-const tone: Record<Cell['k'], string> = { ok: 'bg-[#2DC463] text-ink', late: 'bg-[#F7B53B] text-ink', miss: 'bg-[#F79B9B] text-ink', ua: 'bg-[#E9EBEF] text-ink', wo: 'bg-[#E9EBEF] text-ink', none: '' };
-
-export function TimesheetScreen() {
-  const t = useT();
-  return (
-    <PhoneFrame>
-      <Bar title={t.tsTitle} left={<span className="block h-[1em] w-[1em] rounded-[0.35em] border-[0.14em] border-white" />} right={<MessageSquareText className="h-[1em] w-[1em]" />} />
-      <div className="mx-[0.5em] mt-[0.5em] flex items-center justify-between rounded-[0.7em] bg-white px-[0.6em] py-[0.4em] text-brand-600 shadow-sm">
-        <span className="text-[0.7em]">‹</span><span className="flex items-center gap-[0.3em] text-[0.62em] font-semibold text-ink"><CalendarDays className="h-[1.2em] w-[1.2em] text-brand-600" />{t.month}</span><span className="text-[0.7em]">›</span>
-      </div>
-      <div className="mx-[0.5em] mt-[0.4em] rounded-[0.7em] bg-white p-[0.4em] shadow-sm">
-        <div className="grid grid-cols-7 gap-[0.18em] text-center text-[0.42em] font-medium text-ink-muted">{t.days.map(d => <span key={d}>{d}</span>)}</div>
-        <div className="mt-[0.2em] grid grid-cols-7 gap-[0.18em]">
-          {month().map((c, i) => c.k === 'none' ? <span key={i} /> : (
-            <span key={i} className="flex flex-col items-center">
-              <span className="text-[0.36em] text-ink-muted">{String(c.d).padStart(2, '0')}</span>
-              <span className={`flex h-[2.5em] w-full flex-col items-center justify-center rounded-[0.3em] text-[0.36em] font-semibold leading-[1.15] tabular-nums ${tone[c.k]}`}>
-                {c.k === 'ua' ? 'UA' : c.k === 'wo' ? 'WO' : <>{c.a}{c.b && <span>{c.b}</span>}</>}
-              </span>
-            </span>
-          ))}
-        </div>
-      </div>
-      <ul className="mx-[0.7em] mt-[0.45em] flex flex-wrap gap-x-[0.7em] gap-y-[0.2em] text-[0.42em] text-ink-muted">
-        {[['bg-[#2DC463]', t.ok], ['bg-[#F7B53B]', t.late], ['bg-[#F79B9B]', t.miss], ['bg-[#E9EBEF]', t.ua], ['bg-[#E9EBEF]', t.wo]].map(([c, l]) => <li key={l} className="flex items-center gap-[0.3em]"><span className={`h-[0.9em] w-[0.9em] rounded-[0.2em] ${c}`} />{l}</li>)}
-      </ul>
-      <div className="mx-[0.5em] mt-[0.45em] rounded-[0.7em] bg-white px-[0.6em] py-[0.35em] text-[0.46em] shadow-sm">
-        <p className="flex items-center justify-between border-b border-line pb-[0.3em] font-semibold"><span>{t.info}</span><span className="rounded-[0.4em] bg-brand-50 px-[0.5em] font-normal text-ink-muted">{t.code}</span></p>
-        {t.rows.map(([k, v]) => <p key={k} className="flex justify-between border-b border-line/70 py-[0.3em] last:border-0"><span className="text-ink-muted">{k}</span><span className="font-semibold tabular-nums">{v}</span></p>)}
-      </div>
-      <div className="absolute inset-x-0 bottom-0 flex justify-around border-t border-line bg-white px-[0.3em] pb-[0.7em] pt-[0.4em]">
-        {t.tabs.map((x, i) => <span key={x} className={`rounded-[0.5em] px-[0.35em] py-[0.15em] text-[0.4em] ${i === 1 ? 'bg-brand-50 font-semibold text-brand-700' : 'text-ink-soft'}`}>{x}</span>)}
-      </div>
-    </PhoneFrame>
-  );
-}
-
 /* ── Age & gender analytics ───────────────────────────────────────────────── */
 const PYR: [string, number, number][] = [['from', 2, 1], ['50 - 54', 9, 7], ['45 - 49', 38, 31], ['40 - 44', 62, 58], ['35 - 39', 55, 60], ['30 - 34', 51, 47], ['25 - 29', 44, 40], ['under', 9, 12]];
 function Kpi({ icon, tint, label, value }: { icon: ReactNode; tint: string; label: string; value: string }) {
@@ -208,7 +154,6 @@ export function AppScreensTrio({ className = '' }: { className?: string }) {
   return (
     <div role="img" aria-label={t.label} className={className}>
       <div aria-hidden="true" className="flex items-end justify-center gap-[1.2em]">
-        <div className="hidden translate-y-[1.5em] sm:block"><TimesheetScreen /></div>
         <CheckinScreen />
         <div className="hidden translate-y-[1.5em] sm:block"><AgeGenderScreen /></div>
       </div>

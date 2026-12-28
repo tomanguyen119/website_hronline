@@ -29,7 +29,7 @@ type PairKey = 'attendance' | 'requests' | 'workflow' | 'payroll' | 'analytics';
 type Pair = { desktop: ShotId; mobile: ShotId };
 /** Desktop screen + matching phone screen per module (only modules where real captures exist). First pair is the main one. */
 export const devicePairs: Record<PairKey, Pair[]> = {
-  attendance: [{ desktop: 'timesheet', mobile: 'mobileTimesheet' }, { desktop: 'gpsAttendance', mobile: 'mobileCheckin' }],
+  attendance: [{ desktop: 'gpsAttendance', mobile: 'mobileCheckin' }],
   requests: [{ desktop: 'leaveRequests', mobile: 'mobileLeave' }, { desktop: 'overtimeRequests', mobile: 'mobileOvertime' }],
   workflow: [{ desktop: 'approvalDetail', mobile: 'mobileApprovalDetail' }, { desktop: 'approvalInbox', mobile: 'mobileApprovals' }],
   payroll: [{ desktop: 'payslip', mobile: 'mobilePayslip' }],
@@ -42,13 +42,11 @@ const extraCaps: Record<'vi' | 'en', Partial<Record<ShotId, string>>> = {
   vi: {
     approvalDetail: 'Chi tiết phiếu – thông tin đơn, dòng thời gian duyệt nhiều bước, ý kiến từng người duyệt.',
     mobileApprovalDetail: 'Duyệt trên điện thoại – xem chi tiết, dòng thời gian, duyệt / không duyệt / trả lại.',
-    mobileTimesheet: 'Bảng công của tôi trên điện thoại – xem từng ngày, bổ sung công, nghỉ phép.',
     mobileOvertime: 'Tăng ca trên điện thoại – tạo phiếu, theo dõi trạng thái duyệt.',
   },
   en: {
     approvalDetail: 'Request detail – request data, multi-step approval timeline, each approver’s comment.',
     mobileApprovalDetail: 'Approve on the phone – detail, timeline, approve / reject / return.',
-    mobileTimesheet: 'My timesheet on the phone – day by day, corrections, leave.',
     mobileOvertime: 'Overtime on the phone – create requests, track approval status.',
   },
 };

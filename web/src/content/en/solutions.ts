@@ -27,7 +27,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     heroTitle: 'Timesheets built from source data: published schedules, punches and approved requests.',
     heroLead: 'HROnline calculates time directly from the published schedule, GPS / WiFi / time clock punches, approved leave, business trip and overtime requests, and public holidays. Column formulas are configured by the company, and closed periods are frozen for payroll.',
     flowTitle: 'From punch to closed timesheet',
-    shots: ['timesheet', 'gpsAttendance', 'mobileFaceCheckin', 'timeClocks', 'attendanceAudit', 'annualLeave'],
+    shots: ['gpsAttendance', 'mobileFaceCheckin', 'timeClocks', 'attendanceAudit', 'annualLeave'],
     related: ['shifts', 'requests', 'payroll'],
   },
 

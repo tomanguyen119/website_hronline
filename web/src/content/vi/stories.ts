@@ -156,7 +156,7 @@ export const stories: StoriesContent = {
     key: 'service-attendance', kind: 'case',
     title: 'Karaoke Pattaya quản lý chấm công cho ngành dịch vụ với HROnline',
     metaDescription: 'Karaoke Pattaya, điểm đến giải trí tại Hà Nội từ năm 2019, dùng HROnline chấm công để quản lý nhân sự biến động, ca linh hoạt và công chính xác.',
-    customer: 'Karaoke Pattaya', industry: 'Giải trí – dịch vụ', industryKey: 'services', date: '2025-03-08', cover: 'timesheet',
+    customer: 'Karaoke Pattaya', industry: 'Giải trí – dịch vụ', industryKey: 'services', date: '2025-03-08', cover: 'attendanceAudit',
     summary: 'Karaoke Pattaya được thành lập năm 2019 tại Hà Nội. Nhân sự biến động và ca làm việc linh hoạt đòi hỏi chấm công chính xác.',
     challenge: ['Nhân sự biến động.', 'Ca làm việc linh hoạt.', 'Đảm bảo dữ liệu chấm công chính xác.'],
     solution: ['Chấm công và bảng công tự động.', 'Xếp ca linh hoạt.'],

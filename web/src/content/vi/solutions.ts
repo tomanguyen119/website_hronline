@@ -30,7 +30,7 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
     heroTitle: 'Bảng công đúng từ dữ liệu gốc: lịch đã công bố, giờ quét và đơn đã duyệt.',
     heroLead: 'HROnline tính công trực tiếp từ lịch làm việc, giờ chấm GPS / WiFi / máy chấm công, đơn nghỉ – công tác – tăng ca đã duyệt và ngày lễ. Công thức cột do doanh nghiệp tự cấu hình, kỳ đã chốt được giữ nguyên để làm lương.',
     flowTitle: 'Từ giờ quét đến công chốt',
-    shots: ['timesheet', 'gpsAttendance', 'mobileFaceCheckin', 'timeClocks', 'attendanceAudit', 'annualLeave'],
+    shots: ['gpsAttendance', 'mobileFaceCheckin', 'timeClocks', 'attendanceAudit', 'annualLeave'],
     related: ['shifts', 'requests', 'payroll'],
   },
 

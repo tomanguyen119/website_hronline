@@ -7,7 +7,7 @@ import type { ReactNode } from 'react';
 import { BarChart3, Bell, Bot, CalendarDays, Check, CheckCircle2, ChevronRight, CircleDollarSign, ClipboardList, Clock4, FileSignature, FileText, FolderOpen, GitBranch, Home, LayoutGrid, ListChecks, Megaphone, MessageSquare, Package, Search, ShieldCheck, Sparkles, Users, Wallet } from 'lucide-react';
 import type { SolutionKey } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
-import { CheckinScreen, TimesheetScreen, AgeGenderScreen } from './appScreens';
+import { CheckinScreen, AgeGenderScreen } from './appScreens';
 
 type Tone = 'ok' | 'wait' | 'warn' | 'info' | 'muted';
 const badge: Record<Tone, string> = {
@@ -496,7 +496,7 @@ export function ModuleScene({ k, caption = true, light = false, single = false, 
     <figure className={className}>
       {phones ? (
         <div role="img" aria-label={label} className={`flex justify-center gap-[1em] ${single ? 'text-[11px]' : 'text-[12px] sm:text-[15px]'}`}>
-          <div aria-hidden="true" className="contents"><CheckinScreen />{!single && <div className="hidden translate-y-[1.5em] min-[420px]:block"><TimesheetScreen /></div>}</div>
+          <div aria-hidden="true" className="contents"><CheckinScreen />{!single && <div className="hidden translate-y-[1.5em] min-[420px]:block"><AgeGenderScreen /></div>}</div>
         </div>
       ) : (
         <div className="scene-wrap relative mx-auto w-full max-w-[640px]" role="img" aria-label={label}>

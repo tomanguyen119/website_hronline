@@ -152,7 +152,7 @@ export const stories: StoriesContent = {
     key: 'service-attendance', kind: 'case',
     title: 'Karaoke Pattaya manages service-industry attendance with HROnline',
     metaDescription: 'Karaoke Pattaya, a Hanoi entertainment venue founded in 2019, uses HROnline attendance to manage changing staff, flexible shifts and accurate time.',
-    customer: 'Karaoke Pattaya', industry: 'Entertainment – services', industryKey: 'services', date: '2025-03-08', cover: 'timesheet',
+    customer: 'Karaoke Pattaya', industry: 'Entertainment – services', industryKey: 'services', date: '2025-03-08', cover: 'attendanceAudit',
     summary: 'Karaoke Pattaya was founded in 2019 in Hanoi. Changing staff and flexible shifts called for accurate attendance tracking.',
     challenge: ['Fluctuating staff numbers.', 'Flexible shifts.', 'Ensuring accurate attendance data.'],
     solution: ['Attendance and automatic timesheets.', 'Flexible shift scheduling.'],

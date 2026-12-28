@@ -50,18 +50,6 @@ const layout: Record<string, { tone: GroupTone; span: string; cols: string }> = 
   work: { tone: 'tint', span: 'lg:col-span-7', cols: 'sm:grid-cols-2' },
 };
 
-/** Decorative month timesheet (sample pattern) that fills the payroll tile. */
-function TimesheetViz() {
-  const cell = (d: number) => (d % 7 === 6 ? 'bg-white/10' : d === 9 || d === 10 ? 'bg-accent-300' : d === 17 || d === 23 ? 'bg-brand-300' : 'bg-white/70');
-  return (
-    <div className="mt-8 rounded-2xl bg-white/[0.08] p-5 ring-1 ring-inset ring-white/15" aria-hidden="true">
-      <div className="flex items-center justify-between text-[12.5px] font-medium text-white"><span>12/2026</span></div>
-      <div className="mt-3 grid grid-cols-[repeat(14,minmax(0,1fr))] gap-1.5">
-        {Array.from({ length: 28 }, (_, d) => <span key={d} className={`aspect-square rounded-[5px] ${cell(d)}`} />)}
-      </div>
-    </div>
-  );
-}
 
 function FlowStrip({ labels }: { labels: string[] }) {
   return (
@@ -115,7 +103,6 @@ export function ModulesBento() {
                     </li>
                   ); })}
                 </ul>
-                {g.id === 'time' && <div className="mt-auto hidden lg:block"><TimesheetViz /></div>}
               </div>
             </div>
           );
