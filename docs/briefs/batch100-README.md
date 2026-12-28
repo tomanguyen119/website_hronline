@@ -1,0 +1,25 @@
+# Batch 100 – topic plan notes (`batch100-plan.csv`)
+
+- **Allocation:** categories were weighted by search demand and by gaps. ai gets +12 (it had 3), social-insurance +11, labor-law +11, training +10, payroll +9, pit +9, hr +8, recruitment +8, performance +7, attendance +6, future +5 and digital +4.
+- **Groups:** there are 20 topics per writer, and related topics stay together so cross-links work:
+  - A: contract lifecycle and HR templates (labor-law, hr, recruitment).
+  - B: pay and time (payroll, attendance, PIT calculations).
+  - C: insurance and tax procedures (social-insurance, PIT filing, hr benefits, digital payroll ops).
+  - D: performance and development (performance, training, role-specific interview banks).
+  - E: AI, future and digital (ai, future, digital, social recruiting).
+- **Demand:** most of the volume comes from template queries ("mẫu đơn xin nghỉ việc", "mẫu quyết định thôi việc", "mẫu bảng lương excel", "mẫu tự đánh giá") and calculation queries ("cách tính BHXH 1 lần", "ngày công chuẩn", "quy đổi net sang gross"). The other strong set is 2026-change queries ("hoàn thuế TNCN eTax", "kê khai thuế theo quý", "quyết toán 2026"). Year-end seasonal topics (Tết notice, tất niên, Tết bonus, self-assessment) should ship first.
+- **Cannibalisation:** queries already owned by an existing article were skipped, including lương tháng 13, mẫu HĐLĐ, lương tối thiểu vùng, báo tăng/giảm, quyết toán TNCN (doanh nghiệp), nghỉ phép năm, KPI/OKR là gì and onboarding. Where a topic sits close to an existing article, it takes a distinct sub-intent:
+  - phép năm còn lại = calculation (vs annual-leave-rules-2026 = entitlement)
+  - phụ lục HĐLĐ = per-case templates (vs labour-contract-guide)
+  - thủ tục thai sản = filing procedure (vs maternity-benefits-guide)
+  - bảo lưu vs rút BHXH = decision (vs cách tính BHXH 1 lần = calculation)
+- **related_existing_slugs:** this column holds article **keys** (the `key` field, which equals the EN slug except for the 12 guides). That is the format the `related` field uses. Every value was checked to exist. All slug_vi and slug_en values were checked to be unique against the 213 existing files.
+- **Legal verification (46 rows are verify=yes):** check these against docs/LEGAL_FACTS_2026-12.md before drafting:
+  - All PIT rows, which depend on Luật 109/2025, NĐ 253/2026 and TT 89/2026. Pay most attention to the 2026 transition and the 10% threshold for probation staff.
+  - BHXH một lần, Điều 70, and the 2026 hệ số trượt giá.
+  - Rows that rest on the BHXH 2024 law and NĐ 158/2025: nghỉ ≥14 ngày, part-time, dưỡng sức and tử tuất.
+  - Lịch nghỉ Tết 2027.
+  - Mức phạt under NĐ 12/2022 (check whether it has been replaced).
+  - Huấn luyện ATLĐ under NĐ 44/2016.
+  - The "Luật Trí tuệ nhân tạo 2025" name and number, which still needs confirming.
+- AI rows describe practice and governance only and must not claim that HROnline AI features are running (BRIEF_V3 hard rule).
