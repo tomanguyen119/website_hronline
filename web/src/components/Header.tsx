@@ -53,8 +53,8 @@ export function Header() {
   }, []);
   useEffect(() => {
     document.body.style.overflow = mobile ? 'hidden' : '';
-    if (mobile && headerRef.current) setMenuTop(Math.round(headerRef.current.getBoundingClientRect().bottom));
-  }, [mobile]);
+    if ((mobile || open) && headerRef.current) setMenuTop(Math.round(headerRef.current.getBoundingClientRect().bottom));
+  }, [mobile, open]);
 
   const current = matchPath(pathname)?.page;
   const isActive = (...kinds: string[]) => !!current && kinds.includes(current.kind);
@@ -97,8 +97,8 @@ export function Header() {
     ? { realShot: 'Ảnh chụp hệ thống · dữ liệu mẫu', iTitle: 'Giải pháp theo ngành', iText: 'Mỗi ngành một cách xếp ca, tính công và tính lương riêng. Xem HROnline vận hành thế nào trong ngành của bạn.', iGroup: { production: 'Sản xuất & công trường', commerce: 'Bán lẻ, F&B & phân phối', services: 'Dịch vụ & vận hành 24/7', knowledge: 'Tri thức & tài chính', enterprise: 'Mô hình doanh nghiệp' } as Record<IndustryGroup, string>, knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', barLabel: 'Chương trình hỗ trợ', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
     : { realShot: 'Real screen · sample data', iTitle: 'Solutions by industry', iText: 'Every industry schedules, counts time and pays differently. See how HROnline runs in yours.', iGroup: { production: 'Manufacturing & sites', commerce: 'Retail, F&B & distribution', services: 'Services & 24/7 operations', knowledge: 'Knowledge & finance', enterprise: 'Business models' } as Record<IndustryGroup, string>, knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', barLabel: 'Current programme', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
   const migration = campaignActive(site.campaigns.dataMigration) ? c.pages.home.migration : null;
-  const mega = 'absolute inset-x-0 top-full px-6 pt-2 motion-safe:animate-[menuIn_.18s_ease-out]';
-  const card = 'mx-auto max-h-[calc(100vh-128px)] max-w-[1180px] overflow-y-auto rounded-[20px] bg-white ring-1 ring-slate-900/[.07] shadow-[0_2px_6px_rgba(11,37,69,.04),0_32px_64px_-28px_rgba(11,37,69,.38)]';
+  const mega = 'absolute inset-x-0 top-full border-t border-line bg-white shadow-[0_28px_56px_-28px_rgba(11,37,69,.40)] motion-safe:animate-[menuIn_.18s_ease-out]';
+  const card = 'mx-auto max-h-[calc(100vh-128px)] max-w-[1180px] overflow-y-auto px-2 py-3';
   const colHead = 'mb-2.5 text-[12.5px] font-semibold text-ink-soft';
   const item = 'group flex items-start gap-3 rounded-xl p-2.5 transition-colors hover:bg-canvas';
   const itemIcon = 'mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-white text-brand-600 shadow-[0_1px_2px_rgba(11,37,69,.08)] ring-1 ring-line transition-colors group-hover:text-brand-700 group-hover:ring-brand-200';
@@ -125,6 +125,7 @@ export function Header() {
           <Logo height={26} inverted={overHero} />
         </Link>
 
+        {open && <div aria-hidden="true" onClick={() => setOpen(null)} style={{ top: menuTop }} className="fixed inset-x-0 bottom-0 -z-10 hidden bg-slate-900/25 backdrop-blur-[2px] motion-safe:animate-[menuIn_.18s_ease-out] lg:block" />}
         <nav ref={navRef} aria-label={n.main} className="hidden lg:block" onBlur={e => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node)) setOpen(null); }}>
           <ul className="flex items-center">
             <li>{trigger('product', n.product, isActive('product', 'features', 'solution'))}</li>
@@ -139,7 +140,7 @@ export function Header() {
             <div id="menu-product" className={mega}>
               <div className={card}>
                 <div className="grid grid-cols-[232px_1fr_296px]">
-                  <div className="flex flex-col gap-0.5 rounded-l-[20px] border-r border-line/70 bg-canvas/70 p-3">
+                  <div className="flex flex-col gap-0.5 rounded-2xl bg-canvas p-3">
                     {moduleGroups.map(g => {
                       const on = g.id === pg;
                       return (
