@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight, Building2, ChevronDown, Cloud, Download, Globe, Handshake, LayoutGrid, Mail, Menu, Network, Phone, Server, ShieldCheck, X } from 'lucide-react';
 import { industryKeys, alternatePath, matchPath } from '../i18n/routes';
-import { moduleGroups } from '../content/moduleGroups';
+import { moduleGroups, type ModuleGroupId } from '../content/moduleGroups';
+import { shotsManifest } from '../content/shots-manifest';
 import { useLocale } from '../i18n/context';
 import { loadContent, sectionsFor } from '../content';
 import { campaignActive, site, telHref } from '../config/site';
@@ -13,11 +14,18 @@ import { knowledgeKinds, navKnowledgeLinks } from './knowledgeLinks';
 import { SolutionIcon } from './icons';
 
 type MenuId = 'product' | 'industries' | 'knowledge' | 'resources' | null;
+type IndustryGroup = 'production' | 'commerce' | 'services' | 'knowledge' | 'enterprise';
+const iGroups: IndustryGroup[] = ['production', 'commerce', 'services', 'knowledge', 'enterprise'];
+/** Real screen shown beside each module group in the product menu (module, feature). */
+const GROUP_SHOT: Record<ModuleGroupId, [string, string]> = {
+  core: ['core-hr', 'employee-360'], time: ['payroll', 'reports'], talent: ['performance', 'nine-box'], work: ['tasks', 'reports'], data: ['analytics', 'dashboards'],
+};
 
 export function Header() {
   const { c, locale, path } = useLocale();
   const { pathname, hash } = useLocation();
   const [open, setOpen] = useState<MenuId>(null);
+  const [pg, setPg] = useState<ModuleGroupId>('core');
   const [mobile, setMobile] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const navRef = useRef<HTMLElement>(null);
@@ -86,13 +94,17 @@ export function Header() {
   const kHub = kLinks.find(k => k.key === 'hub');
   const kFuture = kLinks.find(k => k.key === 'future');
   const t = locale === 'vi'
-    ? { knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', barLabel: 'Chương trình hỗ trợ', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
-    : { knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', barLabel: 'Current programme', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
+    ? { realShot: 'Ảnh chụp hệ thống · dữ liệu mẫu', iTitle: 'Giải pháp theo ngành', iText: 'Mỗi ngành một cách xếp ca, tính công và tính lương riêng. Xem HROnline vận hành thế nào trong ngành của bạn.', iGroup: { production: 'Sản xuất & công trường', commerce: 'Bán lẻ, F&B & phân phối', services: 'Dịch vụ & vận hành 24/7', knowledge: 'Tri thức & tài chính', enterprise: 'Mô hình doanh nghiệp' } as Record<IndustryGroup, string>, knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', barLabel: 'Chương trình hỗ trợ', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
+    : { realShot: 'Real screen · sample data', iTitle: 'Solutions by industry', iText: 'Every industry schedules, counts time and pays differently. See how HROnline runs in yours.', iGroup: { production: 'Manufacturing & sites', commerce: 'Retail, F&B & distribution', services: 'Services & 24/7 operations', knowledge: 'Knowledge & finance', enterprise: 'Business models' } as Record<IndustryGroup, string>, knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', barLabel: 'Current programme', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
   const migration = campaignActive(site.campaigns.dataMigration) ? c.pages.home.migration : null;
-  const mega = 'absolute inset-x-0 top-full border-y border-line bg-white shadow-float';
-  const colHead = 'mb-3 text-eyebrow font-semibold uppercase text-ink-soft';
+  const mega = 'absolute inset-x-0 top-full px-6 pt-2 motion-safe:animate-[menuIn_.18s_ease-out]';
+  const card = 'mx-auto max-h-[calc(100vh-128px)] max-w-[1180px] overflow-y-auto rounded-[20px] bg-white ring-1 ring-slate-900/[.07] shadow-[0_2px_6px_rgba(11,37,69,.04),0_32px_64px_-28px_rgba(11,37,69,.38)]';
+  const colHead = 'mb-2.5 text-[12.5px] font-semibold text-ink-soft';
   const item = 'group flex items-start gap-3 rounded-xl p-2.5 transition-colors hover:bg-canvas';
-  const itemIcon = 'flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-700 transition-colors group-hover:bg-brand-600 group-hover:text-white';
+  const itemIcon = 'mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-white text-brand-600 shadow-[0_1px_2px_rgba(11,37,69,.08)] ring-1 ring-line transition-colors group-hover:text-brand-700 group-hover:ring-brand-200';
+  const group = moduleGroups.find(g => g.id === pg)!;
+  const iShot = shotsManifest.find(e => e.module === 'shifts' && e.desktop);
+  const shot = shotsManifest.find(e => e.module === GROUP_SHOT[pg][0] && e.feature === GROUP_SHOT[pg][1] && e.desktop);
 
   return (
     <>
@@ -124,40 +136,52 @@ export function Header() {
           </ul>
 
           {open === 'product' && (
-            <div id="menu-product" className={`${mega} max-h-[calc(100vh-120px)] overflow-y-auto`}>
-              <div className="mx-auto grid max-w-site grid-cols-[1fr_280px] gap-8 px-8 py-7">
-                <div>
-                  <div className="mb-6 flex items-center justify-between border-b border-line pb-5">
-                    <Link to={path('product')} className="group flex items-center gap-3">
-                      <span className={itemIcon}><LayoutGrid className="h-[18px] w-[18px]" aria-hidden="true" /></span>
-                      <span><span className="block text-[15px] font-semibold text-ink group-hover:text-brand-700">{n.productOverview}</span><span className="block text-[13.5px] text-ink-muted">{n.productOverviewDesc}</span></span>
-                    </Link>
-                    <Link to={path('features')} className="text-[14px] font-semibold text-brand-700 underline-offset-4 hover:underline">{n.allFeatures} →</Link>
+            <div id="menu-product" className={mega}>
+              <div className={card}>
+                <div className="grid grid-cols-[232px_1fr_296px]">
+                  <div className="flex flex-col gap-0.5 rounded-l-[20px] border-r border-line/70 bg-canvas/70 p-3">
+                    {moduleGroups.map(g => {
+                      const on = g.id === pg;
+                      return (
+                        <button key={g.id} type="button" onMouseEnter={() => setPg(g.id)} onFocus={() => setPg(g.id)} onClick={() => setPg(g.id)} aria-pressed={on}
+                          className={`group flex items-center justify-between rounded-xl px-3 py-2.5 text-left text-[14px] transition-all ${on ? 'bg-white font-semibold text-ink shadow-[0_1px_2px_rgba(11,37,69,.06),0_4px_12px_-6px_rgba(11,37,69,.18)] ring-1 ring-line/80' : 'font-medium text-ink-muted hover:bg-white/60 hover:text-ink'}`}>
+                          <span>{c.ui.groups[g.id].title}</span>
+                          <span className={`text-[12px] tabular-nums ${on ? 'text-brand-600' : 'text-ink-soft'}`}>{g.keys.length}</span>
+                        </button>
+                      );
+                    })}
+                    <div className="mt-auto space-y-0.5 border-t border-line/70 pt-3">
+                      <Link to={path('product')} className="flex items-center gap-2 rounded-lg px-3 py-2 text-[13.5px] font-medium text-ink-muted transition-colors hover:text-brand-700"><LayoutGrid className="h-4 w-4" aria-hidden="true" />{n.productOverview}</Link>
+                      <Link to={path('features')} className="flex items-center gap-2 rounded-lg px-3 py-2 text-[13.5px] font-semibold text-brand-700 transition-colors hover:text-brand-800">{n.allFeatures}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
+                    </div>
                   </div>
-                  <div className="grid grid-cols-5 gap-6">
-                    {moduleGroups.map(g => (
-                      <div key={g.id}>
-                        <p className={colHead}>{c.ui.groups[g.id].title}</p>
-                        <ul className="space-y-0.5">
-                          {g.keys.map(k => (
-                            <li key={k}><Link to={path(`solution:${k}`)} className="-mx-2 flex items-center gap-2 rounded-lg px-2 py-1.5 text-[14px] text-ink transition-colors hover:bg-canvas hover:text-brand-700">
-                              <SolutionIcon k={k} className="h-4 w-4 shrink-0 text-brand-600" />{c.solutions[k].name}</Link></li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
+                  <div className="p-6">
+                    <p className="text-[12.5px] font-medium text-ink-soft">{c.ui.groups[pg].desc}</p>
+                    <ul className="mt-4 grid grid-cols-2 gap-x-3 gap-y-1">
+                      {group.keys.map(k => (
+                        <li key={k}><Link to={path(`solution:${k}`)} className={item}>
+                          <span className={itemIcon}><SolutionIcon k={k} className="h-[17px] w-[17px]" /></span>
+                          <span className="min-w-0"><span className="block text-[14.5px] font-semibold text-ink transition-colors group-hover:text-brand-700">{c.solutions[k].name}</span>
+                            <span className="mt-0.5 line-clamp-2 text-[13px] leading-snug text-ink-muted">{c.solutions[k].short}</span></span>
+                        </Link></li>
+                      ))}
+                    </ul>
                   </div>
-                </div>
-                <div className="flex flex-col rounded-2xl bg-navy p-6 text-white">
-                  <p className="text-eyebrow font-semibold uppercase text-accent-300">{t.deploy}</p>
-                  <p className="mt-3 text-[15px] leading-relaxed text-white/80">{t.deployText}</p>
-                  <ul className="mt-5 space-y-2 text-[14px] font-medium">
-                    <li className="flex items-center gap-2"><Cloud className="h-4 w-4 text-accent-300" aria-hidden="true" />On Cloud</li>
-                    <li className="flex items-center gap-2"><Server className="h-4 w-4 text-accent-300" aria-hidden="true" />On Premise</li>
-                  </ul>
-                  <div className="mt-auto flex flex-col gap-2 pt-6">
-                    <LinkButton to={path('pricing')} variant="light" size="sm" arrow>{n.pricing}</LinkButton>
-                    <LinkButton to={path('demo')} variant="white" size="sm" event="click_demo">{c.ui.cta.demo}</LinkButton>
+                  <div className="flex flex-col p-4 pl-0">
+                    {shot?.desktop && (
+                      <Link to={path(`solution:${shot.module}`)} className="group block overflow-hidden rounded-2xl bg-gradient-to-b from-brand-50 to-white p-3 ring-1 ring-brand-100/80">
+                        <span className="block overflow-hidden rounded-[10px] bg-white shadow-[0_10px_28px_-14px_rgba(11,37,69,.45)] ring-1 ring-slate-900/[.06]">
+                          <span className="flex h-4 items-center gap-1 border-b border-line/70 bg-canvas px-2" aria-hidden="true"><i className="h-1.5 w-1.5 rounded-full bg-slate-300" /><i className="h-1.5 w-1.5 rounded-full bg-slate-300" /><i className="h-1.5 w-1.5 rounded-full bg-slate-300" /></span>
+                          <img src={shot.desktop} alt={locale === 'vi' ? shot.title_vi : shot.title_en} width={1600} height={1000} loading="lazy" decoding="async" className="aspect-[16/10] w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.02]" />
+                        </span>
+                        <span className="mt-3 block px-1 text-[13.5px] font-semibold text-ink group-hover:text-brand-700">{locale === 'vi' ? shot.title_vi : shot.title_en}</span>
+                        <span className="block px-1 text-[12px] text-ink-soft">{t.realShot}</span>
+                      </Link>
+                    )}
+                    <div className="mt-auto flex items-center justify-between gap-2 px-1 pt-4">
+                      <span className="flex items-center gap-3 text-[12.5px] font-medium text-ink-muted"><span className="flex items-center gap-1"><Cloud className="h-3.5 w-3.5 text-brand-600" aria-hidden="true" />On Cloud</span><span className="flex items-center gap-1"><Server className="h-3.5 w-3.5 text-brand-600" aria-hidden="true" />On Premise</span></span>
+                      <TextLink to={path('pricing')}>{n.pricing}</TextLink>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -165,18 +189,37 @@ export function Header() {
           )}
           {open === 'industries' && (
             <div id="menu-industries" className={mega}>
-              <div className="mx-auto max-w-site px-8 py-7">
-                <ul className="grid grid-cols-4 gap-x-6 gap-y-0.5">
-                  {industryKeys.map(k => <li key={k}><Link to={path(`industry:${k}`)} className="-mx-2 block rounded-lg px-2 py-2 text-[14.5px] text-ink transition-colors hover:bg-canvas hover:text-brand-700">{c.industries[k].name}</Link></li>)}
-                </ul>
-                <Link to={path('industries')} className="mt-4 inline-block border-t border-line pt-4 text-[14px] font-semibold text-brand-700 underline-offset-4 hover:underline">{n.allIndustries} →</Link>
+              <div className={card}>
+                <div className="grid grid-cols-[1fr_264px]">
+                  <div className="grid grid-cols-5 gap-5 p-6">
+                    {iGroups.map(g => (
+                      <div key={g}>
+                        <p className={colHead}>{t.iGroup[g]}</p>
+                        <ul className="space-y-0.5">
+                          {industryKeys.filter(k => c.industries[k].group === g).map(k => <li key={k}><Link to={path(`industry:${k}`)} className="-mx-2 block rounded-lg px-2 py-1.5 text-[14px] leading-snug text-ink transition-colors hover:bg-canvas hover:text-brand-700">{c.industries[k].name}</Link></li>)}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="m-3 ml-0 flex flex-col rounded-2xl bg-gradient-to-b from-brand-50 to-white p-5 ring-1 ring-brand-100/80">
+                    <p className="text-[15px] font-semibold leading-snug text-ink">{t.iTitle}</p>
+                    <p className="mt-2 text-[13.5px] leading-relaxed text-ink-muted">{t.iText}</p>
+                    {iShot?.desktop && (
+                      <span className="mt-4 block overflow-hidden rounded-[10px] bg-white shadow-[0_10px_28px_-14px_rgba(11,37,69,.45)] ring-1 ring-slate-900/[.06]">
+                        <span className="flex h-4 items-center gap-1 border-b border-line/70 bg-canvas px-2" aria-hidden="true"><i className="h-1.5 w-1.5 rounded-full bg-slate-300" /><i className="h-1.5 w-1.5 rounded-full bg-slate-300" /><i className="h-1.5 w-1.5 rounded-full bg-slate-300" /></span>
+                        <img src={iShot.desktop} alt={locale === 'vi' ? iShot.title_vi : iShot.title_en} width={1600} height={1000} loading="lazy" decoding="async" className="aspect-[16/10] w-full object-cover object-left-top" />
+                      </span>
+                    )}
+                    <div className="mt-auto pt-5"><TextLink to={path('industries')}>{n.allIndustries}</TextLink></div>
+                  </div>
+                </div>
               </div>
             </div>
           )}
           {open === 'knowledge' && (
             <div id="menu-knowledge" className={mega}>
-              <div className="mx-auto grid max-w-site grid-cols-[300px_1fr] gap-8 px-8 py-7">
-                <div className="flex flex-col rounded-2xl bg-tint p-6">
+              <div className={`${card} grid grid-cols-[288px_1fr] gap-6 p-3`}>
+                <div className="flex flex-col rounded-2xl bg-gradient-to-b from-brand-50 to-white p-5 ring-1 ring-brand-100/80">
                   <p className="text-eyebrow font-semibold uppercase text-accent-700">{t.knowledge}</p>
                   <p className="mt-3 text-[18px] font-semibold leading-snug text-ink">{t.kTitle}</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-ink-muted">{t.kText}</p>
@@ -188,7 +231,7 @@ export function Header() {
                   )}
                   {kHub && <div className="mt-auto pt-5"><TextLink to={path(kHub.id)}>{t.kCta}</TextLink></div>}
                 </div>
-                <ul className="grid grid-cols-2 content-start gap-1 xl:grid-cols-3">
+                <ul className="grid grid-cols-2 content-start gap-1 py-3 pr-3 xl:grid-cols-3">
                   {kLinks.filter(k => k !== kFuture).map(({ key, id, hash, label, desc, Icon }) => (
                     <li key={key}><Link to={path(id) + hash} className={item}>
                       <span className={itemIcon}><Icon className="h-[18px] w-[18px]" aria-hidden="true" /></span>
@@ -201,7 +244,7 @@ export function Header() {
           )}
           {open === 'resources' && (
             <div id="menu-resources" className={mega}>
-              <ul className="mx-auto grid max-w-site grid-cols-3 gap-2 px-8 py-6 xl:grid-cols-5">
+              <ul className={`${card} grid grid-cols-3 gap-1 p-3 xl:grid-cols-5`}>
                 {resourceLinks.map(({ id, label, desc, Icon }) => (
                   <li key={id}><Link to={path(id)} className={item}>
                     <span className={itemIcon}><Icon className="h-[18px] w-[18px]" aria-hidden="true" /></span>

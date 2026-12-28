@@ -45,6 +45,7 @@
   .marquee { animation: marquee 40s linear infinite; }
   .marquee-paused:hover .marquee, .marquee-paused:focus-within .marquee { animation-play-state: paused; }
   @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes menuIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
   /* Home v3: reverse marquee row, third float rhythm, em-scaled hero scene (1em = container width / 40). */
   .marquee-rev { animation: marquee 46s linear infinite reverse; }
   .marquee-paused:hover .marquee-rev, .marquee-paused:focus-within .marquee-rev { animation-play-state: paused; }
