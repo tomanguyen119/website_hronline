@@ -44,9 +44,11 @@ const modules = new Set([...keysSrc.matchAll(/'([^']+)'/g)].map(m => m[1]));
 const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
 const errors = [];
 // Module names the capture team uses that live on another module page.
-const ALIAS = { onboarding: 'core-hr', offboarding: 'core-hr', leave: 'requests', overtime: 'requests', okr: 'performance', kpi: 'performance', talent: 'performance', projects: 'tasks', letters: 'documents', 'insurance': 'insurance-tax', tax: 'insurance-tax' };
+const ALIAS = { onboarding: 'core-hr', offboarding: 'core-hr', leave: 'requests', overtime: 'requests', okr: 'performance', kpi: 'performance', talent: 'performance', projects: 'tasks', letters: 'documents', security: 'nocode', 'insurance': 'insurance-tax', tax: 'insurance-tax' };
+// Left off the website on the owner's instructions: any face photo, timesheet screens, and the app home (it shows a Power BI tile).
+const EXCLUDE = new Set(['attendance/gps-checkin', 'attendance/summary', 'mobile/attendance', 'mobile/home']);
 const READY = new Set(['ready', 'LIVE', 'SETUP', 'live', 'setup']);
-const entries = list.map((e0, i) => {
+const entries = list.filter(e => !EXCLUDE.has(`${e.module}/${e.feature}`)).map((e0, i) => {
   const e = { ...e0, module: ALIAS[e0.module] ?? e0.module };
   // Map screens carry OpenStreetMap tiles: the licence asks for attribution next to the image.
   if (/gps/.test(e.feature) && !/OpenStreetMap/.test(e.caption_vi ?? '')) {

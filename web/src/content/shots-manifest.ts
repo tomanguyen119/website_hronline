@@ -24,21 +24,20 @@ export interface ShotEntry {
 }
 
 export const shotsManifest: ShotEntry[] = [
-
   {
-    module: "attendance",
-    feature: "summary",
+    module: "analytics",
+    feature: "dashboards",
     order: 1,
-    title_vi: "Tổng hợp công tháng",
-    title_en: "Monthly attendance summary",
-    caption_vi: "Công của từng nhân viên trong tháng, tổng hợp theo phòng ban.",
-    caption_en: "Monthly attendance for every employee, grouped by department.",
-    desktop: "/images/shots/attendance/summary/01-bang-tong-hop-desktop.webp",
+    title_vi: "Dashboard tự tạo",
+    title_en: "Dashboard builder",
+    caption_vi: "Tự dựng dashboard từ số liệu của công ty.",
+    caption_en: "Build your own dashboards from company data.",
+    desktop: "/images/shots/analytics/dashboards/01-dashboard-desktop.webp",
     desktopSize: [
       1600,
       1000
     ],
-    mobile: "/images/shots/attendance/summary/01-bang-tong-hop-mobile.webp",
+    mobile: "/images/shots/analytics/dashboards/01-dashboard-mobile.webp",
     mobileSize: [
       780,
       1688
@@ -46,19 +45,74 @@ export const shotsManifest: ShotEntry[] = [
     status: "ready"
   },
   {
-    module: "attendance",
-    feature: "summary",
-    order: 2,
-    title_vi: "Bảng công chi tiết từng ngày",
-    title_en: "Daily attendance details",
-    caption_vi: "Công, giờ vào ra và đơn từ của từng ngày.",
-    caption_en: "Day-by-day attendance, clock times and requests.",
-    desktop: "/images/shots/attendance/summary/02-bang-cong-chi-tiet-desktop.webp",
+    module: "assets",
+    feature: "assets",
+    order: 1,
+    title_vi: "Danh sách tài sản",
+    title_en: "Asset list",
+    caption_vi: "Danh sách tài sản, người giữ và tình trạng.",
+    caption_en: "Assets with holder and condition.",
+    desktop: "/images/shots/assets/assets/01-danh-sach-desktop.webp",
     desktopSize: [
       1600,
       1000
     ],
-    mobile: "/images/shots/attendance/summary/02-bang-cong-chi-tiet-mobile.webp",
+    status: "ready"
+  },
+  {
+    module: "assets",
+    feature: "assets",
+    order: 2,
+    title_vi: "Cấp phát tài sản",
+    title_en: "Asset handover",
+    caption_vi: "Cấp phát tài sản cho nhân viên.",
+    caption_en: "Hand over assets to employees.",
+    desktop: "/images/shots/assets/assets/02-cap-phat-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/assets/assets/02-cap-phat-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "assets",
+    feature: "assets",
+    order: 3,
+    title_vi: "Thu hồi tài sản",
+    title_en: "Asset returns",
+    caption_vi: "Thu hồi tài sản khi điều chuyển hoặc nghỉ việc.",
+    caption_en: "Collect assets on transfer or exit.",
+    desktop: "/images/shots/assets/assets/03-thu-hoi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/assets/assets/03-thu-hoi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "assets",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo tài sản",
+    title_en: "Asset report",
+    caption_vi: "Số lượng, giá trị và tình trạng tài sản.",
+    caption_en: "Asset count, value and condition.",
+    desktop: "/images/shots/assets/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/assets/reports/01-tong-quan-mobile.webp",
     mobileSize: [
       780,
       1688
@@ -159,6 +213,86 @@ export const shotsManifest: ShotEntry[] = [
       1000
     ],
     mobile: "/images/shots/attendance/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "calendar",
+    feature: "calendar",
+    order: 1,
+    title_vi: "Lịch biểu, phòng họp và xe",
+    title_en: "Calendar, rooms and vehicles",
+    caption_vi: "Lịch họp, phòng họp và xe trên cùng một lịch.",
+    caption_en: "Meetings, rooms and vehicles on one calendar.",
+    desktop: "/images/shots/calendar/calendar/01-lich-bieu-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/calendar/calendar/01-lich-bieu-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "calendar",
+    feature: "vehicles",
+    order: 1,
+    title_vi: "Điều xe",
+    title_en: "Vehicle booking",
+    caption_vi: "Đề nghị và duyệt điều xe.",
+    caption_en: "Request and approve company vehicles.",
+    desktop: "/images/shots/calendar/vehicles/01-dieu-xe-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/calendar/vehicles/01-dieu-xe-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "comms",
+    feature: "news",
+    order: 1,
+    title_vi: "Truyền thông nội bộ",
+    title_en: "Internal communications",
+    caption_vi: "Tin tức, chúc mừng và bình luận trong công ty.",
+    caption_en: "Company news, celebrations and comments.",
+    desktop: "/images/shots/comms/news/01-truyen-thong-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/comms/news/01-truyen-thong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "comms",
+    feature: "chat",
+    order: 1,
+    title_vi: "Chat nội bộ",
+    title_en: "Team chat",
+    caption_vi: "Nhắn tin cá nhân và nhóm trong công ty.",
+    caption_en: "One-to-one and group chat for the company.",
+    desktop: "/images/shots/comms/chat/01-chat-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/comms/chat/01-chat-mobile.webp",
     mobileSize: [
       780,
       1688
@@ -561,6 +695,436 @@ export const shotsManifest: ShotEntry[] = [
     status: "ready"
   },
   {
+    module: "documents",
+    feature: "files",
+    order: 1,
+    title_vi: "Kho tài liệu",
+    title_en: "Document library",
+    caption_vi: "Kho tài liệu chung, phân quyền theo thư mục.",
+    caption_en: "A shared document library with folder permissions.",
+    desktop: "/images/shots/documents/files/01-tai-lieu-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/documents/files/01-tai-lieu-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "documents",
+    feature: "incoming",
+    order: 1,
+    title_vi: "Văn bản đến",
+    title_en: "Incoming letters",
+    caption_vi: "Tiếp nhận và phân công văn bản đến.",
+    caption_en: "Receive and assign incoming letters.",
+    desktop: "/images/shots/documents/incoming/01-van-ban-den-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/documents/incoming/01-van-ban-den-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "documents",
+    feature: "outgoing",
+    order: 1,
+    title_vi: "Văn bản đi",
+    title_en: "Outgoing letters",
+    caption_vi: "Quản lý văn bản đi và số ký hiệu.",
+    caption_en: "Manage outgoing letters and reference numbers.",
+    desktop: "/images/shots/documents/outgoing/01-van-ban-di-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/documents/outgoing/01-van-ban-di-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "documents",
+    feature: "register",
+    order: 1,
+    title_vi: "Sổ văn bản",
+    title_en: "Letter register",
+    caption_vi: "Sổ văn bản theo loại và năm.",
+    caption_en: "Letter registers by type and year.",
+    desktop: "/images/shots/documents/register/01-so-van-ban-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/documents/register/01-so-van-ban-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "documents",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo văn bản",
+    title_en: "Letters report",
+    caption_vi: "Số văn bản và tình hình xử lý.",
+    caption_en: "Letter volume and processing status.",
+    desktop: "/images/shots/documents/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/documents/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "esign",
+    feature: "signing",
+    order: 1,
+    title_vi: "Hồ sơ trình ký",
+    title_en: "Signing requests",
+    caption_vi: "Hồ sơ trình ký và trạng thái từng bước.",
+    caption_en: "Signing requests with step-by-step status.",
+    desktop: "/images/shots/esign/signing/01-ho-so-trinh-ky-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/esign/signing/01-ho-so-trinh-ky-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "esign",
+    feature: "signing",
+    order: 2,
+    title_vi: "Chi tiết hồ sơ ký",
+    title_en: "Signing request details",
+    caption_vi: "Nội dung hồ sơ, người ký và thứ tự ký.",
+    caption_en: "Document, signers and signing order.",
+    desktop: "/images/shots/esign/signing/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/esign/signing/02-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "esign",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo ký số",
+    title_en: "E-signature report",
+    caption_vi: "Số hồ sơ, thời gian ký và hồ sơ đang chờ.",
+    caption_en: "Requests, signing time and pending items.",
+    desktop: "/images/shots/esign/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/esign/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "insurance",
+    order: 1,
+    title_vi: "Báo tăng bảo hiểm",
+    title_en: "Insurance enrollment",
+    caption_vi: "Lập hồ sơ báo tăng bảo hiểm cho nhân viên mới.",
+    caption_en: "Prepare insurance enrollment for new employees.",
+    desktop: "/images/shots/insurance-tax/insurance/01-bao-tang-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/insurance/01-bao-tang-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "insurance",
+    order: 2,
+    title_vi: "Báo giảm bảo hiểm",
+    title_en: "Insurance termination",
+    caption_vi: "Lập hồ sơ báo giảm khi nhân viên nghỉ.",
+    caption_en: "Prepare insurance termination when employees leave.",
+    desktop: "/images/shots/insurance-tax/insurance/02-bao-giam-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/insurance/02-bao-giam-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "insurance",
+    order: 3,
+    title_vi: "Chế độ bảo hiểm",
+    title_en: "Insurance benefits",
+    caption_vi: "Theo dõi hồ sơ ốm đau, thai sản và các chế độ khác.",
+    caption_en: "Track sickness, maternity and other benefit claims.",
+    desktop: "/images/shots/insurance-tax/insurance/03-che-do-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/insurance/03-che-do-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "tax",
+    order: 1,
+    title_vi: "Tổng quan thuế TNCN",
+    title_en: "Personal income tax overview",
+    caption_vi: "Tổng quan thuế thu nhập cá nhân và việc cần xử lý.",
+    caption_en: "Personal income tax at a glance, with items to resolve.",
+    desktop: "/images/shots/insurance-tax/tax/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/tax/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "tax",
+    order: 2,
+    title_vi: "Hồ sơ thuế nhân viên",
+    title_en: "Employee tax profiles",
+    caption_vi: "Hồ sơ thuế của từng nhân viên.",
+    caption_en: "Tax profile for each employee.",
+    desktop: "/images/shots/insurance-tax/tax/02-ho-so-thue-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/tax/02-ho-so-thue-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "tax",
+    order: 3,
+    title_vi: "Người phụ thuộc",
+    title_en: "Dependents",
+    caption_vi: "Người phụ thuộc và thời gian giảm trừ.",
+    caption_en: "Dependents and their deduction periods.",
+    desktop: "/images/shots/insurance-tax/tax/03-nguoi-phu-thuoc-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/tax/03-nguoi-phu-thuoc-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "tax",
+    order: 4,
+    title_vi: "Biểu thuế và mức giảm trừ",
+    title_en: "Tax brackets and allowances",
+    caption_vi: "Biểu thuế và mức giảm trừ theo thời gian áp dụng.",
+    caption_en: "Tax brackets and deductions by effective date.",
+    desktop: "/images/shots/insurance-tax/tax/04-bieu-thue-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/tax/04-bieu-thue-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "tax",
+    order: 5,
+    title_vi: "Thuế của tôi",
+    title_en: "My tax",
+    caption_vi: "Nhân viên tự xem thuế đã khấu trừ của mình.",
+    caption_en: "Employees see the tax withheld from their own pay.",
+    desktop: "/images/shots/insurance-tax/tax/05-thue-cua-toi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/tax/05-thue-cua-toi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "insurance-tax",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo bảo hiểm",
+    title_en: "Insurance report",
+    caption_vi: "Số người tham gia, mức đóng và biến động bảo hiểm.",
+    caption_en: "Insured headcount, contributions and changes.",
+    desktop: "/images/shots/insurance-tax/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/insurance-tax/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "mobile",
+    feature: "schedule",
+    order: 1,
+    title_vi: "Lịch làm việc",
+    title_en: "My schedule",
+    caption_vi: "Lịch làm việc cá nhân theo ngày.",
+    caption_en: "Personal work schedule by day.",
+    mobile: "/images/shots/mobile/schedule/01-lich-lam-viec-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "nocode",
+    feature: "forms",
+    order: 1,
+    title_vi: "Ứng dụng đề xuất tự tạo",
+    title_en: "No-code request apps",
+    caption_vi: "Các biểu mẫu đề xuất do công ty tự tạo.",
+    caption_en: "Request forms created by your own team.",
+    desktop: "/images/shots/nocode/forms/01-ung-dung-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/nocode/forms/01-ung-dung-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "nocode",
+    feature: "forms",
+    order: 2,
+    title_vi: "Thiết kế biểu mẫu",
+    title_en: "Form builder",
+    caption_vi: "Tạo biểu mẫu mới không cần lập trình.",
+    caption_en: "Create new forms without coding.",
+    desktop: "/images/shots/nocode/forms/02-form-builder-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/nocode/forms/02-form-builder-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "nocode",
+    feature: "workflow",
+    order: 1,
+    title_vi: "Thiết kế quy trình duyệt",
+    title_en: "Workflow designer",
+    caption_vi: "Thiết kế các bước duyệt và người duyệt.",
+    caption_en: "Design approval steps and approvers.",
+    desktop: "/images/shots/nocode/workflow/01-quy-trinh-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/nocode/workflow/01-quy-trinh-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "nocode",
+    feature: "permissions",
+    order: 1,
+    title_vi: "Phân quyền theo nhóm",
+    title_en: "Role-based permissions",
+    caption_vi: "Phân quyền theo nhóm người dùng.",
+    caption_en: "Permissions by user group.",
+    desktop: "/images/shots/nocode/permissions/01-nhom-quyen-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    status: "ready"
+  },
+  {
     module: "payroll",
     feature: "payroll",
     order: 1,
@@ -774,6 +1338,321 @@ export const shotsManifest: ShotEntry[] = [
       1000
     ],
     mobile: "/images/shots/payroll/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "kpi",
+    order: 1,
+    title_vi: "Kế hoạch KPI",
+    title_en: "KPI plans",
+    caption_vi: "Lập kỳ đánh giá KPI cho từng nhóm nhân viên.",
+    caption_en: "Set up KPI review cycles for each group.",
+    desktop: "/images/shots/performance/kpi/01-ke-hoach-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/kpi/01-ke-hoach-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "kpi",
+    order: 2,
+    title_vi: "Phiếu đánh giá KPI",
+    title_en: "KPI reviews",
+    caption_vi: "Phiếu đánh giá theo người và trạng thái.",
+    caption_en: "Reviews by person and status.",
+    desktop: "/images/shots/performance/kpi/02-phieu-kpi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/kpi/02-phieu-kpi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "kpi",
+    order: 3,
+    title_vi: "Chấm điểm KPI",
+    title_en: "KPI scoring",
+    caption_vi: "Chấm điểm theo tiêu chí và tỷ trọng.",
+    caption_en: "Score against weighted criteria.",
+    desktop: "/images/shots/performance/kpi/03-cham-diem-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/kpi/03-cham-diem-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "kpi",
+    order: 4,
+    title_vi: "Kết quả KPI",
+    title_en: "KPI results",
+    caption_vi: "Kết quả, xếp loại KPI toàn công ty.",
+    caption_en: "KPI results and ratings across the company.",
+    desktop: "/images/shots/performance/kpi/04-ket-qua-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/kpi/04-ket-qua-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "kpi",
+    order: 5,
+    title_vi: "Tiêu chí KPI",
+    title_en: "KPI criteria",
+    caption_vi: "Thư viện tiêu chí KPI dùng chung.",
+    caption_en: "A shared library of KPI criteria.",
+    desktop: "/images/shots/performance/kpi/05-tieu-chi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "ask",
+    order: 1,
+    title_vi: "Đánh giá năng lực ASK",
+    title_en: "ASK competency reviews",
+    caption_vi: "Đánh giá thái độ, kỹ năng và kiến thức theo kỳ.",
+    caption_en: "Review attitude, skills and knowledge by cycle.",
+    desktop: "/images/shots/performance/ask/01-ke-hoach-ask-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/ask/01-ke-hoach-ask-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "ask",
+    order: 2,
+    title_vi: "Kết quả ASK",
+    title_en: "ASK results",
+    caption_vi: "Kết quả đánh giá năng lực của từng nhân viên.",
+    caption_en: "Competency results for every employee.",
+    desktop: "/images/shots/performance/ask/02-ket-qua-ask-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/ask/02-ket-qua-ask-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "okr",
+    order: 1,
+    title_vi: "Tổng quan OKR",
+    title_en: "OKR overview",
+    caption_vi: "Tiến độ OKR của công ty, phòng ban và cá nhân.",
+    caption_en: "OKR progress for company, teams and individuals.",
+    desktop: "/images/shots/performance/okr/01-tong-quan-okr-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/okr/01-tong-quan-okr-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "okr",
+    order: 2,
+    title_vi: "Mục tiêu OKR",
+    title_en: "OKR objectives",
+    caption_vi: "Mục tiêu và kết quả then chốt liên kết theo cấp.",
+    caption_en: "Objectives and key results aligned across levels.",
+    desktop: "/images/shots/performance/okr/02-muc-tieu-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/okr/02-muc-tieu-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo đánh giá",
+    title_en: "Performance report",
+    caption_vi: "Kết quả đánh giá theo kỳ và phòng ban.",
+    caption_en: "Review results by cycle and department.",
+    desktop: "/images/shots/performance/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "talent-pool",
+    order: 1,
+    title_vi: "Tổng quan nhân tài",
+    title_en: "Talent overview",
+    caption_vi: "Bức tranh nhân tài và vị trí cần người kế thừa.",
+    caption_en: "The talent picture and roles that need successors.",
+    desktop: "/images/shots/performance/talent-pool/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/talent-pool/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "talent-pool",
+    order: 2,
+    title_vi: "Hồ sơ nhân tài",
+    title_en: "Talent profiles",
+    caption_vi: "Hồ sơ nhân tài kèm năng lực và tiềm năng.",
+    caption_en: "Talent profiles with performance and potential.",
+    desktop: "/images/shots/performance/talent-pool/02-ho-so-nhan-tai-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/talent-pool/02-ho-so-nhan-tai-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "talent-pool",
+    order: 3,
+    title_vi: "Nhận diện nhân tài",
+    title_en: "Talent identification",
+    caption_vi: "Nhận diện nhân tài từ dữ liệu đánh giá.",
+    caption_en: "Identify talent from review data.",
+    desktop: "/images/shots/performance/talent-pool/03-nhan-dien-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/talent-pool/03-nhan-dien-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "nine-box",
+    order: 1,
+    title_vi: "Phân nhóm nhân tài",
+    title_en: "Talent segmentation",
+    caption_vi: "Phân nhóm nhân tài theo hiệu suất và tiềm năng.",
+    caption_en: "Group talent by performance and potential.",
+    desktop: "/images/shots/performance/nine-box/01-phan-nhom-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/nine-box/01-phan-nhom-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "nine-box",
+    order: 2,
+    title_vi: "Ma trận nhân tài 9 ô",
+    title_en: "9-box talent grid",
+    caption_vi: "Ma trận 9 ô hiệu suất và tiềm năng trên một màn hình.",
+    caption_en: "The 9-box grid of performance and potential on one screen.",
+    desktop: "/images/shots/performance/nine-box/02-ma-tran-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/nine-box/02-ma-tran-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "performance",
+    feature: "succession",
+    order: 1,
+    title_vi: "Kế thừa vị trí",
+    title_en: "Succession planning",
+    caption_vi: "Người kế thừa và mức sẵn sàng cho từng vị trí.",
+    caption_en: "Successors and readiness for each role.",
+    desktop: "/images/shots/performance/succession/01-ke-thua-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/performance/succession/01-ke-thua-mobile.webp",
     mobileSize: [
       780,
       1688
@@ -1269,6 +2148,131 @@ export const shotsManifest: ShotEntry[] = [
       1000
     ],
     mobile: "/images/shots/shifts/shift-registration/01-dang-ky-ca-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "tasks",
+    order: 1,
+    title_vi: "Danh sách công việc",
+    title_en: "Task list",
+    caption_vi: "Công việc theo người, hạn và tiến độ.",
+    caption_en: "Tasks by owner, due date and progress.",
+    desktop: "/images/shots/tasks/tasks/01-danh-sach-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "tasks",
+    order: 2,
+    title_vi: "Chi tiết công việc",
+    title_en: "Task details",
+    caption_vi: "Nội dung, người thực hiện, trao đổi và tệp của một công việc.",
+    caption_en: "Description, owners, discussion and files for a task.",
+    desktop: "/images/shots/tasks/tasks/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo công việc",
+    title_en: "Task report",
+    caption_vi: "Khối lượng, tiến độ và việc quá hạn.",
+    caption_en: "Workload, progress and overdue tasks.",
+    desktop: "/images/shots/tasks/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/tasks/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo dự án",
+    title_en: "Project report",
+    caption_vi: "Tình hình các dự án và việc trễ hạn.",
+    caption_en: "Project status and late work.",
+    desktop: "/images/shots/tasks/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/tasks/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "projects",
+    order: 1,
+    title_vi: "Danh sách dự án",
+    title_en: "Projects",
+    caption_vi: "Danh sách dự án kèm tiến độ và người phụ trách.",
+    caption_en: "Projects with progress and owners.",
+    desktop: "/images/shots/tasks/projects/01-danh-sach-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/tasks/projects/01-danh-sach-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "projects",
+    order: 2,
+    title_vi: "Chi tiết dự án",
+    title_en: "Project details",
+    caption_vi: "Công việc, thành viên và tiến độ của một dự án.",
+    caption_en: "Tasks, members and progress of a project.",
+    desktop: "/images/shots/tasks/projects/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/tasks/projects/02-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "tasks",
+    feature: "gantt",
+    order: 1,
+    title_vi: "Biểu đồ Gantt",
+    title_en: "Gantt chart",
+    caption_vi: "Tiến độ dự án trên biểu đồ Gantt.",
+    caption_en: "Project timeline on a Gantt chart.",
+    mobile: "/images/shots/tasks/gantt/01-gantt-mobile.webp",
     mobileSize: [
       780,
       1688
