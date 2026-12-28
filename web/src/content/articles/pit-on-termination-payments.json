@@ -1,0 +1,561 @@
+{
+  "key": "pit-on-termination-payments",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "offboarding",
+  "modules": [
+    "insurance-tax",
+    "payroll",
+    "core-hr"
+  ],
+  "related": [
+    "severance-and-job-loss-allowance",
+    "pit-exempt-income",
+    "unused-annual-leave-pay",
+    "employee-offboarding"
+  ],
+  "vi": {
+    "slug": "thue-tncn-tro-cap-thoi-viec-boi-thuong",
+    "title": "Thuế TNCN với trợ cấp thôi việc, mất việc, bồi thường và tiền phép khi nghỉ việc",
+    "description": "Khoản nào khi nghỉ việc chịu thuế TNCN, khoản nào không: trợ cấp thôi việc, mất việc, hỗ trợ thỏa thuận, tiền phép, kèm ví dụ một gói thỏa thuận nghỉ việc.",
+    "metaTitle": "Trợ cấp thôi việc có chịu thuế TNCN? Bảng các khoản khi nghỉ",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty tái cấu trúc phòng kinh doanh và thỏa thuận cho ba nhân viên nghỉ việc. Mỗi người nhận một “gói hỗ trợ” gồm trợ cấp thôi việc, ba tháng lương hỗ trợ, tiền phép chưa nghỉ và lương tháng cuối. Kế toán A khấu trừ thuế trên toàn bộ gói. Kế toán B ở chi nhánh khác không khấu trừ đồng nào vì cho rằng “tiền trợ cấp không chịu thuế”. Một năm sau, khi rà soát quyết toán, cả hai cách đều sai một phần: người bị trừ quá nhiều phải chờ hoàn thuế, còn doanh nghiệp bị truy thu phần thuế chưa khấu trừ của khoản hỗ trợ vượt mức luật định."
+      },
+      {
+        "type": "p",
+        "text": "Gói nghỉ việc thường gộp nhiều khoản có bản chất khác nhau. Có khoản do Bộ luật Lao động quy định, có khoản do doanh nghiệp tự nguyện chi thêm, có khoản là tiền lương của thời gian đã làm. Mỗi khoản có cách xử lý thuế riêng. Bài này đưa ra bảng phân loại từng khoản, ví dụ tính thuế cho một gói thỏa thuận nghỉ việc và các điểm cần ghi trong biên bản để giải thích được với nhân viên và cơ quan thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng phân loại các khoản chi khi nghỉ việc"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản chi",
+          "Căn cứ phát sinh",
+          "Xử lý thuế TNCN thường áp dụng",
+          "Mức độ chắc chắn"
+        ],
+        "rows": [
+          [
+            "Lương những ngày làm việc cuối",
+            "Hợp đồng, BLLĐ Điều 97",
+            "Chịu thuế như tiền lương",
+            "Rõ ràng"
+          ],
+          [
+            "Trợ cấp thôi việc theo đúng mức luật",
+            "BLLĐ 2019 Điều 46",
+            "Không tính vào thu nhập chịu thuế",
+            "Cần đối chiếu văn bản mới"
+          ],
+          [
+            "Trợ cấp mất việc làm theo đúng mức luật",
+            "BLLĐ 2019 Điều 47",
+            "Không tính vào thu nhập chịu thuế",
+            "Cần đối chiếu văn bản mới"
+          ],
+          [
+            "Phần trợ cấp, hỗ trợ cao hơn mức luật",
+            "Thỏa thuận, chính sách công ty",
+            "Chịu thuế như tiền lương, tiền công",
+            "Thường được hướng dẫn như vậy"
+          ],
+          [
+            "Tiền phép năm chưa nghỉ theo mức luật",
+            "BLLĐ 2019 Điều 113 khoản 3",
+            "Được liệt kê vào nhóm miễn thuế trong luật mới",
+            "Thấp, cần kiểm tra NĐ 253/2026"
+          ],
+          [
+            "Tiền bồi thường do chấm dứt trái luật",
+            "BLLĐ 2019 Điều 41",
+            "Tùy bản chất khoản bồi thường",
+            "Cần xác định từng trường hợp"
+          ],
+          [
+            "Thưởng, lương tháng 13 trả khi nghỉ",
+            "Quy chế thưởng",
+            "Chịu thuế như tiền lương",
+            "Rõ ràng"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Những điểm cần kiểm tra trước khi áp dụng",
+        "text": "Bảng dữ liệu pháp lý của chúng tôi chưa có câu chữ chính thức của Luật Thuế TNCN 2025 và Nghị định 253/2026/NĐ-CP về trợ cấp thôi việc, trợ cấp mất việc, tiền bồi thường và tiền phép chưa nghỉ. Cách xử lý trong bảng dựa trên hướng dẫn đã áp dụng nhiều năm và các bài tổng hợp gần đây. Hãy đối chiếu văn bản hiện hành, hoặc hỏi cơ quan thuế quản lý, trước khi quyết định không khấu trừ một khoản lớn."
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc chung dễ nhớ: khoản nào chi đúng theo mức Bộ luật Lao động quy định cho việc chấm dứt hợp đồng thì thường không chịu thuế; phần doanh nghiệp tự nguyện chi thêm là thu nhập từ tiền lương, tiền công và chịu thuế. Vì vậy biên bản thỏa thuận nghỉ việc cần tách riêng từng khoản thay vì ghi một con số “gói hỗ trợ”."
+      },
+      {
+        "type": "h2",
+        "text": "Tính đúng phần trợ cấp theo luật trước khi bàn đến thuế"
+      },
+      {
+        "type": "p",
+        "text": "Phần không chịu thuế chỉ giới hạn ở mức luật định, nên phải tính đúng mức đó trước. Trợ cấp thôi việc bằng nửa tháng lương cho mỗi năm làm việc, áp dụng khi đã làm từ đủ 12 tháng, sau khi trừ thời gian đã tham gia bảo hiểm thất nghiệp; tiền lương tính là bình quân 6 tháng liền kề trước khi nghỉ (Điều 46). Trợ cấp mất việc làm bằng một tháng lương cho mỗi năm làm việc, ít nhất 2 tháng lương, trong các trường hợp thay đổi cơ cấu, lý do kinh tế, sáp nhập (Điều 47)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Số tiền (đồng)"
+        ],
+        "rows": [
+          [
+            "Thời gian tính trợ cấp thôi việc",
+            "6 năm − 5 năm đóng BHTN",
+            "1 năm"
+          ],
+          [
+            "Trợ cấp thôi việc theo luật",
+            "1 × 1/2 × 20.000.000",
+            "10.000.000"
+          ],
+          [
+            "Nếu là trường hợp mất việc làm",
+            "Thời gian tính 1 năm, nhưng tối thiểu 2 tháng lương",
+            "40.000.000"
+          ]
+        ],
+        "caption": "Ví dụ: nhân viên làm 6 năm, đã đóng BHTN 5 năm, lương bình quân 6 tháng 20.000.000 đồng"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp tính trợ cấp trên toàn bộ 6 năm, ra 60.000.000 đồng, rồi coi cả khoản này là “trợ cấp theo luật” không chịu thuế. Thực tế, 50.000.000 đồng chênh lệch là khoản doanh nghiệp tự nguyện chi thêm."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: tính thuế cho một gói thỏa thuận nghỉ việc"
+      },
+      {
+        "type": "p",
+        "text": "Chị Hoa làm việc 6 năm, lương 20.000.000 đồng, không có người phụ thuộc. Hai bên thỏa thuận chấm dứt hợp đồng theo Điều 34 khoản 3, ngày nghỉ là 30/11/2026. Gói chi trả gồm lương tháng 11, trợ cấp thôi việc theo luật, hỗ trợ thêm ba tháng lương và tiền 6 ngày phép chưa nghỉ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Số tiền",
+          "Tính vào thu nhập chịu thuế tháng"
+        ],
+        "rows": [
+          [
+            "Lương tháng 11",
+            "20.000.000",
+            "Có"
+          ],
+          [
+            "Trợ cấp thôi việc theo luật",
+            "10.000.000",
+            "Không (cần đối chiếu)"
+          ],
+          [
+            "Hỗ trợ thỏa thuận ba tháng lương",
+            "60.000.000",
+            "Có"
+          ],
+          [
+            "Tiền 6 ngày phép chưa nghỉ (20.000.000 / 26 × 6)",
+            "4.615.385",
+            "Tùy cách hiểu NĐ 253/2026"
+          ],
+          [
+            "Bảo hiểm bắt buộc trên lương tháng 11",
+            "2.100.000",
+            "Được trừ"
+          ]
+        ],
+        "caption": "Kỳ lương tháng 11/2026, đơn vị đồng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tổng thu nhập chịu thuế",
+            "text": "20.000.000 + 60.000.000 = 80.000.000 đồng, nếu tiền phép được miễn. Nếu tiền phép chịu thuế: 84.615.385 đồng."
+          },
+          {
+            "title": "Trừ bảo hiểm và giảm trừ bản thân",
+            "text": "80.000.000 − 2.100.000 − 15.500.000 = 62.400.000 đồng thu nhập tính thuế."
+          },
+          {
+            "title": "Áp biểu thuế tháng",
+            "text": "Bậc 4: 30% × 62.400.000 − 9.500.000 = 9.220.000 đồng. Nếu tiền phép chịu thuế: 10.604.615 đồng."
+          },
+          {
+            "title": "So với tháng bình thường",
+            "text": "Lương 20.000.000 đồng chỉ chịu thuế 120.000 đồng. Khoản hỗ trợ một lần đẩy cả tháng lên bậc 30%."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Vì sao chị Hoa có thể được hoàn thuế khi quyết toán"
+      },
+      {
+        "type": "p",
+        "text": "Khấu trừ theo tháng gộp toàn bộ khoản hỗ trợ vào một tháng, nên số thuế cao. Khi quyết toán năm, thu nhập được tính trên cả năm với giảm trừ của 12 tháng. Giả sử chị Hoa chỉ có thu nhập tại công ty này trong năm 2026: tổng thu nhập chịu thuế 11 × 20.000.000 + 60.000.000 = 280.000.000 đồng, trừ bảo hiểm 11 tháng 23.100.000 đồng và giảm trừ cả năm 186.000.000 đồng, còn 70.900.000 đồng. Áp biểu năm (ngưỡng bằng 12 lần ngưỡng tháng), số thuế cả năm khoảng 3.545.000 đồng, trong khi số đã khấu trừ là 10 × 120.000 + 9.220.000 = 10.420.000 đồng. Phần chênh khoảng 6,9 triệu đồng được hoàn hoặc bù trừ khi quyết toán."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Giải thích trước để tránh khiếu nại",
+        "text": "Gửi kèm biên bản thanh toán một bảng tách các khoản, số thuế đã khấu trừ và lưu ý rằng khoản hỗ trợ một lần có thể tạo ra số thuế được hoàn khi quyết toán. Cấp chứng từ khấu trừ thuế ngay khi trả để người lao động có căn cứ tự quyết toán."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào khoản chi trả sau ngày nghỉ bị khấu trừ theo cách khác"
+      },
+      {
+        "type": "p",
+        "text": "Nếu khoản hỗ trợ được trả sau khi hợp đồng đã chấm dứt, một số doanh nghiệp xử lý như thu nhập vãng lai và khấu trừ 10% khi khoản chi đạt ngưỡng. Cách nào đúng phụ thuộc vào việc khoản chi có gắn với hợp đồng lao động đã ký hay không và hướng dẫn hiện hành. Để tránh tranh cãi, nên trả toàn bộ gói trong kỳ lương cuối, trong hạn 14 ngày làm việc theo Điều 48 BLLĐ 2019."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ghi một con số “gói hỗ trợ” trong biên bản, không tách trợ cấp theo luật và phần chi thêm.",
+          "Tính trợ cấp thôi việc trên toàn bộ thời gian làm việc, quên trừ thời gian đóng BHTN, rồi coi cả khoản là không chịu thuế.",
+          "Không khấu trừ phần hỗ trợ vượt mức luật vì cho rằng mọi khoản “trợ cấp” đều miễn thuế.",
+          "Coi tiền phép chưa nghỉ chắc chắn miễn thuế hoặc chắc chắn chịu thuế khi văn bản hướng dẫn chưa được kiểm tra.",
+          "Quên cấp chứng từ khấu trừ cho người nghỉ, khiến họ không tự quyết toán được.",
+          "Trả gói chậm hơn hạn 14 ngày làm việc, phát sinh tranh chấp ngoài phần thuế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi lập gói nghỉ việc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác định căn cứ chấm dứt: thỏa thuận, đơn phương, mất việc làm do tái cơ cấu.",
+          "Tính đúng trợ cấp theo Điều 46 hoặc 47, trừ thời gian đã đóng BHTN.",
+          "Tách trong biên bản: lương, trợ cấp theo luật, hỗ trợ thêm, tiền phép, thưởng.",
+          "Gắn cách xử lý thuế cho từng khoản và ghi chú khoản nào cần đối chiếu văn bản.",
+          "Tính thuế tháng nghỉ và ước tính số được hoàn khi quyết toán để giải thích trước.",
+          "Thanh toán trong 14 ngày làm việc và cấp chứng từ khấu trừ thuế.",
+          "Lưu bảng tính cùng hồ sơ nghỉ việc."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, mỗi khoản trong kỳ lương cuối được khai báo là một khoản phát sinh riêng với thuộc tính chịu thuế hay không, nên phiếu lương thôi việc tách rõ từng dòng và số liệu được đưa vào tờ khai, chứng từ khấu trừ. Kế toán vẫn là người xác định cách xử lý cho các khoản còn chờ hướng dẫn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Trợ cấp thôi việc có chịu thuế TNCN không?",
+        "a": "Trợ cấp thôi việc chi đúng mức Điều 46 BLLĐ 2019 thường không tính vào thu nhập chịu thuế. Phần doanh nghiệp chi cao hơn mức luật định chịu thuế như tiền lương. Hãy đối chiếu hướng dẫn của Luật Thuế TNCN 2025 trước khi áp dụng."
+      },
+      {
+        "q": "Tiền hỗ trợ khi thỏa thuận nghỉ việc có chịu thuế không?",
+        "a": "Có. Khoản hỗ trợ ngoài mức luật định là thu nhập từ tiền lương, tiền công và được khấu trừ theo biểu lũy tiến trong kỳ lương trả khoản đó."
+      },
+      {
+        "q": "Tiền phép năm chưa nghỉ khi nghỉ việc có chịu thuế không?",
+        "a": "Luật Thuế TNCN 2025 liệt kê khoản này vào nhóm miễn thuế, nhưng phạm vi miễn cần kiểm tra theo câu chữ của Nghị định 253/2026. Phần trả vượt mức luật định nhiều khả năng vẫn chịu thuế."
+      },
+      {
+        "q": "Vì sao tháng nghỉ việc bị trừ thuế rất cao?",
+        "a": "Khoản hỗ trợ một lần được cộng vào thu nhập của một tháng nên rơi vào bậc thuế cao. Khi quyết toán năm, thu nhập được tính trên cả năm nên số thuế thường thấp hơn và phần chênh được hoàn hoặc bù trừ."
+      },
+      {
+        "q": "Tiền bồi thường khi công ty chấm dứt hợp đồng trái luật có chịu thuế không?",
+        "a": "Tùy bản chất khoản bồi thường theo Điều 41 BLLĐ 2019 và hướng dẫn thuế hiện hành. Nên tách riêng từng khoản trong biên bản và hỏi ý kiến cơ quan thuế với khoản lớn."
+      },
+      {
+        "q": "Người nghỉ việc cần nhận chứng từ gì về thuế?",
+        "a": "Chứng từ khấu trừ thuế TNCN ghi thu nhập và số thuế đã khấu trừ trong năm, cấp khi thanh toán để họ tự quyết toán hoặc dùng khi ủy quyền ở nơi làm mới nếu đủ điều kiện."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pit-on-termination-payments",
+    "title": "PIT on severance, job-loss allowance, compensation and leave pay on exit",
+    "description": "Which exit payments attract PIT in Vietnam and which do not: severance, job-loss allowance, agreed extras and leave pay, with a worked separation package.",
+    "metaTitle": "Is severance pay taxable in Vietnam? PIT on exit payments",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "A company restructures its sales team and agrees exits with three employees. Each receives a “support package”: severance, three months’ extra pay, untaken leave and final salary. Accountant A withholds tax on the whole package. Accountant B at another branch withholds nothing because “allowances are not taxable”. A year later, a finalisation review finds both partly wrong. One employee waits for a refund of over-withheld tax; the company is assessed for tax it failed to withhold on the amount above the statutory minimum."
+      },
+      {
+        "type": "p",
+        "text": "Exit packages bundle items of different nature. Some are set by the Labour Code, some are voluntary extras, and some are pay for time already worked. Each has its own tax treatment. This article classifies every item, works through the tax on a mutual-separation package and lists what the settlement minutes should record so you can explain it to the employee and to the tax office."
+      },
+      {
+        "type": "h2",
+        "text": "Classifying the payments made on exit"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Payment",
+          "Legal basis",
+          "Usual PIT treatment",
+          "Certainty"
+        ],
+        "rows": [
+          [
+            "Pay for the final days worked",
+            "Contract; Labour Code Art. 97",
+            "Taxed as salary",
+            "Clear"
+          ],
+          [
+            "Severance at the statutory level",
+            "Labour Code 2019 Art. 46",
+            "Not counted as taxable income",
+            "Check the new texts"
+          ],
+          [
+            "Job-loss allowance at the statutory level",
+            "Labour Code 2019 Art. 47",
+            "Not counted as taxable income",
+            "Check the new texts"
+          ],
+          [
+            "Allowance or support above the statutory level",
+            "Agreement, company policy",
+            "Taxed as salary and wages",
+            "Usually guided this way"
+          ],
+          [
+            "Statutory pay for untaken annual leave",
+            "Labour Code 2019 Art. 113.3",
+            "Listed among exempt items in the new law",
+            "Low; check Decree 253/2026"
+          ],
+          [
+            "Compensation for unlawful termination",
+            "Labour Code 2019 Art. 41",
+            "Depends on the nature of the payment",
+            "Assess case by case"
+          ],
+          [
+            "Bonus or 13th-month pay paid on exit",
+            "Bonus policy",
+            "Taxed as salary",
+            "Clear"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Points to check before you apply this",
+        "text": "Our legal fact table does not yet hold the official wording of the 2025 PIT Law and Decree 253/2026/ND-CP on severance, job-loss allowance, compensation and untaken leave pay. The treatment above follows guidance applied for many years and recent summaries. Check the current text, or ask your tax office, before deciding not to withhold on a large amount."
+      },
+      {
+        "type": "p",
+        "text": "The easy rule: what is paid exactly at the Labour Code level for ending the contract is usually not taxable; what the company adds voluntarily is employment income and is taxed. So the separation minutes should list each item rather than one “support package” figure."
+      },
+      {
+        "type": "h2",
+        "text": "Get the statutory amount right before you think about tax"
+      },
+      {
+        "type": "p",
+        "text": "The non-taxable part is capped at the statutory amount, so compute that first. Severance is half a month’s pay per year worked, for people with at least 12 months of service, after subtracting the time covered by unemployment insurance; the wage is the average of the last 6 months (Art. 46). The job-loss allowance is one month’s pay per year worked, at least 2 months, for restructuring, economic reasons or mergers (Art. 47)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount (VND)"
+        ],
+        "rows": [
+          [
+            "Years counted for severance",
+            "6 years − 5 years insured",
+            "1 year"
+          ],
+          [
+            "Statutory severance",
+            "1 × 1/2 × 20,000,000",
+            "10,000,000"
+          ],
+          [
+            "If it were a job-loss case",
+            "1 year counted, but at least 2 months’ pay",
+            "40,000,000"
+          ]
+        ],
+        "caption": "Example: 6 years of service, 5 years of unemployment insurance, 6-month average pay 20,000,000 VND"
+      },
+      {
+        "type": "p",
+        "text": "Many firms compute severance over all 6 years, get 60,000,000 VND and treat the whole amount as “statutory” and tax-free. In fact the 50,000,000 VND difference is a voluntary extra."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: tax on a mutual-separation package"
+      },
+      {
+        "type": "p",
+        "text": "Hoa has 6 years of service, earns 20,000,000 VND and has no dependants. Both sides agree to end the contract under Art. 34.3, effective 30 November 2026. The package holds November pay, statutory severance, three months’ extra pay and 6 days of untaken leave."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Amount",
+          "Counted in the month’s taxable income"
+        ],
+        "rows": [
+          [
+            "November salary",
+            "20,000,000",
+            "Yes"
+          ],
+          [
+            "Statutory severance",
+            "10,000,000",
+            "No (to be checked)"
+          ],
+          [
+            "Agreed support, three months’ pay",
+            "60,000,000",
+            "Yes"
+          ],
+          [
+            "Pay for 6 untaken leave days (20,000,000 / 26 × 6)",
+            "4,615,385",
+            "Depends on Decree 253/2026"
+          ],
+          [
+            "Compulsory insurance on November salary",
+            "2,100,000",
+            "Deductible"
+          ]
+        ],
+        "caption": "November 2026 payroll, VND"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Total taxable income",
+            "text": "20,000,000 + 60,000,000 = 80,000,000 VND if leave pay is exempt; 84,615,385 VND if it is taxable."
+          },
+          {
+            "title": "Deduct insurance and the personal deduction",
+            "text": "80,000,000 − 2,100,000 − 15,500,000 = 62,400,000 VND taxable income."
+          },
+          {
+            "title": "Apply the monthly table",
+            "text": "Bracket 4: 30% × 62,400,000 − 9,500,000 = 9,220,000 VND. If leave pay is taxable: 10,604,615 VND."
+          },
+          {
+            "title": "Compare with a normal month",
+            "text": "A 20,000,000 VND salary carries only 120,000 VND of tax. The one-off support pushes the whole month into the 30% bracket."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Why Hoa may get a refund at finalisation"
+      },
+      {
+        "type": "p",
+        "text": "Monthly withholding loads the whole support payment into one month, so the tax is high. At annual finalisation income is assessed over the year with twelve months of deductions. Suppose Hoa earned only from this company in 2026: taxable income 11 × 20,000,000 + 60,000,000 = 280,000,000 VND, minus 11 months of insurance (23,100,000 VND) and the full-year deduction of 186,000,000 VND, leaves 70,900,000 VND. On the annual table (thresholds at 12 times the monthly ones) the year’s tax is about 3,545,000 VND, while 10 × 120,000 + 9,220,000 = 10,420,000 VND was withheld. About 6.9 million VND is refunded or offset at finalisation."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Explain it up front to avoid complaints",
+        "text": "Attach a breakdown to the settlement minutes showing each item, the tax withheld and a note that a one-off payment can create a refund at finalisation. Issue the withholding certificate at payment so the employee can self-file."
+      },
+      {
+        "type": "h2",
+        "text": "When payments made after the exit date are withheld differently"
+      },
+      {
+        "type": "p",
+        "text": "If the support is paid after the contract has ended, some companies treat it as casual income and withhold 10% when the payment reaches the threshold. Which is right depends on whether the payment still arises from the labour contract and on current guidance. To avoid argument, pay the whole package in the final payroll, within the 14 working days set by Labour Code Art. 48."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Writing a single “support package” figure in the minutes instead of separating statutory allowances from extras.",
+          "Computing severance over the whole service period, forgetting the insured years, then treating it all as tax-free.",
+          "Not withholding on the amount above the statutory level because every “allowance” is assumed exempt.",
+          "Treating untaken leave pay as certainly exempt, or certainly taxable, before checking the guidance.",
+          "Not issuing a withholding certificate to leavers, so they cannot self-file.",
+          "Paying the package later than 14 working days and creating a dispute beyond the tax."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for an exit package"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Confirm the termination ground: agreement, unilateral notice or job loss through restructuring.",
+          "Compute the allowance under Art. 46 or 47 correctly, net of insured years.",
+          "Separate in the minutes: salary, statutory allowance, extra support, leave pay, bonus.",
+          "Assign a tax treatment to each item and flag those that need checking.",
+          "Compute the exit-month tax and estimate the finalisation refund so you can explain it in advance.",
+          "Pay within 14 working days and issue the withholding certificate.",
+          "File the calculation with the exit record."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline each item of the final payroll is set up as its own pay element with a taxable or non-taxable flag. The exit payslip shows every line separately, and the figures flow into the return and the withholding certificate. The accountant still decides the treatment of items awaiting guidance."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is severance pay subject to PIT in Vietnam?",
+        "a": "Severance paid at the Art. 46 level is usually not counted as taxable income. Anything the company pays above the statutory level is taxed as salary. Check the guidance under the 2025 PIT Law before you rely on it."
+      },
+      {
+        "q": "Is a mutual-separation payment taxable?",
+        "a": "Yes. Support above the statutory level is employment income and is withheld on the progressive table in the payroll that pays it."
+      },
+      {
+        "q": "Is pay for untaken annual leave taxable on exit?",
+        "a": "The 2025 PIT Law lists it among exempt items, but the scope of the exemption should be checked against the wording of Decree 253/2026. Amounts above the statutory level are likely still taxable."
+      },
+      {
+        "q": "Why is the exit month taxed so heavily?",
+        "a": "The one-off support is added to a single month’s income, so it lands in a high bracket. At annual finalisation income is assessed over the year, the tax is usually lower and the difference is refunded or offset."
+      },
+      {
+        "q": "Is compensation for unlawful termination taxable?",
+        "a": "It depends on the nature of the payment under Labour Code Art. 41 and current tax guidance. List each item separately in the minutes and ask the tax office about large amounts."
+      },
+      {
+        "q": "What tax document should a leaver receive?",
+        "a": "A PIT withholding certificate showing income and tax withheld in the year, issued at payment, so they can self-file or use it when authorising a new employer where eligible."
+      }
+    ]
+  }
+}

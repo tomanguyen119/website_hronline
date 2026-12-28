@@ -1,0 +1,570 @@
+{
+  "key": "unpaid-leave-rules",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "mobileLeave",
+  "modules": [
+    "requests",
+    "attendance",
+    "insurance-tax"
+  ],
+  "related": [
+    "annual-leave-rules-2026",
+    "leave-and-business-trip-requests",
+    "insurable-salary-components",
+    "paid-personal-leave-rules",
+    "labor-contract-suspension"
+  ],
+  "vi": {
+    "slug": "nghi-khong-luong-quy-dinh",
+    "title": "Nghỉ không lương: quy định, mẫu đơn và ảnh hưởng đến phép năm, BHXH",
+    "description": "Nghỉ không lương theo Điều 115 BLLĐ 2019: bảng tác động theo độ dài kỳ nghỉ đến phép năm, BHXH, thâm niên; mẫu đơn và quy tắc duyệt cho quy chế nội bộ.",
+    "metaTitle": "Nghỉ không lương: quy định, mẫu đơn, ảnh hưởng phép và BHXH",
+    "category": "labor-law",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhân viên xin nghỉ không lương 6 tuần để chăm mẹ ốm. Quản lý trực tiếp đồng ý ngay qua tin nhắn, vì “không trả lương thì công ty có mất gì đâu”. Đến kỳ lương, HR mới biết và lúng túng: tháng đó có phải đóng BHXH không, thẻ BHYT của nhân viên có bị gián đoạn không, 6 tuần này có được tính vào thời gian hưởng phép năm và thâm niên không. Cuối năm, nhân viên hỏi vì sao số ngày phép của mình ít hơn đồng nghiệp, và không ai trả lời được bằng căn cứ rõ ràng."
+      },
+      {
+        "type": "p",
+        "text": "Nghỉ không lương nghe đơn giản nhưng kéo theo nhiều hệ quả: chấm công, BHXH, BHYT, phép năm, thâm niên và cả kế hoạch nhân sự của bộ phận. Bài viết này tóm tắt quy định, bảng tác động theo độ dài kỳ nghỉ, mẫu đơn và quy tắc duyệt để đưa vào quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Quy định của Bộ luật Lao động 2019"
+      },
+      {
+        "type": "p",
+        "text": "Điều 115 chia nghỉ việc riêng thành hai nhóm. Nhóm có hưởng lương gồm kết hôn (3 ngày), con kết hôn (1 ngày), bố đẻ, mẹ đẻ, bố mẹ vợ hoặc chồng, vợ hoặc chồng, con chết (3 ngày). Nhóm nghỉ không hưởng lương theo luật gồm 1 ngày khi ông bà, anh chị em ruột chết, khi bố hoặc mẹ kết hôn, khi anh chị em ruột kết hôn; người lao động phải thông báo cho người sử dụng lao động. Ngoài các trường hợp đó, người lao động có thể thỏa thuận với người sử dụng lao động để nghỉ không hưởng lương."
+      },
+      {
+        "type": "p",
+        "text": "Như vậy có hai loại nghỉ không lương khác nhau: loại luật cho phép (người lao động chỉ cần thông báo) và loại thỏa thuận (doanh nghiệp có quyền đồng ý hoặc không). Phần lớn rủi ro đến từ loại thứ hai, vì luật không quy định thời gian tối đa, nên quy chế nội bộ phải tự đặt giới hạn."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các điểm cần kiểm tra văn bản gốc",
+        "text": "Các quy tắc sau chưa có trong bảng dữ kiện pháp lý của HROnline và phải đối chiếu văn bản hiện hành trước khi áp dụng: (1) nội dung Điều 115 khoản 2 về nghỉ không lương 1 ngày; (2) quy tắc không đóng BHXH trong tháng người lao động không làm việc và không hưởng lương từ 14 ngày làm việc trở lên theo Luật BHXH 2024 và Nghị định 158/2025/NĐ-CP; (3) giới hạn thời gian nghỉ không lương được tính là thời gian làm việc để hưởng phép năm theo Nghị định 145/2020/NĐ-CP; (4) cách tính thời gian này vào thời gian làm việc để tính trợ cấp thôi việc."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng tác động theo độ dài kỳ nghỉ"
+      },
+      {
+        "type": "p",
+        "text": "Bảng dưới là khung tham khảo để HR giải thích cho quản lý trước khi duyệt. Các ngưỡng cần đối chiếu theo khung kiểm tra ở trên."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Độ dài trong tháng",
+          "Tiền lương",
+          "BHXH, BHYT, BHTN tháng đó",
+          "Phép năm",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Dưới 14 ngày làm việc",
+            "Trừ theo ngày công",
+            "Vẫn đóng trên mức lương hợp đồng",
+            "Thường vẫn tính vào thời gian hưởng phép",
+            "Phổ biến nhất"
+          ],
+          [
+            "Từ 14 ngày làm việc trở lên",
+            "Trừ theo ngày công",
+            "Thường không đóng BHXH tháng đó; cần xử lý BHYT",
+            "Kiểm tra tháng có đủ 50% ngày làm việc để tính phép",
+            "Phải báo giảm hoặc kê khai theo hướng dẫn"
+          ],
+          [
+            "Kéo dài trên 1 tháng",
+            "Không lương",
+            "Không đóng các tháng không làm việc",
+            "Phần vượt giới hạn thường không tính",
+            "Cân nhắc tạm hoãn hợp đồng thay vì nghỉ không lương"
+          ]
+        ],
+        "caption": "Tác động của nghỉ không lương thỏa thuận (cần đối chiếu văn bản gốc)"
+      },
+      {
+        "type": "p",
+        "text": "Về phép năm, Nghị định 145/2020/NĐ-CP quy định một tháng được tính khi số ngày làm việc và ngày nghỉ có hưởng lương đạt ít nhất 50% số ngày làm việc bình thường của tháng (Điều 66). Một nhân viên nghỉ không lương 15 ngày làm việc trong tháng có 26 ngày làm việc bình thường chỉ còn 11 ngày, dưới 50%, nên tháng đó có thể không được tính để hưởng phép nếu không thuộc trường hợp được tính là thời gian làm việc."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Nghỉ dài thì cân nhắc tạm hoãn hợp đồng",
+        "text": "Khi kỳ nghỉ kéo dài hàng tháng, thỏa thuận tạm hoãn hợp đồng lao động thường rõ ràng hơn về quyền và nghĩa vụ, thời điểm quay lại và việc báo giảm BHXH. Xem thêm bài về tạm hoãn hợp đồng lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính toán cho kỳ nghỉ 6 tuần"
+      },
+      {
+        "type": "p",
+        "text": "Chị Mai, lương 15.000.000 đồng, công chuẩn 26 ngày, xin nghỉ không lương từ 10/3 đến 20/4 (6 tuần). Giả sử tháng 3 có 26 ngày làm việc bình thường, chị nghỉ 19 ngày; tháng 4 có 26 ngày làm việc, chị nghỉ 17 ngày."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ tiêu",
+          "Tháng 3",
+          "Tháng 4"
+        ],
+        "rows": [
+          [
+            "Ngày làm việc thực tế",
+            "7",
+            "9"
+          ],
+          [
+            "Lương thực nhận trước khấu trừ",
+            "15.000.000 ÷ 26 × 7 = 4.038.462",
+            "15.000.000 ÷ 26 × 9 = 5.192.308"
+          ],
+          [
+            "Số ngày không lương",
+            "19 (từ 14 trở lên)",
+            "17 (từ 14 trở lên)"
+          ],
+          [
+            "BHXH tháng đó",
+            "Thường không đóng, cần báo giảm",
+            "Thường không đóng, báo tăng lại khi quay lại"
+          ],
+          [
+            "Tháng có đủ 50% để tính phép",
+            "Không (7/26)",
+            "Không (9/26)"
+          ],
+          [
+            "Phép năm bị ảnh hưởng",
+            "Có thể giảm 1 ngày",
+            "Có thể giảm 1 ngày"
+          ]
+        ],
+        "caption": "Ảnh hưởng của kỳ nghỉ đến bảng lương và BHXH của chị Mai"
+      },
+      {
+        "type": "p",
+        "text": "Với quyền lợi phép năm 12 ngày, mỗi tháng tương ứng 1 ngày (12 ÷ 12). Nếu hai tháng này không được tính, chị Mai có thể chỉ còn 10 ngày phép trong năm. HR nên giải thích điều này ngay khi nhân viên nộp đơn, thay vì để cuối năm mới phát hiện. Ngoài ra, khi không đóng BHXH trong tháng, quyền lợi BHYT có thể bị gián đoạn; HR nên hướng dẫn nhân viên phương án tham gia BHYT phù hợp trong thời gian nghỉ."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu đơn xin nghỉ không lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thông tin người lao động: họ tên, mã nhân viên, bộ phận, chức danh, quản lý trực tiếp.",
+          "Loại nghỉ: theo Điều 115 khoản 2 (chọn sự kiện) hoặc nghỉ theo thỏa thuận.",
+          "Thời gian: từ ngày đến ngày, tổng số ngày làm việc nghỉ.",
+          "Lý do (với nghỉ theo thỏa thuận): việc gia đình, học tập, sức khỏe, khác.",
+          "Kế hoạch bàn giao: người nhận việc, các đầu việc đang dở.",
+          "Xác nhận đã được giải thích tác động đến lương, BHXH, BHYT, phép năm.",
+          "Ý kiến quản lý trực tiếp, phê duyệt của cấp có thẩm quyền theo quy chế, xác nhận của HR."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc duyệt nên đưa vào quy chế"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Phân loại đơn",
+            "text": "HR kiểm tra đơn thuộc nghỉ không lương theo luật (chỉ cần thông báo) hay theo thỏa thuận (cần phê duyệt)."
+          },
+          {
+            "title": "Đặt thẩm quyền theo độ dài",
+            "text": "Gợi ý: đến 3 ngày do quản lý trực tiếp duyệt; 4 đến 13 ngày làm việc cần trưởng bộ phận; từ 14 ngày làm việc trở lên cần giám đốc và HR vì liên quan BHXH."
+          },
+          {
+            "title": "Giải thích tác động trước khi duyệt",
+            "text": "HR gửi bản tóm tắt tác động đến lương, BHXH, phép năm; nhân viên ký xác nhận đã hiểu."
+          },
+          {
+            "title": "Ghi nhận trên chấm công",
+            "text": "Dùng mã chấm công riêng cho nghỉ không lương (ví dụ KL) để bảng lương và báo cáo BHXH lấy đúng dữ liệu."
+          },
+          {
+            "title": "Kiểm tra cuối tháng",
+            "text": "Trước khi chốt BHXH, lọc nhân viên có từ 14 ngày làm việc không lương để xử lý báo giảm, báo tăng."
+          },
+          {
+            "title": "Theo dõi ngày quay lại",
+            "text": "Nhắc nhân viên và quản lý trước ngày quay lại; nếu không quay lại, xử lý theo quy trình vắng mặt."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Rủi ro",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Duyệt qua tin nhắn, không có đơn",
+            "Không có căn cứ chấm công, tranh chấp về ngày nghỉ",
+            "Mọi kỳ nghỉ không lương phải có đơn"
+          ],
+          [
+            "Tự trừ phép năm thay cho nghỉ không lương",
+            "Trái ý chí người lao động, khiếu nại",
+            "Chỉ dùng phép năm khi nhân viên chọn"
+          ],
+          [
+            "Không báo giảm BHXH khi nghỉ từ 14 ngày làm việc",
+            "Đóng sai, phải điều chỉnh",
+            "Lọc dữ liệu chấm công trước ngày chốt"
+          ],
+          [
+            "Từ chối nghỉ 1 ngày theo Điều 115 khoản 2",
+            "Vi phạm quyền nghỉ theo luật",
+            "Hướng dẫn quản lý phân biệt hai loại nghỉ"
+          ],
+          [
+            "Không giải thích tác động đến phép năm",
+            "Nhân viên bất ngờ cuối năm",
+            "Tóm tắt tác động trong đơn"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist xử lý nghỉ không lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác định đúng loại nghỉ: theo luật hay theo thỏa thuận.",
+          "Đơn có ngày bắt đầu, ngày kết thúc và số ngày làm việc nghỉ.",
+          "Người duyệt đúng thẩm quyền theo độ dài kỳ nghỉ.",
+          "Nhân viên đã ký xác nhận hiểu tác động đến lương, BHXH, BHYT, phép năm.",
+          "Chấm công dùng mã riêng cho nghỉ không lương.",
+          "Đã rà soát ngưỡng 14 ngày làm việc trước khi chốt BHXH.",
+          "Có lịch nhắc ngày quay lại và người nhận bàn giao."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, nhân viên nộp đơn nghỉ không lương qua ứng dụng di động, quy trình duyệt chuyển theo thẩm quyền đã cấu hình và ngày nghỉ được ghi vào bảng chấm công với mã riêng; HR vẫn là người rà soát ngưỡng BHXH và quyết định cách kê khai."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nghỉ không lương tối đa bao nhiêu ngày?",
+        "a": "Bộ luật Lao động 2019 không đặt giới hạn cho nghỉ không lương theo thỏa thuận. Doanh nghiệp nên tự đặt giới hạn trong quy chế và chuyển sang tạm hoãn hợp đồng khi kỳ nghỉ kéo dài."
+      },
+      {
+        "q": "Công ty có được từ chối đơn nghỉ không lương không?",
+        "a": "Có, với nghỉ theo thỏa thuận. Không, với các trường hợp nghỉ 1 ngày không lương mà luật cho phép tại Điều 115, khi người lao động đã thông báo."
+      },
+      {
+        "q": "Nghỉ không lương có phải đóng BHXH không?",
+        "a": "Nếu số ngày không làm việc và không hưởng lương trong tháng dưới ngưỡng quy định, tháng đó vẫn đóng bình thường. Từ ngưỡng 14 ngày làm việc trở lên, thường không đóng BHXH tháng đó; cần đối chiếu Luật BHXH 2024 và Nghị định 158/2025."
+      },
+      {
+        "q": "Nghỉ không lương có bị trừ phép năm không?",
+        "a": "Không trừ trực tiếp, nhưng có thể làm giảm số ngày phép được hưởng nếu tháng đó không đủ điều kiện được tính theo Nghị định 145/2020."
+      },
+      {
+        "q": "Có thể dùng phép năm thay cho nghỉ không lương không?",
+        "a": "Có, nếu người lao động chọn. Doanh nghiệp không nên tự động trừ vào phép năm khi nhân viên đã xin nghỉ không lương."
+      },
+      {
+        "q": "Nghỉ không lương có ảnh hưởng đến thâm niên không?",
+        "a": "Có thể có, vì cả phép thâm niên và trợ cấp thôi việc đều dựa trên thời gian làm việc. Cần đối chiếu Nghị định 145/2020 về các khoảng thời gian được tính là thời gian làm việc."
+      }
+    ]
+  },
+  "en": {
+    "slug": "unpaid-leave-rules",
+    "title": "Unpaid leave in Vietnam: rules, request form and effects on leave and insurance",
+    "description": "Unpaid leave under Article 115: how leave length affects annual leave, social insurance and service, plus a request form and approval rules for company policy.",
+    "metaTitle": "Unpaid leave in Vietnam: rules, form, leave and insurance",
+    "category": "labor-law",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "An employee asks for six weeks of unpaid leave to care for a sick parent. The line manager agrees by chat straight away, reasoning that \"the company loses nothing if it doesn't pay\". HR only finds out at payroll and is stuck: is social insurance due that month, will the employee's health insurance lapse, do those six weeks count towards annual leave and service? At year end the employee asks why she has fewer leave days than colleagues, and nobody can point to a clear rule."
+      },
+      {
+        "type": "p",
+        "text": "Unpaid leave looks simple but touches timekeeping, social and health insurance, annual leave, service length and team planning. This article summarises the rules, sets out an impact table by leave length, and gives a request form and approval rules for company policy."
+      },
+      {
+        "type": "h2",
+        "text": "What the 2019 Labour Code says"
+      },
+      {
+        "type": "p",
+        "text": "Article 115 splits personal leave into two groups. Paid personal leave covers the employee's own marriage (3 days), a child's marriage (1 day), and the death of a parent, parent-in-law, spouse or child (3 days). The law also grants 1 day of unpaid leave on the death of a grandparent or sibling, or the marriage of a parent or sibling; the employee only has to notify the employer. Beyond those cases, the employee can agree unpaid leave with the employer."
+      },
+      {
+        "type": "p",
+        "text": "So there are two kinds of unpaid leave: statutory (the employee only notifies) and agreed (the employer may say yes or no). Most risk sits in the second kind, because the law sets no maximum, so the company policy has to set one."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Points to check against the current text",
+        "text": "These rules are not in HROnline's legal fact table and must be checked before use: (1) the 1-day unpaid leave in Article 115(2); (2) the rule that no social insurance is paid for a month in which the employee neither works nor is paid for 14 working days or more, under the 2024 Social Insurance Law and Decree 158/2025/ND-CP; (3) the cap on unpaid leave counted as working time for annual leave under Decree 145/2020/ND-CP; (4) how such leave counts towards service for severance."
+      },
+      {
+        "type": "h2",
+        "text": "Impact by leave length"
+      },
+      {
+        "type": "p",
+        "text": "Use this framework to brief managers before they approve. Confirm the thresholds against the checks above."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Length in the month",
+          "Pay",
+          "Insurance that month",
+          "Annual leave",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Under 14 working days",
+            "Deducted per day",
+            "Contributions continue on contract pay",
+            "Usually still counts",
+            "Most common case"
+          ],
+          [
+            "14 working days or more",
+            "Deducted per day",
+            "Usually no social insurance that month; handle health cover",
+            "Check whether the month reaches 50% of working days",
+            "Report a decrease or declare as instructed"
+          ],
+          [
+            "More than one month",
+            "Unpaid",
+            "None for months not worked",
+            "Time beyond the cap usually does not count",
+            "Consider contract suspension instead"
+          ]
+        ],
+        "caption": "Effects of agreed unpaid leave (verify against the current text)"
+      },
+      {
+        "type": "p",
+        "text": "For annual leave, Decree 145/2020/ND-CP counts a month when days worked plus paid days off reach at least 50% of the month's normal working days (Article 66). An employee on 15 working days of unpaid leave in a month of 26 normal working days has only 11 left, below 50%, so that month may not count unless the time is treated as working time."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "For long absences, consider suspending the contract",
+        "text": "When leave runs for months, a contract suspension agreement is usually clearer on rights, the return date and the insurance decrease. See the article on labour contract suspension."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a six-week absence"
+      },
+      {
+        "type": "p",
+        "text": "Mai earns VND 15,000,000 with 26 standard days and takes unpaid leave from 10 March to 20 April. Assume March has 26 normal working days and she is off for 19 of them; April has 26 and she is off for 17."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "March",
+          "April"
+        ],
+        "rows": [
+          [
+            "Days actually worked",
+            "7",
+            "9"
+          ],
+          [
+            "Gross pay",
+            "15,000,000 ÷ 26 × 7 = 4,038,462",
+            "15,000,000 ÷ 26 × 9 = 5,192,308"
+          ],
+          [
+            "Unpaid working days",
+            "19 (14 or more)",
+            "17 (14 or more)"
+          ],
+          [
+            "Social insurance that month",
+            "Usually none; report decrease",
+            "Usually none; report increase on return"
+          ],
+          [
+            "Month reaches 50% for leave",
+            "No (7/26)",
+            "No (9/26)"
+          ],
+          [
+            "Annual leave affected",
+            "May lose 1 day",
+            "May lose 1 day"
+          ]
+        ],
+        "caption": "Effect of Mai's leave on pay and insurance"
+      },
+      {
+        "type": "p",
+        "text": "With a 12-day entitlement, each month is worth one day (12 ÷ 12). If these two months do not count, Mai may end up with 10 days for the year. Explain this when the request comes in rather than at year end. When no social insurance is paid for a month, health cover may also lapse, so tell the employee what health insurance options apply during the absence."
+      },
+      {
+        "type": "h2",
+        "text": "Unpaid leave request form"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Employee details: name, ID, department, title, line manager.",
+          "Type: statutory under Article 115(2) (choose the event) or agreed leave.",
+          "Period: from and to, and the number of working days off.",
+          "Reason (for agreed leave): family, study, health, other.",
+          "Handover plan: who covers, which tasks are open.",
+          "Confirmation that the effects on pay, insurance and annual leave were explained.",
+          "Line manager's comments, approval by the authorised person under the policy, HR confirmation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Approval rules for company policy"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Classify the request",
+            "text": "HR checks whether it is statutory unpaid leave (notice only) or agreed leave (needs approval)."
+          },
+          {
+            "title": "Set authority by length",
+            "text": "For example, up to 3 days by the line manager; 4 to 13 working days by the department head; 14 working days or more by a director with HR, because insurance is affected."
+          },
+          {
+            "title": "Explain the effects before approval",
+            "text": "HR sends a short impact summary; the employee signs to confirm they understand."
+          },
+          {
+            "title": "Record it in the timesheet",
+            "text": "Use a dedicated code (for example KL) so payroll and insurance reports pick up the right data."
+          },
+          {
+            "title": "Check before month-end close",
+            "text": "Before closing insurance, filter employees with 14 or more unpaid working days to handle decreases and increases."
+          },
+          {
+            "title": "Track the return date",
+            "text": "Remind the employee and manager before the return date; if the employee does not return, follow the absence procedure."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Risk",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Approved by chat with no form",
+            "No basis for timekeeping; disputes over dates",
+            "Every unpaid absence needs a request"
+          ],
+          [
+            "Deducting annual leave instead",
+            "Against the employee's choice; complaints",
+            "Use annual leave only if the employee chooses"
+          ],
+          [
+            "No insurance decrease for 14+ working days",
+            "Wrong contributions, later corrections",
+            "Filter timesheet data before the close"
+          ],
+          [
+            "Refusing the statutory 1-day leave",
+            "Breaches a legal right",
+            "Train managers on the two types"
+          ],
+          [
+            "Effects on annual leave not explained",
+            "Surprise at year end",
+            "Put the impact summary in the form"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Unpaid leave checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Type identified: statutory or agreed.",
+          "Request states start date, end date and working days off.",
+          "Approver has the right authority for the length.",
+          "Employee signed that they understand the effects on pay, insurance and leave.",
+          "Timesheet uses a dedicated unpaid leave code.",
+          "14-working-day threshold checked before the insurance close.",
+          "Return-date reminder and handover recipient in place."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, employees submit unpaid leave requests on the mobile app, the approval workflow routes them by the configured authority, and the days land in the timesheet under their own code; HR still reviews the insurance threshold and decides how to declare it."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the maximum unpaid leave?",
+        "a": "The Labour Code 2019 sets no maximum for agreed unpaid leave. Set a limit in company policy and switch to contract suspension for long absences."
+      },
+      {
+        "q": "Can the company refuse unpaid leave?",
+        "a": "Yes for agreed leave. No for the 1-day statutory cases in Article 115 once the employee has notified the employer."
+      },
+      {
+        "q": "Is social insurance due during unpaid leave?",
+        "a": "If unpaid, non-working days in the month are below the threshold, contributions continue as normal. At 14 working days or more, social insurance is usually not paid for that month; check the 2024 law and Decree 158/2025."
+      },
+      {
+        "q": "Does unpaid leave reduce annual leave?",
+        "a": "It is not deducted directly, but it can reduce the entitlement if the month does not qualify under Decree 145/2020."
+      },
+      {
+        "q": "Can annual leave be used instead of unpaid leave?",
+        "a": "Yes, if the employee chooses. Do not convert an unpaid leave request into annual leave automatically."
+      },
+      {
+        "q": "Does unpaid leave affect service length?",
+        "a": "It can, because seniority leave and severance both depend on working time. Check Decree 145/2020 for which periods count as working time."
+      }
+    ]
+  }
+}

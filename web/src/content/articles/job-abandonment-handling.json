@@ -1,0 +1,577 @@
+{
+  "key": "job-abandonment-handling",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "attendanceAudit",
+  "modules": [
+    "attendance",
+    "core-hr",
+    "payroll"
+  ],
+  "related": [
+    "discipline-dismissal-guide",
+    "labor-discipline-procedure",
+    "employee-unilateral-termination",
+    "resignation-letter-template"
+  ],
+  "vi": {
+    "slug": "nhan-vien-tu-y-bo-viec",
+    "title": "Nhân viên tự ý bỏ việc: xử lý kỷ luật 5 ngày và tính khoản phải bồi thường",
+    "description": "Nhân viên tự ý bỏ việc: chọn giữa sa thải, đơn phương chấm dứt hay coi là nghỉ trái luật; ví dụ tính khoản bồi thường, mẫu thông báo và hạn thanh toán 14 ngày.",
+    "metaTitle": "Nhân viên tự ý bỏ việc: xử lý đúng luật và tính bồi thường",
+    "category": "labor-law",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Thứ Hai, một công nhân không đến ca. Thứ Ba vẫn vắng, điện thoại không nghe máy. Đến thứ Sáu, tổ trưởng báo HR “chắc bạn ấy nghỉ luôn rồi”. HR đứng trước ba câu hỏi: có cần làm thủ tục kỷ luật không, có được coi như nhân viên tự nghỉ trái luật để khỏi trả trợ cấp không, và lương 12 ngày làm việc của tháng này có phải trả không. Ba tuần sau, nhân viên quay lại xin xác nhận để chốt sổ BHXH, và công ty mới thấy hồ sơ không có gì ngoài vài tin nhắn."
+      },
+      {
+        "type": "p",
+        "text": "Tự ý bỏ việc là tình huống phổ biến ở doanh nghiệp sản xuất, bán lẻ, dịch vụ. Xử lý đúng không khó, nhưng phải chọn đúng con đường ngay từ ngày vắng mặt đầu tiên và để lại dấu vết bằng văn bản. Bài viết này đưa ra cây quyết định, ví dụ tính khoản bồi thường và các mẫu thông báo."
+      },
+      {
+        "type": "h2",
+        "text": "Ba con đường pháp lý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hướng xử lý",
+          "Điều kiện",
+          "Thủ tục",
+          "Hệ quả chính"
+        ],
+        "rows": [
+          [
+            "Sa thải theo Điều 125 khoản 4",
+            "Tự ý bỏ việc 5 ngày cộng dồn trong 30 ngày, hoặc 20 ngày cộng dồn trong 365 ngày, không có lý do chính đáng",
+            "Đầy đủ trình tự Điều 122, trong thời hiệu Điều 123",
+            "Không trợ cấp thôi việc; hồ sơ kỷ luật rõ ràng"
+          ],
+          [
+            "Doanh nghiệp đơn phương chấm dứt theo Điều 36",
+            "Tự ý bỏ việc không có lý do chính đáng từ 5 ngày làm việc liên tục trở lên",
+            "Thông báo bằng văn bản, không phải báo trước",
+            "Chấm dứt nhanh, ít thủ tục hơn kỷ luật"
+          ],
+          [
+            "Coi là người lao động đơn phương chấm dứt trái luật",
+            "Người lao động thể hiện rõ ý chí nghỉ hẳn mà không báo trước đúng Điều 35",
+            "Ghi nhận bằng văn bản ý chí nghỉ việc",
+            "Áp dụng nghĩa vụ tại Điều 40: không trợ cấp thôi việc, bồi thường"
+          ]
+        ],
+        "caption": "Các hướng xử lý khi nhân viên tự ý bỏ việc"
+      },
+      {
+        "type": "p",
+        "text": "Bảng dữ kiện pháp lý của HROnline đã xác nhận Điều 36 (căn cứ đơn phương chấm dứt), Điều 122, 123 (trình tự, thời hiệu kỷ luật) và Điều 48 (thanh toán trong 14 ngày làm việc)."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần kiểm tra trước khi xử lý",
+        "text": "Các ngưỡng 5 ngày cộng dồn trong 30 ngày và 20 ngày cộng dồn trong 365 ngày tại Điều 125 khoản 4, căn cứ 5 ngày làm việc liên tục tại Điều 36 và nghĩa vụ bồi thường khi nghỉ trái luật tại Điều 40 được trích theo Bộ luật Lao động 2019 nhưng chưa có đủ chi tiết trong bảng dữ kiện. Cách quy đổi “tiền lương những ngày không báo trước” và trình tự họp kỷ luật khi người lao động vắng mặt theo Nghị định 145/2020/NĐ-CP Điều 70 cũng cần đối chiếu văn bản gốc và tham vấn pháp chế."
+      },
+      {
+        "type": "h2",
+        "text": "Cây quyết định trong 10 ngày đầu"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ngày 1: ghi nhận vắng mặt",
+            "text": "Quản lý báo HR trong ngày. HR đối chiếu chấm công, đơn từ, lịch ca để chắc chắn không có đơn nghỉ đã duyệt hoặc lý do bất khả kháng."
+          },
+          {
+            "title": "Ngày 1–2: liên hệ có dấu vết",
+            "text": "Gọi điện, nhắn tin, email theo thông tin trong hồ sơ; lưu ảnh chụp lịch sử. Hỏi lý do và yêu cầu quay lại hoặc giải trình."
+          },
+          {
+            "title": "Ngày 3: gửi thông báo yêu cầu có mặt",
+            "text": "Gửi văn bản qua bưu điện có báo phát và kênh điện tử, nêu số ngày vắng, yêu cầu có mặt và hậu quả nếu không có lý do chính đáng."
+          },
+          {
+            "title": "Ngày 5–6: đánh giá lý do",
+            "text": "Nếu có lý do chính đáng (ốm đau có giấy tờ, tai nạn, việc gia đình khẩn cấp), xử lý theo chế độ tương ứng. Nếu không, chọn hướng xử lý trong bảng trên."
+          },
+          {
+            "title": "Ngày 6–10: thực hiện hướng đã chọn",
+            "text": "Đơn phương chấm dứt theo Điều 36 (khi vắng 5 ngày làm việc liên tục) bằng thông báo; hoặc mở thủ tục kỷ luật với thông báo mời họp; hoặc ghi nhận nghỉ trái luật nếu người lao động xác nhận nghỉ hẳn."
+          },
+          {
+            "title": "Trong 14 ngày làm việc từ ngày chấm dứt",
+            "text": "Thanh toán lương những ngày đã làm và các khoản khác theo Điều 48; báo giảm BHXH; trả sổ hoặc xác nhận thời gian đóng."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Lương những ngày đã làm vẫn phải trả",
+        "text": "Dù người lao động bỏ việc, doanh nghiệp không được giữ lương những ngày đã làm hay giữ sổ BHXH để ép quay lại. Theo Điều 48, các khoản phải thanh toán trong 14 ngày làm việc kể từ ngày chấm dứt. Khoản bồi thường nếu có được xử lý riêng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính khoản bồi thường khi nghỉ trái luật"
+      },
+      {
+        "type": "p",
+        "text": "Anh Phúc làm việc theo hợp đồng không xác định thời hạn, lương theo hợp đồng 10.000.000 đồng/tháng, công chuẩn 26 ngày. Anh làm đến ngày 12/11, sau đó nhắn “em nghỉ luôn” và không quay lại. Thời hạn báo trước theo Điều 35 là 45 ngày, anh không báo ngày nào. Công ty đã chi 6.000.000 đồng đào tạo anh theo hợp đồng đào tạo có cam kết."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Số tiền (đồng)"
+        ],
+        "rows": [
+          [
+            "Công ty phải trả: lương 10 ngày làm việc tháng 11",
+            "10.000.000 ÷ 26 × 10",
+            "3.846.154"
+          ],
+          [
+            "Công ty phải trả: phép năm chưa nghỉ 3 ngày",
+            "10.000.000 ÷ 26 × 3",
+            "1.153.846"
+          ],
+          [
+            "Anh Phúc bồi thường: nửa tháng lương",
+            "10.000.000 × 50%",
+            "5.000.000"
+          ],
+          [
+            "Anh Phúc bồi thường: tiền lương 45 ngày không báo trước",
+            "10.000.000 ÷ 30 × 45 (quy đổi theo ngày lịch)",
+            "15.000.000"
+          ],
+          [
+            "Anh Phúc hoàn trả chi phí đào tạo",
+            "Theo hợp đồng đào tạo",
+            "6.000.000"
+          ],
+          [
+            "Trợ cấp thôi việc",
+            "Không được hưởng khi nghỉ trái luật",
+            "0"
+          ]
+        ],
+        "caption": "Bảng tính của anh Phúc (giả định, cần pháp chế xác nhận cách quy đổi)"
+      },
+      {
+        "type": "p",
+        "text": "Công ty phải trả 5.000.000 đồng, còn anh Phúc có nghĩa vụ 26.000.000 đồng. Doanh nghiệp không nên tự bù trừ toàn bộ vào lương đã làm khi chưa có thỏa thuận bằng văn bản, vì khấu trừ tiền lương bị giới hạn tại Điều 102. Cách an toàn là trả đủ khoản phải trả, gửi văn bản yêu cầu bồi thường và thỏa thuận cách thanh toán, hoặc giải quyết qua hòa giải nếu không thống nhất."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Với nhân viên mới, con đường nhanh nhất thường là Điều 36",
+        "text": "Khi khoản bồi thường nhỏ và người lao động không phản hồi, đơn phương chấm dứt sau 5 ngày làm việc vắng liên tục giúp khép hồ sơ nhanh, ít rủi ro thủ tục hơn so với họp kỷ luật vắng mặt."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu thông báo yêu cầu có mặt"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Kính gửi: Ông/Bà, mã nhân viên, bộ phận.",
+          "Công ty ghi nhận Ông/Bà vắng mặt tại nơi làm việc từ ngày đến nay, không có đơn nghỉ được duyệt.",
+          "Đề nghị Ông/Bà có mặt tại phòng nhân sự trước giờ ngày hoặc gửi giải trình bằng văn bản kèm giấy tờ chứng minh lý do.",
+          "Nếu quá thời hạn trên không có mặt và không có lý do chính đáng, Công ty sẽ xử lý theo Bộ luật Lao động 2019 (nêu hướng: đơn phương chấm dứt theo Điều 36 hoặc xem xét kỷ luật theo Điều 125).",
+          "Thông tin liên hệ của HR phụ trách."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu thông báo chấm dứt hợp đồng theo Điều 36"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Căn cứ Điều 36 Bộ luật Lao động 2019; hợp đồng lao động số; biên bản ghi nhận vắng mặt và thông báo yêu cầu có mặt ngày.",
+          "Công ty thông báo chấm dứt hợp đồng lao động với Ông/Bà kể từ ngày do tự ý bỏ việc không có lý do chính đáng từ 5 ngày làm việc liên tục trở lên.",
+          "Các khoản thanh toán: lương đến ngày cuối làm việc, tiền phép năm chưa nghỉ; thời hạn thanh toán; cách nhận.",
+          "Yêu cầu bàn giao tài sản, tài liệu đang giữ.",
+          "Thời gian, địa điểm nhận lại giấy tờ, sổ BHXH hoặc xác nhận thời gian đóng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Rủi ro",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Chỉ gọi điện, không gửi văn bản",
+            "Không có bằng chứng đã yêu cầu quay lại",
+            "Thông báo có báo phát và lưu kênh điện tử"
+          ],
+          [
+            "Họp kỷ luật khi chưa thông báo hợp lệ",
+            "Quyết định sa thải bị hủy khi tranh chấp",
+            "Tuân thủ trình tự Điều 122 và NĐ 145/2020"
+          ],
+          [
+            "Giữ lương, giữ sổ BHXH",
+            "Vi phạm Điều 48",
+            "Thanh toán đúng hạn, xử lý bồi thường riêng"
+          ],
+          [
+            "Tự trừ toàn bộ bồi thường vào lương",
+            "Vượt giới hạn khấu trừ Điều 102",
+            "Thỏa thuận bằng văn bản hoặc hòa giải"
+          ],
+          [
+            "Không kiểm tra lý do chính đáng",
+            "Chấm dứt sai với người ốm, tai nạn",
+            "Xác minh trước ngày ra quyết định"
+          ],
+          [
+            "Quên báo giảm BHXH",
+            "Phát sinh nợ đóng",
+            "Báo giảm theo ngày chấm dứt"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist xử lý nhân viên bỏ việc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã đối chiếu chấm công, đơn từ, lịch ca của các ngày vắng.",
+          "Có lịch sử liên hệ qua điện thoại, tin nhắn, email.",
+          "Đã gửi thông báo yêu cầu có mặt bằng văn bản có báo phát.",
+          "Đã xác minh lý do chính đáng hoặc ghi nhận không có lý do.",
+          "Chọn một hướng xử lý và có văn bản tương ứng.",
+          "Lương những ngày đã làm và phép chưa nghỉ được thanh toán trong 14 ngày làm việc.",
+          "Đã báo giảm BHXH và hẹn trả sổ hoặc xác nhận.",
+          "Yêu cầu bồi thường (nếu có) gửi bằng văn bản riêng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, dữ liệu chấm công GPS kèm ảnh và lịch ca giúp HR thấy chính xác các ngày vắng không có đơn, còn hồ sơ nhân viên lưu thông báo và quyết định; việc chọn hướng xử lý và tính bồi thường vẫn do HR và người có thẩm quyền quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nhân viên nghỉ mấy ngày thì bị coi là tự ý bỏ việc?",
+        "a": "Bộ luật Lao động 2019 dùng hai ngưỡng: 5 ngày làm việc liên tục cho căn cứ đơn phương chấm dứt tại Điều 36, và 5 ngày cộng dồn trong 30 ngày hoặc 20 ngày cộng dồn trong 365 ngày cho kỷ luật sa thải tại Điều 125. Cần đối chiếu văn bản gốc."
+      },
+      {
+        "q": "Nhân viên bỏ việc có được nhận lương những ngày đã làm không?",
+        "a": "Có. Doanh nghiệp phải thanh toán tiền lương những ngày đã làm và các khoản liên quan trong 14 ngày làm việc kể từ ngày chấm dứt theo Điều 48."
+      },
+      {
+        "q": "Có được giữ sổ BHXH cho đến khi nhân viên bồi thường không?",
+        "a": "Không nên. Việc chốt và trả sổ hoặc xác nhận thời gian đóng là nghĩa vụ của doanh nghiệp, không phụ thuộc khoản bồi thường."
+      },
+      {
+        "q": "Có bắt buộc phải họp kỷ luật để sa thải không?",
+        "a": "Có, nếu chọn sa thải. Thủ tục theo Điều 122 và Nghị định 145/2020 phải được tuân thủ, kể cả khi người lao động vắng mặt."
+      },
+      {
+        "q": "Nghỉ trái luật phải bồi thường bao nhiêu?",
+        "a": "Theo Điều 40, người lao động không được trợ cấp thôi việc, phải bồi thường nửa tháng tiền lương theo hợp đồng cộng tiền lương những ngày không báo trước, và hoàn trả chi phí đào tạo nếu có. Cách quy đổi ngày cần thống nhất với pháp chế."
+      },
+      {
+        "q": "Nếu nhân viên có lý do chính đáng nhưng không báo kịp thì sao?",
+        "a": "Như ốm đau, tai nạn có giấy tờ của cơ sở y tế: không xử lý như bỏ việc; xử lý theo chế độ ốm đau hoặc nghỉ có lý do theo nội quy."
+      }
+    ]
+  },
+  "en": {
+    "slug": "job-abandonment-handling",
+    "title": "Job abandonment in Vietnam: the 5-day rule and calculating compensation",
+    "description": "An employee stops turning up: dismissal, employer termination or unlawful resignation. A decision path, worked compensation, notice letters and pay rules.",
+    "metaTitle": "Job abandonment in Vietnam: 5-day rule and compensation",
+    "category": "labor-law",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "On Monday a production worker does not show up for their shift. Tuesday, still absent, phone unanswered. By Friday the team leader tells HR \"they've probably quit\". HR faces three questions: is a disciplinary procedure needed, can this be treated as unlawful resignation so no severance is due, and must the 12 days worked this month be paid? Three weeks later the worker returns asking for confirmation to close their social insurance book, and the company realises its file holds nothing but a few chat messages."
+      },
+      {
+        "type": "p",
+        "text": "Job abandonment is common in manufacturing, retail and services. Handling it correctly is not hard, but you must pick the right route from the first day of absence and leave a written trail. This article gives a decision path, a worked compensation calculation and notice templates."
+      },
+      {
+        "type": "h2",
+        "text": "Three legal routes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Route",
+          "Condition",
+          "Procedure",
+          "Main consequence"
+        ],
+        "rows": [
+          [
+            "Dismissal under Art. 125(4)",
+            "Absence without good reason for 5 days in total within 30 days, or 20 days within 365 days",
+            "Full Art. 122 procedure, within the Art. 123 limitation period",
+            "No severance; a clear disciplinary record"
+          ],
+          [
+            "Employer termination under Art. 36",
+            "Absence without good reason for 5 or more consecutive working days",
+            "Written notice, no notice period",
+            "Quick closure, less procedure than discipline"
+          ],
+          [
+            "Unlawful resignation by the employee",
+            "The employee clearly intends to leave without the Art. 35 notice",
+            "Record the intention to leave in writing",
+            "Art. 40 obligations: no severance, compensation"
+          ]
+        ],
+        "caption": "Routes for handling job abandonment"
+      },
+      {
+        "type": "p",
+        "text": "HROnline's legal fact table confirms Article 36 (employer termination grounds), Articles 122 and 123 (disciplinary procedure and limitation) and Article 48 (settlement within 14 working days)."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check before acting",
+        "text": "The thresholds of 5 days in 30 and 20 days in 365 in Article 125(4), the 5-consecutive-working-day ground in Article 36 and the compensation for unlawful resignation in Article 40 are taken from the Labour Code 2019 but are not fully detailed in the fact table. How \"wages for the days of notice not given\" are converted, and the disciplinary procedure when the employee is absent under Decree 145/2020/ND-CP Article 70, must also be checked against the text with legal counsel."
+      },
+      {
+        "type": "h2",
+        "text": "Decision path for the first 10 days"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Day 1: record the absence",
+            "text": "The manager tells HR the same day. HR checks attendance, requests and the roster to make sure there is no approved leave or emergency."
+          },
+          {
+            "title": "Days 1–2: make traceable contact",
+            "text": "Call, message and email using the details on file; keep screenshots. Ask for the reason and request a return or an explanation."
+          },
+          {
+            "title": "Day 3: send a written return-to-work notice",
+            "text": "Send by registered post with delivery confirmation and electronically, stating the days absent, the request to report and the consequences if there is no good reason."
+          },
+          {
+            "title": "Days 5–6: assess the reason",
+            "text": "If there is a good reason (documented illness, accident, family emergency), apply the relevant regime. If not, choose a route from the table."
+          },
+          {
+            "title": "Days 6–10: follow the chosen route",
+            "text": "Terminate under Article 36 by notice (after 5 consecutive working days); or start the disciplinary procedure with a hearing invitation; or record an unlawful resignation if the employee confirms they have left."
+          },
+          {
+            "title": "Within 14 working days of termination",
+            "text": "Pay wages for days worked and other amounts under Article 48; report the insurance decrease; return the book or confirm contribution periods."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Wages for days worked must still be paid",
+        "text": "Even if the employee abandoned the job, the company may not withhold wages for days worked or keep the insurance book to force a return. Article 48 requires settlement within 14 working days of termination. Any compensation claim is handled separately."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: compensation for unlawful resignation"
+      },
+      {
+        "type": "p",
+        "text": "Phuc has an indefinite contract at VND 10,000,000 a month with 26 standard days. He works until 12 November, then messages \"I'm done\" and never returns. His Article 35 notice period is 45 days and he gave none. The company spent VND 6,000,000 on his training under a training agreement with a service commitment."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount (VND)"
+        ],
+        "rows": [
+          [
+            "Company pays: 10 working days in November",
+            "10,000,000 ÷ 26 × 10",
+            "3,846,154"
+          ],
+          [
+            "Company pays: 3 days of untaken leave",
+            "10,000,000 ÷ 26 × 3",
+            "1,153,846"
+          ],
+          [
+            "Phuc owes: half a month's wage",
+            "10,000,000 × 50%",
+            "5,000,000"
+          ],
+          [
+            "Phuc owes: wages for 45 days of notice not given",
+            "10,000,000 ÷ 30 × 45 (calendar-day conversion)",
+            "15,000,000"
+          ],
+          [
+            "Phuc owes: training cost",
+            "Under the training agreement",
+            "6,000,000"
+          ],
+          [
+            "Severance",
+            "Not payable after unlawful resignation",
+            "0"
+          ]
+        ],
+        "caption": "Phuc's settlement (assumptions; legal counsel should confirm the conversion)"
+      },
+      {
+        "type": "p",
+        "text": "The company owes VND 5,000,000 and Phuc owes VND 26,000,000. Do not simply offset everything against wages without a written agreement, because wage deductions are limited by Article 102. The safe approach is to pay what is owed, send a written compensation claim and agree how it will be paid, or go to conciliation if there is no agreement."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "For new hires, Article 36 is often the quickest route",
+        "text": "When the compensation is small and the employee is unresponsive, terminating after 5 consecutive working days of absence closes the file quickly, with less procedural risk than a disciplinary hearing held in the employee's absence."
+      },
+      {
+        "type": "h2",
+        "text": "Return-to-work notice template"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "To: [employee], employee ID, department.",
+          "The company records that you have been absent from work since [date] without approved leave.",
+          "Please report to HR by [time] on [date] or send a written explanation with evidence of the reason.",
+          "If you do not report by then and have no good reason, the company will act under the Labour Code 2019 (state the route: termination under Article 36 or disciplinary review under Article 125).",
+          "Contact details of the HR officer in charge."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Article 36 termination notice template"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Basis: Article 36 of the Labour Code 2019; labour contract no. [ ]; the absence record and the return-to-work notice dated [ ].",
+          "The company terminates your labour contract from [date] for absence without good reason for 5 or more consecutive working days.",
+          "Payments: wages to the last day worked and untaken leave; payment deadline; how to collect.",
+          "Request to return company assets and documents.",
+          "Time and place to collect documents and the insurance book or contribution confirmation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Risk",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Phone calls only, no written notice",
+            "No proof the employee was asked to return",
+            "Registered post plus an electronic record"
+          ],
+          [
+            "Disciplinary hearing without valid notice",
+            "Dismissal overturned in a dispute",
+            "Follow Article 122 and Decree 145/2020"
+          ],
+          [
+            "Withholding wages or the insurance book",
+            "Breach of Article 48",
+            "Pay on time; handle compensation separately"
+          ],
+          [
+            "Deducting the whole compensation from wages",
+            "Exceeds the Article 102 limit",
+            "Written agreement or conciliation"
+          ],
+          [
+            "Not checking for a good reason",
+            "Wrongly terminating someone ill or injured",
+            "Verify before deciding"
+          ],
+          [
+            "Forgetting the insurance decrease",
+            "Contribution arrears",
+            "Report from the termination date"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Job abandonment checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Attendance, requests and roster checked for the absent days.",
+          "Phone, message and email contact on record.",
+          "Written return-to-work notice sent with delivery confirmation.",
+          "Good reason verified or its absence recorded.",
+          "One route chosen with the matching document.",
+          "Wages for days worked and untaken leave paid within 14 working days.",
+          "Insurance decrease reported and book return arranged.",
+          "Any compensation claim sent as a separate letter."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, GPS-plus-photo attendance and shift rosters show HR exactly which days were missed without a request, and the employee record holds the notices and decisions; choosing the route and calculating compensation remain decisions for HR and the authorised manager."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many days of absence count as job abandonment?",
+        "a": "The Labour Code 2019 uses two thresholds: 5 consecutive working days for employer termination under Article 36, and 5 days in 30 or 20 days in 365 for disciplinary dismissal under Article 125. Check the current text."
+      },
+      {
+        "q": "Is the employee still paid for days worked?",
+        "a": "Yes. Wages for days worked and related amounts must be paid within 14 working days of termination under Article 48."
+      },
+      {
+        "q": "Can the insurance book be held until compensation is paid?",
+        "a": "It should not be. Closing and returning the book or confirming contribution periods is the employer's duty, independent of any compensation."
+      },
+      {
+        "q": "Is a disciplinary hearing required to dismiss?",
+        "a": "Yes, if you choose dismissal. The procedure in Article 122 and Decree 145/2020 must be followed even if the employee is absent."
+      },
+      {
+        "q": "How much compensation is due for unlawful resignation?",
+        "a": "Under Article 40, the employee loses severance, owes half a month's contract wage plus wages for the days of notice not given, and repays training costs if any. Agree the day conversion with legal counsel."
+      },
+      {
+        "q": "What if the employee had a good reason but could not tell us in time?",
+        "a": "For example, a documented illness or accident: do not treat it as abandonment; apply sick leave or excused absence under the work rules."
+      }
+    ]
+  }
+}

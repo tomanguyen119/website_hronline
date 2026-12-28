@@ -1,0 +1,828 @@
+{
+  "key": "microlearning-design",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "elearningHome",
+  "modules": [
+    "training",
+    "mobile"
+  ],
+  "related": [
+    "building-internal-elearning",
+    "training-management-software",
+    "employee-self-service-mobile",
+    "ai-for-training-content"
+  ],
+  "vi": {
+    "slug": "microlearning",
+    "title": "Microlearning: thiết kế bài học 5 phút cho nhân viên bận rộn",
+    "description": "Microlearning là gì, cách thiết kế bài học 5 phút: mẫu bài học, cách chia nhỏ chủ đề, chỉ số hoàn thành và điểm kiểm tra cho nhân viên ca kíp, hiện trường.",
+    "metaTitle": "Microlearning: thiết kế bài học 5 phút cho nhân viên",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Công ty bỏ tiền xây khóa e-learning \"Quy trình bán hàng chuẩn\" dài 90 phút. Sau ba tháng, nhân viên văn phòng hoàn thành 40%, nhân viên cửa hàng hoàn thành 8%. Lý do không phức tạp: nhân viên cửa hàng đứng quầy cả ca, nghỉ giữa ca 15 phút, và không ai ngồi xem 90 phút video trên điện thoại sau giờ làm."
+      },
+      {
+        "type": "p",
+        "text": "Microlearning giải quyết đúng chỗ này: chia nội dung thành bài học 3–7 phút, mỗi bài một mục tiêu, học được trên điện thoại trong lúc chờ ca hoặc giờ nghỉ. Nhưng chia nhỏ không có nghĩa là cắt video dài thành mười đoạn. Bài này hướng dẫn cách chọn chủ đề phù hợp, cách chia nhỏ, một mẫu bài học năm phút và bộ chỉ số để biết chương trình có hiệu quả hay không."
+      },
+      {
+        "type": "h2",
+        "text": "Microlearning là gì và không phải là gì"
+      },
+      {
+        "type": "p",
+        "text": "Microlearning là bài học ngắn, tập trung vào một mục tiêu duy nhất mà người học áp dụng được ngay, thường kèm một câu hỏi kiểm tra hoặc một tình huống. Nó không phải là bản cắt nhỏ của khóa học dài và không thay thế được đào tạo cần thực hành sâu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Khóa e-learning truyền thống",
+          "Microlearning"
+        ],
+        "rows": [
+          [
+            "Thời lượng",
+            "30–120 phút",
+            "3–7 phút mỗi bài"
+          ],
+          [
+            "Mục tiêu",
+            "Nhiều mục tiêu trong một khóa",
+            "Một mục tiêu mỗi bài"
+          ],
+          [
+            "Thiết bị",
+            "Thường là máy tính",
+            "Điện thoại là chính"
+          ],
+          [
+            "Thời điểm học",
+            "Lịch cố định",
+            "Giờ nghỉ, chờ ca, trước khi làm việc"
+          ],
+          [
+            "Phù hợp",
+            "Kiến thức nền, chứng chỉ",
+            "Nhắc lại quy trình, sản phẩm, xử lý tình huống, cập nhật chính sách"
+          ],
+          [
+            "Đo lường",
+            "Hoàn thành khóa",
+            "Hoàn thành từng bài, điểm câu hỏi, hành vi tại chỗ"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào nên và không nên dùng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nên dùng: giới thiệu sản phẩm mới, nhắc lại quy trình an toàn, hướng dẫn thao tác phần mềm, xử lý khiếu nại khách hàng, cập nhật chính sách nội bộ, củng cố kiến thức sau lớp học.",
+          "Không nên dùng làm hình thức duy nhất: huấn luyện an toàn theo quy định, kỹ năng cần thực hành có người hướng dẫn, chủ đề phức tạp cần thảo luận như quản lý con người.",
+          "Kết hợp tốt nhất: lớp học hoặc kèm cặp để học sâu, rồi microlearning để nhắc lại theo lịch trong 4–6 tuần sau đó, giảm việc quên kiến thức."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cách chia nhỏ một chủ đề"
+      },
+      {
+        "type": "p",
+        "text": "Lỗi phổ biến là chia theo thời lượng (\"mỗi 5 phút cắt một đoạn\"). Cách đúng là chia theo hành động người học cần làm."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Viết ra các tình huống công việc",
+            "text": "Liệt kê những tình huống thật mà người học gặp, ví dụ \"khách hỏi đổi hàng sau 7 ngày\", \"máy POS báo lỗi thanh toán\"."
+          },
+          {
+            "title": "Mỗi tình huống thành một mục tiêu",
+            "text": "Mục tiêu viết theo dạng hành động: \"Sau bài học, nhân viên xử lý được yêu cầu đổi hàng quá hạn theo đúng chính sách\"."
+          },
+          {
+            "title": "Loại bỏ phần \"nên biết\"",
+            "text": "Giữ phần \"phải biết để làm được\". Phần lịch sử, lý thuyết đưa vào tài liệu tham khảo."
+          },
+          {
+            "title": "Xếp thành chuỗi",
+            "text": "Các bài liên quan tạo thành chuỗi 5–10 bài, phát mỗi ngày hoặc mỗi vài ngày một bài."
+          },
+          {
+            "title": "Gắn một câu hỏi tình huống",
+            "text": "Mỗi bài kết thúc bằng 1–3 câu hỏi tình huống, không hỏi định nghĩa."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ chia nhỏ khóa \"Quy trình bán hàng chuẩn\" 90 phút"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bài",
+          "Mục tiêu",
+          "Định dạng",
+          "Thời lượng"
+        ],
+        "rows": [
+          [
+            "1",
+            "Chào khách và nhận diện nhu cầu trong 30 giây đầu",
+            "Video tình huống ngắn",
+            "4 phút"
+          ],
+          [
+            "2",
+            "Giới thiệu ba sản phẩm chủ lực bằng lợi ích",
+            "Thẻ thông tin vuốt",
+            "3 phút"
+          ],
+          [
+            "3",
+            "Xử lý câu \"để chị suy nghĩ thêm\"",
+            "Video hai cách xử lý, chọn cách đúng",
+            "5 phút"
+          ],
+          [
+            "4",
+            "Đề xuất sản phẩm đi kèm không gây khó chịu",
+            "Tình huống tương tác",
+            "4 phút"
+          ],
+          [
+            "5",
+            "Xử lý yêu cầu đổi trả theo chính sách",
+            "Sơ đồ quyết định",
+            "5 phút"
+          ],
+          [
+            "6",
+            "Thanh toán và lỗi POS thường gặp",
+            "Video thao tác màn hình",
+            "4 phút"
+          ],
+          [
+            "7",
+            "Chăm sóc sau bán, xin đánh giá",
+            "Thẻ thông tin và câu mẫu",
+            "3 phút"
+          ]
+        ],
+        "caption": "Ví dụ minh họa cách chia theo hành động, không theo thời lượng."
+      },
+      {
+        "type": "p",
+        "text": "Bảy bài, tổng khoảng 28 phút, thay cho 90 phút. Phần bị loại không mất đi mà chuyển vào tài liệu tham khảo cho ai cần tra cứu."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu bài học 5 phút"
+      },
+      {
+        "type": "p",
+        "text": "Cấu trúc sau áp dụng được cho phần lớn chủ đề vận hành. Viết kịch bản theo mẫu trước khi quay video hoặc làm slide."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần",
+          "Thời lượng",
+          "Nội dung",
+          "Ví dụ bài 3"
+        ],
+        "rows": [
+          [
+            "Mở đầu bằng tình huống",
+            "30 giây",
+            "Một cảnh thật người học gặp hằng ngày",
+            "Khách cầm sản phẩm, nói \"để chị suy nghĩ thêm\" rồi đặt xuống"
+          ],
+          [
+            "Mục tiêu",
+            "10 giây",
+            "Một câu: sau bài này bạn làm được gì",
+            "Giữ cuộc trò chuyện mà không ép khách"
+          ],
+          [
+            "Nội dung chính",
+            "2–3 phút",
+            "Tối đa ba ý, có ví dụ",
+            "Hỏi lại điều khách băn khoăn, đưa một lợi ích phù hợp, mời trải nghiệm"
+          ],
+          [
+            "Làm sai và làm đúng",
+            "1 phút",
+            "So sánh hai cách xử lý",
+            "Cách sai: giảm giá ngay. Cách đúng: hỏi khách băn khoăn điều gì"
+          ],
+          [
+            "Câu hỏi tình huống",
+            "1 phút",
+            "1–3 câu, có giải thích đáp án",
+            "Khách nói \"đắt quá\", bạn chọn câu trả lời nào?"
+          ],
+          [
+            "Tóm tắt một dòng",
+            "10 giây",
+            "Điều cần nhớ",
+            "Hỏi trước, giải thích sau"
+          ]
+        ],
+        "caption": "Mẫu tham khảo; tổng thời lượng 4–6 phút."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Viết cho màn hình điện thoại",
+        "text": "Chữ lớn, mỗi màn hình một ý, video quay dọc nếu học viên chủ yếu dùng điện thoại, có phụ đề vì nhiều người xem không bật tiếng ở nơi làm việc."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng chỉ số cho chương trình microlearning"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ hoàn thành của microlearning thường cao hơn khóa dài, nên nếu chỉ đo hoàn thành, HR dễ tự hài lòng. Cần thêm chỉ số về kiến thức và hành vi."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Cách tính",
+          "Dùng để"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ mở bài",
+            "Số người mở bài / số người được giao",
+            "Kiểm tra thông báo, thời điểm phát bài"
+          ],
+          [
+            "Tỷ lệ hoàn thành",
+            "Số người xem hết và trả lời câu hỏi / số người mở",
+            "Kiểm tra độ dài, độ hấp dẫn"
+          ],
+          [
+            "Điểm câu hỏi lần đầu",
+            "Tỷ lệ trả lời đúng ngay lần đầu",
+            "Kiểm tra bài học có rõ không"
+          ],
+          [
+            "Câu hỏi sai nhiều nhất",
+            "Câu có tỷ lệ sai cao nhất",
+            "Chỉ ra nội dung cần làm lại"
+          ],
+          [
+            "Điểm nhắc lại sau 2–4 tuần",
+            "Tỷ lệ đúng khi hỏi lại cùng ý",
+            "Đo mức ghi nhớ"
+          ],
+          [
+            "Chỉ số hành vi tại chỗ",
+            "Ví dụ số khiếu nại đổi trả xử lý sai, lỗi thao tác POS",
+            "Đo tác động thật"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ đọc chỉ số"
+      },
+      {
+        "type": "p",
+        "text": "Giả định 120 nhân viên cửa hàng được giao chuỗi bảy bài. Bài 1 có 110 người mở, 98 người hoàn thành. Bài 5 chỉ có 70 người mở. Điểm lần đầu của bài 5 là 54%, câu sai nhiều nhất là trường hợp đổi hàng đã qua sử dụng. Kết luận: bài 5 khó hơn và phát vào cuối tuần cao điểm. HR làm lại sơ đồ quyết định của bài 5, phát lại vào thứ Ba, và thêm một câu hỏi nhắc lại sau hai tuần. Các số liệu là giả định để minh họa cách đọc."
+      },
+      {
+        "type": "h2",
+        "text": "Sản xuất nội dung không tốn kém"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quay bằng điện thoại với người thật trong công ty, ánh sáng tự nhiên, kịch bản viết sẵn theo mẫu.",
+          "Dùng ảnh chụp màn hình phần mềm thật, che dữ liệu cá nhân và dữ liệu khách hàng.",
+          "Dùng AI để soạn nháp kịch bản và câu hỏi từ quy trình nội bộ, sau đó chuyên gia nội dung duyệt lại.",
+          "Mỗi bài có một người chịu trách nhiệm cập nhật khi quy trình thay đổi; ghi ngày cập nhật cuối.",
+          "Lưu trữ theo chuỗi và mã bài để dễ tìm và tái sử dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Cắt video dài thành nhiều đoạn",
+            "Bài không có mục tiêu riêng",
+            "Chia theo tình huống và hành động"
+          ],
+          [
+            "Câu hỏi kiểm tra định nghĩa",
+            "Học thuộc nhưng không áp dụng được",
+            "Hỏi bằng tình huống"
+          ],
+          [
+            "Phát bài vào giờ cao điểm",
+            "Tỷ lệ mở thấp",
+            "Phát vào khung giờ nghỉ, đầu ca"
+          ],
+          [
+            "Chỉ đo tỷ lệ hoàn thành",
+            "Không biết kiến thức có ở lại không",
+            "Thêm điểm nhắc lại và chỉ số hành vi"
+          ],
+          [
+            "Không cập nhật khi quy trình đổi",
+            "Nhân viên học nội dung sai",
+            "Mỗi bài có người phụ trách và ngày cập nhật"
+          ],
+          [
+            "Bắt học ngoài giờ không tính công",
+            "Phản ứng của nhân viên, rủi ro tranh chấp giờ làm",
+            "Bố trí học trong giờ làm hoặc tính vào thời giờ làm việc"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Học bắt buộc ngoài giờ",
+        "text": "Nếu doanh nghiệp yêu cầu nhân viên học ngoài giờ làm việc bình thường, cần xem xét thời gian đó có được tính là thời giờ làm việc, làm thêm giờ hay không, đối chiếu giới hạn giờ làm (BLLĐ 2019 Điều 105, 107). Cách an toàn là bố trí học trong ca."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi phát chuỗi bài"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi bài có một mục tiêu viết dạng hành động.",
+          "Thời lượng mỗi bài 3–7 phút, xem tốt trên điện thoại, có phụ đề.",
+          "Mỗi bài có 1–3 câu hỏi tình huống kèm giải thích.",
+          "Lịch phát bài đã chọn khung giờ người học rảnh.",
+          "Có câu hỏi nhắc lại sau 2–4 tuần.",
+          "Chỉ số hành vi đã chọn và có số liệu trước khi phát.",
+          "Dữ liệu cá nhân, dữ liệu khách hàng trong hình ảnh đã được che."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phát bài và theo dõi trên điện thoại"
+      },
+      {
+        "type": "p",
+        "text": "Microlearning chỉ hiệu quả khi nhân viên nhận bài ngay trên điện thoại họ dùng hằng ngày. Trên HROnline, phân hệ đào tạo có khóa học, ngân hàng câu hỏi và bài kiểm tra, nhân viên học qua ứng dụng di động, còn HR xem tỷ lệ hoàn thành và điểm theo từng bài để biết bài nào cần làm lại."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Microlearning có thay thế được khóa học dài không?",
+        "a": "Không hoàn toàn. Microlearning phù hợp để nhắc lại, cập nhật và xử lý tình huống. Kiến thức nền và kỹ năng cần thực hành sâu vẫn cần lớp học hoặc kèm cặp."
+      },
+      {
+        "q": "Một bài microlearning dài bao nhiêu là vừa?",
+        "a": "Thường 3–7 phút. Quan trọng hơn thời lượng là mỗi bài chỉ có một mục tiêu."
+      },
+      {
+        "q": "Có nên bắt buộc nhân viên học microlearning không?",
+        "a": "Có thể bắt buộc với nội dung quy trình, an toàn, chính sách, nhưng nên bố trí trong giờ làm. Nội dung phát triển thêm có thể để tự nguyện."
+      },
+      {
+        "q": "Nên phát bài với tần suất nào?",
+        "a": "Một bài mỗi ngày hoặc vài ngày một bài trong chuỗi 5–10 bài. Phát dồn nhiều bài một lúc làm mất lợi thế của bài ngắn."
+      },
+      {
+        "q": "Làm sao biết microlearning có hiệu quả?",
+        "a": "Ngoài tỷ lệ hoàn thành, đo điểm câu hỏi nhắc lại sau vài tuần và một chỉ số hành vi tại chỗ, như số lỗi thao tác hay số khiếu nại xử lý sai."
+      },
+      {
+        "q": "Có cần phần mềm chuyên dụng không?",
+        "a": "Không bắt buộc để bắt đầu, nhưng cần công cụ phát bài trên điện thoại, ghi nhận hoàn thành và điểm. Theo dõi bằng nhóm chat thường không đo được kết quả."
+      }
+    ]
+  },
+  "en": {
+    "slug": "microlearning-design",
+    "title": "Microlearning: designing 5-minute lessons for busy employees",
+    "description": "What microlearning is and how to design 5-minute lessons: a lesson template, a topic-splitting method and completion and quiz metrics for shift and field staff.",
+    "metaTitle": "Microlearning: designing 5-minute lessons for busy staff",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "The company paid for a 90-minute e-learning course, \"Our standard sales process\". Three months later office staff had completed 40% and store staff 8%. The reason is simple: store staff stand at the counter all shift, get a 15-minute break, and nobody watches 90 minutes of video on their phone after work."
+      },
+      {
+        "type": "p",
+        "text": "Microlearning fixes exactly this: content split into 3–7 minute lessons, one goal each, usable on a phone while waiting for a shift or on a break. But splitting does not mean cutting a long video into ten pieces. This article covers which topics fit, how to split them, a five-minute lesson template and the metrics that show whether it works."
+      },
+      {
+        "type": "h2",
+        "text": "What microlearning is, and is not"
+      },
+      {
+        "type": "p",
+        "text": "Microlearning is a short lesson focused on one goal the learner can apply at once, usually with a question or scenario. It is not a sliced-up long course and it does not replace training that needs deep practice."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Traditional e-learning",
+          "Microlearning"
+        ],
+        "rows": [
+          [
+            "Length",
+            "30–120 minutes",
+            "3–7 minutes per lesson"
+          ],
+          [
+            "Goals",
+            "Many per course",
+            "One per lesson"
+          ],
+          [
+            "Device",
+            "Usually a computer",
+            "Mainly a phone"
+          ],
+          [
+            "When",
+            "Scheduled",
+            "Breaks, before shifts, waiting time"
+          ],
+          [
+            "Best for",
+            "Foundations, certification",
+            "Process refreshers, products, scenarios, policy updates"
+          ],
+          [
+            "Measure",
+            "Course completion",
+            "Per-lesson completion, quiz scores, on-the-job behaviour"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to use it, and when not"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Use it for: new product introductions, safety refreshers, software how-tos, complaint handling, policy updates, reinforcing a classroom session.",
+          "Do not use it alone for: mandatory safety training, skills that need supervised practice, complex topics that need discussion such as people management.",
+          "Best combination: classroom or coaching for depth, then microlearning on a schedule over the following 4–6 weeks to reduce forgetting."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to split a topic"
+      },
+      {
+        "type": "p",
+        "text": "The common mistake is to split by time (\"cut every 5 minutes\"). Split by what the learner must do."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List real work situations",
+            "text": "Write down situations learners actually face, such as \"a customer asks to exchange after 7 days\" or \"the POS shows a payment error\"."
+          },
+          {
+            "title": "One situation, one goal",
+            "text": "Write the goal as an action: \"After this lesson, staff can handle a late exchange request according to policy.\""
+          },
+          {
+            "title": "Drop the \"nice to know\"",
+            "text": "Keep only what is needed to do the task. History and theory go into reference material."
+          },
+          {
+            "title": "Build a sequence",
+            "text": "Related lessons form a series of 5–10, released one a day or every few days."
+          },
+          {
+            "title": "End with a scenario question",
+            "text": "Each lesson ends with 1–3 scenario questions, not definitions."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example: splitting a 90-minute sales course"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lesson",
+          "Goal",
+          "Format",
+          "Length"
+        ],
+        "rows": [
+          [
+            "1",
+            "Greet and identify needs in the first 30 seconds",
+            "Short scenario video",
+            "4 min"
+          ],
+          [
+            "2",
+            "Present three core products by benefit",
+            "Swipe cards",
+            "3 min"
+          ],
+          [
+            "3",
+            "Handle \"I'll think about it\"",
+            "Video of two responses, pick the right one",
+            "5 min"
+          ],
+          [
+            "4",
+            "Suggest an add-on without being pushy",
+            "Interactive scenario",
+            "4 min"
+          ],
+          [
+            "5",
+            "Handle returns under the policy",
+            "Decision tree",
+            "5 min"
+          ],
+          [
+            "6",
+            "Checkout and common POS errors",
+            "Screen recording",
+            "4 min"
+          ],
+          [
+            "7",
+            "After-sale care and asking for a review",
+            "Cards and sample phrases",
+            "3 min"
+          ]
+        ],
+        "caption": "Illustrates splitting by action rather than by time."
+      },
+      {
+        "type": "p",
+        "text": "Seven lessons, about 28 minutes in total, replace 90 minutes. What was cut is not lost; it moves into reference material for anyone who needs it."
+      },
+      {
+        "type": "h2",
+        "text": "A 5-minute lesson template"
+      },
+      {
+        "type": "p",
+        "text": "This structure fits most operational topics. Write the script against it before filming or building slides."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "Time",
+          "Content",
+          "Example (lesson 3)"
+        ],
+        "rows": [
+          [
+            "Open with a situation",
+            "30 sec",
+            "A scene learners meet every day",
+            "A customer holds a product, says \"I'll think about it\" and puts it down"
+          ],
+          [
+            "Goal",
+            "10 sec",
+            "One sentence: what you can do after this",
+            "Keep the conversation going without pressure"
+          ],
+          [
+            "Core content",
+            "2–3 min",
+            "Up to three points with examples",
+            "Ask what is holding them back, offer one relevant benefit, invite them to try it"
+          ],
+          [
+            "Wrong way, right way",
+            "1 min",
+            "Two responses compared",
+            "Wrong: offer a discount at once. Right: ask what they are unsure about"
+          ],
+          [
+            "Scenario question",
+            "1 min",
+            "1–3 questions with explained answers",
+            "The customer says \"too expensive\"; which reply do you choose?"
+          ],
+          [
+            "One-line summary",
+            "10 sec",
+            "What to remember",
+            "Ask first, explain second"
+          ]
+        ],
+        "caption": "Reference template; total 4–6 minutes."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Write for a phone screen",
+        "text": "Large text, one idea per screen, vertical video if learners mostly use phones, and subtitles because many watch without sound at work."
+      },
+      {
+        "type": "h2",
+        "text": "Metrics for a microlearning programme"
+      },
+      {
+        "type": "p",
+        "text": "Microlearning completion is usually higher than for long courses, so completion alone flatters HR. Add knowledge and behaviour measures."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Calculation",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Open rate",
+            "People who open / people assigned",
+            "Check notifications and release timing"
+          ],
+          [
+            "Completion rate",
+            "People who finish and answer / people who open",
+            "Check length and appeal"
+          ],
+          [
+            "First-attempt score",
+            "Share correct on first try",
+            "Check lesson clarity"
+          ],
+          [
+            "Most-missed question",
+            "Question with the highest error rate",
+            "Shows content to rework"
+          ],
+          [
+            "Recall score at 2–4 weeks",
+            "Share correct when asked again",
+            "Measures retention"
+          ],
+          [
+            "On-the-job metric",
+            "E.g. wrongly handled returns, POS errors",
+            "Measures real impact"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Reading the numbers: an example"
+      },
+      {
+        "type": "p",
+        "text": "Assume 120 store staff are assigned a seven-lesson series. Lesson 1 is opened by 110 and completed by 98. Lesson 5 is opened by only 70; its first-attempt score is 54% and the most-missed question concerns used items. Conclusion: lesson 5 is harder and was released on a peak weekend. HR rebuilds its decision tree, re-releases it on a Tuesday and adds a recall question two weeks later. The figures are hypothetical, to show how to read them."
+      },
+      {
+        "type": "h2",
+        "text": "Producing content cheaply"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Film on a phone with real colleagues, natural light and a script written to the template.",
+          "Use real software screenshots with personal and customer data masked.",
+          "Use AI to draft scripts and questions from internal procedures, then have a subject expert review them.",
+          "Give each lesson an owner who updates it when the process changes, and show the last update date.",
+          "Store lessons by series and code so they are easy to find and reuse."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Slicing a long video",
+            "Lessons have no goal of their own",
+            "Split by situation and action"
+          ],
+          [
+            "Quiz on definitions",
+            "Memorised but not applied",
+            "Ask through scenarios"
+          ],
+          [
+            "Releasing at peak hours",
+            "Low open rates",
+            "Release at breaks or shift start"
+          ],
+          [
+            "Measuring completion only",
+            "No idea whether knowledge stuck",
+            "Add recall scores and a behaviour metric"
+          ],
+          [
+            "Not updating when processes change",
+            "Staff learn the wrong thing",
+            "Owner and update date per lesson"
+          ],
+          [
+            "Mandatory learning outside paid hours",
+            "Staff push back; working-time disputes",
+            "Schedule in shift or count it as working time"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Mandatory learning outside working hours",
+        "text": "If staff are required to learn outside normal hours, consider whether that time counts as working time or overtime, and check the hour limits (Labour Code 2019, Articles 105 and 107). The safe route is to schedule learning within the shift."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before releasing a series"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each lesson has one goal written as an action.",
+          "Each lesson runs 3–7 minutes, works on a phone and has subtitles.",
+          "Each lesson has 1–3 scenario questions with explanations.",
+          "Release times match when learners are free.",
+          "A recall question is scheduled 2–4 weeks later.",
+          "A behaviour metric is chosen with a baseline before release.",
+          "Personal and customer data in images is masked."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Delivering and tracking on the phone"
+      },
+      {
+        "type": "p",
+        "text": "Microlearning works only when staff receive lessons on the phone they already use. In HROnline the training module holds courses, a question bank and tests; employees learn through the mobile app, and HR sees completion and scores per lesson to spot which ones need rework."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can microlearning replace long courses?",
+        "a": "Not entirely. It suits refreshers, updates and scenarios. Foundations and skills that need deep practice still need classroom training or coaching."
+      },
+      {
+        "q": "How long should a micro-lesson be?",
+        "a": "Usually 3–7 minutes. More important than length is having a single goal per lesson."
+      },
+      {
+        "q": "Should microlearning be mandatory?",
+        "a": "It can be for process, safety and policy content, but schedule it in working hours. Development content can stay voluntary."
+      },
+      {
+        "q": "How often should lessons go out?",
+        "a": "One a day or every few days in a series of 5–10. Releasing many at once loses the advantage of short lessons."
+      },
+      {
+        "q": "How do we know it works?",
+        "a": "Beyond completion, measure recall scores a few weeks later and an on-the-job metric such as operating errors or mishandled complaints."
+      },
+      {
+        "q": "Do we need specialised software?",
+        "a": "Not to start, but you need a way to deliver lessons to phones and record completion and scores. A chat group cannot measure results."
+      }
+    ]
+  }
+}

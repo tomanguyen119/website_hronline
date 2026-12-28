@@ -1,0 +1,776 @@
+{
+  "key": "training-budget-planning",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "trainingReport",
+  "modules": [
+    "training",
+    "payroll"
+  ],
+  "related": [
+    "training-needs-analysis",
+    "training-bond-agreements",
+    "training-effectiveness-kirkpatrick",
+    "annual-training-plan-template"
+  ],
+  "vi": {
+    "slug": "ngan-sach-dao-tao",
+    "title": "Cách lập ngân sách đào tạo nhân sự và chi phí đào tạo được trừ khi tính thuế",
+    "description": "Ba cách lập ngân sách đào tạo theo % quỹ lương, đầu người, nhu cầu, kèm ví dụ tính và checklist chứng từ để chi phí đào tạo được trừ khi tính thuế TNDN.",
+    "metaTitle": "Lập ngân sách đào tạo và chứng từ chi phí được trừ thuế",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "HR đề xuất 300 triệu đồng cho đào tạo năm tới. Giám đốc tài chính hỏi: \"Con số này ở đâu ra?\". HR trả lời là năm ngoái 250 triệu, năm nay tăng 20%. Đề xuất bị trả về. Đến tháng 10, kế toán lại gửi email: bốn khoản chi đào tạo không được đưa vào chi phí hợp lý vì thiếu hợp đồng, thiếu danh sách học viên hoặc thanh toán bằng tiền mặt."
+      },
+      {
+        "type": "p",
+        "text": "Hai vấn đề này cùng một gốc: HR lập ngân sách không có cơ sở và không nắm yêu cầu chứng từ của kế toán. Bài này so sánh ba cách lập ngân sách đào tạo, đưa ra ví dụ tính cho cùng một doanh nghiệp theo cả ba cách, và một checklist chứng từ để khoản chi đào tạo không bị loại khi quyết toán thuế thu nhập doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Ba cách lập ngân sách đào tạo"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách",
+          "Công thức",
+          "Ưu điểm",
+          "Nhược điểm"
+        ],
+        "rows": [
+          [
+            "Theo % quỹ lương",
+            "Ngân sách = quỹ lương năm × tỷ lệ",
+            "Đơn giản, dễ được duyệt, tự tăng theo quy mô",
+            "Không gắn nhu cầu thật; năm cần nhiều lại thiếu"
+          ],
+          [
+            "Theo đầu người",
+            "Ngân sách = số nhân viên × mức bình quân mỗi người",
+            "Dễ so sánh giữa bộ phận, chi nhánh",
+            "Bỏ qua khác biệt giữa vị trí; công nhân và quản lý như nhau"
+          ],
+          [
+            "Theo nhu cầu (từ dưới lên)",
+            "Ngân sách = tổng chi phí từng dòng của kế hoạch đào tạo",
+            "Sát thực tế, giải thích được từng đồng",
+            "Tốn công; cần dữ liệu nhu cầu tốt"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cách bền vững là lập theo nhu cầu, sau đó dùng hai cách còn lại làm phép thử. Nếu tổng theo nhu cầu cao gấp đôi mức % quỹ lương mà doanh nghiệp vẫn duyệt hằng năm, HR cần ưu tiên lại. Nếu thấp hơn nhiều, có thể đang thiếu nhu cầu chưa được thu thập."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: cùng một doanh nghiệp, ba con số"
+      },
+      {
+        "type": "p",
+        "text": "Giả định doanh nghiệp sản xuất 150 người: 110 công nhân, 25 văn phòng và kỹ thuật, 15 quản lý. Quỹ lương năm khoảng 21 tỷ đồng. Các tỷ lệ và mức bình quân là giả định để minh họa."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách",
+          "Giả định",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Theo % quỹ lương",
+            "1,5% quỹ lương",
+            "315 triệu đồng"
+          ],
+          [
+            "Theo đầu người",
+            "Công nhân 1 triệu, văn phòng 3 triệu, quản lý 8 triệu mỗi người",
+            "110 + 75 + 120 = 305 triệu đồng"
+          ],
+          [
+            "Theo nhu cầu",
+            "Tổng 9 dòng kế hoạch, gồm học phí và giờ công",
+            "282 triệu đồng"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Ba con số gần nhau, nên HR trình con số theo nhu cầu 282 triệu, cộng 10% dự phòng thành khoảng 310 triệu, và dẫn hai cách còn lại làm đối chiếu. Giám đốc tài chính thấy được từng dòng chi, đồng thời thấy tổng nằm trong khoảng hợp lý."
+      },
+      {
+        "type": "h3",
+        "text": "Chi tiết dòng theo nhu cầu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dòng chi",
+          "Học phí (triệu)",
+          "Giờ công (triệu)",
+          "Khác (triệu)",
+          "Cộng (triệu)"
+        ],
+        "rows": [
+          [
+            "Huấn luyện an toàn định kỳ",
+            "40",
+            "25",
+            "0",
+            "65"
+          ],
+          [
+            "Đào tạo hội nhập cho người mới (ước 30 người)",
+            "0",
+            "15",
+            "3",
+            "18"
+          ],
+          [
+            "Vận hành máy mới",
+            "35",
+            "12",
+            "5",
+            "52"
+          ],
+          [
+            "Đào tạo quản lý cấp trung",
+            "48",
+            "12",
+            "0",
+            "60"
+          ],
+          [
+            "Kỹ năng phần mềm văn phòng, báo cáo",
+            "12",
+            "6",
+            "0",
+            "18"
+          ],
+          [
+            "Chứng chỉ chuyên môn kế toán, chất lượng",
+            "30",
+            "4",
+            "3",
+            "37"
+          ],
+          [
+            "Phụ cấp giảng viên nội bộ",
+            "15",
+            "0",
+            "0",
+            "15"
+          ],
+          [
+            "Kèm cặp đa năng hóa",
+            "6",
+            "8",
+            "0",
+            "14"
+          ],
+          [
+            "Tài liệu, nền tảng học trực tuyến",
+            "0",
+            "0",
+            "3",
+            "3"
+          ],
+          [
+            "Tổng",
+            "186",
+            "82",
+            "14",
+            "282"
+          ]
+        ],
+        "caption": "Ví dụ giả định. \"Khác\" gồm đi lại, tài liệu, phòng học."
+      },
+      {
+        "type": "p",
+        "text": "Giờ công là chi phí lương đã trả cho thời gian học, không phải tiền chi thêm. Nhưng nên hiển thị để ban giám đốc thấy chi phí thật của đào tạo và để bộ phận lập kế hoạch thay ca."
+      },
+      {
+        "type": "h2",
+        "text": "Chi phí đào tạo được trừ khi tính thuế TNDN: điều kiện chung"
+      },
+      {
+        "type": "p",
+        "text": "Chi phí đào tạo cho người lao động thường được tính vào chi phí được trừ khi tính thuế thu nhập doanh nghiệp nếu đáp ứng các điều kiện chung về chi phí: thực tế phát sinh, liên quan đến hoạt động sản xuất kinh doanh, có hóa đơn và chứng từ hợp pháp, và với khoản chi từ ngưỡng theo quy định thì có chứng từ thanh toán không dùng tiền mặt."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần kiểm tra quy định thuế TNDN hiện hành",
+        "text": "Điều kiện chi phí được trừ, ngưỡng thanh toán không dùng tiền mặt và danh mục chi phí không được trừ thay đổi theo Luật Thuế thu nhập doanh nghiệp hiện hành và văn bản hướng dẫn. Bảng dữ kiện pháp lý của chúng tôi chưa xác minh các ngưỡng này. Kế toán cần đối chiếu văn bản đang có hiệu lực trước khi hạch toán."
+      },
+      {
+        "type": "p",
+        "text": "Trên thực tế, khoản chi bị loại thường không phải vì \"đào tạo không được trừ\", mà vì thiếu chứng từ chứng minh khoản chi liên quan đến người lao động của doanh nghiệp và hoạt động kinh doanh."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chứng từ cho từng loại chi đào tạo"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại chi",
+          "Chứng từ nên có",
+          "Lỗi hay gặp"
+        ],
+        "rows": [
+          [
+            "Thuê đơn vị đào tạo bên ngoài",
+            "Hợp đồng, hóa đơn, biên bản nghiệm thu, chứng từ chuyển khoản, danh sách học viên",
+            "Hóa đơn ghi chung chung, không có danh sách học viên"
+          ],
+          [
+            "Cử nhân viên đi học khóa công khai",
+            "Quyết định cử đi học, hóa đơn ghi tên doanh nghiệp, chứng nhận hoàn thành",
+            "Nhân viên tự đóng tiền, hóa đơn mang tên cá nhân"
+          ],
+          [
+            "Đào tạo nội bộ có giảng viên nội bộ",
+            "Quyết định tổ chức lớp, quy chế thù lao, bảng điểm danh, bảng chi thù lao",
+            "Chi thù lao không có quy chế hoặc không có điểm danh"
+          ],
+          [
+            "Chứng chỉ chuyên môn",
+            "Quyết định cử đi học, liên quan vị trí công việc, hóa đơn, cam kết đào tạo nếu có",
+            "Chứng chỉ không liên quan vị trí đang làm"
+          ],
+          [
+            "Đi lại, ăn ở khi đi học",
+            "Quyết định cử đi, hóa đơn, chứng từ theo quy chế công tác phí",
+            "Không có quyết định cử đi"
+          ],
+          [
+            "Nền tảng học trực tuyến",
+            "Hợp đồng hoặc đơn đặt hàng, hóa đơn, danh sách tài khoản người dùng",
+            "Mua bằng thẻ cá nhân, không có hóa đơn"
+          ]
+        ],
+        "caption": "Danh mục tham khảo; kế toán xác định chứng từ bắt buộc theo quy định hiện hành."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Quy chế đào tạo là chứng từ nền",
+        "text": "Một quy chế đào tạo có điều kiện cử đi học, mức chi, thù lao giảng viên nội bộ và cam kết đào tạo giúp mọi khoản chi về sau có cơ sở. Xem thêm bài mẫu chính sách đào tạo và thỏa thuận cam kết đào tạo."
+      },
+      {
+        "type": "h2",
+        "text": "Khoản chi đào tạo và thuế TNCN của người lao động"
+      },
+      {
+        "type": "p",
+        "text": "Cần phân biệt hai chiều thuế. Với doanh nghiệp, câu hỏi là khoản chi có được trừ khi tính thuế TNDN không. Với người lao động, câu hỏi là khoản đào tạo có bị tính là thu nhập chịu thuế TNCN không. Thông thường, khoản doanh nghiệp chi đào tạo phù hợp công việc cho người lao động không bị coi là thu nhập chịu thuế của người đó, nhưng thù lao trả cho giảng viên nội bộ là thu nhập từ tiền lương, tiền công và phải tính thuế. Hãy đối chiếu quy định TNCN hiện hành cho trường hợp cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Theo dõi ngân sách trong năm"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khóa ngân sách theo dòng",
+            "text": "Mỗi dòng của kế hoạch có mã, người phụ trách và số tiền tối đa. Khoản chi phải gắn một mã dòng."
+          },
+          {
+            "title": "Cập nhật hằng tháng",
+            "text": "So sánh chi thực tế với kế hoạch theo dòng và theo quý, ghi chú lý do chênh lệch."
+          },
+          {
+            "title": "Rà soát quý",
+            "text": "Dòng chưa triển khai thì quyết định dời hay hủy; chuyển tiền sang dòng phát sinh từ quỹ dự phòng có phê duyệt."
+          },
+          {
+            "title": "Quyết toán cuối năm",
+            "text": "Đối chiếu số liệu HR với sổ kế toán, bổ sung chứng từ thiếu trước khi khóa sổ."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Tăng theo phần trăm năm trước",
+            "Không giải thích được, dễ bị cắt",
+            "Lập theo nhu cầu, đối chiếu % quỹ lương"
+          ],
+          [
+            "Không gửi kế toán danh sách học viên",
+            "Chi phí bị nghi không liên quan doanh nghiệp",
+            "Danh sách và điểm danh kèm mọi khoản chi"
+          ],
+          [
+            "Nhân viên tự trả rồi xin hoàn",
+            "Hóa đơn sai tên, khó hạch toán",
+            "Doanh nghiệp ký và thanh toán trực tiếp"
+          ],
+          [
+            "Không có quy chế thù lao giảng viên nội bộ",
+            "Khoản chi thiếu cơ sở",
+            "Ban hành quy chế trước khi chi"
+          ],
+          [
+            "Chi đào tạo không liên quan công việc",
+            "Rủi ro bị loại và bị tính thu nhập cá nhân",
+            "Gắn khóa học với vị trí và kế hoạch đào tạo"
+          ],
+          [
+            "Không theo dõi trong năm",
+            "Hết tiền trước quý 4",
+            "Báo cáo chi theo dòng hằng tháng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi trình ngân sách"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Con số chính được lập theo nhu cầu, có bảng từng dòng.",
+          "Có đối chiếu với % quỹ lương và mức bình quân đầu người.",
+          "Đào tạo bắt buộc theo quy định được tách riêng và ưu tiên.",
+          "Có khoảng 10% dự phòng.",
+          "Kế toán đã xác nhận danh sách chứng từ cho từng loại chi.",
+          "Quy chế đào tạo và quy chế thù lao giảng viên nội bộ còn hiệu lực."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ghép dữ liệu đào tạo và chi phí"
+      },
+      {
+        "type": "p",
+        "text": "Khó nhất khi quyết toán là ghép danh sách học viên với từng khoản chi. Trên HROnline, lớp học, danh sách học viên, điểm danh và kết quả nằm trong phân hệ đào tạo, còn thù lao giảng viên nội bộ có thể đưa vào kỳ tính lương, nên HR gửi kế toán bộ hồ sơ khớp nhau mà không cần dò lại từng file."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ngân sách đào tạo nên bao nhiêu phần trăm quỹ lương?",
+        "a": "Không có tỷ lệ bắt buộc. Một số doanh nghiệp dùng khoảng 1–3% quỹ lương làm mốc tham chiếu, nhưng con số nên được lập từ nhu cầu thực tế."
+      },
+      {
+        "q": "Chi phí đào tạo có được trừ khi tính thuế TNDN không?",
+        "a": "Thường được trừ nếu thỏa các điều kiện chung về chi phí: thực tế phát sinh, liên quan hoạt động kinh doanh, có hóa đơn và chứng từ hợp pháp, thanh toán không dùng tiền mặt khi đạt ngưỡng. Kế toán cần đối chiếu quy định hiện hành."
+      },
+      {
+        "q": "Có cần tính lương của học viên vào chi phí đào tạo không?",
+        "a": "Lương đã hạch toán là chi phí tiền lương, không cộng thêm. Nhưng nên hiển thị giờ công trong kế hoạch để thấy chi phí thật và lập kế hoạch thay ca."
+      },
+      {
+        "q": "Học phí doanh nghiệp trả cho nhân viên có tính thuế TNCN không?",
+        "a": "Khoản đào tạo phù hợp công việc do doanh nghiệp chi thường không tính là thu nhập chịu thuế của người lao động. Nếu khóa học không liên quan công việc, cần đối chiếu quy định cụ thể."
+      },
+      {
+        "q": "Nhân viên nghỉ việc sau khi được đào tạo thì doanh nghiệp đòi lại chi phí được không?",
+        "a": "Được nếu có thỏa thuận đào tạo hợp lệ ký trước khi đào tạo, ghi rõ chi phí, thời gian cam kết làm việc và cách bồi hoàn. Xem bài thỏa thuận cam kết đào tạo."
+      },
+      {
+        "q": "Dùng quỹ dự phòng thế nào cho đúng?",
+        "a": "Mỗi lần dùng cần phê duyệt và ghi lý do, gắn với một dòng mới trong kế hoạch, để cuối năm vẫn đối chiếu được."
+      }
+    ]
+  },
+  "en": {
+    "slug": "training-budget-planning",
+    "title": "Building the training budget and making training costs tax-deductible",
+    "description": "Three ways to set a training budget (payroll share, per head, needs-based) with worked numbers and a documents checklist for CIT-deductible training costs.",
+    "metaTitle": "Training budget planning and tax-deductible training costs",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "HR proposes VND 300 million for next year's training. The CFO asks where the number comes from. HR says last year was 250 million and this year adds 20%. The proposal comes back. In October, accounting emails again: four training expenses were excluded from deductible costs because a contract, a participant list or a bank transfer was missing."
+      },
+      {
+        "type": "p",
+        "text": "Both problems have one root: the budget had no basis and HR did not know accounting's documentation requirements. This article compares three budgeting methods, applies all three to the same company, and gives a documents checklist so training spend is not rejected at corporate income tax finalisation."
+      },
+      {
+        "type": "h2",
+        "text": "Three ways to set the budget"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Formula",
+          "Strengths",
+          "Weaknesses"
+        ],
+        "rows": [
+          [
+            "Share of payroll",
+            "Budget = annual payroll × ratio",
+            "Simple, easy to approve, grows with size",
+            "Not tied to real needs; heavy years fall short"
+          ],
+          [
+            "Per head",
+            "Budget = headcount × average per person",
+            "Easy to compare teams and branches",
+            "Ignores role differences; worker and manager treated alike"
+          ],
+          [
+            "Needs-based (bottom-up)",
+            "Budget = sum of each training plan line",
+            "Realistic, every dong explained",
+            "Labour-intensive; needs good needs data"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The robust approach is needs-based, with the other two as sense checks. If the needs-based total is twice the payroll ratio the company usually approves, HR must re-prioritise. If it is far lower, needs are probably missing."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: one company, three numbers"
+      },
+      {
+        "type": "p",
+        "text": "Assume a 150-person manufacturer: 110 workers, 25 office and technical staff, 15 managers. Annual payroll is about VND 21 billion. Ratios and averages are hypothetical."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Assumption",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Share of payroll",
+            "1.5% of payroll",
+            "VND 315 million"
+          ],
+          [
+            "Per head",
+            "Workers VND 1m, office VND 3m, managers VND 8m each",
+            "110 + 75 + 120 = VND 305 million"
+          ],
+          [
+            "Needs-based",
+            "9 plan lines, tuition plus paid hours",
+            "VND 282 million"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "The three figures are close, so HR presents the needs-based VND 282 million plus a 10% contingency, about VND 310 million, citing the other two as cross-checks. The CFO sees every line and also sees the total falls in a reasonable range."
+      },
+      {
+        "type": "h3",
+        "text": "Needs-based detail"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Line",
+          "Tuition (VND m)",
+          "Paid hours (VND m)",
+          "Other (VND m)",
+          "Total (VND m)"
+        ],
+        "rows": [
+          [
+            "Periodic safety training",
+            "40",
+            "25",
+            "0",
+            "65"
+          ],
+          [
+            "Onboarding for new hires (est. 30)",
+            "0",
+            "15",
+            "3",
+            "18"
+          ],
+          [
+            "Operating the new machine",
+            "35",
+            "12",
+            "5",
+            "52"
+          ],
+          [
+            "Middle-manager programme",
+            "48",
+            "12",
+            "0",
+            "60"
+          ],
+          [
+            "Office software and reporting",
+            "12",
+            "6",
+            "0",
+            "18"
+          ],
+          [
+            "Professional certificates (accounting, quality)",
+            "30",
+            "4",
+            "3",
+            "37"
+          ],
+          [
+            "Internal trainer fees",
+            "15",
+            "0",
+            "0",
+            "15"
+          ],
+          [
+            "Cross-training through coaching",
+            "6",
+            "8",
+            "0",
+            "14"
+          ],
+          [
+            "Materials and e-learning platform",
+            "0",
+            "0",
+            "3",
+            "3"
+          ],
+          [
+            "Total",
+            "186",
+            "82",
+            "14",
+            "282"
+          ]
+        ],
+        "caption": "Hypothetical example. \"Other\" covers travel, materials and rooms."
+      },
+      {
+        "type": "p",
+        "text": "Paid hours are wages already paid for learning time, not new cash. Show them anyway, so the board sees the true cost of training and departments can plan cover."
+      },
+      {
+        "type": "h2",
+        "text": "When training costs are CIT-deductible: the general conditions"
+      },
+      {
+        "type": "p",
+        "text": "Training costs for employees are usually deductible for corporate income tax if they meet the general conditions for any expense: actually incurred, related to the business, supported by lawful invoices and documents, and, above the legal threshold, paid by non-cash means."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check the current CIT rules",
+        "text": "The conditions for deductible expenses, the non-cash payment threshold and the list of non-deductible items change with the Corporate Income Tax Law in force and its guidance. Our legal fact table has not verified these thresholds. Accounting should check the current text before booking."
+      },
+      {
+        "type": "p",
+        "text": "In practice an expense is rejected not because \"training is not deductible\" but because the documents do not show the cost related to the company's employees and its business."
+      },
+      {
+        "type": "h2",
+        "text": "Documents checklist by type of training spend"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Type of spend",
+          "Documents to keep",
+          "Common gap"
+        ],
+        "rows": [
+          [
+            "External training provider",
+            "Contract, invoice, acceptance record, bank transfer, participant list",
+            "Vague invoice wording, no participant list"
+          ],
+          [
+            "Sending staff to a public course",
+            "Assignment decision, invoice in the company's name, completion certificate",
+            "Employee paid; invoice in a personal name"
+          ],
+          [
+            "Internal training by internal trainers",
+            "Decision to run the class, fee policy, signed attendance, fee payment sheet",
+            "Fees paid with no policy or no attendance record"
+          ],
+          [
+            "Professional certificates",
+            "Assignment decision, link to the role, invoice, training agreement if any",
+            "Certificate unrelated to the current role"
+          ],
+          [
+            "Travel and lodging for training",
+            "Assignment decision, invoices, documents under the travel policy",
+            "No assignment decision"
+          ],
+          [
+            "E-learning platform",
+            "Contract or order, invoice, list of user accounts",
+            "Bought on a personal card with no invoice"
+          ]
+        ],
+        "caption": "Reference list; accounting determines the mandatory documents under current rules."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "The training policy is your base document",
+        "text": "A training policy covering eligibility, spending limits, internal trainer fees and training bonds gives every later expense a basis. See our training policy template and training bond articles."
+      },
+      {
+        "type": "h2",
+        "text": "Training spend and employees' PIT"
+      },
+      {
+        "type": "p",
+        "text": "Keep the two tax questions apart. For the company: is the expense deductible for CIT? For the employee: is the training a taxable benefit? Training relevant to the job and paid by the company is usually not treated as the employee's taxable income, but fees paid to internal trainers are employment income and are taxed. Check the current PIT rules for specific cases."
+      },
+      {
+        "type": "h2",
+        "text": "Tracking the budget during the year"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ring-fence by line",
+            "text": "Each plan line has a code, an owner and a cap. Every expense is tagged to a line."
+          },
+          {
+            "title": "Monthly update",
+            "text": "Compare actual against plan by line and quarter and note reasons for variances."
+          },
+          {
+            "title": "Quarterly review",
+            "text": "Postpone or cancel lines not started; move contingency to new needs with approval."
+          },
+          {
+            "title": "Year-end close",
+            "text": "Reconcile HR data with the accounting ledger and fill document gaps before the books close."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Adding a percentage to last year",
+            "Unexplained and easily cut",
+            "Build from needs, cross-check with payroll ratio"
+          ],
+          [
+            "No participant list for accounting",
+            "Spend looks unrelated to the business",
+            "Attach lists and attendance to every expense"
+          ],
+          [
+            "Employees pay and claim back",
+            "Invoices in the wrong name",
+            "The company contracts and pays directly"
+          ],
+          [
+            "No internal trainer fee policy",
+            "Payments lack a basis",
+            "Issue the policy before paying"
+          ],
+          [
+            "Training unrelated to the job",
+            "Risk of rejection and of personal taxable income",
+            "Tie each course to the role and the plan"
+          ],
+          [
+            "No in-year tracking",
+            "Money runs out before Q4",
+            "Monthly spend report by line"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before submitting the budget"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The headline figure is needs-based, with a line-by-line table.",
+          "It is cross-checked against the payroll ratio and the per-head average.",
+          "Mandatory training is shown separately and prioritised.",
+          "About 10% is held as contingency.",
+          "Accounting has confirmed the documents for each type of spend.",
+          "The training policy and internal trainer fee policy are current."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Matching training data to spend"
+      },
+      {
+        "type": "p",
+        "text": "The hardest part at year end is matching participant lists to each expense. In HROnline, classes, participants, attendance and results sit in the training module, and internal trainer fees can go through the payroll run, so HR can hand accounting a consistent file set without re-checking every spreadsheet."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What share of payroll should go to training?",
+        "a": "There is no required ratio. Some companies use about 1–3% of payroll as a reference, but the number should be built from real needs."
+      },
+      {
+        "q": "Are training costs deductible for CIT?",
+        "a": "Usually, if they meet the general conditions: actually incurred, business-related, supported by lawful invoices and documents, and paid non-cash above the threshold. Accounting should check current rules."
+      },
+      {
+        "q": "Should participants' wages count as training cost?",
+        "a": "Wages already booked are payroll cost, not an extra. Still show paid hours in the plan to reveal the real cost and plan cover."
+      },
+      {
+        "q": "Is company-paid tuition taxable for the employee?",
+        "a": "Job-related training paid by the company is usually not taxable income for the employee. For courses unrelated to the job, check the specific rules."
+      },
+      {
+        "q": "Can we recover costs if a trained employee leaves?",
+        "a": "Yes, if a valid training agreement signed before the training sets out the cost, the service period and how repayment works. See our training bond article."
+      },
+      {
+        "q": "How should the contingency be used?",
+        "a": "Each draw needs approval and a reason and is attached to a new plan line, so plan and actuals can still be reconciled at year end."
+      }
+    ]
+  }
+}

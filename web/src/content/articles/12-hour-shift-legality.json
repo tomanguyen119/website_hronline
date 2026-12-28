@@ -1,0 +1,625 @@
+{
+  "key": "12-hour-shift-legality",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "roster",
+  "modules": [
+    "shifts",
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "working-hours-and-rest-rules",
+    "employee-shift-scheduling",
+    "night-shift-pay-calculation",
+    "overtime-limits-management"
+  ],
+  "vi": {
+    "slug": "ca-lam-viec-12-tieng",
+    "title": "Ca làm việc 12 tiếng có đúng luật không: cách tính giờ thường và giờ làm thêm",
+    "description": "Ca 12 tiếng luôn chứa giờ làm thêm. Cách tách giờ thường và làm thêm theo ngày, theo tuần, kiểm tra trần 40 giờ/tháng và 3 mẫu lịch ca hợp lệ.",
+    "metaTitle": "Ca 12 tiếng có đúng luật: tách giờ thường, giờ làm thêm",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty dịch vụ bảo vệ ký hợp đồng trông giữ nhà xưởng 24/7. Cách nhanh nhất là chia hai kíp, mỗi kíp 12 tiếng, làm liên tục cả tháng. Bảng lương trả “lương trọn gói 12 tiếng”, không có dòng làm thêm giờ nào. Đến khi một nhân viên nghỉ việc và khiếu nại, thanh tra tính lại: mỗi ca có ít nhất 2 giờ làm thêm, tổng giờ làm thêm mỗi tháng vượt xa giới hạn, và phần tiền tăng ca chưa trả được tính ngược nhiều tháng."
+      },
+      {
+        "type": "p",
+        "text": "Bệnh viện tư, nhà máy chạy lò liên tục, chuỗi bán lẻ mở cửa 14 tiếng đều gặp câu hỏi giống nhau: ca 12 tiếng có được phép không, và trong 12 tiếng đó bao nhiêu giờ là giờ thường, bao nhiêu giờ là làm thêm? Bài này tách giờ theo hai chế độ ngày và tuần, kiểm tra ba lớp giới hạn làm thêm, tính một ví dụ có ca đêm và đưa ra ba mẫu lịch ca hợp lệ."
+      },
+      {
+        "type": "h2",
+        "text": "Câu trả lời ngắn: ca 12 tiếng không sai, nhưng luôn chứa giờ làm thêm"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 không cấm ca 12 tiếng. Điều luật giới hạn giờ làm việc bình thường và giờ làm thêm, nên một ca dài 12 tiếng hợp pháp khi phần vượt giờ bình thường được coi là làm thêm, có sự đồng ý của người lao động, được trả đúng hệ số và không vượt các mức trần."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Giờ làm việc bình thường",
+            "Không quá 8 giờ/ngày và 48 giờ/tuần",
+            "BLLĐ 2019 Điều 105"
+          ],
+          [
+            "Nếu quy định theo tuần",
+            "Không quá 10 giờ/ngày và không quá 48 giờ/tuần",
+            "BLLĐ 2019 Điều 105"
+          ],
+          [
+            "Làm thêm theo ngày",
+            "Không quá 50% số giờ bình thường; theo tuần thì tổng giờ bình thường và làm thêm không quá 12 giờ/ngày",
+            "BLLĐ 2019 Điều 107"
+          ],
+          [
+            "Làm thêm theo tháng",
+            "Không quá 40 giờ",
+            "BLLĐ 2019 Điều 107"
+          ],
+          [
+            "Làm thêm theo năm",
+            "Không quá 200 giờ; 300 giờ với một số ngành, nghề được liệt kê (dệt may, da giày, điện tử, chế biến nông thủy sản…)",
+            "BLLĐ 2019 Điều 107; NĐ 145/2020 Điều 59–62"
+          ],
+          [
+            "Đồng ý và thông báo",
+            "Phải được người lao động đồng ý; áp dụng 300 giờ phải thông báo cơ quan lao động",
+            "BLLĐ 2019 Điều 107; NĐ 145/2020 Điều 62"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Từ bảng này rút ra hai điều. Thứ nhất, không có chế độ nào cho phép 12 giờ là giờ bình thường: chế độ ngày tối đa 8 giờ, chế độ tuần tối đa 10 giờ. Thứ hai, 12 giờ là trần tuyệt đối của một ngày làm việc kể cả làm thêm, nên ca 24 tiếng của bảo vệ hay ca trực 16 tiếng không thể hợp lệ theo quy định chung."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Chế độ đặc thù và thời gian nghỉ",
+        "text": "Một số công việc có thời giờ làm việc đặc biệt do bộ, ngành hướng dẫn, và Bộ luật có quy định riêng về nghỉ giữa giờ, nghỉ giữa hai ca và nghỉ hằng tuần (Điều 109–111). Số phút nghỉ và số giờ nghỉ tối thiểu không có trong bảng dữ liệu pháp lý của chúng tôi; hãy đối chiếu văn bản hiện hành trước khi đưa vào nội quy."
+      },
+      {
+        "type": "h2",
+        "text": "Tách giờ thường và giờ làm thêm trong một ca 12 tiếng"
+      },
+      {
+        "type": "p",
+        "text": "Việc tách giờ phụ thuộc vào chế độ doanh nghiệp đã công bố trong nội quy: tính theo ngày hay theo tuần."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chế độ",
+          "Giờ bình thường tối đa/ngày",
+          "Giờ làm thêm trong ca 12 tiếng",
+          "Làm thêm có vượt trần ngày không"
+        ],
+        "rows": [
+          [
+            "Theo ngày (8 giờ/ngày)",
+            "8",
+            "4",
+            "Không: 4 giờ bằng đúng 50% của 8 giờ"
+          ],
+          [
+            "Theo tuần (10 giờ/ngày, 48 giờ/tuần)",
+            "10",
+            "2",
+            "Không: tổng 12 giờ bằng trần ngày"
+          ],
+          [
+            "Theo tuần nhưng tuần đã đủ 48 giờ bình thường",
+            "0",
+            "12",
+            "Có: mọi giờ thêm là làm thêm, dễ vượt trần tháng"
+          ]
+        ],
+        "caption": "Ca 12 tiếng, chưa tính thời gian nghỉ không được trả lương"
+      },
+      {
+        "type": "p",
+        "text": "Dòng thứ ba hay bị bỏ qua. Theo chế độ tuần, mỗi ngày 12 tiếng chỉ tính tối đa 10 giờ bình thường, và cả tuần không quá 48 giờ bình thường. Làm 5 ca 12 tiếng trong một tuần thì 50 giờ có thể là giờ bình thường theo trần ngày, nhưng chỉ 48 giờ được tính, 2 giờ chuyển thành làm thêm, cộng với 10 giờ làm thêm của 5 ca, thành 12 giờ làm thêm trong tuần."
+      },
+      {
+        "type": "h3",
+        "text": "Trần tháng và trần năm quyết định số ca 12 tiếng tối đa"
+      },
+      {
+        "type": "p",
+        "text": "Đây là phép tính mà rất ít bảng phân ca làm. Với chế độ tuần, mỗi ca 12 tiếng có ít nhất 2 giờ làm thêm, nên trần 40 giờ/tháng cho phép tối đa 20 ca 12 tiếng mỗi tháng. Trần năm còn chặt hơn: 200 giờ/năm tương đương 100 ca, 300 giờ/năm tương đương 150 ca. Với chế độ ngày, mỗi ca có 4 giờ làm thêm, nên chỉ được 10 ca/tháng, 50 ca/năm (hoặc 75 ca nếu thuộc ngành 300 giờ)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chế độ",
+          "Giờ làm thêm mỗi ca",
+          "Tối đa theo trần tháng",
+          "Tối đa theo trần năm 200 giờ",
+          "Tối đa theo trần năm 300 giờ"
+        ],
+        "rows": [
+          [
+            "Theo tuần",
+            "2",
+            "20 ca/tháng",
+            "100 ca/năm",
+            "150 ca/năm"
+          ],
+          [
+            "Theo ngày",
+            "4",
+            "10 ca/tháng",
+            "50 ca/năm",
+            "75 ca/năm"
+          ]
+        ],
+        "caption": "Số ca 12 tiếng tối đa theo các mức trần làm thêm"
+      },
+      {
+        "type": "p",
+        "text": "Mô hình phổ biến “làm 2 nghỉ 2” cho ra khoảng 182 ca/năm. Kể cả theo chế độ tuần, số giờ làm thêm khoảng 365 giờ/năm, vượt cả mức 300 giờ. Nói cách khác, ca 12 tiếng quanh năm cho cùng một người gần như không thể tuân thủ nếu không bổ sung nhân sự hoặc xen ca ngắn."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính lương một ca đêm 12 tiếng"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên bảo vệ An, lương 7.800.000 đồng/tháng. Quy chế lương lấy đơn giá giờ bằng lương chia 26 ngày, chia 8 giờ, tức 37.500 đồng/giờ. Doanh nghiệp áp dụng chế độ tuần, 10 giờ bình thường/ngày. An làm ca 19:00–07:00 vào ngày thường, trong tuần chưa vượt 48 giờ bình thường. Giờ làm thêm là 2 giờ cuối ca (05:00–07:00)."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Xác định giờ đêm",
+            "text": "Giờ đêm từ 22:00 đến 06:00 theo Điều 106. Trong ca có 8 giờ đêm: 7 giờ nằm trong giờ bình thường (22:00–05:00) và 1 giờ làm thêm (05:00–06:00)."
+          },
+          {
+            "title": "Tiền làm đêm trong giờ bình thường",
+            "text": "Trả thêm ít nhất 30%: 7 × 37.500 × 30% = 78.750 đồng."
+          },
+          {
+            "title": "Tiền làm thêm giờ ban đêm",
+            "text": "Ngày thường, không làm thêm ban ngày trước đó: hệ số 200% theo NĐ 145/2020 Điều 57. 1 × 37.500 × 200% = 75.000 đồng."
+          },
+          {
+            "title": "Tiền làm thêm giờ ban ngày",
+            "text": "Giờ 06:00–07:00 là làm thêm ban ngày, hệ số 150%: 1 × 37.500 × 150% = 56.250 đồng."
+          },
+          {
+            "title": "Cộng phần phát sinh của ca",
+            "text": "78.750 + 75.000 + 56.250 = 210.000 đồng, ngoài lương thời gian của 10 giờ bình thường."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu An làm 15 ca như vậy trong tháng, phần phát sinh là 3.150.000 đồng và tổng giờ làm thêm là 30 giờ, vẫn dưới trần 40 giờ. Nếu cũng 15 ca đó nhưng doanh nghiệp áp dụng chế độ ngày, mỗi ca có 4 giờ làm thêm, tổng 60 giờ: vượt trần tháng ngay từ ca thứ 11."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Thuế TNCN của tiền làm thêm",
+        "text": "Từ kỳ tính thuế 2026, tiền làm thêm giờ và làm đêm được miễn thuế toàn bộ theo Luật Thuế TNCN 2025 (khoản 8 Điều 4). Phần trả cho giờ làm thêm vượt giới hạn luật định có thể không được miễn, nên vượt trần không chỉ là rủi ro bị phạt mà còn là rủi ro thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Ba mẫu lịch ca hợp lệ cho hoạt động 24/7"
+      },
+      {
+        "type": "p",
+        "text": "Không có lịch nào hoàn hảo; mỗi mẫu đổi giữa số người cần thêm và số lần đổi ca. Ba mẫu sau đều giữ được trần tháng và trần năm."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mẫu",
+          "Cách chạy",
+          "Giờ làm thêm/người",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "1. Ba ca 8 tiếng, bốn kíp",
+            "Ca sáng, chiều, đêm; kíp thứ tư nghỉ luân phiên",
+            "0 trong tuần thường",
+            "Cần nhiều người nhất, dễ tuân thủ nhất"
+          ],
+          [
+            "2. Ca 12 tiếng xen ca 8 tiếng",
+            "Mỗi người tối đa 8 ca 12 tiếng/tháng, các ngày còn lại ca 8 tiếng",
+            "Khoảng 16 giờ/tháng, 192 giờ/năm",
+            "Giữ được trần 200 giờ, cần lịch cá nhân hóa"
+          ],
+          [
+            "3. Ca 12 tiếng theo mùa",
+            "Chỉ chạy ca 12 tiếng trong mùa cao điểm, có thông báo 300 giờ nếu thuộc ngành được phép",
+            "Theo kế hoạch năm",
+            "Phải theo dõi lũy kế năm từng người"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với bảo vệ, lễ tân khách sạn hay điều dưỡng, mẫu 2 thường là điểm cân bằng: nhân viên vẫn có những ngày nghỉ dài sau ca 12 tiếng, còn doanh nghiệp kiểm soát được lũy kế."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trả “lương trọn gói 12 tiếng” và coi cả 12 giờ là giờ bình thường.",
+          "Công bố chế độ tuần trong nội quy nhưng bảng lương lại tính theo ngày, hoặc ngược lại.",
+          "Chỉ kiểm tra trần 40 giờ/tháng, quên trần năm, nên đến tháng 9 nhiều người đã hết quỹ giờ làm thêm.",
+          "Không có văn bản đồng ý làm thêm của người lao động.",
+          "Bố trí ca 24 tiếng hoặc hai ca liên tiếp cho một người khi thiếu người.",
+          "Tính hệ số làm thêm ban đêm như ban ngày, bỏ sót phần 30% và 20%.",
+          "Không cộng giờ ở nơi làm việc thứ hai khi nhân viên được điều động giữa các mục tiêu bảo vệ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi áp dụng ca 12 tiếng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nội quy ghi rõ chế độ ngày hay tuần, giờ bắt đầu, kết thúc và thời gian nghỉ của từng ca.",
+          "Mỗi ca 12 tiếng đã được tách thành giờ bình thường, giờ làm thêm, giờ đêm trên bảng công.",
+          "Có văn bản đồng ý làm thêm, ký theo đợt hoặc theo năm.",
+          "Theo dõi lũy kế giờ làm thêm theo tháng và năm cho từng người, có cảnh báo khi đạt 80% trần.",
+          "Nếu áp dụng 300 giờ: đã kiểm tra ngành nghề và gửi thông báo cho cơ quan lao động.",
+          "Lịch ca không có ca dài hơn 12 tiếng, không xếp hai ca liền nhau.",
+          "Đơn giá giờ và hệ số đêm, làm thêm được ghi trong quy chế lương."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi lịch ca, chấm công và bảng lương nằm ở ba file khác nhau, việc tách giờ cho từng ca và theo dõi lũy kế năm gần như phải làm tay. Phân hệ Ca làm việc trên HROnline cho phép khai báo ca 12 tiếng với khung giờ bình thường, làm thêm và giờ đêm, rồi đưa số giờ đã tách sang chấm công và tính lương; người quản lý vẫn là người duyệt lịch và đơn làm thêm."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ca 12 tiếng có vi phạm Bộ luật Lao động không?",
+        "a": "Không, nếu phần vượt giờ bình thường được tính là làm thêm, có sự đồng ý của người lao động, trả đúng hệ số và không vượt trần ngày, tháng, năm theo Điều 107 BLLĐ 2019."
+      },
+      {
+        "q": "Ca 12 tiếng thì bao nhiêu giờ là làm thêm?",
+        "a": "Theo chế độ ngày là 4 giờ, theo chế độ tuần là ít nhất 2 giờ. Nếu tuần đã đủ 48 giờ bình thường, các giờ tiếp theo đều là làm thêm."
+      },
+      {
+        "q": "Bảo vệ làm ca 24 tiếng có hợp pháp không?",
+        "a": "Theo quy định chung, tổng giờ bình thường và làm thêm không quá 12 giờ/ngày, nên ca 24 tiếng không hợp lệ. Nếu ngành của bạn có chế độ thời giờ làm việc đặc biệt, cần đối chiếu văn bản hướng dẫn riêng."
+      },
+      {
+        "q": "Một người được làm tối đa bao nhiêu ca 12 tiếng mỗi tháng?",
+        "a": "Với chế độ tuần, khoảng 20 ca theo trần 40 giờ làm thêm/tháng; với chế độ ngày, 10 ca. Trần năm 200 hoặc 300 giờ còn giới hạn chặt hơn trong cả năm."
+      },
+      {
+        "q": "Lương trọn gói cho ca 12 tiếng có được không?",
+        "a": "Có thể thỏa thuận mức lương, nhưng hợp đồng và bảng lương vẫn phải thể hiện được giờ làm thêm và tiền làm thêm tối thiểu theo hệ số Điều 98. Gói chung không tách giờ là điểm thanh tra thường tính lại."
+      },
+      {
+        "q": "Tiền làm thêm của ca 12 tiếng có chịu thuế TNCN không?",
+        "a": "Từ kỳ tính thuế 2026, tiền làm thêm giờ và làm đêm được miễn thuế theo Luật Thuế TNCN 2025. Phần làm thêm vượt giới hạn luật định có thể không được miễn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "12-hour-shift-legality",
+    "title": "Are 12-hour shifts legal? Splitting normal hours and overtime",
+    "description": "Every 12-hour shift in Vietnam contains overtime. Split normal and OT hours under daily or weekly regimes, check the caps and use 3 compliant rosters.",
+    "metaTitle": "Are 12-hour shifts legal in Vietnam? Normal hours vs overtime",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "A security services firm signs a contract to guard a factory around the clock. The quickest set-up is two crews on 12-hour shifts, all month. Payroll pays an “all-in 12-hour salary” with no overtime line. Then a guard resigns and complains. The labour inspector recalculates: every shift held at least two hours of overtime, monthly overtime ran far above the cap, and unpaid overtime was rebuilt month by month."
+      },
+      {
+        "type": "p",
+        "text": "Private hospitals, continuous-process plants and retail chains open 14 hours a day all face the same questions. Are 12-hour shifts allowed? Of those 12 hours, how many are normal hours and how many are overtime? This article splits the hours under the daily and weekly regimes, runs the three overtime caps, works through a night shift and gives three compliant roster patterns."
+      },
+      {
+        "type": "h2",
+        "text": "The short answer: 12-hour shifts are allowed, but they always contain overtime"
+      },
+      {
+        "type": "p",
+        "text": "The 2019 Labour Code does not ban 12-hour shifts. It caps normal hours and overtime. A 12-hour shift is lawful when the hours above the normal limit are treated as overtime, the employee consents, the right premium is paid and no cap is exceeded."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Topic",
+          "Rule",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Normal hours",
+            "No more than 8 hours a day and 48 hours a week",
+            "Labour Code 2019 Art. 105"
+          ],
+          [
+            "Weekly regime",
+            "No more than 10 hours a day and 48 hours a week",
+            "Labour Code 2019 Art. 105"
+          ],
+          [
+            "Daily overtime",
+            "No more than 50% of normal hours; under a weekly regime normal plus overtime may not exceed 12 hours a day",
+            "Labour Code 2019 Art. 107"
+          ],
+          [
+            "Monthly overtime",
+            "No more than 40 hours",
+            "Labour Code 2019 Art. 107"
+          ],
+          [
+            "Annual overtime",
+            "No more than 200 hours; 300 hours for listed sectors (textiles, garments, footwear, electronics, farm and seafood processing…)",
+            "Labour Code 2019 Art. 107; Decree 145/2020 Arts. 59–62"
+          ],
+          [
+            "Consent and notice",
+            "Employee consent needed; the 300-hour regime must be notified to the labour authority",
+            "Labour Code 2019 Art. 107; Decree 145/2020 Art. 62"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Two things follow. First, no regime makes 12 hours of normal time: the daily regime stops at 8 hours and the weekly regime at 10. Second, 12 hours is the absolute ceiling for a working day including overtime, so 24-hour guard shifts or 16-hour duty shifts cannot be compliant under the general rules."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Special regimes and rest periods",
+        "text": "Some jobs have special working-time regimes issued by ministries, and the Code has separate rules on breaks, rest between shifts and weekly rest (Arts. 109–111). The minimum minutes and hours are not in our legal fact table, so check the current text before writing them into your work rules."
+      },
+      {
+        "type": "h2",
+        "text": "Splitting normal hours and overtime in a 12-hour shift"
+      },
+      {
+        "type": "p",
+        "text": "The split depends on the regime your work rules declare: daily or weekly."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Regime",
+          "Max normal hours/day",
+          "Overtime inside a 12-hour shift",
+          "Breaches the daily cap?"
+        ],
+        "rows": [
+          [
+            "Daily (8 hours/day)",
+            "8",
+            "4",
+            "No: 4 hours is exactly 50% of 8"
+          ],
+          [
+            "Weekly (10 hours/day, 48 hours/week)",
+            "10",
+            "2",
+            "No: the total equals the 12-hour ceiling"
+          ],
+          [
+            "Weekly, but 48 normal hours already worked that week",
+            "0",
+            "12",
+            "Yes: every extra hour is overtime and the monthly cap goes fast"
+          ]
+        ],
+        "caption": "12-hour shift, excluding unpaid break time"
+      },
+      {
+        "type": "p",
+        "text": "The third row is the one people miss. Under a weekly regime each 12-hour day counts at most 10 normal hours, and the week cannot pass 48 normal hours. Five 12-hour shifts in a week give 50 hours that fit the daily limit, but only 48 count. The other 2 hours become overtime, on top of the 10 overtime hours of the five shifts: 12 overtime hours that week."
+      },
+      {
+        "type": "h3",
+        "text": "The monthly and annual caps set the maximum number of 12-hour shifts"
+      },
+      {
+        "type": "p",
+        "text": "Few rosters run this sum. Under a weekly regime each 12-hour shift carries at least 2 overtime hours, so the 40-hour monthly cap allows at most 20 such shifts a month. The annual cap is tighter: 200 hours a year means 100 shifts, 300 hours means 150. Under a daily regime each shift carries 4 overtime hours: 10 shifts a month and 50 a year (75 in a 300-hour sector)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Regime",
+          "Overtime per shift",
+          "Max by monthly cap",
+          "Max by 200-hour annual cap",
+          "Max by 300-hour annual cap"
+        ],
+        "rows": [
+          [
+            "Weekly",
+            "2",
+            "20 a month",
+            "100 a year",
+            "150 a year"
+          ],
+          [
+            "Daily",
+            "4",
+            "10 a month",
+            "50 a year",
+            "75 a year"
+          ]
+        ],
+        "caption": "Maximum 12-hour shifts per employee under the overtime caps"
+      },
+      {
+        "type": "p",
+        "text": "The popular “two on, two off” rota gives about 182 shifts a year. Even under a weekly regime that is about 365 overtime hours a year, above even the 300-hour limit. Put simply, year-round 12-hour shifts for the same person can hardly comply unless you add headcount or mix in shorter shifts."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: paying one 12-hour night shift"
+      },
+      {
+        "type": "p",
+        "text": "Guard An earns 7,800,000 VND a month. The pay policy sets the hourly rate as salary ÷ 26 days ÷ 8 hours = 37,500 VND. The company uses the weekly regime with 10 normal hours a day. An works 19:00–07:00 on a normal working day and has not passed 48 normal hours that week. Overtime is the last 2 hours of the shift (05:00–07:00)."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Find the night hours",
+            "text": "Night work runs from 22:00 to 06:00 (Art. 106). The shift has 8 night hours: 7 inside normal time (22:00–05:00) and 1 in overtime (05:00–06:00)."
+          },
+          {
+            "title": "Night premium on normal hours",
+            "text": "At least 30% extra: 7 × 37,500 × 30% = 78,750 VND."
+          },
+          {
+            "title": "Night overtime",
+            "text": "Normal day, no daytime overtime before it: 200% under Decree 145/2020 Art. 57. 1 × 37,500 × 200% = 75,000 VND."
+          },
+          {
+            "title": "Daytime overtime",
+            "text": "06:00–07:00 is daytime overtime at 150%: 1 × 37,500 × 150% = 56,250 VND."
+          },
+          {
+            "title": "Add up the extras",
+            "text": "78,750 + 75,000 + 56,250 = 210,000 VND for the shift, on top of time pay for the 10 normal hours."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Fifteen such shifts in a month add 3,150,000 VND and 30 overtime hours, still under the 40-hour cap. The same 15 shifts under a daily regime carry 4 overtime hours each, 60 in total, and the cap is breached from the 11th shift."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "PIT on overtime pay",
+        "text": "From tax year 2026, overtime and night-work pay is fully exempt under the 2025 PIT Law (Art. 4.8). Pay for overtime beyond the legal limits may not qualify, so breaching the caps is a tax risk as well as a penalty risk."
+      },
+      {
+        "type": "h2",
+        "text": "Three compliant roster patterns for 24/7 operations"
+      },
+      {
+        "type": "p",
+        "text": "No roster is perfect. Each one trades extra headcount against the number of handovers. All three below stay within the monthly and annual caps."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pattern",
+          "How it runs",
+          "Overtime per person",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "1. Three 8-hour shifts, four crews",
+            "Morning, afternoon, night; the fourth crew rotates rest",
+            "0 in a normal week",
+            "Needs the most people, easiest to comply"
+          ],
+          [
+            "2. 12-hour shifts mixed with 8-hour shifts",
+            "Each person works at most 8 twelve-hour shifts a month, 8-hour shifts on other days",
+            "About 16 hours a month, 192 a year",
+            "Stays inside 200 hours; needs individual rosters"
+          ],
+          [
+            "3. Seasonal 12-hour shifts",
+            "12-hour shifts only in peak season, with the 300-hour notice where the sector allows",
+            "Per annual plan",
+            "Track each person’s yearly total"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For guards, hotel front desks and nurses, pattern 2 is often the balance point. Staff still get long breaks after 12-hour days, and the company keeps the running totals in check."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Paying an “all-in 12-hour salary” and treating all 12 hours as normal time.",
+          "Declaring a weekly regime in the work rules while payroll calculates on a daily basis, or the other way round.",
+          "Checking only the 40-hour monthly cap and forgetting the annual one, so by September many staff have used up their overtime.",
+          "Having no written overtime consent.",
+          "Scheduling 24-hour shifts or back-to-back shifts when short-staffed.",
+          "Paying night overtime at the daytime rate and dropping the 30% and 20% components.",
+          "Not adding up hours when a guard is moved between sites in the same week."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before you roll out 12-hour shifts"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The work rules state the regime (daily or weekly), start and end times and breaks for every shift.",
+          "Each 12-hour shift is split on the timesheet into normal, overtime and night hours.",
+          "Written overtime consent exists, per campaign or per year.",
+          "Monthly and annual overtime totals are tracked per person, with an alert at 80% of the cap.",
+          "For the 300-hour regime: the sector has been checked and the labour authority notified.",
+          "No shift is longer than 12 hours and no one works two shifts back to back.",
+          "The hourly rate, night and overtime premiums are written into the pay policy."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the roster, timesheet and payroll live in three files, splitting each shift and tracking annual totals is manual work. In HROnline’s Shifts module you define a 12-hour shift with its normal, overtime and night windows, and the split hours flow into attendance and payroll. Managers still approve the roster and every overtime request."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do 12-hour shifts breach the Labour Code?",
+        "a": "No, as long as the hours above the normal limit count as overtime, the employee consents, the right premium is paid and the daily, monthly and annual caps in Art. 107 are respected."
+      },
+      {
+        "q": "How much of a 12-hour shift is overtime?",
+        "a": "4 hours under a daily regime and at least 2 hours under a weekly regime. Once the week already holds 48 normal hours, every further hour is overtime."
+      },
+      {
+        "q": "Are 24-hour security shifts lawful?",
+        "a": "Under the general rules normal hours plus overtime may not exceed 12 hours a day, so a 24-hour shift does not comply. If your sector has a special working-time regime, check that specific guidance."
+      },
+      {
+        "q": "How many 12-hour shifts can one person work in a month?",
+        "a": "About 20 under a weekly regime, given the 40-hour monthly overtime cap, and 10 under a daily regime. The 200- or 300-hour annual cap is tighter across the year."
+      },
+      {
+        "q": "Can we pay an all-in salary for 12-hour shifts?",
+        "a": "You can agree the pay level, but the contract and payslip must still show overtime hours and at least the statutory premiums in Art. 98. An unsplit package is what inspectors usually recalculate."
+      },
+      {
+        "q": "Is overtime pay on 12-hour shifts subject to PIT?",
+        "a": "From tax year 2026 overtime and night-work pay is exempt under the 2025 PIT Law. Overtime beyond the legal limits may not be exempt."
+      }
+    ]
+  }
+}

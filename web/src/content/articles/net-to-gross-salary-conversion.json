@@ -1,0 +1,768 @@
+{
+  "key": "net-to-gross-salary-conversion",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollSheet",
+  "modules": [
+    "payroll",
+    "insurance-tax"
+  ],
+  "related": [
+    "gross-to-net-salary",
+    "progressive-pit-rates",
+    "pit-on-salary",
+    "payroll-vietnam-guide"
+  ],
+  "vi": {
+    "slug": "quy-doi-luong-net-sang-gross",
+    "title": "Quy đổi lương Net sang Gross 2026 theo biểu thuế 5 bậc mới",
+    "description": "Công thức quy đổi lương net sang gross theo biểu thuế TNCN 5 bậc, ví dụ cho 5 mức net, trường hợp vượt trần BHXH và điều khoản hợp đồng lương net mẫu.",
+    "metaTitle": "Quy đổi lương Net sang Gross 2026: công thức theo 5 bậc thuế",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ứng viên chốt offer “net 30 triệu”. Trưởng phòng đồng ý vì nghĩ chỉ cần cộng thêm khoảng 10% là ra lương gross. Đến kỳ lương đầu tiên, kế toán phải tính ngược: bảo hiểm trừ trên gross, thuế lại tính trên gross sau bảo hiểm, nên con số cần ghi vào hợp đồng là gần 34,7 triệu đồng. Doanh nghiệp còn phải đóng thêm phần bảo hiểm của mình trên chính mức gross đó. Ngân sách tuyển dụng đã duyệt theo mức “net cộng 10%” bị hụt ngay tháng đầu."
+      },
+      {
+        "type": "p",
+        "text": "Quy đổi net sang gross khó vì thuế lũy tiến: mỗi bậc thuế có một công thức ngược khác nhau, và khi lương vượt trần đóng bảo hiểm thì công thức lại đổi. Bài này đưa ra công thức ngược theo từng bậc của biểu thuế 5 bậc áp dụng từ kỳ tính thuế 2026, bảng quy đổi cho 5 mức net, cách xử lý khi vượt trần và một điều khoản lương net nên có trong hợp đồng."
+      },
+      {
+        "type": "h2",
+        "text": "Các thông số dùng trong bài"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thông số",
+          "Giá trị",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Bảo hiểm người lao động đóng",
+            "BHXH 8% + BHYT 1,5% + BHTN 1% = 10,5%",
+            "Luật BHXH 2024; Luật Việc làm 2025"
+          ],
+          [
+            "Trần lương đóng BHXH, BHYT",
+            "50.600.000 đồng (20 lần lương cơ sở 2.530.000)",
+            "Luật BHXH 2024 Điều 31; NĐ 161/2026"
+          ],
+          [
+            "Trần lương đóng BHTN",
+            "20 lần lương tối thiểu vùng, Vùng I năm 2027 là 114.000.000 đồng",
+            "Luật Việc làm 2025 Điều 34"
+          ],
+          [
+            "Giảm trừ bản thân",
+            "15.500.000 đồng/tháng",
+            "NQ 110/2025/UBTVQH15"
+          ],
+          [
+            "Giảm trừ người phụ thuộc",
+            "6.200.000 đồng/tháng mỗi người",
+            "NQ 110/2025/UBTVQH15"
+          ],
+          [
+            "Biểu thuế",
+            "5 bậc: 5%, 10%, 20%, 30%, 35%",
+            "Luật Thuế TNCN 2025"
+          ]
+        ],
+        "caption": "Áp dụng cho cá nhân cư trú, hợp đồng lao động từ 3 tháng, doanh nghiệp Vùng I, kỳ lương từ 01/2027"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Mức độ chắc chắn của thông số",
+        "text": "Thuế suất 5 bậc và mức giảm trừ đã được xác nhận. Số điều của biểu thuế trong Luật 109/2025/QH15, trần đóng 50.600.000 đồng và trần BHTN theo vùng năm 2027 mới được xác nhận qua nguồn thứ cấp; hãy đối chiếu văn bản hiện hành trước khi ghi vào hợp đồng."
+      },
+      {
+        "type": "h2",
+        "text": "Công thức xuôi và công thức ngược"
+      },
+      {
+        "type": "p",
+        "text": "Công thức xuôi từ gross sang net quen thuộc: lấy gross trừ bảo hiểm, trừ giảm trừ gia cảnh ra thu nhập tính thuế, tính thuế theo bậc, rồi net bằng gross trừ bảo hiểm trừ thuế. Để đi ngược, ta dùng một đại lượng trung gian là “thu nhập tính thuế quy đổi”, tức phần net còn lại sau khi trừ giảm trừ gia cảnh."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tính phần net vượt giảm trừ",
+            "text": "A = Net − giảm trừ bản thân − giảm trừ người phụ thuộc. Nếu A không lớn hơn 0 thì không có thuế và Gross = Net / 0,895 (khi chưa vượt trần bảo hiểm)."
+          },
+          {
+            "title": "Xác định bậc thuế theo A",
+            "text": "Dùng bảng ngưỡng quy đổi bên dưới để biết A rơi vào bậc nào."
+          },
+          {
+            "title": "Tính thu nhập tính thuế",
+            "text": "TNTT = (A − số trừ nhanh) / (1 − thuế suất của bậc)."
+          },
+          {
+            "title": "Tính gross",
+            "text": "Khi gross không vượt 50.600.000 đồng: Gross = (TNTT + tổng giảm trừ) / 0,895."
+          },
+          {
+            "title": "Kiểm tra lại bằng công thức xuôi",
+            "text": "Tính xuôi từ gross vừa tìm được; chênh lệch chỉ nên do làm tròn."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bậc",
+          "Thu nhập tính thuế",
+          "A tương ứng (phần net sau giảm trừ)",
+          "Công thức TNTT từ A"
+        ],
+        "rows": [
+          [
+            "1",
+            "Đến 10 triệu",
+            "Đến 9.500.000",
+            "A / 0,95"
+          ],
+          [
+            "2",
+            "Trên 10 đến 30 triệu",
+            "Trên 9.500.000 đến 27.500.000",
+            "(A − 500.000) / 0,90"
+          ],
+          [
+            "3",
+            "Trên 30 đến 60 triệu",
+            "Trên 27.500.000 đến 51.500.000",
+            "(A − 3.500.000) / 0,80"
+          ],
+          [
+            "4",
+            "Trên 60 đến 100 triệu",
+            "Trên 51.500.000 đến 79.500.000",
+            "(A − 9.500.000) / 0,70"
+          ],
+          [
+            "5",
+            "Trên 100 triệu",
+            "Trên 79.500.000",
+            "(A − 14.500.000) / 0,65"
+          ]
+        ],
+        "caption": "Ngưỡng quy đổi theo bậc thuế (đơn vị: đồng/tháng)"
+      },
+      {
+        "type": "p",
+        "text": "Các ngưỡng ở cột thứ ba được tính từ biểu thuế: ví dụ tại thu nhập tính thuế 30 triệu, thuế là 10% × 30 triệu − 0,5 triệu = 2,5 triệu, nên phần còn lại là 27,5 triệu. Công thức rút gọn của từng bậc giống bảng tính thuế theo phương pháp rút gọn, chỉ đảo chiều."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ chi tiết: net 30 triệu, không có người phụ thuộc"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Bước 1",
+            "text": "A = 30.000.000 − 15.500.000 = 14.500.000 đồng."
+          },
+          {
+            "title": "Bước 2",
+            "text": "A nằm trong khoảng 9.500.000 đến 27.500.000, tức bậc 2."
+          },
+          {
+            "title": "Bước 3",
+            "text": "TNTT = (14.500.000 − 500.000) / 0,90 = 15.555.556 đồng. Thuế = 10% × 15.555.556 − 500.000 = 1.055.556 đồng."
+          },
+          {
+            "title": "Bước 4",
+            "text": "Gross = (15.555.556 + 15.500.000) / 0,895 = 34.698.945 đồng. Bảo hiểm người lao động = 10,5% × 34.698.945 = 3.643.389 đồng."
+          },
+          {
+            "title": "Bước 5",
+            "text": "Kiểm tra: 34.698.945 − 3.643.389 − 1.055.556 = 30.000.000 đồng."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với doanh nghiệp, chi phí không dừng ở gross. Phần bảo hiểm doanh nghiệp đóng 21,5% là 7.460.273 đồng, kinh phí công đoàn 2% trên quỹ lương đóng BHXH là 693.979 đồng. Tổng chi phí cho một nhân viên “net 30 triệu” là khoảng 42.853.000 đồng mỗi tháng, tức hơn 1,4 lần mức net."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng quy đổi cho 5 mức net"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Net",
+          "Người phụ thuộc",
+          "Gross",
+          "Bảo hiểm NLĐ",
+          "Thu nhập tính thuế",
+          "Thuế TNCN"
+        ],
+        "rows": [
+          [
+            "15.000.000",
+            "0",
+            "16.759.777",
+            "1.759.777",
+            "0",
+            "0"
+          ],
+          [
+            "20.000.000",
+            "0",
+            "22.610.997",
+            "2.374.155",
+            "4.736.842",
+            "236.842"
+          ],
+          [
+            "20.000.000",
+            "1",
+            "22.346.369",
+            "2.346.369",
+            "0",
+            "0"
+          ],
+          [
+            "30.000.000",
+            "0",
+            "34.698.945",
+            "3.643.389",
+            "15.555.556",
+            "1.055.556"
+          ],
+          [
+            "30.000.000",
+            "1",
+            "34.007.645",
+            "3.570.803",
+            "8.736.842",
+            "436.842"
+          ],
+          [
+            "50.000.000",
+            "0",
+            "59.653.535",
+            "5.403.535",
+            "38.750.000",
+            "4.250.000"
+          ],
+          [
+            "80.000.000",
+            "0",
+            "99.877.201",
+            "5.805.772",
+            "78.571.429",
+            "14.071.429"
+          ]
+        ],
+        "caption": "Vùng I, kỳ lương 01/2027, đơn vị đồng, làm tròn đến đồng"
+      },
+      {
+        "type": "p",
+        "text": "Hai dòng cuối có gross vượt 50.600.000 đồng, nên BHXH và BHYT chỉ tính trên mức trần, còn BHTN vẫn tính 1% trên toàn bộ gross vì chưa vượt trần BHTN. Công thức chia cho 0,895 ở bước 4 không còn đúng cho các dòng này."
+      },
+      {
+        "type": "h3",
+        "text": "Cách tính khi gross vượt trần BHXH"
+      },
+      {
+        "type": "p",
+        "text": "Khi gross vượt trần, bảo hiểm gồm phần cố định 9,5% × 50.600.000 = 4.807.000 đồng và phần BHTN 1% × gross. Từ đó: Gross = (TNTT + tổng giảm trừ + 4.807.000) / 0,99. Với net 50 triệu không có người phụ thuộc: A = 34.500.000, thuộc bậc 3; TNTT = (34.500.000 − 3.500.000) / 0,80 = 38.750.000; Gross = (38.750.000 + 15.500.000 + 4.807.000) / 0,99 = 59.653.535 đồng. Đây là lý do nên dùng công cụ tính có tham số trần thay vì một hệ số chung."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Vì sao không có “hệ số net sang gross” cố định",
+        "text": "Tỷ lệ gross trên net là 1,117 ở mức net 15 triệu, 1,157 ở mức 30 triệu và gần 1,25 ở mức 80 triệu. Dùng một hệ số chung cho mọi mức lương hoặc tự cộng 10% là nguồn sai số lớn nhất khi lập ngân sách tuyển dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Hợp đồng lương net: ai chịu thuế và điều khoản nên có"
+      },
+      {
+        "type": "p",
+        "text": "Pháp luật không cấm thỏa thuận lương net, nhưng thuế TNCN và bảo hiểm luôn được tính trên thu nhập gross. Doanh nghiệp cam kết net thực chất là chịu toàn bộ phần thuế và bảo hiểm của người lao động. Khi thông số thay đổi, ví dụ trần đóng BHXH tăng từ 46.800.000 lên 50.600.000 đồng từ 01/7/2026, người có lương cao sẽ phải đóng thêm bảo hiểm, và với hợp đồng net, doanh nghiệp gánh phần chênh. Ngược lại, giảm trừ gia cảnh cao hơn và biểu thuế 5 bậc từ năm 2026 làm gross cần thiết giảm ở phần lớn mức lương, và lợi ích đó cũng thuộc về doanh nghiệp nếu hợp đồng không quy định khác."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Gợi ý cách ghi"
+        ],
+        "rows": [
+          [
+            "Mức lương",
+            "Ghi rõ mức gross tương ứng dùng để đóng bảo hiểm và tính thuế, kèm mức net cam kết tại thời điểm ký"
+          ],
+          [
+            "Căn cứ quy đổi",
+            "Liệt kê thông số: giảm trừ gia cảnh, số người phụ thuộc đã đăng ký, tỷ lệ và trần bảo hiểm tại ngày ký"
+          ],
+          [
+            "Khi thông số thay đổi",
+            "Nêu rõ bên nào hưởng hoặc chịu phần chênh lệch khi luật thay đổi, hoặc cam kết điều chỉnh gross để giữ net"
+          ],
+          [
+            "Người phụ thuộc",
+            "Nêu rõ net được tính với bao nhiêu người phụ thuộc; khi người lao động đăng ký thêm, net có tăng hay gross giảm"
+          ],
+          [
+            "Thu nhập khác",
+            "Thưởng, lương tháng 13 có được cam kết net hay tính theo gross"
+          ],
+          [
+            "Quyết toán",
+            "Ai chịu phần thuế phát sinh thêm khi người lao động có thu nhập ở nơi khác"
+          ]
+        ],
+        "caption": "Điều khoản mẫu cho hợp đồng lương net"
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lấy net nhân một hệ số cố định hoặc cộng 10% để ra gross.",
+          "Ghi hợp đồng chỉ có mức net, không có gross, nên không có căn cứ đóng bảo hiểm.",
+          "Quên trần BHXH khi quy đổi mức lương cao.",
+          "Tính net với một người phụ thuộc trong khi người lao động chưa đăng ký.",
+          "Không quy định cách xử lý khi luật thay đổi, dẫn đến tranh chấp mỗi lần điều chỉnh thông số.",
+          "Cam kết net cho cả thưởng mà không tính thuế bậc cao hơn của tháng có thưởng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi chốt offer theo lương net"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác định vùng lương tối thiểu, số người phụ thuộc đã đăng ký và tình trạng cư trú.",
+          "Tính gross bằng công thức ngược theo bậc, rồi kiểm tra lại bằng công thức xuôi.",
+          "Tính tổng chi phí doanh nghiệp: gross, bảo hiểm doanh nghiệp, kinh phí công đoàn.",
+          "Ghi cả gross và net trong thư mời nhận việc và hợp đồng.",
+          "Thêm điều khoản xử lý khi thông số thuế, bảo hiểm thay đổi.",
+          "Lưu bảng tính quy đổi trong hồ sơ để giải thích khi có thắc mắc."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Tính lương trên HROnline hỗ trợ quy đổi net sang gross với các tham số bảo hiểm, giảm trừ và trần đóng có ngày hiệu lực, nên khi thông số thay đổi chỉ cần cập nhật một lần thay vì sửa công thức từng file. Người phụ trách lương vẫn kiểm tra và chốt từng kỳ."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Công thức quy đổi lương net sang gross là gì?",
+        "a": "Lấy net trừ giảm trừ gia cảnh được A, xác định bậc thuế theo A, tính thu nhập tính thuế bằng (A − số trừ nhanh) / (1 − thuế suất), rồi gross bằng (thu nhập tính thuế + giảm trừ) / 0,895 khi chưa vượt trần bảo hiểm."
+      },
+      {
+        "q": "Lương net 30 triệu thì gross bao nhiêu?",
+        "a": "Với cá nhân cư trú, không có người phụ thuộc, doanh nghiệp Vùng I, gross khoảng 34.698.945 đồng: bảo hiểm 3.643.389 đồng và thuế 1.055.556 đồng mỗi tháng."
+      },
+      {
+        "q": "Hợp đồng lương net thì ai chịu thuế TNCN?",
+        "a": "Về bản chất doanh nghiệp chịu, vì cam kết trả mức net. Thuế vẫn được kê khai và khấu trừ trên thu nhập gross của người lao động."
+      },
+      {
+        "q": "Có được ghi hợp đồng chỉ có lương net không?",
+        "a": "Không nên. Hợp đồng cần mức lương làm căn cứ đóng bảo hiểm theo Điều 31 Luật BHXH 2024, nên hãy ghi mức gross tương ứng và mức net cam kết."
+      },
+      {
+        "q": "Khi lương vượt trần BHXH thì quy đổi thế nào?",
+        "a": "Bảo hiểm gồm phần cố định 9,5% trên mức trần 50.600.000 đồng và 1% BHTN trên gross, nên gross bằng (thu nhập tính thuế + giảm trừ + 4.807.000) / 0,99."
+      },
+      {
+        "q": "Thay đổi luật thuế năm 2026 làm chi phí hợp đồng net tăng hay giảm?",
+        "a": "Giảm trừ cao hơn và biểu thuế 5 bậc làm gross cần thiết giảm ở phần lớn mức lương, nhưng trần đóng BHXH tăng làm chi phí bảo hiểm của người lương cao tăng. Kết quả phụ thuộc từng mức lương."
+      }
+    ]
+  },
+  "en": {
+    "slug": "net-to-gross-salary-conversion",
+    "title": "Converting net to gross salary in 2026 under the new 5-bracket tax",
+    "description": "Reverse formula from net to gross pay under Vietnam's 5-bracket PIT table, conversions for five net levels, the insurance-cap case and a net-pay clause.",
+    "metaTitle": "Net to gross salary conversion in Vietnam 2026: the formula",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "A candidate accepts an offer of “30 million net”. The manager signs off, assuming gross is roughly net plus 10%. At the first payroll the accountant has to work backwards: insurance is taken from gross, tax from gross after insurance, so the contract figure is close to 34.7 million VND. The company then pays its own insurance share on that same gross. The hiring budget approved at “net plus 10%” is short from month one."
+      },
+      {
+        "type": "p",
+        "text": "Net-to-gross conversion is hard because the tax is progressive: each bracket has its own reverse formula, and the formula changes again once pay passes the insurance ceiling. This article gives the reverse formula for each bracket of the 5-bracket table that applies from tax year 2026, a conversion table for five net levels, the above-ceiling case and a clause every net-pay contract should have."
+      },
+      {
+        "type": "h2",
+        "text": "Parameters used in this article"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Parameter",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Employee insurance",
+            "Social 8% + health 1.5% + unemployment 1% = 10.5%",
+            "Social Insurance Law 2024; Employment Law 2025"
+          ],
+          [
+            "Social and health insurance ceiling",
+            "50,600,000 VND (20 × base salary of 2,530,000)",
+            "Social Insurance Law 2024 Art. 31; Decree 161/2026"
+          ],
+          [
+            "Unemployment insurance ceiling",
+            "20 × regional minimum wage; Region I in 2027 is 114,000,000 VND",
+            "Employment Law 2025 Art. 34"
+          ],
+          [
+            "Personal deduction",
+            "15,500,000 VND a month",
+            "Resolution 110/2025/UBTVQH15"
+          ],
+          [
+            "Dependant deduction",
+            "6,200,000 VND a month each",
+            "Resolution 110/2025/UBTVQH15"
+          ],
+          [
+            "Tax table",
+            "5 brackets: 5%, 10%, 20%, 30%, 35%",
+            "PIT Law 2025"
+          ]
+        ],
+        "caption": "Resident individual, labour contract of 3 months or more, Region I employer, payroll from January 2027"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "How certain the parameters are",
+        "text": "The 5-bracket rates and the deductions are confirmed. The article number of the tax table in Law 109/2025/QH15, the 50,600,000 VND ceiling and the 2027 regional unemployment ceiling are confirmed only by secondary sources; check the current text before writing them into a contract."
+      },
+      {
+        "type": "h2",
+        "text": "The forward and reverse formulas"
+      },
+      {
+        "type": "p",
+        "text": "The forward formula from gross to net is familiar: subtract insurance and family deductions to get taxable income, apply the bracket, and net is gross minus insurance minus tax. To go backwards, use an intermediate figure: the part of net left after the family deductions."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Find net above the deductions",
+            "text": "A = Net − personal deduction − dependant deductions. If A is not above zero there is no tax, and Gross = Net / 0.895 (below the insurance ceiling)."
+          },
+          {
+            "title": "Find the bracket from A",
+            "text": "Use the threshold table below to see which bracket A falls in."
+          },
+          {
+            "title": "Compute taxable income",
+            "text": "TI = (A − quick deduction) / (1 − bracket rate)."
+          },
+          {
+            "title": "Compute gross",
+            "text": "While gross is at most 50,600,000 VND: Gross = (TI + total deductions) / 0.895."
+          },
+          {
+            "title": "Check forwards",
+            "text": "Run the forward formula on the gross you found; any difference should only be rounding."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bracket",
+          "Taxable income",
+          "Matching A (net after deductions)",
+          "TI from A"
+        ],
+        "rows": [
+          [
+            "1",
+            "Up to 10 million",
+            "Up to 9,500,000",
+            "A / 0.95"
+          ],
+          [
+            "2",
+            "Over 10 to 30 million",
+            "Over 9,500,000 to 27,500,000",
+            "(A − 500,000) / 0.90"
+          ],
+          [
+            "3",
+            "Over 30 to 60 million",
+            "Over 27,500,000 to 51,500,000",
+            "(A − 3,500,000) / 0.80"
+          ],
+          [
+            "4",
+            "Over 60 to 100 million",
+            "Over 51,500,000 to 79,500,000",
+            "(A − 9,500,000) / 0.70"
+          ],
+          [
+            "5",
+            "Over 100 million",
+            "Over 79,500,000",
+            "(A − 14,500,000) / 0.65"
+          ]
+        ],
+        "caption": "Reverse thresholds by bracket (VND a month)"
+      },
+      {
+        "type": "p",
+        "text": "The thresholds in the third column come from the tax table. At taxable income of 30 million, tax is 10% × 30 million − 0.5 million = 2.5 million, leaving 27.5 million. Each bracket’s formula is the quick-calculation method run in reverse."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: 30 million net, no dependants"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Step 1",
+            "text": "A = 30,000,000 − 15,500,000 = 14,500,000 VND."
+          },
+          {
+            "title": "Step 2",
+            "text": "A lies between 9,500,000 and 27,500,000, so bracket 2."
+          },
+          {
+            "title": "Step 3",
+            "text": "TI = (14,500,000 − 500,000) / 0.90 = 15,555,556 VND. Tax = 10% × 15,555,556 − 500,000 = 1,055,556 VND."
+          },
+          {
+            "title": "Step 4",
+            "text": "Gross = (15,555,556 + 15,500,000) / 0.895 = 34,698,945 VND. Employee insurance = 10.5% × 34,698,945 = 3,643,389 VND."
+          },
+          {
+            "title": "Step 5",
+            "text": "Check: 34,698,945 − 3,643,389 − 1,055,556 = 30,000,000 VND."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the company the cost does not stop at gross. The employer’s 21.5% insurance is 7,460,273 VND and the 2% union fund on the insured payroll is 693,979 VND. A “30 million net” hire costs about 42,853,000 VND a month, more than 1.4 times the net figure."
+      },
+      {
+        "type": "h2",
+        "text": "Conversion table for five net levels"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Net",
+          "Dependants",
+          "Gross",
+          "Employee insurance",
+          "Taxable income",
+          "PIT"
+        ],
+        "rows": [
+          [
+            "15,000,000",
+            "0",
+            "16,759,777",
+            "1,759,777",
+            "0",
+            "0"
+          ],
+          [
+            "20,000,000",
+            "0",
+            "22,610,997",
+            "2,374,155",
+            "4,736,842",
+            "236,842"
+          ],
+          [
+            "20,000,000",
+            "1",
+            "22,346,369",
+            "2,346,369",
+            "0",
+            "0"
+          ],
+          [
+            "30,000,000",
+            "0",
+            "34,698,945",
+            "3,643,389",
+            "15,555,556",
+            "1,055,556"
+          ],
+          [
+            "30,000,000",
+            "1",
+            "34,007,645",
+            "3,570,803",
+            "8,736,842",
+            "436,842"
+          ],
+          [
+            "50,000,000",
+            "0",
+            "59,653,535",
+            "5,403,535",
+            "38,750,000",
+            "4,250,000"
+          ],
+          [
+            "80,000,000",
+            "0",
+            "99,877,201",
+            "5,805,772",
+            "78,571,429",
+            "14,071,429"
+          ]
+        ],
+        "caption": "Region I, January 2027 payroll, VND, rounded to the dong"
+      },
+      {
+        "type": "p",
+        "text": "In the last two rows gross exceeds 50,600,000 VND, so social and health insurance stop at the ceiling while unemployment insurance still runs at 1% of the full gross, which is below its own ceiling. Dividing by 0.895 in step 4 no longer works for these rows."
+      },
+      {
+        "type": "h3",
+        "text": "Converting when gross exceeds the insurance ceiling"
+      },
+      {
+        "type": "p",
+        "text": "Above the ceiling, insurance is a fixed 9.5% × 50,600,000 = 4,807,000 VND plus 1% of gross for unemployment insurance. So Gross = (TI + total deductions + 4,807,000) / 0.99. For 50 million net with no dependants: A = 34,500,000, bracket 3; TI = (34,500,000 − 3,500,000) / 0.80 = 38,750,000; Gross = (38,750,000 + 15,500,000 + 4,807,000) / 0.99 = 59,653,535 VND. That is why a calculator with a ceiling parameter beats a single multiplier."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Why there is no fixed net-to-gross multiplier",
+        "text": "Gross divided by net is 1.117 at 15 million net, 1.157 at 30 million and almost 1.25 at 80 million. A single multiplier for every level, or a flat 10% uplift, is the largest source of error in hiring budgets."
+      },
+      {
+        "type": "h2",
+        "text": "Net-pay contracts: who bears the tax, and the clause to include"
+      },
+      {
+        "type": "p",
+        "text": "The law does not forbid net-pay agreements, but PIT and insurance are always computed on gross. An employer promising net in effect pays all of the employee’s tax and insurance. When parameters change, such as the social insurance ceiling rising from 46,800,000 to 50,600,000 VND on 1 July 2026, high earners contribute more and on a net contract the employer absorbs the difference. In the other direction, the higher deductions and 5-bracket table from 2026 lower the gross needed at most pay levels, and that benefit also stays with the employer unless the contract says otherwise."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Suggested wording"
+        ],
+        "rows": [
+          [
+            "Salary",
+            "State the gross used for insurance and tax, together with the net promised at signing"
+          ],
+          [
+            "Conversion basis",
+            "List the parameters: family deductions, registered dependants, insurance rates and ceilings on the signing date"
+          ],
+          [
+            "When parameters change",
+            "Say which party gains or bears the difference when the law changes, or commit to adjusting gross to hold net"
+          ],
+          [
+            "Dependants",
+            "Say how many dependants the net assumes; if the employee registers more, does net rise or gross fall"
+          ],
+          [
+            "Other income",
+            "Whether bonuses and 13th-month pay are promised net or paid gross"
+          ],
+          [
+            "Finalisation",
+            "Who bears extra tax that arises when the employee also earns elsewhere"
+          ]
+        ],
+        "caption": "Sample clauses for a net-pay contract"
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Multiplying net by a fixed factor or adding 10% to get gross.",
+          "Writing only the net figure in the contract, leaving no basis for insurance contributions.",
+          "Forgetting the insurance ceiling when converting high salaries.",
+          "Computing net with one dependant before the employee has registered them.",
+          "Leaving out what happens when the law changes, so every parameter update becomes a dispute.",
+          "Promising bonuses net without allowing for the higher bracket in the bonus month."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist when you agree a net offer"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Confirm the minimum-wage region, registered dependants and residence status.",
+          "Compute gross with the bracket’s reverse formula, then check it forwards.",
+          "Compute the full employer cost: gross, employer insurance and the union fund.",
+          "Put both gross and net in the offer letter and the contract.",
+          "Add a clause for changes in tax and insurance parameters.",
+          "Keep the conversion sheet on file to explain the figures when asked."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline’s Payroll module converts net to gross using insurance, deduction and ceiling parameters with effective dates, so a rule change is updated once rather than in every spreadsheet. The payroll owner still reviews and closes each period."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the formula to convert net salary to gross?",
+        "a": "Subtract family deductions from net to get A, find the bracket for A, compute taxable income as (A − quick deduction) / (1 − rate), then gross = (taxable income + deductions) / 0.895 while below the insurance ceiling."
+      },
+      {
+        "q": "What gross gives 30 million net?",
+        "a": "For a resident with no dependants at a Region I employer, about 34,698,945 VND: 3,643,389 VND insurance and 1,055,556 VND tax a month."
+      },
+      {
+        "q": "Who pays PIT on a net-pay contract?",
+        "a": "In substance the employer, because it promised the net figure. The tax is still declared and withheld on the employee’s gross income."
+      },
+      {
+        "q": "Can a contract show only the net salary?",
+        "a": "It should not. The contract needs a wage that serves as the insurance base under Art. 31 of the 2024 Social Insurance Law, so state the matching gross alongside the promised net."
+      },
+      {
+        "q": "How do I convert when pay is above the insurance ceiling?",
+        "a": "Insurance becomes a fixed 9.5% of the 50,600,000 VND ceiling plus 1% unemployment insurance on gross, so gross = (taxable income + deductions + 4,807,000) / 0.99."
+      },
+      {
+        "q": "Did the 2026 tax change make net contracts cheaper or dearer?",
+        "a": "Higher deductions and the 5-bracket table lower the gross needed at most levels, while the higher insurance ceiling raises contributions for high earners. The result depends on the pay level."
+      }
+    ]
+  }
+}
