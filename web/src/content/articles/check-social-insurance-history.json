@@ -1,0 +1,484 @@
+{
+  "key": "check-social-insurance-history",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceRecords",
+  "modules": [
+    "insurance-tax",
+    "core-hr"
+  ],
+  "related": [
+    "monthly-social-insurance-reconciliation",
+    "electronic-social-insurance-filing",
+    "social-insurance-penalties",
+    "insurance-enrollment-changes"
+  ],
+  "vi": {
+    "slug": "tra-cuu-qua-trinh-dong-bhxh",
+    "title": "Tra cứu quá trình đóng BHXH trên VssID và cách xử lý khi doanh nghiệp đóng thiếu",
+    "description": "Cách tra cứu quá trình đóng BHXH trên VssID, nguyên nhân tháng bị thiếu (chậm đóng, sai mã, chưa báo tăng) và quy trình HR xử lý trước khi có khiếu nại.",
+    "metaTitle": "Tra cứu quá trình đóng BHXH trên VssID, xử lý tháng bị thiếu",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhân viên mở ứng dụng VssID, thấy quá trình đóng của mình dừng ở tháng 9 trong khi đã là tháng 12. Anh chụp màn hình gửi vào nhóm chat chung của phòng: “Công ty có đóng bảo hiểm cho mình không vậy?”. Trong một giờ, mười người khác cũng mở ứng dụng và đặt câu hỏi tương tự. HR biết công ty đóng đều đặn, nhưng không giải thích được vì sao ứng dụng chưa hiện, và niềm tin bị ảnh hưởng trước khi có ai kiểm tra nguyên nhân."
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn các trường hợp “VssID thiếu tháng” có nguyên nhân rõ ràng và xử lý được: dữ liệu chưa cập nhật theo hạn nộp, doanh nghiệp chậm đóng, sai mã số, chưa báo tăng hoặc tháng đó không thuộc diện đóng. Bài này hướng dẫn cách tra cứu, bảng nguyên nhân thường gặp và quy trình HR xử lý trước khi nhân viên khiếu nại."
+      },
+      {
+        "type": "h2",
+        "text": "Cách tra cứu quá trình đóng"
+      },
+      {
+        "type": "p",
+        "text": "Tên menu có thể thay đổi theo phiên bản ứng dụng; luồng chính như sau."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Cài và đăng nhập VssID",
+            "text": "Ứng dụng chính thức của BHXH Việt Nam. Đăng nhập bằng mã số BHXH hoặc số định danh cá nhân và mật khẩu đã đăng ký, hoặc phương thức định danh điện tử mà ứng dụng hỗ trợ."
+          },
+          {
+            "title": "Mở mục quá trình tham gia",
+            "text": "Chọn quản lý cá nhân, rồi quá trình tham gia BHXH, BHYT, BHTN."
+          },
+          {
+            "title": "Chọn khoảng thời gian",
+            "text": "Xem theo từng giai đoạn: đơn vị, chức vụ, mức lương đóng, từ tháng đến tháng."
+          },
+          {
+            "title": "Đối chiếu với phiếu lương",
+            "text": "So mức lương đóng và các tháng hiển thị với phiếu lương và hợp đồng."
+          },
+          {
+            "title": "Ghi lại khoảng trống",
+            "text": "Ghi tháng bị thiếu, tháng có mức lương khác, đơn vị hiển thị chưa đúng, rồi gửi cho HR."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngoài ứng dụng, người lao động có thể tra cứu trên cổng thông tin của BHXH Việt Nam hoặc qua các kênh tích hợp với tài khoản định danh điện tử, nếu được hỗ trợ."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao tháng gần nhất thường chưa hiện"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp đóng BHXH hằng tháng, chậm nhất ngày cuối cùng của tháng tiếp theo (Luật BHXH 2024 Điều 34; Nghị định 158/2025/NĐ-CP). Nghĩa là tiền bảo hiểm tháng 11 có thể nộp đến 31/12. Sau khi nộp, cơ quan BHXH còn cần thời gian đối chiếu, ghi nhận. Vì vậy vào giữa tháng 12, việc chưa thấy tháng 11 và thậm chí tháng 10 là bình thường nếu doanh nghiệp vẫn trong hạn."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Thông báo trước để tránh hiểu lầm",
+        "text": "Gửi cho nhân viên một ghi chú ngắn: “Dữ liệu trên VssID thường cập nhật sau khi công ty nộp tiền và cơ quan BHXH ghi nhận, có thể chậm một đến hai tháng. Nếu thiếu tháng cũ hơn thế, hãy báo HR kèm ảnh chụp màn hình.”"
+      },
+      {
+        "type": "h2",
+        "text": "Bảng nguyên nhân tháng bị thiếu và cách xử lý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dấu hiệu trên VssID",
+          "Nguyên nhân thường gặp",
+          "Ai xử lý",
+          "Cách xử lý"
+        ],
+        "rows": [
+          [
+            "Thiếu 1–2 tháng gần nhất",
+            "Còn trong hạn nộp hoặc đang chờ ghi nhận",
+            "HR giải thích",
+            "Kiểm tra ngày nộp tiền, hẹn nhân viên xem lại sau"
+          ],
+          [
+            "Thiếu nhiều tháng liên tiếp gần đây",
+            "Doanh nghiệp chậm đóng hoặc nợ đóng",
+            "Kế toán, ban giám đốc",
+            "Nộp đủ tiền đóng và tiền lãi chậm đóng"
+          ],
+          [
+            "Thiếu các tháng đầu khi mới vào làm",
+            "Báo tăng chậm hoặc thử việc theo hợp đồng thử việc riêng",
+            "HR",
+            "Kiểm tra hồ sơ báo tăng; giải thích nếu tháng đó không thuộc diện đóng"
+          ],
+          [
+            "Có quá trình ở đơn vị cũ, không thấy đơn vị mới",
+            "Đơn vị mới dùng mã số BHXH khác, tạo trùng mã",
+            "HR",
+            "Đề nghị gộp mã, hợp nhất quá trình đóng"
+          ],
+          [
+            "Mức lương đóng khác phiếu lương",
+            "Chưa báo điều chỉnh mức đóng khi tăng lương",
+            "HR",
+            "Lập hồ sơ điều chỉnh mức đóng, truy đóng phần chênh nếu có"
+          ],
+          [
+            "Một tháng lẻ bị thiếu giữa quá trình",
+            "Tháng nghỉ không lương hoặc nghỉ ốm dài ngày không thuộc diện đóng",
+            "HR giải thích",
+            "Đối chiếu bảng công tháng đó và quy định về số ngày nghỉ"
+          ],
+          [
+            "Sai họ tên, ngày sinh",
+            "Thông tin đăng ký ban đầu sai",
+            "HR, người lao động",
+            "Điều chỉnh thông tin theo giấy tờ tùy thân"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Tháng không thuộc diện đóng",
+        "text": "Quy định về việc không đóng BHXH khi người lao động không làm việc và không hưởng lương từ một số ngày làm việc trong tháng trở lên được hướng dẫn tại văn bản dưới luật của Luật BHXH 2024. Ngưỡng ngày cụ thể không có trong bảng dữ liệu đã xác minh của chúng tôi; hãy đối chiếu Nghị định 158/2025/NĐ-CP trước khi giải thích cho người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Chi phí của việc chậm đóng"
+      },
+      {
+        "type": "p",
+        "text": "Khi doanh nghiệp chậm đóng, ngoài việc nhân viên không thấy quá trình đóng, doanh nghiệp còn phải nộp tiền lãi 0,03%/ngày tính trên số tiền chưa đóng (Luật BHXH 2024 Điều 39–41). Ví dụ một công ty 50 người, tổng mức lương đóng 500.000.000 đồng/tháng, tổng tỷ lệ của doanh nghiệp và người lao động là 32%, tức 160.000.000 đồng/tháng. Chậm 60 ngày, tiền lãi khoảng 160.000.000 × 0,03% × 60 = 2.880.000 đồng. Con số không lớn, nhưng chậm đóng kéo dài có thể bị coi là trốn đóng và chịu chế tài nặng hơn, và người lao động có thể bị ảnh hưởng quyền lợi khi phát sinh ốm đau, thai sản trong thời gian đó."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình HR xử lý khi nhân viên báo thiếu tháng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tiếp nhận có ghi nhận",
+            "text": "Nhận ảnh chụp màn hình, ghi lại tên, mã số BHXH, các tháng bị thiếu và ngày báo."
+          },
+          {
+            "title": "Phân loại nguyên nhân",
+            "text": "Đối chiếu với bảng nguyên nhân: còn trong hạn, chậm đóng, báo tăng chậm, trùng mã, sai mức đóng hay tháng không thuộc diện đóng."
+          },
+          {
+            "title": "Kiểm tra dữ liệu nội bộ",
+            "text": "So danh sách lao động đã báo tăng, bảng lương, giấy nộp tiền của các tháng tương ứng."
+          },
+          {
+            "title": "Xử lý theo nguyên nhân",
+            "text": "Lập hồ sơ điều chỉnh, gộp mã hoặc nộp bổ sung. Với chậm đóng, báo ban giám đốc kế hoạch nộp và tiền lãi."
+          },
+          {
+            "title": "Phản hồi nhân viên trong hạn hẹn",
+            "text": "Trả lời bằng văn bản: nguyên nhân, việc đã làm, thời điểm dự kiến dữ liệu được cập nhật."
+          },
+          {
+            "title": "Đối chiếu định kỳ",
+            "text": "Đưa việc so sánh danh sách đóng với dữ liệu của cơ quan BHXH vào quy trình đối chiếu hằng tháng để phát hiện sớm."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trả lời “công ty đóng đủ rồi” mà không kiểm tra, rồi phát hiện báo tăng chậm.",
+          "Tạo mã số BHXH mới cho người đã có mã ở nơi cũ.",
+          "Tăng lương nhưng quên báo điều chỉnh mức đóng.",
+          "Không giải thích quy định về tháng không thuộc diện đóng, khiến nhân viên nghĩ bị đóng thiếu.",
+          "Để nhân viên tự liên hệ cơ quan BHXH khi lỗi do doanh nghiệp.",
+          "Không có lịch đối chiếu định kỳ, chỉ xử lý khi có khiếu nại."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist hằng tháng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách báo tăng, báo giảm khớp với biến động nhân sự trong tháng.",
+          "Mức lương đóng khớp với hợp đồng và phụ lục mới nhất.",
+          "Tiền bảo hiểm nộp trong hạn, lưu giấy nộp tiền.",
+          "Không có mã số BHXH trùng cho người mới vào.",
+          "Danh sách người nghỉ không lương dài ngày đã được xem xét về nghĩa vụ đóng.",
+          "Ghi chú thông báo cho nhân viên về độ trễ cập nhật của VssID."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi danh sách đóng được đối chiếu với bảng lương mỗi tháng, phần lớn khoảng trống được phát hiện trước khi nhân viên mở ứng dụng. Phân hệ Bảo hiểm và Thuế TNCN trên HROnline lập hồ sơ báo tăng, báo giảm và điều chỉnh mức đóng dưới dạng tệp để nộp qua cổng giao dịch điện tử, đồng thời lưu lịch sử đóng của từng người để HR trả lời nhanh khi có câu hỏi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Vì sao VssID không hiện quá trình đóng tháng gần nhất?",
+        "a": "Doanh nghiệp được nộp chậm nhất ngày cuối cùng của tháng tiếp theo, và cơ quan BHXH cần thời gian ghi nhận. Thiếu một đến hai tháng gần nhất thường là bình thường."
+      },
+      {
+        "q": "Tra cứu quá trình đóng BHXH bằng CCCD được không?",
+        "a": "Ứng dụng VssID và các kênh chính thức hỗ trợ đăng nhập bằng mã số BHXH hoặc số định danh cá nhân, tùy phiên bản. Hãy dùng ứng dụng chính thức, không cung cấp thông tin cho dịch vụ không rõ nguồn gốc."
+      },
+      {
+        "q": "Công ty nợ BHXH thì người lao động có bị ảnh hưởng không?",
+        "a": "Có thể. Quá trình đóng chưa được ghi nhận đầy đủ và việc giải quyết một số chế độ có thể bị chậm. Doanh nghiệp phải nộp đủ kèm tiền lãi 0,03%/ngày trên số tiền chậm đóng."
+      },
+      {
+        "q": "Thông tin trên VssID sai thì sửa ở đâu?",
+        "a": "Báo cho HR để lập hồ sơ điều chỉnh thông tin hoặc mức đóng với cơ quan BHXH, kèm giấy tờ tùy thân hoặc hợp đồng, phụ lục làm căn cứ."
+      },
+      {
+        "q": "Có hai mã số BHXH thì xử lý thế nào?",
+        "a": "Đề nghị gộp mã để hợp nhất quá trình đóng. HR nơi làm việc hiện tại thường hỗ trợ lập hồ sơ."
+      },
+      {
+        "q": "Tháng nghỉ không lương có bị thiếu trên VssID không?",
+        "a": "Có thể, nếu tháng đó thuộc trường hợp không phải đóng theo quy định. Hãy đối chiếu bảng công và văn bản hướng dẫn trước khi kết luận là đóng thiếu."
+      }
+    ]
+  },
+  "en": {
+    "slug": "check-social-insurance-history",
+    "title": "Checking social insurance history on VssID and what to do about gaps",
+    "description": "How to check a social insurance record on VssID, why months go missing (late payment, wrong code, no enrolment) and the HR workflow to fix it fast.",
+    "metaTitle": "Check social insurance history on VssID and fix missing months",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "An employee opens the VssID app and sees his record stops at September, though it is now December. He posts a screenshot in the team chat: “Is the company even paying our insurance?” Within an hour ten others open the app and ask the same. HR knows the company pays regularly but cannot explain why the app is behind, and trust takes a hit before anyone checks the cause."
+      },
+      {
+        "type": "p",
+        "text": "Most “missing months on VssID” have a clear and fixable cause: data not yet updated within the payment window, late payment by the employer, a wrong code, no enrolment, or a month that was not contributory. This article shows how to look up the record, lists the usual causes and sets out an HR workflow that resolves them before employees complain."
+      },
+      {
+        "type": "h2",
+        "text": "How to look up the record"
+      },
+      {
+        "type": "p",
+        "text": "Menu names may change between app versions; the main flow is as follows."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Install and sign in to VssID",
+            "text": "The official app of Vietnam Social Security. Sign in with the social insurance number or personal ID number and the registered password, or the electronic identification method the app supports."
+          },
+          {
+            "title": "Open the participation history",
+            "text": "Go to personal management, then the social, health and unemployment insurance history."
+          },
+          {
+            "title": "Choose a period",
+            "text": "View by period: employer, position, insured salary, from month to month."
+          },
+          {
+            "title": "Compare with payslips",
+            "text": "Check the insured salary and months shown against payslips and the contract."
+          },
+          {
+            "title": "Note the gaps",
+            "text": "Write down missing months, months with a different salary and wrong employer names, then send them to HR."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Besides the app, employees can look up their record on the Vietnam Social Security portal or through channels linked to their electronic ID account, where supported."
+      },
+      {
+        "type": "h2",
+        "text": "Why the latest months often do not show"
+      },
+      {
+        "type": "p",
+        "text": "Employers pay social insurance monthly, by the last day of the following month at the latest (2024 Social Insurance Law Art. 34; Decree 158/2025/ND-CP). November’s contributions can be paid until 31 December. After payment the social insurance office needs time to match and record it. So in mid-December, not seeing November, or even October, is normal if the employer is within the deadline."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Tell staff in advance",
+        "text": "Send a short note: “VssID usually updates after the company pays and the social insurance office records it, which can take one to two months. If older months are missing, tell HR and attach a screenshot.”"
+      },
+      {
+        "type": "h2",
+        "text": "Why months go missing and how to fix it"
+      },
+      {
+        "type": "table",
+        "head": [
+          "What VssID shows",
+          "Usual cause",
+          "Who fixes it",
+          "How"
+        ],
+        "rows": [
+          [
+            "Last 1–2 months missing",
+            "Still within the deadline or awaiting recording",
+            "HR explains",
+            "Check the payment date and ask the employee to look again later"
+          ],
+          [
+            "Several recent months missing",
+            "The employer paid late or is in arrears",
+            "Accounting, management",
+            "Pay contributions in full plus late-payment interest"
+          ],
+          [
+            "First months after joining missing",
+            "Late enrolment, or probation on a separate contract",
+            "HR",
+            "Check the enrolment file; explain if the month was not contributory"
+          ],
+          [
+            "Old employer shows, new one does not",
+            "The new employer created a second social insurance number",
+            "HR",
+            "Request a merge of numbers and records"
+          ],
+          [
+            "Insured salary differs from the payslip",
+            "A pay rise was not reported as a contribution change",
+            "HR",
+            "File the adjustment and pay any back contributions"
+          ],
+          [
+            "A single month missing mid-record",
+            "Unpaid leave or long sick leave in a non-contributory month",
+            "HR explains",
+            "Check that month’s timesheet and the rule on days off"
+          ],
+          [
+            "Wrong name or date of birth",
+            "Wrong data at first registration",
+            "HR and employee",
+            "Correct it against the ID document"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Non-contributory months",
+        "text": "The rule that no contribution is due when an employee does not work and is unpaid for a certain number of working days in a month is set by regulations under the 2024 Social Insurance Law. The exact day threshold is not in our verified fact table; check Decree 158/2025/ND-CP before explaining it to employees."
+      },
+      {
+        "type": "h2",
+        "text": "What late payment costs"
+      },
+      {
+        "type": "p",
+        "text": "When the employer pays late, employees cannot see their record and the employer owes interest of 0.03% a day on the unpaid amount (2024 Social Insurance Law Arts. 39–41). Take a 50-person company with an insured payroll of 500,000,000 VND a month. Employer and employee shares together are 32%, or 160,000,000 VND a month. Sixty days late costs about 160,000,000 × 0.03% × 60 = 2,880,000 VND in interest. That is not large, but prolonged late payment can be treated as evasion with heavier sanctions, and employees may lose out if sickness or maternity arises in the meantime."
+      },
+      {
+        "type": "h2",
+        "text": "HR workflow when an employee reports missing months"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Log the report",
+            "text": "Take the screenshot and record the name, social insurance number, missing months and date reported."
+          },
+          {
+            "title": "Classify the cause",
+            "text": "Match it to the table: within deadline, late payment, late enrolment, duplicate number, wrong salary or non-contributory month."
+          },
+          {
+            "title": "Check internal data",
+            "text": "Compare the enrolment list, payroll and payment slips for the months in question."
+          },
+          {
+            "title": "Fix by cause",
+            "text": "File the adjustment, request a merge or make a supplementary payment. For late payment, give management a payment plan and the interest due."
+          },
+          {
+            "title": "Reply within the promised time",
+            "text": "Answer in writing: the cause, what was done and when the data should update."
+          },
+          {
+            "title": "Reconcile regularly",
+            "text": "Add a comparison of the contribution list with social insurance data to the monthly reconciliation so gaps are found early."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Replying “we paid everything” without checking, then finding a late enrolment.",
+          "Creating a new social insurance number for someone who already had one.",
+          "Raising pay but forgetting to report the new insured salary.",
+          "Not explaining the non-contributory month rule, so staff think they were underpaid.",
+          "Leaving employees to chase the social insurance office when the error is the employer’s.",
+          "Having no regular reconciliation and acting only on complaints."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Monthly checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Enrolments and exits match the month’s staff changes.",
+          "Insured salaries match the latest contract and annexes.",
+          "Contributions paid on time and payment slips saved.",
+          "No duplicate social insurance numbers for new hires.",
+          "Long unpaid leave reviewed for contribution duty.",
+          "A note to staff about VssID update delays."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the contribution list is reconciled with payroll every month, most gaps are found before employees open the app. HROnline’s Insurance and PIT module prepares enrolment, exit and salary-change files for submission through the electronic filing portal, and keeps each person’s contribution history so HR can answer questions quickly."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why does VssID not show the latest month?",
+        "a": "Employers may pay by the last day of the following month, and the social insurance office needs time to record it. One or two recent months missing is usually normal."
+      },
+      {
+        "q": "Can I check my record with my citizen ID number?",
+        "a": "VssID and the official channels support signing in with the social insurance number or personal ID number, depending on the version. Use the official app and never give your details to unknown services."
+      },
+      {
+        "q": "Does the employer’s arrears affect me?",
+        "a": "It can. Your record may be incomplete and some benefits may be delayed. The employer must pay in full plus 0.03% interest a day on the late amount."
+      },
+      {
+        "q": "Where do I correct wrong information on VssID?",
+        "a": "Tell HR, who will file a correction of personal data or insured salary with the social insurance office, with your ID document or the contract and annexes."
+      },
+      {
+        "q": "What if I have two social insurance numbers?",
+        "a": "Ask for them to be merged so your record is consolidated. HR at your current employer usually helps with the file."
+      },
+      {
+        "q": "Will unpaid leave months be missing on VssID?",
+        "a": "They may be, if the month falls under the rule where no contribution is due. Check the timesheet and the guidance before concluding contributions were missed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1014 @@
+{
+  "key": "chatgpt-prompts-for-hr",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "aiTaskAssistant",
+  "modules": [
+    "ai",
+    "recruitment"
+  ],
+  "related": [
+    "hr-chatbot",
+    "responsible-ai-in-hr",
+    "ai-automation-hr",
+    "ai-usage-policy-template"
+  ],
+  "vi": {
+    "slug": "prompt-chatgpt-cho-hr",
+    "title": "Prompt ChatGPT cho HR: 40 mẫu câu lệnh theo từng nghiệp vụ nhân sự",
+    "description": "40 mẫu prompt ChatGPT cho HR theo nghiệp vụ tuyển dụng, đào tạo, truyền thông, chính sách, kèm trường cần điền, bước kiểm tra và dữ liệu không được dán.",
+    "metaTitle": "Prompt ChatGPT cho HR: 40 mẫu câu lệnh theo nghiệp vụ",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chị Linh, HR của một công ty 120 người, thử nhờ ChatGPT viết thông báo nghỉ Tết. Kết quả là một đoạn văn dài, giọng văn như thư của tập đoàn đa quốc gia, sai số ngày nghỉ và nhắc đến \"phúc lợi tháng 13\" mà công ty không có. Lần sau, chị dán cả bảng lương để nhờ AI \"tính giúp thuế TNCN\", rồi mới chợt nghĩ: bảng này có tên, số tài khoản, mức lương của 120 người."
+      },
+      {
+        "type": "p",
+        "text": "Hai vấn đề này rất phổ biến. Prompt chung chung cho kết quả chung chung, và HR không có ranh giới rõ về dữ liệu nào được dán vào công cụ AI công cộng. Bài này đưa ra cấu trúc prompt năm phần, 40 mẫu theo nghiệp vụ có trường thông tin cần điền, quy trình kiểm tra kết quả và danh sách dữ liệu không được dán."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc prompt 5 phần"
+      },
+      {
+        "type": "p",
+        "text": "Prompt tốt cho công việc HR thường có năm phần. Thiếu phần bối cảnh và ràng buộc là lý do chính khiến kết quả \"nghe hay mà không dùng được\"."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần",
+          "Nội dung",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Vai trò",
+            "AI đóng vai gì",
+            "Bạn là chuyên viên truyền thông nội bộ của doanh nghiệp sản xuất Việt Nam"
+          ],
+          [
+            "Bối cảnh",
+            "Doanh nghiệp, người đọc, tình huống",
+            "Công ty 120 người, 80% là công nhân, đọc trên điện thoại"
+          ],
+          [
+            "Nhiệm vụ",
+            "Việc cần làm, cụ thể",
+            "Viết thông báo lịch nghỉ Tết theo các ngày dưới đây"
+          ],
+          [
+            "Ràng buộc",
+            "Độ dài, giọng văn, điều không được làm",
+            "Dưới 150 từ, giọng thân thiện, không nhắc tới thưởng, không tự thêm ngày"
+          ],
+          [
+            "Định dạng đầu ra",
+            "Cấu trúc mong muốn",
+            "Tiêu đề, 3 đoạn ngắn, một dòng liên hệ HR"
+          ]
+        ],
+        "caption": "Dùng các trường trong ngoặc vuông ở mẫu bên dưới để điền thông tin của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "40 mẫu prompt theo nghiệp vụ (phần 1: tuyển dụng, hội nhập, đào tạo, đánh giá)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Nghiệp vụ",
+          "Mẫu prompt",
+          "Trường cần điền"
+        ],
+        "rows": [
+          [
+            "1",
+            "Tuyển dụng",
+            "Viết mô tả công việc cho vị trí [chức danh] tại [loại doanh nghiệp], gồm mục đích vị trí, 5–7 trách nhiệm chính, yêu cầu bắt buộc và yêu cầu ưu tiên tách riêng",
+            "Chức danh, ngành, quy mô"
+          ],
+          [
+            "2",
+            "Tuyển dụng",
+            "Rút gọn JD sau thành tin tuyển dụng dưới 120 từ cho Facebook, giữ quyền lợi và cách ứng tuyển: [JD]",
+            "JD đã duyệt"
+          ],
+          [
+            "3",
+            "Tuyển dụng",
+            "Đề xuất 8 câu hỏi phỏng vấn hành vi cho năng lực [năng lực], kèm mốc chấm 1–5",
+            "Năng lực"
+          ],
+          [
+            "4",
+            "Tuyển dụng",
+            "Viết email mời phỏng vấn vòng [số] cho vị trí [chức danh], lịch [ngày giờ], hình thức [trực tiếp/trực tuyến], giọng lịch sự",
+            "Lịch, hình thức"
+          ],
+          [
+            "5",
+            "Tuyển dụng",
+            "Viết email từ chối ứng viên sau vòng phỏng vấn, cảm ơn, không nêu lý do cụ thể, mời ứng tuyển vị trí khác",
+            "Không cần dữ liệu cá nhân"
+          ],
+          [
+            "6",
+            "Tuyển dụng",
+            "Liệt kê từ ngữ trong JD sau có thể bị coi là phân biệt giới tính, tuổi hoặc ngoại hình và đề xuất cách viết lại: [JD]",
+            "JD"
+          ],
+          [
+            "7",
+            "Tuyển dụng",
+            "Tạo kịch bản roleplay 10 phút cho vòng phỏng vấn [vị trí], gồm đề bài, vai khách và hai lời từ chối",
+            "Vị trí"
+          ],
+          [
+            "8",
+            "Tuyển dụng",
+            "So sánh ưu nhược điểm của các kênh [kênh] để tuyển [vị trí] tại [địa phương], trình bày dạng bảng",
+            "Kênh, vị trí"
+          ],
+          [
+            "9",
+            "Hội nhập",
+            "Soạn lịch hội nhập 5 ngày cho nhân viên [phòng ban], mỗi ngày gồm hoạt động, người phụ trách, đầu ra",
+            "Phòng ban"
+          ],
+          [
+            "10",
+            "Hội nhập",
+            "Viết email chào mừng nhân viên mới gửi trước ngày đầu tiên, gồm giờ đến, người đón, giấy tờ cần mang",
+            "Thông tin chung"
+          ],
+          [
+            "11",
+            "Hội nhập",
+            "Lập checklist 30-60-90 ngày cho vị trí [chức danh] với mục tiêu đo được",
+            "Chức danh"
+          ],
+          [
+            "12",
+            "Đào tạo",
+            "Chuyển quy trình sau thành bài học 5 phút gồm tình huống mở đầu, 3 ý chính, 2 câu hỏi tình huống: [quy trình]",
+            "Quy trình nội bộ đã ẩn danh"
+          ],
+          [
+            "13",
+            "Đào tạo",
+            "Tạo 10 câu hỏi trắc nghiệm 4 lựa chọn từ tài liệu sau, kèm đáp án và giải thích: [tài liệu]",
+            "Tài liệu"
+          ],
+          [
+            "14",
+            "Đào tạo",
+            "Đề xuất khung chương trình 6 buổi về [chủ đề] cho [đối tượng], mỗi buổi có mục tiêu và bài tập",
+            "Chủ đề, đối tượng"
+          ],
+          [
+            "15",
+            "Đào tạo",
+            "Viết phiếu đánh giá sau khóa học 8 câu, gồm câu về mức độ áp dụng được vào công việc",
+            "Tên khóa"
+          ],
+          [
+            "16",
+            "Đánh giá",
+            "Đề xuất 5 KPI cho vị trí [chức danh] theo mục tiêu [mục tiêu], mỗi KPI có công thức và nguồn dữ liệu",
+            "Chức danh, mục tiêu"
+          ],
+          [
+            "17",
+            "Đánh giá",
+            "Viết lại nhận xét đánh giá sau theo cấu trúc tình huống, hành vi, tác động, giữ ý chính, bỏ từ ngữ cảm tính: [nhận xét đã ẩn danh]",
+            "Nhận xét không có tên"
+          ],
+          [
+            "18",
+            "Đánh giá",
+            "Gợi ý câu hỏi cho buổi họp 1:1 hằng tháng giữa quản lý và nhân viên",
+            "Không cần"
+          ],
+          [
+            "19",
+            "Đánh giá",
+            "Soạn mẫu kế hoạch cải thiện hiệu suất 60 ngày với mục tiêu, hỗ trợ, mốc kiểm tra",
+            "Không cần dữ liệu cá nhân"
+          ],
+          [
+            "20",
+            "Đánh giá",
+            "Tóm tắt các chủ đề chính trong danh sách góp ý ẩn danh sau, nhóm theo chủ đề, đếm số lần xuất hiện: [góp ý đã ẩn danh]",
+            "Góp ý đã bỏ tên, bộ phận nhỏ"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "40 mẫu prompt (phần 2: truyền thông, chính sách, quan hệ lao động, phân tích)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Nghiệp vụ",
+          "Mẫu prompt",
+          "Trường cần điền"
+        ],
+        "rows": [
+          [
+            "21",
+            "Truyền thông",
+            "Viết thông báo [chủ đề] cho nhân viên đọc trên điện thoại, dưới 150 từ, giọng thân thiện, chỉ dùng thông tin sau: [thông tin]",
+            "Nội dung đã chốt"
+          ],
+          [
+            "22",
+            "Truyền thông",
+            "Viết bản tin nội bộ tháng gồm 3 tin ngắn từ các ý sau: [ý chính]",
+            "Ý chính"
+          ],
+          [
+            "23",
+            "Truyền thông",
+            "Viết 3 phương án tiêu đề cho email về [chủ đề], mỗi tiêu đề dưới 60 ký tự",
+            "Chủ đề"
+          ],
+          [
+            "24",
+            "Truyền thông",
+            "Viết lời phát biểu 2 phút của giám đốc trong buổi tất niên, nhắc [3 kết quả] và cảm ơn [nhóm]",
+            "Kết quả đã công bố"
+          ],
+          [
+            "25",
+            "Truyền thông",
+            "Chuyển thông báo sau sang tiếng Anh tự nhiên cho nhân viên nước ngoài: [thông báo]",
+            "Thông báo"
+          ],
+          [
+            "26",
+            "Chính sách",
+            "Đề xuất dàn ý quy chế [tên quy chế] cho doanh nghiệp [quy mô], liệt kê các mục cần có, không tự trích dẫn điều luật",
+            "Tên quy chế"
+          ],
+          [
+            "27",
+            "Chính sách",
+            "Viết lại đoạn chính sách sau bằng ngôn ngữ dễ hiểu cho công nhân, giữ nguyên nội dung: [đoạn chính sách]",
+            "Đoạn chính sách"
+          ],
+          [
+            "28",
+            "Chính sách",
+            "Lập bảng câu hỏi thường gặp cho chính sách [tên], 8 câu, chỉ trả lời từ nội dung sau: [chính sách]",
+            "Chính sách"
+          ],
+          [
+            "29",
+            "Chính sách",
+            "So sánh hai phiên bản chính sách sau và liệt kê điểm thay đổi: [bản cũ] [bản mới]",
+            "Hai phiên bản"
+          ],
+          [
+            "30",
+            "Quan hệ lao động",
+            "Soạn dàn ý biên bản làm việc về [vụ việc], gồm thành phần, diễn biến, ý kiến các bên, kết luận",
+            "Loại vụ việc, không dùng tên thật"
+          ],
+          [
+            "31",
+            "Quan hệ lao động",
+            "Gợi ý cách trả lời nhân viên hỏi về [vấn đề], giọng tôn trọng, đề nghị gặp trực tiếp",
+            "Vấn đề chung"
+          ],
+          [
+            "32",
+            "Quan hệ lao động",
+            "Liệt kê các bước nên chuẩn bị trước cuộc họp đối thoại định kỳ tại nơi làm việc",
+            "Không cần"
+          ],
+          [
+            "33",
+            "Quan hệ lao động",
+            "Viết thư cảm ơn nhân viên nghỉ việc, chúc thành công, nhắc hướng dẫn bàn giao",
+            "Không cần dữ liệu cá nhân"
+          ],
+          [
+            "34",
+            "Phân tích",
+            "Viết công thức Excel tính [chỉ số] với dữ liệu cột [mô tả cột], giải thích từng phần",
+            "Mô tả cột, không dán dữ liệu"
+          ],
+          [
+            "35",
+            "Phân tích",
+            "Đề xuất 6 biểu đồ cho báo cáo nhân sự quý gửi ban giám đốc, mỗi biểu đồ trả lời câu hỏi gì",
+            "Không cần"
+          ],
+          [
+            "36",
+            "Phân tích",
+            "Từ bảng số liệu tổng hợp sau (không có tên người), viết 5 nhận xét chính và 3 câu hỏi cần làm rõ: [bảng tổng hợp]",
+            "Số liệu tổng hợp"
+          ],
+          [
+            "37",
+            "Phân tích",
+            "Thiết kế bảng khảo sát mức độ gắn kết 12 câu, thang 1–5, có 2 câu hỏi mở",
+            "Không cần"
+          ],
+          [
+            "38",
+            "Phân tích",
+            "Giải thích cách tính tỷ lệ nghỉ việc theo tháng và theo năm, kèm ví dụ số giả định",
+            "Không cần"
+          ],
+          [
+            "39",
+            "Năng suất HR",
+            "Chia công việc [tên dự án] thành các bước, ước thời gian, người phụ trách, rủi ro",
+            "Tên dự án"
+          ],
+          [
+            "40",
+            "Năng suất HR",
+            "Tóm tắt biên bản họp sau thành 5 quyết định và danh sách việc cần làm có người phụ trách: [biên bản đã ẩn danh]",
+            "Biên bản"
+          ]
+        ],
+        "caption": "Mẫu tham khảo; luôn đọc lại và chỉnh trước khi dùng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: một prompt điền đầy đủ và kết quả cần sửa"
+      },
+      {
+        "type": "p",
+        "text": "Prompt điền đầy đủ theo mẫu 21: \"Bạn là chuyên viên truyền thông nội bộ của một công ty sản xuất 120 người tại Bình Dương, 80% là công nhân đọc thông báo trên điện thoại. Viết thông báo lịch nghỉ Tết dưới 150 từ, giọng thân thiện. Chỉ dùng thông tin sau: nghỉ từ [ngày] đến hết [ngày], đi làm lại [ngày], ca trực kho có danh sách riêng do tổ trưởng thông báo, mọi thắc mắc liên hệ phòng nhân sự. Không nhắc tới thưởng. Không tự thêm ngày. Định dạng: tiêu đề, 3 đoạn ngắn.\""
+      },
+      {
+        "type": "p",
+        "text": "Khi đọc kết quả, HR kiểm tra: số ngày có đúng không, AI có tự thêm câu chúc dài hay nhắc thưởng không, giọng văn có phù hợp công nhân không. Thường cần sửa một hai câu, nhưng nhanh hơn nhiều so với viết từ đầu."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Lịch nghỉ phải theo quyết định chính thức",
+        "text": "AI không biết lịch nghỉ Tết cụ thể của năm và có thể đoán sai. Số ngày nghỉ lễ, Tết của người lao động theo BLLĐ 2019 Điều 112; lịch cụ thể theo thông báo hằng năm của cơ quan có thẩm quyền và quyết định của doanh nghiệp. Luôn điền ngày vào prompt thay vì để AI tự đưa ra."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình kiểm tra kết quả trước khi dùng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kiểm tra sự thật",
+            "text": "Mọi con số, ngày, mức lương, tỷ lệ, điều luật trong kết quả phải đối chiếu với nguồn chính thức. AI có thể trích dẫn văn bản đã hết hiệu lực."
+          },
+          {
+            "title": "Kiểm tra giọng văn và đối tượng",
+            "text": "Đọc như người nhận: công nhân, ứng viên, quản lý. Bỏ từ ngữ sáo rỗng, câu quá dài."
+          },
+          {
+            "title": "Kiểm tra thiên lệch và phân biệt",
+            "text": "Với JD, tin tuyển, nhận xét đánh giá: có từ ngữ nào liên quan giới tính, tuổi, ngoại hình, quê quán không."
+          },
+          {
+            "title": "Kiểm tra cam kết",
+            "text": "AI có tự thêm lời hứa về lương, thưởng, phúc lợi mà doanh nghiệp không có không."
+          },
+          {
+            "title": "Người có trách nhiệm duyệt",
+            "text": "Nội dung gửi ra ngoài hoặc toàn công ty phải có người duyệt như khi viết tay."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu không được dán vào công cụ AI công cộng"
+      },
+      {
+        "type": "p",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực từ 01/01/2026. Việc xử lý dữ liệu nhân viên phải có căn cứ hợp pháp. Dán dữ liệu cá nhân vào công cụ AI công cộng có thể là chuyển dữ liệu cho bên thứ ba ngoài mục đích đã thông báo."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Họ tên kèm lương, thưởng, số tài khoản, mã số thuế, số định danh cá nhân.",
+          "Hồ sơ sức khỏe, thai sản, nghỉ ốm, kết quả khám sức khỏe.",
+          "Biên bản kỷ luật, khiếu nại, điều tra nội bộ có tên người.",
+          "Kết quả đánh giá hiệu suất của từng cá nhân.",
+          "CV và hồ sơ ứng viên chưa ẩn danh.",
+          "Dữ liệu khách hàng, hợp đồng, giá bán, bí mật kinh doanh."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Ẩn danh trước khi dán",
+        "text": "Nếu cần AI hỗ trợ trên dữ liệu thật, thay tên bằng mã, bỏ số định danh và tài khoản, gộp số liệu theo nhóm từ 5 người trở lên. Tốt hơn nữa là dùng công cụ AI doanh nghiệp đã được duyệt, có cam kết không dùng dữ liệu để huấn luyện, theo chính sách sử dụng AI của công ty."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Prompt một câu không bối cảnh",
+            "Kết quả chung chung",
+            "Dùng cấu trúc 5 phần"
+          ],
+          [
+            "Để AI tự đưa ra số liệu, ngày",
+            "Thông tin sai gửi cho nhân viên",
+            "Điền số liệu đã chốt vào prompt"
+          ],
+          [
+            "Dán bảng lương, hồ sơ có tên",
+            "Rủi ro dữ liệu cá nhân",
+            "Ẩn danh hoặc dùng công cụ được duyệt"
+          ],
+          [
+            "Tin trích dẫn điều luật của AI",
+            "Áp dụng văn bản đã hết hiệu lực",
+            "Đối chiếu nguồn chính thức"
+          ],
+          [
+            "Gửi kết quả không đọc lại",
+            "Giọng văn lạc lõng, lời hứa sai",
+            "Bước kiểm tra trước khi dùng"
+          ],
+          [
+            "Mỗi người dùng prompt riêng",
+            "Chất lượng không đồng đều",
+            "Thư viện prompt chung của phòng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho phòng nhân sự"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có thư viện prompt chung, ghi người tạo và ngày cập nhật.",
+          "Mỗi prompt có trường cần điền và ràng buộc \"chỉ dùng thông tin sau\".",
+          "Danh sách dữ liệu không được dán đã phổ biến cho cả phòng.",
+          "Quy trình kiểm tra năm bước áp dụng cho mọi nội dung gửi ra ngoài.",
+          "Chính sách sử dụng AI của công ty đã ban hành và có công cụ được duyệt.",
+          "Định kỳ rà soát prompt nào hiệu quả, prompt nào cần sửa."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Từ prompt đến quy trình"
+      },
+      {
+        "type": "p",
+        "text": "Prompt giúp từng việc nhanh hơn, nhưng lợi ích lớn hơn đến khi AI làm việc trên dữ liệu đã có trong hệ thống nhân sự, với phân quyền và nhật ký. Hướng phát triển của HROnline là các tác tử AI đề xuất và con người quyết định; HR luôn là người duyệt cuối trước khi nội dung hay thay đổi được áp dụng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "ChatGPT có thay được HR không?",
+        "a": "Không. AI giúp soạn nháp, tóm tắt, gợi ý. Quyết định về con người, kiểm tra sự thật và trách nhiệm pháp lý vẫn thuộc về HR và quản lý."
+      },
+      {
+        "q": "Có được dán CV ứng viên vào ChatGPT để sàng lọc không?",
+        "a": "Không nên với công cụ công cộng khi chưa ẩn danh và chưa có căn cứ xử lý dữ liệu. Dùng công cụ được doanh nghiệp duyệt và thông báo cho ứng viên về việc xử lý dữ liệu."
+      },
+      {
+        "q": "Làm sao để AI viết đúng giọng văn công ty?",
+        "a": "Đưa vào prompt một đoạn mẫu đã từng dùng và yêu cầu viết theo giọng đó, kèm ràng buộc về độ dài và từ ngữ không dùng."
+      },
+      {
+        "q": "AI trích dẫn luật có tin được không?",
+        "a": "Không nên tin ngay. AI có thể trích văn bản đã hết hiệu lực hoặc bịa số điều. Luôn đối chiếu văn bản gốc còn hiệu lực."
+      },
+      {
+        "q": "Có cần chính sách sử dụng AI trong công ty không?",
+        "a": "Nên có, để nhân viên biết công cụ nào được dùng, dữ liệu nào không được dán và ai chịu trách nhiệm duyệt kết quả."
+      },
+      {
+        "q": "Prompt tiếng Việt hay tiếng Anh tốt hơn?",
+        "a": "Với nội dung cho nhân viên Việt Nam, viết prompt bằng tiếng Việt và yêu cầu kết quả tiếng Việt thường cho văn phong tự nhiên hơn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "chatgpt-prompts-for-hr",
+    "title": "ChatGPT prompts for HR: 40 templates by HR task",
+    "description": "40 ChatGPT prompt templates for HR across hiring, training, communications and policy, with fields to fill, a review routine and data never to paste.",
+    "metaTitle": "ChatGPT prompts for HR: 40 templates by HR task",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Linh, HR at a 120-person company, asks ChatGPT to write the Tet holiday notice. She gets a long paragraph that reads like a multinational's memo, with the wrong number of days and a mention of a \"13th-month benefit\" the company does not offer. Next time she pastes the whole payroll to ask for help with PIT, then realises the sheet holds the names, bank accounts and salaries of 120 people."
+      },
+      {
+        "type": "p",
+        "text": "Both problems are common. Generic prompts give generic results, and HR has no clear line on what data may go into a public AI tool. This article gives a five-part prompt structure, 40 templates by task with fields to fill in, a routine to review output and a list of data never to paste."
+      },
+      {
+        "type": "h2",
+        "text": "The 5-part prompt"
+      },
+      {
+        "type": "p",
+        "text": "Good prompts for HR work usually have five parts. Missing context and constraints are the main reason output \"sounds good but can't be used\"."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "Content",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Role",
+            "What the AI plays",
+            "You are an internal communications specialist at a Vietnamese manufacturer"
+          ],
+          [
+            "Context",
+            "Company, readers, situation",
+            "120 people, 80% factory workers, reading on phones"
+          ],
+          [
+            "Task",
+            "Exactly what to do",
+            "Write the Tet holiday notice using the dates below"
+          ],
+          [
+            "Constraints",
+            "Length, tone, what not to do",
+            "Under 150 words, friendly, no mention of bonuses, do not add dates"
+          ],
+          [
+            "Output format",
+            "Structure wanted",
+            "Heading, 3 short paragraphs, one HR contact line"
+          ]
+        ],
+        "caption": "Use the bracketed fields in the templates below for your own details."
+      },
+      {
+        "type": "h2",
+        "text": "40 templates by task (part 1: hiring, onboarding, training, reviews)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Task",
+          "Template",
+          "Fields"
+        ],
+        "rows": [
+          [
+            "1",
+            "Hiring",
+            "Write a job description for [title] at a [type of company], with the role's purpose, 5–7 key responsibilities, and must-have and nice-to-have requirements listed separately",
+            "Title, sector, size"
+          ],
+          [
+            "2",
+            "Hiring",
+            "Shorten this JD into a job ad under 120 words for Facebook, keeping benefits and how to apply: [JD]",
+            "Approved JD"
+          ],
+          [
+            "3",
+            "Hiring",
+            "Suggest 8 behavioural interview questions for [competency] with 1–5 scoring anchors",
+            "Competency"
+          ],
+          [
+            "4",
+            "Hiring",
+            "Write an invitation to round [n] for [title], on [date and time], [in person/online], polite tone",
+            "Schedule, format"
+          ],
+          [
+            "5",
+            "Hiring",
+            "Write a rejection email after interview: thank them, give no specific reason, invite them to apply for other roles",
+            "No personal data"
+          ],
+          [
+            "6",
+            "Hiring",
+            "List any words in this JD that could be seen as gender, age or appearance bias and suggest rewrites: [JD]",
+            "JD"
+          ],
+          [
+            "7",
+            "Hiring",
+            "Create a 10-minute roleplay for the [role] interview with a brief, a customer role and two objections",
+            "Role"
+          ],
+          [
+            "8",
+            "Hiring",
+            "Compare the pros and cons of [channels] for hiring [role] in [location] in a table",
+            "Channels, role"
+          ],
+          [
+            "9",
+            "Onboarding",
+            "Draft a 5-day onboarding schedule for a new [department] hire, with activity, owner and output each day",
+            "Department"
+          ],
+          [
+            "10",
+            "Onboarding",
+            "Write a welcome email sent before day one with arrival time, who meets them and documents to bring",
+            "General details"
+          ],
+          [
+            "11",
+            "Onboarding",
+            "Build a 30-60-90 day checklist for [title] with measurable goals",
+            "Title"
+          ],
+          [
+            "12",
+            "Training",
+            "Turn this procedure into a 5-minute lesson with an opening scenario, 3 key points and 2 scenario questions: [procedure]",
+            "Anonymised procedure"
+          ],
+          [
+            "13",
+            "Training",
+            "Create 10 four-option multiple-choice questions from this material with answers and explanations: [material]",
+            "Material"
+          ],
+          [
+            "14",
+            "Training",
+            "Propose a 6-session outline on [topic] for [audience], each with a goal and an exercise",
+            "Topic, audience"
+          ],
+          [
+            "15",
+            "Training",
+            "Write an 8-question post-course evaluation including one on how applicable it is to the job",
+            "Course name"
+          ],
+          [
+            "16",
+            "Reviews",
+            "Suggest 5 KPIs for [title] against [goal], each with a formula and data source",
+            "Title, goal"
+          ],
+          [
+            "17",
+            "Reviews",
+            "Rewrite this review comment as situation, behaviour, impact, keeping the substance and removing emotive words: [anonymised comment]",
+            "Comment without names"
+          ],
+          [
+            "18",
+            "Reviews",
+            "Suggest questions for a monthly manager–employee one-to-one",
+            "None"
+          ],
+          [
+            "19",
+            "Reviews",
+            "Draft a 60-day performance improvement plan template with goals, support and checkpoints",
+            "No personal data"
+          ],
+          [
+            "20",
+            "Reviews",
+            "Summarise the main themes in these anonymous comments, grouped by theme with counts: [anonymised comments]",
+            "Comments without names or small-team identifiers"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "40 templates (part 2: communications, policy, employee relations, analysis)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Task",
+          "Template",
+          "Fields"
+        ],
+        "rows": [
+          [
+            "21",
+            "Communications",
+            "Write a notice about [topic] for staff reading on phones, under 150 words, friendly, using only this information: [details]",
+            "Confirmed content"
+          ],
+          [
+            "22",
+            "Communications",
+            "Write a monthly internal newsletter with 3 short items from these points: [points]",
+            "Key points"
+          ],
+          [
+            "23",
+            "Communications",
+            "Give 3 subject lines for an email about [topic], each under 60 characters",
+            "Topic"
+          ],
+          [
+            "24",
+            "Communications",
+            "Write a 2-minute year-end speech for the director mentioning [3 results] and thanking [group]",
+            "Published results"
+          ],
+          [
+            "25",
+            "Communications",
+            "Translate this notice into natural Vietnamese or English for staff who speak it: [notice]",
+            "Notice"
+          ],
+          [
+            "26",
+            "Policy",
+            "Propose an outline for a [policy name] for a [size] company, listing the sections needed, without citing legal articles yourself",
+            "Policy name"
+          ],
+          [
+            "27",
+            "Policy",
+            "Rewrite this policy passage in plain language for factory workers without changing its meaning: [passage]",
+            "Policy passage"
+          ],
+          [
+            "28",
+            "Policy",
+            "Build an 8-question FAQ for [policy], answering only from this text: [policy]",
+            "Policy"
+          ],
+          [
+            "29",
+            "Policy",
+            "Compare these two policy versions and list the changes: [old] [new]",
+            "Two versions"
+          ],
+          [
+            "30",
+            "Employee relations",
+            "Outline minutes for a meeting on [matter]: attendees, sequence of events, each side's view, conclusion",
+            "Type of matter, no real names"
+          ],
+          [
+            "31",
+            "Employee relations",
+            "Suggest how to reply to an employee asking about [issue], respectfully, offering to meet in person",
+            "General issue"
+          ],
+          [
+            "32",
+            "Employee relations",
+            "List the preparation steps for a periodic workplace dialogue meeting",
+            "None"
+          ],
+          [
+            "33",
+            "Employee relations",
+            "Write a thank-you note to a leaver wishing them well and reminding them of handover steps",
+            "No personal data"
+          ],
+          [
+            "34",
+            "Analysis",
+            "Write an Excel formula to calculate [metric] with columns [describe columns], explaining each part",
+            "Column description, no data"
+          ],
+          [
+            "35",
+            "Analysis",
+            "Propose 6 charts for a quarterly HR report to the board and the question each answers",
+            "None"
+          ],
+          [
+            "36",
+            "Analysis",
+            "From this aggregate table (no names), write 5 key observations and 3 questions to clarify: [aggregate table]",
+            "Aggregate figures"
+          ],
+          [
+            "37",
+            "Analysis",
+            "Design a 12-question engagement survey on a 1–5 scale with 2 open questions",
+            "None"
+          ],
+          [
+            "38",
+            "Analysis",
+            "Explain monthly and annual turnover rate calculations with a hypothetical example",
+            "None"
+          ],
+          [
+            "39",
+            "HR productivity",
+            "Break [project] into steps with time estimates, owners and risks",
+            "Project name"
+          ],
+          [
+            "40",
+            "HR productivity",
+            "Summarise these minutes into 5 decisions and an action list with owners: [anonymised minutes]",
+            "Minutes"
+          ]
+        ],
+        "caption": "Reference templates; always reread and edit before use."
+      },
+      {
+        "type": "h2",
+        "text": "Example: a filled prompt and the output to fix"
+      },
+      {
+        "type": "p",
+        "text": "Template 21 filled in: \"You are an internal communications specialist at a 120-person manufacturer in Binh Duong; 80% are workers who read notices on their phones. Write the Tet holiday notice in under 150 words, friendly in tone. Use only this information: off from [date] to [date] inclusive, back on [date], warehouse duty rosters will be announced by team leaders, questions to HR. Do not mention bonuses. Do not add dates. Format: heading, 3 short paragraphs.\""
+      },
+      {
+        "type": "p",
+        "text": "Reviewing the output, HR checks: are the dates right, has the AI added long greetings or mentioned bonuses, does the tone suit workers? Usually one or two sentences need editing, which is still far faster than writing from scratch."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Holiday dates come from official decisions",
+        "text": "The AI does not know a given year's Tet schedule and may guess wrongly. Employees' public holidays are set by Article 112 of the Labour Code 2019; the exact schedule follows the authorities' annual announcement and the company's decision. Always put dates in the prompt rather than let the AI supply them."
+      },
+      {
+        "type": "h2",
+        "text": "Reviewing output before use"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Check the facts",
+            "text": "Every number, date, pay figure, rate and legal reference must be checked against an official source. AI may cite repealed rules."
+          },
+          {
+            "title": "Check tone and audience",
+            "text": "Read it as the recipient would: worker, candidate, manager. Cut clichés and long sentences."
+          },
+          {
+            "title": "Check for bias",
+            "text": "In JDs, ads and review comments, look for words tied to gender, age, appearance or home province."
+          },
+          {
+            "title": "Check commitments",
+            "text": "Has the AI added promises on pay, bonuses or benefits the company does not offer?"
+          },
+          {
+            "title": "An accountable reviewer",
+            "text": "Content going outside or company-wide needs the same approval as if written by hand."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Data never to paste into public AI tools"
+      },
+      {
+        "type": "p",
+        "text": "The Personal Data Protection Law 2025 (91/2025/QH15) has applied since 1 January 2026. Processing employee data needs a lawful basis. Pasting personal data into a public AI tool can amount to passing it to a third party outside the notified purpose."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Names with salaries, bonuses, bank accounts, tax codes or ID numbers.",
+          "Health, maternity and sick-leave records, medical check results.",
+          "Disciplinary records, complaints and internal investigations with names.",
+          "Individual performance review results.",
+          "Candidate CVs and files that have not been anonymised.",
+          "Customer data, contracts, prices and trade secrets."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Anonymise before you paste",
+        "text": "If you need AI help on real data, replace names with codes, remove ID and account numbers and aggregate figures into groups of five or more. Better still, use a company-approved AI tool that commits not to train on your data, under the company's AI usage policy."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "One-line prompt with no context",
+            "Generic output",
+            "Use the 5-part structure"
+          ],
+          [
+            "Letting AI supply figures and dates",
+            "Wrong information sent to staff",
+            "Put confirmed figures in the prompt"
+          ],
+          [
+            "Pasting payroll or named files",
+            "Personal data risk",
+            "Anonymise or use an approved tool"
+          ],
+          [
+            "Trusting AI legal citations",
+            "Applying repealed rules",
+            "Check the official source"
+          ],
+          [
+            "Sending output unread",
+            "Odd tone, false promises",
+            "Run the review routine"
+          ],
+          [
+            "Everyone writes their own prompts",
+            "Uneven quality",
+            "A shared team prompt library"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for the HR team"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A shared prompt library records author and last update.",
+          "Each prompt has fields to fill in and a \"use only this information\" constraint.",
+          "The list of data never to paste has been shared with the whole team.",
+          "The five-step review applies to all external content.",
+          "The company's AI usage policy is issued and an approved tool is available.",
+          "Periodically review which prompts work and which need fixing."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "From prompts to process"
+      },
+      {
+        "type": "p",
+        "text": "Prompts speed up individual tasks, but the bigger gain comes when AI works on data already in the HR system, with permissions and an audit trail. HROnline's direction is AI agents that propose while people decide; HR always gives final approval before content or changes are applied."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can ChatGPT replace HR?",
+        "a": "No. AI drafts, summarises and suggests. Decisions about people, fact-checking and legal responsibility remain with HR and managers."
+      },
+      {
+        "q": "May we paste candidate CVs into ChatGPT for screening?",
+        "a": "Not into a public tool without anonymisation and a lawful basis for processing. Use a company-approved tool and inform candidates about data processing."
+      },
+      {
+        "q": "How do we get the company's tone?",
+        "a": "Include a sample you have used before and ask for that tone, with constraints on length and words to avoid."
+      },
+      {
+        "q": "Can we trust AI legal citations?",
+        "a": "Not at face value. AI can cite repealed texts or invent article numbers. Always check the original text in force."
+      },
+      {
+        "q": "Do we need an AI usage policy?",
+        "a": "Yes, so staff know which tools are allowed, which data must not be pasted and who approves output."
+      },
+      {
+        "q": "Are Vietnamese or English prompts better?",
+        "a": "For content aimed at Vietnamese staff, writing the prompt in Vietnamese and asking for Vietnamese output usually gives a more natural style."
+      }
+    ]
+  }
+}

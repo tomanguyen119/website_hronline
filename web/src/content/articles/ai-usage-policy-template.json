@@ -1,0 +1,706 @@
+{
+  "key": "ai-usage-policy-template",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "aiGateway",
+  "modules": [
+    "ai",
+    "documents"
+  ],
+  "related": [
+    "responsible-ai-in-hr",
+    "employee-personal-data-protection",
+    "work-rules-registration",
+    "chatgpt-prompts-for-hr"
+  ],
+  "vi": {
+    "slug": "chinh-sach-su-dung-ai-cho-nhan-vien",
+    "title": "Mẫu chính sách sử dụng AI cho nhân viên trong doanh nghiệp",
+    "description": "Mẫu chính sách sử dụng AI cho nhân viên: công cụ được phép, phân loại dữ liệu, kiểm tra kết quả, công khai khi dùng AI, kèm checklist triển khai và nội quy.",
+    "metaTitle": "Mẫu chính sách sử dụng AI cho nhân viên trong doanh nghiệp",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhân viên kinh doanh dán toàn bộ danh sách khách hàng kèm số điện thoại và doanh số vào một công cụ AI miễn phí để nhờ \"phân nhóm khách hàng tiềm năng\". Một nhân viên khác gửi báo giá do AI soạn cho khách mà không đọc lại, trong đó có điều khoản bảo hành mà công ty không cung cấp. Khi sự việc bị phát hiện, quản lý muốn kỷ luật, nhưng HR hỏi lại: công ty đã có quy định nào về việc dùng AI chưa? Câu trả lời là chưa."
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên đã dùng AI, dù công ty có cho phép hay không. Cấm hoàn toàn thường không hiệu quả và làm mất lợi ích về năng suất. Không quy định gì thì rủi ro dữ liệu và rủi ro cam kết sai với khách hàng nằm ngoài tầm kiểm soát. Bài này đưa ra mẫu chính sách sử dụng AI gồm các phần bắt buộc, bảng phân loại dữ liệu, quy trình kiểm tra kết quả và checklist triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao cần chính sách sử dụng AI"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảo vệ dữ liệu cá nhân của nhân viên, khách hàng theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15), có hiệu lực từ 01/01/2026.",
+          "Bảo vệ bí mật kinh doanh: giá, hợp đồng, công thức, mã nguồn, kế hoạch.",
+          "Kiểm soát chất lượng: nội dung AI có thể sai, bịa hoặc thiên lệch.",
+          "Rõ trách nhiệm: ai chịu trách nhiệm khi nội dung do AI hỗ trợ gây hậu quả.",
+          "Có căn cứ để xử lý vi phạm theo đúng trình tự, thay vì xử lý cảm tính."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Chính sách AI và nội quy lao động",
+        "text": "Nếu doanh nghiệp muốn xử lý kỷ luật hành vi vi phạm chính sách AI, hành vi đó phải được quy định trong nội quy lao động. Doanh nghiệp từ 10 người lao động phải có nội quy bằng văn bản, tham khảo ý kiến tổ chức đại diện người lao động và đăng ký với cơ quan quản lý lao động cấp tỉnh (BLLĐ 2019 Điều 118–120). Việt Nam cũng đang hoàn thiện quy định riêng về trí tuệ nhân tạo; nội dung văn bản chưa có trong bảng dữ kiện đã kiểm chứng của chúng tôi, cần kiểm tra trước khi ban hành."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc mẫu chính sách"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mục",
+          "Nội dung cần có"
+        ],
+        "rows": [
+          [
+            "1. Mục đích và phạm vi",
+            "Áp dụng cho ai (nhân viên, thực tập sinh, cộng tác viên), cho công cụ nào, trên thiết bị nào"
+          ],
+          [
+            "2. Định nghĩa",
+            "Công cụ AI tạo sinh, công cụ được duyệt, dữ liệu mật, dữ liệu cá nhân"
+          ],
+          [
+            "3. Công cụ được phép",
+            "Danh sách công cụ được duyệt, tài khoản doanh nghiệp, cách đề xuất công cụ mới"
+          ],
+          [
+            "4. Phân loại dữ liệu",
+            "Dữ liệu nào được đưa vào công cụ nào"
+          ],
+          [
+            "5. Mục đích sử dụng được phép và bị cấm",
+            "Việc được dùng AI hỗ trợ và việc không được giao cho AI"
+          ],
+          [
+            "6. Kiểm tra và trách nhiệm",
+            "Người dùng chịu trách nhiệm với kết quả, quy trình kiểm tra trước khi dùng"
+          ],
+          [
+            "7. Công khai",
+            "Khi nào phải ghi chú nội dung có AI hỗ trợ"
+          ],
+          [
+            "8. Quyết định về con người",
+            "AI không được tự quyết định tuyển dụng, đánh giá, kỷ luật, chấm dứt"
+          ],
+          [
+            "9. Sự cố và báo cáo",
+            "Báo cáo khi lỡ đưa dữ liệu mật vào công cụ không được duyệt"
+          ],
+          [
+            "10. Đào tạo và rà soát",
+            "Đào tạo bắt buộc, rà soát chính sách định kỳ"
+          ],
+          [
+            "11. Vi phạm",
+            "Dẫn chiếu nội quy lao động về hình thức xử lý"
+          ]
+        ],
+        "caption": "Mẫu tham khảo; nên có ý kiến pháp chế trước khi ban hành."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng phân loại dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Đây là phần quan trọng nhất của chính sách, vì nhân viên cần trả lời nhanh câu hỏi \"tôi có được dán cái này vào không\"."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại dữ liệu",
+          "Ví dụ",
+          "Công cụ AI công cộng",
+          "Công cụ doanh nghiệp đã duyệt"
+        ],
+        "rows": [
+          [
+            "Công khai",
+            "Nội dung trên website, thông cáo đã đăng, kiến thức chung",
+            "Được",
+            "Được"
+          ],
+          [
+            "Nội bộ",
+            "Quy trình nội bộ, biểu mẫu trống, tài liệu đào tạo không có tên người",
+            "Không, trừ khi đã bỏ chi tiết định danh",
+            "Được"
+          ],
+          [
+            "Mật",
+            "Giá vốn, hợp đồng, kế hoạch kinh doanh, mã nguồn, báo cáo tài chính chưa công bố",
+            "Không",
+            "Chỉ khi được trưởng bộ phận cho phép"
+          ],
+          [
+            "Dữ liệu cá nhân",
+            "Tên kèm thông tin liên hệ, lương, số định danh, tài khoản ngân hàng, CV",
+            "Không",
+            "Chỉ theo mục đích đã thông báo, có phân quyền"
+          ],
+          [
+            "Dữ liệu cá nhân nhạy cảm",
+            "Sức khỏe, sinh trắc học, kỷ luật, đời sống riêng tư",
+            "Không",
+            "Không, trừ trường hợp pháp chế duyệt riêng"
+          ]
+        ],
+        "caption": "Mẫu tham khảo; doanh nghiệp điều chỉnh theo danh mục dữ liệu của mình."
+      },
+      {
+        "type": "h2",
+        "text": "Việc được và không được giao cho AI"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Được dùng AI hỗ trợ",
+          "Không giao cho AI"
+        ],
+        "rows": [
+          [
+            "Soạn nháp email, thông báo, tài liệu",
+            "Gửi nội dung ra ngoài mà không có người đọc lại"
+          ],
+          [
+            "Tóm tắt tài liệu nội bộ đã được phép",
+            "Đưa ra quyết định tuyển dụng, đánh giá, kỷ luật, chấm dứt"
+          ],
+          [
+            "Gợi ý công thức, mã, cấu trúc báo cáo",
+            "Ký, cam kết với khách hàng, đối tác thay người có thẩm quyền"
+          ],
+          [
+            "Dịch tài liệu không chứa dữ liệu mật",
+            "Tư vấn pháp lý, thuế cho khách hàng mà không có chuyên gia kiểm tra"
+          ],
+          [
+            "Lên ý tưởng nội dung, tiêu đề",
+            "Tạo hình ảnh, giọng nói giả mạo người thật"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình kiểm tra trước khi dùng kết quả"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đúng sự thật",
+            "text": "Đối chiếu số liệu, ngày, điều luật, tên sản phẩm với nguồn chính thức."
+          },
+          {
+            "title": "Không có cam kết sai",
+            "text": "Kiểm tra giá, bảo hành, điều khoản, lời hứa với khách hàng hay nhân viên."
+          },
+          {
+            "title": "Không thiên lệch, không phân biệt",
+            "text": "Đặc biệt với nội dung tuyển dụng, đánh giá, truyền thông."
+          },
+          {
+            "title": "Không vi phạm quyền",
+            "text": "Không sao chép nguyên văn nội dung có bản quyền, không dùng hình ảnh người thật khi không có sự đồng ý."
+          },
+          {
+            "title": "Người dùng chịu trách nhiệm",
+            "text": "Người gửi nội dung chịu trách nhiệm như khi tự viết."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ áp dụng: hai tình huống đầu bài"
+      },
+      {
+        "type": "p",
+        "text": "Theo bảng phân loại, danh sách khách hàng kèm số điện thoại và doanh số là dữ liệu cá nhân và dữ liệu mật, không được đưa vào công cụ AI công cộng. Cách đúng: dùng công cụ doanh nghiệp đã duyệt nếu có, hoặc gộp dữ liệu theo nhóm và bỏ thông tin định danh trước khi nhờ AI gợi ý cách phân nhóm. Với báo giá, quy trình kiểm tra bước 2 yêu cầu đọc lại mọi điều khoản bảo hành trước khi gửi. Nếu chính sách đã được đưa vào nội quy, hai hành vi trên có căn cứ để xử lý theo đúng trình tự."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist triển khai chính sách"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khảo sát hiện trạng",
+            "text": "Hỏi ẩn danh nhân viên đang dùng công cụ AI nào, cho việc gì. Kết quả cho biết cần duyệt công cụ nào và rủi ro ở đâu."
+          },
+          {
+            "title": "Chọn công cụ được duyệt",
+            "text": "Ưu tiên tài khoản doanh nghiệp có cam kết không dùng dữ liệu để huấn luyện, có phân quyền và nhật ký."
+          },
+          {
+            "title": "Soạn và lấy ý kiến",
+            "text": "Soạn chính sách theo mẫu, lấy ý kiến pháp chế, IT, các trưởng bộ phận và tổ chức đại diện người lao động."
+          },
+          {
+            "title": "Cập nhật nội quy",
+            "text": "Đưa hành vi vi phạm nghiêm trọng vào nội quy lao động và thực hiện thủ tục đăng ký nếu thuộc diện."
+          },
+          {
+            "title": "Đào tạo bắt buộc",
+            "text": "Buổi 30–45 phút, tập trung vào bảng phân loại dữ liệu và tình huống thực tế. Nhân viên xác nhận đã đọc."
+          },
+          {
+            "title": "Rà soát mỗi 6 tháng",
+            "text": "Công cụ AI thay đổi nhanh; cập nhật danh sách công cụ và hướng dẫn định kỳ."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Cấm hoàn toàn",
+            "Nhân viên dùng lén, mất kiểm soát",
+            "Cho phép có điều kiện, cung cấp công cụ được duyệt"
+          ],
+          [
+            "Chính sách chung chung",
+            "Nhân viên không biết dữ liệu nào được dán",
+            "Bảng phân loại dữ liệu có ví dụ"
+          ],
+          [
+            "Không gắn với nội quy",
+            "Không có căn cứ xử lý vi phạm",
+            "Đưa hành vi vi phạm vào nội quy"
+          ],
+          [
+            "Không có kênh báo cáo sự cố",
+            "Sự cố bị giấu",
+            "Khuyến khích báo cáo sớm, xử lý nhẹ hơn khi tự báo"
+          ],
+          [
+            "Ban hành rồi để đó",
+            "Lạc hậu so với công cụ mới",
+            "Rà soát mỗi 6 tháng"
+          ],
+          [
+            "Không đào tạo",
+            "Chính sách chỉ nằm trên giấy",
+            "Đào tạo bắt buộc kèm tình huống"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist nội dung trước khi ban hành"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phạm vi áp dụng gồm cả thực tập sinh, cộng tác viên.",
+          "Danh sách công cụ được duyệt và cách đề xuất công cụ mới.",
+          "Bảng phân loại dữ liệu có ví dụ cụ thể cho từng loại.",
+          "Quy định rõ AI không tự quyết định về con người.",
+          "Quy trình kiểm tra kết quả và trách nhiệm của người dùng.",
+          "Kênh báo cáo sự cố và thời hạn báo cáo.",
+          "Dẫn chiếu nội quy lao động về hình thức xử lý.",
+          "Lịch rà soát và người chịu trách nhiệm cập nhật."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân phối chính sách và xác nhận đã đọc"
+      },
+      {
+        "type": "p",
+        "text": "Chính sách chỉ có hiệu lực thực tế khi nhân viên đọc và xác nhận. Trên HROnline, có thể đăng chính sách trong mục thông báo hoặc tài liệu, theo dõi ai đã xem, và lưu bản đã ký xác nhận vào hồ sơ nhân viên. Với các tính năng AI trong hệ thống, nguyên tắc là AI đề xuất và con người quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có nên cấm nhân viên dùng ChatGPT không?",
+        "a": "Cấm hoàn toàn thường khó thực thi và làm mất lợi ích năng suất. Cách hiệu quả hơn là cho phép có điều kiện, cung cấp công cụ được duyệt và quy định rõ dữ liệu nào không được đưa vào."
+      },
+      {
+        "q": "Chính sách sử dụng AI có cần đăng ký với cơ quan nhà nước không?",
+        "a": "Bản thân chính sách thường là quy định nội bộ. Nếu đưa các hành vi vi phạm vào nội quy lao động, phần sửa đổi nội quy cần thực hiện thủ tục đăng ký theo BLLĐ 2019 nếu doanh nghiệp thuộc diện."
+      },
+      {
+        "q": "Có được kỷ luật nhân viên vì dán dữ liệu khách hàng vào AI không?",
+        "a": "Chỉ khi hành vi đó được quy định trong nội quy lao động và xử lý đúng trình tự, thời hiệu theo BLLĐ 2019. Không được phạt tiền hay cắt lương."
+      },
+      {
+        "q": "Nội dung do AI hỗ trợ có cần ghi chú không?",
+        "a": "Tùy chính sách. Thường nên ghi chú với nội dung gửi khách hàng hoặc công bố ra ngoài khi AI đóng góp đáng kể, và với hình ảnh, video được tạo bằng AI."
+      },
+      {
+        "q": "Ai chịu trách nhiệm khi AI đưa ra thông tin sai?",
+        "a": "Người dùng gửi nội dung chịu trách nhiệm như khi tự viết. Chính sách nên ghi rõ điều này."
+      },
+      {
+        "q": "Bao lâu nên cập nhật chính sách một lần?",
+        "a": "Khoảng 6 tháng một lần, hoặc khi có công cụ mới, sự cố hoặc văn bản pháp luật mới về AI và dữ liệu cá nhân."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-usage-policy-template",
+    "title": "Employee AI usage policy template for companies",
+    "description": "An employee AI usage policy template: approved tools, data classes, output review and disclosure, plus a rollout checklist and the link to work rules.",
+    "metaTitle": "Employee AI usage policy template for companies",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A salesperson pastes the full customer list, with phone numbers and revenue, into a free AI tool to \"segment prospects\". Another sends a customer a quote drafted by AI without reading it, including a warranty term the company does not offer. When this comes to light, the manager wants disciplinary action, but HR asks: does the company have any rule on AI use? It does not."
+      },
+      {
+        "type": "p",
+        "text": "Staff are already using AI, whether or not the company allows it. A total ban rarely works and throws away productivity gains. No rule at all leaves data risk and false commitments to customers out of control. This article gives a policy template with its required sections, a data classification table, an output review process and a rollout checklist."
+      },
+      {
+        "type": "h2",
+        "text": "Why you need an AI usage policy"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "To protect employee and customer personal data under the Personal Data Protection Law 2025 (91/2025/QH15), in force since 1 January 2026.",
+          "To protect trade secrets: prices, contracts, formulas, source code, plans.",
+          "To control quality: AI output can be wrong, invented or biased.",
+          "To make responsibility clear when AI-assisted content causes harm.",
+          "To have a basis for handling breaches through proper procedure, not by feel."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "AI policy and the work rules",
+        "text": "To discipline breaches of the AI policy, the conduct must be covered by the work rules. Employers with 10 or more employees must have written work rules, consult the employee representative and register them with the provincial labour authority (Labour Code 2019, Articles 118–120). Vietnam is also finalising specific rules on artificial intelligence; their content is not yet in our verified fact table and should be checked before issuing the policy."
+      },
+      {
+        "type": "h2",
+        "text": "Policy structure"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "What it covers"
+        ],
+        "rows": [
+          [
+            "1. Purpose and scope",
+            "Who it covers (staff, interns, contractors), which tools, which devices"
+          ],
+          [
+            "2. Definitions",
+            "Generative AI tools, approved tools, confidential data, personal data"
+          ],
+          [
+            "3. Approved tools",
+            "The list of approved tools, company accounts, how to request a new tool"
+          ],
+          [
+            "4. Data classes",
+            "Which data may go into which tools"
+          ],
+          [
+            "5. Permitted and prohibited uses",
+            "What AI may help with and what must never be handed to it"
+          ],
+          [
+            "6. Review and accountability",
+            "The user is responsible for output; the review process before use"
+          ],
+          [
+            "7. Disclosure",
+            "When AI-assisted content must be labelled"
+          ],
+          [
+            "8. Decisions about people",
+            "AI may not decide on hiring, reviews, discipline or termination"
+          ],
+          [
+            "9. Incidents and reporting",
+            "Reporting when confidential data went into an unapproved tool"
+          ],
+          [
+            "10. Training and review",
+            "Mandatory training, periodic policy review"
+          ],
+          [
+            "11. Breaches",
+            "Reference to the work rules for disciplinary measures"
+          ]
+        ],
+        "caption": "Reference template; get legal review before issuing."
+      },
+      {
+        "type": "h2",
+        "text": "Data classification table"
+      },
+      {
+        "type": "p",
+        "text": "This is the most important part of the policy, because staff need a quick answer to \"may I paste this?\""
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data class",
+          "Examples",
+          "Public AI tools",
+          "Company-approved tools"
+        ],
+        "rows": [
+          [
+            "Public",
+            "Website content, published releases, general knowledge",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Internal",
+            "Internal procedures, blank forms, training material without names",
+            "No, unless identifying detail is removed",
+            "Yes"
+          ],
+          [
+            "Confidential",
+            "Cost prices, contracts, business plans, source code, unpublished financials",
+            "No",
+            "Only with the department head's permission"
+          ],
+          [
+            "Personal data",
+            "Names with contact details, pay, ID numbers, bank accounts, CVs",
+            "No",
+            "Only for the notified purpose, with access controls"
+          ],
+          [
+            "Sensitive personal data",
+            "Health, biometrics, discipline, private life",
+            "No",
+            "No, unless legal approves a specific case"
+          ]
+        ],
+        "caption": "Reference template; adapt to your own data inventory."
+      },
+      {
+        "type": "h2",
+        "text": "What AI may and may not do"
+      },
+      {
+        "type": "table",
+        "head": [
+          "AI may help with",
+          "Never hand to AI"
+        ],
+        "rows": [
+          [
+            "Drafting emails, notices, documents",
+            "Sending external content nobody has read"
+          ],
+          [
+            "Summarising permitted internal documents",
+            "Decisions on hiring, reviews, discipline, termination"
+          ],
+          [
+            "Suggesting formulas, code, report structures",
+            "Signing or committing to customers or partners on behalf of authorised staff"
+          ],
+          [
+            "Translating documents without confidential data",
+            "Legal or tax advice to customers without expert review"
+          ],
+          [
+            "Brainstorming content and headlines",
+            "Creating images or voices that impersonate real people"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Review before using output"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "True",
+            "text": "Check figures, dates, legal references and product names against official sources."
+          },
+          {
+            "title": "No false commitments",
+            "text": "Check prices, warranties, terms and promises to customers or staff."
+          },
+          {
+            "title": "No bias or discrimination",
+            "text": "Especially in recruitment, reviews and communications."
+          },
+          {
+            "title": "No rights infringed",
+            "text": "Do not copy protected content verbatim; do not use real people's images without consent."
+          },
+          {
+            "title": "The user is accountable",
+            "text": "Whoever sends the content is responsible as if they wrote it."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Applying it: the two opening cases"
+      },
+      {
+        "type": "p",
+        "text": "Under the classification, a customer list with phone numbers and revenue is both personal and confidential data and may not go into a public AI tool. The right route is an approved company tool if available, or aggregating the data into groups and removing identifiers before asking AI for a segmentation approach. For the quote, review step 2 requires every warranty term to be read before sending. If the policy is reflected in the work rules, both acts can be handled through the proper procedure."
+      },
+      {
+        "type": "h2",
+        "text": "Rollout checklist"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Survey current use",
+            "text": "Ask staff anonymously which AI tools they use and for what. The results show which tools to approve and where the risks are."
+          },
+          {
+            "title": "Choose approved tools",
+            "text": "Prefer business accounts that commit not to train on your data, with access controls and logs."
+          },
+          {
+            "title": "Draft and consult",
+            "text": "Draft from the template and consult legal, IT, department heads and the employee representative."
+          },
+          {
+            "title": "Update the work rules",
+            "text": "Add serious breaches to the work rules and register the change if required."
+          },
+          {
+            "title": "Mandatory training",
+            "text": "A 30–45 minute session focused on the data classes and real scenarios. Staff confirm they have read the policy."
+          },
+          {
+            "title": "Review every 6 months",
+            "text": "AI tools change fast; update the tool list and guidance regularly."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "A total ban",
+            "Hidden use, no control",
+            "Conditional permission with approved tools"
+          ],
+          [
+            "A vague policy",
+            "Staff do not know what they may paste",
+            "A data classification table with examples"
+          ],
+          [
+            "Not linked to the work rules",
+            "No basis for handling breaches",
+            "Put breaches into the work rules"
+          ],
+          [
+            "No incident channel",
+            "Incidents get hidden",
+            "Encourage early reporting, treat self-reports more leniently"
+          ],
+          [
+            "Issued and forgotten",
+            "Outdated as tools change",
+            "Review every 6 months"
+          ],
+          [
+            "No training",
+            "The policy exists only on paper",
+            "Mandatory training with scenarios"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Content checklist before issuing"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scope covers interns and contractors.",
+          "The approved tools list and how to request new tools.",
+          "A data classification table with concrete examples.",
+          "A clear rule that AI does not decide about people.",
+          "The output review process and user accountability.",
+          "An incident reporting channel and deadline.",
+          "A reference to the work rules for disciplinary measures.",
+          "A review schedule and an owner for updates."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Distributing the policy and confirming receipt"
+      },
+      {
+        "type": "p",
+        "text": "A policy only works once staff have read and acknowledged it. In HROnline you can publish the policy through announcements or documents, track who has viewed it and keep signed acknowledgements on employee records. For AI features in the system, the principle is that AI proposes and people decide."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should we ban ChatGPT?",
+        "a": "A total ban is hard to enforce and loses productivity. It works better to allow it with conditions, provide approved tools and define which data must never be entered."
+      },
+      {
+        "q": "Must the AI policy be registered with the authorities?",
+        "a": "The policy itself is usually an internal rule. If breaches are added to the work rules, the amended work rules must be registered under the Labour Code 2019 where the employer is required to."
+      },
+      {
+        "q": "Can we discipline someone for pasting customer data into AI?",
+        "a": "Only if the conduct is covered by the work rules and the Labour Code 2019 procedure and time limits are followed. Fines and pay cuts are prohibited."
+      },
+      {
+        "q": "Must AI-assisted content be labelled?",
+        "a": "That depends on the policy. It is usually sensible for external content where AI contributed significantly, and for AI-generated images and video."
+      },
+      {
+        "q": "Who is responsible when AI gives wrong information?",
+        "a": "The user who sends the content, as if they wrote it. The policy should say so."
+      },
+      {
+        "q": "How often should the policy be updated?",
+        "a": "About every 6 months, or when new tools, incidents or new laws on AI and personal data appear."
+      }
+    ]
+  }
+}

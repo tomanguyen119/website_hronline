@@ -1,0 +1,672 @@
+{
+  "key": "ai-for-training-content",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "questionBank",
+  "modules": [
+    "training",
+    "ai"
+  ],
+  "related": [
+    "building-internal-elearning",
+    "training-management-software",
+    "training-needs-analysis",
+    "microlearning-design"
+  ],
+  "vi": {
+    "slug": "ai-soan-noi-dung-dao-tao",
+    "title": "Dùng AI soạn nội dung đào tạo và câu hỏi kiểm tra cho nhân viên",
+    "description": "Quy trình dùng AI biến quy trình nội bộ (SOP) thành bài học và câu hỏi kiểm tra: prompt mẫu, checklist duyệt chất lượng và mẫu câu hỏi trắc nghiệm tình huống.",
+    "metaTitle": "Dùng AI soạn nội dung đào tạo và câu hỏi kiểm tra",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Phòng đào tạo có hai người, phục vụ 400 nhân viên ở 12 cửa hàng. Mỗi lần công ty đổi quy trình đổi trả, ra sản phẩm mới hay cập nhật chính sách, họ mất hai tuần để soạn tài liệu và bộ câu hỏi kiểm tra. Đến khi tài liệu xong thì quy trình lại thay đổi. Nhân viên cửa hàng học theo tin nhắn chuyển tiếp trong nhóm chat, mỗi nơi hiểu một kiểu."
+      },
+      {
+        "type": "p",
+        "text": "AI có thể rút ngắn khâu soạn thảo từ vài ngày xuống vài giờ: đọc quy trình nội bộ, đề xuất cấu trúc bài học, viết nháp nội dung và câu hỏi. Nhưng AI cũng có thể viết sai quy trình, bịa chi tiết và tạo câu hỏi chỉ kiểm tra trí nhớ. Bài này đưa ra quy trình từ SOP đến bài học và bài kiểm tra, prompt mẫu, checklist duyệt chất lượng và mẫu câu hỏi tình huống."
+      },
+      {
+        "type": "h2",
+        "text": "AI làm tốt và làm kém ở đâu trong soạn nội dung đào tạo"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc",
+          "AI làm tốt",
+          "Người phải làm"
+        ],
+        "rows": [
+          [
+            "Cấu trúc bài học từ tài liệu dài",
+            "Chia ý, đề xuất thứ tự, đặt tiêu đề",
+            "Xác nhận thứ tự phù hợp công việc thật"
+          ],
+          [
+            "Viết nháp nội dung",
+            "Diễn đạt rõ, ngắn gọn, nhiều phiên bản giọng văn",
+            "Kiểm tra từng bước quy trình, số liệu, tên công cụ"
+          ],
+          [
+            "Tạo câu hỏi kiểm tra",
+            "Nhanh, nhiều câu, có đáp án nhiễu",
+            "Loại câu hỏi định nghĩa, kiểm tra đáp án đúng"
+          ],
+          [
+            "Tạo tình huống thực hành",
+            "Gợi ý tình huống đa dạng",
+            "Chọn tình huống thật sự xảy ra ở doanh nghiệp"
+          ],
+          [
+            "Điều chỉnh theo đối tượng",
+            "Viết lại cho công nhân, quản lý, người mới",
+            "Xác nhận ngôn ngữ phù hợp văn hóa nội bộ"
+          ],
+          [
+            "Kiến thức pháp lý, kỹ thuật an toàn",
+            "Dễ sai, có thể trích văn bản cũ",
+            "Chuyên gia kiểm tra với nguồn chính thức"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình 5 bước từ SOP đến bài học và bài kiểm tra"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Bước 1: Chuẩn bị tài liệu gốc",
+            "text": "Lấy SOP, chính sách hoặc tài liệu sản phẩm bản mới nhất đã được duyệt. Xóa tên khách hàng, dữ liệu cá nhân, số liệu kinh doanh nhạy cảm trước khi đưa vào công cụ AI."
+          },
+          {
+            "title": "Bước 2: Yêu cầu AI xác định mục tiêu học tập",
+            "text": "Hỏi AI: người học cần làm được những hành động gì sau khi học tài liệu này. Chọn 3–5 mục tiêu quan trọng nhất."
+          },
+          {
+            "title": "Bước 3: Soạn bài học theo mục tiêu",
+            "text": "Mỗi mục tiêu thành một bài ngắn: tình huống mở đầu, các bước, lỗi thường gặp, tóm tắt. Yêu cầu AI chỉ dùng thông tin trong tài liệu gốc."
+          },
+          {
+            "title": "Bước 4: Tạo câu hỏi tình huống",
+            "text": "Mỗi bài 2–4 câu trắc nghiệm tình huống, đáp án nhiễu là lỗi thường gặp thật, kèm giải thích."
+          },
+          {
+            "title": "Bước 5: Chuyên gia duyệt và thử với người học",
+            "text": "Người hiểu quy trình đọc từng câu, sửa sai. Cho 3–5 nhân viên làm thử, xem câu nào gây nhầm lẫn."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Prompt mẫu cho bước 3 và 4"
+      },
+      {
+        "type": "p",
+        "text": "\"Bạn là chuyên viên thiết kế đào tạo cho chuỗi bán lẻ. Dưới đây là quy trình xử lý đổi trả hàng đã được duyệt. Chỉ dùng thông tin trong quy trình này, không thêm bước, thời hạn hay điều kiện nào khác. Nếu quy trình không nói rõ một điểm, ghi [cần xác nhận] thay vì tự đoán. Viết một bài học 5 phút cho nhân viên thu ngân mới, gồm: một tình huống mở đầu thường gặp ở quầy; các bước xử lý dạng danh sách đánh số; ba lỗi thường gặp; một câu tóm tắt. Sau đó tạo 3 câu hỏi trắc nghiệm tình huống, mỗi câu 4 lựa chọn, các lựa chọn sai là lỗi mà nhân viên mới hay mắc, kèm giải thích vì sao đáp án đúng. Không hỏi định nghĩa. [Dán quy trình đã xóa dữ liệu nhạy cảm].\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Yêu cầu đánh dấu chỗ chưa rõ",
+        "text": "Câu \"nếu quy trình không nói rõ, ghi [cần xác nhận]\" là ràng buộc quan trọng nhất. Nó buộc AI chỉ ra lỗ hổng trong chính quy trình của bạn thay vì lấp bằng thông tin bịa. Nhiều đội đào tạo phát hiện SOP thiếu bước nhờ những chỗ được đánh dấu này."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu câu hỏi tình huống"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Nội dung",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Tình huống",
+            "Một cảnh cụ thể, có chi tiết đủ để quyết định",
+            "Khách mang áo đã mua 10 ngày, còn hóa đơn, mác đã cắt, muốn đổi size"
+          ],
+          [
+            "Câu hỏi",
+            "Bạn làm gì tiếp theo?",
+            "Bạn xử lý yêu cầu này thế nào?"
+          ],
+          [
+            "Đáp án đúng",
+            "Hành động đúng theo quy trình",
+            "Đối chiếu điều kiện đổi hàng trong quy trình và xử lý theo đúng điều kiện về thời hạn, tình trạng mác"
+          ],
+          [
+            "Đáp án nhiễu 1",
+            "Lỗi thường gặp: làm theo cảm tính",
+            "Đổi ngay vì khách quen"
+          ],
+          [
+            "Đáp án nhiễu 2",
+            "Lỗi thường gặp: từ chối cứng nhắc",
+            "Từ chối và không giải thích"
+          ],
+          [
+            "Đáp án nhiễu 3",
+            "Lỗi thường gặp: chuyển trách nhiệm",
+            "Bảo khách quay lại khi quản lý có mặt, không ghi nhận yêu cầu"
+          ],
+          [
+            "Giải thích",
+            "Vì sao đúng, vì sao các lựa chọn khác sai",
+            "Nêu điều kiện trong quy trình và hậu quả của từng lỗi"
+          ]
+        ],
+        "caption": "Ví dụ minh họa; điều kiện cụ thể lấy từ quy trình của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist duyệt chất lượng nội dung do AI soạn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mọi bước, thời hạn, điều kiện khớp với tài liệu gốc đã duyệt; không có thông tin mới.",
+          "Mọi chỗ [cần xác nhận] đã được người phụ trách quy trình trả lời và cập nhật vào SOP.",
+          "Tên công cụ, phần mềm, biểu mẫu đúng với tên dùng trong công ty.",
+          "Không có dữ liệu cá nhân, tên khách hàng, số liệu kinh doanh nhạy cảm.",
+          "Câu hỏi kiểm tra hành động, không kiểm tra định nghĩa; đáp án đúng chỉ có một.",
+          "Đáp án nhiễu hợp lý, không có lựa chọn \"tất cả đều đúng\" hay \"không có đáp án nào\".",
+          "Nội dung pháp lý, an toàn đã được người có chuyên môn đối chiếu nguồn chính thức.",
+          "Có ghi ngày cập nhật và người duyệt trên mỗi bài."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: thời gian trước và sau khi dùng AI"
+      },
+      {
+        "type": "p",
+        "text": "Giả định phòng đào tạo hai người cần soạn chuỗi 6 bài và 18 câu hỏi cho quy trình đổi trả mới. Số liệu là ước tính minh họa, không phải số đo thực tế."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Công việc",
+          "Không dùng AI (giờ)",
+          "Có AI hỗ trợ (giờ)"
+        ],
+        "rows": [
+          [
+            "Đọc tài liệu, xác định mục tiêu",
+            "3",
+            "2"
+          ],
+          [
+            "Soạn nội dung 6 bài",
+            "12",
+            "4"
+          ],
+          [
+            "Soạn 18 câu hỏi và giải thích",
+            "6",
+            "2"
+          ],
+          [
+            "Chuyên gia duyệt, sửa",
+            "3",
+            "4"
+          ],
+          [
+            "Thử với người học, chỉnh sửa",
+            "2",
+            "2"
+          ],
+          [
+            "Tổng",
+            "26",
+            "14"
+          ]
+        ],
+        "caption": "Ví dụ giả định. Thời gian duyệt tăng vì nội dung AI cần kiểm tra kỹ hơn."
+      },
+      {
+        "type": "p",
+        "text": "Điểm cần chú ý: thời gian duyệt không giảm, thậm chí tăng. Tiết kiệm đến từ khâu viết nháp. Đội nào cắt bớt khâu duyệt để \"tiết kiệm thêm\" thường phải sửa lỗi sau khi nhân viên đã học sai."
+      },
+      {
+        "type": "h2",
+        "text": "Cá nhân hóa nội dung theo đối tượng"
+      },
+      {
+        "type": "p",
+        "text": "Một lợi thế của AI là viết lại cùng nội dung cho nhiều đối tượng. Từ một SOP, có thể yêu cầu ba phiên bản: bản ngắn bằng ngôn ngữ đơn giản cho nhân viên mới, bản có thêm các trường hợp ngoại lệ cho nhân viên có kinh nghiệm, và bản tóm tắt những điểm cần giám sát cho quản lý cửa hàng. Mỗi phiên bản vẫn phải qua cùng checklist duyệt."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Không ràng buộc \"chỉ dùng tài liệu gốc\"",
+            "AI bịa bước, thời hạn",
+            "Ghi rõ ràng buộc và yêu cầu đánh dấu chỗ chưa rõ"
+          ],
+          [
+            "Dán tài liệu có dữ liệu khách hàng",
+            "Rủi ro dữ liệu cá nhân, bí mật kinh doanh",
+            "Xóa dữ liệu nhạy cảm trước khi dán"
+          ],
+          [
+            "Bỏ qua chuyên gia duyệt",
+            "Nhân viên học sai quy trình",
+            "Mỗi bài có người duyệt và ngày duyệt"
+          ],
+          [
+            "Câu hỏi định nghĩa",
+            "Học thuộc, không áp dụng",
+            "Câu hỏi tình huống, đáp án nhiễu là lỗi thật"
+          ],
+          [
+            "Dùng AI cho nội dung an toàn, pháp lý mà không đối chiếu",
+            "Sai quy định, rủi ro tai nạn",
+            "Chuyên gia đối chiếu văn bản hiện hành"
+          ],
+          [
+            "Không cập nhật khi SOP đổi",
+            "Tài liệu đào tạo lệch quy trình",
+            "Gắn bài học với phiên bản SOP"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi phát hành bài học"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tài liệu gốc là phiên bản mới nhất đã được duyệt.",
+          "Dữ liệu nhạy cảm đã được xóa trước khi dùng AI.",
+          "Prompt có ràng buộc chỉ dùng tài liệu gốc và đánh dấu chỗ chưa rõ.",
+          "Nội dung và câu hỏi đã qua checklist duyệt chất lượng.",
+          "3–5 người học đã làm thử và câu gây nhầm lẫn đã được sửa.",
+          "Bài học ghi phiên bản SOP, ngày cập nhật và người duyệt.",
+          "Công cụ AI dùng theo chính sách sử dụng AI của công ty."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đưa nội dung vào hệ thống đào tạo"
+      },
+      {
+        "type": "p",
+        "text": "Bài học và câu hỏi do AI hỗ trợ soạn chỉ có giá trị khi được phát hành, theo dõi và cập nhật. Trên HROnline, phân hệ đào tạo có khóa học, ngân hàng câu hỏi và bài kiểm tra, nhân viên học qua ứng dụng di động. Câu hỏi đã duyệt được lưu trong ngân hàng câu hỏi để tái sử dụng, và kết quả kiểm tra cho biết câu nào cần sửa."
+      }
+    ],
+    "faq": [
+      {
+        "q": "AI có thay được người thiết kế đào tạo không?",
+        "a": "Không. AI rút ngắn khâu viết nháp, nhưng xác định mục tiêu, chọn tình huống thật và duyệt nội dung vẫn cần người hiểu công việc và người học."
+      },
+      {
+        "q": "Có được dán quy trình nội bộ vào ChatGPT không?",
+        "a": "Tùy chính sách sử dụng AI của công ty. Nếu dùng công cụ công cộng, xóa dữ liệu cá nhân, tên khách hàng và bí mật kinh doanh trước. Tốt hơn là dùng công cụ doanh nghiệp đã duyệt."
+      },
+      {
+        "q": "Câu hỏi trắc nghiệm do AI tạo có dùng được ngay không?",
+        "a": "Không nên. Cần kiểm tra đáp án đúng, loại câu hỏi định nghĩa và câu có nhiều hơn một đáp án đúng."
+      },
+      {
+        "q": "Có nên dùng AI soạn nội dung huấn luyện an toàn không?",
+        "a": "Có thể dùng để soạn nháp, nhưng nội dung phải được người có chuyên môn đối chiếu quy định và quy trình an toàn hiện hành. Không thay thế huấn luyện bắt buộc theo quy định."
+      },
+      {
+        "q": "Làm sao giữ nội dung luôn khớp với quy trình?",
+        "a": "Gắn mỗi bài học với số phiên bản SOP. Khi SOP thay đổi, lọc các bài liên quan, cập nhật và duyệt lại."
+      },
+      {
+        "q": "AI có cá nhân hóa việc học cho từng nhân viên được không?",
+        "a": "Có thể gợi ý bài học tiếp theo dựa trên kết quả kiểm tra. Việc này cần dữ liệu học tập và phải tuân thủ quy định về dữ liệu cá nhân."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-for-training-content",
+    "title": "Using AI to draft training content and quizzes",
+    "description": "A workflow for turning internal SOPs into lessons and quizzes with AI: a sample prompt, a quality review checklist and a scenario-based question template.",
+    "metaTitle": "Using AI to draft training content and quiz questions",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The training team has two people serving 400 employees in 12 stores. Every time the returns process changes, a product launches or a policy is updated, they need two weeks to write materials and a quiz. By the time it is done, the process has changed again. Store staff learn from forwarded chat messages, and each store understands them differently."
+      },
+      {
+        "type": "p",
+        "text": "AI can cut drafting from days to hours: reading internal procedures, proposing a lesson structure, drafting content and questions. But AI can also get the process wrong, invent details and write questions that only test memory. This article gives a workflow from SOP to lesson and quiz, a sample prompt, a quality checklist and a scenario question template."
+      },
+      {
+        "type": "h2",
+        "text": "Where AI helps and where it does not"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "AI does well",
+          "People must"
+        ],
+        "rows": [
+          [
+            "Structuring a long document",
+            "Splits ideas, proposes order, writes headings",
+            "Confirm the order matches real work"
+          ],
+          [
+            "Drafting content",
+            "Clear, concise, several tones",
+            "Check every step, figure and tool name"
+          ],
+          [
+            "Writing quiz questions",
+            "Fast, many questions, plausible distractors",
+            "Remove definition questions, verify correct answers"
+          ],
+          [
+            "Creating practice scenarios",
+            "Suggests varied scenarios",
+            "Choose scenarios that really happen here"
+          ],
+          [
+            "Adapting to audiences",
+            "Rewrites for workers, managers, new hires",
+            "Confirm the language suits the culture"
+          ],
+          [
+            "Legal and safety knowledge",
+            "Error-prone, may cite old texts",
+            "Experts check against official sources"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A 5-step workflow from SOP to lesson and quiz"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Step 1: Prepare the source",
+            "text": "Use the latest approved SOP, policy or product document. Remove customer names, personal data and sensitive business figures before using any AI tool."
+          },
+          {
+            "title": "Step 2: Ask the AI for learning goals",
+            "text": "Ask what actions the learner must be able to perform after this document. Pick the 3–5 most important."
+          },
+          {
+            "title": "Step 3: Draft a lesson per goal",
+            "text": "Each goal becomes a short lesson: opening scenario, steps, common errors, summary. Tell the AI to use only the source document."
+          },
+          {
+            "title": "Step 4: Write scenario questions",
+            "text": "2–4 scenario-based multiple-choice questions per lesson, with distractors based on real common errors and an explanation."
+          },
+          {
+            "title": "Step 5: Expert review and learner test",
+            "text": "Someone who knows the process reads every item and corrects errors. 3–5 employees try it to reveal confusing questions."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sample prompt for steps 3 and 4"
+      },
+      {
+        "type": "p",
+        "text": "\"You are a training designer for a retail chain. Below is the approved returns procedure. Use only the information in this procedure; do not add steps, deadlines or conditions. Where the procedure is unclear, write [to confirm] instead of guessing. Write a 5-minute lesson for new cashiers with: a common opening scenario at the till; numbered steps; three common mistakes; a one-line summary. Then write 3 scenario-based multiple-choice questions with 4 options each, where wrong options are mistakes new staff often make, and explain why the right answer is right. No definition questions. [Paste the procedure with sensitive data removed].\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ask it to flag gaps",
+        "text": "The line \"where the procedure is unclear, write [to confirm]\" is the most important constraint. It makes the AI point out gaps in your own procedure instead of filling them with invention. Many training teams find missing SOP steps this way."
+      },
+      {
+        "type": "h2",
+        "text": "Scenario question template"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Element",
+          "Content",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Scenario",
+            "A concrete scene with enough detail to decide",
+            "A customer brings a shirt bought 10 days ago, with the receipt but tags removed, wanting another size"
+          ],
+          [
+            "Question",
+            "What do you do next?",
+            "How do you handle this request?"
+          ],
+          [
+            "Correct answer",
+            "The right action under the procedure",
+            "Check the exchange conditions in the procedure and apply them on time limit and tag condition"
+          ],
+          [
+            "Distractor 1",
+            "Common error: acting on feeling",
+            "Exchange at once because they are a regular"
+          ],
+          [
+            "Distractor 2",
+            "Common error: rigid refusal",
+            "Refuse without explanation"
+          ],
+          [
+            "Distractor 3",
+            "Common error: passing the buck",
+            "Tell them to come back when the manager is in, without logging the request"
+          ],
+          [
+            "Explanation",
+            "Why right, why the others are wrong",
+            "Cite the procedure's conditions and the consequence of each error"
+          ]
+        ],
+        "caption": "Illustrative; take specific conditions from your own procedure."
+      },
+      {
+        "type": "h2",
+        "text": "Quality checklist for AI-drafted content"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every step, deadline and condition matches the approved source; nothing new is added.",
+          "Every [to confirm] has been answered by the process owner and added to the SOP.",
+          "Tool, software and form names match what the company uses.",
+          "No personal data, customer names or sensitive business figures.",
+          "Questions test actions, not definitions; each has one correct answer.",
+          "Distractors are plausible; no \"all of the above\" or \"none of the above\".",
+          "Legal and safety content has been checked against official sources by a qualified person.",
+          "Each lesson shows its last update date and reviewer."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: time before and after AI"
+      },
+      {
+        "type": "p",
+        "text": "Assume a two-person team must produce a 6-lesson series with 18 questions for a new returns process. The figures are illustrative estimates, not measurements."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "Without AI (hours)",
+          "With AI support (hours)"
+        ],
+        "rows": [
+          [
+            "Reading the source, defining goals",
+            "3",
+            "2"
+          ],
+          [
+            "Drafting 6 lessons",
+            "12",
+            "4"
+          ],
+          [
+            "Writing 18 questions and explanations",
+            "6",
+            "2"
+          ],
+          [
+            "Expert review and edits",
+            "3",
+            "4"
+          ],
+          [
+            "Learner test and fixes",
+            "2",
+            "2"
+          ],
+          [
+            "Total",
+            "26",
+            "14"
+          ]
+        ],
+        "caption": "Hypothetical example. Review time rises because AI drafts need closer checking."
+      },
+      {
+        "type": "p",
+        "text": "Note that review time does not fall; it rises. The saving comes from drafting. Teams that cut review to \"save more\" usually end up fixing errors after staff have learned the wrong thing."
+      },
+      {
+        "type": "h2",
+        "text": "Tailoring content to audiences"
+      },
+      {
+        "type": "p",
+        "text": "AI can rewrite the same content for different audiences. From one SOP you can ask for three versions: a short plain-language version for new hires, one with exceptions for experienced staff, and a summary of what to supervise for store managers. Every version still goes through the same review checklist."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "No \"use only the source\" constraint",
+            "Invented steps and deadlines",
+            "State the constraint and ask for gaps to be flagged"
+          ],
+          [
+            "Pasting documents with customer data",
+            "Personal data and trade secret risk",
+            "Remove sensitive data first"
+          ],
+          [
+            "Skipping expert review",
+            "Staff learn the wrong process",
+            "A named reviewer and date on every lesson"
+          ],
+          [
+            "Definition questions",
+            "Memorised, not applied",
+            "Scenario questions with real-error distractors"
+          ],
+          [
+            "AI safety or legal content unchecked",
+            "Wrong rules, accident risk",
+            "Expert checks against current texts"
+          ],
+          [
+            "Not updating when the SOP changes",
+            "Training drifts from the process",
+            "Link each lesson to an SOP version"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before publishing a lesson"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The source is the latest approved version.",
+          "Sensitive data was removed before using AI.",
+          "The prompt restricts the AI to the source and asks it to flag gaps.",
+          "Content and questions passed the quality checklist.",
+          "3–5 learners tried it and confusing items were fixed.",
+          "The lesson shows SOP version, update date and reviewer.",
+          "The AI tool was used in line with the company's AI usage policy."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Getting content into the training system"
+      },
+      {
+        "type": "p",
+        "text": "AI-assisted lessons and questions only matter once they are published, tracked and updated. In HROnline the training module holds courses, a question bank and tests, and employees learn through the mobile app. Approved questions are stored in the question bank for reuse, and test results show which ones need fixing."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can AI replace a training designer?",
+        "a": "No. AI shortens drafting, but defining goals, choosing real scenarios and reviewing content still need someone who understands the work and the learners."
+      },
+      {
+        "q": "May we paste internal procedures into ChatGPT?",
+        "a": "It depends on the company's AI policy. With a public tool, remove personal data, customer names and trade secrets first. A company-approved tool is better."
+      },
+      {
+        "q": "Can AI-generated quiz questions be used straight away?",
+        "a": "They should not be. Check the correct answers and remove definition questions and items with more than one right answer."
+      },
+      {
+        "q": "Should AI draft safety training content?",
+        "a": "It can draft, but a qualified person must check it against current safety rules and procedures. It does not replace mandatory safety training."
+      },
+      {
+        "q": "How do we keep content in line with the process?",
+        "a": "Tag each lesson with its SOP version. When the SOP changes, filter the related lessons, update and re-review them."
+      },
+      {
+        "q": "Can AI personalise learning for each employee?",
+        "a": "It can suggest the next lesson based on test results. That needs learning data and must comply with personal data rules."
+      }
+    ]
+  }
+}

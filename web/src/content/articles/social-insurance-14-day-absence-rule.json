@@ -1,0 +1,515 @@
+{
+  "key": "social-insurance-14-day-absence-rule",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceDeclaration",
+  "modules": [
+    "insurance-tax",
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "insurance-enrollment-changes",
+    "monthly-social-insurance-reconciliation",
+    "sick-and-maternity-leave-timekeeping",
+    "check-social-insurance-history"
+  ],
+  "vi": {
+    "slug": "nghi-14-ngay-co-dong-bhxh",
+    "title": "Nghỉ từ 14 ngày làm việc trong tháng: có phải đóng BHXH, BHYT không",
+    "description": "Nghỉ không lương, nghỉ ốm, nghỉ thai sản từ 14 ngày làm việc trong tháng thì đóng BHXH, BHYT thế nào, việc cần báo giảm và ví dụ chốt bảo hiểm một tháng.",
+    "metaTitle": "Nghỉ từ 14 ngày trong tháng có phải đóng BHXH, BHYT không?",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng 8, bảng lương vẫn trừ 10,5% bảo hiểm của một nhân viên nghỉ không lương 20 ngày để chăm mẹ ốm. Số lương thực nhận của anh chỉ còn vài trăm nghìn, trong khi lẽ ra tháng đó không phát sinh nghĩa vụ đóng. Cùng tháng, một nhân viên khác nghỉ thai sản bị báo giảm luôn cả thẻ BHYT, đến khi đưa con đi khám mới phát hiện thẻ đã ngừng. Cả hai sai sót đều xuất phát từ một quy tắc HR ai cũng nghe nhưng ít người nắm chi tiết: “nghỉ từ 14 ngày trong tháng thì không đóng bảo hiểm”."
+      },
+      {
+        "type": "p",
+        "text": "Quy tắc này đúng ở ý chính nhưng khác nhau theo từng loại nghỉ. Bài này tách ba trường hợp thường gặp (nghỉ không lương, nghỉ ốm, nghỉ thai sản), nêu việc cần báo và một ví dụ chốt bảo hiểm cho một tháng có nhiều người nghỉ dài."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Ngưỡng và cách áp dụng cần đối chiếu",
+        "text": "Ngưỡng 14 ngày làm việc và cách xử lý BHYT, thời gian tính hưởng của từng loại nghỉ dưới đây theo quy định đã áp dụng nhiều năm và cách hiểu phổ biến khi Luật BHXH 2024 và Nghị định 158/2025/NĐ-CP có hiệu lực. Bảng dữ liệu pháp lý đã xác minh của chúng tôi chưa có câu chữ cụ thể; hãy kiểm tra văn bản hiện hành và hướng dẫn thu của BHXH Việt Nam trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc chung"
+      },
+      {
+        "type": "p",
+        "text": "Tiền lương làm căn cứ đóng BHXH là tiền lương tháng theo hợp đồng (Luật BHXH 2024 Điều 31). Khi người lao động không làm việc và không hưởng tiền lương từ 14 ngày làm việc trở lên trong tháng, tháng đó không phát sinh nghĩa vụ đóng BHXH và thường không được tính là thời gian đóng. Nghỉ thai sản là ngoại lệ quan trọng: thời gian nghỉ thai sản vẫn được tính là thời gian đóng dù không phải đóng."
+      },
+      {
+        "type": "p",
+        "text": "Ngày làm việc ở đây tính theo lịch làm việc của doanh nghiệp. Với doanh nghiệp làm 6 ngày/tuần, 14 ngày làm việc là khoảng hơn nửa tháng; với doanh nghiệp làm 5 ngày/tuần, 14 ngày làm việc gần ba tuần."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng quy tắc theo loại nghỉ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại nghỉ từ 14 ngày làm việc trở lên trong tháng",
+          "Đóng BHXH, BHTN tháng đó",
+          "BHYT",
+          "Tính thời gian đóng",
+          "Việc HR cần làm"
+        ],
+        "rows": [
+          [
+            "Nghỉ không lương",
+            "Không đóng",
+            "Không đóng qua doanh nghiệp; thẻ có thể bị tạm dừng nếu báo giảm cả BHYT",
+            "Không tính",
+            "Báo giảm theo hướng dẫn; thông báo người lao động về thẻ BHYT"
+          ],
+          [
+            "Nghỉ ốm hưởng chế độ ốm đau",
+            "Không đóng",
+            "Cần đối chiếu hướng dẫn hiện hành",
+            "Cần đối chiếu",
+            "Lập hồ sơ hưởng ốm đau; điều chỉnh đóng tháng đó"
+          ],
+          [
+            "Nghỉ thai sản",
+            "Không đóng",
+            "Quỹ BHXH đóng BHYT, thẻ vẫn còn giá trị",
+            "Vẫn tính là thời gian đóng",
+            "Báo giảm theo mã thai sản, không báo giảm BHYT"
+          ],
+          [
+            "Nghỉ dưới 14 ngày làm việc",
+            "Đóng đủ trên mức lương hợp đồng",
+            "Đóng bình thường",
+            "Tính",
+            "Không cần báo giảm"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điểm quan trọng nhất là mã báo giảm. Báo giảm “nghỉ không lương” và báo giảm “nghỉ thai sản” có hậu quả khác nhau với thẻ BHYT. Dùng sai mã là nguyên nhân phổ biến khiến người nghỉ thai sản mất thẻ BHYT đúng lúc cần đi khám cho con."
+      },
+      {
+        "type": "h3",
+        "text": "Tháng có nhiều loại nghỉ kết hợp"
+      },
+      {
+        "type": "p",
+        "text": "Khó nhất là tháng người lao động vừa nghỉ không lương, vừa nghỉ ốm. Ví dụ 8 ngày nghỉ không lương và 7 ngày nghỉ ốm hưởng chế độ: từng loại đều dưới 14 ngày, nhưng tổng số ngày không làm việc và không hưởng lương từ doanh nghiệp là 15 ngày. Cách cộng gộp các loại nghỉ để xác định ngưỡng cần đối chiếu hướng dẫn thu hiện hành; trong khi chờ xác nhận, hãy ghi chú riêng các trường hợp này thay vì để bảng lương tự áp một quy tắc. Với trường hợp có cả ngày nghỉ thai sản trong tháng, xử lý theo quy định riêng của chế độ thai sản."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: chốt bảo hiểm tháng 8 cho bốn trường hợp"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp làm 6 ngày/tuần, tháng 8 có 26 ngày làm việc. Bốn nhân viên cùng mức lương đóng 12.000.000 đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Tình trạng trong tháng",
+          "Đóng tháng 8?",
+          "Doanh nghiệp đóng",
+          "Người lao động đóng"
+        ],
+        "rows": [
+          [
+            "An",
+            "Nghỉ không lương 20 ngày làm việc",
+            "Không",
+            "0",
+            "0"
+          ],
+          [
+            "Bình",
+            "Nghỉ ốm hưởng chế độ 16 ngày làm việc",
+            "Không",
+            "0",
+            "0"
+          ],
+          [
+            "Chi",
+            "Nghỉ thai sản cả tháng",
+            "Không (thời gian vẫn được tính)",
+            "0",
+            "0"
+          ],
+          [
+            "Dũng",
+            "Nghỉ không lương 10 ngày làm việc",
+            "Có, trên mức lương hợp đồng",
+            "2.580.000",
+            "1.260.000"
+          ]
+        ],
+        "caption": "Tỷ lệ doanh nghiệp 21,5%, người lao động 10,5%, chưa tính kinh phí công đoàn"
+      },
+      {
+        "type": "p",
+        "text": "Nếu bảng lương không nhận diện ba trường hợp đầu, doanh nghiệp đóng thừa 3 × 2.580.000 = 7.740.000 đồng và trừ sai 3 × 1.260.000 = 3.780.000 đồng của người lao động. Với An, khoản trừ 1.260.000 đồng gần bằng toàn bộ lương của 6 ngày đi làm."
+      },
+      {
+        "type": "p",
+        "text": "Trường hợp Dũng cũng hay bị tính sai theo chiều ngược lại: một số bảng lương giảm mức đóng theo số ngày đi làm thực tế. Mức đóng là tiền lương tháng theo hợp đồng, không phải tiền lương thực nhận, nên tháng nghỉ dưới 14 ngày vẫn đóng đủ."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Kinh phí công đoàn cũng thay đổi theo",
+        "text": "Kinh phí công đoàn 2% tính trên quỹ tiền lương làm căn cứ đóng BHXH (Luật Công đoàn 2024). Khi tháng đó người lao động không thuộc diện đóng BHXH, phần lương của họ thường không nằm trong quỹ lương tính kinh phí. Hãy đối chiếu cách tính của tổ chức công đoàn quản lý."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình xử lý hằng tháng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khóa bảng công",
+            "text": "Sau ngày chốt công, lọc người có tổng ngày nghỉ không lương hoặc nghỉ hưởng chế độ từ 14 ngày làm việc trở lên."
+          },
+          {
+            "title": "Phân loại theo loại nghỉ",
+            "text": "Tách nghỉ không lương, nghỉ ốm, nghỉ thai sản; kiểm tra trường hợp kết hợp nhiều loại nghỉ trong một tháng."
+          },
+          {
+            "title": "Điều chỉnh bảng lương",
+            "text": "Không trừ phần bảo hiểm người lao động cho tháng không đóng; không giảm mức đóng của người nghỉ dưới 14 ngày."
+          },
+          {
+            "title": "Báo giảm đúng mã",
+            "text": "Lập hồ sơ báo giảm theo đúng loại nghỉ; với thai sản, giữ thẻ BHYT."
+          },
+          {
+            "title": "Báo tăng khi đi làm lại",
+            "text": "Đặt nhắc việc cho tháng người lao động quay lại, báo tăng kịp thời."
+          },
+          {
+            "title": "Thông báo người lao động",
+            "text": "Giải thích tháng đó không đóng, ảnh hưởng đến thời gian đóng và thẻ BHYT nếu có."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiếp tục trừ bảo hiểm của người nghỉ không lương cả tháng.",
+          "Giảm mức đóng theo ngày công thực tế của người nghỉ dưới 14 ngày.",
+          "Dùng mã báo giảm nghỉ không lương cho người nghỉ thai sản, làm dừng thẻ BHYT.",
+          "Quên báo tăng lại khi người lao động đi làm trở lại.",
+          "Tính 14 ngày theo ngày lịch thay vì ngày làm việc.",
+          "Không giải thích với người lao động, để họ phát hiện tháng thiếu trên VssID và nghi ngờ doanh nghiệp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chốt bảo hiểm tháng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách người nghỉ từ 14 ngày làm việc trở lên, có loại nghỉ.",
+          "Bảng lương không trừ bảo hiểm cho tháng không đóng.",
+          "Người nghỉ dưới 14 ngày vẫn đóng đủ trên mức lương hợp đồng.",
+          "Hồ sơ báo giảm đúng mã, đặc biệt với thai sản.",
+          "Nhắc việc báo tăng cho tháng đi làm lại.",
+          "Ghi chú gửi người lao động về tháng không đóng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi bảng công và hồ sơ bảo hiểm dùng chung dữ liệu, người nghỉ từ 14 ngày làm việc được nhận diện ngay khi khóa công thay vì sau khi bảng lương đã chạy. Trên HROnline, HR lọc danh sách này từ bảng công, bảng lương áp dụng đúng nghĩa vụ đóng của tháng, và hồ sơ báo giảm, báo tăng được xuất dưới dạng tệp để nộp qua cổng giao dịch điện tử."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nghỉ không lương 14 ngày có phải đóng BHXH không?",
+        "a": "Theo quy định đang áp dụng, người lao động không làm việc và không hưởng lương từ 14 ngày làm việc trở lên trong tháng thì tháng đó không đóng BHXH và không được tính là thời gian đóng. Hãy đối chiếu Luật BHXH 2024 và Nghị định 158/2025."
+      },
+      {
+        "q": "Nghỉ ốm từ 14 ngày có đóng BHXH không?",
+        "a": "Tháng nghỉ ốm hưởng chế độ từ 14 ngày làm việc trở lên thường không phải đóng BHXH. Cách xử lý BHYT và thời gian tính hưởng cần đối chiếu hướng dẫn hiện hành."
+      },
+      {
+        "q": "Nghỉ thai sản có bị mất thẻ BHYT không?",
+        "a": "Không, nếu báo giảm đúng mã thai sản. Quỹ BHXH đóng BHYT cho người nghỉ thai sản và thời gian nghỉ vẫn được tính là thời gian đóng BHXH."
+      },
+      {
+        "q": "Nghỉ không lương có được đóng BHYT không?",
+        "a": "Tháng nghỉ không lương từ 14 ngày làm việc trở lên không đóng qua doanh nghiệp. Người lao động nên hỏi HR về tình trạng thẻ và cân nhắc tham gia BHYT theo hình thức khác nếu thời gian nghỉ dài."
+      },
+      {
+        "q": "14 ngày tính theo ngày lịch hay ngày làm việc?",
+        "a": "Theo ngày làm việc trong lịch làm việc của doanh nghiệp, không tính ngày nghỉ hằng tuần."
+      },
+      {
+        "q": "Nghỉ dưới 14 ngày thì đóng bảo hiểm trên lương thực nhận được không?",
+        "a": "Không. Mức đóng là tiền lương tháng theo hợp đồng, nên tháng nghỉ dưới 14 ngày làm việc vẫn đóng đủ trên mức lương đó."
+      }
+    ]
+  },
+  "en": {
+    "slug": "social-insurance-14-day-absence-rule",
+    "title": "Absence of 14 working days or more in a month: are contributions due?",
+    "description": "Unpaid, sick or maternity leave of 14 working days or more in a month: what happens to social and health insurance, what to report and a worked monthly close.",
+    "metaTitle": "The 14-day absence rule for social and health insurance",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "In August payroll still deducts 10.5% insurance from an employee on 20 days of unpaid leave to care for his sick mother. His net pay shrinks to a few hundred thousand dong, though no contribution was due that month. The same month, an employee on maternity leave is reported out together with her health card, and she only finds the card has stopped when she takes her baby to the doctor. Both mistakes come from a rule every HR person has heard but few know in detail: “14 days off in a month means no insurance”."
+      },
+      {
+        "type": "p",
+        "text": "The rule is right in essence but differs by type of absence. This article separates the three common cases (unpaid leave, sick leave, maternity leave), sets out what to report and works through a monthly insurance close with several long absences."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Threshold and treatment to check",
+        "text": "The 14-working-day threshold and the treatment of health insurance and contribution time for each type of absence follow long-standing rules and the common reading under the 2024 Social Insurance Law and Decree 158/2025/ND-CP. Our verified fact table does not yet hold the exact wording; check the current texts and Vietnam Social Security’s collection guidance before applying it."
+      },
+      {
+        "type": "h2",
+        "text": "The general principle"
+      },
+      {
+        "type": "p",
+        "text": "The insured salary is the monthly salary in the contract (2024 Social Insurance Law Art. 31). When an employee does not work and is unpaid for 14 working days or more in a month, no social insurance is due for that month, and it usually does not count as contribution time. Maternity leave is the key exception: the months are still counted as contribution time even though nothing is paid."
+      },
+      {
+        "type": "p",
+        "text": "Working days follow the company’s schedule. On a 6-day week, 14 working days is a little over half a month; on a 5-day week it is nearly three weeks."
+      },
+      {
+        "type": "h2",
+        "text": "Rules by type of absence"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Absence of 14 working days or more in the month",
+          "Social and unemployment insurance that month",
+          "Health insurance",
+          "Counts as contribution time",
+          "HR action"
+        ],
+        "rows": [
+          [
+            "Unpaid leave",
+            "Not due",
+            "Not paid via the employer; the card may be suspended if health cover is also reported out",
+            "No",
+            "Report the reduction as guided; tell the employee about the health card"
+          ],
+          [
+            "Sick leave with sickness benefit",
+            "Not due",
+            "Check current guidance",
+            "Check",
+            "File the sickness claim; adjust that month’s contributions"
+          ],
+          [
+            "Maternity leave",
+            "Not due",
+            "Paid by the social insurance fund; the card stays valid",
+            "Yes",
+            "Report with the maternity code; do not report health cover out"
+          ],
+          [
+            "Less than 14 working days",
+            "Due in full on the contract salary",
+            "Paid as normal",
+            "Yes",
+            "No reduction report"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The single most important detail is the reduction code. Reporting “unpaid leave” and reporting “maternity leave” have different effects on the health card. Using the wrong code is a common reason mothers lose their health card just when they need it for the baby."
+      },
+      {
+        "type": "h3",
+        "text": "Months that combine several types of absence"
+      },
+      {
+        "type": "p",
+        "text": "The hardest month is one where the employee takes both unpaid and sick leave. Take 8 days of unpaid leave and 7 days of benefit-paid sick leave: each is under 14 days, but the total of days not worked and not paid by the employer is 15. How the types are added up against the threshold should be checked in current collection guidance; until it is confirmed, flag these cases separately rather than letting payroll apply a rule automatically. Months that include maternity days follow the maternity rules."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: closing August insurance for four cases"
+      },
+      {
+        "type": "p",
+        "text": "The company works a 6-day week, so August has 26 working days. Four employees share an insured salary of 12,000,000 VND."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Situation in the month",
+          "Contributions for August?",
+          "Employer pays",
+          "Employee pays"
+        ],
+        "rows": [
+          [
+            "An",
+            "Unpaid leave, 20 working days",
+            "No",
+            "0",
+            "0"
+          ],
+          [
+            "Binh",
+            "Sick leave with benefit, 16 working days",
+            "No",
+            "0",
+            "0"
+          ],
+          [
+            "Chi",
+            "Maternity leave all month",
+            "No (time still counted)",
+            "0",
+            "0"
+          ],
+          [
+            "Dung",
+            "Unpaid leave, 10 working days",
+            "Yes, on the contract salary",
+            "2,580,000",
+            "1,260,000"
+          ]
+        ],
+        "caption": "Employer 21.5%, employee 10.5%, union fund not included"
+      },
+      {
+        "type": "p",
+        "text": "If payroll misses the first three cases, the company overpays 3 × 2,580,000 = 7,740,000 VND and wrongly deducts 3 × 1,260,000 = 3,780,000 VND from employees. For An, the 1,260,000 VND deduction almost wipes out pay for his 6 days at work."
+      },
+      {
+        "type": "p",
+        "text": "Dung’s case often goes wrong the other way: some payrolls cut the insured salary in proportion to days worked. The contribution base is the contract monthly salary, not the pay received, so a month with fewer than 14 days off is contributed in full."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "The union fund changes too",
+        "text": "The 2% union fund is calculated on the insured payroll (2024 Trade Union Law). When an employee is not contributory that month, their salary usually drops out of the payroll used for the fund. Check the method with the union body you report to."
+      },
+      {
+        "type": "h2",
+        "text": "Monthly process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lock the timesheet",
+            "text": "After the cut-off, filter people with 14 working days or more of unpaid or benefit-paid absence."
+          },
+          {
+            "title": "Classify by type",
+            "text": "Separate unpaid, sick and maternity leave; check months that combine several types."
+          },
+          {
+            "title": "Adjust payroll",
+            "text": "Do not deduct the employee’s insurance share for a non-contributory month; do not cut the base for people under 14 days."
+          },
+          {
+            "title": "Report with the right code",
+            "text": "File the reduction by type of absence; for maternity, keep the health card."
+          },
+          {
+            "title": "Re-enrol on return",
+            "text": "Set a reminder for the return month and re-enrol on time."
+          },
+          {
+            "title": "Tell the employee",
+            "text": "Explain that the month is not contributory and what that means for contribution time and the health card."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Still deducting insurance from someone on unpaid leave all month.",
+          "Cutting the base in proportion to days worked for someone off fewer than 14 days.",
+          "Using the unpaid-leave code for maternity leave and stopping the health card.",
+          "Forgetting to re-enrol the employee on return.",
+          "Counting 14 calendar days instead of working days.",
+          "Not explaining it, so the employee spots the missing month on VssID and distrusts the company."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Monthly insurance close checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A list of people absent 14 working days or more, with the type of absence.",
+          "No insurance deducted for non-contributory months.",
+          "People off fewer than 14 days still contribute in full on the contract salary.",
+          "Reduction files use the right code, especially for maternity.",
+          "Re-enrolment reminders for the return month.",
+          "A note to employees about non-contributory months."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the timesheet and the insurance file share one data set, people absent 14 working days or more are flagged when the timesheet locks, not after payroll has run. In HROnline HR filters this list from the timesheet, payroll applies the month’s contribution duty correctly, and reduction and re-enrolment files are exported for submission through the electronic filing portal."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is social insurance due for 14 days of unpaid leave?",
+        "a": "Under the rules applied, an employee who does not work and is unpaid for 14 working days or more in a month does not contribute that month, and it does not count as contribution time. Check the 2024 Social Insurance Law and Decree 158/2025."
+      },
+      {
+        "q": "Is social insurance due when sick for 14 days or more?",
+        "a": "A month with 14 working days or more of benefit-paid sick leave usually carries no contribution. The treatment of health insurance and contribution time should be checked against current guidance."
+      },
+      {
+        "q": "Does maternity leave stop the health insurance card?",
+        "a": "Not if the reduction is reported with the maternity code. The social insurance fund pays health insurance during maternity leave and the time still counts as contribution time."
+      },
+      {
+        "q": "Is health insurance paid during unpaid leave?",
+        "a": "For a month with 14 working days or more of unpaid leave, it is not paid through the employer. The employee should ask HR about the card and consider other health cover for long breaks."
+      },
+      {
+        "q": "Are the 14 days calendar days or working days?",
+        "a": "Working days on the company’s schedule, excluding weekly rest days."
+      },
+      {
+        "q": "Can contributions be based on actual pay when absent for fewer than 14 days?",
+        "a": "No. The base is the contract monthly salary, so a month with fewer than 14 working days off is contributed in full."
+      }
+    ]
+  }
+}

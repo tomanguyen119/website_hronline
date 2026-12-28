@@ -1,0 +1,794 @@
+{
+  "key": "payroll-excel-template",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollSheet",
+  "modules": [
+    "payroll",
+    "insurance-tax"
+  ],
+  "related": [
+    "timesheet-excel-template",
+    "gross-to-net-salary",
+    "hr-excel-vs-software",
+    "standard-working-days-payroll"
+  ],
+  "vi": {
+    "slug": "mau-bang-luong-excel",
+    "title": "Mẫu bảng lương Excel 2026 có công thức BHXH và thuế TNCN biểu 5 bậc",
+    "description": "Mẫu bảng lương Excel từng cột kèm công thức: trần đóng BHXH 50,6 triệu, giảm trừ 15,5 và 6,2 triệu, biểu thuế 5 bậc, miễn thuế làm thêm giờ và ví dụ 3 nhân viên.",
+    "metaTitle": "Mẫu bảng lương Excel 2026: công thức BHXH, thuế TNCN 5 bậc",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty 40 người vẫn dùng file bảng lương Excel do kế toán cũ để lại từ năm 2020. Công thức thuế còn 7 bậc, giảm trừ bản thân 11 triệu, người phụ thuộc 4,4 triệu, trần BHXH gõ cứng 36 triệu. Từ năm 2026, các con số này đều đã thay đổi, nhưng file vẫn chạy, không báo lỗi, và kết quả sai lặng lẽ từng tháng. Đến khi một nhân viên dùng công cụ tính lương trên mạng và thấy thuế bị khấu trừ cao hơn, công ty mới rà lại và phát hiện sai từ đầu năm."
+      },
+      {
+        "type": "p",
+        "text": "Excel không sai, công thức gõ cứng mới sai. Bài viết này đưa ra cấu trúc bảng lương Excel theo từng cột, công thức tham chiếu đến một trang tham số duy nhất, các con số áp dụng từ kỳ tính thuế 2026 và ví dụ ba nhân viên để kiểm tra."
+      },
+      {
+        "type": "h2",
+        "text": "Các con số phải cập nhật cho năm 2026 và 2027"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tham số",
+          "Giá trị",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Giảm trừ bản thân",
+            "15.500.000 đồng/tháng",
+            "NQ 110/2025/UBTVQH15"
+          ],
+          [
+            "Giảm trừ người phụ thuộc",
+            "6.200.000 đồng/tháng/người",
+            "NQ 110/2025/UBTVQH15"
+          ],
+          [
+            "Biểu thuế lũy tiến",
+            "5 bậc: 5%, 10%, 20%, 30%, 35%",
+            "Luật Thuế TNCN 2025 (109/2025/QH15)"
+          ],
+          [
+            "Tỷ lệ người lao động đóng",
+            "BHXH 8%, BHYT 1,5%, BHTN 1% = 10,5%",
+            "Luật BHXH 2024; Luật Việc làm 2025"
+          ],
+          [
+            "Tỷ lệ doanh nghiệp đóng",
+            "BHXH 17,5%, BHYT 3%, BHTN 1% = 21,5%",
+            "Luật BHXH 2024 Điều 33–34"
+          ],
+          [
+            "Kinh phí công đoàn",
+            "2% quỹ lương đóng BHXH",
+            "Luật Công đoàn 2024"
+          ],
+          [
+            "Trần đóng BHXH, BHYT",
+            "50.600.000 đồng (20 × 2.530.000) từ 01/7/2026",
+            "Luật BHXH 2024; NĐ 161/2026"
+          ],
+          [
+            "Trần đóng BHTN",
+            "20 × lương tối thiểu vùng; vùng I năm 2027 là 114.000.000",
+            "Luật Việc làm 2025"
+          ],
+          [
+            "Lương tối thiểu vùng I",
+            "5.310.000 (2026); 5.700.000 (từ 01/01/2027)",
+            "NĐ 293/2025; NĐ 399/2026"
+          ],
+          [
+            "Tiền làm thêm giờ, làm đêm",
+            "Miễn thuế toàn bộ từ kỳ tính thuế 2026",
+            "Luật Thuế TNCN 2025"
+          ]
+        ],
+        "caption": "Tham số bảng lương (đặt trên một trang riêng, không gõ cứng vào công thức)"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Mức độ tin cậy của một số tham số",
+        "text": "Trần đóng BHXH 50.600.000 đồng, trần BHTN theo vùng và lương tối thiểu vùng năm 2027 có độ tin cậy trung bình trong bảng dữ kiện pháp lý của HROnline (đã đối chiếu nhiều nguồn nhưng chưa đọc công báo). Phần làm thêm giờ vượt giới hạn luật định có được miễn thuế hay không cũng có độ tin cậy trung bình. Hãy kiểm tra lại trước khi chốt bảng lương tháng 01/2027."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc bảng lương từng cột"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "Nội dung",
+          "Công thức gợi ý"
+        ],
+        "rows": [
+          [
+            "A–C",
+            "Mã nhân viên, họ tên, bộ phận",
+            "Nhập hoặc lấy từ danh sách nhân sự"
+          ],
+          [
+            "D",
+            "Lương theo hợp đồng",
+            "Nhập"
+          ],
+          [
+            "E",
+            "Phụ cấp tính đóng BHXH",
+            "Nhập theo hợp đồng"
+          ],
+          [
+            "F",
+            "Tiền làm thêm giờ, làm đêm",
+            "Lấy từ bảng chấm công"
+          ],
+          [
+            "G",
+            "Tổng thu nhập",
+            "=D+E+F+các khoản khác"
+          ],
+          [
+            "H",
+            "Số người phụ thuộc đã đăng ký",
+            "Nhập"
+          ],
+          [
+            "I",
+            "Lương đóng BHXH, BHYT",
+            "=MIN(D+E, TRAN_BHXH)"
+          ],
+          [
+            "J",
+            "BHXH, BHYT người lao động 9,5%",
+            "=I*9,5%"
+          ],
+          [
+            "K",
+            "BHTN người lao động 1%",
+            "=MIN(D+E, TRAN_BHTN)*1%"
+          ],
+          [
+            "L",
+            "Thu nhập tính thuế",
+            "=MAX(0, G-F-J-K-GT_BAN_THAN-GT_NPT*H)"
+          ],
+          [
+            "M",
+            "Thuế TNCN",
+            "Công thức rút gọn 5 bậc bên dưới"
+          ],
+          [
+            "N",
+            "Thực lĩnh",
+            "=G-J-K-M-các khoản khấu trừ khác"
+          ],
+          [
+            "O",
+            "Doanh nghiệp đóng 21,5% và công đoàn 2%",
+            "Tính riêng cho chi phí, không trừ vào lương"
+          ]
+        ],
+        "caption": "Các cột chính và công thức gợi ý (trang “Tham số” chứa các ô tên là GT_BAN_THAN, GT_NPT, TRAN_BHXH, TRAN_BHTN)"
+      },
+      {
+        "type": "h3",
+        "text": "Công thức thuế rút gọn 5 bậc"
+      },
+      {
+        "type": "p",
+        "text": "Dùng công thức tính nhanh theo thu nhập tính thuế tháng (TI): 5% × TI với TI đến 10 triệu; 10% × TI − 0,5 triệu với TI trên 10 đến 30 triệu; 20% × TI − 3,5 triệu với TI trên 30 đến 60 triệu; 30% × TI − 9,5 triệu với TI trên 60 đến 100 triệu; 35% × TI − 14,5 triệu với TI trên 100 triệu. Trong Excel, với L là ô thu nhập tính thuế: =IF(L<=10000000, L*5%, IF(L<=30000000, L*10%-500000, IF(L<=60000000, L*20%-3500000, IF(L<=100000000, L*30%-9500000, L*35%-14500000))))."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Một trang tham số, không gõ cứng",
+        "text": "Đặt mọi tỷ lệ, mức giảm trừ, trần đóng vào trang “Tham số” và đặt tên ô. Khi luật thay đổi, chỉ sửa một ô thay vì tìm trong hàng trăm công thức. Ghi kèm ngày hiệu lực và căn cứ ngay cạnh mỗi ô."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ ba nhân viên để kiểm tra file"
+      },
+      {
+        "type": "p",
+        "text": "Dùng ba trường hợp dưới làm “hàng kiểm tra” mỗi khi sửa công thức. Nếu file cho kết quả khác, công thức đang sai."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ tiêu",
+          "Nhân viên A",
+          "Nhân viên B",
+          "Nhân viên C"
+        ],
+        "rows": [
+          [
+            "Lương và phụ cấp đóng BHXH (D+E)",
+            "16.000.000",
+            "32.000.000",
+            "65.000.000"
+          ],
+          [
+            "Làm thêm giờ (F, miễn thuế)",
+            "0",
+            "1.500.000",
+            "0"
+          ],
+          [
+            "Người phụ thuộc (H)",
+            "0",
+            "1",
+            "2"
+          ],
+          [
+            "Lương đóng BHXH, BHYT (I)",
+            "16.000.000",
+            "32.000.000",
+            "50.600.000 (chạm trần)"
+          ],
+          [
+            "BHXH, BHYT 9,5% (J)",
+            "1.520.000",
+            "3.040.000",
+            "4.807.000"
+          ],
+          [
+            "BHTN 1% (K)",
+            "160.000",
+            "320.000",
+            "650.000"
+          ],
+          [
+            "Thu nhập tính thuế (L)",
+            "0",
+            "6.940.000",
+            "31.643.000"
+          ],
+          [
+            "Thuế TNCN (M)",
+            "0",
+            "347.000",
+            "2.828.600"
+          ],
+          [
+            "Thực lĩnh (N)",
+            "14.320.000",
+            "29.793.000",
+            "56.714.400"
+          ]
+        ],
+        "caption": "Ba trường hợp kiểm tra, kỳ lương tháng 12/2026 (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên C cho thấy hai điểm hay sai nhất: BHXH, BHYT tính trên mức trần 50.600.000 đồng chứ không trên 65.000.000 đồng, trong khi BHTN có trần riêng cao hơn nên vẫn tính trên 65.000.000 đồng. Thu nhập tính thuế của C là 65.000.000 − 4.807.000 − 650.000 − 15.500.000 − 2 × 6.200.000 = 31.643.000 đồng, rơi vào bậc 3, thuế = 20% × 31.643.000 − 3.500.000 = 2.828.600 đồng. Nhân viên B cho thấy tiền làm thêm giờ được loại khỏi thu nhập tính thuế."
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý: trần BHTN dùng trong ví dụ là mức tham chiếu; với kỳ lương năm 2026, trần BHTN tính theo lương tối thiểu vùng năm 2026. Doanh nghiệp ở vùng khác dùng mức của vùng tương ứng."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình cập nhật file cho năm mới"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Sao lưu file năm cũ",
+            "text": "Lưu bản chỉ đọc, ghi rõ năm và phiên bản tham số."
+          },
+          {
+            "title": "Cập nhật trang tham số",
+            "text": "Giảm trừ, biểu thuế, trần đóng, lương tối thiểu vùng, ghi ngày hiệu lực."
+          },
+          {
+            "title": "Rà công thức gõ cứng",
+            "text": "Tìm các số 11000000, 4400000 hoặc biểu 7 bậc còn sót trong công thức cũ."
+          },
+          {
+            "title": "Chạy ba hàng kiểm tra",
+            "text": "So với bảng ví dụ ở trên."
+          },
+          {
+            "title": "Kiểm tra sàn lương",
+            "text": "Đối chiếu lương thấp nhất với lương tối thiểu vùng từ 01/01/2027."
+          },
+          {
+            "title": "Khóa ô công thức",
+            "text": "Chỉ để mở các cột nhập liệu; phân quyền người sửa trang tham số."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Giữ biểu thuế 7 bậc",
+            "Khấu trừ sai thuế cả năm",
+            "Cập nhật biểu 5 bậc"
+          ],
+          [
+            "Gõ cứng giảm trừ 11 triệu, 4,4 triệu",
+            "Khấu trừ thuế cao hơn mức đúng",
+            "Tham chiếu ô GT_BAN_THAN, GT_NPT"
+          ],
+          [
+            "Không áp trần BHXH",
+            "Khấu trừ thừa với người lương cao",
+            "Dùng hàm MIN với TRAN_BHXH"
+          ],
+          [
+            "Dùng chung trần cho BHXH và BHTN",
+            "Sai phần BHTN",
+            "Hai ô trần riêng"
+          ],
+          [
+            "Tính thuế trên cả tiền làm thêm giờ",
+            "Thu thừa thuế",
+            "Trừ cột F khỏi thu nhập tính thuế"
+          ],
+          [
+            "Không có hàng kiểm tra",
+            "Sai mà không biết",
+            "Ba trường hợp kiểm tra cố định"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist bảng lương Excel"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trang tham số có ngày hiệu lực và căn cứ cho từng con số.",
+          "Không còn số gõ cứng trong công thức.",
+          "Trần BHXH, BHYT và trần BHTN tách riêng.",
+          "Tiền làm thêm giờ, làm đêm được loại khỏi thu nhập tính thuế.",
+          "Biểu thuế 5 bậc, giảm trừ 15,5 triệu và 6,2 triệu.",
+          "Ba hàng kiểm tra cho kết quả đúng.",
+          "Ô công thức được khóa, chỉ người được phân quyền sửa tham số."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi số nhân viên tăng và các thay đổi luật đến dồn dập, nhiều doanh nghiệp chuyển từ Excel sang phần mềm. Phân hệ tính lương của HROnline cấu hình tham số thuế, bảo hiểm tập trung, lấy dữ liệu trực tiếp từ chấm công, và xuất dữ liệu BHXH, thuế TNCN ra tệp để kê khai; HR vẫn duyệt bảng lương trước khi chi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bảng lương Excel năm 2026 cần thay đổi gì?",
+        "a": "Giảm trừ bản thân 15,5 triệu, người phụ thuộc 6,2 triệu, biểu thuế 5 bậc, miễn thuế toàn bộ tiền làm thêm giờ, trần đóng BHXH 50,6 triệu từ 01/7/2026 và lương tối thiểu vùng mới từ 01/01/2027."
+      },
+      {
+        "q": "Trần đóng BHXH năm 2026 là bao nhiêu?",
+        "a": "20 lần mức tham chiếu, đang bằng lương cơ sở, nên là 50.600.000 đồng từ 01/7/2026 (trước đó 46.800.000 đồng). Độ tin cậy trung bình, cần đối chiếu văn bản."
+      },
+      {
+        "q": "Công thức thuế TNCN trong Excel viết thế nào?",
+        "a": "Dùng hàm IF lồng theo 5 bậc với công thức rút gọn: 5%, 10% trừ 0,5 triệu, 20% trừ 3,5 triệu, 30% trừ 9,5 triệu, 35% trừ 14,5 triệu."
+      },
+      {
+        "q": "Tiền làm thêm giờ có tính thuế không?",
+        "a": "Từ kỳ tính thuế 2026, tiền lương làm thêm giờ, làm đêm được miễn toàn bộ theo Luật Thuế TNCN 2025; phần làm thêm vượt giới hạn luật định cần kiểm tra thêm."
+      },
+      {
+        "q": "Phụ cấp nào đưa vào cột đóng BHXH?",
+        "a": "Phụ cấp lương và các khoản bổ sung khác thỏa thuận trong hợp đồng theo Luật BHXH 2024 Điều 31. Các khoản phúc lợi không gắn với công việc thường không tính."
+      },
+      {
+        "q": "Khi nào nên chuyển từ Excel sang phần mềm?",
+        "a": "Khi có nhiều chi nhánh, nhiều chế độ ca, hoặc mất nhiều ngày mỗi tháng để đối chiếu chấm công và bảng lương."
+      }
+    ]
+  },
+  "en": {
+    "slug": "payroll-excel-template",
+    "title": "Vietnam payroll Excel template for 2026 with insurance and 5-bracket PIT formulas",
+    "description": "A column-by-column payroll spreadsheet with formulas for the insurance cap, the 15.5 and 6.2 million deductions, the 5-bracket PIT table and three worked employees.",
+    "metaTitle": "Vietnam payroll Excel template: insurance and 5-bracket PIT",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A 40-person company still uses the payroll spreadsheet a former accountant built in 2020. The tax formula has seven brackets, the personal deduction is VND 11 million, the dependant deduction VND 4.4 million and the insurance cap is hard-coded at VND 36 million. All of these figures have changed for 2026, but the file still runs without errors and quietly produces wrong results every month. Only when an employee checks an online calculator and finds too much tax withheld does the company review the file and discover it has been wrong since January."
+      },
+      {
+        "type": "p",
+        "text": "Excel is not the problem; hard-coded formulas are. This article sets out a column-by-column payroll layout, formulas that refer to a single parameters sheet, the figures that apply from tax year 2026 and three test employees to check the file."
+      },
+      {
+        "type": "h2",
+        "text": "Figures to update for 2026 and 2027"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Parameter",
+          "Value",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Personal deduction",
+            "VND 15,500,000 a month",
+            "Resolution 110/2025/UBTVQH15"
+          ],
+          [
+            "Dependant deduction",
+            "VND 6,200,000 a month per dependant",
+            "Resolution 110/2025/UBTVQH15"
+          ],
+          [
+            "Progressive table",
+            "5 brackets: 5%, 10%, 20%, 30%, 35%",
+            "PIT Law 2025 (109/2025/QH15)"
+          ],
+          [
+            "Employee contributions",
+            "Social 8%, health 1.5%, unemployment 1% = 10.5%",
+            "SI Law 2024; Employment Law 2025"
+          ],
+          [
+            "Employer contributions",
+            "Social 17.5%, health 3%, unemployment 1% = 21.5%",
+            "SI Law 2024 Arts. 33–34"
+          ],
+          [
+            "Union fund",
+            "2% of the insurable payroll",
+            "Trade Union Law 2024"
+          ],
+          [
+            "Social and health insurance cap",
+            "VND 50,600,000 (20 × 2,530,000) from 1 July 2026",
+            "SI Law 2024; Decree 161/2026"
+          ],
+          [
+            "Unemployment insurance cap",
+            "20 × regional minimum wage; Region I 2027: 114,000,000",
+            "Employment Law 2025"
+          ],
+          [
+            "Region I minimum wage",
+            "5,310,000 (2026); 5,700,000 (from 1 Jan 2027)",
+            "Decrees 293/2025, 399/2026"
+          ],
+          [
+            "Overtime and night-work pay",
+            "Fully tax-exempt from tax year 2026",
+            "PIT Law 2025"
+          ]
+        ],
+        "caption": "Payroll parameters (keep them on a separate sheet, never hard-coded)"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Confidence of some parameters",
+        "text": "The VND 50,600,000 insurance cap, the regional unemployment insurance cap and the 2027 regional minimum wage are medium-confidence in HROnline's legal fact table (confirmed by several sources but not read in the official gazette). Whether overtime beyond the legal limits is also exempt is medium-confidence too. Recheck before closing the January 2027 payroll."
+      },
+      {
+        "type": "h2",
+        "text": "Column-by-column layout"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "Content",
+          "Suggested formula"
+        ],
+        "rows": [
+          [
+            "A–C",
+            "Employee ID, name, department",
+            "Entered or pulled from the staff list"
+          ],
+          [
+            "D",
+            "Contract wage",
+            "Entered"
+          ],
+          [
+            "E",
+            "Insurable allowances",
+            "Entered per contract"
+          ],
+          [
+            "F",
+            "Overtime and night-work pay",
+            "From the timesheet"
+          ],
+          [
+            "G",
+            "Total income",
+            "=D+E+F+other items"
+          ],
+          [
+            "H",
+            "Registered dependants",
+            "Entered"
+          ],
+          [
+            "I",
+            "Social and health insurable salary",
+            "=MIN(D+E, SI_CAP)"
+          ],
+          [
+            "J",
+            "Employee social and health insurance 9.5%",
+            "=I*9.5%"
+          ],
+          [
+            "K",
+            "Employee unemployment insurance 1%",
+            "=MIN(D+E, UI_CAP)*1%"
+          ],
+          [
+            "L",
+            "Taxable income",
+            "=MAX(0, G-F-J-K-PERSONAL_DED-DEP_DED*H)"
+          ],
+          [
+            "M",
+            "PIT",
+            "The five-bracket quick formula below"
+          ],
+          [
+            "N",
+            "Net pay",
+            "=G-J-K-M-other deductions"
+          ],
+          [
+            "O",
+            "Employer 21.5% and union fund 2%",
+            "Calculated separately as cost, not deducted from pay"
+          ]
+        ],
+        "caption": "Main columns and suggested formulas (the \"Parameters\" sheet holds named cells PERSONAL_DED, DEP_DED, SI_CAP, UI_CAP)"
+      },
+      {
+        "type": "h3",
+        "text": "The five-bracket quick formula"
+      },
+      {
+        "type": "p",
+        "text": "Use the quick formula on monthly taxable income (TI): 5% × TI up to 10 million; 10% × TI − 0.5 million from 10 to 30 million; 20% × TI − 3.5 million from 30 to 60 million; 30% × TI − 9.5 million from 60 to 100 million; 35% × TI − 14.5 million above 100 million. In Excel, with L as the taxable income cell: =IF(L<=10000000, L*5%, IF(L<=30000000, L*10%-500000, IF(L<=60000000, L*20%-3500000, IF(L<=100000000, L*30%-9500000, L*35%-14500000))))."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "One parameters sheet, nothing hard-coded",
+        "text": "Put every rate, deduction and cap on the \"Parameters\" sheet and name the cells. When the law changes, you edit one cell instead of hunting through hundreds of formulas. Note the effective date and legal basis beside each cell."
+      },
+      {
+        "type": "h2",
+        "text": "Three test employees"
+      },
+      {
+        "type": "p",
+        "text": "Use these three cases as \"test rows\" whenever you change a formula. If the file gives a different answer, a formula is wrong."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Employee A",
+          "Employee B",
+          "Employee C"
+        ],
+        "rows": [
+          [
+            "Insurable wage and allowances (D+E)",
+            "16,000,000",
+            "32,000,000",
+            "65,000,000"
+          ],
+          [
+            "Overtime (F, exempt)",
+            "0",
+            "1,500,000",
+            "0"
+          ],
+          [
+            "Dependants (H)",
+            "0",
+            "1",
+            "2"
+          ],
+          [
+            "Social and health insurable salary (I)",
+            "16,000,000",
+            "32,000,000",
+            "50,600,000 (capped)"
+          ],
+          [
+            "Social and health 9.5% (J)",
+            "1,520,000",
+            "3,040,000",
+            "4,807,000"
+          ],
+          [
+            "Unemployment 1% (K)",
+            "160,000",
+            "320,000",
+            "650,000"
+          ],
+          [
+            "Taxable income (L)",
+            "0",
+            "6,940,000",
+            "31,643,000"
+          ],
+          [
+            "PIT (M)",
+            "0",
+            "347,000",
+            "2,828,600"
+          ],
+          [
+            "Net pay (N)",
+            "14,320,000",
+            "29,793,000",
+            "56,714,400"
+          ]
+        ],
+        "caption": "Three test cases, December 2026 payroll (VND)"
+      },
+      {
+        "type": "p",
+        "text": "Employee C shows the two most common errors: social and health insurance are calculated on the VND 50,600,000 cap, not on 65,000,000, while unemployment insurance has its own higher cap and is still calculated on 65,000,000. C's taxable income is 65,000,000 − 4,807,000 − 650,000 − 15,500,000 − 2 × 6,200,000 = VND 31,643,000, in the third bracket, so tax = 20% × 31,643,000 − 3,500,000 = VND 2,828,600. Employee B shows overtime pay being removed from taxable income."
+      },
+      {
+        "type": "p",
+        "text": "The unemployment insurance cap in the example is a reference figure; for 2026 pay periods, it is based on the 2026 regional minimum wage. Companies in other regions use their region's figure."
+      },
+      {
+        "type": "h2",
+        "text": "Updating the file for a new year"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Archive last year's file",
+            "text": "Save a read-only copy labelled with the year and parameter version."
+          },
+          {
+            "title": "Update the parameters sheet",
+            "text": "Deductions, tax table, caps and regional minimum wage, with effective dates."
+          },
+          {
+            "title": "Hunt for hard-coded numbers",
+            "text": "Search for 11000000, 4400000 or the seven-bracket table in old formulas."
+          },
+          {
+            "title": "Run the three test rows",
+            "text": "Compare with the table above."
+          },
+          {
+            "title": "Check the pay floor",
+            "text": "Compare the lowest wage with the regional minimum from 1 January 2027."
+          },
+          {
+            "title": "Lock formula cells",
+            "text": "Leave only input columns open; restrict who can edit the parameters sheet."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Keeping the seven-bracket table",
+            "Wrong withholding all year",
+            "Update to five brackets"
+          ],
+          [
+            "Hard-coded 11 million and 4.4 million deductions",
+            "Too much tax withheld",
+            "Refer to PERSONAL_DED and DEP_DED"
+          ],
+          [
+            "No insurance cap",
+            "Over-deduction for high earners",
+            "MIN with SI_CAP"
+          ],
+          [
+            "One cap for social and unemployment insurance",
+            "Wrong unemployment insurance",
+            "Two separate cap cells"
+          ],
+          [
+            "Tax charged on overtime",
+            "Tax over-withheld",
+            "Subtract column F from taxable income"
+          ],
+          [
+            "No test rows",
+            "Errors go unnoticed",
+            "Three fixed test cases"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Payroll spreadsheet checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Parameters sheet with an effective date and basis for each figure.",
+          "No hard-coded numbers left in formulas.",
+          "Separate caps for social and health insurance and for unemployment insurance.",
+          "Overtime and night-work pay excluded from taxable income.",
+          "Five-bracket table and 15.5 million and 6.2 million deductions.",
+          "Three test rows give the expected results.",
+          "Formula cells locked; only authorised people edit parameters."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "As headcount grows and legal changes come thick and fast, many companies move from Excel to software. HROnline's payroll module keeps tax and insurance parameters in one place, takes data straight from attendance, and exports social insurance and PIT data as files for filing; HR still approves the payroll before payment."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What must change in a 2026 payroll spreadsheet?",
+        "a": "A 15.5 million personal deduction, 6.2 million per dependant, the five-bracket table, full exemption for overtime pay, a 50.6 million insurance cap from 1 July 2026 and the new regional minimum wages from 1 January 2027."
+      },
+      {
+        "q": "What is the 2026 social insurance cap?",
+        "a": "20 times the reference level, currently equal to the base salary, so VND 50,600,000 from 1 July 2026 (VND 46,800,000 before). Medium confidence; check the text."
+      },
+      {
+        "q": "How is the PIT formula written in Excel?",
+        "a": "A nested IF over the five brackets using the quick formula: 5%; 10% minus 0.5 million; 20% minus 3.5 million; 30% minus 9.5 million; 35% minus 14.5 million."
+      },
+      {
+        "q": "Is overtime pay taxed?",
+        "a": "From tax year 2026, overtime and night-work pay is fully exempt under the 2025 PIT Law; overtime beyond the legal limits needs further checking."
+      },
+      {
+        "q": "Which allowances go into the insurable column?",
+        "a": "Wage allowances and other supplements agreed in the contract, under Article 31 of the 2024 Social Insurance Law. Benefits unrelated to the work are usually excluded."
+      },
+      {
+        "q": "When should we move from Excel to software?",
+        "a": "When you have several branches, several shift patterns, or spend days each month reconciling attendance with payroll."
+      }
+    ]
+  }
+}

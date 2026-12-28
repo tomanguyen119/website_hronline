@@ -1,0 +1,565 @@
+{
+  "key": "one-time-social-insurance-calculation",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceBenefits",
+  "modules": [
+    "insurance-tax"
+  ],
+  "related": [
+    "keep-or-withdraw-social-insurance",
+    "closing-social-insurance-books",
+    "pension-eligibility",
+    "social-insurance-law-2024"
+  ],
+  "vi": {
+    "slug": "cach-tinh-bhxh-mot-lan",
+    "title": "Cách tính BHXH một lần 2026: điều kiện, công thức và ví dụ có hệ số trượt giá",
+    "description": "Ai còn được rút BHXH một lần theo Luật BHXH 2024, công thức 1,5 và 2 tháng lương bình quân, cách áp hệ số trượt giá và ví dụ tính đầy đủ cho người nghỉ việc.",
+    "metaTitle": "Cách tính BHXH một lần 2026: điều kiện, công thức, ví dụ",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày làm việc cuối, một công nhân đã gắn bó 12 năm hỏi chị phụ trách nhân sự: “Em nghỉ rồi thì rút bảo hiểm được bao nhiêu? Bạn em bảo luật mới không cho rút nữa.” HR không chắc. Người thì nói rút được ngay, người nói phải chờ một năm, người nói từ tháng 7/2025 là cấm hẳn. Không có câu trả lời rõ ràng, người lao động tự đi hỏi dịch vụ bên ngoài, đôi khi mất phí cho những thông tin sai."
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi “rút BHXH một lần được bao nhiêu” là câu HR gặp nhiều nhất khi có người nghỉ việc. Bài này giúp HR trả lời có căn cứ: ai còn đủ điều kiện theo Luật BHXH 2024, công thức tính, cách hệ số trượt giá làm thay đổi kết quả, một ví dụ tính đầy đủ, và vai trò của doanh nghiệp trong hồ sơ."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các con số trong bài cần đối chiếu văn bản gốc",
+        "text": "Điều kiện hưởng tại Điều 70 Luật BHXH 2024 (41/2024/QH15), hệ số 1,5 và 2 tháng, cách làm tròn thời gian đóng và hệ số điều chỉnh tiền lương năm 2026 không có trong bảng dữ liệu pháp lý đã xác minh của chúng tôi. Bài trình bày theo cách hiểu phổ biến của luật; hệ số trượt giá trong ví dụ là số giả định để minh họa, không phải hệ số được công bố. Hãy kiểm tra văn bản hiện hành trước khi trả lời người lao động một con số cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Ai còn được rút BHXH một lần"
+      },
+      {
+        "type": "p",
+        "text": "Luật BHXH 2024 có hiệu lực từ 01/7/2025 giữ quyền rút một lần cho một số nhóm, nhưng phân biệt rõ người bắt đầu tham gia trước và từ ngày này. Mục tiêu của luật là khuyến khích bảo lưu để hưởng lương hưu, nhất là khi điều kiện về số năm đóng tối thiểu đã giảm còn 15 năm (Điều 64)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Trường hợp được rút một lần (theo cách hiểu phổ biến của Điều 70)",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Mọi người tham gia",
+            "Đủ tuổi nghỉ hưu mà chưa đủ 15 năm đóng và không tiếp tục tham gia",
+            "Có thể chọn đóng tiếp tự nguyện thay vì rút"
+          ],
+          [
+            "Mọi người tham gia",
+            "Ra nước ngoài để định cư",
+            "Cần giấy tờ chứng minh định cư"
+          ],
+          [
+            "Mọi người tham gia",
+            "Mắc một số bệnh nguy hiểm đến tính mạng theo danh mục",
+            "Cần giấy xác nhận y tế theo quy định"
+          ],
+          [
+            "Bắt đầu tham gia trước 01/7/2025",
+            "Sau 12 tháng không thuộc diện đóng bắt buộc, không đóng tự nguyện và có thời gian đóng dưới 20 năm",
+            "Nhóm phổ biến nhất trong số người nghỉ việc"
+          ],
+          [
+            "Bắt đầu tham gia từ 01/7/2025",
+            "Không áp dụng trường hợp “nghỉ việc sau 12 tháng”",
+            "Chỉ còn các trường hợp đặc biệt"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với người nghỉ việc thông thường, câu hỏi đầu tiên vì vậy là: bạn bắt đầu đóng BHXH từ khi nào? Nếu trước 01/7/2025, có thể rút sau 12 tháng không đóng, khi thời gian đóng dưới 20 năm. Nếu từ 01/7/2025, nghỉ việc không còn là căn cứ để rút một lần."
+      },
+      {
+        "type": "h2",
+        "text": "Công thức tính"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Xác định thời gian đóng theo giai đoạn",
+            "text": "Tách số năm đóng trước năm 2014 và từ năm 2014 trở đi. Các tháng lẻ được làm tròn theo quy định của luật và hướng dẫn."
+          },
+          {
+            "title": "Điều chỉnh tiền lương từng giai đoạn",
+            "text": "Nhân tiền lương đã đóng của mỗi năm với hệ số điều chỉnh tương ứng do cơ quan có thẩm quyền công bố cho năm giải quyết hưởng."
+          },
+          {
+            "title": "Tính mức bình quân tiền lương",
+            "text": "Tổng tiền lương đã điều chỉnh của toàn bộ thời gian đóng chia cho tổng số tháng đóng."
+          },
+          {
+            "title": "Áp hệ số theo năm",
+            "text": "1,5 tháng mức bình quân cho mỗi năm đóng trước năm 2014; 2 tháng mức bình quân cho mỗi năm đóng từ năm 2014 trở đi."
+          },
+          {
+            "title": "Trường hợp đóng chưa đủ một năm",
+            "text": "Mức hưởng tính theo số tiền đã đóng, có mức tối đa theo quy định; cần đối chiếu văn bản."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hệ số trượt giá là phần làm nhiều người bất ngờ: tiền lương đóng của những năm xa được nâng lên theo mặt bằng giá hiện tại. Cùng một quá trình đóng, giải quyết hưởng ở năm khác nhau có thể cho kết quả khác nhau vì bộ hệ số thay đổi hằng năm."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính đầy đủ"
+      },
+      {
+        "type": "p",
+        "text": "Anh Nam bắt đầu đóng BHXH bắt buộc từ 01/2013, đóng liên tục đến hết 12/2024 rồi nghỉ việc, tổng 12 năm. Từ 01/2025 anh không đi làm ở nơi có đóng bắt buộc và không đóng tự nguyện. Đến 01/2026, đủ 12 tháng, anh nộp hồ sơ hưởng một lần. Anh bắt đầu tham gia trước 01/7/2025 và có thời gian đóng dưới 20 năm, nên thuộc diện được rút."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Giai đoạn",
+          "Số tháng",
+          "Lương đóng (đồng/tháng)",
+          "Hệ số giả định",
+          "Lương đã điều chỉnh",
+          "Tích số tháng × lương điều chỉnh"
+        ],
+        "rows": [
+          [
+            "2013",
+            "12",
+            "4.000.000",
+            "1,60",
+            "6.400.000",
+            "76.800.000"
+          ],
+          [
+            "2014–2018",
+            "60",
+            "5.500.000",
+            "1,40",
+            "7.700.000",
+            "462.000.000"
+          ],
+          [
+            "2019–2022",
+            "48",
+            "8.000.000",
+            "1,15",
+            "9.200.000",
+            "441.600.000"
+          ],
+          [
+            "2023–2024",
+            "24",
+            "10.000.000",
+            "1,03",
+            "10.300.000",
+            "247.200.000"
+          ],
+          [
+            "Cộng",
+            "144",
+            "–",
+            "–",
+            "–",
+            "1.227.600.000"
+          ]
+        ],
+        "caption": "Hệ số điều chỉnh là số giả định để minh họa, không phải hệ số công bố"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Mức bình quân tiền lương",
+            "text": "1.227.600.000 / 144 = 8.525.000 đồng/tháng."
+          },
+          {
+            "title": "Phần trước năm 2014",
+            "text": "1 năm × 1,5 × 8.525.000 = 12.787.500 đồng."
+          },
+          {
+            "title": "Phần từ năm 2014 trở đi",
+            "text": "11 năm × 2 × 8.525.000 = 187.550.000 đồng."
+          },
+          {
+            "title": "Tổng mức hưởng một lần",
+            "text": "12.787.500 + 187.550.000 = 200.337.500 đồng."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu không có hệ số điều chỉnh, mức bình quân chỉ là khoảng 6,9 triệu đồng và kết quả thấp hơn gần 40 triệu đồng. Ngược lại, nếu người lao động có nhiều năm đóng trên mức lương thấp ở giai đoạn đầu, hệ số làm thay đổi kết quả nhiều hơn. Đây là lý do HR không nên đưa ra con số “ước chừng” chỉ bằng lương tháng cuối."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Rút một lần đồng nghĩa với xóa thời gian đóng",
+        "text": "Khi nhận BHXH một lần, toàn bộ thời gian đóng đã tính hưởng không còn được cộng vào để tính lương hưu sau này. Với 12 năm đóng như anh Nam, chỉ cần thêm 3 năm là đủ điều kiện về số năm đóng tối thiểu theo Luật BHXH 2024. Trước khi người lao động quyết định, hãy gửi kèm bài so sánh bảo lưu và rút một lần."
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò của doanh nghiệp trong hồ sơ"
+      },
+      {
+        "type": "p",
+        "text": "Hồ sơ hưởng một lần do người lao động nộp cho cơ quan BHXH; doanh nghiệp không nộp thay. Nhưng hồ sơ chỉ giải quyết nhanh khi doanh nghiệp đã làm đủ phần của mình:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Báo giảm lao động đúng tháng nghỉ việc và đóng đủ đến tháng đó.",
+          "Chốt quá trình đóng, xác nhận thời gian đóng để người lao động tra cứu được trên ứng dụng VssID.",
+          "Không còn nợ đóng: nếu doanh nghiệp nợ, quá trình đóng có thể chưa được ghi nhận đầy đủ.",
+          "Bàn giao giấy tờ nghỉ việc (quyết định thôi việc) và hướng dẫn người lao động tra cứu quá trình đóng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trả lời “luật mới cấm rút” cho mọi người, kể cả người tham gia trước 01/7/2025.",
+          "Trả lời “rút được ngay” mà không nhắc điều kiện chờ 12 tháng.",
+          "Ước tính bằng lương tháng cuối nhân số năm, bỏ qua mức bình quân và hệ số điều chỉnh.",
+          "Quên tách giai đoạn trước và từ năm 2014.",
+          "Doanh nghiệp chậm báo giảm hoặc còn nợ đóng, khiến hồ sơ của người lao động bị treo.",
+          "Không nói rõ hậu quả mất thời gian đóng khi rút một lần."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi người lao động hỏi về BHXH một lần"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hỏi thời điểm bắt đầu tham gia: trước hay từ 01/7/2025.",
+          "Kiểm tra tổng thời gian đóng: dưới hay từ 20 năm.",
+          "Xác nhận đã báo giảm, đã chốt quá trình đóng, không còn nợ.",
+          "Hướng dẫn tra cứu quá trình đóng trên VssID.",
+          "Giải thích công thức và nói rõ kết quả còn phụ thuộc hệ số điều chỉnh năm giải quyết.",
+          "Gửi kèm thông tin so sánh với phương án bảo lưu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline lưu quá trình tham gia và tiền lương đóng theo từng tháng trên hồ sơ bảo hiểm của nhân viên, giúp HR xuất bảng quá trình đóng khi người lao động nghỉ việc. Hệ thống hỗ trợ tra cứu và lập hồ sơ báo giảm dưới dạng tệp; kết quả hưởng do cơ quan BHXH quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Năm 2026 còn được rút BHXH một lần không?",
+        "a": "Còn, với một số nhóm theo Điều 70 Luật BHXH 2024. Người bắt đầu tham gia trước 01/7/2025, sau 12 tháng không đóng và có thời gian đóng dưới 20 năm vẫn thuộc diện được rút. Người tham gia từ 01/7/2025 chỉ còn các trường hợp đặc biệt."
+      },
+      {
+        "q": "Cách tính BHXH một lần thế nào?",
+        "a": "1,5 tháng mức bình quân tiền lương cho mỗi năm đóng trước năm 2014 và 2 tháng cho mỗi năm từ năm 2014 trở đi. Mức bình quân tính trên tiền lương đã điều chỉnh theo hệ số trượt giá. Cần đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Đóng 10 năm rút BHXH một lần được bao nhiêu?",
+        "a": "Nếu cả 10 năm đều từ năm 2014 trở đi, mức hưởng bằng 20 tháng mức bình quân tiền lương đã điều chỉnh. Con số cụ thể phụ thuộc lương từng năm và hệ số điều chỉnh của năm giải quyết."
+      },
+      {
+        "q": "Hệ số trượt giá BHXH năm 2026 lấy ở đâu?",
+        "a": "Do cơ quan có thẩm quyền công bố hằng năm bằng văn bản riêng. Hãy tra cứu văn bản áp dụng cho năm giải quyết hưởng; không dùng hệ số của năm trước."
+      },
+      {
+        "q": "Doanh nghiệp có nộp hồ sơ rút BHXH một lần thay người lao động không?",
+        "a": "Không. Người lao động tự nộp. Doanh nghiệp cần báo giảm đúng hạn, đóng đủ và chốt quá trình đóng để hồ sơ được giải quyết."
+      },
+      {
+        "q": "Rút BHXH một lần có mất quyền lợi gì không?",
+        "a": "Thời gian đóng đã hưởng một lần không còn được tính để hưởng lương hưu, và người lao động mất cơ hội được cấp thẻ BHYT gắn với lương hưu sau này."
+      }
+    ]
+  },
+  "en": {
+    "slug": "one-time-social-insurance-calculation",
+    "title": "Calculating one-time social insurance in 2026: eligibility, formula and examples",
+    "description": "Who can still take a one-time social insurance payout under the 2024 law, the 1.5- and 2-month formula, adjustment coefficients and a full worked example.",
+    "metaTitle": "One-time social insurance withdrawal in Vietnam: 2026 formula",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "On his last day, a worker with 12 years at the plant asks HR: “Once I leave, how much can I withdraw from social insurance? My friend says the new law stopped withdrawals.” HR is not sure. One colleague says it is immediate, another says you wait a year, another says it was banned from July 2025. Without a clear answer the worker goes to outside services and sometimes pays for wrong information."
+      },
+      {
+        "type": "p",
+        "text": "“How much will I get if I withdraw?” is the question HR hears most when someone leaves. This article helps HR answer on firm ground: who still qualifies under the 2024 Social Insurance Law, the formula, how adjustment coefficients change the result, a full worked example and the employer’s part in the file."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "The figures in this article need checking against the source",
+        "text": "The conditions in Art. 70 of the 2024 Social Insurance Law (41/2024/QH15), the 1.5- and 2-month factors, rounding of contribution time and the 2026 salary adjustment coefficients are not in our verified legal fact table. The article follows the common reading of the law; the coefficients in the example are hypothetical, not published figures. Check the current text before quoting a specific amount to an employee."
+      },
+      {
+        "type": "h2",
+        "text": "Who can still take a one-time payment"
+      },
+      {
+        "type": "p",
+        "text": "The 2024 Social Insurance Law, in force from 1 July 2025, keeps the one-time payment for some groups but distinguishes clearly between people who started contributing before and from that date. The aim is to encourage people to keep their record and draw a pension, especially now that the minimum contribution period is 15 years (Art. 64)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "One-time payment allowed (common reading of Art. 70)",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "All participants",
+            "Reached retirement age with under 15 years and not continuing",
+            "May choose to continue voluntarily instead"
+          ],
+          [
+            "All participants",
+            "Emigrating to settle abroad",
+            "Proof of settlement needed"
+          ],
+          [
+            "All participants",
+            "Certain life-threatening illnesses on the official list",
+            "Medical certification as required"
+          ],
+          [
+            "Started before 1 July 2025",
+            "After 12 months outside compulsory cover, not contributing voluntarily, with under 20 years paid",
+            "The most common case among leavers"
+          ],
+          [
+            "Started from 1 July 2025",
+            "The “12 months after leaving” route does not apply",
+            "Only the special cases remain"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For an ordinary leaver the first question is therefore: when did you start contributing? Before 1 July 2025, they can withdraw after 12 months without contributions, if they have under 20 years. From 1 July 2025, leaving a job is no longer a ground for a one-time payment."
+      },
+      {
+        "type": "h2",
+        "text": "The formula"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Split contribution time by period",
+            "text": "Separate years paid before 2014 from years paid from 2014 onwards. Odd months are rounded under the law and its guidance."
+          },
+          {
+            "title": "Adjust each period’s salary",
+            "text": "Multiply each year’s insured salary by the adjustment coefficient published for the year the claim is settled."
+          },
+          {
+            "title": "Compute the average salary",
+            "text": "Total adjusted salary over the whole period divided by the total months paid."
+          },
+          {
+            "title": "Apply the factor per year",
+            "text": "1.5 months of average salary for each year before 2014; 2 months for each year from 2014."
+          },
+          {
+            "title": "Less than one year paid",
+            "text": "The payment is based on contributions made, up to a cap; check the text."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The adjustment coefficients surprise many people: salaries from distant years are lifted to current price levels. The same contribution record can give different results in different years because the coefficients change every year."
+      },
+      {
+        "type": "h2",
+        "text": "A full worked example"
+      },
+      {
+        "type": "p",
+        "text": "Nam started compulsory contributions in January 2013 and paid without a break until December 2024, then left: 12 years in total. From January 2025 he worked nowhere with compulsory cover and made no voluntary contributions. In January 2026, after 12 months, he files a claim. He started before 1 July 2025 and has under 20 years, so he qualifies."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Period",
+          "Months",
+          "Insured salary (VND/month)",
+          "Hypothetical coefficient",
+          "Adjusted salary",
+          "Months × adjusted salary"
+        ],
+        "rows": [
+          [
+            "2013",
+            "12",
+            "4,000,000",
+            "1.60",
+            "6,400,000",
+            "76,800,000"
+          ],
+          [
+            "2014–2018",
+            "60",
+            "5,500,000",
+            "1.40",
+            "7,700,000",
+            "462,000,000"
+          ],
+          [
+            "2019–2022",
+            "48",
+            "8,000,000",
+            "1.15",
+            "9,200,000",
+            "441,600,000"
+          ],
+          [
+            "2023–2024",
+            "24",
+            "10,000,000",
+            "1.03",
+            "10,300,000",
+            "247,200,000"
+          ],
+          [
+            "Total",
+            "144",
+            "–",
+            "–",
+            "–",
+            "1,227,600,000"
+          ]
+        ],
+        "caption": "Coefficients are hypothetical for illustration, not published figures"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Average salary",
+            "text": "1,227,600,000 / 144 = 8,525,000 VND a month."
+          },
+          {
+            "title": "Pre-2014 part",
+            "text": "1 year × 1.5 × 8,525,000 = 12,787,500 VND."
+          },
+          {
+            "title": "From-2014 part",
+            "text": "11 years × 2 × 8,525,000 = 187,550,000 VND."
+          },
+          {
+            "title": "Total one-time payment",
+            "text": "12,787,500 + 187,550,000 = 200,337,500 VND."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Without the coefficients, the average would be about 6.9 million VND and the result almost 40 million VND lower. If the early years were paid on a low salary, the coefficients move the result even more. That is why HR should not give a rough figure based only on the last month’s salary."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "A one-time payment wipes the contribution record",
+        "text": "Once paid out, the years counted are no longer available toward a pension. With 12 years like Nam, only 3 more years are needed to meet the minimum contribution period under the 2024 law. Before an employee decides, share our comparison of keeping versus withdrawing."
+      },
+      {
+        "type": "h2",
+        "text": "The employer’s part in the claim"
+      },
+      {
+        "type": "p",
+        "text": "The employee files the claim with the social insurance office; the employer does not file it. But the claim only moves quickly if the employer has done its part:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Report the reduction in the month the person leaves and pay up to that month.",
+          "Close the contribution record so the employee can check it in the VssID app.",
+          "Have no arrears: if the employer owes contributions, the record may be incomplete.",
+          "Hand over the exit documents (termination decision) and show the employee how to check their record."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Telling everyone “the new law bans withdrawal”, including people who started before 1 July 2025.",
+          "Saying “you can withdraw straight away” without mentioning the 12-month wait.",
+          "Estimating with last month’s salary times years, ignoring the average and the coefficients.",
+          "Not separating the pre-2014 and from-2014 periods.",
+          "Reporting the exit late or owing contributions, so the claim stalls.",
+          "Not explaining that the contribution record is lost."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist when an employee asks about a one-time payment"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ask when they started contributing: before or from 1 July 2025.",
+          "Check total contribution time: under or at least 20 years.",
+          "Confirm the exit was reported, the record closed and no arrears remain.",
+          "Show how to check the record in VssID.",
+          "Explain the formula and that the result depends on the coefficients of the settlement year.",
+          "Share the comparison with keeping the record."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline keeps each employee’s participation history and insured salary month by month on the insurance record, so HR can export the contribution history when someone leaves. It supports lookups and prepares exit reports as files; the benefit decision is made by the social insurance office."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can social insurance still be withdrawn at once in 2026?",
+        "a": "Yes, for certain groups under Art. 70 of the 2024 law. People who started before 1 July 2025, have been without contributions for 12 months and have under 20 years still qualify. Those who started from 1 July 2025 have only the special cases."
+      },
+      {
+        "q": "How is the one-time payment calculated?",
+        "a": "1.5 months of average salary for each year paid before 2014 and 2 months for each year from 2014, with the average based on salaries adjusted by the published coefficients. Check the current text."
+      },
+      {
+        "q": "How much would 10 years of contributions pay?",
+        "a": "If all 10 years are from 2014 onwards, 20 months of the adjusted average salary. The exact figure depends on each year’s salary and the coefficients of the settlement year."
+      },
+      {
+        "q": "Where do I find the 2026 adjustment coefficients?",
+        "a": "They are published every year in a separate instrument. Use the one for the year the claim is settled, not last year’s."
+      },
+      {
+        "q": "Does the employer file the one-time claim for the employee?",
+        "a": "No. The employee files it. The employer must report the exit on time, pay in full and close the contribution record so the claim can be settled."
+      },
+      {
+        "q": "What do you lose by withdrawing?",
+        "a": "The years paid out no longer count toward a pension, and the employee loses the health insurance card that comes with a pension later."
+      }
+    ]
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "key": "workplace-accident-reporting",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "clipShield",
+  "modules": [
+    "insurance-tax",
+    "core-hr",
+    "documents"
+  ],
+  "related": [
+    "occupational-accident-insurance",
+    "occupational-safety-duties",
+    "social-insurance-guide",
+    "survivor-benefits-procedure"
+  ],
+  "vi": {
+    "slug": "khai-bao-dieu-tra-tai-nan-lao-dong",
+    "title": "Khai báo và điều tra tai nạn lao động: quy trình, thời hạn và mẫu biên bản",
+    "description": "Sau tai nạn lao động, HR báo ai, trong bao lâu, điều tra thế nào, doanh nghiệp trả gì so với quỹ BHXH. Bảng thời hạn, các bước điều tra và mẫu biên bản.",
+    "metaTitle": "Khai báo, điều tra tai nạn lao động: quy trình và thời hạn",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ca chiều, một công nhân bị kẹt tay vào máy dập, gãy hai ngón. Tổ trưởng đưa anh đi viện, quản đốc gọi điện cho giám đốc. Ba ngày sau, phòng nhân sự mới biết chuyện qua đơn nghỉ ốm. Không có biên bản hiện trường, máy đã được sửa và chạy lại, hai người chứng kiến đã đổi ca. Khi gia đình hỏi công ty sẽ trả những khoản gì và hồ sơ hưởng BHXH tai nạn lao động gồm gì, không ai trả lời được."
+      },
+      {
+        "type": "p",
+        "text": "Sau một tai nạn, mọi người tập trung vào người bị nạn, đúng như vậy. Nhưng các thời hạn khai báo và điều tra bắt đầu chạy ngay, và thiếu biên bản ban đầu thường khiến cả quyền lợi của người lao động lẫn trách nhiệm của doanh nghiệp trở nên khó xác định. Bài này đưa ra bảng thời hạn theo mức độ, các bước điều tra cấp cơ sở, bảng phân biệt khoản doanh nghiệp trả với khoản quỹ BHXH trả, và nội dung một biên bản điều tra."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Thời hạn và mức chi trả cần đối chiếu",
+        "text": "Quy trình khai báo, điều tra theo Luật An toàn, vệ sinh lao động 2015 (Điều 34–39) và Nghị định 39/2016/NĐ-CP, cùng các mức bồi thường, trợ cấp dưới đây, không có trong bảng dữ liệu đã xác minh của chúng tôi. Nghị định hướng dẫn có thể đã được sửa đổi hoặc thay thế. Các con số trong bài theo cách hiểu phổ biến; hãy kiểm tra văn bản hiện hành trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Tai nạn nào là tai nạn lao động"
+      },
+      {
+        "type": "p",
+        "text": "Tai nạn lao động là tai nạn gây tổn thương cho bộ phận, chức năng cơ thể hoặc gây tử vong, xảy ra trong quá trình lao động, gắn liền với việc thực hiện công việc. Theo cách hiểu phổ biến của Luật An toàn, vệ sinh lao động 2015, các trường hợp sau cũng có thể được xem xét: tai nạn trong thời gian nghỉ giải lao, ăn giữa ca, vệ sinh tại nơi làm việc; tai nạn trên tuyến đường hợp lý từ nơi ở đến nơi làm việc trong khoảng thời gian hợp lý."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tình huống",
+          "Có thể là tai nạn lao động?",
+          "Ai điều tra"
+        ],
+        "rows": [
+          [
+            "Tai nạn khi vận hành máy trong ca",
+            "Có",
+            "Doanh nghiệp hoặc đoàn điều tra cấp tỉnh tùy mức độ"
+          ],
+          [
+            "Tai nạn khi đi công tác theo phân công",
+            "Có",
+            "Doanh nghiệp, phối hợp nơi xảy ra"
+          ],
+          [
+            "Tai nạn trên đường đi làm, đúng tuyến và thời gian hợp lý",
+            "Có thể",
+            "Cơ quan công an điều tra tai nạn giao thông; doanh nghiệp xác nhận tuyến đường, thời gian"
+          ],
+          [
+            "Tai nạn khi làm việc riêng trong giờ làm",
+            "Thường không",
+            "Doanh nghiệp xác minh"
+          ],
+          [
+            "Tai nạn do người lao động cố ý tự gây ra hoặc sử dụng chất cấm",
+            "Không được hưởng quyền lợi đầy đủ theo luật",
+            "Doanh nghiệp, cơ quan chức năng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thời hạn khai báo và điều tra theo mức độ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mức độ",
+          "Khai báo",
+          "Ai điều tra",
+          "Thời hạn điều tra thường được áp dụng"
+        ],
+        "rows": [
+          [
+            "Nhẹ (một người)",
+            "Báo người sử dụng lao động ngay",
+            "Đoàn điều tra cấp cơ sở",
+            "Khoảng 4 ngày"
+          ],
+          [
+            "Nặng (một người)",
+            "Báo người sử dụng lao động ngay",
+            "Đoàn điều tra cấp cơ sở",
+            "Khoảng 7 ngày"
+          ],
+          [
+            "Nặng từ hai người trở lên",
+            "Báo ngay cơ quan quản lý lao động cấp tỉnh",
+            "Đoàn điều tra cấp tỉnh",
+            "Khoảng 20 ngày, có thể gia hạn"
+          ],
+          [
+            "Chết người",
+            "Báo ngay cơ quan quản lý lao động cấp tỉnh và công an",
+            "Đoàn điều tra cấp tỉnh",
+            "Khoảng 30 ngày, có thể gia hạn"
+          ]
+        ],
+        "caption": "Theo cách hiểu phổ biến của Nghị định 39/2016/NĐ-CP, cần đối chiếu"
+      },
+      {
+        "type": "p",
+        "text": "Hai việc không phụ thuộc mức độ: giữ nguyên hiện trường (trừ khi phải cấp cứu hoặc ngăn tai nạn lan rộng), và lập danh sách người chứng kiến ngay trong ca."
+      },
+      {
+        "type": "h2",
+        "text": "Các bước điều tra cấp cơ sở"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Sơ cứu và giữ hiện trường",
+            "text": "Ưu tiên cấp cứu người bị nạn. Ngừng thiết bị liên quan, khoanh vùng, chụp ảnh hiện trường trước khi thay đổi bất cứ thứ gì."
+          },
+          {
+            "title": "Báo cáo nội bộ trong ca",
+            "text": "Tổ trưởng báo quản lý trực tiếp, bộ phận an toàn và HR. Ghi thời điểm, địa điểm, người bị nạn, người chứng kiến."
+          },
+          {
+            "title": "Thành lập đoàn điều tra cơ sở",
+            "text": "Thường gồm đại diện người sử dụng lao động, bộ phận an toàn, công đoàn cơ sở và người có chuyên môn liên quan."
+          },
+          {
+            "title": "Thu thập chứng cứ",
+            "text": "Ảnh, video, sổ vận hành máy, quy trình làm việc, hồ sơ huấn luyện an toàn của người bị nạn, lời khai người chứng kiến."
+          },
+          {
+            "title": "Phân tích nguyên nhân",
+            "text": "Xác định nguyên nhân trực tiếp, nguyên nhân tổ chức (quy trình, huấn luyện, bảo hộ) và lỗi của các bên nếu có."
+          },
+          {
+            "title": "Lập biên bản điều tra",
+            "text": "Lập biên bản theo mẫu, công bố tại cuộc họp với người bị nạn hoặc thân nhân, gửi các nơi theo quy định."
+          },
+          {
+            "title": "Thực hiện biện pháp khắc phục",
+            "text": "Sửa thiết bị, cập nhật quy trình, huấn luyện lại, có người chịu trách nhiệm và hạn hoàn thành."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doanh nghiệp trả gì, quỹ BHXH trả gì"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Doanh nghiệp",
+          "Quỹ bảo hiểm TNLĐ–BNN"
+        ],
+        "rows": [
+          [
+            "Chi phí y tế từ sơ cứu đến điều trị ổn định",
+            "Thanh toán phần không thuộc BHYT hoặc toàn bộ nếu không có BHYT",
+            "Không"
+          ],
+          [
+            "Tiền lương trong thời gian điều trị",
+            "Trả đủ lương theo hợp đồng",
+            "Không"
+          ],
+          [
+            "Bồi thường hoặc trợ cấp khi suy giảm khả năng lao động",
+            "Bồi thường nếu không do lỗi người lao động; trợ cấp nếu do lỗi người lao động",
+            "Không"
+          ],
+          [
+            "Trợ cấp một lần hoặc hằng tháng theo mức suy giảm",
+            "Không",
+            "Chi trả khi đủ điều kiện và có hồ sơ giám định"
+          ],
+          [
+            "Dưỡng sức sau điều trị",
+            "Không",
+            "Chi trả theo quy định"
+          ],
+          [
+            "Tai nạn trên đường đi làm",
+            "Thường không bồi thường",
+            "Chi trả trợ cấp nếu được xác định là tai nạn lao động"
+          ]
+        ],
+        "caption": "Theo cách hiểu phổ biến của Luật An toàn, vệ sinh lao động 2015, cần đối chiếu"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp đóng 0,5% quỹ lương vào quỹ TNLĐ–BNN (0,3% với doanh nghiệp đủ điều kiện áp dụng mức thấp hơn theo Nghị định 58/2020/NĐ-CP). Đóng đúng và đủ là điều kiện để người lao động được quỹ chi trả phần của mình; nếu không, doanh nghiệp có thể phải tự chịu."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không xử lý “êm” bằng thỏa thuận miệng",
+        "text": "Thỏa thuận trả tiền cho người bị nạn để không khai báo vừa vi phạm nghĩa vụ khai báo, vừa có thể làm người lao động mất quyền lợi từ quỹ, và doanh nghiệp vẫn chịu trách nhiệm nếu sau này phát sinh tranh chấp hoặc thương tật nặng hơn."
+      },
+      {
+        "type": "h2",
+        "text": "Nội dung biên bản điều tra cần có"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mục",
+          "Nội dung"
+        ],
+        "rows": [
+          [
+            "Thông tin doanh nghiệp",
+            "Tên, địa chỉ, ngành nghề, cơ quan quản lý"
+          ],
+          [
+            "Thành phần đoàn điều tra",
+            "Họ tên, chức vụ, đơn vị"
+          ],
+          [
+            "Thông tin người bị nạn",
+            "Họ tên, tuổi, nghề nghiệp, thời gian làm nghề, huấn luyện an toàn đã tham gia"
+          ],
+          [
+            "Diễn biến",
+            "Thời gian, địa điểm, công việc đang làm, diễn biến vụ tai nạn"
+          ],
+          [
+            "Nguyên nhân",
+            "Nguyên nhân trực tiếp và gián tiếp"
+          ],
+          [
+            "Kết luận",
+            "Mức độ tai nạn, lỗi của các bên"
+          ],
+          [
+            "Biện pháp khắc phục",
+            "Việc cần làm, người chịu trách nhiệm, thời hạn"
+          ],
+          [
+            "Chữ ký",
+            "Thành viên đoàn điều tra, đại diện người sử dụng lao động"
+          ]
+        ],
+        "caption": "Khung nội dung tham khảo; dùng mẫu theo văn bản hướng dẫn hiện hành khi lập chính thức"
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sửa máy và chạy lại trước khi chụp ảnh, ghi nhận hiện trường.",
+          "HR biết chuyện muộn vì không có quy định báo cáo nội bộ trong ca.",
+          "Không lập đoàn điều tra cơ sở với tai nạn nhẹ, đến khi thương tật nặng hơn thì không còn chứng cứ.",
+          "Không tách khoản doanh nghiệp trả với khoản quỹ trả, khiến người lao động nhận thiếu.",
+          "Trả lương thấp hơn hợp đồng trong thời gian điều trị.",
+          "Không thực hiện biện pháp khắc phục, tai nạn tương tự lặp lại."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist sau mỗi tai nạn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người bị nạn được cấp cứu; hiện trường được ghi nhận.",
+          "Báo cáo nội bộ trong ca và khai báo cơ quan chức năng nếu thuộc diện phải khai báo.",
+          "Đoàn điều tra được thành lập, biên bản lập đúng hạn.",
+          "Lương thời gian điều trị trả đủ; chi phí y tế được thanh toán.",
+          "Hồ sơ hưởng quỹ TNLĐ–BNN được chuẩn bị sau giám định.",
+          "Biện pháp khắc phục có người chịu trách nhiệm và thời hạn.",
+          "Sổ thống kê tai nạn lao động được cập nhật và báo cáo định kỳ theo quy định."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi hồ sơ huấn luyện an toàn, hợp đồng, lương và quá trình đóng bảo hiểm nằm cùng một hồ sơ nhân sự, đoàn điều tra có ngay thông tin cần thiết và HR lập được hồ sơ hưởng nhanh hơn. HROnline lưu các dữ liệu này trên hồ sơ nhân viên và quản lý tài liệu như biên bản, quyết định trong kho tài liệu; khai báo và nộp hồ sơ vẫn do doanh nghiệp thực hiện với cơ quan chức năng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tai nạn lao động phải khai báo trong bao lâu?",
+        "a": "Người bị nạn hoặc người phát hiện báo ngay cho người sử dụng lao động. Tai nạn chết người hoặc làm từ hai người bị thương nặng phải báo ngay cho cơ quan quản lý lao động cấp tỉnh, và công an với tai nạn chết người. Hãy đối chiếu Nghị định 39/2016/NĐ-CP và văn bản sửa đổi."
+      },
+      {
+        "q": "Tai nạn trên đường đi làm có được tính là tai nạn lao động không?",
+        "a": "Có thể, nếu xảy ra trên tuyến đường hợp lý từ nơi ở đến nơi làm việc trong khoảng thời gian hợp lý, theo Luật An toàn, vệ sinh lao động 2015. Thường cần biên bản của cơ quan công an."
+      },
+      {
+        "q": "Công ty phải trả những gì khi có tai nạn lao động?",
+        "a": "Chi phí y tế phần không thuộc BHYT, đủ tiền lương trong thời gian điều trị, và bồi thường hoặc trợ cấp theo mức suy giảm khả năng lao động tùy lỗi. Quỹ TNLĐ–BNN chi trả trợ cấp một lần hoặc hằng tháng khi đủ điều kiện."
+      },
+      {
+        "q": "Ai lập biên bản điều tra tai nạn lao động?",
+        "a": "Đoàn điều tra cấp cơ sở với tai nạn nhẹ, nặng một người; đoàn điều tra cấp tỉnh với tai nạn chết người hoặc nặng từ hai người trở lên."
+      },
+      {
+        "q": "Tai nạn nhẹ có cần lập biên bản không?",
+        "a": "Có. Biên bản ban đầu là căn cứ nếu thương tật nặng hơn sau này và giúp doanh nghiệp phát hiện nguyên nhân để phòng ngừa."
+      },
+      {
+        "q": "Doanh nghiệp đóng bao nhiêu vào quỹ tai nạn lao động?",
+        "a": "0,5% quỹ lương đóng BHXH; doanh nghiệp đủ điều kiện có thể áp dụng mức 0,3% theo Nghị định 58/2020/NĐ-CP."
+      }
+    ]
+  },
+  "en": {
+    "slug": "workplace-accident-reporting",
+    "title": "Reporting and investigating workplace accidents: procedure, deadlines and minutes",
+    "description": "After a workplace accident: whom to notify, how fast, how to investigate and what the employer pays versus the fund, with a deadline table and minutes outline.",
+    "metaTitle": "Workplace accident reporting in Vietnam: procedure, deadlines",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "On the afternoon shift a worker’s hand is caught in a press and two fingers are broken. The team leader takes him to hospital and the foreman calls the director. HR hears about it three days later through a sick-leave request. There is no record of the scene, the machine has been repaired and restarted, and the two witnesses have changed shifts. When the family asks what the company will pay and what the occupational accident benefit file needs, nobody can answer."
+      },
+      {
+        "type": "p",
+        "text": "After an accident everyone rightly focuses on the injured person. But reporting and investigation deadlines start running at once, and without an initial record both the worker’s rights and the employer’s liability become hard to establish. This article gives a deadline table by severity, the steps of a company-level investigation, a table of what the employer pays versus the social insurance fund, and the contents of investigation minutes."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Deadlines and payments to check",
+        "text": "The reporting and investigation procedure under the 2015 Occupational Safety and Health Law (Arts. 34–39) and Decree 39/2016/ND-CP, and the compensation and allowance levels below, are not in our verified fact table. The guiding decree may have been amended or replaced. Figures follow the common reading; check the current texts before applying them."
+      },
+      {
+        "type": "h2",
+        "text": "Which accidents are occupational accidents"
+      },
+      {
+        "type": "p",
+        "text": "An occupational accident injures a body part or function, or causes death, during work and in connection with performing a job. On the common reading of the 2015 Occupational Safety and Health Law, these may also qualify: accidents during breaks, mid-shift meals or hygiene at the workplace, and accidents on a reasonable route between home and work at a reasonable time."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Situation",
+          "Possibly an occupational accident?",
+          "Who investigates"
+        ],
+        "rows": [
+          [
+            "Injury operating a machine during a shift",
+            "Yes",
+            "The company or the provincial team, depending on severity"
+          ],
+          [
+            "Accident on an assigned business trip",
+            "Yes",
+            "The company, with the place where it happened"
+          ],
+          [
+            "Accident on the commute, on a reasonable route and time",
+            "Possibly",
+            "Police investigate the traffic accident; the company confirms route and time"
+          ],
+          [
+            "Accident during personal business in working hours",
+            "Usually not",
+            "The company verifies"
+          ],
+          [
+            "Self-inflicted injury or use of banned substances",
+            "Not fully covered under the law",
+            "The company and the authorities"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Reporting and investigation deadlines by severity"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Severity",
+          "Reporting",
+          "Who investigates",
+          "Investigation time commonly applied"
+        ],
+        "rows": [
+          [
+            "Minor (one person)",
+            "Tell the employer immediately",
+            "Company-level team",
+            "About 4 days"
+          ],
+          [
+            "Serious (one person)",
+            "Tell the employer immediately",
+            "Company-level team",
+            "About 7 days"
+          ],
+          [
+            "Serious, two or more people",
+            "Tell the provincial labour authority immediately",
+            "Provincial team",
+            "About 20 days, extendable"
+          ],
+          [
+            "Fatal",
+            "Tell the provincial labour authority and the police immediately",
+            "Provincial team",
+            "About 30 days, extendable"
+          ]
+        ],
+        "caption": "Common reading of Decree 39/2016/ND-CP; check the text"
+      },
+      {
+        "type": "p",
+        "text": "Two things apply whatever the severity: preserve the scene (except for rescue or to stop the accident spreading), and list the witnesses during the same shift."
+      },
+      {
+        "type": "h2",
+        "text": "Steps of a company-level investigation"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "First aid and preserve the scene",
+            "text": "Treat the injured person first. Stop the equipment involved, cordon off the area and photograph the scene before changing anything."
+          },
+          {
+            "title": "Report internally within the shift",
+            "text": "The team leader informs the line manager, the safety function and HR, recording time, place, the injured person and witnesses."
+          },
+          {
+            "title": "Set up the company investigation team",
+            "text": "Usually the employer’s representative, the safety function, the grassroots union and relevant specialists."
+          },
+          {
+            "title": "Gather evidence",
+            "text": "Photos, video, machine logs, work procedures, the injured worker’s safety training record and witness statements."
+          },
+          {
+            "title": "Analyse the causes",
+            "text": "Identify the direct cause, organisational causes (procedure, training, protective equipment) and any fault by each party."
+          },
+          {
+            "title": "Write the investigation minutes",
+            "text": "Use the prescribed form, present it at a meeting with the injured worker or relatives and send it where required."
+          },
+          {
+            "title": "Take corrective action",
+            "text": "Fix the equipment, update procedures and retrain, with an owner and a deadline."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What the employer pays versus the insurance fund"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Employer",
+          "Occupational accident and disease fund"
+        ],
+        "rows": [
+          [
+            "Medical costs from first aid to stable treatment",
+            "Pays what health insurance does not cover, or everything if uninsured",
+            "No"
+          ],
+          [
+            "Salary during treatment",
+            "Full contract salary",
+            "No"
+          ],
+          [
+            "Compensation or allowance for reduced working capacity",
+            "Compensation if not the worker’s fault; an allowance if it was",
+            "No"
+          ],
+          [
+            "One-time or monthly allowance by degree of impairment",
+            "No",
+            "Pays when eligible, after medical assessment"
+          ],
+          [
+            "Recovery leave after treatment",
+            "No",
+            "Pays as provided"
+          ],
+          [
+            "Commuting accident",
+            "Usually no compensation",
+            "Pays the allowance if it is confirmed as an occupational accident"
+          ]
+        ],
+        "caption": "Common reading of the 2015 Occupational Safety and Health Law; check the text"
+      },
+      {
+        "type": "p",
+        "text": "The employer contributes 0.5% of payroll to the occupational accident and disease fund (0.3% for eligible employers under Decree 58/2020/ND-CP). Paying correctly and in full is what lets the fund pay its share; otherwise the employer may bear it."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not settle it “quietly” with a verbal deal",
+        "text": "Paying the injured worker not to report breaches the reporting duty, may cost the worker the fund’s benefits, and leaves the employer liable if a dispute or a worse injury emerges later."
+      },
+      {
+        "type": "h2",
+        "text": "What the investigation minutes should cover"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Company details",
+            "Name, address, sector, supervising authority"
+          ],
+          [
+            "Investigation team",
+            "Names, positions, units"
+          ],
+          [
+            "Injured worker",
+            "Name, age, occupation, years in the job, safety training attended"
+          ],
+          [
+            "Sequence of events",
+            "Time, place, task being performed, how the accident happened"
+          ],
+          [
+            "Causes",
+            "Direct and indirect causes"
+          ],
+          [
+            "Conclusion",
+            "Severity, fault of each party"
+          ],
+          [
+            "Corrective actions",
+            "Actions, owners, deadlines"
+          ],
+          [
+            "Signatures",
+            "Team members and the employer’s representative"
+          ]
+        ],
+        "caption": "Reference outline; use the form in the current guidance for the official record"
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Repairing and restarting the machine before photographing and recording the scene.",
+          "HR hearing late because there is no rule for reporting within the shift.",
+          "Skipping the company investigation for a minor accident, then lacking evidence when the injury turns out worse.",
+          "Not separating what the employer pays from what the fund pays, so the worker is underpaid.",
+          "Paying less than the contract salary during treatment.",
+          "Not following through on corrective actions, so a similar accident recurs."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist after every accident"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The injured person received first aid; the scene was recorded.",
+          "Internal report within the shift, and reporting to the authorities where required.",
+          "Investigation team set up and minutes completed on time.",
+          "Full salary paid during treatment; medical costs settled.",
+          "Fund benefit file prepared after medical assessment.",
+          "Corrective actions have owners and deadlines.",
+          "The accident log updated and periodic reports filed as required."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When safety training records, contract, pay and insurance history sit on one employee record, the investigation team has the facts at hand and HR prepares the benefit file faster. HROnline keeps this data on the employee record and stores minutes and decisions in its document repository; reporting and filing with the authorities remain the company’s responsibility."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How quickly must a workplace accident be reported?",
+        "a": "The injured worker or whoever finds them tells the employer immediately. Fatal accidents, or accidents seriously injuring two or more people, must be reported immediately to the provincial labour authority, and fatal ones to the police. Check Decree 39/2016/ND-CP and any amendments."
+      },
+      {
+        "q": "Does a commuting accident count as an occupational accident?",
+        "a": "It can, if it happened on a reasonable route between home and work at a reasonable time under the 2015 Occupational Safety and Health Law. A police report is usually needed."
+      },
+      {
+        "q": "What must the company pay after a workplace accident?",
+        "a": "Medical costs not covered by health insurance, full salary during treatment, and compensation or an allowance by degree of impairment depending on fault. The fund pays one-time or monthly allowances when eligible."
+      },
+      {
+        "q": "Who writes the accident investigation minutes?",
+        "a": "The company-level team for minor accidents and serious ones with one injured person; the provincial team for fatal accidents or serious ones with two or more people."
+      },
+      {
+        "q": "Do minor accidents need minutes?",
+        "a": "Yes. The initial record is the basis if the injury worsens later and helps the company find the cause and prevent a repeat."
+      },
+      {
+        "q": "How much does the employer pay into the occupational accident fund?",
+        "a": "0.5% of the insured payroll; eligible employers may apply 0.3% under Decree 58/2020/ND-CP."
+      }
+    ]
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "key": "maternity-benefit-claim-procedure",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceBenefits",
+  "modules": [
+    "insurance-tax",
+    "requests",
+    "attendance"
+  ],
+  "related": [
+    "maternity-benefits-guide",
+    "sick-and-maternity-leave-timekeeping",
+    "electronic-social-insurance-filing",
+    "post-leave-recovery-benefit"
+  ],
+  "vi": {
+    "slug": "thu-tuc-huong-che-do-thai-san",
+    "title": "Thủ tục hưởng chế độ thai sản 2026: hồ sơ, thời hạn và cách doanh nghiệp nộp",
+    "description": "Thủ tục hưởng thai sản cho HR: hồ sơ theo từng trường hợp (sinh con, lao động nam, khám thai, sảy thai), mốc thời hạn, ví dụ tính tiền và lỗi hay gặp.",
+    "metaTitle": "Thủ tục hưởng thai sản 2026: hồ sơ, thời hạn, cách nộp",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chị Thảo sinh con tháng 3, đi làm lại tháng 9 và nộp giấy khai sinh cho phòng nhân sự. Hồ sơ nằm trong ngăn kéo hai tháng vì người phụ trách bảo hiểm nghỉ việc. Khi người mới tiếp nhận nộp lên cơ quan BHXH, hồ sơ bị trả lại do thiếu thông tin tài khoản và sai ngày bắt đầu nghỉ. Chị Thảo nhận tiền thai sản vào tháng 12, chín tháng sau khi sinh, đúng lúc cần tiền nhất thì không có."
+      },
+      {
+        "type": "p",
+        "text": "Chế độ thai sản là quyền lợi người lao động quan tâm nhiều nhất, nhưng thủ tục lại thường bị xem là việc giấy tờ phụ. Bài này tập trung vào phần thủ tục: hồ sơ theo từng trường hợp, các mốc thời hạn, ví dụ tính tiền để HR thông báo trước cho người lao động, và quy trình giúp hồ sơ không bị trả lại. Về điều kiện và số ngày nghỉ, xem bài hướng dẫn chế độ thai sản."
+      },
+      {
+        "type": "h2",
+        "text": "Tóm tắt quyền lợi cần nắm trước khi làm hồ sơ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Điều kiện khi sinh con",
+            "Đóng BHXH từ đủ 6 tháng trong 12 tháng trước khi sinh (3 tháng nếu phải nghỉ dưỡng thai theo chỉ định)",
+            "Luật BHXH 2024 Điều 50"
+          ],
+          [
+            "Thời gian nghỉ sinh con",
+            "6 tháng; sinh đôi trở lên thêm 1 tháng cho mỗi con từ con thứ hai; nghỉ trước sinh tối đa 2 tháng",
+            "Luật BHXH 2024 Điều 53; BLLĐ Điều 139"
+          ],
+          [
+            "Mức hưởng",
+            "100% bình quân tiền lương đóng BHXH của 6 tháng trước khi nghỉ, cho mỗi tháng nghỉ",
+            "Luật BHXH 2024 Điều 59"
+          ],
+          [
+            "Trợ cấp một lần",
+            "2 lần lương cơ sở cho mỗi con, tức 5.060.000 đồng với lương cơ sở 2.530.000 đồng",
+            "Luật BHXH 2024 Điều 58; NĐ 161/2026"
+          ],
+          [
+            "Lao động nam",
+            "5 ngày làm việc (sinh thường); 7 ngày (sinh phẫu thuật hoặc dưới 32 tuần); 10 ngày (sinh đôi), thêm 3 ngày mỗi con từ con thứ ba; 14 ngày (sinh đôi trở lên phải phẫu thuật); nghỉ trong 60 ngày đầu",
+            "Luật BHXH 2024 Điều 53 khoản 5"
+          ],
+          [
+            "Khám thai",
+            "5 lần, mỗi lần 1 ngày (2 ngày nếu ở xa hoặc thai bệnh lý)",
+            "Luật BHXH 2024 Điều 51"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Điểm mới cần đối chiếu",
+        "text": "Quy định của Luật Dân số 2025 về thời gian nghỉ khi sinh con thứ hai từ 01/7/2026, thời gian nghỉ khi sảy thai theo tuổi thai, và các thời hạn nộp, giải quyết hồ sơ dưới đây không có trong bảng dữ liệu đã xác minh của chúng tôi. Hãy kiểm tra văn bản hiện hành và hướng dẫn hồ sơ của BHXH Việt Nam trước khi thông báo cho người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Hồ sơ theo từng trường hợp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường hợp",
+          "Giấy tờ người lao động cung cấp",
+          "Doanh nghiệp lập"
+        ],
+        "rows": [
+          [
+            "Lao động nữ sinh con",
+            "Bản sao giấy khai sinh hoặc trích lục khai sinh của con; giấy tờ y tế nếu sinh non, sinh phẫu thuật hoặc phải nghỉ dưỡng thai",
+            "Danh sách đề nghị hưởng chế độ thai sản qua giao dịch điện tử"
+          ],
+          [
+            "Lao động nam khi vợ sinh",
+            "Bản sao giấy khai sinh của con; giấy tờ xác nhận sinh phẫu thuật hoặc sinh dưới 32 tuần nếu nghỉ 7 hoặc 14 ngày",
+            "Danh sách đề nghị, ghi đúng ngày nghỉ thực tế"
+          ],
+          [
+            "Khám thai",
+            "Giấy chứng nhận nghỉ việc hưởng BHXH hoặc giấy tờ của cơ sở khám chữa bệnh",
+            "Danh sách đề nghị, theo từng lần khám"
+          ],
+          [
+            "Sảy thai, phá thai, thai chết lưu",
+            "Giấy ra viện hoặc giấy chứng nhận nghỉ việc hưởng BHXH",
+            "Danh sách đề nghị, số ngày theo chỉ định"
+          ],
+          [
+            "Con chết sau sinh, mẹ chết sau sinh",
+            "Giấy tờ hộ tịch, y tế liên quan theo hướng dẫn",
+            "Danh sách đề nghị và giấy tờ kèm theo"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp không cần thu bản gốc giấy tờ hộ tịch nếu dữ liệu đã được liên thông; tuy vậy, hãy giữ bản chụp trong hồ sơ nhân sự để đối chiếu khi cơ quan BHXH yêu cầu."
+      },
+      {
+        "type": "h2",
+        "text": "Mốc thời hạn trong một hồ sơ sinh con"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Trước khi nghỉ",
+            "text": "Người lao động báo dự kiến ngày nghỉ. HR kiểm tra điều kiện 6 tháng đóng trong 12 tháng trước sinh, ghi nhận ngày bắt đầu nghỉ trên bảng công."
+          },
+          {
+            "title": "Tháng bắt đầu nghỉ",
+            "text": "HR báo giảm hoặc ghi nhận trạng thái nghỉ thai sản theo hướng dẫn, để không tính đóng BHXH sai cho các tháng nghỉ."
+          },
+          {
+            "title": "Sau khi sinh",
+            "text": "Người lao động gửi bản chụp giấy khai sinh và thông tin tài khoản nhận tiền. HR có thể lập hồ sơ ngay, không cần chờ người lao động đi làm lại."
+          },
+          {
+            "title": "Trong thời hạn quy định",
+            "text": "Doanh nghiệp nộp danh sách đề nghị cho cơ quan BHXH. Theo hướng dẫn trước đây, người lao động nộp cho doanh nghiệp trong 45 ngày kể từ khi đi làm lại và doanh nghiệp nộp trong 10 ngày; cần đối chiếu quy định hiện hành."
+          },
+          {
+            "title": "Khi đi làm lại",
+            "text": "HR báo tăng lại, cập nhật bảng công, đánh giá điều kiện dưỡng sức phục hồi sức khỏe."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Nộp sớm thay vì chờ đi làm lại",
+        "text": "Nhiều doanh nghiệp đợi người lao động đi làm lại mới lập hồ sơ, vì quen với thời hạn 45 ngày. Nếu hồ sơ đã đủ ngay sau khi sinh, nộp sớm giúp người lao động nhận tiền trong thời gian nghỉ, đúng lúc cần chi phí nhất."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính tiền thai sản để thông báo trước"
+      },
+      {
+        "type": "p",
+        "text": "Chị Thảo có mức lương đóng BHXH 6 tháng gần nhất lần lượt 11.000.000 đồng trong 2 tháng đầu và 12.500.000 đồng trong 4 tháng sau, sinh một con, sinh thường, nghỉ đủ 6 tháng."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Bình quân tiền lương 6 tháng",
+            "text": "(11.000.000 × 2 + 12.500.000 × 4) / 6 = 12.000.000 đồng."
+          },
+          {
+            "title": "Tiền nghỉ sinh 6 tháng",
+            "text": "12.000.000 × 100% × 6 = 72.000.000 đồng."
+          },
+          {
+            "title": "Trợ cấp một lần",
+            "text": "2 × 2.530.000 = 5.060.000 đồng."
+          },
+          {
+            "title": "Tổng dự kiến",
+            "text": "72.000.000 + 5.060.000 = 77.060.000 đồng, do quỹ BHXH chi trả."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chồng chị Thảo cũng tham gia BHXH, công ty anh lập hồ sơ cho 5 ngày làm việc. Theo cách tính đang được hướng dẫn, mức hưởng một ngày bằng mức hưởng một tháng chia 24. Với bình quân 15.000.000 đồng: 15.000.000 / 24 × 5 = 3.125.000 đồng."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Trong thời gian nghỉ, doanh nghiệp không trả lương cho các ngày hưởng chế độ",
+        "text": "Tiền thai sản do cơ quan BHXH chi trả. Nếu doanh nghiệp vẫn trả lương và đóng bảo hiểm như bình thường, sẽ phải điều chỉnh lại cả bảng lương lẫn hồ sơ bảo hiểm. Thưởng hoặc hỗ trợ thêm của doanh nghiệp là khoản riêng, ghi rõ trong quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao hồ sơ thai sản bị trả lại"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lý do",
+          "Cách phòng tránh"
+        ],
+        "rows": [
+          [
+            "Sai ngày bắt đầu nghỉ so với bảng công",
+            "Lấy ngày nghỉ từ đơn nghỉ đã duyệt và bảng công, không ghi theo trí nhớ"
+          ],
+          [
+            "Thiếu hoặc sai số tài khoản ngân hàng",
+            "Thu thông tin tài khoản đứng tên người lao động ngay từ khi báo nghỉ"
+          ],
+          [
+            "Không đủ điều kiện 6 tháng đóng",
+            "Kiểm tra trước khi nghỉ, giải thích trường hợp 3 tháng khi có chỉ định nghỉ dưỡng thai"
+          ],
+          [
+            "Lao động nam ghi số ngày không khớp giấy tờ",
+            "Chỉ ghi 7 hoặc 14 ngày khi có giấy xác nhận phẫu thuật hoặc sinh dưới 32 tuần"
+          ],
+          [
+            "Nộp trùng với hồ sơ đã nộp",
+            "Theo dõi trạng thái từng hồ sơ theo đợt"
+          ],
+          [
+            "Doanh nghiệp còn nợ BHXH",
+            "Thanh toán đủ trước khi nộp hồ sơ chế độ"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho từng hồ sơ thai sản"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đơn nghỉ thai sản được duyệt, ngày bắt đầu và kết thúc rõ ràng.",
+          "Điều kiện đóng BHXH đã kiểm tra trước ngày nghỉ.",
+          "Bảng công tháng bắt đầu nghỉ ghi đúng ký hiệu thai sản.",
+          "Giấy khai sinh hoặc giấy tờ y tế đã có bản chụp.",
+          "Thông tin tài khoản nhận tiền đứng tên người lao động.",
+          "Danh sách đề nghị nộp trong thời hạn và lưu biên nhận.",
+          "Lịch nhắc ngày đi làm lại, báo tăng lại và đánh giá dưỡng sức."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi đơn nghỉ, bảng công và hồ sơ bảo hiểm dùng chung một dữ liệu, ngày nghỉ trên hồ sơ thai sản khớp với bảng công mà không cần đối chiếu tay. Trên HROnline, đơn nghỉ thai sản được duyệt trên quy trình điện tử, bảng công tự ghi nhận ký hiệu nghỉ, và hồ sơ đề nghị hưởng được xuất dưới dạng tệp để nộp qua cổng giao dịch điện tử. Kết quả giải quyết do cơ quan BHXH quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hồ sơ hưởng thai sản khi sinh con gồm những gì?",
+        "a": "Thường gồm bản sao giấy khai sinh hoặc trích lục khai sinh của con, giấy tờ y tế nếu sinh non, sinh phẫu thuật hoặc nghỉ dưỡng thai, và danh sách đề nghị do doanh nghiệp lập. Hãy đối chiếu hướng dẫn hồ sơ hiện hành của BHXH Việt Nam."
+      },
+      {
+        "q": "Bao lâu thì nhận được tiền thai sản?",
+        "a": "Phụ thuộc thời điểm doanh nghiệp nộp hồ sơ và thời hạn giải quyết của cơ quan BHXH. Nộp ngay khi đủ giấy tờ thay vì chờ người lao động đi làm lại giúp rút ngắn đáng kể."
+      },
+      {
+        "q": "Lao động nam làm thủ tục thai sản thế nào?",
+        "a": "Nộp bản sao giấy khai sinh của con cho doanh nghiệp nơi mình đóng BHXH; nếu vợ sinh phẫu thuật hoặc sinh dưới 32 tuần thì kèm giấy xác nhận. Số ngày nghỉ từ 5 đến 14 ngày làm việc tùy trường hợp, nghỉ trong 60 ngày đầu sau khi sinh."
+      },
+      {
+        "q": "Đi làm lại rồi mới nộp hồ sơ thai sản có được không?",
+        "a": "Được, trong thời hạn quy định. Theo hướng dẫn trước đây, người lao động nộp cho doanh nghiệp trong 45 ngày kể từ khi đi làm lại; cần đối chiếu quy định hiện hành."
+      },
+      {
+        "q": "Tiền thai sản sinh một con được bao nhiêu?",
+        "a": "100% bình quân tiền lương đóng BHXH 6 tháng trước khi nghỉ nhân 6 tháng, cộng trợ cấp một lần 5.060.000 đồng mỗi con với lương cơ sở 2.530.000 đồng."
+      },
+      {
+        "q": "Doanh nghiệp có phải trả lương trong thời gian nghỉ thai sản không?",
+        "a": "Không trả lương cho các ngày hưởng chế độ, vì quỹ BHXH chi trả. Doanh nghiệp có thể hỗ trợ thêm theo quy chế riêng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "maternity-benefit-claim-procedure",
+    "title": "Maternity benefit claim procedure 2026: documents, deadlines and filing",
+    "description": "Maternity claims for HR: documents per case (birth, fathers, prenatal visits, miscarriage), filing milestones, a payment example and why claims bounce.",
+    "metaTitle": "Maternity benefit claims in Vietnam 2026: documents, deadlines",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Thao gave birth in March, returned to work in September and handed HR the birth certificate. The file sat in a drawer for two months because the insurance officer had left. When the new officer filed it, the social insurance office sent it back for a missing bank account and a wrong leave start date. Thao received her maternity benefit in December, nine months after the birth, and had nothing when she needed it most."
+      },
+      {
+        "type": "p",
+        "text": "Maternity benefit is the right employees care about most, yet the procedure is often treated as mere paperwork. This article focuses on the procedure: documents per case, the milestones, a payment example HR can share in advance and a workflow that keeps files from being returned. For eligibility and leave length, see our maternity benefits guide."
+      },
+      {
+        "type": "h2",
+        "text": "Benefits to know before preparing the file"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Rule",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Eligibility for birth",
+            "At least 6 months of contributions in the 12 months before birth (3 months if prescribed rest during pregnancy)",
+            "Social Insurance Law 2024 Art. 50"
+          ],
+          [
+            "Leave for birth",
+            "6 months; one more month per extra child for twins or more; up to 2 months may be taken before birth",
+            "Social Insurance Law 2024 Art. 53; Labour Code Art. 139"
+          ],
+          [
+            "Benefit",
+            "100% of the average insured salary of the 6 months before leave, per month of leave",
+            "Social Insurance Law 2024 Art. 59"
+          ],
+          [
+            "Lump sum",
+            "2 × base salary per child, i.e. 5,060,000 VND at a base salary of 2,530,000 VND",
+            "Social Insurance Law 2024 Art. 58; Decree 161/2026"
+          ],
+          [
+            "Fathers",
+            "5 working days (normal birth); 7 (caesarean or under 32 weeks); 10 (twins), plus 3 per child from the third; 14 (twins or more by caesarean); taken in the first 60 days",
+            "Social Insurance Law 2024 Art. 53.5"
+          ],
+          [
+            "Prenatal visits",
+            "5 visits, 1 day each (2 days if far away or with a pathology)",
+            "Social Insurance Law 2024 Art. 51"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "New points to check",
+        "text": "The 2025 Population Law’s rules on leave for a second child from 1 July 2026, leave for miscarriage by gestational age, and the filing and settlement deadlines below are not in our verified fact table. Check the current texts and Vietnam Social Security’s file guidance before telling employees."
+      },
+      {
+        "type": "h2",
+        "text": "Documents per case"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Case",
+          "Provided by the employee",
+          "Prepared by the employer"
+        ],
+        "rows": [
+          [
+            "Mother giving birth",
+            "Copy of the child’s birth certificate or extract; medical papers for premature birth, caesarean or prescribed rest",
+            "Claim list filed electronically"
+          ],
+          [
+            "Father when his wife gives birth",
+            "Copy of the child’s birth certificate; proof of caesarean or birth under 32 weeks for 7 or 14 days",
+            "Claim list with the actual leave dates"
+          ],
+          [
+            "Prenatal visit",
+            "Certificate of leave for social insurance benefit or a clinic document",
+            "Claim list per visit"
+          ],
+          [
+            "Miscarriage, abortion, stillbirth",
+            "Discharge paper or certificate of leave for social insurance benefit",
+            "Claim list, days as prescribed"
+          ],
+          [
+            "Death of the child or mother after birth",
+            "Civil status and medical documents as guided",
+            "Claim list with supporting documents"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The employer need not collect original civil status papers where data is already linked, but keep a copy on the HR file in case the social insurance office asks."
+      },
+      {
+        "type": "h2",
+        "text": "Milestones in a birth claim"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Before leave",
+            "text": "The employee gives the expected start date. HR checks the 6-of-12-months condition and records the start of leave on the timesheet."
+          },
+          {
+            "title": "Month leave starts",
+            "text": "HR reports the exit or records maternity status as guided, so contributions are not charged wrongly for the leave months."
+          },
+          {
+            "title": "After the birth",
+            "text": "The employee sends a copy of the birth certificate and bank details. HR can file straight away, without waiting for the return to work."
+          },
+          {
+            "title": "Within the deadline",
+            "text": "The employer files the claim list with the social insurance office. Under earlier guidance, the employee gives the papers to the employer within 45 days of returning and the employer files within 10 days; check current rules."
+          },
+          {
+            "title": "On return to work",
+            "text": "HR re-enrols the employee, updates the timesheet and assesses eligibility for recovery leave."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "File early rather than after the return",
+        "text": "Many employers wait for the employee to return before filing, out of habit with the 45-day rule. If the papers are ready right after the birth, filing early means the employee is paid during leave, when costs are highest."
+      },
+      {
+        "type": "h2",
+        "text": "Payment example to share in advance"
+      },
+      {
+        "type": "p",
+        "text": "Thao’s insured salary over the last 6 months was 11,000,000 VND for 2 months and 12,500,000 VND for 4 months. One child, normal birth, full 6 months of leave."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "6-month average salary",
+            "text": "(11,000,000 × 2 + 12,500,000 × 4) / 6 = 12,000,000 VND."
+          },
+          {
+            "title": "6 months of leave",
+            "text": "12,000,000 × 100% × 6 = 72,000,000 VND."
+          },
+          {
+            "title": "Lump sum",
+            "text": "2 × 2,530,000 = 5,060,000 VND."
+          },
+          {
+            "title": "Expected total",
+            "text": "72,000,000 + 5,060,000 = 77,060,000 VND, paid by the social insurance fund."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Thao’s husband is also insured, and his employer files for 5 working days. Under current guidance a day’s benefit is one month’s benefit divided by 24. With a 15,000,000 VND average: 15,000,000 / 24 × 5 = 3,125,000 VND."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "The employer does not pay salary for benefit days",
+        "text": "Maternity benefit is paid by the social insurance office. If the employer keeps paying salary and contributions as normal, both payroll and the insurance file must be corrected. Any extra company support is separate and should be written into policy."
+      },
+      {
+        "type": "h2",
+        "text": "Why maternity claims get returned"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Reason",
+          "Prevention"
+        ],
+        "rows": [
+          [
+            "Leave start date differs from the timesheet",
+            "Take dates from the approved leave request and timesheet, not from memory"
+          ],
+          [
+            "Missing or wrong bank account",
+            "Collect an account in the employee’s name when leave is announced"
+          ],
+          [
+            "Six-month condition not met",
+            "Check before leave; explain the 3-month case with prescribed rest"
+          ],
+          [
+            "Father’s days do not match the papers",
+            "Claim 7 or 14 days only with proof of caesarean or birth under 32 weeks"
+          ],
+          [
+            "Duplicate of a file already submitted",
+            "Track each claim’s status by batch"
+          ],
+          [
+            "Employer in arrears",
+            "Pay contributions in full before filing benefit claims"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for each maternity claim"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Maternity leave request approved with clear start and end dates.",
+          "Contribution condition checked before leave.",
+          "Timesheet for the first month of leave shows the maternity code.",
+          "Copy of the birth certificate or medical paper on file.",
+          "Bank account in the employee’s name.",
+          "Claim list filed within the deadline and receipt kept.",
+          "Reminders set for the return date, re-enrolment and recovery leave assessment."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When leave requests, timesheets and the insurance file share one data set, the leave dates on the claim match the timesheet without manual checks. In HROnline maternity leave is approved through an electronic workflow, the timesheet records the leave code and the claim list is exported as a file for submission through the electronic filing portal. The social insurance office decides the outcome."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What documents does a birth claim need?",
+        "a": "Usually a copy of the child’s birth certificate or extract, medical papers for premature birth, caesarean or prescribed rest, and the employer’s claim list. Check Vietnam Social Security’s current file guidance."
+      },
+      {
+        "q": "How long until maternity benefit is paid?",
+        "a": "It depends on when the employer files and on the social insurance office’s settlement time. Filing as soon as the papers are ready, rather than after the return to work, shortens it considerably."
+      },
+      {
+        "q": "How do fathers claim paternity leave benefit?",
+        "a": "They give a copy of the birth certificate to the employer where they are insured, plus proof of caesarean or birth under 32 weeks where relevant. Leave is 5 to 14 working days depending on the case, within the first 60 days after birth."
+      },
+      {
+        "q": "Can the claim be filed after returning to work?",
+        "a": "Yes, within the deadline. Under earlier guidance the employee gives the papers to the employer within 45 days of returning; check current rules."
+      },
+      {
+        "q": "How much is maternity benefit for one child?",
+        "a": "100% of the 6-month average insured salary times 6 months, plus a lump sum of 5,060,000 VND per child at a base salary of 2,530,000 VND."
+      },
+      {
+        "q": "Must the employer pay salary during maternity leave?",
+        "a": "Not for benefit days, which the social insurance fund pays. The employer may add extra support under its own policy."
+      }
+    ]
+  }
+}

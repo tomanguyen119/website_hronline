@@ -1,0 +1,632 @@
+{
+  "key": "ai-job-description-writing",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "careersPage",
+  "modules": [
+    "recruitment",
+    "ai"
+  ],
+  "related": [
+    "how-to-write-job-descriptions",
+    "responsible-ai-in-hr",
+    "ai-cv-screening",
+    "chatgpt-prompts-for-hr"
+  ],
+  "vi": {
+    "slug": "dung-ai-viet-mo-ta-cong-viec",
+    "title": "Dùng AI viết mô tả công việc (JD): quy trình 4 bước và kiểm tra thiên lệch",
+    "description": "Quy trình 4 bước dùng AI viết mô tả công việc: prompt điền sẵn, ví dụ JD trước và sau khi sửa, checklist kiểm tra thiên lệch và từ ngữ phân biệt đối xử.",
+    "metaTitle": "Dùng AI viết JD: quy trình 4 bước và kiểm tra thiên lệch",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trưởng phòng kho cần tuyển một nhân viên điều phối. HR gõ vào công cụ AI: \"Viết JD nhân viên điều phối kho\". Ba mươi giây sau có một JD dài hai trang: \"năng động, nhiệt huyết, chịu được áp lực cao, tuổi từ 22 đến 30, ngoại hình ưa nhìn, thành thạo SAP, IELTS 6.5\". Kho dùng phần mềm khác, không ai trong kho cần tiếng Anh, và yêu cầu tuổi, ngoại hình có thể bị coi là phân biệt đối xử. Sau hai tuần, tin tuyển dụng chỉ nhận được năm hồ sơ, đều không phù hợp."
+      },
+      {
+        "type": "p",
+        "text": "AI viết JD rất nhanh, nhưng nếu không có đầu vào cụ thể, nó sẽ ghép những cụm từ phổ biến trên mạng: chung chung, thổi phồng yêu cầu và đôi khi chứa từ ngữ không được dùng. Bài này đưa ra quy trình bốn bước, một prompt điền sẵn, ví dụ JD trước và sau khi sửa và checklist kiểm tra thiên lệch."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao JD do AI viết thường kém"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Nguyên nhân",
+          "Hậu quả"
+        ],
+        "rows": [
+          [
+            "Chung chung",
+            "Prompt không có bối cảnh công việc thật",
+            "Ứng viên không hiểu công việc, ứng viên phù hợp bỏ qua"
+          ],
+          [
+            "Thổi phồng yêu cầu",
+            "AI ghép yêu cầu từ nhiều JD khác",
+            "Thu hẹp nguồn ứng viên, nhất là ứng viên nữ và người chuyển ngành"
+          ],
+          [
+            "Sáo rỗng",
+            "Từ ngữ phổ biến như năng động, nhiệt huyết, môi trường trẻ trung",
+            "Tin tuyển không khác gì hàng trăm tin khác"
+          ],
+          [
+            "Từ ngữ phân biệt",
+            "Dữ liệu huấn luyện chứa tin tuyển cũ có yêu cầu tuổi, giới tính, ngoại hình",
+            "Rủi ro pháp lý và rủi ro thương hiệu"
+          ],
+          [
+            "Bịa chi tiết",
+            "AI tự thêm phúc lợi, công cụ, quy trình không có",
+            "Cam kết sai với ứng viên"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình 4 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Bước 1: Thu thập đầu vào từ quản lý",
+            "text": "Trước khi mở AI, hỏi quản lý tuyển dụng năm câu: vị trí tồn tại để đạt kết quả gì, 5 việc chiếm nhiều thời gian nhất, công cụ thật đang dùng, 3 yêu cầu không có thì không làm được, điều gì khiến người giỏi ở lại."
+          },
+          {
+            "title": "Bước 2: Viết prompt có cấu trúc",
+            "text": "Đưa đầu vào vào prompt, yêu cầu tách yêu cầu bắt buộc và ưu tiên, cấm tự thêm thông tin, cấm yêu cầu tuổi, giới tính, ngoại hình."
+          },
+          {
+            "title": "Bước 3: Kiểm tra thiên lệch và pháp lý",
+            "text": "Đọc JD theo checklist bên dưới. Có thể yêu cầu AI tự rà soát lần hai, nhưng người vẫn phải đọc."
+          },
+          {
+            "title": "Bước 4: Quản lý duyệt và thử với người đang làm",
+            "text": "Quản lý xác nhận nội dung; đưa cho một nhân viên đang làm vị trí tương tự đọc và hỏi \"đây có đúng là công việc của bạn không\"."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Prompt điền sẵn cho bước 2"
+      },
+      {
+        "type": "p",
+        "text": "Dưới đây là prompt mẫu cho vị trí nhân viên điều phối kho. Phần trong ngoặc vuông được thay bằng câu trả lời của quản lý ở bước 1."
+      },
+      {
+        "type": "p",
+        "text": "\"Bạn là chuyên viên tuyển dụng tại một công ty phân phối hàng tiêu dùng khoảng 200 người ở [tỉnh]. Viết mô tả công việc cho vị trí Nhân viên điều phối kho. Chỉ dùng thông tin sau, không tự thêm công cụ, phúc lợi hay yêu cầu khác. Mục đích vị trí: [đảm bảo đơn hàng xuất đúng hẹn, đúng số lượng cho 3 tuyến giao hàng]. Năm công việc chính: [lập lịch xuất hàng hằng ngày; phối hợp tài xế; theo dõi tồn kho trên phần mềm quản lý kho; xử lý chênh lệch khi giao; báo cáo cuối ngày]. Công cụ: [phần mềm quản lý kho nội bộ, Excel, Zalo nhóm]. Yêu cầu bắt buộc: [đã làm kho hoặc giao vận từ 1 năm; dùng Excel cơ bản; làm ca sáng 6 giờ]. Yêu cầu ưu tiên: [đã dùng phần mềm quản lý kho]. Quyền lợi: [chỉ liệt kê quyền lợi đã duyệt]. Không ghi yêu cầu về tuổi, giới tính, ngoại hình, tình trạng hôn nhân, quê quán. Tránh các từ sáo rỗng như năng động, nhiệt huyết. Định dạng: mục đích vị trí 2 câu, trách nhiệm dạng danh sách, yêu cầu bắt buộc và ưu tiên tách riêng, quyền lợi, cách ứng tuyển. Độ dài dưới 350 từ.\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Yêu cầu AI giải thích từng yêu cầu",
+        "text": "Thêm vào cuối prompt: \"Sau JD, liệt kê từng yêu cầu bắt buộc và giải thích vì sao thiếu nó thì không làm được công việc.\" Yêu cầu nào AI không giải thích được bằng công việc thật thường là yêu cầu thừa."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ JD trước và sau khi sửa"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần",
+          "Bản AI viết từ prompt một câu",
+          "Bản sau quy trình 4 bước"
+        ],
+        "rows": [
+          [
+            "Mục đích vị trí",
+            "Tham gia vào hoạt động kho vận năng động của công ty",
+            "Bảo đảm đơn hàng của 3 tuyến giao được xuất đúng hẹn, đúng số lượng mỗi ngày"
+          ],
+          [
+            "Trách nhiệm",
+            "Quản lý toàn bộ hoạt động kho, tối ưu chuỗi cung ứng",
+            "Lập lịch xuất hàng hằng ngày; phối hợp với tài xế; theo dõi tồn kho trên phần mềm; xử lý chênh lệch khi giao; báo cáo cuối ngày"
+          ],
+          [
+            "Yêu cầu",
+            "Nam, 22–30 tuổi, ngoại hình ưa nhìn, thành thạo SAP, IELTS 6.5, chịu áp lực cao",
+            "Bắt buộc: 1 năm làm kho hoặc giao vận, Excel cơ bản, làm ca sáng từ 6 giờ. Ưu tiên: đã dùng phần mềm quản lý kho"
+          ],
+          [
+            "Quyền lợi",
+            "Lương cạnh tranh, môi trường trẻ trung, cơ hội thăng tiến không giới hạn",
+            "Liệt kê đúng các quyền lợi đã được duyệt, kèm khoảng lương nếu doanh nghiệp công bố"
+          ],
+          [
+            "Ứng tuyển",
+            "Gửi CV về phòng nhân sự",
+            "Ứng tuyển qua trang tuyển dụng hoặc gọi đến số tuyển dụng; thời gian phản hồi trong 5 ngày làm việc"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Bản sau ngắn hơn, cụ thể hơn và loại bỏ ba yêu cầu thừa (SAP, IELTS, chịu áp lực cao) cùng ba yêu cầu có nguy cơ phân biệt đối xử (giới tính, tuổi, ngoại hình)."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist kiểm tra thiên lệch và pháp lý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kiểm tra",
+          "Câu hỏi",
+          "Nếu có"
+        ],
+        "rows": [
+          [
+            "Giới tính",
+            "Có ghi \"nam\", \"nữ\" hoặc từ ngữ ngụ ý một giới không?",
+            "Bỏ, trừ trường hợp pháp luật cho phép vì tính chất công việc"
+          ],
+          [
+            "Tuổi",
+            "Có giới hạn độ tuổi không?",
+            "Thay bằng yêu cầu năng lực hoặc kinh nghiệm"
+          ],
+          [
+            "Ngoại hình",
+            "Có \"ưa nhìn\", chiều cao, cân nặng không?",
+            "Bỏ, trừ khi là yêu cầu nghề nghiệp có căn cứ"
+          ],
+          [
+            "Hôn nhân, gia đình",
+            "Có yêu cầu độc thân, chưa có con không?",
+            "Bỏ hoàn toàn"
+          ],
+          [
+            "Quê quán, dân tộc, tôn giáo",
+            "Có đề cập không?",
+            "Bỏ hoàn toàn"
+          ],
+          [
+            "Bằng cấp thừa",
+            "Bằng cấp có thật sự cần cho công việc không?",
+            "Chuyển sang ưu tiên hoặc thay bằng kỹ năng"
+          ],
+          [
+            "Cam kết",
+            "Quyền lợi, lương có được duyệt chưa?",
+            "Chỉ giữ cam kết đã duyệt"
+          ],
+          [
+            "Ngôn ngữ loại trừ",
+            "Có từ ngữ khiến nhóm người ngại ứng tuyển không, như \"chịu áp lực cực cao\", \"không ngại tăng ca\"",
+            "Mô tả cụ thể điều kiện làm việc thay vì từ ngữ mạnh"
+          ]
+        ],
+        "caption": "Checklist tham khảo."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cấm phân biệt đối xử trong lao động",
+        "text": "BLLĐ 2019 Điều 8 cấm phân biệt đối xử trong lao động. Tin tuyển dụng ghi yêu cầu về giới tính, tuổi, ngoại hình, tình trạng hôn nhân không gắn với yêu cầu công việc có thể bị coi là phân biệt đối xử. Nếu tin tuyển yêu cầu ứng viên gửi thông tin cá nhân, cần thông báo mục đích xử lý theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15)."
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu nào được đưa vào công cụ AI khi viết JD"
+      },
+      {
+        "type": "p",
+        "text": "JD thường không cần dữ liệu cá nhân. Câu trả lời của quản lý ở bước 1 là thông tin công việc, không phải thông tin về người cụ thể. Tránh dán JD kèm tên người đang giữ vị trí, mức lương thực tế của từng người, hay lý do nhân viên cũ nghỉ việc. Nếu doanh nghiệp có chính sách sử dụng AI, dùng công cụ đã được duyệt."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Prompt một câu",
+            "JD chung chung, thổi phồng",
+            "Thu thập 5 câu trả lời của quản lý trước"
+          ],
+          [
+            "Không cấm AI tự thêm",
+            "Phúc lợi, công cụ không có xuất hiện",
+            "Ghi \"chỉ dùng thông tin sau\""
+          ],
+          [
+            "Giữ yêu cầu tuổi, giới tính từ JD cũ",
+            "Rủi ro phân biệt đối xử",
+            "Checklist thiên lệch trước khi đăng"
+          ],
+          [
+            "Bỏ qua quản lý duyệt",
+            "JD không đúng công việc thật",
+            "Quản lý và người đang làm đọc lại"
+          ],
+          [
+            "Dùng cùng JD cho mọi kênh",
+            "Tin dài trên mạng xã hội không ai đọc",
+            "Rút gọn thành bản ngắn cho từng kênh"
+          ],
+          [
+            "Không cập nhật JD",
+            "Công việc thay đổi nhưng JD giữ nguyên",
+            "Rà soát JD mỗi lần tuyển lại"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi đăng tin"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã có câu trả lời 5 câu hỏi của quản lý tuyển dụng.",
+          "Prompt có \"chỉ dùng thông tin sau\" và cấm yêu cầu tuổi, giới tính, ngoại hình.",
+          "Yêu cầu bắt buộc và ưu tiên đã tách riêng, mỗi yêu cầu bắt buộc giải thích được bằng công việc.",
+          "Checklist thiên lệch và pháp lý đã chạy.",
+          "Quyền lợi và mức lương đã được duyệt.",
+          "Quản lý và một người đang làm vị trí tương tự đã đọc.",
+          "Có bản ngắn cho mạng xã hội và bản đầy đủ cho trang tuyển dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Từ JD đến tin tuyển dụng"
+      },
+      {
+        "type": "p",
+        "text": "JD được duyệt nên trở thành dữ liệu gốc cho yêu cầu tuyển dụng, tin đăng và phiếu chấm phỏng vấn. Trên HROnline, phân hệ tuyển dụng quản lý yêu cầu tuyển dụng, quy trình duyệt và trang tuyển dụng, nên JD đã duyệt được dùng lại thay vì mỗi người giữ một bản. Nếu dùng AI hỗ trợ soạn thảo, người phụ trách tuyển dụng vẫn là người duyệt cuối."
+      }
+    ],
+    "faq": [
+      {
+        "q": "AI có viết được JD tốt không?",
+        "a": "Có, nếu được cung cấp đầu vào cụ thể về công việc thật và ràng buộc rõ. Không có đầu vào, AI chỉ ghép những cụm từ phổ biến."
+      },
+      {
+        "q": "Có được ghi yêu cầu giới tính trong JD không?",
+        "a": "Chỉ khi pháp luật cho phép vì tính chất công việc. Thông thường không nên ghi, vì BLLĐ 2019 Điều 8 cấm phân biệt đối xử trong lao động."
+      },
+      {
+        "q": "Có nên ghi khoảng lương trong JD không?",
+        "a": "Không bắt buộc, nhưng ghi khoảng lương thường tăng số ứng viên phù hợp và giảm thời gian thương lượng. Chỉ ghi mức đã được duyệt."
+      },
+      {
+        "q": "Làm sao biết yêu cầu trong JD có thừa không?",
+        "a": "Hỏi: nếu ứng viên thiếu yêu cầu này, họ có thật sự không làm được việc không? Nếu vẫn làm được sau vài tuần đào tạo, chuyển sang ưu tiên."
+      },
+      {
+        "q": "Có cần ghi rõ dùng AI để viết JD không?",
+        "a": "Không bắt buộc. Quan trọng là nội dung đúng sự thật và có người chịu trách nhiệm duyệt."
+      },
+      {
+        "q": "Có thể dùng AI để dịch JD sang tiếng Anh không?",
+        "a": "Có. Sau khi dịch, nhờ người thạo tiếng Anh đọc lại chức danh và thuật ngữ chuyên ngành, vì AI có thể dịch chức danh không đúng cách dùng phổ biến."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-job-description-writing",
+    "title": "Writing job descriptions with AI: a 4-step process and a bias check",
+    "description": "A 4-step process for writing JDs with AI: a filled prompt, a before-and-after JD example and a checklist for bias and discriminatory wording in job adverts.",
+    "metaTitle": "Writing job descriptions with AI: 4 steps and a bias check",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The warehouse manager needs a dispatch coordinator. HR types into an AI tool: \"Write a JD for a warehouse dispatch coordinator.\" Thirty seconds later there is a two-page JD: \"dynamic, passionate, able to work under high pressure, aged 22 to 30, good appearance, fluent in SAP, IELTS 6.5\". The warehouse uses different software, nobody there needs English, and the age and appearance requirements could be seen as discrimination. After two weeks the ad has drawn five applications, none suitable."
+      },
+      {
+        "type": "p",
+        "text": "AI writes JDs fast, but without concrete input it stitches together common phrases from the web: vague, inflated and sometimes containing wording you must not use. This article gives a four-step process, a filled prompt, a before-and-after example and a bias checklist."
+      },
+      {
+        "type": "h2",
+        "text": "Why AI-written JDs are often weak"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Problem",
+          "Cause",
+          "Consequence"
+        ],
+        "rows": [
+          [
+            "Vague",
+            "No real job context in the prompt",
+            "Candidates cannot picture the job; good fits skip it"
+          ],
+          [
+            "Inflated requirements",
+            "AI merges requirements from many JDs",
+            "Smaller candidate pool, especially women and career changers"
+          ],
+          [
+            "Clichés",
+            "Common phrases like dynamic, passionate, young environment",
+            "The ad looks like hundreds of others"
+          ],
+          [
+            "Discriminatory wording",
+            "Training data contains old ads with age, gender or appearance requirements",
+            "Legal and brand risk"
+          ],
+          [
+            "Invented details",
+            "AI adds benefits, tools or processes that do not exist",
+            "False commitments to candidates"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The 4-step process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Step 1: Collect input from the manager",
+            "text": "Before opening the AI, ask the hiring manager five questions: what result the role exists for, the 5 tasks that take most time, the real tools used, the 3 requirements without which the job cannot be done, and what keeps good people in the role."
+          },
+          {
+            "title": "Step 2: Write a structured prompt",
+            "text": "Put the input into the prompt, ask for must-haves and nice-to-haves separately, forbid added information and forbid age, gender or appearance requirements."
+          },
+          {
+            "title": "Step 3: Check bias and legal points",
+            "text": "Read the JD against the checklist below. You can ask the AI to review it too, but a person must still read it."
+          },
+          {
+            "title": "Step 4: Manager approval and a reality check",
+            "text": "The manager confirms the content; someone currently doing a similar job reads it and answers \"is this really your job?\""
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A filled prompt for step 2"
+      },
+      {
+        "type": "p",
+        "text": "Here is a sample prompt for the dispatch coordinator. Bracketed parts are replaced by the manager's answers from step 1."
+      },
+      {
+        "type": "p",
+        "text": "\"You are a recruiter at a consumer goods distributor of about 200 people in [province]. Write a job description for a Warehouse Dispatch Coordinator. Use only the information below; do not add tools, benefits or other requirements. Purpose: [ensure orders for 3 delivery routes leave on time and in the right quantity]. Five main tasks: [plan daily dispatch; coordinate drivers; track stock in the warehouse system; resolve delivery discrepancies; end-of-day report]. Tools: [in-house warehouse system, Excel, a Zalo group]. Must-haves: [1 year in warehousing or logistics; basic Excel; morning shift from 6 a.m.]. Nice-to-have: [experience with a warehouse system]. Benefits: [list only approved benefits]. Do not state requirements on age, gender, appearance, marital status or home province. Avoid clichés such as dynamic or passionate. Format: purpose in 2 sentences, responsibilities as a list, must-haves and nice-to-haves separately, benefits, how to apply. Under 350 words.\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ask the AI to justify each requirement",
+        "text": "Add: \"After the JD, list each must-have and explain why the job cannot be done without it.\" Requirements the AI cannot justify from the real work are usually unnecessary."
+      },
+      {
+        "type": "h2",
+        "text": "Before and after"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "AI output from a one-line prompt",
+          "After the 4-step process"
+        ],
+        "rows": [
+          [
+            "Purpose",
+            "Join the company's dynamic logistics operations",
+            "Make sure orders for 3 delivery routes leave on time and in the right quantity every day"
+          ],
+          [
+            "Responsibilities",
+            "Manage all warehouse operations, optimise the supply chain",
+            "Plan daily dispatch; coordinate drivers; track stock in the system; resolve delivery discrepancies; end-of-day report"
+          ],
+          [
+            "Requirements",
+            "Male, 22–30, good appearance, fluent SAP, IELTS 6.5, handles high pressure",
+            "Must-have: 1 year in warehousing or logistics, basic Excel, morning shift from 6 a.m. Nice-to-have: warehouse system experience"
+          ],
+          [
+            "Benefits",
+            "Competitive salary, young environment, unlimited promotion",
+            "Only approved benefits, with a pay range if the company publishes one"
+          ],
+          [
+            "How to apply",
+            "Send your CV to HR",
+            "Apply on the careers page or call the recruitment line; replies within 5 working days"
+          ]
+        ],
+        "caption": "Illustrative example."
+      },
+      {
+        "type": "p",
+        "text": "The revised version is shorter and more specific, and drops three unnecessary requirements (SAP, IELTS, \"high pressure\") and three that risk discrimination (gender, age, appearance)."
+      },
+      {
+        "type": "h2",
+        "text": "Bias and legal checklist"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Check",
+          "Question",
+          "If yes"
+        ],
+        "rows": [
+          [
+            "Gender",
+            "Does it say \"male\", \"female\" or imply one gender?",
+            "Remove, unless the law allows it for the nature of the work"
+          ],
+          [
+            "Age",
+            "Is there an age range?",
+            "Replace with a competence or experience requirement"
+          ],
+          [
+            "Appearance",
+            "\"Good-looking\", height, weight?",
+            "Remove unless it is a justified occupational requirement"
+          ],
+          [
+            "Marital or family status",
+            "Single, no children?",
+            "Remove entirely"
+          ],
+          [
+            "Home province, ethnicity, religion",
+            "Mentioned?",
+            "Remove entirely"
+          ],
+          [
+            "Unnecessary degrees",
+            "Is the degree really needed?",
+            "Make it a nice-to-have or replace it with a skill"
+          ],
+          [
+            "Commitments",
+            "Are benefits and pay approved?",
+            "Keep only approved commitments"
+          ],
+          [
+            "Off-putting language",
+            "Words that deter groups, such as \"extreme pressure\" or \"overtime no problem\"",
+            "Describe actual working conditions instead"
+          ]
+        ],
+        "caption": "Reference checklist."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Discrimination at work is prohibited",
+        "text": "Article 8 of the Labour Code 2019 prohibits discrimination at work. Ads requiring a gender, age, appearance or marital status unrelated to the job can be treated as discrimination. If the ad asks candidates for personal information, state the purpose of processing under the Personal Data Protection Law 2025 (91/2025/QH15)."
+      },
+      {
+        "type": "h2",
+        "text": "What data to give the AI for a JD"
+      },
+      {
+        "type": "p",
+        "text": "JDs rarely need personal data. The manager's step-1 answers describe the job, not a person. Do not paste the JD with the current jobholder's name, individuals' actual pay or why the last person left. If the company has an AI usage policy, use the approved tool."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "One-line prompt",
+            "Vague, inflated JD",
+            "Collect the manager's 5 answers first"
+          ],
+          [
+            "Not forbidding additions",
+            "Non-existent benefits and tools appear",
+            "Say \"use only this information\""
+          ],
+          [
+            "Keeping age or gender from an old JD",
+            "Discrimination risk",
+            "Run the bias checklist before posting"
+          ],
+          [
+            "Skipping manager approval",
+            "JD does not match the real job",
+            "Manager and a current jobholder read it"
+          ],
+          [
+            "One JD for every channel",
+            "Long posts on social media go unread",
+            "A short version per channel"
+          ],
+          [
+            "Never updating the JD",
+            "The job changes, the JD does not",
+            "Review the JD at each rehire"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before posting"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The hiring manager has answered the 5 questions.",
+          "The prompt says \"use only this information\" and forbids age, gender and appearance requirements.",
+          "Must-haves and nice-to-haves are separate; each must-have is justified by the work.",
+          "The bias and legal checklist has been run.",
+          "Benefits and pay are approved.",
+          "The manager and someone in a similar job have read it.",
+          "There is a short version for social media and a full one for the careers page."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "From JD to job ad"
+      },
+      {
+        "type": "p",
+        "text": "An approved JD should be the source for the hiring request, the ad and the interview scorecard. In HROnline the recruitment module manages hiring requests, approval flows and the careers page, so the approved JD is reused rather than everyone keeping their own copy. When AI helps with drafting, the recruiter remains the final approver."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can AI write a good JD?",
+        "a": "Yes, with concrete input about the real job and clear constraints. Without input, it only stitches common phrases."
+      },
+      {
+        "q": "Can a JD specify gender?",
+        "a": "Only where the law allows it because of the nature of the work. Usually it should not, as Article 8 of the Labour Code 2019 prohibits discrimination at work."
+      },
+      {
+        "q": "Should a JD include a pay range?",
+        "a": "It is not required, but a range usually attracts more suitable candidates and shortens negotiation. Show only approved figures."
+      },
+      {
+        "q": "How do we know a requirement is unnecessary?",
+        "a": "Ask: without it, could the candidate genuinely not do the job? If they could after a few weeks' training, make it a nice-to-have."
+      },
+      {
+        "q": "Should we disclose that AI wrote the JD?",
+        "a": "It is not required. What matters is that the content is true and an accountable person approved it."
+      },
+      {
+        "q": "Can AI translate a JD into English?",
+        "a": "Yes. Afterwards have a fluent speaker check titles and technical terms, as AI may translate titles in ways the market does not use."
+      }
+    ]
+  }
+}
