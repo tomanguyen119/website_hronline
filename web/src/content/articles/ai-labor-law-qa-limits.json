@@ -1,0 +1,662 @@
+{
+  "key": "ai-labor-law-qa-limits",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "officialLetters",
+  "modules": [
+    "ai",
+    "insurance-tax"
+  ],
+  "related": [
+    "labor-law-2026-changes",
+    "hr-chatbot",
+    "hr-compliance",
+    "ai-literacy-for-hr"
+  ],
+  "vi": {
+    "slug": "ai-tra-cuu-luat-lao-dong",
+    "title": "Hỏi AI về luật lao động: khi nào tin được và cách kiểm chứng câu trả lời",
+    "description": "Các câu trả lời lỗi thời AI hay đưa ra về lương tối thiểu, thuế TNCN, BHXH, lao động nước ngoài, quy trình kiểm chứng 5 bước và prompt buộc AI trích dẫn.",
+    "metaTitle": "Hỏi AI về luật lao động: khi nào tin được, kiểm chứng ra sao",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhân viên hỏi HR: \"Giảm trừ gia cảnh năm nay bao nhiêu?\". HR hỏi nhanh một công cụ AI và nhận được câu trả lời tự tin: 11 triệu đồng cho bản thân, 4,4 triệu đồng cho mỗi người phụ thuộc, kèm số hiệu một nghị quyết. Câu trả lời được chuyển tiếp cho nhân viên. Thực tế, từ kỳ tính thuế 2026, mức giảm trừ đã là 15,5 triệu và 6,2 triệu. Lỗi không gây thiệt hại lớn lần này, nhưng nếu dùng để tính lương cho cả công ty thì khác."
+      },
+      {
+        "type": "p",
+        "text": "AI rất giỏi giải thích khái niệm pháp lý, nhưng dễ sai ở đúng chỗ HR cần chính xác nhất: con số, ngày hiệu lực và văn bản nào đang áp dụng. Năm 2025–2026 Việt Nam có rất nhiều thay đổi về thuế TNCN, BHXH, lương tối thiểu, lao động nước ngoài, nên câu trả lời dựa trên dữ liệu cũ càng dễ sai. Bài này liệt kê các câu trả lời lỗi thời thường gặp, quy trình kiểm chứng năm bước và một prompt buộc AI trích dẫn."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao AI hay trả lời sai về luật lao động"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dữ liệu huấn luyện có điểm cắt; văn bản ban hành sau đó AI không biết hoặc chỉ biết một phần.",
+          "Trên mạng có nhiều bài viết cũ hơn bài mới, nên AI thường \"nhớ\" mức cũ.",
+          "AI có thể bịa số hiệu văn bản hoặc số điều nghe rất hợp lý.",
+          "Quy định thường có ngoại lệ và điều kiện; câu trả lời ngắn dễ bỏ sót.",
+          "AI không biết doanh nghiệp bạn ở vùng nào, ngành nào, có thỏa ước lao động tập thể hay không."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảng câu trả lời lỗi thời thường gặp"
+      },
+      {
+        "type": "p",
+        "text": "Đây là các điểm đã thay đổi gần đây. Nếu AI trả lời theo cột \"Mức cũ\", câu trả lời đó lỗi thời."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chủ đề",
+          "Mức cũ AI hay trả lời",
+          "Mức áp dụng hiện hành",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Giảm trừ gia cảnh",
+            "11 triệu bản thân, 4,4 triệu người phụ thuộc",
+            "15,5 triệu và 6,2 triệu mỗi tháng, từ kỳ tính thuế 2026",
+            "NQ 110/2025/UBTVQH15"
+          ],
+          [
+            "Biểu thuế TNCN từ tiền lương",
+            "7 bậc, 5% đến 35%",
+            "5 bậc: 5%, 10%, 20%, 30%, 35%",
+            "Luật Thuế TNCN 2025 (109/2025/QH15)"
+          ],
+          [
+            "Tiền lương làm thêm giờ",
+            "Chỉ miễn phần chênh lệch so với giờ bình thường",
+            "Miễn toàn bộ từ kỳ tính thuế 2026 nếu trong giới hạn luật định",
+            "Luật 109/2025/QH15; NĐ 253/2026/NĐ-CP"
+          ],
+          [
+            "Kê khai thuế TNCN từ tiền lương",
+            "Theo tháng hoặc quý",
+            "Theo quý từ 01/7/2026",
+            "TT 89/2026/TT-BTC"
+          ],
+          [
+            "Lương tối thiểu vùng",
+            "Theo NĐ 74/2024 hoặc NĐ 293/2025",
+            "Từ 01/01/2027: vùng I 5.700.000, vùng II 5.080.000, vùng III 4.450.000, vùng IV 4.040.000 đồng/tháng",
+            "NĐ 399/2026/NĐ-CP"
+          ],
+          [
+            "Lương cơ sở",
+            "2.340.000 đồng",
+            "2.530.000 đồng từ 01/7/2026",
+            "NĐ 161/2026/NĐ-CP"
+          ],
+          [
+            "Trần tiền lương đóng BHXH",
+            "46.800.000 đồng",
+            "50.600.000 đồng từ 01/7/2026",
+            "Luật BHXH 2024; NĐ 161/2026"
+          ],
+          [
+            "Số năm đóng tối thiểu để hưởng lương hưu",
+            "20 năm",
+            "15 năm",
+            "Luật BHXH 2024 Điều 64"
+          ],
+          [
+            "Văn bản hướng dẫn BHXH bắt buộc",
+            "NĐ 115/2015",
+            "NĐ 158/2025/NĐ-CP từ 01/7/2025",
+            "NĐ 158/2025"
+          ],
+          [
+            "Lao động nước ngoài",
+            "NĐ 152/2020 hoặc NĐ 219/2025",
+            "NĐ 393/2026/NĐ-CP từ 05/12/2026",
+            "NĐ 393/2026"
+          ],
+          [
+            "Đoàn phí công đoàn",
+            "1% tiền lương",
+            "0,5% từ 01/7/2025",
+            "QĐ 61/QĐ-TLĐ"
+          ],
+          [
+            "Bảo hiểm thất nghiệp",
+            "Luật Việc làm 2013",
+            "Luật Việc làm 2025 (74/2025/QH15) từ 01/01/2026",
+            "Luật 74/2025/QH15"
+          ]
+        ],
+        "caption": "Theo bảng dữ kiện pháp lý của HROnline cập nhật tháng 12/2026. Một số mục có độ tin cậy trung bình, cần đối chiếu Công báo khi dùng cho hồ sơ chính thức."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Bảng này cũng sẽ lỗi thời",
+        "text": "Quy định tiếp tục thay đổi. Bảng trên đúng tại thời điểm cập nhật; trước khi áp dụng cho bảng lương, hợp đồng hay hồ sơ nộp cơ quan nhà nước, hãy đối chiếu văn bản gốc đang có hiệu lực."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình kiểm chứng 5 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Bước 1: Yêu cầu AI nêu văn bản, điều, khoản",
+            "text": "Không chấp nhận câu trả lời không có căn cứ cụ thể. Nếu AI không nêu được, coi như chưa có câu trả lời."
+          },
+          {
+            "title": "Bước 2: Tìm văn bản gốc",
+            "text": "Tìm văn bản trên cổng thông tin chính thức của cơ quan nhà nước hoặc Công báo, không dựa vào bài viết tổng hợp."
+          },
+          {
+            "title": "Bước 3: Kiểm tra hiệu lực",
+            "text": "Văn bản còn hiệu lực không, đã bị thay thế hay sửa đổi chưa, áp dụng từ ngày nào. Đây là bước AI sai nhiều nhất."
+          },
+          {
+            "title": "Bước 4: Đọc đúng điều khoản",
+            "text": "Đọc nguyên văn điều được trích, kể cả các khoản ngoại lệ và điều kiện. So với câu trả lời của AI."
+          },
+          {
+            "title": "Bước 5: Ghi lại nguồn",
+            "text": "Lưu số hiệu, điều, ngày kiểm tra vào ghi chú hoặc bảng tra cứu nội bộ để lần sau không phải kiểm lại từ đầu."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với câu hỏi phức tạp, có tranh chấp hoặc rủi ro lớn như chấm dứt hợp đồng, kỷ luật sa thải, tai nạn lao động, hãy hỏi luật sư hoặc cơ quan quản lý lao động, không dừng ở câu trả lời của AI."
+      },
+      {
+        "type": "h2",
+        "text": "Prompt buộc AI trích dẫn và thừa nhận không chắc chắn"
+      },
+      {
+        "type": "p",
+        "text": "\"Bạn là trợ lý tra cứu pháp luật lao động Việt Nam. Trả lời câu hỏi sau. Yêu cầu: (1) nêu rõ văn bản, số hiệu, điều, khoản làm căn cứ; (2) nêu ngày hiệu lực của văn bản; (3) nếu bạn không chắc văn bản còn hiệu lực hoặc có văn bản mới thay thế, ghi rõ [cần kiểm tra hiệu lực]; (4) không đưa ra con số nếu không nêu được căn cứ; (5) liệt kê các ngoại lệ, điều kiện áp dụng. Câu hỏi: [câu hỏi]. Bối cảnh: doanh nghiệp tại [tỉnh], ngành [ngành], [số] lao động.\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đưa bảng dữ kiện vào bối cảnh",
+        "text": "Nếu doanh nghiệp có bảng tra cứu nội bộ đã kiểm chứng, đưa các mức đó vào prompt và yêu cầu AI chỉ dùng các mức này. AI khi đó đóng vai giải thích và áp dụng, không phải nguồn số liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: kiểm chứng một câu trả lời"
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi: \"Nhân viên nam có vợ sinh mổ được nghỉ mấy ngày?\". AI trả lời: \"7 ngày làm việc theo Luật BHXH\". Kiểm chứng: Luật BHXH 2024 Điều 53 khoản 5 quy định lao động nam được nghỉ 5 ngày làm việc khi vợ sinh thường; 7 ngày khi sinh phẫu thuật hoặc sinh con dưới 32 tuần tuổi; 10 ngày khi sinh đôi, thêm 3 ngày cho mỗi con từ con thứ ba; 14 ngày khi sinh đôi trở lên phải phẫu thuật; nghỉ trong 60 ngày đầu. Câu trả lời của AI đúng con số nhưng thiếu điều kiện thời hạn 60 ngày và các trường hợp khác. HR bổ sung trước khi trả lời nhân viên."
+      },
+      {
+        "type": "h2",
+        "text": "Câu hỏi nào có thể dùng AI, câu hỏi nào không"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại câu hỏi",
+          "Mức tin cậy của AI",
+          "Cách dùng"
+        ],
+        "rows": [
+          [
+            "Giải thích khái niệm (thử việc là gì, các loại hợp đồng)",
+            "Khá",
+            "Dùng để hiểu nhanh, vẫn kiểm tra nếu trích cho nhân viên"
+          ],
+          [
+            "Con số, tỷ lệ, mức tiền",
+            "Thấp",
+            "Luôn kiểm tra văn bản gốc hiện hành"
+          ],
+          [
+            "Ngày hiệu lực, văn bản nào đang áp dụng",
+            "Thấp",
+            "Luôn kiểm tra"
+          ],
+          [
+            "Thủ tục, hồ sơ, biểu mẫu",
+            "Trung bình đến thấp",
+            "Kiểm tra với cơ quan tiếp nhận, biểu mẫu mới nhất"
+          ],
+          [
+            "Tình huống cụ thể có tranh chấp",
+            "Không đủ",
+            "Hỏi luật sư hoặc cơ quan quản lý lao động"
+          ],
+          [
+            "Soạn dàn ý văn bản nội bộ (nội quy, quy chế)",
+            "Khá cho cấu trúc",
+            "Pháp chế duyệt nội dung và căn cứ"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Chuyển tiếp câu trả lời AI cho nhân viên",
+            "Thông tin sai lan rộng",
+            "Kiểm chứng trước khi trả lời"
+          ],
+          [
+            "Tin số hiệu văn bản AI đưa ra",
+            "Trích văn bản không tồn tại hoặc hết hiệu lực",
+            "Tìm văn bản gốc"
+          ],
+          [
+            "Dùng mức AI đưa ra để cấu hình bảng lương",
+            "Sai lương, thuế, bảo hiểm cả công ty",
+            "Lấy mức từ văn bản gốc hoặc bảng nội bộ đã kiểm chứng"
+          ],
+          [
+            "Bỏ qua ngoại lệ, điều kiện",
+            "Áp dụng sai trường hợp",
+            "Yêu cầu AI liệt kê ngoại lệ, đọc nguyên văn"
+          ],
+          [
+            "Dùng AI thay luật sư cho vụ tranh chấp",
+            "Rủi ro pháp lý lớn",
+            "Tham vấn chuyên gia"
+          ],
+          [
+            "Không lưu nguồn đã kiểm tra",
+            "Lặp lại công kiểm tra",
+            "Bảng tra cứu nội bộ có ngày kiểm tra"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi dùng AI tra cứu luật"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Prompt yêu cầu nêu văn bản, điều, khoản, ngày hiệu lực.",
+          "Mọi con số đã đối chiếu văn bản gốc hiện hành.",
+          "Đã kiểm tra văn bản có bị thay thế, sửa đổi không.",
+          "Đã đọc nguyên văn điều khoản, gồm ngoại lệ.",
+          "Nguồn và ngày kiểm tra đã ghi vào bảng tra cứu nội bộ.",
+          "Câu hỏi có tranh chấp đã chuyển cho chuyên gia."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dùng tham số đã kiểm chứng trong hệ thống"
+      },
+      {
+        "type": "p",
+        "text": "Cách giảm rủi ro tốt nhất là không để mỗi người tự tra cứu và tự nhập số liệu. Trên HROnline, các tham số như giảm trừ gia cảnh, biểu thuế, tỷ lệ và trần bảo hiểm được cấu hình trong phân hệ tính lương và bảo hiểm, thuế; khi quy định thay đổi, HR cập nhật một lần sau khi đã kiểm chứng văn bản gốc."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có nên dùng ChatGPT để tra cứu luật lao động không?",
+        "a": "Có thể dùng để hiểu khái niệm và gợi ý hướng tìm, nhưng mọi con số, ngày hiệu lực và văn bản áp dụng phải được kiểm chứng với văn bản gốc."
+      },
+      {
+        "q": "Vì sao AI trả lời mức giảm trừ gia cảnh cũ?",
+        "a": "Vì dữ liệu huấn luyện có nhiều bài viết về mức cũ hơn mức mới, và AI có thể không biết văn bản ban hành sau điểm cắt dữ liệu."
+      },
+      {
+        "q": "Làm sao biết một văn bản còn hiệu lực?",
+        "a": "Kiểm tra trên cổng thông tin chính thức của cơ quan ban hành hoặc Công báo, xem có văn bản nào thay thế, sửa đổi hay không."
+      },
+      {
+        "q": "AI có bịa số hiệu văn bản không?",
+        "a": "Có thể. Số hiệu bịa thường trông rất hợp lý. Luôn tìm văn bản gốc theo số hiệu trước khi trích dẫn."
+      },
+      {
+        "q": "Câu hỏi nào không nên hỏi AI?",
+        "a": "Tình huống có tranh chấp, chấm dứt hợp đồng, kỷ luật sa thải, tai nạn lao động. Những trường hợp này cần luật sư hoặc cơ quan quản lý lao động."
+      },
+      {
+        "q": "Có nên xây chatbot nội bộ trả lời chính sách cho nhân viên không?",
+        "a": "Có thể, nếu chatbot chỉ trả lời từ tài liệu nội bộ đã duyệt, ghi nguồn cho mỗi câu trả lời và chuyển cho HR khi câu hỏi ngoài phạm vi."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-labor-law-qa-limits",
+    "title": "Asking AI about labour law: when to trust it and how to verify",
+    "description": "Outdated answers AI often gives on minimum wage, PIT, social insurance and foreign workers, a 5-step verification routine and a prompt that forces citations.",
+    "metaTitle": "Asking AI about labour law: when to trust it, how to verify",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "An employee asks HR: \"What is the family deduction this year?\" HR asks an AI tool and gets a confident answer: VND 11 million for the taxpayer and 4.4 million per dependant, with a resolution number. The answer is forwarded. In fact, from tax year 2026 the deductions are VND 15.5 million and 6.2 million. No great harm this time, but used to run the whole payroll it would be a different story."
+      },
+      {
+        "type": "p",
+        "text": "AI explains legal concepts well but is error-prone exactly where HR needs precision: figures, effective dates and which text applies. Vietnam saw many changes in 2025–2026 to PIT, social insurance, minimum wages and foreign workers, so answers based on older data are even more likely to be wrong. This article lists common outdated answers, a five-step verification routine and a prompt that forces citations."
+      },
+      {
+        "type": "h2",
+        "text": "Why AI gets labour law wrong"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Training data has a cut-off; texts issued later are unknown or half-known.",
+          "Older articles outnumber newer ones online, so AI often \"remembers\" old rates.",
+          "AI can invent plausible-looking document or article numbers.",
+          "Rules have exceptions and conditions that short answers miss.",
+          "The AI does not know your region, sector or whether you have a collective agreement."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common outdated answers"
+      },
+      {
+        "type": "p",
+        "text": "These points changed recently. If the AI answers with the \"old figure\", it is out of date."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Topic",
+          "Old figure AI often gives",
+          "Current rule",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Family deductions",
+            "VND 11m personal, 4.4m per dependant",
+            "VND 15.5m and 6.2m a month from tax year 2026",
+            "Resolution 110/2025/UBTVQH15"
+          ],
+          [
+            "PIT table on employment income",
+            "7 brackets, 5% to 35%",
+            "5 brackets: 5%, 10%, 20%, 30%, 35%",
+            "PIT Law 2025 (109/2025/QH15)"
+          ],
+          [
+            "Overtime pay",
+            "Only the premium over normal pay is exempt",
+            "Fully exempt from tax year 2026 within the legal limits",
+            "Law 109/2025/QH15; Decree 253/2026/ND-CP"
+          ],
+          [
+            "PIT filing on salary",
+            "Monthly or quarterly",
+            "Quarterly from 1 July 2026",
+            "Circular 89/2026/TT-BTC"
+          ],
+          [
+            "Regional minimum wage",
+            "Decree 74/2024 or 293/2025",
+            "From 1 Jan 2027: region I VND 5,700,000, II 5,080,000, III 4,450,000, IV 4,040,000 a month",
+            "Decree 399/2026/ND-CP"
+          ],
+          [
+            "Base salary",
+            "VND 2,340,000",
+            "VND 2,530,000 from 1 July 2026",
+            "Decree 161/2026/ND-CP"
+          ],
+          [
+            "Social insurance salary ceiling",
+            "VND 46,800,000",
+            "VND 50,600,000 from 1 July 2026",
+            "Social Insurance Law 2024; Decree 161/2026"
+          ],
+          [
+            "Minimum contribution years for a pension",
+            "20 years",
+            "15 years",
+            "Social Insurance Law 2024, Article 64"
+          ],
+          [
+            "Compulsory social insurance guidance",
+            "Decree 115/2015",
+            "Decree 158/2025/ND-CP from 1 July 2025",
+            "Decree 158/2025"
+          ],
+          [
+            "Foreign workers",
+            "Decree 152/2020 or 219/2025",
+            "Decree 393/2026/ND-CP from 5 Dec 2026",
+            "Decree 393/2026"
+          ],
+          [
+            "Union member dues",
+            "1% of salary",
+            "0.5% from 1 July 2025",
+            "Decision 61/QD-TLD"
+          ],
+          [
+            "Unemployment insurance",
+            "Employment Law 2013",
+            "Employment Law 2025 (74/2025/QH15) from 1 Jan 2026",
+            "Law 74/2025/QH15"
+          ]
+        ],
+        "caption": "From HROnline's legal fact table, updated December 2026. Some items have medium confidence; check the official gazette before using them in formal filings."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "This table will also date",
+        "text": "The rules keep changing. The table is correct at its update date; before applying it to payroll, contracts or filings, check the original text in force."
+      },
+      {
+        "type": "h2",
+        "text": "A 5-step verification routine"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Step 1: Ask for the text, article and clause",
+            "text": "Do not accept an answer without a specific basis. If the AI cannot give one, treat it as no answer."
+          },
+          {
+            "title": "Step 2: Find the original",
+            "text": "Look up the text on an official government portal or the gazette, not a summary article."
+          },
+          {
+            "title": "Step 3: Check it is in force",
+            "text": "Is it still effective, replaced or amended, and from what date? This is where AI fails most."
+          },
+          {
+            "title": "Step 4: Read the actual clause",
+            "text": "Read the cited article in full, including exceptions and conditions, and compare with the AI answer."
+          },
+          {
+            "title": "Step 5: Record the source",
+            "text": "Save the number, article and check date in an internal lookup table so you need not start over next time."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For complex, disputed or high-risk questions such as termination, dismissal or workplace accidents, consult a lawyer or the labour authority rather than stopping at an AI answer."
+      },
+      {
+        "type": "h2",
+        "text": "A prompt that forces citations and uncertainty"
+      },
+      {
+        "type": "p",
+        "text": "\"You are a research assistant on Vietnamese labour law. Answer the question below. Requirements: (1) state the document, number, article and clause relied on; (2) state the document's effective date; (3) if you are not sure it is still in force or has been replaced, write [check validity]; (4) give no figures without a stated basis; (5) list exceptions and conditions. Question: [question]. Context: a company in [province], sector [sector], [number] employees.\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Put verified facts in the context",
+        "text": "If the company keeps a verified internal lookup table, put those figures in the prompt and tell the AI to use only them. The AI then explains and applies, rather than acting as the source of numbers."
+      },
+      {
+        "type": "h2",
+        "text": "Example: verifying an answer"
+      },
+      {
+        "type": "p",
+        "text": "Question: \"How many days off does a male employee get when his wife has a caesarean birth?\" AI answer: \"7 working days under the Social Insurance Law.\" Verification: Article 53.5 of the Social Insurance Law 2024 gives fathers 5 working days for a normal birth; 7 for a caesarean or a baby under 32 weeks; 10 for twins plus 3 for each extra child; 14 for twins or more by caesarean; taken within the first 60 days. The AI got the number right but missed the 60-day window and the other cases. HR adds them before replying."
+      },
+      {
+        "type": "h2",
+        "text": "Which questions suit AI"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question type",
+          "AI reliability",
+          "How to use"
+        ],
+        "rows": [
+          [
+            "Explaining concepts (what probation is, contract types)",
+            "Fair",
+            "For quick understanding; still check before quoting to staff"
+          ],
+          [
+            "Figures, rates, amounts",
+            "Low",
+            "Always check the current original"
+          ],
+          [
+            "Effective dates, which text applies",
+            "Low",
+            "Always check"
+          ],
+          [
+            "Procedures, files, forms",
+            "Medium to low",
+            "Check with the receiving authority and the latest forms"
+          ],
+          [
+            "Specific disputed situations",
+            "Not enough",
+            "Ask a lawyer or the labour authority"
+          ],
+          [
+            "Outlining internal documents (work rules, policies)",
+            "Fair for structure",
+            "Legal reviews content and basis"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Forwarding AI answers to staff",
+            "Wrong information spreads",
+            "Verify before replying"
+          ],
+          [
+            "Trusting AI document numbers",
+            "Citing non-existent or repealed texts",
+            "Find the original"
+          ],
+          [
+            "Configuring payroll from AI figures",
+            "Wrong pay, tax and insurance company-wide",
+            "Take figures from originals or a verified internal table"
+          ],
+          [
+            "Ignoring exceptions",
+            "Wrong application",
+            "Ask for exceptions; read the text"
+          ],
+          [
+            "AI instead of a lawyer in disputes",
+            "High legal risk",
+            "Consult an expert"
+          ],
+          [
+            "Not recording verified sources",
+            "Repeated checking",
+            "An internal lookup table with check dates"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for AI legal lookups"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The prompt asks for the text, article, clause and effective date.",
+          "Every figure is checked against the current original.",
+          "You have checked whether the text was replaced or amended.",
+          "You have read the clause in full, including exceptions.",
+          "The source and check date are recorded in the internal lookup table.",
+          "Disputed questions go to an expert."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Use verified parameters in the system"
+      },
+      {
+        "type": "p",
+        "text": "The best way to cut risk is not to let everyone look up and type in figures themselves. In HROnline, parameters such as family deductions, the tax table and insurance rates and ceilings are configured in the payroll and insurance-tax modules; when the rules change, HR updates them once, after checking the original text."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should we use ChatGPT to look up labour law?",
+        "a": "For understanding concepts and pointing to where to look, yes, but every figure, effective date and applicable text must be checked against the original."
+      },
+      {
+        "q": "Why does AI give the old family deduction?",
+        "a": "Its training data contains more articles about the old figure than the new one, and it may not know texts issued after its cut-off."
+      },
+      {
+        "q": "How do I know a text is still in force?",
+        "a": "Check the issuing body's official portal or the gazette for any replacing or amending text."
+      },
+      {
+        "q": "Does AI invent document numbers?",
+        "a": "It can, and invented numbers often look plausible. Always find the original by number before citing it."
+      },
+      {
+        "q": "Which questions should not go to AI?",
+        "a": "Disputes, terminations, dismissals and workplace accidents. These need a lawyer or the labour authority."
+      },
+      {
+        "q": "Should we build an internal chatbot for policy questions?",
+        "a": "Possibly, if it answers only from approved internal documents, cites a source for each answer and hands over to HR when a question is out of scope."
+      }
+    ]
+  }
+}

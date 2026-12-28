@@ -16,11 +16,11 @@
   "vi": {
     "slug": "mau-bang-luong-excel",
     "title": "Mẫu bảng lương Excel 2026 có công thức BHXH và thuế TNCN biểu 5 bậc",
-    "description": "Mẫu bảng lương Excel từng cột kèm công thức: trần đóng BHXH 50,6 triệu, giảm trừ 15,5 và 6,2 triệu, biểu thuế 5 bậc, miễn thuế làm thêm giờ và ví dụ 3 nhân viên.",
+    "description": "Mẫu bảng lương Excel từng cột kèm công thức: trần BHXH 50,6 triệu, giảm trừ 15,5 và 6,2 triệu, biểu thuế 5 bậc, miễn thuế làm thêm giờ và ví dụ 3 nhân viên.",
     "metaTitle": "Mẫu bảng lương Excel 2026: công thức BHXH, thuế TNCN 5 bậc",
     "category": "payroll",
     "author": "Đội ngũ HROnline",
-    "readingMinutes": 6,
+    "readingMinutes": 8,
     "body": [
       {
         "type": "p",
@@ -278,6 +278,32 @@
         "text": "Lưu ý: trần BHTN dùng trong ví dụ là mức tham chiếu; với kỳ lương năm 2026, trần BHTN tính theo lương tối thiểu vùng năm 2026. Doanh nghiệp ở vùng khác dùng mức của vùng tương ứng."
       },
       {
+        "type": "p",
+        "text": "Về làm tròn: nên làm tròn số tiền bảo hiểm và thuế đến đồng ở từng nhân viên bằng hàm ROUND, rồi mới cộng tổng. Làm tròn ở bước tổng cộng thường tạo ra chênh lệch vài đồng giữa bảng lương và tờ khai, đủ để mất thời gian đối soát cuối tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Cột O: chi phí doanh nghiệp"
+      },
+      {
+        "type": "p",
+        "text": "Bảng lương nên có thêm phần chi phí doanh nghiệp để ban giám đốc thấy tổng chi phí nhân sự, không chỉ số thực lĩnh. Với nhân viên C, phần doanh nghiệp đóng BHXH, BHYT là 50.600.000 × 20,5% = 10.373.000 đồng, BHTN là 65.000.000 × 1% = 650.000 đồng, kinh phí công đoàn 2% tính trên quỹ lương đóng BHXH là 50.600.000 × 2% = 1.012.000 đồng. Tổng chi phí của doanh nghiệp cho C trong tháng là 65.000.000 + 10.373.000 + 650.000 + 1.012.000 = 77.035.000 đồng."
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm soát chất lượng mỗi kỳ lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "So sánh tổng quỹ lương với tháng trước; giải thích mọi chênh lệch trên 5%.",
+          "Đối chiếu số người trên bảng lương với danh sách đóng BHXH và danh sách chấm công.",
+          "Lọc người có thu nhập tính thuế âm nhưng vẫn bị khấu trừ thuế.",
+          "Lọc người có lương đóng BHXH dưới lương tối thiểu vùng.",
+          "Hai người khác nhau lập và kiểm tra bảng lương trước khi trình duyệt."
+        ]
+      },
+      {
         "type": "h2",
         "text": "Quy trình cập nhật file cho năm mới"
       },
@@ -405,7 +431,7 @@
   "en": {
     "slug": "payroll-excel-template",
     "title": "Vietnam payroll Excel template for 2026 with insurance and 5-bracket PIT formulas",
-    "description": "A column-by-column payroll spreadsheet with formulas for the insurance cap, the 15.5 and 6.2 million deductions, the 5-bracket PIT table and three worked employees.",
+    "description": "A column-by-column payroll spreadsheet with formulas for the insurance cap, the 15.5 and 6.2 million deductions, the 5-bracket PIT table and 3 test employees.",
     "metaTitle": "Vietnam payroll Excel template: insurance and 5-bracket PIT",
     "category": "payroll",
     "author": "HROnline Team",
@@ -665,6 +691,32 @@
       {
         "type": "p",
         "text": "The unemployment insurance cap in the example is a reference figure; for 2026 pay periods, it is based on the 2026 regional minimum wage. Companies in other regions use their region's figure."
+      },
+      {
+        "type": "p",
+        "text": "On rounding: round insurance and tax to the dong for each employee with ROUND before totalling. Rounding only at the total often leaves differences of a few dong between payroll and the filing, enough to waste time at month-end reconciliation."
+      },
+      {
+        "type": "h2",
+        "text": "Column O: employer cost"
+      },
+      {
+        "type": "p",
+        "text": "Add an employer-cost section so management sees total people cost, not just net pay. For employee C, the employer's social and health insurance is 50,600,000 × 20.5% = VND 10,373,000, unemployment insurance is 65,000,000 × 1% = VND 650,000, and the 2% union fund on the insurable payroll is 50,600,000 × 2% = VND 1,012,000. C's total cost to the company for the month is 65,000,000 + 10,373,000 + 650,000 + 1,012,000 = VND 77,035,000."
+      },
+      {
+        "type": "h2",
+        "text": "Quality checks every pay period"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Compare total payroll with last month and explain any change above 5%.",
+          "Match headcount on payroll against the insurance list and the timesheet.",
+          "Filter anyone with negative taxable income who still has tax withheld.",
+          "Filter anyone whose insurable salary is below the regional minimum.",
+          "Have different people prepare and check the payroll before approval."
+        ]
       },
       {
         "type": "h2",

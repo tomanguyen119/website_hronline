@@ -1,0 +1,602 @@
+{
+  "key": "hourly-pay-part-time",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "roster",
+  "modules": [
+    "shifts",
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "regional-minimum-wage-guide",
+    "hrm-retail-part-time",
+    "hrm-fnb",
+    "standard-working-days-payroll",
+    "timesheet-codes"
+  ],
+  "vi": {
+    "slug": "luong-theo-gio-part-time",
+    "title": "Lương theo giờ cho nhân viên part-time: mức tối thiểu 2027 và cách tính",
+    "description": "Lương giờ tối thiểu theo vùng năm 2026 và 2027, cách tính lương part-time có giờ đêm, ngày lễ, ví dụ ca F&B, BHXH, thuế và việc cần sửa từ 01/01/2027.",
+    "metaTitle": "Lương theo giờ part-time: mức tối thiểu 2027 và cách tính",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một chuỗi quán cà phê trả nhân viên part-time 26.000 đồng mỗi giờ tại các quận nội thành Hà Nội và TP.HCM. Năm 2026, con số này cao hơn mức lương tối thiểu giờ vùng I (25.500 đồng) nên quản lý yên tâm. Nhưng từ 01/01/2027, mức tối thiểu giờ vùng I tăng lên 27.400 đồng. Nếu bảng lương tháng 1 vẫn dùng đơn giá cũ, toàn bộ nhân viên part-time vùng I bị trả dưới mức tối thiểu, và người làm ca tối đến 23 giờ còn bị thiếu thêm phần phụ cấp làm đêm vì hệ thống chưa tách giờ đêm."
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên part-time là lực lượng chính của bán lẻ, F&B, dịch vụ. Trả lương theo giờ nghe đơn giản nhưng có nhiều điểm dễ sai: mức tối thiểu thay đổi theo năm và theo vùng, giờ đêm, ngày lễ, BHXH và thuế. Bài viết này tổng hợp các con số và đưa ra ví dụ tính đầy đủ."
+      },
+      {
+        "type": "h2",
+        "text": "Mức lương tối thiểu giờ theo vùng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vùng",
+          "Năm 2026 (NĐ 293/2025)",
+          "Từ 01/01/2027 (NĐ 399/2026)",
+          "Tăng"
+        ],
+        "rows": [
+          [
+            "Vùng I",
+            "25.500",
+            "27.400",
+            "1.900"
+          ],
+          [
+            "Vùng II",
+            "22.700",
+            "24.400",
+            "1.700"
+          ],
+          [
+            "Vùng III",
+            "20.000",
+            "21.400",
+            "1.400"
+          ],
+          [
+            "Vùng IV",
+            "17.800",
+            "19.400",
+            "1.600"
+          ]
+        ],
+        "caption": "Mức lương tối thiểu theo giờ (đồng/giờ)"
+      },
+      {
+        "type": "p",
+        "text": "Vùng được xác định theo nơi người lao động làm việc theo danh mục xã, phường trong phụ lục của nghị định; chi nhánh áp dụng mức của nơi chi nhánh hoạt động. Quy định cũ “lao động qua đào tạo cộng thêm 7%” đã bãi bỏ từ năm 2022, không còn áp dụng."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Độ tin cậy và các điểm cần kiểm tra",
+        "text": "Mức tối thiểu năm 2027 theo Nghị định 399/2026/NĐ-CP có độ tin cậy trung bình trong bảng dữ kiện pháp lý của HROnline (nhiều nguồn thống nhất, chưa đọc công báo). Quy định về làm việc không trọn thời gian và quyền lợi ngang nhân viên toàn thời gian (Điều 32 Bộ luật Lao động 2019) chưa có trong bảng dữ kiện. Điều kiện tham gia BHXH bắt buộc với người làm không trọn thời gian theo Luật BHXH 2024 phụ thuộc nghị định hướng dẫn, độ tin cậy trung bình. Hãy kiểm tra trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Nhân viên part-time có quyền lợi gì"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Được ký hợp đồng lao động không trọn thời gian, có ghi số giờ làm việc theo ngày, tuần hoặc tháng.",
+          "Được hưởng lương, các quyền và nghĩa vụ như người làm trọn thời gian, theo tỷ lệ thời gian làm việc, và được đối xử bình đẳng.",
+          "Được trả tiền làm thêm giờ, làm đêm, làm ngày lễ theo Điều 98 như mọi người lao động.",
+          "Tham gia BHXH, BHYT, BHTN bắt buộc nếu thuộc diện theo Luật BHXH 2024 (hợp đồng từ 1 tháng trở lên và tiền lương đạt mức tối thiểu theo quy định)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Công thức tính lương giờ đầy đủ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lương giờ thường = số giờ làm × đơn giá giờ.",
+          "Giờ đêm (22 giờ đến 6 giờ): cộng thêm ít nhất 30% đơn giá giờ ban ngày.",
+          "Làm thêm giờ ngày thường: ít nhất 150%; ngày nghỉ hằng tuần: ít nhất 200%; ngày lễ, Tết: ít nhất 300% (chưa kể tiền lương ngày lễ nếu người lao động được hưởng).",
+          "Làm thêm vào ban đêm: cộng thêm 20% tiền lương giờ ban ngày của ngày đó; ví dụ làm thêm đêm ngày thường là 200%, hoặc 210% nếu trước đó đã làm thêm ban ngày."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Giờ làm ca part-time thường không phải làm thêm",
+        "text": "Với part-time, giờ làm theo hợp đồng là giờ làm việc bình thường. Chỉ những giờ vượt số giờ đã thỏa thuận hoặc vượt thời giờ làm việc bình thường mới là làm thêm. Ví dụ hợp đồng 4 giờ mỗi ca, nhân viên ở lại 1 giờ do quán đông: 1 giờ đó là làm thêm nếu đã được người lao động đồng ý."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: tháng 1/2027 tại một quán vùng I"
+      },
+      {
+        "type": "p",
+        "text": "Bạn Ngọc làm part-time tại quán ở vùng I, hợp đồng không trọn thời gian 3 tháng. Đơn giá được điều chỉnh từ 26.000 lên 30.000 đồng mỗi giờ từ 01/01/2027. Tháng 1, Ngọc làm 22 ca, mỗi ca 4 giờ. Trong đó 10 ca tối từ 19 giờ đến 23 giờ (mỗi ca có 1 giờ đêm). Ngày 01/01 là Tết Dương lịch, Ngọc làm 1 ca 4 giờ theo lịch đã đồng ý. Có 3 ca Ngọc ở lại thêm 1 giờ vào ban ngày."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Giờ làm ca ngày thường",
+            "(22 − 1) ca × 4 giờ = 84 giờ × 30.000",
+            "2.520.000"
+          ],
+          [
+            "Phụ cấp giờ đêm 30%",
+            "10 giờ × 30.000 × 30%",
+            "90.000"
+          ],
+          [
+            "Làm việc ngày lễ 01/01 300%",
+            "4 giờ × 30.000 × 300%",
+            "360.000"
+          ],
+          [
+            "Làm thêm giờ ngày thường 150%",
+            "3 giờ × 30.000 × 150%",
+            "135.000"
+          ],
+          [
+            "Tổng",
+            "",
+            "3.105.000"
+          ]
+        ],
+        "caption": "Bảng lương tháng 1 của Ngọc (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Đơn giá 30.000 đồng cao hơn mức tối thiểu 27.400 đồng của vùng I năm 2027. Nếu quán giữ nguyên 26.000 đồng, mỗi giờ thiếu 1.400 đồng so với mức tối thiểu, tức 88 giờ ca thiếu ít nhất 123.200 đồng mỗi người trong tháng 1, chưa kể phần làm đêm, ngày lễ tính trên đơn giá thấp."
+      },
+      {
+        "type": "p",
+        "text": "Tiền làm thêm giờ, làm đêm của Ngọc được miễn thuế TNCN từ kỳ tính thuế 2026. Với hợp đồng từ 3 tháng trở lên, thuế tính theo biểu lũy tiến; thu nhập của Ngọc thấp hơn mức giảm trừ 15,5 triệu đồng nên không phát sinh thuế. Với người không ký hợp đồng lao động hoặc ký dưới 3 tháng, doanh nghiệp có thể phải khấu trừ 10% từ một ngưỡng mỗi lần chi (độ tin cậy thấp, cần kiểm tra Nghị định 253/2026)."
+      },
+      {
+        "type": "h3",
+        "text": "Khi nào phải đóng BHXH cho part-time"
+      },
+      {
+        "type": "p",
+        "text": "Luật BHXH 2024 mở rộng đối tượng sang người làm việc không trọn thời gian có tiền lương tháng từ mức thấp nhất làm căn cứ đóng BHXH bắt buộc trở lên, với hợp đồng từ 1 tháng. Với thu nhập khoảng 3,1 triệu đồng như Ngọc, cần đối chiếu mức thấp nhất theo nghị định hướng dẫn để xác định có thuộc diện hay không. Đây là điểm nhiều chuỗi bán lẻ, F&B cần rà soát trong năm 2027."
+      },
+      {
+        "type": "h2",
+        "text": "Xếp ca và chấm công cho part-time"
+      },
+      {
+        "type": "p",
+        "text": "Sai sót lương part-time thường bắt nguồn từ dữ liệu ca, không phải từ công thức. Ca nên có giờ bắt đầu, giờ kết thúc và khung giờ đêm được cấu hình sẵn để hệ thống tự tách. Nhân viên đổi ca cho nhau cần được quản lý duyệt để bảng công ghi đúng người. Giờ vào ra thực tế nên được so với ca đã xếp: vào sớm 30 phút không tự động thành giờ làm thêm nếu không có yêu cầu, còn ở lại muộn do quản lý yêu cầu cần ghi nhận ngay trong ngày. Một quy tắc làm tròn rõ ràng, ví dụ theo khối 15 phút, giúp tránh tranh cãi về từng vài phút."
+      },
+      {
+        "type": "h2",
+        "text": "Việc cần làm trước kỳ lương tháng 1/2027"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Rà đơn giá giờ",
+            "text": "Lọc mọi nhân viên part-time có đơn giá dưới mức tối thiểu giờ mới của vùng nơi làm việc."
+          },
+          {
+            "title": "Xác định vùng từng điểm bán",
+            "text": "Theo danh mục xã, phường mới trong phụ lục nghị định; điểm bán ở vùng khác nhau có thể có mức khác nhau."
+          },
+          {
+            "title": "Ký phụ lục hợp đồng",
+            "text": "Điều chỉnh đơn giá và hiệu lực từ 01/01/2027."
+          },
+          {
+            "title": "Tách giờ đêm và ngày lễ",
+            "text": "Cấu hình ca để giờ từ 22 giờ được tính riêng; đánh dấu 01/01 và các ngày Tết Nguyên đán."
+          },
+          {
+            "title": "Rà soát BHXH",
+            "text": "Xác định nhân viên part-time thuộc diện tham gia theo luật mới."
+          },
+          {
+            "title": "Kiểm tra bảng lương thử",
+            "text": "Chạy thử với ba nhân viên: ca ngày, ca tối, có làm ngày lễ."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Giữ đơn giá năm 2026 sang 2027",
+            "Trả dưới mức tối thiểu",
+            "Rà và ký phụ lục trước 01/01"
+          ],
+          [
+            "Dùng một đơn giá cho mọi vùng thấp nhất",
+            "Vi phạm ở điểm bán vùng cao hơn",
+            "Đơn giá theo vùng của từng điểm bán"
+          ],
+          [
+            "Không tách giờ sau 22 giờ",
+            "Thiếu phụ cấp làm đêm",
+            "Cấu hình ca có giờ đêm"
+          ],
+          [
+            "Trả ngày lễ như ngày thường",
+            "Thiếu tiền làm ngày lễ 300%",
+            "Lịch ngày lễ trong hệ thống ca"
+          ],
+          [
+            "Không có hợp đồng, chỉ thỏa thuận miệng",
+            "Khó chứng minh, rủi ro thuế và BHXH",
+            "Hợp đồng không trọn thời gian"
+          ],
+          [
+            "Tính thêm giờ cho cả giờ ca đã thỏa thuận",
+            "Trả thừa hoặc tranh cãi",
+            "Phân biệt giờ ca và giờ vượt thỏa thuận"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist lương part-time"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đơn giá giờ không thấp hơn mức tối thiểu của vùng nơi làm việc.",
+          "Hợp đồng không trọn thời gian ghi số giờ và đơn giá.",
+          "Ca tối có tách giờ đêm từ 22 giờ.",
+          "Ngày lễ, Tết được đánh dấu trong lịch ca.",
+          "Giờ vượt thỏa thuận có ghi nhận đồng ý làm thêm.",
+          "Đã xác định diện tham gia BHXH theo luật mới.",
+          "Thuế TNCN xử lý theo loại hợp đồng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, lịch ca part-time được xếp trên phân hệ ca làm việc, giờ vào ra được ghi qua chấm công GPS kèm ảnh, và bảng lương tách giờ đêm, giờ ngày lễ theo cấu hình ca; quản lý cửa hàng vẫn duyệt giờ làm thêm trước khi chốt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lương tối thiểu theo giờ năm 2027 là bao nhiêu?",
+        "a": "Vùng I 27.400, vùng II 24.400, vùng III 21.400, vùng IV 19.400 đồng mỗi giờ từ 01/01/2027 theo Nghị định 399/2026 (độ tin cậy trung bình)."
+      },
+      {
+        "q": "Nhân viên part-time có được nghỉ phép năm không?",
+        "a": "Người làm không trọn thời gian có quyền lợi như người làm trọn thời gian theo tỷ lệ thời gian làm việc. Cách quy đổi phép năm nên ghi trong hợp đồng; cần đối chiếu Điều 32."
+      },
+      {
+        "q": "Làm part-time ngày Tết được trả bao nhiêu?",
+        "a": "Làm vào ngày lễ, Tết được trả ít nhất 300% đơn giá giờ, chưa kể tiền lương ngày lễ nếu người lao động được hưởng."
+      },
+      {
+        "q": "Part-time có phải đóng BHXH không?",
+        "a": "Có thể, nếu hợp đồng từ 1 tháng trở lên và tiền lương đạt mức thấp nhất làm căn cứ đóng theo Luật BHXH 2024. Cần đối chiếu nghị định hướng dẫn."
+      },
+      {
+        "q": "Sinh viên làm part-time có bị khấu trừ thuế không?",
+        "a": "Phụ thuộc loại hợp đồng. Với hợp đồng từ 3 tháng, thuế theo biểu lũy tiến và thường bằng 0 với thu nhập thấp; với hợp đồng dưới 3 tháng có thể bị khấu trừ 10% từ ngưỡng, cần kiểm tra."
+      },
+      {
+        "q": "Có được trả part-time thấp hơn mức tối thiểu khi đang thử việc không?",
+        "a": "Lương thử việc ít nhất 85% mức lương của công việc, nhưng mức lương của công việc vẫn phải không thấp hơn mức tối thiểu vùng. Nên kiểm tra cụ thể với pháp chế khi lương thử việc gần sát mức tối thiểu."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hourly-pay-part-time",
+    "title": "Hourly pay for part-time staff in Vietnam: 2027 minimums and how to calculate",
+    "description": "Regional hourly minimum wages for 2026 and 2027, paying part-timers for night hours and holidays, an F&B example, insurance, PIT and what to fix for 2027.",
+    "metaTitle": "Part-time hourly pay in Vietnam: 2027 minimums and maths",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A coffee chain pays part-timers VND 26,000 an hour in inner Hanoi and Ho Chi Minh City. In 2026 this is above the Region I hourly minimum of VND 25,500, so managers relax. But from 1 January 2027 the Region I hourly minimum rises to VND 27,400. If the January payroll keeps the old rate, every Region I part-timer is paid below the minimum, and those on evening shifts until 11 p.m. are also short on night-work pay because the system does not split out night hours."
+      },
+      {
+        "type": "p",
+        "text": "Part-timers are the backbone of retail, F&B and services. Hourly pay sounds simple but is easy to get wrong: minimums change by year and region, and night hours, holidays, insurance and tax all need handling. This article gathers the figures and works through a full example."
+      },
+      {
+        "type": "h2",
+        "text": "Regional hourly minimum wages"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Region",
+          "2026 (Decree 293/2025)",
+          "From 1 Jan 2027 (Decree 399/2026)",
+          "Increase"
+        ],
+        "rows": [
+          [
+            "Region I",
+            "25,500",
+            "27,400",
+            "1,900"
+          ],
+          [
+            "Region II",
+            "22,700",
+            "24,400",
+            "1,700"
+          ],
+          [
+            "Region III",
+            "20,000",
+            "21,400",
+            "1,400"
+          ],
+          [
+            "Region IV",
+            "17,800",
+            "19,400",
+            "1,600"
+          ]
+        ],
+        "caption": "Hourly minimum wage (VND per hour)"
+      },
+      {
+        "type": "p",
+        "text": "The region is set by where the employee works, using the commune and ward list in the decree's annex; a branch applies the rate where it operates. The old \"trained workers plus 7%\" rule was abolished in 2022 and no longer applies."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Confidence and points to check",
+        "text": "The 2027 minimums under Decree 399/2026/ND-CP are medium-confidence in HROnline's legal fact table (several sources agree; the gazette has not been read). The part-time work provisions and equal treatment with full-time staff (Article 32 of the 2019 Labour Code) are not in the fact table. Compulsory insurance for part-timers under the 2024 Social Insurance Law depends on the implementing decree and is medium-confidence. Check before applying."
+      },
+      {
+        "type": "h2",
+        "text": "What part-timers are entitled to"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A part-time labour contract stating hours per day, week or month.",
+          "Wages, rights and obligations like full-time staff, in proportion to time worked, and equal treatment.",
+          "Overtime, night and holiday pay under Article 98, like any employee.",
+          "Compulsory social, health and unemployment insurance if covered under the 2024 Social Insurance Law (contracts of at least one month with pay at or above the set minimum)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The full hourly pay formula"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Normal pay = hours worked × hourly rate.",
+          "Night hours (22:00 to 06:00): add at least 30% of the daytime hourly rate.",
+          "Overtime on a normal day: at least 150%; weekly rest day: at least 200%; public holiday or Tet: at least 300% (excluding holiday pay if the employee is entitled to it).",
+          "Night overtime: add 20% of that day's daytime hourly rate; for example normal-day night overtime is 200%, or 210% if daytime overtime came first."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Part-time shift hours are usually not overtime",
+        "text": "For part-timers, the contracted shift hours are normal working hours. Only hours beyond what was agreed, or beyond normal working time, are overtime. If the contract says four hours a shift and the employee stays an extra hour because the café is busy, that hour is overtime, provided the employee agreed."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: January 2027 at a Region I café"
+      },
+      {
+        "type": "p",
+        "text": "Ngoc works part-time at a Region I café on a three-month part-time contract. Her rate rises from VND 26,000 to 30,000 an hour from 1 January 2027. In January she works 22 four-hour shifts. Ten are evening shifts from 19:00 to 23:00, each with one night hour. On 1 January, New Year's Day, she works one four-hour shift as agreed. On three shifts she stays one extra daytime hour."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Normal-day shift hours",
+            "(22 − 1) shifts × 4 hours = 84 hours × 30,000",
+            "2,520,000"
+          ],
+          [
+            "Night premium 30%",
+            "10 hours × 30,000 × 30%",
+            "90,000"
+          ],
+          [
+            "Work on the 1 January holiday at 300%",
+            "4 hours × 30,000 × 300%",
+            "360,000"
+          ],
+          [
+            "Normal-day overtime at 150%",
+            "3 hours × 30,000 × 150%",
+            "135,000"
+          ],
+          [
+            "Total",
+            "",
+            "3,105,000"
+          ]
+        ],
+        "caption": "Ngoc's January pay (VND)"
+      },
+      {
+        "type": "p",
+        "text": "VND 30,000 is above the 2027 Region I minimum of 27,400. Had the café kept VND 26,000, each hour would be VND 1,400 short of the minimum: at least VND 123,200 short per person on 88 shift hours in January, before night and holiday pay calculated on the low rate."
+      },
+      {
+        "type": "p",
+        "text": "Ngoc's overtime and night pay is PIT-exempt from tax year 2026. On contracts of three months or more, tax follows the progressive table; Ngoc's income is below the 15.5 million deduction, so no tax arises. For people without a labour contract or on contracts under three months, the employer may have to withhold 10% above a per-payment threshold (low confidence; check Decree 253/2026)."
+      },
+      {
+        "type": "h3",
+        "text": "When part-timers need social insurance"
+      },
+      {
+        "type": "p",
+        "text": "The 2024 Social Insurance Law extends coverage to part-timers on contracts of one month or more whose monthly pay reaches the lowest contribution base for compulsory insurance. For an income around VND 3.1 million like Ngoc's, check that minimum in the implementing decree to see whether she is covered. Many retail and F&B chains need to review this in 2027."
+      },
+      {
+        "type": "h2",
+        "text": "Rostering and attendance for part-timers"
+      },
+      {
+        "type": "p",
+        "text": "Part-time pay errors usually start with shift data, not formulas. Each shift should have a start, an end and a configured night window so the system splits hours automatically. Shift swaps need manager approval so the timesheet records the right person. Actual clock-in and clock-out times should be compared with the roster: arriving 30 minutes early does not automatically become overtime without a request, while staying late at a manager's request should be recorded the same day. A clear rounding rule, such as 15-minute blocks, avoids arguments over a few minutes."
+      },
+      {
+        "type": "h2",
+        "text": "Before the January 2027 payroll"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Review hourly rates",
+            "text": "Filter every part-timer paid below the new hourly minimum for their workplace region."
+          },
+          {
+            "title": "Confirm each outlet's region",
+            "text": "Using the new commune and ward list in the decree's annex; outlets in different regions may have different minimums."
+          },
+          {
+            "title": "Sign contract annexes",
+            "text": "Adjust the rate effective 1 January 2027."
+          },
+          {
+            "title": "Split night and holiday hours",
+            "text": "Configure shifts so hours from 22:00 are counted separately; mark 1 January and the Tet days."
+          },
+          {
+            "title": "Review insurance",
+            "text": "Identify part-timers covered under the new law."
+          },
+          {
+            "title": "Run a test payroll",
+            "text": "Test three employees: a day shift, an evening shift, and holiday work."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Carrying the 2026 rate into 2027",
+            "Pay below the minimum",
+            "Review and sign annexes before 1 January"
+          ],
+          [
+            "One rate set at the lowest region for all outlets",
+            "Breaches at outlets in higher regions",
+            "Rates by each outlet's region"
+          ],
+          [
+            "Not splitting hours after 22:00",
+            "Night premium missed",
+            "Shifts with night hours configured"
+          ],
+          [
+            "Paying holidays as normal days",
+            "300% holiday pay missed",
+            "Holiday calendar in the shift system"
+          ],
+          [
+            "No contract, just a verbal deal",
+            "Hard to prove; tax and insurance risk",
+            "A part-time labour contract"
+          ],
+          [
+            "Treating contracted shift hours as overtime",
+            "Overpayment or disputes",
+            "Separate shift hours from extra hours"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Part-time pay checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hourly rate at or above the minimum for the workplace region.",
+          "A part-time contract stating hours and rate.",
+          "Evening shifts split out night hours from 22:00.",
+          "Holidays and Tet marked in the shift calendar.",
+          "Extra hours recorded with the employee's consent.",
+          "Insurance coverage under the new law determined.",
+          "PIT handled according to contract type."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, part-time rosters are planned in the shifts module, clock-ins are recorded by GPS-plus-photo attendance, and payroll separates night and holiday hours according to the shift setup; store managers still approve extra hours before closing."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the 2027 hourly minimum wage?",
+        "a": "Region I 27,400, Region II 24,400, Region III 21,400 and Region IV 19,400 VND an hour from 1 January 2027 under Decree 399/2026 (medium confidence)."
+      },
+      {
+        "q": "Do part-timers get annual leave?",
+        "a": "Part-timers have the same rights as full-time staff in proportion to time worked. Set out how leave is converted in the contract and check Article 32."
+      },
+      {
+        "q": "What is the pay for working on Tet?",
+        "a": "Work on a public holiday or Tet is paid at least 300% of the hourly rate, excluding holiday pay if the employee is entitled to it."
+      },
+      {
+        "q": "Do part-timers need social insurance?",
+        "a": "Possibly, if the contract is at least one month and pay reaches the lowest contribution base under the 2024 Social Insurance Law. Check the implementing decree."
+      },
+      {
+        "q": "Is tax withheld from student part-timers?",
+        "a": "It depends on the contract. On contracts of three months or more, the progressive table applies and is usually zero at low income; on shorter contracts, 10% may be withheld above a threshold, so check."
+      },
+      {
+        "q": "Can probationary part-timers be paid below the minimum?",
+        "a": "Probation pay must be at least 85% of the job's wage, and the job's wage must still be at or above the regional minimum. Check with legal where probation pay comes close to the minimum."
+      }
+    ]
+  }
+}

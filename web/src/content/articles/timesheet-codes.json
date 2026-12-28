@@ -1,0 +1,860 @@
+{
+  "key": "timesheet-codes",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "timesheet",
+  "modules": [
+    "attendance",
+    "payroll",
+    "shifts"
+  ],
+  "related": [
+    "timesheet-excel-template",
+    "monthly-timesheet-reconciliation",
+    "sick-and-maternity-leave-timekeeping",
+    "standard-working-days-payroll",
+    "compensatory-holiday-rules"
+  ],
+  "vi": {
+    "slug": "ky-hieu-bang-cham-cong",
+    "title": "Ký hiệu bảng chấm công: bộ mã chuẩn và quy tắc tính lương cho từng mã",
+    "description": "Bộ 28 ký hiệu bảng chấm công cho ngày làm, ca đêm, làm thêm, phép, lễ, nghỉ bù, ốm, thai sản, không lương, kèm quy tắc tính lương và căn cứ luật.",
+    "metaTitle": "Ký hiệu bảng chấm công: bộ mã chuẩn và cách tính lương",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty có ba chi nhánh, mỗi chi nhánh một kiểu ký hiệu. Chi nhánh Hà Nội dùng “P” cho phép năm, chi nhánh Đà Nẵng dùng “P” cho nghỉ có phép nói chung (gồm cả việc riêng có lương và không lương), chi nhánh TP.HCM dùng “F”. Khi kế toán hợp nhất bảng công để tính lương, 17 ngày nghỉ không lương ở Đà Nẵng bị tính thành phép năm có lương. Sai sót chỉ được phát hiện khi một nhân viên hỏi vì sao số dư phép âm."
+      },
+      {
+        "type": "p",
+        "text": "Ký hiệu chấm công trông như chi tiết hành chính, nhưng mỗi mã là một quy tắc tính lương. Mã sai thì lương sai, phép sai, bảo hiểm sai. Bài viết này đưa ra một bộ mã chuẩn kèm quy tắc tính lương và căn cứ cho từng mã, và cách triển khai thống nhất toàn công ty."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc thiết kế bộ mã"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi mã tương ứng đúng một quy tắc tính lương; không dùng một mã cho hai cách trả khác nhau.",
+          "Tách rõ nghỉ có lương do doanh nghiệp trả, nghỉ hưởng chế độ BHXH và nghỉ không lương.",
+          "Mã ngắn, không trùng chữ cái dễ nhầm (ví dụ tránh dùng cả “O” và số 0).",
+          "Có mã cho nửa ngày nếu doanh nghiệp cho phép nghỉ nửa ngày.",
+          "Ghi chú căn cứ pháp lý hoặc quy chế cho từng mã để người mới hiểu.",
+          "Giới hạn số lượng mã: đủ để tính lương đúng, không nhiều đến mức quản lý phải tra cứu mỗi lần."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bộ mã chuẩn đề xuất"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mã",
+          "Ý nghĩa",
+          "Tính lương",
+          "Căn cứ hoặc ghi chú"
+        ],
+        "rows": [
+          [
+            "X",
+            "Làm việc cả ngày",
+            "100%",
+            "Theo thời giờ làm việc bình thường, Điều 105"
+          ],
+          [
+            "X/2",
+            "Làm việc nửa ngày",
+            "50%",
+            "Kết hợp với mã nghỉ nửa ngày còn lại"
+          ],
+          [
+            "D",
+            "Làm ca đêm (22 giờ đến 6 giờ)",
+            "Cộng ít nhất 30% cho giờ đêm",
+            "Điều 98, 106"
+          ],
+          [
+            "TC",
+            "Làm thêm giờ ngày thường",
+            "Ít nhất 150%",
+            "Điều 98; trong giới hạn Điều 107"
+          ],
+          [
+            "TCN",
+            "Làm thêm ngày nghỉ hằng tuần",
+            "Ít nhất 200%",
+            "Điều 98"
+          ],
+          [
+            "TCL",
+            "Làm thêm ngày lễ, Tết",
+            "Ít nhất 300%, chưa kể lương ngày lễ",
+            "Điều 98"
+          ],
+          [
+            "TCD",
+            "Làm thêm vào ban đêm",
+            "Cộng thêm 20% lương giờ ngày của ngày đó",
+            "NĐ 145/2020 Điều 57"
+          ],
+          [
+            "L",
+            "Nghỉ lễ, Tết",
+            "100%",
+            "Điều 112"
+          ],
+          [
+            "NB",
+            "Nghỉ bù do lễ trùng ngày nghỉ hằng tuần",
+            "100%",
+            "Điều 111, cần đối chiếu"
+          ],
+          [
+            "P",
+            "Nghỉ phép năm",
+            "100%",
+            "Điều 113, 114"
+          ],
+          [
+            "P/2",
+            "Nghỉ phép năm nửa ngày",
+            "50% phép cộng 50% làm",
+            "Theo quy chế"
+          ],
+          [
+            "R",
+            "Nghỉ việc riêng có lương (kết hôn, tang)",
+            "100%",
+            "Điều 115"
+          ],
+          [
+            "RO",
+            "Nghỉ việc riêng không lương theo luật",
+            "0%",
+            "Điều 115, cần đối chiếu danh sách"
+          ],
+          [
+            "KL",
+            "Nghỉ không lương theo thỏa thuận",
+            "0%",
+            "Thỏa thuận hai bên"
+          ],
+          [
+            "O",
+            "Nghỉ ốm hưởng BHXH",
+            "0% doanh nghiệp, BHXH chi trả",
+            "Luật BHXH 2024, có chứng từ"
+          ],
+          [
+            "CO",
+            "Nghỉ chăm con ốm hưởng BHXH",
+            "0% doanh nghiệp, BHXH chi trả",
+            "Luật BHXH 2024"
+          ],
+          [
+            "TS",
+            "Nghỉ thai sản",
+            "0% doanh nghiệp, BHXH chi trả 100% bình quân lương",
+            "Luật BHXH 2024 Điều 53, 59"
+          ],
+          [
+            "KT",
+            "Nghỉ khám thai",
+            "0% doanh nghiệp, BHXH chi trả",
+            "Luật BHXH 2024"
+          ],
+          [
+            "CT",
+            "Nghỉ khi vợ sinh con",
+            "0% doanh nghiệp, BHXH chi trả",
+            "Luật BHXH 2024 Điều 53 khoản 5"
+          ],
+          [
+            "TN",
+            "Nghỉ do tai nạn lao động, bệnh nghề nghiệp",
+            "Theo chế độ TNLĐ, BNN",
+            "Luật An toàn, vệ sinh lao động"
+          ],
+          [
+            "CTAC",
+            "Đi công tác",
+            "100%",
+            "Theo quy chế công tác"
+          ],
+          [
+            "H",
+            "Đi học, đào tạo do công ty cử",
+            "100%",
+            "Theo quy chế đào tạo"
+          ],
+          [
+            "NV",
+            "Ngừng việc",
+            "Theo lý do ngừng việc",
+            "Điều 99, cần đối chiếu"
+          ],
+          [
+            "KP",
+            "Nghỉ không phép",
+            "0%",
+            "Xử lý theo nội quy"
+          ],
+          [
+            "BS",
+            "Ngày đã bổ sung chấm công có xác nhận",
+            "Như mã ngày tương ứng",
+            "Quy trình giải trình"
+          ],
+          [
+            "T",
+            "Tạm hoãn hợp đồng",
+            "0%",
+            "Điều 30, cần đối chiếu"
+          ],
+          [
+            "N",
+            "Ngày nghỉ hằng tuần theo lịch",
+            "Không tính công",
+            "Điều 111"
+          ],
+          [
+            "TV",
+            "Ngày làm việc trong thời gian thử việc",
+            "Theo lương thử việc, ít nhất 85%",
+            "Điều 26"
+          ]
+        ],
+        "caption": "Bộ ký hiệu chấm công (doanh nghiệp có thể đổi chữ, nhưng nên giữ quy tắc tính lương)"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các mã cần đối chiếu",
+        "text": "Bảng dữ kiện pháp lý của HROnline xác nhận các căn cứ của mã X, D, TC, TCN, TCL, TCD, L, P, R, TS, CT và TV. Các mã NB (Điều 111), RO (danh sách nghỉ không lương theo Điều 115), NV (tiền lương ngừng việc theo Điều 99), T (tạm hoãn theo Điều 30) và chế độ của mã O, CO, KT, TN chưa có đủ trong bảng dữ kiện. Hãy kiểm tra trước khi đưa các quy tắc này vào quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: một tháng chấm công đầy đủ"
+      },
+      {
+        "type": "p",
+        "text": "Anh Quân lương 12.000.000 đồng, tuần 6 ngày, công chuẩn 26 ngày. Tháng 5/2027 có 26 ngày làm việc từ thứ Hai đến thứ Bảy (trong đó thứ Bảy 01/5 là ngày lễ). Bảng công của anh: 21 X, 1 L (01/5), 2 P, 1 R (kết hôn của con), 1 KL; làm thêm 6 giờ TC và 4 giờ TCN."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm mã",
+          "Số lượng",
+          "Cách tính",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Ngày hưởng lương: X, L, P, R",
+            "21 + 1 + 2 + 1 = 25 ngày",
+            "12.000.000 − 1 ngày KL × 461.538",
+            "11.538.462"
+          ],
+          [
+            "KL",
+            "1 ngày",
+            "Không trả",
+            "0"
+          ],
+          [
+            "TC",
+            "6 giờ",
+            "6 × 57.692 × 150%",
+            "519.231"
+          ],
+          [
+            "TCN",
+            "4 giờ",
+            "4 × 57.692 × 200%",
+            "461.538"
+          ],
+          [
+            "Tổng thu nhập trước khấu trừ",
+            "",
+            "",
+            "12.519.231"
+          ]
+        ],
+        "caption": "Tính lương từ bảng mã (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Lương ngày 461.538 đồng và lương giờ 57.692 đồng tính theo công chuẩn 26 và 8 giờ. Nếu chi nhánh dùng mã “P” cho cả ngày KL, anh Quân được trả thừa 461.538 đồng và số dư phép bị trừ sai 1 ngày. Một mã sai, hai chỗ sai."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Tách mã do BHXH chi trả",
+        "text": "Mã O, CO, TS, KT, CT không tính lương doanh nghiệp nhưng cần được tổng hợp để lập hồ sơ đề nghị hưởng chế độ BHXH. Giữ các mã này riêng giúp HR xuất danh sách hưởng chế độ hằng tháng nhanh và đúng."
+      },
+      {
+        "type": "h2",
+        "text": "Những cặp mã hay nhầm nhất"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "P và R: phép năm trừ vào số dư phép, nghỉ việc riêng có lương theo Điều 115 không trừ phép. Ghi R cho đám cưới của chính nhân viên, không ghi P.",
+          "KL và RO: cả hai không lương, nhưng RO là trường hợp luật cho phép người lao động nghỉ, còn KL là thỏa thuận. Tách để thống kê và để áp quy tắc chuyên cần.",
+          "KP và BS: ngày thiếu dữ liệu chấm công chưa chắc là nghỉ không phép. Chỉ ghi KP sau khi hết hạn giải trình và quản lý xác nhận nhân viên không đi làm.",
+          "L và NB: ngày lễ và ngày nghỉ bù đều hưởng lương, nhưng tiền làm thêm khi làm vào hai ngày này có thể khác nhau.",
+          "O và KL: nghỉ ốm không có chứng từ hợp lệ không được BHXH chi trả; theo quy chế có thể chuyển thành phép năm hoặc nghỉ không lương, cần ghi đúng để không lập hồ sơ BHXH sai."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Triển khai bộ mã thống nhất"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Thu thập bộ mã đang dùng",
+            "text": "Lấy ký hiệu của mọi chi nhánh, bộ phận, ghi rõ ý nghĩa thực tế."
+          },
+          {
+            "title": "Lập bảng đối chiếu",
+            "text": "Ánh xạ mã cũ sang bộ mã chuẩn, đánh dấu mã cũ đang dùng cho nhiều nghĩa."
+          },
+          {
+            "title": "Chốt bộ mã và quy tắc",
+            "text": "HR, kế toán và pháp chế duyệt; đưa vào quy chế chấm công."
+          },
+          {
+            "title": "Cấu hình hệ thống",
+            "text": "Mã, quy tắc tính lương, ảnh hưởng đến số dư phép, mã cần chứng từ."
+          },
+          {
+            "title": "Đào tạo quản lý",
+            "text": "Hướng dẫn ngắn với ví dụ cho từng mã dễ nhầm."
+          },
+          {
+            "title": "Chạy song song một kỳ",
+            "text": "So sánh bảng lương theo mã cũ và mới, giải thích chênh lệch."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Một mã cho nhiều loại nghỉ",
+            "Trả lương sai, phép sai",
+            "Một mã một quy tắc"
+          ],
+          [
+            "Không tách mã BHXH chi trả",
+            "Doanh nghiệp trả trùng hoặc bỏ sót hồ sơ hưởng chế độ",
+            "Nhóm mã riêng"
+          ],
+          [
+            "Mỗi chi nhánh một bộ mã",
+            "Không hợp nhất được",
+            "Bộ mã chuẩn toàn công ty"
+          ],
+          [
+            "Không có mã nửa ngày",
+            "Làm tròn sai, tranh cãi",
+            "Mã X/2, P/2"
+          ],
+          [
+            "Không ghi căn cứ",
+            "Người mới dùng sai",
+            "Cột căn cứ trong bảng mã"
+          ],
+          [
+            "Dùng mã nghỉ không phép cho ngày quên chấm công",
+            "Trừ lương sai",
+            "Mã BS sau khi xác nhận"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist bộ mã chấm công"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi mã có đúng một quy tắc tính lương.",
+          "Nghỉ có lương, nghỉ hưởng BHXH, nghỉ không lương được tách riêng.",
+          "Có mã nửa ngày nếu cho phép nghỉ nửa ngày.",
+          "Mã ảnh hưởng số dư phép được cấu hình.",
+          "Bộ mã ghi trong quy chế chấm công.",
+          "Mọi chi nhánh dùng cùng bộ mã.",
+          "Quản lý được hướng dẫn với ví dụ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, bộ mã chấm công được cấu hình tập trung trong phân hệ chấm công, mỗi mã gắn với quy tắc tính lương và ảnh hưởng đến số dư phép, nên đơn từ đã duyệt tự điền đúng mã vào bảng công; HR vẫn rà các ngày bất thường trước khi chốt kỳ."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bảng chấm công có bắt buộc dùng ký hiệu theo mẫu nhà nước không?",
+        "a": "Không có bộ ký hiệu bắt buộc cho doanh nghiệp. Doanh nghiệp tự quy định trong quy chế, miễn là phản ánh đúng thời gian làm việc và căn cứ trả lương."
+      },
+      {
+        "q": "Nghỉ ốm có tính công không?",
+        "a": "Ngày nghỉ ốm hưởng BHXH không do doanh nghiệp trả lương mà do quỹ BHXH chi trả theo hồ sơ; cần mã riêng để tổng hợp hồ sơ."
+      },
+      {
+        "q": "Nghỉ nửa ngày ghi mã thế nào?",
+        "a": "Dùng mã nửa ngày như X/2 kết hợp P/2 hoặc KL/2 để thể hiện cả phần làm và phần nghỉ."
+      },
+      {
+        "q": "Ngày nghỉ bù ghi mã gì?",
+        "a": "Nên có mã riêng (ví dụ NB) để phân biệt với ngày lễ và ngày nghỉ hằng tuần, vì cách trả lương khi làm vào ngày này cần quy định riêng."
+      },
+      {
+        "q": "Ca đêm có cần mã riêng không?",
+        "a": "Nên có, vì giờ làm từ 22 giờ đến 6 giờ được cộng ít nhất 30% theo Điều 98."
+      },
+      {
+        "q": "Có nên dùng nhiều mã chi tiết không?",
+        "a": "Chỉ cần đủ để tính lương, phép và BHXH đúng. Quá nhiều mã khiến quản lý chọn sai; khoảng 25 đến 30 mã thường là đủ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "timesheet-codes",
+    "title": "Timesheet codes for Vietnam: a standard code set and the pay rule for each",
+    "description": "A standard set of 28 timesheet codes for work, night shifts, overtime, leave, holidays, sickness, maternity and unpaid leave, with the pay rule for each.",
+    "metaTitle": "Timesheet codes for Vietnam: a standard set and pay rules",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A company with three branches has three sets of codes. Hanoi uses \"P\" for annual leave, Da Nang uses \"P\" for any authorised absence (including paid personal leave and unpaid leave), and Ho Chi Minh City uses \"F\". When accounting consolidates the timesheets for payroll, 17 days of unpaid leave in Da Nang are paid as annual leave. The error only surfaces when an employee asks why their leave balance is negative."
+      },
+      {
+        "type": "p",
+        "text": "Timesheet codes look like an administrative detail, but each code is a pay rule. A wrong code means wrong pay, wrong leave and wrong insurance. This article offers a standard code set with the pay rule and legal basis for each code, and how to roll it out consistently."
+      },
+      {
+        "type": "h2",
+        "text": "Design principles"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each code maps to exactly one pay rule; never use one code for two different treatments.",
+          "Separate employer-paid leave, leave paid by social insurance, and unpaid leave.",
+          "Keep codes short and avoid confusable characters (for example the letter O and the digit 0).",
+          "Include half-day codes if half-day leave is allowed.",
+          "Note the legal or policy basis for each code so newcomers understand it.",
+          "Limit the number of codes: enough to pay correctly, not so many that managers must look them up every time."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A standard code set"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Code",
+          "Meaning",
+          "Pay",
+          "Basis or note"
+        ],
+        "rows": [
+          [
+            "X",
+            "Full working day",
+            "100%",
+            "Normal working time, Art. 105"
+          ],
+          [
+            "X/2",
+            "Half working day",
+            "50%",
+            "Combined with a half-day absence code"
+          ],
+          [
+            "D",
+            "Night shift (22:00–06:00)",
+            "At least 30% added for night hours",
+            "Arts. 98, 106"
+          ],
+          [
+            "TC",
+            "Overtime on a normal day",
+            "At least 150%",
+            "Art. 98; within Art. 107 limits"
+          ],
+          [
+            "TCN",
+            "Overtime on a weekly rest day",
+            "At least 200%",
+            "Art. 98"
+          ],
+          [
+            "TCL",
+            "Overtime on a holiday or Tet",
+            "At least 300%, plus holiday pay",
+            "Art. 98"
+          ],
+          [
+            "TCD",
+            "Night overtime",
+            "A further 20% of that day's daytime rate",
+            "Decree 145/2020 Art. 57"
+          ],
+          [
+            "L",
+            "Public holiday or Tet",
+            "100%",
+            "Art. 112"
+          ],
+          [
+            "NB",
+            "Compensatory day for a holiday on a rest day",
+            "100%",
+            "Art. 111, to be checked"
+          ],
+          [
+            "P",
+            "Annual leave",
+            "100%",
+            "Arts. 113, 114"
+          ],
+          [
+            "P/2",
+            "Half-day annual leave",
+            "50% leave plus 50% work",
+            "Per policy"
+          ],
+          [
+            "R",
+            "Paid personal leave (marriage, bereavement)",
+            "100%",
+            "Art. 115"
+          ],
+          [
+            "RO",
+            "Statutory unpaid personal leave",
+            "0%",
+            "Art. 115, check the list"
+          ],
+          [
+            "KL",
+            "Unpaid leave by agreement",
+            "0%",
+            "Agreement of the parties"
+          ],
+          [
+            "O",
+            "Sick leave on insurance",
+            "0% employer; paid by social insurance",
+            "SI Law 2024, with documents"
+          ],
+          [
+            "CO",
+            "Leave to care for a sick child",
+            "0% employer; paid by social insurance",
+            "SI Law 2024"
+          ],
+          [
+            "TS",
+            "Maternity leave",
+            "0% employer; insurance pays 100% of average insurable salary",
+            "SI Law 2024 Arts. 53, 59"
+          ],
+          [
+            "KT",
+            "Prenatal check-up",
+            "0% employer; paid by social insurance",
+            "SI Law 2024"
+          ],
+          [
+            "CT",
+            "Father's leave at birth",
+            "0% employer; paid by social insurance",
+            "SI Law 2024 Art. 53(5)"
+          ],
+          [
+            "TN",
+            "Workplace accident or occupational disease",
+            "Per the accident and disease scheme",
+            "Occupational Safety and Health Law"
+          ],
+          [
+            "CTAC",
+            "Business trip",
+            "100%",
+            "Per the travel policy"
+          ],
+          [
+            "H",
+            "Company-assigned training",
+            "100%",
+            "Per the training policy"
+          ],
+          [
+            "NV",
+            "Work stoppage",
+            "Depends on the cause",
+            "Art. 99, to be checked"
+          ],
+          [
+            "KP",
+            "Unauthorised absence",
+            "0%",
+            "Handled under the work rules"
+          ],
+          [
+            "BS",
+            "Day corrected with confirmation",
+            "As the underlying day code",
+            "Correction process"
+          ],
+          [
+            "T",
+            "Contract suspension",
+            "0%",
+            "Art. 30, to be checked"
+          ],
+          [
+            "N",
+            "Scheduled weekly rest day",
+            "Not counted",
+            "Art. 111"
+          ],
+          [
+            "TV",
+            "Working day on probation",
+            "Probation pay, at least 85%",
+            "Art. 26"
+          ]
+        ],
+        "caption": "Timesheet codes (letters can change; keep the pay rules)"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Codes to check",
+        "text": "HROnline's legal fact table confirms the basis for X, D, TC, TCN, TCL, TCD, L, P, R, TS, CT and TV. Codes NB (Article 111), RO (the unpaid list in Article 115), NV (stoppage pay under Article 99), T (suspension under Article 30) and the benefits behind O, CO, KT and TN are not fully in the table. Check them before writing these rules into policy."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a full month"
+      },
+      {
+        "type": "p",
+        "text": "Quan earns VND 12,000,000 on a six-day week with 26 standard days. May 2027 has 26 Monday-to-Saturday days (Saturday 1 May is a holiday). His timesheet: 21 X, 1 L (1 May), 2 P, 1 R (his child's wedding), 1 KL; plus 6 hours TC and 4 hours TCN."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Code group",
+          "Count",
+          "Calculation",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Paid days: X, L, P, R",
+            "21 + 1 + 2 + 1 = 25 days",
+            "12,000,000 − 1 KL day × 461,538",
+            "11,538,462"
+          ],
+          [
+            "KL",
+            "1 day",
+            "Unpaid",
+            "0"
+          ],
+          [
+            "TC",
+            "6 hours",
+            "6 × 57,692 × 150%",
+            "519,231"
+          ],
+          [
+            "TCN",
+            "4 hours",
+            "4 × 57,692 × 200%",
+            "461,538"
+          ],
+          [
+            "Gross before deductions",
+            "",
+            "",
+            "12,519,231"
+          ]
+        ],
+        "caption": "Pay from the codes (VND)"
+      },
+      {
+        "type": "p",
+        "text": "The daily rate of VND 461,538 and hourly rate of VND 57,692 use 26 standard days and 8 hours. If a branch coded the KL day as \"P\", Quan would be overpaid VND 461,538 and his leave balance wrongly reduced by a day. One wrong code, two errors."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Keep insurance-paid codes separate",
+        "text": "Codes O, CO, TS, KT and CT carry no employer pay but must be totalled to prepare benefit claims. Keeping them separate lets HR export the monthly benefit list quickly and accurately."
+      },
+      {
+        "type": "h2",
+        "text": "The most confused code pairs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "P and R: annual leave reduces the balance; paid personal leave under Article 115 does not. Code an employee's own wedding as R, not P.",
+          "KL and RO: both unpaid, but RO is leave the law allows the employee to take, while KL is by agreement. Separate them for reporting and for attendance bonus rules.",
+          "KP and BS: a day with missing clock data is not necessarily unauthorised absence. Code KP only after the correction deadline passes and the manager confirms the employee did not work.",
+          "L and NB: holidays and compensatory days are both paid, but overtime rates for working on them may differ.",
+          "O and KL: sickness without valid documents is not paid by social insurance; per policy it may become annual leave or unpaid leave, and must be coded correctly so no wrong claim is filed."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rolling out one code set"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Collect current codes",
+            "text": "Gather every branch's and department's codes and their actual meaning."
+          },
+          {
+            "title": "Build a mapping",
+            "text": "Map old codes to the standard set and flag old codes used for several meanings."
+          },
+          {
+            "title": "Approve the set and rules",
+            "text": "HR, accounting and legal sign off; add it to the timekeeping policy."
+          },
+          {
+            "title": "Configure the system",
+            "text": "Codes, pay rules, effect on leave balance, codes needing documents."
+          },
+          {
+            "title": "Train managers",
+            "text": "A short guide with examples for the easily confused codes."
+          },
+          {
+            "title": "Run one period in parallel",
+            "text": "Compare payroll under old and new codes and explain differences."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "One code for several absence types",
+            "Wrong pay and leave",
+            "One code, one rule"
+          ],
+          [
+            "Insurance-paid codes not separated",
+            "Double payment or missed benefit claims",
+            "A separate code group"
+          ],
+          [
+            "Different codes by branch",
+            "Consolidation fails",
+            "One company-wide set"
+          ],
+          [
+            "No half-day codes",
+            "Rounding errors and disputes",
+            "X/2, P/2"
+          ],
+          [
+            "No basis noted",
+            "Newcomers misuse codes",
+            "A basis column in the code table"
+          ],
+          [
+            "Unauthorised-absence code for a missed punch",
+            "Wrongful deduction",
+            "BS once confirmed"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Timesheet code checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each code has exactly one pay rule.",
+          "Paid leave, insurance-paid leave and unpaid leave are separate.",
+          "Half-day codes exist if half days are allowed.",
+          "Codes that affect the leave balance are configured.",
+          "The code set is in the timekeeping policy.",
+          "All branches use the same set.",
+          "Managers have been briefed with examples."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, timesheet codes are configured centrally in the attendance module, each tied to a pay rule and its effect on leave balances, so approved requests fill in the right code automatically; HR still reviews unusual days before closing the period."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is there a mandatory state code set?",
+        "a": "No. Companies set their own codes in policy, provided they reflect actual working time and the basis for pay."
+      },
+      {
+        "q": "Do sick days count as paid days?",
+        "a": "Sick days on insurance are not paid by the employer but by the social insurance fund on the claim; they need their own code to compile claims."
+      },
+      {
+        "q": "How are half days coded?",
+        "a": "Use half-day codes such as X/2 with P/2 or KL/2 to show both the worked and absent halves."
+      },
+      {
+        "q": "What code for a compensatory day?",
+        "a": "A separate one (such as NB) to distinguish it from holidays and rest days, because pay for working on it needs its own rule."
+      },
+      {
+        "q": "Do night shifts need a separate code?",
+        "a": "Yes, because hours from 22:00 to 06:00 earn at least a 30% premium under Article 98."
+      },
+      {
+        "q": "Should there be many detailed codes?",
+        "a": "Only enough to get pay, leave and insurance right. Too many codes lead to mistakes; around 25 to 30 is usually enough."
+      }
+    ]
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "key": "biometric-attendance-data-compliance",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "timeClocks",
+  "modules": [
+    "attendance",
+    "core-hr"
+  ],
+  "related": [
+    "fingerprint-and-face-time-clocks",
+    "employee-personal-data-protection",
+    "attendance-methods",
+    "ai-usage-policy-template"
+  ],
+  "vi": {
+    "slug": "du-lieu-sinh-trac-hoc-cham-cong",
+    "title": "Chấm công khuôn mặt, vân tay và dữ liệu sinh trắc học: tuân thủ luật",
+    "description": "Checklist tuân thủ khi chấm công khuôn mặt, vân tay: thông báo, đồng ý, phương thức thay thế, lịch lưu và xóa dữ liệu sinh trắc học, kèm mẫu thông báo.",
+    "metaTitle": "Chấm công khuôn mặt, vân tay và luật dữ liệu cá nhân",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Nhà máy lắp máy chấm công nhận diện khuôn mặt ở cổng, thông báo qua loa: \"Từ thứ Hai, mọi người chấm công bằng khuôn mặt\". Một tuần sau, ba công nhân hỏi tổ trưởng: ảnh khuôn mặt của họ lưu ở đâu, ai xem được, khi nghỉ việc có bị xóa không. Một người từ chối chấm công bằng khuôn mặt và hỏi có cách nào khác không. Tổ trưởng không trả lời được, và HR phát hiện nhà cung cấp máy lưu dữ liệu trên máy chủ của họ, hợp đồng không nói gì về việc xóa."
+      },
+      {
+        "type": "p",
+        "text": "Chấm công sinh trắc học giải quyết tốt nạn chấm công hộ, nhưng dữ liệu khuôn mặt, vân tay là loại dữ liệu cá nhân cần được bảo vệ chặt. Từ khi Luật Bảo vệ dữ liệu cá nhân 2025 có hiệu lực, doanh nghiệp cần có căn cứ xử lý, thông báo, phương thức thay thế và lịch xóa rõ ràng. Bài này đưa ra checklist tuân thủ, mẫu thông báo và xin đồng ý, và lịch lưu trữ, xóa dữ liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu sinh trắc học khác dữ liệu chấm công thông thường thế nào"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại dữ liệu",
+          "Ví dụ",
+          "Mức nhạy cảm",
+          "Thay đổi được không"
+        ],
+        "rows": [
+          [
+            "Dữ liệu chấm công",
+            "Giờ vào, giờ ra, ca, vị trí chấm công",
+            "Dữ liệu cá nhân cơ bản",
+            "Có, theo từng ngày"
+          ],
+          [
+            "Ảnh chụp khi chấm công",
+            "Ảnh chụp tại thời điểm chấm công để đối chiếu",
+            "Dữ liệu cá nhân, có hình ảnh người",
+            "Mỗi lần chấm một ảnh mới"
+          ],
+          [
+            "Mẫu sinh trắc học",
+            "Mẫu khuôn mặt, mẫu vân tay dùng để nhận diện tự động",
+            "Thường được xếp vào nhóm dữ liệu nhạy cảm",
+            "Không; khuôn mặt, vân tay gắn với người suốt đời"
+          ]
+        ],
+        "caption": "Phân loại để định hướng; xác định cụ thể nhóm dữ liệu theo Luật 91/2025/QH15 và văn bản hướng dẫn."
+      },
+      {
+        "type": "p",
+        "text": "Điểm khác biệt cốt lõi: mật khẩu bị lộ có thể đổi, nhưng khuôn mặt và vân tay thì không. Vì vậy rủi ro khi rò rỉ dữ liệu sinh trắc học kéo dài, và yêu cầu bảo vệ cao hơn."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Căn cứ pháp lý cần kiểm tra",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực từ 01/01/2026. Việc xác định dữ liệu sinh trắc học thuộc nhóm nhạy cảm, điều kiện xử lý, yêu cầu về sự đồng ý, đánh giá tác động và chuyển dữ liệu ra nước ngoài được quy định chi tiết trong luật và văn bản hướng dẫn. Bảng dữ kiện pháp lý của chúng tôi chưa có các chi tiết này; doanh nghiệp cần pháp chế xác nhận trước khi triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist tuân thủ khi chấm công sinh trắc học"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Xác định mục đích và sự cần thiết",
+            "text": "Ghi rõ mục đích: xác thực người chấm công để chống chấm công hộ. Đánh giá phương thức ít xâm phạm hơn (GPS kèm ảnh chụp, thẻ, mã QR) có đáp ứng được không."
+          },
+          {
+            "title": "Xác định căn cứ xử lý",
+            "text": "Thường dựa trên sự đồng ý của người lao động hoặc căn cứ khác mà pháp luật cho phép. Pháp chế xác nhận căn cứ phù hợp."
+          },
+          {
+            "title": "Thông báo trước khi thu thập",
+            "text": "Thông báo bằng văn bản: dữ liệu gì, mục đích, ai xử lý, lưu ở đâu, bao lâu, quyền của người lao động."
+          },
+          {
+            "title": "Lấy sự đồng ý rõ ràng",
+            "text": "Đồng ý riêng cho dữ liệu sinh trắc học, không gộp chung vào hợp đồng lao động; có thể rút lại."
+          },
+          {
+            "title": "Cung cấp phương thức thay thế",
+            "text": "Người không đồng ý vẫn chấm công được bằng cách khác, không bị bất lợi."
+          },
+          {
+            "title": "Ký thỏa thuận với nhà cung cấp",
+            "text": "Quy định nơi lưu, mã hóa, ai truy cập, không dùng cho mục đích khác, xóa khi chấm dứt hợp đồng."
+          },
+          {
+            "title": "Lập lịch lưu trữ và xóa",
+            "text": "Xóa mẫu sinh trắc học khi người lao động nghỉ việc hoặc rút đồng ý, trong thời hạn cụ thể."
+          },
+          {
+            "title": "Đánh giá tác động nếu thuộc diện",
+            "text": "Lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân theo quy định nếu doanh nghiệp thuộc diện phải lập."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu thông báo và xin đồng ý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mục",
+          "Nội dung mẫu"
+        ],
+        "rows": [
+          [
+            "Dữ liệu thu thập",
+            "Mẫu khuôn mặt hoặc mẫu vân tay được tạo từ ảnh, vân tay của anh chị khi đăng ký; giờ và nơi chấm công."
+          ],
+          [
+            "Mục đích",
+            "Chỉ để xác thực người chấm công và tính công. Không dùng để giám sát hành vi, đánh giá cảm xúc hay mục đích khác."
+          ],
+          [
+            "Nơi lưu và bảo mật",
+            "Lưu tại [thiết bị tại nơi làm việc hoặc máy chủ của nhà cung cấp tại đâu], được mã hóa, chỉ [vai trò] được truy cập."
+          ],
+          [
+            "Thời gian lưu",
+            "Mẫu sinh trắc học bị xóa trong vòng [số] ngày kể từ khi anh chị nghỉ việc hoặc rút lại đồng ý. Dữ liệu giờ công lưu theo quy định về hồ sơ lương."
+          ],
+          [
+            "Phương thức thay thế",
+            "Nếu không đồng ý, anh chị chấm công bằng [thẻ, mã QR, ứng dụng có ảnh chụp kèm vị trí] mà không bị ảnh hưởng quyền lợi."
+          ],
+          [
+            "Quyền của anh chị",
+            "Được xem, yêu cầu sửa, xóa, rút lại đồng ý bất cứ lúc nào bằng cách liên hệ [bộ phận]."
+          ],
+          [
+            "Xác nhận",
+            "Tôi đã đọc và [đồng ý / không đồng ý] cho doanh nghiệp xử lý dữ liệu sinh trắc học như trên. Ký tên, ngày."
+          ]
+        ],
+        "caption": "Mẫu tham khảo; cần pháp chế duyệt và điều chỉnh theo thực tế triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Lịch lưu trữ và xóa dữ liệu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại dữ liệu",
+          "Thời gian lưu gợi ý",
+          "Khi nào xóa",
+          "Ai chịu trách nhiệm"
+        ],
+        "rows": [
+          [
+            "Mẫu sinh trắc học (khuôn mặt, vân tay)",
+            "Trong thời gian làm việc và có đồng ý",
+            "Trong thời hạn ngắn sau khi nghỉ việc hoặc rút đồng ý",
+            "HR và IT, xác nhận với nhà cung cấp"
+          ],
+          [
+            "Ảnh chụp tại thời điểm chấm công",
+            "Đủ để giải quyết khiếu nại về công",
+            "Sau kỳ đối soát công và thời hạn khiếu nại nội bộ",
+            "HR"
+          ],
+          [
+            "Dữ liệu giờ vào, giờ ra",
+            "Theo yêu cầu lưu hồ sơ tiền lương, công",
+            "Theo chính sách lưu trữ hồ sơ",
+            "HR, kế toán"
+          ],
+          [
+            "Nhật ký truy cập hệ thống",
+            "Đủ để điều tra sự cố",
+            "Theo chính sách an toàn thông tin",
+            "IT"
+          ]
+        ],
+        "caption": "Thời hạn cụ thể do doanh nghiệp quyết định trên cơ sở quy định hiện hành; ghi rõ trong thông báo cho người lao động."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Kiểm tra việc xóa thật sự xảy ra",
+        "text": "Lịch xóa chỉ có giá trị khi được thực hiện. Mỗi quý, lấy danh sách người nghỉ việc, đối chiếu với dữ liệu trên máy chấm công và hệ thống nhà cung cấp, yêu cầu biên bản xác nhận đã xóa."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nhân viên từ chối chấm công khuôn mặt"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên có quyền không đồng ý xử lý dữ liệu sinh trắc học, và doanh nghiệp không nên ép buộc hoặc gây bất lợi vì lý do này. Cách xử lý hợp lý là cung cấp phương thức thay thế có mức kiểm soát tương đương: thẻ từ kèm camera giám sát khu vực cổng, mã QR thay đổi theo thời gian, hoặc chấm công trên ứng dụng di động bằng GPS kèm ảnh chụp tại thời điểm chấm công để quản lý đối chiếu khi cần. Không dùng việc từ chối làm căn cứ đánh giá hay kỷ luật."
+      },
+      {
+        "type": "h2",
+        "text": "So sánh các phương thức chấm công theo rủi ro dữ liệu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phương thức",
+          "Chống chấm công hộ",
+          "Dữ liệu cá nhân xử lý",
+          "Rủi ro dữ liệu"
+        ],
+        "rows": [
+          [
+            "Thẻ từ, thẻ chip",
+            "Thấp, dễ đưa thẻ cho người khác",
+            "Mã thẻ, giờ",
+            "Thấp"
+          ],
+          [
+            "Mã QR động",
+            "Trung bình",
+            "Tài khoản, giờ, vị trí nếu quét trên điện thoại",
+            "Thấp"
+          ],
+          [
+            "GPS kèm ảnh chụp trên ứng dụng",
+            "Khá, quản lý đối chiếu ảnh khi nghi ngờ",
+            "Vị trí khi chấm công, ảnh chụp, giờ",
+            "Trung bình"
+          ],
+          [
+            "Vân tay",
+            "Cao",
+            "Mẫu vân tay, giờ",
+            "Cao"
+          ],
+          [
+            "Nhận diện khuôn mặt",
+            "Cao",
+            "Mẫu khuôn mặt, ảnh, giờ",
+            "Cao"
+          ]
+        ],
+        "caption": "Đánh giá định tính để so sánh."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Triển khai không thông báo",
+            "Vi phạm nghĩa vụ thông báo, mất niềm tin",
+            "Thông báo bằng văn bản trước khi thu thập"
+          ],
+          [
+            "Gộp đồng ý vào hợp đồng lao động",
+            "Đồng ý không tự nguyện, rõ ràng",
+            "Phiếu đồng ý riêng, có thể rút lại"
+          ],
+          [
+            "Không có phương thức thay thế",
+            "Ép buộc người không đồng ý",
+            "Thẻ, QR hoặc ứng dụng có GPS và ảnh"
+          ],
+          [
+            "Không biết dữ liệu lưu ở đâu",
+            "Rủi ro chuyển dữ liệu, rò rỉ",
+            "Hỏi rõ và ghi trong hợp đồng với nhà cung cấp"
+          ],
+          [
+            "Không xóa khi nghỉ việc",
+            "Lưu dữ liệu quá mục đích",
+            "Lịch xóa và kiểm tra hằng quý"
+          ],
+          [
+            "Dùng dữ liệu cho mục đích khác",
+            "Vi phạm mục đích đã thông báo",
+            "Giới hạn mục đích trong thông báo và hợp đồng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi lắp máy chấm công sinh trắc học"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã đánh giá phương thức ít xâm phạm hơn có đáp ứng mục đích không.",
+          "Pháp chế đã xác nhận căn cứ xử lý và yêu cầu đánh giá tác động.",
+          "Thông báo và phiếu đồng ý riêng đã sẵn sàng.",
+          "Có phương thức thay thế cho người không đồng ý.",
+          "Hợp đồng với nhà cung cấp quy định nơi lưu, mã hóa, truy cập, xóa.",
+          "Lịch lưu trữ và xóa đã ban hành, có người chịu trách nhiệm.",
+          "Quy trình tiếp nhận yêu cầu xem, sửa, xóa, rút đồng ý đã có."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công không cần nhận diện khuôn mặt"
+      },
+      {
+        "type": "p",
+        "text": "Không phải doanh nghiệp nào cũng cần sinh trắc học. HROnline chấm công trên ứng dụng di động bằng GPS kèm ảnh chụp tại thời điểm chấm công, không dùng nhận diện khuôn mặt; quản lý xem ảnh và vị trí khi cần đối chiếu. Doanh nghiệp đang dùng máy chấm công riêng vẫn có thể đưa dữ liệu giờ công vào bảng công. Ảnh chụp khi chấm công vẫn là dữ liệu cá nhân, nên vẫn cần thông báo và lịch lưu trữ như trên."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chấm công bằng khuôn mặt có vi phạm luật dữ liệu cá nhân không?",
+        "a": "Không tự động vi phạm, nhưng phải tuân thủ các yêu cầu: căn cứ xử lý, thông báo, đồng ý khi cần, bảo mật, lưu trữ và xóa đúng hạn, và các yêu cầu riêng với dữ liệu nhạy cảm theo Luật 91/2025/QH15."
+      },
+      {
+        "q": "Nhân viên có quyền từ chối chấm công khuôn mặt không?",
+        "a": "Có thể từ chối đồng ý xử lý dữ liệu sinh trắc học. Doanh nghiệp nên cung cấp phương thức chấm công thay thế và không gây bất lợi cho người từ chối."
+      },
+      {
+        "q": "Khi nhân viên nghỉ việc, dữ liệu khuôn mặt phải xóa khi nào?",
+        "a": "Trong thời hạn doanh nghiệp đã thông báo, thường ngắn sau khi nghỉ việc, vì mục đích chấm công đã kết thúc. Dữ liệu giờ công lưu theo chính sách hồ sơ lương."
+      },
+      {
+        "q": "Nhà cung cấp máy chấm công lưu dữ liệu trên máy chủ của họ có sao không?",
+        "a": "Có thể chấp nhận nếu hợp đồng quy định rõ bảo mật, mục đích, truy cập, xóa và trách nhiệm khi sự cố. Nếu máy chủ ở nước ngoài, cần kiểm tra quy định về chuyển dữ liệu ra nước ngoài."
+      },
+      {
+        "q": "Chấm công bằng ảnh chụp có phải dữ liệu sinh trắc học không?",
+        "a": "Ảnh chụp là dữ liệu cá nhân. Khi ảnh được xử lý để tạo mẫu nhận diện tự động thì thường trở thành dữ liệu sinh trắc học. Ảnh chỉ để người đối chiếu bằng mắt có rủi ro thấp hơn, nhưng vẫn cần thông báo và lịch lưu trữ."
+      },
+      {
+        "q": "Có cần lập đánh giá tác động xử lý dữ liệu không?",
+        "a": "Tùy doanh nghiệp có thuộc diện phải lập theo luật và văn bản hướng dẫn hay không. Pháp chế cần xác nhận, đặc biệt khi xử lý dữ liệu nhạy cảm."
+      }
+    ]
+  },
+  "en": {
+    "slug": "biometric-attendance-data-compliance",
+    "title": "Face and fingerprint attendance: complying with the personal data law",
+    "description": "A compliance checklist for face and fingerprint attendance: notice, consent, an alternative method, retention and deletion, and an employee notice template.",
+    "metaTitle": "Face and fingerprint attendance under the personal data law",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The factory installs a face-recognition clock at the gate and announces over the speaker: \"From Monday everyone clocks in by face.\" A week later three workers ask their team leader where their face images are stored, who can see them, and whether they are deleted when they leave. One refuses to use face clocking and asks for another way. The team leader cannot answer, and HR discovers the vendor stores the data on its own servers with nothing in the contract about deletion."
+      },
+      {
+        "type": "p",
+        "text": "Biometric attendance tackles buddy punching well, but face and fingerprint data is personal data that needs strong protection. Since the Personal Data Protection Law 2025 took effect, employers need a lawful basis, notice, an alternative method and a clear deletion schedule. This article gives a compliance checklist, a notice and consent template, and a retention schedule."
+      },
+      {
+        "type": "h2",
+        "text": "How biometric data differs from ordinary attendance data"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data type",
+          "Examples",
+          "Sensitivity",
+          "Can it change?"
+        ],
+        "rows": [
+          [
+            "Attendance data",
+            "Clock-in and out times, shift, clock location",
+            "Basic personal data",
+            "Yes, daily"
+          ],
+          [
+            "Photo at clock-in",
+            "A photo taken at the moment of clocking for checking",
+            "Personal data including a person's image",
+            "A new photo each time"
+          ],
+          [
+            "Biometric template",
+            "Face or fingerprint template used for automatic recognition",
+            "Usually treated as sensitive data",
+            "No; a face or fingerprint stays with a person for life"
+          ]
+        ],
+        "caption": "An orientation only; classify data under Law 91/2025/QH15 and its guidance."
+      },
+      {
+        "type": "p",
+        "text": "The core difference: a leaked password can be changed, a face or fingerprint cannot. The risk of a biometric leak lasts, so protection must be higher."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Legal points to check",
+        "text": "The Personal Data Protection Law 2025 (91/2025/QH15) has applied since 1 January 2026. Whether biometric data counts as sensitive, the processing conditions, consent requirements, impact assessments and cross-border transfers are set out in the law and its guidance. Our legal fact table does not yet hold these details; have legal counsel confirm before rollout."
+      },
+      {
+        "type": "h2",
+        "text": "Compliance checklist for biometric attendance"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Define purpose and necessity",
+            "text": "State the purpose: verifying who clocks in to prevent buddy punching. Assess whether a less intrusive method (GPS with a photo, cards, QR codes) would do."
+          },
+          {
+            "title": "Identify the lawful basis",
+            "text": "Usually employee consent or another basis the law allows. Legal confirms which applies."
+          },
+          {
+            "title": "Give notice before collection",
+            "text": "In writing: what data, why, who processes it, where it is stored, for how long, and employees' rights."
+          },
+          {
+            "title": "Obtain clear consent",
+            "text": "A separate consent for biometric data, not bundled into the labour contract, and withdrawable."
+          },
+          {
+            "title": "Provide an alternative",
+            "text": "People who do not consent can still clock in another way without disadvantage."
+          },
+          {
+            "title": "Sign a vendor agreement",
+            "text": "Covering storage location, encryption, access, no other use, and deletion at contract end."
+          },
+          {
+            "title": "Set retention and deletion",
+            "text": "Delete templates within a defined period when someone leaves or withdraws consent."
+          },
+          {
+            "title": "Impact assessment if required",
+            "text": "Prepare a personal data processing impact assessment if the company is required to."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Notice and consent template"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "Sample wording"
+        ],
+        "rows": [
+          [
+            "Data collected",
+            "A face or fingerprint template created from your image or fingerprint at enrolment; time and place of clocking."
+          ],
+          [
+            "Purpose",
+            "Only to verify who clocks in and to calculate working time. Not for behaviour monitoring, emotion assessment or any other purpose."
+          ],
+          [
+            "Storage and security",
+            "Stored on [the device at the workplace or the vendor's server, location], encrypted, accessible only to [role]."
+          ],
+          [
+            "Retention",
+            "Templates are deleted within [number] days after you leave or withdraw consent. Working-time data is kept under payroll record rules."
+          ],
+          [
+            "Alternative",
+            "If you do not consent, you clock in by [card, QR code, app with photo and location] with no effect on your entitlements."
+          ],
+          [
+            "Your rights",
+            "You may view, correct, delete or withdraw consent at any time by contacting [department]."
+          ],
+          [
+            "Confirmation",
+            "I have read the above and [consent / do not consent] to the company processing my biometric data. Signature, date."
+          ]
+        ],
+        "caption": "Reference template; have legal counsel review and adapt it to your setup."
+      },
+      {
+        "type": "h2",
+        "text": "Retention and deletion schedule"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data type",
+          "Suggested retention",
+          "When to delete",
+          "Responsible"
+        ],
+        "rows": [
+          [
+            "Biometric templates (face, fingerprint)",
+            "While employed and consent stands",
+            "Shortly after leaving or withdrawing consent",
+            "HR and IT, confirmed with the vendor"
+          ],
+          [
+            "Photos taken at clock-in",
+            "Long enough to resolve attendance disputes",
+            "After timesheet reconciliation and the internal complaint window",
+            "HR"
+          ],
+          [
+            "Clock-in and clock-out times",
+            "As payroll and time records require",
+            "Per the records retention policy",
+            "HR, accounting"
+          ],
+          [
+            "System access logs",
+            "Long enough to investigate incidents",
+            "Per the information security policy",
+            "IT"
+          ]
+        ],
+        "caption": "Specific periods are set by the company within current rules and stated in the notice to employees."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Check that deletion actually happens",
+        "text": "A schedule only counts if it is carried out. Each quarter, take the leavers list, check it against the clocks and the vendor's system, and ask for written confirmation of deletion."
+      },
+      {
+        "type": "h2",
+        "text": "When an employee refuses face clocking"
+      },
+      {
+        "type": "p",
+        "text": "Employees may decline consent to biometric processing, and the company should not force them or penalise them for it. The sensible response is an alternative with comparable control: a card plus CCTV at the gate, a time-changing QR code, or mobile clocking with GPS and a photo taken at the moment of clocking that managers can check when needed. Refusal must never feed into reviews or discipline."
+      },
+      {
+        "type": "h2",
+        "text": "Comparing methods by data risk"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Stops buddy punching",
+          "Personal data processed",
+          "Data risk"
+        ],
+        "rows": [
+          [
+            "Magnetic or chip card",
+            "Low; cards are easily lent",
+            "Card ID, time",
+            "Low"
+          ],
+          [
+            "Dynamic QR code",
+            "Medium",
+            "Account, time, location if scanned on a phone",
+            "Low"
+          ],
+          [
+            "App with GPS and photo",
+            "Fairly good; managers check photos when in doubt",
+            "Location at clock-in, photo, time",
+            "Medium"
+          ],
+          [
+            "Fingerprint",
+            "High",
+            "Fingerprint template, time",
+            "High"
+          ],
+          [
+            "Face recognition",
+            "High",
+            "Face template, image, time",
+            "High"
+          ]
+        ],
+        "caption": "A qualitative comparison."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Rollout without notice",
+            "Breach of notice duties, lost trust",
+            "Written notice before collection"
+          ],
+          [
+            "Consent bundled into the labour contract",
+            "Consent not free or specific",
+            "A separate, withdrawable consent form"
+          ],
+          [
+            "No alternative",
+            "Pressure on those who decline",
+            "Cards, QR or an app with GPS and photo"
+          ],
+          [
+            "Not knowing where data is stored",
+            "Transfer and leak risk",
+            "Ask and write it into the vendor contract"
+          ],
+          [
+            "Not deleting when people leave",
+            "Data kept beyond its purpose",
+            "A deletion schedule with quarterly checks"
+          ],
+          [
+            "Using data for other purposes",
+            "Breaches the notified purpose",
+            "Limit purpose in the notice and contract"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before installing biometric clocks"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "You have assessed whether a less intrusive method meets the purpose.",
+          "Legal has confirmed the lawful basis and impact assessment requirements.",
+          "The notice and a separate consent form are ready.",
+          "An alternative exists for those who do not consent.",
+          "The vendor contract covers storage, encryption, access and deletion.",
+          "The retention and deletion schedule is issued with an owner.",
+          "A process exists for requests to view, correct, delete or withdraw consent."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Attendance without face recognition"
+      },
+      {
+        "type": "p",
+        "text": "Not every company needs biometrics. HROnline handles attendance in the mobile app with GPS and a photo taken at clock-in, without face recognition; managers can view the photo and location when they need to check. Companies with their own clocks can still bring working-time data into the timesheet. A clock-in photo is still personal data, so the notice and retention steps above still apply."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is face-recognition attendance a breach of the personal data law?",
+        "a": "Not automatically, but it must meet the requirements: a lawful basis, notice, consent where needed, security, timely retention and deletion, and the specific rules for sensitive data under Law 91/2025/QH15."
+      },
+      {
+        "q": "May employees refuse face clocking?",
+        "a": "They may decline consent to biometric processing. The company should offer an alternative clocking method and not disadvantage those who refuse."
+      },
+      {
+        "q": "When must face data be deleted after someone leaves?",
+        "a": "Within the period the company has notified, usually shortly after leaving, because the attendance purpose has ended. Working-time data follows the payroll records policy."
+      },
+      {
+        "q": "Is it a problem if the clock vendor stores data on its servers?",
+        "a": "It can be acceptable if the contract sets out security, purpose, access, deletion and incident responsibility. If the servers are abroad, check the rules on cross-border transfers."
+      },
+      {
+        "q": "Is a clock-in photo biometric data?",
+        "a": "A photo is personal data. When it is processed into a template for automatic recognition it usually becomes biometric data. A photo used only for a person to check by eye carries lower risk but still needs notice and a retention period."
+      },
+      {
+        "q": "Do we need a data processing impact assessment?",
+        "a": "It depends on whether the company is required to prepare one under the law and its guidance. Legal should confirm, especially for sensitive data."
+      }
+    ]
+  }
+}

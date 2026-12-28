@@ -1,0 +1,649 @@
+{
+  "key": "bulk-salary-bank-transfer",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollList",
+  "modules": [
+    "payroll",
+    "workflow",
+    "core-hr"
+  ],
+  "related": [
+    "monthly-payroll-closing-process",
+    "payroll-software-guide",
+    "electronic-payslips",
+    "what-is-compensation-and-benefits"
+  ],
+  "vi": {
+    "slug": "chi-luong-qua-ngan-hang",
+    "title": "Chi lương qua ngân hàng: file mẫu, quy trình đối soát và bảo mật",
+    "description": "Chi lương qua ngân hàng an toàn: cấu trúc file chi lương chuẩn, quy trình 6 bước người lập và người duyệt, bảng xử lý giao dịch lỗi và quy tắc bảo mật.",
+    "metaTitle": "Chi lương qua ngân hàng: file mẫu, đối soát và bảo mật",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày trả lương, kế toán xuất bảng lương ra Excel, chép từng cột sang mẫu của ngân hàng, đổi định dạng số tài khoản bị mất số 0 ở đầu, rồi gửi file cho giám đốc duyệt qua tin nhắn. Hai tiếng sau ngân hàng báo 7 giao dịch lỗi. Ba người chưa nhận được lương, một người nhận gấp đôi vì dòng bị chép trùng, và file lương đầy đủ của 250 người vẫn nằm trong nhóm chat."
+      },
+      {
+        "type": "p",
+        "text": "Chi lương qua ngân hàng đã phổ biến, nhưng khâu giữa bảng lương và ngân hàng vẫn thường làm thủ công, nhiều rủi ro nhất trong cả kỳ lương. Bài này đưa ra cấu trúc file chi lương chuẩn, quy trình 6 bước có người lập và người duyệt tách biệt, bảng xử lý giao dịch bị từ chối và các quy tắc bảo mật."
+      },
+      {
+        "type": "h2",
+        "text": "Căn cứ pháp lý cần nhớ"
+      },
+      {
+        "type": "p",
+        "text": "Theo BLLĐ 2019 Điều 96, tiền lương được trả bằng tiền mặt hoặc qua tài khoản cá nhân của người lao động mở tại ngân hàng. Khi trả qua tài khoản, người sử dụng lao động trả các loại phí liên quan đến việc mở tài khoản và chuyển tiền lương. Theo Điều 97, lương được trả đúng kỳ hạn đã thỏa thuận; nếu chậm từ 15 ngày trở lên thì phải trả thêm tiền lãi theo quy định. Vì vậy, giao dịch bị lỗi không được để kéo dài sang kỳ sau."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc file chi lương chuẩn"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi ngân hàng có mẫu riêng, nhưng các trường cơ bản giống nhau. Doanh nghiệp nên có một “file trung gian” chuẩn từ bảng lương, rồi chuyển sang mẫu của từng ngân hàng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường",
+          "Định dạng",
+          "Lỗi thường gặp",
+          "Cách kiểm tra"
+        ],
+        "rows": [
+          [
+            "Mã nhân viên",
+            "Chữ và số, duy nhất",
+            "Trùng dòng khi chép",
+            "Kiểm tra không trùng mã"
+          ],
+          [
+            "Họ tên chủ tài khoản",
+            "Chữ in hoa, không dấu",
+            "Khác tên đăng ký tại ngân hàng",
+            "Đối chiếu tên khi khai báo tài khoản"
+          ],
+          [
+            "Số tài khoản",
+            "Dạng văn bản, giữ số 0 đầu",
+            "Mất số 0, bị đổi sang dạng số khoa học",
+            "Định dạng cột là văn bản trước khi dán"
+          ],
+          [
+            "Ngân hàng nhận",
+            "Mã ngân hàng theo danh mục",
+            "Gõ tên tự do, sai chi nhánh",
+            "Chọn từ danh sách"
+          ],
+          [
+            "Số tiền",
+            "Số nguyên, đồng",
+            "Có số lẻ, dấu phân cách sai",
+            "Làm tròn, so tổng với bảng lương"
+          ],
+          [
+            "Nội dung chuyển khoản",
+            "Ngắn, không dấu",
+            "Ghi chi tiết lương, lộ thông tin",
+            "Ghi “Luong T01 2027 + mã nhân viên”"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Không ghi chi tiết trong nội dung chuyển khoản",
+        "text": "Nội dung chuyển khoản hiện trên sao kê và thông báo điện thoại, có thể bị người khác nhìn thấy. Chỉ ghi kỳ lương và mã nhân viên; chi tiết để trên phiếu lương."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ đối soát một kỳ lương"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp 250 người, kỳ lương tháng 01/2027. Bảng lương đã duyệt có tổng thực nhận 3.325.000.000 đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bước đối soát",
+          "Số dòng",
+          "Tổng tiền",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Bảng lương đã duyệt",
+            "250",
+            "3.325.000.000",
+            "Gốc"
+          ],
+          [
+            "Trừ người nhận tiền mặt",
+            "4",
+            "25.000.000",
+            "Chi riêng có ký nhận"
+          ],
+          [
+            "File chi lương",
+            "246",
+            "3.300.000.000",
+            "Khớp với bảng lương trừ tiền mặt"
+          ],
+          [
+            "Ngân hàng báo thành công",
+            "241",
+            "3.243.500.000",
+            "–"
+          ],
+          [
+            "Ngân hàng báo lỗi",
+            "5",
+            "56.500.000",
+            "Xử lý trong ngày"
+          ],
+          [
+            "Chênh lệch chưa giải thích",
+            "0",
+            "0",
+            "Đạt"
+          ]
+        ],
+        "caption": "Đơn vị đồng"
+      },
+      {
+        "type": "p",
+        "text": "Quy tắc đơn giản: tổng file chi lương phải bằng tổng bảng lương đã duyệt trừ phần chi tiền mặt, và tổng thành công cộng tổng lỗi phải bằng tổng file. Bất kỳ chênh lệch nào khác 0 đều phải được giải thích trước khi đóng kỳ."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình 6 bước người lập, người duyệt"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khóa bảng lương",
+            "text": "Bảng lương được duyệt và khóa; mọi điều chỉnh sau đó phải mở lại có ghi nhận, không sửa trên file chi lương."
+          },
+          {
+            "title": "Xuất file từ hệ thống",
+            "text": "Người lập xuất file trung gian trực tiếp từ bảng lương đã khóa, không chép tay. Kiểm tra số dòng, tổng tiền, trùng mã."
+          },
+          {
+            "title": "Kiểm tra tài khoản thay đổi",
+            "text": "Đối chiếu danh sách nhân viên đổi số tài khoản trong tháng với yêu cầu đã được xác minh. Đây là điểm gian lận phổ biến nhất."
+          },
+          {
+            "title": "Tải lên ngân hàng",
+            "text": "Người lập tải file lên dịch vụ ngân hàng doanh nghiệp, ở trạng thái chờ duyệt."
+          },
+          {
+            "title": "Duyệt độc lập",
+            "text": "Người duyệt (không phải người lập) so tổng, số dòng với bảng lương, xem danh sách tài khoản thay đổi, rồi duyệt bằng thiết bị xác thực của mình."
+          },
+          {
+            "title": "Đối soát và đóng kỳ",
+            "text": "Nhận báo cáo kết quả, xử lý giao dịch lỗi, lưu báo cáo và đối soát với bảng lương."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Yêu cầu đổi số tài khoản là điểm rủi ro",
+        "text": "Yêu cầu đổi số tài khoản nhận lương qua tin nhắn hoặc email, đặc biệt sát ngày trả lương, cần được xác minh trực tiếp với nhân viên qua kênh đã đăng ký. Không đổi tài khoản chỉ dựa trên một tin nhắn."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng xử lý giao dịch bị từ chối"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lỗi ngân hàng báo",
+          "Nguyên nhân thường gặp",
+          "Cách xử lý",
+          "Thời hạn"
+        ],
+        "rows": [
+          [
+            "Sai số tài khoản",
+            "Mất số 0, gõ sai",
+            "Xác nhận lại với nhân viên, chuyển lại",
+            "Trong ngày"
+          ],
+          [
+            "Tên không khớp",
+            "Tên khai báo khác tên tại ngân hàng",
+            "Cập nhật tên đúng theo xác nhận của nhân viên",
+            "Trong ngày"
+          ],
+          [
+            "Tài khoản đã đóng hoặc bị phong tỏa",
+            "Nhân viên đổi ngân hàng, chưa báo",
+            "Lấy tài khoản mới đã xác minh",
+            "1–2 ngày làm việc"
+          ],
+          [
+            "Sai mã ngân hàng",
+            "Chọn sai ngân hàng nhận",
+            "Sửa mã, chuyển lại",
+            "Trong ngày"
+          ],
+          [
+            "Vượt hạn mức giao dịch",
+            "Hạn mức tài khoản doanh nghiệp",
+            "Tách lô hoặc nâng hạn mức trước kỳ lương",
+            "Trước kỳ sau"
+          ],
+          [
+            "Trùng giao dịch",
+            "Dòng bị lặp",
+            "Liên hệ nhân viên hoàn trả, ghi nhận",
+            "Ngay khi phát hiện"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc bảo mật dữ liệu lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phân quyền: chỉ người lập và người duyệt xem được file chi lương đầy đủ.",
+          "Không gửi file lương qua tin nhắn, nhóm chat hay email không mã hóa.",
+          "Lưu file chi lương và báo cáo ngân hàng ở nơi có phân quyền, ghi nhật ký truy cập.",
+          "Thiết bị xác thực của người duyệt không được giao cho người lập.",
+          "Dữ liệu tài khoản ngân hàng là dữ liệu cá nhân; xử lý theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15).",
+          "Xóa các bản sao tạm thời trên máy cá nhân sau khi chi lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chép tay từ bảng lương sang mẫu ngân hàng.",
+          "Định dạng số tài khoản là số, mất số 0 ở đầu.",
+          "Một người vừa lập vừa duyệt giao dịch.",
+          "Đổi số tài khoản theo tin nhắn không xác minh.",
+          "Không đối soát tổng sau khi ngân hàng báo kết quả.",
+          "Để giao dịch lỗi sang kỳ sau, chậm trả lương cho người lao động.",
+          "Khấu trừ phí chuyển khoản vào lương của người lao động."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist ngày chi lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảng lương đã khóa và duyệt.",
+          "File chi lương xuất từ hệ thống, số dòng và tổng tiền khớp.",
+          "Danh sách tài khoản thay đổi đã xác minh.",
+          "Hạn mức giao dịch đủ cho tổng chi.",
+          "Người duyệt khác người lập.",
+          "Kết quả ngân hàng được đối soát, giao dịch lỗi xử lý trong ngày.",
+          "Phiếu lương gửi sau khi chi thành công.",
+          "File và báo cáo lưu ở nơi có phân quyền."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi file chi lương được xuất từ chính bảng lương đã khóa, phần lớn lỗi chép tay biến mất. Trên HROnline, bảng lương sau khi duyệt xuất được file chi lương theo cấu trúc chuẩn, quyền xem được phân theo vai trò, và phiếu lương điện tử gửi cho người lao động sau khi kỳ lương được đóng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phí chuyển lương qua ngân hàng ai chịu?",
+        "a": "Theo BLLĐ 2019 Điều 96, khi trả lương qua tài khoản, người sử dụng lao động trả các loại phí liên quan đến việc mở tài khoản và chuyển tiền lương."
+      },
+      {
+        "q": "Chuyển lương bị lỗi tài khoản thì xử lý thế nào?",
+        "a": "Xác nhận lại thông tin với nhân viên qua kênh đã đăng ký, sửa và chuyển lại trong ngày. Không để sang kỳ sau vì có thể vi phạm thời hạn trả lương."
+      },
+      {
+        "q": "Có thể trả lương bằng tiền mặt cho một số người không?",
+        "a": "Có. BLLĐ 2019 cho phép trả bằng tiền mặt hoặc qua tài khoản; cần chứng từ ký nhận và tách khỏi file chi lương."
+      },
+      {
+        "q": "Ai nên duyệt file chi lương?",
+        "a": "Một người khác với người lập file, thường là kế toán trưởng hoặc giám đốc, sử dụng thiết bị xác thực riêng."
+      },
+      {
+        "q": "Nội dung chuyển khoản lương nên ghi gì?",
+        "a": "Ngắn gọn, chỉ kỳ lương và mã nhân viên. Không ghi chi tiết số tiền các khoản vì nội dung hiện trên sao kê và thông báo."
+      },
+      {
+        "q": "Làm sao phát hiện chuyển trùng?",
+        "a": "Kiểm tra trùng mã nhân viên trước khi tải lên, và đối soát tổng thành công cộng tổng lỗi bằng tổng file sau khi ngân hàng báo kết quả."
+      }
+    ]
+  },
+  "en": {
+    "slug": "bulk-salary-bank-transfer",
+    "title": "Paying salaries by bank transfer: file format, reconciliation and security",
+    "description": "Pay salaries by bank transfer safely: a standard payment file layout, a 6-step maker-checker workflow, a rejected-transfer table and payroll security rules.",
+    "metaTitle": "Paying salaries by bank transfer: file, reconciliation, security",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "On payday accounting exports payroll to Excel, copies each column into the bank’s template, fixes account numbers that lost their leading zero, and sends the file to the director for approval over chat. Two hours later the bank reports 7 failed transfers. Three people have not been paid, one has been paid twice because a row was duplicated, and the full payroll file for 250 people is still sitting in the group chat."
+      },
+      {
+        "type": "p",
+        "text": "Paying salaries by bank transfer is standard, yet the step between payroll and the bank is often manual and the riskiest part of the cycle. This article gives a standard payment file layout, a 6-step workflow with separate maker and checker, a table for handling rejected transfers and the security rules."
+      },
+      {
+        "type": "h2",
+        "text": "The legal basics"
+      },
+      {
+        "type": "p",
+        "text": "Under Art. 96 of the 2019 Labour Code, wages are paid in cash or into the employee’s personal bank account. When paid by transfer, the employer bears the fees for opening the account and transferring the wages. Under Art. 97, wages are paid on the agreed date; a delay of 15 days or more triggers interest as provided. So failed transfers must not slip into the next cycle."
+      },
+      {
+        "type": "h2",
+        "text": "Standard payment file layout"
+      },
+      {
+        "type": "p",
+        "text": "Each bank has its own template, but the core fields are the same. Keep one standard intermediate file generated from payroll, then map it to each bank’s template."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Field",
+          "Format",
+          "Common error",
+          "Check"
+        ],
+        "rows": [
+          [
+            "Employee ID",
+            "Alphanumeric, unique",
+            "Duplicated rows when copying",
+            "Check IDs are unique"
+          ],
+          [
+            "Account holder name",
+            "Upper case, no diacritics",
+            "Differs from the name registered at the bank",
+            "Match the name when the account is registered"
+          ],
+          [
+            "Account number",
+            "Text, keep leading zeros",
+            "Leading zero lost, turned into scientific notation",
+            "Format the column as text before pasting"
+          ],
+          [
+            "Receiving bank",
+            "Bank code from the list",
+            "Free-typed names, wrong branch",
+            "Pick from a list"
+          ],
+          [
+            "Amount",
+            "Whole number, VND",
+            "Decimals, wrong separators",
+            "Round and compare the total with payroll"
+          ],
+          [
+            "Transfer description",
+            "Short, no diacritics",
+            "Pay details exposed",
+            "Use “Salary Jan 2027 + employee ID”"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Keep the transfer description bare",
+        "text": "The description shows on statements and phone notifications that others may see. State only the pay period and employee ID; details belong on the payslip."
+      },
+      {
+        "type": "h2",
+        "text": "Example reconciliation for one pay cycle"
+      },
+      {
+        "type": "p",
+        "text": "A 250-person company, January 2027 payroll. The approved payroll has total net pay of 3,325,000,000 VND."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Reconciliation step",
+          "Rows",
+          "Total",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Approved payroll",
+            "250",
+            "3,325,000,000",
+            "Source"
+          ],
+          [
+            "Less cash recipients",
+            "4",
+            "25,000,000",
+            "Paid separately against signatures"
+          ],
+          [
+            "Payment file",
+            "246",
+            "3,300,000,000",
+            "Matches payroll less cash"
+          ],
+          [
+            "Bank reports success",
+            "241",
+            "3,243,500,000",
+            "–"
+          ],
+          [
+            "Bank reports failure",
+            "5",
+            "56,500,000",
+            "Handled the same day"
+          ],
+          [
+            "Unexplained difference",
+            "0",
+            "0",
+            "Pass"
+          ]
+        ],
+        "caption": "VND"
+      },
+      {
+        "type": "p",
+        "text": "The rule is simple: the payment file total equals approved payroll less cash payments, and successes plus failures equal the file total. Any non-zero difference must be explained before the cycle is closed."
+      },
+      {
+        "type": "h2",
+        "text": "The 6-step maker-checker workflow"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lock payroll",
+            "text": "Payroll is approved and locked; any later change reopens it with a record, never an edit to the payment file."
+          },
+          {
+            "title": "Export from the system",
+            "text": "The maker exports the intermediate file straight from the locked payroll, not by copying. Check row count, total and duplicate IDs."
+          },
+          {
+            "title": "Check changed accounts",
+            "text": "Compare this month’s account-number changes against verified requests. This is the most common fraud point."
+          },
+          {
+            "title": "Upload to the bank",
+            "text": "The maker uploads the file to corporate banking, pending approval."
+          },
+          {
+            "title": "Approve independently",
+            "text": "The checker (not the maker) compares total and row count with payroll, reviews changed accounts, then approves with their own authentication device."
+          },
+          {
+            "title": "Reconcile and close",
+            "text": "Receive the result report, fix failures, file the report and reconcile with payroll."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Account-change requests are a risk point",
+        "text": "A request to change the salary account by message or email, especially close to payday, must be verified directly with the employee through their registered channel. Never change an account on the strength of one message."
+      },
+      {
+        "type": "h2",
+        "text": "Handling rejected transfers"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bank error",
+          "Usual cause",
+          "Action",
+          "Timing"
+        ],
+        "rows": [
+          [
+            "Invalid account number",
+            "Lost leading zero, typo",
+            "Reconfirm with the employee and resend",
+            "Same day"
+          ],
+          [
+            "Name mismatch",
+            "Registered name differs from the bank’s",
+            "Update to the name the employee confirms",
+            "Same day"
+          ],
+          [
+            "Account closed or frozen",
+            "Employee changed bank without telling HR",
+            "Get a new, verified account",
+            "1–2 working days"
+          ],
+          [
+            "Wrong bank code",
+            "Wrong receiving bank selected",
+            "Fix the code and resend",
+            "Same day"
+          ],
+          [
+            "Transaction limit exceeded",
+            "Corporate account limit",
+            "Split the batch or raise the limit before the next cycle",
+            "Before next cycle"
+          ],
+          [
+            "Duplicate transfer",
+            "Repeated row",
+            "Ask the employee to return it and record it",
+            "As soon as found"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Payroll data security rules"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Permissions: only the maker and checker see the full payment file.",
+          "Never send payroll files over chat, group messages or unencrypted email.",
+          "Store payment files and bank reports with access control and an access log.",
+          "The checker’s authentication device is never handed to the maker.",
+          "Bank account details are personal data and must be handled under the 2025 Personal Data Protection Law (91/2025/QH15).",
+          "Delete temporary copies on personal computers after payment."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying by hand from payroll into the bank template.",
+          "Formatting account numbers as numbers and losing leading zeros.",
+          "One person both making and approving the batch.",
+          "Changing accounts on an unverified message.",
+          "Not reconciling totals after the bank reports results.",
+          "Leaving failures to the next cycle and paying staff late.",
+          "Deducting transfer fees from employees’ pay."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Payday checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Payroll locked and approved.",
+          "Payment file exported from the system; row count and total match.",
+          "Changed accounts verified.",
+          "Transaction limit covers the total.",
+          "Checker is not the maker.",
+          "Bank results reconciled; failures fixed the same day.",
+          "Payslips sent after successful payment.",
+          "Files and reports stored with access control."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the payment file comes straight from the locked payroll, most copying errors disappear. In HROnline approved payroll exports a payment file in a standard layout, viewing rights follow roles, and electronic payslips go to employees once the cycle is closed."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who pays the bank transfer fees for salaries?",
+        "a": "Under Art. 96 of the 2019 Labour Code, when wages are paid by transfer the employer bears the fees for opening the account and transferring the wages."
+      },
+      {
+        "q": "What if a salary transfer fails on the account?",
+        "a": "Reconfirm the details with the employee through the registered channel, correct and resend the same day. Do not leave it to the next cycle, as it may breach the payment deadline."
+      },
+      {
+        "q": "Can some people be paid in cash?",
+        "a": "Yes. The Labour Code allows cash or transfer; keep signed receipts and leave them out of the payment file."
+      },
+      {
+        "q": "Who should approve the payment file?",
+        "a": "Someone other than the maker, usually the chief accountant or director, with their own authentication device."
+      },
+      {
+        "q": "What should the transfer description say?",
+        "a": "Keep it short: the pay period and employee ID only. Do not list pay components, since descriptions show on statements and notifications."
+      },
+      {
+        "q": "How do you catch duplicate transfers?",
+        "a": "Check employee IDs for duplicates before upload, and after the bank reports, confirm that successes plus failures equal the file total."
+      }
+    ]
+  }
+}

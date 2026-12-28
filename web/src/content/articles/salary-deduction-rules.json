@@ -1,0 +1,627 @@
+{
+  "key": "salary-deduction-rules",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollAudit",
+  "modules": [
+    "payroll",
+    "attendance"
+  ],
+  "related": [
+    "managing-lateness-and-early-leave",
+    "labor-discipline-procedure",
+    "employee-asset-management",
+    "salary-advance-policy",
+    "attendance-bonus-design"
+  ],
+  "vi": {
+    "slug": "khau-tru-tien-luong",
+    "title": "Khấu trừ tiền lương người lao động: trường hợp được trừ và giới hạn 30%",
+    "description": "Bảng khoản được và không được trừ vào lương theo Điều 102, 127, 129 BLLĐ 2019; ví dụ bồi thường làm hỏng tài sản trong giới hạn 30% và cách thay “phạt đi muộn”.",
+    "metaTitle": "Khấu trừ tiền lương nhân viên: trường hợp được trừ, mức 30%",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quy chế của một chuỗi cửa hàng ghi rõ: đi muộn trừ 50.000 đồng mỗi lần, quên đồng phục trừ 100.000 đồng, làm vỡ ly trừ gấp đôi giá ly. Quản lý cửa hàng rất hài lòng vì “nhân viên sợ, ít vi phạm hẳn”. Đến khi một nhân viên nghỉ việc mang theo bảng lương 6 tháng có ghi các khoản “phạt” và gửi đơn khiếu nại, HR mới tra lại luật và thấy toàn bộ cách làm này thuộc nhóm hành vi bị cấm."
+      },
+      {
+        "type": "p",
+        "text": "Khấu trừ tiền lương là vùng mà thói quen quản lý và quy định pháp luật lệch nhau nhiều nhất. Bài viết này phân biệt khoản được trừ và không được trừ, đưa ra ví dụ bồi thường thiệt hại trong giới hạn 30%, và gợi ý cách duy trì kỷ luật mà không phạt tiền."
+      },
+      {
+        "type": "h2",
+        "text": "Ba điều luật cần nắm"
+      },
+      {
+        "type": "p",
+        "text": "Điều 127 Bộ luật Lao động 2019 nghiêm cấm phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động. Điều 102 cho phép người sử dụng lao động khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản theo Điều 129; người lao động có quyền được biết lý do khấu trừ, và mức khấu trừ hằng tháng không quá 30% tiền lương thực trả hằng tháng sau khi trích nộp các khoản bảo hiểm bắt buộc và thuế TNCN. Điều 129 quy định mức bồi thường; trường hợp gây thiệt hại không nghiêm trọng do sơ suất với giá trị không quá 10 tháng lương tối thiểu vùng thì người lao động bồi thường nhiều nhất 3 tháng tiền lương."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu văn bản gốc",
+        "text": "Bảng dữ kiện pháp lý của HROnline xác nhận việc cấm phạt tiền, cắt lương thay cho kỷ luật (Điều 127, mục C11). Nội dung Điều 102 (giới hạn 30%, quyền được biết lý do) và Điều 129 (mức bồi thường do sơ suất, ngưỡng 10 tháng lương tối thiểu vùng, tối đa 3 tháng lương) được trích theo Bộ luật Lao động 2019 nhưng chưa có trong bảng dữ kiện. Hãy đọc nguyên văn trước khi đưa vào quy chế và trước mỗi lần khấu trừ bồi thường."
+      },
+      {
+        "type": "h2",
+        "text": "Khoản được trừ và không được trừ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Được trừ?",
+          "Căn cứ hoặc ghi chú"
+        ],
+        "rows": [
+          [
+            "BHXH, BHYT, BHTN phần người lao động 10,5%",
+            "Được, bắt buộc",
+            "Luật BHXH 2024; Luật Việc làm 2025"
+          ],
+          [
+            "Thuế TNCN",
+            "Được, bắt buộc",
+            "Luật Thuế TNCN 2025"
+          ],
+          [
+            "Đoàn phí công đoàn 0,5% (đoàn viên công đoàn cơ sở)",
+            "Được",
+            "Theo quy định của công đoàn"
+          ],
+          [
+            "Hoàn trả tạm ứng lương có giấy đề nghị",
+            "Được",
+            "Theo thỏa thuận hoàn trả"
+          ],
+          [
+            "Bồi thường làm hư hỏng tài sản",
+            "Được, trong giới hạn 30% mỗi tháng",
+            "Điều 102, 129, có trình tự xử lý bồi thường"
+          ],
+          [
+            "Tiền lương những giờ, ngày không làm việc và không thuộc diện được trả lương",
+            "Không trả, không phải “phạt”",
+            "Trả theo thời gian làm việc thực tế"
+          ],
+          [
+            "Phạt đi muộn, về sớm theo mức cố định",
+            "Không được",
+            "Điều 127"
+          ],
+          [
+            "Phạt vi phạm nội quy, đồng phục, thái độ",
+            "Không được",
+            "Điều 127; xử lý bằng hình thức kỷ luật hợp lệ"
+          ],
+          [
+            "Trừ lương vì doanh số thấp",
+            "Không được, nếu là phần lương đã thỏa thuận",
+            "Có thể thiết kế thưởng, hoa hồng theo kết quả"
+          ],
+          [
+            "Trừ tiền “đền” gấp đôi giá trị tài sản",
+            "Không được",
+            "Bồi thường theo thiệt hại thực tế và Điều 129"
+          ]
+        ],
+        "caption": "Phân loại các khoản trên bảng lương"
+      },
+      {
+        "type": "h3",
+        "text": "Ranh giới giữa “không trả” và “phạt”"
+      },
+      {
+        "type": "p",
+        "text": "Nếu nhân viên đi muộn 30 phút, doanh nghiệp có thể không trả lương cho 30 phút không làm việc, vì tiền lương trả theo thời gian làm việc. Đó không phải phạt. Nhưng nếu quy chế trừ cố định 50.000 đồng mỗi lần, bất kể đi muộn 1 phút hay 30 phút, đó là phạt tiền và bị cấm. Tương tự, phụ cấp chuyên cần được thiết kế như một khoản thưởng có điều kiện (đạt điều kiện thì được nhận) khác với việc trừ vào lương cơ bản đã thỏa thuận."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: bồi thường làm hỏng máy trong giới hạn 30%"
+      },
+      {
+        "type": "p",
+        "text": "Chị Hà, nhân viên kho tại vùng I, sơ suất làm rơi máy quét mã vạch, chi phí thay thế 6.000.000 đồng. Lương 11.000.000 đồng, toàn bộ đóng BHXH, không có người phụ thuộc, không có khoản làm thêm."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bước",
+          "Cách tính",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Ngưỡng 10 tháng lương tối thiểu vùng I năm 2027",
+            "10 × 5.700.000",
+            "57.000.000"
+          ],
+          [
+            "Giá trị thiệt hại so với ngưỡng",
+            "6.000.000 thấp hơn 57.000.000",
+            "Thuộc trường hợp bồi thường tối đa 3 tháng lương"
+          ],
+          [
+            "Mức bồi thường tối đa",
+            "3 × 11.000.000",
+            "33.000.000"
+          ],
+          [
+            "Mức bồi thường hai bên thống nhất",
+            "Theo thiệt hại thực tế, có xem xét lỗi",
+            "4.000.000"
+          ],
+          [
+            "Tiền lương thực trả sau bảo hiểm 10,5%",
+            "11.000.000 − 1.155.000",
+            "9.845.000 (thuế bằng 0 vì dưới giảm trừ)"
+          ],
+          [
+            "Mức khấu trừ tối đa mỗi tháng 30%",
+            "9.845.000 × 30%",
+            "2.953.500"
+          ],
+          [
+            "Lịch khấu trừ",
+            "2.000.000 tháng 1 và 2.000.000 tháng 2",
+            "Trong giới hạn"
+          ]
+        ],
+        "caption": "Kiểm tra mức bồi thường và mức khấu trừ hằng tháng (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp không được trừ một lần 6.000.000 đồng vì vượt 30% tiền lương thực trả, và không nên tự ấn định mức bồi thường bằng toàn bộ giá trị tài sản mà bỏ qua mức độ lỗi. Mức 4.000.000 đồng trong ví dụ là kết quả thỏa thuận, có biên bản ghi nhận nguyên nhân và ý kiến của người lao động."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Phải có trình tự xử lý bồi thường",
+        "text": "Trước khi khấu trừ, doanh nghiệp cần lập biên bản sự việc, xác định thiệt hại, nghe người lao động trình bày và ra quyết định bồi thường theo nội quy. Khấu trừ mà không có trình tự này rất dễ bị coi là phạt tiền trá hình."
+      },
+      {
+        "type": "h2",
+        "text": "Duy trì kỷ luật mà không phạt tiền"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thiết kế phụ cấp chuyên cần là khoản thưởng có điều kiện rõ ràng, công bố trước, không trừ vào lương cơ bản.",
+          "Trả lương theo thời gian làm việc thực tế với đơn vị tính hợp lý (ví dụ làm tròn theo khối 15 phút được quy định trong quy chế).",
+          "Áp dụng hình thức kỷ luật hợp lệ theo Điều 124 (khiển trách, kéo dài thời hạn nâng lương, cách chức, sa thải) với vi phạm có hệ thống, đúng trình tự Điều 122.",
+          "Gắn đánh giá kết quả và chuyên cần với xét thưởng, xét tăng lương định kỳ theo quy chế.",
+          "Ghi nhận và phản hồi sớm: một cuộc trao đổi sau lần đi muộn thứ ba hiệu quả hơn nhiều khoản trừ 50.000 đồng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu lương thể hiện khoản trừ thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Người lao động có quyền được biết lý do khấu trừ. Cách đơn giản nhất là phiếu lương liệt kê từng dòng trừ, mỗi dòng có tên khoản, số tiền và căn cứ. Ví dụ với chị Hà tháng 1: BHXH 8% 880.000 đồng, BHYT 1,5% 165.000 đồng, BHTN 1% 110.000 đồng, bồi thường thiết bị theo quyết định ngày 05/01 (kỳ 1/2) 2.000.000 đồng. Một dòng “khấu trừ khác” không ghi lý do là nguồn khiếu nại và khiến HR mất thời gian giải thích mỗi kỳ."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình rà soát bảng lương hiện tại"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lọc mọi dòng trừ trên bảng lương",
+            "text": "Liệt kê các khoản trừ ngoài bảo hiểm, thuế, đoàn phí, tạm ứng."
+          },
+          {
+            "title": "Phân loại theo bảng trên",
+            "text": "Đánh dấu khoản bị cấm (phạt cố định, phạt vi phạm nội quy)."
+          },
+          {
+            "title": "Dừng các khoản bị cấm",
+            "text": "Sửa quy chế, thông báo cho quản lý; cân nhắc hoàn trả các khoản đã trừ sai theo tư vấn pháp chế."
+          },
+          {
+            "title": "Thiết kế lại công cụ thay thế",
+            "text": "Phụ cấp chuyên cần, thưởng kết quả, quy trình kỷ luật."
+          },
+          {
+            "title": "Chuẩn hóa quy trình bồi thường",
+            "text": "Biên bản, quyết định, lịch khấu trừ trong giới hạn 30%."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Rủi ro",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Phạt đi muộn theo mức cố định",
+            "Vi phạm Điều 127",
+            "Trả theo thời gian làm thực tế, thiết kế chuyên cần"
+          ],
+          [
+            "Trừ một lần toàn bộ giá trị tài sản",
+            "Vượt 30%, bỏ qua mức lỗi",
+            "Quyết định bồi thường, chia kỳ"
+          ],
+          [
+            "Không cho người lao động biết lý do trừ",
+            "Vi phạm quyền được biết",
+            "Ghi lý do trên phiếu lương, kèm quyết định"
+          ],
+          [
+            "Gọi khoản phạt là “khấu trừ thi đua”",
+            "Vẫn là phạt tiền trá hình",
+            "Thay bằng thưởng có điều kiện"
+          ],
+          [
+            "Trừ lương khi doanh số thấp",
+            "Trả thiếu lương đã thỏa thuận",
+            "Tách lương cố định và phần biến đổi"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khấu trừ lương hợp lệ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bảng lương chỉ có các khoản trừ thuộc nhóm được phép.",
+          "Không còn khoản phạt cố định nào trong quy chế.",
+          "Khấu trừ bồi thường có biên bản, quyết định và lý do rõ.",
+          "Mức trừ mỗi tháng không quá 30% tiền lương thực trả.",
+          "Phiếu lương hiển thị từng khoản trừ và lý do.",
+          "Phụ cấp chuyên cần là khoản thưởng có điều kiện công bố trước."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, các khoản khấu trừ được cấu hình thành từng loại riêng trong phân hệ tính lương nên HR có thể rà toàn bộ các dòng trừ của kỳ lương, còn dữ liệu chấm công GPS kèm ảnh cho biết thời gian làm việc thực tế; việc quyết định bồi thường và mức khấu trừ vẫn do người có thẩm quyền xem xét."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Công ty có được trừ lương khi nhân viên đi muộn không?",
+        "a": "Được không trả lương cho thời gian thực tế không làm việc. Không được phạt một khoản cố định vì đi muộn, vì đó là phạt tiền bị cấm tại Điều 127."
+      },
+      {
+        "q": "Mức khấu trừ lương tối đa mỗi tháng là bao nhiêu?",
+        "a": "Theo Điều 102, không quá 30% tiền lương thực trả hằng tháng sau khi trích nộp bảo hiểm bắt buộc và thuế TNCN. Cần đối chiếu nguyên văn."
+      },
+      {
+        "q": "Nhân viên làm hỏng tài sản phải bồi thường bao nhiêu?",
+        "a": "Theo Điều 129; với thiệt hại không nghiêm trọng do sơ suất, giá trị không quá 10 tháng lương tối thiểu vùng, mức bồi thường nhiều nhất 3 tháng tiền lương. Cần có trình tự xử lý bồi thường."
+      },
+      {
+        "q": "Có được trừ lương khi nhân viên không đạt KPI không?",
+        "a": "Không được trừ vào phần lương đã thỏa thuận. Doanh nghiệp có thể thiết kế phần thưởng, hoa hồng phụ thuộc kết quả ngay từ hợp đồng và quy chế."
+      },
+      {
+        "q": "Đã lỡ phạt tiền nhân viên thì xử lý thế nào?",
+        "a": "Dừng ngay, sửa quy chế và tham vấn pháp chế về việc hoàn trả các khoản đã trừ sai để giảm rủi ro khiếu nại và xử phạt."
+      },
+      {
+        "q": "Đoàn phí công đoàn có được trừ vào lương không?",
+        "a": "Có, với đoàn viên công đoàn cơ sở; mức 0,5% tiền lương đóng BHXH từ 01/7/2025."
+      }
+    ]
+  },
+  "en": {
+    "slug": "salary-deduction-rules",
+    "title": "Wage deductions in Vietnam: what may be deducted and the 30% limit",
+    "description": "Allowed and forbidden wage deductions under Articles 102, 127 and 129, a damage-compensation case within the 30% cap, and what to use instead of lateness fines.",
+    "metaTitle": "Wage deductions in Vietnam: what is allowed, the 30% limit",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A store chain's policy says: late arrival, VND 50,000 per occurrence; forgotten uniform, VND 100,000; broken glass, twice the price of the glass. Store managers love it because \"staff are scared and break the rules less\". Then a departing employee files a complaint with six months of payslips showing the \"fines\", and HR discovers that the whole system falls into prohibited conduct."
+      },
+      {
+        "type": "p",
+        "text": "Wage deductions are where management habits and the law diverge most. This article separates permitted and prohibited deductions, gives a worked damage-compensation case within the 30% limit and suggests ways to keep discipline without fines."
+      },
+      {
+        "type": "h2",
+        "text": "Three articles to know"
+      },
+      {
+        "type": "p",
+        "text": "Article 127 of the 2019 Labour Code prohibits fines and pay cuts in place of disciplinary action. Article 102 lets the employer deduct wages to compensate for damage to tools, equipment or property under Article 129; the employee has the right to know the reason, and the monthly deduction may not exceed 30% of the wage actually paid that month after compulsory insurance and PIT. Article 129 sets compensation; for non-serious damage caused through negligence and worth no more than 10 months of the regional minimum wage, the employee compensates at most 3 months' wages."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check against the current text",
+        "text": "HROnline's legal fact table confirms the ban on fines and pay cuts as discipline (Article 127, item C11). The content of Article 102 (the 30% cap, the right to know the reason) and Article 129 (negligence compensation, the 10-months-of-minimum-wage threshold, the 3-month maximum) is taken from the Labour Code 2019 but is not in the fact table. Read the text before putting it into policy and before each compensation deduction."
+      },
+      {
+        "type": "h2",
+        "text": "Permitted and prohibited deductions"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Allowed?",
+          "Basis or note"
+        ],
+        "rows": [
+          [
+            "Employee social, health, unemployment insurance 10.5%",
+            "Yes, mandatory",
+            "SI Law 2024; Employment Law 2025"
+          ],
+          [
+            "PIT",
+            "Yes, mandatory",
+            "PIT Law 2025"
+          ],
+          [
+            "Union dues 0.5% (grassroots union members)",
+            "Yes",
+            "Union rules"
+          ],
+          [
+            "Repayment of a documented salary advance",
+            "Yes",
+            "Per the repayment agreement"
+          ],
+          [
+            "Compensation for damaged property",
+            "Yes, within 30% a month",
+            "Arts. 102, 129, with a compensation procedure"
+          ],
+          [
+            "Pay for hours or days not worked and not otherwise paid",
+            "Simply not paid; not a \"fine\"",
+            "Pay for actual time worked"
+          ],
+          [
+            "Flat fines for lateness or leaving early",
+            "No",
+            "Art. 127"
+          ],
+          [
+            "Fines for rule breaches, uniforms, attitude",
+            "No",
+            "Art. 127; use valid disciplinary forms"
+          ],
+          [
+            "Pay cuts for low sales",
+            "No, for the agreed wage",
+            "Design bonuses or commission instead"
+          ],
+          [
+            "Charging double the value of damaged property",
+            "No",
+            "Compensation per actual damage and Art. 129"
+          ]
+        ],
+        "caption": "Classifying payroll deductions"
+      },
+      {
+        "type": "h3",
+        "text": "The line between \"not paying\" and \"fining\""
+      },
+      {
+        "type": "p",
+        "text": "If an employee is 30 minutes late, the company may simply not pay for 30 minutes not worked, because wages are for time worked. That is not a fine. But a flat VND 50,000 per late arrival, whether one minute or thirty, is a fine and is prohibited. Likewise, an attendance bonus designed as a conditional bonus (earned when conditions are met) is different from cutting the agreed base wage."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: damage compensation within the 30% limit"
+      },
+      {
+        "type": "p",
+        "text": "Ha, a warehouse worker in Region I, drops a barcode scanner through negligence; replacing it costs VND 6,000,000. Her wage is VND 11,000,000, all insurable, with no dependants and no overtime."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Calculation",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Threshold: 10 months of the 2027 Region I minimum",
+            "10 × 5,700,000",
+            "57,000,000"
+          ],
+          [
+            "Damage vs threshold",
+            "6,000,000 is below 57,000,000",
+            "Maximum compensation is 3 months' wages"
+          ],
+          [
+            "Maximum compensation",
+            "3 × 11,000,000",
+            "33,000,000"
+          ],
+          [
+            "Amount agreed",
+            "Actual damage, taking fault into account",
+            "4,000,000"
+          ],
+          [
+            "Wage actually paid after 10.5% insurance",
+            "11,000,000 − 1,155,000",
+            "9,845,000 (no tax, below the deduction)"
+          ],
+          [
+            "Maximum monthly deduction 30%",
+            "9,845,000 × 30%",
+            "2,953,500"
+          ],
+          [
+            "Deduction schedule",
+            "2,000,000 in January and 2,000,000 in February",
+            "Within the limit"
+          ]
+        ],
+        "caption": "Checking the compensation amount and monthly deduction (VND)"
+      },
+      {
+        "type": "p",
+        "text": "The company may not deduct the full VND 6,000,000 at once, because that exceeds 30% of the wage paid, and should not set compensation at the full asset value while ignoring the degree of fault. The VND 4,000,000 here is an agreed figure, with a record of the cause and the employee's account."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "A compensation procedure is required",
+        "text": "Before deducting, record the incident, assess the damage, hear the employee and issue a compensation decision under the work rules. Deductions without this procedure are easily treated as disguised fines."
+      },
+      {
+        "type": "h2",
+        "text": "Keeping discipline without fines"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Design the attendance allowance as a clearly conditional bonus, announced in advance, never deducted from base pay.",
+          "Pay for actual time worked using a reasonable unit (for example 15-minute blocks set in the pay regulation).",
+          "Use valid disciplinary forms under Article 124 (reprimand, delayed pay rise, demotion, dismissal) for repeated breaches, following Article 122.",
+          "Link performance and attendance to bonuses and scheduled pay reviews under the policy.",
+          "Act early: a conversation after the third late arrival works far better than repeated VND 50,000 deductions."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How the payslip should show deductions"
+      },
+      {
+        "type": "p",
+        "text": "Employees have the right to know why they are deducted. The simplest way is a payslip that lists each deduction with its name, amount and basis. For Ha in January: social insurance 8% VND 880,000, health 1.5% VND 165,000, unemployment 1% VND 110,000, equipment compensation under the decision of 5 January (instalment 1 of 2) VND 2,000,000. A single \"other deductions\" line with no reason invites complaints and costs HR time explaining it every month."
+      },
+      {
+        "type": "h2",
+        "text": "Reviewing your current payroll"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Filter every deduction line",
+            "text": "List all deductions other than insurance, tax, union dues and advances."
+          },
+          {
+            "title": "Classify them",
+            "text": "Mark the prohibited ones (flat fines, rule-breach fines)."
+          },
+          {
+            "title": "Stop the prohibited deductions",
+            "text": "Amend the policy, brief managers, and consider refunding wrongful deductions on legal advice."
+          },
+          {
+            "title": "Redesign the alternatives",
+            "text": "Attendance allowance, results bonus, disciplinary procedure."
+          },
+          {
+            "title": "Standardise compensation",
+            "text": "Incident record, decision and a schedule within the 30% limit."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Risk",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Flat lateness fines",
+            "Breach of Article 127",
+            "Pay for time worked; design an attendance bonus"
+          ],
+          [
+            "Deducting the full asset value at once",
+            "Exceeds 30%; ignores fault",
+            "A compensation decision and instalments"
+          ],
+          [
+            "Not telling the employee why",
+            "Breaches the right to know",
+            "State the reason on the payslip with the decision"
+          ],
+          [
+            "Calling fines \"performance deductions\"",
+            "Still a disguised fine",
+            "Replace with a conditional bonus"
+          ],
+          [
+            "Cutting pay for low sales",
+            "Underpays the agreed wage",
+            "Separate fixed and variable pay"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lawful deductions checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Payroll contains only permitted deduction types.",
+          "No flat fines remain in the policy.",
+          "Compensation deductions have an incident record, a decision and a stated reason.",
+          "Monthly deductions do not exceed 30% of the wage paid.",
+          "Payslips show each deduction and its reason.",
+          "The attendance allowance is a conditional bonus announced in advance."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, each deduction type is configured separately in the payroll module so HR can review every deduction line in a pay period, while GPS-plus-photo attendance shows actual working time; compensation decisions and deduction amounts remain with the authorised person."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can pay be deducted for lateness?",
+        "a": "The company may simply not pay for time not worked. It may not impose a flat fine for lateness, which is a prohibited fine under Article 127."
+      },
+      {
+        "q": "What is the maximum monthly deduction?",
+        "a": "Under Article 102, no more than 30% of the wage actually paid that month after compulsory insurance and PIT. Check the original text."
+      },
+      {
+        "q": "How much must an employee pay for damaged property?",
+        "a": "Under Article 129; for non-serious negligent damage worth no more than 10 months of the regional minimum wage, at most 3 months' wages, through a compensation procedure."
+      },
+      {
+        "q": "Can pay be cut for missed KPIs?",
+        "a": "Not the agreed wage. Companies can design bonuses or commission that depend on results from the outset in the contract and policy."
+      },
+      {
+        "q": "What if we have already fined employees?",
+        "a": "Stop immediately, amend the policy and take legal advice on refunding wrongful deductions to reduce the risk of complaints and penalties."
+      },
+      {
+        "q": "Can union dues be deducted?",
+        "a": "Yes, for grassroots union members: 0.5% of insurable salary from 1 July 2025."
+      }
+    ]
+  }
+}

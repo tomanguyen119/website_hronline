@@ -1,0 +1,846 @@
+{
+  "key": "hr-software-roi-calculation",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollOverview",
+  "modules": [
+    "analytics",
+    "payroll"
+  ],
+  "related": [
+    "hr-software-pricing",
+    "payroll-automation-benefits",
+    "manual-payroll-mistakes",
+    "hr-data-migration-checklist"
+  ],
+  "vi": {
+    "slug": "tinh-roi-phan-mem-nhan-su",
+    "title": "Cách tính ROI phần mềm nhân sự: mô hình chi phí và lợi ích có bảng tính",
+    "description": "Mô hình tính ROI phần mềm nhân sự: tiết kiệm thời gian, chi phí sai sót, rủi ro tuân thủ, ví dụ doanh nghiệp 150 nhân viên và cách tính điểm hòa vốn.",
+    "metaTitle": "Cách tính ROI phần mềm nhân sự: chi phí, lợi ích, bảng tính",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trưởng phòng nhân sự trình đề xuất mua phần mềm. Giám đốc tài chính hỏi một câu: \"Mỗi năm công ty được lợi bao nhiêu tiền?\". Bản đề xuất chỉ có những câu như \"tiết kiệm thời gian\", \"giảm sai sót\", \"chuyên nghiệp hơn\". Cuộc họp kết thúc với câu \"để quý sau xem lại\"."
+      },
+      {
+        "type": "p",
+        "text": "Ban giám đốc không từ chối phần mềm; họ từ chối lợi ích không đo được. Bài này đưa ra mô hình tính ROI có các dòng lợi ích cụ thể, ví dụ cho doanh nghiệp 150 nhân viên và cách tính điểm hòa vốn, để bạn trình bày bằng số liệu của chính doanh nghiệp mình. Bài không dùng giá của bất kỳ nhà cung cấp nào: chi phí là biến số bạn điền khi có báo giá."
+      },
+      {
+        "type": "h2",
+        "text": "Công thức ROI"
+      },
+      {
+        "type": "p",
+        "text": "ROI = (Tổng lợi ích năm − Tổng chi phí năm) ÷ Tổng chi phí năm × 100%. Thời gian hoàn vốn = Chi phí ban đầu ÷ Lợi ích ròng mỗi tháng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Gồm những gì",
+          "Cách lấy số liệu"
+        ],
+        "rows": [
+          [
+            "Chi phí phần mềm",
+            "Phí sử dụng hằng năm hoặc giấy phép",
+            "Báo giá nhà cung cấp"
+          ],
+          [
+            "Chi phí triển khai",
+            "Cấu hình, chuyển dữ liệu, đào tạo; phân bổ theo số năm sử dụng dự kiến",
+            "Báo giá và ước tính nội bộ"
+          ],
+          [
+            "Chi phí nội bộ",
+            "Thời gian của HR, IT, quản lý trong dự án",
+            "Số giờ × chi phí giờ công"
+          ],
+          [
+            "Lợi ích thời gian",
+            "Giờ tiết kiệm của HR, quản lý, nhân viên",
+            "Đo thời gian hiện tại, ước tính sau tự động hóa"
+          ],
+          [
+            "Lợi ích giảm sai sót",
+            "Tiền trả sai không thu hồi được, công sửa sai",
+            "Lịch sử điều chỉnh lương"
+          ],
+          [
+            "Lợi ích giảm rủi ro",
+            "Nộp chậm, sai hồ sơ bảo hiểm, thuế, hợp đồng hết hạn không ký lại",
+            "Ước tính kỳ vọng, trình bày riêng"
+          ]
+        ],
+        "caption": "Mô hình tham khảo."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Đo thời gian hiện tại"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi ước tính tiết kiệm, đo thời gian thực tế trong 1–2 kỳ lương. Hỏi từng người: mỗi tháng mất bao nhiêu giờ cho từng việc."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc",
+          "Người làm",
+          "Giờ mỗi tháng hiện tại",
+          "Giờ dự kiến sau khi dùng phần mềm",
+          "Giờ tiết kiệm"
+        ],
+        "rows": [
+          [
+            "Tổng hợp chấm công từ nhiều nguồn",
+            "2 chuyên viên HR",
+            "40",
+            "8",
+            "32"
+          ],
+          [
+            "Tính lương, kiểm tra, sửa công thức",
+            "1 chuyên viên C&B",
+            "32",
+            "12",
+            "20"
+          ],
+          [
+            "Lập phiếu lương, trả lời thắc mắc",
+            "1 chuyên viên C&B",
+            "16",
+            "6",
+            "10"
+          ],
+          [
+            "Lập file bảo hiểm, thuế",
+            "1 chuyên viên C&B",
+            "10",
+            "4",
+            "6"
+          ],
+          [
+            "Xử lý đơn từ giấy (nghỉ phép, đổi ca, công tác)",
+            "HR và quản lý",
+            "30",
+            "8",
+            "22"
+          ],
+          [
+            "Báo cáo nhân sự tháng cho ban giám đốc",
+            "1 chuyên viên HR",
+            "12",
+            "3",
+            "9"
+          ]
+        ],
+        "caption": "Ví dụ giả định cho doanh nghiệp 150 nhân viên."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ước tính thận trọng",
+        "text": "Dùng con số tiết kiệm thấp hơn kỳ vọng. Một mô hình thận trọng mà vẫn có ROI dương sẽ thuyết phục hơn một mô hình lạc quan bị giám đốc tài chính cắt bớt từng dòng."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Quy đổi thành tiền"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ doanh nghiệp 150 nhân viên, quỹ lương 1.800.000.000 đồng mỗi tháng. Chi phí giờ công của chuyên viên HR khoảng 72.000 đồng (thu nhập 15.000.000 đồng chia 208 giờ), của quản lý khoảng 120.000 đồng (25.000.000 đồng chia 208 giờ). Có thể cộng thêm phần bảo hiểm doanh nghiệp đóng để có chi phí đầy đủ; ví dụ này giữ mức thận trọng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dòng lợi ích",
+          "Cách tính",
+          "Lợi ích năm"
+        ],
+        "rows": [
+          [
+            "Thời gian HR, C&B",
+            "(32 + 20 + 10 + 6 + 9) giờ × 12 tháng × 72.000 đồng",
+            "66.528.000 đồng"
+          ],
+          [
+            "Thời gian quản lý xử lý đơn từ",
+            "22 giờ × 50% phần của quản lý × 12 × 120.000 đồng",
+            "15.840.000 đồng"
+          ],
+          [
+            "Thời gian HR xử lý đơn từ",
+            "22 giờ × 50% phần của HR × 12 × 72.000 đồng",
+            "9.504.000 đồng"
+          ],
+          [
+            "Sai sót trả lương không thu hồi được",
+            "Giả định 0,1% quỹ lương bị trả thừa và không thu hồi, giảm một nửa",
+            "10.800.000 đồng"
+          ],
+          [
+            "Công sửa sai và giải đáp",
+            "8 giờ mỗi tháng × 12 × 72.000 đồng",
+            "6.912.000 đồng"
+          ],
+          [
+            "Tổng lợi ích định lượng",
+            "Cộng các dòng",
+            "109.584.000 đồng"
+          ]
+        ],
+        "caption": "Ví dụ giả định. Sai sót: 1.800.000.000 × 0,1% × 12 × 50% = 10.800.000 đồng."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 3: Tính điểm hòa vốn"
+      },
+      {
+        "type": "p",
+        "text": "Khi chưa có báo giá, hãy tính ngưỡng: phần mềm có ROI dương nếu tổng chi phí năm (phí sử dụng, phân bổ triển khai, thời gian nội bộ) thấp hơn 109.584.000 đồng trong ví dụ này. Khi có báo giá, điền vào bảng:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dòng",
+          "Ký hiệu",
+          "Giá trị"
+        ],
+        "rows": [
+          [
+            "Phí sử dụng năm",
+            "A",
+            "Theo báo giá"
+          ],
+          [
+            "Chi phí triển khai phân bổ mỗi năm",
+            "B",
+            "Chi phí triển khai ÷ số năm sử dụng dự kiến"
+          ],
+          [
+            "Thời gian nội bộ cho dự án phân bổ mỗi năm",
+            "C",
+            "Số giờ × chi phí giờ ÷ số năm"
+          ],
+          [
+            "Tổng chi phí năm",
+            "A + B + C",
+            "Cộng ba dòng"
+          ],
+          [
+            "Tổng lợi ích năm",
+            "L",
+            "109.584.000 đồng trong ví dụ"
+          ],
+          [
+            "ROI",
+            "(L − (A + B + C)) ÷ (A + B + C)",
+            "Tính khi có số liệu"
+          ]
+        ],
+        "caption": "Bảng tính mẫu."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh họa với số giả định: nếu tổng chi phí năm là 60.000.000 đồng, ROI = (109.584.000 − 60.000.000) ÷ 60.000.000 ≈ 83%. Nếu là 120.000.000 đồng, ROI âm khoảng 9%, và cần thêm lợi ích chưa định lượng để quyết định."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 4: Lợi ích khó định lượng, trình bày riêng"
+      },
+      {
+        "type": "p",
+        "text": "Không trộn lợi ích khó đo vào con số ROI chính. Trình bày riêng để ban giám đốc tự đánh giá:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giảm rủi ro nộp chậm, sai hồ sơ bảo hiểm, thuế; giảm hợp đồng hết hạn mà không xử lý.",
+          "Dữ liệu cho quyết định: báo cáo chi phí nhân sự, nghỉ việc theo bộ phận có sẵn mà không cần tổng hợp tay.",
+          "Trải nghiệm nhân viên: xin nghỉ, xem phiếu lương trên điện thoại.",
+          "Khả năng mở rộng: thêm chi nhánh, thêm người mà không phải tuyển thêm nhân sự hành chính theo tỷ lệ.",
+          "Bảo vệ dữ liệu cá nhân tốt hơn so với file Excel gửi qua lại."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Đừng tính giờ tiết kiệm như tiền mặt",
+        "text": "Giờ tiết kiệm chỉ thành tiền khi được dùng vào việc có giá trị, hoặc giúp tránh tuyển thêm người khi doanh nghiệp tăng trưởng. Trong báo cáo, nói rõ thời gian tiết kiệm sẽ được dùng vào việc gì."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 5: Viết trang trình ban giám đốc"
+      },
+      {
+        "type": "p",
+        "text": "Ban giám đốc cần một trang, không phải mười trang. Cấu trúc gợi ý:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần",
+          "Nội dung",
+          "Ví dụ câu viết"
+        ],
+        "rows": [
+          [
+            "Vấn đề",
+            "Một đến hai câu về chi phí hiện tại",
+            "Mỗi tháng HR mất 140 giờ cho tổng hợp công, tính lương, đơn từ giấy; 0,1% quỹ lương bị trả thừa"
+          ],
+          [
+            "Đề xuất",
+            "Phạm vi phần mềm, thời gian triển khai",
+            "Phân hệ chấm công, tính lương, đơn từ; triển khai 6 tuần"
+          ],
+          [
+            "Lợi ích định lượng",
+            "Bảng Bước 2, một con số tổng",
+            "Khoảng 110 triệu đồng mỗi năm theo ước tính thận trọng"
+          ],
+          [
+            "Chi phí và ROI",
+            "Bảng Bước 3 với báo giá",
+            "Tổng chi phí năm, ROI, thời gian hoàn vốn"
+          ],
+          [
+            "Lợi ích khác",
+            "Danh sách Bước 4",
+            "Giảm rủi ro nộp chậm, dữ liệu cho quyết định"
+          ],
+          [
+            "Rủi ro và cách giảm",
+            "Chuyển dữ liệu, thay đổi thói quen",
+            "Chạy lương song song một kỳ, đào tạo quản lý"
+          ],
+          [
+            "Đề nghị",
+            "Quyết định cần có",
+            "Phê duyệt ngân sách và thời gian bắt đầu"
+          ]
+        ],
+        "caption": "Mẫu tham khảo."
+      },
+      {
+        "type": "p",
+        "text": "Đặt sẵn câu trả lời cho ba câu hỏi giám đốc tài chính hay hỏi: số liệu thời gian lấy từ đâu, nếu lợi ích chỉ đạt một nửa thì sao, và khi nào đo lại. Câu thứ hai có thể trả lời bằng phân tích độ nhạy: tính lại ROI với lợi ích 50% và 75%."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Chỉ nêu lợi ích định tính",
+            "Ban giám đốc trì hoãn",
+            "Mô hình có dòng lợi ích bằng tiền"
+          ],
+          [
+            "Không đo thời gian hiện tại",
+            "Con số tiết kiệm không có cơ sở",
+            "Đo 1–2 kỳ lương"
+          ],
+          [
+            "Ước tính quá lạc quan",
+            "Mất uy tín khi bị chất vấn",
+            "Dùng số thận trọng"
+          ],
+          [
+            "Quên chi phí triển khai và thời gian nội bộ",
+            "ROI cao giả tạo",
+            "Phân bổ đủ chi phí"
+          ],
+          [
+            "Trộn lợi ích khó đo vào ROI",
+            "Con số khó tin",
+            "Trình bày riêng"
+          ],
+          [
+            "Không đo lại sau khi triển khai",
+            "Không chứng minh được hiệu quả",
+            "Đo lại sau 6 và 12 tháng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi trình ban giám đốc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã đo thời gian thực tế của các việc chính trong 1–2 kỳ.",
+          "Chi phí giờ công tính theo thu nhập thực tế.",
+          "Dòng sai sót dựa trên lịch sử điều chỉnh lương.",
+          "Có điểm hòa vốn khi chưa có báo giá.",
+          "Chi phí gồm phí sử dụng, triển khai, thời gian nội bộ.",
+          "Lợi ích khó định lượng trình bày riêng.",
+          "Có kế hoạch đo lại sau 6 và 12 tháng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đo lại sau khi triển khai"
+      },
+      {
+        "type": "p",
+        "text": "ROI trên giấy chỉ là dự báo. Sau 6 tháng, đo lại đúng các việc trong bảng Bước 1 để so sánh. Với HROnline, nhiều số liệu như thời gian duyệt đơn, số kỳ lương, số thắc mắc phiếu lương có sẵn trong hệ thống và có thể đưa lên dashboard tự thiết kế để theo dõi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "ROI phần mềm nhân sự tính thế nào?",
+        "a": "ROI = (Tổng lợi ích năm − Tổng chi phí năm) ÷ Tổng chi phí năm. Lợi ích gồm thời gian tiết kiệm quy đổi thành tiền và giảm sai sót; chi phí gồm phí sử dụng, triển khai, thời gian nội bộ."
+      },
+      {
+        "q": "Chưa có báo giá thì tính ROI được không?",
+        "a": "Được, bằng cách tính điểm hòa vốn: tổng lợi ích năm là mức chi phí tối đa mà phần mềm vẫn có ROI không âm."
+      },
+      {
+        "q": "Lợi ích nào lớn nhất với doanh nghiệp dưới 200 người?",
+        "a": "Thường là thời gian tổng hợp chấm công, tính lương và xử lý đơn từ. Tùy doanh nghiệp, hãy đo thực tế thay vì giả định."
+      },
+      {
+        "q": "Có nên tính giảm nghỉ việc vào ROI không?",
+        "a": "Chỉ khi có cơ sở rõ. Thường nên trình bày riêng như lợi ích khó định lượng."
+      },
+      {
+        "q": "Thời gian hoàn vốn bao lâu là hợp lý?",
+        "a": "Tùy chính sách đầu tư của doanh nghiệp. Tính bằng chi phí ban đầu chia lợi ích ròng mỗi tháng và so với ngưỡng ban giám đốc chấp nhận."
+      },
+      {
+        "q": "Sau khi mua phần mềm cần đo gì?",
+        "a": "Đo lại thời gian các việc chính, số sai sót lương, thời gian duyệt đơn sau 6 và 12 tháng để so với dự báo."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-software-roi-calculation",
+    "title": "Calculating HR software ROI: a cost-benefit model with a worksheet",
+    "description": "An HR software ROI model: time-saved, error-cost and compliance-risk lines, a worked 150-employee example and a break-even calculation for the board.",
+    "metaTitle": "Calculating HR software ROI: a cost-benefit worksheet",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The HR head presents a proposal for new software. The CFO asks one question: \"How much money does the company gain each year?\" The proposal only says \"saves time\", \"fewer errors\" and \"more professional\". The meeting ends with \"let's revisit next quarter\"."
+      },
+      {
+        "type": "p",
+        "text": "Boards do not reject software; they reject benefits nobody can measure. This article gives an ROI model with concrete benefit lines, a worked example for a 150-person company and a break-even method so you can present with your own numbers. It uses no vendor prices: cost is a variable you fill in once you have quotes."
+      },
+      {
+        "type": "h2",
+        "text": "The ROI formula"
+      },
+      {
+        "type": "p",
+        "text": "ROI = (Annual benefits − Annual costs) ÷ Annual costs × 100%. Payback period = Upfront cost ÷ Net monthly benefit."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "What it includes",
+          "Where the data comes from"
+        ],
+        "rows": [
+          [
+            "Software cost",
+            "Annual subscription or licence",
+            "Vendor quotes"
+          ],
+          [
+            "Implementation cost",
+            "Configuration, data migration, training; spread over expected years of use",
+            "Quotes and internal estimates"
+          ],
+          [
+            "Internal cost",
+            "HR, IT and manager time on the project",
+            "Hours × hourly cost"
+          ],
+          [
+            "Time benefits",
+            "Hours saved by HR, managers and employees",
+            "Measure current time, estimate after automation"
+          ],
+          [
+            "Error reduction",
+            "Unrecovered overpayments, rework",
+            "Payroll adjustment history"
+          ],
+          [
+            "Risk reduction",
+            "Late or wrong insurance and tax filings, expired contracts not renewed",
+            "Expected-value estimates, shown separately"
+          ]
+        ],
+        "caption": "Reference model."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Measure current time"
+      },
+      {
+        "type": "p",
+        "text": "Before estimating savings, measure real time over 1–2 payroll cycles. Ask each person how many hours a month each task takes."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "Who",
+          "Current hours/month",
+          "Expected hours with software",
+          "Hours saved"
+        ],
+        "rows": [
+          [
+            "Consolidating attendance from several sources",
+            "2 HR specialists",
+            "40",
+            "8",
+            "32"
+          ],
+          [
+            "Calculating, checking and fixing payroll formulas",
+            "1 C&B specialist",
+            "32",
+            "12",
+            "20"
+          ],
+          [
+            "Payslips and answering queries",
+            "1 C&B specialist",
+            "16",
+            "6",
+            "10"
+          ],
+          [
+            "Insurance and tax files",
+            "1 C&B specialist",
+            "10",
+            "4",
+            "6"
+          ],
+          [
+            "Paper requests (leave, shift swaps, business trips)",
+            "HR and managers",
+            "30",
+            "8",
+            "22"
+          ],
+          [
+            "Monthly HR report for the board",
+            "1 HR specialist",
+            "12",
+            "3",
+            "9"
+          ]
+        ],
+        "caption": "Hypothetical example for a 150-person company."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Estimate conservatively",
+        "text": "Use savings lower than you expect. A conservative model that still shows a positive ROI persuades better than an optimistic one the CFO trims line by line."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Convert to money"
+      },
+      {
+        "type": "p",
+        "text": "A 150-person company with a monthly payroll of VND 1,800,000,000. An HR specialist's hourly cost is about VND 72,000 (VND 15,000,000 ÷ 208 hours), a manager's about VND 120,000 (VND 25,000,000 ÷ 208). You can add employer insurance for a full cost; this example stays conservative."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Benefit line",
+          "Working",
+          "Annual benefit"
+        ],
+        "rows": [
+          [
+            "HR and C&B time",
+            "(32 + 20 + 10 + 6 + 9) hours × 12 months × VND 72,000",
+            "VND 66,528,000"
+          ],
+          [
+            "Manager time on requests",
+            "22 hours × 50% manager share × 12 × VND 120,000",
+            "VND 15,840,000"
+          ],
+          [
+            "HR time on requests",
+            "22 hours × 50% HR share × 12 × VND 72,000",
+            "VND 9,504,000"
+          ],
+          [
+            "Unrecovered payroll errors",
+            "Assume 0.1% of payroll overpaid and not recovered, halved",
+            "VND 10,800,000"
+          ],
+          [
+            "Rework and queries",
+            "8 hours a month × 12 × VND 72,000",
+            "VND 6,912,000"
+          ],
+          [
+            "Total quantified benefit",
+            "Sum of lines",
+            "VND 109,584,000"
+          ]
+        ],
+        "caption": "Hypothetical example. Errors: 1,800,000,000 × 0.1% × 12 × 50% = VND 10,800,000."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Calculate break-even"
+      },
+      {
+        "type": "p",
+        "text": "Without quotes, calculate the threshold: the software has a positive ROI if total annual cost (subscription, amortised implementation, internal time) is below VND 109,584,000 in this example. With quotes, fill in the sheet:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Line",
+          "Symbol",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Annual subscription",
+            "A",
+            "From the quote"
+          ],
+          [
+            "Implementation cost per year",
+            "B",
+            "Implementation cost ÷ expected years of use"
+          ],
+          [
+            "Internal project time per year",
+            "C",
+            "Hours × hourly cost ÷ years"
+          ],
+          [
+            "Total annual cost",
+            "A + B + C",
+            "Sum of the three"
+          ],
+          [
+            "Total annual benefit",
+            "L",
+            "VND 109,584,000 in the example"
+          ],
+          [
+            "ROI",
+            "(L − (A + B + C)) ÷ (A + B + C)",
+            "Calculate once data is in"
+          ]
+        ],
+        "caption": "Template worksheet."
+      },
+      {
+        "type": "p",
+        "text": "An illustration with assumed figures: if total annual cost is VND 60,000,000, ROI = (109,584,000 − 60,000,000) ÷ 60,000,000 ≈ 83%. At VND 120,000,000, ROI is about −9%, and the decision rests on unquantified benefits."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Present hard-to-measure benefits separately"
+      },
+      {
+        "type": "p",
+        "text": "Do not mix hard-to-measure benefits into the headline ROI. Present them separately for the board to weigh:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lower risk of late or wrong insurance and tax filings, and of expired contracts left unhandled.",
+          "Data for decisions: people cost and attrition by department available without manual roll-ups.",
+          "Employee experience: leave requests and payslips on the phone.",
+          "Scalability: new branches and headcount without adding admin staff in proportion.",
+          "Better personal data protection than Excel files passed around."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Saved hours are not cash",
+        "text": "Saved hours become money only when used for valuable work or when they avoid new hires as the company grows. Say in the report what the saved time will be used for."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: Write the one-page board paper"
+      },
+      {
+        "type": "p",
+        "text": "The board needs one page, not ten. A suggested structure:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "Content",
+          "Example wording"
+        ],
+        "rows": [
+          [
+            "Problem",
+            "One or two sentences on current cost",
+            "HR spends 140 hours a month on attendance, payroll and paper requests; 0.1% of payroll is overpaid"
+          ],
+          [
+            "Proposal",
+            "Software scope and timeline",
+            "Attendance, payroll and requests modules; a 6-week rollout"
+          ],
+          [
+            "Quantified benefit",
+            "The Step 2 table and one total",
+            "About VND 110 million a year on conservative estimates"
+          ],
+          [
+            "Cost and ROI",
+            "The Step 3 table with quotes",
+            "Total annual cost, ROI, payback"
+          ],
+          [
+            "Other benefits",
+            "The Step 4 list",
+            "Lower filing risk, data for decisions"
+          ],
+          [
+            "Risks and mitigation",
+            "Data migration, habit change",
+            "One parallel payroll, manager training"
+          ],
+          [
+            "Request",
+            "The decision needed",
+            "Approve budget and start date"
+          ]
+        ],
+        "caption": "Reference template."
+      },
+      {
+        "type": "p",
+        "text": "Prepare answers to the three questions CFOs usually ask: where the time data came from, what happens if only half the benefit materialises, and when it will be re-measured. Answer the second with a sensitivity check: recalculate ROI at 50% and 75% of the benefit."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Only qualitative benefits",
+            "The board defers",
+            "A model with money-valued benefit lines"
+          ],
+          [
+            "No measurement of current time",
+            "Savings have no basis",
+            "Measure 1–2 payroll cycles"
+          ],
+          [
+            "Over-optimistic estimates",
+            "Credibility lost under questioning",
+            "Use conservative figures"
+          ],
+          [
+            "Forgetting implementation and internal time",
+            "Artificially high ROI",
+            "Allocate all costs"
+          ],
+          [
+            "Mixing soft benefits into ROI",
+            "A number nobody believes",
+            "Present them separately"
+          ],
+          [
+            "Not re-measuring after rollout",
+            "Impact cannot be shown",
+            "Re-measure at 6 and 12 months"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before presenting to the board"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Actual time for key tasks measured over 1–2 cycles.",
+          "Hourly costs based on actual pay.",
+          "The error line based on payroll adjustment history.",
+          "A break-even figure if quotes are not yet in.",
+          "Costs include subscription, implementation and internal time.",
+          "Hard-to-measure benefits shown separately.",
+          "A plan to re-measure at 6 and 12 months."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Re-measure after rollout"
+      },
+      {
+        "type": "p",
+        "text": "ROI on paper is a forecast. After 6 months, re-measure the same tasks from Step 1 to compare. In HROnline, many figures such as request approval times, payroll cycles and payslip queries already sit in the system and can be shown on a self-designed dashboard to track."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is HR software ROI calculated?",
+        "a": "ROI = (Annual benefits − Annual costs) ÷ Annual costs. Benefits are time saved valued in money plus fewer errors; costs are subscription, implementation and internal time."
+      },
+      {
+        "q": "Can we calculate ROI without quotes?",
+        "a": "Yes, with a break-even: total annual benefit is the maximum cost at which ROI is not negative."
+      },
+      {
+        "q": "What is the biggest benefit for companies under 200 people?",
+        "a": "Usually time spent consolidating attendance, running payroll and handling requests. Measure your own rather than assume."
+      },
+      {
+        "q": "Should reduced attrition be in the ROI?",
+        "a": "Only with clear evidence. It is usually better presented separately as a hard-to-measure benefit."
+      },
+      {
+        "q": "What payback period is reasonable?",
+        "a": "It depends on the company's investment policy. Divide upfront cost by net monthly benefit and compare with the board's threshold."
+      },
+      {
+        "q": "What should we measure after buying?",
+        "a": "Re-measure key task time, payroll errors and approval times at 6 and 12 months against the forecast."
+      }
+    ]
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "key": "purchasing-staff-kpi",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiScorecard",
+  "modules": [
+    "performance",
+    "analytics",
+    "workflow"
+  ],
+  "related": [
+    "kpi-examples-by-department",
+    "accounting-staff-kpi",
+    "balanced-scorecard-hr",
+    "warehouse-logistics-kpi"
+  ],
+  "vi": {
+    "slug": "kpi-nhan-vien-mua-hang",
+    "title": "KPI cho nhân viên mua hàng: tiết kiệm chi phí, tiến độ và chất lượng nhà cung cấp",
+    "description": "KPI cân bằng cho nhân viên mua hàng: tiết kiệm chi phí, tiến độ giao, chất lượng nhà cung cấp, tuân thủ quy trình, kèm công thức, trọng số và ví dụ chấm điểm.",
+    "metaTitle": "KPI nhân viên mua hàng: tiết kiệm, tiến độ, chất lượng NCC",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhân viên mua hàng được khen vì đàm phán giảm 12% giá một loại bao bì, đạt KPI tiết kiệm cả năm chỉ trong một quý. Ba tháng sau, nhà cung cấp mới giao trễ hai lần, một lô bị lỗi in khiến chuyền đóng gói dừng nửa ngày, và chi phí vận chuyển gấp vì phải mua bù từ nhà cung cấp cũ. Phần “tiết kiệm” trên báo cáo không còn, nhưng thưởng đã chi."
+      },
+      {
+        "type": "p",
+        "text": "KPI mua hàng chỉ đo tiết kiệm giá dễ dẫn đến chọn nhà cung cấp rẻ nhưng rủi ro. Một bộ KPI cân bằng đo đồng thời chi phí, tiến độ, chất lượng và tuân thủ. Bài này đưa ra thẻ KPI cân bằng với công thức và trọng số, cách tính tiết kiệm cho đúng, và một ví dụ chấm điểm quý."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn nhóm KPI cần cân bằng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Câu hỏi",
+          "Rủi ro nếu bỏ qua"
+        ],
+        "rows": [
+          [
+            "Chi phí",
+            "Mua có rẻ hơn so với mốc so sánh không?",
+            "Không kiểm soát được giá"
+          ],
+          [
+            "Tiến độ",
+            "Hàng có về đúng hạn không?",
+            "Dừng sản xuất, mất đơn hàng"
+          ],
+          [
+            "Chất lượng nhà cung cấp",
+            "Hàng có đúng chất lượng không?",
+            "Hàng lỗi, chi phí xử lý, khiếu nại"
+          ],
+          [
+            "Tuân thủ",
+            "Mua có đúng quy trình không?",
+            "Rủi ro gian lận, chi ngoài hợp đồng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI cân bằng cho nhân viên mua hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Mục tiêu ví dụ",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Tiết kiệm chi phí",
+            "(Giá mốc − giá mua thực tế) × số lượng mua ÷ (giá mốc × số lượng)",
+            "Từ 3%",
+            "30%",
+            "Đơn mua, bảng giá mốc"
+          ],
+          [
+            "Giao đúng hạn",
+            "Dòng đơn mua về đúng ngày cam kết ÷ tổng dòng đơn mua",
+            "Từ 95%",
+            "25%",
+            "Phiếu nhập kho"
+          ],
+          [
+            "Tỷ lệ hàng đạt chất lượng",
+            "Giá trị hàng đạt kiểm tra đầu vào ÷ giá trị hàng nhận",
+            "Từ 99%",
+            "25%",
+            "Biên bản kiểm tra chất lượng"
+          ],
+          [
+            "Mua qua hợp đồng hoặc nhà cung cấp đã duyệt",
+            "Giá trị mua từ nhà cung cấp trong danh sách duyệt ÷ tổng giá trị mua",
+            "Từ 90%",
+            "10%",
+            "Hệ thống mua hàng"
+          ],
+          [
+            "Thời gian xử lý đề nghị mua",
+            "Bình quân ngày từ đề nghị được duyệt đến khi phát hành đơn mua",
+            "Tối đa 3 ngày",
+            "10%",
+            "Hệ thống phê duyệt"
+          ]
+        ],
+        "caption": "Chu kỳ: quý"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chọn giá mốc trước khi bắt đầu kỳ",
+        "text": "Tiết kiệm chỉ có nghĩa khi so với một mốc thống nhất trước, như giá bình quân năm trước, giá hợp đồng hiện hành hoặc giá dự toán. Nếu mốc được chọn sau, ai cũng có thể “tiết kiệm” bằng cách chọn mốc cao."
+      },
+      {
+        "type": "h2",
+        "text": "Tính tiết kiệm cho đúng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tách tiết kiệm do đàm phán với biến động giá thị trường. Nếu giá nguyên liệu cả thị trường giảm 8%, mua giảm 8% không phải thành tích riêng.",
+          "Tính theo tổng chi phí sở hữu khi có thể: giá mua cộng vận chuyển, chi phí lưu kho, chi phí xử lý hàng lỗi.",
+          "Ghi nhận tiết kiệm theo lượng mua thực tế, không theo lượng dự kiến.",
+          "Trừ đi chi phí phát sinh do đổi nhà cung cấp, như mua gấp, hàng lỗi, dừng chuyền.",
+          "Kế toán xác nhận số liệu trước khi dùng để tính thưởng."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tách biến động thị trường"
+      },
+      {
+        "type": "p",
+        "text": "Năm 2026, giá mua bình quân một loại hạt nhựa là 30.000 đồng/kg. Quý 1/2027, nhân viên mua được giá 27.600 đồng/kg, tức giảm 8%. Cùng kỳ, chỉ số giá tham chiếu của loại hạt này trên thị trường giảm 5%, nên giá mốc điều chỉnh là 28.500 đồng/kg. Tiết kiệm do đàm phán là (28.500 − 27.600) ÷ 28.500 ≈ 3,2%, không phải 8%. Với 50 tấn mua trong quý, tiết kiệm được ghi nhận là 50.000 × 900 = 45.000.000 đồng thay vì 120.000.000 đồng. Cách tính này công bằng cả hai chiều: khi giá thị trường tăng, nhân viên giữ được giá thấp hơn mức tăng chung vẫn được ghi nhận tiết kiệm."
+      },
+      {
+        "type": "h2",
+        "text": "KPI theo cấp bậc trong phòng mua hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cấp bậc",
+          "Trọng tâm KPI",
+          "Ví dụ chỉ số bổ sung"
+        ],
+        "rows": [
+          [
+            "Nhân viên mua hàng",
+            "Thực hiện đơn mua đúng giá, đúng hạn, đúng chất lượng",
+            "Thời gian xử lý đề nghị mua, tỷ lệ đơn mua không phải điều chỉnh"
+          ],
+          [
+            "Chuyên viên mua hàng chiến lược",
+            "Đàm phán hợp đồng khung, phát triển nhà cung cấp",
+            "Số nhóm hàng có hợp đồng khung, số nhà cung cấp dự phòng được duyệt"
+          ],
+          [
+            "Trưởng phòng mua hàng",
+            "Tổng chi phí mua, rủi ro chuỗi cung ứng",
+            "Tỷ lệ chi tiêu qua hợp đồng, số nhóm hàng chỉ có một nhà cung cấp"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ chấm điểm quý"
+      },
+      {
+        "type": "p",
+        "text": "Quy ước: điểm mỗi KPI là mức đạt so với mục tiêu, giới hạn 0–120%; với chỉ số “tối đa” thì điểm = mục tiêu ÷ thực tế."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Mục tiêu",
+          "Thực tế",
+          "Điểm đạt",
+          "Trọng số",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Tiết kiệm chi phí",
+            "3%",
+            "4,5%",
+            "120%",
+            "30%",
+            "36,0"
+          ],
+          [
+            "Giao đúng hạn",
+            "95%",
+            "88%",
+            "93%",
+            "25%",
+            "23,3"
+          ],
+          [
+            "Hàng đạt chất lượng",
+            "99%",
+            "97%",
+            "98%",
+            "25%",
+            "24,5"
+          ],
+          [
+            "Mua từ nhà cung cấp đã duyệt",
+            "90%",
+            "92%",
+            "102%",
+            "10%",
+            "10,2"
+          ],
+          [
+            "Thời gian xử lý đề nghị mua",
+            "3 ngày",
+            "2,5 ngày",
+            "120%",
+            "10%",
+            "12,0"
+          ],
+          [
+            "Tổng",
+            "–",
+            "–",
+            "–",
+            "100%",
+            "106,0"
+          ]
+        ],
+        "caption": "Nhân viên mua hàng phụ trách nhóm bao bì, quý 1/2027"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kết quả tổng 106 điểm",
+            "text": "Nhìn bề ngoài là vượt mục tiêu. Nhưng giao đúng hạn và chất lượng đều dưới mục tiêu, đúng kiểu rủi ro đầu bài."
+          },
+          {
+            "title": "Đặt điều kiện cổng",
+            "text": "Nhiều doanh nghiệp quy định: nếu giao đúng hạn hoặc chất lượng dưới 90% mục tiêu thì điểm tiết kiệm tối đa 100%. Ở đây cả hai đều trên 90% nên không áp dụng."
+          },
+          {
+            "title": "Trao đổi hành động",
+            "text": "Tìm nguyên nhân giao trễ ở nhà cung cấp mới, đặt kế hoạch cải thiện với nhà cung cấp, và cân nhắc nguồn dự phòng."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đánh giá nhà cung cấp gắn với KPI mua hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Trọng số",
+          "Cách chấm"
+        ],
+        "rows": [
+          [
+            "Chất lượng",
+            "35%",
+            "Tỷ lệ hàng đạt kiểm tra đầu vào"
+          ],
+          [
+            "Giao hàng",
+            "30%",
+            "Tỷ lệ giao đúng hạn, đúng số lượng"
+          ],
+          [
+            "Giá",
+            "20%",
+            "So với giá mốc và giá thị trường"
+          ],
+          [
+            "Hỗ trợ và phản hồi",
+            "15%",
+            "Thời gian xử lý khiếu nại, đổi trả"
+          ]
+        ],
+        "caption": "Phiếu đánh giá nhà cung cấp theo quý"
+      },
+      {
+        "type": "p",
+        "text": "Điểm nhà cung cấp là dữ liệu đầu vào cho KPI của nhân viên mua hàng. Nhà cung cấp dưới ngưỡng hai quý liên tiếp nên được đưa vào kế hoạch cải thiện hoặc thay thế."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ đo tiết kiệm giá, bỏ qua tiến độ và chất lượng.",
+          "Chọn giá mốc sau khi có kết quả.",
+          "Ghi nhận biến động giá thị trường là thành tích cá nhân.",
+          "Không trừ chi phí phát sinh do đổi nhà cung cấp.",
+          "Không đo tuân thủ quy trình, tạo kẽ hở mua ngoài danh sách duyệt.",
+          "Thưởng tiết kiệm trước khi hàng được giao và kiểm tra."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist áp dụng KPI mua hàng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bốn nhóm KPI: chi phí, tiến độ, chất lượng, tuân thủ.",
+          "Giá mốc được thống nhất trước kỳ đánh giá.",
+          "Công thức tiết kiệm có tách biến động thị trường.",
+          "Điều kiện cổng cho tiến độ và chất lượng.",
+          "Phiếu đánh giá nhà cung cấp theo quý.",
+          "Kế toán xác nhận số liệu tiết kiệm.",
+          "Kết quả trao đổi theo quý, kèm kế hoạch hành động."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi đề nghị mua, phê duyệt và kết quả kiểm tra đầu vào được ghi nhận trên cùng một luồng, KPI mua hàng có dữ liệu để kiểm chứng. Trên HROnline, luồng phê duyệt ghi lại thời gian xử lý đề nghị mua, thư viện KPI lưu công thức và điều kiện cổng, và Dashboard tự thiết kế giúp trưởng phòng mua hàng theo dõi điểm từng người theo quý."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI cho nhân viên mua hàng gồm những gì?",
+        "a": "Thường gồm tiết kiệm chi phí, giao đúng hạn, tỷ lệ hàng đạt chất lượng, tỷ lệ mua từ nhà cung cấp đã duyệt và thời gian xử lý đề nghị mua."
+      },
+      {
+        "q": "KPI tiết kiệm chi phí mua hàng tính thế nào?",
+        "a": "Lấy chênh lệch giữa giá mốc và giá mua thực tế nhân số lượng mua, chia cho giá trị theo giá mốc. Giá mốc phải được thống nhất trước kỳ."
+      },
+      {
+        "q": "Vì sao không nên chỉ đo tiết kiệm giá?",
+        "a": "Vì dễ dẫn đến chọn nhà cung cấp rẻ nhưng giao trễ, hàng lỗi, làm phát sinh chi phí lớn hơn khoản tiết kiệm."
+      },
+      {
+        "q": "Chỉ số đánh giá nhà cung cấp là gì?",
+        "a": "Thường gồm chất lượng, giao hàng, giá và mức hỗ trợ, chấm theo quý với trọng số thống nhất."
+      },
+      {
+        "q": "Điều kiện cổng trong KPI mua hàng là gì?",
+        "a": "Là quy định giới hạn điểm tiết kiệm nếu tiến độ hoặc chất lượng dưới một ngưỡng, để tránh đánh đổi chất lượng lấy giá."
+      },
+      {
+        "q": "Nên đánh giá KPI mua hàng theo tháng hay quý?",
+        "a": "Theo quý thường phù hợp hơn vì đơn mua và giao hàng dao động theo tháng, và tiết kiệm cần thời gian để xác nhận."
+      }
+    ]
+  },
+  "en": {
+    "slug": "purchasing-staff-kpi",
+    "title": "KPIs for purchasing staff: savings, lead time and supplier quality",
+    "description": "A balanced KPI card for purchasing staff covering savings, delivery, supplier quality and compliance, with formulas, weights and a worked quarterly score.",
+    "metaTitle": "Purchasing staff KPIs: savings, lead time and supplier quality",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A buyer is praised for negotiating a 12% price cut on a packaging item, hitting the full-year savings KPI in one quarter. Three months later the new supplier has delivered late twice, a misprinted batch has stopped the packing line for half a day, and rush freight was needed to buy replacement stock from the old supplier. The “savings” on the report are gone, but the bonus has been paid."
+      },
+      {
+        "type": "p",
+        "text": "Purchasing KPIs that measure only price savings push people towards cheap but risky suppliers. A balanced set measures cost, delivery, quality and compliance together. This article gives a balanced KPI card with formulas and weights, how to calculate savings properly, and a worked quarterly score."
+      },
+      {
+        "type": "h2",
+        "text": "Four groups to balance"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Question",
+          "Risk if ignored"
+        ],
+        "rows": [
+          [
+            "Cost",
+            "Did we buy cheaper than the baseline?",
+            "No control over price"
+          ],
+          [
+            "Delivery",
+            "Did goods arrive on time?",
+            "Production stops, lost orders"
+          ],
+          [
+            "Supplier quality",
+            "Were goods to specification?",
+            "Defects, handling costs, complaints"
+          ],
+          [
+            "Compliance",
+            "Was the process followed?",
+            "Fraud risk, off-contract spending"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Balanced purchasing KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Example target",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "Cost savings",
+            "(Baseline price − actual price) × quantity bought ÷ (baseline price × quantity)",
+            "3% or more",
+            "30%",
+            "Purchase orders, baseline price list"
+          ],
+          [
+            "On-time delivery",
+            "PO lines received on the committed date ÷ all PO lines",
+            "95% or more",
+            "25%",
+            "Goods receipts"
+          ],
+          [
+            "Quality acceptance",
+            "Value passing incoming inspection ÷ value received",
+            "99% or more",
+            "25%",
+            "Quality inspection records"
+          ],
+          [
+            "Spend with approved suppliers",
+            "Spend with suppliers on the approved list ÷ total spend",
+            "90% or more",
+            "10%",
+            "Purchasing system"
+          ],
+          [
+            "Requisition processing time",
+            "Average days from approved requisition to PO issue",
+            "At most 3 days",
+            "10%",
+            "Approval system"
+          ]
+        ],
+        "caption": "Cycle: quarterly"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Fix the baseline before the period starts",
+        "text": "Savings mean something only against a baseline agreed in advance, such as last year’s average price, the current contract price or the budget price. If the baseline is chosen afterwards, anyone can “save” by picking a high one."
+      },
+      {
+        "type": "h2",
+        "text": "Calculating savings properly"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Separate negotiated savings from market price movements. If raw material prices fall 8% across the market, buying 8% cheaper is not a personal achievement.",
+          "Use total cost of ownership where possible: price plus freight, storage and the cost of handling defects.",
+          "Record savings on actual volumes, not planned volumes.",
+          "Deduct costs caused by switching suppliers, such as rush buys, defects and line stoppages.",
+          "Have accounting confirm the figures before they drive any bonus."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example: separating market movements"
+      },
+      {
+        "type": "p",
+        "text": "In 2026 the average purchase price of a plastic resin was 30,000 VND/kg. In Q1 2027 the buyer secured 27,600 VND/kg, 8% lower. Over the same period the market reference index for this resin fell 5%, so the adjusted baseline is 28,500 VND/kg. Negotiated savings are (28,500 − 27,600) ÷ 28,500 ≈ 3.2%, not 8%. On 50 tonnes bought in the quarter, recorded savings are 50,000 × 900 = 45,000,000 VND rather than 120,000,000 VND. The method is fair both ways: when market prices rise, a buyer who holds price below the general increase still earns recorded savings."
+      },
+      {
+        "type": "h2",
+        "text": "KPIs by level in the purchasing team"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "KPI focus",
+          "Example additional metrics"
+        ],
+        "rows": [
+          [
+            "Buyer",
+            "Orders at the right price, time and quality",
+            "Requisition processing time, share of POs needing no amendment"
+          ],
+          [
+            "Strategic buyer",
+            "Framework agreements, supplier development",
+            "Categories under framework agreements, approved backup suppliers"
+          ],
+          [
+            "Purchasing manager",
+            "Total purchase cost, supply chain risk",
+            "Share of spend under contract, categories with a single supplier"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Worked quarterly score"
+      },
+      {
+        "type": "p",
+        "text": "Convention: each KPI scores achievement against target, capped at 0–120%; for “at most” metrics, score = target ÷ actual."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Target",
+          "Actual",
+          "Score",
+          "Weight",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "Cost savings",
+            "3%",
+            "4.5%",
+            "120%",
+            "30%",
+            "36.0"
+          ],
+          [
+            "On-time delivery",
+            "95%",
+            "88%",
+            "93%",
+            "25%",
+            "23.3"
+          ],
+          [
+            "Quality acceptance",
+            "99%",
+            "97%",
+            "98%",
+            "25%",
+            "24.5"
+          ],
+          [
+            "Spend with approved suppliers",
+            "90%",
+            "92%",
+            "102%",
+            "10%",
+            "10.2"
+          ],
+          [
+            "Requisition processing time",
+            "3 days",
+            "2.5 days",
+            "120%",
+            "10%",
+            "12.0"
+          ],
+          [
+            "Total",
+            "–",
+            "–",
+            "–",
+            "100%",
+            "106.0"
+          ]
+        ],
+        "caption": "Buyer responsible for packaging, Q1 2027"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "A total of 106 points",
+            "text": "On the surface it beats target. But delivery and quality are both below target, exactly the risk in the opening case."
+          },
+          {
+            "title": "Add a gate condition",
+            "text": "Many companies rule that if delivery or quality is below 90% of target, the savings score is capped at 100%. Here both are above 90%, so it does not apply."
+          },
+          {
+            "title": "Agree actions",
+            "text": "Find the cause of late deliveries at the new supplier, set an improvement plan with the supplier and consider a backup source."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Supplier scoring linked to purchasing KPIs"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Weight",
+          "How it is scored"
+        ],
+        "rows": [
+          [
+            "Quality",
+            "35%",
+            "Share passing incoming inspection"
+          ],
+          [
+            "Delivery",
+            "30%",
+            "Share delivered on time and in full"
+          ],
+          [
+            "Price",
+            "20%",
+            "Against the baseline and market prices"
+          ],
+          [
+            "Support and responsiveness",
+            "15%",
+            "Time to handle complaints and returns"
+          ]
+        ],
+        "caption": "Quarterly supplier scorecard"
+      },
+      {
+        "type": "p",
+        "text": "Supplier scores feed the buyer’s KPIs. A supplier below the threshold for two quarters in a row should go on an improvement plan or be replaced."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring only price savings and ignoring delivery and quality.",
+          "Choosing the baseline after the results are in.",
+          "Counting market price movements as personal achievement.",
+          "Not deducting the costs of switching suppliers.",
+          "Not measuring compliance, leaving room to buy off the approved list.",
+          "Paying savings bonuses before goods are delivered and inspected."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for purchasing KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Four KPI groups: cost, delivery, quality and compliance.",
+          "Baseline prices agreed before the review period.",
+          "A savings formula that separates market movements.",
+          "Gate conditions for delivery and quality.",
+          "A quarterly supplier scorecard.",
+          "Accounting confirms savings figures.",
+          "Quarterly reviews with an action plan."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When requisitions, approvals and inspection results sit in one flow, purchasing KPIs have data to check against. In HROnline the approval workflow records requisition processing times, the KPI library stores formulas and gate conditions, and the self-designed Dashboard helps the purchasing manager follow each buyer’s score by quarter."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What KPIs suit purchasing staff?",
+        "a": "Usually cost savings, on-time delivery, quality acceptance, spend with approved suppliers and requisition processing time."
+      },
+      {
+        "q": "How is the purchasing savings KPI calculated?",
+        "a": "The difference between baseline and actual price times quantity bought, divided by the value at baseline price. The baseline must be agreed before the period."
+      },
+      {
+        "q": "Why not measure price savings alone?",
+        "a": "It pushes towards cheap suppliers who deliver late or supply defects, costing more than the savings."
+      },
+      {
+        "q": "What are typical supplier evaluation criteria?",
+        "a": "Quality, delivery, price and support, scored quarterly with agreed weights."
+      },
+      {
+        "q": "What is a gate condition in purchasing KPIs?",
+        "a": "A rule that caps the savings score when delivery or quality falls below a threshold, so quality is not traded for price."
+      },
+      {
+        "q": "Monthly or quarterly purchasing KPIs?",
+        "a": "Quarterly usually fits better, since orders and deliveries vary month to month and savings take time to confirm."
+      }
+    ]
+  }
+}

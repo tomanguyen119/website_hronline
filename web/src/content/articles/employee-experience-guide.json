@@ -1,0 +1,814 @@
+{
+  "key": "employee-experience-guide",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "employee360",
+  "modules": [
+    "mobile",
+    "core-hr"
+  ],
+  "related": [
+    "employee-engagement-models",
+    "employee-satisfaction-survey",
+    "onboarding-offboarding-guide",
+    "flexible-benefits-plan"
+  ],
+  "vi": {
+    "slug": "trai-nghiem-nhan-vien",
+    "title": "Trải nghiệm nhân viên (EX): bản đồ hành trình và cách đo lường",
+    "description": "Trải nghiệm nhân viên là gì, đo thế nào: bản đồ hành trình 8 khoảnh khắc, người phụ trách từng điểm chạm, chỉ số cho mỗi khoảnh khắc và cách cải thiện 90 ngày.",
+    "metaTitle": "Trải nghiệm nhân viên (EX): bản đồ hành trình và đo lường",
+    "category": "future",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Kết quả khảo sát gắn kết năm nay giảm 6 điểm. Ban giám đốc hỏi nguyên nhân. HR có điểm số theo bộ phận, có vài trăm góp ý, nhưng không chỉ ra được vấn đề nằm ở đâu: ngày đầu đi làm lộn xộn, đánh giá cuối năm không minh bạch, hay thủ tục xin nghỉ phép quá rườm rà. Khảo sát cho biết có vấn đề, nhưng không cho biết vấn đề xảy ra ở khoảnh khắc nào."
+      },
+      {
+        "type": "p",
+        "text": "Trải nghiệm nhân viên (employee experience, EX) là tổng hợp những gì một người trải qua từ khi biết đến công ty cho đến sau khi nghỉ việc. Cách tiếp cận EX chia hành trình đó thành các khoảnh khắc cụ thể, gán người phụ trách và chỉ số cho từng khoảnh khắc, để sửa đúng chỗ. Bài này đưa ra bản đồ hành trình 8 khoảnh khắc, bảng chỉ số và cách triển khai trong 90 ngày."
+      },
+      {
+        "type": "h2",
+        "text": "EX khác gắn kết và hài lòng thế nào"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khái niệm",
+          "Câu hỏi trả lời",
+          "Cách đo điển hình"
+        ],
+        "rows": [
+          [
+            "Hài lòng",
+            "Nhân viên có hài lòng với điều kiện làm việc không",
+            "Khảo sát hài lòng hằng năm"
+          ],
+          [
+            "Gắn kết",
+            "Nhân viên có cam kết, sẵn sàng nỗ lực thêm không",
+            "Khảo sát gắn kết, eNPS"
+          ],
+          [
+            "Trải nghiệm nhân viên",
+            "Những khoảnh khắc nào tạo nên cảm nhận đó, và khoảnh khắc nào đang có vấn đề",
+            "Chỉ số theo từng khoảnh khắc, khảo sát ngắn ngay sau sự kiện"
+          ]
+        ],
+        "caption": "Ba khái niệm bổ sung cho nhau; EX giúp tìm nguyên nhân của điểm gắn kết."
+      },
+      {
+        "type": "h2",
+        "text": "Bản đồ hành trình 8 khoảnh khắc"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Khoảnh khắc",
+          "Điểm chạm chính",
+          "Người phụ trách",
+          "Chỉ số gợi ý"
+        ],
+        "rows": [
+          [
+            "1",
+            "Ứng tuyển và phỏng vấn",
+            "Tin tuyển dụng, phản hồi, lịch phỏng vấn",
+            "Tuyển dụng",
+            "Thời gian phản hồi ứng viên; điểm trải nghiệm ứng viên"
+          ],
+          [
+            "2",
+            "Nhận offer và trước ngày đầu",
+            "Thư mời, hồ sơ, hướng dẫn trước ngày đầu",
+            "Tuyển dụng và HR",
+            "Tỷ lệ nhận offer; tỷ lệ không đến ngày đầu"
+          ],
+          [
+            "3",
+            "Ngày đầu và 30 ngày đầu",
+            "Thiết bị, tài khoản, người hướng dẫn, kế hoạch 30 ngày",
+            "HR và quản lý trực tiếp",
+            "Tỷ lệ có đủ thiết bị ngày đầu; điểm khảo sát ngày 30"
+          ],
+          [
+            "4",
+            "Công việc hằng ngày",
+            "Lịch ca, chấm công, xin nghỉ, công cụ",
+            "Quản lý và HR vận hành",
+            "Thời gian duyệt đơn; số lỗi bảng công"
+          ],
+          [
+            "5",
+            "Nhận lương",
+            "Phiếu lương, giải đáp thắc mắc",
+            "C&B",
+            "Số thắc mắc phiếu lương mỗi kỳ; thời gian giải đáp"
+          ],
+          [
+            "6",
+            "Đánh giá và phát triển",
+            "Mục tiêu, đánh giá, phản hồi, đào tạo",
+            "Quản lý và HR",
+            "Tỷ lệ có buổi 1:1 định kỳ; điểm công bằng đánh giá"
+          ],
+          [
+            "7",
+            "Thay đổi lớn trong đời",
+            "Kết hôn, sinh con, ốm đau, chuyển nơi ở",
+            "HR và quản lý",
+            "Thời gian xử lý chế độ; điểm hỗ trợ"
+          ],
+          [
+            "8",
+            "Nghỉ việc",
+            "Thủ tục, bàn giao, chốt sổ, phỏng vấn nghỉ việc",
+            "HR",
+            "Thời gian hoàn tất thủ tục; điểm phỏng vấn nghỉ việc"
+          ]
+        ],
+        "caption": "Mẫu tham khảo; điều chỉnh theo ngành và cấu trúc doanh nghiệp."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Bắt đầu từ khoảnh khắc đau nhất",
+        "text": "Không cần sửa cả tám khoảnh khắc cùng lúc. Dùng góp ý khảo sát và phỏng vấn nghỉ việc để tìm hai khoảnh khắc bị nhắc nhiều nhất, sửa chúng trước."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: tìm nguyên nhân giảm điểm gắn kết"
+      },
+      {
+        "type": "p",
+        "text": "Công ty bán lẻ 400 nhân viên, điểm gắn kết giảm 6 điểm. HR mã hóa 320 góp ý theo 8 khoảnh khắc và đo chỉ số hiện tại."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoảnh khắc",
+          "Số góp ý tiêu cực",
+          "Chỉ số hiện tại",
+          "Phát hiện"
+        ],
+        "rows": [
+          [
+            "Ngày đầu và 30 ngày đầu",
+            "48",
+            "55% có đủ tài khoản, đồng phục ngày đầu",
+            "Cửa hàng mới mở thiếu chuẩn bị"
+          ],
+          [
+            "Công việc hằng ngày",
+            "96",
+            "Đơn xin nghỉ chờ duyệt bình quân 3,5 ngày",
+            "Quản lý cửa hàng duyệt trên giấy, gửi về văn phòng"
+          ],
+          [
+            "Nhận lương",
+            "71",
+            "1 thắc mắc trên 6 phiếu lương",
+            "Phiếu lương không ghi rõ giờ làm thêm, phụ cấp"
+          ],
+          [
+            "Đánh giá và phát triển",
+            "39",
+            "30% có 1:1 trong quý",
+            "Quản lý mới chưa được hướng dẫn"
+          ],
+          [
+            "Các khoảnh khắc khác",
+            "66",
+            "Không có bất thường lớn",
+            "Theo dõi tiếp"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Hai khoảnh khắc \"công việc hằng ngày\" và \"nhận lương\" chiếm 167 trên 320 góp ý tiêu cực. Hành động: chuyển xin nghỉ sang duyệt trên điện thoại với mục tiêu dưới 1 ngày; thiết kế lại phiếu lương có dòng riêng cho giờ làm thêm và từng phụ cấp. Sau 90 ngày đo lại hai chỉ số và chạy khảo sát ngắn."
+      },
+      {
+        "type": "h2",
+        "text": "Cách đo trải nghiệm theo khoảnh khắc"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chọn 1–2 chỉ số vận hành cho mỗi khoảnh khắc",
+            "text": "Chỉ số lấy được từ hệ thống: thời gian duyệt, số lỗi, số thắc mắc. Không cần khảo sát."
+          },
+          {
+            "title": "Khảo sát ngắn ngay sau sự kiện",
+            "text": "2–3 câu sau ngày đầu, sau kỳ lương, sau đánh giá, sau khi xử lý chế độ. Ngắn để tỷ lệ trả lời cao."
+          },
+          {
+            "title": "Gắn với khảo sát gắn kết năm",
+            "text": "Thêm câu hỏi mở theo khoảnh khắc để mã hóa góp ý."
+          },
+          {
+            "title": "Đặt mục tiêu và người phụ trách",
+            "text": "Mỗi chỉ số có mục tiêu và một người chịu trách nhiệm cải thiện."
+          },
+          {
+            "title": "Rà soát hằng quý",
+            "text": "Xem chỉ số, chọn khoảnh khắc ưu tiên cho quý sau."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khảo sát ngắn theo khoảnh khắc"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoảnh khắc",
+          "Thời điểm gửi",
+          "Câu hỏi mẫu"
+        ],
+        "rows": [
+          [
+            "Ngày đầu",
+            "Cuối ngày làm việc đầu tiên",
+            "Hôm nay bạn có đủ thông tin và công cụ để bắt đầu không? (1–5); Điều gì có thể tốt hơn?"
+          ],
+          [
+            "30 ngày đầu",
+            "Ngày 30",
+            "Bạn hiểu rõ kỳ vọng công việc chưa? (1–5); Người hướng dẫn có hỗ trợ đủ không? (1–5)"
+          ],
+          [
+            "Nhận lương",
+            "3 ngày sau ngày trả lương",
+            "Phiếu lương có dễ hiểu không? (1–5); Bạn có thắc mắc nào chưa được giải đáp?"
+          ],
+          [
+            "Sau đánh giá",
+            "1 tuần sau buổi đánh giá",
+            "Bạn thấy đánh giá công bằng không? (1–5); Bạn có biết bước phát triển tiếp theo?"
+          ],
+          [
+            "Nghỉ việc",
+            "Trước ngày làm việc cuối",
+            "Lý do chính bạn nghỉ việc? Bạn có giới thiệu công ty cho người quen không? (0–10)"
+          ]
+        ],
+        "caption": "Câu hỏi mẫu; giữ khảo sát dưới 1 phút."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Dữ liệu khảo sát là dữ liệu cá nhân",
+        "text": "Phản hồi gắn với mã nhân viên là dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15). Thông báo rõ mục đích, ai được xem, có ẩn danh hay không, và báo cáo theo nhóm đủ lớn để không nhận diện được cá nhân."
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò của quản lý trực tiếp"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn khoảnh khắc trong hành trình không do HR trực tiếp tạo ra. Nhân viên mới cảm nhận ngày đầu qua việc quản lý có ra đón, có giao việc rõ hay không. Đơn xin nghỉ chờ lâu vì quản lý chưa duyệt. Cảm nhận về đánh giá phụ thuộc vào cách quản lý nói chuyện trong buổi 1:1. Vì vậy chương trình EX cần coi quản lý là người thực hiện chính, còn HR thiết kế quy trình, cung cấp công cụ và đo lường."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc của quản lý",
+          "Tần suất",
+          "HR hỗ trợ bằng"
+        ],
+        "rows": [
+          [
+            "Đón nhân viên mới, giao kế hoạch 30 ngày",
+            "Mỗi lần có người mới",
+            "Mẫu kế hoạch 30 ngày, checklist ngày đầu"
+          ],
+          [
+            "Duyệt đơn nghỉ, đổi ca đúng hạn",
+            "Hằng ngày",
+            "Thông báo trên điện thoại, báo cáo đơn quá hạn"
+          ],
+          [
+            "Buổi 1:1 định kỳ",
+            "2–4 tuần một lần",
+            "Bộ câu hỏi gợi ý, nhắc lịch"
+          ],
+          [
+            "Phản hồi sau đánh giá",
+            "Mỗi kỳ đánh giá",
+            "Hướng dẫn cách phản hồi, mẫu kế hoạch phát triển"
+          ],
+          [
+            "Hỗ trợ khi nhân viên có biến cố",
+            "Khi phát sinh",
+            "Quy trình chế độ, đầu mối HR"
+          ]
+        ],
+        "caption": "Gợi ý phân vai."
+      },
+      {
+        "type": "p",
+        "text": "Đưa một vài chỉ số EX vào đánh giá quản lý, như tỷ lệ duyệt đơn đúng hạn và tỷ lệ có 1:1, là cách đơn giản để trải nghiệm nhân viên trở thành việc của cả tổ chức."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Chỉ đo gắn kết một lần mỗi năm",
+            "Không biết nguyên nhân",
+            "Chỉ số và khảo sát theo khoảnh khắc"
+          ],
+          [
+            "Sửa tất cả cùng lúc",
+            "Dàn trải, không thấy kết quả",
+            "Chọn 2 khoảnh khắc đau nhất"
+          ],
+          [
+            "Không có người phụ trách",
+            "Chỉ số không ai cải thiện",
+            "Mỗi khoảnh khắc một người chịu trách nhiệm"
+          ],
+          [
+            "Khảo sát quá dài, quá dày",
+            "Nhân viên mệt, bỏ qua",
+            "Dưới 1 phút, chỉ sau sự kiện"
+          ],
+          [
+            "Coi EX là việc của HR",
+            "Quản lý không thay đổi",
+            "Quản lý trực tiếp phụ trách nhiều khoảnh khắc"
+          ],
+          [
+            "Thu thập nhưng không phản hồi",
+            "Mất niềm tin vào khảo sát",
+            "Thông báo đã làm gì từ góp ý"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist triển khai EX trong 90 ngày"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã vẽ bản đồ 8 khoảnh khắc với điểm chạm và người phụ trách.",
+          "Đã mã hóa góp ý khảo sát gần nhất theo khoảnh khắc.",
+          "Đã chọn 2 khoảnh khắc ưu tiên.",
+          "Mỗi khoảnh khắc ưu tiên có chỉ số, mục tiêu, kế hoạch hành động.",
+          "Khảo sát ngắn sau sự kiện đã được thiết lập.",
+          "Đã thông báo cho nhân viên những gì thay đổi từ góp ý.",
+          "Lịch rà soát hằng quý đã có."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Điện thoại là nơi diễn ra phần lớn trải nghiệm"
+      },
+      {
+        "type": "p",
+        "text": "Với nhân viên ở cửa hàng, nhà máy, công trường, nhiều khoảnh khắc nhỏ diễn ra trên điện thoại: xem lịch ca, chấm công, xin nghỉ, xem phiếu lương. Trên ứng dụng di động HROnline, nhân viên làm các việc này và nhận thông báo duyệt; HR có dữ liệu như thời gian duyệt đơn để đo khoảnh khắc \"công việc hằng ngày\" mà không cần thêm khảo sát."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Trải nghiệm nhân viên là gì?",
+        "a": "Là tổng hợp những gì nhân viên trải qua từ khi ứng tuyển đến khi nghỉ việc, gồm con người, quy trình, công cụ và môi trường làm việc. EX chia hành trình thành các khoảnh khắc để cải thiện đúng chỗ."
+      },
+      {
+        "q": "EX khác gắn kết thế nào?",
+        "a": "Gắn kết là kết quả, EX là nguyên nhân. Cải thiện các khoảnh khắc trong hành trình là cách nâng điểm gắn kết bền vững."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có cần bản đồ hành trình không?",
+        "a": "Có, phiên bản gọn. Liệt kê 8 khoảnh khắc trên một trang, chọn 1–2 khoảnh khắc nhân viên phàn nàn nhiều nhất để sửa."
+      },
+      {
+        "q": "Đo EX có cần phần mềm chuyên dụng không?",
+        "a": "Không bắt buộc. Nhiều chỉ số lấy từ dữ liệu sẵn có như thời gian duyệt đơn, số thắc mắc phiếu lương. Khảo sát ngắn có thể chạy bằng biểu mẫu đơn giản."
+      },
+      {
+        "q": "Khảo sát ngắn có làm nhân viên mệt không?",
+        "a": "Nếu dưới 1 phút và chỉ gửi sau sự kiện quan trọng thì thường không. Quan trọng là phản hồi lại những gì đã thay đổi."
+      },
+      {
+        "q": "Ai chịu trách nhiệm trải nghiệm nhân viên?",
+        "a": "HR điều phối, nhưng quản lý trực tiếp phụ trách nhiều khoảnh khắc như 30 ngày đầu, công việc hằng ngày, đánh giá. Mỗi khoảnh khắc cần một người phụ trách rõ ràng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "employee-experience-guide",
+    "title": "Employee experience (EX): journey mapping and measurement",
+    "description": "What employee experience is and how to measure it: an 8-moment journey map, owners for each touchpoint, a metric per moment and a 90-day improvement approach.",
+    "metaTitle": "Employee experience (EX): journey mapping and measurement",
+    "category": "future",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "This year's engagement score fell 6 points. Leadership asks why. HR has scores by department and a few hundred comments, but cannot say where the problem lies: a chaotic first day, an opaque year-end review, or a cumbersome leave request process. The survey shows there is a problem but not in which moment it happens."
+      },
+      {
+        "type": "p",
+        "text": "Employee experience (EX) is everything a person goes through from first hearing about the company to after they leave. The EX approach breaks that journey into specific moments, each with an owner and a metric, so you fix the right thing. This article gives an 8-moment journey map, a metrics table and a 90-day rollout."
+      },
+      {
+        "type": "h2",
+        "text": "How EX differs from engagement and satisfaction"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Concept",
+          "Question it answers",
+          "Typical measure"
+        ],
+        "rows": [
+          [
+            "Satisfaction",
+            "Are employees content with their conditions?",
+            "Annual satisfaction survey"
+          ],
+          [
+            "Engagement",
+            "Are they committed and willing to go the extra mile?",
+            "Engagement survey, eNPS"
+          ],
+          [
+            "Employee experience",
+            "Which moments shape that feeling, and which ones are failing?",
+            "Metrics per moment, short surveys right after events"
+          ]
+        ],
+        "caption": "The three complement each other; EX helps explain engagement scores."
+      },
+      {
+        "type": "h2",
+        "text": "An 8-moment journey map"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Moment",
+          "Main touchpoints",
+          "Owner",
+          "Suggested metric"
+        ],
+        "rows": [
+          [
+            "1",
+            "Applying and interviewing",
+            "Job ads, responses, interview scheduling",
+            "Recruitment",
+            "Time to respond to candidates; candidate experience score"
+          ],
+          [
+            "2",
+            "Offer and pre-start",
+            "Offer letter, paperwork, pre-start guidance",
+            "Recruitment and HR",
+            "Offer acceptance; no-show rate on day one"
+          ],
+          [
+            "3",
+            "Day one and first 30 days",
+            "Equipment, accounts, buddy, 30-day plan",
+            "HR and line manager",
+            "Share fully equipped on day one; day-30 survey score"
+          ],
+          [
+            "4",
+            "Everyday work",
+            "Rosters, attendance, leave requests, tools",
+            "Managers and HR operations",
+            "Request approval time; timesheet errors"
+          ],
+          [
+            "5",
+            "Getting paid",
+            "Payslips, answering queries",
+            "C&B",
+            "Payslip queries per cycle; time to resolve"
+          ],
+          [
+            "6",
+            "Reviews and growth",
+            "Goals, reviews, feedback, training",
+            "Managers and HR",
+            "Share with regular one-to-ones; perceived fairness score"
+          ],
+          [
+            "7",
+            "Major life events",
+            "Marriage, childbirth, illness, relocation",
+            "HR and managers",
+            "Time to process entitlements; support score"
+          ],
+          [
+            "8",
+            "Leaving",
+            "Formalities, handover, insurance book closure, exit interview",
+            "HR",
+            "Time to complete formalities; exit interview score"
+          ]
+        ],
+        "caption": "Reference template; adapt to your sector and structure."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Start with the most painful moment",
+        "text": "You do not need to fix all eight at once. Use survey comments and exit interviews to find the two moments mentioned most, and fix those first."
+      },
+      {
+        "type": "h2",
+        "text": "Example: finding why engagement fell"
+      },
+      {
+        "type": "p",
+        "text": "A 400-person retailer's engagement score fell 6 points. HR codes 320 comments against the 8 moments and measures current metrics."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Moment",
+          "Negative comments",
+          "Current metric",
+          "Finding"
+        ],
+        "rows": [
+          [
+            "Day one and first 30 days",
+            "48",
+            "55% have accounts and uniforms on day one",
+            "New stores are under-prepared"
+          ],
+          [
+            "Everyday work",
+            "96",
+            "Leave requests wait 3.5 days on average",
+            "Store managers approve on paper and send it to head office"
+          ],
+          [
+            "Getting paid",
+            "71",
+            "1 query per 6 payslips",
+            "Payslips do not show overtime or allowances clearly"
+          ],
+          [
+            "Reviews and growth",
+            "39",
+            "30% had a one-to-one this quarter",
+            "New managers have not been briefed"
+          ],
+          [
+            "Other moments",
+            "66",
+            "No major anomalies",
+            "Keep monitoring"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "\"Everyday work\" and \"getting paid\" account for 167 of 320 negative comments. Actions: move leave approval to phones with a target under 1 day, and redesign payslips with separate lines for overtime and each allowance. After 90 days, re-measure both metrics and run a short survey."
+      },
+      {
+        "type": "h2",
+        "text": "Measuring experience by moment"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Pick 1–2 operational metrics per moment",
+            "text": "Metrics available from systems: approval times, errors, queries. No survey needed."
+          },
+          {
+            "title": "Short surveys right after events",
+            "text": "2–3 questions after day one, payday, reviews and entitlement processing. Short keeps response rates high."
+          },
+          {
+            "title": "Link to the annual engagement survey",
+            "text": "Add open questions by moment so comments can be coded."
+          },
+          {
+            "title": "Set targets and owners",
+            "text": "Each metric has a target and one person accountable for improving it."
+          },
+          {
+            "title": "Review quarterly",
+            "text": "Look at the metrics and choose priority moments for next quarter."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Short surveys by moment"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Moment",
+          "When to send",
+          "Sample questions"
+        ],
+        "rows": [
+          [
+            "Day one",
+            "End of the first working day",
+            "Did you have the information and tools to start today? (1–5); What could have been better?"
+          ],
+          [
+            "First 30 days",
+            "Day 30",
+            "Are your job expectations clear? (1–5); Has your buddy supported you enough? (1–5)"
+          ],
+          [
+            "Getting paid",
+            "3 days after payday",
+            "Was your payslip easy to understand? (1–5); Do you have an unanswered query?"
+          ],
+          [
+            "After a review",
+            "1 week after the review",
+            "Did the review feel fair? (1–5); Do you know your next development step?"
+          ],
+          [
+            "Leaving",
+            "Before the last working day",
+            "What is the main reason you are leaving? Would you recommend the company to a friend? (0–10)"
+          ]
+        ],
+        "caption": "Sample questions; keep each survey under a minute."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Survey data is personal data",
+        "text": "Responses linked to an employee ID are personal data under the Personal Data Protection Law 2025 (91/2025/QH15). State the purpose, who can see results and whether responses are anonymous, and report on groups large enough that individuals cannot be identified."
+      },
+      {
+        "type": "h2",
+        "text": "The line manager's role"
+      },
+      {
+        "type": "p",
+        "text": "Most moments in the journey are not created by HR directly. New starters judge day one by whether their manager greets them and gives clear work. Leave requests wait because the manager has not approved them. How fair a review feels depends on how the manager runs the one-to-one. An EX programme should treat managers as the main actors, with HR designing processes, providing tools and measuring."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Manager task",
+          "Frequency",
+          "HR support"
+        ],
+        "rows": [
+          [
+            "Welcome new starters and set a 30-day plan",
+            "Each new hire",
+            "30-day plan template, day-one checklist"
+          ],
+          [
+            "Approve leave and shift swaps on time",
+            "Daily",
+            "Phone notifications, overdue request reports"
+          ],
+          [
+            "Regular one-to-ones",
+            "Every 2–4 weeks",
+            "Suggested questions, reminders"
+          ],
+          [
+            "Feedback after reviews",
+            "Each review cycle",
+            "Feedback guidance, development plan template"
+          ],
+          [
+            "Support during life events",
+            "As needed",
+            "Entitlement procedures, an HR contact"
+          ]
+        ],
+        "caption": "Suggested split of roles."
+      },
+      {
+        "type": "p",
+        "text": "Putting a few EX metrics into manager reviews, such as on-time approval and one-to-one rates, is a simple way to make employee experience everyone's job."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Measuring engagement once a year only",
+            "Causes stay hidden",
+            "Metrics and surveys by moment"
+          ],
+          [
+            "Fixing everything at once",
+            "Spread thin, no visible results",
+            "Pick the 2 most painful moments"
+          ],
+          [
+            "No owners",
+            "Nobody improves the metrics",
+            "One accountable owner per moment"
+          ],
+          [
+            "Surveys too long or too frequent",
+            "Fatigue and skipped surveys",
+            "Under a minute, only after events"
+          ],
+          [
+            "Treating EX as HR's job",
+            "Managers do not change",
+            "Line managers own many moments"
+          ],
+          [
+            "Collecting without responding",
+            "Trust in surveys erodes",
+            "Tell staff what changed from their input"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "90-day EX rollout checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The 8-moment map is drawn with touchpoints and owners.",
+          "The latest survey comments are coded by moment.",
+          "Two priority moments are chosen.",
+          "Each priority moment has a metric, target and action plan.",
+          "Short post-event surveys are set up.",
+          "Staff have been told what changed from their feedback.",
+          "A quarterly review is scheduled."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The phone is where much of the experience happens"
+      },
+      {
+        "type": "p",
+        "text": "For staff in stores, factories and sites, many small moments happen on a phone: checking rosters, clocking in, requesting leave, viewing payslips. In the HROnline mobile app, employees do these and receive approval notifications, and HR gets data such as request approval times to measure the \"everyday work\" moment without another survey."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is employee experience?",
+        "a": "Everything employees go through from applying to leaving, including people, processes, tools and environment. EX breaks the journey into moments so improvements land in the right place."
+      },
+      {
+        "q": "How is EX different from engagement?",
+        "a": "Engagement is the outcome; EX is the cause. Improving moments in the journey is the sustainable way to lift engagement."
+      },
+      {
+        "q": "Does a small company need a journey map?",
+        "a": "Yes, a lean one. List the 8 moments on one page and fix the 1–2 that staff complain about most."
+      },
+      {
+        "q": "Do we need specialised software to measure EX?",
+        "a": "Not necessarily. Many metrics come from existing data such as approval times and payslip queries. Short surveys can run on a simple form."
+      },
+      {
+        "q": "Do short surveys cause fatigue?",
+        "a": "Usually not if they take under a minute and follow important events only. What matters is reporting back on what changed."
+      },
+      {
+        "q": "Who owns employee experience?",
+        "a": "HR coordinates, but line managers own many moments such as the first 30 days, everyday work and reviews. Each moment needs a clear owner."
+      }
+    ]
+  }
+}

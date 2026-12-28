@@ -1,0 +1,686 @@
+{
+  "key": "four-day-work-week",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "roster",
+  "modules": [
+    "shifts",
+    "attendance"
+  ],
+  "related": [
+    "working-hours-and-rest-rules",
+    "hybrid-work-performance",
+    "burnout-prevention",
+    "hr-trends-2027"
+  ],
+  "vi": {
+    "slug": "tuan-lam-viec-4-ngay",
+    "title": "Tuần làm việc 4 ngày: có khả thi ở Việt Nam và cách thí điểm",
+    "description": "Ba mô hình tuần làm việc 4 ngày, đối chiếu giới hạn giờ làm theo BLLĐ 2019, bảng tính chi phí và năng suất cho một nhóm 20 người và kế hoạch thí điểm 12 tuần.",
+    "metaTitle": "Tuần làm việc 4 ngày ở Việt Nam: khả thi và cách thí điểm",
+    "category": "future",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trong buổi phỏng vấn nghỉ việc, một kỹ sư giỏi nói thẳng: công ty mới không trả lương cao hơn, nhưng cho làm bốn ngày một tuần. Ban giám đốc nghe xong vừa tò mò vừa lo: liệu có hợp pháp không, khách hàng có chịu không, và nếu cả công ty nghỉ thứ Sáu thì ai trực điện thoại?"
+      },
+      {
+        "type": "p",
+        "text": "Tuần làm việc bốn ngày được bàn nhiều trên thế giới, nhưng ở Việt Nam câu hỏi thực tế hơn: mô hình nào phù hợp giới hạn giờ làm của Bộ luật Lao động, bộ phận nào làm được, chi phí và năng suất thay đổi ra sao, và thí điểm thế nào để có thể dừng lại nếu không hiệu quả. Bài này trả lời từng câu, kèm bảng tính cho một nhóm 20 người và kế hoạch thí điểm 12 tuần."
+      },
+      {
+        "type": "h2",
+        "text": "Ba mô hình tuần 4 ngày"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mô hình",
+          "Cách làm",
+          "Tổng giờ mỗi tuần",
+          "Lương",
+          "Điều kiện chính"
+        ],
+        "rows": [
+          [
+            "Nén giờ 4 × 10",
+            "4 ngày, mỗi ngày 10 giờ làm việc",
+            "40 giờ",
+            "Giữ nguyên",
+            "Doanh nghiệp quy định thời giờ làm việc theo tuần"
+          ],
+          [
+            "Giảm giờ 4 × 8",
+            "4 ngày, mỗi ngày 8 giờ",
+            "32 giờ",
+            "Giữ nguyên, kỳ vọng năng suất bù lại",
+            "Mục tiêu công việc đo được rõ ràng"
+          ],
+          [
+            "Luân phiên",
+            "Mỗi người nghỉ một ngày khác nhau trong tuần, bộ phận vẫn mở 5 hoặc 6 ngày",
+            "32–40 giờ",
+            "Giữ nguyên",
+            "Lịch ca và người thay thế rõ ràng"
+          ]
+        ],
+        "caption": "Các mô hình tham khảo; doanh nghiệp có thể kết hợp, ví dụ nén giờ cho khối văn phòng và luân phiên cho bộ phận chăm sóc khách hàng."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Giới hạn giờ làm theo BLLĐ 2019",
+        "text": "Thời giờ làm việc bình thường không quá 8 giờ một ngày và 48 giờ một tuần; nếu quy định theo tuần thì không quá 10 giờ một ngày và không quá 48 giờ một tuần (BLLĐ 2019 Điều 105). Mô hình 4 × 10 nằm trong giới hạn này. Thời giờ làm việc phải được ghi trong nội quy lao động và thông báo cho người lao động (Điều 118). Quy định về nghỉ hằng tuần, nghỉ giữa giờ và lao động đặc thù (lao động nữ mang thai, lao động chưa thành niên, công việc nặng nhọc) cần đối chiếu văn bản hiện hành trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Mô hình nào hợp với bộ phận nào"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bộ phận",
+          "Mô hình gợi ý",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Phát triển phần mềm, thiết kế, phân tích",
+            "Giảm giờ 4 × 8 hoặc nén giờ",
+            "Công việc đo bằng sản phẩm; cần giờ tập trung"
+          ],
+          [
+            "Kế toán, nhân sự",
+            "Nén giờ, tránh tuần chốt lương, quyết toán",
+            "Lịch cao điểm cố định cuối tháng, cuối năm"
+          ],
+          [
+            "Kinh doanh, chăm sóc khách hàng",
+            "Luân phiên",
+            "Khách hàng cần liên hệ được 5–6 ngày"
+          ],
+          [
+            "Sản xuất theo ca",
+            "Thường không phù hợp, hoặc ca 4 ngày làm 3 ngày nghỉ theo chu kỳ",
+            "Phụ thuộc dây chuyền, an toàn lao động khi ca dài"
+          ],
+          [
+            "Bán lẻ, dịch vụ",
+            "Luân phiên theo lịch ca",
+            "Lịch ca linh hoạt, phân bổ theo lưu lượng khách"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảng tính cho nhóm 20 người"
+      },
+      {
+        "type": "p",
+        "text": "Giả định: nhóm phát triển sản phẩm 20 người, lương bình quân 25.000.000 đồng/tháng, làm 5 ngày × 8 giờ. Thí điểm mô hình giảm giờ 4 × 8, giữ nguyên lương."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Trước thí điểm",
+          "Mục tiêu khi thí điểm",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Giờ làm mỗi người mỗi tuần",
+            "40",
+            "32",
+            "Giảm 20% giờ"
+          ],
+          [
+            "Quỹ lương tháng",
+            "500.000.000 đồng",
+            "500.000.000 đồng",
+            "Không đổi"
+          ],
+          [
+            "Chi phí lương mỗi giờ làm",
+            "khoảng 144.000 đồng",
+            "khoảng 180.000 đồng",
+            "Tăng 25% vì giờ giảm, lương giữ (tính theo 52 tuần, 12 tháng)"
+          ],
+          [
+            "Sản lượng (đầu việc hoàn thành mỗi sprint)",
+            "120",
+            "≥ 114",
+            "Chấp nhận giảm tối đa 5%"
+          ],
+          [
+            "Số cuộc họp mỗi tuần mỗi người",
+            "9",
+            "≤ 5",
+            "Cắt họp là nguồn bù năng suất chính"
+          ],
+          [
+            "Tỷ lệ nghỉ việc năm",
+            "18%",
+            "Giảm",
+            "So với nhóm đối chứng"
+          ],
+          [
+            "Ngày nghỉ ốm bình quân mỗi người mỗi quý",
+            "1,5",
+            "Giảm",
+            "So với cùng kỳ"
+          ]
+        ],
+        "caption": "Số liệu giả định để minh họa cách thiết lập chỉ số."
+      },
+      {
+        "type": "p",
+        "text": "Phép tính chi phí mỗi giờ: 25.000.000 × 12 ÷ (52 × 40) ≈ 144.000 đồng; khi giảm còn 32 giờ: 25.000.000 × 12 ÷ (52 × 32) ≈ 180.000 đồng. Câu hỏi kinh doanh không phải \"chi phí mỗi giờ có tăng không\" mà là \"sản lượng có giữ được không và chi phí thay người giảm bao nhiêu\". Nếu tỷ lệ nghỉ việc giảm từ 18% xuống 12%, tức khoảng 1 người mỗi năm, và chi phí thay một kỹ sư tương đương vài tháng lương, khoản tiết kiệm đó cần đặt cạnh phần năng suất có thể mất."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đặt ngưỡng dừng trước khi bắt đầu",
+        "text": "Thống nhất trước với ban giám đốc: nếu sản lượng giảm quá 5% trong hai sprint liên tiếp, hoặc khách hàng phàn nàn về thời gian phản hồi, nhóm quay lại lịch cũ. Ngưỡng dừng rõ ràng giúp ban giám đốc dễ đồng ý thí điểm hơn."
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch thí điểm 12 tuần"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tuần 1–2: Chuẩn bị và đo mốc",
+            "text": "Chọn nhóm thí điểm và nhóm đối chứng. Ghi số liệu mốc: sản lượng, giờ họp, nghỉ ốm, khảo sát mức độ căng thẳng."
+          },
+          {
+            "title": "Tuần 2: Thiết kế lại cách làm việc",
+            "text": "Cắt họp không cần thiết, đặt giờ tập trung không họp, thống nhất kênh liên lạc khẩn cấp vào ngày nghỉ."
+          },
+          {
+            "title": "Tuần 2: Thủ tục nội bộ",
+            "text": "Cập nhật thời giờ làm việc cho nhóm thí điểm trong nội quy hoặc quyết định áp dụng, thông báo bằng văn bản, lấy ý kiến tổ chức đại diện người lao động nếu có."
+          },
+          {
+            "title": "Tuần 3–10: Vận hành",
+            "text": "Chạy lịch mới, theo dõi chỉ số hằng tuần, họp rút kinh nghiệm hai tuần một lần."
+          },
+          {
+            "title": "Tuần 6: Đánh giá giữa kỳ",
+            "text": "So với ngưỡng dừng. Điều chỉnh lịch họp, phân công trực nếu cần."
+          },
+          {
+            "title": "Tuần 11–12: Tổng kết",
+            "text": "So sánh nhóm thí điểm với nhóm đối chứng và với mốc ban đầu. Khảo sát nhân viên, khách hàng nội bộ."
+          },
+          {
+            "title": "Sau tuần 12: Quyết định",
+            "text": "Mở rộng, điều chỉnh mô hình hoặc dừng. Ghi lại lý do quyết định."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những việc cần chuẩn bị về chấm công và tính lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cấu hình ca mới (ví dụ ca 10 giờ) và lịch nghỉ cho nhóm thí điểm trong hệ thống chấm công.",
+          "Xác định cách tính làm thêm giờ khi nhân viên làm vào ngày nghỉ mới: ngày đó là ngày nghỉ hằng tuần hay ngày làm việc bình thường theo lịch, vì mức trả làm thêm khác nhau (BLLĐ 2019 Điều 98: ngày thường ít nhất 150%, ngày nghỉ hằng tuần ít nhất 200%).",
+          "Ngày công chuẩn tháng thay đổi nếu tính lương theo ngày công; cập nhật công thức tính lương.",
+          "Phép năm vẫn tính theo ngày; cần quy định một ngày phép tương ứng bao nhiêu giờ khi ngày làm việc dài 10 giờ.",
+          "Kiểm tra giới hạn làm thêm theo ngày khi ngày làm việc bình thường đã là 10 giờ (BLLĐ 2019 Điều 107: tổng không quá 12 giờ một ngày nếu quy định theo tuần)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Truyền thông với nhân viên và khách hàng"
+      },
+      {
+        "type": "p",
+        "text": "Thí điểm dễ thất bại vì tin đồn hơn là vì năng suất. Nhân viên ngoài nhóm thí điểm có thể cảm thấy bất công; khách hàng có thể lo bị bỏ rơi vào ngày nghỉ. Nên thông báo rõ ba điều: đây là thí điểm có thời hạn và ngưỡng dừng; vì sao chọn nhóm này; các bộ phận khác sẽ được xem xét dựa trên kết quả. Với khách hàng, thông báo lịch phản hồi và kênh liên hệ khẩn cấp, không cần nói chi tiết mô hình nội bộ."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhóm thí điểm: cam kết về sản lượng, quy tắc họp, kênh khẩn cấp.",
+          "Nhóm khác: lý do chọn nhóm thí điểm, thời gian đánh giá, tiêu chí mở rộng.",
+          "Quản lý trực tiếp: cách theo dõi chỉ số, khi nào báo cáo vượt ngưỡng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Giữ nguyên số cuộc họp, chỉ bớt ngày",
+            "Dồn việc, căng thẳng tăng",
+            "Cắt họp trước khi cắt ngày"
+          ],
+          [
+            "Áp dụng cho cả công ty ngay",
+            "Khó dừng nếu thất bại",
+            "Thí điểm một nhóm có nhóm đối chứng"
+          ],
+          [
+            "Không đo mốc ban đầu",
+            "Không biết thành công hay thất bại",
+            "Đo 2 tuần trước thí điểm"
+          ],
+          [
+            "Không quy định ngày làm việc trong nội quy",
+            "Rủi ro tranh chấp, sai tính làm thêm",
+            "Cập nhật nội quy, thông báo văn bản"
+          ],
+          [
+            "Quên khách hàng",
+            "Phản hồi chậm, mất khách",
+            "Lịch luân phiên, kênh khẩn cấp"
+          ],
+          [
+            "Ngày 10 giờ cho công việc nặng nhọc",
+            "Rủi ro an toàn, mệt mỏi",
+            "Không áp dụng nén giờ cho công việc nặng nhọc, theo ca dài"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi thí điểm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã chọn mô hình phù hợp với từng bộ phận.",
+          "Thời giờ làm việc mới nằm trong giới hạn BLLĐ 2019 Điều 105.",
+          "Nội quy hoặc quyết định áp dụng đã cập nhật và thông báo.",
+          "Có nhóm đối chứng và số liệu mốc.",
+          "Có ngưỡng dừng được ban giám đốc đồng ý.",
+          "Lịch ca, chấm công, tính lương, làm thêm giờ đã cấu hình cho lịch mới.",
+          "Có kênh liên lạc khẩn cấp và người trực vào ngày nghỉ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lịch ca linh hoạt cần hệ thống hỗ trợ"
+      },
+      {
+        "type": "p",
+        "text": "Mô hình luân phiên hay nén giờ chỉ chạy trơn khi lịch ca, chấm công và bảng lương khớp với nhau. Với HROnline, HR thiết lập ca 8 hoặc 10 giờ và lịch nghỉ riêng cho từng nhóm trong phân hệ ca làm việc, nhân viên chấm công trên ứng dụng bằng GPS kèm ảnh chụp, dữ liệu công được chuyển sang bảng lương theo đúng lịch đã cấu hình."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tuần làm việc 4 ngày có hợp pháp ở Việt Nam không?",
+        "a": "Có thể, nếu giờ làm nằm trong giới hạn của BLLĐ 2019 Điều 105: theo tuần thì không quá 10 giờ một ngày và 48 giờ một tuần. Lịch làm việc cần được quy định trong nội quy và thông báo cho người lao động."
+      },
+      {
+        "q": "Làm 4 ngày có phải giảm lương không?",
+        "a": "Không bắt buộc. Mô hình nén giờ giữ nguyên tổng giờ và lương. Mô hình giảm giờ giữ lương là lựa chọn của doanh nghiệp, với kỳ vọng năng suất bù lại."
+      },
+      {
+        "q": "Nếu nhân viên làm vào ngày nghỉ mới thì trả làm thêm thế nào?",
+        "a": "Tùy ngày đó được quy định là ngày nghỉ hằng tuần hay không. Mức làm thêm vào ngày nghỉ hằng tuần ít nhất 200%, ngày thường ít nhất 150% (BLLĐ 2019 Điều 98). Quy định rõ trong nội quy."
+      },
+      {
+        "q": "Nhà máy sản xuất có áp dụng được không?",
+        "a": "Khó hơn vì phụ thuộc dây chuyền và an toàn lao động. Một số doanh nghiệp dùng chu kỳ ca luân phiên; cần đánh giá an toàn và giới hạn giờ trước khi áp dụng."
+      },
+      {
+        "q": "Thí điểm bao lâu là đủ?",
+        "a": "Khoảng 12 tuần để vượt qua giai đoạn mới lạ và có đủ số liệu so sánh. Có thể dừng sớm nếu chạm ngưỡng dừng."
+      },
+      {
+        "q": "Đo năng suất thế nào cho công việc văn phòng?",
+        "a": "Dùng chỉ số đầu ra đã có: đầu việc hoàn thành, thời gian phản hồi, mục tiêu OKR, chất lượng sản phẩm. So với nhóm đối chứng để loại yếu tố mùa vụ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "four-day-work-week",
+    "title": "The four-day work week: is it feasible in Vietnam and how to pilot it",
+    "description": "Three four-day week models checked against Labour Code 2019 hour limits, a cost and output sheet for a 20-person team and a 12-week pilot plan.",
+    "metaTitle": "The four-day work week in Vietnam: feasibility and a pilot",
+    "category": "future",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In an exit interview a strong engineer is blunt: the new company does not pay more, but it offers a four-day week. The leadership team is curious and worried in equal measure: is it legal, will customers accept it, and if everyone is off on Friday who answers the phone?"
+      },
+      {
+        "type": "p",
+        "text": "The four-day week is widely debated, but in Vietnam the practical questions are which model fits the Labour Code's hour limits, which teams can do it, how cost and output change, and how to pilot it so you can stop if it fails. This article answers each, with a sheet for a 20-person team and a 12-week pilot plan."
+      },
+      {
+        "type": "h2",
+        "text": "Three four-day models"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Model",
+          "How it works",
+          "Hours per week",
+          "Pay",
+          "Main condition"
+        ],
+        "rows": [
+          [
+            "Compressed 4 × 10",
+            "4 days of 10 working hours",
+            "40 hours",
+            "Unchanged",
+            "Working time defined on a weekly basis"
+          ],
+          [
+            "Reduced 4 × 8",
+            "4 days of 8 hours",
+            "32 hours",
+            "Unchanged, productivity expected to compensate",
+            "Clearly measurable work goals"
+          ],
+          [
+            "Rotating",
+            "Each person takes a different day off; the team stays open 5 or 6 days",
+            "32–40 hours",
+            "Unchanged",
+            "Clear rosters and cover"
+          ]
+        ],
+        "caption": "Reference models; they can be combined, such as compressed hours for office teams and rotation for customer care."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Hour limits under the Labour Code 2019",
+        "text": "Normal hours may not exceed 8 a day and 48 a week; on a weekly basis, no more than 10 a day and 48 a week (Labour Code 2019, Article 105). A 4 × 10 model is within these limits. Working time must be set out in the work rules and communicated to employees (Article 118). Check the current rules on weekly rest, breaks and special groups (pregnant workers, minors, heavy work) before applying it."
+      },
+      {
+        "type": "h2",
+        "text": "Which model suits which team"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Team",
+          "Suggested model",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Software, design, analysis",
+            "Reduced 4 × 8 or compressed",
+            "Work measured by output; needs focus time"
+          ],
+          [
+            "Accounting, HR",
+            "Compressed, avoiding payroll and year-end close weeks",
+            "Fixed peaks at month and year end"
+          ],
+          [
+            "Sales, customer care",
+            "Rotating",
+            "Customers expect contact 5–6 days"
+          ],
+          [
+            "Shift production",
+            "Often unsuitable, or a 4-on-3-off rotation",
+            "Line dependencies and safety on long shifts"
+          ],
+          [
+            "Retail, services",
+            "Rotating rosters",
+            "Flexible rosters matched to footfall"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A sheet for a 20-person team"
+      },
+      {
+        "type": "p",
+        "text": "Assumptions: a 20-person product team, average pay VND 25,000,000 a month, working 5 × 8. Pilot the reduced 4 × 8 model with pay unchanged."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Before",
+          "Pilot target",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Hours per person per week",
+            "40",
+            "32",
+            "20% fewer hours"
+          ],
+          [
+            "Monthly payroll",
+            "VND 500,000,000",
+            "VND 500,000,000",
+            "Unchanged"
+          ],
+          [
+            "Pay cost per hour worked",
+            "about VND 144,000",
+            "about VND 180,000",
+            "Up 25% as hours fall and pay holds (52 weeks, 12 months)"
+          ],
+          [
+            "Output (items done per sprint)",
+            "120",
+            "≥ 114",
+            "Up to 5% drop accepted"
+          ],
+          [
+            "Meetings per person per week",
+            "9",
+            "≤ 5",
+            "Cutting meetings is the main productivity offset"
+          ],
+          [
+            "Annual attrition",
+            "18%",
+            "Lower",
+            "Against a control group"
+          ],
+          [
+            "Average sick days per person per quarter",
+            "1.5",
+            "Lower",
+            "Against the same period"
+          ]
+        ],
+        "caption": "Hypothetical figures to show how to set the metrics."
+      },
+      {
+        "type": "p",
+        "text": "Cost per hour: 25,000,000 × 12 ÷ (52 × 40) ≈ VND 144,000; at 32 hours: 25,000,000 × 12 ÷ (52 × 32) ≈ VND 180,000. The business question is not whether hourly cost rises but whether output holds and how much replacement cost falls. If attrition drops from 18% to 12%, about one person a year, and replacing an engineer costs several months' pay, that saving should be set against any lost output."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Agree a stop threshold before you start",
+        "text": "Agree with leadership in advance: if output falls more than 5% for two sprints in a row, or customers complain about response times, the team returns to the old schedule. A clear stop rule makes approval easier."
+      },
+      {
+        "type": "h2",
+        "text": "A 12-week pilot plan"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Weeks 1–2: Prepare and baseline",
+            "text": "Choose a pilot team and a control team. Record output, meeting hours, sick days and a stress survey."
+          },
+          {
+            "title": "Week 2: Redesign how work happens",
+            "text": "Cut unnecessary meetings, set meeting-free focus time and agree an emergency channel for the day off."
+          },
+          {
+            "title": "Week 2: Internal formalities",
+            "text": "Update working time for the pilot team in the work rules or an application decision, notify in writing and consult the employee representative body if there is one."
+          },
+          {
+            "title": "Weeks 3–10: Run it",
+            "text": "Run the new schedule, track metrics weekly and hold a retrospective every two weeks."
+          },
+          {
+            "title": "Week 6: Mid-point review",
+            "text": "Compare against the stop threshold. Adjust meetings or cover as needed."
+          },
+          {
+            "title": "Weeks 11–12: Wrap up",
+            "text": "Compare the pilot with the control team and the baseline. Survey employees and internal customers."
+          },
+          {
+            "title": "After week 12: Decide",
+            "text": "Extend, adjust or stop, and record the reasons."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Attendance and payroll preparation"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Configure the new shift (such as a 10-hour shift) and the pilot team's days off in the attendance system.",
+          "Decide how overtime is paid when someone works on the new day off: is it a weekly rest day or a normal scheduled day? Rates differ (Labour Code 2019 Article 98: at least 150% on normal days, 200% on weekly rest days).",
+          "Standard monthly workdays change if pay is calculated per workday; update the payroll formula.",
+          "Annual leave is still counted in days; define how many hours one leave day represents on a 10-hour schedule.",
+          "Check daily overtime limits when the normal day is already 10 hours (Labour Code 2019 Article 107: no more than 12 hours a day in total on a weekly basis)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Communicating with employees and customers"
+      },
+      {
+        "type": "p",
+        "text": "Pilots fail on rumour more often than on productivity. Staff outside the pilot may feel it is unfair; customers may fear being left alone on the day off. Communicate three things clearly: it is a time-limited pilot with a stop threshold; why this team was chosen; and that other teams will be considered on the results. Tell customers the response schedule and emergency contact channel without detailing the internal model."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pilot team: output commitments, meeting rules, emergency channel.",
+          "Other teams: why the pilot team was chosen, the review date, expansion criteria.",
+          "Line managers: how to track metrics and when to report a breached threshold."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Same meetings, fewer days",
+            "Work piles up, stress rises",
+            "Cut meetings before cutting days"
+          ],
+          [
+            "Company-wide at once",
+            "Hard to stop if it fails",
+            "Pilot one team with a control group"
+          ],
+          [
+            "No baseline",
+            "No way to judge success",
+            "Measure 2 weeks before the pilot"
+          ],
+          [
+            "Schedule not in the work rules",
+            "Dispute risk, overtime miscalculated",
+            "Update the rules and notify in writing"
+          ],
+          [
+            "Forgetting customers",
+            "Slow responses, lost clients",
+            "Rotation and an emergency channel"
+          ],
+          [
+            "10-hour days for heavy work",
+            "Safety risk and fatigue",
+            "No compressed hours for heavy or long-shift work"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Pre-pilot checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A model is chosen for each team.",
+          "New working time is within Labour Code 2019 Article 105.",
+          "Work rules or an application decision are updated and communicated.",
+          "A control group and baseline data exist.",
+          "Leadership has agreed a stop threshold.",
+          "Rosters, attendance, payroll and overtime are configured for the new schedule.",
+          "There is an emergency channel and cover on the day off."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Flexible rosters need system support"
+      },
+      {
+        "type": "p",
+        "text": "Rotation and compressed models only run smoothly when rosters, attendance and payroll line up. In HROnline, HR sets 8- or 10-hour shifts and team-specific days off in the shifts module, employees clock in on the app with GPS and a photo, and attendance data flows into payroll on the configured schedule."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a four-day week legal in Vietnam?",
+        "a": "It can be, if hours stay within Labour Code 2019 Article 105: on a weekly basis no more than 10 hours a day and 48 a week. The schedule should be in the work rules and communicated to employees."
+      },
+      {
+        "q": "Does a four-day week mean lower pay?",
+        "a": "Not necessarily. Compressed hours keep total hours and pay. Reduced hours with pay unchanged is the company's choice, expecting productivity to compensate."
+      },
+      {
+        "q": "How is overtime paid on the new day off?",
+        "a": "It depends on whether that day is defined as a weekly rest day. Overtime on a weekly rest day is at least 200%, on a normal day at least 150% (Labour Code 2019 Article 98). Define it in the work rules."
+      },
+      {
+        "q": "Can a factory do it?",
+        "a": "It is harder because of line dependencies and safety. Some use rotating shift cycles; assess safety and hour limits first."
+      },
+      {
+        "q": "How long should the pilot run?",
+        "a": "About 12 weeks, to get past the novelty effect and gather comparable data. Stop early if the threshold is hit."
+      },
+      {
+        "q": "How do we measure office productivity?",
+        "a": "Use existing output measures: items completed, response times, OKR targets, product quality. Compare with the control team to remove seasonal effects."
+      }
+    ]
+  }
+}

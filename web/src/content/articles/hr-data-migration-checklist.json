@@ -1,0 +1,808 @@
+{
+  "key": "hr-data-migration-checklist",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "employeeForm",
+  "modules": [
+    "core-hr",
+    "payroll"
+  ],
+  "related": [
+    "hr-excel-vs-software",
+    "choosing-hr-software",
+    "hr-digital-transformation",
+    "hr-software-roi-calculation"
+  ],
+  "vi": {
+    "slug": "chuyen-du-lieu-nhan-su-tu-excel-sang-phan-mem",
+    "title": "Chuyển dữ liệu nhân sự từ Excel sang phần mềm: checklist làm sạch và đối soát",
+    "description": "Checklist chuyển dữ liệu nhân sự từ Excel sang phần mềm: làm sạch từng trường, đối soát số dư phép và lương kỳ đầu, lịch 6 tuần và xử lý dữ liệu cá nhân.",
+    "metaTitle": "Chuyển dữ liệu nhân sự từ Excel sang phần mềm: checklist",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày dự kiến chạy phần mềm nhân sự lùi lần thứ hai. Lý do không nằm ở phần mềm: file Excel có 1.240 dòng cho 1.180 nhân viên vì một số người có hai dòng; ngày vào làm có ba định dạng khác nhau; số dư phép năm của chi nhánh phía Nam được tính theo năm tài chính, còn phía Bắc theo năm dương lịch; lịch sử hợp đồng nằm ở bốn file riêng. Mỗi lần nhập thử, hệ thống báo hàng trăm lỗi."
+      },
+      {
+        "type": "p",
+        "text": "Chuyển dữ liệu là phần ít được chú ý nhất khi chọn phần mềm nhân sự, nhưng lại quyết định ngày chạy thật. Dữ liệu bẩn đưa vào hệ thống mới vẫn là dữ liệu bẩn, chỉ khó sửa hơn. Bài này đưa ra checklist làm sạch từng trường, bảng đối soát số dư đầu kỳ và lịch chuyển đổi sáu tuần."
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu nào cần chuyển"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm dữ liệu",
+          "Ví dụ trường",
+          "Mức ưu tiên",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Hồ sơ nhân viên",
+            "Mã nhân viên, họ tên, ngày sinh, giấy tờ tùy thân, liên hệ, phòng ban, chức danh, quản lý trực tiếp",
+            "Bắt buộc",
+            "Nền tảng cho mọi phân hệ"
+          ],
+          [
+            "Hợp đồng",
+            "Loại, số, ngày bắt đầu, ngày kết thúc, lịch sử ký",
+            "Bắt buộc",
+            "Cần cho cảnh báo hết hạn"
+          ],
+          [
+            "Lương và phụ cấp",
+            "Lương cơ bản, phụ cấp, lương đóng BHXH, tài khoản ngân hàng",
+            "Bắt buộc",
+            "Dữ liệu nhạy cảm, phân quyền chặt"
+          ],
+          [
+            "Bảo hiểm và thuế",
+            "Mã số BHXH, mã số thuế, người phụ thuộc",
+            "Bắt buộc",
+            "Đối chiếu với hồ sơ đã đăng ký"
+          ],
+          [
+            "Số dư đầu kỳ",
+            "Phép năm còn lại, công nợ, tạm ứng",
+            "Bắt buộc",
+            "Phải đối soát trước khi chạy"
+          ],
+          [
+            "Lịch sử",
+            "Lương các kỳ trước, đánh giá cũ, khen thưởng, kỷ luật",
+            "Tùy chọn",
+            "Có thể lưu dạng file đính kèm thay vì nhập chi tiết"
+          ]
+        ],
+        "caption": "Danh sách tham khảo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Quyết định chuyển bao nhiêu lịch sử",
+        "text": "Không nhất thiết chuyển mọi kỳ lương cũ vào hệ thống mới. Nhiều doanh nghiệp chỉ chuyển số dư đầu kỳ và lịch sử 12 tháng gần nhất, còn dữ liệu cũ lưu trữ dạng file theo chính sách lưu trữ hồ sơ."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist làm sạch theo trường"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường",
+          "Lỗi thường gặp",
+          "Cách kiểm tra trong Excel",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Mã nhân viên",
+            "Trùng, trống, người có hai mã",
+            "COUNTIF để tìm mã lặp; lọc ô trống",
+            "Một người một mã; ghi chú mã cũ nếu gộp"
+          ],
+          [
+            "Họ tên",
+            "Thừa khoảng trắng, viết hoa không thống nhất",
+            "TRIM, PROPER để so sánh",
+            "Chuẩn hóa một kiểu viết"
+          ],
+          [
+            "Ngày sinh, ngày vào làm",
+            "Nhiều định dạng, lưu dạng chữ",
+            "ISNUMBER để tìm ô không phải ngày",
+            "Chuyển về một định dạng ngày"
+          ],
+          [
+            "Giấy tờ tùy thân",
+            "Thiếu số 0 đầu, số cũ và số mới lẫn lộn",
+            "LEN để kiểm tra độ dài",
+            "Định dạng dạng chữ, cập nhật số hiện hành"
+          ],
+          [
+            "Phòng ban, chức danh",
+            "Cùng phòng nhiều tên gọi",
+            "Bảng tổng hợp đếm giá trị khác nhau",
+            "Lập danh mục chuẩn, thay theo danh mục"
+          ],
+          [
+            "Quản lý trực tiếp",
+            "Ghi tên thay vì mã, người quản lý đã nghỉ",
+            "Tra mã quản lý trong danh sách đang làm",
+            "Ghi mã, cập nhật người thay thế"
+          ],
+          [
+            "Lương, phụ cấp",
+            "Lẫn đơn vị, có công thức tham chiếu file khác",
+            "Dán giá trị, kiểm tra min, max",
+            "Một cột một khoản, đơn vị đồng"
+          ],
+          [
+            "Mã số thuế, mã BHXH",
+            "Thiếu, trùng, sai độ dài",
+            "COUNTIF, LEN",
+            "Đối chiếu với hồ sơ đã đăng ký"
+          ],
+          [
+            "Tài khoản ngân hàng",
+            "Thiếu số 0 đầu, sai ngân hàng",
+            "Định dạng chữ, đối chiếu với kỳ chi lương gần nhất",
+            "Xác nhận lại với nhân viên nếu nghi ngờ"
+          ]
+        ],
+        "caption": "Checklist tham khảo; bổ sung theo trường riêng của doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Đối soát số dư đầu kỳ"
+      },
+      {
+        "type": "p",
+        "text": "Số dư đầu kỳ là phần dễ gây tranh cãi nhất sau khi chạy thật. Ví dụ đối soát phép năm cho một nhân viên tại thời điểm chuyển đổi 01/01/2027:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Theo Excel cũ",
+          "Theo quy tắc hệ thống mới",
+          "Chênh lệch",
+          "Xử lý"
+        ],
+        "rows": [
+          [
+            "Phép năm 2026 được hưởng",
+            "13",
+            "13 (12 ngày cơ bản + 1 ngày thâm niên 5 năm)",
+            "0",
+            "Khớp"
+          ],
+          [
+            "Phép năm 2026 đã nghỉ",
+            "9",
+            "9",
+            "0",
+            "Khớp"
+          ],
+          [
+            "Phép 2026 còn lại được chuyển sang 2027 theo quy chế",
+            "4",
+            "3 (quy chế chỉ cho chuyển tối đa 3 ngày)",
+            "1",
+            "Xác định quy chế áp dụng; thanh toán hoặc ghi nhận ngày chênh lệch theo quy chế"
+          ],
+          [
+            "Phép năm 2027 được hưởng",
+            "Chưa có",
+            "13",
+            "–",
+            "Hệ thống tính tự động"
+          ]
+        ],
+        "caption": "Ví dụ giả định; quy định chuyển phép sang năm sau do doanh nghiệp quy định trong quy chế."
+      },
+      {
+        "type": "p",
+        "text": "Làm tương tự cho tạm ứng, công nợ và các khoản lương treo. Mỗi chênh lệch cần một quyết định và người duyệt, ghi lại trong biên bản đối soát."
+      },
+      {
+        "type": "h3",
+        "text": "Chạy song song một kỳ lương"
+      },
+      {
+        "type": "p",
+        "text": "Cách kiểm tra đáng tin nhất là chạy lương song song: tính kỳ lương cuối trên cả Excel và hệ thống mới, so từng người. Đặt ngưỡng: chênh lệch tổng dưới 0,1% quỹ lương và không có cá nhân chênh quá 10.000 đồng mà chưa giải thích được. Mọi chênh lệch phải tìm được nguyên nhân: công thức cũ sai, tham số mới sai hay dữ liệu đầu vào khác nhau."
+      },
+      {
+        "type": "h2",
+        "text": "Lịch chuyển đổi 6 tuần"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tuần 1: Kiểm kê dữ liệu",
+            "text": "Liệt kê mọi file, chủ sở hữu, phạm vi. Chọn một nguồn chuẩn cho mỗi nhóm dữ liệu."
+          },
+          {
+            "title": "Tuần 2: Làm sạch",
+            "text": "Chạy checklist theo trường. Lập danh mục chuẩn phòng ban, chức danh, loại hợp đồng."
+          },
+          {
+            "title": "Tuần 3: Nhập thử lần 1",
+            "text": "Nhập vào môi trường thử, ghi lỗi, sửa tại nguồn. Không sửa trực tiếp trên hệ thống thử."
+          },
+          {
+            "title": "Tuần 4: Đối soát số dư",
+            "text": "Đối soát phép, tạm ứng, công nợ. Duyệt các chênh lệch."
+          },
+          {
+            "title": "Tuần 5: Nhập thử lần 2 và chạy lương song song",
+            "text": "Nhập lại dữ liệu đã sửa, chạy kỳ lương song song, so từng người."
+          },
+          {
+            "title": "Tuần 6: Khóa dữ liệu và chạy thật",
+            "text": "Ngừng cập nhật Excel từ ngày khóa. Nhập chính thức. Thông báo nhân viên kiểm tra hồ sơ của mình."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Dữ liệu cá nhân trong quá trình chuyển đổi",
+        "text": "Hồ sơ, lương, giấy tờ tùy thân, tài khoản ngân hàng là dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15). Khi chuyển đổi: giới hạn người được truy cập file, không gửi file qua kênh chat cá nhân, xóa bản sao tạm sau khi nhập, và thỏa thuận rõ với nhà cung cấp về bảo mật và xử lý dữ liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: kiểm kê dữ liệu của một doanh nghiệp 1.180 nhân viên"
+      },
+      {
+        "type": "p",
+        "text": "Quay lại câu chuyện đầu bài. Tuần đầu tiên, nhóm dự án kiểm kê và tìm thấy:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Số lượng",
+          "Nguyên nhân",
+          "Cách xử lý"
+        ],
+        "rows": [
+          [
+            "Nhân viên có hai dòng",
+            "60",
+            "Nghỉ việc rồi quay lại, được tạo mã mới",
+            "Gộp về một mã, giữ lịch sử hợp đồng"
+          ],
+          [
+            "Ngày vào làm dạng chữ hoặc sai định dạng",
+            "214",
+            "Ba người nhập liệu dùng ba kiểu khác nhau",
+            "Chuyển đổi hàng loạt, kiểm tra mẫu 10%"
+          ],
+          [
+            "Phòng ban có nhiều tên gọi",
+            "31 tên cho 18 phòng",
+            "Đổi tên phòng nhưng không cập nhật file cũ",
+            "Danh mục chuẩn 18 phòng"
+          ],
+          [
+            "Quản lý trực tiếp đã nghỉ việc",
+            "42",
+            "Không cập nhật khi quản lý nghỉ",
+            "Trưởng bộ phận chỉ định người thay"
+          ],
+          [
+            "Số dư phép theo hai quy tắc",
+            "2 chi nhánh",
+            "Quy chế áp dụng khác nhau",
+            "Thống nhất một quy chế từ năm 2027, đối soát số dư theo quy chế cũ"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Kiểm kê chỉ mất một tuần nhưng cho thấy vì sao hai lần nhập thử trước đều thất bại. Từ danh sách này, nhóm dự án ước tính được công làm sạch và đặt lại ngày chạy thật có cơ sở."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Nhập thẳng file Excel cũ",
+            "Hàng trăm lỗi, lùi ngày chạy",
+            "Làm sạch theo checklist trước"
+          ],
+          [
+            "Sửa lỗi trên hệ thống thử",
+            "Lỗi quay lại ở lần nhập sau",
+            "Sửa tại nguồn"
+          ],
+          [
+            "Không có ngày khóa dữ liệu",
+            "Excel và hệ thống lệch nhau",
+            "Ngày khóa rõ ràng, thông báo trước"
+          ],
+          [
+            "Bỏ qua đối soát số dư",
+            "Tranh cãi về phép, tạm ứng",
+            "Biên bản đối soát có người duyệt"
+          ],
+          [
+            "Không chạy lương song song",
+            "Sai lương kỳ đầu",
+            "Một kỳ song song, so từng người"
+          ],
+          [
+            "Gửi file dữ liệu qua chat",
+            "Rò rỉ dữ liệu cá nhân",
+            "Kênh chia sẻ có phân quyền"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước ngày chạy thật"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi nhân viên có đúng một mã, không trùng.",
+          "Ngày tháng cùng một định dạng ngày.",
+          "Danh mục phòng ban, chức danh đã chuẩn hóa.",
+          "Quản lý trực tiếp ghi bằng mã, đều đang làm việc.",
+          "Số dư phép, tạm ứng đã đối soát và duyệt.",
+          "Kỳ lương song song đạt ngưỡng chênh lệch đã đặt.",
+          "Bản sao tạm đã xóa, quyền truy cập đã thu hồi.",
+          "Nhân viên đã được mời kiểm tra hồ sơ cá nhân."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nhân viên tự kiểm tra hồ sơ"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi chạy thật, mời nhân viên kiểm tra hồ sơ của mình trên ứng dụng là cách rẻ nhất để phát hiện lỗi còn sót. Trên HROnline, HR nhập dữ liệu hồ sơ, hợp đồng, số dư đầu kỳ bằng mẫu nhập, nhân viên đăng nhập bằng mã OTP qua email hoặc tài khoản Google, Microsoft để xem và gửi yêu cầu cập nhật thông tin, HR duyệt thay đổi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chuyển dữ liệu nhân sự sang phần mềm mất bao lâu?",
+        "a": "Với doanh nghiệp vài trăm nhân viên, thường khoảng 4–8 tuần tùy chất lượng dữ liệu. Phần lớn thời gian nằm ở làm sạch và đối soát, không phải nhập."
+      },
+      {
+        "q": "Có cần chuyển toàn bộ lịch sử lương không?",
+        "a": "Không bắt buộc. Nhiều doanh nghiệp chuyển số dư đầu kỳ và 12 tháng gần nhất, lưu dữ liệu cũ dạng file theo chính sách lưu trữ."
+      },
+      {
+        "q": "Nên chọn thời điểm chuyển đổi nào?",
+        "a": "Đầu năm hoặc đầu quý thường thuận lợi vì số dư phép, kỳ kê khai thuế bắt đầu mới. Tránh trùng tuần chốt lương, quyết toán."
+      },
+      {
+        "q": "Làm sao biết dữ liệu đã đủ sạch?",
+        "a": "Nhập thử không còn lỗi chặn, số dư đã đối soát, kỳ lương song song đạt ngưỡng chênh lệch đã đặt."
+      },
+      {
+        "q": "Ai chịu trách nhiệm dữ liệu khi chuyển đổi?",
+        "a": "Mỗi nhóm dữ liệu có một chủ sở hữu: hồ sơ do HR, lương do C&B, tài khoản ngân hàng do kế toán. Trưởng dự án điều phối và duyệt chênh lệch."
+      },
+      {
+        "q": "Có phải ngừng dùng Excel ngay sau khi chạy thật?",
+        "a": "Ngừng cập nhật Excel làm nguồn dữ liệu từ ngày khóa. Excel vẫn dùng được để phân tích từ dữ liệu xuất ra hệ thống."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-data-migration-checklist",
+    "title": "Moving HR data from Excel to software: cleansing and reconciliation checklist",
+    "description": "Moving HR data from Excel to software: field-by-field cleansing, reconciling leave balances and the first payroll, a 6-week cut-over and data handling.",
+    "metaTitle": "Moving HR data from Excel to software: a checklist",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The HR software go-live slips for the second time. Not because of the software: the Excel file has 1,240 rows for 1,180 employees because some people appear twice; start dates come in three formats; the southern branch counts leave by financial year, the north by calendar year; contract history sits in four separate files. Every trial import returns hundreds of errors."
+      },
+      {
+        "type": "p",
+        "text": "Data migration is the least discussed part of choosing HR software, yet it decides the go-live date. Dirty data in a new system is still dirty, only harder to fix. This article gives a field-by-field cleansing checklist, an opening balance reconciliation table and a six-week cut-over plan."
+      },
+      {
+        "type": "h2",
+        "text": "What data to migrate"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data group",
+          "Example fields",
+          "Priority",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Employee records",
+            "Employee ID, name, date of birth, ID document, contacts, department, title, line manager",
+            "Required",
+            "The base for every module"
+          ],
+          [
+            "Contracts",
+            "Type, number, start and end dates, signing history",
+            "Required",
+            "Needed for expiry alerts"
+          ],
+          [
+            "Pay and allowances",
+            "Base pay, allowances, insurable salary, bank account",
+            "Required",
+            "Sensitive; tight permissions"
+          ],
+          [
+            "Insurance and tax",
+            "Social insurance number, tax code, dependants",
+            "Required",
+            "Check against registered records"
+          ],
+          [
+            "Opening balances",
+            "Leave remaining, receivables, advances",
+            "Required",
+            "Reconcile before go-live"
+          ],
+          [
+            "History",
+            "Past payrolls, old reviews, awards, discipline",
+            "Optional",
+            "Can be stored as attachments instead of detailed import"
+          ]
+        ],
+        "caption": "Reference list."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Decide how much history to move",
+        "text": "You do not have to migrate every past payroll. Many companies move opening balances and the last 12 months, and archive older data as files under the records retention policy."
+      },
+      {
+        "type": "h2",
+        "text": "Field-by-field cleansing checklist"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Field",
+          "Common errors",
+          "How to check in Excel",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Employee ID",
+            "Duplicates, blanks, two IDs for one person",
+            "COUNTIF for repeats; filter blanks",
+            "One ID per person; note the old ID if merged"
+          ],
+          [
+            "Name",
+            "Extra spaces, inconsistent capitals",
+            "TRIM and PROPER to compare",
+            "One standard form"
+          ],
+          [
+            "Date of birth, start date",
+            "Mixed formats, stored as text",
+            "ISNUMBER to find non-dates",
+            "Convert to one date format"
+          ],
+          [
+            "ID document",
+            "Leading zeros lost, old and new numbers mixed",
+            "LEN to check length",
+            "Store as text; update to the current number"
+          ],
+          [
+            "Department, title",
+            "Several names for one department",
+            "A pivot counting distinct values",
+            "Build a standard list and map to it"
+          ],
+          [
+            "Line manager",
+            "Names instead of IDs, managers who have left",
+            "Look up the manager ID among active staff",
+            "Use IDs; update to the replacement"
+          ],
+          [
+            "Pay, allowances",
+            "Mixed units, formulas linked to other files",
+            "Paste values; check min and max",
+            "One column per item, in VND"
+          ],
+          [
+            "Tax code, social insurance number",
+            "Missing, duplicate, wrong length",
+            "COUNTIF, LEN",
+            "Check against registered records"
+          ],
+          [
+            "Bank account",
+            "Leading zeros lost, wrong bank",
+            "Store as text; compare with the last payment run",
+            "Confirm with the employee if in doubt"
+          ]
+        ],
+        "caption": "Reference checklist; add your own fields."
+      },
+      {
+        "type": "h2",
+        "text": "Reconciling opening balances"
+      },
+      {
+        "type": "p",
+        "text": "Opening balances cause the most disputes after go-live. Example annual leave reconciliation for one employee at a 1 January 2027 cut-over:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Old Excel",
+          "New system rule",
+          "Difference",
+          "Action"
+        ],
+        "rows": [
+          [
+            "2026 leave entitlement",
+            "13",
+            "13 (12 base + 1 for 5 years' service)",
+            "0",
+            "Matches"
+          ],
+          [
+            "2026 leave taken",
+            "9",
+            "9",
+            "0",
+            "Matches"
+          ],
+          [
+            "2026 leave carried to 2027 under the policy",
+            "4",
+            "3 (policy allows at most 3 days)",
+            "1",
+            "Confirm which policy applies; pay or record the extra day per the policy"
+          ],
+          [
+            "2027 entitlement",
+            "Not yet",
+            "13",
+            "–",
+            "Calculated by the system"
+          ]
+        ],
+        "caption": "Hypothetical example; carry-over rules are set in the company's policy."
+      },
+      {
+        "type": "p",
+        "text": "Do the same for advances, receivables and held pay. Each difference needs a decision and an approver, recorded in the reconciliation minutes."
+      },
+      {
+        "type": "h3",
+        "text": "Run one payroll in parallel"
+      },
+      {
+        "type": "p",
+        "text": "The most reliable check is a parallel run: calculate the last payroll in both Excel and the new system and compare each person. Set thresholds: a total difference under 0.1% of payroll and no individual difference over VND 10,000 left unexplained. Every difference must have a cause: a wrong old formula, a wrong new parameter or different input data."
+      },
+      {
+        "type": "h2",
+        "text": "A 6-week cut-over plan"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Week 1: Inventory",
+            "text": "List every file, owner and scope. Choose one source of truth per data group."
+          },
+          {
+            "title": "Week 2: Cleanse",
+            "text": "Run the field checklist. Build standard lists for departments, titles and contract types."
+          },
+          {
+            "title": "Week 3: Trial import 1",
+            "text": "Import to a test environment, log errors and fix them at source. Do not fix directly in the test system."
+          },
+          {
+            "title": "Week 4: Reconcile balances",
+            "text": "Reconcile leave, advances and receivables. Approve differences."
+          },
+          {
+            "title": "Week 5: Trial import 2 and parallel payroll",
+            "text": "Re-import corrected data, run the parallel payroll and compare each person."
+          },
+          {
+            "title": "Week 6: Freeze and go live",
+            "text": "Stop updating Excel from the freeze date. Do the final import. Ask employees to check their records."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Personal data during migration",
+        "text": "Records, pay, ID documents and bank accounts are personal data under the Personal Data Protection Law 2025 (91/2025/QH15). During migration, limit who can access files, do not send files through personal chat apps, delete temporary copies after import and agree security and processing terms with the vendor."
+      },
+      {
+        "type": "h2",
+        "text": "Example: an inventory for a 1,180-person company"
+      },
+      {
+        "type": "p",
+        "text": "Back to the opening story. In week one the project team takes stock and finds:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Problem",
+          "Count",
+          "Cause",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Employees with two rows",
+            "60",
+            "Rehires given new IDs",
+            "Merge into one ID, keep contract history"
+          ],
+          [
+            "Start dates as text or wrong format",
+            "214",
+            "Three data-entry people used three styles",
+            "Bulk convert, sample-check 10%"
+          ],
+          [
+            "Departments with several names",
+            "31 names for 18 departments",
+            "Renames not applied to old files",
+            "A standard list of 18"
+          ],
+          [
+            "Line managers who have left",
+            "42",
+            "Not updated when managers left",
+            "Department heads name replacements"
+          ],
+          [
+            "Leave balances under two rules",
+            "2 branches",
+            "Different policies applied",
+            "One policy from 2027; reconcile under the old policies"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "The inventory takes one week but shows why both earlier trial imports failed. From this list the team can estimate the cleansing effort and set a realistic go-live date."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Importing the old Excel as is",
+            "Hundreds of errors and a delayed go-live",
+            "Cleanse with the checklist first"
+          ],
+          [
+            "Fixing errors in the test system",
+            "Errors return on the next import",
+            "Fix at source"
+          ],
+          [
+            "No data freeze date",
+            "Excel and the system drift apart",
+            "A clear freeze date announced in advance"
+          ],
+          [
+            "Skipping balance reconciliation",
+            "Disputes over leave and advances",
+            "Signed reconciliation minutes"
+          ],
+          [
+            "No parallel payroll",
+            "Wrong pay in the first cycle",
+            "One parallel cycle, compared per person"
+          ],
+          [
+            "Sending data files via chat",
+            "Personal data leaks",
+            "A permissioned sharing channel"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Go-live checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each employee has exactly one unique ID.",
+          "Dates share one date format.",
+          "Department and title lists are standardised.",
+          "Line managers are recorded by ID and are all active.",
+          "Leave and advance balances are reconciled and approved.",
+          "The parallel payroll is within the agreed thresholds.",
+          "Temporary copies are deleted and access revoked.",
+          "Employees have been invited to check their records."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Employees check their own records"
+      },
+      {
+        "type": "p",
+        "text": "After go-live, inviting employees to check their records in the app is the cheapest way to catch remaining errors. In HROnline, HR imports records, contracts and opening balances using import templates; employees sign in with an email OTP or a Google or Microsoft account to view their data and request updates, which HR approves."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does HR data migration take?",
+        "a": "For a company of a few hundred people, usually around 4–8 weeks depending on data quality. Most of the time goes on cleansing and reconciliation, not importing."
+      },
+      {
+        "q": "Do we need to migrate all payroll history?",
+        "a": "No. Many companies move opening balances and the last 12 months, and archive older data as files under the retention policy."
+      },
+      {
+        "q": "When is the best time to cut over?",
+        "a": "The start of a year or quarter is usually easiest, as leave balances and tax periods reset. Avoid payroll close and finalisation weeks."
+      },
+      {
+        "q": "How do we know the data is clean enough?",
+        "a": "Trial imports show no blocking errors, balances are reconciled and the parallel payroll meets the agreed thresholds."
+      },
+      {
+        "q": "Who owns the data during migration?",
+        "a": "Each data group has an owner: records with HR, pay with C&B, bank accounts with accounting. The project lead coordinates and approves differences."
+      },
+      {
+        "q": "Must we stop using Excel straight after go-live?",
+        "a": "Stop using Excel as the source of data from the freeze date. It can still be used for analysis on data exported from the system."
+      }
+    ]
+  }
+}

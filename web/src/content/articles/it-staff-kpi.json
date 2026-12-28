@@ -1,0 +1,741 @@
+{
+  "key": "it-staff-kpi",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiLibrary",
+  "modules": [
+    "performance",
+    "tasks",
+    "analytics"
+  ],
+  "related": [
+    "kpi-examples-by-department",
+    "project-management-kpi",
+    "kpi-guide",
+    "smart-goals-guide"
+  ],
+  "vi": {
+    "slug": "kpi-nhan-vien-it",
+    "title": "KPI cho nhân viên IT: lập trình viên, IT helpdesk, quản trị hệ thống",
+    "description": "KPI cho nhân viên IT theo 3 vai trò lập trình viên, helpdesk, quản trị hệ thống: công thức, trọng số, nguồn dữ liệu, ví dụ chấm điểm và chỉ số không nên đo.",
+    "metaTitle": "KPI nhân viên IT: lập trình viên, helpdesk, quản trị hệ thống",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty phần mềm 80 người áp KPI “số dòng code mỗi tháng” cho lập trình viên. Sau hai quý, số dòng code tăng gần gấp đôi, nhưng lỗi trên môi trường thật cũng tăng, và hai lập trình viên giỏi nhất nghỉ việc vì thấy bị đo bằng thước sai. Ở công ty khác, phòng IT nội bộ không có KPI nào: helpdesk bận cả ngày nhưng ban giám đốc chỉ nghe phàn nàn “IT chậm”, không có số liệu nào chứng minh điều ngược lại."
+      },
+      {
+        "type": "p",
+        "text": "KPI cho nhân viên IT khó vì công việc vừa mang tính sáng tạo vừa phụ thuộc nhóm. Đo sai thì người giỏi bỏ đi; không đo thì không ai thấy được giá trị. Bài này đưa ra thẻ KPI cho ba vai trò phổ biến, có công thức, trọng số và nguồn dữ liệu, một ví dụ chấm điểm quý, và danh sách những chỉ số không nên dùng."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc khi đặt KPI cho IT"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đo kết quả cho người dùng và doanh nghiệp, không đo khối lượng hoạt động như số dòng code, số commit.",
+          "Kết hợp chỉ số tốc độ với chỉ số chất lượng, để không ai đạt điểm bằng cách làm ẩu.",
+          "Ưu tiên chỉ số cấp nhóm cho công việc phụ thuộc nhóm; chỉ số cá nhân chỉ cho phần cá nhân kiểm soát được.",
+          "Lấy dữ liệu tự động từ hệ thống quản lý công việc, ticket, giám sát, tránh tự khai.",
+          "Giới hạn 4–6 KPI cho mỗi vai trò."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI lập trình viên"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Hoàn thành cam kết sprint",
+            "Điểm công việc hoàn thành ÷ điểm cam kết đầu sprint, bình quân quý",
+            "25%",
+            "Hệ thống quản lý công việc"
+          ],
+          [
+            "Lỗi lọt ra môi trường thật",
+            "Số lỗi mức nghiêm trọng trở lên phát hiện sau phát hành, gắn với phần việc của người đó",
+            "25%",
+            "Hệ thống quản lý lỗi"
+          ],
+          [
+            "Thời gian từ hoàn thành code đến phát hành",
+            "Bình quân số ngày từ khi yêu cầu gộp code được mở đến khi lên môi trường thật",
+            "15%",
+            "Kho mã nguồn, hệ thống triển khai"
+          ],
+          [
+            "Chất lượng review code",
+            "Tỷ lệ yêu cầu gộp code được review trong 1 ngày làm việc",
+            "15%",
+            "Kho mã nguồn"
+          ],
+          [
+            "Mục tiêu kỹ thuật cá nhân",
+            "Hoàn thành mục tiêu đã thống nhất như viết tài liệu, nâng cấp thư viện, kèm cặp",
+            "20%",
+            "Đánh giá của trưởng nhóm"
+          ]
+        ],
+        "caption": "Chu kỳ đánh giá: quý"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chỉ số nhóm cho tốc độ, chỉ số cá nhân cho chất lượng",
+        "text": "Tốc độ phát hành phụ thuộc cả nhóm và quy trình. Nhiều doanh nghiệp đặt chỉ số tốc độ ở cấp nhóm, còn chỉ số chất lượng và mục tiêu kỹ thuật ở cấp cá nhân, để không ai bị phạt vì điểm nghẽn ngoài tầm kiểm soát."
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI IT helpdesk"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Thời gian phản hồi đầu tiên",
+            "Tỷ lệ ticket được phản hồi trong mục tiêu (ví dụ 30 phút trong giờ làm việc)",
+            "20%",
+            "Hệ thống ticket"
+          ],
+          [
+            "Giải quyết đúng hạn",
+            "Tỷ lệ ticket đóng trong thời hạn cam kết theo mức ưu tiên",
+            "25%",
+            "Hệ thống ticket"
+          ],
+          [
+            "Giải quyết ngay lần đầu",
+            "Ticket đóng không phải chuyển cấp hoặc mở lại ÷ tổng ticket",
+            "20%",
+            "Hệ thống ticket"
+          ],
+          [
+            "Mức hài lòng người dùng",
+            "Điểm khảo sát sau khi đóng ticket, thang 5",
+            "20%",
+            "Khảo sát tự động"
+          ],
+          [
+            "Bài hướng dẫn tự phục vụ",
+            "Số bài hướng dẫn mới cho lỗi lặp lại, đã được duyệt",
+            "15%",
+            "Kho tài liệu nội bộ"
+          ]
+        ],
+        "caption": "Chu kỳ đánh giá: tháng"
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI quản trị hệ thống"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Thời gian hoạt động hệ thống chính",
+            "Thời gian hoạt động ÷ tổng thời gian cam kết, trừ bảo trì có kế hoạch",
+            "30%",
+            "Công cụ giám sát"
+          ],
+          [
+            "Thời gian khôi phục sự cố",
+            "Bình quân thời gian từ khi phát hiện đến khi khôi phục với sự cố nghiêm trọng",
+            "20%",
+            "Nhật ký sự cố"
+          ],
+          [
+            "Sao lưu và thử khôi phục",
+            "Tỷ lệ lần thử khôi phục định kỳ thành công",
+            "20%",
+            "Biên bản thử khôi phục"
+          ],
+          [
+            "Vá lỗ hổng đúng hạn",
+            "Tỷ lệ bản vá bảo mật quan trọng được cài trong thời hạn quy định nội bộ",
+            "20%",
+            "Báo cáo quản lý bản vá"
+          ],
+          [
+            "Thay đổi có kiểm soát",
+            "Tỷ lệ thay đổi hệ thống có phiếu yêu cầu và được duyệt trước",
+            "10%",
+            "Hệ thống quản lý thay đổi"
+          ]
+        ],
+        "caption": "Chu kỳ đánh giá: quý"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ chấm điểm quý cho một lập trình viên"
+      },
+      {
+        "type": "p",
+        "text": "Quy ước: mỗi KPI quy đổi sang điểm 0–120% theo mức đạt so với mục tiêu, nhân trọng số, cộng lại."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Mục tiêu",
+          "Thực tế",
+          "Điểm đạt",
+          "Trọng số",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Hoàn thành cam kết sprint",
+            "85%",
+            "88%",
+            "104%",
+            "25%",
+            "26,0"
+          ],
+          [
+            "Lỗi lọt ra môi trường thật",
+            "Tối đa 2",
+            "1",
+            "120%",
+            "25%",
+            "30,0"
+          ],
+          [
+            "Thời gian đến phát hành",
+            "Tối đa 3 ngày",
+            "4 ngày",
+            "75%",
+            "15%",
+            "11,3"
+          ],
+          [
+            "Review code trong 1 ngày",
+            "80%",
+            "70%",
+            "88%",
+            "15%",
+            "13,2"
+          ],
+          [
+            "Mục tiêu kỹ thuật cá nhân",
+            "Hoàn thành 2/2",
+            "2/2",
+            "100%",
+            "20%",
+            "20,0"
+          ],
+          [
+            "Tổng",
+            "–",
+            "–",
+            "–",
+            "100%",
+            "100,5"
+          ]
+        ]
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đọc kết quả",
+            "text": "Tổng 100,5 điểm: đạt mục tiêu. Điểm mạnh là chất lượng; điểm cần trao đổi là thời gian đến phát hành và tốc độ review."
+          },
+          {
+            "title": "Tìm nguyên nhân trước khi kết luận",
+            "text": "Thời gian đến phát hành 4 ngày có thể do môi trường kiểm thử bị nghẽn, không phải do cá nhân. Nếu đúng, đây là việc của nhóm."
+          },
+          {
+            "title": "Thống nhất hành động",
+            "text": "Đặt khung giờ review cố định mỗi ngày, và đề xuất nhóm xử lý điểm nghẽn môi trường kiểm thử."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những chỉ số không nên dùng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Vì sao không nên dùng",
+          "Thay bằng"
+        ],
+        "rows": [
+          [
+            "Số dòng code",
+            "Khuyến khích viết dài, phạt người tối ưu và xóa code thừa",
+            "Hoàn thành cam kết, chất lượng phát hành"
+          ],
+          [
+            "Số commit",
+            "Dễ làm đẹp số bằng cách chia nhỏ",
+            "Thời gian đến phát hành của nhóm"
+          ],
+          [
+            "Số giờ online, giờ làm thêm",
+            "Đo sự có mặt, không đo kết quả",
+            "Kết quả sprint, mục tiêu kỹ thuật"
+          ],
+          [
+            "Số ticket đã đóng của helpdesk",
+            "Khuyến khích đóng vội, ticket bị mở lại",
+            "Giải quyết ngay lần đầu, mức hài lòng"
+          ],
+          [
+            "Số lỗi tìm được của tester",
+            "Khuyến khích báo lỗi vụn",
+            "Lỗi lọt ra môi trường thật của cả nhóm"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đo khối lượng hoạt động thay vì kết quả.",
+          "Đặt quá nhiều KPI, không ai nhớ mình đang được đo bằng gì.",
+          "Dùng chỉ số cá nhân cho việc phụ thuộc nhóm.",
+          "Dữ liệu tự khai, không lấy từ hệ thống.",
+          "Không điều chỉnh mục tiêu khi dự án đổi phạm vi lớn.",
+          "Gắn toàn bộ thưởng vào KPI tốc độ, chất lượng bị bỏ qua."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist triển khai KPI cho IT"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi vai trò có 4–6 KPI, cân bằng tốc độ và chất lượng.",
+          "Mỗi KPI có công thức, mục tiêu, trọng số, nguồn dữ liệu tự động.",
+          "Phân rõ chỉ số cấp nhóm và cấp cá nhân.",
+          "Thử chấm một quý không gắn thưởng trước khi áp dụng chính thức.",
+          "Trao đổi kết quả hằng tháng, không chờ cuối năm.",
+          "Rà soát bộ KPI mỗi năm hoặc khi quy trình thay đổi."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi công việc và kết quả được ghi nhận trên cùng một nơi, KPI của IT có dữ liệu thay vì cảm nhận. Trên HROnline, thư viện KPI lưu công thức và trọng số theo vai trò, công việc giao trên bảng công việc là nguồn dữ liệu cho một phần chỉ số, và Dashboard tự thiết kế cho phép trưởng nhóm theo dõi tiến độ hằng tháng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI cho lập trình viên nên gồm những gì?",
+        "a": "Thường gồm hoàn thành cam kết sprint, lỗi lọt ra môi trường thật, thời gian đến phát hành, chất lượng review code và một mục tiêu kỹ thuật cá nhân, mỗi chỉ số có công thức và nguồn dữ liệu."
+      },
+      {
+        "q": "Có nên đo số dòng code không?",
+        "a": "Không nên. Số dòng code khuyến khích viết dài và phạt người tối ưu code. Hãy đo kết quả và chất lượng thay vì khối lượng."
+      },
+      {
+        "q": "KPI cho IT helpdesk là gì?",
+        "a": "Thời gian phản hồi đầu tiên, tỷ lệ giải quyết đúng hạn, giải quyết ngay lần đầu, mức hài lòng người dùng và số bài hướng dẫn tự phục vụ."
+      },
+      {
+        "q": "KPI cho quản trị hệ thống đo gì?",
+        "a": "Thời gian hoạt động hệ thống, thời gian khôi phục sự cố, kết quả thử khôi phục sao lưu, vá lỗ hổng đúng hạn và tỷ lệ thay đổi có kiểm soát."
+      },
+      {
+        "q": "Nên đánh giá KPI IT theo tháng hay quý?",
+        "a": "Helpdesk phù hợp theo tháng vì số liệu nhiều. Lập trình viên và quản trị hệ thống thường theo quý để giảm dao động."
+      },
+      {
+        "q": "Làm sao để lập trình viên tin vào KPI?",
+        "a": "Cùng họ chọn chỉ số, lấy dữ liệu tự động, tách chỉ số nhóm và cá nhân, và thử một quý không gắn thưởng trước khi áp dụng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "it-staff-kpi",
+    "title": "KPIs for IT staff: developers, helpdesk and system administrators",
+    "description": "KPI cards for developers, helpdesk and system administrators, with formulas, weights and data sources, a worked quarterly score and the metrics to avoid.",
+    "metaTitle": "KPIs for IT staff: developers, helpdesk and sysadmins",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "An 80-person software company set a “lines of code per month” KPI for developers. Two quarters later lines of code had nearly doubled, production bugs had risen too, and the two strongest developers had left because they felt measured with the wrong ruler. At another company the internal IT team had no KPIs at all: the helpdesk was busy all day, but management only heard complaints that “IT is slow” and there was no data to show otherwise."
+      },
+      {
+        "type": "p",
+        "text": "IT KPIs are hard because the work is both creative and team-dependent. Measure badly and good people leave; measure nothing and nobody sees the value. This article gives KPI cards for three common roles, with formulas, weights and data sources, a worked quarterly score and a list of metrics to avoid."
+      },
+      {
+        "type": "h2",
+        "text": "Principles for IT KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measure outcomes for users and the business, not activity volume such as lines of code or commits.",
+          "Pair speed metrics with quality metrics so nobody scores by cutting corners.",
+          "Use team-level metrics for team-dependent work; individual metrics only for what a person controls.",
+          "Pull data automatically from work tracking, ticketing and monitoring, not self-reports.",
+          "Keep to 4–6 KPIs per role."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Developer KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "Sprint commitment delivered",
+            "Story points completed ÷ points committed at sprint start, quarterly average",
+            "25%",
+            "Work tracking system"
+          ],
+          [
+            "Defects escaping to production",
+            "Defects of high severity or above found after release, traced to the person’s work",
+            "25%",
+            "Defect tracker"
+          ],
+          [
+            "Time from code complete to release",
+            "Average days from opening a merge request to production",
+            "15%",
+            "Code repository, deployment system"
+          ],
+          [
+            "Code review responsiveness",
+            "Share of merge requests reviewed within 1 working day",
+            "15%",
+            "Code repository"
+          ],
+          [
+            "Personal technical goal",
+            "Agreed goals such as documentation, library upgrades or mentoring",
+            "20%",
+            "Team lead’s assessment"
+          ]
+        ],
+        "caption": "Review cycle: quarterly"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Team metrics for speed, individual metrics for quality",
+        "text": "Release speed depends on the whole team and process. Many companies set speed metrics at team level and quality and technical goals at individual level, so nobody is penalised for bottlenecks outside their control."
+      },
+      {
+        "type": "h2",
+        "text": "IT helpdesk KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "First response time",
+            "Share of tickets answered within target (for example 30 minutes in working hours)",
+            "20%",
+            "Ticketing system"
+          ],
+          [
+            "Resolution within SLA",
+            "Share of tickets closed within the committed time for their priority",
+            "25%",
+            "Ticketing system"
+          ],
+          [
+            "First-contact resolution",
+            "Tickets closed without escalation or reopening ÷ all tickets",
+            "20%",
+            "Ticketing system"
+          ],
+          [
+            "User satisfaction",
+            "Post-closure survey score on a 5-point scale",
+            "20%",
+            "Automatic survey"
+          ],
+          [
+            "Self-service articles",
+            "New approved guides for recurring issues",
+            "15%",
+            "Internal knowledge base"
+          ]
+        ],
+        "caption": "Review cycle: monthly"
+      },
+      {
+        "type": "h2",
+        "text": "System administrator KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "Core system uptime",
+            "Uptime ÷ committed time, excluding planned maintenance",
+            "30%",
+            "Monitoring tools"
+          ],
+          [
+            "Time to restore",
+            "Average time from detection to recovery for major incidents",
+            "20%",
+            "Incident log"
+          ],
+          [
+            "Backup restore tests",
+            "Share of scheduled restore tests that succeed",
+            "20%",
+            "Restore test records"
+          ],
+          [
+            "Patching on time",
+            "Share of critical security patches applied within the internal deadline",
+            "20%",
+            "Patch management report"
+          ],
+          [
+            "Controlled change",
+            "Share of system changes with an approved change request in advance",
+            "10%",
+            "Change management system"
+          ]
+        ],
+        "caption": "Review cycle: quarterly"
+      },
+      {
+        "type": "h2",
+        "text": "Worked quarterly score for a developer"
+      },
+      {
+        "type": "p",
+        "text": "Convention: each KPI converts to a 0–120% score against target, multiplied by its weight and summed."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Target",
+          "Actual",
+          "Score",
+          "Weight",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "Sprint commitment",
+            "85%",
+            "88%",
+            "104%",
+            "25%",
+            "26.0"
+          ],
+          [
+            "Defects to production",
+            "At most 2",
+            "1",
+            "120%",
+            "25%",
+            "30.0"
+          ],
+          [
+            "Time to release",
+            "At most 3 days",
+            "4 days",
+            "75%",
+            "15%",
+            "11.3"
+          ],
+          [
+            "Reviews within 1 day",
+            "80%",
+            "70%",
+            "88%",
+            "15%",
+            "13.2"
+          ],
+          [
+            "Personal technical goal",
+            "2 of 2 done",
+            "2 of 2",
+            "100%",
+            "20%",
+            "20.0"
+          ],
+          [
+            "Total",
+            "–",
+            "–",
+            "–",
+            "100%",
+            "100.5"
+          ]
+        ]
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Read the result",
+            "text": "100.5 points: on target. Quality is the strength; time to release and review speed are the topics to discuss."
+          },
+          {
+            "title": "Find the cause before concluding",
+            "text": "A 4-day release time may come from a congested test environment rather than the individual. If so, it is a team issue."
+          },
+          {
+            "title": "Agree on actions",
+            "text": "Set a fixed daily review slot and ask the team to fix the test environment bottleneck."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Metrics to avoid"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Why to avoid it",
+          "Use instead"
+        ],
+        "rows": [
+          [
+            "Lines of code",
+            "Rewards verbosity, penalises people who simplify and delete code",
+            "Commitment delivered, release quality"
+          ],
+          [
+            "Number of commits",
+            "Easy to inflate by splitting work",
+            "Team time to release"
+          ],
+          [
+            "Hours online, overtime hours",
+            "Measures presence, not results",
+            "Sprint results, technical goals"
+          ],
+          [
+            "Helpdesk tickets closed",
+            "Encourages hasty closures and reopened tickets",
+            "First-contact resolution, satisfaction"
+          ],
+          [
+            "Bugs found by testers",
+            "Encourages trivial bug reports",
+            "Team defects escaping to production"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring activity volume instead of outcomes.",
+          "Too many KPIs, so nobody remembers what they are measured on.",
+          "Individual metrics for team-dependent work.",
+          "Self-reported data instead of system data.",
+          "Not adjusting targets when a project’s scope changes significantly.",
+          "Tying all bonus to speed KPIs, so quality is ignored."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for rolling out IT KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "4–6 KPIs per role, balancing speed and quality.",
+          "Each KPI has a formula, target, weight and automatic data source.",
+          "A clear split between team-level and individual metrics.",
+          "One trial quarter with no bonus link before going live.",
+          "Monthly conversations on results, not just at year end.",
+          "A review of the KPI set each year or when the process changes."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When work and results are recorded in one place, IT KPIs rest on data rather than impressions. In HROnline the KPI library stores formulas and weights by role, tasks assigned on the task board feed part of the metrics, and the self-designed Dashboard lets team leads follow progress monthly."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What KPIs suit developers?",
+        "a": "Usually sprint commitment delivered, defects escaping to production, time to release, code review responsiveness and a personal technical goal, each with a formula and data source."
+      },
+      {
+        "q": "Should lines of code be measured?",
+        "a": "No. It rewards verbosity and penalises people who simplify code. Measure outcomes and quality instead of volume."
+      },
+      {
+        "q": "What are typical IT helpdesk KPIs?",
+        "a": "First response time, resolution within SLA, first-contact resolution, user satisfaction and self-service articles."
+      },
+      {
+        "q": "What do system administrator KPIs measure?",
+        "a": "Core system uptime, time to restore, backup restore test results, patching on time and the share of controlled changes."
+      },
+      {
+        "q": "Monthly or quarterly IT KPI reviews?",
+        "a": "Monthly suits the helpdesk, with its high volumes. Developers and system administrators are usually reviewed quarterly to smooth fluctuations."
+      },
+      {
+        "q": "How do you get developers to trust KPIs?",
+        "a": "Choose the metrics with them, pull data automatically, separate team and individual metrics, and run one quarter without a bonus link first."
+      }
+    ]
+  }
+}

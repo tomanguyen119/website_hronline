@@ -1,0 +1,718 @@
+{
+  "key": "tet-bonus-policy",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "rewardStore",
+  "modules": [
+    "rewards",
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "thirteenth-month-salary",
+    "pit-on-bonuses-and-benefits",
+    "linking-performance-and-pay",
+    "tet-holiday-notice-template",
+    "attendance-bonus-design"
+  ],
+  "vi": {
+    "slug": "chinh-sach-thuong-tet",
+    "title": "Chính sách thưởng Tết: cách lập quỹ, chia theo kết quả và tính thuế TNCN",
+    "description": "Xây dựng chính sách thưởng Tết: lập quỹ cho 50 người, hệ số theo xếp loại, điều kiện nhận, người nghỉ giữa năm, thời điểm chi và ví dụ thuế TNCN.",
+    "metaTitle": "Chính sách thưởng Tết: lập quỹ, chia thưởng, thuế TNCN",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng 12, câu hỏi phổ biến nhất trong nhóm chat nội bộ là “năm nay có thưởng Tết không, bao nhiêu tháng?”. Ban giám đốc chưa quyết vì chờ số liệu doanh thu. HR không có chính sách để trả lời. Đến giữa tháng Một, công ty công bố thưởng “một tháng lương cho mọi người”. Người làm tốt thấy bất công vì nhận bằng người làm kém; người mới vào tháng 10 nhận đủ một tháng trong khi người làm cả năm cũng chỉ một tháng; người nghỉ việc tháng 11 hỏi vì sao mình không có phần. Thưởng Tết tốn nhiều tiền nhất trong năm nhưng lại không tạo động lực như mong muốn."
+      },
+      {
+        "type": "p",
+        "text": "Thưởng Tết không bắt buộc theo luật, nhưng khi đã có chính sách thì phải làm đúng chính sách. Bài viết này hướng dẫn lập quỹ thưởng, chia theo kết quả, quy định điều kiện, thời điểm chi và xử lý thuế TNCN, kèm ví dụ cho doanh nghiệp 50 người."
+      },
+      {
+        "type": "h2",
+        "text": "Luật nói gì về thưởng"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 quy định thưởng là số tiền, tài sản hoặc hình thức khác mà người sử dụng lao động thưởng cho người lao động căn cứ vào kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc. Quy chế thưởng do người sử dụng lao động quyết định và công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có)."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu văn bản gốc",
+        "text": "Nội dung về thưởng nêu trên thuộc Điều 104 Bộ luật Lao động 2019, chưa có trong bảng dữ kiện pháp lý của HROnline. Bảng dữ kiện xác nhận biểu thuế 5 bậc, giảm trừ 15,5 triệu đồng và 6,2 triệu đồng, và thời hạn quyết toán năm 2026 là 31/3/2027 với tổ chức và 30/4/2027 với cá nhân tự quyết toán (độ tin cậy trung bình). Thời điểm xác định thu nhập chịu thuế của khoản thưởng (năm chi trả hay năm phát sinh) cần kiểm tra theo Nghị định 253/2026/NĐ-CP."
+      },
+      {
+        "type": "p",
+        "text": "Hai điểm thực tế rút ra: không có nghĩa vụ thưởng Tết nếu không cam kết, và nếu hợp đồng hoặc quy chế đã ghi “thưởng tháng 13” hoặc “thưởng Tết bằng một tháng lương” thì đó là cam kết phải thực hiện."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn quyết định khi lập chính sách"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quyết định",
+          "Lựa chọn phổ biến",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Quy mô quỹ",
+            "Theo tỷ lệ lợi nhuận, theo số tháng lương, hoặc cố định ngân sách",
+            "Công bố công thức, không cần công bố con số trước"
+          ],
+          [
+            "Cách chia",
+            "Đồng đều, theo hệ số xếp loại, theo thâm niên, kết hợp",
+            "Kết hợp thường được chấp nhận nhất"
+          ],
+          [
+            "Điều kiện nhận",
+            "Làm việc đến ngày chi; đủ thời gian tối thiểu trong năm",
+            "Ghi rõ với người nghỉ việc, nghỉ thai sản"
+          ],
+          [
+            "Thời điểm chi",
+            "Trước Tết Nguyên đán; cùng lương tháng 12 hoặc tháng 1",
+            "Ảnh hưởng năm tính thuế"
+          ]
+        ],
+        "caption": "Các lựa chọn chính"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: quỹ thưởng cho 50 người"
+      },
+      {
+        "type": "p",
+        "text": "Công ty 50 nhân viên, quỹ lương tháng 600.000.000 đồng (bình quân 12.000.000 đồng). Ban giám đốc duyệt quỹ thưởng Tết tối đa bằng 1 tháng quỹ lương, tức 600.000.000 đồng. Chính sách chia theo công thức: thưởng = lương tháng × hệ số xếp loại × tỷ lệ thời gian làm việc trong năm."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Xếp loại",
+          "Số người",
+          "Hệ số",
+          "Thưởng mỗi người",
+          "Tổng"
+        ],
+        "rows": [
+          [
+            "Xuất sắc",
+            "10",
+            "1,5",
+            "18.000.000",
+            "180.000.000"
+          ],
+          [
+            "Đạt",
+            "30",
+            "1,0",
+            "12.000.000",
+            "360.000.000"
+          ],
+          [
+            "Cần cải thiện",
+            "8",
+            "0,6",
+            "7.200.000",
+            "57.600.000"
+          ],
+          [
+            "Chưa đạt",
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Tổng",
+            "50",
+            "",
+            "",
+            "597.600.000"
+          ]
+        ],
+        "caption": "Phân bổ theo hệ số xếp loại (giả định mỗi người lương 12.000.000 đồng, làm đủ năm)"
+      },
+      {
+        "type": "p",
+        "text": "Tổng 597.600.000 đồng nằm trong quỹ 600.000.000 đồng. Nếu tổng vượt quỹ, chính sách cần ghi cách điều chỉnh, ví dụ nhân tất cả với một hệ số co giãn bằng quỹ chia tổng tính toán. Trong thực tế, lương mỗi người khác nhau nên bảng tính dùng lương từng người."
+      },
+      {
+        "type": "h3",
+        "text": "Người không làm đủ năm"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên vào làm 01/10, lương 12.000.000 đồng, xếp loại Đạt. Thời gian làm việc 3/12 tháng. Thưởng = 12.000.000 × 1,0 × 3/12 = 3.000.000 đồng. Người nghỉ thai sản 6 tháng trong năm nên được quy định riêng; nhiều doanh nghiệp chọn không trừ thời gian nghỉ thai sản để tránh bất lợi cho lao động nữ."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Người đã nghỉ việc trước ngày chi",
+        "text": "Nếu chính sách ghi điều kiện “đang làm việc tại ngày chi thưởng”, người nghỉ trước ngày đó không nhận. Điều kiện này phải được công bố từ trước, không được đặt ra sau khi người lao động đã nghỉ. Nếu thưởng đã được cam kết trong hợp đồng như một khoản cố định, cần tham vấn pháp chế trước khi từ chối."
+      },
+      {
+        "type": "h2",
+        "text": "Thuế TNCN của thưởng Tết"
+      },
+      {
+        "type": "p",
+        "text": "Thưởng Tết là thu nhập từ tiền lương, tiền công và chịu thuế theo biểu lũy tiến. Khi chi cùng lương tháng, doanh nghiệp cộng thưởng vào thu nhập tháng đó để tạm khấu trừ; khi quyết toán năm, số thuế được tính lại theo thu nhập cả năm."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: anh Phúc lương 20.000.000 đồng, toàn bộ đóng BHXH, không có người phụ thuộc, nhận thưởng Tết 20.000.000 đồng cùng lương tháng 1/2027."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ tiêu",
+          "Cách tính",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Thu nhập tính thuế tháng thường",
+            "20.000.000 − 2.100.000 − 15.500.000",
+            "2.400.000"
+          ],
+          [
+            "Thuế tháng thường",
+            "2.400.000 × 5%",
+            "120.000"
+          ],
+          [
+            "Thu nhập tính thuế tháng 1 có thưởng",
+            "2.400.000 + 20.000.000",
+            "22.400.000"
+          ],
+          [
+            "Thuế tạm khấu trừ tháng 1",
+            "22.400.000 × 10% − 500.000",
+            "1.740.000"
+          ],
+          [
+            "Tổng tạm khấu trừ năm 2027",
+            "11 × 120.000 + 1.740.000",
+            "3.060.000"
+          ],
+          [
+            "Thu nhập tính thuế cả năm",
+            "12 × 2.400.000 + 20.000.000",
+            "48.800.000"
+          ],
+          [
+            "Thuế cả năm (bậc 1 của biểu năm, đến 120 triệu: 5%)",
+            "48.800.000 × 5%",
+            "2.440.000"
+          ],
+          [
+            "Chênh lệch được hoàn hoặc bù trừ khi quyết toán",
+            "3.060.000 − 2.440.000",
+            "620.000"
+          ]
+        ],
+        "caption": "Tạm khấu trừ và quyết toán (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ cho thấy tạm khấu trừ tháng có thưởng thường cao hơn số thuế thực tế cả năm. Đây không phải sai sót mà là cơ chế tạm khấu trừ; phần chênh lệch được xử lý khi quyết toán. HR nên giải thích trước để nhân viên không nghĩ thưởng “bị trừ thuế nặng”."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chi trước hay sau 31/12",
+        "text": "Thưởng chi trong tháng 12/2026 thường được tính vào thu nhập năm 2026; chi trong tháng 1/2027 thuộc năm 2027. Khi thay đổi thời điểm chi, hãy kiểm tra quy định về thời điểm xác định thu nhập và thông báo cho nhân viên vì ảnh hưởng đến quyết toán."
+      },
+      {
+        "type": "h2",
+        "text": "Thưởng Tết và thưởng tháng 13 khác nhau thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp dùng hai tên gọi thay cho nhau, nhưng nên tách bạch. Thưởng tháng 13 thường được hiểu là khoản cố định bằng một tháng lương, nhiều khi ghi trong hợp đồng, nên dễ trở thành nghĩa vụ. Thưởng Tết theo kết quả là khoản biến đổi theo quỹ và xếp loại. Nếu doanh nghiệp muốn giữ cả hai, hãy ghi rõ điều kiện của từng khoản trong quy chế, tránh để người lao động hiểu rằng mình được nhận “tháng 13” cộng thêm thưởng Tết khi đó chỉ là một khoản. Với doanh nghiệp đang ghi tháng 13 cố định trong hợp đồng, việc chuyển sang thưởng theo kết quả cần thỏa thuận lại, không thể đơn phương bỏ."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình hằng năm"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tháng 10",
+            "text": "HR và tài chính ước tính quỹ theo công thức, đề xuất cho ban giám đốc."
+          },
+          {
+            "title": "Tháng 11",
+            "text": "Chốt kết quả đánh giá năm, xếp loại; quản lý xác nhận."
+          },
+          {
+            "title": "Đầu tháng 12",
+            "text": "Ban giám đốc duyệt quỹ và hệ số; HR lập bảng tính từng người."
+          },
+          {
+            "title": "Giữa tháng 12",
+            "text": "Công bố chính sách và lịch chi; quản lý trao đổi với từng nhân viên về xếp loại."
+          },
+          {
+            "title": "Trước Tết",
+            "text": "Chi cùng kỳ lương đã công bố; phiếu lương ghi rõ khoản thưởng, thuế tạm khấu trừ."
+          },
+          {
+            "title": "Sau Tết",
+            "text": "Ghi nhận phản hồi, rà soát điều chỉnh chính sách năm sau."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Chia đều cho mọi người",
+            "Không tạo động lực cho người làm tốt",
+            "Hệ số theo xếp loại"
+          ],
+          [
+            "Đặt điều kiện sau khi nhân viên đã nghỉ",
+            "Tranh chấp",
+            "Công bố điều kiện từ đầu năm"
+          ],
+          [
+            "Trừ thời gian nghỉ thai sản",
+            "Bất lợi cho lao động nữ, rủi ro pháp lý",
+            "Quy định không trừ hoặc tham vấn pháp chế"
+          ],
+          [
+            "Không giải thích thuế tạm khấu trừ",
+            "Nhân viên nghĩ bị trừ sai",
+            "Ví dụ minh họa kèm thông báo"
+          ],
+          [
+            "Hứa con số trước khi có số liệu",
+            "Mất uy tín nếu phải giảm",
+            "Công bố công thức, chốt số sau"
+          ],
+          [
+            "Ghi “tháng 13” trong hợp đồng mà không có điều kiện",
+            "Trở thành nghĩa vụ cố định",
+            "Ghi điều kiện hoặc chỉ ghi trong quy chế thưởng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chính sách thưởng Tết"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quy chế thưởng đã tham khảo ý kiến tổ chức đại diện và công bố.",
+          "Công thức quỹ và công thức chia rõ ràng.",
+          "Hệ số xếp loại gắn với kết quả đánh giá đã chốt.",
+          "Điều kiện nhận, cách tính người không đủ năm, người nghỉ thai sản.",
+          "Thời điểm chi và năm tính thuế được thông báo.",
+          "Phiếu lương ghi riêng khoản thưởng và thuế.",
+          "Kết quả xếp loại được quản lý trao đổi trực tiếp."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, kết quả đánh giá từ phân hệ hiệu suất có thể làm căn cứ hệ số thưởng, phân hệ tính lương đưa khoản thưởng vào kỳ lương được chọn và tính thuế tạm khấu trừ, còn dữ liệu thuế được xuất ra tệp để kê khai; quỹ thưởng và hệ số vẫn do ban giám đốc quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Thưởng Tết có bắt buộc không?",
+        "a": "Không, trừ khi doanh nghiệp đã cam kết trong hợp đồng, thỏa ước hoặc quy chế. Khi đã cam kết thì phải thực hiện theo đúng điều kiện đã công bố."
+      },
+      {
+        "q": "Thưởng Tết có phải đóng BHXH không?",
+        "a": "Thưởng theo kết quả kinh doanh, mức độ hoàn thành công việc thường không thuộc tiền lương đóng BHXH. Nếu được ghi là khoản cố định trong hợp đồng thì cần kiểm tra lại."
+      },
+      {
+        "q": "Thưởng Tết tính thuế TNCN thế nào?",
+        "a": "Cộng vào thu nhập tháng chi trả để tạm khấu trừ theo biểu 5 bậc; quyết toán năm tính lại theo thu nhập cả năm."
+      },
+      {
+        "q": "Người nghỉ việc trước Tết có được thưởng không?",
+        "a": "Phụ thuộc điều kiện trong quy chế đã công bố. Nếu quy chế yêu cầu đang làm việc tại ngày chi thì không; nếu thưởng là khoản cam kết cố định thì cần xem xét riêng."
+      },
+      {
+        "q": "Có nên công bố con số thưởng trước không?",
+        "a": "Nên công bố công thức và lịch chi sớm; con số cụ thể công bố khi có kết quả kinh doanh để tránh phải điều chỉnh giảm."
+      },
+      {
+        "q": "Thưởng Tết bằng hiện vật có tính thuế không?",
+        "a": "Có. Giá trị hiện vật là thu nhập chịu thuế, trừ khi thuộc khoản được miễn theo luật."
+      }
+    ]
+  },
+  "en": {
+    "slug": "tet-bonus-policy",
+    "title": "Tet bonus policy in Vietnam: setting the pool, sharing it fairly and handling PIT",
+    "description": "Building a Tet bonus policy: a pool for 50 people, rating multipliers, eligibility, part-year staff, payment timing and a worked PIT withholding example.",
+    "metaTitle": "Tet bonus policy in Vietnam: pool, allocation and PIT",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In December the most common question in the staff chat is \"Is there a Tet bonus this year, and how many months?\" Management has not decided because revenue numbers are not in. HR has no policy to point to. In mid-January the company announces \"one month's pay for everyone\". Strong performers feel it is unfair to get the same as weak ones; someone who joined in October gets a full month, the same as people who worked all year; someone who left in November asks why they get nothing. The most expensive payout of the year fails to motivate."
+      },
+      {
+        "type": "p",
+        "text": "The law does not require a Tet bonus, but once you have a policy you must follow it. This article covers setting the pool, sharing it by results, eligibility, timing and PIT, with an example for a 50-person company."
+      },
+      {
+        "type": "h2",
+        "text": "What the law says about bonuses"
+      },
+      {
+        "type": "p",
+        "text": "The 2019 Labour Code describes a bonus as money, property or another form the employer gives employees based on business results and the degree of job completion. The employer decides the bonus policy and publishes it at the workplace after consulting the grassroots employee representative organisation, if there is one."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check against the current text",
+        "text": "The bonus provisions above are in Article 104 of the 2019 Labour Code, which is not in HROnline's legal fact table. The table confirms the five-bracket PIT table, the 15.5 million and 6.2 million deductions, and the 2026 finalisation deadlines of 31 March 2027 for organisations and 30 April 2027 for self-finalisation (medium confidence). When a bonus counts as taxable income (year paid or year earned) should be checked against Decree 253/2026/ND-CP."
+      },
+      {
+        "type": "p",
+        "text": "Two practical points follow: there is no obligation to pay a Tet bonus unless you have promised one, and if the contract or policy says \"13th-month salary\" or \"a Tet bonus of one month's pay\", that is a commitment you must honour."
+      },
+      {
+        "type": "h2",
+        "text": "Four decisions in the policy"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Decision",
+          "Common options",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Pool size",
+            "A share of profit, a number of months' payroll, or a fixed budget",
+            "Publish the formula, not necessarily the figure in advance"
+          ],
+          [
+            "Allocation",
+            "Equal, by rating multiplier, by service, or a mix",
+            "A mix is usually best accepted"
+          ],
+          [
+            "Eligibility",
+            "Employed on the payment date; a minimum service period in the year",
+            "Be explicit about leavers and maternity leave"
+          ],
+          [
+            "Timing",
+            "Before Lunar New Year; with the December or January payroll",
+            "Affects the tax year"
+          ]
+        ],
+        "caption": "The main choices"
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a pool for 50 people"
+      },
+      {
+        "type": "p",
+        "text": "A company of 50 has a monthly payroll of VND 600,000,000 (average 12,000,000). Management approves a Tet bonus pool of up to one month's payroll, VND 600,000,000. The policy formula: bonus = monthly wage × rating multiplier × share of the year worked."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rating",
+          "People",
+          "Multiplier",
+          "Bonus each",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Outstanding",
+            "10",
+            "1.5",
+            "18,000,000",
+            "180,000,000"
+          ],
+          [
+            "Meets",
+            "30",
+            "1.0",
+            "12,000,000",
+            "360,000,000"
+          ],
+          [
+            "Needs improvement",
+            "8",
+            "0.6",
+            "7,200,000",
+            "57,600,000"
+          ],
+          [
+            "Below",
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Total",
+            "50",
+            "",
+            "",
+            "597,600,000"
+          ]
+        ],
+        "caption": "Allocation by rating multiplier (assuming everyone earns 12,000,000 and worked the full year)"
+      },
+      {
+        "type": "p",
+        "text": "The VND 597,600,000 total fits within the 600,000,000 pool. If it exceeded the pool, the policy should say how to adjust, for example by scaling everyone by the pool divided by the calculated total. In practice wages differ, so the sheet uses each person's own wage."
+      },
+      {
+        "type": "h3",
+        "text": "People who did not work the full year"
+      },
+      {
+        "type": "p",
+        "text": "An employee who joined on 1 October on VND 12,000,000 and rated \"Meets\" worked 3 of 12 months. Bonus = 12,000,000 × 1.0 × 3/12 = VND 3,000,000. Six months of maternity leave deserves its own rule; many companies choose not to pro-rate for maternity leave to avoid disadvantaging women."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Leavers before the payment date",
+        "text": "If the policy requires being \"employed on the bonus payment date\", people who leave before then do not receive it. The condition must be published beforehand, not introduced after someone has left. If the bonus is a fixed commitment in the contract, take legal advice before refusing it."
+      },
+      {
+        "type": "h2",
+        "text": "PIT on the Tet bonus"
+      },
+      {
+        "type": "p",
+        "text": "A Tet bonus is employment income taxed on the progressive table. When paid with a monthly payroll, it is added to that month's income for withholding; at year-end finalisation, tax is recalculated on the full year."
+      },
+      {
+        "type": "p",
+        "text": "Example: Phuc earns VND 20,000,000, all insurable, with no dependants, and receives a VND 20,000,000 Tet bonus with the January 2027 payroll."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Taxable income, normal month",
+            "20,000,000 − 2,100,000 − 15,500,000",
+            "2,400,000"
+          ],
+          [
+            "Tax, normal month",
+            "2,400,000 × 5%",
+            "120,000"
+          ],
+          [
+            "Taxable income, January with bonus",
+            "2,400,000 + 20,000,000",
+            "22,400,000"
+          ],
+          [
+            "Tax withheld in January",
+            "22,400,000 × 10% − 500,000",
+            "1,740,000"
+          ],
+          [
+            "Total withheld in 2027",
+            "11 × 120,000 + 1,740,000",
+            "3,060,000"
+          ],
+          [
+            "Annual taxable income",
+            "12 × 2,400,000 + 20,000,000",
+            "48,800,000"
+          ],
+          [
+            "Annual tax (first annual bracket, up to 120 million: 5%)",
+            "48,800,000 × 5%",
+            "2,440,000"
+          ],
+          [
+            "Refundable or offset at finalisation",
+            "3,060,000 − 2,440,000",
+            "620,000"
+          ]
+        ],
+        "caption": "Withholding and finalisation (VND)"
+      },
+      {
+        "type": "p",
+        "text": "Withholding in the bonus month usually exceeds the true annual tax. That is not an error but how withholding works; the difference is settled at finalisation. Explain this in advance so staff do not think the bonus is \"heavily taxed\"."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Before or after 31 December",
+        "text": "A bonus paid in December 2026 normally counts as 2026 income; one paid in January 2027 belongs to 2027. If you change the payment date, check the rule on when income is recognised and tell staff, because it affects finalisation."
+      },
+      {
+        "type": "h2",
+        "text": "Tet bonus versus 13th-month pay"
+      },
+      {
+        "type": "p",
+        "text": "Many companies use the two names interchangeably, but they should be kept apart. A 13th-month payment is usually a fixed month's pay, often written into the contract, so it easily becomes an obligation. A results-based Tet bonus varies with the pool and ratings. If you keep both, set out each one's conditions in the policy so employees do not think they get a 13th month plus a Tet bonus when there is only one payment. Where a fixed 13th month is already in contracts, moving to a results-based bonus needs a new agreement; it cannot simply be dropped."
+      },
+      {
+        "type": "h2",
+        "text": "The annual cycle"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "October",
+            "text": "HR and finance estimate the pool from the formula and propose it to management."
+          },
+          {
+            "title": "November",
+            "text": "Close annual reviews and ratings; managers confirm."
+          },
+          {
+            "title": "Early December",
+            "text": "Management approves the pool and multipliers; HR builds the individual sheet."
+          },
+          {
+            "title": "Mid-December",
+            "text": "Announce the policy and payment date; managers discuss ratings one to one."
+          },
+          {
+            "title": "Before Tet",
+            "text": "Pay with the announced payroll; payslips show the bonus and tax withheld."
+          },
+          {
+            "title": "After Tet",
+            "text": "Gather feedback and review the policy for next year."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Equal shares for everyone",
+            "No incentive for strong performers",
+            "Rating multipliers"
+          ],
+          [
+            "Conditions set after people leave",
+            "Disputes",
+            "Publish conditions at the start of the year"
+          ],
+          [
+            "Pro-rating for maternity leave",
+            "Disadvantages women; legal risk",
+            "Do not pro-rate, or take legal advice"
+          ],
+          [
+            "Withholding not explained",
+            "Staff think deductions are wrong",
+            "An illustrated example with the announcement"
+          ],
+          [
+            "Promising a figure before results are known",
+            "Credibility lost if cut",
+            "Publish the formula, confirm the figure later"
+          ],
+          [
+            "\"13th month\" in the contract without conditions",
+            "Becomes a fixed obligation",
+            "Add conditions or keep it in the bonus policy only"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tet bonus policy checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The bonus policy was consulted on and published.",
+          "Clear pool and allocation formulas.",
+          "Multipliers tied to closed performance ratings.",
+          "Eligibility, pro-rating for part years and the maternity rule.",
+          "Payment date and tax year communicated.",
+          "Payslips show the bonus and its tax separately.",
+          "Managers discuss ratings with each employee."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, ratings from the performance module can feed the bonus multipliers, the payroll module adds the bonus to the chosen payroll and calculates withholding, and tax data is exported as files for filing; management still decides the pool and the multipliers."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a Tet bonus mandatory?",
+        "a": "No, unless promised in the contract, collective agreement or policy. Once promised, it must be paid on the published conditions."
+      },
+      {
+        "q": "Is the Tet bonus insurable?",
+        "a": "Bonuses based on business results and job completion are usually outside insurable salary. If written as a fixed contract item, check again."
+      },
+      {
+        "q": "How is PIT calculated on the Tet bonus?",
+        "a": "It is added to the month it is paid for withholding on the five-bracket table; annual finalisation recalculates it on the full year."
+      },
+      {
+        "q": "Do people who leave before Tet get the bonus?",
+        "a": "It depends on the published conditions. If the policy requires employment on the payment date, no; if it is a fixed commitment, look at it separately."
+      },
+      {
+        "q": "Should the amount be announced early?",
+        "a": "Announce the formula and payment date early; announce the figure once results are in, to avoid having to cut it."
+      },
+      {
+        "q": "Is a bonus in kind taxable?",
+        "a": "Yes. The value of goods is taxable income unless the law exempts it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "key": "attendance-bonus-design",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "allowances",
+  "modules": [
+    "payroll",
+    "attendance",
+    "rewards"
+  ],
+  "related": [
+    "taxable-and-insurable-allowances",
+    "insurable-salary-components",
+    "pay-regulation",
+    "salary-deduction-rules",
+    "managing-lateness-and-early-leave"
+  ],
+  "vi": {
+    "slug": "phu-cap-chuyen-can",
+    "title": "Phụ cấp chuyên cần: cách thiết kế điều kiện, mức chi và xử lý BHXH, thuế",
+    "description": "Thiết kế phụ cấp chuyên cần như thưởng có điều kiện: mẫu 3 mức, ngày nghỉ được loại trừ, ví dụ tính tiền, rủi ro phạt tiền trá hình, xử lý BHXH và thuế TNCN.",
+    "metaTitle": "Phụ cấp chuyên cần: thiết kế điều kiện, BHXH và thuế TNCN",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhà máy trả phụ cấp chuyên cần 500.000 đồng mỗi tháng. Quy chế ghi “nghỉ 1 ngày bất kỳ mất toàn bộ chuyên cần”. Một công nhân nghỉ 3 ngày phép năm đã đăng ký từ trước để về quê, cuối tháng thấy mất 500.000 đồng. Công nhân khác nghỉ 1 ngày vì con ốm, có giấy bác sĩ, cũng mất. Trong khi đó, người đi muộn 6 lần trong tháng vẫn nhận đủ vì quy chế chỉ tính ngày nghỉ. Kết quả: khoản tiền nhằm khuyến khích đi làm đều lại bị nhân viên coi là bất công, và có người hỏi công đoàn rằng mất chuyên cần vì nghỉ phép có trái luật không."
+      },
+      {
+        "type": "p",
+        "text": "Phụ cấp chuyên cần là công cụ phổ biến trong sản xuất, bán lẻ, dịch vụ. Thiết kế tốt thì giảm vắng mặt đột xuất; thiết kế kém thì vừa gây bất bình vừa có rủi ro pháp lý. Bài viết này hướng dẫn cách đặt điều kiện, chọn mức chi, viết điều khoản và xử lý bảo hiểm, thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Phụ cấp chuyên cần là gì về mặt pháp lý"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 không có khái niệm “phụ cấp chuyên cần”. Đây là khoản doanh nghiệp tự đặt ra, thường được ghi trong quy chế lương thưởng. Có hai cách hiểu dẫn đến hai cách xử lý khác nhau:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Khoản thưởng có điều kiện: đạt điều kiện thì được nhận, không đạt thì không nhận. Đây là cách thiết kế nên dùng.",
+          "Khoản lương cố định trên hợp đồng, bị “trừ” khi vi phạm: dễ bị coi là phạt tiền, cắt lương thay cho kỷ luật, bị cấm tại Điều 127."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sự khác biệt không nằm ở con số mà ở cách viết: “được thưởng 500.000 đồng khi đạt điều kiện” khác với “lương 8.500.000 đồng, trừ 500.000 đồng nếu nghỉ”."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu về bảo hiểm và thuế",
+        "text": "Bảng dữ kiện pháp lý của HROnline xác nhận tiền lương đóng BHXH gồm mức lương, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trong hợp đồng (Luật BHXH 2024 Điều 31), nhưng chưa có danh sách khoản loại trừ theo nghị định hướng dẫn. Việc khoản chuyên cần có phải đóng BHXH hay không phụ thuộc cách ghi trong hợp đồng và văn bản hướng dẫn; khoản này cũng không nằm trong danh sách miễn thuế TNCN đã xác nhận. Hãy kiểm tra trước khi quyết định cách hạch toán."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu thiết kế ba mức"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mức",
+          "Điều kiện",
+          "Thưởng"
+        ],
+        "rows": [
+          [
+            "Mức A",
+            "Không nghỉ không phép, không nghỉ đột xuất; đi muộn, về sớm không quá 1 lần",
+            "100% mức thưởng"
+          ],
+          [
+            "Mức B",
+            "Nghỉ đột xuất có báo không quá 1 ngày, hoặc đi muộn, về sớm 2–3 lần",
+            "50% mức thưởng"
+          ],
+          [
+            "Không đạt",
+            "Nghỉ không phép từ 1 ngày, nghỉ đột xuất trên 1 ngày, hoặc đi muộn, về sớm trên 3 lần",
+            "0"
+          ]
+        ],
+        "caption": "Ví dụ bậc thưởng chuyên cần theo tháng (mức chi do doanh nghiệp tự quyết)"
+      },
+      {
+        "type": "h3",
+        "text": "Ngày nghỉ không làm mất chuyên cần"
+      },
+      {
+        "type": "p",
+        "text": "Đây là điểm quyết định tính công bằng. Nên quy định rõ các trường hợp sau được coi như đi làm khi xét chuyên cần:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nghỉ phép năm đã đăng ký và được duyệt theo thời hạn báo trước trong nội quy.",
+          "Nghỉ lễ, Tết, ngày nghỉ bù theo lịch công ty.",
+          "Nghỉ việc riêng có hưởng lương theo Điều 115 (kết hôn, tang chế).",
+          "Đi công tác, đào tạo do công ty cử.",
+          "Nghỉ thai sản, khám thai, nghỉ hưởng chế độ ốm đau, tai nạn lao động có chứng từ (có thể quy định tính theo tỷ lệ ngày làm việc nếu muốn).",
+          "Thời gian thực hiện nhiệm vụ công đoàn theo quy định."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Mất chuyên cần vì nghỉ chế độ là rủi ro lớn nhất",
+        "text": "Quy chế khiến người lao động mất thưởng vì nghỉ thai sản, nghỉ ốm có chứng từ hoặc nghỉ phép năm đã duyệt rất dễ bị xem là phân biệt đối xử hoặc gây bất lợi khi người lao động thực hiện quyền của mình. Ngay cả khi chưa có vi phạm rõ, đây là nguồn tranh chấp phổ biến nhất của khoản chuyên cần."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính chuyên cần tháng 3/2027"
+      },
+      {
+        "type": "p",
+        "text": "Mức thưởng chuyên cần 600.000 đồng. Tổ sản xuất có 5 công nhân với dữ liệu chấm công tháng 3 như sau."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Công nhân",
+          "Dữ liệu tháng",
+          "Mức",
+          "Thưởng"
+        ],
+        "rows": [
+          [
+            "An",
+            "Đủ công, đi muộn 1 lần",
+            "A",
+            "600.000"
+          ],
+          [
+            "Bình",
+            "Nghỉ phép năm 2 ngày đã duyệt trước",
+            "A (phép năm được loại trừ)",
+            "600.000"
+          ],
+          [
+            "Chi",
+            "Nghỉ đột xuất 1 ngày có báo, đi muộn 1 lần",
+            "B",
+            "300.000"
+          ],
+          [
+            "Dũng",
+            "Đi muộn 5 lần",
+            "Không đạt",
+            "0"
+          ],
+          [
+            "Em",
+            "Nghỉ ốm 3 ngày có giấy, hưởng chế độ BHXH",
+            "A (nếu quy chế loại trừ ốm có chứng từ)",
+            "600.000"
+          ]
+        ],
+        "caption": "Kết quả xét chuyên cần (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Tổng chi phí chuyên cần của tổ là 2.100.000 đồng thay vì 3.000.000 đồng nếu ai cũng đạt. Điều quan trọng hơn con số: cả 5 người đều hiểu vì sao mình nhận hay không nhận, vì điều kiện được công bố trước và dữ liệu chấm công rõ ràng."
+      },
+      {
+        "type": "h3",
+        "text": "Ước tính ngân sách"
+      },
+      {
+        "type": "p",
+        "text": "Với 200 công nhân, mức 600.000 đồng, nếu 70% đạt mức A, 15% đạt mức B, 15% không đạt, chi phí tháng là 200 × (70% × 600.000 + 15% × 300.000) = 93.000.000 đồng. Đây là con số giả định để lập ngân sách; hãy dùng dữ liệu chấm công 6 tháng gần nhất của chính doanh nghiệp để ước tính tỷ lệ đạt thực tế trước khi chọn mức thưởng."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo hiểm và thuế: cách tiếp cận thận trọng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách ghi",
+          "Xu hướng xử lý BHXH",
+          "Thuế TNCN"
+        ],
+        "rows": [
+          [
+            "Ghi trong hợp đồng là phụ cấp lương trả cố định hằng tháng",
+            "Dễ bị xem là khoản phải đóng BHXH theo Điều 31",
+            "Tính vào thu nhập chịu thuế"
+          ],
+          [
+            "Ghi trong quy chế là thưởng có điều kiện, phụ thuộc kết quả chuyên cần từng tháng",
+            "Thường được xem là khoản thưởng; cần đối chiếu nghị định hướng dẫn",
+            "Tính vào thu nhập chịu thuế"
+          ],
+          [
+            "Gộp vào lương cơ bản",
+            "Phải đóng BHXH",
+            "Tính vào thu nhập chịu thuế"
+          ]
+        ],
+        "caption": "Hướng xử lý cần xác nhận với kế toán, pháp chế"
+      },
+      {
+        "type": "p",
+        "text": "Dù cách ghi nào, khoản chuyên cần vẫn là thu nhập từ tiền lương, tiền công và được tính thuế TNCN theo biểu lũy tiến. Không có lý do để kỳ vọng tiết kiệm thuế từ khoản này."
+      },
+      {
+        "type": "h2",
+        "text": "Điều khoản mẫu cho quy chế"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thưởng chuyên cần là khoản thưởng hằng tháng có điều kiện, không phải tiền lương theo hợp đồng.",
+          "Mức thưởng, điều kiện từng mức được công bố tại phụ lục quy chế và chỉ thay đổi sau khi thông báo trước ít nhất một kỳ lương.",
+          "Kết quả xét dựa trên dữ liệu chấm công đã được người lao động xác nhận trong kỳ đối soát.",
+          "Các trường hợp nghỉ được loại trừ gồm: nghỉ phép năm đã duyệt, nghỉ lễ, Tết, nghỉ việc riêng có lương, công tác, đào tạo, nghỉ hưởng chế độ BHXH có chứng từ.",
+          "Người vào làm, nghỉ việc giữa tháng được xét theo tỷ lệ ngày làm việc thực tế.",
+          "Không xét thưởng chuyên cần không làm thay đổi tiền lương theo hợp đồng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình triển khai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Phân tích dữ liệu vắng mặt",
+            "text": "Xem tỷ lệ nghỉ đột xuất, đi muộn theo bộ phận, theo tháng trong 6 tháng gần nhất."
+          },
+          {
+            "title": "Chọn điều kiện và mức",
+            "text": "Mục tiêu cụ thể, ví dụ giảm nghỉ đột xuất ngày đầu tuần."
+          },
+          {
+            "title": "Viết điều khoản và danh sách loại trừ",
+            "text": "Theo mẫu trên; tham vấn công đoàn."
+          },
+          {
+            "title": "Cấu hình mã chấm công",
+            "text": "Mã riêng cho phép đã duyệt, nghỉ đột xuất, nghỉ không phép, ốm có chứng từ."
+          },
+          {
+            "title": "Thông báo và chạy thử",
+            "text": "Thông báo trước một kỳ; chạy song song một tháng để nhân viên thấy kết quả."
+          },
+          {
+            "title": "Đánh giá sau 3 tháng",
+            "text": "So sánh tỷ lệ vắng mặt trước và sau; điều chỉnh nếu không hiệu quả."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Mất chuyên cần vì nghỉ phép đã duyệt",
+            "Bất bình, rủi ro pháp lý",
+            "Danh sách ngày nghỉ được loại trừ"
+          ],
+          [
+            "Ghi là lương rồi “trừ” khi vi phạm",
+            "Có thể bị xem là phạt tiền",
+            "Viết thành thưởng có điều kiện"
+          ],
+          [
+            "Chỉ tính ngày nghỉ, bỏ qua đi muộn",
+            "Không phản ánh hành vi muốn cải thiện",
+            "Thêm điều kiện về đi muộn, về sớm"
+          ],
+          [
+            "Mất toàn bộ vì một lần vi phạm",
+            "Mất động lực ngay giữa tháng",
+            "Thiết kế nhiều mức"
+          ],
+          [
+            "Dữ liệu chấm công không đáng tin",
+            "Tranh cãi mỗi kỳ",
+            "Chấm công có xác minh, kỳ đối soát"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist thiết kế chuyên cần"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Viết thành khoản thưởng có điều kiện, không trừ vào lương hợp đồng.",
+          "Có ít nhất hai mức để tránh mất toàn bộ vì một lỗi nhỏ.",
+          "Danh sách ngày nghỉ được loại trừ rõ ràng.",
+          "Điều kiện gồm cả nghỉ đột xuất và đi muộn, về sớm.",
+          "Xử lý BHXH, thuế đã được kế toán xác nhận.",
+          "Kết quả xét có thể kiểm tra từ dữ liệu chấm công.",
+          "Đánh giá hiệu quả định kỳ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, dữ liệu chấm công GPS kèm ảnh và đơn nghỉ đã duyệt được dùng để xét điều kiện chuyên cần theo từng mã ngày nghỉ, còn phân hệ tính lương đưa khoản thưởng vào bảng lương theo mức đã cấu hình; HR vẫn xem lại các trường hợp ngoại lệ trước khi chốt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phụ cấp chuyên cần có bắt buộc không?",
+        "a": "Không. Đây là khoản doanh nghiệp tự quyết định. Nếu đã cam kết trong hợp đồng hoặc quy chế thì phải chi theo đúng cam kết."
+      },
+      {
+        "q": "Nghỉ phép năm có bị mất chuyên cần không?",
+        "a": "Nên quy định không. Nghỉ phép năm là quyền của người lao động; làm mất thưởng vì nghỉ phép đã duyệt dễ gây tranh chấp."
+      },
+      {
+        "q": "Phụ cấp chuyên cần có phải đóng BHXH không?",
+        "a": "Phụ thuộc cách ghi trong hợp đồng và văn bản hướng dẫn Luật BHXH 2024. Nếu là phụ cấp cố định ghi trong hợp đồng thì dễ thuộc diện phải đóng. Cần đối chiếu nghị định."
+      },
+      {
+        "q": "Phụ cấp chuyên cần có chịu thuế TNCN không?",
+        "a": "Có, đây là thu nhập từ tiền lương, tiền công và không thuộc nhóm miễn thuế đã xác nhận."
+      },
+      {
+        "q": "Có được trừ chuyên cần khi nhân viên đi muộn không?",
+        "a": "Có thể đặt đi muộn làm điều kiện không đạt thưởng nếu đã viết thành khoản thưởng có điều kiện. Không được trừ vào lương hợp đồng."
+      },
+      {
+        "q": "Mức chuyên cần bao nhiêu là hợp lý?",
+        "a": "Không có mức chuẩn. Hãy tính từ chi phí của vắng mặt đột xuất (người thay ca, năng suất mất) và ngân sách, rồi kiểm tra lại sau 3 tháng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "attendance-bonus-design",
+    "title": "Designing an attendance bonus in Vietnam: conditions, amounts, insurance and tax",
+    "description": "Designing an attendance bonus as a conditional reward: a three-tier model, excluded absences, a worked example, the disguised-fine risk and insurance and tax.",
+    "metaTitle": "Attendance bonus in Vietnam: design, insurance and PIT",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A factory pays a VND 500,000 monthly attendance bonus. The policy says \"any day off loses the whole bonus\". One worker takes three days of annual leave booked well in advance to visit family and loses VND 500,000. Another stays home one day with a sick child and a doctor's note and loses it too. Meanwhile someone late six times keeps the full bonus because only absences count. The reward meant to encourage regular attendance is now seen as unfair, and someone asks the union whether losing the bonus for annual leave is even legal."
+      },
+      {
+        "type": "p",
+        "text": "Attendance bonuses are common in manufacturing, retail and services. Designed well, they reduce unplanned absence; designed badly, they create resentment and legal risk. This article covers conditions, amounts, a model clause and the insurance and tax treatment."
+      },
+      {
+        "type": "h2",
+        "text": "What an attendance bonus is in law"
+      },
+      {
+        "type": "p",
+        "text": "The 2019 Labour Code has no concept of an \"attendance allowance\". It is something employers create, usually in the pay and bonus policy. There are two ways to frame it, with different consequences:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A conditional bonus: earned when the conditions are met, not paid otherwise. This is the design to use.",
+          "A fixed contract wage that is \"deducted\" for breaches: easily treated as a fine or pay cut in place of discipline, prohibited by Article 127."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The difference lies not in the amount but in the wording: \"a VND 500,000 bonus when the conditions are met\" is not the same as \"a VND 8,500,000 wage, minus 500,000 for absence\"."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check insurance and tax",
+        "text": "HROnline's legal fact table confirms that insurable salary includes the wage, wage allowances and other supplements agreed in the contract (Social Insurance Law 2024, Article 31), but it does not hold the list of exclusions in the implementing decree. Whether an attendance bonus is insurable depends on how the contract words it and on the guidance; the bonus is also not on the confirmed list of PIT exemptions. Check before deciding how to account for it."
+      },
+      {
+        "type": "h2",
+        "text": "A three-tier model"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tier",
+          "Conditions",
+          "Bonus"
+        ],
+        "rows": [
+          [
+            "Tier A",
+            "No unauthorised or unplanned absence; late arrival or early leaving no more than once",
+            "100%"
+          ],
+          [
+            "Tier B",
+            "At most one notified unplanned absence, or 2–3 late arrivals or early departures",
+            "50%"
+          ],
+          [
+            "Not met",
+            "Any unauthorised absence, more than one unplanned absence, or more than 3 late arrivals or early departures",
+            "0"
+          ]
+        ],
+        "caption": "Example monthly attendance bonus tiers (the amount is the employer's choice)"
+      },
+      {
+        "type": "h3",
+        "text": "Absences that do not count against attendance"
+      },
+      {
+        "type": "p",
+        "text": "This is what makes the scheme fair. State clearly that the following count as attendance:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Annual leave requested and approved within the notice period in the work rules.",
+          "Public holidays, Tet and company compensatory days.",
+          "Paid personal leave under Article 115 (marriage, bereavement).",
+          "Business trips and company-assigned training.",
+          "Maternity leave, prenatal check-ups, documented sickness or workplace-accident leave (optionally pro-rated by days worked).",
+          "Time spent on statutory union duties."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Losing the bonus for statutory leave is the biggest risk",
+        "text": "A policy that removes the bonus for maternity leave, documented sickness or approved annual leave is easily seen as discrimination or as penalising employees for exercising their rights. Even where no clear breach exists, this is the most common source of attendance bonus disputes."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: March 2027"
+      },
+      {
+        "type": "p",
+        "text": "The bonus is VND 600,000. A production team of five has the following March attendance."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Worker",
+          "Month's record",
+          "Tier",
+          "Bonus"
+        ],
+        "rows": [
+          [
+            "An",
+            "Full attendance, late once",
+            "A",
+            "600,000"
+          ],
+          [
+            "Binh",
+            "Two days of pre-approved annual leave",
+            "A (annual leave excluded)",
+            "600,000"
+          ],
+          [
+            "Chi",
+            "One notified unplanned absence, late once",
+            "B",
+            "300,000"
+          ],
+          [
+            "Dung",
+            "Late five times",
+            "Not met",
+            "0"
+          ],
+          [
+            "Em",
+            "Three documented sick days on insurance benefit",
+            "A (if the policy excludes documented sickness)",
+            "600,000"
+          ]
+        ],
+        "caption": "Attendance bonus results (VND)"
+      },
+      {
+        "type": "p",
+        "text": "The team's total is VND 2,100,000 rather than 3,000,000 if everyone qualified. More important than the figure: all five understand why they did or did not receive it, because the conditions were published in advance and the attendance data is clear."
+      },
+      {
+        "type": "h3",
+        "text": "Estimating the budget"
+      },
+      {
+        "type": "p",
+        "text": "For 200 workers at VND 600,000, if 70% reach Tier A, 15% Tier B and 15% miss out, the monthly cost is 200 × (70% × 600,000 + 15% × 300,000) = VND 93,000,000. These are assumed rates for budgeting; use your own last six months of attendance data to estimate realistic rates before choosing the amount."
+      },
+      {
+        "type": "h2",
+        "text": "Insurance and tax: a cautious approach"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Wording",
+          "Likely insurance treatment",
+          "PIT"
+        ],
+        "rows": [
+          [
+            "A fixed monthly wage allowance in the contract",
+            "Likely insurable under Article 31",
+            "Taxable"
+          ],
+          [
+            "A conditional bonus in the policy, depending on each month's attendance",
+            "Usually treated as a bonus; check the implementing decree",
+            "Taxable"
+          ],
+          [
+            "Folded into base pay",
+            "Insurable",
+            "Taxable"
+          ]
+        ],
+        "caption": "Treatment to confirm with accounting and legal"
+      },
+      {
+        "type": "p",
+        "text": "Whatever the wording, the bonus is employment income and taxed on the progressive table. Do not expect any tax saving from it."
+      },
+      {
+        "type": "h2",
+        "text": "Model policy clause"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The attendance bonus is a conditional monthly bonus, not contract wages.",
+          "Amounts and tier conditions are set in an annex to the policy and change only after at least one pay period's notice.",
+          "Results are based on attendance data confirmed by the employee in the reconciliation window.",
+          "Excluded absences are: approved annual leave, public holidays and Tet, paid personal leave, business trips, training, and documented leave on insurance benefits.",
+          "Mid-month joiners and leavers are assessed in proportion to days actually worked.",
+          "Not receiving the bonus does not change contract wages."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rolling it out"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Analyse absence data",
+            "text": "Review unplanned absence and lateness by department and month for the last six months."
+          },
+          {
+            "title": "Choose conditions and amounts",
+            "text": "Set a specific aim, such as reducing unplanned Monday absences."
+          },
+          {
+            "title": "Write the clause and exclusions",
+            "text": "Use the model above and consult the union."
+          },
+          {
+            "title": "Configure timesheet codes",
+            "text": "Separate codes for approved leave, unplanned absence, unauthorised absence and documented sickness."
+          },
+          {
+            "title": "Announce and trial",
+            "text": "Give one pay period's notice; run it in parallel for a month so staff see the results."
+          },
+          {
+            "title": "Review after three months",
+            "text": "Compare absence rates before and after and adjust if it is not working."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Losing the bonus for approved leave",
+            "Resentment, legal risk",
+            "A list of excluded absences"
+          ],
+          [
+            "Framing it as wages, then \"deducting\"",
+            "Can be treated as a fine",
+            "Frame it as a conditional bonus"
+          ],
+          [
+            "Counting absences but not lateness",
+            "Misses the behaviour you want to change",
+            "Add lateness and early-leaving conditions"
+          ],
+          [
+            "All-or-nothing on one breach",
+            "Motivation lost mid-month",
+            "Multiple tiers"
+          ],
+          [
+            "Unreliable attendance data",
+            "Disputes every month",
+            "Verified attendance and a reconciliation window"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Attendance bonus checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Framed as a conditional bonus, never deducted from contract wages.",
+          "At least two tiers so one small slip does not lose everything.",
+          "A clear list of excluded absences.",
+          "Conditions cover both unplanned absence and lateness.",
+          "Insurance and tax treatment confirmed by accounting.",
+          "Results can be checked against attendance data.",
+          "Effectiveness reviewed regularly."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, GPS-plus-photo attendance and approved leave requests are used to assess attendance conditions by absence code, and the payroll module adds the bonus to payroll at the configured tier; HR still reviews exceptions before closing."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is an attendance bonus mandatory?",
+        "a": "No. It is the employer's choice, but once promised in a contract or policy it must be paid as promised."
+      },
+      {
+        "q": "Should annual leave cost the bonus?",
+        "a": "It should not. Annual leave is the employee's right; removing the bonus for approved leave invites disputes."
+      },
+      {
+        "q": "Is the attendance bonus insurable?",
+        "a": "It depends on the contract wording and the guidance under the 2024 Social Insurance Law. A fixed allowance written into the contract is likely insurable. Check the decree."
+      },
+      {
+        "q": "Is it subject to PIT?",
+        "a": "Yes. It is employment income and not among the confirmed exemptions."
+      },
+      {
+        "q": "Can lateness cost the bonus?",
+        "a": "Lateness can be a condition for not earning it, if it is framed as a conditional bonus. It may not be deducted from contract wages."
+      },
+      {
+        "q": "What amount is reasonable?",
+        "a": "There is no standard. Work from the cost of unplanned absence (cover staff, lost output) and your budget, then review after three months."
+      }
+    ]
+  }
+}

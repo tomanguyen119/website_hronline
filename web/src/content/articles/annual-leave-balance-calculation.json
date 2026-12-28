@@ -1,0 +1,668 @@
+{
+  "key": "annual-leave-balance-calculation",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "annualLeave",
+  "modules": [
+    "requests",
+    "attendance",
+    "payroll"
+  ],
+  "related": [
+    "annual-leave-rules-2026",
+    "unused-annual-leave-pay",
+    "leave-and-business-trip-requests",
+    "final-pay-settlement",
+    "timesheet-codes"
+  ],
+  "vi": {
+    "slug": "cach-tinh-ngay-phep-nam-con-lai",
+    "title": "Cách tính số ngày phép năm còn lại: người mới, người nghỉ việc, thâm niên",
+    "description": "Công thức tính phép năm còn lại theo Điều 113, 114: người vào giữa năm, quy tắc tháng đủ 50%, làm tròn, phép thâm niên, người nghỉ việc và bảng số dư mẫu.",
+    "metaTitle": "Cách tính ngày phép năm còn lại: người mới, nghỉ việc",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng 12, nhân viên nhắn HR: “Em còn bao nhiêu ngày phép?”. HR mở file Excel, thấy số dư 4 ngày. Nhân viên phản đối: theo tính toán của bạn ấy là 6 ngày, vì đã làm đủ 5 năm từ tháng 6 nên được cộng thêm 1 ngày thâm niên, và tháng vào làm năm ngoái lẽ ra phải được tính. Cuối cùng HR phải dò lại từng tháng của 12 tháng, đối chiếu đơn nghỉ trên giấy và email, mất nửa ngày cho một người. Nhân sự 200 người thì không thể làm cách này."
+      },
+      {
+        "type": "p",
+        "text": "Phép năm là quyền lợi nhân viên kiểm tra thường xuyên nhất, nên số dư sai làm mất lòng tin nhanh nhất. Bài viết này tổng hợp công thức theo luật, các quy tắc làm tròn và tính tháng, ví dụ cho từng trường hợp và bảng số dư mẫu."
+      },
+      {
+        "type": "h2",
+        "text": "Các quy định cần áp dụng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Số ngày phép cơ bản",
+            "12 ngày (điều kiện bình thường); 14 ngày (người chưa thành niên, khuyết tật, công việc nặng nhọc, độc hại); 16 ngày (đặc biệt nặng nhọc, độc hại)",
+            "BLLĐ 2019 Điều 113 khoản 1"
+          ],
+          [
+            "Phép thâm niên",
+            "Cứ đủ 5 năm làm việc cho một người sử dụng lao động được cộng thêm 1 ngày",
+            "BLLĐ 2019 Điều 114"
+          ],
+          [
+            "Làm chưa đủ 12 tháng",
+            "Số ngày phép = số ngày phép năm ÷ 12 × số tháng làm việc",
+            "BLLĐ 2019 Điều 113 khoản 2"
+          ],
+          [
+            "Làm tròn",
+            "Phần thập phân từ 0,5 trở lên làm tròn lên 1 ngày",
+            "NĐ 145/2020 Điều 66"
+          ],
+          [
+            "Tháng được tính",
+            "Tháng có tổng số ngày làm việc và ngày nghỉ có hưởng lương từ 50% số ngày làm việc bình thường của tháng trở lên",
+            "NĐ 145/2020 Điều 66"
+          ],
+          [
+            "Nghỉ việc chưa nghỉ hết phép",
+            "Được thanh toán tiền lương cho những ngày chưa nghỉ",
+            "BLLĐ 2019 Điều 113 khoản 3"
+          ]
+        ],
+        "caption": "Căn cứ tính phép năm"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các điểm cần đối chiếu",
+        "text": "Quy tắc làm tròn và quy tắc tháng 50% có độ tin cậy trung bình về câu chữ trong bảng dữ kiện pháp lý của HROnline. Các nội dung sau chưa có trong bảng dữ kiện: danh sách thời gian được coi là thời gian làm việc để tính phép năm (Nghị định 145/2020 Điều 65), quy định gộp phép tối đa 3 năm một lần và việc người sử dụng lao động quy định lịch nghỉ phép sau khi tham khảo ý kiến người lao động. Hãy kiểm tra nguyên văn trước khi đưa vào quy chế."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 1: người vào làm giữa năm"
+      },
+      {
+        "type": "p",
+        "text": "Chị Mai vào làm ngày 10/3/2026 tại công ty làm 6 ngày mỗi tuần. Tháng 3/2026 có 26 ngày làm việc bình thường; từ 10/3 đến 31/3 có 19 ngày làm việc, đạt 73%, nên tháng 3 được tính. Từ tháng 3 đến tháng 12 là 10 tháng."
+      },
+      {
+        "type": "p",
+        "text": "Phép năm 2026 của chị Mai = 12 ÷ 12 × 10 = 10 ngày."
+      },
+      {
+        "type": "p",
+        "text": "Anh Tuấn vào làm ngày 20/3/2026. Từ 20/3 đến 31/3 chỉ có 10 ngày làm việc trên 26, đạt 38%, dưới 50%, nên tháng 3 không được tính. Số tháng là 9. Phép năm 2026 = 12 ÷ 12 × 9 = 9 ngày."
+      },
+      {
+        "type": "p",
+        "text": "Chênh lệch 1 ngày chỉ vì vào làm cách nhau 10 ngày, đây là lý do HR cần ghi rõ quy tắc này trong quy chế và cấu hình đúng trong hệ thống."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 2: người có phép thâm niên nghỉ việc giữa năm"
+      },
+      {
+        "type": "p",
+        "text": "Anh Long vào làm ngày 01/6/2015, công việc điều kiện bình thường. Ngày 01/6/2025 anh đủ 10 năm, nên năm 2026 được cộng 2 ngày thâm niên: tổng 14 ngày. Anh nghỉ việc với ngày làm việc cuối 31/5/2026, đã nghỉ 3 ngày phép trong năm."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bước",
+          "Cách tính",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Quyền lợi cả năm",
+            "12 + 2 thâm niên",
+            "14 ngày"
+          ],
+          [
+            "Số tháng làm việc năm 2026",
+            "Tháng 1 đến tháng 5, mỗi tháng đều đủ",
+            "5 tháng"
+          ],
+          [
+            "Phép theo tỷ lệ",
+            "14 ÷ 12 × 5 = 5,83",
+            "6 ngày (làm tròn lên vì phần lẻ từ 0,5)"
+          ],
+          [
+            "Đã nghỉ",
+            "Theo đơn đã duyệt",
+            "3 ngày"
+          ],
+          [
+            "Còn lại được thanh toán",
+            "6 − 3",
+            "3 ngày"
+          ]
+        ],
+        "caption": "Số dư phép của anh Long khi nghỉ việc"
+      },
+      {
+        "type": "p",
+        "text": "Với lương 18.000.000 đồng và ngày công chuẩn 26, tiền phép chưa nghỉ là 18.000.000 ÷ 26 × 3 = 2.076.923 đồng, đưa vào bảng thanh toán khi nghỉ việc. Lưu ý: nếu anh Long nghỉ ngày 31/5/2026 nhưng đã nghỉ trước 7 ngày phép, số phép đã nghỉ vượt quyền lợi theo tỷ lệ 1 ngày; doanh nghiệp cần có quy định trong quy chế về xử lý trường hợp này và tham vấn pháp chế trước khi khấu trừ."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Mốc thâm niên tính theo ngày vào làm",
+        "text": "Phép thâm niên tăng khi người lao động đủ 5 năm, 10 năm, 15 năm làm việc. Hệ thống nên tự cộng từ đúng năm đạt mốc, thay vì HR nhớ thủ công. Quy chế nên ghi rõ năm đạt mốc được cộng đủ 1 ngày hay theo tỷ lệ."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 3: nghỉ không lương và nghỉ ốm dài ngày"
+      },
+      {
+        "type": "p",
+        "text": "Chị Hằng nghỉ không lương cả tháng 8/2026 vì việc gia đình. Tháng 8 không có ngày làm việc hay ngày nghỉ hưởng lương nào, nên không đạt 50% và không được tính. Phép năm 2026 của chị = 12 ÷ 12 × 11 = 11 ngày."
+      },
+      {
+        "type": "p",
+        "text": "Với nghỉ ốm, thai sản, tai nạn lao động, cần đối chiếu danh sách thời gian được coi là thời gian làm việc để tính phép trong Nghị định 145/2020 Điều 65 trước khi kết luận tháng đó có được tính hay không. Đây là điểm HR thường hỏi nhiều nhất và dễ tính sai nhất."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng số dư phép mẫu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "Nội dung"
+        ],
+        "rows": [
+          [
+            "Quyền lợi năm",
+            "Phép cơ bản theo loại công việc cộng thâm niên"
+          ],
+          [
+            "Tháng được tính",
+            "Số tháng đạt điều kiện 50%"
+          ],
+          [
+            "Phép theo tỷ lệ",
+            "Quyền lợi ÷ 12 × tháng được tính, đã làm tròn"
+          ],
+          [
+            "Phép chuyển từ năm trước",
+            "Theo quy chế và thỏa thuận"
+          ],
+          [
+            "Đã nghỉ",
+            "Tổng đơn phép đã duyệt"
+          ],
+          [
+            "Đã đăng ký chưa nghỉ",
+            "Đơn đã duyệt cho ngày trong tương lai"
+          ],
+          [
+            "Còn lại",
+            "Phép theo tỷ lệ + chuyển sang − đã nghỉ − đã đăng ký"
+          ]
+        ],
+        "caption": "Các cột nên có trong bảng theo dõi phép năm"
+      },
+      {
+        "type": "p",
+        "text": "Tách cột “đã đăng ký chưa nghỉ” giúp tránh trường hợp nhân viên xin thêm phép trong khi số dư thực tế đã được dùng cho kỳ nghỉ đã duyệt."
+      },
+      {
+        "type": "h2",
+        "text": "Ai được xem và sửa số dư"
+      },
+      {
+        "type": "p",
+        "text": "Số dư phép là dữ liệu nhân viên được quyền biết, nhưng không phải ai cũng được sửa. Nên quy định: nhân viên xem số dư của mình bất cứ lúc nào; quản lý trực tiếp xem số dư của nhóm để duyệt đơn và lên kế hoạch; chỉ HR được điều chỉnh thủ công, và mỗi lần điều chỉnh phải ghi lý do. Khi nhân viên thắc mắc, HR trả lời bằng bảng chi tiết từng tháng được tính, từng đơn đã duyệt, thay vì chỉ đưa ra con số cuối. Sự minh bạch này giảm phần lớn khiếu nại về phép năm."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chốt phép cuối năm"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đầu tháng 11",
+            "text": "Gửi số dư phép cho từng người, nhắc lịch nghỉ phép theo kế hoạch."
+          },
+          {
+            "title": "Giữa tháng 12",
+            "text": "Rà soát người có số dư lớn, trao đổi kế hoạch nghỉ hoặc chuyển phép theo quy chế."
+          },
+          {
+            "title": "Ngày làm việc cuối năm",
+            "text": "Khóa đơn phép năm cũ, tính quyền lợi năm mới, cộng thâm niên cho người đạt mốc."
+          },
+          {
+            "title": "Tháng 1 năm sau",
+            "text": "Ghi nhận phép chuyển sang, công bố số dư đầu năm cho từng nhân viên."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Quên phép thâm niên",
+            "Thiếu phép, khiếu nại",
+            "Tự động cộng theo ngày vào làm"
+          ],
+          [
+            "Tính cả tháng vào làm dưới 50%",
+            "Thừa phép",
+            "Áp quy tắc 50%"
+          ],
+          [
+            "Không làm tròn hoặc làm tròn sai",
+            "Lệch 1 ngày",
+            "Phần lẻ từ 0,5 làm tròn lên"
+          ],
+          [
+            "Không tách phép đã đăng ký",
+            "Duyệt trùng, âm phép",
+            "Cột “đã đăng ký chưa nghỉ”"
+          ],
+          [
+            "Không thanh toán phép khi nghỉ việc",
+            "Vi phạm Điều 113 khoản 3",
+            "Kết nối số dư vào bảng thanh toán"
+          ],
+          [
+            "Mỗi chi nhánh một cách tính",
+            "Bất công, khó kiểm tra",
+            "Một quy tắc toàn công ty"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist số dư phép năm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quyền lợi theo loại công việc đã cấu hình cho từng người.",
+          "Phép thâm niên tự cộng theo ngày vào làm.",
+          "Quy tắc tháng 50% và làm tròn đã ghi trong quy chế.",
+          "Danh sách thời gian được tính là thời gian làm việc đã đối chiếu.",
+          "Bảng số dư có cột đã đăng ký chưa nghỉ.",
+          "Số dư được gửi cho nhân viên định kỳ.",
+          "Số dư nối vào bảng thanh toán khi nghỉ việc."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, số dư phép được tính từ ngày vào làm, loại công việc và các đơn nghỉ đã duyệt trong phân hệ đơn từ, nhân viên xem số dư của mình trên ứng dụng di động, và khi có quyết định nghỉ việc số dư được đưa vào kỳ thanh toán; HR vẫn kiểm tra các trường hợp đặc biệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Vào làm giữa năm được bao nhiêu ngày phép?",
+        "a": "Số ngày phép năm chia 12 nhân số tháng làm việc, với tháng được tính khi ngày làm việc và ngày nghỉ hưởng lương đạt từ 50% số ngày làm việc bình thường của tháng."
+      },
+      {
+        "q": "Phép năm làm tròn thế nào?",
+        "a": "Phần thập phân từ 0,5 trở lên làm tròn lên 1 ngày theo Nghị định 145/2020 Điều 66; dưới 0,5 bỏ phần lẻ."
+      },
+      {
+        "q": "Phép thâm niên tính thế nào?",
+        "a": "Cứ đủ 5 năm làm việc cho một người sử dụng lao động được cộng thêm 1 ngày phép theo Điều 114."
+      },
+      {
+        "q": "Nghỉ không lương có bị trừ phép năm không?",
+        "a": "Không trừ trực tiếp, nhưng tháng nghỉ không lương dài có thể không đạt điều kiện 50% và không được tính vào số tháng làm việc. Cần đối chiếu Nghị định 145/2020 Điều 65."
+      },
+      {
+        "q": "Phép năm không nghỉ hết có được chuyển sang năm sau không?",
+        "a": "Phụ thuộc quy chế và thỏa thuận; luật cho phép gộp phép theo thỏa thuận trong giới hạn nhất định. Cần đối chiếu nguyên văn Điều 113."
+      },
+      {
+        "q": "Nghỉ việc còn phép thì sao?",
+        "a": "Được thanh toán tiền lương cho những ngày chưa nghỉ theo Điều 113 khoản 3, trong thời hạn thanh toán khi chấm dứt hợp đồng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "annual-leave-balance-calculation",
+    "title": "Calculating annual leave balances in Vietnam: new joiners, leavers and seniority",
+    "description": "Calculating remaining annual leave under Articles 113 and 114: mid-year joiners, the 50% month rule, rounding, seniority, leavers and a sample tracker.",
+    "metaTitle": "Annual leave balance in Vietnam: joiners, leavers, seniority",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In December an employee messages HR: \"How much leave do I have left?\" HR opens the spreadsheet and sees four days. The employee disagrees: by their count it is six, because they reached five years in June and get a seniority day, and their joining month last year should have counted. HR ends up checking all twelve months against paper forms and emails, half a day for one person. With 200 staff, that does not scale."
+      },
+      {
+        "type": "p",
+        "text": "Annual leave is the entitlement employees check most often, so a wrong balance destroys trust fastest. This article sets out the legal formula, the rounding and month rules, examples for each case and a sample balance sheet."
+      },
+      {
+        "type": "h2",
+        "text": "The rules to apply"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Rule",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Basic entitlement",
+            "12 days (normal conditions); 14 (minors, disabled workers, heavy or hazardous jobs); 16 (especially heavy or hazardous)",
+            "LC 2019 Art. 113(1)"
+          ],
+          [
+            "Seniority leave",
+            "One extra day for every five years with the same employer",
+            "LC 2019 Art. 114"
+          ],
+          [
+            "Less than 12 months",
+            "Entitlement ÷ 12 × months worked",
+            "LC 2019 Art. 113(2)"
+          ],
+          [
+            "Rounding",
+            "A decimal of 0.5 or more rounds up to a full day",
+            "Decree 145/2020 Art. 66"
+          ],
+          [
+            "Months that count",
+            "Months where working days plus paid days off reach at least 50% of the month's normal working days",
+            "Decree 145/2020 Art. 66"
+          ],
+          [
+            "Untaken leave on exit",
+            "Paid in cash",
+            "LC 2019 Art. 113(3)"
+          ]
+        ],
+        "caption": "Basis for annual leave"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Points to check",
+        "text": "The rounding and 50% month rules are medium-confidence on wording in HROnline's legal fact table. Not in the table: the list of periods treated as working time for leave purposes (Decree 145/2020 Article 65), the rule on combining leave over up to three years, and the employer setting the leave schedule after consulting employees. Check the text before putting them into policy."
+      },
+      {
+        "type": "h2",
+        "text": "Example 1: mid-year joiners"
+      },
+      {
+        "type": "p",
+        "text": "Mai joins on 10 March 2026 at a company with a six-day week. March 2026 has 26 normal working days; from 10 to 31 March there are 19, or 73%, so March counts. March to December is 10 months."
+      },
+      {
+        "type": "p",
+        "text": "Mai's 2026 leave = 12 ÷ 12 × 10 = 10 days."
+      },
+      {
+        "type": "p",
+        "text": "Tuan joins on 20 March 2026. From 20 to 31 March there are only 10 working days out of 26, or 38%, below 50%, so March does not count. That makes 9 months, and his 2026 leave = 12 ÷ 12 × 9 = 9 days."
+      },
+      {
+        "type": "p",
+        "text": "A one-day difference from joining ten days apart is exactly why HR should state this rule in policy and configure it correctly in the system."
+      },
+      {
+        "type": "h2",
+        "text": "Example 2: a leaver with seniority leave"
+      },
+      {
+        "type": "p",
+        "text": "Long joined on 1 June 2015 in a normal-conditions job. On 1 June 2025 he reached ten years, so in 2026 he gets two seniority days: 14 in total. His last working day is 31 May 2026 and he has taken 3 days of leave this year."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Calculation",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Full-year entitlement",
+            "12 + 2 seniority",
+            "14 days"
+          ],
+          [
+            "Months worked in 2026",
+            "January to May, all full",
+            "5 months"
+          ],
+          [
+            "Pro-rated leave",
+            "14 ÷ 12 × 5 = 5.83",
+            "6 days (rounded up, decimal ≥ 0.5)"
+          ],
+          [
+            "Taken",
+            "Per approved requests",
+            "3 days"
+          ],
+          [
+            "Remaining, to be paid",
+            "6 − 3",
+            "3 days"
+          ]
+        ],
+        "caption": "Long's balance on leaving"
+      },
+      {
+        "type": "p",
+        "text": "On VND 18,000,000 with 26 standard days, untaken leave pay is 18,000,000 ÷ 26 × 3 = VND 2,076,923, added to the final settlement. If Long had already taken 7 days before leaving on 31 May, he would have used one day more than his pro-rated entitlement; the policy should say how this is handled, and take legal advice before deducting anything."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Seniority milestones run from the joining date",
+        "text": "Seniority leave rises at five, ten and fifteen years. The system should add it automatically from the milestone year rather than relying on HR's memory. The policy should say whether the milestone year gets the full extra day or a pro-rated one."
+      },
+      {
+        "type": "h2",
+        "text": "Example 3: unpaid leave and long sickness"
+      },
+      {
+        "type": "p",
+        "text": "Hang takes the whole of August 2026 as unpaid leave for family reasons. August has no working days or paid days off, so it fails the 50% test and does not count. Her 2026 leave = 12 ÷ 12 × 11 = 11 days."
+      },
+      {
+        "type": "p",
+        "text": "For sickness, maternity or workplace accidents, check the list of periods treated as working time in Decree 145/2020 Article 65 before deciding whether a month counts. This is the question HR is asked most and gets wrong most."
+      },
+      {
+        "type": "h2",
+        "text": "Sample balance sheet"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Annual entitlement",
+            "Basic leave for the job type plus seniority"
+          ],
+          [
+            "Months counted",
+            "Months meeting the 50% test"
+          ],
+          [
+            "Pro-rated leave",
+            "Entitlement ÷ 12 × months counted, rounded"
+          ],
+          [
+            "Carried over",
+            "Per policy and agreement"
+          ],
+          [
+            "Taken",
+            "Total approved leave taken"
+          ],
+          [
+            "Booked, not yet taken",
+            "Approved requests for future dates"
+          ],
+          [
+            "Remaining",
+            "Pro-rated + carried over − taken − booked"
+          ]
+        ],
+        "caption": "Columns for an annual leave tracker"
+      },
+      {
+        "type": "p",
+        "text": "A separate \"booked, not yet taken\" column prevents employees from requesting more leave while their real balance is already committed to approved future leave."
+      },
+      {
+        "type": "h2",
+        "text": "Who can see and change balances"
+      },
+      {
+        "type": "p",
+        "text": "Leave balances are data employees are entitled to see, but not everyone should edit them. A sensible rule: employees see their own balance at any time; line managers see their team's to approve requests and plan cover; only HR makes manual adjustments, each with a recorded reason. When someone queries a balance, HR answers with the month-by-month detail and each approved request rather than just the final figure. That transparency removes most leave complaints."
+      },
+      {
+        "type": "h2",
+        "text": "Closing the year"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Early November",
+            "text": "Send each person their balance and a reminder of the leave plan."
+          },
+          {
+            "title": "Mid-December",
+            "text": "Review large balances and agree leave plans or carry-over per policy."
+          },
+          {
+            "title": "Last working day of the year",
+            "text": "Close last year's requests, calculate next year's entitlement and add seniority for those reaching a milestone."
+          },
+          {
+            "title": "January",
+            "text": "Record carry-over and publish opening balances to each employee."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Forgetting seniority leave",
+            "Shortfall and complaints",
+            "Add it automatically from the joining date"
+          ],
+          [
+            "Counting a joining month under 50%",
+            "Too much leave",
+            "Apply the 50% rule"
+          ],
+          [
+            "No rounding or wrong rounding",
+            "Off by one day",
+            "Round up from 0.5"
+          ],
+          [
+            "Booked leave not tracked separately",
+            "Double approvals, negative balances",
+            "A \"booked, not yet taken\" column"
+          ],
+          [
+            "Untaken leave not paid on exit",
+            "Breach of Article 113(3)",
+            "Feed the balance into the settlement"
+          ],
+          [
+            "Different methods by branch",
+            "Unfair and hard to check",
+            "One company-wide rule"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Leave balance checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Entitlement by job type configured for each person.",
+          "Seniority added automatically from the joining date.",
+          "The 50% month rule and rounding written into policy.",
+          "The list of periods counted as working time checked.",
+          "The tracker has a booked-not-taken column.",
+          "Balances sent to employees regularly.",
+          "Balances feed into the final settlement on exit."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, leave balances are calculated from the joining date, job type and approved requests in the requests module, employees see their own balance in the mobile app, and on a leaving decision the balance flows into the settlement; HR still checks special cases."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much leave does a mid-year joiner get?",
+        "a": "Entitlement divided by 12 times months worked, where a month counts if working days plus paid days off reach at least 50% of its normal working days."
+      },
+      {
+        "q": "How is leave rounded?",
+        "a": "A decimal of 0.5 or more rounds up to a full day under Decree 145/2020 Article 66; below 0.5 is dropped."
+      },
+      {
+        "q": "How does seniority leave work?",
+        "a": "One extra day for every five years with the same employer, under Article 114."
+      },
+      {
+        "q": "Does unpaid leave reduce annual leave?",
+        "a": "Not directly, but a long unpaid month may fail the 50% test and not count as a month worked. Check Decree 145/2020 Article 65."
+      },
+      {
+        "q": "Can untaken leave be carried over?",
+        "a": "It depends on policy and agreement; the law allows leave to be combined by agreement within limits. Check the text of Article 113."
+      },
+      {
+        "q": "What happens to leave on exit?",
+        "a": "Untaken days are paid in cash under Article 113(3), within the termination settlement deadline."
+      }
+    ]
+  }
+}
