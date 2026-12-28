@@ -1,0 +1,812 @@
+{
+  "key": "okr-template",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "okrOverview",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "okr-guide",
+    "okr-implementation-mistakes",
+    "okr-weekly-check-in-cfr",
+    "okr-scoring",
+    "okr-examples-by-department"
+  ],
+  "vi": {
+    "slug": "mau-okr-excel",
+    "title": "Mẫu OKR trên Excel và cách dùng trong một quý",
+    "description": "Mẫu OKR trên Excel: bố cục từng sheet, các cột check-in hằng tuần, điểm tự tin 1–10, công thức tiến độ và lịch dùng mẫu trong 13 tuần của một quý.",
+    "metaTitle": "Mẫu OKR Excel: bố cục sheet, cột check-in, điểm tự tin",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Doanh nghiệp quyết định thử OKR, nhưng chưa muốn mua phần mềm khi còn chưa biết phương pháp có hợp hay không. Thế là một file Excel ra đời, và sau ba tuần nó có mười phiên bản, mỗi trưởng nhóm sửa một kiểu, không ai biết tiến độ tuần này nằm ở cột nào. Một mẫu OKR tốt không cần phức tạp, nhưng phải được thiết kế để dùng hằng tuần chứ không chỉ để nộp đầu quý. Bài viết mô tả bố cục từng sheet, các cột bắt buộc, công thức tính tiến độ, cách dùng điểm tự tin và lịch sử dụng mẫu trong 13 tuần của một quý."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu OKR gồm những sheet nào"
+      },
+      {
+        "type": "p",
+        "text": "Một file cho cả công ty, mỗi sheet một vai trò. Tránh mỗi phòng một file riêng vì sẽ mất khả năng nhìn liên kết giữa các cấp."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sheet",
+          "Mục đích",
+          "Ai cập nhật",
+          "Tần suất"
+        ],
+        "rows": [
+          [
+            "Huong dan",
+            "Quy tắc viết, thang điểm, lịch quý",
+            "Người điều phối OKR",
+            "Đầu quý"
+          ],
+          [
+            "OKR",
+            "Danh sách Objective và Key Result của mọi cấp",
+            "Chủ sở hữu từng Key Result",
+            "Đầu quý, sửa khi được duyệt"
+          ],
+          [
+            "Checkin",
+            "Giá trị hiện tại và điểm tự tin theo tuần",
+            "Chủ sở hữu Key Result",
+            "Hằng tuần"
+          ],
+          [
+            "Tong hop",
+            "Tiến độ theo Objective, phòng ban, công ty",
+            "Công thức tự tính",
+            "Tự động"
+          ],
+          [
+            "Tong ket",
+            "Điểm cuối quý và bài học",
+            "Chủ sở hữu và quản lý",
+            "Cuối quý"
+          ]
+        ],
+        "caption": "Cấu trúc file mẫu OKR"
+      },
+      {
+        "type": "h2",
+        "text": "Sheet OKR: các cột bắt buộc"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi dòng là một Key Result. Objective được lặp lại ở cột riêng để lọc và tổng hợp dễ dàng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "Nội dung",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Mã",
+            "Mã duy nhất theo cấp – phòng – số thứ tự",
+            "KD-O1-KR2"
+          ],
+          [
+            "Cấp",
+            "Công ty, phòng ban hoặc nhóm",
+            "Phòng ban"
+          ],
+          [
+            "Liên kết lên",
+            "Mã Objective cấp trên mà Key Result này đóng góp",
+            "CT-O1"
+          ],
+          [
+            "Objective",
+            "Nội dung Objective",
+            "Mở rộng khách hàng doanh nghiệp vừa"
+          ],
+          [
+            "Key Result",
+            "Nội dung đo được",
+            "Khách hàng mới ký hợp đồng"
+          ],
+          [
+            "Chủ sở hữu",
+            "Một người duy nhất",
+            "Trưởng nhóm kinh doanh miền Nam"
+          ],
+          [
+            "Loại",
+            "Tăng, giảm, đạt mốc hoặc duy trì",
+            "Tăng"
+          ],
+          [
+            "Xuất phát",
+            "Giá trị đầu quý",
+            "8"
+          ],
+          [
+            "Đích",
+            "Giá trị cuối quý",
+            "15"
+          ],
+          [
+            "Nguồn dữ liệu",
+            "Nơi lấy số liệu",
+            "CRM, báo cáo hợp đồng ký"
+          ]
+        ],
+        "caption": "Cột của sheet OKR"
+      },
+      {
+        "type": "p",
+        "text": "Cột \"Loại\" quyết định công thức tính tiến độ. Đây là chi tiết nhiều mẫu bỏ qua, dẫn đến tiến độ sai với Key Result dạng giảm."
+      },
+      {
+        "type": "h2",
+        "text": "Công thức tính tiến độ theo loại Key Result"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại",
+          "Ví dụ",
+          "Công thức tiến độ",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Tăng",
+            "Khách hàng mới 8 → 15",
+            "(Hiện tại − Xuất phát) ÷ (Đích − Xuất phát)",
+            "Giới hạn trong khoảng 0 đến 1"
+          ],
+          [
+            "Giảm",
+            "Thời gian phản hồi 6 giờ → 2 giờ",
+            "(Xuất phát − Hiện tại) ÷ (Xuất phát − Đích)",
+            "Cùng logic, đảo chiều"
+          ],
+          [
+            "Đạt mốc",
+            "Ra mắt bản thử nghiệm",
+            "0 khi chưa, 1 khi xong; có thể chia mốc con 0,3 – 0,7 – 1",
+            "Định nghĩa mốc con từ đầu quý"
+          ],
+          [
+            "Duy trì",
+            "Thời gian hệ thống sẵn sàng ≥ 99,5%",
+            "Tỷ lệ số tuần đạt ngưỡng trên tổng số tuần",
+            "Dùng khi Key Result là giữ mức"
+          ]
+        ],
+        "caption": "Công thức tiến độ (giá trị từ 0 đến 1)"
+      },
+      {
+        "type": "p",
+        "text": "Trong Excel, công thức cho Key Result dạng tăng có thể viết bằng hàm MIN và MAX để giới hạn kết quả, ví dụ lấy giá trị nhỏ hơn giữa 1 và tỷ lệ đã tính, rồi lấy giá trị lớn hơn giữa 0 và kết quả đó. Tiến độ Objective là trung bình tiến độ các Key Result; nếu muốn dùng trọng số, thêm một cột trọng số và tính trung bình có trọng số, nhưng với OKR thì trung bình đơn giản thường đủ và dễ hiểu hơn."
+      },
+      {
+        "type": "h2",
+        "text": "Sheet Checkin: theo dõi hằng tuần"
+      },
+      {
+        "type": "p",
+        "text": "Sheet này là trái tim của mẫu. Mỗi tuần, chủ sở hữu thêm một dòng cho mỗi Key Result, không ghi đè dòng cũ, để giữ lịch sử."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "Nội dung",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Tuần",
+            "Số tuần trong quý, từ 1 đến 13",
+            "6"
+          ],
+          [
+            "Mã Key Result",
+            "Lấy từ sheet OKR",
+            "KD-O1-KR2"
+          ],
+          [
+            "Giá trị hiện tại",
+            "Số liệu tại ngày check-in",
+            "11"
+          ],
+          [
+            "Tiến độ",
+            "Tự tính theo loại Key Result",
+            "0,43"
+          ],
+          [
+            "Điểm tự tin",
+            "Từ 1 đến 10, khả năng đạt đích cuối quý",
+            "6"
+          ],
+          [
+            "Điều đã làm",
+            "Một hai dòng ngắn",
+            "Ký 2 hợp đồng, 3 báo giá đang chờ"
+          ],
+          [
+            "Vướng mắc",
+            "Cần ai hỗ trợ gì",
+            "Cần kỹ thuật hỗ trợ demo cho hai khách hàng"
+          ],
+          [
+            "Việc tuần tới",
+            "Cam kết cụ thể",
+            "Hoàn tất demo, chốt 1 báo giá"
+          ]
+        ],
+        "caption": "Cột của sheet Checkin"
+      },
+      {
+        "type": "h3",
+        "text": "Điểm tự tin 1–10 dùng thế nào"
+      },
+      {
+        "type": "p",
+        "text": "Tiến độ cho biết đã đi được bao xa; điểm tự tin cho biết khả năng về đích. Hai con số này cần đọc cùng nhau. Một Key Result tiến độ 0,4 ở tuần 6 với điểm tự tin 8 là bình thường; cùng tiến độ đó với điểm tự tin 3 là tín hiệu cần thảo luận ngay."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điểm",
+          "Ý nghĩa",
+          "Hành động gợi ý"
+        ],
+        "rows": [
+          [
+            "8–10",
+            "Gần như chắc chắn đạt",
+            "Không cần thảo luận; nếu đầu quý đã 10, có thể đích đặt thấp"
+          ],
+          [
+            "5–7",
+            "Có thể đạt nếu giữ nhịp",
+            "Theo dõi, nêu rõ điều kiện cần"
+          ],
+          [
+            "1–4",
+            "Khó đạt nếu không thay đổi",
+            "Đưa vào check-in để bàn cách gỡ hoặc điều chỉnh sáng kiến"
+          ]
+        ],
+        "caption": "Gợi ý đọc điểm tự tin"
+      },
+      {
+        "type": "p",
+        "text": "Đầu quý, điểm tự tin hợp lý với Key Result tham vọng thường quanh mức 5. Nếu mọi Key Result đều bắt đầu ở 9 hay 10, có thể nhóm đang đặt mục tiêu an toàn như KPI."
+      },
+      {
+        "type": "h2",
+        "text": "Sheet Tong hop: một màn hình cho quản lý"
+      },
+      {
+        "type": "p",
+        "text": "Sheet tổng hợp dùng bảng tổng hợp (PivotTable) hoặc hàm AVERAGEIFS để lấy tiến độ mới nhất của từng Key Result, rồi gộp theo Objective và phòng ban. Thêm định dạng có điều kiện theo cặp tiến độ – điểm tự tin để quản lý thấy ngay những Key Result cần quan tâm. Lưu ý chỉ lấy dòng check-in của tuần gần nhất, nếu không trung bình sẽ bị kéo xuống bởi các tuần đầu."
+      },
+      {
+        "type": "h2",
+        "text": "Lịch dùng mẫu trong 13 tuần"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tuần 0 – Chuẩn bị",
+            "text": "Người điều phối cập nhật sheet hướng dẫn, chốt OKR cấp công ty, gửi file cho các phòng."
+          },
+          {
+            "title": "Tuần 1 – Viết và duyệt",
+            "text": "Các phòng nhập Objective, Key Result, xuất phát, đích, nguồn dữ liệu; quản lý duyệt, khoá sheet OKR."
+          },
+          {
+            "title": "Tuần 2 – Đo mức xuất phát",
+            "text": "Kiểm tra lại giá trị xuất phát với nguồn dữ liệu; ghi check-in đầu tiên với điểm tự tin ban đầu."
+          },
+          {
+            "title": "Tuần 3 đến 6 – Nhịp tuần",
+            "text": "Check-in hằng tuần trước cuộc họp nhóm 15 phút, chỉ bàn Key Result có điểm tự tin thấp."
+          },
+          {
+            "title": "Tuần 7 – Rà giữa quý",
+            "text": "Xem tổng hợp, quyết định có bỏ hoặc sửa Key Result nào không; mọi sửa đổi ghi lại lý do."
+          },
+          {
+            "title": "Tuần 8 đến 12 – Tăng tốc",
+            "text": "Tiếp tục check-in, tập trung nguồn lực vào Key Result có giá trị lớn và còn khả năng."
+          },
+          {
+            "title": "Tuần 13 – Chấm điểm và tổng kết",
+            "text": "Chốt giá trị cuối, tính điểm 0–1, điền sheet tổng kết với bài học và đề xuất cho quý sau."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Khoá sheet OKR sau khi duyệt",
+        "text": "Dùng chức năng bảo vệ sheet để chỉ người điều phối sửa được nội dung Key Result. Chủ sở hữu chỉ nhập vào sheet Checkin. Cách này tránh tình trạng đích bị sửa lặng lẽ giữa quý."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp với mẫu OKR Excel"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi phòng một file, không nhìn được liên kết giữa các cấp.",
+          "Ghi đè giá trị hiện tại mỗi tuần, mất lịch sử để đánh giá xu hướng.",
+          "Dùng cùng một công thức tiến độ cho Key Result dạng tăng và dạng giảm.",
+          "Không có cột điểm tự tin, quản lý chỉ thấy tiến độ mà không thấy rủi ro.",
+          "Thêm quá nhiều cột mô tả, check-in trở thành việc viết báo cáo.",
+          "Không khoá nội dung Key Result, đích bị điều chỉnh mà không ai duyệt."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào nên chuyển khỏi Excel"
+      },
+      {
+        "type": "p",
+        "text": "Excel phù hợp cho một hai quý thử nghiệm với vài chục Key Result. Khi số người tham gia tăng, các dấu hiệu sau cho thấy nên chuyển sang công cụ chuyên dụng: nhiều người sửa cùng lúc gây xung đột phiên bản; người điều phối mất nhiều giờ mỗi tuần để nhắc check-in và gom số liệu; quản lý cần xem tiến độ trên điện thoại; hoặc doanh nghiệp muốn kết nối OKR với KPI và đánh giá định kỳ."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist mẫu OKR sẵn sàng dùng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Một file chung với năm sheet: hướng dẫn, OKR, check-in, tổng hợp, tổng kết.",
+          "Mỗi Key Result có mã, chủ sở hữu, loại, xuất phát, đích và nguồn dữ liệu.",
+          "Công thức tiến độ khác nhau cho tăng, giảm, đạt mốc, duy trì.",
+          "Check-in ghi dòng mới mỗi tuần, có điểm tự tin.",
+          "Sheet OKR được khoá sau khi duyệt.",
+          "Lịch 13 tuần được ghi trong sheet hướng dẫn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chuyển OKR từ Excel sang HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Khi sẵn sàng rời Excel, doanh nghiệp có thể tạo chu kỳ OKR trên HROnline, nhập Objective và Key Result, theo dõi tiến độ theo thời gian và xem tổng hợp trên dashboard tự thiết kế. Cấu trúc cột trong bài vẫn hữu ích như một bước chuẩn hoá dữ liệu trước khi chuyển."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mẫu OKR Excel phù hợp với doanh nghiệp quy mô nào?",
+        "a": "Phù hợp cho giai đoạn thử nghiệm, thường vài chục Key Result và một nhóm nhỏ người cập nhật. Khi nhiều phòng ban cùng dùng và cần nhìn tiến độ thường xuyên, công cụ chuyên dụng sẽ đỡ tốn công điều phối hơn."
+      },
+      {
+        "q": "Tại sao không ghi đè giá trị hiện tại mỗi tuần cho gọn?",
+        "a": "Ghi dòng mới giúp giữ lịch sử, từ đó thấy xu hướng tiến độ và điểm tự tin qua các tuần. Khi tổng kết quý, lịch sử này cho biết Key Result chững lại từ lúc nào và vì sao."
+      },
+      {
+        "q": "Điểm tự tin có cần thống nhất cách chấm không?",
+        "a": "Nên có hướng dẫn ngắn trong sheet đầu tiên, như bảng ý nghĩa 8–10, 5–7, 1–4. Điểm tự tin mang tính chủ quan nhưng vẫn hữu ích khi mọi người hiểu cùng một thang."
+      },
+      {
+        "q": "Có nên tính trọng số cho Key Result trong Excel?",
+        "a": "Có thể, nhưng thường không cần. OKR nhấn mạnh sự tập trung và học hỏi; trung bình đơn giản giúp mọi người dễ hiểu tiến độ hơn. Nếu một Key Result quan trọng hơn hẳn, cân nhắc tách thành Objective riêng."
+      },
+      {
+        "q": "Ai nên là người điều phối file OKR?",
+        "a": "Thường là một người ở phòng nhân sự, văn phòng ban giám đốc hoặc bộ phận kế hoạch. Người này giữ quyền sửa sheet OKR, nhắc check-in và chuẩn bị tổng hợp cho các cuộc họp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "okr-template",
+    "title": "An OKR template in Excel and how to use it through a quarter",
+    "description": "An OKR template in Excel: sheet-by-sheet layout, weekly check-in columns, a 1–10 confidence score, progress formulas and a 13-week quarter timeline.",
+    "metaTitle": "OKR Excel template: sheet layout, check-ins, confidence",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A company decides to try OKRs but does not want to buy software before knowing whether the method fits. An Excel file is born, and three weeks later it has ten versions, each team lead has changed it, and nobody knows which column holds this week's progress. A good OKR template need not be complex, but it must be built for weekly use, not just for submission at quarter start. This article describes each sheet, the required columns, progress formulas, how to use a confidence score and a 13-week schedule for using the template through a quarter."
+      },
+      {
+        "type": "h2",
+        "text": "Which sheets the template contains"
+      },
+      {
+        "type": "p",
+        "text": "One file for the whole company, one role per sheet. Avoid separate files per department, or you lose sight of the links between levels."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sheet",
+          "Purpose",
+          "Updated by",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "Guide",
+            "Writing rules, scoring scale, quarter calendar",
+            "OKR coordinator",
+            "Quarter start"
+          ],
+          [
+            "OKR",
+            "All objectives and key results at every level",
+            "Each key result owner",
+            "Quarter start; edited only when approved"
+          ],
+          [
+            "Checkin",
+            "Current value and confidence by week",
+            "Key result owner",
+            "Weekly"
+          ],
+          [
+            "Summary",
+            "Progress by objective, department, company",
+            "Formulas",
+            "Automatic"
+          ],
+          [
+            "Review",
+            "End-of-quarter score and lessons",
+            "Owner and manager",
+            "Quarter end"
+          ]
+        ],
+        "caption": "OKR template file structure"
+      },
+      {
+        "type": "h2",
+        "text": "OKR sheet: required columns"
+      },
+      {
+        "type": "p",
+        "text": "Each row is one key result. The objective is repeated in its own column so filtering and summarising are easy."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "Content",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ID",
+            "Unique code by level, department and number",
+            "SAL-O1-KR2"
+          ],
+          [
+            "Level",
+            "Company, department or team",
+            "Department"
+          ],
+          [
+            "Links to",
+            "Parent objective this key result supports",
+            "CO-O1"
+          ],
+          [
+            "Objective",
+            "Objective text",
+            "Expand mid-sized business customers"
+          ],
+          [
+            "Key result",
+            "Measurable statement",
+            "New customers signed"
+          ],
+          [
+            "Owner",
+            "One person only",
+            "Southern sales team lead"
+          ],
+          [
+            "Type",
+            "Increase, decrease, milestone or maintain",
+            "Increase"
+          ],
+          [
+            "Start",
+            "Value at quarter start",
+            "8"
+          ],
+          [
+            "Target",
+            "Value at quarter end",
+            "15"
+          ],
+          [
+            "Data source",
+            "Where the number comes from",
+            "CRM, signed-contract report"
+          ]
+        ],
+        "caption": "OKR sheet columns"
+      },
+      {
+        "type": "p",
+        "text": "The \"Type\" column decides the progress formula. Many templates skip it, which produces wrong progress for \"decrease\" key results."
+      },
+      {
+        "type": "h2",
+        "text": "Progress formulas by key result type"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Type",
+          "Example",
+          "Progress formula",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Increase",
+            "New customers 8 → 15",
+            "(Current − Start) ÷ (Target − Start)",
+            "Clamp between 0 and 1"
+          ],
+          [
+            "Decrease",
+            "Response time 6 h → 2 h",
+            "(Start − Current) ÷ (Start − Target)",
+            "Same logic, reversed"
+          ],
+          [
+            "Milestone",
+            "Launch the pilot",
+            "0 until done, 1 when done; optional sub-milestones 0.3 – 0.7 – 1",
+            "Define sub-milestones at quarter start"
+          ],
+          [
+            "Maintain",
+            "System availability ≥ 99.5%",
+            "Weeks at or above threshold ÷ total weeks",
+            "For \"hold the level\" key results"
+          ]
+        ],
+        "caption": "Progress formulas (values from 0 to 1)"
+      },
+      {
+        "type": "p",
+        "text": "In Excel, clamp the increase formula with MIN and MAX: take the smaller of 1 and the ratio, then the larger of 0 and that result. Objective progress is the average of its key results. You can add a weight column for a weighted average, but with OKRs a simple average is usually enough and easier to understand."
+      },
+      {
+        "type": "h2",
+        "text": "Checkin sheet: weekly tracking"
+      },
+      {
+        "type": "p",
+        "text": "This sheet is the heart of the template. Each week the owner adds a new row for each key result, never overwriting old rows, so history is kept."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "Content",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Week",
+            "Week of the quarter, 1 to 13",
+            "6"
+          ],
+          [
+            "Key result ID",
+            "From the OKR sheet",
+            "SAL-O1-KR2"
+          ],
+          [
+            "Current value",
+            "Figure on check-in day",
+            "11"
+          ],
+          [
+            "Progress",
+            "Calculated by key result type",
+            "0.43"
+          ],
+          [
+            "Confidence",
+            "1 to 10, likelihood of hitting the target",
+            "6"
+          ],
+          [
+            "Done",
+            "One or two short lines",
+            "Signed 2 contracts, 3 quotes pending"
+          ],
+          [
+            "Blockers",
+            "Who needs to help with what",
+            "Need pre-sales support for two demos"
+          ],
+          [
+            "Next week",
+            "A concrete commitment",
+            "Finish demos, close 1 quote"
+          ]
+        ],
+        "caption": "Checkin sheet columns"
+      },
+      {
+        "type": "h3",
+        "text": "Using the 1–10 confidence score"
+      },
+      {
+        "type": "p",
+        "text": "Progress shows how far you have come; confidence shows the chance of getting there. Read them together. Progress of 0.4 in week 6 with confidence 8 is normal; the same progress with confidence 3 needs discussion now."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Score",
+          "Meaning",
+          "Suggested action"
+        ],
+        "rows": [
+          [
+            "8–10",
+            "Almost certain",
+            "No discussion; if it was 10 at quarter start, the target may be low"
+          ],
+          [
+            "5–7",
+            "Achievable if pace holds",
+            "Watch, state the conditions needed"
+          ],
+          [
+            "1–4",
+            "Unlikely without change",
+            "Bring to check-in to unblock or change initiatives"
+          ]
+        ],
+        "caption": "Reading the confidence score"
+      },
+      {
+        "type": "p",
+        "text": "At quarter start, a reasonable confidence for an ambitious key result is around 5. If every key result starts at 9 or 10, the team may be setting safe, KPI-style targets."
+      },
+      {
+        "type": "h2",
+        "text": "Summary sheet: one screen for managers"
+      },
+      {
+        "type": "p",
+        "text": "Use a PivotTable or AVERAGEIFS to pull the latest progress of each key result, then roll it up by objective and department. Add conditional formatting based on the progress–confidence pair so managers see which key results need attention. Take only the latest week's rows, or early weeks will drag the average down."
+      },
+      {
+        "type": "h2",
+        "text": "A 13-week schedule"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Week 0 – Prepare",
+            "text": "The coordinator updates the guide sheet, fixes company OKRs and sends the file to departments."
+          },
+          {
+            "title": "Week 1 – Write and approve",
+            "text": "Departments enter objectives, key results, start, target and source; managers approve and lock the OKR sheet."
+          },
+          {
+            "title": "Week 2 – Confirm baselines",
+            "text": "Recheck start values against sources; record the first check-in with initial confidence."
+          },
+          {
+            "title": "Weeks 3 to 6 – Weekly rhythm",
+            "text": "Check in before a 15-minute team meeting; discuss only low-confidence key results."
+          },
+          {
+            "title": "Week 7 – Mid-quarter review",
+            "text": "Read the summary, decide whether to drop or change any key result; record reasons."
+          },
+          {
+            "title": "Weeks 8 to 12 – Accelerate",
+            "text": "Keep checking in; focus resources on high-value key results still within reach."
+          },
+          {
+            "title": "Week 13 – Score and review",
+            "text": "Fix final values, score 0–1, fill in the review sheet with lessons and proposals for next quarter."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Lock the OKR sheet after approval",
+        "text": "Use sheet protection so only the coordinator can edit key result content. Owners type only into the Checkin sheet. This stops targets being quietly changed mid-quarter."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes with an Excel OKR template"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "One file per department, so links between levels are invisible.",
+          "Overwriting the current value weekly, losing the history needed for trends.",
+          "One progress formula for both increase and decrease key results.",
+          "No confidence column, so managers see progress but not risk.",
+          "Too many description columns, turning check-ins into report writing.",
+          "Key result content not locked, so targets change without approval."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to move off Excel"
+      },
+      {
+        "type": "p",
+        "text": "Excel suits one or two pilot quarters with a few dozen key results. As participation grows, these signs suggest moving to a dedicated tool: simultaneous edits cause version conflicts; the coordinator spends hours each week chasing check-ins; managers want progress on their phones; or the business wants to connect OKRs with KPIs and periodic reviews."
+      },
+      {
+        "type": "h2",
+        "text": "Template readiness checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "One shared file with five sheets: guide, OKR, check-in, summary, review.",
+          "Every key result has an ID, owner, type, start, target and data source.",
+          "Different progress formulas for increase, decrease, milestone and maintain.",
+          "Check-ins add a new row each week, with confidence.",
+          "The OKR sheet is locked after approval.",
+          "The 13-week schedule is written in the guide sheet."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Moving OKRs from Excel to HROnline"
+      },
+      {
+        "type": "p",
+        "text": "When ready to leave Excel, a business can create OKR cycles in HROnline, enter objectives and key results, track progress over time and view summaries on dashboards it designs itself. The column structure in this article remains useful as a data clean-up step before moving."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What size of business suits an Excel OKR template?",
+        "a": "It suits the pilot stage, typically a few dozen key results and a small group of people updating. Once many departments use it and need frequent views of progress, a dedicated tool saves coordination effort."
+      },
+      {
+        "q": "Why not simply overwrite the current value each week?",
+        "a": "New rows keep history, showing how progress and confidence move over the weeks. At quarter review, that history shows when a key result stalled and why."
+      },
+      {
+        "q": "Does the confidence score need common guidance?",
+        "a": "Yes, put a short guide in the first sheet, such as the meaning of 8–10, 5–7 and 1–4. Confidence is subjective but still useful when everyone reads the same scale."
+      },
+      {
+        "q": "Should key results be weighted in Excel?",
+        "a": "You can, but it is usually unnecessary. OKRs emphasise focus and learning, and a simple average is easier to understand. If one key result matters far more, consider making it its own objective."
+      },
+      {
+        "q": "Who should coordinate the OKR file?",
+        "a": "Usually someone in HR, the executive office or planning. This person holds edit rights to the OKR sheet, chases check-ins and prepares summaries for meetings."
+      }
+    ]
+  }
+}

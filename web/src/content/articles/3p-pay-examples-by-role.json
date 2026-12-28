@@ -1,0 +1,1031 @@
+{
+  "key": "3p-pay-examples-by-role",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollOverview",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "3p-salary-structure",
+    "sales-kpi",
+    "accounting-staff-kpi",
+    "performance-pay-p3-kpi",
+    "piece-rate-pay-calculation"
+  ],
+  "vi": {
+    "slug": "vi-du-luong-3p-theo-vi-tri",
+    "title": "Ví dụ lương 3P cho kinh doanh, kế toán, sản xuất và IT",
+    "description": "Bốn ví dụ lương 3P đầy đủ cho kinh doanh, kế toán, công nhân sản xuất và kỹ sư IT: mức P1, P2, P3, tỷ lệ chia, bộ KPI và một kỳ tính cụ thể.",
+    "metaTitle": "Ví dụ lương 3P cho kinh doanh, kế toán, sản xuất và IT",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Lý thuyết 3P thường được trình bày rất gọn: lương vị trí, lương năng lực, lương hiệu quả. Nhưng khi bắt tay vào làm, câu hỏi đầu tiên của ban lãnh đạo luôn là: cụ thể một nhân viên kinh doanh thì chia bao nhiêu phần trăm cho P3, còn kế toán thì sao, công nhân có cần P2 không? Nếu dùng cùng một tỷ lệ cho mọi vị trí, người bán hàng sẽ thấy phần thưởng quá nhỏ, còn kế toán lại bị đặt vào áp lực doanh số không thuộc về mình."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết đưa ra bốn ví dụ đầy đủ cho nhân viên kinh doanh, kế toán tổng hợp, công nhân sản xuất và kỹ sư phần mềm: mức P1, P2, P3 mục tiêu, tỷ lệ chia, bộ KPI dùng cho P3 và một kỳ tính thực tế. Tất cả con số là ví dụ minh họa, dùng chung đường chi trả: dưới 70% KPI không có P3, 70% nhận 50%, 100% nhận 100%, mỗi 1% vượt được thêm 2,5% và trần 150%."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc chọn tỷ lệ P1, P2, P3"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mức độ kiểm soát kết quả: người lao động càng tự quyết định được kết quả, tỷ trọng P3 càng có thể cao.",
+          "Khả năng đo lường: kết quả đo được hằng tháng bằng số liệu khách quan thì phù hợp P3 lớn và chi trả theo tháng.",
+          "Thông lệ thị trường: vị trí kinh doanh thường có phần biến đổi lớn; vị trí hỗ trợ thường ổn định.",
+          "Thời gian để thành thạo: vị trí cần nhiều năm tích lũy kỹ năng thì P2 nên có độ rộng lớn hơn.",
+          "Khả năng chịu biến động thu nhập: người có thu nhập thấp cần phần cố định đủ sống, không thể đặt P3 quá lớn."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 1: nhân viên kinh doanh B2B"
+      },
+      {
+        "type": "p",
+        "text": "Vị trí ngạch 2, nhân viên đang ở bậc 2. Kết quả do nhân viên chủ động phần lớn và đo được hằng tháng, nên P3 chiếm hơn một phần ba tổng thu nhập mục tiêu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Mức tháng",
+          "Tỷ trọng"
+        ],
+        "rows": [
+          [
+            "P1 (ngạch 2)",
+            "8.000.000",
+            "57%"
+          ],
+          [
+            "P2 (bậc 2)",
+            "800.000",
+            "6%"
+          ],
+          [
+            "P3 mục tiêu",
+            "5.200.000",
+            "37%"
+          ],
+          [
+            "Tổng thu nhập mục tiêu",
+            "14.000.000",
+            "100%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Tỷ trọng",
+          "Kết quả tháng",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Doanh số thuần",
+            "50%",
+            "110%",
+            "55,0"
+          ],
+          [
+            "Tỷ lệ thu hồi công nợ đúng hạn",
+            "30%",
+            "95%",
+            "28,5"
+          ],
+          [
+            "Số khách hàng mới",
+            "20%",
+            "100%",
+            "20,0"
+          ],
+          [
+            "Tổng điểm KPI",
+            "100%",
+            "",
+            "103,5%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hệ số chi trả ở 103,5% là 100% + 3,5 × 2,5% = 108,75%. P3 = 5.200.000 × 108,75% = 5.655.000 đồng. Tổng thu nhập tháng = 8.000.000 + 800.000 + 5.655.000 = 14.455.000 đồng. KPI thu hồi công nợ có mặt để tránh việc chạy doanh số bằng cách bán chịu dài ngày."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 2: kế toán tổng hợp"
+      },
+      {
+        "type": "p",
+        "text": "Vị trí ngạch 3, bậc 2. Kết quả chủ yếu là chất lượng và đúng hạn, ít phụ thuộc vào thị trường, nên phần cố định lớn và P3 chỉ khoảng 13%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Mức tháng",
+          "Tỷ trọng"
+        ],
+        "rows": [
+          [
+            "P1 (ngạch 3)",
+            "11.000.000",
+            "79%"
+          ],
+          [
+            "P2 (bậc 2)",
+            "1.100.000",
+            "8%"
+          ],
+          [
+            "P3 mục tiêu",
+            "1.800.000",
+            "13%"
+          ],
+          [
+            "Tổng thu nhập mục tiêu",
+            "13.900.000",
+            "100%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Tỷ trọng",
+          "Kết quả tháng",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Khóa sổ và nộp báo cáo đúng hạn",
+            "40%",
+            "100%",
+            "40,0"
+          ],
+          [
+            "Số lỗi phải điều chỉnh sau kiểm tra",
+            "30%",
+            "90%",
+            "27,0"
+          ],
+          [
+            "Đối chiếu công nợ, ngân hàng hằng tháng",
+            "30%",
+            "100%",
+            "30,0"
+          ],
+          [
+            "Tổng điểm KPI",
+            "100%",
+            "",
+            "97,0%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ở 97%, hệ số chi trả là 50% + (97 − 70) × 5/3% = 95%. P3 = 1.800.000 × 95% = 1.710.000 đồng. Tổng thu nhập = 12.100.000 + 1.710.000 = 13.810.000 đồng. Chỉ tiêu “số lỗi” là chỉ tiêu càng thấp càng tốt; điểm 90% nghĩa là số lỗi cao hơn mục tiêu một chút."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 3: công nhân sản xuất"
+      },
+      {
+        "type": "p",
+        "text": "Vị trí ngạch 1, bậc 3. Với công nhân, P2 có ý nghĩa rõ: người vận hành được nhiều máy, kèm được người mới thì ở bậc cao hơn. P3 dựa vào sản lượng, chất lượng và an toàn của tổ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Mức tháng",
+          "Tỷ trọng"
+        ],
+        "rows": [
+          [
+            "P1 (ngạch 1)",
+            "5.800.000",
+            "69%"
+          ],
+          [
+            "P2 (bậc 3)",
+            "1.160.000",
+            "14%"
+          ],
+          [
+            "P3 mục tiêu",
+            "1.500.000",
+            "17%"
+          ],
+          [
+            "Tổng thu nhập mục tiêu",
+            "8.460.000",
+            "100%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng; tỷ trọng làm tròn."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Tỷ trọng",
+          "Kết quả tháng",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Sản lượng đạt chuẩn so với định mức",
+            "50%",
+            "105%",
+            "52,5"
+          ],
+          [
+            "Tỷ lệ lỗi (mục tiêu 2%, thực tế 1,8%)",
+            "30%",
+            "111%",
+            "33,3"
+          ],
+          [
+            "Không có sự cố an toàn",
+            "20%",
+            "100%",
+            "20,0"
+          ],
+          [
+            "Tổng điểm KPI",
+            "100%",
+            "",
+            "105,8%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điểm tỷ lệ lỗi tính theo công thức càng thấp càng tốt: 2% ÷ 1,8% = 111%. Ở 105,8%, hệ số chi trả là 114,5%; P3 = 1.717.500 đồng. Tổng thu nhập = 6.960.000 + 1.717.500 = 8.677.500 đồng. Ở dây chuyền đếm được sản phẩm từng người, doanh nghiệp có thể thay P3 bằng lương sản phẩm theo đơn giá; khi đó vẫn giữ P1 và P2 làm phần bảo đảm."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Mức lương theo công việc (ở đây là P1 + P2) cho thời gian làm việc bình thường không được thấp hơn lương tối thiểu vùng: năm 2026 theo Nghị định 293/2025/NĐ-CP (vùng I 5.310.000 đồng), từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP (vùng I 5.700.000 đồng). Tiền làm thêm giờ tính theo Điều 98 Bộ luật Lao động 2019; việc P3 có nằm trong tiền lương làm căn cứ tính làm thêm hay không cần xác định trong quy chế và đối chiếu Nghị định 145/2020/NĐ-CP.",
+        "title": "Lương tối thiểu và tiền làm thêm giờ"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 4: kỹ sư phần mềm"
+      },
+      {
+        "type": "p",
+        "text": "Vị trí ngạch 4, bậc 2. Kết quả phụ thuộc nhiều vào nhóm và chu kỳ phát hành, nên P3 trả theo quý thay vì theo tháng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Mức tháng",
+          "Tỷ trọng"
+        ],
+        "rows": [
+          [
+            "P1 (ngạch 4)",
+            "18.000.000",
+            "79%"
+          ],
+          [
+            "P2 (bậc 2)",
+            "1.800.000",
+            "8%"
+          ],
+          [
+            "P3 mục tiêu (quy đổi tháng)",
+            "3.000.000",
+            "13%"
+          ],
+          [
+            "Tổng thu nhập mục tiêu",
+            "22.800.000",
+            "100%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI quý",
+          "Tỷ trọng",
+          "Kết quả",
+          "Điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Hạng mục hoàn thành đúng cam kết sprint",
+            "40%",
+            "90%",
+            "36,0"
+          ],
+          [
+            "Lỗi nghiêm trọng sau phát hành",
+            "30%",
+            "85%",
+            "25,5"
+          ],
+          [
+            "Review mã nguồn và hỗ trợ đồng đội",
+            "30%",
+            "102%",
+            "30,6"
+          ],
+          [
+            "Tổng điểm KPI",
+            "100%",
+            "",
+            "92,1%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ở 92,1%, hệ số chi trả là 50% + 22,1 × 5/3% ≈ 86,8%. P3 quý = 9.000.000 × 86,8% = 7.812.000 đồng, chi vào kỳ lương đầu quý sau. Kỹ sư thường có giá thị trường biến động; khi lương thị trường vượt dải, nên dùng phụ cấp thị trường có thời hạn thay vì nâng P1 cho riêng một người."
+      },
+      {
+        "type": "h2",
+        "text": "Mô phỏng tổng thu nhập ở ba mức KPI"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi công bố, hãy cho mỗi nhóm vị trí xem thu nhập của mình thay đổi thế nào khi kết quả thấp, đạt và vượt. Bảng dưới dùng P3 mục tiêu tháng của bốn ví dụ; với kỹ sư, số liệu là mức quy đổi tháng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vị trí",
+          "Cố định P1 + P2",
+          "Tổng khi KPI 70%",
+          "Tổng khi KPI 100%",
+          "Tổng khi KPI 120%"
+        ],
+        "rows": [
+          [
+            "Kinh doanh B2B",
+            "8.800.000",
+            "11.400.000",
+            "14.000.000",
+            "16.600.000"
+          ],
+          [
+            "Kế toán tổng hợp",
+            "12.100.000",
+            "13.000.000",
+            "13.900.000",
+            "14.800.000"
+          ],
+          [
+            "Công nhân sản xuất",
+            "6.960.000",
+            "7.710.000",
+            "8.460.000",
+            "9.210.000"
+          ],
+          [
+            "Kỹ sư phần mềm",
+            "19.800.000",
+            "21.300.000",
+            "22.800.000",
+            "24.300.000"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng/tháng; hệ số chi trả 50%, 100% và 150%."
+      },
+      {
+        "type": "p",
+        "text": "Khoảng cách giữa mức 70% và 120% của nhân viên kinh doanh là 5,2 triệu đồng, đủ lớn để tạo động lực. Với kế toán, khoảng cách chỉ 1,8 triệu đồng, phù hợp với một vị trí mà sự ổn định quan trọng hơn. Nếu ban lãnh đạo thấy khoảng cách của nhóm nào chưa hợp lý, hãy điều chỉnh tỷ trọng P3 trước khi chỉnh đường chi trả."
+      },
+      {
+        "type": "h2",
+        "text": "So sánh bốn vị trí"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vị trí",
+          "P1",
+          "P2",
+          "P3 mục tiêu",
+          "Chu kỳ P3"
+        ],
+        "rows": [
+          [
+            "Kinh doanh B2B",
+            "57%",
+            "6%",
+            "37%",
+            "Tháng"
+          ],
+          [
+            "Kế toán tổng hợp",
+            "79%",
+            "8%",
+            "13%",
+            "Tháng"
+          ],
+          [
+            "Công nhân sản xuất",
+            "69%",
+            "14%",
+            "17%",
+            "Tháng"
+          ],
+          [
+            "Kỹ sư phần mềm",
+            "79%",
+            "8%",
+            "13%",
+            "Quý"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp khi áp ví dụ vào doanh nghiệp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sao chép nguyên tỷ lệ mà không đối chiếu với lương thị trường và khả năng chi trả.",
+          "Đặt P3 cho bộ phận hỗ trợ bằng doanh số công ty, khiến nhân viên thấy phần thưởng không liên quan đến công việc của mình.",
+          "Cho công nhân P3 lớn nhưng P1 sát lương tối thiểu, làm thu nhập dao động quá mạnh.",
+          "Dùng quá nhiều KPI cho một vị trí, mỗi KPI chỉ chiếm 5–10% nên không ai quan tâm.",
+          "Không có KPI cân bằng, ví dụ chỉ đo doanh số mà không đo thu hồi công nợ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist khi thiết kế 3P theo vị trí"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi nhóm vị trí có tỷ lệ P1, P2, P3 và lý do chọn tỷ lệ đó.",
+          "P1 + P2 của bậc thấp nhất không thấp hơn lương tối thiểu vùng áp dụng.",
+          "Mỗi vị trí có 3–5 KPI cho P3, có ít nhất một KPI cân bằng.",
+          "Chu kỳ chi trả P3 phù hợp với nhịp đo kết quả của vị trí.",
+          "Đã mô phỏng tổng thu nhập ở ba mức KPI: 70%, 100% và 120%."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi mỗi nhóm vị trí có tỷ lệ và bộ KPI riêng, việc tính tay dễ sai. HROnline cho phép thiết lập bảng lương và công thức riêng theo nhóm vị trí, lương sản phẩm cho khối sản xuất, và kế hoạch KPI với phiếu KPI cho từng người, để P3 được tính từ kết quả đã duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tỷ lệ P3 của nhân viên kinh doanh nên là bao nhiêu?",
+        "a": "Thường 30–50% tổng thu nhập mục tiêu, tùy chu kỳ bán hàng và mức độ chủ động. Chu kỳ bán dài, cần nhiều bộ phận hỗ trợ thì nên thấp hơn."
+      },
+      {
+        "q": "Vị trí hỗ trợ có cần P3 không?",
+        "a": "Có, nhưng tỷ trọng nhỏ, khoảng 10–15%, và KPI nên đo chất lượng dịch vụ, đúng hạn, sai sót thay vì doanh số công ty."
+      },
+      {
+        "q": "Công nhân sản xuất nên dùng P3 hay lương sản phẩm?",
+        "a": "Nếu đếm được sản phẩm từng người, lương sản phẩm theo đơn giá đơn giản và minh bạch hơn. Nếu sản lượng tính theo tổ, P3 theo KPI tổ phù hợp hơn."
+      },
+      {
+        "q": "P2 có cần thiết cho mọi vị trí?",
+        "a": "Hầu hết vị trí có khác biệt năng lực giữa người mới và người thạo việc nên P2 hữu ích. Với vị trí rất đơn giản, có thể chỉ dùng 2–3 bậc."
+      },
+      {
+        "q": "Các ví dụ này có dùng được ngay không?",
+        "a": "Không nên dùng nguyên. Đây là ví dụ minh họa; mức lương phải dựa trên khảo sát thị trường, đánh giá công việc và ngân sách của doanh nghiệp."
+      },
+      {
+        "q": "Nên công bố tỷ lệ P1, P2, P3 cho nhân viên không?",
+        "a": "Nên công bố tỷ lệ và P3 mục tiêu của từng người cùng ví dụ tính. Nhân viên hiểu phần nào cố định, phần nào phụ thuộc kết quả sẽ ít thắc mắc hơn khi thu nhập thay đổi."
+      }
+    ]
+  },
+  "en": {
+    "slug": "3p-pay-examples-by-role",
+    "title": "3P pay examples for sales, accounting, production and IT roles",
+    "description": "Four complete 3P pay examples for a salesperson, accountant, production worker and software engineer: P1, P2, P3, the split, the KPI set and one calculation.",
+    "metaTitle": "3P pay examples: sales, accounting, production and IT",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "3P theory is usually summed up neatly: pay for the role, for the person and for performance. But once work starts, leadership's first question is always concrete: what share should P3 be for a salesperson, what about an accountant, do factory workers need P2 at all? Using one ratio for every role makes the sales bonus too small and puts accountants under pressure for results they do not control."
+      },
+      {
+        "type": "p",
+        "text": "This article gives four complete examples, for a salesperson, a general accountant, a production worker and a software engineer: P1, P2 and P3 target, the split, the KPI set behind P3 and one real calculation. All numbers are illustrative and share one payout curve: no P3 below 70% KPI, 50% at 70%, 100% at 100%, 2.5% more for each 1% above target and a 150% cap."
+      },
+      {
+        "type": "h2",
+        "text": "How to choose the P1, P2, P3 split"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Control over results: the more people decide their own results, the higher P3 can be.",
+          "Measurability: results measured monthly from objective data suit a large P3 paid monthly.",
+          "Market practice: sales roles usually carry a large variable share; support roles are stable.",
+          "Time to mastery: roles that take years to master need a wider P2 range.",
+          "Tolerance for income swings: lower earners need enough fixed pay to live on, so P3 cannot be too large."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example 1: B2B salesperson"
+      },
+      {
+        "type": "p",
+        "text": "Grade 2, currently on step 2. Results are largely in the salesperson's hands and measured monthly, so P3 is over a third of target pay."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "Monthly",
+          "Share"
+        ],
+        "rows": [
+          [
+            "P1 (grade 2)",
+            "8,000,000",
+            "57%"
+          ],
+          [
+            "P2 (step 2)",
+            "800,000",
+            "6%"
+          ],
+          [
+            "P3 target",
+            "5,200,000",
+            "37%"
+          ],
+          [
+            "Target total pay",
+            "14,000,000",
+            "100%"
+          ]
+        ],
+        "caption": "Illustrative, VND."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Weight",
+          "Month result",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "Net sales",
+            "50%",
+            "110%",
+            "55.0"
+          ],
+          [
+            "On-time collection rate",
+            "30%",
+            "95%",
+            "28.5"
+          ],
+          [
+            "New customers",
+            "20%",
+            "100%",
+            "20.0"
+          ],
+          [
+            "Total KPI",
+            "100%",
+            "",
+            "103.5%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The payout factor at 103.5% is 100% + 3.5 × 2.5% = 108.75%. P3 = 5,200,000 × 108.75% = VND 5,655,000. Monthly total = 8,000,000 + 800,000 + 5,655,000 = VND 14,455,000. The collection KPI is there so sales are not inflated by long credit terms."
+      },
+      {
+        "type": "h2",
+        "text": "Example 2: general accountant"
+      },
+      {
+        "type": "p",
+        "text": "Grade 3, step 2. Results are mainly quality and timeliness, little affected by the market, so fixed pay dominates and P3 is around 13%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "Monthly",
+          "Share"
+        ],
+        "rows": [
+          [
+            "P1 (grade 3)",
+            "11,000,000",
+            "79%"
+          ],
+          [
+            "P2 (step 2)",
+            "1,100,000",
+            "8%"
+          ],
+          [
+            "P3 target",
+            "1,800,000",
+            "13%"
+          ],
+          [
+            "Target total pay",
+            "13,900,000",
+            "100%"
+          ]
+        ],
+        "caption": "Illustrative, VND."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Weight",
+          "Month result",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "On-time closing and filing",
+            "40%",
+            "100%",
+            "40.0"
+          ],
+          [
+            "Errors corrected after review",
+            "30%",
+            "90%",
+            "27.0"
+          ],
+          [
+            "Monthly receivable and bank reconciliation",
+            "30%",
+            "100%",
+            "30.0"
+          ],
+          [
+            "Total KPI",
+            "100%",
+            "",
+            "97.0%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "At 97% the payout factor is 50% + (97 − 70) × 5/3% = 95%. P3 = 1,800,000 × 95% = VND 1,710,000. Total = 12,100,000 + 1,710,000 = VND 13,810,000. The error indicator is lower-is-better; a 90% score means slightly more errors than target."
+      },
+      {
+        "type": "h2",
+        "text": "Example 3: production worker"
+      },
+      {
+        "type": "p",
+        "text": "Grade 1, step 3. For workers P2 matters: someone who runs several machines and can train newcomers sits higher. P3 is based on the team's output, quality and safety."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "Monthly",
+          "Share"
+        ],
+        "rows": [
+          [
+            "P1 (grade 1)",
+            "5,800,000",
+            "69%"
+          ],
+          [
+            "P2 (step 3)",
+            "1,160,000",
+            "14%"
+          ],
+          [
+            "P3 target",
+            "1,500,000",
+            "17%"
+          ],
+          [
+            "Target total pay",
+            "8,460,000",
+            "100%"
+          ]
+        ],
+        "caption": "Illustrative, VND; shares rounded."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Weight",
+          "Month result",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "Good output vs standard",
+            "50%",
+            "105%",
+            "52.5"
+          ],
+          [
+            "Defect rate (target 2%, actual 1.8%)",
+            "30%",
+            "111%",
+            "33.3"
+          ],
+          [
+            "No safety incidents",
+            "20%",
+            "100%",
+            "20.0"
+          ],
+          [
+            "Total KPI",
+            "100%",
+            "",
+            "105.8%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The defect score uses the lower-is-better formula: 2% ÷ 1.8% = 111%. At 105.8% the factor is 114.5%; P3 = VND 1,717,500. Total = 6,960,000 + 1,717,500 = VND 8,677,500. Where each worker's output can be counted, P3 can be replaced by piece-rate pay, keeping P1 and P2 as the guaranteed part."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "The job wage (here P1 + P2) for normal hours must not be below the regional minimum wage: in 2026 under Decree 293/2025/ND-CP (Region I VND 5,310,000), from 1 January 2027 under Decree 399/2026/ND-CP (Region I VND 5,700,000). Overtime is paid under Article 98 of the 2019 Labour Code; whether P3 is part of the overtime base must be set in your regulation and checked against Decree 145/2020/ND-CP.",
+        "title": "Minimum wage and overtime"
+      },
+      {
+        "type": "h2",
+        "text": "Example 4: software engineer"
+      },
+      {
+        "type": "p",
+        "text": "Grade 4, step 2. Results depend heavily on the team and release cycles, so P3 is paid quarterly rather than monthly."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "Monthly",
+          "Share"
+        ],
+        "rows": [
+          [
+            "P1 (grade 4)",
+            "18,000,000",
+            "79%"
+          ],
+          [
+            "P2 (step 2)",
+            "1,800,000",
+            "8%"
+          ],
+          [
+            "P3 target (monthly equivalent)",
+            "3,000,000",
+            "13%"
+          ],
+          [
+            "Target total pay",
+            "22,800,000",
+            "100%"
+          ]
+        ],
+        "caption": "Illustrative, VND."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quarterly KPI",
+          "Weight",
+          "Result",
+          "Weighted score"
+        ],
+        "rows": [
+          [
+            "Items delivered as committed per sprint",
+            "40%",
+            "90%",
+            "36.0"
+          ],
+          [
+            "Severe bugs after release",
+            "30%",
+            "85%",
+            "25.5"
+          ],
+          [
+            "Code reviews and peer support",
+            "30%",
+            "102%",
+            "30.6"
+          ],
+          [
+            "Total KPI",
+            "100%",
+            "",
+            "92.1%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "At 92.1% the factor is 50% + 22.1 × 5/3% ≈ 86.8%. Quarterly P3 = 9,000,000 × 86.8% = VND 7,812,000, paid with the first payroll of the next quarter. Engineers' market price moves; when it exceeds the range, use a time-limited market allowance instead of raising P1 for one person."
+      },
+      {
+        "type": "h2",
+        "text": "Simulating total pay at three KPI levels"
+      },
+      {
+        "type": "p",
+        "text": "Before announcing, show each role group how pay changes with weak, on-target and strong results. The table uses each example's monthly P3 target; for the engineer it is the monthly equivalent."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Fixed P1 + P2",
+          "Total at 70% KPI",
+          "Total at 100% KPI",
+          "Total at 120% KPI"
+        ],
+        "rows": [
+          [
+            "B2B sales",
+            "8,800,000",
+            "11,400,000",
+            "14,000,000",
+            "16,600,000"
+          ],
+          [
+            "General accountant",
+            "12,100,000",
+            "13,000,000",
+            "13,900,000",
+            "14,800,000"
+          ],
+          [
+            "Production worker",
+            "6,960,000",
+            "7,710,000",
+            "8,460,000",
+            "9,210,000"
+          ],
+          [
+            "Software engineer",
+            "19,800,000",
+            "21,300,000",
+            "22,800,000",
+            "24,300,000"
+          ]
+        ],
+        "caption": "Illustrative, VND/month; payout factors 50%, 100% and 150%."
+      },
+      {
+        "type": "p",
+        "text": "The salesperson's gap between 70% and 120% is VND 5.2 million, large enough to motivate. The accountant's is only VND 1.8 million, which suits a role where stability matters more. If a group's gap looks wrong, adjust its P3 share before touching the payout curve."
+      },
+      {
+        "type": "h2",
+        "text": "Comparing the four roles"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "P1",
+          "P2",
+          "P3 target",
+          "P3 cycle"
+        ],
+        "rows": [
+          [
+            "B2B sales",
+            "57%",
+            "6%",
+            "37%",
+            "Monthly"
+          ],
+          [
+            "General accountant",
+            "79%",
+            "8%",
+            "13%",
+            "Monthly"
+          ],
+          [
+            "Production worker",
+            "69%",
+            "14%",
+            "17%",
+            "Monthly"
+          ],
+          [
+            "Software engineer",
+            "79%",
+            "8%",
+            "13%",
+            "Quarterly"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes when applying these examples"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying ratios without checking market pay and affordability.",
+          "Tying support staff's P3 to company sales, so the bonus feels unrelated to their work.",
+          "A large P3 for workers with P1 near the minimum wage, making income swing too much.",
+          "Too many KPIs per role, each worth 5–10%, so nobody cares about any.",
+          "No balancing KPI, such as measuring sales without collections."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for role-specific 3P"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each role group has a P1, P2, P3 split and the reason for it.",
+          "P1 + P2 at the lowest step is not below the applicable regional minimum wage.",
+          "Each role has 3–5 KPIs for P3, including at least one balancing KPI.",
+          "The P3 cycle matches how often results are measured.",
+          "Total pay has been simulated at 70%, 100% and 120% KPI."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "With a different split and KPI set per role group, manual calculation goes wrong easily. HROnline lets you set salary tables and formulas per role group, product-based pay for production, and KPI plans with individual KPI slips, so P3 is calculated from approved results."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What P3 share suits salespeople?",
+        "a": "Usually 30–50% of target pay, depending on the sales cycle and autonomy. Long cycles with heavy team support call for a lower share."
+      },
+      {
+        "q": "Do support roles need P3?",
+        "a": "Yes, but small, around 10–15%, with KPIs on service quality, timeliness and errors rather than company sales."
+      },
+      {
+        "q": "Should production workers have P3 or piece rates?",
+        "a": "If individual output can be counted, piece rates are simpler and clearer. If output is measured by team, a team-KPI P3 fits better."
+      },
+      {
+        "q": "Is P2 needed for every role?",
+        "a": "Most roles have a gap between newcomers and experienced staff, so P2 helps. Very simple roles can use just 2–3 steps."
+      },
+      {
+        "q": "Can these examples be used as is?",
+        "a": "No. They are illustrative; pay levels must come from market data, job evaluation and your own budget."
+      },
+      {
+        "q": "Should employees see their P1, P2, P3 split?",
+        "a": "Yes, share each person's split and P3 target with a worked example. People who know which part is fixed and which depends on results question pay changes less."
+      }
+    ]
+  }
+}

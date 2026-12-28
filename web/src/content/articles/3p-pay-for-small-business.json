@@ -1,0 +1,701 @@
+{
+  "key": "3p-pay-for-small-business",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollConfig",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "3p-pay-implementation",
+    "salary-scale-design",
+    "transition-to-3p-pay",
+    "3p-payroll-excel-template",
+    "job-evaluation-point-method"
+  ],
+  "vi": {
+    "slug": "luong-3p-cho-doanh-nghiep-nho",
+    "title": "Lương 3P cho doanh nghiệp dưới 100 người: làm gọn trong 30 ngày",
+    "description": "Phiên bản lương 3P gọn cho doanh nghiệp dưới 100 người: mẫu 4 ngạch 3 bậc, những phần có thể bỏ qua, kế hoạch 30 ngày và cách ước tính chi phí chuyển đổi.",
+    "metaTitle": "Lương 3P cho doanh nghiệp nhỏ: mẫu 4 ngạch, 3 bậc, 30 ngày",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty 60 người mời tư vấn về lương 3P và nhận về bản đề xuất 12 ngạch, mỗi ngạch 7 bậc, khung năng lực 18 tiêu chí và KPI cho từng vị trí. Ba tháng sau, dự án dừng ở bước khảo sát vì không ai đủ thời gian. Chuyện này rất thường gặp: doanh nghiệp nhỏ không thiếu ý chí làm lương công bằng, họ thiếu một phiên bản vừa sức. Ở quy mô dưới 100 người, bạn có thể giữ đúng tinh thần của 3P với một cấu trúc gọn hơn nhiều, làm xong trong khoảng 30 ngày."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết đưa ra mẫu 4 ngạch, 3 bậc, những phần có thể bỏ qua trong giai đoạn đầu, kế hoạch 30 ngày và cách ước tính chi phí chuyển đổi. Mọi mức lương là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Giữ gì, bỏ gì ở giai đoạn đầu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hạng mục",
+          "Bản đầy đủ",
+          "Bản gọn cho dưới 100 người"
+        ],
+        "rows": [
+          [
+            "Đánh giá công việc",
+            "Chấm điểm 5–8 yếu tố cho mọi vị trí",
+            "Xếp hạng vị trí theo 3 câu hỏi, chấm điểm chỉ khi tranh cãi"
+          ],
+          [
+            "Số ngạch",
+            "8–15",
+            "4"
+          ],
+          [
+            "Số bậc mỗi ngạch",
+            "5–7",
+            "3"
+          ],
+          [
+            "Dữ liệu thị trường",
+            "Khảo sát lương trả phí",
+            "Tin tuyển dụng, dữ liệu từ hiệp hội, mạng lưới quen biết"
+          ],
+          [
+            "Khung năng lực",
+            "Từ điển năng lực đầy đủ",
+            "3–4 tiêu chí cho mỗi bậc"
+          ],
+          [
+            "P3",
+            "KPI cho mọi vị trí",
+            "Bắt đầu với 2–3 nhóm đo được: kinh doanh, sản xuất, chăm sóc khách hàng"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ba câu hỏi để xếp hạng vị trí khi chưa chấm điểm: vị trí này cần bao lâu để đào tạo một người làm được? Sai sót của vị trí này gây thiệt hại đến đâu? Vị trí này có quản lý người khác không? Trả lời ba câu hỏi cho từng vị trí là đủ để chia 4 nhóm khá rõ ràng."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu 4 ngạch, 3 bậc"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Nhóm vị trí điển hình",
+          "Bậc 1",
+          "Bậc 2",
+          "Bậc 3",
+          "P3 mục tiêu"
+        ],
+        "rows": [
+          [
+            "1. Thực hiện",
+            "Lao động phổ thông, tạp vụ, giao hàng",
+            "5.800.000",
+            "6.380.000",
+            "6.960.000",
+            "10%"
+          ],
+          [
+            "2. Nghiệp vụ",
+            "Kế toán viên, nhân viên kinh doanh, kỹ thuật viên",
+            "8.000.000",
+            "8.800.000",
+            "9.600.000",
+            "15%; kinh doanh 30%"
+          ],
+          [
+            "3. Chuyên viên, trưởng nhóm",
+            "Kế toán tổng hợp, trưởng ca, kỹ sư",
+            "12.000.000",
+            "13.200.000",
+            "14.400.000",
+            "15%"
+          ],
+          [
+            "4. Quản lý",
+            "Trưởng phòng, quản lý xưởng",
+            "18.000.000",
+            "19.800.000",
+            "21.600.000",
+            "20%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng/tháng, là P1 + P2; mỗi bậc cộng 10% mức bậc 1. P3 tính theo % của P1 + P2."
+      },
+      {
+        "type": "p",
+        "text": "Ba bậc có ý nghĩa đơn giản mà ai cũng hiểu: bậc 1 là đang học việc, cần hướng dẫn; bậc 2 là làm thành thạo, độc lập; bậc 3 là hướng dẫn được người khác và xử lý được tình huống khó. Bậc 3 của một ngạch vẫn thấp hơn bậc 1 của ngạch trên, nên muốn tăng thu nhập đáng kể, nhân viên phải nhận vị trí có trách nhiệm lớn hơn."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Bậc 1 của ngạch 1 không được thấp hơn lương tối thiểu vùng nơi người lao động làm việc. Từ 01/01/2027, theo Nghị định 399/2026/NĐ-CP, vùng I là 5.700.000 đồng/tháng, vùng II 5.080.000, vùng III 4.450.000, vùng IV 4.040.000; năm 2026 áp dụng Nghị định 293/2025/NĐ-CP. Nên đối chiếu văn bản chính thức và danh mục địa bàn trước khi chốt.",
+        "title": "Mức thấp nhất của ngạch 1"
+      },
+      {
+        "type": "h2",
+        "text": "Tiêu chí bậc mẫu cho ngạch nghiệp vụ"
+      },
+      {
+        "type": "p",
+        "text": "Thay cho khung năng lực đầy đủ, mỗi ngạch chỉ cần một bảng ngắn mô tả bậc bằng việc làm được. Quản lý trực tiếp dùng bảng này để đề xuất bậc, nhân sự kiểm tra bằng chứng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Bậc 1: đang học việc",
+          "Bậc 2: thành thạo",
+          "Bậc 3: hướng dẫn người khác"
+        ],
+        "rows": [
+          [
+            "Mức độ tự chủ",
+            "Cần kiểm tra phần lớn công việc",
+            "Tự làm, chỉ hỏi khi có tình huống mới",
+            "Tự xử lý tình huống mới, là người được hỏi"
+          ],
+          [
+            "Chất lượng",
+            "Còn lỗi lặp lại",
+            "Ít lỗi, tự phát hiện và sửa",
+            "Gần như không lỗi, kiểm tra cho người khác"
+          ],
+          [
+            "Phạm vi",
+            "Một mảng việc",
+            "Toàn bộ công việc của vị trí",
+            "Thêm việc cải tiến quy trình"
+          ],
+          [
+            "Đào tạo người khác",
+            "Không",
+            "Thỉnh thoảng hỗ trợ",
+            "Kèm cặp ít nhất một người mới"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điều kiện lên bậc nên đơn giản: đã ở bậc hiện tại tối thiểu 12 tháng, quản lý đề xuất kèm hai ví dụ công việc cụ thể cho từng tiêu chí, và giám đốc duyệt trong kỳ xét hằng năm."
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch 30 ngày"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ngày 1–3: lập danh mục vị trí",
+            "text": "Liệt kê mọi vị trí đang có, gộp các tên gọi khác nhau cho cùng một việc. Doanh nghiệp 60 người thường có 15–25 vị trí."
+          },
+          {
+            "title": "Ngày 4–7: mô tả công việc một trang",
+            "text": "Mỗi vị trí một trang: mục đích, 5–7 trách nhiệm chính, yêu cầu tối thiểu. Trưởng bộ phận viết, nhân sự chỉnh sửa."
+          },
+          {
+            "title": "Ngày 8–10: xếp vị trí vào 4 ngạch",
+            "text": "Dùng ba câu hỏi xếp hạng; ban giám đốc họp một buổi để chốt các vị trí còn tranh cãi."
+          },
+          {
+            "title": "Ngày 11–14: đặt mức lương ngạch, bậc",
+            "text": "Lấy dữ liệu từ tin tuyển dụng và lương hiện tại, đặt bậc 1 cho từng ngạch, tính bậc 2 và 3."
+          },
+          {
+            "title": "Ngày 15–17: xếp nhân viên và mô phỏng chi phí",
+            "text": "Xếp từng người vào ngạch, bậc; tính chênh lệch so với lương hiện tại và tổng chi phí tăng thêm."
+          },
+          {
+            "title": "Ngày 18–21: thiết kế P3 cho 2–3 nhóm",
+            "text": "Chọn 3–4 KPI cho mỗi nhóm, đặt ngưỡng 70% và trần 150%, mô phỏng với dữ liệu ba tháng gần nhất."
+          },
+          {
+            "title": "Ngày 22–25: soạn quy chế và thang bảng lương",
+            "text": "Gộp thành một văn bản: ngạch, bậc, điều kiện nâng bậc, công thức P3, chu kỳ chi trả."
+          },
+          {
+            "title": "Ngày 26–28: tham khảo ý kiến và công bố",
+            "text": "Tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở nếu có, công bố thang bảng lương tại nơi làm việc."
+          },
+          {
+            "title": "Ngày 29–30: trao đổi từng người và ký phụ lục",
+            "text": "Mỗi nhân viên nhận thư xếp lương ghi ngạch, bậc, P3 mục tiêu; ký phụ lục khi mức lương thay đổi."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ước tính chi phí chuyển đổi"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi xếp từng người vào ngạch, bậc, sẽ có ba nhóm: người có lương nằm trong khung (giữ nguyên hoặc điều chỉnh nhỏ), người thấp hơn bậc 1 của ngạch (cần nâng), người cao hơn bậc 3 (giữ nguyên, tạm không tăng). Chi phí chuyển đổi chủ yếu đến từ nhóm thứ hai. Hãy tính con số này trước khi trao đổi với bất kỳ nhân viên nào, để ban giám đốc quyết định ngân sách khi còn đủ phương án lựa chọn."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ tiêu",
+          "Giá trị minh họa"
+        ],
+        "rows": [
+          [
+            "Số nhân viên",
+            "60"
+          ],
+          [
+            "Quỹ lương cố định hiện tại",
+            "516.000.000 đồng/tháng"
+          ],
+          [
+            "Số người thấp hơn bậc 1 của ngạch",
+            "9"
+          ],
+          [
+            "Tổng chênh lệch cần nâng",
+            "7.200.000 đồng/tháng"
+          ],
+          [
+            "Chi phí tăng thêm mỗi năm",
+            "86.400.000 đồng"
+          ],
+          [
+            "Tỷ lệ so với quỹ lương năm",
+            "khoảng 1,4%"
+          ],
+          [
+            "Số người cao hơn bậc 3, giữ nguyên",
+            "4"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Nếu chi phí vượt khả năng, có thể nâng dần trong hai hoặc ba đợt, nhưng phải ghi lộ trình bằng văn bản cho từng người. Với nhóm cao hơn khung, nguyên tắc là không giảm lương; phần vượt được giữ như một khoản bảo lưu và người đó không nhận tăng P1 cho đến khi khung theo kịp."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu nội dung thư xếp lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tên vị trí, ngạch và lý do xếp vào ngạch đó bằng một câu.",
+          "Bậc hiện tại và tiêu chí đã đạt; tiêu chí cần đạt để lên bậc tiếp theo.",
+          "Mức P1 + P2 mới, so sánh với mức hiện tại; nếu cao hơn khung, ghi rõ khoản bảo lưu.",
+          "P3 mục tiêu, các KPI dùng để tính và một ví dụ ở mức 100%.",
+          "Ngày hiệu lực, chu kỳ xét nâng bậc và người để hỏi khi có thắc mắc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi doanh nghiệp nhỏ hay gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sao chép thang lương của công ty lớn với quá nhiều ngạch, khiến mỗi ngạch chỉ có một hai người.",
+          "Làm P3 cho mọi vị trí ngay từ đầu trong khi chưa có dữ liệu đo, dẫn đến KPI cảm tính.",
+          "Không mô phỏng chi phí trước khi công bố.",
+          "Giảm lương của người đang cao hơn khung để “cho đúng thang”.",
+          "Công bố bằng email mà không trao đổi riêng với từng người."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist hoàn thành"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh mục vị trí và mô tả công việc một trang cho mọi vị trí.",
+          "4 ngạch, 3 bậc với mức lương đã được ban giám đốc duyệt.",
+          "Bậc 1 ngạch 1 không thấp hơn lương tối thiểu vùng áp dụng.",
+          "Bảng xếp lương từng người và chi phí chuyển đổi đã được duyệt.",
+          "P3 cho 2–3 nhóm vị trí có công thức, ngưỡng và trần.",
+          "Thang bảng lương đã công bố, phụ lục hợp đồng đã ký với người thay đổi lương."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi cấu trúc đã chạy ổn, HROnline giúp bạn giữ nó nhất quán: bảng lương và công thức cấu hình theo ngạch, bậc; phụ cấp, khoản cộng, khoản trừ; kế hoạch KPI và phiếu KPI cho các nhóm có P3; và phiếu lương trên ứng dụng di động để nhân viên xem từng thành phần."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp 30 người có nên làm lương 3P không?",
+        "a": "Có, với phiên bản gọn: 3–4 ngạch, 3 bậc, P3 cho nhóm đo được kết quả. Lợi ích chính là giải thích được vì sao mỗi người nhận mức lương đó."
+      },
+      {
+        "q": "Không có tiền mua khảo sát lương thì lấy dữ liệu ở đâu?",
+        "a": "Dùng mức lương trong tin tuyển dụng cho vị trí tương tự cùng khu vực, dữ liệu do hiệp hội ngành công bố và lương hiện tại của chính doanh nghiệp. Ghi rõ nguồn để cập nhật sau."
+      },
+      {
+        "q": "Có bắt buộc phải có tổ chức công đoàn mới ban hành được thang lương?",
+        "a": "Không. Điều 93 Bộ luật Lao động 2019 yêu cầu tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở nếu có, và công bố công khai tại nơi làm việc trước khi thực hiện."
+      },
+      {
+        "q": "Người đang lương cao hơn khung có bị giảm lương?",
+        "a": "Không nên. Giữ nguyên mức hiện tại như khoản bảo lưu, tạm không tăng P1 cho đến khi khung được điều chỉnh lên."
+      },
+      {
+        "q": "Khi nào cần mở rộng từ 4 lên nhiều ngạch hơn?",
+        "a": "Khi một ngạch chứa các vị trí có giá trị quá khác nhau, hoặc khi doanh nghiệp vượt khoảng 150–200 người và có nhiều cấp quản lý."
+      },
+      {
+        "q": "30 ngày có thực tế không?",
+        "a": "Thực tế nếu ban giám đốc dành thời gian cho ba buổi họp chốt và có một người phụ trách chính. Phần P3 cho các nhóm còn lại có thể làm tiếp ở quý sau."
+      }
+    ]
+  },
+  "en": {
+    "slug": "3p-pay-for-small-business",
+    "title": "3P pay for businesses under 100 people: a lean setup in 30 days",
+    "description": "A lean 3P pay structure for businesses under 100 people: a 4-grade, 3-step template, what to skip, a 30-day plan and how to estimate transition cost.",
+    "metaTitle": "3P pay for small businesses: 4 grades, 3 steps, 30 days",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A 60-person company hires a consultant for 3P pay and receives a proposal with 12 grades of 7 steps each, an 18-item competency framework and KPIs for every role. Three months later the project stalls at the survey stage because nobody has time. This is common: small businesses do not lack the will to pay fairly, they lack a version that fits their size. Below 100 people you can keep the spirit of 3P with a much leaner structure, done in about 30 days."
+      },
+      {
+        "type": "p",
+        "text": "This guide gives a 4-grade, 3-step template, the parts you can skip at first, a 30-day plan and a way to estimate transition cost. All pay figures are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "What to keep and what to skip at first"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Full version",
+          "Lean version under 100 people"
+        ],
+        "rows": [
+          [
+            "Job evaluation",
+            "Score 5–8 factors for every role",
+            "Rank roles with 3 questions; score only when disputed"
+          ],
+          [
+            "Grades",
+            "8–15",
+            "4"
+          ],
+          [
+            "Steps per grade",
+            "5–7",
+            "3"
+          ],
+          [
+            "Market data",
+            "Paid salary survey",
+            "Job ads, association data, personal network"
+          ],
+          [
+            "Competencies",
+            "Full dictionary",
+            "3–4 criteria per step"
+          ],
+          [
+            "P3",
+            "KPIs for every role",
+            "Start with 2–3 measurable groups: sales, production, customer service"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Three questions for ranking roles without scoring: how long does it take to train someone for this role? How much damage can its mistakes cause? Does it manage people? Answering them for each role is usually enough to form four clear groups."
+      },
+      {
+        "type": "h2",
+        "text": "The 4-grade, 3-step template"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Typical roles",
+          "Step 1",
+          "Step 2",
+          "Step 3",
+          "P3 target"
+        ],
+        "rows": [
+          [
+            "1. Operational",
+            "General labour, cleaning, delivery",
+            "5,800,000",
+            "6,380,000",
+            "6,960,000",
+            "10%"
+          ],
+          [
+            "2. Skilled",
+            "Accountant, salesperson, technician",
+            "8,000,000",
+            "8,800,000",
+            "9,600,000",
+            "15%; sales 30%"
+          ],
+          [
+            "3. Professional, team lead",
+            "General accountant, shift lead, engineer",
+            "12,000,000",
+            "13,200,000",
+            "14,400,000",
+            "15%"
+          ],
+          [
+            "4. Manager",
+            "Department head, workshop manager",
+            "18,000,000",
+            "19,800,000",
+            "21,600,000",
+            "20%"
+          ]
+        ],
+        "caption": "Illustrative, VND/month, P1 + P2; each step adds 10% of step 1. P3 is a % of P1 + P2."
+      },
+      {
+        "type": "p",
+        "text": "The three steps mean something everyone understands: step 1 is learning and needs guidance; step 2 is fluent and independent; step 3 coaches others and handles hard cases. Step 3 of a grade is still below step 1 of the next, so a big pay rise requires a bigger role."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Step 1 of grade 1 must not be below the regional minimum wage where the employee works. From 1 January 2027, under Decree 399/2026/ND-CP, Region I is VND 5,700,000/month, Region II 5,080,000, Region III 4,450,000, Region IV 4,040,000; in 2026 Decree 293/2025/ND-CP applies. Check the official text and area list before finalising.",
+        "title": "Grade 1's lowest point"
+      },
+      {
+        "type": "h2",
+        "text": "Sample step criteria for the skilled grade"
+      },
+      {
+        "type": "p",
+        "text": "Instead of a full competency framework, each grade needs only a short table describing steps by what people can do. The direct manager proposes the step with it; HR checks the evidence."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Step 1: learning",
+          "Step 2: fluent",
+          "Step 3: coaching others"
+        ],
+        "rows": [
+          [
+            "Autonomy",
+            "Most work needs checking",
+            "Works alone, asks only on new cases",
+            "Handles new cases, is the person others ask"
+          ],
+          [
+            "Quality",
+            "Repeated errors",
+            "Few errors, self-corrects",
+            "Almost no errors, reviews others' work"
+          ],
+          [
+            "Scope",
+            "One area",
+            "The whole role",
+            "Adds process improvements"
+          ],
+          [
+            "Training others",
+            "No",
+            "Helps occasionally",
+            "Coaches at least one newcomer"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep step-up conditions simple: at least 12 months on the current step, a manager proposal with two concrete work examples per criterion, and director approval in the yearly review."
+      },
+      {
+        "type": "h2",
+        "text": "The 30-day plan"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Days 1–3: list roles",
+            "text": "List every role and merge different titles for the same job. A 60-person company usually has 15–25 roles."
+          },
+          {
+            "title": "Days 4–7: one-page job descriptions",
+            "text": "One page per role: purpose, 5–7 key duties, minimum requirements. Heads draft, HR edits."
+          },
+          {
+            "title": "Days 8–10: place roles in 4 grades",
+            "text": "Use the three ranking questions; leadership meets once to settle disputed roles."
+          },
+          {
+            "title": "Days 11–14: set grade and step pay",
+            "text": "Use job ads and current pay to set step 1 for each grade, then calculate steps 2 and 3."
+          },
+          {
+            "title": "Days 15–17: place staff and estimate cost",
+            "text": "Place each person on a grade and step; compute the gap to current pay and the total added cost."
+          },
+          {
+            "title": "Days 18–21: design P3 for 2–3 groups",
+            "text": "Pick 3–4 KPIs per group, set a 70% threshold and 150% cap, simulate on the last three months."
+          },
+          {
+            "title": "Days 22–25: draft the regulation and scale",
+            "text": "One document: grades, steps, step-up rules, P3 formula, payout cycle."
+          },
+          {
+            "title": "Days 26–28: consult and publish",
+            "text": "Consult the employee representative organisation if there is one, and publish the scale at the workplace."
+          },
+          {
+            "title": "Days 29–30: talk to each person and sign annexes",
+            "text": "Each employee gets a placement letter with grade, step and P3 target; sign an annex where pay changes."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Estimating transition cost"
+      },
+      {
+        "type": "p",
+        "text": "After placing everyone, you get three groups: people within range (unchanged or small adjustment), people below step 1 of their grade (need a raise) and people above step 3 (unchanged, no raise for now). Transition cost comes mainly from the second group."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Illustrative value"
+        ],
+        "rows": [
+          [
+            "Headcount",
+            "60"
+          ],
+          [
+            "Current fixed payroll",
+            "VND 516,000,000/month"
+          ],
+          [
+            "People below step 1 of their grade",
+            "9"
+          ],
+          [
+            "Total gap to close",
+            "VND 7,200,000/month"
+          ],
+          [
+            "Added cost per year",
+            "VND 86,400,000"
+          ],
+          [
+            "Share of annual payroll",
+            "about 1.4%"
+          ],
+          [
+            "People above step 3, held",
+            "4"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "p",
+        "text": "If the cost is too high, close gaps in two or three waves, with a written timeline for each person. For people above range the rule is no pay cut; the excess is held as a protected amount and they receive no P1 increase until the range catches up."
+      },
+      {
+        "type": "h2",
+        "text": "What to put in the placement letter"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Role title, grade and a one-sentence reason for the grade.",
+          "Current step, criteria met and criteria needed for the next step.",
+          "New P1 + P2 compared with current pay; if above range, the protected amount.",
+          "P3 target, the KPIs used and an example at 100%.",
+          "Effective date, step review cycle and who to ask with questions."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes in small businesses"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying a large company's scale with too many grades, leaving one or two people per grade.",
+          "Rolling out P3 for every role before any measurement data exists, so KPIs become subjective.",
+          "No cost simulation before announcing.",
+          "Cutting pay of people above range to “fit the scale”.",
+          "Announcing by email without one-to-one conversations."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Completion checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A role list and one-page job descriptions for every role.",
+          "4 grades and 3 steps with pay approved by leadership.",
+          "Grade 1 step 1 is not below the applicable regional minimum wage.",
+          "Individual placements and transition cost approved.",
+          "P3 for 2–3 role groups with formula, threshold and cap.",
+          "Scale published; contract annexes signed where pay changes."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Once the structure runs, HROnline helps keep it consistent: salary tables and formulas configured by grade and step; allowances, additions and deductions; KPI plans and KPI slips for groups with P3; and mobile payslips so employees see each component."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should a 30-person company use 3P pay?",
+        "a": "Yes, in a lean form: 3–4 grades, 3 steps and P3 for groups with measurable results. The main benefit is being able to explain why each person earns what they do."
+      },
+      {
+        "q": "Where to get market data without a paid survey?",
+        "a": "Use advertised pay for similar roles in your area, data published by industry associations and your own current pay. Note sources so you can update later."
+      },
+      {
+        "q": "Is a trade union required to issue a wage scale?",
+        "a": "No. Article 93 of the 2019 Labour Code requires consulting the employee representative organisation if there is one, and publishing the scale at the workplace before use."
+      },
+      {
+        "q": "Will people above range get a pay cut?",
+        "a": "They should not. Keep current pay as a protected amount and hold P1 increases until the range moves up."
+      },
+      {
+        "q": "When should we move beyond 4 grades?",
+        "a": "When one grade holds roles of very different value, or once you pass roughly 150–200 people with several management layers."
+      },
+      {
+        "q": "Is 30 days realistic?",
+        "a": "Yes, if leadership commits to three decision meetings and one person owns the project. P3 for other groups can follow next quarter."
+      }
+    ]
+  }
+}

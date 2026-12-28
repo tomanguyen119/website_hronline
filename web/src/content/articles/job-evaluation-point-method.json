@@ -1,0 +1,741 @@
+{
+  "key": "job-evaluation-point-method",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "salaryAdjust",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "3p-salary-structure",
+    "salary-scale-design",
+    "salary-structure-3p-guide",
+    "salary-range-and-compa-ratio",
+    "competency-based-pay-p2"
+  ],
+  "vi": {
+    "slug": "danh-gia-gia-tri-cong-viec-phuong-phap-tinh-diem",
+    "title": "Đánh giá giá trị công việc (P1) bằng phương pháp tính điểm",
+    "description": "Cách chấm điểm giá trị công việc cho P1: bảng yếu tố, cấp độ, trọng số, ví dụ chấm 6 vị trí và quy đổi tổng điểm thành ngạch lương, kèm checklist.",
+    "metaTitle": "Đánh giá giá trị công việc bằng phương pháp tính điểm",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Vì sao kế toán tổng hợp làm năm năm lại nhận lương thấp hơn trưởng nhóm kinh doanh mới vào?” Câu hỏi này xuất hiện ở hầu hết doanh nghiệp đang trả lương theo thỏa thuận. Khi không có thước đo chung cho giá trị của từng vị trí, mỗi lần tuyển dụng hay tăng lương là một cuộc thương lượng riêng, và sau vài năm bảng lương trở thành tập hợp các ngoại lệ không ai giải thích được. Đánh giá giá trị công việc bằng phương pháp tính điểm là cách đặt nền cho P1 trong cấu trúc lương 3P: chấm điểm công việc theo những yếu tố cố định, rồi dùng tổng điểm để xếp vị trí vào ngạch."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết đi qua bảng yếu tố mẫu, cách chia cấp độ và trọng số, ví dụ chấm điểm sáu vị trí, cách quy đổi điểm thành ngạch và những lỗi khiến kết quả bị nghi ngờ. Mọi con số trong bài là ví dụ minh họa để bạn thay bằng dữ liệu của doanh nghiệp mình."
+      },
+      {
+        "type": "h2",
+        "text": "Phương pháp tính điểm là gì và đo cái gì?"
+      },
+      {
+        "type": "p",
+        "text": "Phương pháp tính điểm chia giá trị công việc thành một số yếu tố, mỗi yếu tố có các cấp độ được mô tả rõ và một số điểm tương ứng. Hội đồng đánh giá đọc bản mô tả công việc, chọn cấp độ phù hợp cho từng yếu tố, cộng điểm và ra tổng điểm của vị trí. Điểm quan trọng nhất: phương pháp này chấm công việc, không chấm người đang làm công việc đó. Năng lực của từng người được ghi nhận ở P2, kết quả từng kỳ ở P3."
+      },
+      {
+        "type": "p",
+        "text": "So với cách xếp hạng đơn giản (đặt các vị trí theo thứ tự từ cao xuống thấp), tính điểm tốn công hơn nhưng có hai lợi thế: bạn biết khoảng cách giữa hai vị trí là bao nhiêu, không chỉ biết vị trí nào cao hơn; và khi có vị trí mới, chỉ cần chấm theo cùng thang mà không phải xếp lại toàn bộ."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng yếu tố mẫu: bốn yếu tố, năm cấp độ"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp vừa và nhỏ thường chỉ cần bốn yếu tố. Thêm nhiều yếu tố hơn hiếm khi làm kết quả chính xác hơn, nhưng chắc chắn làm buổi chấm điểm kéo dài và dễ tính trùng. Bảng dưới đặt tổng điểm tối đa là 1.000 và chia điểm theo trọng số."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Yếu tố",
+          "Trọng số",
+          "Điểm tối đa",
+          "Điểm mỗi cấp (1 → 5)"
+        ],
+        "rows": [
+          [
+            "Kiến thức và kỹ năng",
+            "35%",
+            "350",
+            "70 / 140 / 210 / 280 / 350"
+          ],
+          [
+            "Độ phức tạp và giải quyết vấn đề",
+            "25%",
+            "250",
+            "50 / 100 / 150 / 200 / 250"
+          ],
+          [
+            "Trách nhiệm và phạm vi ảnh hưởng",
+            "30%",
+            "300",
+            "60 / 120 / 180 / 240 / 300"
+          ],
+          [
+            "Điều kiện làm việc",
+            "10%",
+            "100",
+            "20 / 40 / 60 / 80 / 100"
+          ]
+        ],
+        "caption": "Ví dụ minh họa; trọng số nên được ban lãnh đạo thống nhất trước khi chấm."
+      },
+      {
+        "type": "h3",
+        "text": "Mô tả cấp độ cho từng yếu tố"
+      },
+      {
+        "type": "p",
+        "text": "Điểm số chỉ đáng tin khi mô tả cấp độ đủ cụ thể để hai người chấm độc lập chọn cùng một cấp. Tránh các từ chung chung như “cao”, “trung bình”. Hãy mô tả bằng hành vi và hệ quả có thể kiểm chứng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cấp",
+          "Kiến thức và kỹ năng",
+          "Trách nhiệm và phạm vi ảnh hưởng"
+        ],
+        "rows": [
+          [
+            "1",
+            "Làm theo hướng dẫn, học được trong vài tuần",
+            "Kết quả ảnh hưởng đến công việc của chính mình"
+          ],
+          [
+            "2",
+            "Cần đào tạo nghề hoặc trung cấp, vài tháng để thành thạo",
+            "Ảnh hưởng đến một nhóm nhỏ hoặc một quy trình"
+          ],
+          [
+            "3",
+            "Cần bằng chuyên ngành và 2–3 năm kinh nghiệm",
+            "Sai sót gây thiệt hại tài chính hoặc pháp lý mức phòng ban"
+          ],
+          [
+            "4",
+            "Chuyên môn sâu, tự đưa ra phương án kỹ thuật",
+            "Ảnh hưởng nhiều phòng ban hoặc khách hàng lớn"
+          ],
+          [
+            "5",
+            "Chuyên gia, định hướng chuyên môn cho tổ chức",
+            "Chịu trách nhiệm kết quả của cả mảng kinh doanh"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hai yếu tố còn lại làm tương tự. Độ phức tạp đi từ “công việc lặp lại, có quy trình sẵn” đến “vấn đề mới, không có tiền lệ, phải cân nhắc nhiều bên”. Điều kiện làm việc đi từ “văn phòng tiêu chuẩn” đến “tiếp xúc tiếng ồn, nhiệt, hóa chất hoặc ca đêm thường xuyên”."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: chấm điểm sáu vị trí"
+      },
+      {
+        "type": "p",
+        "text": "Giả sử một công ty thương mại có xưởng lắp ráp nhỏ chấm sáu vị trí chuẩn. Hội đồng gồm giám đốc, trưởng nhân sự và hai trưởng phòng, mỗi người chấm độc lập rồi thảo luận các ô lệch nhau."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vị trí",
+          "Kiến thức",
+          "Phức tạp",
+          "Trách nhiệm",
+          "Điều kiện",
+          "Tổng điểm"
+        ],
+        "rows": [
+          [
+            "Nhân viên hành chính",
+            "2 (140)",
+            "1 (50)",
+            "1 (60)",
+            "1 (20)",
+            "270"
+          ],
+          [
+            "Công nhân vận hành máy",
+            "2 (140)",
+            "2 (100)",
+            "2 (120)",
+            "4 (80)",
+            "440"
+          ],
+          [
+            "Nhân viên kinh doanh",
+            "2 (140)",
+            "3 (150)",
+            "2 (120)",
+            "2 (40)",
+            "450"
+          ],
+          [
+            "Kế toán tổng hợp",
+            "3 (210)",
+            "3 (150)",
+            "3 (180)",
+            "1 (20)",
+            "560"
+          ],
+          [
+            "Kỹ sư phần mềm",
+            "4 (280)",
+            "4 (200)",
+            "3 (180)",
+            "1 (20)",
+            "680"
+          ],
+          [
+            "Trưởng phòng kinh doanh",
+            "4 (280)",
+            "4 (200)",
+            "5 (300)",
+            "2 (40)",
+            "820"
+          ]
+        ],
+        "caption": "Ví dụ minh họa: cấp độ (điểm) theo bảng yếu tố ở trên."
+      },
+      {
+        "type": "p",
+        "text": "Kết quả trả lời câu hỏi mở bài: kế toán tổng hợp (560 điểm) có giá trị công việc cao hơn nhân viên kinh doanh (450 điểm). Nếu người kinh doanh vẫn nhận tổng thu nhập cao hơn, phần chênh lệch nên đến từ P3, tức thưởng doanh số theo kết quả, chứ không nằm trong lương cố định. Cũng để ý công nhân vận hành máy gần ngang nhân viên kinh doanh nhờ điểm điều kiện làm việc; đó là lý do yếu tố này tồn tại."
+      },
+      {
+        "type": "h2",
+        "text": "Quy đổi tổng điểm thành ngạch lương"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi có điểm của các vị trí chuẩn, chia thang điểm thành các khoảng bằng nhau, mỗi khoảng là một ngạch. Với thang 1.000 điểm và khoảng 150 điểm, ta có năm ngạch cho sáu vị trí trên. Doanh nghiệp đông vị trí hơn có thể dùng khoảng 100 điểm để có 7–9 ngạch."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Khoảng điểm",
+          "Vị trí trong ví dụ",
+          "Lương điểm giữa (minh họa)"
+        ],
+        "rows": [
+          [
+            "1",
+            "200–349",
+            "Nhân viên hành chính",
+            "7.500.000"
+          ],
+          [
+            "2",
+            "350–499",
+            "Công nhân vận hành máy, nhân viên kinh doanh",
+            "9.500.000"
+          ],
+          [
+            "3",
+            "500–649",
+            "Kế toán tổng hợp",
+            "13.000.000"
+          ],
+          [
+            "4",
+            "650–799",
+            "Kỹ sư phần mềm",
+            "18.000.000"
+          ],
+          [
+            "5",
+            "800–949",
+            "Trưởng phòng kinh doanh",
+            "25.000.000"
+          ]
+        ],
+        "caption": "Lương điểm giữa (đồng/tháng) là ví dụ minh họa; cần đối chiếu khảo sát lương thị trường."
+      },
+      {
+        "type": "p",
+        "text": "Điểm giữa của từng ngạch lấy từ khảo sát lương thị trường cho các vị trí chuẩn, sau đó vẽ đường lương theo điểm để làm mượt. Nếu một vị trí có giá thị trường lệch hẳn khỏi đường (ví dụ kỹ sư phần mềm khan hiếm), đừng sửa điểm cho khớp. Hãy giữ điểm và xử lý bằng phụ cấp thị trường có thời hạn, ghi rõ lý do."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Mức lương thấp nhất của ngạch 1 không được thấp hơn lương tối thiểu vùng. Năm 2026 áp dụng Nghị định 293/2025/NĐ-CP (vùng I 5.310.000 đồng/tháng). Từ 01/01/2027, Nghị định 399/2026/NĐ-CP nâng vùng I lên 5.700.000, vùng II 5.080.000, vùng III 4.450.000, vùng IV 4.040.000 đồng/tháng; nên đối chiếu văn bản chính thức trước khi ban hành thang lương.",
+        "title": "Mức thấp nhất của ngạch thấp nhất"
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chấm điểm tám bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chọn 10–20 vị trí chuẩn",
+            "text": "Chọn các vị trí có nhiều người giữ, có dữ liệu thị trường và trải đều từ thấp đến cao. Vị trí còn lại chấm sau theo cùng thang."
+          },
+          {
+            "title": "Cập nhật mô tả công việc",
+            "text": "Mỗi vị trí cần một bản mô tả nêu trách nhiệm chính, quyền quyết định, yêu cầu trình độ và điều kiện làm việc. Không có mô tả thì hội đồng sẽ chấm theo ấn tượng về người đang làm."
+          },
+          {
+            "title": "Chốt yếu tố và trọng số",
+            "text": "Ban lãnh đạo thống nhất 3–5 yếu tố và trọng số trước khi nhìn thấy bất kỳ kết quả nào, để tránh chỉnh trọng số theo ý muốn."
+          },
+          {
+            "title": "Viết mô tả cấp độ",
+            "text": "Mỗi yếu tố 4–6 cấp, mô tả bằng hành vi và hệ quả, có ví dụ vị trí điển hình cho mỗi cấp."
+          },
+          {
+            "title": "Chấm độc lập",
+            "text": "Mỗi thành viên hội đồng chấm riêng trên phiếu, không trao đổi trước."
+          },
+          {
+            "title": "Họp hiệu chỉnh",
+            "text": "Chỉ thảo luận các ô lệch từ hai cấp trở lên; ghi lý do của cấp được chọn vào biên bản."
+          },
+          {
+            "title": "Kiểm tra hợp lý",
+            "text": "Sắp xếp theo tổng điểm và hỏi: thứ tự này có hợp lý với người hiểu doanh nghiệp không? Vị trí quản lý có cao hơn cấp dưới trực tiếp không?"
+          },
+          {
+            "title": "Chia ngạch và gắn dải lương",
+            "text": "Chia khoảng điểm thành ngạch, lấy dữ liệu thị trường để đặt điểm giữa, rồi thiết kế độ rộng dải cho từng ngạch."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chấm người thay vì chấm việc: “chị Lan rất giỏi nên vị trí của chị phải cao”. Năng lực cá nhân thuộc về P2.",
+          "Chỉnh điểm để khớp với lương hiện tại. Khi đó bạn chỉ hợp thức hóa bảng lương cũ, không còn ý nghĩa đánh giá.",
+          "Tính trùng: dùng cả “trình độ học vấn” và “kiến thức chuyên môn” làm hai yếu tố riêng, khiến vị trí đòi bằng cấp được cộng điểm hai lần.",
+          "Để trưởng phòng chấm riêng phòng mình. Ai cũng có động lực nâng điểm cho đội ngũ của mình.",
+          "Không lưu biên bản và lý do chọn cấp. Một năm sau không ai nhớ vì sao vị trí này ở ngạch 3.",
+          "Đặt quá nhiều ngạch cho doanh nghiệp nhỏ, khiến chênh lệch giữa các ngạch quá mỏng và ngày nào cũng có đề nghị đổi ngạch."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi công bố kết quả"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mọi vị trí chuẩn đều có mô tả công việc được trưởng bộ phận xác nhận.",
+          "Yếu tố, trọng số và mô tả cấp độ được ban lãnh đạo phê duyệt bằng văn bản.",
+          "Biên bản họp hiệu chỉnh ghi lý do cho từng ô bị lệch.",
+          "Thứ tự tổng điểm đã qua bước kiểm tra hợp lý.",
+          "Khoảng điểm của ngạch và lương điểm giữa đã đối chiếu dữ liệu thị trường.",
+          "Mức thấp nhất của ngạch 1 không thấp hơn lương tối thiểu vùng áp dụng.",
+          "Có quy trình chấm vị trí mới và chấm lại khi công việc thay đổi đáng kể."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Kết quả đánh giá công việc là đầu vào để xây thang lương, bảng lương. Theo Điều 93 Bộ luật Lao động 2019, người sử dụng lao động xây dựng thang lương, bảng lương, tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện; không phải nộp cho cơ quan nhà nước."
+      },
+      {
+        "type": "p",
+        "text": "Khi đã có ngạch và dải lương, phân hệ tính lương của HROnline cho phép khai báo bảng lương và công thức theo cấu hình của doanh nghiệp, cùng phụ cấp và các khoản cộng, trừ, để mỗi ngạch, bậc được áp dụng nhất quán trong bảng lương hằng tháng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phương pháp tính điểm khác phương pháp xếp hạng thế nào?",
+        "a": "Xếp hạng chỉ cho biết vị trí nào cao hơn; tính điểm cho biết cao hơn bao nhiêu và cho phép chấm vị trí mới theo cùng thang mà không phải xếp lại toàn bộ."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ nên dùng bao nhiêu yếu tố?",
+        "a": "Thường 3–4 yếu tố là đủ: kiến thức kỹ năng, độ phức tạp, trách nhiệm và điều kiện làm việc. Nhiều yếu tố hơn dễ tính trùng."
+      },
+      {
+        "q": "Có nên công khai điểm của từng vị trí cho nhân viên?",
+        "a": "Nên công khai yếu tố, cách chấm và ngạch của vị trí; điểm chi tiết có thể chia sẻ khi nhân viên hỏi. Minh bạch phương pháp giúp giảm tranh cãi."
+      },
+      {
+        "q": "Bao lâu nên chấm lại?",
+        "a": "Chấm lại khi công việc thay đổi đáng kể (thêm trách nhiệm quản lý, phạm vi mới) và rà soát toàn bộ khoảng 2–3 năm một lần hoặc khi tái cơ cấu."
+      },
+      {
+        "q": "Vị trí khan hiếm trên thị trường có điểm thấp thì xử lý sao?",
+        "a": "Giữ nguyên điểm và ngạch, dùng phụ cấp thị trường có thời hạn với lý do ghi rõ. Sửa điểm sẽ phá vỡ tính nhất quán của cả hệ thống."
+      },
+      {
+        "q": "Thang lương xây từ điểm có phải đăng ký với cơ quan nhà nước?",
+        "a": "Theo Điều 93 Bộ luật Lao động 2019, doanh nghiệp tự xây dựng, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố tại nơi làm việc; không phải nộp cho cơ quan nhà nước."
+      }
+    ]
+  },
+  "en": {
+    "slug": "job-evaluation-point-method",
+    "title": "Job evaluation with the point method: scoring roles for P1 pay",
+    "description": "How to score job value for P1: factor table, levels, weights, a worked example for six roles and how to turn total points into pay grades, with a checklist.",
+    "metaTitle": "Job evaluation with the point method for 3P pay grades",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Why does an accountant with five years here earn less than a sales team lead who just joined?” Almost every business that pays by negotiation hears this question. Without a shared measure of what each role is worth, every hire and every raise becomes a separate negotiation, and after a few years the payroll is a collection of exceptions nobody can explain. Job evaluation with the point method lays the foundation for P1 in a 3P pay structure: you score the job against fixed factors, then use the total to place each role in a grade."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers a sample factor table, how to set levels and weights, a worked scoring of six roles, how to turn points into grades and the mistakes that make results lose credibility. All figures are illustrative; replace them with your own data."
+      },
+      {
+        "type": "h2",
+        "text": "What the point method is and what it measures"
+      },
+      {
+        "type": "p",
+        "text": "The point method breaks job value into a few factors. Each factor has clearly described levels, and each level carries points. An evaluation panel reads the job description, picks a level for each factor, adds the points and gets the role's total. The key principle: you score the job, not the person in it. Individual competence is rewarded in P2 and period results in P3."
+      },
+      {
+        "type": "p",
+        "text": "Compared with simple ranking, scoring takes more effort but gives two advantages: you know how far apart two roles are, not just which is higher, and a new role can be scored on the same scale without re-ranking everything."
+      },
+      {
+        "type": "h2",
+        "text": "A sample factor table: four factors, five levels"
+      },
+      {
+        "type": "p",
+        "text": "Small and mid-sized businesses usually need only four factors. More factors rarely make the result more accurate, but they do make sessions longer and invite double counting. The table below uses a 1,000-point maximum split by weight."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Factor",
+          "Weight",
+          "Max points",
+          "Points per level (1 → 5)"
+        ],
+        "rows": [
+          [
+            "Knowledge and skills",
+            "35%",
+            "350",
+            "70 / 140 / 210 / 280 / 350"
+          ],
+          [
+            "Complexity and problem solving",
+            "25%",
+            "250",
+            "50 / 100 / 150 / 200 / 250"
+          ],
+          [
+            "Responsibility and scope of impact",
+            "30%",
+            "300",
+            "60 / 120 / 180 / 240 / 300"
+          ],
+          [
+            "Working conditions",
+            "10%",
+            "100",
+            "20 / 40 / 60 / 80 / 100"
+          ]
+        ],
+        "caption": "Illustrative; leadership should agree the weights before scoring."
+      },
+      {
+        "type": "h3",
+        "text": "Level descriptions for each factor"
+      },
+      {
+        "type": "p",
+        "text": "Scores are only trustworthy when level descriptions are specific enough for two independent raters to pick the same level. Avoid vague words like “high” or “medium”; describe observable behaviour and consequences."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "Knowledge and skills",
+          "Responsibility and scope"
+        ],
+        "rows": [
+          [
+            "1",
+            "Follows instructions; learnt in a few weeks",
+            "Affects own work only"
+          ],
+          [
+            "2",
+            "Vocational training; a few months to become fluent",
+            "Affects a small team or one process"
+          ],
+          [
+            "3",
+            "Degree in the field plus 2–3 years' experience",
+            "Errors cause department-level financial or legal damage"
+          ],
+          [
+            "4",
+            "Deep expertise; designs technical solutions",
+            "Affects several departments or key customers"
+          ],
+          [
+            "5",
+            "Expert who sets professional direction",
+            "Accountable for a whole business line"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Do the same for the other two. Complexity runs from “repetitive work with set procedures” to “new problems with no precedent and many stakeholders”. Working conditions run from “standard office” to “regular exposure to noise, heat, chemicals or night shifts”."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: scoring six roles"
+      },
+      {
+        "type": "p",
+        "text": "Assume a trading company with a small assembly workshop scores six benchmark roles. The panel is the director, the HR lead and two department heads; each scores independently, then they discuss the cells where they differ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Knowledge",
+          "Complexity",
+          "Responsibility",
+          "Conditions",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Admin officer",
+            "2 (140)",
+            "1 (50)",
+            "1 (60)",
+            "1 (20)",
+            "270"
+          ],
+          [
+            "Machine operator",
+            "2 (140)",
+            "2 (100)",
+            "2 (120)",
+            "4 (80)",
+            "440"
+          ],
+          [
+            "Sales executive",
+            "2 (140)",
+            "3 (150)",
+            "2 (120)",
+            "2 (40)",
+            "450"
+          ],
+          [
+            "General accountant",
+            "3 (210)",
+            "3 (150)",
+            "3 (180)",
+            "1 (20)",
+            "560"
+          ],
+          [
+            "Software engineer",
+            "4 (280)",
+            "4 (200)",
+            "3 (180)",
+            "1 (20)",
+            "680"
+          ],
+          [
+            "Sales manager",
+            "4 (280)",
+            "4 (200)",
+            "5 (300)",
+            "2 (40)",
+            "820"
+          ]
+        ],
+        "caption": "Illustrative: level (points) from the factor table above."
+      },
+      {
+        "type": "p",
+        "text": "The result answers the opening question: the general accountant (560) holds a higher-value job than the sales executive (450). If the salesperson still earns more in total, the gap should come from P3, the sales bonus, not from fixed pay. Note also that the machine operator nearly matches the sales executive because of working conditions; that is exactly why the factor exists."
+      },
+      {
+        "type": "h2",
+        "text": "Turning points into pay grades"
+      },
+      {
+        "type": "p",
+        "text": "Once benchmark roles are scored, divide the scale into equal bands; each band is a grade. With a 1,000-point scale and 150-point bands you get five grades for the six roles. Businesses with more roles can use 100-point bands for 7–9 grades."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Point band",
+          "Roles in the example",
+          "Midpoint pay (illustrative)"
+        ],
+        "rows": [
+          [
+            "1",
+            "200–349",
+            "Admin officer",
+            "7,500,000"
+          ],
+          [
+            "2",
+            "350–499",
+            "Machine operator, sales executive",
+            "9,500,000"
+          ],
+          [
+            "3",
+            "500–649",
+            "General accountant",
+            "13,000,000"
+          ],
+          [
+            "4",
+            "650–799",
+            "Software engineer",
+            "18,000,000"
+          ],
+          [
+            "5",
+            "800–949",
+            "Sales manager",
+            "25,000,000"
+          ]
+        ],
+        "caption": "Midpoint pay (VND/month) is illustrative; check against a salary survey."
+      },
+      {
+        "type": "p",
+        "text": "Each grade's midpoint comes from market data for the benchmark roles, then you fit a pay line against points to smooth it. If a role's market price sits far off the line (say, scarce software engineers), do not change its score to fit. Keep the score and use a time-limited market allowance with a documented reason."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Grade 1's minimum must not be below the regional minimum wage. In 2026 Decree 293/2025/ND-CP applies (Region I VND 5,310,000/month). From 1 January 2027, Decree 399/2026/ND-CP raises it to 5,700,000 (Region I), 5,080,000 (II), 4,450,000 (III) and 4,040,000 (IV); check the official text before issuing your scale.",
+        "title": "Lowest point of the lowest grade"
+      },
+      {
+        "type": "h2",
+        "text": "An eight-step scoring process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Pick 10–20 benchmark roles",
+            "text": "Choose roles with many incumbents, available market data and a spread from low to high. Score the rest later on the same scale."
+          },
+          {
+            "title": "Update job descriptions",
+            "text": "Each role needs a description of key duties, decision rights, required qualifications and working conditions. Without it, the panel scores its impression of the incumbent."
+          },
+          {
+            "title": "Agree factors and weights",
+            "text": "Leadership agrees 3–5 factors and weights before seeing any result, so nobody tunes weights to a preferred outcome."
+          },
+          {
+            "title": "Write level descriptions",
+            "text": "Four to six levels per factor, described by behaviour and consequence, with a typical role for each level."
+          },
+          {
+            "title": "Score independently",
+            "text": "Each panel member scores separately on a sheet, without discussion first."
+          },
+          {
+            "title": "Hold a calibration meeting",
+            "text": "Discuss only cells that differ by two levels or more; record the reason for the chosen level."
+          },
+          {
+            "title": "Sense-check the order",
+            "text": "Sort by total and ask whether the order makes sense to someone who knows the business. Does each manager score above their direct reports?"
+          },
+          {
+            "title": "Set grades and pay ranges",
+            "text": "Divide the point scale into grades, use market data for midpoints, then design the range width for each grade."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scoring the person instead of the job: “Lan is excellent, so her role must be higher.” Individual competence belongs in P2.",
+          "Adjusting scores to match current pay. You only legitimise the old payroll.",
+          "Double counting: using both “education” and “technical knowledge” as factors, so degree-heavy roles score twice.",
+          "Letting each head score their own department. Everyone has a reason to inflate their team.",
+          "Keeping no record of reasons. A year later nobody remembers why a role sits in grade 3.",
+          "Too many grades for a small company, so gaps are thin and requests to change grade arrive every week."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before you publish results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every benchmark role has a job description confirmed by its head.",
+          "Factors, weights and level descriptions are approved in writing by leadership.",
+          "Calibration minutes record the reason for every disputed cell.",
+          "The ranking has passed the sense check.",
+          "Grade bands and midpoints have been checked against market data.",
+          "Grade 1's minimum is not below the applicable regional minimum wage.",
+          "There is a process for scoring new roles and rescoring roles that change materially."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Job evaluation results feed the wage scale. Under Article 93 of the 2019 Labour Code, the employer builds the wage scale, consults the employee representative organisation (if any) and publishes it at the workplace before use; it does not have to be filed with the authorities."
+      },
+      {
+        "type": "p",
+        "text": "Once grades and ranges exist, HROnline payroll lets you set up salary tables and formulas to your own configuration, together with allowances, additions and deductions, so each grade and step is applied consistently in the monthly payroll."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How does the point method differ from ranking?",
+        "a": "Ranking only tells you which role is higher; points tell you by how much and let you score new roles on the same scale without re-ranking."
+      },
+      {
+        "q": "How many factors should a small business use?",
+        "a": "Three or four are usually enough: knowledge and skills, complexity, responsibility and working conditions. More factors tend to double count."
+      },
+      {
+        "q": "Should we show employees each role's score?",
+        "a": "Publish the factors, the method and each role's grade; share detailed points on request. Transparency about the method reduces disputes."
+      },
+      {
+        "q": "How often should roles be rescored?",
+        "a": "Rescore when a job changes materially (new management duties, new scope) and review the whole set every 2–3 years or after a restructure."
+      },
+      {
+        "q": "What if a scarce role scores low?",
+        "a": "Keep its score and grade and use a time-limited market allowance with a documented reason. Changing the score breaks the consistency of the whole system."
+      },
+      {
+        "q": "Does a point-based wage scale need to be registered?",
+        "a": "Under Article 93 of the 2019 Labour Code, the employer builds it, consults the employee representative (if any) and publishes it at the workplace; no filing is required."
+      }
+    ]
+  }
+}

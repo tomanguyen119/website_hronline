@@ -1,0 +1,707 @@
+{
+  "key": "kpi-dashboard",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiOverview",
+  "modules": [
+    "performance",
+    "analytics"
+  ],
+  "related": [
+    "kpi-management-process",
+    "employee-performance-metrics",
+    "setting-kpi-targets",
+    "kpi-scoring-formula",
+    "kpi-for-managers"
+  ],
+  "vi": {
+    "slug": "dashboard-theo-doi-kpi",
+    "title": "Dashboard theo dõi KPI hằng tháng: chọn chỉ số và cách đọc",
+    "description": "Cách dựng dashboard KPI hằng tháng: chọn chỉ số theo từng cấp, bố cục một trang, quy tắc đèn xanh – vàng – đỏ, kiểm tra dữ liệu và kịch bản họp review.",
+    "metaTitle": "Dashboard KPI hằng tháng: chọn chỉ số, bố cục, cách đọc",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuối tháng, phòng nhân sự gom file Excel từ tám phòng ban, mỗi file một kiểu, chỉ số đặt tên khác nhau, có phòng gửi muộn ba ngày. Đến khi tổng hợp xong thì cuộc họp giao ban đã qua, và ban giám đốc nhìn vào một bảng 60 dòng mà không biết nên hỏi gì trước. Dashboard KPI sinh ra để giải quyết đúng vấn đề này: một trang duy nhất cho biết đơn vị nào đang lệch mục tiêu, lệch bao nhiêu, xu hướng ra sao và ai cần hành động. Bài viết hướng dẫn cách chọn chỉ số cho từng cấp, bố cục trang, quy tắc tô màu, kiểm tra chất lượng dữ liệu và kịch bản cuộc họp review hằng tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Dashboard KPI khác báo cáo KPI ở chỗ nào"
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo KPI liệt kê toàn bộ kết quả để lưu hồ sơ và tính điểm. Dashboard KPI chỉ chọn những chỉ số cần ra quyết định trong kỳ, trình bày sao cho người xem trả lời được ba câu hỏi trong vòng một phút: chúng ta đang ở đâu so với mục tiêu, điều gì đang xấu đi, và việc gì cần làm tiếp. Nếu một biểu đồ không giúp trả lời một trong ba câu đó, nó không nên nằm trên trang chính."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Báo cáo: đầy đủ, nhiều dòng, phục vụ chấm điểm và lưu vết.",
+          "Dashboard: chọn lọc, trực quan, phục vụ cuộc họp và quyết định.",
+          "Báo cáo có thể là nguồn dữ liệu của dashboard, nhưng không thay thế nhau."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chọn chỉ số theo từng cấp xem"
+      },
+      {
+        "type": "p",
+        "text": "Sai lầm phổ biến là dùng một dashboard cho mọi người. Giám đốc cần nhìn bức tranh toàn công ty, trưởng phòng cần thấy từng thành viên, còn nhân viên cần biết mình đang ở đâu so với chỉ tiêu cá nhân. Mỗi cấp nên có số chỉ số giới hạn để trang không bị rối."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cấp xem",
+          "Người dùng chính",
+          "Số chỉ số",
+          "Ví dụ chỉ số"
+        ],
+        "rows": [
+          [
+            "Công ty",
+            "Ban giám đốc",
+            "6–10",
+            "Doanh thu, biên lợi nhuận gộp, tỷ lệ khách hàng quay lại, tỷ lệ nghỉ việc"
+          ],
+          [
+            "Phòng ban",
+            "Trưởng phòng",
+            "5–8",
+            "Doanh số phòng, tỷ lệ chốt đơn, thời gian xử lý yêu cầu, % nhân viên đạt KPI"
+          ],
+          [
+            "Nhóm hoặc ca",
+            "Trưởng nhóm",
+            "4–6",
+            "Năng suất theo ca, tỷ lệ lỗi, đơn trễ hạn"
+          ],
+          [
+            "Cá nhân",
+            "Nhân viên",
+            "3–5",
+            "Các KPI trong phiếu của chính người đó, kèm trọng số"
+          ]
+        ],
+        "caption": "Gợi ý số lượng và loại chỉ số cho từng cấp dashboard"
+      },
+      {
+        "type": "p",
+        "text": "Cách lọc chỉ số đơn giản: lấy danh sách KPI trong phiếu giao của cấp đó, giữ lại những chỉ số có trọng số lớn hoặc đang có rủi ro trượt mục tiêu, bổ sung một hai chỉ số cảnh báo sớm (leading indicator). Ví dụ với phòng kinh doanh, doanh số là chỉ số kết quả, còn số cơ hội mới trong pipeline là chỉ số dẫn dắt; nếu pipeline giảm trong hai tháng liên tiếp, doanh số quý sau gần như chắc chắn sẽ bị ảnh hưởng."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Quy tắc một chỉ số, một chủ sở hữu",
+        "text": "Mỗi chỉ số trên dashboard phải có tên người chịu trách nhiệm. Khi chỉ số chuyển đỏ, cuộc họp biết ngay cần hỏi ai, thay vì cả phòng cùng giải thích."
+      },
+      {
+        "type": "h2",
+        "text": "Bố cục một trang dashboard"
+      },
+      {
+        "type": "p",
+        "text": "Một dashboard hằng tháng dễ đọc thường chia thành bốn vùng, đọc từ trên xuống, từ trái sang phải. Vùng trên cùng trả lời câu hỏi tổng quan, các vùng sau đi dần vào chi tiết."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Vùng 1 – Thẻ tổng quan",
+            "text": "Hàng thẻ số lớn cho 4–6 chỉ số chính: giá trị tháng này, % so với mục tiêu, mũi tên so với tháng trước. Không đặt biểu đồ ở đây."
+          },
+          {
+            "title": "Vùng 2 – Xu hướng",
+            "text": "Biểu đồ đường 6–12 tháng cho 2–3 chỉ số quan trọng nhất, có vạch mục tiêu để thấy khoảng cách theo thời gian."
+          },
+          {
+            "title": "Vùng 3 – So sánh đơn vị",
+            "text": "Biểu đồ cột ngang xếp phòng ban hoặc chi nhánh theo % hoàn thành, sắp xếp từ thấp đến cao để vấn đề nổi lên đầu."
+          },
+          {
+            "title": "Vùng 4 – Danh sách hành động",
+            "text": "Bảng các chỉ số đỏ, người phụ trách, nguyên nhân đã xác định và hạn xử lý. Đây là phần cuộc họp dùng nhiều nhất."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Một số nguyên tắc trình bày giúp trang dễ đọc hơn: dùng cùng một đơn vị và cùng cách làm tròn cho mọi thẻ; ghi rõ kỳ dữ liệu (ví dụ \"Tháng 11, chốt ngày 05/12\"); hạn chế biểu đồ tròn khi có quá năm phần; không dùng quá ba màu trạng thái. Nếu phải cuộn trang mới thấy vùng 4, hãy bớt chỉ số ở vùng 2 và 3."
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc đèn xanh, vàng, đỏ"
+      },
+      {
+        "type": "p",
+        "text": "Màu trạng thái chỉ có ích khi mọi người hiểu giống nhau. Hãy viết quy tắc thành văn bản và áp dụng thống nhất cho tất cả chỉ số cùng loại. Với chỉ số \"càng cao càng tốt\" như doanh số, dùng tỷ lệ hoàn thành; với chỉ số \"càng thấp càng tốt\" như tỷ lệ lỗi, đảo chiều ngưỡng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trạng thái",
+          "Chỉ số càng cao càng tốt",
+          "Chỉ số càng thấp càng tốt",
+          "Hành động mong đợi"
+        ],
+        "rows": [
+          [
+            "Xanh",
+            "Đạt từ 100% mục tiêu trở lên",
+            "Bằng hoặc thấp hơn mục tiêu",
+            "Ghi nhận, không cần thảo luận"
+          ],
+          [
+            "Vàng",
+            "Đạt 90% đến dưới 100%",
+            "Vượt mục tiêu không quá 10%",
+            "Chủ sở hữu giải thích ngắn, theo dõi tháng sau"
+          ],
+          [
+            "Đỏ",
+            "Dưới 90%",
+            "Vượt mục tiêu trên 10%",
+            "Phân tích nguyên nhân, kế hoạch khắc phục có hạn"
+          ],
+          [
+            "Xám",
+            "Chưa có dữ liệu hoặc dữ liệu chưa xác nhận",
+            "Như bên cạnh",
+            "Truy trách nhiệm cập nhật dữ liệu"
+          ]
+        ],
+        "caption": "Ví dụ quy tắc tô màu (ngưỡng giả định, doanh nghiệp tự điều chỉnh)"
+      },
+      {
+        "type": "p",
+        "text": "Nên thêm một quy tắc về xu hướng: chỉ số đang xanh nhưng giảm ba tháng liên tiếp vẫn được đưa vào danh sách theo dõi. Ngược lại, chỉ số đỏ nhưng cải thiện rõ so với tháng trước có thể chỉ cần cập nhật ngắn, tránh mất thời gian họp."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Đừng để màu xanh che vấn đề",
+        "text": "Nếu 90% chỉ số luôn xanh, rất có thể mục tiêu đặt quá thấp hoặc ngưỡng quá rộng. Hãy xem lại cách đặt chỉ tiêu trước khi tự hài lòng với dashboard."
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm tra chất lượng dữ liệu trước khi công bố"
+      },
+      {
+        "type": "p",
+        "text": "Một con số sai trên dashboard làm mất niềm tin nhanh hơn mười con số đúng xây dựng được. Trước mỗi kỳ công bố, người phụ trách dữ liệu nên chạy một danh sách kiểm tra cố định."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hạng mục",
+          "Câu hỏi kiểm tra",
+          "Cách xử lý khi không đạt"
+        ],
+        "rows": [
+          [
+            "Đủ nguồn",
+            "Tất cả phòng ban đã nhập kết quả chưa?",
+            "Hiển thị xám, ghi tên đơn vị thiếu"
+          ],
+          [
+            "Đúng kỳ",
+            "Dữ liệu có cùng ngày chốt không?",
+            "Chuẩn hoá về một ngày chốt"
+          ],
+          [
+            "Định nghĩa",
+            "Công thức có giống kỳ trước không?",
+            "Ghi chú thay đổi công thức ngay trên thẻ"
+          ],
+          [
+            "Bất thường",
+            "Có giá trị tăng hoặc giảm trên 50% so với tháng trước không?",
+            "Xác minh với chủ sở hữu trước khi công bố"
+          ],
+          [
+            "Trùng lặp",
+            "Một giao dịch có bị tính hai lần không?",
+            "Đối chiếu với hệ thống nguồn"
+          ],
+          [
+            "Phê duyệt",
+            "Kết quả đã được trưởng đơn vị xác nhận chưa?",
+            "Đánh dấu \"chưa xác nhận\""
+          ]
+        ],
+        "caption": "Danh sách kiểm tra dữ liệu hằng tháng"
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp nên quy định ngày chốt số liệu (ví dụ ngày làm việc thứ ba của tháng sau), ngày xác nhận (ngày thứ năm) và ngày họp (ngày thứ bảy). Lịch cố định giúp các phòng ban chủ động, không còn cảnh chờ nhau."
+      },
+      {
+        "type": "h2",
+        "text": "Kịch bản cuộc họp review KPI hằng tháng"
+      },
+      {
+        "type": "p",
+        "text": "Dashboard chỉ tạo ra giá trị khi được dùng trong một cuộc họp có kỷ luật. Cuộc họp 60 phút cho cấp công ty có thể chạy theo trình tự dưới đây."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời lượng",
+          "Nội dung",
+          "Người dẫn"
+        ],
+        "rows": [
+          [
+            "5 phút",
+            "Nhắc lại hành động cam kết từ tháng trước, đánh dấu đã xong hay chưa",
+            "Thư ký cuộc họp"
+          ],
+          [
+            "10 phút",
+            "Đọc vùng tổng quan và xu hướng, không thảo luận chi tiết",
+            "Người điều phối"
+          ],
+          [
+            "30 phút",
+            "Đi qua từng chỉ số đỏ: nguyên nhân, phương án, người làm, hạn",
+            "Chủ sở hữu chỉ số"
+          ],
+          [
+            "10 phút",
+            "Chỉ số vàng có xu hướng xấu, quyết định có đưa vào theo dõi không",
+            "Trưởng các đơn vị"
+          ],
+          [
+            "5 phút",
+            "Chốt danh sách hành động và người chịu trách nhiệm",
+            "Người điều phối"
+          ]
+        ],
+        "caption": "Chương trình họp review KPI 60 phút"
+      },
+      {
+        "type": "p",
+        "text": "Ba nguyên tắc giữ cuộc họp hiệu quả: không trình bày lại số liệu đã có trên dashboard; không thảo luận chỉ số xanh trừ khi có bài học đáng chia sẻ; mọi thảo luận kết thúc bằng một hành động có tên người và ngày. Nhờ vậy, cuộc họp tháng sau mở đầu bằng việc kiểm tra cam kết, tạo ra vòng lặp cải thiện liên tục."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: dashboard tháng của một chuỗi cửa hàng"
+      },
+      {
+        "type": "p",
+        "text": "Giả sử một chuỗi 12 cửa hàng theo dõi năm chỉ số: doanh thu, số hoá đơn, giá trị trung bình mỗi hoá đơn, tỷ lệ hàng hư hỏng và tỷ lệ ca thiếu nhân sự. Thẻ tổng quan cho thấy doanh thu đạt 96% mục tiêu (vàng). Biểu đồ so sánh cửa hàng cho thấy ba cửa hàng dưới 90%, cả ba đều có tỷ lệ ca thiếu nhân sự cao hơn mặt bằng chung. Danh sách hành động vì vậy không ghi \"đẩy mạnh bán hàng\" chung chung mà giao cho quản lý vùng rà lại lịch ca của ba cửa hàng, hạn trong hai tuần. Đây là ví dụ giả định, nhưng minh hoạ đúng giá trị của dashboard: đặt hai chỉ số cạnh nhau để thấy nguyên nhân, thay vì chỉ thấy triệu chứng."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi làm dashboard KPI"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đưa mọi chỉ số lên một trang, người xem không biết nhìn vào đâu.",
+          "Chỉ hiển thị giá trị tuyệt đối, không có mục tiêu hay kỳ so sánh.",
+          "Màu sắc không có quy tắc, mỗi phòng tự quyết thế nào là đỏ.",
+          "Công bố số liệu chưa được xác nhận, sau đó phải sửa trong cuộc họp.",
+          "Dashboard đẹp nhưng không có vùng hành động, họp xong không ai làm gì.",
+          "Không ghi ngày chốt dữ liệu, mọi người tranh luận vì xem các phiên bản khác nhau."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi đưa dashboard vào sử dụng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi cấp xem có từ 3 đến 10 chỉ số, mỗi chỉ số có chủ sở hữu.",
+          "Quy tắc xanh, vàng, đỏ, xám được viết thành văn bản và áp dụng chung.",
+          "Mỗi thẻ có giá trị, mục tiêu, % hoàn thành và so sánh kỳ trước.",
+          "Có lịch chốt, xác nhận và họp cố định hằng tháng.",
+          "Có bảng hành động với người phụ trách và hạn xử lý.",
+          "Định nghĩa và công thức chỉ số được lưu ở một nơi mọi người tra cứu được."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dựng dashboard KPI trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Khi KPI đã được quản lý tập trung, dashboard không còn là việc ghép file thủ công. Trên HROnline, doanh nghiệp lập kế hoạch KPI và phiếu KPI cho từng người, quản lý tiêu chí, mẫu phiếu và kết quả trong cùng hệ thống, đồng thời tự thiết kế dashboard theo nhu cầu của từng cấp xem. Nhờ dữ liệu đi từ phiếu KPI thay vì từ file rời, kỳ chốt số liệu ngắn hơn và cuộc họp tập trung vào hành động."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Dashboard KPI nên cập nhật bao lâu một lần?",
+        "a": "Với cấp công ty và phòng ban, cập nhật hằng tháng là đủ cho cuộc họp review. Những chỉ số vận hành biến động nhanh như doanh số theo ngày hoặc đơn trễ hạn có thể cập nhật hằng tuần hoặc hằng ngày ở dashboard cấp nhóm."
+      },
+      {
+        "q": "Nên có bao nhiêu chỉ số trên một dashboard?",
+        "a": "Thường từ 3 đến 10 tuỳ cấp xem. Nếu cần nhiều hơn, hãy tách thành dashboard con theo chủ đề và giữ trang chính cho những chỉ số có trọng số lớn hoặc đang có rủi ro."
+      },
+      {
+        "q": "Ngưỡng đỏ 90% có áp dụng cho mọi chỉ số không?",
+        "a": "Không bắt buộc. Ngưỡng 90% trong bài là ví dụ. Chỉ số an toàn hoặc tuân thủ có thể cần ngưỡng chặt hơn, chẳng hạn chỉ cần một sự cố là chuyển đỏ. Điều quan trọng là quy tắc được viết ra và áp dụng nhất quán."
+      },
+      {
+        "q": "Ai nên chịu trách nhiệm cập nhật dashboard?",
+        "a": "Mỗi chỉ số có một chủ sở hữu chịu trách nhiệm về số liệu và hành động. Phòng nhân sự hoặc bộ phận kế hoạch giữ vai trò điều phối: đặt lịch chốt, kiểm tra chất lượng dữ liệu và chuẩn bị cuộc họp."
+      },
+      {
+        "q": "Dashboard có thay thế được đánh giá KPI cuối kỳ không?",
+        "a": "Không. Dashboard giúp theo dõi và điều chỉnh trong kỳ. Đánh giá cuối kỳ vẫn cần phiếu KPI, bằng chứng, xác nhận của người đánh giá và quy trình phê duyệt trước khi dùng kết quả cho thưởng hay xếp loại."
+      },
+      {
+        "q": "Có nên công khai dashboard cho toàn bộ nhân viên?",
+        "a": "Dashboard cấp công ty có thể chia sẻ rộng để mọi người hiểu bối cảnh. Dashboard cá nhân chỉ nên hiển thị cho chính nhân viên và quản lý trực tiếp, vì có thể chứa thông tin liên quan đến đánh giá và thu nhập."
+      }
+    ]
+  },
+  "en": {
+    "slug": "kpi-dashboard",
+    "title": "A monthly KPI dashboard: choosing the metrics and reading them",
+    "description": "How to build a monthly KPI dashboard: metrics by level, a one-page layout, red–amber–green rules, data-quality checks and a review meeting agenda.",
+    "metaTitle": "Monthly KPI dashboard: metrics, layout and how to read it",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "At month end, HR collects Excel files from eight departments. Each file has its own layout, the same metric goes by different names, and one department is three days late. By the time the summary is ready the management meeting has already happened, and the directors look at a 60-row table without knowing which question to ask first. A KPI dashboard exists to solve exactly this: one page that shows which unit is off target, by how much, which way it is trending and who needs to act. This guide covers choosing metrics for each level, the page layout, colour rules, data-quality checks and a monthly review meeting script."
+      },
+      {
+        "type": "h2",
+        "text": "How a KPI dashboard differs from a KPI report"
+      },
+      {
+        "type": "p",
+        "text": "A KPI report lists every result for the record and for scoring. A KPI dashboard picks only the metrics needed for decisions this period and shows them so a viewer can answer three questions in a minute: where are we against target, what is getting worse, and what do we do next. If a chart does not help answer one of those, it does not belong on the main page."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Report: complete, many rows, used for scoring and audit trail.",
+          "Dashboard: selective, visual, used for meetings and decisions.",
+          "A report can feed a dashboard, but one does not replace the other."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Choosing metrics for each viewing level"
+      },
+      {
+        "type": "p",
+        "text": "A common mistake is one dashboard for everyone. Directors need the company picture, department heads need to see each team member, and employees need to know where they stand against their own targets. Each level should have a limited number of metrics."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "Main users",
+          "Metrics",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Company",
+            "Leadership",
+            "6–10",
+            "Revenue, gross margin, repeat-customer rate, staff turnover"
+          ],
+          [
+            "Department",
+            "Department head",
+            "5–8",
+            "Department sales, win rate, request handling time, % of staff on target"
+          ],
+          [
+            "Team or shift",
+            "Team lead",
+            "4–6",
+            "Output per shift, defect rate, late orders"
+          ],
+          [
+            "Individual",
+            "Employee",
+            "3–5",
+            "The KPIs on the person's own slip, with weights"
+          ]
+        ],
+        "caption": "Suggested number and type of metrics per dashboard level"
+      },
+      {
+        "type": "p",
+        "text": "A simple filter: take the KPIs on that level's slip, keep those with large weights or at risk of missing target, then add one or two leading indicators. For a sales team, revenue is the outcome metric and new pipeline opportunities is the leading one; if the pipeline shrinks two months in a row, next quarter's revenue will almost certainly suffer."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "One metric, one owner",
+        "text": "Every metric on the dashboard needs a named owner. When it turns red, the meeting knows whom to ask, instead of the whole department explaining."
+      },
+      {
+        "type": "h2",
+        "text": "A one-page layout"
+      },
+      {
+        "type": "p",
+        "text": "An easy-to-read monthly dashboard usually has four zones, read top to bottom, left to right. The top zone answers the overview question; later zones go into detail."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Zone 1 – Summary cards",
+            "text": "A row of large-number cards for 4–6 headline metrics: this month's value, % of target and an arrow against last month. No charts here."
+          },
+          {
+            "title": "Zone 2 – Trend",
+            "text": "A 6–12 month line chart for the two or three key metrics, with a target line so the gap over time is visible."
+          },
+          {
+            "title": "Zone 3 – Unit comparison",
+            "text": "Horizontal bars ranking departments or branches by % achieved, sorted lowest first so problems surface."
+          },
+          {
+            "title": "Zone 4 – Action list",
+            "text": "A table of red metrics, owners, identified causes and deadlines. This is the part the meeting uses most."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Some presentation rules: use one unit and one rounding convention on every card; state the data period (\"November, closed 5 December\"); avoid pie charts with more than five slices; use no more than three status colours. If you must scroll to reach zone 4, trim zones 2 and 3."
+      },
+      {
+        "type": "h2",
+        "text": "Red, amber and green rules"
+      },
+      {
+        "type": "p",
+        "text": "Status colours help only when everyone reads them the same way. Write the rules down and apply them to every metric of the same type. For \"higher is better\" metrics such as sales, use % achieved; for \"lower is better\" metrics such as defect rate, reverse the thresholds."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Status",
+          "Higher is better",
+          "Lower is better",
+          "Expected action"
+        ],
+        "rows": [
+          [
+            "Green",
+            "100% of target or more",
+            "At or below target",
+            "Note it, no discussion needed"
+          ],
+          [
+            "Amber",
+            "90% to under 100%",
+            "Up to 10% above target",
+            "Owner gives a short explanation, watch next month"
+          ],
+          [
+            "Red",
+            "Below 90%",
+            "More than 10% above target",
+            "Root-cause analysis, dated recovery plan"
+          ],
+          [
+            "Grey",
+            "No data or unconfirmed data",
+            "Same",
+            "Chase whoever owns the data update"
+          ]
+        ],
+        "caption": "Example colour rules (hypothetical thresholds; adjust to your business)"
+      },
+      {
+        "type": "p",
+        "text": "Add a trend rule as well: a green metric that has fallen three months running still goes on the watch list. A red metric that improved clearly since last month may need only a short update."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not let green hide problems",
+        "text": "If 90% of metrics are always green, targets are probably too low or thresholds too wide. Revisit target-setting before feeling satisfied with the dashboard."
+      },
+      {
+        "type": "h2",
+        "text": "Data-quality checks before publishing"
+      },
+      {
+        "type": "p",
+        "text": "One wrong number on a dashboard destroys trust faster than ten right ones build it. Before each release, the data owner should run a fixed checklist."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Check",
+          "If it fails"
+        ],
+        "rows": [
+          [
+            "Complete",
+            "Have all departments entered results?",
+            "Show grey and name the missing unit"
+          ],
+          [
+            "Same period",
+            "Do all figures share a cut-off date?",
+            "Normalise to one cut-off"
+          ],
+          [
+            "Definition",
+            "Is the formula the same as last period?",
+            "Note the formula change on the card"
+          ],
+          [
+            "Outliers",
+            "Any value up or down more than 50% on last month?",
+            "Verify with the owner before publishing"
+          ],
+          [
+            "Duplicates",
+            "Is any transaction counted twice?",
+            "Reconcile with the source system"
+          ],
+          [
+            "Approval",
+            "Has the unit head confirmed the result?",
+            "Mark \"unconfirmed\""
+          ]
+        ],
+        "caption": "Monthly data checklist"
+      },
+      {
+        "type": "p",
+        "text": "Set a cut-off day (for example the third working day of the next month), a confirmation day (the fifth) and a meeting day (the seventh). A fixed calendar stops departments waiting on each other."
+      },
+      {
+        "type": "h2",
+        "text": "A monthly KPI review meeting script"
+      },
+      {
+        "type": "p",
+        "text": "A dashboard creates value only in a disciplined meeting. A 60-minute company-level review can follow this order."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Time",
+          "Content",
+          "Led by"
+        ],
+        "rows": [
+          [
+            "5 min",
+            "Recap last month's committed actions, done or not",
+            "Meeting secretary"
+          ],
+          [
+            "10 min",
+            "Read the summary and trend zones, no detailed discussion",
+            "Facilitator"
+          ],
+          [
+            "30 min",
+            "Each red metric: cause, option, owner, deadline",
+            "Metric owner"
+          ],
+          [
+            "10 min",
+            "Amber metrics trending down: add to watch list or not",
+            "Unit heads"
+          ],
+          [
+            "5 min",
+            "Confirm the action list and owners",
+            "Facilitator"
+          ]
+        ],
+        "caption": "60-minute KPI review agenda"
+      },
+      {
+        "type": "p",
+        "text": "Three rules keep it useful: do not re-present numbers already on the dashboard; do not discuss green metrics unless there is a lesson worth sharing; every discussion ends with an action, a name and a date. Next month's meeting then opens by checking those commitments."
+      },
+      {
+        "type": "h2",
+        "text": "Example: a store chain's monthly dashboard"
+      },
+      {
+        "type": "p",
+        "text": "Suppose a chain of 12 stores tracks five metrics: revenue, number of receipts, average receipt value, spoilage rate and the rate of understaffed shifts. The summary card shows revenue at 96% of target (amber). The store comparison shows three stores below 90%, all with a higher understaffed-shift rate than the rest. The action list therefore does not say \"push sales harder\"; it asks the area manager to review those three stores' rosters within two weeks. The example is hypothetical, but it shows the real value of a dashboard: putting two metrics side by side to see a cause, not just a symptom."
+      },
+      {
+        "type": "h2",
+        "text": "Common KPI dashboard mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every metric on one page, so viewers do not know where to look.",
+          "Absolute values only, with no target or comparison period.",
+          "Colours without rules, each department deciding what red means.",
+          "Publishing unconfirmed figures, then correcting them in the meeting.",
+          "A good-looking dashboard with no action zone, so nobody acts afterwards.",
+          "No cut-off date, so people argue over different versions."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before going live"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each level has 3 to 10 metrics, each with an owner.",
+          "Red, amber, green and grey rules are written and shared.",
+          "Every card shows value, target, % achieved and the prior period.",
+          "Fixed monthly dates for cut-off, confirmation and meeting.",
+          "An action table with owners and deadlines.",
+          "Metric definitions and formulas stored in one place everyone can find."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Building KPI dashboards in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Once KPIs are managed centrally, a dashboard is no longer manual file stitching. In HROnline, a business sets up KPI plans and KPI slips for each person, manages criteria, templates and results in one system, and designs its own dashboards for each viewing level. Because data comes from KPI slips rather than loose files, the cut-off is shorter and meetings focus on actions."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often should a KPI dashboard be updated?",
+        "a": "Monthly is enough for company and department reviews. Fast-moving operational metrics such as daily sales or late orders can be refreshed weekly or daily on team-level dashboards."
+      },
+      {
+        "q": "How many metrics should a dashboard have?",
+        "a": "Usually 3 to 10 depending on the level. If you need more, split into topic sub-dashboards and keep the main page for heavily weighted or at-risk metrics."
+      },
+      {
+        "q": "Does the 90% red threshold apply to every metric?",
+        "a": "No. The 90% figure here is an example. Safety or compliance metrics may need stricter rules, such as a single incident turning the metric red. What matters is that rules are written and applied consistently."
+      },
+      {
+        "q": "Who should be responsible for updating the dashboard?",
+        "a": "Each metric has an owner accountable for the data and the action. HR or the planning team coordinates: sets the cut-off calendar, checks data quality and prepares the meeting."
+      },
+      {
+        "q": "Can a dashboard replace the end-of-period KPI review?",
+        "a": "No. A dashboard helps you track and adjust during the period. The final review still needs KPI slips, evidence, reviewer confirmation and approval before results are used for bonuses or ratings."
+      },
+      {
+        "q": "Should the dashboard be visible to all employees?",
+        "a": "A company-level dashboard can be shared widely so people understand the context. Individual dashboards should be visible only to the employee and their direct manager, because they may relate to ratings and pay."
+      }
+    ]
+  }
+}

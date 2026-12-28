@@ -1,0 +1,718 @@
+{
+  "key": "setting-kpi-targets",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiResults",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "kpi-management-process",
+    "year-end-kpi-evaluation",
+    "how-to-write-smart-kpis",
+    "kpi-cascading",
+    "kpi-implementation-mistakes"
+  ],
+  "vi": {
+    "slug": "dat-muc-tieu-kpi-nguong-muc-tieu-vuot",
+    "title": "Đặt mức chỉ tiêu KPI: ngưỡng, mục tiêu và mức vượt",
+    "description": "Cách đặt chỉ tiêu KPI có căn cứ: ba phương pháp xác định mức nền, thang ba mức ngưỡng – mục tiêu – vượt, ví dụ tính điểm và quy tắc điều chỉnh giữa năm.",
+    "metaTitle": "Cách đặt chỉ tiêu KPI: ngưỡng, mục tiêu, mức vượt",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Mỗi mùa giao chỉ tiêu, trưởng phòng kinh doanh nói mục tiêu quá cao, ban giám đốc nói mục tiêu quá thấp, và cuộc họp kết thúc bằng một con số thoả hiệp không ai thực sự tin. Sáu tháng sau, một nửa đội ngũ biết chắc mình không đạt và buông, nửa còn lại đã vượt từ tháng chín và không còn lý do cố thêm. Chỉ số có thể đúng, nhưng mức chỉ tiêu sai thì KPI vẫn thất bại. Bài viết hướng dẫn cách xác định mức nền bằng dữ liệu, thiết kế thang ba mức ngưỡng – mục tiêu – vượt, quy đổi ra điểm và đặt quy tắc điều chỉnh giữa năm để chỉ tiêu vừa thách thức vừa đáng tin."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao một con số mục tiêu là không đủ"
+      },
+      {
+        "type": "p",
+        "text": "Khi KPI chỉ có một mục tiêu, kết quả gần như nhị phân: đạt hoặc không. Người đang ở 70% vào giữa kỳ không thấy lợi ích của việc cố lên 85%, còn người đã đạt 100% không có lý do đi xa hơn. Thang nhiều mức giải quyết cả hai vấn đề và giúp phân biệt rõ hơn giữa người làm tốt và người làm xuất sắc."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mức",
+          "Ý nghĩa",
+          "Khả năng đạt mong đợi",
+          "Điểm quy đổi gợi ý"
+        ],
+        "rows": [
+          [
+            "Ngưỡng (threshold)",
+            "Mức tối thiểu chấp nhận được, dưới mức này là chưa hoàn thành",
+            "Phần lớn nhân viên đạt",
+            "60"
+          ],
+          [
+            "Mục tiêu (target)",
+            "Mức kỳ vọng với nỗ lực tốt và điều kiện bình thường",
+            "Khoảng một nửa đến hai phần ba nhân viên đạt",
+            "100"
+          ],
+          [
+            "Vượt (stretch)",
+            "Mức thách thức, đòi hỏi cải tiến cách làm",
+            "Số ít đạt",
+            "120 đến 150"
+          ]
+        ],
+        "caption": "Ba mức chỉ tiêu và ý nghĩa"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ \"khả năng đạt\" trong bảng là định hướng thiết kế, không phải số liệu khảo sát. Mỗi doanh nghiệp tự kiểm tra sau một hai chu kỳ: nếu gần như ai cũng vượt, mức mục tiêu đang thấp; nếu hầu như không ai đạt ngưỡng, có thể mục tiêu đang xa rời năng lực thực tế."
+      },
+      {
+        "type": "h2",
+        "text": "Ba phương pháp xác định mức nền"
+      },
+      {
+        "type": "p",
+        "text": "Mức nền (baseline) là điểm xuất phát để đặt cả ba mức. Không có mức nền, mọi con số chỉ là cảm tính. Nên kết hợp ít nhất hai trong ba phương pháp dưới đây."
+      },
+      {
+        "type": "h3",
+        "text": "Phương pháp 1 – Dữ liệu lịch sử"
+      },
+      {
+        "type": "p",
+        "text": "Lấy kết quả 12–24 tháng gần nhất của chính chỉ số đó, loại bỏ các tháng bất thường (đứt hàng, đóng cửa, chương trình khuyến mại đặc biệt) rồi tính trung bình. Nếu chỉ số có tính mùa vụ, tính theo cùng kỳ năm trước thay vì trung bình năm. Ưu điểm là dễ giải thích; nhược điểm là mặc định tương lai giống quá khứ."
+      },
+      {
+        "type": "h3",
+        "text": "Phương pháp 2 – Chuẩn tham chiếu (benchmark)"
+      },
+      {
+        "type": "p",
+        "text": "So sánh với đơn vị tương đương trong nội bộ (chi nhánh, ca, nhóm có điều kiện giống nhau) hoặc số liệu ngành nếu có nguồn đáng tin. Benchmark nội bộ thường hữu ích hơn vì cùng quy trình, cùng hệ thống ghi nhận. Ví dụ, nếu chi nhánh có thời gian xử lý đơn nhanh nhất làm được 1,5 ngày, các chi nhánh khác có cơ sở để đặt mục tiêu tiến dần về mức đó."
+      },
+      {
+        "type": "h3",
+        "text": "Phương pháp 3 – Năng lực và nguồn lực"
+      },
+      {
+        "type": "p",
+        "text": "Tính từ đầu vào: số người, giờ làm, năng suất chuẩn, ngân sách. Một nhóm 5 nhân viên chăm sóc khách hàng, mỗi người làm 22 ngày, mỗi ngày xử lý chuẩn 40 yêu cầu, có năng lực khoảng 4.400 yêu cầu mỗi tháng. Nếu dự báo yêu cầu đến là 5.000, mục tiêu \"xử lý 100% trong ngày\" không khả thi nếu không bổ sung người hoặc công cụ. Phương pháp này giúp phát hiện mục tiêu phi thực tế ngay từ đầu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phương pháp",
+          "Phù hợp khi",
+          "Rủi ro",
+          "Cách giảm rủi ro"
+        ],
+        "rows": [
+          [
+            "Lịch sử",
+            "Chỉ số ổn định, có dữ liệu từ 12 tháng",
+            "Lặp lại sự kém hiệu quả cũ",
+            "Kết hợp benchmark nội bộ"
+          ],
+          [
+            "Benchmark",
+            "Có nhiều đơn vị tương đương",
+            "So sánh khập khiễng",
+            "Chọn đơn vị cùng quy mô, cùng điều kiện"
+          ],
+          [
+            "Năng lực",
+            "Công việc có định mức rõ",
+            "Định mức sai hoặc lỗi thời",
+            "Đo lại định mức định kỳ"
+          ]
+        ],
+        "caption": "So sánh ba phương pháp"
+      },
+      {
+        "type": "h2",
+        "text": "Từ mức nền đến ba mức chỉ tiêu"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi có mức nền, áp dụng quy tắc chung cho cả công ty để đặt ba mức. Quy tắc công khai giúp giảm mặc cả và giải thích dễ hơn."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chốt mức nền",
+            "text": "Dùng ít nhất hai phương pháp, ghi lại nguồn dữ liệu và các tháng bị loại."
+          },
+          {
+            "title": "Đặt mức mục tiêu",
+            "text": "Mức nền cộng phần cải thiện kỳ vọng, gắn với kế hoạch kinh doanh hoặc mục tiêu phòng ban đã phân bổ."
+          },
+          {
+            "title": "Đặt mức ngưỡng",
+            "text": "Thường bằng hoặc thấp hơn một chút so với mức nền, tức là không để kết quả tệ hơn năm trước."
+          },
+          {
+            "title": "Đặt mức vượt",
+            "text": "Mức chỉ đạt được khi có cải tiến, thường dựa trên benchmark của đơn vị làm tốt nhất trong nội bộ hoặc giới hạn năng lực."
+          },
+          {
+            "title": "Kiểm tra chéo",
+            "text": "So sánh chỉ tiêu giữa các vị trí tương đương; chênh lệch lớn phải có lý do ghi rõ."
+          },
+          {
+            "title": "Công bố kèm cách tính",
+            "text": "Nhân viên nhận phiếu KPI có cả ba mức, công thức quy đổi điểm và nguồn dữ liệu."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ quy đổi điểm theo ba mức"
+      },
+      {
+        "type": "p",
+        "text": "Giả sử KPI \"Doanh số quý\" của một nhân viên kinh doanh có mức nền 1,8 tỷ đồng (trung bình bốn quý gần nhất). Công ty đặt ngưỡng 1,7 tỷ, mục tiêu 2,0 tỷ và vượt 2,4 tỷ. Điểm được nội suy tuyến tính giữa các mức."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kết quả quý",
+          "Vị trí trên thang",
+          "Cách tính",
+          "Điểm KPI"
+        ],
+        "rows": [
+          [
+            "1,5 tỷ",
+            "Dưới ngưỡng",
+            "Dưới 1,7 tỷ",
+            "0"
+          ],
+          [
+            "1,7 tỷ",
+            "Đúng ngưỡng",
+            "Mức ngưỡng",
+            "60"
+          ],
+          [
+            "1,85 tỷ",
+            "Giữa ngưỡng và mục tiêu",
+            "60 + (1,85 − 1,7) ÷ (2,0 − 1,7) × 40",
+            "80"
+          ],
+          [
+            "2,0 tỷ",
+            "Đúng mục tiêu",
+            "Mức mục tiêu",
+            "100"
+          ],
+          [
+            "2,2 tỷ",
+            "Giữa mục tiêu và vượt",
+            "100 + (2,2 − 2,0) ÷ (2,4 − 2,0) × 20",
+            "110"
+          ],
+          [
+            "2,6 tỷ",
+            "Trên mức vượt",
+            "Áp trần",
+            "120"
+          ]
+        ],
+        "caption": "Bảng quy đổi điểm (số liệu giả định)"
+      },
+      {
+        "type": "p",
+        "text": "Với chỉ số \"càng thấp càng tốt\" như tỷ lệ lỗi, đảo chiều các mức: ngưỡng là tỷ lệ lỗi cao nhất chấp nhận được, mục tiêu thấp hơn và mức vượt thấp nhất. Công thức nội suy vẫn giữ nguyên, chỉ đảo dấu."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Có nên áp trần điểm?",
+        "text": "Trần điểm (ví dụ 120 hoặc 150) giúp tránh việc một KPI vượt quá xa bù cho các KPI khác bị bỏ bê. Nếu muốn khuyến khích vượt mạnh, có thể nâng trần cho KPI chiến lược và giữ trần thấp cho KPI vận hành."
+      },
+      {
+        "type": "h2",
+        "text": "Đặt chỉ tiêu cho chỉ số khó đo bằng số"
+      },
+      {
+        "type": "p",
+        "text": "Không phải KPI nào cũng là doanh số. Với các chỉ số dạng tiến độ hoặc chất lượng, ba mức có thể mô tả bằng mốc thời gian hoặc tiêu chí."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Ngưỡng",
+          "Mục tiêu",
+          "Vượt"
+        ],
+        "rows": [
+          [
+            "Đóng sổ kế toán tháng",
+            "Ngày làm việc thứ 8",
+            "Ngày làm việc thứ 5",
+            "Ngày làm việc thứ 3"
+          ],
+          [
+            "Thời gian tuyển vị trí văn phòng",
+            "45 ngày",
+            "35 ngày",
+            "28 ngày"
+          ],
+          [
+            "Tỷ lệ hồ sơ nhân sự đầy đủ",
+            "90%",
+            "97%",
+            "100%"
+          ],
+          [
+            "Điểm hài lòng nội bộ của dịch vụ IT",
+            "3,5/5",
+            "4,0/5",
+            "4,5/5"
+          ]
+        ],
+        "caption": "Ví dụ ba mức cho chỉ số không phải doanh số"
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc điều chỉnh chỉ tiêu giữa năm"
+      },
+      {
+        "type": "p",
+        "text": "Không có quy tắc thì hoặc chỉ tiêu bị khoá cứng dù bối cảnh đã đổi, hoặc bị sửa liên tục theo áp lực. Quy chế KPI nên ghi rõ các điểm sau ngay từ đầu năm."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Điều kiện được xem xét: thay đổi lớn ngoài tầm kiểm soát của người thực hiện, như tái cơ cấu, ngừng một dòng sản phẩm, thay đổi quy định ảnh hưởng trực tiếp, thiếu nhân sự kéo dài trên một ngưỡng thời gian xác định.",
+          "Không thuộc điều kiện: kết quả đang thấp do cách làm, thị trường biến động trong biên độ bình thường.",
+          "Thời điểm: chỉ xem xét tại mốc giữa năm hoặc cuối mỗi quý, không điều chỉnh trong tháng cuối của kỳ.",
+          "Thẩm quyền: người đề xuất là trưởng đơn vị, người phê duyệt là cấp cao hơn một bậc, phòng nhân sự kiểm tra tính nhất quán.",
+          "Hồ sơ: lưu lý do, số liệu chứng minh và phiên bản chỉ tiêu trước – sau.",
+          "Đối xứng: điều chỉnh cả chiều giảm lẫn chiều tăng, ví dụ khi có hợp đồng lớn bất ngờ không do nỗ lực của nhân viên."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Tránh hiệu ứng nâng chỉ tiêu",
+        "text": "Nếu người vượt mức năm nay luôn bị giao chỉ tiêu cao hơn hẳn năm sau, họ sẽ học cách dừng ở ngay trên mục tiêu. Hãy đặt chỉ tiêu năm sau từ năng lực và thị trường, và cân nhắc giới hạn mức tăng so với mức nền."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi đặt chỉ tiêu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đặt mục tiêu bằng cách cộng thêm một tỷ lệ cố định cho mọi vị trí, bất kể điều kiện khác nhau.",
+          "Dùng mức nền có tháng bất thường mà không loại ra.",
+          "Ngưỡng quá sát mục tiêu, thang ba mức trở thành một mức.",
+          "Mức vượt cao đến mức không ai tin là đạt được, mất tác dụng động lực.",
+          "Không ghi lại căn cứ, năm sau không ai nhớ vì sao có con số đó.",
+          "Điều chỉnh giữa kỳ chỉ theo chiều giảm, khiến chỉ tiêu mất ý nghĩa."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi giao chỉ tiêu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi KPI có mức nền từ ít nhất hai phương pháp, có ghi nguồn.",
+          "Ba mức ngưỡng, mục tiêu, vượt được đặt theo quy tắc chung.",
+          "Có bảng quy đổi điểm, công thức nội suy và trần điểm.",
+          "Chỉ tiêu giữa các vị trí tương đương đã được kiểm tra chéo.",
+          "Quy tắc điều chỉnh giữa năm đã có trong quy chế KPI.",
+          "Nhân viên được giải thích cách đặt chỉ tiêu trước khi ký nhận phiếu."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý chỉ tiêu KPI trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, doanh nghiệp lập kế hoạch KPI cho từng kỳ, giao phiếu KPI với tiêu chí và mẫu thống nhất, ghi nhận kết quả và theo dõi trên dashboard tự thiết kế. Các kỳ đánh giá định kỳ có thể có nhiều người đánh giá, giúp việc chấm điểm theo thang đã công bố minh bạch hơn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mức ngưỡng nên thấp hơn mục tiêu bao nhiêu?",
+        "a": "Không có tỷ lệ cố định. Nhiều doanh nghiệp đặt ngưỡng gần mức nền của năm trước, tức là không chấp nhận kết quả tệ hơn. Điều quan trọng là khoảng cách giữa ngưỡng và mục tiêu đủ rộng để người ở giữa vẫn thấy tiến bộ được ghi nhận."
+      },
+      {
+        "q": "Nếu chưa có dữ liệu lịch sử thì đặt chỉ tiêu thế nào?",
+        "a": "Dùng phương pháp năng lực và benchmark nội bộ, chạy một hoặc hai tháng để thu thập dữ liệu, sau đó chốt chỉ tiêu. Có thể ghi trong quy chế rằng chỉ tiêu của KPI mới được xem xét lại sau quý đầu tiên."
+      },
+      {
+        "q": "Có nên để nhân viên tự đề xuất chỉ tiêu?",
+        "a": "Có thể cho nhân viên đề xuất để tăng cam kết, nhưng quản lý cần kiểm tra với mức nền và mục tiêu phân bổ từ cấp trên. Đề xuất thấp hơn mức nền cần có lý do rõ ràng."
+      },
+      {
+        "q": "Điểm trên mức vượt có nên tính tiếp không?",
+        "a": "Thường nên áp trần để một KPI không bù quá mức cho các KPI khác. Nếu doanh nghiệp muốn thưởng vượt mạnh cho doanh số, có thể dùng chính sách thưởng riêng thay vì để điểm KPI tăng không giới hạn."
+      },
+      {
+        "q": "Bao lâu nên rà soát lại cách đặt chỉ tiêu?",
+        "a": "Ít nhất mỗi năm một lần khi lập kế hoạch năm, kèm phân tích phân bố kết quả của năm trước: bao nhiêu người dưới ngưỡng, đạt mục tiêu, đạt mức vượt. Phân bố lệch hẳn về một phía là tín hiệu cần chỉnh."
+      }
+    ]
+  },
+  "en": {
+    "slug": "setting-kpi-targets",
+    "title": "Setting KPI targets: threshold, target and stretch levels",
+    "description": "How to set evidence-based KPI targets: three baseline methods, a threshold–target–stretch scale, worked scoring examples and mid-year revision rules.",
+    "metaTitle": "How to set KPI targets: threshold, target and stretch",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "Every target-setting season, the sales head says targets are too high, leadership says they are too low, and the meeting ends with a compromise number nobody believes. Six months later, half the team knows it will miss and gives up, while the other half passed target in September and has no reason to push further. The metric may be right, but if the target level is wrong the KPI still fails. This guide covers setting a baseline from data, designing a threshold–target–stretch scale, converting results to points and writing mid-year revision rules so targets are both challenging and credible."
+      },
+      {
+        "type": "h2",
+        "text": "Why a single target number is not enough"
+      },
+      {
+        "type": "p",
+        "text": "With one target, results are almost binary: hit or miss. Someone at 70% mid-period sees no benefit in pushing to 85%, and someone already at 100% has no reason to go further. A multi-level scale fixes both and separates good performance from outstanding performance."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "Meaning",
+          "Expected attainment",
+          "Suggested points"
+        ],
+        "rows": [
+          [
+            "Threshold",
+            "Minimum acceptable; below this the KPI is not met",
+            "Most employees reach it",
+            "60"
+          ],
+          [
+            "Target",
+            "Expected level with good effort in normal conditions",
+            "Roughly half to two-thirds reach it",
+            "100"
+          ],
+          [
+            "Stretch",
+            "Challenging; requires a better way of working",
+            "A few reach it",
+            "120 to 150"
+          ]
+        ],
+        "caption": "Three target levels and what they mean"
+      },
+      {
+        "type": "p",
+        "text": "The attainment shares are design guidance, not survey data. Check them after a cycle or two: if almost everyone exceeds, the target is low; if almost no one reaches threshold, the target may be detached from real capacity."
+      },
+      {
+        "type": "h2",
+        "text": "Three ways to set the baseline"
+      },
+      {
+        "type": "p",
+        "text": "The baseline is the starting point for all three levels. Without it every number is a guess. Combine at least two of these methods."
+      },
+      {
+        "type": "h3",
+        "text": "Method 1 – Historical data"
+      },
+      {
+        "type": "p",
+        "text": "Take the last 12–24 months of the metric, remove abnormal months (stock-outs, closures, special promotions) and average the rest. For seasonal metrics, compare with the same period last year instead. Easy to explain, but it assumes the future looks like the past."
+      },
+      {
+        "type": "h3",
+        "text": "Method 2 – Benchmarks"
+      },
+      {
+        "type": "p",
+        "text": "Compare with equivalent internal units (branches, shifts or teams in similar conditions) or with industry figures if a reliable source exists. Internal benchmarks are often more useful because processes and recording are the same. If the fastest branch handles orders in 1.5 days, others have a basis for moving toward that."
+      },
+      {
+        "type": "h3",
+        "text": "Method 3 – Capacity and resources"
+      },
+      {
+        "type": "p",
+        "text": "Work from inputs: headcount, hours, standard productivity, budget. Five service agents working 22 days at a standard 40 requests a day have a capacity of about 4,400 requests a month. If 5,000 requests are forecast, \"100% handled same day\" is not feasible without more people or tools. This method exposes unrealistic targets early."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Fits when",
+          "Risk",
+          "Mitigation"
+        ],
+        "rows": [
+          [
+            "Historical",
+            "Stable metric, 12+ months of data",
+            "Repeats old inefficiency",
+            "Combine with internal benchmarks"
+          ],
+          [
+            "Benchmark",
+            "Many comparable units",
+            "Unfair comparisons",
+            "Pick units of similar size and conditions"
+          ],
+          [
+            "Capacity",
+            "Work with clear standards",
+            "Wrong or outdated standards",
+            "Re-measure standards periodically"
+          ]
+        ],
+        "caption": "Comparing the three methods"
+      },
+      {
+        "type": "h2",
+        "text": "From baseline to three levels"
+      },
+      {
+        "type": "p",
+        "text": "With a baseline in hand, apply one company-wide rule to set the levels. A public rule reduces haggling and is easier to explain."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Fix the baseline",
+            "text": "Use at least two methods; record data sources and excluded months."
+          },
+          {
+            "title": "Set the target",
+            "text": "Baseline plus the expected improvement, linked to the business plan or the cascaded department goal."
+          },
+          {
+            "title": "Set the threshold",
+            "text": "Usually at or slightly below the baseline, so results may not be worse than last year."
+          },
+          {
+            "title": "Set the stretch",
+            "text": "A level reachable only through improvement, often based on the best internal unit or the capacity limit."
+          },
+          {
+            "title": "Cross-check",
+            "text": "Compare targets across equivalent roles; large gaps need a written reason."
+          },
+          {
+            "title": "Publish with the calculation",
+            "text": "Employees receive the slip with all three levels, the points formula and the data source."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: converting results to points"
+      },
+      {
+        "type": "p",
+        "text": "A salesperson's \"Quarterly sales\" KPI has a baseline of VND 1.8 billion (average of the last four quarters). The company sets threshold 1.7, target 2.0 and stretch 2.4 billion. Points are interpolated linearly between levels."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quarterly result",
+          "Position on scale",
+          "Calculation",
+          "KPI points"
+        ],
+        "rows": [
+          [
+            "1.5 bn",
+            "Below threshold",
+            "Under 1.7 bn",
+            "0"
+          ],
+          [
+            "1.7 bn",
+            "At threshold",
+            "Threshold level",
+            "60"
+          ],
+          [
+            "1.85 bn",
+            "Between threshold and target",
+            "60 + (1.85 − 1.7) ÷ (2.0 − 1.7) × 40",
+            "80"
+          ],
+          [
+            "2.0 bn",
+            "At target",
+            "Target level",
+            "100"
+          ],
+          [
+            "2.2 bn",
+            "Between target and stretch",
+            "100 + (2.2 − 2.0) ÷ (2.4 − 2.0) × 20",
+            "110"
+          ],
+          [
+            "2.6 bn",
+            "Above stretch",
+            "Cap applies",
+            "120"
+          ]
+        ],
+        "caption": "Points conversion (hypothetical figures)"
+      },
+      {
+        "type": "p",
+        "text": "For \"lower is better\" metrics such as defect rate, reverse the levels: the threshold is the highest acceptable rate, the target lower, the stretch lowest. The interpolation is the same with the sign reversed."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Should points be capped?",
+        "text": "A cap (for example 120 or 150) stops one KPI far over target from compensating for neglected ones. To encourage big overachievement, raise the cap for strategic KPIs and keep it low for operational ones."
+      },
+      {
+        "type": "h2",
+        "text": "Targets for metrics that are hard to express in money"
+      },
+      {
+        "type": "p",
+        "text": "Not every KPI is sales. For timeliness or quality metrics, the three levels can be dates or criteria."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Threshold",
+          "Target",
+          "Stretch"
+        ],
+        "rows": [
+          [
+            "Monthly accounts close",
+            "Working day 8",
+            "Working day 5",
+            "Working day 3"
+          ],
+          [
+            "Time to hire, office role",
+            "45 days",
+            "35 days",
+            "28 days"
+          ],
+          [
+            "Complete HR records",
+            "90%",
+            "97%",
+            "100%"
+          ],
+          [
+            "Internal IT service satisfaction",
+            "3.5/5",
+            "4.0/5",
+            "4.5/5"
+          ]
+        ],
+        "caption": "Three-level examples for non-sales metrics"
+      },
+      {
+        "type": "h2",
+        "text": "Mid-year revision rules"
+      },
+      {
+        "type": "p",
+        "text": "Without rules, targets are either frozen despite a changed context or edited constantly under pressure. The KPI policy should state the following from the start of the year."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Eligible conditions: major changes outside the person's control, such as restructuring, a discontinued product line, a regulation with direct impact, or understaffing beyond a defined period.",
+          "Not eligible: low results caused by the way of working, or normal market swings.",
+          "Timing: only at mid-year or quarter ends, never in the last month of the period.",
+          "Authority: the unit head proposes, the next level up approves, HR checks consistency.",
+          "Records: keep the reason, supporting data and before–after versions.",
+          "Symmetry: revise downwards and upwards, for example after an unexpected large contract not due to the employee's effort."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Avoid the ratchet effect",
+        "text": "If people who exceed this year always get a much higher target next year, they learn to stop just above target. Base next year's target on capacity and market, and consider capping the increase over the baseline."
+      },
+      {
+        "type": "h2",
+        "text": "Common target-setting mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Adding the same percentage to every role regardless of conditions.",
+          "Using a baseline that still contains abnormal months.",
+          "A threshold so close to target that the three levels collapse into one.",
+          "A stretch so high nobody believes it, so it motivates no one.",
+          "No record of the reasoning, so next year nobody remembers where a number came from.",
+          "Mid-period revisions only downwards, which empties targets of meaning."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before issuing targets"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each KPI has a baseline from at least two methods, with sources.",
+          "Threshold, target and stretch follow a common rule.",
+          "A points table, interpolation formula and cap exist.",
+          "Targets for equivalent roles have been cross-checked.",
+          "Mid-year revision rules are in the KPI policy.",
+          "Employees have had the target logic explained before signing the slip."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Managing KPI targets in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, a business creates KPI plans for each period, issues KPI slips with consistent criteria and templates, records results and tracks them on dashboards it designs itself. Periodic reviews can involve several reviewers, which makes scoring against a published scale more transparent."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How far below the target should the threshold be?",
+        "a": "There is no fixed ratio. Many companies set the threshold near last year's baseline, meaning results should not get worse. The gap between threshold and target must be wide enough for people in between to see progress recognised."
+      },
+      {
+        "q": "How do I set targets without historical data?",
+        "a": "Use the capacity method and internal benchmarks, run one or two months to collect data, then fix the target. The policy can state that targets for new KPIs are reviewed after the first quarter."
+      },
+      {
+        "q": "Should employees propose their own targets?",
+        "a": "They can, to build commitment, but managers should check proposals against the baseline and the cascaded goal. A proposal below the baseline needs a clear reason."
+      },
+      {
+        "q": "Should points keep rising above the stretch level?",
+        "a": "Usually a cap is applied so one KPI does not over-compensate for others. If you want to reward exceptional sales, use a separate incentive scheme rather than unlimited KPI points."
+      },
+      {
+        "q": "How often should target-setting rules be reviewed?",
+        "a": "At least yearly during planning, with an analysis of last year's distribution: how many were below threshold, at target or at stretch. A distribution heavily skewed to one side signals the rules need adjusting."
+      }
+    ]
+  }
+}
