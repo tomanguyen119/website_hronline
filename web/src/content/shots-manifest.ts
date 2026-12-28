@@ -575,6 +575,401 @@ export const shotsManifest: ShotEntry[] = [
     status: "ready"
   },
   {
+    module: "payroll",
+    feature: "payroll",
+    order: 1,
+    title_vi: "Bảng lương tháng",
+    title_en: "Monthly payroll",
+    caption_vi: "Bảng lương từng tháng, số nhân viên, tổng thực lãnh và trạng thái chốt.",
+    caption_en: "Payroll by month with headcount, total net pay and closing status.",
+    desktop: "/images/shots/payroll/payroll/01-bang-luong-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/payroll/01-bang-luong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "payroll",
+    order: 2,
+    title_vi: "Chi tiết bảng lương",
+    title_en: "Payroll details",
+    caption_vi: "Lương từng nhân viên theo phòng ban, kèm cảnh báo số liệu bất thường.",
+    caption_en: "Pay for every employee by department, with warnings on unusual figures.",
+    desktop: "/images/shots/payroll/payroll/02-chi-tiet-bang-luong-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/payroll/02-chi-tiet-bang-luong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "payroll",
+    order: 3,
+    title_vi: "Cấu hình công thức bảng lương",
+    title_en: "Payroll formula setup",
+    caption_vi: "Nhiều bảng lương, mỗi bảng có công thức riêng.",
+    caption_en: "Run several payrolls, each with its own formulas.",
+    desktop: "/images/shots/payroll/payroll/03-cong-thuc-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/payroll/03-cong-thuc-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "payslip",
+    order: 1,
+    title_vi: "Danh sách phiếu lương của tôi",
+    title_en: "My payslips",
+    caption_vi: "Nhân viên xem phiếu lương từng tháng, số tiền được che sẵn.",
+    caption_en: "Employees open their payslips by month; amounts stay hidden until they choose.",
+    desktop: "/images/shots/payroll/payslip/01-phieu-luong-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/payslip/01-phieu-luong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "payslip",
+    order: 2,
+    title_vi: "Phiếu lương cá nhân",
+    title_en: "Personal payslip",
+    caption_vi: "Thu nhập, khấu trừ, bảo hiểm và ngày công trong một phiếu lương.",
+    caption_en: "Earnings, deductions, insurance and working days on one payslip.",
+    desktop: "/images/shots/payroll/payslip/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/payslip/02-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "approval",
+    order: 1,
+    title_vi: "Duyệt và ký bảng lương",
+    title_en: "Payroll approval and signing",
+    caption_vi: "Trình duyệt và ký bảng lương ngay trên hệ thống.",
+    caption_en: "Submit, approve and sign payroll in the system.",
+    desktop: "/images/shots/payroll/approval/01-ky-bang-luong-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/approval/01-ky-bang-luong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "advance",
+    order: 1,
+    title_vi: "Ứng lương",
+    title_en: "Salary advances",
+    caption_vi: "Nhân viên đề nghị ứng lương, quản lý duyệt.",
+    caption_en: "Employees request salary advances and managers approve.",
+    desktop: "/images/shots/payroll/advance/01-ung-luong-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/advance/01-ung-luong-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "allowances",
+    order: 1,
+    title_vi: "Phụ cấp",
+    title_en: "Allowances",
+    caption_vi: "Phụ cấp cố định theo người và thời gian áp dụng.",
+    caption_en: "Fixed allowances by employee and effective period.",
+    desktop: "/images/shots/payroll/allowances/01-phu-cap-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/allowances/01-phu-cap-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "allowances",
+    order: 2,
+    title_vi: "Khoản cộng trừ",
+    title_en: "Additions and deductions",
+    caption_vi: "Truy thu, truy lĩnh, hoa hồng và các khoản khác đưa vào kỳ lương.",
+    caption_en: "Back pay, recoveries, commissions and other items for the pay period.",
+    desktop: "/images/shots/payroll/allowances/02-cong-tru-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/allowances/02-cong-tru-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "piece-rate",
+    order: 1,
+    title_vi: "Lương sản phẩm",
+    title_en: "Piece-rate pay",
+    caption_vi: "Bảng lương sản phẩm theo tháng cho khối sản xuất, vận hành.",
+    caption_en: "Monthly piece-rate payroll for production and operations.",
+    desktop: "/images/shots/payroll/piece-rate/01-luong-san-pham-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/piece-rate/01-luong-san-pham-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "payroll",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo tiền lương",
+    title_en: "Payroll report",
+    caption_vi: "Quỹ lương, thực lãnh và xu hướng 12 tháng.",
+    caption_en: "Payroll cost, net pay and 12-month trends.",
+    desktop: "/images/shots/payroll/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/payroll/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "requests",
+    order: 1,
+    title_vi: "Đề xuất tuyển dụng",
+    title_en: "Hiring requests",
+    caption_vi: "Đề xuất tuyển dụng, số người còn thiếu và hạn tuyển.",
+    caption_en: "Hiring requests with open headcount and deadlines.",
+    desktop: "/images/shots/recruitment/requests/01-de-xuat-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/requests/01-de-xuat-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "requests",
+    order: 2,
+    title_vi: "Chi tiết đề xuất tuyển dụng",
+    title_en: "Hiring request details",
+    caption_vi: "Yêu cầu vị trí, mức lương và so sánh với định biên.",
+    caption_en: "Role requirements, salary range and comparison with planned headcount.",
+    desktop: "/images/shots/recruitment/requests/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/requests/02-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "pipeline",
+    order: 1,
+    title_vi: "Quy trình ứng viên dạng bảng",
+    title_en: "Candidate pipeline",
+    caption_vi: "Ứng viên theo từng vòng, kéo thả để chuyển vòng.",
+    caption_en: "Candidates by stage; drag and drop to move them forward.",
+    desktop: "/images/shots/recruitment/pipeline/01-kanban-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "candidates",
+    order: 1,
+    title_vi: "Hồ sơ ứng viên kèm CV",
+    title_en: "Candidate profile with CV",
+    caption_vi: "CV mở ngay cạnh hồ sơ, lịch hẹn và lịch sử trao đổi.",
+    caption_en: "The CV opens beside the profile, interviews and activity history.",
+    desktop: "/images/shots/recruitment/candidates/01-ho-so-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/candidates/01-ho-so-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "interviews",
+    order: 1,
+    title_vi: "Lịch phỏng vấn",
+    title_en: "Interviews",
+    caption_vi: "Lịch phỏng vấn và nhận việc theo ngày.",
+    caption_en: "Interviews and start dates by day.",
+    desktop: "/images/shots/recruitment/interviews/01-phong-van-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/interviews/01-phong-van-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "campaigns",
+    order: 1,
+    title_vi: "Chiến dịch tuyển dụng",
+    title_en: "Recruitment campaigns",
+    caption_vi: "Theo dõi tin đăng, nguồn tuyển và chi phí.",
+    caption_en: "Track job posts, sources and recruitment cost.",
+    desktop: "/images/shots/recruitment/campaigns/01-chien-dich-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/campaigns/01-chien-dich-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "headcount",
+    order: 1,
+    title_vi: "Định biên nhân sự",
+    title_en: "Headcount planning",
+    caption_vi: "Định biên nhân sự theo phòng ban và kỳ.",
+    caption_en: "Planned headcount by department and period.",
+    desktop: "/images/shots/recruitment/headcount/01-dinh-bien-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/headcount/01-dinh-bien-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "evaluation",
+    order: 1,
+    title_vi: "Mẫu đánh giá ứng viên",
+    title_en: "Candidate scorecards",
+    caption_vi: "Mẫu đánh giá ứng viên theo vị trí và vòng tuyển.",
+    caption_en: "Candidate scorecards by role and stage.",
+    desktop: "/images/shots/recruitment/evaluation/01-mau-danh-gia-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/evaluation/01-mau-danh-gia-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "recruitment",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo tuyển dụng",
+    title_en: "Recruitment report",
+    caption_vi: "Số ứng viên, tỷ lệ nhận việc và kết quả theo tháng.",
+    caption_en: "Applicants, hiring rate and monthly results.",
+    desktop: "/images/shots/recruitment/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/recruitment/reports/01-tong-quan-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
     module: "requests",
     feature: "leave",
     order: 1,
@@ -888,6 +1283,146 @@ export const shotsManifest: ShotEntry[] = [
       1000
     ],
     mobile: "/images/shots/shifts/shift-registration/01-dang-ky-ca-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "courses",
+    order: 1,
+    title_vi: "Khóa học",
+    title_en: "Courses",
+    caption_vi: "Danh sách khóa học theo chủ đề, trực tuyến và trực tiếp.",
+    caption_en: "Courses by topic, online and in person.",
+    desktop: "/images/shots/training/courses/01-khoa-hoc-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/courses/01-khoa-hoc-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "courses",
+    order: 2,
+    title_vi: "Chi tiết khóa học",
+    title_en: "Course details",
+    caption_vi: "Soạn nội dung, chọn học viên và theo dõi kết quả trong một khóa học.",
+    caption_en: "Build content, assign learners and follow results in one course.",
+    desktop: "/images/shots/training/courses/02-chi-tiet-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/courses/02-chi-tiet-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "learning",
+    order: 1,
+    title_vi: "Trang học của nhân viên",
+    title_en: "Learning portal",
+    caption_vi: "Trang học riêng của nhân viên với bài đang học và tiến độ.",
+    caption_en: "A personal learning page with current lessons and progress.",
+    desktop: "/images/shots/training/learning/01-trang-hoc-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/learning/01-trang-hoc-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "exams",
+    order: 1,
+    title_vi: "Kỳ thi",
+    title_en: "Exams",
+    caption_vi: "Tổ chức kỳ thi theo thời gian và đối tượng.",
+    caption_en: "Schedule exams for chosen groups.",
+    desktop: "/images/shots/training/exams/01-ky-thi-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/exams/01-ky-thi-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "exams",
+    order: 2,
+    title_vi: "Kết quả thi",
+    title_en: "Exam results",
+    caption_vi: "Điểm, xếp loại và số câu đúng của từng người.",
+    caption_en: "Scores, grades and correct answers per person.",
+    desktop: "/images/shots/training/exams/02-ket-qua-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/exams/02-ket-qua-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "content",
+    order: 1,
+    title_vi: "Ngân hàng nội dung",
+    title_en: "Content library",
+    caption_vi: "Kho bài học, đề thi và câu hỏi dùng lại cho nhiều khóa.",
+    caption_en: "Lessons, tests and questions reused across courses.",
+    desktop: "/images/shots/training/content/01-noi-dung-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/content/01-noi-dung-mobile.webp",
+    mobileSize: [
+      780,
+      1688
+    ],
+    status: "ready"
+  },
+  {
+    module: "training",
+    feature: "reports",
+    order: 1,
+    title_vi: "Báo cáo đào tạo",
+    title_en: "Training report",
+    caption_vi: "Tỷ lệ hoàn thành, kết quả thi và chứng nhận đã cấp.",
+    caption_en: "Completion, exam results and certificates issued.",
+    desktop: "/images/shots/training/reports/01-tong-quan-desktop.webp",
+    desktopSize: [
+      1600,
+      1000
+    ],
+    mobile: "/images/shots/training/reports/01-tong-quan-mobile.webp",
     mobileSize: [
       780,
       1688
