@@ -48,6 +48,11 @@ const ALIAS = { onboarding: 'core-hr', offboarding: 'core-hr', leave: 'requests'
 const READY = new Set(['ready', 'LIVE', 'SETUP', 'live', 'setup']);
 const entries = list.map((e0, i) => {
   const e = { ...e0, module: ALIAS[e0.module] ?? e0.module };
+  // Map screens carry OpenStreetMap tiles: the licence asks for attribution next to the image.
+  if (/gps/.test(e.feature) && !/OpenStreetMap/.test(e.caption_vi ?? '')) {
+    e.caption_vi = `${e.caption_vi ?? ''} Vị trí trên bản đồ là vị trí mẫu. Bản đồ © OpenStreetMap contributors.`.trim();
+    e.caption_en = `${e.caption_en ?? ''} The map location is a sample. Map © OpenStreetMap contributors.`.trim();
+  }
   const where = `entry ${i + 1} (${e.module}/${e.feature} #${e.order})`;
   if (!modules.has(e.module)) errors.push(`${where}: unknown module "${e.module}"`);
   for (const f of ['feature', 'title_vi', 'title_en']) if (!e[f]) errors.push(`${where}: missing ${f}`);
