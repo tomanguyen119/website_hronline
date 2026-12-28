@@ -2,8 +2,8 @@ import type { PagesContent } from '../vi/pages';
 
 export const pages: PagesContent = {
   home: {
-    metaTitle: 'HROnline – Complete HR management software for Vietnamese businesses',
-    metaDescription: 'HROnline runs records, contracts, time & attendance, shifts, requests, payroll, social insurance, PIT, recruitment, training and KPIs on one platform built for Vietnamese labour law. On Cloud or On Premise, with a mobile app.',
+    metaTitle: 'HROnline – HR management software for Vietnamese businesses',
+    metaDescription: 'HROnline runs records, contracts, attendance, shifts, payroll, social insurance, PIT, recruitment and KPIs on one platform for Vietnamese labour law.',
     hero: {
       eyebrow: 'Made in Vietnam · Powered by xFlow AI',
       title: 'An all-in-one platform for managing and running HR, with built-in AI\u00A0Agents',
@@ -127,7 +127,7 @@ export const pages: PagesContent = {
 
   product: {
     metaTitle: 'HROnline product – HR platform with built-in AI Agents | HROnline',
-    metaDescription: 'HROnline overview: records, contracts, attendance, shifts, requests, payroll, social insurance, PIT, recruitment, training, KPIs, approvals, reports and the mobile app.',
+    metaDescription: 'HROnline overview: records, contracts, attendance, shifts, requests, payroll, social insurance, PIT, recruitment, KPIs, approvals and the mobile app.',
     eyebrow: 'Product', title: 'One platform for every HR process, with built-in AI Agents',
     lead: 'HROnline is built in Vietnam for the way Vietnamese businesses run: shifts, requests, payroll, social insurance and PIT. Every module shares one employee record, one permission model and one approval engine.',
     cycleEyebrow: 'One data cycle', cycleTitle: 'Enter data once and it flows through the whole employee lifecycle',
@@ -169,7 +169,7 @@ export const pages: PagesContent = {
 
   features: {
     metaTitle: 'HROnline HR software features | HROnline',
-    metaDescription: 'HROnline modules: employee records, attendance, rostering, requests, payroll, social insurance, PIT, recruitment, training, KPIs, approval workflows, reports and the mobile app.',
+    metaDescription: 'HROnline modules: records, attendance, rostering, requests, payroll, social insurance, PIT, recruitment, training, KPIs, approvals, reports and mobile app.',
     eyebrow: 'Features', title: 'All HROnline modules',
     lead: 'Modules are grouped into five business areas and share one set of data. Each page walks through the process from input to report, the approval step and how the module connects with the rest.',
     aiTitle: 'AI Agents built into every process', aiText: '20 AI Agents in 5 business groups read attendance, payroll, requests, contracts, recruitment and documents within the user’s permissions and create proposals linked to the source record for the owner to decide. The system calculates; AI only explains.',
@@ -177,7 +177,7 @@ export const pages: PagesContent = {
 
   agentsHub: {
     metaTitle: 'AI Agents for HR: AI reads and drafts, you decide | HROnline',
-    metaDescription: 'HROnline’s AI Agents read the data you may see, explain it in plain words and prepare drafts. Attendance and pay are still calculated by the system; people decide.',
+    metaDescription: 'HROnline’s AI Agents read the data you may see, explain it in plain words and prepare drafts. The system still calculates attendance and pay; people decide.',
     eyebrow: 'AI Agents for HR', title: 'AI reads and drafts. You make the call.',
     lead: 'HROnline’s agents read the data you are allowed to see, explain it in plain words and prepare drafts. Attendance and pay figures are still calculated by the system.',
     define: 'An agent is an AI assistant for one job, such as checking timesheets or explaining a payslip.',
@@ -294,7 +294,7 @@ export const pages: PagesContent = {
 
   industriesHub: {
     metaTitle: 'HR software solutions by industry | HROnline',
-    metaDescription: 'HR by industry in Vietnam: manufacturing, garment and footwear, construction, agriculture, pharma, logistics, transport, retail, F&B, hotels, healthcare, BPO, security, finance, technology, education, FDI, state-owned and multi-entity groups.',
+    metaDescription: 'HR by industry in Vietnam: manufacturing, garment, construction, pharma, logistics, retail, F&B, hotels, healthcare, BPO, finance, tech, education and FDI.',
     eyebrow: 'Industry solutions', title: 'HR solutions shaped around each industry',
     lead: 'Every industry has its own HR pain: piece rates in garment plants, split shifts in restaurants, duty rosters in hospitals, work permits in FDI companies. Pick an industry to see the workforce profile, legal points, capability checklist and monthly HR cycle.',
   },
@@ -315,7 +315,7 @@ export const pages: PagesContent = {
 
   about: {
     metaTitle: 'About HROnline – developed by xFlow AI | HROnline',
-    metaDescription: 'HROnline – the HR platform serving Vietnamese businesses since 2016, developed by xFlow AI; Sao Khue 2022 award, Vietnam Top Brand 2021. HROnline runs On Cloud or On Premise.',
+    metaDescription: 'HROnline – the HR platform for Vietnamese businesses since 2016, developed by xFlow AI; Sao Khue 2022 award, Vietnam Top Brand 2021. On Cloud or On Premise.',
     eyebrow: 'About us', title: 'HROnline – an HR platform built in Vietnam, ready for the world',
     lead: 'Since 2016 HROnline has helped Vietnamese businesses digitise HR. The new HROnline, developed by xFlow AI, is a new generation: a complete rebuild with broader HR coverage that keeps what customers already rely on.',
     storyTitle: 'The HROnline journey',
@@ -394,7 +394,7 @@ export const pages: PagesContent = {
 
   insights: {
     metaTitle: 'HR management insights – HROnline blog',
-    metaDescription: 'HR insights for businesses in Vietnam: labour law, payroll, social insurance, PIT, attendance, recruitment, training, KPI – OKR, digital transformation and AI in HR.',
+    metaDescription: 'HR insights for businesses in Vietnam: labour law, payroll, social insurance, PIT, attendance, recruitment, KPI and OKR, digital HR and AI in HR.',
     eyebrow: 'Insights', title: 'HR management insights', lead: 'Practical articles for HR teams and business leaders: labour law, payroll – insurance – tax, performance and digital transformation.',
     allTopics: 'All topics',
     categories: {

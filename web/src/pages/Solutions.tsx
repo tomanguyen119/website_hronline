@@ -252,7 +252,7 @@ export function FeaturesHub({ page }: { page: PageDef }) {
             {moduleGroups.map((g, i) => (
               <li key={g.id}><a href={`#g-${g.id}`} className="group flex min-h-[60px] items-center gap-4 rounded-2xl px-4 py-2.5 transition-colors hover:bg-tint">
                 <span className="text-[13px] font-semibold tabular-nums text-accent-700">{String(i + 1).padStart(2, '0')}</span>
-                <span className="min-w-0 flex-1"><span className="block text-[16px] font-semibold text-ink group-hover:text-brand-700">{c.ui.groups[g.id].title}</span><span className="block truncate text-[13.5px] text-ink-muted">{c.ui.groups[g.id].desc}</span></span>
+                <span className="min-w-0 flex-1"><span className="block text-[16px] font-semibold text-ink group-hover:text-brand-700">{c.ui.groups[g.id].title}</span><span className="mt-0.5 block text-[13.5px] leading-snug text-ink-muted">{c.ui.groups[g.id].desc}</span></span>
                 <ArrowRight className="h-4 w-4 text-ink-soft group-hover:text-brand-700" aria-hidden="true" />
               </a></li>
             ))}

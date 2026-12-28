@@ -359,7 +359,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     name: 'Khen thưởng & vi phạm',
     metaTitle: 'Quản lý khen thưởng, vi phạm, phiếu trừ KPI | HROnline',
     short: 'Phiếu khen thưởng, phiếu vi phạm và phiếu trừ KPI có duyệt, lưu vào hồ sơ 360° và chuyển sang khoản cộng – trừ của bảng lương.',
-    metaDescription: 'Ghi nhận khen thưởng, vi phạm và phiếu trừ KPI có duyệt trên HROnline; lưu vào hồ sơ 360°, chuyển sang khoản cộng – trừ của bảng lương và đăng ghi nhận lên bảng tin.',
+    metaDescription: 'Ghi nhận khen thưởng, vi phạm, phiếu trừ KPI có duyệt trên HROnline; lưu vào hồ sơ 360°, chuyển sang khoản cộng – trừ bảng lương và đăng lên bảng tin.',
     heroTitle: 'Khen thưởng và vi phạm có phiếu, có duyệt, có dấu vết',
     heroLead: 'Khen thưởng, vi phạm và phiếu trừ KPI được lập thành phiếu, đi qua duyệt và lưu vào dòng thời gian của nhân viên. Khoản tiền đã duyệt chuyển sang khoản cộng – trừ của bảng lương; lời ghi nhận có thể đăng lên bảng tin nội bộ.',
     pains: [

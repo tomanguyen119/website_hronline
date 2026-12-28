@@ -41,7 +41,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   requests: {
     short: 'Leave, overtime, business travel and attendance corrections sent from a phone, checked on creation and fed to the timesheet once approved.',
-    metaDescription: 'Online leave, overtime, travel and attendance-correction requests: balance checks on creation, mobile approval by workflow, automatic timesheet updates on HROnline.',
+    metaDescription: 'Online leave, overtime, travel and attendance-correction requests: balance checks, mobile approval by workflow and automatic timesheet updates.',
     heroTitle: 'Requests sent from a phone, approved by the right person, applied to the timesheet',
     heroLead: 'Employees create a request in a few taps and the system checks leave balance and rules as they type. The request follows your approval workflow; once approved, the timesheet and leave balance update without HR re-entering anything.',
     pains: [
@@ -53,7 +53,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   payroll: {
     short: 'Payroll built on your pay structure, from closed attendance, with social insurance and PIT deductions; approved close and e-payslips.',
-    metaDescription: 'Automatic payroll from closed attendance, allowances and one-off items; social insurance and PIT deductions; approved payroll close and electronic payslips on HROnline.',
+    metaDescription: 'Automatic payroll from closed attendance, allowances and one-off items; insurance and PIT deductions, approved payroll close and e-payslips on HROnline.',
     heroTitle: 'A pay run from closed attendance to payslip, with approval at each step',
     heroLead: 'You define the pay structure: base pay, allowances, piece rates, bonuses, deductions. HROnline takes closed attendance, applies insurance and tax parameters by effective date, lets finance review and management approve, then sends each person a payslip.',
     pains: [
@@ -65,7 +65,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   'insurance-tax': {
     short: 'Track social insurance participation, prepare registrations and adjustments, manage dependants, PIT withholding and year-end finalisation.',
-    metaDescription: 'Manage social, health and unemployment insurance and PIT from HR data and closed payroll: registrations, dependants, withholding and annual finalisation on HROnline.',
+    metaDescription: 'Manage social, health and unemployment insurance and PIT from HR data and closed payroll: registrations, dependants, withholding and finalisation.',
     heroTitle: 'Insurance and PIT based on the same records and closed payroll',
     heroLead: 'Every contract, salary or termination change becomes a list of registrations, de-registrations and adjustments. PIT is withheld from the closed payroll and gathered for filing and the annual finalisation.',
     pains: [
@@ -77,7 +77,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   recruitment: {
     short: 'From headcount request, job posting, screening and interviews to the offer and turning the candidate into an employee record.',
-    metaDescription: 'Recruitment management: approved headcount requests, job postings, screening, interview scheduling, candidate scorecards, offers and conversion to employee on HROnline.',
+    metaDescription: 'Recruitment on HROnline: approved headcount requests, job postings, screening, interview scheduling, scorecards, offers and conversion to employee.',
     heroTitle: 'From headcount request to first day on one flow of data',
     heroLead: 'Departments request headcount, leaders approve, HR posts the job and collects applications in one place. Interviews, scorecards and offers stay with the candidate; on hire, the data becomes the employee record.',
     pains: [
@@ -89,7 +89,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   training: {
     short: 'Training plans, online and classroom courses, assignment by job title, tests, certificates and completion reports.',
-    metaDescription: 'Internal training management: plans, online and classroom courses, assignment by job title, tests, certificates and completion reports by department on HROnline.',
+    metaDescription: 'Internal training on HROnline: plans, online and classroom courses, assignment by job title, tests, certificates and completion reports by department.',
     heroTitle: 'Internal training with a plan, a test and a completion report',
     heroLead: 'Plan training for the year, assign courses to the right job titles, let employees learn on their phones and test at the end. Managers see who has finished and whose mandatory certificates are about to expire.',
     pains: [
@@ -125,7 +125,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   workflow: {
     short: 'One approval engine for requests, decisions, recruitment and payroll: approvers, order, conditions, delegation and reminders.',
-    metaDescription: 'Design shared approval workflows: approvers by job title and department, conditions on request values, multi-level approval, delegation and reminders on HROnline.',
+    metaDescription: 'Shared approval workflows: approvers by job title and department, conditions on request values, multi-level approval, delegation and reminders.',
     heroTitle: 'Every request reaches the right approver, in the right order, on time',
     heroLead: 'One set of approval workflows serves every module: leave, overtime, HR decisions, headcount requests, payroll. Approvers are resolved by job title and department, so when people change roles the workflow does not need editing.',
     pains: [
@@ -233,7 +233,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   analytics: {
     short: 'HR reports and dashboards: headcount movement, payroll cost, attendance, recruitment – by permission and closed period.',
-    metaDescription: 'HR reports and leadership dashboards: headcount movement, payroll cost, turnover, attendance and recruitment, scoped by permission and closed period on HROnline.',
+    metaDescription: 'HR reports and leadership dashboards: headcount movement, payroll cost, turnover, attendance and recruitment, scoped by permission and closed period.',
     heroTitle: 'HR numbers for leadership – the right scope, the closed period',
     heroLead: 'Reports read directly from module data, so there is no manual roll-up. Each person sees only their permitted scope; payroll and attendance figures come from closed periods.',
     pains: [

@@ -5,8 +5,8 @@ type Faq = { q: string; a: string };
 
 export const pages = {
   home: {
-    metaTitle: 'HROnline – Phần mềm quản lý nhân sự toàn diện cho doanh nghiệp Việt',
-    metaDescription: 'HROnline quản lý hồ sơ, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI trên một nền tảng đúng luật Việt Nam. Triển khai On Cloud hoặc On Premise, có app mobile.',
+    metaTitle: 'HROnline – Phần mềm quản lý nhân sự cho doanh nghiệp Việt',
+    metaDescription: 'HROnline quản lý hồ sơ, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, KPI trên một nền tảng đúng luật Việt Nam, có app mobile.',
     hero: {
       eyebrow: 'Made in Vietnam · Powered by xFlow AI',
       title: 'Nền tảng phần mềm quản lý và vận hành nhân sự toàn diện tích hợp AI\u00A0Agent',
@@ -129,7 +129,7 @@ export const pages = {
   },
 
   product: {
-    metaTitle: 'Sản phẩm HROnline – Nền tảng quản trị nhân sự tích hợp AI Agent | HROnline',
+    metaTitle: 'Sản phẩm HROnline – nền tảng nhân sự tích hợp AI Agent',
     metaDescription: 'Tổng quan HROnline: hồ sơ, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI, quy trình duyệt, báo cáo và ứng dụng di động.',
     eyebrow: 'Sản phẩm', title: 'Một nền tảng cho toàn bộ nghiệp vụ nhân sự, tích hợp AI Agent',
     lead: 'HROnline được xây dựng tại Việt Nam cho cách doanh nghiệp Việt Nam vận hành: ca kíp, đơn từ, bảng lương, BHXH và thuế TNCN. Mọi phân hệ dùng chung một hồ sơ nhân viên, một bộ phân quyền và một quy trình duyệt.',
@@ -172,15 +172,15 @@ export const pages = {
 
   features: {
     metaTitle: 'Tính năng phần mềm quản lý nhân sự HROnline | HROnline',
-    metaDescription: 'Các phân hệ HROnline: hồ sơ nhân sự, chấm công, xếp ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI, quy trình duyệt, báo cáo và ứng dụng di động.',
+    metaDescription: 'Phân hệ HROnline: hồ sơ, chấm công, xếp ca, đơn từ, tính lương, BHXH, thuế TNCN, tuyển dụng, đào tạo, KPI, quy trình duyệt, báo cáo và app di động.',
     eyebrow: 'Tính năng', title: 'Tất cả phân hệ HROnline',
     lead: 'Các phân hệ chia theo năm nhóm nghiệp vụ và dùng chung một dữ liệu. Mỗi trang mô tả quy trình từ đầu vào đến báo cáo, bước duyệt và cách phân hệ nối với phần còn lại.',
     aiTitle: 'Tích hợp AI Agent trong từng nghiệp vụ', aiText: '20 AI Agent trong 5 nhóm nghiệp vụ đọc công, lương, đơn từ, hợp đồng, tuyển dụng, tài liệu đúng quyền người dùng và tạo đề xuất kèm phiếu gốc để người phụ trách quyết định. Phép tính do hệ thống làm, AI chỉ diễn giải.',
   },
 
   agentsHub: {
-    metaTitle: 'AI Agent cho nhân sự: AI đọc và soạn sẵn, bạn quyết định | HROnline',
-    metaDescription: 'Các AI Agent của HROnline đọc dữ liệu bạn được phép xem, giải thích bằng lời dễ hiểu và soạn sẵn bản nháp. Số công, số lương vẫn do hệ thống tính; con người quyết định.',
+    metaTitle: 'AI Agent cho nhân sự: AI soạn sẵn, bạn quyết định | HROnline',
+    metaDescription: 'AI Agent của HROnline đọc dữ liệu bạn được phép xem, giải thích dễ hiểu và soạn sẵn bản nháp. Công, lương vẫn do hệ thống tính; con người quyết định.',
     eyebrow: 'AI Agent cho nhân sự', title: 'AI đọc và soạn sẵn. Bạn là người quyết định.',
     lead: 'Các agent của HROnline đọc dữ liệu bạn được phép xem, giải thích bằng lời dễ hiểu và soạn sẵn bản nháp. Số công, số lương vẫn do hệ thống tính.',
     define: 'Agent là trợ lý AI chuyên một việc, ví dụ soát công hoặc giải thích phiếu lương.',
@@ -297,7 +297,7 @@ export const pages = {
 
   industriesHub: {
     metaTitle: 'Giải pháp phần mềm nhân sự theo ngành | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự theo ngành: sản xuất, dệt may – da giày, xây dựng, nông nghiệp, dược, logistics, vận tải, bán lẻ, F&B, khách sạn, y tế, BPO, bảo vệ, tài chính – ngân hàng, công nghệ, giáo dục, FDI, doanh nghiệp nhà nước, tập đoàn nhiều pháp nhân.',
+    metaDescription: 'Nghiệp vụ nhân sự theo ngành: sản xuất, dệt may, xây dựng, dược, logistics, bán lẻ, F&B, khách sạn, y tế, BPO, tài chính, công nghệ, giáo dục, FDI, DNNN.',
     eyebrow: 'Giải pháp ngành', title: 'Giải pháp quản trị nhân sự theo đặc thù từng ngành',
     lead: 'Mỗi ngành có nỗi đau nhân sự riêng: lương công đoạn ở nhà máy may, ca gãy ở nhà hàng, lịch trực ở bệnh viện, giấy phép lao động ở doanh nghiệp FDI. Chọn ngành để xem đặc điểm lao động, điểm pháp lý, checklist nghiệp vụ và chu trình HR hằng tháng.',
   },
@@ -318,7 +318,7 @@ export const pages = {
 
   about: {
     metaTitle: 'Giới thiệu HROnline – phát triển bởi xFlow AI | HROnline',
-    metaDescription: 'HROnline – nền tảng nhân sự đồng hành cùng doanh nghiệp Việt từ 2016, đơn vị phát triển xFlow AI; giải thưởng Sao Khuê 2022, Thương hiệu hàng đầu Việt Nam 2021. HROnline triển khai On Cloud hoặc On Premise.',
+    metaDescription: 'HROnline – nền tảng nhân sự cho doanh nghiệp Việt từ 2016, đơn vị phát triển xFlow AI; giải thưởng Sao Khuê 2022. Triển khai On Cloud hoặc On Premise.',
     eyebrow: 'Giới thiệu', title: 'HROnline – nền tảng nhân sự xây dựng tại Việt Nam, sẵn sàng vươn ra thế giới',
     lead: 'Từ năm 2016, HROnline đồng hành cùng doanh nghiệp Việt Nam số hóa quản trị nhân sự. HROnline thế hệ mới do xFlow AI phát triển: viết lại toàn bộ nền tảng, mở rộng nghiệp vụ và giữ những gì khách hàng đã quen dùng.',
     storyTitle: 'Hành trình HROnline',

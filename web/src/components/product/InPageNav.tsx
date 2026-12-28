@@ -37,10 +37,10 @@ export function ChipNav({ items, className = '', always = false }: { items: NavI
   }, [active]);
   return (
     <nav aria-label={t.onPage} className={`sticky top-[68px] z-30 border-b border-brand-100 bg-white/95 shadow-[0_6px_20px_-16px_rgba(37,99,235,.45)] backdrop-blur supports-[backdrop-filter]:bg-white/85 ${always ? '' : 'xl:hidden'} ${className}`}>
-      <div ref={row} className="mx-auto flex max-w-site gap-1.5 overflow-x-auto px-5 py-2 [scrollbar-width:none] sm:px-8 [&::-webkit-scrollbar]:hidden">
+      <div ref={row} className="mx-auto flex max-w-site gap-1.5 overflow-x-auto px-5 py-1.5 [scrollbar-width:none] sm:px-8 [&::-webkit-scrollbar]:hidden">
         {items.map(x => (
           <a key={x.id} data-id={x.id} href={`#${x.id}`} aria-current={active === x.id ? 'location' : undefined}
-            className={`inline-flex min-h-[40px] shrink-0 items-center whitespace-nowrap rounded-full px-3.5 font-display text-[13.5px] font-semibold transition ${active === x.id ? 'bg-brand-gradient text-white shadow-[0_6px_16px_-8px_rgba(37,99,235,.6)]' : 'text-ink-muted hover:bg-brand-50 hover:text-brand-700'}`}>
+            className={`inline-flex min-h-[44px] shrink-0 items-center whitespace-nowrap rounded-full px-3.5 font-display text-[13.5px] font-semibold transition ${active === x.id ? 'bg-brand-gradient text-white shadow-[0_6px_16px_-8px_rgba(37,99,235,.6)]' : 'text-ink-muted hover:bg-brand-50 hover:text-brand-700'}`}>
             {x.label}
           </a>
         ))}

@@ -12,6 +12,9 @@ type Resolver = (page: PageDef, locale: Locale) => Partial<KcMeta> & { name: str
 const resolvers: Partial<Record<PageKind, Resolver>> = {};
 export const registerKcHead = (kinds: PageKind[], r: Resolver) => { for (const k of kinds) resolvers[k] = r; };
 
+/** "<title> | HROnline" only while it fits in 65 characters (same rule as seo/head.ts). */
+export const kcTitle = (t: string) => (t.length + ' | HROnline'.length <= 65 ? `${t} | HROnline` : t);
+
 export const isKcKind = (k: PageKind): k is Extract<PageKind, `kc-${string}`> => k.startsWith('kc-');
 const parents: Partial<Record<PageKind, string>> = {
   'kc-templates': 'kc-hub', 'kc-laws': 'kc-hub', 'kc-tools': 'kc-hub', 'kc-glossary': 'kc-hub', 'kc-calendar': 'kc-hub',

@@ -53,7 +53,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'pay.payroll': {
-    metaTitle: 'AI Agent Soát lương trước khi chốt – tìm chênh lệch và lý do | HROnline',
+    metaTitle: 'AI Agent Soát lương trước khi chốt – tìm chênh lệch | HROnline',
     summary: 'Agent Soát lương so bảng lương kỳ này với các kỳ trước, chỉ ra người có lương lệch nhiều kèm lý do và tách riêng trường hợp chưa rõ lý do trước khi chốt.',
     who: 'Người tính lương, kế toán trưởng',
     reads: ['Bảng lương kỳ này và các kỳ trước', 'Phiếu đã duyệt: tăng ca, điều chỉnh lương, tạm ứng, nghỉ không lương', 'Kết quả quy tắc cảnh báo lương'],
@@ -140,7 +140,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
 
   'att.roster': {
     metaTitle: 'AI Agent Xếp ca – lập lịch ca nháp, báo thiếu người | HROnline',
-    summary: 'Agent Xếp ca lập bản nháp lịch ca từ định mức từng ca, đăng ký ca, đơn nghỉ và giới hạn giờ làm; chỉ ra chỗ thiếu người hoặc xếp quá giờ. Trưởng bộ phận công bố.',
+    summary: 'Agent Xếp ca lập bản nháp lịch ca từ định mức từng ca, đăng ký ca, đơn nghỉ và giới hạn giờ làm; chỉ ra chỗ thiếu người hoặc xếp quá giờ. Trưởng bộ phận công bố.', metaDescription: 'Agent Xếp ca lập lịch ca nháp từ định mức từng ca, đăng ký ca, đơn nghỉ và giới hạn giờ làm; chỉ ra chỗ thiếu người, quá giờ. Trưởng bộ phận công bố.',
     who: 'Trưởng bộ phận',
     reads: ['Định mức người cho từng ca', 'Đăng ký ca của nhân viên', 'Đơn nghỉ đã duyệt', 'Giới hạn giờ làm doanh nghiệp đã khai báo'],
     checks: ['Ca thiếu người so với định mức', 'Người bị xếp quá giới hạn giờ làm', 'Người được xếp vào ngày đã có đơn nghỉ'],
@@ -182,8 +182,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'ins.taxins': {
-    metaTitle: 'AI Agent Thuế và bảo hiểm – báo tăng, báo giảm, quyết toán | HROnline',
-    summary: 'Agent Thuế và bảo hiểm liệt kê người cần báo tăng, báo giảm, hồ sơ còn thiếu, người phụ thuộc sắp hết hạn và điểm cần xem trước khi quyết toán. Kế toán quyết định.',
+    metaTitle: 'AI Agent Thuế và bảo hiểm – báo tăng giảm, quyết toán | HROnline',
+    summary: 'Agent Thuế và bảo hiểm liệt kê người cần báo tăng, báo giảm, hồ sơ còn thiếu, người phụ thuộc sắp hết hạn và điểm cần xem trước khi quyết toán. Kế toán quyết định.', metaDescription: 'Agent Thuế và bảo hiểm liệt kê người cần báo tăng, báo giảm, hồ sơ thiếu, người phụ thuộc sắp hết hạn và điểm cần xem trước quyết toán. Kế toán quyết định.',
     who: 'Kế toán, nhân sự bảo hiểm',
     reads: ['Hồ sơ thuế TNCN và người phụ thuộc', 'Hợp đồng lao động', 'Biến động bảo hiểm trong kỳ'],
     checks: ['Người cần báo tăng, báo giảm bảo hiểm', 'Hồ sơ còn thiếu', 'Người phụ thuộc sắp hết thời hạn giảm trừ', 'Điểm cần xem trước khi quyết toán'],
@@ -225,8 +225,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'kb.assistant': {
-    metaTitle: 'AI Agent Hỏi đáp nội bộ – trả lời nhân viên kèm tài liệu gốc | HROnline',
-    summary: 'Agent Hỏi đáp nội bộ trả lời câu hỏi của nhân viên từ quy định và tài liệu được phép xem, kèm tài liệu gốc; không có dữ liệu thì nói không biết và chuyển nhân sự.',
+    metaTitle: 'AI Agent Hỏi đáp nội bộ – trả lời kèm tài liệu gốc | HROnline',
+    summary: 'Agent Hỏi đáp nội bộ trả lời câu hỏi của nhân viên từ quy định và tài liệu được phép xem, kèm tài liệu gốc; không có dữ liệu thì nói không biết và chuyển nhân sự.', metaDescription: 'Agent Hỏi đáp nội bộ trả lời nhân viên từ quy định và tài liệu được phép xem, kèm tài liệu gốc; không có dữ liệu thì nói không biết và chuyển nhân sự.',
     who: 'Nhân viên',
     reads: ['Quy định, quy chế công ty đã nạp vào kho tri thức', 'Tài liệu nhân viên được phép xem', 'Phép còn lại và đơn của chính mình'],
     checks: ['Câu hỏi thuộc tài liệu nào', 'Người hỏi có quyền xem tài liệu đó không', 'Có đủ dữ liệu để trả lời không'],
@@ -312,8 +312,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'req.approval': {
-    metaTitle: 'AI Agent Trợ lý duyệt phiếu – tóm tắt phiếu, nêu điểm khác thường | HROnline',
-    summary: 'Agent Trợ lý duyệt phiếu tóm tắt mỗi phiếu chờ duyệt trong vài dòng và nêu điểm khác thường, như trùng ngày nghỉ với người cùng nhóm hoặc vượt mức ứng. Người duyệt quyết định.',
+    metaTitle: 'AI Agent Trợ lý duyệt phiếu – tóm tắt, nêu điểm lạ | HROnline',
+    summary: 'Agent Trợ lý duyệt phiếu tóm tắt mỗi phiếu chờ duyệt trong vài dòng và nêu điểm khác thường, như trùng ngày nghỉ với người cùng nhóm hoặc vượt mức ứng. Người duyệt quyết định.', metaDescription: 'Agent Trợ lý duyệt phiếu tóm tắt phiếu chờ duyệt trong vài dòng, nêu điểm khác thường như trùng ngày nghỉ hoặc vượt mức ứng. Người duyệt quyết định.',
     who: 'Người duyệt',
     reads: ['Phiếu đang chờ duyệt', 'Lịch sử phiếu của người gửi', 'Quy định áp dụng', 'Phép và ngân sách còn lại'],
     checks: ['Trùng ngày nghỉ với người cùng nhóm', 'Vượt mức ứng hoặc ngân sách', 'Khác với quy định đang áp dụng'],
@@ -355,7 +355,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'hr.contract': {
-    metaTitle: 'AI Agent Hợp đồng và hồ sơ – nhắc hết hạn, nháp phụ lục | HROnline',
+    metaTitle: 'AI Agent Hợp đồng và hồ sơ – nhắc hết hạn, phụ lục | HROnline',
     summary: 'Agent Hợp đồng và hồ sơ lập danh sách hợp đồng sắp hết hạn, người sắp hết thử việc kèm bản nháp hợp đồng hoặc phụ lục, và tin nhắc bổ sung giấy tờ còn thiếu.',
     who: 'Nhân sự',
     reads: ['Ngày hết hạn hợp đồng', 'Kết quả thử việc', 'Giấy tờ còn thiếu trong hồ sơ', 'Mẫu hợp đồng và phụ lục của doanh nghiệp'],
@@ -398,8 +398,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'hr.lifecycle': {
-    metaTitle: 'AI Agent Người mới, người nghỉ – hội nhập và bàn giao đúng hạn | HROnline',
-    summary: 'Agent Người mới, người nghỉ chỉ ra việc hội nhập hoặc bàn giao nào đang trễ và nên hỏi ai, trả lời câu hỏi của người mới và tổng hợp phỏng vấn nghỉ việc cho nhân sự.',
+    metaTitle: 'AI Agent Người mới, người nghỉ – hội nhập và bàn giao | HROnline',
+    summary: 'Agent Người mới, người nghỉ chỉ ra việc hội nhập hoặc bàn giao nào đang trễ và nên hỏi ai, trả lời câu hỏi của người mới và tổng hợp phỏng vấn nghỉ việc cho nhân sự.', metaDescription: 'Agent Người mới, người nghỉ chỉ ra việc hội nhập, bàn giao đang trễ và nên hỏi ai, trả lời câu hỏi người mới và tổng hợp phỏng vấn nghỉ việc cho HR.',
     who: 'Nhân sự và người phụ trách việc',
     reads: ['Danh sách việc hội nhập và nghỉ việc', 'Tài liệu và khoá học cho người mới', 'Tài sản đã cấp', 'Biên bản bàn giao'],
     checks: ['Việc hội nhập hoặc bàn giao đang trễ', 'Người phụ trách từng việc', 'Tài sản chưa thu hồi'],
@@ -441,8 +441,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'rec.recruitment': {
-    metaTitle: 'AI Agent Tuyển dụng – tóm tắt CV, soạn tin và câu hỏi phỏng vấn | HROnline',
-    summary: 'Agent Tuyển dụng soạn tin tuyển dụng nháp, tóm tắt CV theo từng yêu cầu, gợi ý câu hỏi phỏng vấn, thư nháp và giờ hẹn. Không tự loại ứng viên; người tuyển dụng quyết định.',
+    metaTitle: 'AI Agent Tuyển dụng – tóm tắt CV, soạn tin tuyển dụng | HROnline',
+    summary: 'Agent Tuyển dụng soạn tin tuyển dụng nháp, tóm tắt CV theo từng yêu cầu, gợi ý câu hỏi phỏng vấn, thư nháp và giờ hẹn. Không tự loại ứng viên; người tuyển dụng quyết định.', metaDescription: 'Agent Tuyển dụng soạn tin tuyển dụng nháp, tóm tắt CV theo yêu cầu, gợi ý câu hỏi phỏng vấn và giờ hẹn. Không tự loại ứng viên; người tuyển dụng quyết định.',
     who: 'Người tuyển dụng',
     reads: ['Đề xuất tuyển dụng đã duyệt', 'Yêu cầu của chức danh', 'CV ứng viên đã nộp'],
     checks: ['CV đáp ứng từng yêu cầu đến đâu, kèm dẫn chứng trong CV', 'Thông tin còn thiếu cần hỏi thêm', 'Giờ hẹn phù hợp với lịch người phỏng vấn'],
@@ -484,8 +484,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'el.training': {
-    metaTitle: 'AI Agent Đào tạo – câu hỏi thi nháp, khoá nên học, chứng chỉ | HROnline',
-    summary: 'Agent Đào tạo soạn câu hỏi thi nháp từ tài liệu khoá học, chỉ ra phần nhiều người trả lời sai, khoá nên học và chứng chỉ sắp hết hạn. Người phụ trách đào tạo quyết định.',
+    metaTitle: 'AI Agent Đào tạo – câu hỏi thi nháp, khoá học, chứng chỉ',
+    summary: 'Agent Đào tạo soạn câu hỏi thi nháp từ tài liệu khoá học, chỉ ra phần nhiều người trả lời sai, khoá nên học và chứng chỉ sắp hết hạn. Người phụ trách đào tạo quyết định.', metaDescription: 'Agent Đào tạo soạn câu hỏi thi nháp từ tài liệu khoá học, chỉ ra phần nhiều người sai, khoá nên học và chứng chỉ sắp hết hạn. Người phụ trách quyết định.',
     who: 'Người phụ trách đào tạo',
     reads: ['Tài liệu khoá học', 'Ngân hàng câu hỏi và kết quả thi', 'Yêu cầu đào tạo theo chức danh', 'Hạn chứng chỉ'],
     checks: ['Phần nội dung nhiều người trả lời sai', 'Người chưa học khoá bắt buộc theo chức danh', 'Chứng chỉ sắp hết hạn'],
@@ -527,8 +527,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'kpi.scorecard': {
-    metaTitle: 'AI Agent KPI, OKR và đánh giá – mục tiêu nháp, tóm tắt kỳ | HROnline',
-    summary: 'Agent KPI, OKR và đánh giá gợi ý mục tiêu nháp đo được, tóm tắt cả kỳ trước buổi đánh giá và chỉ ra phiếu chấm lệch nhiều giữa những người chấm. Quản lý trực tiếp quyết định.',
+    metaTitle: 'AI Agent KPI, OKR và đánh giá – mục tiêu nháp | HROnline',
+    summary: 'Agent KPI, OKR và đánh giá gợi ý mục tiêu nháp đo được, tóm tắt cả kỳ trước buổi đánh giá và chỉ ra phiếu chấm lệch nhiều giữa những người chấm. Quản lý trực tiếp quyết định.', metaDescription: 'Agent KPI, OKR và đánh giá gợi ý mục tiêu nháp đo được, tóm tắt cả kỳ trước buổi đánh giá và chỉ ra phiếu chấm lệch nhiều. Quản lý quyết định.',
     who: 'Quản lý trực tiếp',
     reads: ['Mục tiêu và kết quả đã cập nhật', 'Công việc đã làm trong kỳ', 'Nhận xét trong kỳ'],
     checks: ['Mục tiêu chưa đo được', 'Kết quả và công việc nổi bật trong kỳ', 'Phiếu chấm lệch nhiều giữa người chấm'],
@@ -570,8 +570,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'tal.succession': {
-    metaTitle: 'AI Agent Nhân tài và kế nhiệm – chuẩn bị người kế nhiệm | HROnline',
-    summary: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực của ứng viên kế nhiệm, khoá học nên học và đề xuất kế hoạch phát triển nháp để quản lý xem và chỉnh. Ban giám đốc, quản lý và nhân sự quyết định.',
+    metaTitle: 'AI Agent Nhân tài và kế nhiệm – người kế nhiệm | HROnline',
+    summary: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực của ứng viên kế nhiệm, khoá học nên học và đề xuất kế hoạch phát triển nháp để quản lý xem và chỉnh. Ban giám đốc, quản lý và nhân sự quyết định.', metaDescription: 'Agent Nhân tài và kế nhiệm chỉ ra vị trí then chốt chưa có người kế nhiệm, khoảng cách năng lực, khoá nên học và kế hoạch phát triển nháp. Con người quyết định.',
     who: 'Ban giám đốc, quản lý và nhân sự',
     reads: ['Hồ sơ năng lực', 'Kết quả đánh giá các kỳ', 'Khoá học đã hoàn thành', 'Danh sách vị trí then chốt'],
     checks: ['Vị trí then chốt chưa có người kế nhiệm', 'Khoảng cách năng lực so với yêu cầu vị trí', 'Khoá học có thể thu hẹp khoảng cách'],
@@ -615,7 +615,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'wrk.hrtask': {
-    metaTitle: 'AI Agent Công việc và dự án – việc sắp trễ, báo cáo tuần nháp | HROnline',
+    metaTitle: 'AI Agent Công việc và dự án – việc sắp trễ, báo cáo tuần',
     summary: 'Agent Công việc và dự án gợi ý chia nhỏ việc lớn, chỉ ra việc có nguy cơ trễ kèm lý do và soạn báo cáo tuần nháp. Người làm và quản lý quyết định.',
     who: 'Người làm và quản lý',
     reads: ['Việc, hạn và người phụ trách', 'Bình luận trong việc', 'Việc phụ thuộc'],
@@ -658,7 +658,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'dms.knowledge': {
-    metaTitle: 'AI Agent Văn bản và tài liệu – tóm tắt, hạn xử lý, so phiên bản | HROnline',
+    metaTitle: 'AI Agent Văn bản và tài liệu – tóm tắt, so phiên bản | HROnline',
     summary: 'Agent Văn bản và tài liệu tóm tắt văn bản đến, gợi ý nơi nhận và hạn xử lý, soạn thư trả lời nháp và chỉ ra điểm khác nhau giữa hai phiên bản tài liệu.',
     who: 'Văn thư, người xử lý',
     reads: ['Văn bản đến', 'Tài liệu người dùng được phép xem', 'Các phiên bản của cùng một tài liệu'],
@@ -701,7 +701,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'com.news': {
-    metaTitle: 'AI Agent Truyền thông nội bộ – bài viết nháp và lịch đăng | HROnline',
+    metaTitle: 'AI Agent Truyền thông nội bộ – bài nháp, lịch đăng | HROnline',
     summary: 'Agent Truyền thông nội bộ soạn bài viết nháp và lịch đăng cho người mới, sinh nhật, sự kiện và khen thưởng. Người phụ trách truyền thông duyệt và đăng.',
     who: 'Người phụ trách truyền thông',
     reads: ['Danh sách người mới', 'Sinh nhật trong tháng', 'Sự kiện nội bộ', 'Khen thưởng đã duyệt'],
@@ -744,7 +744,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'rpt.executive': {
-    metaTitle: 'AI Agent Báo cáo điều hành – hỏi bằng lời, trả lời kèm số gốc | HROnline',
+    metaTitle: 'AI Agent Báo cáo điều hành – hỏi bằng lời, kèm số gốc | HROnline',
     summary: 'Agent Báo cáo điều hành trả lời câu hỏi như “chi phí tăng ca tháng này tăng ở đâu” kèm biểu đồ và đường dẫn tới số gốc, và soạn bản tóm tắt hằng tuần.',
     who: 'Ban giám đốc, trưởng bộ phận',
     reads: ['Báo cáo mà người hỏi được xem', 'Dashboard tự thiết kế trên HROnline', 'Số liệu nhân sự, công, lương đã chốt'],
@@ -787,7 +787,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'sys.setup': {
-    metaTitle: 'AI Agent Thiết lập và triển khai – nhập Excel, dựng quy trình nháp | HROnline',
+    metaTitle: 'AI Agent Thiết lập và triển khai – nhập Excel | HROnline',
     summary: 'Agent Thiết lập và triển khai ghép cột khi nhập Excel, báo dữ liệu sai và dựng nháp quy trình duyệt hoặc biểu mẫu từ mô tả bằng lời. Quản trị hệ thống duyệt.',
     who: 'Quản trị hệ thống',
     reads: ['Tệp Excel cần nhập', 'Danh mục đang có trên hệ thống', 'Quy trình và biểu mẫu hiện có'],
@@ -830,7 +830,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'sys.security': {
-    metaTitle: 'AI Agent Giám sát bảo mật – gom cảnh báo, giải thích mức nguy hiểm | HROnline',
+    metaTitle: 'AI Agent Giám sát bảo mật – gom và giải thích cảnh báo | HROnline',
     summary: 'Agent Giám sát bảo mật gom các cảnh báo liên quan, giải thích mức nguy hiểm và việc nên làm. Không tự khoá tài khoản; quản trị hệ thống quyết định.',
     who: 'Quản trị hệ thống',
     reads: ['Kết quả quy tắc cảnh báo bảo mật', 'Nhật ký đăng nhập', 'Nhật ký thay đổi quyền'],

@@ -1,8 +1,8 @@
 import type { ArchitectureContent, SecurityContent } from '../vi/tech';
 
 export const security: SecurityContent = {
-  metaTitle: 'HR data security – permissions, approvals, change history | HROnline',
-  metaDescription: 'How HROnline protects records, contracts and payroll: role and data-scope permissions, approval workflows, change history, and AI that only proposes. Plus the questions your IT team should ask.',
+  metaTitle: 'HR data security – permissions, change history | HROnline',
+  metaDescription: 'How HROnline protects records, contracts and payroll: role and data-scope permissions, approvals, change history and AI that only proposes. Plus IT questions.',
   eyebrow: 'Security',
   title: 'HR data reaches only the right people, and every change leaves a trace',
   lead: 'Payroll, contracts and ID documents are a company’s most sensitive data. HROnline limits who can see, who can edit and who can approve – and records what happened.',
@@ -76,8 +76,8 @@ export const security: SecurityContent = {
 };
 
 export const architecture: ArchitectureContent = {
-  metaTitle: 'HROnline architecture – one data source, On Cloud or On Premise | HROnline',
-  metaDescription: 'How HROnline organises HR data: every module shares one data source, permissions are checked on every action, deploy On Cloud or On Premise, connect time clocks and other systems.',
+  metaTitle: 'HROnline architecture – one data source, Cloud or On Premise',
+  metaDescription: 'How HROnline organises HR data: one shared data source for every module, permission checks on every action, On Cloud or On Premise, time clock integration.',
   eyebrow: 'Architecture',
   title: 'One data source for every HR process, two ways to deploy',
   lead: 'A record entered once is used for attendance, payroll, insurance, tax and reports. Choose On Cloud, or install On Premise on your own servers.',

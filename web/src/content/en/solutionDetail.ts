@@ -76,7 +76,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
 
   attendance: {
     short: 'GPS check-in on the phone with location check and photo, check-in on behalf of others, company WiFi, monthly timesheet, suspicious check-ins, meals, confirmation and period lock.',
-    metaDescription: 'GPS check-in on the phone with location check and photo, check-in on behalf of others, company WiFi, time clocks, monthly timesheet, suspicious check-ins, leave, meals, period lock.',
+    metaDescription: 'GPS check-in with location and photo, check-in for others, company WiFi, time clocks, monthly timesheets, suspicious check-ins, leave, meals and period lock.',
     heroLead: 'Employees check in on their phone by GPS with a location check, a photo when the company asks for one, or over the company WiFi; managers can check in on behalf of others. The monthly timesheet combines punches, shifts, approved requests, holidays and overtime; employees confirm, HR locks the period and it moves on to payroll.',
     process: [
       { title: 'Record punches', text: 'GPS on the phone with location check and optional photo, company WiFi, check-in on behalf of others, or time clocks (depending on the device).' },
@@ -325,7 +325,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     name: 'KPI, OKR & talent',
     metaTitle: 'KPI, OKR, periodic review and talent software | HROnline',
     short: 'KPI plans and scorecards, periodic reviews with several raters, OKRs with progress; talent profiles, a 9-box grid, succession plans by position and development plans for the talent pool.',
-    metaDescription: 'KPI plans and scorecards; periodic reviews with several raters; OKRs with progress; talent profiles, 9-box grid, succession plans by position, development plans.',
+    metaDescription: 'KPI plans and scorecards, periodic reviews with several raters, OKRs with progress, talent profiles, 9-box grid, succession and development plans.',
     heroLead: 'KPIs have plans, scorecards, criteria, templates and results; periodic reviews have several raters; OKRs run in cycles with objectives and progress. The talent area keeps talent profiles, a 9-box grid, approved nominations, succession plans by position, internal interviews and confidential notes with their own permissions. For people in the talent pool, HR sees the competency gap against the job requirements, builds a development plan and enrols them in courses.',
     process: [
       { title: 'Set goals', text: 'KPI plans from templates and criteria; OKR cycles with objectives.' },
@@ -359,7 +359,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     name: 'Rewards & violations',
     metaTitle: 'Rewards, violations and KPI deduction management | HROnline',
     short: 'Approved reward, violation and KPI deduction forms, kept on the 360° record and passed to payroll as additions and deductions.',
-    metaDescription: 'Record rewards, violations and KPI deductions with approval on HROnline; keep them on the 360° record, pass them to payroll additions and deductions and post recognition to the news feed.',
+    metaDescription: 'Record rewards, violations and KPI deductions with approval on HROnline; keep them on the 360° record, pass them to payroll and post recognition to the feed.',
     heroTitle: 'Rewards and violations with a form, an approval and a trail',
     heroLead: 'Rewards, violations and KPI deductions are recorded as forms, go through approval and stay on the employee’s timeline. Approved amounts move to payroll additions and deductions; recognition can be posted to the internal news feed.',
     pains: [
@@ -417,7 +417,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
   },
 
   documents: {
-    metaDescription: 'Manage incoming, outgoing and internal letters with a register; an HR document store with folders, permissions, versions, a recycle bin and dangerous-file checks on HROnline.',
+    metaDescription: 'Manage incoming, outgoing and internal letters with a register, plus an HR document store with folders, permissions, versions and a recycle bin on HROnline.',
     short: 'Incoming, outgoing and internal letters with a register; a document store with folders, permissions, versions, a recycle bin and dangerous-file checks.',
     heroLead: 'Incoming, outgoing and internal letters are logged in a register. The document store is split into folders with permissions; each edit is a version, deleted documents go to the recycle bin, and uploads are checked before they are stored.',
     pains: [
@@ -453,7 +453,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     name: 'E-signature – HROnline Sign',
     metaTitle: 'Electronic signature for contracts and online signing | HROnline',
     short: 'Send contracts and decisions for online signing: templates, signing order, image signatures, reports; signing with a digital certificate through a provider such as Viettel MySign needs a contract.',
-    metaDescription: 'E-signature on HROnline: signing requests, templates, signing order, image signatures, reports. Signing with a digital certificate through a provider such as Viettel MySign needs a contract.',
+    metaDescription: 'E-signature on HROnline: signing requests, templates, signing order, image signatures and reports. Digital certificate signing via a provider needs a contract.',
     heroLead: 'Contracts generated from the record go to the right signers in order. Signers use an image signature on HROnline; companies with a contract with a digital certificate provider such as Viettel MySign can sign with a certificate. Reports show which request is waiting on whom.',
     process: [
       { title: 'Create the request', text: 'From a template or an existing document.' },
@@ -570,7 +570,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
   comms: {
     heroTitle: 'News that reaches shift workers too, and one place for the whole company to connect',
     short: 'Internal news feed with reactions, comments and polls, birthdays, announcements, digital business cards and a welcome page for new joiners.',
-    metaDescription: 'Internal news feed on HROnline: posts with reactions, comments and polls; birthdays, announcements, chat, digital business cards and a welcome page for new joiners.',
+    metaDescription: 'Internal news feed on HROnline: posts with reactions, comments and polls; birthdays, announcements, chat, digital business cards and a welcome page.',
     heroLead: 'Management and HR post to the internal news feed; employees react, comment and vote in polls, including shift workers who are not at a desk. Birthdays, new joiners and recognition have their own place; everyone has a digital business card.',
     pains: [
       { title: 'Factory and store staff miss the news', text: 'Email announcements reach only office staff; shift and field workers hear by word of mouth.' },
@@ -712,7 +712,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
 
   ai: {
     short: '20 AI Agents in 5 business groups read data within permissions and propose, people decide; the Internal Q&A assistant answers from the company’s documents.',
-    metaDescription: '20 HROnline AI Agents: timesheet check, payroll check, payslip explainer, approvals, contracts, recruitment, training, reports. The agent proposes, people decide.',
+    metaDescription: 'HROnline AI Agents: timesheet check, payroll check, payslip explainer, approvals, contracts, recruitment, training and reports. Agents propose, people decide.',
     heroLead: 'HROnline has 20 AI Agents in 5 business groups. Each agent reads data within the user’s permissions, checks and proposes with a link back to the source record; the system calculates, AI only explains. No agent approves forms, pays salaries, ends employment or changes official figures by itself.',
     process: [
       { title: 'Read within permissions', text: 'The agent sees only what the asking account may see.' },

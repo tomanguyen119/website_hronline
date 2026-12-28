@@ -2,7 +2,7 @@ import type { PartnerContent } from '../vi/partner';
 
 export const partner: PartnerContent = {
   metaTitle: 'HROnline partner programme – referral, sales associate, reseller',
-  metaDescription: 'Become an HROnline partner: refer customers, consult as a sales associate, or resell and implement the HR platform On Cloud and On Premise. Training, demo account and sales kit included.',
+  metaDescription: 'Become an HROnline partner: refer customers, consult as a sales associate or resell and implement On Cloud and On Premise. Training and demo account included.',
   eyebrow: 'Partner programme',
   title: 'Bring a Vietnamese HR platform to more businesses with HROnline',
   lead: 'Do you work in HR, accounting, consulting or software, and do businesses ask you which HR system to use? Become a partner: refer, consult on or implement HROnline, with the HROnline team supporting you at every step.',

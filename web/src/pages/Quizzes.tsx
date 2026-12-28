@@ -13,13 +13,13 @@ import { KcFaq, KcHero, KcNav, SectionTitle } from '../components/knowledge/kc';
 import { CtaBand } from '../components/CtaBand';
 import { Choice, Progress, ResultBars, ShareBox, useQ } from '../components/quiz/parts';
 import type { ShareCard } from '../components/quiz/shareImage';
-import { registerKcHead } from '../knowledge/head';
+import { kcTitle, registerKcHead } from '../knowledge/head';
 import { fmt, quizStrings } from '../knowledge/quizStrings';
 import { kcPages } from '../knowledge/ui';
 import { startExam, submitExam, type Graded, type StartedExam } from '../lib/certifyApi';
 
 type L = 'vi' | 'en';
-interface Meta { slug: string; title: string; summary: string; pain: string }
+interface Meta { slug: string; title: string; summary: string; pain: string; metaTitle?: string; metaDescription?: string }
 interface KQuestion { id: string; answer: number; vi: { q: string; options: string[]; explain: string; ref: string }; en: { q: string; options: string[]; explain: string; ref: string } }
 interface KnowledgeQuiz { key: string; kind: 'knowledge'; order: number; updated: string; vi: Meta; en: Meta; questions: KQuestion[] }
 interface DiscStyle { slug: string; name: string; short: string; text: string; strengths: string[]; watch: string[]; work: string[] }
@@ -71,7 +71,7 @@ registerKcHead(['kc-quizzes'], (_p, l) => ({ ...kcPages[l]['kc-quizzes'], faq: q
 registerKcHead(['kc-quiz'], (p, l) => {
   const x = byKey.get(p.param!)!;
   return {
-    name: x[l].title, title: `${x[l].title} | HROnline`, description: x[l].summary, ogImage: og(`${x.key}-${l}`), ogImageAlt: x[l].title,
+    name: x[l].title, title: kcTitle(x[l].metaTitle ?? x[l].title), description: x[l].metaDescription ?? x[l].summary, ogImage: og(`${x.key}-${l}`), ogImageAlt: x[l].title,
     jsonLd: [x.kind === 'knowledge'
       ? { '@type': 'Quiz', name: x[l].title, description: x[l].summary, inLanguage: l === 'vi' ? 'vi-VN' : 'en', isAccessibleForFree: true, educationalLevel: 'Professional', about: x[l].title, dateModified: x.updated }
       : { '@type': 'WebApplication', name: x[l].title, description: x[l].summary, applicationCategory: 'EducationalApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: l === 'vi' ? 'vi-VN' : 'en' }],

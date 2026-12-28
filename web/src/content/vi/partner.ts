@@ -5,8 +5,8 @@ export type PartnerType = 'REFERRAL' | 'COLLABORATOR' | 'RESELLER';
 type Opt = [string, string];
 
 export const partner = {
-  metaTitle: 'Chương trình đối tác HROnline – Giới thiệu khách hàng, cộng tác viên, đại lý',
-  metaDescription: 'Đăng ký trở thành đối tác HROnline: giới thiệu khách hàng, cộng tác viên tư vấn hoặc đại lý triển khai phần mềm nhân sự On Cloud và On Premise. Có đào tạo, tài khoản demo và bộ tài liệu bán hàng.',
+  metaTitle: 'Đối tác HROnline – giới thiệu khách hàng, cộng tác viên, đại lý',
+  metaDescription: 'Đăng ký đối tác HROnline: giới thiệu khách hàng, cộng tác viên tư vấn hoặc đại lý triển khai On Cloud, On Premise. Có đào tạo, demo và tài liệu bán hàng.',
   eyebrow: 'Chương trình đối tác',
   title: 'Cùng HROnline đưa nền tảng nhân sự đến doanh nghiệp Việt',
   lead: 'Bạn làm nhân sự, kế toán, tư vấn hay phần mềm và thường được doanh nghiệp hỏi nên dùng phần mềm nhân sự nào? Hãy trở thành đối tác: giới thiệu, tư vấn hoặc triển khai HROnline, có đội ngũ HROnline hỗ trợ ở từng bước.',

@@ -2,7 +2,7 @@ import type { MigrationContent } from '../vi/migration';
 
 export const migration: MigrationContent = {
   metaTitle: 'Free HR data migration to HROnline | HROnline',
-  metaDescription: 'Move employee records, contracts, leave balances, pay and insurance settings from another HR system, Excel or Google Sheets to HROnline for free – checked step by step before you switch.',
+  metaDescription: 'Move records, contracts, leave balances, pay and insurance settings from another HR system, Excel or Google Sheets to HROnline for free, checked step by step.',
   eyebrow: 'Support programme',
   title: 'Free data migration from your current HR system to HROnline',
   lead: 'Changing HR software is often put off for one reason: years of data sit in the old system, and nobody wants to lose or break it on the way. The HROnline implementation team reviews, maps, cleans and checks your data with you step by step – and the migration fee within the scope agreed at the data review is waived.',

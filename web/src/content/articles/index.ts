@@ -31,7 +31,7 @@ export const blockText = (b: ArticleBlock): string => {
   }
 };
 export interface ArticleFaq { q: string; a: string }
-export interface ArticleLocaleMeta { slug: string; title: string; description: string; category: string; author: string; readingMinutes: number }
+export interface ArticleLocaleMeta { slug: string; title: string; description: string; metaTitle?: string; metaDescription?: string; category: string; author: string; readingMinutes: number }
 export interface ArticleLocaleData extends ArticleLocaleMeta { body: ArticleBlock[]; faq?: ArticleFaq[] }
 interface Base { key: string; published: string; updated?: string; cover: ShotId; modules: SolutionKey[]; related: string[] }
 export interface ArticleMeta extends Base { vi: ArticleLocaleMeta; en: ArticleLocaleMeta }

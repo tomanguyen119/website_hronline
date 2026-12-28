@@ -3,7 +3,7 @@ import type { PageDef } from '../i18n/routes';
 import { Callout, Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { Bullets, DetailLayout, Disclaimer, ItemCard, KcFaq, KcHero, KcNav, RefList, Related, SectionTitle, itemId, itemInfo, useKc } from '../components/knowledge/kc';
-import { registerKcHead } from '../knowledge/head';
+import { kcTitle, registerKcHead } from '../knowledge/head';
 import type { Law, LawStatus } from '../knowledge/types';
 import { fmt } from '../knowledge/strings';
 import { kcPages } from '../knowledge/ui';
@@ -17,7 +17,7 @@ const dmy = (iso: string) => (iso ? iso.split('-').reverse().join('/') : '—');
 registerKcHead(['kc-law'], (page, locale) => {
   const l = byKey.get(page.param!)!;
   const x = l[locale];
-  return { name: x.title, title: `${x.title} (${l.number}) – ${locale === 'vi' ? 'tóm tắt cho HR' : 'summary for HR'} | HROnline`, description: x.summary, faq: x.faq };
+  return { name: x.title, title: kcTitle(x.metaTitle ?? `${x.title} (${l.number}) – ${locale === 'vi' ? 'tóm tắt cho HR' : 'summary for HR'}`), description: x.metaDescription ?? x.summary, faq: x.faq };
 });
 
 const statusTone = (s: LawStatus) => (s === 'in-force' ? 'accent' : s === 'upcoming' ? 'brand' : 'neutral') as 'accent' | 'brand' | 'neutral';

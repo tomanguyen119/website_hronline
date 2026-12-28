@@ -4,7 +4,7 @@ import type { PageDef } from '../i18n/routes';
 import { Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { Bullets, DetailLayout, Disclaimer, DocPreview, ItemCard, KcFaq, KcHero, KcNav, RefList, Related, SectionTitle, SheetPreview, itemId, useKc } from '../components/knowledge/kc';
-import { registerKcHead } from '../knowledge/head';
+import { kcTitle, registerKcHead } from '../knowledge/head';
 import { templateGroups, type Template, type TemplateGroup } from '../knowledge/types';
 import { kcStrings, fmt } from '../knowledge/strings';
 import { kcPages } from '../knowledge/ui';
@@ -18,7 +18,7 @@ export const templateFile = (t: Template, locale: 'vi' | 'en') => `/bieu-mau/${t
 registerKcHead(['kc-template'], (page, locale) => {
   const t = byKey.get(page.param!)!;
   const x = t[locale];
-  return { name: x.title, title: `${x.title} – ${kcStrings[locale].templates.download} ${t.format === 'docx' ? 'Word' : 'Excel'} | HROnline`, description: x.summary, faq: x.faq };
+  return { name: x.title, title: kcTitle(x.metaTitle ?? `${x.title} – ${kcStrings[locale].templates.download} ${t.format === 'docx' ? 'Word' : 'Excel'}`), description: x.metaDescription ?? x.summary, faq: x.faq };
 });
 
 export function TemplatesIndex({ page }: { page: PageDef }) {

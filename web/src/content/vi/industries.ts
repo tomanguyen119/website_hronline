@@ -13,8 +13,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   fdi: {
     key: 'fdi', name: 'Doanh nghiệp FDI', group: 'enterprise',
     short: 'Vừa đúng luật lao động Việt Nam, vừa đáp ứng chuẩn kiểm soát và báo cáo của công ty mẹ – thường trên hai bộ số liệu khác nhau.',
-    metaTitle: 'Phần mềm nhân sự cho doanh nghiệp FDI: lao động nước ngoài, thuế TNCN, báo cáo tập đoàn | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự doanh nghiệp FDI: giấy phép lao động, thuế TNCN cư trú và không cư trú, BHXH người nước ngoài, quy trình duyệt nhiều cấp, báo cáo chi phí nhân sự cho công ty mẹ.',
+    metaTitle: 'Phần mềm nhân sự doanh nghiệp FDI: lao động nước ngoài',
+    metaDescription: 'Nhân sự doanh nghiệp FDI: giấy phép lao động, thuế TNCN cư trú và không cư trú, BHXH người nước ngoài, duyệt nhiều cấp, báo cáo chi phí cho công ty mẹ.',
     heroTitle: 'Nhân sự FDI: đúng luật Việt Nam, minh bạch với công ty mẹ.',
     heroLead: 'Doanh nghiệp FDI chịu hai chuẩn cùng lúc: Bộ luật Lao động, BHXH, thuế TNCN của Việt Nam và chuẩn kiểm soát nội bộ, báo cáo, kiểm toán của tập đoàn. Khi hai chuẩn này chạy trên hai bộ dữ liệu, HR mất nhiều ngày mỗi tháng để đối chiếu. HROnline đưa hồ sơ, hợp đồng, công, lương, bảo hiểm và quy trình duyệt về một nơi.',
     workforce: [
@@ -79,8 +79,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   manufacturing: {
     key: 'manufacturing', name: 'Sản xuất', group: 'production',
     short: 'Hàng nghìn công nhân, ba ca, tăng ca sát giới hạn luật và bảng công chốt bằng tay từ máy chấm công mỗi cuối tháng.',
-    metaTitle: 'Phần mềm nhân sự nhà máy: ca kíp, tăng ca, lương sản phẩm, an toàn lao động | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự ngành sản xuất: xếp ca ba kíp, giới hạn tăng ca 200–300 giờ/năm, phụ cấp ca đêm, lương sản phẩm, huấn luyện an toàn, khám sức khỏe định kỳ, tuyển dụng số lượng lớn.',
+    metaTitle: 'Phần mềm nhân sự nhà máy: ca kíp, tăng ca, lương sản phẩm',
+    metaDescription: 'Nhân sự ngành sản xuất: ca ba kíp, tăng ca 200–300 giờ/năm, phụ cấp ca đêm, lương sản phẩm, huấn luyện an toàn, khám sức khỏe, tuyển số lượng lớn.',
     heroTitle: 'Nhà máy chạy ba ca, bảng công và bảng lương không được phép sai.',
     heroLead: 'Ở nhà máy, một lỗi nhỏ trong bảng công nhân lên hàng nghìn người: thiếu giờ ca đêm, tính sai hệ số tăng ca, quên phụ cấp độc hại. Công nhân phát hiện khi nhận phiếu lương và cả tổ kéo lên văn phòng. HROnline nối máy chấm công, lịch ca, đơn tăng ca và bảng lương trong một luồng để HR chốt công trong vài ngày thay vì cả tuần.',
     workforce: [
@@ -148,8 +148,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   garment: {
     key: 'garment', name: 'Dệt may – da giày', group: 'production',
     short: 'Lương khoán theo công đoạn, tranh cãi sản lượng mỗi cuối tháng và tăng ca 300 giờ/năm phải thông báo đúng thủ tục.',
-    metaTitle: 'Phần mềm nhân sự ngành dệt may, da giày: lương sản phẩm, tăng ca 300 giờ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự dệt may, da giày: lương sản phẩm theo công đoạn, đơn giá mã hàng, tăng ca đến 300 giờ/năm, lao động nữ, chuyên cần, đánh giá tuân thủ của nhãn hàng.',
+    metaTitle: 'Phần mềm nhân sự dệt may, da giày: lương sản phẩm',
+    metaDescription: 'Nhân sự dệt may, da giày: lương sản phẩm theo công đoạn, đơn giá mã hàng, tăng ca đến 300 giờ/năm, lao động nữ, chuyên cần, đánh giá tuân thủ nhãn hàng.',
     heroTitle: 'Dệt may, da giày: lương công đoạn minh bạch, tăng ca đúng luật.',
     heroLead: 'Mỗi mã hàng có hàng chục công đoạn, mỗi công đoạn một đơn giá. Cuối tháng, tổ trưởng cộng phiếu sản lượng, HR nhân đơn giá, công nhân tự tính trên giấy và so. Chỉ cần lệch vài trăm nghìn đồng là cả chuyền dừng máy. Thêm vào đó, nhãn hàng kiểm tra giờ làm, tăng ca, lương tối thiểu. HROnline đưa sản lượng, công, tăng ca và lương về cùng một dữ liệu để mọi người nhìn cùng một con số.',
     workforce: [
@@ -213,8 +213,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   construction: {
     key: 'construction', name: 'Xây dựng', group: 'production',
     short: 'Đội thi công rải khắp công trình, lao động thời vụ qua thầu phụ, chấm công bằng sổ tay của chỉ huy trưởng.',
-    metaTitle: 'Phần mềm nhân sự ngành xây dựng: chấm công công trường, lao động thời vụ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự xây dựng: chấm công GPS theo công trình, lao động thời vụ và thầu phụ, phân bổ chi phí nhân công theo dự án, thẻ an toàn, bảo hiểm tai nạn lao động.',
+    metaTitle: 'Phần mềm nhân sự xây dựng: chấm công công trường',
+    metaDescription: 'Nhân sự xây dựng: chấm công GPS theo công trình, lao động thời vụ và thầu phụ, chi phí nhân công theo dự án, thẻ an toàn, bảo hiểm tai nạn lao động.',
     heroTitle: 'Công trường ở xa, bảng công vẫn phải đúng đến từng ngày.',
     heroLead: 'Mỗi công trình là một văn phòng tạm thời với chỉ huy trưởng, kỹ sư, tổ đội và lao động thời vụ. Bảng công gửi về bằng ảnh chụp sổ tay, chi phí nhân công không tách được theo dự án, còn chứng nhận an toàn thì nằm rải rác. HROnline giúp chấm công theo vị trí công trình, quản lý lao động theo dự án và phân bổ chi phí nhân công đúng nơi phát sinh.',
     workforce: [
@@ -277,8 +277,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   agriculture: {
     key: 'agriculture', name: 'Nông nghiệp – chế biến nông thủy sản', group: 'production',
     short: 'Lao động mùa vụ đông theo vụ thu hoạch, làm việc ở nông trường xa, tăng ca sát mùa xuất khẩu.',
-    metaTitle: 'Phần mềm nhân sự nông nghiệp, chế biến thủy sản: lao động mùa vụ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự nông nghiệp và chế biến nông, thủy sản: lao động mùa vụ, chấm công nông trường, lương khoán sản lượng, tăng ca đến 300 giờ/năm, an toàn kho lạnh.',
+    metaTitle: 'Phần mềm nhân sự nông nghiệp, chế biến thủy sản',
+    metaDescription: 'Nhân sự nông nghiệp, chế biến nông thủy sản: lao động mùa vụ, chấm công nông trường, lương khoán sản lượng, tăng ca đến 300 giờ/năm, an toàn kho lạnh.',
     heroTitle: 'Mùa vụ cần người gấp, sau mùa vụ cần chốt sổ gọn.',
     heroLead: 'Vào vụ thu hoạch hay mùa chế biến xuất khẩu, doanh nghiệp cần thêm hàng trăm người trong vài tuần, ở nông trường hoặc xưởng chế biến xa văn phòng. Lương tính theo ký, theo thùng, theo ca; hết vụ thì chốt công, chốt bảo hiểm cho cả đợt. HROnline giúp tiếp nhận nhanh, chấm công tại chỗ và tính lương khoán theo sản lượng.',
     workforce: [
@@ -340,8 +340,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   pharma: {
     key: 'pharma', name: 'Dược phẩm – phân phối dược', group: 'commerce',
     short: 'Chứng chỉ hành nghề dược phải đúng người, đúng nơi; trình dược viên rải khắp tỉnh và lương thưởng theo doanh số.',
-    metaTitle: 'Phần mềm nhân sự ngành dược: chứng chỉ hành nghề, trình dược viên, nhà thuốc | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự dược phẩm và phân phối dược: quản lý chứng chỉ hành nghề dược, đào tạo GDP, GSP, GPP, trình dược viên theo địa bàn, lương thưởng doanh số, chuỗi nhà thuốc.',
+    metaTitle: 'Phần mềm nhân sự ngành dược: chứng chỉ, trình dược viên',
+    metaDescription: 'Nhân sự dược phẩm, phân phối dược: chứng chỉ hành nghề dược, đào tạo GDP, GSP, GPP, trình dược viên theo địa bàn, thưởng doanh số, chuỗi nhà thuốc.',
     heroTitle: 'Ngành dược: đúng người có chứng chỉ, đúng chỗ, đúng thời hạn.',
     heroLead: 'Doanh nghiệp dược vừa chịu quản lý chuyên ngành chặt chẽ vừa vận hành như một doanh nghiệp bán hàng: kho đạt chuẩn, nhà thuốc theo chuỗi, đội trình dược viên đi tuyến. HR phải biết ai đang đứng tên phụ trách chuyên môn ở đâu, ai đã được đào tạo chuẩn thực hành, và lương thưởng doanh số tính có đúng không.',
     workforce: [
@@ -402,7 +402,7 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   logistics: {
     key: 'logistics', name: 'Logistics – kho vận', group: 'services',
     short: 'Kho chạy 24/7 theo sóng đơn hàng, lao động thời vụ mùa cao điểm và tài xế giao hàng khó chấm công.',
-    metaTitle: 'Phần mềm nhân sự logistics, kho vận: ca kho 24/7, mùa cao điểm | HROnline',
+    metaTitle: 'Phần mềm nhân sự logistics, kho vận | HROnline',
     metaDescription: 'Nghiệp vụ nhân sự logistics và kho vận: xếp ca kho 24/7, lao động thời vụ mùa sale, lương theo sản lượng bốc xếp, giao nhận, chấm công tài xế, an toàn xe nâng.',
     heroTitle: 'Kho chạy theo sóng đơn hàng, nhân sự phải chạy theo kịp.',
     heroLead: 'Đơn hàng dồn theo các đợt khuyến mại, cuối năm, mùa xuất nhập khẩu. Kho cần thêm người trong vài ngày, ca đêm đông hơn ca ngày, và lương bốc xếp, soạn hàng tính theo sản lượng. HROnline giúp lập ca theo nhu cầu, tiếp nhận lao động thời vụ nhanh và tính đúng các loại công phức tạp.',
@@ -464,8 +464,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   transport: {
     key: 'transport', name: 'Vận tải – đội xe', group: 'services',
     short: 'Tài xế không ngồi văn phòng, thời gian lái xe bị luật giới hạn, lương theo chuyến và giấy phép lái xe phải còn hạn.',
-    metaTitle: 'Phần mềm nhân sự vận tải: tài xế, lương theo chuyến, thời gian lái xe | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự vận tải hành khách, hàng hóa, đội xe: thời gian lái xe liên tục, lương theo chuyến, giấy phép lái xe, khám sức khỏe tài xế, công tác phí, chấm công mobile.',
+    metaTitle: 'Phần mềm nhân sự vận tải: tài xế, lương chuyến | HROnline',
+    metaDescription: 'Nhân sự vận tải hành khách, hàng hóa, đội xe: thời gian lái xe liên tục, lương theo chuyến, giấy phép lái xe, khám sức khỏe tài xế, chấm công mobile.',
     heroTitle: 'Đội xe chạy khắp nơi, giờ lái và lương chuyến phải rõ ràng.',
     heroLead: 'Tài xế, phụ xe làm việc trên đường, không có máy chấm công. Lương tính theo chuyến, theo km, theo doanh thu; thời gian lái xe liên tục bị luật giới hạn; giấy phép lái xe và khám sức khỏe phải còn hiệu lực. HROnline giúp ghi nhận chuyến, chấm công trên mobile và giữ hồ sơ giấy tờ tài xế luôn được nhắc hạn.',
     workforce: [
@@ -526,8 +526,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   retail: {
     key: 'retail', name: 'Bán lẻ – chuỗi cửa hàng', group: 'commerce',
     short: 'Mỗi cửa hàng một lịch ca, nhân viên bán thời gian đông, hoa hồng doanh số và chênh lệch kiểm kê cuối tháng.',
-    metaTitle: 'Phần mềm nhân sự chuỗi bán lẻ: xếp ca cửa hàng, hoa hồng, part-time | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự bán lẻ: xếp ca theo cửa hàng và lưu lượng khách, nhân viên bán thời gian và BHXH, hoa hồng doanh số, điều chuyển giữa cửa hàng, bồi thường thiếu hụt hàng hóa.',
+    metaTitle: 'Phần mềm nhân sự chuỗi bán lẻ: xếp ca, hoa hồng | HROnline',
+    metaDescription: 'Nhân sự bán lẻ: xếp ca theo cửa hàng và lưu lượng khách, nhân viên part-time và BHXH, hoa hồng doanh số, điều chuyển cửa hàng, bồi thường thiếu hàng.',
     heroTitle: 'Hàng chục cửa hàng, mỗi nơi một lịch ca, một bảng công.',
     heroLead: 'Ở chuỗi bán lẻ, quản lý cửa hàng vừa bán hàng vừa xếp ca, chấm công, đào tạo người mới. Văn phòng nhận bảng công từ hàng chục nơi với định dạng khác nhau, hoa hồng doanh số tính tay, nhân viên bán thời gian ra vào liên tục. HROnline cho phép quản lý cửa hàng làm việc trên mobile, còn HR có dữ liệu chuẩn của toàn chuỗi.',
     workforce: [
@@ -591,8 +591,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   fnb: {
     key: 'fnb', name: 'Nhà hàng – F&B', group: 'commerce',
     short: 'Ca gãy giờ cao điểm, nhân viên bán thời gian đông, phí phục vụ và tiền tip phải chia công bằng.',
-    metaTitle: 'Phần mềm nhân sự nhà hàng, F&B: ca gãy, part-time, phí phục vụ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự F&B: xếp ca gãy theo giờ cao điểm, nhân viên bán thời gian và BHXH, chia phí phục vụ, an toàn thực phẩm, chứng nhận sức khỏe, biến động nhân viên cao.',
+    metaTitle: 'Phần mềm nhân sự nhà hàng, F&B: ca gãy | HROnline',
+    metaDescription: 'Nhân sự F&B: ca gãy theo giờ cao điểm, nhân viên part-time và BHXH, chia phí phục vụ, an toàn thực phẩm, chứng nhận sức khỏe, biến động nhân viên cao.',
     heroTitle: 'Giờ cao điểm thiếu một người là cả ca chậm.',
     heroLead: 'Nhà hàng sống bằng giờ cao điểm trưa và tối. Ca gãy, nhân viên bán thời gian, sinh viên, người mới vào làm tuần trước đã nghỉ tuần sau. Cuối tháng, quản lý nhà hàng gửi bảng công, phí phục vụ phải chia, nhân viên hỏi vì sao lương thấp hơn bạn. HROnline đưa ca, công, phí phục vụ và lương về một chỗ cho cả chuỗi.',
     workforce: [
@@ -655,8 +655,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   'multi-branch': {
     key: 'multi-branch', name: 'Tập đoàn – chuỗi nhiều pháp nhân', group: 'enterprise',
     short: 'Nhiều công ty con, nhiều chi nhánh, mỗi nơi một quy chế lương và một file Excel; tập đoàn không có số liệu hợp nhất.',
-    metaTitle: 'Phần mềm nhân sự cho tập đoàn, chuỗi nhiều pháp nhân, nhiều chi nhánh | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự cho tập đoàn và chuỗi nhiều pháp nhân: cây tổ chức nhiều cấp, quy chế lương theo đơn vị, điều chuyển giữa công ty, phân quyền dữ liệu, báo cáo hợp nhất.',
+    metaTitle: 'Phần mềm nhân sự tập đoàn, nhiều pháp nhân | HROnline',
+    metaDescription: 'Nhân sự tập đoàn, chuỗi nhiều pháp nhân: cây tổ chức nhiều cấp, quy chế lương theo đơn vị, điều chuyển giữa công ty, phân quyền dữ liệu, báo cáo hợp nhất.',
     heroTitle: 'Nhiều pháp nhân, một dữ liệu nhân sự để điều hành.',
     heroLead: 'Khi tập đoàn có nhiều công ty con, mỗi đơn vị dùng một bảng tính, một quy chế, một cách gọi chức danh. Ban điều hành hỏi tổng quân số và chi phí nhân sự, HR mất một tuần để gom. Điều chuyển một người giữa hai công ty là chấm dứt hợp đồng, ký mới, chuyển BHXH. HROnline quản lý nhiều pháp nhân trên một nền tảng với phân quyền theo đơn vị.',
     workforce: [
@@ -717,8 +717,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   hospitality: {
     key: 'hospitality', name: 'Khách sạn – resort', group: 'services',
     short: 'Vận hành 24/7, mùa cao điểm thiếu người, phí phục vụ chia theo điểm và nhân viên ở nhiều bộ phận khác hẳn nhau.',
-    metaTitle: 'Phần mềm nhân sự khách sạn, resort: ca 24/7, phí phục vụ, mùa vụ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự khách sạn và resort: xếp ca 24/7 theo bộ phận, phí phục vụ chia theo điểm, lao động mùa vụ, nhân viên ở nội trú, đào tạo tiêu chuẩn dịch vụ, chuyên gia nước ngoài.',
+    metaTitle: 'Phần mềm nhân sự khách sạn, resort: ca 24/7 | HROnline',
+    metaDescription: 'Nhân sự khách sạn, resort: xếp ca 24/7 theo bộ phận, phí phục vụ chia theo điểm, lao động mùa vụ, nhân viên nội trú, đào tạo dịch vụ, chuyên gia nước ngoài.',
     heroTitle: 'Khách sạn không bao giờ đóng cửa, lịch ca cũng không được phép hở.',
     heroLead: 'Lễ tân, buồng phòng, nhà hàng, bếp, kỹ thuật, an ninh, spa: mỗi bộ phận một kiểu ca và một cách tính công. Phí phục vụ chia theo điểm, mùa cao điểm cần thêm người, resort ở xa phải lo chỗ ở cho nhân viên. HROnline giúp xếp ca theo bộ phận và công suất phòng, chia phí phục vụ minh bạch và theo dõi tiêu chuẩn đào tạo dịch vụ.',
     workforce: [
@@ -780,8 +780,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   healthcare: {
     key: 'healthcare', name: 'Y tế – bệnh viện, phòng khám', group: 'services',
     short: 'Lịch trực 24/7, phụ cấp trực, giấy phép hành nghề có thời hạn và cập nhật kiến thức y khoa liên tục.',
-    metaTitle: 'Phần mềm nhân sự bệnh viện, phòng khám: lịch trực, giấy phép hành nghề | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự y tế tư nhân: lịch trực 24/7, phụ cấp trực, giấy phép hành nghề khám chữa bệnh có thời hạn, cập nhật kiến thức y khoa liên tục, bác sĩ cộng tác, lương theo ca khám.',
+    metaTitle: 'Phần mềm nhân sự bệnh viện, phòng khám: lịch trực',
+    metaDescription: 'Nhân sự y tế tư nhân: lịch trực 24/7, phụ cấp trực, giấy phép hành nghề có thời hạn, cập nhật kiến thức y khoa, bác sĩ cộng tác, lương theo ca khám.',
     heroTitle: 'Bệnh viện trực 24/7, hồ sơ hành nghề không được phép thiếu.',
     heroLead: 'Ở bệnh viện, phòng khám tư nhân, lịch trực là ràng buộc giữa chuyên môn, quy định và sức người. Bác sĩ cơ hữu, bác sĩ cộng tác, điều dưỡng, kỹ thuật viên, mỗi nhóm một kiểu ca và một cách trả lương. Giấy phép hành nghề có thời hạn và đòi hỏi cập nhật kiến thức liên tục. HROnline giúp lập lịch trực, tính phụ cấp trực và theo dõi hồ sơ hành nghề của từng người.',
     workforce: [
@@ -843,8 +843,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   services: {
     key: 'services', name: 'Dịch vụ – giải trí – vệ sinh tòa nhà', group: 'services',
     short: 'Nhân viên làm tại địa điểm của khách hàng, nhiều hợp đồng dịch vụ, mỗi nơi một lịch ca và một mức giá.',
-    metaTitle: 'Phần mềm nhân sự doanh nghiệp dịch vụ: nhân viên tại địa điểm khách hàng | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự dịch vụ: vệ sinh tòa nhà, quản lý vận hành, khu vui chơi giải trí, sự kiện; nhân viên làm tại địa điểm khách hàng, chấm công theo điểm, chi phí theo hợp đồng.',
+    metaTitle: 'Phần mềm nhân sự doanh nghiệp dịch vụ | HROnline',
+    metaDescription: 'Nhân sự dịch vụ: vệ sinh tòa nhà, quản lý vận hành, khu vui chơi, sự kiện; nhân viên làm tại địa điểm khách hàng, chấm công theo điểm, chi phí theo hợp đồng.',
     heroTitle: 'Nhân viên ở khắp các địa điểm khách hàng, dữ liệu về một nơi.',
     heroLead: 'Doanh nghiệp dịch vụ như vệ sinh tòa nhà, quản lý vận hành, khu vui chơi giải trí, sự kiện có nhân viên làm việc rải rác ở hàng chục địa điểm. Mỗi hợp đồng dịch vụ có định biên, lịch ca và yêu cầu riêng. HROnline giúp chấm công theo địa điểm, theo dõi định biên theo hợp đồng và tính chi phí nhân sự theo khách hàng.',
     workforce: [
@@ -904,8 +904,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   bpo: {
     key: 'bpo', name: 'BPO – tổng đài, chăm sóc khách hàng', group: 'services',
     short: 'Ca 24/7 theo lưu lượng cuộc gọi, ca đêm phục vụ khách hàng nước ngoài, KPI theo giây và nghỉ việc cao sau đào tạo.',
-    metaTitle: 'Phần mềm nhân sự BPO, tổng đài, contact center: ca 24/7, KPI | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự BPO và tổng đài: xếp ca theo lưu lượng, ca đêm, tuân thủ lịch, KPI chất lượng cuộc gọi, đào tạo đầu vào, nghỉ việc sớm, thưởng hiệu suất, bảo mật dữ liệu khách hàng.',
+    metaTitle: 'Phần mềm nhân sự BPO, tổng đài: ca 24/7 | HROnline',
+    metaDescription: 'Nhân sự BPO và tổng đài: xếp ca theo lưu lượng, ca đêm, tuân thủ lịch, KPI chất lượng cuộc gọi, nghỉ việc sớm, thưởng hiệu suất, bảo mật dữ liệu.',
     heroTitle: 'Tổng đài chạy theo lưu lượng, nhân sự phải chạy theo lịch.',
     heroLead: 'Doanh nghiệp BPO, tổng đài, chăm sóc khách hàng sống bằng việc có đúng số người đúng giờ. Ca phân theo lưu lượng, có ca đêm phục vụ thị trường khác múi giờ, KPI đo đến từng phút. Sau vài tuần đào tạo đầu vào, nhiều người nghỉ. HROnline giúp xếp ca theo nhu cầu, tính thưởng theo KPI và nhận diện sớm nguy cơ nghỉ việc.',
     workforce: [
@@ -966,8 +966,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   security: {
     key: 'security', name: 'Dịch vụ bảo vệ', group: 'services',
     short: 'Ca 12 giờ, mục tiêu bảo vệ rải khắp nơi, chứng chỉ nghiệp vụ bắt buộc và tăng ca luôn sát giới hạn.',
-    metaTitle: 'Phần mềm nhân sự công ty dịch vụ bảo vệ: ca 12 giờ, mục tiêu, chứng chỉ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự dịch vụ bảo vệ: ca 12 giờ và làm thêm giờ, chấm công tại mục tiêu, chứng chỉ nghiệp vụ bảo vệ, định biên theo hợp đồng, lương theo mục tiêu, biến động cao.',
+    metaTitle: 'Phần mềm nhân sự dịch vụ bảo vệ: ca 12 giờ | HROnline',
+    metaDescription: 'Nhân sự dịch vụ bảo vệ: ca 12 giờ và làm thêm giờ, chấm công tại mục tiêu, chứng chỉ nghiệp vụ, định biên theo hợp đồng, lương theo mục tiêu.',
     heroTitle: 'Mục tiêu bảo vệ ở khắp nơi, ca nào cũng phải có người.',
     heroLead: 'Công ty bảo vệ có hàng trăm nhân viên ở hàng chục mục tiêu, ca 12 giờ ngày đêm, đổi ca liên tục. Phần lớn ca 12 giờ là có làm thêm giờ, nên giới hạn 40 giờ/tháng luôn là bài toán. Nhân viên phải được huấn luyện nghiệp vụ trước khi làm việc. HROnline giúp chấm công tại mục tiêu, theo dõi giờ làm thêm và hồ sơ chứng chỉ của từng người.',
     workforce: [
@@ -1028,8 +1028,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   'real-estate': {
     key: 'real-estate', name: 'Bất động sản – môi giới', group: 'commerce',
     short: 'Đội kinh doanh đông, hoa hồng theo giao dịch trả nhiều đợt, chứng chỉ môi giới bắt buộc và biến động theo chu kỳ thị trường.',
-    metaTitle: 'Phần mềm nhân sự bất động sản, sàn môi giới: hoa hồng, chứng chỉ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự bất động sản và sàn môi giới: hoa hồng theo giao dịch trả nhiều đợt, cộng tác viên, chứng chỉ hành nghề môi giới, KPI kinh doanh, ban quản lý vận hành tòa nhà.',
+    metaTitle: 'Phần mềm nhân sự bất động sản, sàn môi giới | HROnline',
+    metaDescription: 'Nhân sự bất động sản, sàn môi giới: hoa hồng theo giao dịch trả nhiều đợt, cộng tác viên, chứng chỉ hành nghề môi giới, KPI kinh doanh, ban quản lý tòa nhà.',
     heroTitle: 'Hoa hồng nhiều đợt, đội kinh doanh nhiều tầng, số liệu một nơi.',
     heroLead: 'Ở doanh nghiệp bất động sản, đội kinh doanh có thể đông hơn khối văn phòng nhiều lần, gồm nhân viên chính thức và cộng tác viên. Hoa hồng tính theo giao dịch, trả theo tiến độ thanh toán của khách, chia cho nhiều tầng quản lý. Khi thị trường đổi chiều, đội ngũ tăng giảm rất nhanh. HROnline giúp quản lý hoa hồng, KPI và hồ sơ hành nghề trong một hệ thống.',
     workforce: [
@@ -1090,8 +1090,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   finance: {
     key: 'finance', name: 'Tài chính – ngân hàng – bảo hiểm', group: 'knowledge',
     short: 'Phân quyền dữ liệu lương nghiêm ngặt, KPI bán hàng theo sản phẩm, chứng chỉ chuyên môn và quy trình duyệt phải kiểm toán được.',
-    metaTitle: 'Phần mềm nhân sự ngân hàng, tài chính, bảo hiểm: KPI, tuân thủ | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự tài chính, ngân hàng, bảo hiểm: mạng lưới chi nhánh, KPI theo sản phẩm, chứng chỉ chuyên môn, đại lý bảo hiểm, phân quyền và nhật ký, đào tạo tuân thủ, kiểm soát nội bộ.',
+    metaTitle: 'Phần mềm nhân sự ngân hàng, tài chính, bảo hiểm',
+    metaDescription: 'Nhân sự tài chính, ngân hàng, bảo hiểm: mạng lưới chi nhánh, KPI theo sản phẩm, chứng chỉ chuyên môn, đại lý bảo hiểm, phân quyền, kiểm soát nội bộ.',
     heroTitle: 'Nhân sự tài chính: KPI rõ, quyền hạn chặt, mọi bước có dấu vết.',
     heroLead: 'Ngân hàng, công ty tài chính, bảo hiểm vận hành mạng lưới chi nhánh với hàng nghìn nhân viên bán hàng và giao dịch. KPI theo từng sản phẩm, chứng chỉ chuyên môn bắt buộc, đào tạo tuân thủ định kỳ, và kiểm soát nội bộ yêu cầu mọi thay đổi lương phải có người duyệt. HROnline đưa KPI, đào tạo, hồ sơ và quy trình duyệt vào một hệ thống có phân quyền và nhật ký.',
     workforce: [
@@ -1152,8 +1152,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   technology: {
     key: 'technology', name: 'Công nghệ – outsourcing phần mềm', group: 'knowledge',
     short: 'Kỹ sư làm theo dự án, OT khi chạy release, làm việc từ xa, freelancer và cạnh tranh giữ người rất gắt.',
-    metaTitle: 'Phần mềm nhân sự công ty công nghệ, outsourcing: dự án, OKR, remote | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự công nghệ và outsourcing phần mềm: phân bổ nhân sự theo dự án, OT và on-call, làm việc từ xa, freelancer, OKR và đánh giá năng lực, lộ trình kỹ thuật, giữ chân nhân tài.',
+    metaTitle: 'Phần mềm nhân sự công nghệ, outsourcing | HROnline',
+    metaDescription: 'Nhân sự công nghệ, outsourcing phần mềm: phân bổ theo dự án, OT và on-call, làm việc từ xa, freelancer, OKR, lộ trình kỹ thuật, giữ chân nhân tài.',
     heroTitle: 'Công ty công nghệ: người là tài sản, dữ liệu nhân sự phải theo kịp dự án.',
     heroLead: 'Ở công ty công nghệ và outsourcing, chi phí nhân sự là phần lớn chi phí. Kỹ sư chuyển dự án liên tục, OT khi chạy release, on-call cuối tuần, làm từ xa ở nhiều thành phố. Khách hàng nước ngoài trả theo giờ hoặc theo người, nên tỷ lệ nhân sự đang làm dự án quyết định lợi nhuận. HROnline giúp quản lý phân bổ, OT, đánh giá và lộ trình nghề nghiệp.',
     workforce: [
@@ -1214,8 +1214,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   education: {
     key: 'education', name: 'Giáo dục – trường học, trung tâm', group: 'knowledge',
     short: 'Lương theo tiết, giáo viên thỉnh giảng, giáo viên nước ngoài, năm học lệch năm tài chính và hè nghỉ dài.',
-    metaTitle: 'Phần mềm nhân sự trường học, trung tâm đào tạo: lương theo tiết, giáo viên | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự giáo dục tư thục: lương theo tiết, định mức giờ dạy, giáo viên thỉnh giảng, giáo viên nước ngoài, nghỉ hè, đánh giá giáo viên, bồi dưỡng chuyên môn.',
+    metaTitle: 'Phần mềm nhân sự trường học, trung tâm đào tạo',
+    metaDescription: 'Nhân sự giáo dục tư thục: lương theo tiết, định mức giờ dạy, giáo viên thỉnh giảng và nước ngoài, nghỉ hè, đánh giá giáo viên, bồi dưỡng chuyên môn.',
     heroTitle: 'Trường học, trung tâm: lương theo tiết, hồ sơ giáo viên rõ ràng.',
     heroLead: 'Trường tư thục, trung tâm ngoại ngữ, trung tâm kỹ năng tính lương giáo viên theo tiết, theo ca, theo lớp. Giáo viên thỉnh giảng dạy nhiều nơi, giáo viên nước ngoài cần giấy phép lao động, năm học không trùng năm tài chính. HROnline giúp ghi nhận tiết dạy, tính lương theo định mức và quản lý hồ sơ, chứng chỉ của đội ngũ.',
     workforce: [
@@ -1275,8 +1275,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   soe: {
     key: 'soe', name: 'Doanh nghiệp nhà nước', group: 'enterprise',
     short: 'Quỹ lương gắn kế hoạch sản xuất kinh doanh, thang bảng lương theo quy định, báo cáo cho chủ sở hữu và quy trình phê duyệt nhiều tầng.',
-    metaTitle: 'Phần mềm nhân sự doanh nghiệp nhà nước: quỹ lương, thang bảng lương | HROnline',
-    metaDescription: 'Nghiệp vụ nhân sự doanh nghiệp nhà nước: kế hoạch lao động và quỹ tiền lương, thang bảng lương, người quản lý doanh nghiệp, quy hoạch cán bộ, nâng lương, báo cáo chủ sở hữu, cài đặt On Premise.',
+    metaTitle: 'Phần mềm nhân sự doanh nghiệp nhà nước: quỹ lương',
+    metaDescription: 'Nhân sự doanh nghiệp nhà nước: kế hoạch lao động, quỹ tiền lương, thang bảng lương, người quản lý, quy hoạch cán bộ, báo cáo chủ sở hữu, On Premise.',
     heroTitle: 'Doanh nghiệp nhà nước: quỹ lương đúng kế hoạch, hồ sơ cán bộ đầy đủ.',
     heroLead: 'Doanh nghiệp nhà nước và doanh nghiệp có vốn nhà nước xây dựng kế hoạch lao động, quỹ lương gắn với chỉ tiêu sản xuất kinh doanh, báo cáo cho cơ quan đại diện chủ sở hữu. Hồ sơ cán bộ, quy hoạch, bổ nhiệm, nâng lương theo niên hạn cần chính xác tuyệt đối. HROnline giúp chuẩn hóa hồ sơ, tính lương theo thang bảng lương và theo dõi quỹ lương thực hiện so với kế hoạch.',
     workforce: [

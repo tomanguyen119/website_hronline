@@ -12,8 +12,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   fdi: {
     key: 'fdi', name: 'Foreign-invested enterprises', group: 'enterprise',
     short: 'Comply with Vietnamese labour law and meet the parent company’s control and reporting standards – often from two different sets of numbers.',
-    metaTitle: 'HR software for FDI companies in Vietnam: expats, PIT, group reporting | HROnline',
-    metaDescription: 'HR for foreign-invested enterprises in Vietnam: work permits, resident and non-resident PIT, social insurance for foreigners, multi-level approvals and HR cost reporting for the parent company.',
+    metaTitle: 'HR software for FDI companies in Vietnam | HROnline',
+    metaDescription: 'HR for FDI enterprises in Vietnam: work permits, resident and non-resident PIT, insurance for foreigners, multi-level approvals and HR cost reports.',
     heroTitle: 'FDI HR: compliant in Vietnam, transparent to head office.',
     heroLead: 'Foreign-invested companies live under two standards at once: Vietnam’s Labour Code, social insurance and PIT rules, and the group’s internal control, reporting and audit standards. When the two run on separate data, HR loses days every month reconciling them. HROnline brings records, contracts, time, payroll, insurance and approvals into one place.',
     workforce: [
@@ -78,8 +78,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   manufacturing: {
     key: 'manufacturing', name: 'Manufacturing', group: 'production',
     short: 'Thousands of workers, three shifts, overtime close to the legal cap and timesheets closed by hand from clock data every month end.',
-    metaTitle: 'HR software for factories in Vietnam: shifts, overtime, piece rates, safety | HROnline',
-    metaDescription: 'Manufacturing HR in Vietnam: three-shift rosters, 200–300 hour annual overtime caps, night-shift premiums, piece-rate pay, safety training, periodic health checks and volume hiring.',
+    metaTitle: 'HR software for factories: shifts, overtime, piece rates',
+    metaDescription: 'Manufacturing HR in Vietnam: three-shift rosters, 200–300 hour overtime caps, night premiums, piece rates, safety training and volume hiring.',
     heroTitle: 'The plant runs three shifts. Timesheets and payroll can’t be wrong.',
     heroLead: 'In a factory, one small timesheet error multiplies across thousands of people: missing night hours, wrong overtime multipliers, a forgotten hazard allowance. Workers find out on the payslip and a whole team walks to the office. HROnline links time clocks, rosters, overtime requests and payroll in one flow, so HR closes time in days instead of a week.',
     workforce: [
@@ -147,8 +147,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   garment: {
     key: 'garment', name: 'Garment & footwear', group: 'production',
     short: 'Piece rates by operation, output disputes every month end and up to 300 overtime hours a year that must be notified properly.',
-    metaTitle: 'HR software for garment and footwear factories: piece rates, 300-hour overtime | HROnline',
-    metaDescription: 'Garment and footwear HR in Vietnam: piece rates by operation and style, overtime up to 300 hours a year, female worker protection, attendance bonuses and brand compliance audits.',
+    metaTitle: 'HR software for garment and footwear: piece rates | HROnline',
+    metaDescription: 'Garment and footwear HR in Vietnam: piece rates by operation, overtime up to 300 hours a year, female worker protection and brand compliance audits.',
     heroTitle: 'Garment and footwear: transparent piece rates, lawful overtime.',
     heroLead: 'Each style has dozens of operations, each with its own rate. At month end team leaders add up output slips, HR multiplies by rates, workers do their own sums on paper and compare. A gap of a few hundred thousand dong can stop a whole line. Brands also audit hours, overtime and minimum wage. HROnline puts output, time, overtime and pay on the same data so everyone sees the same number.',
     workforce: [
@@ -212,8 +212,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   construction: {
     key: 'construction', name: 'Construction', group: 'production',
     short: 'Crews spread across sites, short-term labour through subcontractors and attendance kept in the site manager’s notebook.',
-    metaTitle: 'HR software for construction in Vietnam: site attendance, short-term labour | HROnline',
-    metaDescription: 'Construction HR in Vietnam: GPS attendance by site, short-term and subcontractor labour, labour cost by project, safety cards and occupational accident insurance.',
+    metaTitle: 'HR software for construction: site attendance | HROnline',
+    metaDescription: 'Construction HR in Vietnam: GPS attendance by site, short-term and subcontractor labour, labour cost by project, safety cards and accident insurance.',
     heroTitle: 'The site is far away. The timesheet still has to be right every day.',
     heroLead: 'Every project is a temporary office with a site manager, engineers, crews and short-term labour. Timesheets arrive as photos of notebooks, labour cost can’t be split by project and safety certificates are scattered. HROnline records attendance by site location, manages people by project and allocates labour cost where it is incurred.',
     workforce: [
@@ -276,8 +276,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   agriculture: {
     key: 'agriculture', name: 'Agriculture & food processing', group: 'production',
     short: 'Seasonal labour peaks at harvest, work on remote farms and overtime piles up during the export season.',
-    metaTitle: 'HR software for agriculture and seafood processing: seasonal labour | HROnline',
-    metaDescription: 'HR for agriculture and agri-food or seafood processing in Vietnam: seasonal labour, farm attendance, output-based pay, overtime up to 300 hours a year and cold-store safety.',
+    metaTitle: 'HR software for agriculture and seafood processing',
+    metaDescription: 'Agriculture and seafood processing HR in Vietnam: seasonal labour, farm attendance, output-based pay, overtime up to 300 hours and cold-store safety.',
     heroTitle: 'The season needs people fast. After the season, the books must close cleanly.',
     heroLead: 'At harvest or in export processing season, companies need hundreds of extra people within weeks, on farms or in plants far from head office. Pay is by kilo, crate or shift; at season end attendance and insurance close for the whole batch. HROnline helps onboard quickly, record attendance on the spot and calculate output-based pay.',
     workforce: [
@@ -339,8 +339,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   pharma: {
     key: 'pharma', name: 'Pharma & drug distribution', group: 'commerce',
     short: 'Pharmacist licences must match the right person and site; medical reps cover whole provinces and are paid on sales.',
-    metaTitle: 'HR software for pharma companies: pharmacist licences, medical reps, pharmacies | HROnline',
-    metaDescription: 'Pharma and drug distribution HR in Vietnam: pharmacist practising certificates, GDP, GSP and GPP training, medical reps by territory, sales-based pay and pharmacy chains.',
+    metaTitle: 'HR software for pharma: licences, medical reps | HROnline',
+    metaDescription: 'Pharma distribution HR in Vietnam: pharmacist certificates, GDP, GSP and GPP training, medical reps by territory, sales-based pay and pharmacy chains.',
     heroTitle: 'Pharma: the right licensed person, in the right place, on time.',
     heroLead: 'Pharma companies face strict sector regulation while running like a sales organisation: compliant warehouses, pharmacy chains and medical reps on the road. HR must know who is the licensed person in charge at which site, who has completed good-practice training and whether sales bonuses are right.',
     workforce: [
@@ -401,8 +401,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   logistics: {
     key: 'logistics', name: 'Logistics & warehousing', group: 'services',
     short: 'Warehouses run 24/7 in order waves, temporary labour in peak season and delivery drivers who are hard to track.',
-    metaTitle: 'HR software for logistics and warehousing: 24/7 shifts, peak season | HROnline',
-    metaDescription: 'Logistics and warehousing HR in Vietnam: 24/7 warehouse rosters, temporary labour for sale seasons, output-based handling pay, driver attendance and forklift safety.',
+    metaTitle: 'HR software for logistics and warehousing | HROnline',
+    metaDescription: 'Logistics and warehousing HR in Vietnam: 24/7 warehouse rosters, peak-season temps, output-based handling pay, driver attendance and forklift safety.',
     heroTitle: 'The warehouse moves in order waves. HR has to keep up.',
     heroLead: 'Orders surge with promotions, year end and import–export seasons. The warehouse needs extra people within days, night shifts are busier than day shifts, and picking and handling are paid on output. HROnline helps build rosters to demand, onboard temporary labour fast and calculate complex time types correctly.',
     workforce: [
@@ -463,8 +463,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   transport: {
     key: 'transport', name: 'Transport & fleets', group: 'services',
     short: 'Drivers never sit in an office, driving time is capped by law, pay is per trip and licences must stay valid.',
-    metaTitle: 'HR software for transport companies: drivers, trip pay, driving hours | HROnline',
-    metaDescription: 'HR for passenger and freight transport and fleets in Vietnam: continuous driving limits, trip-based pay, driving licences, driver health checks, trip expenses and mobile attendance.',
+    metaTitle: 'HR software for transport: drivers, trip pay | HROnline',
+    metaDescription: 'Transport and fleet HR in Vietnam: continuous driving limits, trip-based pay, driving licences, driver health checks, trip expenses and mobile attendance.',
     heroTitle: 'The fleet is everywhere. Driving hours and trip pay must be clear.',
     heroLead: 'Drivers and assistants work on the road with no time clock. Pay is per trip, per kilometre or a share of revenue; continuous driving is capped by law; licences and health certificates must be valid. HROnline records trips, takes attendance on mobile and keeps driver documents under expiry reminders.',
     workforce: [
@@ -525,8 +525,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   retail: {
     key: 'retail', name: 'Retail chains', group: 'commerce',
     short: 'Every store has its own roster, many part-timers, sales commission and stock-count shortfalls at month end.',
-    metaTitle: 'HR software for retail chains: store rostering, commission, part-time staff | HROnline',
-    metaDescription: 'Retail HR in Vietnam: store rosters by footfall, part-time staff and social insurance, sales commission, transfers between stores and lawful handling of stock shortfalls.',
+    metaTitle: 'HR software for retail chains: store rosters | HROnline',
+    metaDescription: 'Retail HR in Vietnam: store rosters by footfall, part-time staff and insurance, sales commission, store transfers and lawful handling of shortfalls.',
     heroTitle: 'Dozens of stores, each with its own roster and timesheet.',
     heroLead: 'In a retail chain, store managers sell, roster, take attendance and train newcomers all at once. Head office receives timesheets from dozens of stores in different formats, commission is calculated by hand and part-timers come and go constantly. HROnline lets store managers work on mobile while HR gets standard data for the whole chain.',
     workforce: [
@@ -590,8 +590,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   fnb: {
     key: 'fnb', name: 'Food & beverage', group: 'commerce',
     short: 'Split shifts around peak hours, many part-timers, and service charge and tips that must be shared fairly.',
-    metaTitle: 'HR software for restaurants and F&B: split shifts, part-time, service charge | HROnline',
-    metaDescription: 'F&B HR in Vietnam: split shifts around peak hours, part-time staff and social insurance, service charge distribution, food safety and health certificates, high turnover.',
+    metaTitle: 'HR software for restaurants and F&B: split shifts | HROnline',
+    metaDescription: 'F&B HR in Vietnam: split shifts around peak hours, part-time staff and insurance, service charge, food safety and health certificates, high turnover.',
     heroTitle: 'One person short at peak and the whole shift slows down.',
     heroLead: 'Restaurants live on lunch and dinner peaks. Split shifts, part-timers, students, a new hire who started last week and left this week. At month end managers send timesheets, the service charge must be shared and staff ask why they earned less than a colleague. HROnline brings shifts, time, service charge and pay into one place for the whole chain.',
     workforce: [
@@ -654,8 +654,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   'multi-branch': {
     key: 'multi-branch', name: 'Groups & multi-entity businesses', group: 'enterprise',
     short: 'Many subsidiaries and branches, each with its own pay policy and Excel file; the group has no consolidated view.',
-    metaTitle: 'HR software for groups and multi-entity, multi-branch businesses | HROnline',
-    metaDescription: 'HR for groups and multi-entity businesses in Vietnam: multi-level organisation, pay policies by entity, transfers between companies, scoped data access and consolidated reporting.',
+    metaTitle: 'HR software for groups and multi-entity businesses',
+    metaDescription: 'HR for groups and multi-entity businesses in Vietnam: multi-level structure, pay policies by entity, transfers, scoped data access, consolidated reports.',
     heroTitle: 'Many legal entities, one HR dataset to run the business.',
     heroLead: 'When a group has many subsidiaries, each uses its own spreadsheet, policy and job titles. Management asks for total headcount and HR cost, and HR needs a week to compile it. Moving one person between two companies means terminating, signing anew and transferring social insurance. HROnline manages many entities on one platform with access scoped by unit.',
     workforce: [
@@ -716,8 +716,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   hospitality: {
     key: 'hospitality', name: 'Hotels & resorts', group: 'services',
     short: '24/7 operations, staff shortages in peak season, service charge shared by points and departments that work completely differently.',
-    metaTitle: 'HR software for hotels and resorts: 24/7 rosters, service charge, seasonal staff | HROnline',
-    metaDescription: 'Hotel and resort HR in Vietnam: 24/7 rosters by department, service charge shared by points, seasonal labour, staff housing, service-standard training and expatriate managers.',
+    metaTitle: 'HR software for hotels and resorts: 24/7 rosters | HROnline',
+    metaDescription: 'Hotel and resort HR in Vietnam: 24/7 rosters by department, service charge by points, seasonal labour, staff housing and expatriate managers.',
     heroTitle: 'A hotel never closes. Its roster can’t have gaps either.',
     heroLead: 'Front office, housekeeping, F&B, kitchen, engineering, security, spa: each department has its own shift pattern and way of counting time. Service charge is shared by points, peak season needs extra people and remote resorts must house their staff. HROnline helps roster by department and occupancy, share service charge transparently and track service-standard training.',
     workforce: [
@@ -779,8 +779,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   healthcare: {
     key: 'healthcare', name: 'Hospitals & clinics', group: 'services',
     short: '24/7 duty rosters, on-call allowances, time-limited practising licences and continuing medical education.',
-    metaTitle: 'HR software for hospitals and clinics: duty rosters, practising licences | HROnline',
-    metaDescription: 'Private healthcare HR in Vietnam: 24/7 duty rosters, on-call allowances, time-limited medical practising licences, continuing medical education, visiting doctors and per-session pay.',
+    metaTitle: 'HR software for hospitals and clinics: rosters | HROnline',
+    metaDescription: 'Private healthcare HR in Vietnam: 24/7 duty rosters, on-call allowances, medical practising licences, continuing education and per-session pay.',
     heroTitle: 'The hospital is on duty 24/7. Practising records can’t have gaps.',
     heroLead: 'In private hospitals and clinics, the duty roster balances clinical needs, regulation and human limits. Staff doctors, visiting doctors, nurses and technicians each have their own shift pattern and pay method. Practising licences are time-limited and require continuing education. HROnline helps build duty rosters, calculate on-call allowances and track each person’s practising records.',
     workforce: [
@@ -842,8 +842,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   services: {
     key: 'services', name: 'Facility, leisure & event services', group: 'services',
     short: 'Staff work at client sites under many service contracts, each with its own roster and price.',
-    metaTitle: 'HR software for service companies: staff at client sites | HROnline',
-    metaDescription: 'HR for service businesses in Vietnam: building cleaning, facility management, leisure venues and events; staff at client sites, site-based attendance and cost by contract.',
+    metaTitle: 'HR software for service companies | HROnline',
+    metaDescription: 'Service business HR in Vietnam: cleaning, facility management, leisure venues and events; staff at client sites, site attendance and cost by contract.',
     heroTitle: 'Staff at client sites everywhere, data in one place.',
     heroLead: 'Service businesses such as building cleaning, facility management, leisure venues and events have staff spread across dozens of locations. Each service contract has its own headcount, roster and requirements. HROnline records attendance by site, tracks staffing against each contract and calculates HR cost by client.',
     workforce: [
@@ -903,8 +903,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   bpo: {
     key: 'bpo', name: 'BPO & contact centres', group: 'services',
     short: '24/7 shifts driven by call volume, night shifts for overseas clients, KPIs measured in seconds and high attrition after training.',
-    metaTitle: 'HR software for BPO and contact centres: 24/7 shifts, KPIs | HROnline',
-    metaDescription: 'BPO and contact centre HR in Vietnam: volume-based rostering, night shifts, schedule adherence, quality KPIs, induction training, early attrition, performance bonuses and customer data protection.',
+    metaTitle: 'HR software for BPO and contact centres | HROnline',
+    metaDescription: 'BPO and contact centre HR in Vietnam: volume-based rostering, night shifts, schedule adherence, quality KPIs, early attrition and customer data protection.',
     heroTitle: 'The contact centre follows call volume. HR follows the schedule.',
     heroLead: 'BPO firms, contact centres and customer service teams depend on having the right number of people at the right time. Shifts follow volume, night shifts serve other time zones and KPIs are measured by the minute. After weeks of induction, many leave. HROnline helps roster to demand, calculate KPI bonuses and spot attrition risk early.',
     workforce: [
@@ -965,8 +965,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   security: {
     key: 'security', name: 'Security services', group: 'services',
     short: '12-hour shifts, guard posts everywhere, mandatory professional training and overtime always near the cap.',
-    metaTitle: 'HR software for security companies: 12-hour shifts, posts, certificates | HROnline',
-    metaDescription: 'Security services HR in Vietnam: 12-hour shifts and overtime limits, attendance at guard posts, guard training certificates, staffing by contract, pay by post and high turnover.',
+    metaTitle: 'HR software for security companies: 12-hour shifts',
+    metaDescription: 'Security services HR in Vietnam: 12-hour shifts, overtime limits, attendance at guard posts, guard certificates, staffing by contract and pay by post.',
     heroTitle: 'Guard posts everywhere, and every shift must be covered.',
     heroLead: 'A security company has hundreds of guards at dozens of posts, 12-hour day and night shifts and constant swaps. Most 12-hour shifts include overtime, so the 40-hour monthly cap is a permanent challenge. Guards must be trained before they start. HROnline records attendance at each post, tracks overtime and keeps each person’s certificates.',
     workforce: [
@@ -1027,8 +1027,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   'real-estate': {
     key: 'real-estate', name: 'Real estate & brokerage', group: 'commerce',
     short: 'Large sales teams, commission per deal paid in instalments, mandatory broker certificates and swings with the market cycle.',
-    metaTitle: 'HR software for real estate and brokerage firms: commission, certificates | HROnline',
-    metaDescription: 'Real estate and brokerage HR in Vietnam: commission per deal paid in instalments, collaborators, broker practising certificates, sales KPIs and building management teams.',
+    metaTitle: 'HR software for real estate: commission | HROnline',
+    metaDescription: 'Real estate and brokerage HR in Vietnam: commission per deal in instalments, collaborators, broker certificates, sales KPIs and building management.',
     heroTitle: 'Commission in instalments, multi-layer sales teams, numbers in one place.',
     heroLead: 'In real estate, sales teams can outnumber the back office many times over, with employees and collaborators side by side. Commission is earned per deal, paid as the client pays instalments and split across several management layers. When the market turns, teams grow and shrink fast. HROnline manages commission, KPIs and practising records in one system.',
     workforce: [
@@ -1089,8 +1089,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   finance: {
     key: 'finance', name: 'Banking, finance & insurance', group: 'knowledge',
     short: 'Strict payroll data access, product-based sales KPIs, professional certificates and approval trails that must survive audit.',
-    metaTitle: 'HR software for banks, finance and insurance companies: KPIs, compliance | HROnline',
-    metaDescription: 'Banking, finance and insurance HR in Vietnam: branch networks, product KPIs, professional certificates, insurance agents, access control and logs, compliance training and internal control.',
+    metaTitle: 'HR software for banks, finance, insurance | HROnline',
+    metaDescription: 'Banking, finance and insurance HR in Vietnam: branch networks, product KPIs, certificates, insurance agents, access logs and compliance training.',
     heroTitle: 'Financial-sector HR: clear KPIs, tight access, a trail for every step.',
     heroLead: 'Banks, finance and insurance companies run branch networks with thousands of sales and service staff. KPIs by product, mandatory certificates, periodic compliance training, and internal control that requires every pay change to have an approver. HROnline brings KPIs, training, records and approvals into one system with scoped access and logs.',
     workforce: [
@@ -1151,8 +1151,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   technology: {
     key: 'technology', name: 'Technology & software outsourcing', group: 'knowledge',
     short: 'Engineers on projects, overtime at release time, remote work, freelancers and fierce competition to keep people.',
-    metaTitle: 'HR software for tech and software outsourcing companies: projects, OKRs, remote | HROnline',
-    metaDescription: 'Technology and software outsourcing HR in Vietnam: project allocation, overtime and on-call, remote work, freelancers, OKRs and competency reviews, technical career paths and retention.',
+    metaTitle: 'HR software for tech and outsourcing: projects, OKRs',
+    metaDescription: 'Tech and software outsourcing HR in Vietnam: project allocation, overtime and on-call, remote work, freelancers, OKRs, career paths and retention.',
     heroTitle: 'Tech companies: people are the asset, and HR data must keep up with projects.',
     heroLead: 'In tech and outsourcing companies, people are most of the cost. Engineers switch projects constantly, work overtime at release, take weekend on-call and work remotely across cities. Overseas clients pay by the hour or by the head, so the share of staff on billable projects drives profit. HROnline helps manage allocation, overtime, reviews and career paths.',
     workforce: [
@@ -1213,8 +1213,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   education: {
     key: 'education', name: 'Schools & training centres', group: 'knowledge',
     short: 'Pay per teaching period, visiting teachers, foreign teachers, a school year out of step with the financial year and long summer breaks.',
-    metaTitle: 'HR software for schools and training centres: pay per period, teachers | HROnline',
-    metaDescription: 'Private education HR in Vietnam: pay per teaching period, teaching load norms, visiting teachers, foreign teachers, summer breaks, teacher reviews and professional development.',
+    metaTitle: 'HR software for schools and training centres | HROnline',
+    metaDescription: 'Private education HR in Vietnam: pay per teaching period, load norms, visiting and foreign teachers, summer breaks, teacher reviews and development.',
     heroTitle: 'Schools and centres: pay per period, clear teacher records.',
     heroLead: 'Private schools, language centres and skills centres pay teachers per period, per session or per class. Visiting teachers teach at several places, foreign teachers need work permits and the school year doesn’t match the financial year. HROnline records teaching periods, calculates pay against load norms and manages staff records and certificates.',
     workforce: [
@@ -1274,8 +1274,8 @@ export const industries: Record<IndustryKey, IndustryContent> = {
   soe: {
     key: 'soe', name: 'State-owned enterprises', group: 'enterprise',
     short: 'Payroll funds tied to business plans, regulated pay scales, reporting to the owner and multi-layer approvals.',
-    metaTitle: 'HR software for state-owned enterprises in Vietnam: payroll fund, pay scales | HROnline',
-    metaDescription: 'HR for state-owned enterprises in Vietnam: labour plans and payroll funds, pay scales, enterprise managers, succession planning, grade increments, owner reporting and On Premise deployment.',
+    metaTitle: 'HR software for state-owned enterprises: payroll fund',
+    metaDescription: 'HR for state-owned enterprises in Vietnam: labour plans, payroll funds, pay scales, enterprise managers, succession, owner reporting and On Premise.',
     heroTitle: 'State-owned enterprises: payroll fund on plan, complete staff records.',
     heroLead: 'State-owned enterprises and companies with state capital plan labour and payroll funds against business targets and report to the owner’s representative agency. Staff records, succession plans, appointments and seniority-based increments must be exact. HROnline standardises records, runs payroll on pay scales and tracks the actual payroll fund against plan.',
     workforce: [

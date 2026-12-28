@@ -5,8 +5,8 @@ import { migration } from './migration';
 type Item = { title: string; text: string };
 
 export const pricing = {
-  metaTitle: 'Bảng giá phần mềm quản lý nhân sự HROnline – On Cloud & On Premise',
-  metaDescription: 'Bảng giá HROnline theo hai hình thức triển khai On Cloud và On Premise, mỗi hình thức bốn gói. Báo giá theo quy mô nhân sự, phân hệ và yêu cầu triển khai – liên hệ báo giá.',
+  metaTitle: 'Bảng giá phần mềm nhân sự HROnline – On Cloud, On Premise',
+  metaDescription: 'Bảng giá HROnline theo hai hình thức On Cloud và On Premise, mỗi hình thức bốn gói. Báo giá theo quy mô nhân sự, phân hệ và phạm vi triển khai.',
   eyebrow: 'Bảng giá', title: 'Hai hình thức triển khai, báo giá theo đúng nhu cầu',
   lead: 'Chọn On Cloud nếu muốn dùng ngay mà không phải vận hành máy chủ, hoặc On Premise nếu dữ liệu nhân sự cần nằm trên hạ tầng của doanh nghiệp. Cả hai dùng cùng một nền tảng; giá được báo theo số nhân viên, phân hệ và phạm vi triển khai.',
   priceLabel: 'Liên hệ báo giá',

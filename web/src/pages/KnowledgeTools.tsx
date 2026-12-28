@@ -4,7 +4,7 @@ import { Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { Bullets, DetailLayout, Disclaimer, ItemCard, KcFaq, KcHero, KcNav, RefList, Related, SectionTitle, itemId, useKc } from '../components/knowledge/kc';
 import { calculators } from '../components/knowledge/calculators';
-import { registerKcHead } from '../knowledge/head';
+import { kcTitle, registerKcHead } from '../knowledge/head';
 import type { Tool } from '../knowledge/types';
 import { kcPages } from '../knowledge/ui';
 
@@ -16,7 +16,7 @@ registerKcHead(['kc-tool'], (page, locale) => {
   const t = byKey.get(page.param!)!;
   const x = t[locale];
   return {
-    name: x.title, title: `${x.title} 2027 | HROnline`, description: x.summary, faq: x.faq,
+    name: x.title, title: kcTitle(x.metaTitle ?? `${x.title} 2027`), description: x.metaDescription ?? x.summary, faq: x.faq,
     jsonLd: [{ '@type': 'WebApplication', name: x.title, description: x.summary, applicationCategory: 'FinanceApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: locale === 'vi' ? 'vi-VN' : 'en' }],
   };
 });

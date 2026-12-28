@@ -4,7 +4,7 @@ import { migration } from './migration';
 
 export const pricing: PricingContent = {
   metaTitle: 'HROnline pricing – HR software On Cloud & On Premise',
-  metaDescription: 'HROnline pricing for two deployment options, On Cloud and On Premise, each with four plans. Quotes depend on headcount, modules and implementation scope – contact us for a quote.',
+  metaDescription: 'HROnline pricing for two deployment options, On Cloud and On Premise, four plans each. Quotes depend on headcount, modules and implementation scope.',
   eyebrow: 'Pricing', title: 'Two ways to deploy, quoted to what you need',
   lead: 'Choose On Cloud to start without running servers, or On Premise when HR data must stay on your own infrastructure. Both run the same platform; quotes depend on headcount, modules and implementation scope.',
   priceLabel: 'Contact for a quote',

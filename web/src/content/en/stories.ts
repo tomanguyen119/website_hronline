@@ -4,7 +4,7 @@ import type { StoriesContent } from '../types';
 export const stories: StoriesContent = {
   'sushi-tei': {
     key: 'sushi-tei', kind: 'case',
-    title: 'Sushi Tei manages shifts, attendance and payroll across its restaurant chain with HROnline',
+    title: 'Sushi Tei manages shifts, attendance and payroll across its restaurant chain with HROnline', metaTitle: 'Sushi Tei: shifts, attendance and payroll across restaurants',
     metaDescription: 'Sushi Tei, a Japanese restaurant brand with 80+ restaurants in 9 countries, uses HROnline for shift scheduling, leave, multi-method attendance and payroll.',
     customer: 'Sushi Tei', industry: 'Restaurants – F&B', industryKey: 'fnb', date: '2025-03-08', cover: 'roster',
     summary: 'Sushi Tei is a Japanese restaurant brand with more than 80 restaurants in 9 countries. Branch expansion and the seasonality of F&B place high demands on shift scheduling, attendance and payroll.',
@@ -72,7 +72,7 @@ export const stories: StoriesContent = {
 
   'jumbo-seafood': {
     key: 'jumbo-seafood', kind: 'case',
-    title: 'Jumbo Seafood runs flexible shifts and accurate payroll with HROnline',
+    title: 'Jumbo Seafood runs flexible shifts and accurate payroll with HROnline', metaTitle: 'Jumbo Seafood: flexible shifts and accurate payroll',
     metaDescription: 'Jumbo Seafood, a seafood restaurant brand from Singapore, uses HROnline in Vietnam for flexible shift management, accurate payroll and staff management.',
     customer: 'Jumbo Seafood', industry: 'Restaurants – F&B', industryKey: 'fnb', date: '2025-03-08', cover: 'shiftSetup',
     summary: 'Jumbo Seafood is a seafood restaurant brand from Singapore operating in Vietnam, needing flexible shift management and accurate payroll for its restaurant teams.',
@@ -84,7 +84,7 @@ export const stories: StoriesContent = {
 
   'gas-south': {
     key: 'gas-south', kind: 'news',
-    title: 'HR management software project kicks off at Southern Gas Trading JSC',
+    title: 'HR management software project kicks off at Southern Gas Trading JSC', metaTitle: 'HR software project kicks off at Southern Gas Trading JSC',
     metaDescription: 'On 1 October 2024, SoftOne and Southern Gas Trading JSC launched an HROnline HR software project for 1,200+ employees from Ca Mau to Nghe An.',
     customer: 'Southern Gas Trading JSC', industry: 'Energy – gas', date: '2025-03-24', cover: 'employee360',
     summary: 'On 1 October 2024, Southern Gas Trading JSC and SoftOne launched the "HR management software" project (DX07). The company has more than 1,200 employees from Ca Mau to Nghe An, working in LPG and CNG / LNG trading and LPG cylinder production.',
@@ -102,7 +102,7 @@ export const stories: StoriesContent = {
 
   'vt-healthcare': {
     key: 'vt-healthcare', kind: 'case',
-    title: 'A medical equipment distributor standardises HR management with HROnline',
+    title: 'A medical equipment distributor standardises HR management with HROnline', metaTitle: 'Medical equipment distributor standardises HR management',
     metaDescription: 'A medical equipment distributor with 25+ years, ISO 9001 / GSP warehouses and 4 offices across Vietnam uses HROnline for C&B, hiring and training.',
     customer: 'VT Healthcare', industry: 'Medical equipment', industryKey: 'healthcare', date: '2025-03-08', cover: 'kpiOverview',
     summary: 'The company has distributed medical equipment for more than 25 years, operates ISO 9001 / GSP-compliant warehouses and has 4 offices in Ho Chi Minh City, Hanoi, Da Nang and Can Tho.',
@@ -210,7 +210,7 @@ export const stories: StoriesContent = {
 
   'seminar-hcmc': {
     key: 'seminar-hcmc', kind: 'news',
-    title: 'HROnline at the "Capacity Building – Digital Transformation for Businesses" seminar',
+    title: 'HROnline at the "Capacity Building – Digital Transformation for Businesses" seminar', metaTitle: 'HROnline at a digital transformation seminar for businesses',
     metaDescription: 'On 31 March 2021, the Ministry of Planning and Investment and the HCMC People’s Committee held a digital transformation seminar attended by HROnline.',
     customer: 'Ministry of Planning and Investment – HCMC People’s Committee', industry: 'Event', date: '2021-04-01',
     summary: 'On 31 March 2021, the Ministry of Planning and Investment and the Ho Chi Minh City People’s Committee held the seminar "Capacity Building – Digital Transformation for Businesses". HROnline, Base, Atalink and Digitech presented their solutions.',

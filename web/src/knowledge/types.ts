@@ -8,7 +8,7 @@ export interface DocBlock { h?: string; p?: string[]; fields?: string[]; table?:
 export interface Sheet { name: string; cols: string[]; rows: (string | number)[][]; widths?: number[]; notes?: string[] }
 
 export interface TemplateText {
-  slug: string; title: string; summary: string;
+  slug: string; title: string; summary: string; metaTitle?: string; metaDescription?: string;
   /** The real problem HR runs into without this form. */
   pain: string;
   purpose: string[]; legal: Ref[]; fields: { name: string; note: string }[]; mistakes: string[]; faq: Faq[];
@@ -26,7 +26,7 @@ export type TemplateGroup = (typeof templateGroups)[number];
 export type LawType = 'code' | 'law' | 'resolution' | 'decree' | 'circular' | 'decision';
 export type LawStatus = 'in-force' | 'replaced' | 'upcoming';
 export interface LawText {
-  slug: string; title: string; summary: string; pain: string;
+  slug: string; title: string; summary: string; pain: string; metaTitle?: string; metaDescription?: string;
   mustDo: string[]; keyArticles: Ref[]; faq: Faq[]; note?: string;
 }
 export interface Law {
@@ -37,7 +37,7 @@ export interface Law {
 }
 
 export interface ToolText {
-  slug: string; title: string; summary: string; pain: string;
+  slug: string; title: string; summary: string; pain: string; metaTitle?: string; metaDescription?: string;
   how: string[]; legal: Ref[]; faq: Faq[]; example?: string;
 }
 export interface Tool { key: string; calc: string; order?: number; popular?: boolean; laws: string[]; templates: string[]; articles: string[]; vi: ToolText; en: ToolText }

@@ -8,7 +8,7 @@ import type { StoriesContent } from '../types';
 export const stories: StoriesContent = {
   'sushi-tei': {
     key: 'sushi-tei', kind: 'case',
-    title: 'Sushi Tei quản lý ca làm việc, chấm công và tính lương cho chuỗi nhà hàng với HROnline',
+    title: 'Sushi Tei quản lý ca làm việc, chấm công và tính lương cho chuỗi nhà hàng với HROnline', metaTitle: 'Sushi Tei: ca làm, chấm công và tính lương chuỗi nhà hàng',
     metaDescription: 'Sushi Tei – chuỗi nhà hàng Nhật Bản hơn 80 nhà hàng tại 9 quốc gia – dùng HROnline để quản lý ca làm việc, nghỉ phép, chấm công nhiều hình thức và tính lương.',
     customer: 'Sushi Tei', industry: 'Nhà hàng – F&B', industryKey: 'fnb', date: '2025-03-08', cover: 'roster',
     summary: 'Sushi Tei là thương hiệu nhà hàng Nhật Bản với hơn 80 nhà hàng tại 9 quốc gia. Mở rộng chi nhánh và tính thời vụ của ngành F&B đặt ra yêu cầu cao về quản lý ca làm việc, chấm công và tính lương.',
@@ -76,7 +76,7 @@ export const stories: StoriesContent = {
 
   'jumbo-seafood': {
     key: 'jumbo-seafood', kind: 'case',
-    title: 'Jumbo Seafood quản lý ca linh hoạt và tính lương chính xác với HROnline',
+    title: 'Jumbo Seafood quản lý ca linh hoạt và tính lương chính xác với HROnline', metaTitle: 'Jumbo Seafood: ca linh hoạt, tính lương chính xác',
     metaDescription: 'Jumbo Seafood, thương hiệu nhà hàng hải sản từ Singapore, dùng HROnline để quản lý ca làm việc linh hoạt, tính lương chính xác và quản lý nhân viên.',
     customer: 'Jumbo Seafood', industry: 'Nhà hàng – F&B', industryKey: 'fnb', date: '2025-03-08', cover: 'shiftSetup',
     summary: 'Jumbo Seafood là thương hiệu nhà hàng hải sản từ Singapore hoạt động tại Việt Nam, cần quản lý ca làm việc linh hoạt và tính lương chính xác cho đội ngũ nhà hàng.',
@@ -88,7 +88,7 @@ export const stories: StoriesContent = {
 
   'gas-south': {
     key: 'gas-south', kind: 'news',
-    title: 'Khởi động dự án phần mềm quản lý nhân sự cho Công ty CP Kinh doanh Khí miền Nam',
+    title: 'Khởi động dự án phần mềm quản lý nhân sự cho Công ty CP Kinh doanh Khí miền Nam', metaTitle: 'Khởi động dự án phần mềm nhân sự tại Khí miền Nam',
     metaDescription: 'Ngày 01/10/2024, SoftOne và Công ty CP Kinh doanh Khí miền Nam khởi động dự án phần mềm quản lý nhân sự HROnline cho hơn 1.200 nhân sự từ Cà Mau đến Nghệ An.',
     customer: 'Công ty CP Kinh doanh Khí miền Nam', industry: 'Năng lượng – khí', date: '2025-03-24', cover: 'employee360',
     summary: 'Ngày 01/10/2024, Công ty CP Kinh doanh Khí miền Nam và SoftOne khởi động dự án "Phần mềm quản lý nhân sự" (DX07). Doanh nghiệp có hơn 1.200 nhân sự hoạt động từ Cà Mau đến Nghệ An trong các lĩnh vực kinh doanh LPG, CNG / LNG và sản xuất vỏ bình LPG.',
@@ -106,7 +106,7 @@ export const stories: StoriesContent = {
 
   'vt-healthcare': {
     key: 'vt-healthcare', kind: 'case',
-    title: 'Doanh nghiệp phân phối thiết bị y tế chuẩn hoá quản trị nhân sự với HROnline',
+    title: 'Doanh nghiệp phân phối thiết bị y tế chuẩn hoá quản trị nhân sự với HROnline', metaTitle: 'Nhà phân phối thiết bị y tế chuẩn hoá quản trị nhân sự',
     metaDescription: 'Doanh nghiệp hơn 25 năm phân phối thiết bị y tế, kho đạt ISO 9001 / GSP, 4 văn phòng ở ba miền dùng HROnline cho C&B, tuyển dụng, đánh giá và đào tạo.',
     customer: 'VT Healthcare', industry: 'Thiết bị y tế', industryKey: 'healthcare', date: '2025-03-08', cover: 'kpiOverview',
     summary: 'Doanh nghiệp có hơn 25 năm phân phối thiết bị y tế, hệ thống kho đạt chuẩn ISO 9001 / GSP và 4 văn phòng tại TP.HCM, Hà Nội, Đà Nẵng và Cần Thơ.',
@@ -130,7 +130,7 @@ export const stories: StoriesContent = {
 
   'ql-vietnam': {
     key: 'ql-vietnam', kind: 'case',
-    title: 'QL Việt Nam quản trị nhân sự nông nghiệp công nghệ cao với HROnline',
+    title: 'QL Việt Nam quản trị nhân sự nông nghiệp công nghệ cao với HROnline', metaTitle: 'QL Việt Nam: quản trị nhân sự nông nghiệp công nghệ cao',
     metaDescription: 'QL Việt Nam, thuộc QL Malaysia, có ba công ty 100% vốn nước ngoài và hai trang trại công nghệ cao, dùng HROnline cho tuyển dụng, đào tạo, chấm công, lương.',
     customer: 'QL Việt Nam', industry: 'Nông nghiệp – sản xuất trứng', industryKey: 'agriculture', date: '2025-03-08', cover: 'gpsAttendance',
     summary: 'QL Việt Nam thuộc QL Malaysia, hoạt động trong lĩnh vực nông nghiệp và sản xuất trứng gà với ba công ty 100% vốn nước ngoài và hai trang trại công nghệ cao.',
@@ -142,7 +142,7 @@ export const stories: StoriesContent = {
 
   'manufacturing-payroll': {
     key: 'manufacturing-payroll', kind: 'case',
-    title: 'TenPao tự động hoá tính lương cho doanh nghiệp sản xuất với HROnline',
+    title: 'TenPao tự động hoá tính lương cho doanh nghiệp sản xuất với HROnline', metaTitle: 'TenPao tự động hoá tính lương cho nhà máy sản xuất',
     metaDescription: 'TenPao, tập đoàn sản xuất bộ nguồn điện thành lập năm 1979 với hàng nghìn nhân viên, dùng HROnline để tự động hoá tính lương và quản lý các khoản phụ cấp.',
     customer: 'TenPao', industry: 'Sản xuất', industryKey: 'manufacturing', date: '2025-03-08', cover: 'payrollConfig', logo: 'tenpao.webp',
     summary: 'TenPao được thành lập năm 1979, có 45 năm kinh nghiệm trong lĩnh vực nguồn điện và hàng nghìn nhân viên. Quy mô lớn khiến việc tính lương và phụ cấp thủ công tốn nhiều thời gian.',
@@ -214,7 +214,7 @@ export const stories: StoriesContent = {
 
   'seminar-hcmc': {
     key: 'seminar-hcmc', kind: 'news',
-    title: 'HROnline tại hội thảo "Phát triển năng lực – Chuyển đổi số cho doanh nghiệp"',
+    title: 'HROnline tại hội thảo "Phát triển năng lực – Chuyển đổi số cho doanh nghiệp"', metaTitle: 'HROnline tại hội thảo Chuyển đổi số cho doanh nghiệp',
     metaDescription: 'Ngày 31/03/2021, Bộ KH&ĐT phối hợp UBND TP.HCM tổ chức hội thảo "Phát triển năng lực – Chuyển đổi số cho doanh nghiệp" với sự tham gia của HROnline.',
     customer: 'Bộ KH&ĐT – UBND TP.HCM', industry: 'Sự kiện', date: '2021-04-01',
     summary: 'Ngày 31/03/2021, Bộ Kế hoạch và Đầu tư phối hợp cùng UBND TP.HCM tổ chức hội thảo "Phát triển năng lực – Chuyển đổi số cho doanh nghiệp". HROnline, Base, Atalink và Digitech tham gia giới thiệu giải pháp.',

@@ -9,8 +9,8 @@ import type { AgentDetail } from '../types';
  */
 export const agentDetails: Record<AgentCode, AgentDetail> = {
   'att.timesheet': {
-    metaTitle: 'Timesheet check AI agent – review attendance before cut-off | HROnline',
-    summary: 'The Timesheet check agent finds missing punches, wrong shifts and overtime without a request, and drafts a reminder for each person before the attendance cut-off.',
+    metaTitle: 'Timesheet check AI agent – attendance before cut-off | HROnline',
+    summary: 'The Timesheet check agent finds missing punches, wrong shifts and overtime without a request, and drafts a reminder for each person before the attendance cut-off.', metaDescription: 'The Timesheet check agent finds missing punches, wrong shifts and overtime without a request, and drafts a reminder for each person before cut-off.',
     who: 'The HR person in charge of attendance',
     reads: ['Punches from the app, Wi-Fi or time clocks', 'Published shifts and schedules', 'Requests sent and approved', 'Results of the attendance warning rules'],
     checks: ['Missing clock-in or clock-out', 'Punches that do not match the scheduled shift', 'Overtime hours with no overtime request'],
@@ -53,7 +53,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'pay.payroll': {
-    metaTitle: 'Pre-close payroll check AI agent – find variances and why | HROnline',
+    metaTitle: 'Pre-close payroll check AI agent – find variances | HROnline',
     summary: 'The Pre-close payroll check agent compares this payroll with earlier periods, shows whose pay changed a lot and why, and sets apart cases with no reason found.',
     who: 'The payroll officer and the chief accountant',
     reads: ['This payroll and earlier payrolls', 'Approved slips: overtime, salary adjustments, advances, unpaid leave', 'The system’s unusual-pay warnings'],
@@ -97,7 +97,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
 
   'pay.payslip': {
     metaTitle: 'Payslip explainer AI agent for employees | HROnline',
-    summary: 'The Payslip explainer agent explains each item on the employee’s own payslip in plain words, compared with last month; if questions remain, it drafts one for HR.',
+    summary: 'The Payslip explainer agent explains each item on the employee’s own payslip in plain words, compared with last month; if questions remain, it drafts one for HR.', metaDescription: 'The Payslip explainer agent explains each item on the employee’s own payslip in plain words against last month, and drafts a question to HR if needed.',
     who: 'The employee reads; HR answers',
     reads: ['The payslip of the employee asking', 'That employee’s payslip for last month'],
     checks: ['Which item the employee is asking about', 'Which items changed from last month and why'],
@@ -140,7 +140,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
 
   'att.roster': {
     metaTitle: 'Shift rostering AI agent – draft rosters, flag gaps | HROnline',
-    summary: 'The Shift rostering agent drafts a roster from each shift’s staffing level, sign-ups, leave and hour limits, and flags gaps and over-hours. The department head publishes it.',
+    summary: 'The Shift rostering agent drafts a roster from each shift’s staffing level, sign-ups, leave and hour limits, and flags gaps and over-hours. The department head publishes it.', metaDescription: 'The Shift rostering agent drafts a roster from staffing levels, sign-ups, leave and hour limits, and flags gaps and over-hours. The department head publishes.',
     who: 'The department head',
     reads: ['Staffing level for each shift', 'Employees’ shift sign-ups', 'Approved leave', 'Working-hour limits the company has set'],
     checks: ['Shifts below their staffing level', 'People scheduled over the hour limit', 'People scheduled on a day with approved leave'],
@@ -182,8 +182,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'ins.taxins': {
-    metaTitle: 'Tax and insurance AI agent – notices, records, finalisation | HROnline',
-    summary: 'The Tax and insurance agent lists insurance increase and decrease notices to prepare, missing records, expiring dependants and points to check before tax finalisation.',
+    metaTitle: 'Tax and insurance AI agent – notices, finalisation | HROnline',
+    summary: 'The Tax and insurance agent lists insurance increase and decrease notices to prepare, missing records, expiring dependants and points to check before tax finalisation.', metaDescription: 'The Tax and insurance agent lists insurance notices to prepare, missing records, expiring dependants and points to check before tax finalisation.',
     who: 'Accounting and the HR insurance officer',
     reads: ['PIT profiles and dependants', 'Employment contracts', 'Insurance changes in the period'],
     checks: ['Who needs an insurance increase or decrease notice', 'Missing records', 'Dependants whose deduction period is ending', 'Points to check before finalisation'],
@@ -225,8 +225,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'kb.assistant': {
-    metaTitle: 'Internal Q&A AI agent – answers with the source document | HROnline',
-    summary: 'The Internal Q&A agent answers employees from the policies and documents they may see, with the source; with no data, it says it does not know and passes the question to HR.',
+    metaTitle: 'Internal Q&A AI agent – answers with the source | HROnline',
+    summary: 'The Internal Q&A agent answers employees from the policies and documents they may see, with the source; with no data, it says it does not know and passes the question to HR.', metaDescription: 'The Internal Q&A agent answers employees from the policies they may see, with the source; with no data, it says so and passes the question to HR.',
     who: 'The employee',
     reads: ['Policies and regulations the company has loaded into the knowledge base', 'Documents the employee may see', 'The employee’s own leave balance and requests'],
     checks: ['Which document answers the question', 'Whether the person may see that document', 'Whether there is enough data to answer'],
@@ -269,8 +269,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'req.compose': {
-    metaTitle: 'Requests by message AI agent – type a sentence, get the request | HROnline',
-    summary: 'With the Requests by message agent, an employee types “leave on Thursday morning for a doctor’s visit” and gets the right request filled in; they check it and send it.',
+    metaTitle: 'Requests by message AI agent – type it, get the request',
+    summary: 'With the Requests by message agent, an employee types “leave on Thursday morning for a doctor’s visit” and gets the right request filled in; they check it and send it.', metaDescription: 'With the Requests by message agent, an employee types “leave Thursday morning for a doctor’s visit” and gets the request filled in to check and send.',
     who: 'The employee sends; the manager approves',
     reads: ['The employee’s leave balance', 'The employee’s roster', 'The company’s request types and approval workflows'],
     checks: ['Which request type fits the message', 'The matching date, shift and hours', 'Whether the leave balance is enough'],
@@ -312,8 +312,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'req.approval': {
-    metaTitle: 'Approval assistant AI agent – summaries and unusual items | HROnline',
-    summary: 'The Approval assistant summarises each pending request in a few lines and flags anything unusual, such as leave overlapping a teammate’s or an advance over the limit.',
+    metaTitle: 'Approval assistant AI agent – unusual items flagged | HROnline',
+    summary: 'The Approval assistant summarises each pending request in a few lines and flags anything unusual, such as leave overlapping a teammate’s or an advance over the limit.', metaDescription: 'The Approval assistant summarises each pending request in a few lines and flags anything unusual, such as overlapping leave or an advance over the limit.',
     who: 'The approver',
     reads: ['Requests waiting for approval', 'The sender’s request history', 'Applicable policies', 'Remaining leave and budget'],
     checks: ['Leave overlapping with teammates', 'Advances or spend over the limit or budget', 'Anything that differs from the policy in force'],
@@ -355,8 +355,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'hr.contract': {
-    metaTitle: 'Contracts and records AI agent – expiry reminders, draft annexes | HROnline',
-    summary: 'The Contracts and records agent lists contracts about to expire and probations ending, with a draft contract or annex, and drafts reminders for missing documents.',
+    metaTitle: 'Contracts and records AI agent – expiry reminders | HROnline',
+    summary: 'The Contracts and records agent lists contracts about to expire and probations ending, with a draft contract or annex, and drafts reminders for missing documents.', metaDescription: 'The Contracts and records agent lists expiring contracts and ending probations with a draft contract or annex, and drafts reminders for missing papers.',
     who: 'HR',
     reads: ['Contract end dates', 'Probation results', 'Missing documents in employee records', 'The company’s contract and annex templates'],
     checks: ['Contracts about to expire', 'Probations about to end', 'Records with missing documents'],
@@ -398,8 +398,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'hr.lifecycle': {
-    metaTitle: 'Joiners and leavers AI agent – onboarding and handovers on time | HROnline',
-    summary: 'The Joiners and leavers agent shows which onboarding or handover task is late and whom to ask, answers new hires’ questions and summarises exit interviews for HR.',
+    metaTitle: 'Joiners and leavers AI agent – onboarding, handovers | HROnline',
+    summary: 'The Joiners and leavers agent shows which onboarding or handover task is late and whom to ask, answers new hires’ questions and summarises exit interviews for HR.', metaDescription: 'The Joiners and leavers agent shows late onboarding or handover tasks and whom to ask, answers new hires’ questions and summarises exit interviews.',
     who: 'HR and the task owners',
     reads: ['Onboarding and offboarding task lists', 'Documents and courses for new hires', 'Assets issued', 'Handover records'],
     checks: ['Late onboarding or handover tasks', 'The owner of each task', 'Assets not yet returned'],
@@ -441,8 +441,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'rec.recruitment': {
-    metaTitle: 'Recruitment AI agent – CV summaries, job ads, interview questions | HROnline',
-    summary: 'The Recruitment agent drafts job ads, summarises CVs against each requirement, suggests interview questions, emails and times. It never rejects candidates; the recruiter decides.',
+    metaTitle: 'Recruitment AI agent – CV summaries and job ads | HROnline',
+    summary: 'The Recruitment agent drafts job ads, summarises CVs against each requirement, suggests interview questions, emails and times. It never rejects candidates; the recruiter decides.', metaDescription: 'The Recruitment agent drafts job ads, summarises CVs against each requirement and suggests interview questions. It never rejects candidates; people decide.',
     who: 'The recruiter',
     reads: ['Approved hiring requests', 'Job requirements', 'Submitted CVs'],
     checks: ['How each CV meets each requirement, citing the CV', 'Missing information to ask about', 'Times that suit the interviewers’ calendars'],
@@ -484,8 +484,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'el.training': {
-    metaTitle: 'Training AI agent – draft exam questions, courses, certificates | HROnline',
-    summary: 'The Training agent drafts exam questions from course material, shows the parts many people get wrong, courses to take and certificates about to expire. The training owner decides.',
+    metaTitle: 'Training AI agent – exam questions, courses, certificates',
+    summary: 'The Training agent drafts exam questions from course material, shows the parts many people get wrong, courses to take and certificates about to expire. The training owner decides.', metaDescription: 'The Training agent drafts exam questions from course material and shows weak topics, courses to take and certificates about to expire. The owner decides.',
     who: 'The training owner',
     reads: ['Course material', 'The question bank and exam results', 'Training requirements by job', 'Certificate expiry dates'],
     checks: ['Content many people answer wrongly', 'People missing mandatory courses for their job', 'Certificates about to expire'],
@@ -527,8 +527,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'kpi.scorecard': {
-    metaTitle: 'KPI, OKR and reviews AI agent – draft goals, period summaries | HROnline',
-    summary: 'The KPI, OKR and reviews agent suggests measurable draft goals, summarises the whole period before a review and shows score sheets where reviewers differ a lot. The manager decides.',
+    metaTitle: 'KPI, OKR and reviews AI agent – draft goals, summaries | HROnline',
+    summary: 'The KPI, OKR and reviews agent suggests measurable draft goals, summarises the whole period before a review and shows score sheets where reviewers differ a lot. The manager decides.', metaDescription: 'The KPI, OKR and reviews agent suggests measurable draft goals, summarises the period before a review and flags score sheets where raters differ.',
     who: 'The line manager',
     reads: ['Goals and the results entered', 'Work done in the period', 'Comments in the period'],
     checks: ['Goals that cannot be measured', 'Key results and work in the period', 'Score sheets where reviewers differ a lot'],
@@ -570,8 +570,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'tal.succession': {
-    metaTitle: 'Talent and succession AI agent – key positions, capability gaps | HROnline',
-    summary: 'The Talent and succession agent shows key positions with no successor, each candidate’s capability gaps and courses to close them, and proposes a draft development plan for the manager to review and edit. The board, managers and HR decide.',
+    metaTitle: 'Talent and succession AI agent – key positions, gaps | HROnline',
+    summary: 'The Talent and succession agent shows key positions with no successor, each candidate’s capability gaps and courses to close them, and proposes a draft development plan for the manager to review and edit. The board, managers and HR decide.', metaDescription: 'The Talent and succession agent shows key positions with no successor, capability gaps, courses to close them and a draft development plan. People decide.',
     who: 'The board, managers and HR',
     reads: ['Talent profiles', 'Review results across periods', 'Courses completed', 'The list of key positions'],
     checks: ['Key positions with no successor', 'Capability gaps against the position’s requirements', 'Courses that could close the gaps'],
@@ -615,8 +615,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'wrk.hrtask': {
-    metaTitle: 'Tasks and projects AI agent – tasks at risk, draft weekly report | HROnline',
-    summary: 'The Tasks and projects agent suggests how to break down large tasks, shows tasks at risk of being late with the reason, and drafts the weekly report. People decide.',
+    metaTitle: 'Tasks and projects AI agent – tasks at risk, weekly report',
+    summary: 'The Tasks and projects agent suggests how to break down large tasks, shows tasks at risk of being late with the reason, and drafts the weekly report. People decide.', metaDescription: 'The Tasks and projects agent suggests how to split large tasks, shows tasks at risk of being late and why, and drafts the weekly report. People decide.',
     who: 'The task owner and the manager',
     reads: ['Tasks, deadlines and owners', 'Comments on tasks', 'Task dependencies'],
     checks: ['Tasks at risk of being late and why', 'Large tasks not yet broken down', 'Tasks waiting on other tasks'],
@@ -658,8 +658,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'dms.knowledge': {
-    metaTitle: 'Letters and documents AI agent – summaries, version compare | HROnline',
-    summary: 'The Letters and documents agent summarises incoming letters, suggests recipients and deadlines, drafts replies and shows what changed between two document versions.',
+    metaTitle: 'Letters and documents AI agent – version compare | HROnline',
+    summary: 'The Letters and documents agent summarises incoming letters, suggests recipients and deadlines, drafts replies and shows what changed between two document versions.', metaDescription: 'The Letters and documents agent summarises incoming letters, suggests recipients and deadlines, drafts replies and compares two document versions.',
     who: 'The records clerk and the person handling it',
     reads: ['Incoming letters', 'Documents the user may see', 'Versions of the same document'],
     checks: ['The main content and the action needed', 'Departments concerned and deadlines stated', 'Differences between two versions'],
@@ -701,8 +701,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'com.news': {
-    metaTitle: 'Internal communications AI agent – draft posts and schedule | HROnline',
-    summary: 'The Internal communications agent drafts posts and a publishing schedule for new hires, birthdays, events and awards. The communications owner reviews and posts.',
+    metaTitle: 'Internal communications AI agent – posts and schedule',
+    summary: 'The Internal communications agent drafts posts and a publishing schedule for new hires, birthdays, events and awards. The communications owner reviews and posts.', metaDescription: 'The Internal communications agent drafts posts and a publishing schedule for new hires, birthdays, events and awards. The comms owner reviews and posts.',
     who: 'The internal communications owner',
     reads: ['New hires', 'Birthdays this month', 'Internal events', 'Approved awards'],
     checks: ['Occasions that need a post', 'Free slots in the schedule', 'Personal details that should not be posted'],
@@ -744,8 +744,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'rpt.executive': {
-    metaTitle: 'Executive reports AI agent – ask in words, answers with sources | HROnline',
-    summary: 'The Executive reports agent answers questions such as “where did overtime cost go up this month” with a chart and links to the source numbers, and drafts a weekly summary.',
+    metaTitle: 'Executive reports AI agent – answers with sources | HROnline',
+    summary: 'The Executive reports agent answers questions such as “where did overtime cost go up this month” with a chart and links to the source numbers, and drafts a weekly summary.', metaDescription: 'The Executive reports agent answers questions like “where did overtime cost rise this month” with a chart linked to source numbers and drafts a weekly summary.',
     who: 'The board and department heads',
     reads: ['Reports the person asking may see', 'Self-designed dashboards in HROnline', 'Closed HR, attendance and payroll figures'],
     checks: ['Which reports answer the question', 'Departments and periods with large changes', 'The source numbers behind a figure'],
@@ -787,8 +787,8 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'sys.setup': {
-    metaTitle: 'Setup and implementation AI agent – Excel import, draft workflows | HROnline',
-    summary: 'The Setup and implementation agent maps columns when importing Excel, reports bad data and drafts approval workflows or forms from a plain-language description. The admin approves.',
+    metaTitle: 'Setup and implementation AI agent – Excel import | HROnline',
+    summary: 'The Setup and implementation agent maps columns when importing Excel, reports bad data and drafts approval workflows or forms from a plain-language description. The admin approves.', metaDescription: 'The Setup and implementation agent maps Excel columns on import, reports bad data and drafts approval workflows or forms from plain words. The admin approves.',
     who: 'The system administrator',
     reads: ['The Excel file to import', 'Existing lists in the system', 'Current workflows and forms'],
     checks: ['Which field each column maps to', 'Rows with bad formats, missing data or duplicates', 'Approval steps missing from a description'],
@@ -830,7 +830,7 @@ export const agentDetails: Record<AgentCode, AgentDetail> = {
   },
 
   'sys.security': {
-    metaTitle: 'Security monitoring AI agent – grouped alerts, risk explained | HROnline',
+    metaTitle: 'Security monitoring AI agent – grouped alerts | HROnline',
     summary: 'The Security monitoring agent groups related alerts and explains how serious they are and what to do. It never locks accounts; the system administrator decides.',
     who: 'The system administrator',
     reads: ['Results of the security warning rules', 'Sign-in logs', 'Permission change logs'],

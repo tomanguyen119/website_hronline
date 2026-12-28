@@ -45,7 +45,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   requests: {
     short: 'Nghỉ phép, tăng ca, công tác, bổ sung công gửi trên điện thoại, kiểm tra quỹ phép ngay khi tạo, duyệt xong tự vào bảng công.',
-    metaDescription: 'Đơn nghỉ phép, tăng ca, công tác, bổ sung công trực tuyến: kiểm tra quỹ phép khi tạo, duyệt theo quy trình trên điện thoại và tự cập nhật bảng công trên HROnline.',
+    metaDescription: 'Đơn nghỉ phép, tăng ca, công tác, bổ sung công trực tuyến: kiểm tra quỹ phép khi tạo, duyệt theo quy trình trên điện thoại, tự cập nhật bảng công.',
     heroTitle: 'Đơn từ gửi trên điện thoại, duyệt đúng người và tự vào bảng công',
     heroLead: 'Nhân viên tạo đơn trong vài chạm, hệ thống kiểm tra quỹ phép và quy định ngay lúc tạo. Đơn đi theo quy trình duyệt của doanh nghiệp; duyệt xong, bảng công và quỹ phép được cập nhật mà HR không phải nhập lại.',
     pains: [
@@ -93,7 +93,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   training: {
     short: 'Kế hoạch đào tạo, khoá học online và tập trung, giao khoá theo chức danh, kiểm tra, chứng nhận và báo cáo hoàn thành.',
-    metaDescription: 'Quản lý đào tạo nội bộ: kế hoạch, khoá học online và tập trung, giao khoá theo chức danh, bài kiểm tra, chứng nhận và báo cáo hoàn thành theo phòng ban trên HROnline.',
+    metaDescription: 'Quản lý đào tạo nội bộ: kế hoạch, khoá học online và tập trung, giao khoá theo chức danh, bài kiểm tra, chứng nhận, báo cáo hoàn thành trên HROnline.',
     heroTitle: 'Đào tạo nội bộ có kế hoạch, có kiểm tra và có báo cáo hoàn thành',
     heroLead: 'Lập kế hoạch đào tạo theo năm, giao khoá học cho đúng chức danh, cho nhân viên học trên điện thoại và kiểm tra cuối khoá. Quản lý thấy ai đã hoàn thành, ai sắp hết hạn chứng nhận bắt buộc.',
     pains: [
@@ -129,7 +129,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   workflow: {
     short: 'Quy trình duyệt dùng chung cho đơn từ, quyết định, tuyển dụng, bảng lương: người duyệt, thứ tự, điều kiện, ủy quyền, nhắc hạn.',
-    metaDescription: 'Thiết kế quy trình phê duyệt dùng chung: người duyệt theo chức danh, phòng ban, điều kiện theo giá trị phiếu, duyệt nhiều cấp, ủy quyền và nhắc hạn trên HROnline.',
+    metaDescription: 'Quy trình phê duyệt dùng chung: người duyệt theo chức danh, phòng ban, điều kiện theo giá trị phiếu, duyệt nhiều cấp, ủy quyền và nhắc hạn trên HROnline.',
     heroTitle: 'Mỗi phiếu đến đúng người duyệt, đúng thứ tự, đúng hạn',
     heroLead: 'Một bộ quy trình duyệt dùng cho mọi phân hệ: đơn nghỉ, tăng ca, quyết định nhân sự, đề xuất tuyển dụng, bảng lương. Người duyệt được xác định theo chức danh và phòng ban, nên khi người đổi vị trí, quy trình không phải sửa.',
     pains: [
@@ -165,7 +165,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   assets: {
     short: 'Danh mục tài sản, cấp phát cho nhân viên có biên bản xác nhận, thu hồi khi nghỉ việc và kiểm kê định kỳ.',
-    metaDescription: 'Quản lý tài sản và cấp phát thiết bị cho nhân viên: biên bản bàn giao có xác nhận, thu hồi khi nghỉ việc, kiểm kê và báo cáo tài sản theo phòng ban trên HROnline.',
+    metaDescription: 'Quản lý tài sản, cấp phát thiết bị cho nhân viên: biên bản bàn giao có xác nhận, thu hồi khi nghỉ việc, kiểm kê và báo cáo theo phòng ban trên HROnline.',
     heroTitle: 'Cấp phát đủ, thu hồi đủ – nhất là khi nhân viên nghỉ việc',
     heroLead: 'Mỗi máy tính, điện thoại, đồng phục hay thẻ ra vào được ghi nhận khi cấp cho ai và khi nào. Khi có quyết định thôi việc, danh sách cần thu hồi có sẵn cho người phụ trách.',
     pains: [
@@ -201,7 +201,7 @@ export const solutionStory: Record<SolutionKey, SolutionStory> = {
 
   teams: {
     short: 'Trao đổi công việc trong hệ thống của công ty: nhóm theo phòng ban, trao đổi gắn với phiếu và công việc.',
-    metaDescription: 'Trò chuyện nội bộ trong hệ thống của doanh nghiệp: nhóm theo phòng ban, trao đổi gắn với phiếu và công việc, khoá truy cập khi nhân viên nghỉ việc trên HROnline.',
+    metaDescription: 'Trò chuyện nội bộ trong hệ thống doanh nghiệp: nhóm theo phòng ban, trao đổi gắn với phiếu và công việc, khoá truy cập khi nhân viên nghỉ việc.',
     heroTitle: 'Trao đổi công việc trong hệ thống của công ty, không phải trên ứng dụng cá nhân',
     heroLead: 'Nhóm trò chuyện được tạo theo phòng ban; trao đổi về một đơn, một hồ sơ hay một việc nằm ngay trên đối tượng đó. Khi nhân viên nghỉ việc, quyền truy cập dừng cùng tài khoản.',
     pains: [

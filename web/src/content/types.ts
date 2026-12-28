@@ -147,6 +147,7 @@ export interface AgentDetail {
   faq?: Faq[];
   /** v3 agent pages (pages/Agents.tsx). */
   metaTitle?: string; // unique <title>
+  metaDescription?: string; // <meta description> when the hero summary is too long for it (120–160 chars)
   pain?: { title: string; lead: string; points: { title: string; text: string }[] };
   screen?: AgentScreen; // code-built illustration of the example (sample data)
   guards?: string[]; // what this agent never does
@@ -172,6 +173,7 @@ export interface StoryContent {
   key: StoryKey;
   kind: 'case' | 'news';
   title: string;
+  metaTitle?: string; // <title> when the H1 is longer than ~65 chars
   metaDescription: string;
   customer: string; // customer or event name
   industry: string; // free text label, e.g. "Nhà hàng – F&B"
@@ -194,6 +196,8 @@ export interface ArticleContent {
   key: ArticleKey;
   title: string;
   description: string;
+  metaTitle?: string; // <title> when the H1 is too long for the result snippet
+  metaDescription?: string; // <meta description> when the card description is longer than 160 chars
   category: string;
   author: string;
   published: string; // ISO date

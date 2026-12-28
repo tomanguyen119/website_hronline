@@ -29,8 +29,8 @@ export interface ArchitectureContent {
 }
 
 export const security: SecurityContent = {
-  metaTitle: 'Bảo mật dữ liệu nhân sự – phân quyền, phê duyệt, lịch sử thay đổi | HROnline',
-  metaDescription: 'Cách HROnline bảo vệ hồ sơ, hợp đồng và bảng lương: phân quyền theo vai trò và phạm vi dữ liệu, quy trình duyệt, lịch sử thay đổi, AI chỉ đề xuất. Kèm danh sách câu hỏi bộ phận CNTT nên hỏi.',
+  metaTitle: 'Bảo mật dữ liệu nhân sự – phân quyền, phê duyệt | HROnline',
+  metaDescription: 'Cách HROnline bảo vệ hồ sơ, hợp đồng, bảng lương: phân quyền theo vai trò và phạm vi dữ liệu, quy trình duyệt, lịch sử thay đổi, AI chỉ đề xuất.',
   eyebrow: 'Bảo mật hệ thống',
   title: 'Dữ liệu nhân sự chỉ đến đúng người, mỗi thay đổi đều có dấu vết',
   lead: 'Bảng lương, hợp đồng và giấy tờ tùy thân là dữ liệu nhạy cảm nhất của doanh nghiệp. HROnline giới hạn ai được xem, ai được sửa, ai được duyệt – và ghi lại những gì đã xảy ra.',
@@ -104,8 +104,8 @@ export const security: SecurityContent = {
 };
 
 export const architecture: ArchitectureContent = {
-  metaTitle: 'Kiến trúc HROnline – một nguồn dữ liệu, On Cloud hoặc On Premise | HROnline',
-  metaDescription: 'Cách HROnline tổ chức dữ liệu nhân sự: mọi phân hệ dùng chung một nguồn dữ liệu, kiểm tra quyền ở mọi thao tác, triển khai On Cloud hoặc On Premise, kết nối máy chấm công và hệ thống khác.',
+  metaTitle: 'Kiến trúc HROnline – một nguồn dữ liệu, Cloud hoặc On Premise',
+  metaDescription: 'Cách HROnline tổ chức dữ liệu nhân sự: mọi phân hệ dùng chung một nguồn dữ liệu, kiểm tra quyền mọi thao tác, On Cloud hoặc On Premise, kết nối máy chấm công.',
   eyebrow: 'Kiến trúc công nghệ',
   title: 'Một nguồn dữ liệu cho mọi nghiệp vụ nhân sự, hai cách triển khai',
   lead: 'Hồ sơ nhập một lần được dùng cho chấm công, tính lương, bảo hiểm, thuế và báo cáo. Doanh nghiệp chọn dùng On Cloud hoặc cài On Premise trên máy chủ riêng.',

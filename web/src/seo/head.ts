@@ -106,7 +106,7 @@ function meta(page: PageDef, locale: Locale): { title: string; description: stri
       const code = page.param as AgentCode;
       const card = agentCard(c, code);
       const d = c.agents.details?.[code];
-      return { title: d?.metaTitle ?? `${card.name} – ${c.ui.agent.suffix}`, description: d?.summary ?? card.short, shot: d?.shot ?? 'aiAgents' };
+      return { title: d?.metaTitle ?? `${card.name} – ${c.ui.agent.suffix}`, description: d?.metaDescription ?? d?.summary ?? card.short, shot: d?.shot ?? 'aiAgents' };
     }
     case 'about': return { title: p.about.metaTitle, description: p.about.metaDescription, shot: 'home' };
     case 'consultation': return { title: p.form.consultation.metaTitle, description: p.form.consultation.metaDescription, shot: 'home' };
@@ -117,14 +117,14 @@ function meta(page: PageDef, locale: Locale): { title: string; description: stri
       const cat = p.insights.categories[page.param as CategoryKey];
       return { title: p.insights.categoryMeta.replace('{name}', cat.name), description: cat.desc, shot: 'home' };
     }
-    case 'article': { const a = c.articles[page.param as ArticleKey]; return { title: brandTitle(a.title), description: a.description, shot: a.cover }; }
+    case 'article': { const a = c.articles[page.param as ArticleKey]; return { title: brandTitle(a.metaTitle ?? a.title), description: a.metaDescription ?? a.description, shot: a.cover }; }
     case 'privacy': return { title: c.legal.metaTitle, description: c.legal.metaDescription, shot: 'home' };
     case 'pricing': return { title: c.pricing.metaTitle, description: c.pricing.metaDescription, shot: 'payrollOverview' };
     case 'partners': return { title: c.pricing.partner.metaTitle, description: c.pricing.partner.metaDescription, shot: 'home' };
     case 'migration': return { title: c.pricing.migration.metaTitle, description: c.pricing.migration.metaDescription, shot: 'home' };
     case 'quote': return { title: c.pricing.quote.metaTitle, description: c.pricing.quote.metaDescription, shot: 'home' };
     case 'customers': return { title: p.customers.metaTitle, description: p.customers.metaDescription, shot: 'home' };
-    case 'story': { const s = c.stories[page.param as StoryKey]; return { title: brandTitle(s.title), description: s.metaDescription, shot: s.cover ?? 'home' }; }
+    case 'story': { const s = c.stories[page.param as StoryKey]; return { title: brandTitle(s.metaTitle ?? s.title), description: s.metaDescription, shot: s.cover ?? 'home' }; }
     case 'resources': return { title: c.resources.metaTitle, description: c.resources.metaDescription, shot: 'reportCenter' };
     case 'security': return { title: c.security.metaTitle, description: c.security.metaDescription, shot: 'securitySettings' };
     case 'architecture': return { title: c.architecture.metaTitle, description: c.architecture.metaDescription, shot: 'appLauncher' };

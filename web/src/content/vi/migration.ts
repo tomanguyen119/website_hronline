@@ -7,7 +7,7 @@ type Faq = { q: string; a: string };
 
 export const migration = {
   metaTitle: 'Chuyển đổi dữ liệu nhân sự miễn phí sang HROnline | HROnline',
-  metaDescription: 'Chuyển hồ sơ, hợp đồng, số dư phép, thiết lập lương, BHXH từ phần mềm nhân sự khác, Excel hoặc Google Sheets sang HROnline miễn phí – đối chiếu từng bước trước khi chuyển hẳn.',
+  metaDescription: 'Chuyển hồ sơ, hợp đồng, số dư phép, thiết lập lương, BHXH từ phần mềm nhân sự khác, Excel, Google Sheets sang HROnline miễn phí, đối chiếu từng bước.',
   eyebrow: 'Chương trình hỗ trợ',
   title: 'Hỗ trợ chuyển đổi dữ liệu miễn phí từ hệ thống quản lý nhân sự khác sang HROnline',
   lead: 'Đổi phần mềm nhân sự thường bị lùi lại vì một nỗi lo: dữ liệu nhiều năm đang nằm trong hệ thống cũ, chuyển sang liệu có sót, có sai. Đội triển khai HROnline cùng bạn khảo sát, ghép cột, làm sạch và đối chiếu từng bước – chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát được miễn phí.',
