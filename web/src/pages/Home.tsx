@@ -1,12 +1,11 @@
 import { useLocale } from '../i18n/context';
-import { promoActive } from '../config/site';
 import { FaqList, LinkButton, Section, SectionHead, TextLink } from '../components/ui';
 import { StoryCard } from '../components/cards';
 import { CtaBand } from '../components/CtaBand';
 import { HomeHero } from '../components/home/HomeHero';
 import { MigrationCard } from '../components/MigrationCard';
 import { LogoMarquee } from '../components/home/LogoMarquee';
-import { FounderEditorial, KnowledgeCards, ModulesBento, PainsBand, PromoBand, WhyBand, MobileAppBand } from '../components/home/sections';
+import { FounderEditorial, KnowledgeCards, ModulesBento, PainsBand, WhyBand, MobileAppBand } from '../components/home/sections';
 
 export function Home() {
   const { c, path } = useLocale();
@@ -29,10 +28,8 @@ export function Home() {
       <MobileAppBand />
       {/* 6 · Knowledge centre */}
       <KnowledgeCards />
-      {/* 7 · Promo */}
-      {promoActive() && <PromoBand />}
-      {/* 7b · Data-migration campaign (site.campaigns.dataMigration) */}
-      <MigrationCard placement="home" className={promoActive() ? 'pb-20 sm:pb-28' : undefined} />
+      {/* 7 · Data-migration campaign (site.campaigns.dataMigration) */}
+      <MigrationCard placement="home" />
       {/* 8 · Founder + awards */}
       <FounderEditorial />
 

@@ -42,8 +42,8 @@ export const PACKAGE_LABELS: [string, string][] = [
 export const PACKAGES = PACKAGE_LABELS.map(x => x[0]);
 export const packageLabel = (p?: string | null) => (p ? PACKAGE_LABELS.find(x => x[0] === p)?.[1] ?? p : '');
 export const deploymentLabel = (d?: string | null) => (d === 'SAAS' ? 'On Cloud' : d === 'ONPREM' ? 'On Premise' : d === 'UNSURE' ? 'Cần tư vấn' : d ?? '');
-/** Lead campaigns (API LeadRules.Campaigns, web site.campaigns). */
-export const CAMPAIGNS: [string, string][] = [['data-migration', 'Chuyển đổi dữ liệu miễn phí'], ['free-1-year', 'Miễn phí 1 năm (dưới 100 nhân sự)']];
+/** Lead campaigns (API LeadRules.Campaigns, web site.campaigns). free-1-year: ended promotion, kept so older leads keep their label. */
+export const CAMPAIGNS: [string, string][] = [['data-migration', 'Chuyển đổi dữ liệu miễn phí'], ['free-1-year', 'Miễn phí 1 năm (đã kết thúc)']];
 export const campaignLabel = (k?: string | null) => (k ? CAMPAIGNS.find(x => x[0] === k)?.[1] ?? k : '');
 export const leadSourceLabel = (s?: string | null) => (s === 'PRICING_PAGE' ? 'Pricing Page' : s === 'PARTNER' ? 'Đăng ký đối tác' : s ?? '');
 

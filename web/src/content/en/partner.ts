@@ -57,7 +57,6 @@ export const partner: PartnerContent = {
     'A clear lead-registration rule: customers are confirmed in the CRM before you advise them',
     'The HROnline team handles in-depth consulting, demos and implementation when needed',
   ],
-  promoTitle: 'An opening offer for your customers',
   faqTitle: 'Frequently asked questions',
   faq: [
     { q: 'Can individuals become partners?', a: 'Yes, as a customer referrer or sales associate. The reseller / implementation partner model requires a registered legal entity with a tax code.' },

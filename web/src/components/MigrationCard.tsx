@@ -4,7 +4,7 @@ import { campaignActive, campaignUntil, site } from '../config/site';
 import { CheckList, Container, Eyebrow, LinkButton } from './ui';
 
 /**
- * The data-migration campaign (site.campaigns.dataMigration), shown next to the promo on the home, pricing and core-HR pages.
+ * The data-migration campaign (site.campaigns.dataMigration), shown on the home, pricing, module and industry pages.
  * Texts from pages.home.migration (core). Renders nothing once the campaign has ended.
  */
 export function MigrationCard({ className = 'py-10 sm:py-20', placement }: { className?: string; placement: string }) {

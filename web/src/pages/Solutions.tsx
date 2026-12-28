@@ -20,8 +20,6 @@ import { ModuleHeroScene } from '../components/product/scenes/moduleHero';
 import { moduleStory } from '../components/product/moduleStory';
 import { ScreenshotGallery } from '../components/gallery/ScreenshotGallery';
 import { shotsFor } from '../content/shots-manifest';
-import { PromoCard } from '../components/PromoCard';
-import { promoActive } from '../config/site';
 import { IllustrationNote, ModuleScene } from '../components/moduleScenes';
 import { HeroScene } from '../components/home/HeroScene';
 import { Swipe, swipeItem, swipeList, tightPy } from '../components/industry/mobile';
@@ -291,7 +289,7 @@ export function FeaturesHub({ page }: { page: PageDef }) {
 
 
 /** A module page, e.g. /tinh-nang-cham-cong.html (v3.1): hero scene → before / with HROnline → 4-step workflow → screenshots
- *  (when available) → tabbed feature groups → module connections → AI agents → mobile → reading → FAQ → promo, migration, CTA. */
+ *  (when available) → tabbed feature groups → module connections → AI agents → mobile → reading → FAQ → migration, CTA. */
 export function Solution({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const t = useCopy();
@@ -376,8 +374,7 @@ export function Solution({ page }: { page: PageDef }) {
         </Section>
       ) : null}
 
-      {promoActive() && <PromoCard title={c.pages.home.promo.title} />}
-      <MigrationCard placement={s.key === 'core-hr' ? 'core-hr' : `module-${s.key}`} className={promoActive() ? 'pb-16 pt-0 sm:pb-20' : undefined} />
+      <MigrationCard placement={s.key === 'core-hr' ? 'core-hr' : `module-${s.key}`} />
       <CtaBand title={t.ctaTitle(s.name)} text={t.ctaText} />
     </>
   );

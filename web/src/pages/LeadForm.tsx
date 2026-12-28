@@ -6,7 +6,7 @@ import { moduleGroups } from '../content/moduleGroups';
 import { cloudPlanKeys, deploymentOfPackage, normalisePackage, onpremPlanKeys, packageValue } from '../content/pricing-keys';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { campaignByKey, promoActive, site, telHref } from '../config/site';
+import { campaignByKey, site, telHref } from '../config/site';
 import { submitLead, type LeadPayload } from '../lib/api';
 import { readAttribution } from '../lib/attribution';
 import { track } from '../lib/analytics';
@@ -83,7 +83,7 @@ export function LeadForm({ page }: { page: PageDef }) {
       setFromPricing(true);
     }
     if (q.get('source') === 'pricing') setFromPricing(true);
-    const camp = campaignByKey(q.get('campaign') ?? (q.get('promo') === 'free-1-year' ? 'free-1-year' : null));
+    const camp = campaignByKey(q.get('campaign'));
     if (camp && kind === 'consultation') {
       setCampaign(camp.key);
       // Data migration starts from employee records: preselect Core HR unless a module came with the link.
@@ -208,12 +208,6 @@ export function LeadForm({ page }: { page: PageDef }) {
               <div className="mb-5 rounded-xl border border-brand-100 bg-tint p-4" data-testid="lead-campaign">
                 <p className="text-[14px] font-semibold text-brand-800">{c.pages.home.migration.formTag}</p>
                 <p className="mt-1 text-[13.5px] leading-relaxed text-ink-muted">{c.pages.home.migration.formNote}</p>
-              </div>
-            )}
-            {campaign === site.campaigns.freeYear.key && promoActive() && (
-              <div className="mb-5 rounded-xl border border-accent-200 bg-mint p-4" data-testid="lead-promo">
-                <p className="text-[14px] font-semibold text-accent-800">{c.pages.home.promo.title}</p>
-                <p className="mt-1 text-[13.5px] leading-relaxed text-ink-muted">{c.pages.home.promo.conditions.slice(0, 2).join(' · ')}. {c.pages.home.promo.note}</p>
               </div>
             )}
             <p className="mb-5 text-[13px] text-ink-soft"><span className="text-red-600">*</span> {fld.requiredHint}</p>

@@ -9,8 +9,6 @@ export const pages: PagesContent = {
       title: 'An all-in-one platform for managing and running HR, with built-in AI\u00A0Agents',
       accent: 'with built-in AI\u00A0Agents',
       lead: 'Timesheets that compile themselves from clocks and the app, payroll that applies the social insurance and PIT rates in force, requests approved right on the phone. From records and contracts to hiring, training and KPIs – on one dataset.',
-      promoChip: '1 year free for businesses under 100 employees',
-      promoUntil: 'until 31/03/2027',
       scene: {
         label: 'Illustration of the HROnline interface with sample data: a payslip, a mobile check-in, an approved leave request and a headcount chart',
         payslip: 'Payslip · December 2026', employee: 'Nguyen Van A', role: 'Sales executive',
@@ -89,14 +87,6 @@ export const pages: PagesContent = {
       lead: 'In-depth articles, templates, labour law, calculators and quizzes – free, written by practitioners and kept current with regulations.',
       cta: 'Open the knowledge centre',
     },
-    promo: {
-      eyebrow: 'Offer',
-      title: '1 year of HROnline, free',
-      text: 'For small businesses that want attendance, payroll and HR records done right from the start – with no fee for the first year.',
-      conditions: ['For businesses with fewer than 100 employees', 'Register by 31/03/2027', 'Our specialists help with the initial set-up'],
-      cta: 'Claim the offer',
-      note: 'Detailed conditions are confirmed by our specialist during consultation.',
-    },
     migration: {
       eyebrow: 'Support programme',
       title: 'Free data migration to HROnline',
@@ -120,7 +110,7 @@ export const pages: PagesContent = {
         { q: 'What happens when social insurance or PIT rules change?', a: 'Contribution rates, deductions and regional minimum wages are stored as data with effective dates. When a new rule takes effect, the matching payroll period uses the new values; past periods remain unchanged for reconciliation.' },
         { q: 'Can we migrate data from our old system or Excel?', a: 'Yes. HROnline provides Excel import templates for records, contracts and opening balances, with a full dry-run check before import; customers on the older HrOnline version have a migration tool.' },
         { q: 'Can payroll follow our company’s own rules?', a: 'Yes. Payroll uses formula columns that follow each company’s pay policy – time-based pay, piece rates, allowances, bonuses – with monthly versions.' },
-        { q: 'How much does HROnline cost?', a: 'Pricing depends on headcount, features and deployment model. Request a quote and a specialist will recommend the right plan. Businesses with fewer than 100 employees that register by 31/03/2027 get one year free.' },
+        { q: 'How much does HROnline cost?', a: 'Pricing depends on headcount, features and deployment model. Request a quote and a specialist will recommend the right plan.' },
       ],
     },
   },

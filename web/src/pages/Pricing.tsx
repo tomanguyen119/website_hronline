@@ -3,12 +3,10 @@ import { Check, Cloud, Info, KeyRound, Minus, Server, Users, Wrench } from 'luci
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { promoActive } from '../config/site';
 import { deploymentModels, packageValue, planKeysOf, type Cell, type DeploymentModel, type PlanContent } from '../content/pricing-keys';
 import { CheckList, FaqList, LinkButton, Section, SectionHead, StatusBadge } from '../components/ui';
 import { PageHero } from '../components/PageHero';
 import { CtaBand } from '../components/CtaBand';
-import { PromoCard } from '../components/PromoCard';
 import { MigrationCard } from '../components/MigrationCard';
 
 // The partner programme page shares this chunk and the "pricing" content section.
@@ -190,7 +188,6 @@ function useDeploymentTabs() {
 export function Pricing({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const p = c.pricing;
-  const promo = c.pages.home.promo;
   const uid = useId().replace(/:/g, '');
   const { model, setModel, refs, onKey } = useDeploymentTabs();
   return (
@@ -288,8 +285,7 @@ export function Pricing({ page }: { page: PageDef }) {
         <div className="mt-10"><LinkButton to={path('quote')} event="click_quote" arrow>{c.ui.cta.quote}</LinkButton></div>
       </Section>
 
-      {promoActive() && <PromoCard title={promo.title} />}
-      <MigrationCard placement="pricing" className={promoActive() ? 'pb-10 sm:pb-20' : undefined} />
+      <MigrationCard placement="pricing" />
 
       <Section tone="canvas" labelledBy="h-faq">
         <div className="mx-auto max-w-3xl"><FaqList title={c.ui.solution.faq} faq={p.faq} id="h-faq" /></div>

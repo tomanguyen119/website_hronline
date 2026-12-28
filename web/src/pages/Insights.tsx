@@ -1,12 +1,12 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertTriangle, ArrowLeft, ArrowRight, BookOpen, Clock, Gift, Lightbulb, Plus, RefreshCw, Scale } from 'lucide-react';
+import { AlertTriangle, ArrowLeft, ArrowRight, BookOpen, Clock, Lightbulb, Plus, RefreshCw, Scale } from 'lucide-react';
 import { articleKeys, categoryKeys, featuredArticleKeys, type ArticleKey, type CategoryKey, type PageDef, type SolutionKey } from '../i18n/routes';
 import { formatDate, useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import type { ArticleBlock } from '../content/types';
 import { useArticleBody } from '../content/articles';
-import { promoActive, site } from '../config/site';
+import { site } from '../config/site';
 import { Container, LinkButton } from '../components/ui';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CtaBand } from '../components/CtaBand';
@@ -264,11 +264,10 @@ function InlineCta({ modules, articleKey }: { modules: SolutionKey[]; articleKey
   );
 }
 
-/** Contextual closing CTA: consultation or demo for the article's module, plus the real promotion while it runs. */
+/** Contextual closing CTA: consultation or demo for the article's module. */
 function ArticleCtaCard({ module, articleKey }: { module?: SolutionKey; articleKey: string }) {
   const { c, locale, path } = useLocale();
   const t = editorial(locale);
-  const promo = c.pages.home.promo;
   const name = module ? c.solutions[module].name : 'HROnline';
   return (
     <section className="relative isolate mt-16 overflow-hidden rounded-3xl bg-[#F3F9FD] p-6 ring-1 ring-brand-100 sm:p-9" aria-labelledby="h-article-cta">
@@ -282,15 +281,6 @@ function ArticleCtaCard({ module, articleKey }: { module?: SolutionKey; articleK
         <LinkButton to={`${path('consultation')}?source=article&article=${encodeURIComponent(articleKey)}`} size="md" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
         <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="outline" size="md" event="click_demo">{c.ui.cta.demo}</LinkButton>
       </div>
-      {promoActive() && (
-        <div className="mt-7 rounded-2xl bg-white p-4 ring-1 ring-slate-200 sm:p-5">
-          <p className="flex items-start gap-3 text-[15px] leading-snug text-ink">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-50 text-accent-700"><Gift className="h-[18px] w-[18px]" aria-hidden="true" /></span>
-            <span><span className="block text-[12px] font-semibold uppercase tracking-[0.12em] text-ink-soft">{t.promoLabel}</span><span className="font-semibold text-navy">{promo.title}</span><span className="mt-0.5 block text-ink-muted">{promo.conditions.slice(0, 2).join(' · ')}</span></span>
-          </p>
-          <Link to={`${path('consultation')}?promo=free-1-year`} className="ml-12 mt-1 inline-flex min-h-[44px] items-center gap-1 text-[14.5px] font-semibold text-brand-700 hover:underline">{t.promoLink}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-        </div>
-      )}
     </section>
   );
 }

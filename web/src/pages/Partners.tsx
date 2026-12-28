@@ -4,13 +4,12 @@ import { ArrowRight, BookOpen, CheckCircle2, GraduationCap, Handshake, Lock, Mai
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
-import { promoActive, site, telHref } from '../config/site';
+import { site, telHref } from '../config/site';
 import { submitPartner, type PartnerPayload } from '../lib/api';
 import { readAttribution } from '../lib/attribution';
 import { track } from '../lib/analytics';
 import { CheckList, Container, FaqList, Section, SectionHead } from '../components/ui';
 import { PageHero } from '../components/PageHero';
-import { PromoCard } from '../components/PromoCard';
 import type { PartnerType } from '../content/vi/partner';
 
 const partnerTypes: PartnerType[] = ['REFERRAL', 'COLLABORATOR', 'RESELLER'];
@@ -140,8 +139,6 @@ export function Partners({ page }: { page: PageDef }) {
           </div>
         </div>
       </Section>
-
-      {promoActive() && <PromoCard title={c.pages.home.promo.title} eyebrow={t.promoTitle} />}
 
       <Section tone="canvas" labelledBy="h-partner-faq">
         <div className="mx-auto max-w-3xl"><FaqList title={t.faqTitle} faq={t.faq} id="h-partner-faq" /></div>

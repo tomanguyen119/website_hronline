@@ -174,7 +174,7 @@ export function HeroScene() {
   );
 }
 
-/** Stand-alone phone check-in (promo band). Font size sets the scale: 16px → about 218px wide. */
+/** Stand-alone phone check-in. Font size sets the scale: 16px → about 218px wide. */
 export function CheckinPhoneVisual({ className = '' }: { className?: string }) {
   const s = useScene();
   return <div className={`text-[16px] ${className}`} aria-hidden="true"><PhoneCheckin s={s} pos="relative" /></div>;

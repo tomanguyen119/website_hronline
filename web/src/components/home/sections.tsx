@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Award, Check } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Award } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
 import { site } from '../../config/site';
 import type { SolutionKey } from '../../i18n/routes';
@@ -7,7 +7,7 @@ import { Container, Eyebrow, LinkButton, Section } from '../ui';
 import { SolutionIcon } from '../icons';
 import { BrandSwoosh, BrandWaves } from '../brand/Wave';
 import { knowledgeLinks } from '../knowledgeLinks';
-import { AppScreensTrio, CheckinScreen } from '../appScreens';
+import { AppScreensTrio } from '../appScreens';
 
 /* ── Pains: bold numbered statements ─────────────────────────────────────────── */
 export function PainsBand() {
@@ -196,36 +196,6 @@ export function KnowledgeCards() {
         ))}
       </ul>
     </Section>
-  );
-}
-
-/* ── Promo band (code-built phone, no screenshot) ─────────────────────────────── */
-export function PromoBand() {
-  const { path, c } = useLocale();
-  const h = c.pages.home.promo;
-  return (
-    <section className="bg-white pb-20 sm:pb-28" aria-labelledby="h-promo">
-      <Container>
-        <div className="relative overflow-hidden rounded-[2rem] border border-accent-200 bg-mint">
-          <BrandWaves className="absolute inset-x-0 bottom-0 h-32" />
-          <div className="relative grid items-center gap-10 p-7 sm:p-12 lg:grid-cols-[1.4fr_1fr] lg:p-14">
-            <div>
-              <Eyebrow>{h.eyebrow}</Eyebrow>
-              <h2 id="h-promo" className="text-[clamp(1.9rem,1.3rem+2vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">{h.title}</h2>
-              <p className="mt-4 max-w-xl text-[17px] leading-relaxed text-ink-muted">{h.text}</p>
-              <ul className="mt-6 grid gap-2.5">
-                {h.conditions.map(x => <li key={x} className="flex items-start gap-2.5 text-[15.5px] text-ink"><Check className="mt-0.5 h-5 w-5 shrink-0 text-accent-700" strokeWidth={2.5} aria-hidden="true" />{x}</li>)}
-              </ul>
-              <div className="mt-8 flex flex-wrap items-center gap-4">
-                <LinkButton to={`${path('consultation')}?promo=free-1-year`} size="lg" event="click_promo" arrow>{h.cta}</LinkButton>
-                <span className="text-[13.5px] text-ink-muted">{h.note}</span>
-              </div>
-            </div>
-            <div className="hidden justify-center lg:flex"><div className="rotate-[4deg] text-[16px]" aria-hidden="true"><CheckinScreen /></div></div>
-          </div>
-        </div>
-      </Container>
-    </section>
   );
 }
 

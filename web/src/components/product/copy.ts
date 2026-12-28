@@ -140,7 +140,6 @@ const vi = {
     desktop: 'Máy tính', phone: 'Điện thoại', viewLabel: 'Chọn thiết bị',
     open: (t: string) => `Mở ảnh lớn: ${t}`,
     close: 'Đóng', of: (i: number, n: number) => `Ảnh ${i} / ${n}`,
-    promoTitle: 'Miễn phí 1 năm cho doanh nghiệp dưới 100 nhân viên',
   },
 };
 
@@ -273,7 +272,6 @@ const en: typeof vi = {
     desktop: 'Desktop', phone: 'Phone', viewLabel: 'Choose device',
     open: (t: string) => `Open large image: ${t}`,
     close: 'Close', of: (i: number, n: number) => `Image ${i} of ${n}`,
-    promoTitle: '1 year free for businesses under 100 employees',
   },
 };
 

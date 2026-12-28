@@ -12,8 +12,6 @@ export const pages = {
       title: 'Nền tảng phần mềm quản lý và vận hành nhân sự toàn diện tích hợp AI\u00A0Agent',
       accent: 'tích hợp AI\u00A0Agent',
       lead: 'Bảng công tự tổng hợp từ máy chấm công và app, bảng lương tự áp mức BHXH, thuế TNCN đang có hiệu lực, đơn từ duyệt ngay trên điện thoại. Từ hồ sơ, hợp đồng đến tuyển dụng, đào tạo và KPI – trên một dữ liệu duy nhất.',
-      promoChip: 'Miễn phí 1 năm cho doanh nghiệp dưới 100 nhân viên',
-      promoUntil: 'đến 31/03/2027',
       scene: {
         label: 'Minh hoạ giao diện HROnline với số liệu mẫu: phiếu lương, chấm công trên điện thoại, đơn nghỉ phép đã duyệt và biểu đồ nhân sự',
         payslip: 'Phiếu lương tháng 12/2026', employee: 'Nguyễn Văn A', role: 'Chuyên viên kinh doanh',
@@ -92,14 +90,6 @@ export const pages = {
       lead: 'Bài viết chuyên sâu, biểu mẫu, văn bản luật, công cụ tính và trắc nghiệm – miễn phí, viết bởi người làm nghề và cập nhật theo quy định hiện hành.',
       cta: 'Vào trung tâm kiến thức',
     },
-    promo: {
-      eyebrow: 'Ưu đãi',
-      title: 'Tặng miễn phí 1 năm sử dụng HROnline',
-      text: 'Dành cho doanh nghiệp nhỏ muốn chuẩn hóa chấm công, tính lương và hồ sơ nhân sự ngay từ đầu – không mất phí năm đầu tiên.',
-      conditions: ['Áp dụng cho doanh nghiệp dưới 100 nhân viên', 'Đăng ký đến hết ngày 31/03/2027', 'Chuyên viên hỗ trợ thiết lập ban đầu'],
-      cta: 'Đăng ký nhận ưu đãi',
-      note: 'Điều kiện chi tiết được chuyên viên xác nhận khi tư vấn.',
-    },
     migration: {
       eyebrow: 'Chương trình hỗ trợ',
       title: 'Chuyển đổi dữ liệu miễn phí sang HROnline',
@@ -123,7 +113,7 @@ export const pages = {
         { q: 'Khi luật BHXH, thuế TNCN thay đổi thì sao?', a: 'Các mức đóng, giảm trừ, lương tối thiểu vùng được lưu như dữ liệu có ngày hiệu lực. Khi quy định mới có hiệu lực, kỳ lương tương ứng dùng mức mới; các kỳ cũ vẫn giữ nguyên để đối chiếu.' },
         { q: 'Dữ liệu từ hệ thống cũ hoặc Excel có chuyển sang được không?', a: 'Được. HROnline có mẫu nhập Excel cho hồ sơ, hợp đồng và dữ liệu đầu kỳ, kiểm tra thử toàn bộ trước khi nhập; khách hàng HrOnline phiên bản cũ có công cụ chuyển dữ liệu.' },
         { q: 'Bảng lương có theo được cách tính riêng của công ty không?', a: 'Có. Bảng lương dùng cột công thức theo quy chế lương của từng công ty – lương thời gian, lương sản phẩm, phụ cấp, thưởng – và có phiên bản theo tháng.' },
-        { q: 'Giá HROnline bao nhiêu?', a: 'Giá được báo theo số nhân viên, tính năng và hình thức triển khai. Gửi yêu cầu báo giá để chuyên viên tư vấn gói phù hợp. Doanh nghiệp dưới 100 nhân viên đăng ký đến hết 31/03/2027 được tặng 1 năm sử dụng.' },
+        { q: 'Giá HROnline bao nhiêu?', a: 'Giá được báo theo số nhân viên, tính năng và hình thức triển khai. Gửi yêu cầu báo giá để chuyên viên tư vấn gói phù hợp.' },
       ] as Faq[],
     },
   },

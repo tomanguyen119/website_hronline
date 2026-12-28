@@ -61,7 +61,6 @@ export const partner = {
     'Quy tắc ghi nhận khách hàng rõ ràng: khách hàng được xác nhận trên CRM trước khi tư vấn',
     'Đội ngũ HROnline đảm nhận phần tư vấn chuyên sâu, demo và triển khai khi cần',
   ],
-  promoTitle: 'Ưu đãi mở đầu cho khách hàng của đối tác',
   faqTitle: 'Câu hỏi thường gặp',
   faq: [
     { q: 'Cá nhân có đăng ký làm đối tác được không?', a: 'Được, với hình thức Giới thiệu khách hàng và Cộng tác viên. Hình thức Đại lý / Đối tác triển khai cần doanh nghiệp có pháp nhân và mã số thuế.' },

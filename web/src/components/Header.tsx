@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, Building2, ChevronDown, Cloud, Download, Gift, Globe, Handshake, LayoutGrid, Mail, Menu, Network, Phone, Server, ShieldCheck, X } from 'lucide-react';
+import { ArrowRight, Building2, ChevronDown, Cloud, Download, Globe, Handshake, LayoutGrid, Mail, Menu, Network, Phone, Server, ShieldCheck, X } from 'lucide-react';
 import { industryKeys, alternatePath, matchPath } from '../i18n/routes';
 import { moduleGroups } from '../content/moduleGroups';
 import { useLocale } from '../i18n/context';
 import { loadContent, sectionsFor } from '../content';
-import { campaignActive, promoActive, site, telHref } from '../config/site';
+import { campaignActive, site, telHref } from '../config/site';
 import { track } from '../lib/analytics';
 import { Logo } from './Logo';
 import { LinkButton, TextLink } from './ui';
@@ -86,9 +86,8 @@ export function Header() {
   const kHub = kLinks.find(k => k.key === 'hub');
   const kFuture = kLinks.find(k => k.key === 'future');
   const t = locale === 'vi'
-    ? { knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', promo: 'Tặng miễn phí 1 năm sử dụng HROnline cho doanh nghiệp dưới 100 nhân viên', promoShort: 'Miễn phí 1 năm cho doanh nghiệp dưới 100 nhân viên', promoUntil: 'Đến hết 31/03/2027', promoCta: 'Đăng ký ngay', promoLabel: 'Ưu đãi', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
-    : { knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', promo: '1 year of HROnline free for businesses with fewer than 100 employees', promoShort: '1 year free under 100 employees', promoUntil: 'Until 31/03/2027', promoCta: 'Claim the offer', promoLabel: 'Offer', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
-  const promoHref = `${path('consultation')}?promo=free-1-year`;
+    ? { knowledge: 'Kiến thức', kTitle: 'Nơi người làm nhân sự học mỗi ngày', kText: 'Kiến thức chuyên sâu, biểu mẫu, văn bản luật và công cụ tính – cập nhật theo quy định hiện hành.', kCta: 'Vào trung tâm kiến thức', barLabel: 'Chương trình hỗ trợ', deploy: 'Hai hình thức triển khai', deployText: 'On Cloud hoặc On Premise – cùng một nền tảng, báo giá theo quy mô.' }
+    : { knowledge: 'Knowledge', kTitle: 'Where HR people learn every day', kText: 'In-depth guides, templates, labour law and calculators – kept current with Vietnamese regulations.', kCta: 'Open the knowledge centre', barLabel: 'Current programme', deploy: 'Two ways to deploy', deployText: 'On Cloud or On Premise – one platform, quoted by size.' };
   const migration = campaignActive(site.campaigns.dataMigration) ? c.pages.home.migration : null;
   const mega = 'absolute inset-x-0 top-full border-y border-line bg-white shadow-float';
   const colHead = 'mb-3 text-eyebrow font-semibold uppercase text-ink-soft';
@@ -98,21 +97,13 @@ export function Header() {
   return (
     <>
     <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-2 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:shadow">{c.ui.skip}</a>
-    {(promoActive() || migration) && (
-      <aside aria-label={t.promoLabel} className="relative z-[51] bg-navy text-white">
+    {migration && (
+      <aside aria-label={t.barLabel} className="relative z-[51] bg-navy text-white">
         <div className="mx-auto flex min-h-[40px] max-w-site flex-wrap items-center justify-center gap-x-2 gap-y-1 px-3 py-2 text-center sm:gap-x-3 sm:px-4 text-[13px] leading-snug sm:px-8 sm:text-[13.5px]">
-          {promoActive() && (<>
-            <Gift className="hidden h-4 w-4 shrink-0 text-accent-300 sm:block" aria-hidden="true" />
-            <span className="font-medium [text-wrap:balance]"><span className="hidden sm:inline">{t.promo}</span><span className="sm:hidden">{t.promoShort}</span></span>
-            <span className="hidden text-white/65 md:inline">· {t.promoUntil}</span>
-            <Link to={promoHref} onClick={() => track('click_promo', { placement: 'promo_bar' })} className="-my-[14px] inline-flex items-center gap-1 py-[14px] font-semibold text-accent-300 underline-offset-4 hover:underline">{t.promoCta}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
-          </>)}
-          {migration && (
-            <Link to={path('migration')} onClick={() => track('click_campaign_header', { placement: 'promo_bar' })}
-              className={`${promoActive() ? 'hidden border-l border-white/25 pl-3 xl:inline-flex' : 'inline-flex'} items-center gap-1 font-semibold text-white underline-offset-4 hover:underline`}>
-              {migration.headerLink}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </Link>
-          )}
+          <Link to={path('migration')} onClick={() => track('click_campaign_header', { placement: 'promo_bar' })}
+            className="inline-flex items-center gap-1 font-semibold text-white underline-offset-4 hover:underline">
+            {migration.headerLink}<ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </Link>
         </div>
       </aside>
     )}

@@ -55,16 +55,13 @@ export const site = {
     },
   },
   reviewer: { name: 'Nguyễn Thành Danh', role: { vi: 'CEO & Founder HROnline', en: 'CEO & Founder, HROnline' } },
-  promo: { endsOn: '2027-03-31', maxEmployees: 100, freeMonths: 12 },
   /**
-   * Running campaigns next to the promo. `key` is what the lead form sends (?campaign=… → LeadRules.Campaigns in the API).
+   * Running campaigns. `key` is what the lead form sends (?campaign=… → LeadRules.Campaigns in the API).
    * endDate 'YYYY-MM-DD' or null: null = no end date, and the pages say nothing about one; once set, they show "đến DD/MM/YYYY"
    * and the campaign disappears after that day (campaignActive()).
    */
   campaigns: {
     dataMigration: { key: 'data-migration', endDate: null as string | null },
-    /** The 1-year-free promo (site.promo); links carry ?promo=free-1-year, recorded as this campaign. */
-    freeYear: { key: 'free-1-year', endDate: '2027-03-31' as string | null },
   },
   /** AI Agent availability (pages/Agents.tsx). 'live' = present tense, no badge; 'soon' = "Sắp ra mắt" badge + coming-soon hero line. */
   /** Default 'live'. VITE_AI_AGENTS_STATUS=soon previews the coming-soon state without editing this file. */
@@ -89,12 +86,11 @@ export const zaloHref = (z: string) => (z.startsWith('http') ? z : `https://zalo
 
 declare const __BUILD_DATE__: string;
 export const buildDate: string = typeof __BUILD_DATE__ === 'string' ? __BUILD_DATE__ : new Date().toISOString().slice(0, 10);
-export const promoActive = (): boolean => buildDate <= site.promo.endsOn;
 
 export type Campaign = { key: string; endDate: string | null };
 export type CampaignKey = keyof typeof site.campaigns;
 export const campaignActive = (c: Campaign): boolean => !c.endDate || buildDate <= c.endDate;
-/** "đến 31/03/2027" / "until 31/03/2027", or '' when the campaign has no end date. */
+/** "đến DD/MM/YYYY" / "until DD/MM/YYYY", or '' when the campaign has no end date. */
 export const campaignUntil = (c: Campaign, locale: 'vi' | 'en'): string => {
   if (!c.endDate) return '';
   const [y, m, d] = c.endDate.split('-');

@@ -16,9 +16,7 @@ import { Kicker, ProductHero } from '../components/product/Hero';
 import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
 import { IndustryGlyph, IndustryScene } from '../components/industry/IndustryScene';
 import { AgentsBand, KnowledgeResources, ModuleGrid, MonthFlow, QuickFacts } from '../components/industry/bands';
-import { PromoCard } from '../components/PromoCard';
 import { MigrationCard } from '../components/MigrationCard';
-import { promoActive } from '../config/site';
 import { MoreButton, Swipe, swipeItem, swipeList, tightPy, useMore } from '../components/industry/mobile';
 import type { IndustryGroup, IndustryProcess } from '../content/types';
 
@@ -207,7 +205,6 @@ export function Industry({ page }: { page: PageDef }) {
   const stories = storyKeys.filter(k => c.stories[k]?.industryKey === key);
   const caps = processes.filter(p => s.capabilities?.[p]?.length);
   const related = (s.related ?? []).map(id => ({ id, label: relatedLink(id, c) })).filter((x): x is { id: string; label: string } => !!x.label);
-  const promo = promoActive();
   const more = useMore(related.length, 3);
   return (
     <>
@@ -336,8 +333,7 @@ export function Industry({ page }: { page: PageDef }) {
         </div>
       </Section>
 
-      {promo && <PromoCard title={c.pages.home.promo.title} />}
-      <MigrationCard placement={`industry-${key}`} className={promo ? 'pb-16 sm:pb-20' : undefined} />
+      <MigrationCard placement={`industry-${key}`} />
       <CtaBand />
     </>
   );

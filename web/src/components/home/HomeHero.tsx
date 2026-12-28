@@ -1,8 +1,5 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Gift } from 'lucide-react';
+import { Check } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
-import { promoActive } from '../../config/site';
-import { track } from '../../lib/analytics';
 import { Container, LinkButton } from '../ui';
 import { AccentTail } from '../brand/Highlight';
 import { HeroScene } from './HeroScene';
@@ -34,21 +31,12 @@ function HeroBackdrop() {
 export function HomeHero() {
   const { c, path } = useLocale();
   const h = c.pages.home.hero;
-  const promoHref = `${path('consultation')}?promo=free-1-year`;
   return (
     <section aria-labelledby="h-hero" className="relative -mt-[69px] overflow-hidden bg-navy pt-[69px] text-white">
       <HeroBackdrop />
       <Container className="relative grid items-center gap-12 pb-24 pt-10 sm:pb-28 sm:pt-14 lg:grid-cols-[minmax(0,1.06fr)_minmax(0,1fr)] lg:gap-8 lg:pb-28 lg:pt-14 xl:gap-12">
         <div className="max-w-[620px]">
-          <p className={`${promoActive() ? 'sm:hidden' : ''} inline-flex rounded-full bg-white/10 px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-inset ring-white/25`}>{h.eyebrow}</p>
-          {promoActive() && (
-            <Link to={promoHref} onClick={() => track('click_promo', { placement: 'hero_chip' })}
-              className="group hidden max-w-full sm:inline-flex items-center gap-2 rounded-full bg-white/10 py-1.5 pl-1.5 pr-3.5 text-[13px] font-medium text-white ring-1 ring-inset ring-white/25 transition-colors hover:bg-white/15 sm:text-[13.5px]">
-              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-300 text-navy"><Gift className="h-3.5 w-3.5" aria-hidden="true" /></span>
-              <span className="min-w-0">{h.promoChip}<span className="hidden text-white/75 sm:inline"> · {h.promoUntil}</span></span>
-              <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-            </Link>
-          )}
+          <p className="inline-flex rounded-full bg-white/10 px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-inset ring-white/25">{h.eyebrow}</p>
           <h1 id="h-hero" className="mt-7 text-[clamp(2.1rem,1.3rem+2.9vw,3.45rem)] font-bold leading-[1.08] tracking-[-0.035em] text-white">
             <AccentTail text={h.title} accent={h.accent} light />
           </h1>
