@@ -36,23 +36,23 @@ export function findShot(k: ShotKey, d: Device): { src: string; w: number; h: nu
 }
 
 /** GPS check-in screens show an OpenStreetMap tile: those need the map attribution next to them. */
-const hasMap = (k?: ShotKey) => !!k && k.startsWith('attendance/gps-checkin/');
+export const hasMap = (k?: ShotKey) => !!k && k.startsWith('attendance/gps-checkin/');
 
 const T = {
   vi: { note: 'Ảnh chụp hệ thống · dữ liệu mẫu', map: 'Bản đồ © OpenStreetMap contributors', group: (a: string) => `Ảnh chụp màn hình HROnline: ${a}` },
   en: { note: 'Real screen · sample data', map: 'Map © OpenStreetMap contributors', group: (a: string) => `HROnline screenshots: ${a}` },
 };
-const useT = () => {
+export const useShotT = () => {
   const { locale } = useLocale();
   const en = locale === 'en';
   return { t: en ? T.en : T.vi, title: (e: ShotEntry) => (en ? e.title_en : e.title_vi) };
 };
 
 /** Layered soft shadow shared by every frame (hairline, contact shadow, long ambient shadow). */
-const shadowLight = 'shadow-[0_0_0_1px_rgba(11,37,69,.07),0_1px_2px_rgba(11,37,69,.06),0_12px_24px_-12px_rgba(11,37,69,.18),0_40px_80px_-36px_rgba(11,37,69,.34)]';
-const shadowDark = 'shadow-[0_0_0_1px_rgba(255,255,255,.10),0_1px_2px_rgba(3,14,32,.30),0_16px_32px_-14px_rgba(3,14,32,.55),0_48px_96px_-40px_rgba(3,14,32,.75)]';
+export const shadowLight = 'shadow-[0_0_0_1px_rgba(11,37,69,.07),0_1px_2px_rgba(11,37,69,.06),0_12px_24px_-12px_rgba(11,37,69,.18),0_40px_80px_-36px_rgba(11,37,69,.34)]';
+export const shadowDark = 'shadow-[0_0_0_1px_rgba(255,255,255,.10),0_1px_2px_rgba(3,14,32,.30),0_16px_32px_-14px_rgba(3,14,32,.55),0_48px_96px_-40px_rgba(3,14,32,.75)]';
 
-function Img({ src, w, h, alt, priority, crop, position = 'top', zoom, className = '' }: {
+export function Img({ src, w, h, alt, priority, crop, position = 'top', zoom, className = '' }: {
   src: string; w: number; h: number; alt: string; priority?: boolean; crop?: string; position?: string; zoom?: Zoom; className?: string;
 }) {
   const common = { src, width: w, height: h, alt, decoding: 'async' as const, loading: (priority ? 'eager' : 'lazy') as 'eager' | 'lazy', ...(priority ? { fetchpriority: 'high' } : {}) };
@@ -74,7 +74,7 @@ function Img({ src, w, h, alt, priority, crop, position = 'top', zoom, className
 export function BrowserShot({ shot, priority = false, crop, position, zoom, dark = false, decorative = false, className = '' }: {
   shot: ShotKey; priority?: boolean; crop?: string; position?: string; zoom?: Zoom; dark?: boolean; decorative?: boolean; className?: string;
 }) {
-  const { title } = useT();
+  const { title } = useShotT();
   const s = findShot(shot, 'desktop');
   if (!s) return null;
   return (
@@ -93,7 +93,7 @@ export function BrowserShot({ shot, priority = false, crop, position, zoom, dark
 export function PhoneShot({ shot, priority = false, crop, dark = false, decorative = false, fade = false, className = '' }: {
   shot: ShotKey; priority?: boolean; crop?: string; dark?: boolean; decorative?: boolean; fade?: boolean; className?: string;
 }) {
-  const { title } = useT();
+  const { title } = useShotT();
   const s = findShot(shot, 'mobile');
   if (!s) return null;
   return (
@@ -107,7 +107,7 @@ export function PhoneShot({ shot, priority = false, crop, dark = false, decorati
 
 /** Small discreet label under a composition: "Real screen · sample data" (+ map attribution when needed). */
 export function ShotNote({ dark = false, map = false, className = '' }: { dark?: boolean; map?: boolean; className?: string }) {
-  const { t } = useT();
+  const { t } = useShotT();
   return (
     <p className={`flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-[12px] ${dark ? 'text-white/70' : 'text-ink-soft'} ${className}`}>
       <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-medium ring-1 ring-inset ${dark ? 'bg-white/[.06] ring-white/15' : 'bg-white/80 ring-line'}`}>
@@ -137,7 +137,7 @@ function Halo({ dark }: { dark: boolean }) {
 export function ShotDuo({ spec, priority = false, dark = false, note = true, chips, className = '' }: {
   spec: DuoSpec; priority?: boolean; dark?: boolean; note?: boolean; chips?: ReactNode; className?: string;
 }) {
-  const { t, title } = useT();
+  const { t, title } = useShotT();
   const d = findShot(spec.desktop, 'desktop');
   const m = spec.mobile ? findShot(spec.mobile, 'mobile') : undefined;
   if (!d) return null;
@@ -169,7 +169,7 @@ export function ShotDuo({ spec, priority = false, dark = false, note = true, chi
 export function PhoneRow({ shots, dark = false, note = true, priority = false, phoneClass = 'w-[min(62vw,230px)] sm:w-[210px] lg:w-[236px]', className = '' }: {
   shots: ShotKey[]; dark?: boolean; note?: boolean; priority?: boolean; phoneClass?: string; className?: string;
 }) {
-  const { t, title } = useT();
+  const { t, title } = useShotT();
   const found = shots.map(k => ({ k, s: findShot(k, 'mobile') })).filter(x => x.s);
   if (!found.length) return null;
   const label = t.group(found.map(x => title(x.s!.entry)).join(', '));

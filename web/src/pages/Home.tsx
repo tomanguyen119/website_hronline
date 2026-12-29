@@ -3,10 +3,10 @@ import { FaqList, LinkButton, Section } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
 import { HeroCallback, HomeHero } from '../components/home/HomeHero';
 import { LogoMarquee } from '../components/home/LogoMarquee';
-import { AiBand, MobileAppBand, ModulesShowcase, PainsBand, ProofBand, StartSteps } from '../components/home/sections';
+import { AiBand, MobileAppBand, ModulesShowcase, PainsBand, ProofBand, Spotlights, StartSteps } from '../components/home/sections';
 
 /**
- * Home: hero → call-back card → customer logos → pains (with what changes) → modules with real screens → mobile app →
+ * Home: hero → call-back card → customer logos → pains (with what changes) → three spotlights + CTA → modules with real screens → mobile app →
  * three steps to start (free data migration) → AI Agents → stories + founder → FAQ → closing CTA.
  * A consultation path sits in the hero, the call-back card, the start steps, the AI band, the FAQ and the closing band.
  */
@@ -20,6 +20,7 @@ export function Home() {
       <HeroCallback />
       <LogoMarquee moreLabel={h.trusted.more} />
       <PainsBand />
+      <Spotlights />
       <ModulesShowcase />
       <MobileAppBand />
       <StartSteps />

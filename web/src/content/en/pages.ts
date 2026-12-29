@@ -20,9 +20,10 @@ export const pages: PagesContent = {
     trusted: { lead: 'From F&B chains and hotels to manufacturing and logistics – logos shown with our customers’ permission.', more: 'Read customer stories' },
     pains: {
       eyebrow: 'Why businesses come to HROnline',
-      title: 'The work that eats up your HR team’s time',
-      lead: 'Not because the team lacks skill – but because the data is scattered across many places.',
+      title: '9:40 pm on payroll day. One row still doesn’t add up.',
+      lead: 'Leave requests sit in a chat app, overtime in the warehouse’s spreadsheet, and nobody remembers which file has the new allowance. Good HR people shouldn’t spend their evenings checking row by row.',
       fixLabel: 'With HROnline',
+      files: ['timesheet_dec_final.xlsx', 'timesheet_dec_final_v2.xlsx', 'leave_request_chat_photo.jpg', 'payroll_edit_4.xlsx', 'overtime_warehouse_extra.xlsx', 'payroll_FINAL_really.xlsx'],
       items: [
         { title: 'Month-end timesheets built by hand', text: 'Clock data, leave and overtime live in three places; every payroll run takes days of reconciliation.', fix: 'Timesheets compile themselves from clocks, the app and approved requests.' },
         { title: 'The law changes, the spreadsheet does not', text: 'Social insurance, PIT and regional minimum wages change with each new regulation; old formulas keep running.', fix: 'Parameters carry effective dates – the next payroll uses the new rates.' },
@@ -63,18 +64,38 @@ export const pages: PagesContent = {
     },
     app: {
       eyebrow: 'Mobile app',
-      title: 'Self-service for employees, approvals on the phone for managers',
-      lead: 'Electronic payslips, a home screen with timesheet, requests and schedule, and an approval inbox for managers.',
+      title: 'The whole company, in your pocket.',
+      lead: 'Open the phone and today’s work is right there – employees serve themselves, managers approve in the app.',
+      points: [
+        { title: 'What needs you comes first', text: 'Requests to approve, documents to sign – one tap to act.' },
+        { title: 'Check in from the home screen', text: 'The Check In button is always within thumb’s reach.' },
+        { title: 'Payslips on the phone', text: 'Every addition and deduction spelled out; confirm once read.' },
+      ],
       cta: 'See the mobile app',
     },
     start: {
       eyebrow: 'Getting started',
-      title: 'Three steps to move to HROnline',
-      lead: 'Start with what matters most – usually attendance and payroll – and expand step by step.',
+      title: 'Switch systems without taking a gamble.',
+      lead: 'Small steps, and you see the result of each one before moving on – usually starting with attendance and payroll.',
       steps: [
         { title: 'Review and a demo of your processes', text: 'A consultant learns how you work today and demos a scenario close to your business.' },
         { title: 'Free data migration', text: 'Records, contracts, leave balances, pay and insurance settings are moved and checked step by step; your old system keeps running until you confirm.' },
         { title: 'Run On Cloud or On Premise', text: 'Subscribe yearly on HROnline infrastructure, or install on your own servers so data stays entirely inside your network.' },
+      ],
+    },
+    spotlight: {
+      eyebrow: 'A month with HROnline',
+      title: 'From the first check\u2011in to the CEO’s question',
+      more: 'See details',
+      ctaTitle: 'Want to see it on your own company’s process?',
+      ctaText: 'An advisor demos a scenario close to your business – attendance, payroll, reports.',
+      items: [
+        { key: 'attendance', eyebrow: 'Every day', title: 'One tap. Right person, right place, right shift.', text: 'Field staff, warehouse teams and branch staff all check in on their own phones.',
+          points: ['Outside the allowed area, the system flags it at once', 'Photo at check-in – switch it on when you need more proof', 'Today’s shift is picked up automatically, even past midnight'] },
+        { key: 'payroll', eyebrow: 'Every month', title: 'Wrong pay shows itself before payday.', text: 'HROnline compares payroll with the previous period and points out who looks unusual, by how much, and on which line.',
+          points: ['Formulas follow your own pay policy', 'Payroll is approved and signed before payout', 'Payslips go to the phone for employees to confirm'] },
+        { key: 'analytics', eyebrow: 'Company-wide', title: 'The boss asks once. One click, and it’s there.', text: 'Why is overtime up this month? Click the bar on the chart to see each person. Want something else? Drag and drop your own dashboard.',
+          points: ['Ready-made HR, attendance, payroll and request reports', 'Dashboards you design yourself, no code', 'Export to Excel or PDF when needed'] },
       ],
     },
     ai: {
@@ -118,6 +139,9 @@ export const pages: PagesContent = {
     eyebrow: 'Product', title: 'One platform for every HR process, with built-in AI Agents',
     lead: 'HROnline is built in Vietnam for the way Vietnamese businesses run: shifts, requests, payroll, social insurance and PIT. Every module shares one employee record, one permission model and one approval engine.',
     cycleEyebrow: 'One data cycle', cycleTitle: 'Enter data once and it flows through the whole employee lifecycle',
+    orbitTitle: 'Enter it once. The next steps fill themselves.',
+    orbitCenter: 'One employee record',
+    orbitSub: 'Candidates become employees, requests reach the timesheet, the timesheet reaches payroll',
     cycleLead: 'Each step takes data from the one before and hands it to the next. That is why HR stops exporting files, emailing and re-entering.',
     cycle: [
       { k: 'recruitment', text: 'A hired candidate becomes a record.' },

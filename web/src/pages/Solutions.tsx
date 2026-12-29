@@ -21,8 +21,10 @@ import { moduleStory } from '../components/product/moduleStory';
 import { ScreenshotGallery } from '../components/gallery/ScreenshotGallery';
 import { shotsFor } from '../content/shots-manifest';
 import { ModuleScene } from '../components/moduleScenes';
-import { BrowserShot, PhoneRow, PhoneShot, ShotDuo, ShotNote } from '../components/shots/RealShot';
-import { heroShots, mobileModuleShots, productHeroShots } from '../components/shots/heroShots';
+import { BrowserShot, PhoneShot, ShotNote } from '../components/shots/RealShot';
+import { heroShots, mobileModuleShots } from '../components/shots/heroShots';
+import { Composition, ProfileOrbit } from '../components/shots/Stage';
+import { moduleComp, productComp } from '../components/shots/heroComps';
 import { Swipe, swipeItem, swipeList, tightPy } from '../components/industry/mobile';
 
 /** Product page role card visual: the top of one real screen (phone for the mobile app), cropped and framed. */
@@ -122,7 +124,7 @@ export function Product({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead}
-        aside={<ShotDuo spec={productHeroShots} priority dark />}>
+        aside={<Composition comp={productComp} priority dark />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={path('demo')} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('consultation')} event="click_consultation" variant="white" size="lg">{c.ui.cta.consult}</LinkButton>
@@ -131,6 +133,10 @@ export function Product({ page }: { page: PageDef }) {
 
       <Section labelledBy="h-cycle" size="lg">
         <BandHead id="h-cycle" eyebrow={p.cycleEyebrow} title={p.cycleTitle} lead={p.cycleLead} />
+        <div className="mt-12 grid items-center gap-10 [overflow-x:clip] lg:mt-16 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+          <div><p className="text-[clamp(1.5rem,1.2rem+1.2vw,2.1rem)] font-bold leading-[1.2] tracking-[-0.025em] text-ink">{p.orbitTitle}</p><p className="mt-4 max-w-md text-[16.5px] leading-relaxed text-ink-muted">{p.orbitSub}.</p></div>
+          <ProfileOrbit center={p.orbitCenter} items={(['recruitment', 'core-hr', 'attendance', 'requests', 'payroll', 'insurance-tax', 'performance', 'training'] as SolutionKey[]).map(k => ({ k, label: c.solutions[k].name }))} />
+        </div>
         <CycleList items={p.cycle} />
       </Section>
 
@@ -331,9 +337,7 @@ export function Solution({ page }: { page: PageDef }) {
       <ProductHero trail={trailFor(page, locale)}
         kicker={<Kicker icon={<SolutionIcon k={s.key} className="h-3.5 w-3.5" />}>{s.product}<span className="mx-1.5 opacity-60" aria-hidden="true">/</span>{s.name}</Kicker>}
         title={s.heroTitle} lead={s.heroLead}
-        aside={heroShots[s.key] ? <ShotDuo spec={heroShots[s.key]!} priority />
-          : s.key === 'mobile' ? <PhoneRow shots={mobileModuleShots} priority phoneClass="w-[min(62vw,230px)] sm:w-[176px] xl:w-[196px]" />
-          : <ModuleHeroScene k={s.key} />}>
+        aside={moduleComp(s.key) ? <Composition comp={moduleComp(s.key)!} priority /> : <ModuleHeroScene k={s.key} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?module=${mod}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={`${path('consultation')}?module=${mod}`} variant="outline" size="lg" event="click_consultation">{c.ui.cta.consult}</LinkButton>

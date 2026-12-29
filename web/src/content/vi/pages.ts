@@ -23,9 +23,10 @@ export const pages = {
     trusted: { lead: 'Từ chuỗi F&B, khách sạn đến sản xuất và logistics – logo do khách hàng cho phép sử dụng.', more: 'Xem câu chuyện khách hàng' },
     pains: {
       eyebrow: 'Vì sao doanh nghiệp tìm đến HROnline',
-      title: 'Những việc đang lấy hết thời gian của phòng nhân sự',
-      lead: 'Không phải vì đội ngũ thiếu năng lực – mà vì dữ liệu nằm rải rác ở nhiều nơi.',
+      title: '21:40, ngày chốt lương. Vẫn lệch một dòng.',
+      lead: 'Đơn nghỉ nằm trong Zalo, giờ tăng ca ở file của kho, phụ cấp mới đã sửa nhưng sửa ở bản nào thì không ai nhớ. Người làm nhân sự giỏi không nên dành buổi tối để dò từng dòng.',
       fixLabel: 'Với HROnline',
+      files: ['bang_cong_thang_12_final.xlsx', 'bang_cong_thang_12_final_v2.xlsx', 'don_nghi_phep_chup_zalo.jpg', 'luong_sua_lan_4.xlsx', 'tang_ca_kho_bo_sung.xlsx', 'luong_CHOT_that_roi.xlsx'],
       items: [
         { title: 'Cuối tháng “chạy” bảng công bằng tay', text: 'Máy chấm công, đơn phép, tăng ca nằm ở ba nơi; mỗi kỳ lương mất nhiều ngày đối chiếu.', fix: 'Bảng công tự tổng hợp từ máy chấm công, app và đơn đã duyệt.' },
         { title: 'Luật đổi, file Excel không đổi theo', text: 'BHXH, thuế TNCN, lương tối thiểu vùng điều chỉnh theo văn bản mới; công thức cũ vẫn chạy.', fix: 'Tham số có ngày hiệu lực – kỳ lương sau tự dùng mức mới.' },
@@ -66,19 +67,39 @@ export const pages = {
     },
     app: {
       eyebrow: 'Ứng dụng di động',
-      title: 'Nhân viên tự phục vụ, quản lý duyệt ngay trên điện thoại',
-      lead: 'Phiếu lương điện tử, trang chủ gom bảng công, đơn từ và lịch làm việc, danh sách việc cần duyệt cho quản lý.',
+      title: 'Cả công ty gọn trong túi áo.',
+      lead: 'Mở điện thoại là thấy ngay việc của hôm nay – nhân viên tự phục vụ, quản lý duyệt ngay trên app.',
+      points: [
+        { title: 'Việc chờ làm hiện đầu tiên', text: 'Đơn cần duyệt, hồ sơ cần ký – bấm là xử lý.' },
+        { title: 'Chấm công ngay ở trang chủ', text: 'Nút Check In luôn trong tầm ngón cái.' },
+        { title: 'Phiếu lương trong điện thoại', text: 'Rõ từng khoản cộng, khoản trừ; đọc xong thì xác nhận.' },
+      ] as Item[],
       cta: 'Xem ứng dụng di động',
     },
     start: {
       eyebrow: 'Bắt đầu với HROnline',
-      title: 'Ba bước để chuyển sang HROnline',
-      lead: 'Bắt đầu với phần cấp thiết nhất – thường là chấm công và tính lương – rồi mở rộng dần.',
+      title: 'Đổi hệ thống không cần liều.',
+      lead: 'Đi từng bước nhỏ, bước nào cũng nhìn thấy kết quả trước khi đi tiếp – thường bắt đầu với chấm công và tính lương.',
       steps: [
         { title: 'Khảo sát và demo theo nghiệp vụ', text: 'Chuyên viên tìm hiểu quy trình hiện tại và demo trên kịch bản gần với doanh nghiệp của bạn.' },
         { title: 'Chuyển đổi dữ liệu miễn phí', text: 'Hồ sơ, hợp đồng, số dư phép, thiết lập lương và bảo hiểm được chuyển và đối chiếu từng bước; hệ thống cũ vẫn chạy đến khi bạn xác nhận.' },
         { title: 'Vận hành On Cloud hoặc On Premise', text: 'Thuê theo năm trên hạ tầng HROnline, hoặc cài trên máy chủ của doanh nghiệp để dữ liệu nằm hoàn toàn trong hạ tầng nội bộ.' },
       ] as Item[],
+    },
+    spotlight: {
+      eyebrow: 'Một tháng với HROnline',
+      title: 'Từ lượt chấm công đầu tiên đến câu hỏi của sếp',
+      more: 'Xem chi tiết',
+      ctaTitle: 'Muốn xem trên quy trình của chính công ty bạn?',
+      ctaText: 'Chuyên viên demo trên kịch bản gần với doanh nghiệp của bạn – chấm công, tính lương, báo cáo.',
+      items: [
+        { key: 'attendance', eyebrow: 'Mỗi ngày', title: 'Chạm một lần. Đúng người, đúng nơi, đúng ca.', text: 'Nhân viên đi thị trường, ở kho hay ở chi nhánh đều chấm công bằng điện thoại của mình.',
+          points: ['Ngoài phạm vi cho phép là hệ thống báo ngay', 'Ảnh chụp lúc chấm – bật khi công ty cần thêm bằng chứng', 'Tự nhận ca hôm nay, kể cả ca qua nửa đêm'] },
+        { key: 'payroll', eyebrow: 'Mỗi tháng', title: 'Lương sai tự lộ ra trước khi trả.', text: 'HROnline so bảng lương với kỳ trước và chỉ ra người có số bất thường, chênh lệch bao nhiêu, vì khoản nào.',
+          points: ['Công thức theo quy chế lương riêng của công ty', 'Bảng lương qua duyệt và ký trước khi chi', 'Phiếu lương gửi tới điện thoại, nhân viên xác nhận'] },
+        { key: 'analytics', eyebrow: 'Cả công ty', title: 'Sếp hỏi một câu. Bấm một cái là có.', text: 'Vì sao tháng này tăng ca nhiều? Bấm vào cột trên biểu đồ là ra danh sách từng người. Muốn khác thì tự kéo thả dashboard riêng.',
+          points: ['Báo cáo nhân sự, công, lương, đơn từ dựng sẵn', 'Dashboard tự thiết kế, không cần lập trình', 'Xuất Excel hoặc PDF khi cần'] },
+      ] as { key: SolutionKey; eyebrow: string; title: string; text: string; points: string[] }[],
     },
     ai: {
       eyebrow: 'AI Agent · Powered by xFlow AI',
@@ -121,6 +142,9 @@ export const pages = {
     eyebrow: 'Sản phẩm', title: 'Một nền tảng cho toàn bộ nghiệp vụ nhân sự, tích hợp AI Agent',
     lead: 'HROnline được xây dựng tại Việt Nam cho cách doanh nghiệp Việt Nam vận hành: ca kíp, đơn từ, bảng lương, BHXH và thuế TNCN. Mọi phân hệ dùng chung một hồ sơ nhân viên, một bộ phân quyền và một quy trình duyệt.',
     cycleEyebrow: 'Một vòng dữ liệu', cycleTitle: 'Dữ liệu nhập một lần, đi qua cả vòng đời nhân viên',
+    orbitTitle: 'Nhập một lần. Các bước sau tự có.',
+    orbitCenter: 'Một hồ sơ nhân viên',
+    orbitSub: 'Ứng viên thành nhân viên, đơn vào bảng công, công vào bảng lương',
     cycleLead: 'Mỗi bước nhận dữ liệu từ bước trước và chuyển tiếp cho bước sau. Đây là lý do HR không còn phải xuất file, gửi email và nhập lại.',
     cycle: [
       { k: 'recruitment', text: 'Ứng viên nhận việc chuyển thành hồ sơ.' },

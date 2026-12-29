@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Award, Check, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, Award, Check, CheckCircle2, Clock, ListChecks, Wallet } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
 import { campaignActive, site } from '../../config/site';
 import type { SolutionKey } from '../../i18n/routes';
@@ -8,7 +8,9 @@ import { SolutionIcon } from '../icons';
 import { BrandWaves } from '../brand/Wave';
 import { StoryCard } from '../cards';
 import { ModuleScene } from '../moduleScenes';
-import { BrowserShot, PhoneRow, ShotNote, type Zoom } from '../shots/RealShot';
+import { BrowserShot, ShotNote, type Zoom } from '../shots/RealShot';
+import { Composition, FileChips, type Comp } from '../shots/Stage';
+import { appTrio, dashboardsComp, gpsComp, payrollComp } from '../shots/heroComps';
 
 const h2 = 'text-[clamp(1.9rem,1.35rem+2.1vw,3rem)] font-bold leading-[1.1] tracking-[-0.03em]';
 
@@ -17,12 +19,15 @@ export function PainsBand() {
   const h = useLocale().c.pages.home.pains;
   return (
     <Section tone="tint" labelledBy="h-pains">
-      <div className="max-w-3xl">
-        <Eyebrow>{h.eyebrow}</Eyebrow>
-        <h2 id="h-pains" className={`${h2} text-ink`}>{h.title}</h2>
-        <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-muted">{h.lead}</p>
+      <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
+        <div>
+          <Eyebrow>{h.eyebrow}</Eyebrow>
+          <h2 id="h-pains" className={`${h2} text-ink`}>{h.title}</h2>
+          <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink-muted">{h.lead}</p>
+        </div>
+        <FileChips files={h.files} className="max-sm:[&_li:nth-child(n+5)]:hidden" />
       </div>
-      <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-5">
+      <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-5">
         {h.items.map((it, i) => (
           <li key={it.title} className="flex flex-col rounded-2xl border border-brand-100 bg-white p-6 shadow-card">
             <span className="text-[13px] font-semibold tabular-nums text-brand-600" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
@@ -95,20 +100,74 @@ export function ModulesShowcase() {
   );
 }
 
-/* ── Mobile app: three real app screens ───────────────────────────────────────── */
+/* ── Spotlights: three catalog-style rows (one idea each), alternating sides, then a CTA ── */
+const spotComp: Record<string, Comp> = { attendance: gpsComp, payroll: payrollComp, analytics: dashboardsComp };
+
+export function Spotlights() {
+  const { c, path } = useLocale();
+  const h = c.pages.home.spotlight;
+  return (
+    <Section labelledBy="h-spot" size="lg">
+      <div className="max-w-3xl">
+        <Eyebrow>{h.eyebrow}</Eyebrow>
+        <h2 id="h-spot" className={`${h2} text-ink`}>{h.title}</h2>
+      </div>
+      <div className="mt-12 grid gap-20 lg:mt-16 lg:gap-28">
+        {h.items.map((it, i) => (
+          <article key={it.key} aria-labelledby={`sp-${it.key}`} className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className={`lg:col-span-5 ${i % 2 ? 'lg:order-2' : ''}`}>
+              <p className="text-eyebrow font-semibold uppercase text-accent-700">{it.eyebrow}</p>
+              <h3 id={`sp-${it.key}`} className="mt-3 text-[clamp(1.65rem,1.25rem+1.5vw,2.35rem)] font-bold leading-[1.15] tracking-[-0.03em] text-ink">{it.title}</h3>
+              <p className="mt-4 text-[16.5px] leading-relaxed text-ink-muted">{it.text}</p>
+              <ul className="mt-6 grid gap-3">
+                {it.points.map(p => <li key={p} className="flex gap-3 text-[15.5px] leading-snug text-ink"><span className="mt-0.5 flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-mint text-accent-700"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
+              </ul>
+              <p className="mt-7"><TextLink to={path(`solution:${it.key}`)}>{h.more}: {c.solutions[it.key]?.name}</TextLink></p>
+            </div>
+            <Composition comp={spotComp[it.key]} boxed className={`min-w-0 lg:col-span-7 ${i % 2 ? 'lg:order-1' : ''}`} />
+          </article>
+        ))}
+      </div>
+      <div className="mt-20 flex flex-col items-start justify-between gap-6 rounded-3xl bg-navy p-7 text-white sm:p-10 lg:mt-24 lg:flex-row lg:items-center">
+        <div className="max-w-2xl">
+          <h3 className="text-[22px] font-bold leading-snug tracking-[-0.02em] sm:text-[26px]">{h.ctaTitle}</h3>
+          <p className="mt-2 text-[15.5px] leading-relaxed text-white/80">{h.ctaText}</p>
+        </div>
+        <div className="flex shrink-0 flex-wrap gap-3 max-[359px]:[&>a]:w-full">
+          <LinkButton to={path('consultation')} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={path('demo')} variant="white" size="lg" event="click_demo" className="!border-white/60">{c.ui.cta.demo}</LinkButton>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+/* ── Mobile app: text + icon bullets beside three real app screens ───────────── */
+const appIcons = [ListChecks, Clock, Wallet];
 export function MobileAppBand() {
   const { c, path } = useLocale();
   const h = c.pages.home.app;
   return (
     <section aria-labelledby="h-app" className="relative overflow-hidden bg-[linear-gradient(180deg,#E8F5FC_0%,#FFFFFF_100%)] py-20 lg:py-28">
-      <Container>
-        <div className="mx-auto max-w-2xl text-center">
+      <Container className="grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
+        <div className="lg:col-span-5">
           <Eyebrow>{h.eyebrow}</Eyebrow>
           <h2 id="h-app" className={`${h2} text-ink`}>{h.title}</h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink-muted">{h.lead}</p>
+          <ul className="mt-8 grid gap-5">
+            {h.points.map((p, i) => {
+              const I = appIcons[i % appIcons.length];
+              return (
+                <li key={p.title} className="flex gap-4">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-brand-700 shadow-card ring-1 ring-brand-100" aria-hidden="true"><I className="h-5 w-5" /></span>
+                  <span><span className="block text-[16.5px] font-semibold text-ink">{p.title}</span><span className="mt-0.5 block text-[15px] leading-relaxed text-ink-muted">{p.text}</span></span>
+                </li>
+              );
+            })}
+          </ul>
+          <p className="mt-9"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{h.cta}</LinkButton></p>
         </div>
-        <PhoneRow shots={['payroll/payslip/02-chi-tiet', 'mobile/home/01-trang-chu', 'requests/approval-inbox/01-can-duyet']} className="mt-14" />
-        <p className="mt-8 text-center"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{h.cta}</LinkButton></p>
+        <Composition comp={appTrio} className="min-w-0 lg:col-span-7" />
       </Container>
     </section>
   );
