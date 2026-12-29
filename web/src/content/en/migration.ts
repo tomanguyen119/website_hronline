@@ -4,14 +4,16 @@ export const migration: MigrationContent = {
   metaTitle: 'Free HR data migration to HROnline | HROnline',
   metaDescription: 'Move records, contracts, leave balances, pay and insurance settings from another HR system, Excel or Google Sheets to HROnline for free, checked step by step.',
   eyebrow: 'Support programme',
-  title: 'Free data migration from your current HR system to HROnline',
-  lead: 'Changing HR software is often put off for one reason: years of data sit in the old system, and nobody wants to lose or break it on the way. The HROnline implementation team reviews, maps, cleans and checks your data with you step by step – and the migration fee within the scope agreed at the data review is waived.',
+  title: 'Free data migration to HROnline',
+  titleAccent: 'Free data migration',
+  lead: 'From another HR system, Excel or Google Sheets: the HROnline implementation team reviews, maps, cleans and reconciles your data with you, step by step. The migration fee within the scope agreed at the data review is waived.',
   heroCta: 'Talk to an advisor',
   heroSecondary: 'See the 5 steps',
   asideTitle: 'The programme at a glance',
   aside: ['No migration fee within the scope agreed at the data review', 'Your old system keeps running until you confirm', 'Your data stays yours'],
   untilLabel: 'Register',
 
+  forEyebrow: 'Who it is for',
   forTitle: 'For businesses in one of three situations',
   forLead: 'What they share: the HR data exists, but it lives somewhere that no longer fits how the business runs.',
   forItems: [
@@ -20,6 +22,7 @@ export const migration: MigrationContent = {
     { title: 'On an older HROnline version', text: 'You want to move to the current version or change between On Cloud and On Premise while keeping your data history.' },
   ],
 
+  scopeEyebrow: 'Scope',
   scopeTitle: 'What we move',
   scopeLead: 'These are the usual groups of data. The exact scope – data types, years of history, legal entities and branches – follows the scope agreed at the data review, based on the data you actually have.',
   scope: [
@@ -33,6 +36,7 @@ export const migration: MigrationContent = {
     { title: 'Documents', text: 'Scanned files, decisions and papers attached to each employee.' },
   ],
 
+  stepsEyebrow: 'Process',
   stepsTitle: 'How the migration works: 5 steps',
   stepsLead: 'Each step has a clear output that you confirm before the next one starts.',
   steps: [
@@ -44,6 +48,7 @@ export const migration: MigrationContent = {
   ],
   agentLink: 'About the Setup and implementation assistant',
 
+  commitEyebrow: 'Commitments',
   commitTitle: 'Our commitments',
   commits: [
     { title: 'Your data stays yours', text: 'Data moved to HROnline still belongs to your business. HROnline uses it only to carry out the migration and to run the system under the contract.' },
@@ -70,6 +75,8 @@ export const migration: MigrationContent = {
     { q: 'Can past attendance and payroll periods be moved?', a: 'Attendance and shift history is moved when the old system can export it and it is within the agreed scope. For closed payroll periods, we agree at the review how much detail to keep.' },
   ],
 
+  midTitle: 'Not sure what your old data can bring over?',
+  midText: 'Send a request: an HROnline advisor reviews your current system with you and agrees the scope of the free migration.',
   ctaTitle: 'Start with a data review',
   ctaText: 'Tell us which system you use today and how many employees you have. An HROnline specialist will contact you to agree the migration scope.',
 };

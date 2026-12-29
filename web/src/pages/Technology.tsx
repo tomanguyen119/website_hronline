@@ -42,7 +42,8 @@ export function Security({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{s.eyebrow}</Kicker>} title={s.title} lead={s.lead}
-        aside={<SingleShot shot="nocode/permissions/01-nhom-quyen" priority dark />}>
+        // Zoomed on the permission matrix (function rights × data scope) so the ticks read at hero size.
+        aside={<SingleShot shot="nocode/permissions/01-nhom-quyen" priority dark zoom={{ x: 0.052, y: 0.02, w: 0.58, h: 0.48 }} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('consultation')}?source=security`} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
           <LinkButton to={path('architecture')} variant="white" size="lg">{s.architectureLink}</LinkButton>
@@ -135,7 +136,8 @@ export function Architecture({ page }: { page: PageDef }) {
   return (
     <>
       <ProductHero trail={trailFor(page, locale)} kicker={<Kicker>{a.eyebrow}</Kicker>} title={a.title} lead={a.lead}
-        aside={<SingleShot shot="analytics/dashboards/01-dashboard" priority />}>
+        // One employee record seen from every module (360° view): the "one data source" claim of the headline.
+        aside={<SingleShot shot="core-hr/employee-360/01-toan-canh" priority zoom={{ x: 0, y: 0, w: 0.605, h: 0.52 }} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={`${path('demo')}?source=architecture`} size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('security')} variant="outline" size="lg">{a.securityLink}</LinkButton>

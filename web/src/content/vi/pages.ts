@@ -211,6 +211,7 @@ export const pages = {
       choices: ['Làm ngay', 'Nhắc lại sau', 'Bỏ qua'],
       note: 'Việc phát hiện dựa trên quy tắc của HROnline. AI giải thích và đề xuất.',
       tableTitle: 'Ai nhận cảnh báo gì',
+      tableMore: 'Xem đủ {n} loại cảnh báo', tableLess: 'Thu gọn',
       cols: ['Người nhận', 'Điều được phát hiện', 'Đề xuất'] as [string, string, string],
       rows: [
         ['Nhân sự chấm công', 'Người quên chấm công, giờ vào ra lạ, đơn chưa duyệt sát ngày chốt', 'Gom theo người và phòng, soạn sẵn tin nhắc bổ sung công'],
@@ -292,6 +293,7 @@ export const pages = {
       { q: 'Công ty không muốn dùng AI thì sao?', a: 'Các agent mặc định tắt. Không bật agent nào thì HROnline vẫn hoạt động đầy đủ.' },
       { q: 'Chi phí thế nào?', a: 'Vui lòng liên hệ HROnline để được tư vấn.' },
     ] as Faq[],
+    midCta: { title: 'Muốn xem agent làm việc trên dữ liệu như của bạn?', text: 'Chuyên viên HROnline demo các agent bạn quan tâm trên một bộ dữ liệu mẫu theo ngành, buổi trực tuyến 45–60 phút.' },
     ctaTitle: 'Xem AI Agent làm việc trong HROnline', ctaText: 'Đăng ký demo để xem agent soát công, soát lương và trợ lý duyệt phiếu trên một bộ dữ liệu mẫu.',
     detail: {
       h1: 'AI Agent {name}', painEyebrow: 'Vì sao cần agent này',
@@ -304,6 +306,7 @@ export const pages = {
       guardsEyebrow: 'Giới hạn của agent', guardsTitle: 'Những việc agent {name} không làm', guardsLink: 'Xem nguyên tắc chung của các agent',
       modulesEyebrow: 'Phân hệ liên quan', modulesTitle: 'Agent làm việc trên các phân hệ HROnline này',
       relatedEyebrow: 'Agent liên quan', relatedTitle: 'Thường dùng cùng',
+      midTitle: 'Xem agent {name} trên dữ liệu mẫu', midText: 'Buổi demo trực tuyến theo đúng nghiệp vụ bạn quan tâm. Không ràng buộc.',
       faqTitle: 'Câu hỏi thường gặp', ctaTitle: 'Xem agent {name} trên HROnline', allAgents: 'Tất cả 20 agent',
     },
   },
@@ -319,7 +322,7 @@ export const pages = {
     metaTitle: 'Khách hàng & chuyển đổi số nhân sự cùng HROnline | HROnline',
     metaDescription: 'Câu chuyện triển khai HROnline tại Sushi Tei, Gas South, VT Healthcare, PI Group, White Palace, Jumbo Seafood, TTCL Việt Nam, QL Vietnam và tin tức từ xFlow.',
     eyebrow: 'Khách hàng', title: 'Chuyển đổi số nhân sự cùng HROnline',
-    lead: 'Hơn 1.000+ doanh nghiệp đã tin dùng HROnline. Dưới đây là những câu chuyện khách hàng và tin tức đã được chia sẻ trên website HROnline.',
+    lead: 'Hơn 1.000 doanh nghiệp đã tin dùng HROnline. Dưới đây là những câu chuyện khách hàng và tin tức đã được chia sẻ trên website HROnline.',
     logosTitle: 'Một số khách hàng tiêu biểu',
     logos: [
       { file: 'gocafe.webp', name: 'Gờ Cà Phê' }, { file: 'tanthanh.webp', name: 'Tân Thanh Container' }, { file: 'takako.webp', name: 'Takako Việt Nam' },
@@ -338,9 +341,9 @@ export const pages = {
     timeline: [
       { year: '2016', title: 'Khởi đầu', text: 'HROnline ra đời từ nghiên cứu chuyên sâu về quy trình nghiệp vụ nhân sự đặc thù của doanh nghiệp Việt Nam.' },
       { year: '2018', title: 'Ứng dụng di động', text: 'Ra mắt phiên bản App Mobile để nhân viên chấm công, gửi đơn và tra cứu thông tin trên điện thoại.' },
-      { year: '2020', title: 'Top 10 thương hiệu uy tín', text: 'Nhận giải “Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng”.' },
-      { year: '2021', title: 'Thương hiệu hàng đầu Việt Nam', text: 'SoftOne nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
-      { year: '2022', title: 'Sao Khuê 2022', text: 'Nền tảng quản lý nhân sự HROnline nhận giải thưởng Sao Khuê 2022 của Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA).' },
+      { year: '2020', title: 'Giải “Top 10 thương hiệu uy tín”', text: 'Nhận giải “Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng”.' },
+      { year: '2021', title: 'Giải “Thương hiệu hàng đầu Việt Nam 2021”', text: 'SoftOne nhận giải “Thương hiệu hàng đầu Việt Nam 2021” (Vietnam Top Brand 2021) do Asia Business Center tổ chức.' },
+      { year: '2022', title: 'Giải thưởng Sao Khuê 2022', text: 'Nền tảng quản lý nhân sự HROnline nhận giải thưởng Sao Khuê 2022 của Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA).' },
       { year: 'Nay', title: 'HROnline thế hệ mới', text: 'Thế hệ mới với đầy đủ phân hệ nhân sự, Workplace và ứng dụng di động; triển khai On Cloud hoặc On Premise.' },
     ],
     visionTitle: 'Tầm nhìn', vision: 'Đưa một nền tảng nhân sự do người Việt xây dựng trở thành lựa chọn tin cậy của doanh nghiệp Việt Nam và vươn ra thế giới.',
@@ -353,7 +356,8 @@ export const pages = {
       { title: 'Sáng tạo', text: 'Liên tục cải tiến sản phẩm để đáp ứng nhu cầu của khách hàng.' },
     ] as Item[],
     awardsTitle: 'Giải thưởng',
-    awards: ['Sao Khuê 2022 – VINASA', 'Thương hiệu hàng đầu Việt Nam 2021', 'Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng 2020'],
+    awards: ['“Sao Khuê 2022” – VINASA', '“Thương hiệu hàng đầu Việt Nam 2021” – Asia Business Center', '“Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng” – 2020'],
+    awardsNote: 'Tên giải thưởng được ghi đúng theo tên chính thức của đơn vị tổ chức.',
     companyTitle: 'Thông tin công ty',
   },
 

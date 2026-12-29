@@ -31,7 +31,11 @@ function PlanCard({ plan, model, k }: { plan: PlanContent; model: DeploymentMode
         <Users className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
         <span><span className="sr-only">{p.headcountLabel}: </span>{plan.headcount}</span>
       </p>
-      <p className="mt-4 rounded-xl bg-tint px-4 py-3 text-[17px] font-bold text-brand-800">{p.priceLabel}</p>
+      {/* Not a button: the plan's price line ("contact for a quote"); the real CTA sits at the bottom of the card. */}
+      <p className="mt-4 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 border-y border-line py-3">
+        <span className="text-[17px] font-bold tracking-[-0.01em] text-ink">{p.priceLabel}</span>
+        <span className="text-[12.5px] text-ink-muted">{p.priceHint}</span>
+      </p>
       {plan.includesPrev && <p className="mt-5 text-[13.5px] font-semibold text-ink">{plan.includesPrev}</p>}
       <ul className={`${plan.includesPrev ? 'mt-3' : 'mt-5'} flex-1 space-y-2.5`}>
         {plan.items.map(it => {
@@ -238,7 +242,7 @@ export function Pricing({ page }: { page: PageDef }) {
       </Section>
 
       <Section labelledBy="h-how">
-        <SectionHead title={p.howTitle} lead={p.howLead} id="h-how" />
+        <SectionHead eyebrow={p.howEyebrow} title={p.howTitle} lead={p.howLead} id="h-how" />
         <div className="grid gap-10 lg:grid-cols-[1fr_1.5fr]">
           <div className="rounded-2xl border border-line bg-canvas p-6 sm:p-7">
             <h3 className="text-h4 font-semibold text-ink">{p.howInputsTitle}</h3>
@@ -267,7 +271,7 @@ export function Pricing({ page }: { page: PageDef }) {
       </Section>
 
       <Section tone="tint" labelledBy="h-vs">
-        <SectionHead title={p.vsTitle} lead={p.vsLead} id="h-vs" />
+        <SectionHead eyebrow={p.vsEyebrow} title={p.vsTitle} lead={p.vsLead} id="h-vs" />
         <ScrollTable labelledBy="h-vs-table" label={`${p.vsTitle} – ${p.vsCriterion}`} hint={p.compareScroll} minW="min-w-[720px]">
           <thead>
             <tr className="bg-white">
@@ -288,7 +292,7 @@ export function Pricing({ page }: { page: PageDef }) {
       </Section>
 
       <Section labelledBy="h-addons">
-        <SectionHead title={p.addonsTitle} lead={p.addonsLead} id="h-addons" />
+        <SectionHead eyebrow={p.addonsEyebrow} title={p.addonsTitle} lead={p.addonsLead} id="h-addons" />
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {p.addons.map(x => (
             <li key={x.title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
@@ -303,7 +307,10 @@ export function Pricing({ page }: { page: PageDef }) {
       <MigrationCard placement="pricing" />
 
       <Section tone="canvas" labelledBy="h-faq">
-        <div className="mx-auto max-w-3xl"><FaqList title={c.ui.solution.faq} faq={p.faq} id="h-faq" /></div>
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <SectionHead eyebrow="FAQ" title={c.ui.solution.faq} id="h-faq" className="!mb-0" />
+          <FaqList faq={p.faq} />
+        </div>
       </Section>
       <CtaBand />
     </>

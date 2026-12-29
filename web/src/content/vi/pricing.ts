@@ -9,7 +9,7 @@ export const pricing = {
   metaDescription: 'Bảng giá HROnline theo hai hình thức On Cloud và On Premise, mỗi hình thức bốn gói. Báo giá theo quy mô nhân sự, phân hệ và phạm vi triển khai.',
   eyebrow: 'Bảng giá', title: 'Hai hình thức triển khai, báo giá theo đúng nhu cầu',
   lead: 'Chọn On Cloud nếu muốn dùng ngay mà không phải vận hành máy chủ, hoặc On Premise nếu dữ liệu nhân sự cần nằm trên hạ tầng của doanh nghiệp. Cả hai dùng cùng một nền tảng; giá được báo theo số nhân viên, phân hệ và phạm vi triển khai.',
-  priceLabel: 'Liên hệ báo giá',
+  priceLabel: 'Liên hệ báo giá', priceHint: 'Theo số nhân viên và phạm vi',
   switchLabel: 'Hình thức triển khai',
   modes: {
     cloud: { name: 'On Cloud', hint: 'HROnline vận hành hạ tầng' },
@@ -220,7 +220,7 @@ export const pricing = {
     ] as CompareGroup[],
   },
   compareNote: 'Phạm vi chính xác của từng gói được xác nhận trong báo giá và hợp đồng sau khi khảo sát nhu cầu.',
-  addonsTitle: 'Dịch vụ bổ sung', addonsLead: 'Chọn thêm khi cần, cho cả On Cloud và On Premise. Mỗi dịch vụ được báo giá theo phạm vi.',
+  addonsEyebrow: 'Dịch vụ', addonsTitle: 'Dịch vụ bổ sung', addonsLead: 'Chọn thêm khi cần, cho cả On Cloud và On Premise. Mỗi dịch vụ được báo giá theo phạm vi.',
   addons: [
     { title: 'Chuyển dữ liệu', text: 'Đưa hồ sơ, hợp đồng, lịch sử lương từ Excel hoặc hệ thống cũ sang HROnline, có đối chiếu trước khi chạy chính thức. Miễn phí trong chương trình Chuyển đổi dữ liệu miễn phí, theo phạm vi thống nhất khi khảo sát.' },
     { title: 'Cấu hình theo quy chế', text: 'Thiết lập bảng lương, mẫu biểu, quy trình duyệt theo quy chế lương thưởng và phân cấp của doanh nghiệp.' },
@@ -229,7 +229,7 @@ export const pricing = {
     { title: 'Hỗ trợ giai đoạn đầu', text: 'Chuyên viên đồng hành trong các kỳ chấm công, tính lương đầu tiên sau khi đưa vào sử dụng.' },
     { title: 'Tùy chỉnh theo yêu cầu', text: 'Báo cáo, trường dữ liệu hoặc chức năng riêng theo đặc tả, được thống nhất trước khi thực hiện.' },
   ] as Item[],
-  vsTitle: 'On Cloud hay On Premise?', vsLead: 'Hai hình thức có cùng nền tảng nghiệp vụ; khác nhau ở nơi đặt dữ liệu, ai vận hành hạ tầng và cách tính chi phí.',
+  vsEyebrow: 'Hình thức triển khai', vsTitle: 'On Cloud hay On Premise?', vsLead: 'Hai hình thức có cùng nền tảng nghiệp vụ; khác nhau ở nơi đặt dữ liệu, ai vận hành hạ tầng và cách tính chi phí.',
   vsCriterion: 'Tiêu chí',
   vs: [
     { label: 'Nơi đặt dữ liệu', cloud: 'Trên hạ tầng do HROnline vận hành, tách biệt theo từng doanh nghiệp.', onprem: 'Trên máy chủ do doanh nghiệp quản lý.' },
@@ -240,7 +240,7 @@ export const pricing = {
     { label: 'Mức tùy chỉnh', cloud: 'Cấu hình rộng theo quy chế; tùy chỉnh riêng theo phạm vi thỏa thuận.', onprem: 'Linh hoạt hơn cho tích hợp nội bộ và phát triển theo đặc tả.' },
     { label: 'Phù hợp khi', cloud: 'Muốn dùng nhanh, không có hoặc không muốn mở rộng đội IT vận hành máy chủ.', onprem: 'Có chính sách giữ dữ liệu nội bộ, đã có hạ tầng và đội IT, hoặc cần tích hợp sâu.' },
   ],
-  howTitle: 'Cách báo giá', howLead: 'Không có bảng giá cố định: mỗi báo giá được lập từ thông tin thực tế của doanh nghiệp.',
+  howEyebrow: 'Quy trình báo giá', howTitle: 'Cách báo giá', howLead: 'Không có bảng giá cố định: mỗi báo giá được lập từ thông tin thực tế của doanh nghiệp.',
   howInputsTitle: 'Thông tin để lập báo giá',
   howInputs: ['Số nhân viên và số người dùng hệ thống', 'Các phân hệ cần dùng', 'Số chi nhánh, pháp nhân', 'Hình thức On Cloud hay On Premise', 'Yêu cầu tùy chỉnh, tích hợp, chuyển dữ liệu'],
   howSteps: [

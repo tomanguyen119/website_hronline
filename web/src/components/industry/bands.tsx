@@ -1,16 +1,14 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, ClipboardCheck, Clock4, TrendingUp, Users, Wallet } from 'lucide-react';
-import type { IndustryKey, SolutionKey } from '../../i18n/routes';
+import type { IndustryKey } from '../../i18n/routes';
 import { useLocale } from '../../i18n/context';
-import { Container, Eyebrow, StatusBadge, TextLink } from '../ui';
+import { Container, Eyebrow } from '../ui';
 import { SolutionIcon } from '../icons';
-import { AgentCardLink } from '../cards';
 import { BrandWaves } from '../brand/Wave';
-import { BandHead, bandTitle } from '../product/bands';
+import { bandTitle } from '../product/bands';
 import { knowledgeLinks } from '../knowledgeLinks';
-import { industryView, liveNotes, setupNotes, type T } from './data';
-import { accentCls } from './IndustryScene';
-import { MoreButton, Swipe, swipeItem, swipeList, swipeSnap, useMore } from './mobile';
+import { industryView, type T } from './data';
+import { MoreButton, Swipe, swipeList, swipeSnap, useMore } from './mobile';
 
 const useL = () => { const { locale } = useLocale(); return (t: T) => (locale === 'en' ? t[1] : t[0]); };
 const factIcons = [Users, Clock4, Wallet, TrendingUp, ClipboardCheck];
@@ -53,7 +51,7 @@ export function MonthFlow({ k, name, title, lead, flowLabel, cycleLabel, workflo
   const flow = industryView[k].flow;
   const more = useMore(workflow.length, 3);
   return (
-    <section className="relative overflow-hidden bg-navy py-20 text-white max-sm:pb-24 max-sm:pt-12 sm:py-28" aria-labelledby="h-workflow" id="workflow">
+    <section className="relative overflow-hidden bg-navy py-20 text-white max-sm:pb-24 max-sm:pt-12 sm:pb-28 sm:pt-24" aria-labelledby="h-workflow" id="workflow">
       <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
       <div className="pointer-events-none absolute -right-40 -top-40 h-[36rem] w-[36rem] rounded-full bg-[radial-gradient(closest-side,rgba(20,187,166,.2),transparent)]" aria-hidden="true" />
       <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
@@ -63,7 +61,7 @@ export function MonthFlow({ k, name, title, lead, flowLabel, cycleLabel, workflo
           <h2 id="h-workflow" className={`${bandTitle} text-white`}>{title}</h2>
           <p className="mt-6 max-w-2xl text-[17px] leading-relaxed text-white/80">{lead}</p>
         </div>
-        <h3 className="mt-14 text-eyebrow font-semibold uppercase text-accent-300 max-sm:mt-10">{flowLabel}</h3>
+        <h3 className="mt-12 text-eyebrow font-semibold uppercase text-accent-300 max-sm:mt-10">{flowLabel}</h3>
         <Swipe label={flowLabel} count={flow.length} light className="mt-5">
         <ol className={`grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:gap-0 ${swipeList}`}>
           {flow.map((f, i) => (
@@ -82,8 +80,8 @@ export function MonthFlow({ k, name, title, lead, flowLabel, cycleLabel, workflo
           ))}
         </ol>
         </Swipe>
-        <h3 className="mt-14 max-sm:mt-10 text-eyebrow font-semibold uppercase text-accent-300">{cycleLabel}</h3>
-        <ol id={more.id} className="relative mt-6 grid gap-x-10 gap-y-0 md:grid-cols-2">
+        <h3 className="mt-12 max-sm:mt-10 text-eyebrow font-semibold uppercase text-accent-300">{cycleLabel}</h3>
+        <ol id={more.id} className="relative mt-6 grid gap-x-10 gap-y-0 md:grid-cols-2 lg:grid-cols-3">
           {workflow.map((w, i) => (
             <li key={w.when + i} className={`relative border-l border-white/15 pb-7 pl-7 max-sm:pb-5 ${more.hide(i)}`}>
               <span className="absolute -left-[5px] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-300 ring-4 ring-navy" aria-hidden="true" />
@@ -93,58 +91,6 @@ export function MonthFlow({ k, name, title, lead, flowLabel, cycleLabel, workflo
           ))}
         </ol>
         <MoreButton m={more} light />
-      </Container>
-    </section>
-  );
-}
-
-/** Module grid with the SETUP notes already used on the module pages. */
-export function ModuleGrid({ k, modules, label }: { k: IndustryKey; modules: SolutionKey[]; label: string }) {
-  const { c, path } = useLocale();
-  const L = useL();
-  const a = accentCls[industryView[k].accent];
-  return (
-    <Swipe label={label} count={modules.length} className="mt-12 max-sm:mt-8 lg:mt-16">
-    <ul className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-3 ${swipeList}`}>
-      {modules.map(m => {
-        const live = liveNotes[m];
-        const setup = setupNotes[m];
-        return (
-          <li key={m} className={swipeItem}>
-            <Link to={path(`solution:${m}`)} className="group flex h-full flex-col rounded-3xl border border-line bg-white p-6 shadow-card transition-colors hover:border-brand-300 sm:p-7">
-              <span className="flex items-center gap-3">
-                <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${a.soft}`}><SolutionIcon k={m} className="h-5 w-5" /></span>
-                <span className="min-w-0 flex-1 text-[18px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">{c.solutions[m].name}</span>
-                <ArrowUpRight className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />
-              </span>
-              <span className="mt-4 flex-1 text-[14.5px] leading-relaxed text-ink-muted">{c.solutions[m].short}</span>
-              {(live || setup) && (
-                <span className="mt-5 block space-y-2 border-t border-line pt-4 text-[13.5px] leading-snug text-ink">
-                  {live && <span className="flex items-start gap-2"><StatusBadge status="live" />{L(live)}</span>}
-                  {setup && <span className="flex items-start gap-2"><StatusBadge status="setup" />{L(setup)}</span>}
-                </span>
-              )}
-            </Link>
-          </li>
-        );
-      })}
-    </ul>
-    </Swipe>
-  );
-}
-
-export function AgentsBand({ k, name, title, lead }: { k: IndustryKey; name: string; title: string; lead: string }) {
-  const { c, path } = useLocale();
-  const codes = industryView[k].agents;
-  return (
-    <section className="bg-white py-20 max-sm:py-12 sm:py-28" aria-labelledby="h-agents" id="agents">
-      <Container>
-        <BandHead id="h-agents" eyebrow={`AI Agent · ${name}`} title={title} lead={lead} aside={<p className="mt-5"><TextLink to={path('ai-agents')}>{c.ui.nav.allAgents}</TextLink></p>} />
-        <Swipe label={title} count={codes.length} className="mt-12 max-sm:mt-8 lg:mt-16">
-          <ul className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-4 ${swipeList}`}>
-            {codes.map(code => <li key={code} className={swipeItem}><AgentCardLink code={code} /></li>)}
-          </ul>
-        </Swipe>
       </Container>
     </section>
   );

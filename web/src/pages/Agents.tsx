@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  AlertTriangle, ArrowDown, ArrowRight, Ban, BellRing, Bot, CalendarClock, Clock3, CheckCircle2, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2,
+  AlertTriangle, ArrowDown, ArrowRight, Ban, BellRing, Bot, CalendarClock, Clock3, CheckCircle2, ChevronDown, ChevronRight, CornerDownLeft, Database, EyeOff, FileCheck2,
   History, Info, KeyRound, Layers, Link2, MessageCircleQuestion, PenLine, ScanSearch, ShieldCheck, ToggleRight, UserCheck, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { type AgentCode, type PageDef } from '../i18n/routes';
@@ -93,19 +93,19 @@ function AgentTile({ a, n, level = 'h4' }: { a: AgentCard; n: number; level?: 'h
   const H = level;
   return (
     <li className="min-w-0">
-      <Link to={path(`agent:${a.code}`)} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-float motion-reduce:transform-none">
+      <Link to={path(`agent:${a.code}`)} className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 shadow-card transition sm:p-6 hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-float motion-reduce:transform-none">
         <span className="flex items-center justify-between gap-3">
           <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-accent-300"><I className="h-5 w-5" aria-hidden="true" /></span>
           <span className="text-[13px] font-semibold tabular-nums text-ink-soft" aria-hidden="true">{String(n).padStart(2, '0')}</span>
         </span>
-        <H className="mt-5 flex items-center gap-1.5 text-[18px] font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">
+        <H className="mt-4 flex items-center gap-1.5 text-[18px] sm:mt-5 font-semibold tracking-[-0.015em] text-ink group-hover:text-brand-700">
           {a.name}<ArrowRight className="h-4 w-4 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
         </H>
         <span className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-muted">{a.short}</span>
         {soon && <span className="mt-3"><StatusBadge status="soon" /></span>}
         {a.status && a.status !== 'live' && <span className="mt-3 flex flex-wrap items-center gap-2 text-[13px] text-ink-muted"><StatusBadge status={a.status} />{a.statusNote}</span>}
         {d && (
-          <span className="mt-5 flex items-start gap-2 border-t border-line pt-4 text-[14px] leading-snug">
+          <span className="mt-4 flex items-start gap-2 border-t border-line pt-3.5 text-[14px] leading-snug sm:mt-5 sm:pt-4">
             <UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />
             <span><span className="font-semibold text-ink">{h.decides}: </span><span className="text-ink-muted">{d.who}</span></span>
           </span>
@@ -230,6 +230,27 @@ function NeverBand({ id, eyebrow, title, lead, items, children }: { id: string; 
   );
 }
 
+/** Compact navy call-to-action placed mid-page, so a visitor convinced halfway does not have to scroll to the end. */
+function InlineCta({ title, text, source }: { title: string; text: string; source: string }) {
+  const { path } = useLocale();
+  const h = useHub();
+  return (
+    <div className="relative mt-16 overflow-hidden rounded-3xl bg-navy p-7 text-white sm:p-10 lg:mt-20">
+      <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_left,black,transparent_70%)]" aria-hidden="true" />
+      <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+        <div className="max-w-2xl">
+          <p className="text-[clamp(1.4rem,1.1rem+1vw,1.85rem)] font-semibold leading-snug tracking-[-0.02em]">{title}</p>
+          <p className="mt-3 text-[16px] leading-relaxed text-white/80">{text}</p>
+        </div>
+        <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+          <LinkButton to={`${path('demo')}?module=AI&source=${source}`} variant="light" size="lg" event="click_demo" arrow>{h.ctaDemo}</LinkButton>
+          <LinkButton to={path('consultation')} variant="white" size="lg" event="click_consultation">{h.ctaConsult}</LinkButton>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 /* ── Proactive AI: a shared layer for all 20 agents (rules detect, AI explains and drafts, a person decides) ─────── */
 const proStepIcons: LucideIcon[] = [ScanSearch, Layers, PenLine, UserCheck];
 const proSampleIcons: LucideIcon[] = [Clock3, CalendarClock, AlertTriangle];
@@ -268,9 +289,13 @@ function AttentionCard() {
   );
 }
 
+const TABLE_ROWS = 6;
 function ProactiveBand() {
   const p = useHub().proactive;
   const last = p.steps.length - 1;
+  const [allRows, setAllRows] = useState(false);
+  const extra = p.rows.length > TABLE_ROWS;
+  const hideRow = (i: number) => !allRows && i >= TABLE_ROWS;
   return (
     <Section tone="tint" labelledBy="h-proactive" size="lg" id="proactive" className="scroll-mt-[96px]">
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
@@ -308,25 +333,25 @@ function ProactiveBand() {
 
       <h3 className="mt-16 text-[22px] font-semibold tracking-[-0.02em] text-ink">{p.tableTitle}</h3>
       {/* Wide screens: a three-column table. Phones: one card per row. */}
-      <div className="mt-6 hidden overflow-hidden rounded-3xl border border-line bg-white shadow-card md:block">
+      <div id="alert-table" className="mt-6 hidden overflow-hidden rounded-3xl border border-line bg-white shadow-card md:block">
         <table className="w-full border-collapse text-left text-[15px] leading-relaxed">
           <thead className="bg-canvas text-[13px] font-semibold uppercase tracking-wider text-ink-muted">
             <tr>{p.cols.map(c => <th key={c} scope="col" className="px-5 py-3.5">{c}</th>)}</tr>
           </thead>
           <tbody>
-            {p.rows.map(([who, what, sug]) => (
-              <tr key={who + what} className="border-t border-line align-top">
-                <th scope="row" className="w-[19%] px-5 py-4 font-semibold text-ink">{who}</th>
-                <td className="w-[40%] px-5 py-4 text-ink">{what}</td>
-                <td className="px-5 py-4 text-ink-muted">{sug}</td>
+            {p.rows.map(([who, what, sug], i) => (
+              <tr key={who + what} hidden={hideRow(i)} className="border-t border-line align-top">
+                <th scope="row" className="w-[19%] px-5 py-3.5 font-semibold text-ink">{who}</th>
+                <td className="w-[40%] px-5 py-3.5 text-ink">{what}</td>
+                <td className="px-5 py-3.5 text-ink-muted">{sug}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <ul className="mt-6 grid gap-3 md:hidden">
-        {p.rows.map(([who, what, sug]) => (
-          <li key={who + what} className="min-w-0 rounded-2xl border border-line bg-white p-5 shadow-card">
+      <ul id="alert-cards" className="mt-6 grid gap-3 md:hidden">
+        {p.rows.map(([who, what, sug], i) => (
+          <li key={who + what} hidden={hideRow(i)} className="min-w-0 rounded-2xl border border-line bg-white p-5 shadow-card">
             <p className="text-[16px] font-semibold text-ink"><span className="sr-only">{p.cols[0]}: </span>{who}</p>
             <dl className="mt-3 space-y-3 text-[15px] leading-relaxed">
               <div><dt className="text-[12.5px] font-semibold uppercase tracking-wider text-ink-muted">{p.cols[1]}</dt><dd className="mt-0.5 text-ink">{what}</dd></div>
@@ -335,6 +360,12 @@ function ProactiveBand() {
           </li>
         ))}
       </ul>
+      {extra && (
+        <button type="button" aria-expanded={allRows} aria-controls="alert-table alert-cards" onClick={() => setAllRows(o => !o)}
+          className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-1 text-[15px] font-semibold text-brand-700 hover:text-brand-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600">
+          {allRows ? p.tableLess : fill(p.tableMore, { n: String(p.rows.length) })}<ChevronDown className={`h-4 w-4 transition-transform motion-reduce:transition-none ${allRows ? 'rotate-180' : ''}`} aria-hidden="true" />
+        </button>
+      )}
 
       <div className="mt-10 rounded-3xl border border-brand-200 bg-white p-5 sm:p-6">
         <h3 className="flex items-center gap-2 text-[17px] font-semibold text-ink"><ShieldCheck className="h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />{p.limitsTitle}</h3>
@@ -376,8 +407,6 @@ export function Agents({ page }: { page: PageDef }) {
         <p className="mt-6"><TextLink to={`${path('ai-agents')}#agents`} light>{h.ctaList}</TextLink></p>
       </ProductHero>
 
-      <ProactiveBand />
-
       <Section labelledBy="h-groups" size="lg" id="agents" className="scroll-mt-[96px]">
         <BandHead id="h-groups" eyebrow={h.groupsEyebrow} title={h.groupsTitle} lead={h.groupsLead} />
         <div role="group" aria-label={h.filterLabel} className="mt-10 flex flex-wrap gap-2 lg:mt-12">
@@ -400,35 +429,27 @@ export function Agents({ page }: { page: PageDef }) {
             </div>
           ))}
         </div>
+        <InlineCta title={h.midCta.title} text={h.midCta.text} source="agents-hub" />
       </Section>
 
-      <Section tone="tint" labelledBy="h-flow" size="lg" id="how" className="scroll-mt-[96px]">
+      <ProactiveBand />
+
+      {/* How it works: one diagram (the five steps are its boxes) and the rule that keeps numbers out of the AI. */}
+      <Section labelledBy="h-flow" size="lg" id="how" className="scroll-mt-[96px]">
         <BandHead id="h-flow" eyebrow={h.flowEyebrow} title={h.flowTitle} lead={h.flowLead} />
-        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-5">
-          {h.flow.map((st, i) => {
-            const gate = i === h.flow.length - 1;
-            return (
-              <li key={st.title} className={`flex flex-col rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
-                <span className={`flex h-9 w-9 items-center justify-center rounded-full text-[15px] font-bold tabular-nums ${gate ? 'bg-white text-brand-700' : 'bg-brand-100 text-brand-700'}`} aria-hidden="true">{i + 1}</span>
-                <h3 className={`mt-4 text-[17px] font-semibold leading-snug ${gate ? 'text-white' : 'text-ink'}`}>{st.title}</h3>
-                {st.text && <p className={`mt-2 text-[14.5px] leading-relaxed ${gate ? 'text-white/85' : 'text-ink-muted'}`}>{st.text}</p>}
-              </li>
-            );
-          })}
-        </ol>
-        <p className="mt-8 flex max-w-3xl gap-3 rounded-2xl border border-brand-200 bg-white p-5 text-[16px] font-medium leading-relaxed text-ink">
+        <HowDiagram />
+        <p className="mx-auto mt-6 flex max-w-3xl gap-3 rounded-2xl border border-brand-200 bg-tint/60 p-5 text-[16px] font-medium leading-relaxed text-ink">
           <Info className="mt-1 h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />{h.flowNote}
         </p>
-        <HowDiagram />
       </Section>
 
-      <Section labelledBy="h-principles" size="lg" id="principles" className="scroll-mt-[96px]">
+      <Section tone="tint" labelledBy="h-principles" size="lg" id="principles" className="scroll-mt-[96px]">
         <BandHead id="h-principles" eyebrow={h.safetyEyebrow} title={h.safetyTitle} lead={h.safetyLead} />
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-14">
+        <ul className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:mt-14">
           {h.safety.map((t, i) => {
             const I = safetyIcons[i];
             return (
-              <li key={t} className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-card">
+              <li key={t} className="flex items-start gap-4 bg-white p-5 sm:p-6">
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><I className="h-5 w-5" aria-hidden="true" /></span>
                 <p className="pt-2 text-[15.5px] leading-relaxed text-ink">{t}</p>
               </li>
@@ -537,6 +558,7 @@ export function AgentDetail({ page }: { page: PageDef }) {
           </div>
           {d.screen && <div className="min-w-0 lg:sticky lg:top-[120px] lg:self-start"><AgentWindow crumb={name} screen={d.screen} who={d.who} label={fill(u.screenLabel, { name })} /></div>}
         </div>
+        <InlineCta title={fill(u.midTitle, { name })} text={u.midText} source={`agent-${code}`} />
       </Section>
 
       {d.guards?.length ? (

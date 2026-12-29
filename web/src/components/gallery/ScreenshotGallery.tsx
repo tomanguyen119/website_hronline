@@ -114,7 +114,7 @@ export function ScreenshotGallery({ k, id = 'shots', tone = 'white', children }:
 
   const compact = lists[compactDevice].slice(0, 8);
   return (
-    <Section tone={tone} labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
+    <Section tone={tone} labelledBy={`h-${id}`} size="md" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <BandHead id={`h-${id}`} eyebrow={t.shotsEyebrow} title={t.shotsTitle} lead={t.shotsLead}
         aside={hasDesktop && hasMobile ? (
           <div role="group" aria-label={t.viewLabel} className="mt-6 hidden rounded-full border border-line bg-white p-1 sm:inline-flex">

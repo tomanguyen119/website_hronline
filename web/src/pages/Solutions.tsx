@@ -15,7 +15,7 @@ import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { ChipNav, type NavItem } from '../components/product/InPageNav';
 import { BandHead, bandTitle } from '../components/product/bands';
-import { BeforeAfter, ConnectionsDiagram, FeatureTabs, MidCta, MobileBand, RelatedReads, WorkflowSteps } from '../components/product/moduleBands';
+import { BeforeAfter, ConnectionsDiagram, FeatureTabs, HeroTrust, MidCta, MobileBand, RelatedReads, WorkflowSteps } from '../components/product/moduleBands';
 import { ModuleHeroScene } from '../components/product/scenes/moduleHero';
 import { moduleStory } from '../components/product/moduleStory';
 import { ScreenshotGallery } from '../components/gallery/ScreenshotGallery';
@@ -27,14 +27,19 @@ import { Composition, ProfileOrbit } from '../components/shots/Stage';
 import { moduleComp, productComp } from '../components/shots/heroComps';
 import { Swipe, swipeItem, swipeList, tightPy } from '../components/industry/mobile';
 
-/** Product page role card visual: the top of one real screen (phone for the mobile app), cropped and framed. */
+/** Product page role card visual: employee and manager on the phone (home, approvals), HR on the desktop overview. */
+const roleShots: Partial<Record<SolutionKey, { phone?: string; desktop?: string }>> = {
+  mobile: { phone: 'mobile/home/01-trang-chu' },
+  requests: { phone: 'requests/approval-inbox/01-can-duyet' },
+  payroll: { desktop: 'core-hr/reports/01-tong-quan' },
+};
 function RoleShot({ k }: { k: SolutionKey }) {
-  const spec = heroShots[k];
+  const pick = roleShots[k] ?? (heroShots[k] ? { desktop: heroShots[k]!.desktop } : { phone: mobileModuleShots[1] });
   return (
     <div aria-hidden="true" className="relative h-[300px] overflow-hidden border-b border-line bg-[linear-gradient(180deg,#F3F9FD_0%,#E8F5FC_100%)]">
-      {k === 'mobile' || !spec
-        ? <PhoneShot shot={mobileModuleShots[1]} decorative className="absolute left-1/2 top-8 w-[210px] -translate-x-1/2" />
-        : <BrowserShot shot={spec.desktop} decorative className="absolute left-7 top-8 w-[560px] max-w-none" />}
+      {pick.phone
+        ? <PhoneShot shot={pick.phone} decorative className="absolute left-1/2 top-8 w-[210px] -translate-x-1/2" />
+        : <BrowserShot shot={pick.desktop!} decorative zoom={{ x: 0.2, y: 0.03, w: 0.8, h: 0.7 }} className="absolute left-7 top-8 w-[520px] max-w-none" />}
     </div>
   );
 }
@@ -126,21 +131,21 @@ export function Product({ page }: { page: PageDef }) {
       <ProductHero dark trail={trailFor(page, locale)} kicker={<Kicker dark>{p.eyebrow}</Kicker>} title={p.title} lead={p.lead}
         aside={<Composition comp={productComp} priority dark />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={path('demo')} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('consultation')} event="click_consultation" variant="white" size="lg">{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={path('demo')} event="click_demo" variant="light" size="md" arrow>{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={path('consultation')} event="click_consultation" variant="white" size="md">{c.ui.cta.consult}</LinkButton>
         </div>
+        <HeroTrust dark className="mt-7" />
       </ProductHero>
 
-      <Section labelledBy="h-cycle" size="lg">
+      <Section labelledBy="h-cycle" size="md">
         <BandHead id="h-cycle" eyebrow={p.cycleEyebrow} title={p.cycleTitle} lead={p.cycleLead} />
         <div className="mt-12 grid items-center gap-10 [overflow-x:clip] lg:mt-16 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <div><p className="text-[clamp(1.5rem,1.2rem+1.2vw,2.1rem)] font-bold leading-[1.2] tracking-[-0.025em] text-ink">{p.orbitTitle}</p><p className="mt-4 max-w-md text-[16.5px] leading-relaxed text-ink-muted">{p.orbitSub}.</p></div>
           <ProfileOrbit center={p.orbitCenter} items={(['recruitment', 'core-hr', 'attendance', 'requests', 'payroll', 'insurance-tax', 'performance', 'training'] as SolutionKey[]).map(k => ({ k, label: c.solutions[k].name }))} />
         </div>
-        <CycleList items={p.cycle} />
       </Section>
 
-      <Section tone="tint" labelledBy="h-roles" size="lg">
+      <Section tone="tint" labelledBy="h-roles" size="md">
         <BandHead id="h-roles" eyebrow={p.rolesEyebrow} title={p.rolesTitle} />
         <ul className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
           {p.roles.map(r => (
@@ -157,7 +162,7 @@ export function Product({ page }: { page: PageDef }) {
         <ShotNote className="mt-8" />
       </Section>
 
-      <Section labelledBy="h-pillars" size="lg">
+      <Section labelledBy="h-pillars" size="md">
         <BandHead id="h-pillars" eyebrow={c.ui.nav.allFeatures} title={p.pillarsTitle} lead={p.pillarsLead} aside={<div className="mt-6"><LinkButton to={path('features')} variant="outline" arrow>{c.ui.nav.allFeatures}</LinkButton></div>} />
         <div className="mt-12 divide-y divide-line border-y border-line lg:mt-16">
           {moduleGroups.map((g, i) => (
@@ -181,7 +186,7 @@ export function Product({ page }: { page: PageDef }) {
       <FoundationBand title={p.foundationTitle} items={p.foundation} />
       <AiBandLight eyebrow={p.aiEyebrow} title={p.aiTitle} text={p.aiText} />
 
-      <Section tone="tint" labelledBy="h-deploy" size="lg">
+      <Section tone="tint" labelledBy="h-deploy" size="md">
         <BandHead id="h-deploy" eyebrow={c.ui.nav.architecture} title={p.deployTitle} />
         <DeployPair />
         <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
@@ -339,9 +344,10 @@ export function Solution({ page }: { page: PageDef }) {
         title={s.heroTitle} lead={s.heroLead}
         aside={moduleComp(s.key) ? <Composition comp={moduleComp(s.key)!} priority /> : <ModuleHeroScene k={s.key} />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-          <LinkButton to={`${path('demo')}?module=${mod}`} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={`${path('consultation')}?module=${mod}`} variant="outline" size="lg" event="click_consultation">{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={`${path('demo')}?module=${mod}`} event="click_demo" size="md" arrow>{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={`${path('consultation')}?module=${mod}`} variant="outline" size="md" event="click_consultation">{c.ui.cta.consult}</LinkButton>
         </div>
+        <HeroTrust className="mt-7" />
       </ProductHero>
       <ChipNav items={nav} always />
 
@@ -350,7 +356,7 @@ export function Solution({ page }: { page: PageDef }) {
       {hasShots ? <ScreenshotGallery k={s.key} tone="tint"><MidCta name={s.name} mod={mod} className="mt-14 max-sm:mt-10" /></ScreenshotGallery> : null}
 
       {s.process?.length ? (
-        <Section tone={hasShots ? 'white' : 'tint'} labelledBy="h-process" size="lg" id="process" className={`scroll-mt-[124px] ${tightPy}`}>
+        <Section tone={hasShots ? 'white' : 'tint'} labelledBy="h-process" size="md" id="process" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-process" eyebrow={t.processEyebrow} title={s.flowTitle} lead={t.processLead} />
           <WorkflowSteps steps={s.process} labels={t.stages} label={s.flowTitle} onWhite={hasShots} />
           {!hasShots && <MidCta name={s.name} mod={mod} className="mt-14 max-sm:mt-10" />}
@@ -358,7 +364,7 @@ export function Solution({ page }: { page: PageDef }) {
       ) : null}
 
       {s.groups?.length ? (
-        <Section tone={hasShots ? 'tint' : 'white'} labelledBy="h-features" size="lg" id="features" className={`scroll-mt-[124px] ${tightPy}`}>
+        <Section tone={hasShots ? 'tint' : 'white'} labelledBy="h-features" size="md" id="features" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-features" eyebrow={t.groupsEyebrow} title={t.groupsTitle} lead={t.groupsLead} />
           <FeatureTabs groups={s.groups} overview={s.capabilities} />
           {s.notes?.length ? (
@@ -367,13 +373,14 @@ export function Solution({ page }: { page: PageDef }) {
               <ul className="mt-3 space-y-2">{s.notes.map(n => <li key={n} className="text-[15px] leading-relaxed text-ink-muted">{n}</li>)}</ul>
             </aside>
           ) : null}
+          {hasShots && <MidCta light name={s.name} mod={mod} className="mt-14 max-sm:mt-10" />}
         </Section>
       ) : null}
 
       {s.connections?.length ? <ConnectionsDiagram k={s.key} items={s.connections} eyebrow={t.connEyebrow} title={t.connTitle} lead={t.connLead} /> : null}
 
       {agents.length ? (
-        <Section labelledBy="h-agents" size="lg" id="agents" className={`scroll-mt-[124px] ${tightPy}`}>
+        <Section labelledBy="h-agents" size="md" id="agents" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-agents" eyebrow={t.agentEyebrow} title={t.agentTitle} lead={t.agentLead} aside={<p className="mt-5"><TextLink to={path('ai-agents')}>{c.ui.nav.allAgents}</TextLink></p>} />
           {s.key === 'ai'
             ? <ul className="mt-12 grid gap-x-10 border-b border-line md:grid-cols-2">{agents.map(code => <li key={code}><AgentRow code={code} /></li>)}</ul>
@@ -386,11 +393,12 @@ export function Solution({ page }: { page: PageDef }) {
       <RelatedReads k={s.key} />
 
       {s.faq?.length ? (
-        <Section tone="tint" labelledBy="h-faq" size="lg" id="faq" className={`scroll-mt-[124px] ${tightPy}`}>
+        <Section tone="tint" labelledBy="h-faq" size="md" id="faq" className={`scroll-mt-[124px] ${tightPy}`}>
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <div><Eyebrow>{t.faqEyebrow}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{c.ui.solution.faq}</h2>
-              <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3"><TextLink to={path('features')}>{c.ui.nav.allFeatures}</TextLink></div></div>
-            <FaqList faq={s.faq} />
+              <FaqAsk mod={mod} className="mt-8 max-lg:hidden" />
+              <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 max-lg:hidden"><TextLink to={path('features')}>{c.ui.nav.allFeatures}</TextLink></div></div>
+            <div><FaqList faq={s.faq} /><FaqAsk mod={mod} className="mt-6 lg:hidden" /></div>
           </div>
         </Section>
       ) : null}
@@ -398,6 +406,19 @@ export function Solution({ page }: { page: PageDef }) {
       <MigrationCard placement={s.key === 'core-hr' ? 'core-hr' : `module-${s.key}`} />
       <CtaBand title={t.ctaTitle(s.name)} text={t.ctaText} />
     </>
+  );
+}
+
+/** "Not seeing your answer?" prompt next to (desktop) or under (phones) a module FAQ. */
+function FaqAsk({ mod, className = '' }: { mod: string; className?: string }) {
+  const { c, path } = useLocale();
+  const m = useCopy().m;
+  return (
+    <div className={`rounded-2xl border border-brand-100 bg-white p-5 sm:p-6 ${className}`}>
+      <p className="text-[16px] font-semibold text-ink">{m.faqAsk}</p>
+      <p className="mt-1 text-[14.5px] leading-relaxed text-ink-muted">{m.faqAskText}</p>
+      <div className="mt-4"><LinkButton to={`${path('consultation')}?module=${mod}`} event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton></div>
+    </div>
   );
 }
 

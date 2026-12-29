@@ -11,9 +11,11 @@ import { track } from '../lib/analytics';
  * Short "call me back" form (name + phone + consent). Stores a CALLBACK lead; no e-mail is sent to the visitor.
  * `title` replaces the default heading (null = no visible heading; then `label` names the form for assistive tech);
  * `bare` drops the card frame when the form sits inside a card of its own.
+ * `layout`: 'row' (default) puts name, phone and button on one line from `sm`; 'row-xl' stacks them again at `lg`
+ * (for a narrow side column) and returns to one line at `xl`.
  */
-export function CallbackForm({ placement, tone = 'dark', title, label, bare = false }: {
-  placement: string; tone?: 'dark' | 'light'; title?: string | null; label?: string; bare?: boolean;
+export function CallbackForm({ placement, tone = 'dark', title, label, bare = false, layout = 'row' }: {
+  placement: string; tone?: 'dark' | 'light'; title?: string | null; label?: string; bare?: boolean; layout?: 'row' | 'row-xl';
 }) {
   const { c, locale, path } = useLocale();
   const t = c.ui.callback;
@@ -67,7 +69,7 @@ export function CallbackForm({ placement, tone = 'dark', title, label, bare = fa
   return (
     <form noValidate onSubmit={onSubmit} className={`relative rounded-2xl p-5 ${box}`} {...(heading ? { 'aria-labelledby': `${uid}-t` } : { 'aria-label': label ?? t.title })} data-testid={`callback-${placement}`}>
       {heading && <p id={`${uid}-t`} className={`flex items-center gap-2.5 font-display text-[15.5px] font-semibold ${txt}`}><span className={`flex h-8 w-8 items-center justify-center rounded-lg ${dark ? 'bg-white/15 text-accent-200' : 'bg-brand-gradient-vivid text-white'}`}><PhoneCall className="h-4 w-4" aria-hidden="true" /></span>{heading}</p>}
-      <div className={`${heading ? 'mt-4' : ''} grid gap-3 sm:grid-cols-[1fr_1fr_auto]`}>
+      <div className={`${heading ? 'mt-4' : ''} grid gap-3 sm:grid-cols-[1fr_1fr_auto] ${layout === 'row-xl' ? 'lg:grid-cols-1 xl:grid-cols-[1fr_1fr_auto]' : ''}`}>
         <div>
           <label htmlFor={`${uid}-n`} className="sr-only">{t.name}</label>
           <input id={`${uid}-n`} name="fullName" autoComplete="name" maxLength={120} placeholder={t.name} value={name} onChange={ev => setName(ev.target.value)}

@@ -25,7 +25,7 @@ export function Migration({ page }: { page: PageDef }) {
   const sources = v.sources.map((label, i) => ({ label, I: forIcons[i] ?? RefreshCw }));
   return (
     <>
-      <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={t.title} lead={t.lead} accent={0}
+      <PageHero trail={trailFor(page, locale)} eyebrow={t.eyebrow} title={t.title} lead={t.lead} accent={t.titleAccent}
         aside={
           <div className="relative rounded-3xl border border-line bg-white p-5 shadow-float sm:p-7" data-testid="migration-visual">
             <h2 className="text-eyebrow font-semibold uppercase text-accent-700">{t.asideTitle}</h2>
@@ -79,7 +79,7 @@ export function Migration({ page }: { page: PageDef }) {
       </PageHero>
 
       <Section tone="canvas" labelledBy="h-mig-for">
-        <SectionHead title={t.forTitle} lead={t.forLead} id="h-mig-for" />
+        <SectionHead eyebrow={t.forEyebrow} title={t.forTitle} lead={t.forLead} id="h-mig-for" />
         <ul className="grid gap-5 md:grid-cols-3">
           {t.forItems.map((x, i) => { const I = forIcons[i] ?? RefreshCw; return (
             <li key={x.title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
@@ -92,7 +92,7 @@ export function Migration({ page }: { page: PageDef }) {
       </Section>
 
       <Section labelledBy="h-mig-scope">
-        <SectionHead title={t.scopeTitle} lead={t.scopeLead} id="h-mig-scope" />
+        <SectionHead eyebrow={t.scopeEyebrow} title={t.scopeTitle} lead={t.scopeLead} id="h-mig-scope" />
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {t.scope.map((x, i) => { const I = scopeIcons[i] ?? FileText; return (
             <li key={x.title} className="rounded-2xl border border-line bg-white p-5 shadow-card">
@@ -105,7 +105,7 @@ export function Migration({ page }: { page: PageDef }) {
       </Section>
 
       <Section tone="tint" labelledBy="h-mig-steps">
-        <SectionHead title={t.stepsTitle} lead={t.stepsLead} id="h-mig-steps" />
+        <SectionHead eyebrow={t.stepsEyebrow} title={t.stepsTitle} lead={t.stepsLead} id="h-mig-steps" />
         <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
           {t.steps.map((s, i) => (
             <li key={s.title} className="flex flex-col rounded-2xl border border-line bg-white p-5 shadow-card">
@@ -120,12 +120,19 @@ export function Migration({ page }: { page: PageDef }) {
             </li>
           ))}
         </ol>
+        <div className="mt-10 flex flex-col gap-5 rounded-3xl bg-navy p-7 text-white sm:p-9 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl">
+            <p className="text-[clamp(1.3rem,1.05rem+0.9vw,1.7rem)] font-semibold leading-snug tracking-[-0.02em]">{t.midTitle}</p>
+            <p className="mt-2 text-[15.5px] leading-relaxed text-white/80">{t.midText}</p>
+          </div>
+          <LinkButton to={formHref} size="lg" variant="light" event="click_campaign_steps" arrow className="shrink-0">{t.heroCta}</LinkButton>
+        </div>
       </Section>
 
       <Section labelledBy="h-mig-commit">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
           <div>
-            <SectionHead title={t.commitTitle} id="h-mig-commit" />
+            <SectionHead eyebrow={t.commitEyebrow} title={t.commitTitle} id="h-mig-commit" />
             <ul className="space-y-4">
               {t.commits.map((x, i) => { const I = commitIcons[i] ?? ShieldCheck; return (
                 <li key={x.title} className="flex gap-4 rounded-2xl border border-line bg-white p-5 shadow-card">
@@ -144,7 +151,10 @@ export function Migration({ page }: { page: PageDef }) {
       </Section>
 
       <Section tone="canvas" labelledBy="h-mig-faq">
-        <div className="mx-auto max-w-3xl"><FaqList title={t.faqTitle} faq={t.faq} id="h-mig-faq" /></div>
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <SectionHead eyebrow="FAQ" title={t.faqTitle} id="h-mig-faq" className="!mb-0" />
+          <FaqList faq={t.faq} />
+        </div>
       </Section>
 
       <section className="bg-white py-16 sm:py-20" aria-labelledby="h-mig-cta">

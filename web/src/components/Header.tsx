@@ -265,7 +265,8 @@ export function Header() {
         </nav>
 
         <div className="hidden shrink-0 items-center gap-1 lg:flex xl:gap-1.5">
-          <span className="hidden xl:inline-flex">{langLink}</span>
+          {/* lg–xl: compact (no globe) so the language switch stays reachable on 1024px screens. */}
+          <span className="inline-flex max-xl:[&_svg]:hidden">{langLink}</span>
           {site.appUrl && <a href={site.appUrl} className={`hidden px-2 text-[14px] font-semibold xl:inline ${overHero ? 'text-white hover:underline' : 'text-ink-muted hover:text-brand-700'}`} rel="noopener">{n.signIn}</a>}
           <LinkButton to={path('demo')} variant={overHero ? 'white' : 'outline'} size="sm" event="click_demo" className="hidden whitespace-nowrap xl:inline-flex">{c.ui.cta.demo}</LinkButton>
           <LinkButton to={path('consultation')} variant={overHero ? 'light' : 'primary'} size="sm" event="click_consultation" className="whitespace-nowrap">{c.ui.cta.consult}</LinkButton>

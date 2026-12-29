@@ -73,7 +73,7 @@ export const site = {
   partner: {
     commission: undefined as PartnerCommission | undefined,
   },
-  customersClaim: { vi: 'Hơn 1.000+ doanh nghiệp đã tin dùng', en: 'Trusted by 1,000+ businesses' },
+  customersClaim: { vi: 'Hơn 1.000 doanh nghiệp đã tin dùng', en: 'Trusted by 1,000+ businesses' },
   consentVersion: '2026-12-hr1',
 };
 

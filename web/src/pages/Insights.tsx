@@ -13,6 +13,8 @@ import { CtaBand } from '../components/CtaBand';
 import { SolutionIcon } from '../components/icons';
 import { ArticleFigure } from '../components/content/ArticleFigure';
 import { ArticleCover } from '../components/content/Cover';
+import { ModulePromo, modulePhone } from '../components/content/ModulePromo';
+import { PhoneShot, ShotNote, hasMap } from '../components/shots/RealShot';
 import { ArticleRow, ArticleTile, FeaturedArticle, categoryName } from '../components/content/EditorialCards';
 import { ReadingProgress, ShareBar, TocDesktop, TocMobile, type TocItem } from '../components/content/ReadingKit';
 import { editorial, headingIds } from '../components/content/strings';
@@ -55,6 +57,18 @@ function TopicTabs({ cat, total, count }: { cat: CategoryKey | null; total: numb
   );
 }
 
+/** Stable re-order: each next item is the earliest one whose topic differs from the last two placed (falls back to order). */
+function mixTopics<T>(items: T[], topic: (x: T) => string): T[] {
+  const left = [...items];
+  const out: T[] = [];
+  while (left.length) {
+    const recent = out.slice(-2).map(topic);
+    const i = left.findIndex(x => !recent.includes(topic(x)));
+    out.push(...left.splice(i < 0 ? 0 : i, 1));
+  }
+  return out;
+}
+
 export function InsightsIndex({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const p = c.pages.insights;
@@ -71,7 +85,9 @@ export function InsightsIndex({ page }: { page: PageDef }) {
   const featured: ArticleKey | undefined = cat ? inCat[0] : featuredArticleKeys.find(k => c.articles[k]) ?? keys[0];
   const pool = cat ? inCat : [...featuredArticleKeys.filter(k => c.articles[k]), ...keys.filter(k => !featuredArticleKeys.includes(k))];
   const side = inCat.length >= 6 ? pool.filter(k => k !== featured).slice(0, 4) : [];
-  const list = inCat.filter(k => k !== featured && !side.includes(k));
+  const rest = inCat.filter(k => k !== featured && !side.includes(k));
+  // Blog hub: keep the newest-first order but avoid runs of one topic (a batch of AI articles would otherwise fill the first screens with identical covers).
+  const list = cat ? rest : mixTopics(rest, k => c.articles[k].category);
   useEffect(() => setShown(PAGE_SIZE), [cat]);
   // After "show more", move focus to the first newly revealed card so keyboard and screen-reader users continue from there.
   useEffect(() => {
@@ -199,7 +215,22 @@ function Block({ b, id, first, figureNo, locale, n }: { b: ArticleBlock; id?: st
     );
     case 'table': return (
       <figure className="my-10">
-        <div className="overflow-x-auto rounded-2xl ring-1 ring-slate-200" role="region" aria-label={b.caption ?? `${locale === 'vi' ? 'Bảng' : 'Table'} ${n}`} tabIndex={0}>
+        {/* Phones: each row becomes a small card (label · value), so a 3+ column table reads without sideways scrolling. */}
+        {b.head.length >= 3 && (
+          <dl className="space-y-3 sm:hidden">
+            {b.rows.map((r, i) => (
+              <div key={i} className="overflow-hidden rounded-xl bg-white ring-1 ring-slate-200">
+                <dt className="bg-[#F3F9FD] px-4 py-2.5 font-display text-[15.5px] font-semibold leading-snug text-navy">{r[0]}</dt>
+                {r.slice(1).map((cell, j) => (
+                  <dd key={j} className="border-t border-slate-100 px-4 py-2.5 text-[15px] leading-relaxed text-slate-700">
+                    <span className="block text-[12px] font-semibold uppercase tracking-[0.08em] text-ink-soft">{b.head[j + 1]}</span>{cell}
+                  </dd>
+                ))}
+              </div>
+            ))}
+          </dl>
+        )}
+        <div className={`overflow-x-auto rounded-2xl ring-1 ring-slate-200 ${b.head.length >= 3 ? 'hidden sm:block' : ''}`} role="region" aria-label={b.caption ?? `${locale === 'vi' ? 'Bảng' : 'Table'} ${n}`} tabIndex={0}>
           <table className="w-full min-w-[520px] border-collapse text-left text-[15px] leading-relaxed">
             <thead className="bg-[#F3F9FD]"><tr>{b.head.map(h => <th key={h} scope="col" className="border-b border-slate-200 px-4 py-3 font-display text-[14px] font-semibold text-navy">{h}</th>)}</tr></thead>
             <tbody>{b.rows.map((r, i) => <tr key={i} className="even:bg-slate-50/60">{r.map((cell, j) => j === 0
@@ -256,7 +287,7 @@ function InlineCta({ modules, articleKey }: { modules: SolutionKey[]; articleKey
           <div className="mt-2 flex flex-wrap gap-x-6 text-[14.5px] font-semibold">
             <Link to={path(`solution:${m}`)} className="inline-flex min-h-[44px] items-center gap-1 text-brand-700 hover:underline">{t.module}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             <Link to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand-700">{t.demo}</Link>
-            <Link to={path('quote')} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand-700">{t.quote}</Link>
+            <Link to={`${path('consultation')}?source=article&article=${encodeURIComponent(articleKey)}`} className="inline-flex min-h-[44px] items-center text-ink-muted hover:text-brand-700">{c.ui.cta.consult}</Link>
           </div>
         </div>
       </div>
@@ -264,25 +295,13 @@ function InlineCta({ modules, articleKey }: { modules: SolutionKey[]; articleKey
   );
 }
 
-/** Contextual closing CTA: consultation or demo for the article's module. */
+/** Contextual closing CTA: the article's module with a real phone screen, "Liên hệ tư vấn" first. */
 function ArticleCtaCard({ module, articleKey }: { module?: SolutionKey; articleKey: string }) {
-  const { c, locale, path } = useLocale();
+  const { c, locale } = useLocale();
   const t = editorial(locale);
   const name = module ? c.solutions[module].name : 'HROnline';
-  return (
-    <section className="relative isolate mt-16 overflow-hidden rounded-3xl bg-[#F3F9FD] p-6 ring-1 ring-brand-100 sm:p-9" aria-labelledby="h-article-cta">
-      <svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-20 w-full">
-        <path d="M0 130 C150 80 300 170 600 100 V200 H0Z" fill="#E3F8F3" /><path d="M0 170 C200 130 380 200 600 150 V200 H0Z" fill="#D2F1EC" />
-      </svg>
-      <p className="font-display text-[12.5px] font-semibold uppercase tracking-[0.14em] text-accent-700">{t.ctaEyebrow}</p>
-      <h2 id="h-article-cta" className="mt-2 max-w-[30ch] font-display text-[23px] font-bold leading-snug text-navy sm:text-[28px]">{t.ctaTitle.replace('{module}', name)}</h2>
-      <p className="mt-3 max-w-[56ch] text-[16px] leading-relaxed text-ink-muted">{t.ctaText}</p>
-      <div className="mt-6 flex flex-wrap gap-3">
-        <LinkButton to={`${path('consultation')}?source=article&article=${encodeURIComponent(articleKey)}`} size="md" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
-        <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(articleKey)}`} variant="outline" size="md" event="click_demo">{c.ui.cta.demo}</LinkButton>
-      </div>
-    </section>
-  );
+  return <ModulePromo module={module} eyebrow={t.ctaEyebrow} title={t.ctaTitle.replace('{module}', name)} text={t.ctaText} points={t.ctaPoints}
+    source="article" sourceId={articleKey} headingId="h-article-cta" className="mt-16" />;
 }
 
 /** FAQ accordion (native details: works before hydration; same Q/A as the FAQPage JSON-LD). */
@@ -348,6 +367,7 @@ export function Article({ page }: { page: PageDef }) {
   const shareLabels = { share: t.share, copy: t.copy, copied: t.copied, shareOn: t.shareOn };
   const pagePath = path(`article:${a.key}`);
   const updated = a.updated ?? a.published;
+  const railShot = modulePhone(a.modules[0]);
   let h2n = 0, fig = 0, tables = 0;
 
   return (
@@ -433,7 +453,10 @@ export function Article({ page }: { page: PageDef }) {
                       </li>
                     ))}
                   </ul>
+                  {railShot && <div className="mt-4 rounded-xl bg-gradient-to-b from-[#F3F9FD] to-[#EAF8F5] px-6 pt-5 ring-1 ring-brand-100"><PhoneShot shot={railShot} crop="780/1000" fade decorative className="mx-auto w-[150px]" /></div>}
+                  {railShot && <ShotNote map={hasMap(railShot)} className="mt-2 !text-[11px]" />}
                   <LinkButton to={`${path('demo')}?source=article&article=${encodeURIComponent(a.key)}`} size="md" className="mt-4 w-full" event="click_demo">{c.ui.articleCta.demo}</LinkButton>
+                  <Link to={`${path('consultation')}?source=article&article=${encodeURIComponent(a.key)}`} className="mt-1 flex min-h-[44px] items-center justify-center text-[14.5px] font-semibold text-brand-700 hover:underline">{c.ui.cta.consult}</Link>
                 </div>
               </aside>
             )}

@@ -293,12 +293,12 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
   ai: {
     key: 'ai', product: 'AI HRM', name: 'AI in HR management',
-    short: '14 AI agents that review HR operations and propose actions for approval, and AI in each module.',
+    short: '20 AI agents that review HR operations and propose actions for approval, and AI in each module.',
     metaTitle: 'AI HRM – AI agents for HR management | HROnline',
-    metaDescription: 'HROnline AI-first: 14 AI agents review records, contracts, time, leave, payroll, insurance, tax, hiring and KPIs; proposals await an authorised person’s approval.',
+    metaDescription: 'HROnline AI-first: 20 AI agents review records, contracts, time, leave, payroll, insurance, tax, hiring and KPIs; proposals await an authorised person’s approval.',
     eyebrow: 'AI HRM · Powered by xFlow AI',
     heroTitle: 'AI does the reviewing; people keep the decisions.',
-    heroLead: 'HROnline has 14 AI agents that run on live HR data, detect issues – incomplete records, expiring contracts, timesheet errors, negative leave balances, negative net pay, new hires not enrolled in insurance – and create proposals for an authorised person to approve.',
+    heroLead: 'HROnline has 20 AI agents that run on live HR data, detect issues – incomplete records, expiring contracts, timesheet errors, negative leave balances, negative net pay, new hires not enrolled in insurance – and create proposals for an authorised person to approve.',
     flowTitle: 'One AI agent run',
     shots: ['aiAgents', 'aiCenter', 'aiProposals', 'aiTaskAssistant'],
     related: ['analytics', 'core-hr', 'payroll'],
@@ -308,3 +308,31 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 // v3: the page story (pains, process, capabilities, connections, FAQ, hero and card copy) overrides the v2 texts.
 for (const k of Object.keys(solutionStory) as SolutionKey[]) Object.assign(solutions[k], solutionStory[k]);
 for (const k of Object.keys(solutionDetail) as SolutionKey[]) Object.assign(solutions[k], solutionDetail[k]);
+
+/* v6 (29/12/2026): short hero copy for every module page (see ../vi/solutions.ts). */
+const hero: Record<SolutionKey, [string, string]> = {
+  'core-hr': ['One employee record – complete, correct and always current', 'Records, contracts, decisions and work history in one place. Attendance, payroll, insurance and reviews all read from this record, so a change is entered once.'],
+  attendance: ['Timesheets built from source data, not from three Excel files', 'Employees check in on their phone by GPS with a photo, on the office WiFi or at a time clock. Shifts, punches and approved requests meet in one timesheet; HR locks it once and moves on to payroll.'],
+  shifts: ['Schedule a whole chain – no double-booking, no gaps', 'Schedule by each location’s needs, publish to phones and take approved shift swaps. The published schedule is what the timesheet uses for late arrival, early leave and overtime.'],
+  requests: ['Requests sent from the phone, straight into the timesheet once approved', 'Employees create a request in a few taps; leave balances and rules are checked as they type. Each request reaches the right approver, and the timesheet and leave balance update on approval.'],
+  payroll: ['Payroll from the locked timesheet to the payslip on the phone', 'Configure your own payroll tables and formulas: allowances, additions, deductions, piece rates. Unusual pay lines are flagged, and payroll is approved and signed before payslips go out.'],
+  'insurance-tax': ['Insurance and PIT from the records and the locked payroll', 'Every change in contract, pay or employment becomes an insurance increase or decrease list. PIT is withheld from payroll; HROnline exports the files you submit through your usual channel.'],
+  recruitment: ['From hiring request to first day, in one flow', 'Requests follow the headcount plan, applications land in one place and candidates move through each round on a Kanban board. On hire, the candidate becomes an employee record with an onboarding list.'],
+  training: ['Internal training with a plan, a test and a completion report', 'Assign courses by job title, let employees learn on their phone and sit a final test. Managers see who has finished and whose mandatory certificate is about to expire.'],
+  performance: ['Reviews built on data – from company goals to each person', 'KPIs and OKRs run in cycles, with several raters on one template. Results flow into talent profiles, the 9-box grid and succession plans.'],
+  rewards: ['Rewards and violations with a form, an approval and a trail', 'Each reward or violation is recorded as a form, approved and kept on the employee’s timeline. Approved amounts move straight to payroll additions and deductions.'],
+  workflow: ['Every form reaches the right approver, in order, on time', 'Design multi-level conditional approval flows for requests, decisions, hiring and payroll. Approvers decide on the web, in the app or through an email link.'],
+  documents: ['Policies and templates in one place – right reader, right version', 'Incoming, outgoing and internal letters are logged. The document store has folder permissions, every edit is a version and deleted files stay in the recycle bin.'],
+  esign: ['Sign HR contracts without printing or couriers', 'Contracts generated from the record go to the right signers in order. Sign electronically in HROnline Sign, or with a digital certificate from a provider (for example Viettel MySign).'],
+  assets: ['Issue everything, recover everything – especially when people leave', 'Every laptop, phone, uniform or access card is recorded with who received it and when. On leaving, returning assets is a task on the offboarding list.'],
+  tasks: ['Clear owners, clear deadlines – and see who is overloaded', 'Each task has an assignee, followers, subtasks and a checklist. View as a list, Kanban, calendar or Gantt; reports show each person’s workload.'],
+  'work-reports': ['Daily and weekly reports in minutes', 'Reports are built with the drag-and-drop form builder and sent through a flow. Managers read them alongside the team’s Kanban and Gantt; an agent drafts the weekly report from the work itself.'],
+  teams: ['Work chat inside HROnline, not on personal apps', 'One-to-one and group chat on the web and phone; notifications from every module arrive in one place. When someone leaves, the account locks and access stops with it.'],
+  comms: ['Company news that reaches shift workers too', 'Management and HR post news; employees react, comment and vote – including people who are not at a desk. Birthdays, new joiners and recognition have their own place.'],
+  calendar: ['One calendar for meetings, events and tasks', 'A shared company calendar on the web and phone. Booking a meeting also books the room or vehicle; each room and vehicle has its own weekly view.'],
+  analytics: ['HR figures for leadership – right permissions, locked periods', 'Each module has its own reports; click a chart to open the data behind it. Users design their own dashboards from the data they may see and export to Excel.'],
+  nocode: ['Build your own forms, flows and reminders – no code', 'Advance requests, uniform orders, improvement ideas: HR drags and drops the form, attaches a multi-level approval flow and sets automation rules and alerts.'],
+  mobile: ['Check in, request leave, approve, see pay – on the phone', 'Employees check in, send requests and see payslips and rotas; managers approve on site. In Vietnamese, English, Japanese, Chinese and Khmer, with biometric sign-in.'],
+  ai: ['AI does the checking, people make the decisions', 'AI Agents read data within the user’s permissions, find what is missing, inconsistent or due, and propose with a link back to the source record. No agent approves, pays or changes figures by itself.'],
+};
+for (const k of Object.keys(hero) as SolutionKey[]) Object.assign(solutions[k], { heroTitle: hero[k][0], heroLead: hero[k][1] });

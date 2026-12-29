@@ -3,7 +3,7 @@ import { Download } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
-import { Bullets, DetailLayout, Disclaimer, DocPreview, ItemCard, KcFaq, KcHero, KcNav, RefList, Related, SectionTitle, SheetPreview, itemId, useKc } from '../components/knowledge/kc';
+import { Bullets, DetailLayout, Disclaimer, DocPreview, ItemCard, KcFaq, KcHero, KcNav, KcPromo, RefList, Reviewed, Related, SectionTitle, SheetPreview, itemId, useKc } from '../components/knowledge/kc';
 import { kcTitle, registerKcHead } from '../knowledge/head';
 import { templateGroups, type Template, type TemplateGroup } from '../knowledge/types';
 import { kcStrings, fmt } from '../knowledge/strings';
@@ -73,6 +73,7 @@ export function TemplateDetail({ page }: { page: PageDef }) {
       <KcHero page={page} title={x.title} lead={x.summary}
         meta={<><Tag tone="brand">{s.groups[tpl.group]}</Tag><Tag tone="accent">{tpl.format === 'docx' ? 'Word' : 'Excel'}</Tag><Tag tone="neutral">{t.updated} {tpl.updated.split('-').reverse().join('/')}</Tag></>}>
         <div className="mt-7 flex flex-wrap items-center gap-3">{download}<span className="text-[13.5px] text-ink-muted">{s.placeholder}</span></div>
+        <Reviewed />
       </KcHero>
       <KcNav current="kc-templates" />
       <DetailLayout aside={<div className="space-y-8 rounded-2xl border border-line bg-white p-6 shadow-card">{download}<Related laws={tpl.laws} tools={tpl.tools} articles={tpl.articles} /></div>}>
@@ -96,6 +97,7 @@ export function TemplateDetail({ page }: { page: PageDef }) {
           {x.doc && <DocPreview title={x.doc.title} subtitle={x.doc.subtitle} blocks={x.doc.blocks} label={`${s.preview}: ${x.doc.title}`} />}
           {x.sheet && <SheetPreview sheet={x.sheet} label={`${s.preview}: ${x.sheet.name}`} />}
         </section>
+        <KcPromo type="template" itemKey={tpl.key} group={tpl.group} />
         <KcFaq faq={x.faq} />
         <div className="mt-12"><Disclaimer /></div>
       </DetailLayout>

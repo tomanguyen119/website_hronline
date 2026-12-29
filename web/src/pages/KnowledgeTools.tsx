@@ -2,7 +2,7 @@ import { Lock } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
-import { Bullets, DetailLayout, Disclaimer, ItemCard, KcFaq, KcHero, KcNav, RefList, Related, SectionTitle, itemId, useKc } from '../components/knowledge/kc';
+import { Bullets, DetailLayout, Disclaimer, ItemCard, KcFaq, KcHero, KcNav, KcPromo, RefList, Related, Reviewed, SectionTitle, itemId, useKc } from '../components/knowledge/kc';
 import { calculators } from '../components/knowledge/calculators';
 import { kcTitle, registerKcHead } from '../knowledge/head';
 import type { Tool } from '../knowledge/types';
@@ -48,7 +48,7 @@ export function ToolDetail({ page }: { page: PageDef }) {
   const Calc = calculators[tool.calc];
   return (
     <>
-      <KcHero page={page} title={x.title} lead={x.summary} />
+      <KcHero page={page} title={x.title} lead={x.summary}><Reviewed /></KcHero>
       <KcNav current="kc-tools" />
       <DetailLayout aside={<div className="space-y-8 rounded-2xl border border-line bg-white p-6 shadow-card"><Related laws={tool.laws} templates={tool.templates} articles={tool.articles} /></div>}>
         <section aria-labelledby="calc">
@@ -56,6 +56,7 @@ export function ToolDetail({ page }: { page: PageDef }) {
           {Calc && <Calc />}
           <p className="mt-3 flex items-center gap-2 text-[13.5px] text-ink-muted"><Lock className="h-4 w-4 shrink-0" aria-hidden="true" />{t.tools.privacy}</p>
         </section>
+        <KcPromo type="tool" itemKey={tool.key} className="mt-10" />
         <section aria-labelledby="pain" className="mt-12"><SectionTitle id="pain">{t.templates.pain}</SectionTitle><p className="text-[16.5px] leading-relaxed text-ink-muted">{x.pain}</p></section>
         <section aria-labelledby="how" className="mt-12"><SectionTitle id="how">{t.tools.how}</SectionTitle><Bullets items={x.how} /></section>
         {x.example && <section aria-labelledby="example" className="mt-12"><SectionTitle id="example">{t.tools.example}</SectionTitle><p className="rounded-2xl border border-line bg-canvas p-5 text-[15.5px] leading-relaxed text-ink-muted">{x.example}</p></section>}

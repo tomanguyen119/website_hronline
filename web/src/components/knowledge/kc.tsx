@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Scale, Languages } from 'lucide-react';
+import { ArrowRight, BadgeCheck, BookOpen, Calculator, CalendarDays, FileText, GraduationCap, Scale, Languages } from 'lucide-react';
 import type { ReactNode } from 'react';
 import search from 'virtual:knowledge-search';
-import type { PageDef } from '../../i18n/routes';
+import type { PageDef, SolutionKey } from '../../i18n/routes';
 import { pageById } from '../../i18n/routes';
 import { useLocale } from '../../i18n/context';
 import { trailFor } from '../../seo/head';
@@ -10,7 +10,9 @@ import { PageHero } from '../PageHero';
 import { Callout, FaqList, Tag } from '../ui';
 import { kcStrings } from '../../knowledge/strings';
 import { kcPages, type KcStaticKind } from '../../knowledge/ui';
-import type { DocBlock, Faq, Ref, Sheet } from '../../knowledge/types';
+import type { DocBlock, Faq, Ref, Sheet, TemplateGroup } from '../../knowledge/types';
+import { site } from '../../config/site';
+import { ModulePromo } from '../content/ModulePromo';
 
 export const useKc = () => { const l = useLocale(); return { ...l, t: kcStrings[l.locale] }; };
 type ItemType = 'template' | 'law' | 'tool';
@@ -42,14 +44,14 @@ export function KcNav({ current }: { current: string }) {
   const { locale, path, t } = useKc();
   return (
     <nav aria-label={t.pillars} className="border-b border-line bg-white">
-      <ul className="mx-auto flex w-full max-w-site gap-1 overflow-x-auto px-5 py-2 sm:px-8 [scrollbar-width:thin]">
+      <ul className="mx-auto flex w-full max-w-site gap-1 overflow-x-auto px-5 py-2 sm:px-8 xl:justify-between xl:gap-0 [scrollbar-width:thin]">
         {sections.map(s => {
           const { id, icon: I } = s;
           const on = current === id;
           return (
             <li key={id} className="shrink-0">
               <Link to={path(id)} aria-current={on ? 'page' : undefined}
-                className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-3 text-[14px] font-semibold transition-colors ${on ? 'bg-brand-50 text-brand-700' : 'text-ink-muted hover:bg-canvas hover:text-ink'}`}>
+                className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-3 text-[14px] font-semibold xl:gap-1.5 xl:px-2 xl:text-[13px] transition-colors ${on ? 'bg-brand-50 text-brand-700' : 'text-ink-muted hover:bg-canvas hover:text-ink'}`}>
                 <I className="h-4 w-4" aria-hidden="true" />{kcPages[locale][('kind' in s ? s.kind : id) as KcStaticKind].name}
               </Link>
             </li>
@@ -208,4 +210,59 @@ export function DetailLayout({ children, aside }: { children: ReactNode; aside: 
       <aside className="min-w-0 lg:sticky lg:top-24 lg:self-start">{aside}</aside>
     </div>
   );
+}
+
+/* ------------------------------------------------- trust + conversion (detail pages) */
+
+/** "Reviewed by" line under the hero of templates, laws and tools (same reviewer as the articles). */
+export function Reviewed({ updated }: { updated?: string }) {
+  const { locale } = useKc();
+  const r = site.reviewer;
+  const d = updated ? updated.split('-').reverse().join('/') : undefined;
+  return (
+    <p className="mt-6 inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-[14px] text-ink-muted">
+      <BadgeCheck className="h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />
+      {locale === 'vi' ? 'Thẩm định nội dung' : 'Reviewed by'}: <span className="font-semibold text-navy">{r.name}</span> – {r.role[locale]}
+      {d && <><span className="h-1 w-1 rounded-full bg-slate-300" aria-hidden="true" />{locale === 'vi' ? 'Cập nhật' : 'Updated'} {d}</>}
+    </p>
+  );
+}
+
+/** Module that handles the work behind each tool / template group / law (contextual CTA). */
+const toolModule: Record<string, SolutionKey> = {
+  'gross-net': 'payroll', 'net-gross': 'payroll', 'employer-cost': 'payroll', severance: 'payroll', pit: 'insurance-tax', insurance: 'insurance-tax',
+  maternity: 'insurance-tax', unemployment: 'insurance-tax', overtime: 'attendance', 'annual-leave': 'requests',
+};
+const groupModule: Record<TemplateGroup, SolutionKey> = {
+  recruitment: 'recruitment', contract: 'core-hr', onboarding: 'core-hr', time: 'attendance', payroll: 'payroll', performance: 'performance',
+  discipline: 'core-hr', offboarding: 'core-hr', policy: 'documents',
+};
+const lawModule = (key: string): SolutionKey =>
+  /min-wage|base-salary/.test(key) ? 'payroll'
+    : /pit|resolution-110|social-insurance|decree-158|union|employment-law/.test(key) ? 'insurance-tax'
+      : /e-transactions/.test(key) ? 'esign'
+        : /osh/.test(key) ? 'training'
+          : 'core-hr';
+
+const promoText = {
+  vi: {
+    eyebrow: 'Làm việc này trên HROnline',
+    tool: { title: 'Tính cho cả công ty, không chỉ một người', text: 'Trên HROnline, phép tính này chạy cho toàn bộ nhân viên từ dữ liệu chấm công và hồ sơ, theo tham số doanh nghiệp đã cấu hình. HR rà soát và chốt; nhân viên xem kết quả của mình trên ứng dụng di động.' },
+    template: { title: 'Từ biểu mẫu rời đến quy trình trên một hệ thống', text: 'Hồ sơ, hợp đồng và quyết định được lưu theo từng nhân viên, trình duyệt theo quy trình và ký điện tử với HROnline Sign – không còn tìm file Word trong email.' },
+    law: { title: 'Quy định đổi, cập nhật một lần cho cả công ty', text: 'Mức lương, tỷ lệ bảo hiểm và tham số thuế được cấu hình tập trung trên HROnline. Chuyên viên tư vấn cùng bạn rà lại quy trình hiện tại theo văn bản mới.' },
+  },
+  en: {
+    eyebrow: 'Do this in HROnline',
+    tool: { title: 'Run it for the whole company, not one person', text: 'In HROnline this calculation runs for every employee from attendance data and records, using the parameters your company has set up. HR reviews and closes; employees see their own figures in the mobile app.' },
+    template: { title: 'From loose templates to one connected workflow', text: 'Records, contracts and decisions are kept per employee, routed for approval and signed in-app with HROnline Sign – no more hunting for Word files in email.' },
+    law: { title: 'When a rule changes, update it once for the whole company', text: 'Pay rates, insurance rates and tax parameters are configured centrally in HROnline. An advisor reviews your current process against the new rule with you.' },
+  },
+};
+
+/** Contextual CTA card for a knowledge-centre detail page. */
+export function KcPromo({ type, itemKey, group, className = 'mt-14' }: { type: ItemType; itemKey: string; group?: TemplateGroup; className?: string }) {
+  const { locale } = useKc();
+  const p = promoText[locale];
+  const module = type === 'tool' ? toolModule[itemKey] ?? 'payroll' : type === 'template' ? groupModule[group ?? 'contract'] : lawModule(itemKey);
+  return <ModulePromo module={module} eyebrow={p.eyebrow} title={p[type].title} text={p[type].text} source={`kc-${type}`} sourceId={itemKey} headingId={`kc-promo-${itemKey}`} className={className} />;
 }

@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Award, Building2, LayoutGrid, Library, Users, CalendarDays, Check, Cloud, Flame, Handshake, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target } from 'lucide-react';
+import { ArrowRight, Award, Building2, LayoutGrid, Library, Users, CalendarDays, Check, Cloud, Flame, Handshake, HeartHandshake, Lightbulb, Mail, MapPin, Phone, Quote, Scale, Target, UsersRound } from 'lucide-react';
 import { type PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
 import { site, telHref } from '../config/site';
 import { Container, LinkButton, Section, SectionHead } from '../components/ui';
 import { PageHero } from '../components/PageHero';
-import { ShotFrame } from '../components/Shot';
+import { SingleShot } from '../components/shots/RealShot';
 import { CtaBand } from '../components/CtaBand';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { TocDesktop, TocMobile } from '../components/content/ReadingKit';
@@ -27,15 +27,15 @@ export function About({ page }: { page: PageDef }) {
     { icon: CalendarDays, value: site.legalEntity.productSince, label: t.founded },
     { icon: Building2, value: site.developer, label: t.developer },
     { icon: Cloud, value: t.deploymentValue, label: t.deployment },
-    { icon: MapPin, value: locale === 'vi' ? 'TP.HCM · Hà Nội' : 'HCMC · Hanoi', label: locale === 'vi' ? 'Văn phòng' : 'Offices' },
+    { icon: UsersRound, value: locale === 'vi' ? '1.000+' : '1,000+', label: locale === 'vi' ? 'Doanh nghiệp tin dùng' : 'Businesses using HROnline' },
   ];
   return (
     <>
       <PageHero trail={trailFor(page, locale)} eyebrow={a.eyebrow} title={a.title} lead={a.lead} accent={locale === 'vi' ? 'vươn ra thế giới' : 'ready for the world'}
-        aside={<ShotFrame id="home" priority sizes="(min-width: 1024px) 640px, 100vw" />}>
+        aside={<SingleShot shot="core-hr/reports/01-tong-quan" priority zoom={{ x: 0.2, y: 0.02, w: 0.8, h: 0.66 }} />}>
         <div className="mt-8 flex flex-wrap gap-3">
-          <LinkButton to={path('product')} arrow >{c.ui.nav.productOverview}</LinkButton>
-          <LinkButton to={path('customers')} variant="outline" >{c.ui.nav.customers}</LinkButton>
+          <LinkButton to={`${path('demo')}?source=about`} size="lg" event="click_demo" arrow>{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={path('product')} variant="outline" size="lg">{c.ui.nav.productOverview}</LinkButton>
         </div>
       </PageHero>
 
@@ -96,13 +96,13 @@ export function About({ page }: { page: PageDef }) {
       <section className="bg-brand-gradient-soft py-16 sm:py-24" aria-labelledby="h-vision">
         <Container>
         <div className="grid gap-6 lg:grid-cols-[1fr_1.2fr]">
-          <div className="relative overflow-hidden rounded-3xl bg-brand-gradient-dark p-8 pb-24 text-white shadow-float sm:p-10 sm:pb-28">
+          <div className="relative flex flex-col justify-center overflow-hidden rounded-3xl bg-brand-gradient-dark p-8 pb-24 text-white shadow-float sm:p-10 sm:pb-28">
             <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-20 sm:h-24" />
             <BrandSwoosh tone="dark" className="absolute -right-8 top-4 w-40 opacity-30" />
             <div className="relative">
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25"><Target className="h-6 w-6 text-accent-200" aria-hidden="true" /></span>
               <h2 id="h-vision" className="mt-5 text-[26px] font-bold tracking-tight sm:text-[30px]">{a.visionTitle}</h2>
-              <p className="mt-4 text-[19px] font-semibold leading-relaxed text-white/90 sm:text-[21px]">{a.vision}</p>
+              <p className="mt-4 text-[20px] font-semibold leading-relaxed text-white/90 sm:text-[24px]">{a.vision}</p>
             </div>
           </div>
           <div className="relative overflow-hidden rounded-3xl bg-white p-8 shadow-card ring-1 ring-brand-100 sm:p-10">
@@ -151,6 +151,7 @@ export function About({ page }: { page: PageDef }) {
                   </li>
                 ))}
               </ul>
+              <p className="mt-4 text-[13px] leading-relaxed text-white/70">{a.awardsNote}</p>
             </div>
             <div>
               <h2 className="text-[28px] font-bold tracking-tight sm:text-[36px]"><AccentTail text={a.companyTitle} words={2} light /></h2>

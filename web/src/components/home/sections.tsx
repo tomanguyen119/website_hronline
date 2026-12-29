@@ -25,15 +25,16 @@ export function PainsBand() {
           <h2 id="h-pains" className={`${h2} text-ink`}>{h.title}</h2>
           <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink-muted">{h.lead}</p>
         </div>
-        <FileChips files={h.files} className="max-sm:[&_li:nth-child(n+5)]:hidden" />
+        <FileChips files={h.files} className="max-sm:[&_li:nth-child(n+4)]:hidden" />
       </div>
-      <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-5">
+      <ol className="mt-10 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:mt-14 lg:grid-cols-4 lg:gap-5">
         {h.items.map((it, i) => (
-          <li key={it.title} className="flex flex-col rounded-2xl border border-brand-100 bg-white p-6 shadow-card">
+          <li key={it.title} className="flex flex-col rounded-2xl border border-brand-100 bg-white p-5 shadow-card sm:p-6">
             <span className="text-[13px] font-semibold tabular-nums text-brand-600" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-            <h3 className="mt-3 text-[18.5px] font-semibold leading-snug tracking-[-0.015em] text-ink">{it.title}</h3>
-            <p className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-muted">{it.text}</p>
-            <p className="mt-5 flex gap-2.5 border-t border-line pt-4 text-[14.5px] font-medium leading-snug text-ink">
+            <h3 className="mt-2 text-[17.5px] font-semibold leading-snug tracking-[-0.015em] text-ink sm:mt-3 sm:text-[18.5px]">{it.title}</h3>
+            {/* Phones: title + what changes only; the longer description is for wider screens. */}
+            <p className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-muted max-sm:hidden">{it.text}</p>
+            <p className="mt-3 flex gap-2.5 border-t border-line pt-3 sm:mt-5 sm:pt-4 text-[14.5px] font-medium leading-snug text-ink">
               <span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-mint text-accent-700"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>
               <span><span className="sr-only">{h.fixLabel}: </span>{it.fix}</span>
             </p>
@@ -58,7 +59,7 @@ export function ModulesShowcase() {
   const byKey = new Map(h.items.map(m => [m.key, m]));
   const name = (k: SolutionKey) => byKey.get(k)?.title ?? c.solutions[k]?.name ?? k;
   return (
-    <Section labelledBy="h-modules" size="lg">
+    <Section labelledBy="h-modules" size="lg" className="!pt-14 sm:!pt-20 lg:!pt-24">
       <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
         <div className="max-w-3xl">
           <Eyebrow>{h.eyebrow}</Eyebrow>
@@ -67,15 +68,15 @@ export function ModulesShowcase() {
         </div>
         <div className="shrink-0 lg:pb-2"><LinkButton to={path('features')} variant="outline" arrow>{c.ui.nav.allFeatures}</LinkButton></div>
       </div>
-      <div className="mt-10 grid gap-5 lg:mt-14 lg:grid-cols-12">
+      <div className="mt-10 grid gap-3 sm:gap-5 lg:mt-14 lg:grid-cols-12">
         {h.groups.map(g => {
           const v = groupShot[g.id];
           return (
             <article key={g.id} aria-labelledby={`mg-${g.id}`} className={`flex flex-col overflow-hidden rounded-3xl border border-brand-100 bg-[linear-gradient(180deg,#F3F8FD_0%,#FFFFFF_70%)] ${v?.span ?? 'lg:col-span-6'}`}>
-              <div className="p-6 sm:p-8 sm:pb-6">
-                <h3 id={`mg-${g.id}`} className="text-[23px] font-bold tracking-[-0.025em] text-ink sm:text-[26px]">{g.title}</h3>
-                <p className="mt-2 max-w-xl text-[15.5px] leading-relaxed text-ink-muted">{g.text}</p>
-                <ul className="mt-5 flex flex-wrap gap-2">
+              <div className="p-5 sm:p-8 sm:pb-6">
+                <h3 id={`mg-${g.id}`} className="text-[21px] font-bold tracking-[-0.025em] text-ink sm:text-[26px]">{g.title}</h3>
+                <p className="mt-2 max-w-xl text-[15.5px] leading-relaxed text-ink-muted max-sm:hidden">{g.text}</p>
+                <ul className="mt-4 flex flex-wrap gap-2 sm:mt-5">
                   {g.keys.map(k => (
                     <li key={k}>
                       <Link to={path(`solution:${k}`)} className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-2 pr-3.5 text-[14px] font-semibold text-ink transition-colors hover:border-brand-300 hover:text-brand-700">
@@ -107,28 +108,28 @@ export function Spotlights() {
   const { c, path } = useLocale();
   const h = c.pages.home.spotlight;
   return (
-    <Section labelledBy="h-spot" size="lg">
+    <Section labelledBy="h-spot" size="lg" className="!pb-6 sm:!pb-10 lg:!pb-12">
       <div className="max-w-3xl">
         <Eyebrow>{h.eyebrow}</Eyebrow>
         <h2 id="h-spot" className={`${h2} text-ink`}>{h.title}</h2>
       </div>
-      <div className="mt-12 grid gap-20 lg:mt-16 lg:gap-28">
+      <div className="mt-10 grid gap-14 sm:gap-20 lg:mt-16 lg:gap-28">
         {h.items.map((it, i) => (
           <article key={it.key} aria-labelledby={`sp-${it.key}`} className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
             <div className={`lg:col-span-5 ${i % 2 ? 'lg:order-2' : ''}`}>
               <p className="text-eyebrow font-semibold uppercase text-accent-700">{it.eyebrow}</p>
               <h3 id={`sp-${it.key}`} className="mt-3 text-[clamp(1.65rem,1.25rem+1.5vw,2.35rem)] font-bold leading-[1.15] tracking-[-0.03em] text-ink">{it.title}</h3>
-              <p className="mt-4 text-[16.5px] leading-relaxed text-ink-muted">{it.text}</p>
-              <ul className="mt-6 grid gap-3">
+              <p className="mt-4 text-[16.5px] leading-relaxed text-ink-muted max-sm:hidden">{it.text}</p>
+              <ul className="mt-5 grid gap-3 sm:mt-6">
                 {it.points.map(p => <li key={p} className="flex gap-3 text-[15.5px] leading-snug text-ink"><span className="mt-0.5 flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-mint text-accent-700"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
               </ul>
-              <p className="mt-7"><TextLink to={path(`solution:${it.key}`)}>{h.more}: {c.solutions[it.key]?.name}</TextLink></p>
+              <p className="mt-5 sm:mt-7"><TextLink to={path(`solution:${it.key}`)}>{h.more}: {c.solutions[it.key]?.name}</TextLink></p>
             </div>
             <Composition comp={spotComp[it.key]} boxed className={`min-w-0 lg:col-span-7 ${i % 2 ? 'lg:order-1' : ''}`} />
           </article>
         ))}
       </div>
-      <div className="mt-20 flex flex-col items-start justify-between gap-6 rounded-3xl bg-navy p-7 text-white sm:p-10 lg:mt-24 lg:flex-row lg:items-center">
+      <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-3xl bg-navy p-6 text-white sm:mt-20 sm:p-10 lg:mt-24 lg:flex-row lg:items-center">
         <div className="max-w-2xl">
           <h3 className="text-[22px] font-bold leading-snug tracking-[-0.02em] sm:text-[26px]">{h.ctaTitle}</h3>
           <p className="mt-2 text-[15.5px] leading-relaxed text-white/80">{h.ctaText}</p>
@@ -148,13 +149,13 @@ export function MobileAppBand() {
   const { c, path } = useLocale();
   const h = c.pages.home.app;
   return (
-    <section aria-labelledby="h-app" className="relative overflow-hidden bg-[linear-gradient(180deg,#E8F5FC_0%,#FFFFFF_100%)] py-20 lg:py-28">
+    <section aria-labelledby="h-app" className="relative overflow-hidden bg-[linear-gradient(180deg,#E8F5FC_0%,#FFFFFF_100%)] py-16 sm:py-20 lg:py-28">
       <Container className="grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
         <div className="lg:col-span-5">
           <Eyebrow>{h.eyebrow}</Eyebrow>
           <h2 id="h-app" className={`${h2} text-ink`}>{h.title}</h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink-muted">{h.lead}</p>
-          <ul className="mt-8 grid gap-5">
+          <ul className="mt-7 grid gap-4 sm:mt-8 sm:gap-5">
             {h.points.map((p, i) => {
               const I = appIcons[i % appIcons.length];
               return (
@@ -165,7 +166,7 @@ export function MobileAppBand() {
               );
             })}
           </ul>
-          <p className="mt-9"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{h.cta}</LinkButton></p>
+          <p className="mt-8 sm:mt-9"><LinkButton to={path('solution:mobile')} variant="outline" arrow>{h.cta}</LinkButton></p>
         </div>
         <Composition comp={appTrio} className="min-w-0 lg:col-span-7" />
       </Container>
@@ -180,34 +181,41 @@ export function StartSteps() {
   const mig = c.pages.home.migration;
   const camp = site.campaigns.dataMigration;
   const live = campaignActive(camp);
+  // Below lg the buttons follow the steps (read the plan, then act); on wide screens they sit under the heading.
+  const ctas = (cls: string) => (
+    <div className={`flex flex-wrap gap-3 max-[359px]:[&>a]:w-full ${cls}`}>
+      <LinkButton to={path('consultation')} size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
+      <LinkButton to={path('demo')} size="lg" variant="outline" event="click_demo">{c.ui.cta.demo}</LinkButton>
+    </div>
+  );
   return (
-    <Section labelledBy="h-start">
+    <Section labelledBy="h-start" className="!pt-4 sm:!pt-8 lg:!pt-10">
       <div className="overflow-hidden rounded-[2rem] border border-brand-100 bg-tint">
-        <div className="grid gap-10 p-6 sm:p-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14 lg:p-14">
+        <div className="grid gap-7 p-5 sm:gap-10 sm:p-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14 lg:p-14">
           <div>
             <Eyebrow>{h.eyebrow}</Eyebrow>
             <h2 id="h-start" className={`${h2} text-ink`}>{h.title}</h2>
             <p className="mt-4 max-w-md text-[17px] leading-relaxed text-ink-muted">{h.lead}</p>
-            <div className="mt-8 flex flex-wrap gap-3 max-[359px]:[&>a]:w-full">
-              <LinkButton to={path('consultation')} size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
-              <LinkButton to={path('demo')} size="lg" variant="outline" event="click_demo">{c.ui.cta.demo}</LinkButton>
-            </div>
+            {ctas('mt-8 max-lg:hidden')}
           </div>
-          <ol className="relative grid gap-3">
+          <div>
+          <ol className="relative grid gap-2.5 sm:gap-3">
             {h.steps.map((s, i) => {
               const migration = i === 2;
               return (
-                <li key={s.title} className={`relative flex gap-4 rounded-2xl bg-white p-4 shadow-card sm:gap-5 sm:p-5 ${migration ? 'ring-2 ring-accent-500/60' : 'ring-1 ring-brand-100'}`}>
-                  <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[15px] font-bold tabular-nums ${migration ? 'bg-accent-700 text-white' : 'bg-brand-100 text-brand-700'}`} aria-hidden="true">{i + 1}</span>
+                <li key={s.title} className={`relative flex items-start gap-4 rounded-2xl bg-white p-4 shadow-card sm:gap-5 sm:p-5 ${migration ? 'ring-2 ring-accent-500/60' : 'ring-1 ring-brand-100'}`}>
+                  <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[15px] sm:h-10 sm:w-10 font-bold tabular-nums ${migration ? 'bg-accent-700 text-white' : 'bg-brand-100 text-brand-700'}`} aria-hidden="true">{i + 1}</span>
                   <div className="min-w-0">
-                    <h3 className="text-[18px] font-semibold leading-snug tracking-[-0.015em] text-ink">{s.title}</h3>
-                    <p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{s.text}</p>
+                    <h3 className="pt-1.5 text-[17px] font-semibold leading-snug tracking-[-0.015em] text-ink sm:pt-0 sm:text-[18px]">{s.title}</h3>
+                    <p className={`mt-1.5 text-[15px] leading-relaxed text-ink-muted ${migration ? '' : 'max-sm:hidden'}`}>{s.text}</p>
                     {migration && live && <Link to={path('migration')} className="mt-3 inline-flex min-h-[44px] items-center gap-1.5 text-[14.5px] font-semibold text-accent-700 hover:underline">{mig.more}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>}
                   </div>
                 </li>
               );
             })}
           </ol>
+          {ctas('mt-7 lg:hidden')}
+          </div>
         </div>
       </div>
     </Section>
@@ -262,19 +270,22 @@ export function ProofBand() {
             </div>
             <div className="shrink-0 sm:pb-2"><TextLink to={path('customers')}>{h.trusted.more}</TextLink></div>
           </div>
-          <ul className="mt-10 grid gap-5 md:grid-cols-3">{stories.map(k => <li key={k}><StoryCard k={k} /></li>)}</ul>
+          {/* Phones: a swipeable row (next card peeks in) instead of three tall cards stacked. */}
+          <ul className="mt-8 grid gap-5 max-md:-mx-5 max-md:flex max-md:snap-x max-md:snap-mandatory max-md:scroll-px-5 max-md:overflow-x-auto max-md:px-5 max-md:pb-3 sm:mt-10 md:grid-cols-3">
+            {stories.map(k => <li key={k} className="max-md:w-[82%] max-md:max-w-[340px] max-md:shrink-0 max-md:snap-start"><StoryCard k={k} /></li>)}
+          </ul>
         </>
       )}
-      <div className="mt-16 grid gap-8 rounded-3xl border border-line bg-white p-6 shadow-card sm:p-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-12">
+      <div className="mt-10 grid gap-7 rounded-3xl border border-line bg-white p-5 shadow-card sm:mt-16 sm:gap-8 sm:p-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-12">
         <figure className="flex flex-col gap-6 sm:flex-row sm:items-start">
           <div>
             <p className="text-eyebrow font-semibold uppercase text-accent-700">{h.founder.eyebrow}</p>
-            <blockquote className="mt-3 text-[18px] font-medium leading-[1.55] tracking-[-0.01em] text-ink sm:text-[19.5px]">“{fd.quote[locale]}”</blockquote>
+            <blockquote className="mt-3 text-[16.5px] font-medium leading-[1.6] tracking-[-0.01em] text-ink sm:text-[19.5px] sm:leading-[1.55]">“{fd.quote[locale]}”</blockquote>
             <figcaption className="mt-5 text-[15px]"><span className="font-semibold text-ink">{fd.name}</span><span className="text-ink-muted"> · {fd.title[locale]}</span></figcaption>
           </div>
         </figure>
         {awards.length > 0 && (
-          <div className="border-t border-line pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
+          <div className="border-t border-line pt-6 sm:pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
             <h3 className="text-eyebrow font-semibold uppercase text-ink-soft">{h.founder.awardsTitle}</h3>
             <ul className="mt-4 grid gap-3">
               {awards.map(a => <li key={a} className="flex items-center gap-3"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-mint text-accent-700" aria-hidden="true"><Award className="h-[18px] w-[18px]" /></span><span className="text-[15px] font-semibold leading-snug text-ink">{a}</span></li>)}

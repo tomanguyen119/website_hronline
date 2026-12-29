@@ -27,7 +27,7 @@ import { MoreButton, Swipe, swipeItem, swipeList, tightPy, useMore } from '../in
 export function BeforeAfter({ pains, fixes, id = 'compare' }: { pains: { title: string; text: string }[]; fixes: string[]; id?: string }) {
   const t = useCopy().m;
   return (
-    <Section labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
+    <Section labelledBy={`h-${id}`} size="md" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <BandHead id={`h-${id}`} eyebrow={t.compareEyebrow} title={t.compareTitle} lead={t.compareLead} />
       <Swipe label={t.compareTitle} count={Math.min(pains.length, 3)} className="mt-10 max-sm:mt-8 lg:mt-12">
       <div className="overflow-hidden rounded-3xl border border-line max-sm:overflow-visible max-sm:rounded-none max-sm:border-0">
@@ -62,24 +62,47 @@ export function BeforeAfter({ pains, fixes, id = 'compare' }: { pains: { title: 
 }
 
 /* ── Mid-page CTA (module pages) ──────────────────────────────────────────── */
-export function MidCta({ name, mod, className = '' }: { name: string; mod?: string; className?: string }) {
+/** Navy card by default; `light` is the quieter second CTA further down the page (white card, brand buttons). */
+export function MidCta({ name, mod, className = '', light = false }: { name: string; mod?: string; className?: string; light?: boolean }) {
   const { c, path } = useLocale();
   const t = useCopy().m;
+  const q = mod ? `?module=${mod}` : '';
   return (
-    <aside aria-label={c.ui.cta.demo} className={`relative isolate overflow-hidden rounded-3xl bg-navy px-6 py-8 text-white sm:px-10 sm:py-10 ${className}`}>
-      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(20,187,166,.35),transparent)]" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 left-1/3 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(90,162,221,.3),transparent)]" />
+    <aside aria-label={c.ui.cta.demo} className={`relative isolate overflow-hidden rounded-3xl px-6 py-8 sm:px-10 sm:py-10 ${light ? 'border border-brand-100 bg-white text-ink shadow-card' : 'bg-navy text-white'} ${className}`}>
+      {light
+        ? <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(40,120,200,.14),transparent)]" />
+        : <>
+          <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(20,187,166,.35),transparent)]" />
+          <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 left-1/3 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(90,162,221,.3),transparent)]" />
+        </>}
       <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
         <div className="max-w-2xl">
-          <p className="text-[21px] font-semibold leading-snug tracking-[-0.02em] sm:text-[24px]">{t.midTitle(name)}</p>
-          <p className="mt-2 text-[15.5px] leading-relaxed text-white/75">{t.midText}</p>
+          <p className="text-[21px] font-semibold leading-snug tracking-[-0.02em] sm:text-[24px]">{light ? t.mid2Title(name) : t.midTitle(name)}</p>
+          <p className={`mt-2 text-[15.5px] leading-relaxed ${light ? 'text-ink-muted' : 'text-white/75'}`}>{light ? t.mid2Text : t.midText}</p>
         </div>
         <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
-          <LinkButton to={`${path('demo')}${mod ? `?module=${mod}` : ''}`} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={`${path('consultation')}${mod ? `?module=${mod}` : ''}`} event="click_consultation" variant="white" size="lg">{c.ui.cta.consult}</LinkButton>
+          {light ? <>
+            <LinkButton to={`${path('consultation')}${q}`} event="click_consultation" size="lg" arrow>{c.ui.cta.consult}</LinkButton>
+            <LinkButton to={`${path('demo')}${q}`} event="click_demo" variant="outline" size="lg">{c.ui.cta.demo}</LinkButton>
+          </> : <>
+            <LinkButton to={`${path('demo')}${q}`} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
+            <LinkButton to={`${path('consultation')}${q}`} event="click_consultation" variant="white" size="lg">{c.ui.cta.consult}</LinkButton>
+          </>}
         </div>
       </div>
     </aside>
+  );
+}
+
+/** Small trust row under a module hero's CTAs: facts already stated across the site. */
+export function HeroTrust({ dark = false, className = '' }: { dark?: boolean; className?: string }) {
+  const t = useCopy().m;
+  return (
+    <ul aria-label={t.trustLabel} className={`flex flex-wrap gap-x-5 gap-y-2 max-sm:hidden text-[14px] font-medium ${dark ? 'text-white/80' : 'text-ink-muted'} ${className}`}>
+      {t.trust.map(x => (
+        <li key={x} className="flex items-center gap-1.5"><Check className={`h-4 w-4 shrink-0 ${dark ? 'text-accent-300' : 'text-accent-700'}`} strokeWidth={3} aria-hidden="true" />{x}</li>
+      ))}
+    </ul>
   );
 }
 
@@ -186,7 +209,7 @@ export function ConnectionsDiagram({ k, items, eyebrow, title, lead, id = 'conne
   const rows = Math.max(left.length, right.length);
   const more = useMore(items.length, 3);
   return (
-    <section id={id} className="relative scroll-mt-[124px] overflow-hidden bg-navy py-20 text-white max-sm:pb-24 max-sm:pt-12 sm:py-28" aria-labelledby={`h-${id}`}>
+    <section id={id} className="relative scroll-mt-[124px] overflow-hidden bg-navy py-16 text-white max-sm:pb-24 max-sm:pt-12 sm:py-24" aria-labelledby={`h-${id}`}>
       <div className="pointer-events-none absolute inset-0 bg-grid-dark [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" aria-hidden="true" />
       <div className="pointer-events-none absolute -right-40 -top-40 h-[36rem] w-[36rem] rounded-full bg-[radial-gradient(closest-side,rgba(20,187,166,.2),transparent)]" aria-hidden="true" />
       <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-24 sm:h-32" />
@@ -227,7 +250,7 @@ export function MobileBand({ k, items, id = 'mobile' }: { k: SolutionKey; items:
   const pick = heroShots[k]?.band ?? heroShots[k]?.mobile;
   const real = pick && findShot(pick, 'mobile') ? pick : undefined;
   return (
-    <Section tone="tint" labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
+    <Section tone="tint" labelledBy={`h-${id}`} size="md" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <div className="grid items-center gap-12 max-sm:gap-0 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
           <Eyebrow>{t.mobileEyebrow}</Eyebrow>
@@ -272,13 +295,13 @@ export function MobileBand({ k, items, id = 'mobile' }: { k: SolutionKey; items:
 export function RelatedReads({ k, id = 'reads' }: { k: SolutionKey; id?: string }) {
   const { c, locale, path } = useLocale();
   const t = useCopy().m;
-  const arts = moduleArticles[k].filter(a => c.articles[a] && pageById(`article:${a}`)).slice(0, 4);
+  const arts = moduleArticles[k].filter(a => c.articles[a] && pageById(`article:${a}`)).slice(0, 2);
   const kcIds = moduleKc[k] ?? defaultKc;
   const all = knowledgeLinks(locale);
   const kc = kcIds.map(id => all.find(x => x.id === id)).filter((x): x is NonNullable<typeof x> => !!x).slice(0, 2);
   if (!arts.length && !kc.length) return null;
   return (
-    <Section labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
+    <Section labelledBy={`h-${id}`} size="md" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <BandHead id={`h-${id}`} eyebrow={t.readsEyebrow} title={t.readsTitle} lead={t.readsLead} />
       <div className="mt-12 grid gap-6 max-sm:mt-8 lg:mt-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <Swipe label={t.readsTitle} count={arts.length} className="min-w-0">

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { PageDef } from '../i18n/routes';
 import { Callout, Section, Tag } from '../components/ui';
 import { CtaBand } from '../components/CtaBand';
-import { Bullets, DetailLayout, Disclaimer, ItemCard, KcFaq, KcHero, KcNav, RefList, Related, SectionTitle, itemId, itemInfo, useKc } from '../components/knowledge/kc';
+import { Bullets, DetailLayout, Disclaimer, ItemCard, KcFaq, KcHero, KcNav, KcPromo, RefList, Related, Reviewed, SectionTitle, itemId, itemInfo, useKc } from '../components/knowledge/kc';
 import { kcTitle, registerKcHead } from '../knowledge/head';
 import type { Law, LawStatus } from '../knowledge/types';
 import { fmt } from '../knowledge/strings';
@@ -68,7 +68,7 @@ export function LawDetail({ page }: { page: PageDef }) {
   ];
   return (
     <>
-      <KcHero page={page} title={x.title} lead={x.summary} meta={<><Tag tone="brand">{l.number}</Tag><Tag tone={statusTone(l.status)}>{s.statuses[l.status]}</Tag></>} />
+      <KcHero page={page} title={x.title} lead={x.summary} meta={<><Tag tone="brand">{l.number}</Tag><Tag tone={statusTone(l.status)}>{s.statuses[l.status]}</Tag></>}><Reviewed /></KcHero>
       <KcNav current="kc-laws" />
       <DetailLayout aside={
         <div className="space-y-8 rounded-2xl border border-line bg-white p-6 shadow-card">
@@ -82,6 +82,7 @@ export function LawDetail({ page }: { page: PageDef }) {
         <section aria-labelledby="mustdo" className="mt-12"><SectionTitle id="mustdo">{s.mustDo}</SectionTitle><Bullets items={x.mustDo} /></section>
         <section aria-labelledby="key" className="mt-12"><SectionTitle id="key">{s.keyArticles}</SectionTitle><RefList items={x.keyArticles} /></section>
         {(x.note || l.confidence === 'medium') && <div className="mt-10"><Callout tone="warn" title={s.status}>{x.note ?? s.medium}</Callout></div>}
+        <KcPromo type="law" itemKey={l.key} />
         <KcFaq faq={x.faq} />
         <div className="mt-12"><Disclaimer /></div>
       </DetailLayout>

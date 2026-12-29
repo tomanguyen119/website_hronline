@@ -9,14 +9,16 @@ export const migration = {
   metaTitle: 'Chuyển đổi dữ liệu nhân sự miễn phí sang HROnline | HROnline',
   metaDescription: 'Chuyển hồ sơ, hợp đồng, số dư phép, thiết lập lương, BHXH từ phần mềm nhân sự khác, Excel, Google Sheets sang HROnline miễn phí, đối chiếu từng bước.',
   eyebrow: 'Chương trình hỗ trợ',
-  title: 'Hỗ trợ chuyển đổi dữ liệu miễn phí từ hệ thống quản lý nhân sự khác sang HROnline',
-  lead: 'Đổi phần mềm nhân sự thường bị lùi lại vì một nỗi lo: dữ liệu nhiều năm đang nằm trong hệ thống cũ, chuyển sang liệu có sót, có sai. Đội triển khai HROnline cùng bạn khảo sát, ghép cột, làm sạch và đối chiếu từng bước – chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát được miễn phí.',
+  title: 'Hỗ trợ chuyển đổi dữ liệu miễn phí sang HROnline',
+  titleAccent: 'miễn phí',
+  lead: 'Từ phần mềm nhân sự khác, Excel hay Google Sheets: đội triển khai HROnline cùng bạn khảo sát, ghép cột, làm sạch và đối chiếu từng bước. Chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát được miễn phí.',
   heroCta: 'Liên hệ tư vấn',
   heroSecondary: 'Xem quy trình 5 bước',
   asideTitle: 'Điểm chính của chương trình',
   aside: ['Miễn phí chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát', 'Hệ thống cũ vẫn chạy đến khi bạn xác nhận', 'Dữ liệu vẫn thuộc về doanh nghiệp'],
   untilLabel: 'Thời hạn đăng ký',
 
+  forEyebrow: 'Dành cho ai',
   forTitle: 'Dành cho doanh nghiệp đang ở một trong ba tình huống',
   forLead: 'Điểm chung: dữ liệu nhân sự đã có, nhưng nằm ở nơi không còn phù hợp với cách doanh nghiệp vận hành.',
   forItems: [
@@ -25,6 +27,7 @@ export const migration = {
     { title: 'Đang dùng HROnline phiên bản cũ', text: 'Bạn muốn chuyển lên phiên bản hiện tại hoặc đổi hình thức triển khai On Cloud / On Premise mà vẫn giữ lịch sử dữ liệu đã có.' },
   ] as Item[],
 
+  scopeEyebrow: 'Phạm vi',
   scopeTitle: 'Những dữ liệu được chuyển',
   scopeLead: 'Danh sách dưới đây là các nhóm dữ liệu thường gặp. Phạm vi cụ thể – loại dữ liệu, số năm lịch sử, số pháp nhân và chi nhánh – theo phạm vi thống nhất khi khảo sát, dựa trên dữ liệu doanh nghiệp đang có.',
   scope: [
@@ -38,6 +41,7 @@ export const migration = {
     { title: 'Tài liệu', text: 'Hồ sơ scan, quyết định và giấy tờ đính kèm theo nhân viên.' },
   ] as Item[],
 
+  stepsEyebrow: 'Quy trình',
   stepsTitle: 'Quy trình chuyển đổi 5 bước',
   stepsLead: 'Mỗi bước có đầu ra rõ ràng và được doanh nghiệp xác nhận trước khi sang bước tiếp theo.',
   steps: [
@@ -49,6 +53,7 @@ export const migration = {
   ] as Item[],
   agentLink: 'Tìm hiểu trợ lý Thiết lập và triển khai',
 
+  commitEyebrow: 'Cam kết',
   commitTitle: 'Cam kết của HROnline',
   commits: [
     { title: 'Dữ liệu là của doanh nghiệp', text: 'Dữ liệu chuyển sang HROnline vẫn thuộc về doanh nghiệp. HROnline chỉ dùng dữ liệu để thực hiện việc chuyển đổi và vận hành hệ thống theo hợp đồng.' },
@@ -75,6 +80,8 @@ export const migration = {
     { q: 'Lịch sử chấm công và các kỳ lương trước có chuyển được không?', a: 'Lịch sử chấm công và ca được chuyển khi hệ thống cũ xuất được và nằm trong phạm vi thống nhất khi khảo sát. Với các kỳ lương đã chốt, hai bên thống nhất mức chi tiết cần lưu ngay từ buổi khảo sát.' },
   ] as Faq[],
 
+  midTitle: 'Chưa chắc dữ liệu cũ chuyển được những gì?',
+  midText: 'Gửi yêu cầu, chuyên viên HROnline xem cùng bạn hệ thống đang dùng và thống nhất phạm vi chuyển đổi miễn phí.',
   ctaTitle: 'Bắt đầu bằng một buổi khảo sát dữ liệu',
   ctaText: 'Cho chúng tôi biết hệ thống bạn đang dùng và quy mô nhân sự. Chuyên viên HROnline sẽ liên hệ để thống nhất phạm vi chuyển đổi.',
 };

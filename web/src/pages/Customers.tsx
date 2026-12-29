@@ -87,10 +87,14 @@ export function Customers({ page }: { page: PageDef }) {
               <Eyebrow>{p.eyebrow}</Eyebrow>
               <h1 className="text-[clamp(2rem,1.4rem+2.2vw,3rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">{p.title}</h1>
               <p className="mt-6 max-w-xl text-[18px] leading-relaxed text-ink-muted">{p.lead}</p>
-              <div className="mt-9 flex flex-wrap gap-3 text-[15px]">
-                <a href="#h-cases" className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-brand-600 px-6 font-semibold text-white hover:bg-brand-700">{p.casesTitle}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
-                {news.length > 0 && <a href="#h-news" className="inline-flex h-12 items-center justify-center whitespace-nowrap rounded-xl border border-line bg-white px-6 font-semibold text-ink hover:border-brand-300 hover:text-brand-700">{p.newsTitle}</a>}
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                <LinkButton to={path('demo')} event="click_demo" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
+                <LinkButton to={path('consultation')} variant="outline" size="lg" event="click_consultation">{c.ui.cta.consult}</LinkButton>
               </div>
+              <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-semibold">
+                <a href="#h-cases" className="inline-flex min-h-[44px] items-center gap-1.5 text-brand-700 hover:underline">{p.casesTitle}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
+                {news.length > 0 && <a href="#h-news" className="inline-flex min-h-[44px] items-center gap-1.5 text-brand-700 hover:underline">{p.newsTitle}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>}
+              </p>
             </div>
             <section aria-labelledby="h-logos" className="rounded-3xl border border-line bg-white p-6 sm:p-8">
               <h2 id="h-logos" className="text-eyebrow font-semibold uppercase text-accent-700">{p.logosTitle}</h2>
@@ -174,6 +178,9 @@ export function Story({ page }: { page: PageDef }) {
   const t = editorial(locale);
   const isNews = s.kind === 'news';
   const related = storyKeys.filter(k => k !== key && c.stories[k]?.kind === s.kind).slice(0, 3);
+  const sideCta = locale === 'vi'
+    ? { title: 'Muốn xem cách triển khai tương tự?', text: 'Chuyên viên HROnline demo trên kịch bản gần với cách doanh nghiệp bạn đang vận hành.' }
+    : { title: 'Want to see a similar rollout?', text: 'An HROnline advisor runs the demo on a scenario close to how your business works.' };
 
   const facts = (
     <ul className="divide-y divide-line text-[14.5px]">
@@ -300,6 +307,14 @@ export function Story({ page }: { page: PageDef }) {
               <div className="rounded-3xl border border-line bg-tint p-5 sm:p-6 lg:sticky lg:top-28">
                 <p className="mb-4 text-eyebrow font-semibold uppercase text-accent-700">{t.atAGlance}</p>
                 {facts}
+                <div className="mt-6 rounded-2xl bg-navy p-5 text-white">
+                  <p className="text-[17px] font-bold leading-snug">{sideCta.title}</p>
+                  <p className="mt-2 text-[14px] leading-relaxed text-white/75">{sideCta.text}</p>
+                  <div className="mt-4 flex flex-col gap-2.5">
+                    <LinkButton to={s.industryKey ? `${path('demo')}?industry=${s.industryKey}` : path('demo')} event="click_demo" variant="light" arrow className="w-full">{c.ui.cta.demo}</LinkButton>
+                    <LinkButton to={s.industryKey ? `${path('consultation')}?industry=${s.industryKey}` : path('consultation')} event="click_consultation" variant="white" className="w-full">{c.ui.cta.consult}</LinkButton>
+                  </div>
+                </div>
               </div>
             </aside>
           </div>

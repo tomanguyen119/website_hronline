@@ -46,7 +46,7 @@ function ZoomShot({ s }: { s: ProofShot }) {
 }
 
 /** Pain → how HROnline handles it → the real screen; three alternating rows, then the remaining pains as compact cards. */
-export function PainProof({ k, pains }: { k: IndustryKey; pains: Pain[] }) {
+export function PainProof({ k, pains, mirror = false }: { k: IndustryKey; pains: Pain[]; mirror?: boolean }) {
   const { locale } = useLocale();
   const t = T[locale === 'en' ? 'en' : 'vi'];
   const a = accentCls[industryView[k].accent];
@@ -55,10 +55,10 @@ export function PainProof({ k, pains }: { k: IndustryKey; pains: Pain[] }) {
   const rest = pains.map((p, i) => ({ p, i })).filter(x => !used.has(x.i));
   return (
     <>
-      <ol className="mt-12 space-y-16 max-sm:mt-8 max-sm:space-y-12 lg:mt-16 lg:space-y-24">
+      <ol className="mt-12 space-y-16 max-sm:mt-8 max-sm:space-y-12 lg:mt-14 lg:space-y-20">
         {proof.map((x, n) => {
           const p = pains[x.pain];
-          const flip = n % 2 === 1;
+          const flip = (n % 2 === 1) !== mirror;
           return (
             <li key={p.title} className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
               <div className={flip ? 'lg:order-2' : ''}>
@@ -79,7 +79,7 @@ export function PainProof({ k, pains }: { k: IndustryKey; pains: Pain[] }) {
         })}
       </ol>
       {rest.length > 0 && (
-        <div className="mt-20 max-sm:mt-14">
+        <div className="mt-16 max-sm:mt-12">
           <h3 className="text-eyebrow font-semibold uppercase text-accent-700">{t.more}</h3>
           <Swipe label={t.more} count={rest.length} className="mt-5">
             <ul className={`grid gap-4 md:grid-cols-2 ${rest.length === 3 ? 'lg:grid-cols-3' : ''} ${swipeList}`}>
@@ -115,14 +115,14 @@ const C = {
 const factIcons = [Clock4, Database, ServerCog];
 
 /** Compact in-page call to action for industry pages (demo/consultation keep the ?industry= preselect). */
-export function IndustryCta({ k, variant = 'a', placement }: { k: IndustryKey; variant?: 'a' | 'b'; placement: string }) {
+export function IndustryCta({ k, variant = 'a', placement, padTop = false }: { k: IndustryKey; variant?: 'a' | 'b'; placement: string; padTop?: boolean }) {
   const { locale, path } = useLocale();
   const c = C[locale === 'en' ? 'en' : 'vi'];
   const v = c[variant];
   const demo = <LinkButton to={`${path('demo')}?industry=${k}`} event="click_demo" size="lg" arrow variant={variant === 'a' ? 'primary' : 'outline'}>{c.demo}</LinkButton>;
   const consult = <LinkButton to={`${path('consultation')}?industry=${k}`} event="click_consultation" size="lg" arrow={variant === 'b'} variant={variant === 'b' ? 'primary' : 'outline'}>{c.consult}</LinkButton>;
   return (
-    <section className="bg-white pb-20 max-sm:pb-12 sm:pb-24" aria-label={v.title} data-placement={placement}>
+    <section className={`bg-white pb-16 max-sm:pb-12 sm:pb-20 ${padTop ? 'pt-16 max-sm:pt-12 sm:pt-20' : ''}`} aria-label={v.title} data-placement={placement}>
       <Container>
         <div className="relative overflow-hidden rounded-3xl border border-brand-100 bg-[linear-gradient(120deg,#F2F8FE_0%,#EAF6F4_100%)] p-7 sm:p-10 lg:flex lg:items-center lg:justify-between lg:gap-12">
           <div className="max-w-2xl">

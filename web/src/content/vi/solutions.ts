@@ -296,12 +296,12 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 
   ai: {
     key: 'ai', product: 'AI HRM', name: 'AI trong quản trị nhân sự',
-    short: '14 AI Agent rà soát nghiệp vụ và đề xuất chờ duyệt, trợ lý AI trong từng phân hệ.',
+    short: '20 AI Agent rà soát nghiệp vụ và đề xuất chờ duyệt, trợ lý AI trong từng phân hệ.',
     metaTitle: 'AI HRM – AI Agent quản trị nhân sự | HROnline',
-    metaDescription: 'HROnline AI-first: 14 AI Agent rà hồ sơ, hợp đồng, công, phép, lương, bảo hiểm, thuế, tuyển dụng, đào tạo, KPI; đề xuất chờ người có quyền duyệt.',
+    metaDescription: 'HROnline AI-first: 20 AI Agent rà hồ sơ, hợp đồng, công, phép, lương, bảo hiểm, thuế, tuyển dụng, đào tạo, KPI; đề xuất chờ người có quyền duyệt.',
     eyebrow: 'AI HRM · Powered by xFlow AI',
     heroTitle: 'AI làm phần rà soát, con người giữ phần quyết định.',
-    heroLead: 'HROnline có 14 AI Agent chạy trên chính dữ liệu nghiệp vụ, phát hiện vấn đề – hồ sơ thiếu, hợp đồng sắp hết hạn, công lỗi, phép âm, thực lĩnh âm, người mới chưa báo tăng bảo hiểm – và tạo đề xuất chờ người có quyền duyệt.',
+    heroLead: 'HROnline có 20 AI Agent chạy trên chính dữ liệu nghiệp vụ, phát hiện vấn đề – hồ sơ thiếu, hợp đồng sắp hết hạn, công lỗi, phép âm, thực lĩnh âm, người mới chưa báo tăng bảo hiểm – và tạo đề xuất chờ người có quyền duyệt.',
     flowTitle: 'Một lần chạy của AI Agent',
     shots: ['aiAgents', 'aiCenter', 'aiProposals', 'aiTaskAssistant'],
     related: ['analytics', 'core-hr', 'payroll'],
@@ -311,3 +311,32 @@ export const solutions: Record<SolutionKey, SolutionContent> = {
 // v3: the page story (pains, process, capabilities, connections, FAQ, hero and card copy) overrides the v2 texts.
 for (const k of Object.keys(solutionStory) as SolutionKey[]) Object.assign(solutions[k], solutionStory[k]);
 for (const k of Object.keys(solutionDetail) as SolutionKey[]) Object.assign(solutions[k], solutionDetail[k]);
+
+/* v6 (29/12/2026): short hero copy for every module page – a title of at most three lines and a lead of two or three
+   lines at desktop width, so the hero reads at a glance and the CTAs stay above the fold. Facts only from the texts above. */
+const hero: Record<SolutionKey, [string, string]> = {
+  'core-hr': ['Một hồ sơ nhân viên đúng, đủ và luôn cập nhật', 'Hồ sơ, hợp đồng, quyết định và quá trình công tác ở một nơi. Chấm công, tiền lương, bảo hiểm và đánh giá cùng đọc từ hồ sơ này – thay đổi chỉ nhập một lần.'],
+  attendance: ['Bảng công đúng từ dữ liệu gốc, không từ ba file Excel', 'Nhân viên chấm công trên điện thoại bằng GPS kèm ảnh, WiFi văn phòng hoặc máy chấm công. Ca, giờ quét và đơn đã duyệt gặp nhau ở một bảng công; HR chốt một lần rồi chuyển sang tính lương.'],
+  shifts: ['Xếp ca cho cả chuỗi – không trùng người, không thiếu người', 'Xếp lịch theo nhu cầu từng địa điểm, công bố lên điện thoại và nhận đổi ca có duyệt. Lịch đã công bố là chuẩn để bảng công tính đi muộn, về sớm và tăng ca.'],
+  requests: ['Đơn từ gửi trên điện thoại, duyệt xong là vào bảng công', 'Nhân viên tạo đơn trong vài chạm, hệ thống kiểm tra quỹ phép và quy định ngay lúc tạo. Đơn đi đúng người duyệt; duyệt xong, bảng công và quỹ phép tự cập nhật.'],
+  payroll: ['Kỳ lương chạy từ công đã chốt đến phiếu lương trên điện thoại', 'Tự cấu hình bảng lương và công thức: phụ cấp, khoản cộng – trừ, lương sản phẩm. Dòng lương bất thường được cảnh báo; bảng lương được duyệt và ký trước khi gửi phiếu.'],
+  'insurance-tax': ['Bảo hiểm và thuế TNCN từ chính hồ sơ và bảng lương đã chốt', 'Mỗi thay đổi hợp đồng, mức lương hay nghỉ việc thành danh sách báo tăng, báo giảm. Thuế TNCN khấu trừ từ bảng lương; HROnline xuất file để doanh nghiệp nộp qua kênh đang dùng.'],
+  recruitment: ['Từ đề xuất tuyển dụng đến ngày nhận việc trên một luồng', 'Đề xuất theo định biên, hồ sơ về một nơi, ứng viên đi qua từng vòng trên bảng Kanban. Khi nhận việc, ứng viên thành hồ sơ nhân viên kèm danh sách việc hội nhập.'],
+  training: ['Đào tạo nội bộ có kế hoạch, có kiểm tra, có báo cáo', 'Giao khoá học đúng chức danh, cho nhân viên học trên điện thoại và thi cuối khoá. Quản lý thấy ai đã hoàn thành, ai sắp hết hạn chứng nhận bắt buộc.'],
+  performance: ['Đánh giá có dữ liệu – từ mục tiêu công ty đến từng người', 'KPI và OKR theo kỳ, nhiều người chấm trên cùng một mẫu. Kết quả đi tiếp sang hồ sơ nhân tài, ma trận 9 ô và kế hoạch kế nhiệm.'],
+  rewards: ['Khen thưởng và vi phạm có phiếu, có duyệt, có dấu vết', 'Mỗi khen thưởng, vi phạm được lập phiếu, đi qua duyệt và lưu vào dòng thời gian của nhân viên. Khoản tiền đã duyệt chuyển thẳng sang khoản cộng – trừ của bảng lương.'],
+  workflow: ['Mỗi phiếu đến đúng người duyệt, đúng thứ tự, đúng hạn', 'Thiết kế quy trình duyệt nhiều cấp có điều kiện cho đơn từ, quyết định, tuyển dụng và bảng lương. Người duyệt duyệt trên web, ứng dụng hoặc qua liên kết email.'],
+  documents: ['Quy chế, biểu mẫu ở một nơi – đúng người xem, đúng phiên bản', 'Văn bản đến, đi và nội bộ được vào sổ. Kho tài liệu phân quyền theo thư mục, mỗi lần sửa là một phiên bản, tài liệu xoá vẫn nằm trong thùng rác.'],
+  esign: ['Ký hợp đồng nhân sự không cần in, không cần chuyển phát', 'Hợp đồng sinh ra từ hồ sơ, gửi tới đúng người ký theo thứ tự. Ký điện tử ngay trên HROnline Sign, hoặc ký số qua nhà cung cấp chứng thư (ví dụ Viettel MySign).'],
+  assets: ['Cấp phát đủ, thu hồi đủ – nhất là khi nhân viên nghỉ việc', 'Mỗi máy tính, điện thoại, đồng phục hay thẻ ra vào được ghi rõ cấp cho ai, khi nào. Khi nghỉ việc, thu hồi tài sản là một việc trong danh sách nghỉ việc.'],
+  tasks: ['Giao việc rõ người, rõ hạn – và biết ai đang quá tải', 'Mỗi việc có người thực hiện, người theo dõi, việc con và checklist. Xem theo danh sách, Kanban, lịch hoặc Gantt; báo cáo cho thấy khối lượng việc của từng người.'],
+  'work-reports': ['Báo cáo ngày, báo cáo tuần trong vài phút', 'Báo cáo dựng bằng biểu mẫu kéo thả và gửi theo quy trình. Quản lý đọc cùng Kanban, Gantt của nhóm; agent soạn sẵn báo cáo tuần nháp từ chính công việc.'],
+  teams: ['Trò chuyện công việc ngay trong HROnline, không qua ứng dụng cá nhân', 'Nhắn tin 1-1 và nhóm trên web và điện thoại; thông báo của các phân hệ về cùng một nơi. Khi nhân viên nghỉ việc, tài khoản tự khoá và quyền truy cập dừng theo.'],
+  comms: ['Tin nội bộ đến cả người làm ca', 'Lãnh đạo và HR đăng tin; nhân viên bày tỏ cảm xúc, bình luận, bình chọn – kể cả người không ngồi văn phòng. Sinh nhật, người mới và khen thưởng có chỗ riêng.'],
+  calendar: ['Một lịch cho họp, sự kiện và công việc', 'Lịch chung của công ty trên web và điện thoại. Tạo lịch họp là chọn luôn phòng họp hoặc xe; mỗi phòng, mỗi xe có lịch tuần riêng.'],
+  analytics: ['Số liệu nhân sự cho lãnh đạo – đúng quyền, đúng kỳ đã chốt', 'Mỗi phân hệ có báo cáo riêng; bấm vào biểu đồ là mở dữ liệu chi tiết. Người dùng tự thiết kế dashboard từ dữ liệu được phép xem và xuất Excel khi cần.'],
+  nocode: ['Tự tạo biểu mẫu, quy trình và nhắc việc – không cần lập trình', 'Đề nghị tạm ứng, đăng ký đồng phục, đề xuất cải tiến: HR tự kéo thả biểu mẫu, gắn quy trình duyệt nhiều cấp và đặt quy tắc tự động, cảnh báo.'],
+  mobile: ['Chấm công, xin nghỉ, duyệt đơn, xem lương – trên điện thoại', 'Nhân viên tự chấm công, gửi đơn, xem phiếu lương và lịch làm; quản lý duyệt đơn ngay tại hiện trường. Có tiếng Việt, Anh, Nhật, Trung, Khmer và đăng nhập sinh trắc học.'],
+  ai: ['AI làm phần rà soát, con người giữ phần quyết định', 'AI Agent đọc dữ liệu trong quyền của người dùng, tìm chỗ thiếu, chỗ lệch, chỗ sắp đến hạn và đề xuất kèm đường dẫn về phiếu gốc. Không agent nào tự duyệt, trả lương hay sửa số liệu.'],
+};
+for (const k of Object.keys(hero) as SolutionKey[]) Object.assign(solutions[k], { heroTitle: hero[k][0], heroLead: hero[k][1] });

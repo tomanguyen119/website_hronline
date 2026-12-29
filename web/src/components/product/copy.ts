@@ -143,6 +143,13 @@ const vi = {
     desktop: 'Máy tính', phone: 'Điện thoại', viewLabel: 'Chọn thiết bị',
     open: (t: string) => `Mở ảnh lớn: ${t}`,
     close: 'Đóng', of: (i: number, n: number) => `Ảnh ${i} / ${n}`,
+    // v6: hero trust row, second mid-page CTA, FAQ prompt
+    trust: ['1.000+ doanh nghiệp tin dùng', 'Miễn phí chuyển đổi dữ liệu', 'On Cloud / On Premise'],
+    trustLabel: 'Vì sao doanh nghiệp chọn HROnline',
+    mid2Title: (name: string) => `Cần ${name} khớp với quy chế của công ty bạn?`,
+    mid2Text: 'Chuyên viên HROnline xem quy trình hiện tại, đề xuất cách cấu hình và phạm vi triển khai cho doanh nghiệp bạn.',
+    faqAsk: 'Chưa thấy câu trả lời bạn cần?',
+    faqAskText: 'Chuyên viên HROnline trả lời theo đúng quy trình của doanh nghiệp bạn.',
   },
 };
 
@@ -278,6 +285,12 @@ const en: typeof vi = {
     desktop: 'Desktop', phone: 'Phone', viewLabel: 'Choose device',
     open: (t: string) => `Open large image: ${t}`,
     close: 'Close', of: (i: number, n: number) => `Image ${i} of ${n}`,
+    trust: ['Used by 1,000+ companies', 'Free data migration', 'On Cloud / On Premise'],
+    trustLabel: 'Why companies choose HROnline',
+    mid2Title: (name: string) => `Need ${name} to match your company’s policies?`,
+    mid2Text: 'An HROnline specialist reviews your current process and proposes the configuration and rollout scope for your company.',
+    faqAsk: 'Not seeing the answer you need?',
+    faqAskText: 'An HROnline specialist answers for your company’s own process.',
   },
 };
 

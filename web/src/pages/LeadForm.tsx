@@ -14,6 +14,7 @@ import { Container } from '../components/ui';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { BrandGlow, BrandWaves } from '../components/brand/Wave';
 import { AccentTail } from '../components/brand/Highlight';
+import { customerLogos } from '../content/customerLogos';
 
 type Values = {
   fullName: string; companyName: string; jobTitle: string; phone: string; email: string; industry: string; companySize: string;
@@ -332,6 +333,18 @@ export function LeadForm({ page }: { page: PageDef }) {
             </div>
           </div>
         </div>
+
+        {/* Trust strip: the customer claim and logos already published on the home page (no new claims). */}
+        <section aria-labelledby="h-form-trust" className="mt-14 sm:mt-16">
+          <h2 id="h-form-trust" className="text-center text-[15px] font-semibold text-ink-muted">{site.customersClaim[locale]}</h2>
+          <ul className="mx-auto mt-5 grid max-w-5xl grid-cols-2 gap-3 min-[480px]:grid-cols-4 lg:grid-cols-8">
+            {customerLogos.slice(0, 8).map(l => (
+              <li key={l.file} className="flex h-16 items-center justify-center rounded-xl border border-line bg-white px-2 py-1.5">
+                <img src={`/images/customers/${l.file}`} width={480} height={240} alt={l.name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+              </li>
+            ))}
+          </ul>
+        </section>
       </Container>
     </section>
   );

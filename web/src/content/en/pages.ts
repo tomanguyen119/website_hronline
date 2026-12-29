@@ -208,6 +208,7 @@ export const pages: PagesContent = {
       choices: ['Do it now', 'Remind me later', 'Dismiss'],
       note: 'Detection runs on HROnline’s rules. AI explains and suggests.',
       tableTitle: 'Who gets which alerts',
+      tableMore: 'Show all {n} alert types', tableLess: 'Show fewer',
       cols: ['Recipient', 'What is detected', 'Suggestion'] as [string, string, string],
       rows: [
         ['Timekeeping staff', 'Missed clock-ins, unusual in/out times, requests still unapproved close to the cut-off date', 'Groups them by person and department, drafts reminders to fill in missing attendance'],
@@ -289,6 +290,7 @@ export const pages: PagesContent = {
       { q: 'What if our company does not want AI?', a: 'The agents are off by default. With no agent switched on, HROnline still works in full.' },
       { q: 'What does it cost?', a: 'Please contact HROnline for advice.' },
     ],
+    midCta: { title: 'Want to see the agents on data like yours?', text: 'An HROnline advisor demos the agents you care about on a sample dataset for your industry, online in 45–60 minutes.' },
     ctaTitle: 'See the AI Agents at work in HROnline', ctaText: 'Book a demo to see the timesheet, payroll and approval agents on a sample dataset.',
     detail: {
       h1: '{name} AI agent', painEyebrow: 'Why this agent',
@@ -301,6 +303,7 @@ export const pages: PagesContent = {
       guardsEyebrow: 'The agent’s limits', guardsTitle: 'What the {name} agent does not do', guardsLink: 'See the agents’ shared principles',
       modulesEyebrow: 'Related modules', modulesTitle: 'The HROnline modules this agent works on',
       relatedEyebrow: 'Related agents', relatedTitle: 'Often used together',
+      midTitle: 'See the {name} agent on sample data', midText: 'An online demo built around the work you care about. No commitment.',
       faqTitle: 'Frequently asked questions', ctaTitle: 'See the {name} agent in HROnline', allAgents: 'All 20 agents',
     },
   },
@@ -335,9 +338,9 @@ export const pages: PagesContent = {
     timeline: [
       { year: '2016', title: 'The beginning', text: 'HROnline was born from in-depth research into the HR processes specific to Vietnamese businesses.' },
       { year: '2018', title: 'Mobile app', text: 'Launch of the mobile app so employees can clock in, submit requests and look up information on their phones.' },
-      { year: '2020', title: 'Top 10 trusted brands', text: 'Recognised as one of the “Top 10 trusted brands – quality products – trusted services”.' },
-      { year: '2021', title: 'Vietnam Top Brand', text: 'SoftOne received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
-      { year: '2022', title: 'Sao Khue 2022', text: 'The HROnline HR platform received the Sao Khue 2022 award from the Vietnam Software and IT Services Association (VINASA).' },
+      { year: '2020', title: '“Top 10 trusted brands” award', text: 'Recognised as one of the “Top 10 trusted brands – quality products – trusted services”.' },
+      { year: '2021', title: '“Vietnam Top Brand 2021” award', text: 'SoftOne received the “Vietnam Top Brand 2021” award organised by Asia Business Center.' },
+      { year: '2022', title: 'Sao Khue 2022 award', text: 'The HROnline HR platform received the Sao Khue 2022 award from the Vietnam Software and IT Services Association (VINASA).' },
       { year: 'Today', title: 'The new HROnline', text: 'A new generation covering every HR module, Workplace and the mobile app; deployed On Cloud or On Premise.' },
     ],
     visionTitle: 'Vision', vision: 'To make an HR platform built by Vietnamese people the trusted choice of businesses in Vietnam – and to take it to the world.',
@@ -350,7 +353,8 @@ export const pages: PagesContent = {
       { title: 'Creativity', text: 'Continuous product improvement to meet customer needs.' },
     ],
     awardsTitle: 'Awards',
-    awards: ['Sao Khue 2022 – VINASA', 'Vietnam Top Brand 2021', 'Top 10 trusted brands – quality products – trusted services 2020'],
+    awards: ['“Sao Khue 2022” – VINASA', '“Vietnam Top Brand 2021” – Asia Business Center', '“Top 10 trusted brands – quality products – trusted services” – 2020'],
+    awardsNote: 'Award names are given as officially titled by the organisers.',
     companyTitle: 'Company information',
   },
 

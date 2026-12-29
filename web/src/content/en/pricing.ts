@@ -7,7 +7,7 @@ export const pricing: PricingContent = {
   metaDescription: 'HROnline pricing for two deployment options, On Cloud and On Premise, four plans each. Quotes depend on headcount, modules and implementation scope.',
   eyebrow: 'Pricing', title: 'Two ways to deploy, quoted to what you need',
   lead: 'Choose On Cloud to start without running servers, or On Premise when HR data must stay on your own infrastructure. Both run the same platform; quotes depend on headcount, modules and implementation scope.',
-  priceLabel: 'Contact for a quote',
+  priceLabel: 'Contact for a quote', priceHint: 'By headcount and scope',
   switchLabel: 'Deployment option',
   modes: {
     cloud: { name: 'On Cloud', hint: 'HROnline runs the infrastructure' },
@@ -218,7 +218,7 @@ export const pricing: PricingContent = {
     ],
   },
   compareNote: 'The exact scope of each plan is confirmed in the quote and contract after a needs assessment.',
-  addonsTitle: 'Add-on services', addonsLead: 'Add them when you need them, On Cloud or On Premise. Each service is quoted by scope.',
+  addonsEyebrow: 'Services', addonsTitle: 'Add-on services', addonsLead: 'Add them when you need them, On Cloud or On Premise. Each service is quoted by scope.',
   addons: [
     { title: 'Data migration', text: 'Move records, contracts and pay history from spreadsheets or an old system into HROnline, reconciled before go-live. Free under the free data migration programme, within the scope agreed at the survey.' },
     { title: 'Set-up to your policies', text: 'Configure payroll, forms and approval workflows to your pay policy and delegation of authority.' },
@@ -227,7 +227,7 @@ export const pricing: PricingContent = {
     { title: 'Go-live support', text: 'A specialist alongside your team for the first attendance and payroll cycles after go-live.' },
     { title: 'Custom work', text: 'Reports, data fields or features built to a specification agreed before work starts.' },
   ],
-  vsTitle: 'On Cloud or On Premise?', vsLead: 'Both share the same HR platform; they differ in where data lives, who runs the infrastructure and how costs are structured.',
+  vsEyebrow: 'Deployment', vsTitle: 'On Cloud or On Premise?', vsLead: 'Both share the same HR platform; they differ in where data lives, who runs the infrastructure and how costs are structured.',
   vsCriterion: 'Criterion',
   vs: [
     { label: 'Where data lives', cloud: 'On infrastructure run by HROnline, separated per company.', onprem: 'On servers you manage.' },
@@ -238,7 +238,7 @@ export const pricing: PricingContent = {
     { label: 'Customisation', cloud: 'Broad configuration to your policies; custom work within the agreed scope.', onprem: 'More flexible for internal integration and development to specification.' },
     { label: 'Fits when', cloud: 'You want to start quickly and do not have, or do not want to grow, an IT team running servers.', onprem: 'Policy keeps data internal, you already have infrastructure and IT staff, or you need deep integration.' },
   ],
-  howTitle: 'How we quote', howLead: 'There is no fixed price list: every quote is built from your actual situation.',
+  howEyebrow: 'Quoting process', howTitle: 'How we quote', howLead: 'There is no fixed price list: every quote is built from your actual situation.',
   howInputsTitle: 'What we need to quote',
   howInputs: ['Number of employees and system users', 'The modules you need', 'Number of branches and legal entities', 'On Cloud or On Premise', 'Customisation, integration and data-migration needs'],
   howSteps: [
