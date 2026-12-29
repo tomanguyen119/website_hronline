@@ -1,0 +1,9 @@
+# /etc/systemd/system/hronline-backup.service – full backup of the website database.
+[Unit]
+Description=HROnline website database backup
+
+[Service]
+Type=oneshot
+# Runs as root: the .bak files belong to the SQL Server container user (uid 10001).
+EnvironmentFile=/etc/hronline/publish.env
+ExecStart=/usr/local/bin/hronline-backup-db

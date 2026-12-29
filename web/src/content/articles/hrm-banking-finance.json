@@ -1,0 +1,908 @@
+{
+  "key": "hrm-banking-finance",
+  "published": "2026-10-12",
+  "updated": "2026-12-27",
+  "cover": "competency360",
+  "modules": [
+    "performance",
+    "core-hr"
+  ],
+  "related": [
+    "balanced-scorecard-hr",
+    "competency-framework",
+    "360-degree-feedback",
+    "hr-records-retention",
+    "labor-discipline-procedure",
+    "employee-personal-data-protection"
+  ],
+  "vi": {
+    "slug": "phan-mem-hrm-cho-ngan-hang-tai-chinh-quan-ly-hieu-suat-compliance",
+    "title": "Phần mềm HRM cho ngân hàng, tài chính: hiệu suất cân bằng rủi ro và tuân thủ",
+    "description": "Nhân sự ngành tài chính: KPI cân bằng doanh số và rủi ro, chứng chỉ hành nghề, phân quyền, lưu vết, thời hiệu kỷ luật 12 tháng, tiêu chí chọn HRM.",
+    "metaTitle": "Phần mềm HRM cho ngân hàng, tài chính: hiệu suất và tuân thủ",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một công ty tài chính tiêu dùng có 600 nhân viên tư vấn tại điểm bán. KPI duy nhất của họ là số hợp đồng giải ngân. Trong quý cao điểm, doanh số tăng mạnh, nhưng ba tháng sau tỷ lệ nợ quá hạn của nhóm khách hàng mới tăng gấp đôi, và bộ phận kiểm soát phát hiện một số hồ sơ được tư vấn sai về lãi suất. Khi kiểm toán nội bộ yêu cầu danh sách những ai đã xem và sửa bảng thưởng quý, phòng nhân sự chỉ có các file Excel gửi qua email. Cùng lúc, HR phát hiện 14 nhân viên tư vấn bảo hiểm liên kết đã hết hạn chứng chỉ đại lý mà vẫn đang bán."
+      },
+      {
+        "type": "p",
+        "text": "Với ngân hàng, công ty chứng khoán, tài chính, bảo hiểm, quản trị nhân sự không chỉ là tuyển, trả lương và đánh giá. Mỗi quyết định về KPI, thưởng, phân quyền dữ liệu đều có thể trở thành rủi ro tuân thủ. Bài viết đi qua đặc thù nhân sự ngành tài chính, cách thiết kế KPI cân bằng giữa doanh số và rủi ro, quản lý năng lực và chứng chỉ, các lưu ý pháp lý lao động đặc thù, tiêu chí chọn phần mềm HRM và lộ trình triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Đặc thù quản trị nhân sự ngành tài chính"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Đặc thù",
+          "Biểu hiện",
+          "Yêu cầu với HR"
+        ],
+        "rows": [
+          [
+            "Áp lực doanh số cao",
+            "Chỉ tiêu huy động, cho vay, bán chéo",
+            "KPI phải có thành phần rủi ro, chất lượng"
+          ],
+          [
+            "Quy định chuyên ngành dày đặc",
+            "Kiểm soát nội bộ, phòng chống rửa tiền, bảo vệ người tiêu dùng",
+            "Đào tạo bắt buộc, theo dõi hoàn thành"
+          ],
+          [
+            "Chứng chỉ hành nghề",
+            "Chứng khoán, bảo hiểm, thẩm định, kiểm toán",
+            "Theo dõi ngày hết hạn, chặn giao việc khi hết hạn"
+          ],
+          [
+            "Mạng lưới chi nhánh rộng",
+            "Hàng chục đến hàng trăm điểm giao dịch",
+            "Chính sách thống nhất, dữ liệu tập trung"
+          ],
+          [
+            "Dữ liệu nhạy cảm",
+            "Lương cao, thưởng biến động, thông tin khách hàng",
+            "Phân quyền chặt, lưu vết truy cập"
+          ],
+          [
+            "Kiểm toán thường xuyên",
+            "Kiểm toán nội bộ, độc lập, thanh tra",
+            "Nhật ký thay đổi, xuất dữ liệu theo yêu cầu"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Các quy định chuyên ngành của Ngân hàng Nhà nước, Ủy ban Chứng khoán Nhà nước, Bộ Tài chính về tiêu chuẩn nhân sự, chứng chỉ, kiểm soát nội bộ thay đổi theo từng loại hình tổ chức. Doanh nghiệp cần bộ phận pháp chế xác định danh mục áp dụng; bài viết này tập trung vào phần quản trị nhân sự và pháp luật lao động chung."
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý hiệu suất cân bằng giữa doanh số và rủi ro"
+      },
+      {
+        "type": "p",
+        "text": "KPI chỉ có doanh số khuyến khích bán bằng mọi giá. KPI cân bằng đưa thêm chất lượng danh mục, tuân thủ quy trình và trải nghiệm khách hàng vào cùng một bảng điểm."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "banking-balanced-kpi",
+          "kind": "bars",
+          "title": "Ví dụ trọng số KPI cân bằng cho chuyên viên QHKH",
+          "caption": "Phân bổ trọng số minh họa; doanh nghiệp điều chỉnh theo chiến lược và khẩu vị rủi ro.",
+          "alt": "Biểu đồ cột trọng số KPI: tài chính 45%, chất lượng và tuân thủ 25%, khách hàng 20%, học hỏi phát triển 10%.",
+          "unit": "%",
+          "note": "Ví dụ giả định",
+          "items": [
+            {
+              "label": "Tài chính",
+              "value": 45
+            },
+            {
+              "label": "Chất lượng, tuân thủ",
+              "value": 25
+            },
+            {
+              "label": "Khách hàng",
+              "value": 20
+            },
+            {
+              "label": "Học hỏi, phát triển",
+              "value": 10
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Bộ KPI mẫu cho chuyên viên quan hệ khách hàng cá nhân"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "KPI",
+          "Công thức",
+          "Trọng số"
+        ],
+        "rows": [
+          [
+            "Tài chính",
+            "Dư nợ tăng ròng",
+            "Dư nợ cuối kỳ − Dư nợ đầu kỳ",
+            "25%"
+          ],
+          [
+            "Tài chính",
+            "Thu nhập thuần từ khách hàng",
+            "Thu lãi, phí − Chi phí vốn phân bổ",
+            "20%"
+          ],
+          [
+            "Chất lượng, tuân thủ",
+            "Tỷ lệ nợ quá hạn trên 30 ngày của khoản vay mới",
+            "Dư nợ quá hạn của khoản vay giải ngân trong 12 tháng ÷ Tổng dư nợ các khoản đó",
+            "15%"
+          ],
+          [
+            "Chất lượng, tuân thủ",
+            "Hồ sơ đạt kiểm tra hậu kiểm",
+            "Số hồ sơ không lỗi ÷ Số hồ sơ được kiểm tra",
+            "10%"
+          ],
+          [
+            "Khách hàng",
+            "Điểm hài lòng sau giao dịch",
+            "Điểm trung bình khảo sát",
+            "10%"
+          ],
+          [
+            "Khách hàng",
+            "Khiếu nại có căn cứ",
+            "Số khiếu nại được xác định đúng",
+            "10% (điểm trừ)"
+          ],
+          [
+            "Học hỏi",
+            "Hoàn thành đào tạo bắt buộc đúng hạn",
+            "Số khóa hoàn thành ÷ Số khóa được giao",
+            "10%"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Cổng tuân thủ (compliance gate)"
+      },
+      {
+        "type": "p",
+        "text": "Ngoài trọng số, nên đặt điều kiện “cổng”: nếu có vi phạm nghiêm trọng quy trình hoặc tỷ lệ hồ sơ lỗi vượt ngưỡng, phần thưởng doanh số bị giảm hoặc không chi trong kỳ, dù điểm tài chính cao. Ví dụ quy chế thưởng quy định:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tỷ lệ hồ sơ đạt hậu kiểm từ 95% trở lên: thưởng 100% theo điểm.",
+          "Từ 90% đến dưới 95%: thưởng tối đa 70%.",
+          "Dưới 90% hoặc có vi phạm đã kết luận: không chi thưởng doanh số kỳ đó."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ tính: chuyên viên có điểm KPI 110%, thưởng mục tiêu 20 triệu đồng/quý, hồ sơ đạt hậu kiểm 92%. Thưởng = 20.000.000 × 110% × 70% = 15.400.000 đồng."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Thưởng trả sau, không trừ lương",
+        "text": "Nhiều tổ chức tài chính dùng cơ chế trả một phần thưởng chậm (ví dụ 30% sau 12 tháng) và chỉ chi khi chất lượng danh mục đạt. Cơ chế này cần được ghi trong quy chế thưởng ban hành theo Điều 104 BLLĐ 2019. Không nên thu hồi bằng cách khấu trừ vào tiền lương, vì Điều 102 BLLĐ 2019 chỉ cho phép khấu trừ lương trong trường hợp luật định và có giới hạn."
+      },
+      {
+        "type": "h2",
+        "text": "Khung năng lực, đánh giá 360° và chứng chỉ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Khung năng lực theo vị trí: kiến thức sản phẩm, quy định, kỹ năng tư vấn, quản trị rủi ro, đạo đức nghề nghiệp.",
+          "Đánh giá 360° cho quản lý chi nhánh: cấp trên, đồng cấp, nhân viên, bộ phận kiểm soát nội bộ.",
+          "Hồ sơ chứng chỉ: loại, số, ngày cấp, ngày hết hạn, điều kiện gia hạn; nhắc trước 60 và 30 ngày.",
+          "Đào tạo bắt buộc định kỳ: phòng chống rửa tiền, bảo mật thông tin, bảo vệ dữ liệu cá nhân; lưu kết quả kiểm tra."
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Ngưỡng"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ chứng chỉ còn hạn",
+            "Số người có chứng chỉ còn hạn ÷ Số người bắt buộc có chứng chỉ",
+            "100%"
+          ],
+          [
+            "Tỷ lệ hoàn thành đào tạo bắt buộc",
+            "Số người hoàn thành đúng hạn ÷ Số người được giao",
+            "Trên 98%"
+          ],
+          [
+            "Tỷ lệ nghỉ việc ở vị trí bán hàng trong 12 tháng",
+            "Số người nghỉ ÷ Số người bình quân",
+            "So sánh giữa chi nhánh"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân quyền dữ liệu nhân sự: một ma trận mẫu"
+      },
+      {
+        "type": "p",
+        "text": "Trong tình huống đầu bài, câu hỏi “ai đã xem và sửa bảng thưởng” không có câu trả lời vì quyền truy cập chưa bao giờ được thiết kế. Một ma trận tối thiểu:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vai trò",
+          "Hồ sơ cá nhân",
+          "Lương, thưởng",
+          "Kết quả đánh giá",
+          "Hồ sơ kỷ luật"
+        ],
+        "rows": [
+          [
+            "Nhân viên",
+            "Của mình",
+            "Của mình",
+            "Của mình",
+            "Của mình"
+          ],
+          [
+            "Quản lý trực tiếp",
+            "Nhóm mình",
+            "Không, hoặc chỉ tổng quỹ",
+            "Nhóm mình",
+            "Nhóm mình, chỉ xem"
+          ],
+          [
+            "Giám đốc chi nhánh",
+            "Chi nhánh",
+            "Chi nhánh, chỉ xem",
+            "Chi nhánh",
+            "Chi nhánh"
+          ],
+          [
+            "HR C&B",
+            "Toàn hệ thống",
+            "Toàn hệ thống, có nhật ký",
+            "Chỉ xem",
+            "Không"
+          ],
+          [
+            "Kiểm soát nội bộ",
+            "Theo yêu cầu, có thời hạn",
+            "Theo yêu cầu, có thời hạn",
+            "Theo yêu cầu",
+            "Toàn hệ thống, chỉ xem"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc: quyền sửa ít hơn quyền xem; mọi quyền xem dữ liệu lương toàn hệ thống đều để lại nhật ký; quyền cấp cho kiểm toán có ngày hết hạn. Ma trận nên được kiểm soát nội bộ phê duyệt và rà soát mỗi năm, đặc biệt khi có thay đổi tổ chức hoặc nhân sự chủ chốt nghỉ việc."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp luật lao động đặc thù"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Thời hiệu xử lý kỷ luật",
+            "6 tháng; 12 tháng với vi phạm liên quan đến tài chính, tài sản, tiết lộ bí mật công nghệ, kinh doanh",
+            "BLLĐ 2019 Điều 123"
+          ],
+          [
+            "Hình thức kỷ luật",
+            "Khiển trách, kéo dài thời hạn nâng lương không quá 6 tháng, cách chức, sa thải",
+            "BLLĐ 2019 Điều 124"
+          ],
+          [
+            "Cấm phạt tiền, cắt lương thay kỷ luật",
+            "Không được dùng hình thức phạt tiền",
+            "BLLĐ 2019 Điều 127"
+          ],
+          [
+            "Trình tự kỷ luật",
+            "Chứng minh lỗi, có tổ chức đại diện, người lao động có mặt, lập biên bản",
+            "BLLĐ 2019 Điều 122; NĐ 145/2020 Điều 70"
+          ],
+          [
+            "Khấu trừ lương",
+            "Chỉ trong trường hợp luật định, có giới hạn",
+            "BLLĐ 2019 Điều 102"
+          ],
+          [
+            "Dữ liệu cá nhân của nhân viên",
+            "Cơ sở hợp pháp, thông báo mục đích, bảo mật",
+            "Luật 91/2025/QH15"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Thời hiệu 12 tháng là lợi thế, nhưng cần hồ sơ",
+        "text": "Vi phạm liên quan đến tài chính, tài sản có thời hiệu kỷ luật 12 tháng theo Điều 123. Nhưng thời hiệu dài chỉ có ích khi doanh nghiệp lưu được bằng chứng: kết quả hậu kiểm, nhật ký thao tác, biên bản làm việc. Hệ thống nhân sự cần liên kết hồ sơ vi phạm với từng nhân viên và lưu đủ lâu."
+      },
+      {
+        "type": "h2",
+        "text": "Tiêu chí chọn phần mềm HRM cho ngành tài chính"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Câu hỏi kiểm tra"
+        ],
+        "rows": [
+          [
+            "Phân quyền chi tiết",
+            "Phân quyền theo vai trò, chi nhánh, loại dữ liệu (lương, thưởng, kỷ luật) được không?"
+          ],
+          [
+            "Nhật ký thay đổi",
+            "Ai xem, ai sửa, sửa từ giá trị nào sang giá trị nào, lúc nào?"
+          ],
+          [
+            "KPI nhiều thành phần",
+            "Cấu hình trọng số, điểm trừ, cổng tuân thủ, công thức thưởng được không?"
+          ],
+          [
+            "Quản lý chứng chỉ",
+            "Lưu chứng chỉ có ngày hết hạn, nhắc tự động, báo cáo theo chi nhánh?"
+          ],
+          [
+            "Đào tạo bắt buộc",
+            "Giao khóa, theo dõi hoàn thành, lưu kết quả kiểm tra?"
+          ],
+          [
+            "Quy trình duyệt nhiều cấp",
+            "Duyệt thưởng, điều động, kỷ luật theo ma trận thẩm quyền?"
+          ],
+          [
+            "Xuất dữ liệu cho kiểm toán",
+            "Xuất báo cáo theo kỳ, chi nhánh, có nhật ký?"
+          ],
+          [
+            "Tích hợp",
+            "Nhận dữ liệu doanh số, hậu kiểm từ hệ thống nghiệp vụ?"
+          ],
+          [
+            "Lưu trữ và bảo mật",
+            "Dữ liệu lưu ở đâu, mã hóa, sao lưu, đáp ứng yêu cầu dữ liệu cá nhân?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai gợi ý"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tháng 1: Hồ sơ, phân quyền, chứng chỉ",
+            "text": "Đưa hồ sơ nhân sự, hợp đồng, chứng chỉ về một hệ thống; thiết kế ma trận phân quyền với kiểm soát nội bộ."
+          },
+          {
+            "title": "Tháng 2–3: Chấm công, đơn từ, tính lương",
+            "text": "Thống nhất chính sách giữa chi nhánh, chạy song song một kỳ lương."
+          },
+          {
+            "title": "Tháng 4–5: KPI cân bằng và quy chế thưởng",
+            "text": "Thiết kế bộ KPI theo vị trí cùng khối kinh doanh và quản lý rủi ro; ban hành quy chế thưởng có cổng tuân thủ."
+          },
+          {
+            "title": "Tháng 6: Đào tạo bắt buộc và báo cáo kiểm toán",
+            "text": "Đưa khóa học bắt buộc lên hệ thống, chạy báo cáo thử cho kiểm toán nội bộ."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "KPI chỉ có doanh số, thêm thành phần rủi ro “cho có” với trọng số 5%.",
+          "Dùng Excel cho bảng thưởng, gửi qua email, không có nhật ký.",
+          "Theo dõi chứng chỉ bằng danh sách riêng của từng chi nhánh.",
+          "Phạt tiền nhân viên vi phạm quy trình thay vì xử lý kỷ luật đúng trình tự.",
+          "Cấp quyền xem lương toàn hệ thống cho quá nhiều người."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có các phân hệ hồ sơ nhân sự, hợp đồng, chấm công, đơn từ, tính lương, KPI/đánh giá, đào tạo và quy trình duyệt trên một dữ liệu chung, với phân quyền theo vai trò và đơn vị. Doanh nghiệp tài chính có thể cấu hình bộ KPI nhiều thành phần, lưu chứng chỉ kèm ngày hết hạn, giao và theo dõi đào tạo bắt buộc, và duyệt thưởng theo nhiều cấp. Yêu cầu chuyên ngành về kiểm soát nội bộ và lưu trữ cần được bộ phận pháp chế, kiểm soát của doanh nghiệp xác định khi cấu hình."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI cho nhân viên ngân hàng nên có những nhóm nào?",
+        "a": "Thường gồm tài chính, chất lượng và tuân thủ, khách hàng, học hỏi phát triển. Thành phần chất lượng, tuân thủ nên đủ lớn và có cổng điều kiện để không khuyến khích bán sai."
+      },
+      {
+        "q": "Thời hiệu xử lý kỷ luật với vi phạm về tài chính là bao lâu?",
+        "a": "12 tháng kể từ ngày xảy ra hành vi vi phạm, theo Điều 123 BLLĐ 2019; vi phạm khác là 6 tháng."
+      },
+      {
+        "q": "Có được trừ lương nhân viên khi họ gây sai sót hồ sơ không?",
+        "a": "Không được phạt tiền thay kỷ luật (Điều 127). Khấu trừ lương chỉ trong trường hợp luật định theo Điều 102; nên xử lý qua kỷ luật hoặc quy chế thưởng."
+      },
+      {
+        "q": "Làm sao quản lý chứng chỉ hành nghề hết hạn?",
+        "a": "Lưu chứng chỉ vào hồ sơ nhân viên với ngày hết hạn, nhắc trước 60 và 30 ngày, và báo cáo theo chi nhánh hằng tháng."
+      },
+      {
+        "q": "Phần mềm HRM cho ngành tài chính cần tính năng gì nhất?",
+        "a": "Phân quyền chi tiết, nhật ký thay đổi, KPI nhiều thành phần, quản lý chứng chỉ, đào tạo bắt buộc và quy trình duyệt nhiều cấp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hrm-banking-finance",
+    "title": "HRM software for banking and finance: risk-balanced performance and compliance",
+    "description": "Finance-sector HR: KPIs balancing sales and risk, licences, permissions, audit trails, the 12-month discipline limit and HRM selection criteria.",
+    "metaTitle": "HRM software for banking and finance: performance, compliance",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 4,
+    "body": [
+      {
+        "type": "p",
+        "text": "A consumer finance company has 600 point-of-sale advisers whose only KPI is loans disbursed. In peak quarter, sales jump. Three months later, overdue rates among new customers double, and control finds files where interest rates were explained wrongly. Internal audit asks who viewed and edited the quarterly bonus sheet, but HR only has spreadsheets sent by email. At the same time, HR discovers that 14 advisers selling bancassurance have expired agent certificates."
+      },
+      {
+        "type": "p",
+        "text": "In banks, securities firms, finance companies and insurers, every decision about KPIs, bonuses and data access can become a compliance risk."
+      },
+      {
+        "type": "h2",
+        "text": "What makes finance HR different"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Feature",
+          "Symptom",
+          "HR requirement"
+        ],
+        "rows": [
+          [
+            "High sales pressure",
+            "Deposit, lending and cross-sell targets",
+            "KPIs must include risk and quality"
+          ],
+          [
+            "Dense sector regulation",
+            "Internal control, AML, consumer protection",
+            "Mandatory training, tracked"
+          ],
+          [
+            "Professional licences",
+            "Securities, insurance, appraisal, audit",
+            "Track expiry; block assignment once expired"
+          ],
+          [
+            "Wide branch network",
+            "Dozens to hundreds of outlets",
+            "One policy, central data"
+          ],
+          [
+            "Sensitive data",
+            "High pay, variable bonuses, customer data",
+            "Tight permissions, access logs"
+          ],
+          [
+            "Frequent audits",
+            "Internal, external, inspections",
+            "Change logs, exports on request"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sector rules from the State Bank, the Securities Commission and the Ministry of Finance vary by institution type. Your legal team should define which apply. This article covers HR practice and general labour law."
+      },
+      {
+        "type": "h2",
+        "text": "Balancing sales and risk"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "banking-balanced-kpi",
+          "kind": "bars",
+          "title": "Example balanced KPI weights for a relationship manager",
+          "caption": "Illustrative weights; adjust to your strategy and risk appetite.",
+          "alt": "Bar chart of KPI weights: financial 45%, quality and compliance 25%, customer 20%, learning and development 10%.",
+          "unit": "%",
+          "note": "Hypothetical example",
+          "items": [
+            {
+              "label": "Financial",
+              "value": 45
+            },
+            {
+              "label": "Quality, compliance",
+              "value": 25
+            },
+            {
+              "label": "Customer",
+              "value": 20
+            },
+            {
+              "label": "Learning, development",
+              "value": 10
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "KPI",
+          "Formula",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Financial",
+            "Net loan growth",
+            "Closing − opening balance",
+            "25%"
+          ],
+          [
+            "Financial",
+            "Net customer income",
+            "Interest and fees − allocated funding cost",
+            "20%"
+          ],
+          [
+            "Quality, compliance",
+            "30+ days overdue on new loans",
+            "Overdue balance of loans from the last 12 months ÷ their total balance",
+            "15%"
+          ],
+          [
+            "Quality, compliance",
+            "Files passing post-checks",
+            "Clean files ÷ files checked",
+            "10%"
+          ],
+          [
+            "Customer",
+            "Post-transaction satisfaction",
+            "Average survey score",
+            "10%"
+          ],
+          [
+            "Customer",
+            "Upheld complaints",
+            "Count",
+            "10% (deduction)"
+          ],
+          [
+            "Learning",
+            "Mandatory training on time",
+            "Completed ÷ assigned",
+            "10%"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "A compliance gate"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "95% or more of files pass post-checks: full bonus by score.",
+          "90–95%: bonus capped at 70%.",
+          "Under 90%, or a confirmed breach: no sales bonus that period."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Worked example: a KPI score of 110%, a VND 20m quarterly target bonus and a 92% pass rate give 20m × 110% × 70% = VND 15.4m."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Defer bonuses, do not deduct pay",
+        "text": "Deferring part of the bonus (for example 30% for 12 months) must be written into bonus rules issued under Article 104. Do not claw back through pay deductions: Article 102 allows deductions only in cases set by law, within limits."
+      },
+      {
+        "type": "h2",
+        "text": "Competencies, 360 reviews and licences"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Role competency frameworks covering product, regulation, advice, risk and ethics.",
+          "360 reviews for branch managers, including internal control.",
+          "A licence record for each person: type, number, issue date, expiry and renewal conditions, with reminders 60 and 30 days ahead.",
+          "Recurring mandatory training on AML, information security and personal data, with test results stored."
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Threshold"
+        ],
+        "rows": [
+          [
+            "Licences in date",
+            "Valid ÷ required",
+            "100%"
+          ],
+          [
+            "Mandatory training completion",
+            "On time ÷ assigned",
+            "Over 98%"
+          ],
+          [
+            "12-month sales attrition",
+            "Leavers ÷ average headcount",
+            "Compare branches"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A sample data-permission matrix"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Personal file",
+          "Pay and bonus",
+          "Reviews",
+          "Discipline file"
+        ],
+        "rows": [
+          [
+            "Employee",
+            "Own",
+            "Own",
+            "Own",
+            "Own"
+          ],
+          [
+            "Line manager",
+            "Team",
+            "None, or pool only",
+            "Team",
+            "Team, view only"
+          ],
+          [
+            "Branch director",
+            "Branch",
+            "Branch, view only",
+            "Branch",
+            "Branch"
+          ],
+          [
+            "HR C&B",
+            "All",
+            "All, logged",
+            "View",
+            "None"
+          ],
+          [
+            "Internal control",
+            "On request, time-limited",
+            "On request, time-limited",
+            "On request",
+            "All, view only"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Fewer people can edit than can view. Every company-wide salary view is logged, and audit access expires. Have internal control approve the matrix and review it yearly."
+      },
+      {
+        "type": "h2",
+        "text": "Labour law points"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Issue",
+          "Rule",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Discipline time limit",
+            "6 months; 12 months for finance, property and secrets",
+            "Labour Code 2019 Art. 123"
+          ],
+          [
+            "Forms of discipline",
+            "Reprimand, raise deferral ≤ 6 months, demotion, dismissal",
+            "Art. 124"
+          ],
+          [
+            "No fines",
+            "Monetary penalties are forbidden",
+            "Art. 127"
+          ],
+          [
+            "Procedure",
+            "Proof, representative, employee present, minutes",
+            "Art. 122; Decree 145/2020 Art. 70"
+          ],
+          [
+            "Pay deductions",
+            "Only in cases set by law, within limits",
+            "Art. 102"
+          ],
+          [
+            "Employee data",
+            "Lawful basis, notice, security",
+            "Law 91/2025/QH15"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "The 12-month limit needs evidence",
+        "text": "A longer time limit only helps if you keep evidence such as post-check results, activity logs and meeting minutes, linked to each employee."
+      },
+      {
+        "type": "h2",
+        "text": "HRM selection criteria"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Test question"
+        ],
+        "rows": [
+          [
+            "Granular permissions",
+            "By role, branch and data type?"
+          ],
+          [
+            "Change log",
+            "Who viewed or edited what, from which value to which, and when?"
+          ],
+          [
+            "Multi-part KPIs",
+            "Weights, deductions, gates, bonus formulas?"
+          ],
+          [
+            "Licence tracking",
+            "Expiry, reminders, branch reports?"
+          ],
+          [
+            "Mandatory training",
+            "Assign, track, store tests?"
+          ],
+          [
+            "Multi-level approval",
+            "Bonuses, transfers, discipline?"
+          ],
+          [
+            "Audit export",
+            "By period and branch, with logs?"
+          ],
+          [
+            "Integration",
+            "Sales and post-check data from core systems?"
+          ],
+          [
+            "Storage and security",
+            "Location, encryption, backup, data-law fit?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Suggested rollout"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Month 1: records, permissions, licences",
+            "text": "One system, with a permission matrix designed with internal control."
+          },
+          {
+            "title": "Months 2–3: attendance, requests, payroll",
+            "text": "One policy across branches and one parallel payroll cycle."
+          },
+          {
+            "title": "Months 4–5: balanced KPIs and bonus rules",
+            "text": "Designed with business and risk teams, including a compliance gate."
+          },
+          {
+            "title": "Month 6: mandatory training and audit reports",
+            "text": "Courses online and a test audit report."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sales-only KPIs with a token 5% risk weight.",
+          "Bonus sheets in email attachments.",
+          "Licences tracked per branch in private lists.",
+          "Fining staff instead of following discipline procedure.",
+          "Too many people with company-wide salary access."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline provides records, contracts, timekeeping, requests, payroll, KPI and reviews, training and approval workflows on shared data, with role- and unit-based permissions. Finance firms can configure multi-part KPIs, store licences with expiry dates, assign and track mandatory training and approve bonuses at several levels. Your legal and control teams define the sector-specific internal control and retention requirements."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which KPI groups suit bank staff?",
+        "a": "Financial, quality and compliance, customer, and learning. Give compliance real weight and a gate so it does not reward mis-selling."
+      },
+      {
+        "q": "What is the discipline time limit for financial breaches?",
+        "a": "12 months from the breach under Article 123; 6 months for other breaches."
+      },
+      {
+        "q": "Can we deduct pay for file errors?",
+        "a": "No fines in place of discipline (Art. 127). Deductions are only allowed in cases set by law (Art. 102). Use discipline or bonus rules."
+      },
+      {
+        "q": "How do we manage expiring licences?",
+        "a": "Store them with expiry dates, remind 60 and 30 days ahead, and report by branch monthly."
+      },
+      {
+        "q": "What matters most in finance HRM software?",
+        "a": "Granular permissions, change logs, multi-part KPIs, licence tracking, mandatory training and multi-level approval."
+      }
+    ]
+  }
+}

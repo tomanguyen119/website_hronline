@@ -1,0 +1,794 @@
+{
+  "key": "retail-store-staff-kpi",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiResults",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "sales-kpi",
+    "customer-service-kpi",
+    "kpi-scoring-formula",
+    "performance-pay-p3-kpi",
+    "kpi-for-managers"
+  ],
+  "vi": {
+    "slug": "kpi-nhan-vien-ban-le-cua-hang",
+    "title": "KPI nhân viên bán lẻ và cửa hàng trưởng",
+    "description": "KPI cho nhân viên bán lẻ và cửa hàng trưởng: tỷ lệ chuyển đổi, giá trị hóa đơn, UPT, thất thoát, chỉ tiêu theo ca, kèm bộ KPI mẫu và ví dụ phân rã doanh số.",
+    "metaTitle": "KPI nhân viên bán hàng cửa hàng và cửa hàng trưởng",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một chuỗi cửa hàng giao chỉ tiêu doanh số tháng cho từng cửa hàng rồi chia đều cho nhân viên. Người làm ca sáng, khi khách thưa, gần như không bao giờ đạt; người làm ca tối cuối tuần lại vượt dễ dàng. Nhân viên bắt đầu tranh nhau khách, giành ghi tên trên hóa đơn, và không ai để ý đến việc hàng trưng bày bị thiếu hay tồn kho lệch. Doanh số cửa hàng là kết quả của nhiều yếu tố: lượng khách vào, tỷ lệ khách mua, giá trị mỗi hóa đơn. Một bộ KPI tốt cho nhân viên bán lẻ đo đúng những yếu tố nhân viên tác động được, theo từng ca, và có KPI riêng cho cửa hàng trưởng."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết giải thích các chỉ số bán lẻ cốt lõi và công thức, cách phân rã doanh số để biết nên tác động vào đâu, cách đặt chỉ tiêu theo ca, bộ KPI mẫu cho nhân viên bán hàng và cửa hàng trưởng. Số liệu là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Các chỉ số bán lẻ cốt lõi"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Lượt khách vào",
+            "Số lượt đếm qua cửa",
+            "Thiết bị đếm khách hoặc đếm tay theo khung giờ"
+          ],
+          [
+            "Tỷ lệ chuyển đổi",
+            "Số hóa đơn ÷ lượt khách vào",
+            "Máy bán hàng và thiết bị đếm khách"
+          ],
+          [
+            "Giá trị trung bình hóa đơn",
+            "Doanh số ÷ số hóa đơn",
+            "Máy bán hàng"
+          ],
+          [
+            "Số sản phẩm mỗi hóa đơn",
+            "Số sản phẩm bán ÷ số hóa đơn",
+            "Máy bán hàng"
+          ],
+          [
+            "Doanh số mỗi giờ công",
+            "Doanh số ÷ tổng giờ làm của nhân viên bán hàng",
+            "Máy bán hàng và bảng chấm công"
+          ],
+          [
+            "Tỷ lệ thất thoát",
+            "(Tồn sổ sách − tồn thực tế) theo giá bán ÷ doanh số kỳ",
+            "Kiểm kê định kỳ"
+          ],
+          [
+            "Tỷ lệ tuân thủ trưng bày",
+            "Số hạng mục đạt ÷ số hạng mục kiểm tra",
+            "Phiếu kiểm tra cửa hàng"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân rã doanh số để chọn đòn bẩy"
+      },
+      {
+        "type": "p",
+        "text": "Doanh số = lượt khách vào × tỷ lệ chuyển đổi × giá trị trung bình hóa đơn. Lượt khách vào phụ thuộc phần lớn vào vị trí, marketing và mùa vụ, nằm ngoài tầm tay nhân viên. Tỷ lệ chuyển đổi và giá trị hóa đơn thì nhân viên tác động được qua cách tiếp đón, tư vấn và gợi ý mua kèm. Ví dụ một cửa hàng có 600 lượt khách mỗi ngày, tỷ lệ chuyển đổi 22%, giá trị trung bình hóa đơn 350.000 đồng:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kịch bản",
+          "Chuyển đổi",
+          "Giá trị hóa đơn",
+          "Doanh số ngày",
+          "Thay đổi"
+        ],
+        "rows": [
+          [
+            "Hiện tại",
+            "22%",
+            "350.000",
+            "46.200.000",
+            "–"
+          ],
+          [
+            "Tăng chuyển đổi",
+            "25%",
+            "350.000",
+            "52.500.000",
+            "+13,6%"
+          ],
+          [
+            "Tăng số sản phẩm mỗi hóa đơn từ 1,6 lên 1,8",
+            "22%",
+            "393.750",
+            "51.975.000",
+            "+12,5%"
+          ],
+          [
+            "Cả hai",
+            "25%",
+            "393.750",
+            "59.062.500",
+            "+27,8%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng; giá bình quân mỗi sản phẩm 218.750 đồng."
+      },
+      {
+        "type": "p",
+        "text": "Bảng cho thấy vì sao KPI của nhân viên nên có tỷ lệ chuyển đổi và số sản phẩm mỗi hóa đơn, không chỉ doanh số. Khi doanh số giảm vì ít khách, nhân viên vẫn được ghi nhận nếu họ chuyển đổi tốt; khi doanh số tăng vì mùa cao điểm, KPI không thưởng nhầm cho may mắn."
+      },
+      {
+        "type": "h2",
+        "text": "Đặt chỉ tiêu theo ca"
+      },
+      {
+        "type": "p",
+        "text": "Lấy dữ liệu bán hàng theo giờ của 8–12 tuần gần nhất, tính tỷ trọng doanh số của từng ca, rồi phân chỉ tiêu ngày theo tỷ trọng đó. Ngày cuối tuần và ngày lễ nên có bảng tỷ trọng riêng. Khi mở thêm chương trình khuyến mại hoặc đổi giờ mở cửa, tính lại tỷ trọng thay vì giữ bảng cũ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ca",
+          "Khung giờ",
+          "Tỷ trọng doanh số",
+          "Chỉ tiêu ngày thường (cửa hàng 50 triệu/ngày)",
+          "Nhân viên trong ca"
+        ],
+        "rows": [
+          [
+            "Sáng",
+            "8:00–12:00",
+            "20%",
+            "10.000.000",
+            "2"
+          ],
+          [
+            "Chiều",
+            "12:00–17:00",
+            "30%",
+            "15.000.000",
+            "3"
+          ],
+          [
+            "Tối",
+            "17:00–22:00",
+            "50%",
+            "25.000.000",
+            "4"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng."
+      },
+      {
+        "type": "p",
+        "text": "Ở mặt sàn chung, nhiều người cùng phục vụ một khách nên ghi doanh số cho từng cá nhân dễ gây tranh giành. Cách cân bằng là dùng chỉ tiêu doanh số theo ca cho cả nhóm, còn KPI cá nhân dựa vào số sản phẩm mỗi hóa đơn (nếu máy bán hàng ghi nhận người bán), điểm kiểm tra dịch vụ và tuân thủ quy trình."
+      },
+      {
+        "type": "h2",
+        "text": "Bộ KPI mẫu: nhân viên bán hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Loại",
+          "Trọng số",
+          "Mục tiêu minh họa"
+        ],
+        "rows": [
+          [
+            "Doanh số ca so với chỉ tiêu ca (KPI nhóm)",
+            "Kết quả",
+            "35%",
+            "100%"
+          ],
+          [
+            "Tỷ lệ chuyển đổi của ca (KPI nhóm)",
+            "Kết quả",
+            "20%",
+            "Từ 24%"
+          ],
+          [
+            "Số sản phẩm mỗi hóa đơn của cá nhân",
+            "Kết quả",
+            "20%",
+            "Từ 1,8"
+          ],
+          [
+            "Điểm kiểm tra dịch vụ theo phiếu tiêu chí",
+            "Hành vi",
+            "15%",
+            "Từ 85/100"
+          ],
+          [
+            "Tuân thủ quy trình mở, đóng ca và trưng bày",
+            "Tuân thủ",
+            "10%",
+            "Từ 95%"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bộ KPI mẫu: cửa hàng trưởng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Loại",
+          "Trọng số",
+          "Mục tiêu minh họa"
+        ],
+        "rows": [
+          [
+            "Doanh số cửa hàng so với chỉ tiêu tháng",
+            "Kết quả",
+            "30%",
+            "100%"
+          ],
+          [
+            "Tỷ lệ chuyển đổi cửa hàng",
+            "Kết quả",
+            "15%",
+            "Từ 24%"
+          ],
+          [
+            "Doanh số mỗi giờ công",
+            "Năng suất",
+            "15%",
+            "Theo chuẩn của chuỗi"
+          ],
+          [
+            "Tỷ lệ thất thoát",
+            "Kiểm soát",
+            "15%",
+            "Không quá 0,5% doanh số"
+          ],
+          [
+            "Tỷ lệ tuân thủ trưng bày và kiểm tra cửa hàng",
+            "Vận hành",
+            "10%",
+            "Từ 90%"
+          ],
+          [
+            "Nghỉ việc tự nguyện của nhân viên cửa hàng, lũy kế 12 tháng",
+            "Con người",
+            "15%",
+            "Không quá 3 người"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Doanh số mỗi giờ công là KPI quan trọng của cửa hàng trưởng vì nó phản ánh việc xếp ca: xếp quá nhiều người vào giờ vắng làm chi phí tăng, quá ít người vào giờ cao điểm làm mất khách. Thất thoát đặt ở cấp cửa hàng trưởng, không ở nhân viên, vì nguyên nhân thường nằm ở quy trình nhận hàng, kiểm soát kho và an ninh."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Không dùng KPI thất thoát để trừ thẳng vào lương nhân viên. Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay việc xử lý kỷ luật lao động (Điều 127). Việc bồi thường thiệt hại và khấu trừ tiền lương chỉ được thực hiện theo trình tự và mức mà pháp luật cho phép; cần đối chiếu các điều về khấu trừ tiền lương và bồi thường thiệt hại trong văn bản hiện hành.",
+        "title": "Thất thoát hàng hóa và tiền lương"
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu kiểm tra dịch vụ mẫu"
+      },
+      {
+        "type": "p",
+        "text": "Điểm dịch vụ chỉ công bằng khi tiêu chí cụ thể. Cửa hàng trưởng hoặc người kiểm tra của chuỗi quan sát mỗi nhân viên ít nhất bốn lần mỗi tháng, ở các ca khác nhau, và chấm theo phiếu dưới đây."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Điểm tối đa",
+          "Mô tả đạt"
+        ],
+        "rows": [
+          [
+            "Chào khách",
+            "15",
+            "Chào trong 10 giây đầu khi khách vào khu vực phụ trách"
+          ],
+          [
+            "Tìm hiểu nhu cầu",
+            "25",
+            "Hỏi ít nhất hai câu mở về mục đích, sở thích, ngân sách"
+          ],
+          [
+            "Tư vấn sản phẩm",
+            "25",
+            "Giới thiệu đúng đặc điểm, cho khách trải nghiệm hoặc thử"
+          ],
+          [
+            "Gợi ý mua kèm",
+            "15",
+            "Gợi ý một sản phẩm liên quan phù hợp, không ép"
+          ],
+          [
+            "Kết thúc và cảm ơn",
+            "10",
+            "Hướng dẫn thanh toán, đổi trả, cảm ơn khách"
+          ],
+          [
+            "Khu vực trưng bày",
+            "10",
+            "Hàng đúng vị trí, có giá, sạch sẽ"
+          ]
+        ],
+        "caption": "Tổng 100 điểm. Ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Gắn KPI với thưởng theo ca"
+      },
+      {
+        "type": "p",
+        "text": "Một cách đơn giản là lập quỹ thưởng theo ca. Ví dụ quỹ thưởng tháng của cửa hàng là 2% doanh số vượt chỉ tiêu, chia cho các ca theo phần doanh số vượt của từng ca. Trong mỗi ca, phần thưởng chia cho từng người theo giờ làm thực tế nhân với điểm KPI cá nhân (số sản phẩm mỗi hóa đơn, điểm dịch vụ, tuân thủ). Người làm nhiều giờ và làm tốt nhận nhiều hơn, nhưng cả ca có chung lợi ích khi doanh số vượt. Nếu cửa hàng không vượt chỉ tiêu, vẫn có thể giữ một phần thưởng nhỏ cho điểm dịch vụ cao để không bỏ rơi những ca có ít khách."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chia đều chỉ tiêu tháng cho mọi nhân viên, bỏ qua khác biệt giữa các ca.",
+          "Chỉ đo doanh số, không đo chuyển đổi và giá trị hóa đơn.",
+          "Ghi doanh số cá nhân ở mặt sàn chung, khiến nhân viên giành khách.",
+          "Không có thiết bị đếm khách nên không tính được tỷ lệ chuyển đổi.",
+          "Đẩy KPI thất thoát xuống nhân viên bán hàng và trừ lương."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có dữ liệu lượt khách vào theo giờ.",
+          "Chỉ tiêu ngày được chia theo ca dựa trên dữ liệu 8–12 tuần.",
+          "KPI nhân viên có ít nhất một chỉ số nhóm theo ca và một chỉ số cá nhân.",
+          "Phiếu kiểm tra dịch vụ có tiêu chí mô tả rõ từng mức.",
+          "KPI thất thoát và năng suất giờ công thuộc về cửa hàng trưởng.",
+          "Quy chế ghi rõ KPI ảnh hưởng đến thưởng, không trừ vào lương."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với chuỗi nhiều cửa hàng, việc gom kết quả từng ca, từng người về một chỗ là khó nhất. HROnline cho phép lập kế hoạch KPI và phiếu KPI với tiêu chí cho từng nhân viên, tự thiết kế dashboard để so sánh các cửa hàng, và nhân viên xem phiếu lương trên ứng dụng di động."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI quan trọng của nhân viên bán hàng tại cửa hàng là gì?",
+        "a": "Doanh số ca so với chỉ tiêu, tỷ lệ chuyển đổi, số sản phẩm mỗi hóa đơn, điểm kiểm tra dịch vụ và tuân thủ quy trình."
+      },
+      {
+        "q": "Tỷ lệ chuyển đổi tính thế nào?",
+        "a": "Số hóa đơn chia cho lượt khách vào cửa hàng trong cùng khoảng thời gian. Cần thiết bị đếm khách hoặc đếm tay theo khung giờ."
+      },
+      {
+        "q": "Có nên giao doanh số cá nhân cho nhân viên bán lẻ?",
+        "a": "Ở mặt sàn chung, chỉ tiêu theo ca cho cả nhóm thường hợp lý hơn. Doanh số cá nhân phù hợp với ngành hàng tư vấn dài như điện máy, nội thất."
+      },
+      {
+        "q": "UPT là gì?",
+        "a": "UPT là số sản phẩm trung bình mỗi hóa đơn, bằng tổng số sản phẩm bán chia số hóa đơn. Tăng UPT là cách nhân viên nâng giá trị hóa đơn qua gợi ý mua kèm."
+      },
+      {
+        "q": "Thất thoát có nên tính vào KPI nhân viên?",
+        "a": "Nên đặt ở cấp cửa hàng trưởng vì nguyên nhân chủ yếu thuộc quy trình. Không dùng KPI này để trừ lương; khấu trừ và bồi thường phải theo quy định pháp luật."
+      },
+      {
+        "q": "Chỉ tiêu theo ca nên cập nhật bao lâu một lần?",
+        "a": "Mỗi tháng hoặc mỗi quý, dùng dữ liệu 8–12 tuần gần nhất, và có bảng riêng cho cuối tuần, ngày lễ và mùa khuyến mại."
+      }
+    ]
+  },
+  "en": {
+    "slug": "retail-store-staff-kpi",
+    "title": "KPIs for retail store staff and store managers",
+    "description": "KPIs for retail associates and store managers: conversion, transaction value, UPT, shrinkage and shift targets, with sample sets and a sales breakdown example.",
+    "metaTitle": "Retail store staff KPIs: conversion, UPT and shift targets",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A store chain gives each store a monthly sales target and splits it equally among staff. Morning-shift people, facing thin traffic, almost never hit it; weekend evening staff exceed it easily. Staff start competing for customers and fighting over whose name goes on the receipt, and nobody notices gaps on the shelves or stock variances. Store sales come from several factors: footfall, how many visitors buy and how much each receipt is worth. A good KPI set for retail staff measures the factors staff can influence, by shift, with a separate set for the store manager."
+      },
+      {
+        "type": "p",
+        "text": "This guide explains core retail metrics and their formulas, how to decompose sales to find the right lever, how to set shift targets and sample KPI sets for sales associates and store managers. Figures are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Core retail metrics"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "Footfall",
+            "Count of entries",
+            "Door counter or hourly manual count"
+          ],
+          [
+            "Conversion rate",
+            "Receipts ÷ footfall",
+            "POS and door counter"
+          ],
+          [
+            "Average transaction value",
+            "Sales ÷ receipts",
+            "POS"
+          ],
+          [
+            "Units per transaction",
+            "Units sold ÷ receipts",
+            "POS"
+          ],
+          [
+            "Sales per labour hour",
+            "Sales ÷ total sales-staff hours",
+            "POS and timesheet"
+          ],
+          [
+            "Shrinkage rate",
+            "(Book stock − counted stock) at retail ÷ period sales",
+            "Periodic stock count"
+          ],
+          [
+            "Display compliance",
+            "Items passed ÷ items checked",
+            "Store audit sheet"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Decomposing sales to pick the lever"
+      },
+      {
+        "type": "p",
+        "text": "Sales = footfall × conversion × average transaction value. Footfall depends mostly on location, marketing and season, outside staff control. Conversion and transaction value are what staff influence through greeting, advice and suggesting add-ons. Example: a store with 600 visitors a day, 22% conversion and a VND 350,000 average receipt:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Scenario",
+          "Conversion",
+          "Avg receipt",
+          "Daily sales",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Current",
+            "22%",
+            "350,000",
+            "46,200,000",
+            "–"
+          ],
+          [
+            "Higher conversion",
+            "25%",
+            "350,000",
+            "52,500,000",
+            "+13.6%"
+          ],
+          [
+            "Units per receipt from 1.6 to 1.8",
+            "22%",
+            "393,750",
+            "51,975,000",
+            "+12.5%"
+          ],
+          [
+            "Both",
+            "25%",
+            "393,750",
+            "59,062,500",
+            "+27.8%"
+          ]
+        ],
+        "caption": "Illustrative, VND; average item price VND 218,750."
+      },
+      {
+        "type": "p",
+        "text": "This is why staff KPIs should include conversion and units per receipt, not just sales. When sales fall because traffic is thin, staff still get credit for converting well; when sales rise with the season, KPIs do not reward luck."
+      },
+      {
+        "type": "h2",
+        "text": "Setting targets by shift"
+      },
+      {
+        "type": "p",
+        "text": "Use hourly sales from the last 8–12 weeks, compute each shift's share of sales and split the daily target by that share. Weekends and holidays should have their own share table."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Shift",
+          "Hours",
+          "Share of sales",
+          "Weekday target (store 50m/day)",
+          "Staff on shift"
+        ],
+        "rows": [
+          [
+            "Morning",
+            "8:00–12:00",
+            "20%",
+            "10,000,000",
+            "2"
+          ],
+          [
+            "Afternoon",
+            "12:00–17:00",
+            "30%",
+            "15,000,000",
+            "3"
+          ],
+          [
+            "Evening",
+            "17:00–22:00",
+            "50%",
+            "25,000,000",
+            "4"
+          ]
+        ],
+        "caption": "Illustrative, VND."
+      },
+      {
+        "type": "p",
+        "text": "On a shared floor several people serve one customer, so crediting individual sales breeds conflict. A balanced approach uses shift sales targets for the team, while individual KPIs rest on units per receipt (if the POS records the seller), service audit scores and process compliance."
+      },
+      {
+        "type": "h2",
+        "text": "Sample KPI set: sales associate"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Type",
+          "Weight",
+          "Illustrative target"
+        ],
+        "rows": [
+          [
+            "Shift sales versus shift target (team KPI)",
+            "Results",
+            "35%",
+            "100%"
+          ],
+          [
+            "Shift conversion (team KPI)",
+            "Results",
+            "20%",
+            "24% or more"
+          ],
+          [
+            "Individual units per receipt",
+            "Results",
+            "20%",
+            "1.8 or more"
+          ],
+          [
+            "Service audit score on the criteria sheet",
+            "Behaviour",
+            "15%",
+            "85/100 or more"
+          ],
+          [
+            "Opening, closing and display compliance",
+            "Compliance",
+            "10%",
+            "95% or more"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sample KPI set: store manager"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Type",
+          "Weight",
+          "Illustrative target"
+        ],
+        "rows": [
+          [
+            "Store sales versus monthly target",
+            "Results",
+            "30%",
+            "100%"
+          ],
+          [
+            "Store conversion",
+            "Results",
+            "15%",
+            "24% or more"
+          ],
+          [
+            "Sales per labour hour",
+            "Productivity",
+            "15%",
+            "Chain standard"
+          ],
+          [
+            "Shrinkage",
+            "Control",
+            "15%",
+            "0.5% of sales or less"
+          ],
+          [
+            "Display and store audit compliance",
+            "Operations",
+            "10%",
+            "90% or more"
+          ],
+          [
+            "Voluntary store staff leavers, rolling 12 months",
+            "People",
+            "15%",
+            "3 or fewer"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sales per labour hour matters for store managers because it reflects scheduling: too many staff in quiet hours raises cost, too few at peak loses customers. Shrinkage sits with the store manager, not associates, because causes usually lie in receiving, stock control and security."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Do not use a shrinkage KPI to deduct directly from staff wages. The 2019 Labour Code forbids fines and wage cuts in place of discipline (Article 127). Compensation for damage and wage deductions are only allowed under the procedure and limits set by law; check the current provisions on wage deductions and compensation.",
+        "title": "Shrinkage and wages"
+      },
+      {
+        "type": "h2",
+        "text": "Sample service audit sheet"
+      },
+      {
+        "type": "p",
+        "text": "Service scores are only fair with concrete criteria. The store manager or a chain auditor observes each associate at least four times a month across different shifts and scores against the sheet below."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Max points",
+          "What passes"
+        ],
+        "rows": [
+          [
+            "Greeting",
+            "15",
+            "Greets within 10 seconds of a customer entering the area"
+          ],
+          [
+            "Needs discovery",
+            "25",
+            "Asks at least two open questions on purpose, taste, budget"
+          ],
+          [
+            "Product advice",
+            "25",
+            "Explains features correctly, lets the customer try"
+          ],
+          [
+            "Add-on suggestion",
+            "15",
+            "Suggests one relevant item without pressure"
+          ],
+          [
+            "Close and thanks",
+            "10",
+            "Explains payment and returns, thanks the customer"
+          ],
+          [
+            "Display area",
+            "10",
+            "Items in place, priced and clean"
+          ]
+        ],
+        "caption": "100 points in total. Illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Linking KPIs to shift bonuses"
+      },
+      {
+        "type": "p",
+        "text": "A simple approach is a bonus pool per shift. For instance, the store's monthly pool is 2% of sales above target, split across shifts by each shift's excess. Within a shift, each person's share is actual hours times their individual KPI score (units per receipt, service score, compliance). People who work more hours and work well get more, but the whole shift shares the upside. If the store misses target, a small bonus for high service scores can remain, so low-traffic shifts are not left out."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Splitting the monthly target equally, ignoring shift differences.",
+          "Measuring only sales, not conversion and receipt value.",
+          "Crediting individual sales on a shared floor, so staff compete for customers.",
+          "No door counter, so conversion cannot be calculated.",
+          "Pushing shrinkage down to associates and docking pay."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hourly footfall data exists.",
+          "Daily targets are split by shift from 8–12 weeks of data.",
+          "Staff KPIs include at least one shift-team metric and one individual metric.",
+          "The service audit sheet describes each level clearly.",
+          "Shrinkage and labour productivity KPIs belong to the store manager.",
+          "The regulation says KPIs affect bonus, never wage deductions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For chains with many stores, gathering results per shift and per person is the hard part. HROnline lets you set KPI plans and KPI slips with criteria for each employee, design your own dashboards to compare stores, and give staff mobile payslips."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which KPIs matter for store sales staff?",
+        "a": "Shift sales versus target, conversion, units per receipt, service audit score and process compliance."
+      },
+      {
+        "q": "How is conversion calculated?",
+        "a": "Receipts divided by footfall over the same period. It needs a door counter or hourly manual counts."
+      },
+      {
+        "q": "Should retail staff have individual sales targets?",
+        "a": "On a shared floor, shift team targets usually work better. Individual sales fit long-consultation categories like electronics or furniture."
+      },
+      {
+        "q": "What is UPT?",
+        "a": "Units per transaction: units sold divided by receipts. Raising UPT is how staff lift receipt value through add-on suggestions."
+      },
+      {
+        "q": "Should shrinkage be in staff KPIs?",
+        "a": "Place it with the store manager since causes are mostly process. Never use it to dock pay; deductions and compensation must follow the law."
+      },
+      {
+        "q": "How often should shift targets be updated?",
+        "a": "Monthly or quarterly from the last 8–12 weeks, with separate tables for weekends, holidays and promotions."
+      }
+    ]
+  }
+}

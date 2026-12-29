@@ -1,0 +1,645 @@
+{
+  "key": "kpi-scoring-formula",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiScorecard",
+  "modules": [
+    "performance",
+    "payroll"
+  ],
+  "related": [
+    "kpi-management-process",
+    "linking-performance-and-pay",
+    "performance-pay-p3-kpi",
+    "how-to-write-smart-kpis",
+    "performance-rating-distribution"
+  ],
+  "vi": {
+    "slug": "cong-thuc-tinh-diem-kpi",
+    "title": "Công thức tính điểm KPI, tỷ trọng và cách quy đổi ra thưởng",
+    "description": "Năm kiểu công thức tính điểm KPI, ngưỡng, mục tiêu và mức vượt, trần và trọng số, thẻ điểm mẫu cho trưởng kho và hai cách quy đổi điểm ra xếp loại, thưởng.",
+    "metaTitle": "Cách tính điểm KPI: công thức, tỷ trọng và quy đổi thưởng",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một tổ trưởng có KPI “tỷ lệ sản phẩm lỗi” với mục tiêu 2%. Tháng này tỷ lệ lỗi là 4%, gấp đôi mục tiêu, nhưng file Excel lại báo 200% hoàn thành vì công thức chia thực tế cho mục tiêu như mọi KPI khác. Ở một phòng khác, nhân viên đạt 300% một KPI phụ và nhờ đó bù được hai KPI chính không đạt. Những lỗi này không nằm ở việc chọn KPI mà ở công thức tính điểm. Khi công thức sai, điểm KPI không phản ánh kết quả, và mọi khoản thưởng dựa trên nó đều mất công bằng."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết trình bày năm kiểu công thức tính điểm, cách đặt ngưỡng, mục tiêu và mức vượt, trần và trọng số, một thẻ điểm tính mẫu đầy đủ và hai cách quy đổi điểm ra thưởng. Mọi con số là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Năm kiểu công thức tính điểm"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kiểu KPI",
+          "Công thức",
+          "Ví dụ",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Càng cao càng tốt",
+            "Thực tế ÷ Mục tiêu",
+            "Doanh số, tỷ lệ giao đúng hạn",
+            "Cần trần để tránh một KPI quá lớn"
+          ],
+          [
+            "Càng thấp càng tốt (tỷ lệ)",
+            "Mục tiêu ÷ Thực tế",
+            "Tỷ lệ lỗi, chi phí trên doanh thu",
+            "Lỗi chia cho 0 khi thực tế bằng 0"
+          ],
+          [
+            "Càng thấp càng tốt (tuyến tính)",
+            "2 − Thực tế ÷ Mục tiêu",
+            "Số ngày xử lý, số khiếu nại",
+            "Có thể ra số âm, cần sàn 0%"
+          ],
+          [
+            "Đạt hoặc không đạt",
+            "100% nếu đạt, 0% nếu không",
+            "Không có tai nạn, nộp hồ sơ đúng hạn",
+            "Chỉ dùng cho yêu cầu bắt buộc"
+          ],
+          [
+            "Trong khoảng",
+            "100% nếu nằm trong khoảng, giảm dần ra ngoài",
+            "Số ngày tồn kho 30–45",
+            "Phải định nghĩa mức giảm"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với ví dụ tỷ lệ lỗi mục tiêu 2%, thực tế 4%: công thức tỷ lệ cho 2 ÷ 4 = 50%; công thức tuyến tính cho 2 − 4 ÷ 2 = 0%. Nếu thực tế là 1%: công thức tỷ lệ cho 200%, tuyến tính cho 150%. Công thức tuyến tính phạt nặng hơn khi vượt mục tiêu theo chiều xấu, và thưởng vừa phải hơn khi làm tốt. Hãy chọn một kiểu cho mỗi KPI và ghi vào thẻ định nghĩa."
+      },
+      {
+        "type": "h2",
+        "text": "Ngưỡng, mục tiêu và mức vượt"
+      },
+      {
+        "type": "p",
+        "text": "Thay vì chỉ có một mục tiêu, nhiều doanh nghiệp đặt ba mốc: ngưỡng (mức tối thiểu chấp nhận được, được 50%), mục tiêu (100%) và mức vượt (thường 120%). Dưới ngưỡng được 0%. Giữa các mốc tính nội suy tuyến tính. Với KPI càng cao càng tốt, khi thực tế nằm giữa ngưỡng và mục tiêu: điểm = 50% + 50% × (Thực tế − Ngưỡng) ÷ (Mục tiêu − Ngưỡng). Giữa mục tiêu và mức vượt: điểm = 100% + 20% × (Thực tế − Mục tiêu) ÷ (Mức vượt − Mục tiêu). Với KPI càng thấp càng tốt, công thức giữ nguyên, chỉ có ngưỡng lớn hơn mục tiêu và mức vượt nhỏ hơn mục tiêu."
+      },
+      {
+        "type": "p",
+        "text": "Công thức Excel cho KPI càng cao càng tốt, với thực tế ở B2, ngưỡng C2, mục tiêu D2, mức vượt E2: =IF(B2< C2,0,IF(B2<=D2,0.5+0.5*(B2-C2)/(D2-C2),MIN(1.2,1+0.2*(B2-D2)/(E2-D2)))). Với KPI càng thấp càng tốt, đổi dấu so sánh: =IF(B2>C2,0,IF(B2>=D2,0.5+0.5*(C2-B2)/(C2-D2),MIN(1.2,1+0.2*(D2-B2)/(D2-E2))))."
+      },
+      {
+        "type": "h2",
+        "text": "Trần, sàn và trọng số"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trần từng KPI: thường 120%, để một KPI vượt mạnh không bù cho KPI khác không đạt.",
+          "Sàn từng KPI: 0%, không để điểm âm kéo cả thẻ điểm xuống.",
+          "Tổng trọng số bằng 100%; mỗi KPI từ 10% đến 40%. Dưới 10% thì KPI không còn ý nghĩa, trên 40% thì cả thẻ điểm phụ thuộc vào một chỉ số.",
+          "KPI quan trọng nhất về chiến lược có trọng số lớn nhất, không phải KPI dễ đo nhất.",
+          "Nếu có KPI nhóm và KPI cá nhân, thường đặt KPI nhóm 20–40% tổng trọng số."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ điểm mẫu: trưởng kho"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Kiểu",
+          "Ngưỡng / Mục tiêu / Vượt",
+          "Thực tế",
+          "Điểm",
+          "Trọng số → điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Đơn giao đúng hạn",
+            "Cao tốt",
+            "90% / 96% / 99%",
+            "97,5%",
+            "110%",
+            "30% → 33,0"
+          ],
+          [
+            "Chênh lệch kiểm kê",
+            "Thấp tốt",
+            "0,6% / 0,3% / 0,1%",
+            "0,4%",
+            "83,3%",
+            "25% → 20,8"
+          ],
+          [
+            "Chi phí kho trên doanh thu",
+            "Thấp tốt",
+            "2,4% / 2,0% / 1,8%",
+            "1,9%",
+            "110%",
+            "20% → 22,0"
+          ],
+          [
+            "Số ngày tồn kho",
+            "Trong khoảng",
+            "30–45 ngày",
+            "41 ngày",
+            "100%",
+            "15% → 15,0"
+          ],
+          [
+            "Tai nạn mất ngày công",
+            "Đạt / không đạt",
+            "0",
+            "0",
+            "100%",
+            "10% → 10,0"
+          ],
+          [
+            "Tổng",
+            "",
+            "",
+            "",
+            "",
+            "100% → 100,8%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Kiểm tra từng dòng. Đơn giao đúng hạn 97,5% nằm giữa mục tiêu và mức vượt: 100% + 20% × 1,5 ÷ 3 = 110%. Chênh lệch kiểm kê 0,4% nằm giữa ngưỡng 0,6% và mục tiêu 0,3%: 50% + 50% × 0,2 ÷ 0,3 = 83,3%. Chi phí kho 1,9% nằm giữa mục tiêu 2,0% và mức vượt 1,8%: 100% + 20% × 0,1 ÷ 0,2 = 110%. Tổng điểm có trọng số 100,8%: trưởng kho đạt mục tiêu chung, làm tốt giao hàng và chi phí nhưng cần cải thiện kiểm kê."
+      },
+      {
+        "type": "h2",
+        "text": "Quy đổi điểm KPI ra xếp loại và thưởng"
+      },
+      {
+        "type": "p",
+        "text": "Có hai cách. Cách liên tục đưa điểm vào đường chi trả, ví dụ dưới 70% không thưởng, 70% được 50% mức thưởng mục tiêu, 100% được 100%, trần 150%. Với điểm 100,8% và mức thưởng mục tiêu 3.000.000 đồng, hệ số là 102%, thưởng 3.060.000 đồng. Cách theo bậc chia điểm thành các xếp loại và mỗi xếp loại có một hệ số cố định."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điểm KPI",
+          "Xếp loại",
+          "Hệ số thưởng"
+        ],
+        "rows": [
+          [
+            "Từ 110%",
+            "Xuất sắc",
+            "130%"
+          ],
+          [
+            "95% đến dưới 110%",
+            "Tốt",
+            "100%"
+          ],
+          [
+            "80% đến dưới 95%",
+            "Đạt",
+            "70%"
+          ],
+          [
+            "60% đến dưới 80%",
+            "Cần cải thiện",
+            "30%"
+          ],
+          [
+            "Dưới 60%",
+            "Chưa đạt",
+            "0%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Cách theo bậc dễ truyền thông nhưng tạo “vách đá”: người được 94,9% nhận 70%, người được 95% nhận 100%. Ở các vách này, tranh cãi về từng chữ số thập phân sẽ rất nhiều. Cách liên tục công bằng hơn với từng điểm phần trăm. Một lựa chọn trung gian là dùng điểm liên tục để tính thưởng và dùng xếp loại chỉ cho mục đích trao đổi, đào tạo và xét tăng lương."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Một số doanh nghiệp đặt KPI điều kiện, ví dụ vi phạm an toàn nghiêm trọng thì không có P3 kỳ đó. Điều kiện này phải được quy định trước trong quy chế thưởng. Không dùng việc cắt thưởng thay cho xử lý kỷ luật: Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay việc xử lý kỷ luật lao động (Điều 127). Ranh giới giữa điều kiện thưởng và hình thức kỷ luật trá hình nên được đối chiếu với văn bản hiện hành.",
+        "title": "KPI điều kiện và giới hạn pháp lý"
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chấm điểm cuối kỳ"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chốt số liệu",
+            "text": "Người cung cấp số liệu xuất dữ liệu theo đúng nguồn ghi trên thẻ định nghĩa, vào đúng ngày chốt."
+          },
+          {
+            "title": "Tính điểm từng KPI",
+            "text": "Áp dụng đúng kiểu công thức đã ghi; không chọn lại công thức có lợi hơn sau khi thấy số."
+          },
+          {
+            "title": "Áp dụng trần, sàn và loại trừ",
+            "text": "Kiểm tra các trường hợp loại trừ đã định nghĩa, áp trần và sàn trước khi nhân trọng số."
+          },
+          {
+            "title": "Tính tổng có trọng số",
+            "text": "Giữ nguyên số thập phân trong quá trình tính, chỉ làm tròn kết quả cuối cùng."
+          },
+          {
+            "title": "Quản lý xem xét và trao đổi",
+            "text": "Quản lý đối chiếu điểm với thực tế công việc, ghi nhận xét và trao đổi với nhân viên trước khi chốt."
+          },
+          {
+            "title": "Phê duyệt và khóa kết quả",
+            "text": "Cấp trên của quản lý phê duyệt; sau khi khóa, mọi điều chỉnh phải qua quy trình khiếu nại có thời hạn."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bước trao đổi trước khi chốt giúp giảm khiếu nại đáng kể. Nhân viên được xem điểm từng KPI, cách tính và nguồn số liệu, và có cơ hội chỉ ra số liệu sai trước khi điểm được dùng để tính thưởng. Với các KPI định tính hoặc có nhiều người đánh giá, nên ghi rõ ai chấm phần nào và cách lấy điểm chung, ví dụ trung bình có trọng số giữa quản lý trực tiếp và quản lý cấp trên."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng công thức thực tế ÷ mục tiêu cho KPI càng thấp càng tốt.",
+          "Không có trần từng KPI, để một KPI phụ bù cho KPI chính.",
+          "Trọng số chia đều cho mọi KPI vì không muốn tranh luận về ưu tiên.",
+          "Đổi mục tiêu hoặc công thức sau khi kỳ đã kết thúc.",
+          "Làm tròn điểm ở từng KPI rồi mới cộng, khiến tổng lệch so với tính chính xác."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi KPI có kiểu công thức ghi trong thẻ định nghĩa.",
+          "KPI càng thấp càng tốt dùng đúng công thức và có xử lý trường hợp bằng 0.",
+          "Có ngưỡng, mục tiêu, mức vượt cho các KPI chính.",
+          "Mỗi KPI có trần và sàn; tổng trọng số bằng 100%.",
+          "Cách quy đổi ra thưởng được công bố trước kỳ.",
+          "Đã thử thẻ điểm với dữ liệu kỳ trước."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi công thức đã chuẩn, việc còn lại là áp dụng nhất quán cho mọi người. HROnline cho phép khai báo tiêu chí KPI, mẫu KPI và kế hoạch KPI theo kỳ; phiếu KPI ghi kết quả từng tiêu chí, và đánh giá định kỳ có thể có nhiều người đánh giá trước khi kết quả được chốt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Cách tính điểm KPI phổ biến là gì?",
+        "a": "Với KPI càng cao càng tốt, điểm bằng thực tế chia mục tiêu, có trần. Với KPI càng thấp càng tốt, dùng mục tiêu chia thực tế hoặc công thức tuyến tính 2 trừ thực tế chia mục tiêu."
+      },
+      {
+        "q": "KPI càng thấp càng tốt mà thực tế bằng 0 thì tính sao?",
+        "a": "Công thức mục tiêu chia thực tế bị lỗi chia cho 0. Dùng công thức tuyến tính hoặc ngưỡng, mục tiêu, mức vượt, và cho điểm bằng trần khi thực tế bằng 0."
+      },
+      {
+        "q": "Trần điểm từng KPI nên là bao nhiêu?",
+        "a": "Thường 120%, đôi khi 150% với KPI doanh số. Trần giúp tránh việc một KPI vượt mạnh che lấp KPI khác không đạt."
+      },
+      {
+        "q": "Nên quy đổi điểm ra thưởng theo bậc hay liên tục?",
+        "a": "Liên tục công bằng hơn với từng điểm phần trăm; theo bậc dễ truyền thông nhưng tạo vách đá ở ranh giới. Nhiều doanh nghiệp dùng điểm liên tục cho thưởng và xếp loại cho trao đổi."
+      },
+      {
+        "q": "Trọng số KPI nên phân bổ thế nào?",
+        "a": "Tổng bằng 100%, mỗi KPI từ 10% đến 40%, KPI chiến lược nhất có trọng số lớn nhất."
+      },
+      {
+        "q": "Có được dùng KPI để trừ lương không?",
+        "a": "KPI chỉ nên ảnh hưởng đến phần thưởng hoặc P3 theo quy chế. Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+      }
+    ]
+  },
+  "en": {
+    "slug": "kpi-scoring-formula",
+    "title": "KPI scoring formulas, weights and converting scores into bonus",
+    "description": "Five KPI scoring formula types, threshold, target and stretch, caps and weights, a worked warehouse manager scorecard and two ways to turn scores into bonus.",
+    "metaTitle": "KPI scoring formula: weights, caps and bonus conversion",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A team lead has a “defect rate” KPI with a 2% target. This month defects were 4%, double the target, yet the spreadsheet shows 200% achievement because it divides actual by target like every other KPI. In another team, someone hits 300% on a minor KPI and uses it to cover two missed core KPIs. These errors are not about choosing KPIs; they are about the scoring formula. When the formula is wrong, KPI scores do not reflect results and every bonus based on them is unfair."
+      },
+      {
+        "type": "p",
+        "text": "This guide covers five scoring formula types, how to set threshold, target and stretch, caps and weights, a complete worked scorecard and two ways to turn scores into bonuses. All figures are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Five scoring formula types"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI type",
+          "Formula",
+          "Example",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Higher is better",
+            "Actual ÷ Target",
+            "Sales, on-time rate",
+            "Needs a cap so one KPI cannot dominate"
+          ],
+          [
+            "Lower is better (ratio)",
+            "Target ÷ Actual",
+            "Defect rate, cost to revenue",
+            "Division by zero when actual is 0"
+          ],
+          [
+            "Lower is better (linear)",
+            "2 − Actual ÷ Target",
+            "Processing days, complaints",
+            "Can go negative; floor at 0%"
+          ],
+          [
+            "Pass or fail",
+            "100% if met, 0% if not",
+            "Zero accidents, filing on time",
+            "Only for mandatory requirements"
+          ],
+          [
+            "Within a range",
+            "100% inside the range, falling outside",
+            "Inventory days 30–45",
+            "Define how fast it falls"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the defect example with a 2% target and 4% actual: the ratio formula gives 2 ÷ 4 = 50%; the linear one gives 2 − 4 ÷ 2 = 0%. At 1% actual: ratio gives 200%, linear 150%. The linear formula penalises bad misses harder and rewards good results more moderately. Choose one type per KPI and record it on the definition card."
+      },
+      {
+        "type": "h2",
+        "text": "Threshold, target and stretch"
+      },
+      {
+        "type": "p",
+        "text": "Instead of a single target, many businesses set three points: threshold (minimum acceptable, scores 50%), target (100%) and stretch (usually 120%). Below threshold scores 0%. Between points, interpolate linearly. For higher-is-better between threshold and target: score = 50% + 50% × (Actual − Threshold) ÷ (Target − Threshold). Between target and stretch: score = 100% + 20% × (Actual − Target) ÷ (Stretch − Target). For lower-is-better the formula is the same; the threshold is simply above target and stretch below it."
+      },
+      {
+        "type": "p",
+        "text": "Excel for higher-is-better, actual in B2, threshold C2, target D2, stretch E2: =IF(B2< C2,0,IF(B2<=D2,0.5+0.5*(B2-C2)/(D2-C2),MIN(1.2,1+0.2*(B2-D2)/(E2-D2)))). For lower-is-better, flip the comparisons: =IF(B2>C2,0,IF(B2>=D2,0.5+0.5*(C2-B2)/(C2-D2),MIN(1.2,1+0.2*(D2-B2)/(D2-E2))))."
+      },
+      {
+        "type": "h2",
+        "text": "Caps, floors and weights"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Per-KPI cap: usually 120%, so one big overachievement cannot cover a miss elsewhere.",
+          "Per-KPI floor: 0%, so negative scores do not drag down the whole card.",
+          "Weights total 100%; each KPI between 10% and 40%. Below 10% a KPI is meaningless; above 40% the card hinges on one metric.",
+          "The most strategic KPI gets the largest weight, not the easiest to measure.",
+          "With team and individual KPIs, team KPIs usually take 20–40% of the weight."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Worked scorecard: warehouse manager"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Type",
+          "Threshold / Target / Stretch",
+          "Actual",
+          "Score",
+          "Weight → weighted"
+        ],
+        "rows": [
+          [
+            "On-time orders",
+            "Higher better",
+            "90% / 96% / 99%",
+            "97.5%",
+            "110%",
+            "30% → 33.0"
+          ],
+          [
+            "Stock count variance",
+            "Lower better",
+            "0.6% / 0.3% / 0.1%",
+            "0.4%",
+            "83.3%",
+            "25% → 20.8"
+          ],
+          [
+            "Warehouse cost to revenue",
+            "Lower better",
+            "2.4% / 2.0% / 1.8%",
+            "1.9%",
+            "110%",
+            "20% → 22.0"
+          ],
+          [
+            "Inventory days",
+            "Range",
+            "30–45 days",
+            "41 days",
+            "100%",
+            "15% → 15.0"
+          ],
+          [
+            "Lost-time accidents",
+            "Pass/fail",
+            "0",
+            "0",
+            "100%",
+            "10% → 10.0"
+          ],
+          [
+            "Total",
+            "",
+            "",
+            "",
+            "",
+            "100% → 100.8%"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "p",
+        "text": "Check each line. On-time 97.5% sits between target and stretch: 100% + 20% × 1.5 ÷ 3 = 110%. Stock variance 0.4% sits between the 0.6% threshold and 0.3% target: 50% + 50% × 0.2 ÷ 0.3 = 83.3%. Cost 1.9% sits between the 2.0% target and 1.8% stretch: 100% + 20% × 0.1 ÷ 0.2 = 110%. The weighted total is 100.8%: on target overall, strong on delivery and cost, weaker on stock accuracy."
+      },
+      {
+        "type": "h2",
+        "text": "Turning KPI scores into ratings and bonus"
+      },
+      {
+        "type": "p",
+        "text": "There are two ways. The continuous way feeds the score into a payout curve, for example no bonus below 70%, 50% of target at 70%, 100% at 100% and a 150% cap. With 100.8% and a VND 3,000,000 target, the factor is 102% and the bonus VND 3,060,000. The banded way splits scores into ratings, each with a fixed factor."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI score",
+          "Rating",
+          "Bonus factor"
+        ],
+        "rows": [
+          [
+            "110% and above",
+            "Outstanding",
+            "130%"
+          ],
+          [
+            "95% to under 110%",
+            "Good",
+            "100%"
+          ],
+          [
+            "80% to under 95%",
+            "Meets",
+            "70%"
+          ],
+          [
+            "60% to under 80%",
+            "Needs improvement",
+            "30%"
+          ],
+          [
+            "Below 60%",
+            "Below",
+            "0%"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "p",
+        "text": "Bands are easy to explain but create cliffs: 94.9% gets 70%, 95% gets 100%. Expect arguments over every decimal at those edges. The continuous way is fairer point by point. A middle path is to use the continuous score for bonus and ratings only for conversations, training and raise decisions."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Some businesses use a gate KPI, such as no P3 for the period after a serious safety breach. The gate must be set in the bonus regulation in advance. Do not use bonus cuts in place of discipline: the 2019 Labour Code forbids fines and wage cuts instead of disciplinary action (Article 127). Where a bonus condition ends and disguised discipline begins should be checked against the current text.",
+        "title": "Gate KPIs and legal limits"
+      },
+      {
+        "type": "h2",
+        "text": "The period-end scoring process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Close the data",
+            "text": "The data provider exports from the source named on the card, on the closing date."
+          },
+          {
+            "title": "Score each KPI",
+            "text": "Apply the recorded formula type; never pick a kinder formula after seeing the numbers."
+          },
+          {
+            "title": "Apply caps, floors and exclusions",
+            "text": "Check defined exclusions and apply caps and floors before weighting."
+          },
+          {
+            "title": "Compute the weighted total",
+            "text": "Keep decimals during calculation and round only the final result."
+          },
+          {
+            "title": "Manager review and conversation",
+            "text": "The manager checks scores against reality, adds comments and discusses with the employee before closing."
+          },
+          {
+            "title": "Approve and lock",
+            "text": "The manager's manager approves; after locking, changes go through a time-limited dispute process."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The conversation before closing cuts disputes considerably. Employees see each KPI's score, method and data source, and can flag wrong data before scores drive bonuses. For qualitative KPIs or ones with several reviewers, state who scores which part and how scores are combined, such as a weighted average of the direct manager and the next-level manager."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Using actual ÷ target for lower-is-better KPIs.",
+          "No per-KPI cap, so a minor KPI covers a core one.",
+          "Equal weights because nobody wants to debate priorities.",
+          "Changing targets or formulas after the period ends.",
+          "Rounding each KPI before summing, so the total drifts."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each KPI's formula type is on its definition card.",
+          "Lower-is-better KPIs use the right formula and handle zero.",
+          "Core KPIs have threshold, target and stretch.",
+          "Each KPI has a cap and floor; weights total 100%.",
+          "The bonus conversion is published before the period.",
+          "The scorecard has been tested on last period's data."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "With sound formulas, what remains is applying them consistently. HROnline lets you define KPI criteria, KPI templates and period KPI plans; KPI slips record results per criterion, and periodic reviews can include several reviewers before results are final."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the common KPI scoring formula?",
+        "a": "For higher-is-better, actual divided by target, with a cap. For lower-is-better, target divided by actual, or the linear 2 minus actual divided by target."
+      },
+      {
+        "q": "What if a lower-is-better KPI is zero?",
+        "a": "Target divided by actual breaks on division by zero. Use the linear or threshold-target-stretch method and score zero as the cap."
+      },
+      {
+        "q": "What per-KPI cap should we use?",
+        "a": "Usually 120%, sometimes 150% for sales KPIs. The cap stops one strong KPI hiding a miss elsewhere."
+      },
+      {
+        "q": "Banded or continuous bonus conversion?",
+        "a": "Continuous is fairer point by point; bands are easier to explain but create cliffs. Many use continuous scores for bonus and ratings for conversations."
+      },
+      {
+        "q": "How should KPI weights be set?",
+        "a": "Total 100%, each 10–40%, with the most strategic KPI weighted highest."
+      },
+      {
+        "q": "Can KPIs be used to cut wages?",
+        "a": "KPIs should only affect the bonus or P3 under the regulation. The 2019 Labour Code forbids fines and wage cuts in place of discipline."
+      }
+    ]
+  }
+}

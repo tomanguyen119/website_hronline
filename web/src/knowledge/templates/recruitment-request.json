@@ -1,0 +1,237 @@
+{
+ "key": "recruitment-request",
+ "group": "recruitment",
+ "format": "docx",
+ "order": 10,
+ "laws": [
+  "labour-code-2019"
+ ],
+ "tools": [],
+ "articles": [
+  "annual-workforce-planning",
+  "standard-recruitment-process"
+ ],
+ "vi": {
+  "slug": "phieu-de-xuat-tuyen-dung",
+  "title": "Phiếu đề xuất tuyển dụng",
+  "summary": "Trưởng bộ phận đề xuất nhu cầu tuyển: lý do, định biên, ngân sách, yêu cầu ứng viên và thời hạn – làm căn cứ duyệt trước khi đăng tin.",
+  "pain": "HR thường nhận yêu cầu tuyển qua tin nhắn \"cần gấp 1 bạn\", không rõ ngân sách, không rõ có nằm trong định biên. Kết quả: tuyển xong không ai duyệt lương, hoặc tuyển sai vị trí.",
+  "purpose": [
+   "Chuẩn hóa yêu cầu tuyển dụng trước khi HR bắt đầu tìm nguồn.",
+   "Kiểm soát định biên và ngân sách nhân sự theo kế hoạch năm.",
+   "Làm căn cứ đo thời gian tuyển (time-to-fill) từ ngày duyệt."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 11",
+    "text": "Người sử dụng lao động có quyền tuyển dụng trực tiếp hoặc qua dịch vụ việc làm."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 8",
+    "text": "Cấm phân biệt đối xử về giới, dân tộc, tôn giáo… – không đưa tiêu chí phân biệt vào yêu cầu tuyển."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Lý do tuyển",
+    "note": "Thay thế (ghi tên người nghỉ), tăng định biên (ghi kế hoạch được duyệt) hoặc dự án."
+   },
+   {
+    "name": "Định biên hiện tại / sau tuyển",
+    "note": "Đối chiếu kế hoạch nhân sự năm; vượt định biên cần cấp duyệt cao hơn."
+   },
+   {
+    "name": "Khung lương",
+    "note": "Theo thang bảng lương; ghi Gross."
+   },
+   {
+    "name": "Yêu cầu ứng viên",
+    "note": "Chỉ ghi tiêu chí liên quan công việc; tránh giới tính, tuổi, ngoại hình nếu không bắt buộc."
+   },
+   {
+    "name": "Ngày cần nhận việc",
+    "note": "Tính ngược: thời gian tuyển + thời gian báo nghỉ ở chỗ cũ (thường 30–45 ngày)."
+   }
+  ],
+  "mistakes": [
+   "Không ghi khung lương, HR phải hỏi lại sau khi đã phỏng vấn.",
+   "Đưa tiêu chí giới tính, độ tuổi không cần thiết – rủi ro phân biệt đối xử.",
+   "Bỏ qua bước duyệt của tài chính với vị trí ngoài kế hoạch."
+  ],
+  "faq": [
+   {
+    "q": "Ai duyệt phiếu đề xuất?",
+    "a": "Thường là trưởng bộ phận đề xuất, HR kiểm tra định biên, giám đốc hoặc người được ủy quyền duyệt cuối. Với vị trí ngoài kế hoạch, thêm bước duyệt ngân sách."
+   },
+   {
+    "q": "Có cần phiếu khi tuyển thay thế?",
+    "a": "Có. Phiếu giúp xác nhận có thay thế đúng vị trí hay điều chỉnh yêu cầu, và giữ dữ liệu đo lường tuyển dụng nhất quán."
+   }
+  ],
+  "doc": {
+   "title": "PHIẾU ĐỀ XUẤT TUYỂN DỤNG",
+   "blocks": [
+    {
+     "h": "1. Thông tin đề xuất",
+     "fields": [
+      "Bộ phận đề xuất",
+      "Người đề xuất",
+      "Ngày đề xuất"
+     ]
+    },
+    {
+     "h": "2. Vị trí cần tuyển",
+     "fields": [
+      "Chức danh",
+      "Số lượng",
+      "Cấp bậc",
+      "Địa điểm làm việc",
+      "Loại hợp đồng dự kiến"
+     ]
+    },
+    {
+     "h": "3. Lý do tuyển",
+     "p": [
+      "☐ Thay thế cho: [Họ tên, ngày nghỉ]   ☐ Tăng định biên theo kế hoạch   ☐ Dự án/thời vụ"
+     ]
+    },
+    {
+     "h": "4. Ngân sách",
+     "fields": [
+      "Khung lương Gross (từ – đến)",
+      "Phụ cấp/thưởng dự kiến",
+      "Định biên hiện tại / sau tuyển"
+     ]
+    },
+    {
+     "h": "5. Yêu cầu ứng viên",
+     "fields": [
+      "Trình độ, chuyên môn",
+      "Kinh nghiệm",
+      "Kỹ năng bắt buộc",
+      "Ngày cần nhận việc"
+     ]
+    },
+    {
+     "h": "6. Phê duyệt",
+     "sign": [
+      "TRƯỞNG BỘ PHẬN",
+      "PHÒNG NHÂN SỰ"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "recruitment-request-form",
+  "title": "Recruitment request form",
+  "summary": "The hiring manager requests a hire: reason, headcount, budget, candidate profile and deadline – the basis for approval before advertising.",
+  "pain": "HR often gets hiring requests as a chat message – “need someone urgently” – with no budget and no check against headcount. The result: nobody approves the salary after the interviews, or the wrong role gets filled.",
+  "purpose": [
+   "Standardise hiring requests before HR starts sourcing.",
+   "Control headcount and people budget against the annual plan.",
+   "Provide the start date for measuring time-to-fill."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 11",
+    "text": "Employers may recruit directly or through employment services."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 8",
+    "text": "Discrimination on gender, ethnicity, religion etc. is prohibited – keep such criteria out of requests."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Reason",
+    "note": "Replacement (name the leaver), headcount increase (cite the approved plan) or project."
+   },
+   {
+    "name": "Current / new headcount",
+    "note": "Check the annual plan; above-plan hires need higher approval."
+   },
+   {
+    "name": "Pay range",
+    "note": "From the wage scale; state gross."
+   },
+   {
+    "name": "Candidate requirements",
+    "note": "Only job-related criteria; avoid gender, age, appearance unless genuinely required."
+   },
+   {
+    "name": "Start date",
+    "note": "Work back: hiring time + notice at the current employer (usually 30–45 days)."
+   }
+  ],
+  "mistakes": [
+   "No pay range, so HR has to ask again after interviews.",
+   "Unnecessary gender or age criteria – a discrimination risk.",
+   "Skipping finance approval for unplanned roles."
+  ],
+  "faq": [
+   {
+    "q": "Who approves it?",
+    "a": "Usually the requesting manager, HR (headcount check) and the director or delegate. Unplanned roles add a budget approval."
+   },
+   {
+    "q": "Is a form needed for replacements?",
+    "a": "Yes. It confirms whether to replace like-for-like or adjust the role, and keeps hiring metrics consistent."
+   }
+  ],
+  "doc": {
+   "title": "RECRUITMENT REQUEST",
+   "blocks": [
+    {
+     "h": "1. Request",
+     "fields": [
+      "Department",
+      "Requested by",
+      "Date"
+     ]
+    },
+    {
+     "h": "2. Position",
+     "fields": [
+      "Job title",
+      "Number",
+      "Level",
+      "Workplace",
+      "Expected contract type"
+     ]
+    },
+    {
+     "h": "3. Reason",
+     "p": [
+      "☐ Replacement for: [name, leaving date]   ☐ Planned headcount increase   ☐ Project/seasonal"
+     ]
+    },
+    {
+     "h": "4. Budget",
+     "fields": [
+      "Gross pay range (from – to)",
+      "Expected allowances/bonus",
+      "Current / new headcount"
+     ]
+    },
+    {
+     "h": "5. Candidate profile",
+     "fields": [
+      "Education",
+      "Experience",
+      "Must-have skills",
+      "Required start date"
+     ]
+    },
+    {
+     "h": "6. Approval",
+     "sign": [
+      "HEAD OF DEPARTMENT",
+      "HR"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

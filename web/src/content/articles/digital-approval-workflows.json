@@ -1,0 +1,814 @@
+{
+  "key": "digital-approval-workflows",
+  "published": "2026-04-20",
+  "updated": "2026-12-27",
+  "cover": "workflowDesigner",
+  "modules": [
+    "workflow",
+    "esign"
+  ],
+  "related": [
+    "leave-and-business-trip-requests",
+    "overtime-limits-management",
+    "no-code-hr-automation",
+    "digital-signatures-in-hr",
+    "electronic-contract-benefits",
+    "employee-self-service-mobile"
+  ],
+  "vi": {
+    "slug": "cach-so-hoa-quy-trinh-phe-duyet-cham-dut-ky-nguyen-chay-theo-sep-de-ky-giay",
+    "title": "Số hóa quy trình phê duyệt: chấm dứt cảnh chạy theo sếp ký giấy",
+    "description": "Số hóa duyệt nghỉ phép, tăng ca, đề xuất, hợp đồng: ma trận thẩm quyền, điều kiện, ủy quyền, thời hạn, kiểm soát giới hạn tăng ca, lộ trình 30 ngày.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày 26, chuyên viên tính lương của một công ty logistics 350 người nhận được một xấp 140 phiếu tăng ca giấy. Một phần ba không có chữ ký của trưởng kho vì anh đi công tác Đà Nẵng cả tuần. Hai mươi phiếu ghi ngày tăng ca từ đầu tháng nhưng mới được ký hôm qua, tức là duyệt sau khi đã làm. Bảy nhân viên đã vượt 40 giờ tăng ca trong tháng mà không ai biết cho đến khi cộng tay. Nếu trả theo phiếu, công ty vi phạm giới hạn làm thêm giờ; nếu không trả, nhân viên khiếu nại vì đã thực sự làm. Chuyên viên tính lương phải gọi từng trưởng ca để xác minh, kỳ lương chậm hai ngày."
+      },
+      {
+        "type": "p",
+        "text": "Đây không phải là vấn đề của phần mềm hay của con người, mà là vấn đề của quy trình phê duyệt dựa vào giấy và sự có mặt của người ký. Bài viết phân tích chi phí thật của phê duyệt giấy, cách chọn quy trình để số hóa trước, cách thiết kế một quy trình phê duyệt số có điều kiện, ủy quyền và thời hạn, kết hợp với chữ ký điện tử, lộ trình 30 ngày, nội dung quy chế và chỉ số đo hiệu quả."
+      },
+      {
+        "type": "h2",
+        "text": "Chi phí thật của phê duyệt bằng giấy"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chi phí",
+          "Biểu hiện",
+          "Hậu quả"
+        ],
+        "rows": [
+          [
+            "Thời gian chờ",
+            "Đơn nằm trên bàn người ký vắng mặt",
+            "Nhân viên không biết được nghỉ hay không, kế hoạch bị động"
+          ],
+          [
+            "Duyệt sau khi làm",
+            "Tăng ca xong mới xin chữ ký",
+            "Không kiểm soát được chi phí và giới hạn pháp luật"
+          ],
+          [
+            "Thất lạc",
+            "Đơn mất khi chuyển giữa chi nhánh",
+            "Tranh chấp về ngày phép, tiền tăng ca"
+          ],
+          [
+            "Nhập lại",
+            "HR nhập từng phiếu vào bảng công",
+            "Sai sót, chậm chốt lương"
+          ],
+          [
+            "Không có dấu vết",
+            "Không biết ai duyệt, lúc nào",
+            "Khó giải trình khi kiểm tra hoặc khiếu nại"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ước tính nhanh: Chi phí phê duyệt giấy mỗi tháng = Số đơn × (Thời gian xử lý mỗi đơn của nhân viên, quản lý, HR) × Chi phí một giờ công. Với 600 đơn mỗi tháng (nghỉ phép, tăng ca, công tác), mỗi đơn tổng cộng 15 phút, chi phí giờ công bình quân 70.000 đồng: 600 × 0,25 × 70.000 = 10.500.000 đồng/tháng, tức 126 triệu đồng/năm, chưa tính chi phí sai sót và tranh chấp."
+      },
+      {
+        "type": "h2",
+        "text": "Nên số hóa quy trình nào trước?"
+      },
+      {
+        "type": "p",
+        "text": "Chấm điểm mỗi quy trình theo ba yếu tố, thang 1–3, rồi nhân lại. Quy trình điểm cao nhất làm trước."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quy trình",
+          "Tần suất",
+          "Ảnh hưởng đến lương",
+          "Rủi ro pháp lý",
+          "Điểm ưu tiên"
+        ],
+        "rows": [
+          [
+            "Đơn tăng ca",
+            "3",
+            "3",
+            "3",
+            "27"
+          ],
+          [
+            "Đơn nghỉ phép",
+            "3",
+            "3",
+            "2",
+            "18"
+          ],
+          [
+            "Giải trình quên chấm công",
+            "3",
+            "3",
+            "1",
+            "9"
+          ],
+          [
+            "Đề nghị công tác, tạm ứng",
+            "2",
+            "2",
+            "1",
+            "4"
+          ],
+          [
+            "Đề xuất tuyển dụng",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Đề xuất tăng lương, phụ lục",
+            "1",
+            "3",
+            "2",
+            "6"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với phần lớn doanh nghiệp có lao động theo ca, đơn tăng ca và nghỉ phép là nơi nên bắt đầu, vì chúng chạm trực tiếp vào bảng công và giới hạn pháp luật."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Tăng ca phải có sự đồng ý và trong giới hạn",
+        "text": "BLLĐ 2019 Điều 107 yêu cầu sự đồng ý của người lao động và giới hạn làm thêm không quá 50% số giờ làm bình thường trong ngày, 40 giờ/tháng, 200 giờ/năm (300 giờ/năm với một số ngành, nghề theo NĐ 145/2020, phải thông báo cơ quan lao động). Tiền lương làm thêm ít nhất 150% ngày thường, 200% ngày nghỉ hằng tuần, 300% ngày lễ theo Điều 98. Quy trình duyệt trước khi làm là cách kiểm soát hai yêu cầu này."
+      },
+      {
+        "type": "h2",
+        "text": "Thiết kế một quy trình phê duyệt số"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "approval-flow",
+          "kind": "flow",
+          "title": "Luồng phê duyệt đơn tăng ca có điều kiện",
+          "caption": "Ví dụ quy trình có điều kiện: đơn vượt ngưỡng giờ mới cần thêm cấp giám đốc, giúp giảm tải cho lãnh đạo.",
+          "alt": "Sơ đồ luồng phê duyệt đơn tăng ca: nhân viên gửi đơn, trưởng nhóm duyệt, kiểm tra điều kiện số giờ, giám đốc duyệt nếu vượt ngưỡng, dữ liệu tự chuyển vào bảng công.",
+          "steps": [
+            {
+              "label": "Gửi đơn",
+              "detail": "Nhân viên tạo trên điện thoại"
+            },
+            {
+              "label": "Trưởng nhóm",
+              "detail": "Duyệt hoặc trả lại kèm ý kiến"
+            },
+            {
+              "label": "Điều kiện",
+              "detail": "Vượt 20 giờ/tháng?"
+            },
+            {
+              "label": "Giám đốc",
+              "detail": "Chỉ khi vượt ngưỡng"
+            },
+            {
+              "label": "Vào bảng công",
+              "detail": "Tự động, không nhập lại"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Năm thành phần của một quy trình"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người khởi tạo và biểu mẫu: ai được tạo đơn, trường nào bắt buộc (ngày, giờ, lý do, người thay thế).",
+          "Các bước duyệt: ai duyệt bước nào, theo thứ tự hay song song.",
+          "Điều kiện: khi nào thêm bước, ví dụ tăng ca vượt 20 giờ/tháng thì cần giám đốc khối.",
+          "Ủy quyền và thay thế: khi người duyệt vắng mặt, ai duyệt thay, trong khoảng thời gian nào.",
+          "Thời hạn và leo thang: quá bao lâu thì nhắc, quá bao lâu thì chuyển cấp trên."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ma trận thẩm quyền mẫu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại đơn",
+          "Bước 1",
+          "Bước 2 (có điều kiện)",
+          "Thời hạn xử lý"
+        ],
+        "rows": [
+          [
+            "Nghỉ phép đến 2 ngày",
+            "Quản lý trực tiếp",
+            "—",
+            "1 ngày làm việc"
+          ],
+          [
+            "Nghỉ phép trên 2 ngày",
+            "Quản lý trực tiếp",
+            "Trưởng bộ phận",
+            "2 ngày làm việc"
+          ],
+          [
+            "Tăng ca (tổng tháng ≤ 20 giờ)",
+            "Trưởng ca",
+            "—",
+            "Trước giờ tăng ca"
+          ],
+          [
+            "Tăng ca (tổng tháng > 20 giờ)",
+            "Trưởng ca",
+            "Giám đốc khối; hệ thống chặn nếu vượt 40 giờ",
+            "Trước giờ tăng ca"
+          ],
+          [
+            "Công tác trong nước",
+            "Quản lý trực tiếp",
+            "Kế toán nếu có tạm ứng",
+            "2 ngày làm việc"
+          ],
+          [
+            "Phụ lục điều chỉnh lương",
+            "Trưởng bộ phận",
+            "HR, giám đốc",
+            "5 ngày làm việc"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đặt giới hạn cứng ngay trong quy trình",
+        "text": "Thay vì dựa vào HR cộng tay cuối tháng, cấu hình quy trình để hiển thị tổng giờ tăng ca tích lũy của nhân viên ngay trên đơn và không cho gửi khi vượt 40 giờ/tháng hoặc 200 giờ/năm. Tình huống đầu bài với bảy người vượt giới hạn sẽ không xảy ra."
+      },
+      {
+        "type": "h2",
+        "text": "Hành trình một đơn tăng ca, từ đầu đến cuối"
+      },
+      {
+        "type": "p",
+        "text": "Thứ ba, 14 giờ, kho Bình Dương nhận thêm 3 container phải xuất trong đêm. Trưởng ca mở ứng dụng, tạo một đơn tăng ca cho 12 người từ 18 giờ đến 21 giờ. Hệ thống hiển thị tổng giờ tăng ca tích lũy trong tháng của từng người; hai người đã ở mức 38 giờ, nên không thể thêm 3 giờ mà không vượt 40 giờ/tháng. Trưởng ca thay hai người này bằng hai người khác. Mười nhân viên còn lại nhận thông báo và xác nhận đồng ý trên điện thoại. Vì ba người trong nhóm đã vượt 20 giờ trong tháng, đơn tự động thêm bước duyệt của giám đốc khối. Giám đốc đang họp ở Hà Nội, duyệt trên điện thoại lúc 15 giờ 10. Đến 21 giờ, dữ liệu chấm công ra về được đối chiếu với đơn đã duyệt; cuối tháng, giờ tăng ca đi thẳng vào bảng công với hệ số 150% ngày thường. Không có tờ giấy nào, không ai phải gọi điện xác minh."
+      },
+      {
+        "type": "h3",
+        "text": "Xử lý ngoại lệ: tăng ca đột xuất chưa kịp duyệt"
+      },
+      {
+        "type": "p",
+        "text": "Sẽ có lúc sự cố xảy ra ngoài giờ và không kịp duyệt trước. Quy chế nên quy định rõ: trưởng ca được phép yêu cầu làm thêm trong tình huống khẩn cấp, nhưng phải tạo đơn bổ sung trong vòng 24 giờ, ghi lý do, và đơn bổ sung được đánh dấu riêng để HR theo dõi tần suất. Nếu một bộ phận có tỷ lệ đơn bổ sung cao kéo dài, đó là dấu hiệu kế hoạch nhân lực đang có vấn đề, không phải ngoại lệ."
+      },
+      {
+        "type": "h2",
+        "text": "Kết hợp phê duyệt với chữ ký điện tử"
+      },
+      {
+        "type": "p",
+        "text": "Phê duyệt và ký là hai việc khác nhau. Phê duyệt là quyết định đồng ý nội bộ, được ghi nhận bằng thông điệp dữ liệu có người duyệt và thời điểm; Luật Giao dịch điện tử 20/2023/QH15 công nhận giá trị pháp lý của thông điệp dữ liệu. Với văn bản cần chữ ký để có giá trị với bên ngoài như hợp đồng lao động, phụ lục, quyết định, quy trình nên kết thúc bằng bước ký điện tử hoặc ký số."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đơn nghỉ phép, tăng ca, công tác: phê duyệt điện tử là đủ, kèm nhật ký.",
+          "Quyết định khen thưởng, điều động, bổ nhiệm: phê duyệt rồi ký số của người có thẩm quyền.",
+          "Hợp đồng, phụ lục: phê duyệt nội bộ rồi gửi ký điện tử cho cả hai bên theo BLLĐ 2019 Điều 14."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình triển khai 30 ngày"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ngày 1–5: Chọn quy trình và vẽ lại",
+            "text": "Chọn 2 quy trình ưu tiên cao nhất, vẽ luồng hiện tại, thống nhất ma trận thẩm quyền với ban giám đốc."
+          },
+          {
+            "title": "Ngày 6–12: Cấu hình và thử nội bộ",
+            "text": "Cấu hình biểu mẫu, bước duyệt, điều kiện, ủy quyền. HR và 2–3 quản lý thử với dữ liệu giả."
+          },
+          {
+            "title": "Ngày 13–15: Ban hành quy chế và hướng dẫn",
+            "text": "Ra quyết định áp dụng phê duyệt điện tử, hướng dẫn cài ứng dụng, video ngắn cho nhân viên."
+          },
+          {
+            "title": "Ngày 16–30: Chạy thật một kỳ công",
+            "text": "Ngừng nhận đơn giấy cho 2 quy trình đã chọn từ một ngày cụ thể. Theo dõi đơn quá hạn, hỗ trợ người gặp khó khăn."
+          },
+          {
+            "title": "Ngày 30: Đánh giá và mở rộng",
+            "text": "Đo thời gian duyệt, tỷ lệ duyệt đúng hạn, số lỗi bảng công; chọn quy trình tiếp theo."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy chế phê duyệt điện tử nên có gì?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phạm vi: các loại đơn, văn bản được phê duyệt điện tử; thời điểm ngừng dùng bản giấy.",
+          "Ma trận thẩm quyền và điều kiện thêm bước.",
+          "Quy định ủy quyền: hình thức, thời hạn, phạm vi, lưu vết.",
+          "Thời hạn xử lý từng loại đơn và cơ chế leo thang khi quá hạn.",
+          "Giá trị của phê duyệt điện tử: tương đương chữ ký trên đơn giấy cho mục đích nội bộ.",
+          "Lưu trữ, phân quyền xem, xuất dữ liệu khi cần giải trình.",
+          "Trách nhiệm của người duyệt và người tạo đơn khi thông tin sai."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Đo lường hiệu quả sau khi số hóa"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Mục tiêu gợi ý"
+        ],
+        "rows": [
+          [
+            "Thời gian duyệt trung bình",
+            "Tổng thời gian từ gửi đến duyệt ÷ Số đơn",
+            "Dưới 1 ngày làm việc"
+          ],
+          [
+            "Tỷ lệ duyệt đúng hạn",
+            "Số đơn duyệt trong thời hạn ÷ Tổng số đơn",
+            "Trên 90%"
+          ],
+          [
+            "Tỷ lệ tăng ca duyệt trước",
+            "Số đơn tăng ca duyệt trước giờ làm ÷ Tổng đơn tăng ca",
+            "Trên 95%"
+          ],
+          [
+            "Số nhân viên vượt giới hạn tăng ca",
+            "Đếm theo tháng",
+            "0"
+          ],
+          [
+            "Số giờ HR nhập lại đơn",
+            "Ghi nhận theo tháng",
+            "Giảm trên 80%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: trong tháng đầu sau khi số hóa, công ty logistics có 580 đơn, 530 đơn duyệt trong thời hạn, tỷ lệ 91%. Tỷ lệ tăng ca duyệt trước đạt 88%, chủ yếu do một kho chưa quen; HR tập trung hỗ trợ kho này ở tháng thứ hai."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số hóa nguyên quy trình giấy với quá nhiều bước, chỉ chuyển nơi chờ từ bàn giấy sang điện thoại.",
+          "Không cấu hình ủy quyền, đơn vẫn nằm chờ khi quản lý đi công tác.",
+          "Vẫn nhận đơn giấy song song quá lâu, tạo hai nguồn dữ liệu.",
+          "Không đặt thời hạn và leo thang, đơn quá hạn không ai biết.",
+          "Quản lý duyệt hàng loạt không đọc, mất ý nghĩa kiểm soát.",
+          "Không đào tạo nhân viên tuyến đầu, họ quay lại nhắn tin xin phép qua nhóm chat."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có phân hệ đơn từ và quy trình duyệt để cấu hình biểu mẫu, bước duyệt, điều kiện, ủy quyền và thời hạn cho nghỉ phép, tăng ca, công tác, giải trình chấm công và các đề xuất khác. Nhân viên gửi đơn và quản lý duyệt trên ứng dụng di động; đơn đã duyệt đi thẳng vào bảng công và kỳ tính lương. Văn bản cần ký có thể chuyển sang bước chữ ký điện tử. Doanh nghiệp tự xác định ma trận thẩm quyền và quy chế phê duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phê duyệt điện tử có giá trị như chữ ký trên đơn giấy không?",
+        "a": "Với mục đích nội bộ, thông điệp dữ liệu có người duyệt và thời điểm được Luật Giao dịch điện tử 2023 công nhận. Doanh nghiệp nên quy định rõ trong quy chế phê duyệt điện tử."
+      },
+      {
+        "q": "Đơn tăng ca có bắt buộc phải duyệt trước không?",
+        "a": "BLLĐ 2019 Điều 107 yêu cầu sự đồng ý của người lao động và giới hạn giờ làm thêm. Duyệt trước giúp doanh nghiệp kiểm soát chi phí và tránh vượt giới hạn."
+      },
+      {
+        "q": "Quản lý vắng mặt thì ai duyệt đơn?",
+        "a": "Cấu hình ủy quyền có thời hạn cho người thay thế, hoặc cơ chế leo thang tự động lên cấp trên khi quá thời hạn xử lý."
+      },
+      {
+        "q": "Nên số hóa quy trình nào đầu tiên?",
+        "a": "Thường là đơn tăng ca và nghỉ phép vì tần suất cao, ảnh hưởng trực tiếp đến bảng công, lương và giới hạn pháp luật."
+      },
+      {
+        "q": "Bao lâu thì ngừng nhận đơn giấy?",
+        "a": "Sau 1–2 tuần thử nghiệm, nên ấn định một ngày cụ thể và thông báo trước để tránh hai nguồn dữ liệu song song."
+      }
+    ]
+  },
+  "en": {
+    "slug": "digital-approval-workflows",
+    "title": "Digitising approvals: no more chasing managers for signatures",
+    "description": "Digitise leave, overtime, requests and contracts: an authority matrix, conditions, delegation, deadlines, overtime cap controls, a 30-day rollout, metrics.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "On the 26th, the payroll specialist at a 350-person logistics company receives a pile of 140 paper overtime slips. A third lack the warehouse manager's signature because he has been in Da Nang all week. Twenty were signed yesterday for overtime worked weeks ago. Seven employees have passed 40 hours of overtime this month, and nobody noticed until the hand count. Paying as slipped breaches the overtime cap, and refusing to pay invites complaints for hours actually worked. Payroll is two days late."
+      },
+      {
+        "type": "h2",
+        "text": "The real cost of paper approvals"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cost",
+          "Symptom",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Waiting",
+            "Forms sit with absent signers",
+            "Staff cannot plan"
+          ],
+          [
+            "Approval after the fact",
+            "Overtime signed afterwards",
+            "No control of cost or legal caps"
+          ],
+          [
+            "Loss",
+            "Forms lost between sites",
+            "Disputes"
+          ],
+          [
+            "Re-keying",
+            "HR types every slip",
+            "Errors and late payroll"
+          ],
+          [
+            "No audit trail",
+            "Who approved, when?",
+            "Weak defence in inspections"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Monthly cost = requests × handling time × hourly cost. 600 requests × 0.25 h × VND 70,000 = VND 10.5m a month, or VND 126m a year."
+      },
+      {
+        "type": "h2",
+        "text": "What to digitise first"
+      },
+      {
+        "type": "p",
+        "text": "Score each process 1–3 on frequency, payroll impact and legal risk, then multiply."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Process",
+          "Frequency",
+          "Payroll",
+          "Legal",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "Overtime",
+            "3",
+            "3",
+            "3",
+            "27"
+          ],
+          [
+            "Leave",
+            "3",
+            "3",
+            "2",
+            "18"
+          ],
+          [
+            "Missed clock-in",
+            "3",
+            "3",
+            "1",
+            "9"
+          ],
+          [
+            "Travel and advances",
+            "2",
+            "2",
+            "1",
+            "4"
+          ],
+          [
+            "Hiring requests",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Raises and annexes",
+            "1",
+            "3",
+            "2",
+            "6"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Overtime needs consent and stays within caps",
+        "text": "Labour Code Article 107 requires the employee's consent and caps overtime at 50% of normal daily hours, 40 h a month and 200 h a year (300 h for listed sectors under Decree 145/2020, with notification). Article 98 sets pay at ≥150%, 200% and 300%. Approving before the work is done is how you control both."
+      },
+      {
+        "type": "h2",
+        "text": "Designing a digital workflow"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "approval-flow",
+          "kind": "flow",
+          "title": "Conditional overtime approval flow",
+          "caption": "A conditional workflow: only requests above a threshold go to the director, reducing load on leadership.",
+          "alt": "Overtime approval flow: employee submits, team lead approves, hours threshold check, director approves only above the threshold, data flows automatically into the timesheet.",
+          "steps": [
+            {
+              "label": "Submit",
+              "detail": "Employee creates it on mobile"
+            },
+            {
+              "label": "Team lead",
+              "detail": "Approve or return with comment"
+            },
+            {
+              "label": "Condition",
+              "detail": "Over 20 hours this month?"
+            },
+            {
+              "label": "Director",
+              "detail": "Only above the threshold"
+            },
+            {
+              "label": "Timesheet",
+              "detail": "Automatic, no re-keying"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Initiator and form, with required fields.",
+          "Approval steps, sequential or parallel.",
+          "Conditions, for example a director step above 20 overtime hours a month.",
+          "Delegation for absences.",
+          "Deadlines and escalation."
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Request",
+          "Step 1",
+          "Step 2 (conditional)",
+          "Deadline"
+        ],
+        "rows": [
+          [
+            "Leave up to 2 days",
+            "Line manager",
+            "—",
+            "1 working day"
+          ],
+          [
+            "Leave over 2 days",
+            "Line manager",
+            "Department head",
+            "2 working days"
+          ],
+          [
+            "Overtime (month ≤ 20 h)",
+            "Shift lead",
+            "—",
+            "Before the shift"
+          ],
+          [
+            "Overtime (month > 20 h)",
+            "Shift lead",
+            "Division director; blocked above 40 h",
+            "Before the shift"
+          ],
+          [
+            "Domestic travel",
+            "Line manager",
+            "Accounting if there is an advance",
+            "2 working days"
+          ],
+          [
+            "Salary annex",
+            "Department head",
+            "HR, director",
+            "5 working days"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Build hard limits into the flow",
+        "text": "Show the employee's running overtime total on the form and block submission above 40 h a month or 200 h a year."
+      },
+      {
+        "type": "h2",
+        "text": "One overtime request, end to end"
+      },
+      {
+        "type": "p",
+        "text": "Tuesday, 2 pm: a warehouse must ship three extra containers overnight. The shift lead creates one request for 12 people, 6–9 pm. The app shows each person's monthly total. Two are at 38 hours, so the lead swaps them for others. The ten workers confirm consent on their phones. Because three of them are above 20 hours this month, a director step is added automatically. The director approves from a meeting in Hanoi at 3:10 pm. Clock-out data is matched to the approved request, and at month end the hours reach the timesheet at 150%. No paper, no phone calls."
+      },
+      {
+        "type": "h3",
+        "text": "Exceptions: emergencies with no time to approve"
+      },
+      {
+        "type": "p",
+        "text": "Allow shift leads to call emergency overtime, but require a follow-up request within 24 hours with a reason. Flag those requests separately. A unit with a persistently high share of follow-ups has a workforce planning problem, not an exception."
+      },
+      {
+        "type": "h2",
+        "text": "Approval vs e-signature"
+      },
+      {
+        "type": "p",
+        "text": "Approval is an internal decision, recorded as a data message with approver and time. Data messages are valid under the E-Transactions Law 20/2023/QH15. Documents that need a signature to be valid externally should end with an e-signature step."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Leave, overtime, travel: electronic approval with a log.",
+          "Awards, transfers, appointments: approval, then the signatory's digital signature.",
+          "Contracts and annexes: internal approval, then e-signing by both parties (Labour Code Art. 14)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A 30-day rollout"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Days 1–5: choose and redraw",
+            "text": "Pick two top-priority processes and agree the authority matrix."
+          },
+          {
+            "title": "Days 6–12: configure and test",
+            "text": "Forms, steps, conditions and delegation, tested by HR and 2–3 managers."
+          },
+          {
+            "title": "Days 13–15: policy and guides",
+            "text": "A decision to adopt, app install help and a short video."
+          },
+          {
+            "title": "Days 16–30: run one real cycle",
+            "text": "Stop accepting paper from a fixed date and support stragglers."
+          },
+          {
+            "title": "Day 30: review and extend",
+            "text": "Measure, then choose the next process."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What the policy should say"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scope and the paper cut-off date.",
+          "The authority matrix and its conditions.",
+          "Delegation rules, with logs.",
+          "Deadlines and escalation.",
+          "That electronic approval equals a signature for internal purposes.",
+          "Storage, access and export.",
+          "Responsibilities when information is wrong."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Metrics"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Target"
+        ],
+        "rows": [
+          [
+            "Average approval time",
+            "Total wait ÷ requests",
+            "Under 1 working day"
+          ],
+          [
+            "On-time approvals",
+            "On time ÷ total",
+            "Over 90%"
+          ],
+          [
+            "Overtime approved in advance",
+            "Pre-approved ÷ all overtime",
+            "Over 95%"
+          ],
+          [
+            "Staff over the overtime cap",
+            "Count per month",
+            "0"
+          ],
+          [
+            "HR re-keying hours",
+            "Per month",
+            "Down by more than 80%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In month one: 530 of 580 requests on time (91%), and 88% of overtime pre-approved, mostly lagging at one warehouse."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying a bloated paper flow onto phones.",
+          "No delegation.",
+          "Running paper in parallel for too long.",
+          "No deadlines or escalation.",
+          "Bulk approval without reading.",
+          "Not training frontline staff, who go back to chat messages."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's requests and approval workflow modules configure forms, steps, conditions, delegation and deadlines for leave, overtime, travel, missed clock-ins and other requests. Staff submit and managers approve on the mobile app, and approved items flow straight into timesheets and payroll. Documents that need signing can move on to an e-signature step. You define the authority matrix and policy."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is electronic approval as valid as a signature on paper?",
+        "a": "For internal purposes, a data message with approver and timestamp is recognised under the 2023 E-Transactions Law. State this in your policy."
+      },
+      {
+        "q": "Must overtime be approved in advance?",
+        "a": "Article 107 requires consent and sets caps. Prior approval is how you control cost and stay within them."
+      },
+      {
+        "q": "Who approves when a manager is away?",
+        "a": "Time-limited delegation, or automatic escalation when the deadline passes."
+      },
+      {
+        "q": "Which process first?",
+        "a": "Usually overtime and leave: high volume, direct payroll impact and legal limits."
+      },
+      {
+        "q": "When do we stop accepting paper?",
+        "a": "After 1–2 weeks of testing, set and announce a fixed date."
+      }
+    ]
+  }
+}

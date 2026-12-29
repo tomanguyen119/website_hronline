@@ -1,0 +1,648 @@
+{
+  "key": "electronic-contract-benefits",
+  "published": "2026-03-09",
+  "updated": "2026-12-27",
+  "cover": "signDocument",
+  "modules": [
+    "esign",
+    "core-hr"
+  ],
+  "related": [
+    "electronic-labor-contract-decree-337",
+    "digital-signatures-in-hr",
+    "employment-contract-types",
+    "employment-contract-template",
+    "hr-records-retention",
+    "digital-approval-workflows"
+  ],
+  "vi": {
+    "slug": "4-loi-ich-vuot-troi-khi-chuyen-sang-hop-dong-dien-tu",
+    "title": "4 lợi ích rõ rệt khi chuyển sang hợp đồng điện tử và cách triển khai",
+    "description": "Hợp đồng lao động điện tử theo BLLĐ 2019 Điều 14 và NĐ 337/2025: 4 lợi ích đo được, cách tính chi phí, lộ trình 5 bước, checklist pháp lý và lỗi hay gặp.",
+    "metaTitle": "4 lợi ích của hợp đồng điện tử và cách triển khai",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng 12, phòng nhân sự của một công ty bán lẻ có 300 nhân viên ở 12 cửa hàng phải gia hạn 80 hợp đồng lao động và phát hành gần 300 phụ lục điều chỉnh lương theo lương tối thiểu vùng mới. Chuyên viên C&B in từng bộ, gửi xe về cửa hàng, chờ nhân viên ký, rồi gom lại trình giám đốc. Đến giữa tháng 1 vẫn còn 40 bộ chưa về, hai bộ thất lạc, và một nhân viên nghỉ việc khẳng định mình chưa từng ký phụ lục giảm phụ cấp. Đây là điểm đau thật của hợp đồng giấy: không phải tiền in ấn, mà là thời gian chết, rủi ro mất chứng cứ và việc HR không biết chính xác bộ hồ sơ nào đang nằm ở đâu."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết này phân tích bốn lợi ích có thể đo được khi chuyển sang hợp đồng điện tử, cách tính chi phí trước và sau, cơ sở pháp lý đang áp dụng tại Việt Nam cuối năm 2026, lộ trình chuyển đổi năm bước và những lỗi khiến dự án hợp đồng điện tử bị “treo” giữa chừng."
+      },
+      {
+        "type": "h2",
+        "text": "Hợp đồng lao động điện tử có giá trị pháp lý không?"
+      },
+      {
+        "type": "p",
+        "text": "Có. Điều 14 Bộ luật Lao động 2019 quy định hợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu theo quy định của pháp luật về giao dịch điện tử có giá trị như hợp đồng lao động bằng văn bản. Luật Giao dịch điện tử số 20/2023/QH15 (hiệu lực từ 01/7/2024) xác nhận giá trị pháp lý của thông điệp dữ liệu và chữ ký điện tử. Riêng hợp đồng lao động điện tử, Nghị định 337/2025/NĐ-CP có hiệu lực từ 01/01/2026 quy định chi tiết việc giao kết, lưu trữ và kết nối với nền tảng hợp đồng lao động điện tử quốc gia."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Văn bản",
+          "Nội dung chính với HR",
+          "Hiệu lực"
+        ],
+        "rows": [
+          [
+            "BLLĐ 2019, Điều 14",
+            "Hợp đồng điện tử có giá trị như hợp đồng bằng văn bản",
+            "01/01/2021"
+          ],
+          [
+            "Luật Giao dịch điện tử 20/2023/QH15",
+            "Giá trị pháp lý của thông điệp dữ liệu, chữ ký điện tử",
+            "01/7/2024"
+          ],
+          [
+            "Nghị định 337/2025/NĐ-CP",
+            "Giao kết, lưu trữ hợp đồng lao động điện tử; nền tảng quốc gia",
+            "01/01/2026"
+          ],
+          [
+            "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15",
+            "Cơ sở hợp pháp khi xử lý dữ liệu người lao động",
+            "01/01/2026"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Lưu ý chuyển tiếp",
+        "text": "Theo thông tin tổng hợp về Nghị định 337/2025, hợp đồng lao động điện tử đã ký trước 01/01/2026 tiếp tục thực hiện đến hết hạn, và nền tảng hợp đồng lao động điện tử quốc gia vận hành chậm nhất từ 01/7/2026. Quy trình kết nối cụ thể có thể thay đổi theo hướng dẫn của Bộ Nội vụ; doanh nghiệp nên đối chiếu văn bản gốc trước khi chốt quy chế nội bộ."
+      },
+      {
+        "type": "p",
+        "text": "Với hợp đồng thử việc, thỏa thuận bảo mật, biên bản bàn giao tài sản hay quyết định nội bộ, nguyên tắc chung của Luật Giao dịch điện tử vẫn áp dụng: văn bản điện tử được chấp nhận khi bảo đảm tính toàn vẹn, xác định được người ký và truy cập được để sử dụng khi cần."
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích 1: Rút ngắn vòng ký từ nhiều ngày xuống trong ngày"
+      },
+      {
+        "type": "p",
+        "text": "Với hợp đồng giấy, thời gian từ lúc soạn đến khi đủ chữ ký phụ thuộc vào người chậm nhất trong chuỗi: giám đốc đi công tác, quản lý cửa hàng nghỉ phép, nhân viên làm ca đêm. Hợp đồng điện tử cho phép gửi yêu cầu ký đến đúng người theo đúng thứ tự, nhắc tự động khi quá hạn và ký trên điện thoại ở bất cứ đâu."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhân viên mới ký hợp đồng trước ngày đi làm đầu tiên, HR có thể báo tăng BHXH đúng tháng thay vì chờ bản giấy quay về.",
+          "Đợt điều chỉnh lương hàng loạt phát hành phụ lục cho hàng trăm người cùng lúc từ một mẫu, mỗi người nhận đúng phiên bản của mình.",
+          "Người ký vắng mặt có thể ủy quyền theo quy chế nội bộ, mọi bước ủy quyền đều có lưu vết.",
+          "HR nhìn thấy ngay ai chưa ký để nhắc riêng, thay vì gọi điện hỏi từng chi nhánh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích 2: Giảm chi phí trực tiếp và chi phí ẩn"
+      },
+      {
+        "type": "p",
+        "text": "Chi phí in, mực, chuyển phát và tủ lưu trữ là phần dễ thấy. Phần lớn hơn là giờ công của chuyên viên nhân sự: in, đóng dấu giáp lai, đi trình ký, scan, nhập lại thông tin vào Excel, tìm lại hồ sơ khi cần. Cách đơn giản nhất để thuyết phục ban giám đốc là tự tính trên số liệu của chính doanh nghiệp."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "contract-cost",
+          "kind": "bars",
+          "title": "Thời gian xử lý một bộ hợp đồng (phút)",
+          "caption": "Ví dụ giả định: thời gian chuyên viên nhân sự dành cho một bộ hợp đồng gồm in, trình ký, theo dõi, scan và lưu trữ.",
+          "alt": "Biểu đồ cột ví dụ giả định so sánh thời gian xử lý một bộ hợp đồng: hợp đồng giấy khoảng 45 phút, hợp đồng điện tử khoảng 10 phút.",
+          "unit": "phút",
+          "items": [
+            {
+              "label": "Hợp đồng giấy",
+              "value": 45,
+              "tone": "muted"
+            },
+            {
+              "label": "Hợp đồng điện tử",
+              "value": 10,
+              "tone": "accent"
+            }
+          ],
+          "note": "Ví dụ giả định"
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Công thức ước tính chi phí một năm"
+      },
+      {
+        "type": "p",
+        "text": "Chi phí năm = Số bộ hồ sơ × (Thời gian xử lý mỗi bộ × Chi phí một giờ công + Chi phí vật tư và chuyển phát mỗi bộ)."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định cho doanh nghiệp 300 người: mỗi năm có khoảng 120 hợp đồng mới và gia hạn, 300 phụ lục, 150 quyết định và cam kết, tổng 570 bộ. Với hợp đồng giấy, mỗi bộ mất khoảng 45 phút cho in, trình ký, scan và lưu; chi phí một giờ công của chuyên viên là 80.000 đồng; vật tư và chuyển phát 15.000 đồng mỗi bộ."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản mục",
+          "Hợp đồng giấy",
+          "Hợp đồng điện tử"
+        ],
+        "rows": [
+          [
+            "Thời gian mỗi bộ",
+            "45 phút",
+            "10 phút"
+          ],
+          [
+            "Giờ công một năm (570 bộ)",
+            "427,5 giờ",
+            "95 giờ"
+          ],
+          [
+            "Chi phí giờ công (80.000 đ/giờ)",
+            "34.200.000 đ",
+            "7.600.000 đ"
+          ],
+          [
+            "Vật tư, chuyển phát",
+            "8.550.000 đ",
+            "gần như bằng 0"
+          ],
+          [
+            "Tổng ước tính",
+            "42.750.000 đ",
+            "7.600.000 đ + phí nền tảng ký"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Con số chênh lệch khoảng 35 triệu đồng một năm chưa tính chi phí khó đo hơn: nhân viên làm việc khi chưa có hợp đồng ký đủ, báo tăng BHXH trễ, hay một vụ tranh chấp vì thất lạc phụ lục. Khi trình ngân sách, hãy thay các thông số bằng số liệu thật của doanh nghiệp và cộng phí dịch vụ chữ ký số, chữ ký điện tử mà nhà cung cấp báo giá."
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích 3: Lưu trữ tập trung, tra cứu trong vài giây"
+      },
+      {
+        "type": "p",
+        "text": "Hồ sơ giấy thường nằm rải rác ở văn phòng chính, chi nhánh và tủ cá nhân của quản lý. Khi thanh tra lao động hoặc cơ quan BHXH yêu cầu xuất trình hợp đồng của một nhóm nhân viên, HR mất cả ngày lục tủ. Với hợp đồng điện tử, mỗi văn bản gắn với hồ sơ nhân viên, tìm được theo tên, mã, phòng ban, loại hợp đồng hoặc ngày hết hạn."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cảnh báo hợp đồng sắp hết hạn để kịp đánh giá, gia hạn hoặc chuyển sang hợp đồng không xác định thời hạn đúng Điều 20 BLLĐ 2019 (sau hai lần ký hợp đồng xác định thời hạn).",
+          "Phân quyền xem theo vai trò: quản lý trực tiếp không xem được mức lương của bộ phận khác.",
+          "Sao lưu định kỳ, không còn rủi ro cháy, ẩm mốc, mối mọt.",
+          "Khi nhân viên nghỉ việc, toàn bộ hợp đồng, phụ lục, quyết định được xuất một lần để lưu trữ theo thời hạn quy định."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích 4: Bằng chứng rõ ràng khi có tranh chấp"
+      },
+      {
+        "type": "p",
+        "text": "Chữ ký tay trên giấy có thể bị chối, bản scan có thể bị nghi chỉnh sửa. Hợp đồng điện tử ký bằng chữ ký số hoặc chữ ký điện tử có xác thực lưu lại thời điểm ký, người ký, địa chỉ thiết bị và dấu hiệu toàn vẹn của tài liệu. Nếu văn bản bị thay đổi sau khi ký, hệ thống phát hiện được."
+      },
+      {
+        "type": "p",
+        "text": "Quay lại tình huống đầu bài: nhân viên khẳng định chưa ký phụ lục giảm phụ cấp. Với bản giấy thất lạc, doanh nghiệp gần như không có gì để chứng minh. Với bản điện tử, nhật ký ký cho thấy thời điểm nhân viên mở tài liệu, xác thực OTP và ký, kèm bản gốc không bị sửa. Tranh chấp có thể kết thúc ngay trong buổi làm việc với nhân viên."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chọn đúng loại chữ ký cho đúng loại văn bản",
+        "text": "Hợp đồng lao động, phụ lục lương, thỏa thuận bảo mật nên dùng chữ ký số hoặc chữ ký điện tử có xác thực mạnh. Văn bản nội bộ ít rủi ro như xác nhận đã đọc nội quy có thể dùng xác nhận điện tử đơn giản kèm nhật ký truy cập. Xem thêm bài phân biệt chữ ký số và chữ ký điện tử trong HR."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình chuyển đổi trong 5 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Rà soát loại văn bản và khối lượng",
+            "text": "Liệt kê hợp đồng, phụ lục, quyết định, cam kết; đếm số lượng mỗi năm và số bước ký của từng loại. Bắt đầu với văn bản khối lượng lớn, mẫu ổn định như phụ lục điều chỉnh lương."
+          },
+          {
+            "title": "Chuẩn hóa mẫu và trường dữ liệu",
+            "text": "Mỗi mẫu có trường tự điền từ hồ sơ nhân viên: họ tên, chức danh, mức lương, phụ cấp, ngày hiệu lực. Mẫu càng chuẩn, lỗi nhập liệu càng ít."
+          },
+          {
+            "title": "Ban hành quy chế ký điện tử",
+            "text": "Quy định loại văn bản nào ký điện tử, ai có thẩm quyền ký, ủy quyền thế nào, lưu trữ ở đâu, ai được xem. Quy chế là căn cứ nội bộ khi có tranh chấp."
+          },
+          {
+            "title": "Thí điểm một bộ phận trong 30 ngày",
+            "text": "Chọn một chi nhánh hoặc khối có nhiều nhân viên trẻ, quen điện thoại. Đo thời gian ký, tỷ lệ ký đúng hạn, số câu hỏi hỗ trợ."
+          },
+          {
+            "title": "Mở rộng và kết nối dữ liệu",
+            "text": "Mở rộng toàn công ty, kết nối hợp đồng với hồ sơ nhân sự, tính lương và BHXH để thay đổi lương trên phụ lục tự động cập nhật vào kỳ lương có hiệu lực."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Checklist trước khi ký hợp đồng điện tử đầu tiên"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã có mẫu hợp đồng đủ nội dung bắt buộc theo Điều 21 BLLĐ 2019.",
+          "Đã xác định phương thức xác thực người ký (OTP, chữ ký số cá nhân, eKYC).",
+          "Đã có quy chế ký điện tử được người có thẩm quyền phê duyệt.",
+          "Đã thông báo cho nhân viên về việc xử lý dữ liệu cá nhân phục vụ ký kết, theo Luật 91/2025/QH15.",
+          "Đã kiểm tra cách xuất bản lưu trữ và bản in khi cơ quan chức năng yêu cầu.",
+          "Đã có phương án cho nhân viên không dùng được điện thoại thông minh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp khi chuyển sang hợp đồng điện tử"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lỗi",
+          "Hậu quả",
+          "Cách tránh"
+        ],
+        "rows": [
+          [
+            "Chỉ scan hợp đồng giấy rồi gọi là “điện tử”",
+            "Không có giá trị chứng cứ cao hơn bản giấy",
+            "Ký trực tiếp trên tài liệu điện tử có xác thực"
+          ],
+          [
+            "Dùng email cá nhân, không xác thực người ký",
+            "Khó chứng minh ai đã ký",
+            "Dùng OTP hoặc chữ ký số gắn với danh tính"
+          ],
+          [
+            "Không có quy chế nội bộ",
+            "Tranh cãi về thẩm quyền, ủy quyền",
+            "Ban hành quy chế trước khi triển khai"
+          ],
+          [
+            "Bỏ quên nhân viên lớn tuổi, ít dùng điện thoại",
+            "Ký chậm, khiếu nại",
+            "Hướng dẫn trực tiếp, giữ kênh dự phòng"
+          ],
+          [
+            "Lưu file rời rạc trên máy cá nhân",
+            "Mất dữ liệu, lộ thông tin lương",
+            "Lưu tập trung, phân quyền, sao lưu"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không nên chuyển toàn bộ trong một đêm",
+        "text": "Chuyển đổi đồng loạt mọi loại văn bản ngay tháng đầu tiên thường gây quá tải hỗ trợ và làm nhân viên mất niềm tin vào hệ thống. Hãy đi từng nhóm văn bản, đo kết quả rồi mới mở rộng."
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có phân hệ hồ sơ nhân sự và hợp đồng, kết hợp chữ ký điện tử và quy trình duyệt. HR tạo hợp đồng, phụ lục từ mẫu với dữ liệu lấy từ hồ sơ nhân viên, gửi ký theo thứ tự, theo dõi trạng thái và nhận cảnh báo hợp đồng sắp hết hạn. Văn bản đã ký được lưu vào hồ sơ điện tử của từng người, có phân quyền xem, và thay đổi lương trên phụ lục được dùng cho phân hệ tính lương. Doanh nghiệp vẫn cần tự xây dựng quy chế ký điện tử và kiểm tra yêu cầu kết nối với nền tảng hợp đồng lao động điện tử quốc gia theo hướng dẫn hiện hành."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hợp đồng lao động điện tử có cần in ra và đóng dấu không?",
+        "a": "Không bắt buộc. Điều 14 BLLĐ 2019 cho hợp đồng điện tử giá trị như văn bản giấy. Doanh nghiệp chỉ cần xuất bản điện tử hoặc bản in có xác nhận khi cơ quan chức năng yêu cầu."
+      },
+      {
+        "q": "Nhân viên không có chữ ký số cá nhân thì ký thế nào?",
+        "a": "Có thể dùng chữ ký điện tử có xác thực như OTP qua số điện thoại hoặc eKYC do nhà cung cấp dịch vụ cung cấp. Doanh nghiệp nên quy định rõ phương thức này trong quy chế ký điện tử."
+      },
+      {
+        "q": "Hợp đồng điện tử ký trước năm 2026 có phải ký lại không?",
+        "a": "Theo thông tin về Nghị định 337/2025, hợp đồng điện tử ký trước 01/01/2026 tiếp tục thực hiện đến khi hết hạn. Doanh nghiệp nên kiểm tra văn bản gốc và hướng dẫn mới nhất."
+      },
+      {
+        "q": "Có thể ký điện tử với một phần nhân viên và giấy với phần còn lại không?",
+        "a": "Có. Nhiều doanh nghiệp chạy song song trong giai đoạn chuyển đổi. Điều quan trọng là mỗi nhân viên có một bộ hồ sơ thống nhất và quy chế nêu rõ loại văn bản nào ký theo cách nào."
+      },
+      {
+        "q": "Hợp đồng điện tử phải lưu trữ bao lâu?",
+        "a": "Thời hạn lưu trữ phụ thuộc loại hồ sơ và mục đích sử dụng, như hồ sơ BHXH, thuế. Xem bài về thời hạn lưu hồ sơ nhân sự và áp dụng thống nhất cho cả bản giấy và bản điện tử."
+      }
+    ]
+  },
+  "en": {
+    "slug": "electronic-contract-benefits",
+    "title": "4 clear benefits of switching to electronic contracts and how to roll out",
+    "description": "Electronic labour contracts in Vietnam (Labour Code Art. 14, Decree 337/2025): four measurable benefits, a cost formula, a 5-step rollout, mistakes.",
+    "metaTitle": "4 benefits of electronic contracts and how to roll them out",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "It is December at a retail company with 300 staff across 12 stores. HR must renew 80 labour contracts and issue almost 300 salary annexes for the new regional minimum wage. The C&B specialist prints every set, sends them out by courier, waits for staff to sign and collects them for the director. By mid-January, 40 sets are still missing and two are lost. Then a departing employee insists she never signed the annex that reduced her allowance. That is the real pain of paper contracts. Printing costs are not the main issue. The bigger problems are idle time, lost evidence and an HR team that cannot say where each file is."
+      },
+      {
+        "type": "p",
+        "text": "This article covers four measurable benefits of electronic contracts, a way to compare costs before and after, the legal basis in Vietnam at the end of 2026, a five-step rollout and the mistakes that stall such projects."
+      },
+      {
+        "type": "h2",
+        "text": "Are electronic labour contracts legally valid?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. Article 14 of the 2019 Labour Code says a labour contract concluded electronically as a data message is as valid as a written contract. The Law on Electronic Transactions No. 20/2023/QH15, in force since 1 July 2024, confirms that data messages and e-signatures are legally valid. Decree 337/2025/ND-CP, effective 1 January 2026, sets out how electronic labour contracts are concluded and stored, and how they link to the national e-contract platform."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Instrument",
+          "What it means for HR",
+          "Effective"
+        ],
+        "rows": [
+          [
+            "Labour Code 2019, Art. 14",
+            "E-contracts are as valid as written ones",
+            "01/01/2021"
+          ],
+          [
+            "Law on E-Transactions 20/2023/QH15",
+            "Data messages and e-signatures are legally valid",
+            "01/07/2024"
+          ],
+          [
+            "Decree 337/2025/ND-CP",
+            "How e-labour contracts are concluded and stored; national platform",
+            "01/01/2026"
+          ],
+          [
+            "Personal Data Protection Law 91/2025/QH15",
+            "Lawful basis for processing employee data",
+            "01/01/2026"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Transition note",
+        "text": "Summaries of Decree 337/2025 say that e-contracts signed before 1 January 2026 continue until they expire, and that the national platform must be running by 1 July 2026 at the latest. Connection steps may change with Ministry of Home Affairs guidance, so check the official text before you finalise internal rules."
+      },
+      {
+        "type": "h2",
+        "text": "Benefit 1: Signing cycles shrink from days to hours"
+      },
+      {
+        "type": "p",
+        "text": "A paper signing cycle moves at the pace of the slowest signer. Electronic contracts route each request to the right person in the right order. They send automatic reminders and can be signed on a phone."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "New hires sign before day one, so HR can register social insurance in the correct month.",
+          "A mass salary adjustment issues hundreds of personalised annexes from one template.",
+          "Absent signers delegate under internal rules, and every delegation is logged.",
+          "HR can see at a glance who has not signed yet."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Benefit 2: Lower direct and hidden costs"
+      },
+      {
+        "type": "p",
+        "text": "Paper, ink, couriers and cabinets are visible costs. The hidden cost is HR staff time. The most convincing way to make the case is to run the numbers on your own volumes."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "contract-cost",
+          "kind": "bars",
+          "title": "Handling time per contract set (minutes)",
+          "caption": "Hypothetical example: HR time spent on one contract set, including printing, routing, follow-up, scanning and filing.",
+          "alt": "Hypothetical bar chart comparing handling time per contract set: about 45 minutes for paper and about 10 minutes for electronic contracts.",
+          "unit": "minutes",
+          "items": [
+            {
+              "label": "Paper contract",
+              "value": 45,
+              "tone": "muted"
+            },
+            {
+              "label": "Electronic contract",
+              "value": 10,
+              "tone": "accent"
+            }
+          ],
+          "note": "Hypothetical example"
+        }
+      },
+      {
+        "type": "p",
+        "text": "Annual cost = number of document sets × (handling time per set × hourly staff cost + materials and courier per set)."
+      },
+      {
+        "type": "p",
+        "text": "Here is a hypothetical example for 300 staff. Each year there are 570 document sets, 45 minutes of handling per paper set, VND 80,000 per staff hour and VND 15,000 in materials per set."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Paper",
+          "Electronic"
+        ],
+        "rows": [
+          [
+            "Time per set",
+            "45 min",
+            "10 min"
+          ],
+          [
+            "Staff hours per year",
+            "427.5 h",
+            "95 h"
+          ],
+          [
+            "Staff cost",
+            "VND 34.2m",
+            "VND 7.6m"
+          ],
+          [
+            "Materials, courier",
+            "VND 8.55m",
+            "close to zero"
+          ],
+          [
+            "Estimated total",
+            "VND 42.75m",
+            "VND 7.6m + signing service fee"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The difference is about VND 35 million a year, before counting late insurance registration or a dispute over a lost annex. Replace the inputs with your own figures and add the vendor's quoted signing fee."
+      },
+      {
+        "type": "h2",
+        "text": "Benefit 3: Central storage, found in seconds"
+      },
+      {
+        "type": "p",
+        "text": "When a labour inspector asks for the contracts of a group of employees, paper archives can cost HR a full day. Electronic contracts sit in each employee's record. You can search them by name, ID, department, contract type or expiry date."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Expiry alerts help you renew on time and switch to an indefinite-term contract when Labour Code Article 20 requires it, after two fixed-term contracts.",
+          "Role-based access keeps salaries private.",
+          "Backups remove the risk of fire, damp and termites.",
+          "On exit, a person's whole file can be exported in one step."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Benefit 4: Clear evidence in a dispute"
+      },
+      {
+        "type": "p",
+        "text": "A handwritten signature can be denied, and a scan can be called edited. A contract signed with a digital signature or an authenticated e-signature records several things: when it was signed, who signed it, which device was used, and an integrity seal. Back in our opening case, the signing log shows when the employee opened the annex, confirmed the OTP and signed. It also shows that the document has not been altered since."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Match the signature to the document",
+        "text": "Use a digital signature or a strongly authenticated e-signature for contracts, salary annexes and NDAs. Simple electronic acknowledgement with an access log is usually enough for low-risk items such as confirming you have read the work rules."
+      },
+      {
+        "type": "h2",
+        "text": "A five-step rollout"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Inventory documents and volumes",
+            "text": "List contracts, annexes, decisions and undertakings with yearly counts and signing steps. Start with high-volume, stable templates."
+          },
+          {
+            "title": "Standardise templates and fields",
+            "text": "Auto-fill name, title, salary, allowances and effective date from the employee record."
+          },
+          {
+            "title": "Issue an e-signing policy",
+            "text": "Define which documents are signed electronically, who signs, how delegation works, and where files are stored."
+          },
+          {
+            "title": "Pilot one unit for 30 days",
+            "text": "Measure signing time, on-time rate and support requests."
+          },
+          {
+            "title": "Scale and connect data",
+            "text": "Link contracts to HR records, payroll and social insurance so that annex changes flow into the right pay period."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Checklist before your first e-contract"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The template has every item that Labour Code Article 21 requires.",
+          "The signer authentication method is chosen (OTP, personal digital signature, eKYC).",
+          "An approved e-signing policy is in place.",
+          "Employees have been informed about processing of their personal data under Law 91/2025/QH15.",
+          "You can export an archive copy and a print copy on request.",
+          "There is a fallback for staff without smartphones."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Scanning paper and calling it electronic",
+            "No stronger evidence than paper",
+            "Sign the electronic document with authentication"
+          ],
+          [
+            "Personal email, no signer authentication",
+            "Hard to prove who signed",
+            "OTP or identity-linked digital signature"
+          ],
+          [
+            "No internal policy",
+            "Disputes over authority",
+            "Issue the policy first"
+          ],
+          [
+            "Forgetting older staff",
+            "Delays, complaints",
+            "In-person help and a fallback channel"
+          ],
+          [
+            "Files scattered on laptops",
+            "Data loss, salary leaks",
+            "Central storage, permissions, backups"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not switch everything overnight",
+        "text": "Moving every document type in month one overloads support and erodes trust. Go one document group at a time."
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline combines employee records and contracts with e-signature and approval workflows. HR creates contracts and annexes from templates that are filled from the employee record. HR then sends them for signing in sequence, tracks their status and gets expiry alerts. Signed documents are stored in each person's record with access controls, and salary changes in an annex feed payroll. You still need your own e-signing policy and should check current guidance on connecting to the national platform."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do electronic labour contracts need to be printed and stamped?",
+        "a": "No. Labour Code Article 14 gives them the same validity as paper. You only export or print a certified copy when an authority asks."
+      },
+      {
+        "q": "How do employees without a personal digital signature sign?",
+        "a": "They can use an authenticated e-signature such as an SMS OTP or eKYC from a signing provider. State this method in your e-signing policy."
+      },
+      {
+        "q": "Must e-contracts signed before 2026 be re-signed?",
+        "a": "According to summaries of Decree 337/2025, they continue until expiry. Check the official text and latest guidance."
+      },
+      {
+        "q": "Can we run paper and electronic in parallel?",
+        "a": "Yes, many companies do during transition. Keep one consistent file per employee and define which documents use which method."
+      },
+      {
+        "q": "How long must e-contracts be kept?",
+        "a": "It depends on the record type and its use, such as social insurance or tax. Apply the same retention rules to paper and electronic copies."
+      }
+    ]
+  }
+}

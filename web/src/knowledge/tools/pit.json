@@ -1,0 +1,83 @@
+{
+ "key": "pit",
+ "calc": "pit",
+ "order": 5,
+ "popular": true,
+ "laws": [
+  "pit-law-2025",
+  "decree-253-2026",
+  "resolution-110-2025"
+ ],
+ "templates": [
+  "dependant-registration"
+ ],
+ "articles": [
+  "progressive-pit-rates",
+  "pit-finalization",
+  "family-deductions-dependants"
+ ],
+ "vi": {
+  "slug": "tinh-thue-tncn",
+  "title": "Tính thuế TNCN biểu lũy tiến 5 bậc",
+  "summary": "Nhập thu nhập tính thuế tháng, xem thuế phải nộp và cách chia theo từng bậc 5% – 35% theo Luật Thuế TNCN 2025.",
+  "pain": "Biểu thuế 7 bậc dùng suốt 15 năm đã thay bằng 5 bậc từ kỳ tính thuế 2026. Công thức rút gọn cũ trong Excel vẫn chạy nhưng cho ra số sai – và sai sót chỉ lộ ra khi quyết toán cuối năm.",
+  "how": [
+   "Bậc 1: đến 10 triệu – 5%. Bậc 2: trên 10 đến 30 triệu – 10%. Bậc 3: trên 30 đến 60 triệu – 20%. Bậc 4: trên 60 đến 100 triệu – 30%. Bậc 5: trên 100 triệu – 35%.",
+   "Công thức rút gọn: 5% × TN; 10% × TN − 0,5 triệu; 20% × TN − 3,5 triệu; 30% × TN − 9,5 triệu; 35% × TN − 14,5 triệu.",
+   "Thu nhập tính thuế = thu nhập chịu thuế − các khoản giảm trừ (gia cảnh, bảo hiểm bắt buộc, từ thiện, quỹ hưu trí tự nguyện theo quy định)."
+  ],
+  "example": "Thu nhập tính thuế 40.000.000 đ: 20% × 40.000.000 − 3.500.000 = 4.500.000 đ.",
+  "legal": [
+   {
+    "ref": "Luật Thuế TNCN 2025 (109/2025/QH15)",
+    "text": "Biểu thuế lũy tiến từng phần 5 bậc với thu nhập từ tiền lương, tiền công của cá nhân cư trú."
+   },
+   {
+    "ref": "NĐ 253/2026/NĐ-CP",
+    "text": "Hướng dẫn thu nhập chịu thuế, miễn thuế và khấu trừ."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Biểu 5 bậc áp dụng từ khi nào?",
+    "a": "Với thu nhập từ tiền lương, tiền công của cá nhân cư trú: từ kỳ tính thuế 2026, nên quyết toán năm 2026 đã dùng biểu mới."
+   },
+   {
+    "q": "Người nước ngoài có dùng biểu này không?",
+    "a": "Có nếu là cá nhân cư trú (ở Việt Nam từ 183 ngày trong năm hoặc có nơi ở thường xuyên). Cá nhân không cư trú chịu thuế suất 20% trên thu nhập."
+   }
+  ]
+ },
+ "en": {
+  "slug": "personal-income-tax-calculator",
+  "title": "Vietnam PIT calculator (5-bracket table)",
+  "summary": "Enter monthly taxable income and see the tax due and how it splits across the 5%–35% brackets of the 2025 PIT Law.",
+  "pain": "The 7-bracket table used for 15 years was replaced by 5 brackets from tax year 2026. Old Excel shortcuts still run but give wrong numbers – and the error only shows at year-end finalisation.",
+  "how": [
+   "Bracket 1: up to 10 million – 5%. Bracket 2: over 10 to 30 million – 10%. Bracket 3: over 30 to 60 million – 20%. Bracket 4: over 60 to 100 million – 30%. Bracket 5: over 100 million – 35%.",
+   "Shortcut: 5% × TI; 10% × TI − 0.5 million; 20% × TI − 3.5 million; 30% × TI − 9.5 million; 35% × TI − 14.5 million.",
+   "Taxable income = assessable income − deductions (family, compulsory insurance, charity, voluntary pension as allowed)."
+  ],
+  "example": "Taxable income VND 40,000,000: 20% × 40,000,000 − 3,500,000 = VND 4,500,000.",
+  "legal": [
+   {
+    "ref": "PIT Law 2025 (109/2025/QH15)",
+    "text": "5-bracket progressive table for residents’ employment income."
+   },
+   {
+    "ref": "Decree 253/2026/ND-CP",
+    "text": "Guidance on taxable and exempt income and withholding."
+   }
+  ],
+  "faq": [
+   {
+    "q": "When does the 5-bracket table apply?",
+    "a": "For residents’ employment income: from tax year 2026, so the 2026 finalisation already uses it."
+   },
+   {
+    "q": "Does it apply to foreigners?",
+    "a": "Yes, if they are tax residents (183 days or more in the year, or a regular residence). Non-residents pay 20% flat."
+   }
+  ]
+ }
+}

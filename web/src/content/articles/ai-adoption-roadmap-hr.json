@@ -1,0 +1,746 @@
+{
+  "key": "ai-adoption-roadmap-hr",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "aiProposals",
+  "modules": [
+    "ai",
+    "workflow"
+  ],
+  "related": [
+    "ai-automation-hr",
+    "ai-agents-in-hr",
+    "responsible-ai-in-hr",
+    "ai-literacy-for-hr"
+  ],
+  "vi": {
+    "slug": "lo-trinh-ung-dung-ai-trong-nhan-su",
+    "title": "Lộ trình ứng dụng AI trong phòng nhân sự 90 ngày: bắt đầu từ đâu",
+    "description": "Lộ trình 90 ngày đưa AI vào phòng nhân sự: ma trận ưu tiên giá trị và rủi ro, kế hoạch 3 giai đoạn, bảng đo thời gian tiết kiệm và điều kiện về dữ liệu.",
+    "metaTitle": "Lộ trình ứng dụng AI trong phòng nhân sự 90 ngày",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Sau một hội thảo về AI, tổng giám đốc giao cho trưởng phòng nhân sự: \"Quý tới phòng mình phải ứng dụng AI\". Không có ngân sách cụ thể, không có mục tiêu đo được, không ai nói nên bắt đầu từ việc gì. Trưởng phòng thử mua vài tài khoản AI cho cả phòng. Ba tháng sau, mỗi người dùng một kiểu, có người dán cả bảng lương vào, và báo cáo gửi tổng giám đốc chỉ có một câu: \"Phòng đã ứng dụng AI vào công việc\"."
+      },
+      {
+        "type": "p",
+        "text": "\"Ứng dụng AI\" không phải một dự án, mà là chuỗi quyết định nhỏ: làm việc gì trước, với dữ liệu nào, ai duyệt kết quả, đo bằng gì. Bài này đưa ra ma trận chọn việc theo giá trị và rủi ro, kế hoạch 90 ngày chia ba giai đoạn và bảng đo thời gian tiết kiệm để báo cáo bằng số liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Liệt kê việc trước, chọn công cụ sau"
+      },
+      {
+        "type": "p",
+        "text": "Bắt đầu bằng danh sách công việc của phòng nhân sự, không phải danh sách công cụ AI. Mỗi thành viên liệt kê các việc làm hằng tuần, hằng tháng, kèm thời gian ước tính. Với phòng 5 người, danh sách thường có 40–60 việc. Sau đó chấm từng việc theo hai trục: giá trị nếu AI hỗ trợ và rủi ro nếu AI làm sai."
+      },
+      {
+        "type": "h2",
+        "text": "Ma trận ưu tiên giá trị và rủi ro"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Giá trị",
+          "Rủi ro",
+          "Ví dụ việc",
+          "Cách làm"
+        ],
+        "rows": [
+          [
+            "Làm ngay",
+            "Cao",
+            "Thấp",
+            "Soạn thông báo, JD nháp, email mời phỏng vấn, tóm tắt biên bản họp, câu hỏi đào tạo",
+            "Dùng công cụ được duyệt, người đọc lại"
+          ],
+          [
+            "Làm có kiểm soát",
+            "Cao",
+            "Trung bình đến cao",
+            "Mã hóa góp ý khảo sát, gợi ý câu hỏi phỏng vấn, viết công thức Excel lương",
+            "Ẩn danh dữ liệu, kiểm thử, người duyệt có tên"
+          ],
+          [
+            "Làm sau",
+            "Thấp",
+            "Thấp",
+            "Đặt tiêu đề bản tin, gợi ý hoạt động gắn kết",
+            "Để tự do sử dụng, không đưa vào kế hoạch"
+          ],
+          [
+            "Không giao cho AI",
+            "Bất kỳ",
+            "Rất cao",
+            "Quyết định tuyển, đánh giá, kỷ luật, chấm dứt; tính lương chính thức; trả lời pháp lý cho tranh chấp",
+            "AI chỉ hỗ trợ nghiên cứu, con người quyết định"
+          ]
+        ],
+        "caption": "Ma trận tham khảo; doanh nghiệp tự chấm theo công việc và dữ liệu của mình."
+      },
+      {
+        "type": "p",
+        "text": "Cách chấm nhanh: giá trị = số giờ mỗi tháng × mức độ lặp lại; rủi ro = mức độ nhạy cảm của dữ liệu cộng hậu quả nếu sai. Chọn 3–5 việc ở nhóm \"Làm ngay\" cho giai đoạn đầu."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Điều kiện về dữ liệu và pháp lý",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực từ 01/01/2026 áp dụng cho mọi việc xử lý dữ liệu nhân viên, ứng viên bằng AI. Việt Nam đang hoàn thiện quy định riêng về trí tuệ nhân tạo; tên và nội dung văn bản chưa có trong bảng dữ kiện đã kiểm chứng của chúng tôi. Trước giai đoạn 2, cần có chính sách sử dụng AI và ý kiến pháp chế."
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch 90 ngày"
+      },
+      {
+        "type": "h3",
+        "text": "Giai đoạn 1 (ngày 1–30): Nền tảng và thắng nhanh"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tuần 1: Liệt kê và chấm điểm công việc",
+            "text": "Mỗi thành viên liệt kê việc và thời gian. Cả phòng chấm ma trận, chọn 3–5 việc \"Làm ngay\"."
+          },
+          {
+            "title": "Tuần 1: Đo mốc ban đầu",
+            "text": "Ghi thời gian hiện tại của các việc được chọn trong 1–2 tuần, để có số so sánh."
+          },
+          {
+            "title": "Tuần 2: Chọn công cụ và quy tắc tạm thời",
+            "text": "Chọn công cụ có tài khoản doanh nghiệp. Ban hành quy tắc tạm: không dán dữ liệu cá nhân, người đọc lại mọi nội dung gửi đi."
+          },
+          {
+            "title": "Tuần 2–3: Đào tạo ngắn",
+            "text": "Buổi 2 giờ về cấu trúc prompt, kiểm tra kết quả, bảo vệ dữ liệu."
+          },
+          {
+            "title": "Tuần 3–4: Áp dụng và ghi nhận",
+            "text": "Mỗi người dùng AI cho các việc đã chọn, ghi thời gian và chất lượng vào bảng chung. Thêm prompt tốt vào thư viện."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Giai đoạn 2 (ngày 31–60): Mở rộng có kiểm soát"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ban hành chính sách sử dụng AI",
+            "text": "Hoàn thiện từ quy tắc tạm, có bảng phân loại dữ liệu, lấy ý kiến pháp chế và các bộ phận."
+          },
+          {
+            "title": "Thêm 2–3 việc nhóm \"Làm có kiểm soát\"",
+            "text": "Ví dụ mã hóa góp ý khảo sát đã ẩn danh, viết công thức có kiểm thử. Mỗi việc có quy trình kiểm tra và người duyệt."
+          },
+          {
+            "title": "Chuẩn hóa quy trình",
+            "text": "Viết quy trình ngắn cho từng việc: đầu vào, prompt mẫu, bước kiểm tra, người duyệt, nơi lưu kết quả."
+          },
+          {
+            "title": "Đánh giá giữa kỳ",
+            "text": "So sánh thời gian với mốc ban đầu; bỏ việc không hiệu quả."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Giai đoạn 3 (ngày 61–90): Đo lường và quyết định bước tiếp"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tổng hợp số liệu",
+            "text": "Thời gian tiết kiệm, chất lượng, sự cố, mức độ sử dụng của từng thành viên."
+          },
+          {
+            "title": "Rà soát rủi ro",
+            "text": "Có sự cố dữ liệu nào không, có nội dung sai nào gửi đi không, nguyên nhân và cách khắc phục."
+          },
+          {
+            "title": "Báo cáo ban giám đốc",
+            "text": "Một trang: việc đã làm, số giờ tiết kiệm, rủi ro đã kiểm soát, đề xuất cho quý sau."
+          },
+          {
+            "title": "Quyết định bước tiếp",
+            "text": "Mở rộng sang bộ phận khác, đầu tư công cụ tích hợp với hệ thống nhân sự, hoặc tiếp tục ở mức hiện tại."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảng đo thời gian tiết kiệm"
+      },
+      {
+        "type": "p",
+        "text": "Số liệu giả định của phòng nhân sự 5 người sau 90 ngày, chỉ để minh họa cách trình bày."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc",
+          "Số lần mỗi tháng",
+          "Thời gian mốc (giờ/tháng)",
+          "Thời gian có AI, gồm kiểm tra (giờ/tháng)",
+          "Tiết kiệm (giờ/tháng)"
+        ],
+        "rows": [
+          [
+            "Soạn thông báo, email nội bộ",
+            "30",
+            "15",
+            "6",
+            "9"
+          ],
+          [
+            "Viết JD và tin tuyển dụng",
+            "8",
+            "12",
+            "5",
+            "7"
+          ],
+          [
+            "Tóm tắt biên bản họp, phỏng vấn",
+            "20",
+            "10",
+            "4",
+            "6"
+          ],
+          [
+            "Soạn câu hỏi đào tạo",
+            "4",
+            "8",
+            "3",
+            "5"
+          ],
+          [
+            "Mã hóa góp ý khảo sát nhanh",
+            "1",
+            "6",
+            "2,5",
+            "3,5"
+          ],
+          [
+            "Tổng",
+            "",
+            "51",
+            "20,5",
+            "30,5"
+          ]
+        ],
+        "caption": "Ví dụ giả định. Thời gian có AI đã gồm thời gian đọc lại và kiểm tra."
+      },
+      {
+        "type": "p",
+        "text": "Báo cáo nên trình bày cả việc không hiệu quả. Ví dụ tra cứu quy định bằng AI không nhanh hơn vì phải đối chiếu văn bản gốc, nên phòng quyết định không đưa vào quy trình. Sự thẳng thắn này giúp báo cáo đáng tin hơn."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đổi giờ tiết kiệm thành việc có giá trị hơn",
+        "text": "30 giờ mỗi tháng tương đương gần bốn ngày làm việc. Báo cáo nên nói rõ thời gian này được dùng vào đâu, ví dụ thêm buổi 1:1 với quản lý, phỏng vấn nghỉ việc có cấu trúc, rà soát dải lương, để ban giám đốc thấy giá trị thật chứ không chỉ con số."
+      },
+      {
+        "type": "h2",
+        "text": "Vai trò và trách nhiệm"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vai trò",
+          "Trách nhiệm"
+        ],
+        "rows": [
+          [
+            "Trưởng phòng nhân sự",
+            "Chọn việc ưu tiên, phê duyệt quy trình, báo cáo ban giám đốc"
+          ],
+          [
+            "Người điều phối AI trong phòng",
+            "Theo dõi bảng đo, quản lý thư viện prompt, tổ chức chia sẻ hằng tuần"
+          ],
+          [
+            "Từng thành viên",
+            "Dùng đúng quy trình, ghi nhận thời gian, báo cáo sự cố"
+          ],
+          [
+            "IT",
+            "Duyệt công cụ, cấu hình tài khoản, nhật ký, bảo mật"
+          ],
+          [
+            "Pháp chế",
+            "Ý kiến về chính sách, căn cứ xử lý dữ liệu, hợp đồng với nhà cung cấp"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Bắt đầu từ công cụ",
+            "Mua công cụ không giải quyết việc cụ thể",
+            "Liệt kê việc trước"
+          ],
+          [
+            "Không đo mốc ban đầu",
+            "Không chứng minh được hiệu quả",
+            "Đo 1–2 tuần trước khi áp dụng"
+          ],
+          [
+            "Không có quy tắc dữ liệu",
+            "Rò rỉ dữ liệu cá nhân",
+            "Quy tắc tạm ngay tuần 2, chính sách ở giai đoạn 2"
+          ],
+          [
+            "Giao việc rủi ro cao ngay từ đầu",
+            "Sai sót nghiêm trọng, mất niềm tin",
+            "Bắt đầu với nhóm \"Làm ngay\""
+          ],
+          [
+            "Báo cáo chung chung",
+            "Ban giám đốc không thấy giá trị",
+            "Bảng giờ tiết kiệm và cách dùng thời gian đó"
+          ],
+          [
+            "Coi AI là dự án một lần",
+            "Hiệu quả giảm sau quý đầu",
+            "Rà soát và cập nhật thư viện, quy trình hằng quý"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist 90 ngày"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách việc của phòng đã chấm theo ma trận giá trị, rủi ro.",
+          "Có số liệu mốc ban đầu cho các việc được chọn.",
+          "Quy tắc tạm và sau đó là chính sách sử dụng AI đã ban hành.",
+          "Thành viên đã qua đào tạo ngắn về prompt, kiểm tra, bảo vệ dữ liệu.",
+          "Mỗi việc có quy trình viết sẵn và người duyệt.",
+          "Bảng đo thời gian được cập nhật hằng tuần.",
+          "Báo cáo 90 ngày có số liệu, rủi ro và đề xuất bước tiếp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bước tiếp theo: AI trong hệ thống nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Sau 90 ngày với công cụ AI rời, nhiều phòng nhân sự thấy giới hạn: dữ liệu phải sao chép qua lại, khó phân quyền, khó lưu vết. Bước tiếp theo thường là AI làm việc ngay trong hệ thống nhân sự, trên dữ liệu đã có phân quyền và nhật ký. Định hướng của HROnline là các tác tử AI phân tích và đề xuất, còn người có thẩm quyền xem xét và quyết định qua quy trình duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phòng nhân sự nhỏ có cần lộ trình AI không?",
+        "a": "Có, nhưng gọn hơn. Phòng 1–3 người có thể chọn 2–3 việc, đo mốc trong một tuần và áp dụng trong 60 ngày."
+      },
+      {
+        "q": "Cần ngân sách bao nhiêu để bắt đầu?",
+        "a": "Giai đoạn đầu thường chỉ cần tài khoản doanh nghiệp của một công cụ AI và thời gian đào tạo. Chi phí cụ thể tùy nhà cung cấp; nên bắt đầu nhỏ và mở rộng theo kết quả đo được."
+      },
+      {
+        "q": "Việc nào nên làm đầu tiên?",
+        "a": "Việc lặp lại nhiều, tốn thời gian, không cần dữ liệu cá nhân và có người đọc lại dễ dàng, như soạn thông báo, JD nháp, tóm tắt biên bản."
+      },
+      {
+        "q": "Làm sao đo hiệu quả ứng dụng AI?",
+        "a": "Đo thời gian trước và sau cho từng việc, gồm cả thời gian kiểm tra, kèm đánh giá chất lượng và số sự cố. Báo cáo thêm thời gian tiết kiệm được dùng vào việc gì."
+      },
+      {
+        "q": "Có nên để AI tự động gửi nội dung cho nhân viên không?",
+        "a": "Không nên ở giai đoạn đầu. Mọi nội dung gửi đi cần người đọc lại và chịu trách nhiệm."
+      },
+      {
+        "q": "Sau 90 ngày nên làm gì?",
+        "a": "Quyết định dựa trên số liệu: mở rộng việc đã hiệu quả, bỏ việc không hiệu quả, và xem xét công cụ AI tích hợp với hệ thống nhân sự để giảm sao chép dữ liệu."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-adoption-roadmap-hr",
+    "title": "A 90-day roadmap for adopting AI in the HR department",
+    "description": "A 90-day plan to bring AI into HR: a value-and-risk matrix, three phases, a time-saved sheet and the data and policy conditions to meet first.",
+    "metaTitle": "A 90-day roadmap for adopting AI in the HR department",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "After an AI conference the CEO tells the HR head: \"Next quarter our department has to use AI.\" There is no budget, no measurable goal and nobody says where to start. The HR head buys a few AI accounts for the team. Three months later everyone uses them differently, someone has pasted the payroll in, and the report to the CEO is one line: \"The department has applied AI to its work.\""
+      },
+      {
+        "type": "p",
+        "text": "\"Adopting AI\" is not one project but a series of small decisions: which task first, with which data, who approves the output, and how it is measured. This article gives a value-and-risk matrix to pick tasks, a 90-day plan in three phases and a time-saved sheet so you can report with numbers."
+      },
+      {
+        "type": "h2",
+        "text": "List tasks first, choose tools later"
+      },
+      {
+        "type": "p",
+        "text": "Start with the HR team's task list, not a list of AI tools. Each member lists weekly and monthly tasks with estimated time. A five-person team usually ends up with 40–60 tasks. Then score each on two axes: value if AI helps, and risk if AI gets it wrong."
+      },
+      {
+        "type": "h2",
+        "text": "Value-and-risk priority matrix"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Value",
+          "Risk",
+          "Example tasks",
+          "Approach"
+        ],
+        "rows": [
+          [
+            "Do now",
+            "High",
+            "Low",
+            "Notices, draft JDs, interview invitations, meeting summaries, training questions",
+            "Approved tool, a person rereads"
+          ],
+          [
+            "Do with controls",
+            "High",
+            "Medium to high",
+            "Coding survey comments, suggesting interview questions, writing payroll Excel formulas",
+            "Anonymise data, test, a named approver"
+          ],
+          [
+            "Later",
+            "Low",
+            "Low",
+            "Newsletter headlines, engagement activity ideas",
+            "Free use, not in the plan"
+          ],
+          [
+            "Never hand to AI",
+            "Any",
+            "Very high",
+            "Hiring, review, discipline and termination decisions; official payroll; legal answers in disputes",
+            "AI supports research only; people decide"
+          ]
+        ],
+        "caption": "Reference matrix; score your own tasks and data."
+      },
+      {
+        "type": "p",
+        "text": "Quick scoring: value = hours per month × how repetitive; risk = data sensitivity plus the consequence of an error. Pick 3–5 \"do now\" tasks for phase one."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Data and legal conditions",
+        "text": "The Personal Data Protection Law 2025 (91/2025/QH15), in force since 1 January 2026, applies to any AI processing of employee or candidate data. Vietnam is finalising specific rules on artificial intelligence; their name and content are not in our verified fact table. Before phase two, have an AI usage policy and legal review in place."
+      },
+      {
+        "type": "h2",
+        "text": "The 90-day plan"
+      },
+      {
+        "type": "h3",
+        "text": "Phase 1 (days 1–30): Foundations and quick wins"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Week 1: List and score tasks",
+            "text": "Each member lists tasks and time. The team scores the matrix and picks 3–5 \"do now\" tasks."
+          },
+          {
+            "title": "Week 1: Measure a baseline",
+            "text": "Record current time on the chosen tasks for 1–2 weeks so you have a comparison."
+          },
+          {
+            "title": "Week 2: Choose a tool and interim rules",
+            "text": "Pick a tool with business accounts. Issue interim rules: no personal data pasted, a person rereads everything sent."
+          },
+          {
+            "title": "Weeks 2–3: Short training",
+            "text": "A 2-hour session on prompt structure, checking output and protecting data."
+          },
+          {
+            "title": "Weeks 3–4: Apply and record",
+            "text": "Everyone uses AI for the chosen tasks and logs time and quality in a shared sheet. Good prompts go into the library."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Phase 2 (days 31–60): Controlled expansion"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Issue the AI usage policy",
+            "text": "Build it from the interim rules with a data classification table, consulting legal and other departments."
+          },
+          {
+            "title": "Add 2–3 \"do with controls\" tasks",
+            "text": "For example coding anonymised survey comments or writing tested formulas. Each has a review step and an approver."
+          },
+          {
+            "title": "Standardise processes",
+            "text": "Write a short procedure for each task: input, sample prompt, review step, approver, where results are stored."
+          },
+          {
+            "title": "Mid-point review",
+            "text": "Compare time with the baseline and drop tasks that do not work."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Phase 3 (days 61–90): Measure and decide next steps"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Compile the data",
+            "text": "Time saved, quality, incidents and each member's usage."
+          },
+          {
+            "title": "Review risks",
+            "text": "Any data incidents? Any wrong content sent out? Causes and fixes."
+          },
+          {
+            "title": "Report to the board",
+            "text": "One page: what was done, hours saved, risks controlled, proposals for next quarter."
+          },
+          {
+            "title": "Decide next steps",
+            "text": "Extend to other departments, invest in AI integrated with the HR system, or continue at the current level."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Time-saved sheet"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical data for a five-person HR team after 90 days, to show the format."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "Times per month",
+          "Baseline (hours/month)",
+          "With AI incl. checks (hours/month)",
+          "Saved (hours/month)"
+        ],
+        "rows": [
+          [
+            "Internal notices and emails",
+            "30",
+            "15",
+            "6",
+            "9"
+          ],
+          [
+            "JDs and job ads",
+            "8",
+            "12",
+            "5",
+            "7"
+          ],
+          [
+            "Meeting and interview summaries",
+            "20",
+            "10",
+            "4",
+            "6"
+          ],
+          [
+            "Training questions",
+            "4",
+            "8",
+            "3",
+            "5"
+          ],
+          [
+            "Coding pulse survey comments",
+            "1",
+            "6",
+            "2.5",
+            "3.5"
+          ],
+          [
+            "Total",
+            "",
+            "51",
+            "20.5",
+            "30.5"
+          ]
+        ],
+        "caption": "Hypothetical example. Time with AI includes rereading and checking."
+      },
+      {
+        "type": "p",
+        "text": "The report should include what did not work. For example, looking up rules with AI was no faster because the source had to be checked, so the team kept it out of the process. That honesty makes the report more credible."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Turn saved hours into higher-value work",
+        "text": "30 hours a month is nearly four working days. Say where that time went, such as more one-to-ones with managers, structured exit interviews or pay band reviews, so the board sees real value, not just a number."
+      },
+      {
+        "type": "h2",
+        "text": "Roles and responsibilities"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Responsibility"
+        ],
+        "rows": [
+          [
+            "HR head",
+            "Chooses priority tasks, approves procedures, reports to the board"
+          ],
+          [
+            "AI coordinator in the team",
+            "Tracks the sheet, manages the prompt library, runs weekly sharing"
+          ],
+          [
+            "Each team member",
+            "Follows procedures, logs time, reports incidents"
+          ],
+          [
+            "IT",
+            "Approves tools, configures accounts, logs and security"
+          ],
+          [
+            "Legal",
+            "Advises on the policy, lawful basis for data processing and vendor contracts"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Starting with tools",
+            "Tools that solve no specific task",
+            "List tasks first"
+          ],
+          [
+            "No baseline",
+            "Impact cannot be shown",
+            "Measure 1–2 weeks before applying AI"
+          ],
+          [
+            "No data rules",
+            "Personal data leaks",
+            "Interim rules in week 2, a policy in phase 2"
+          ],
+          [
+            "High-risk tasks first",
+            "Serious errors and lost trust",
+            "Start with \"do now\" tasks"
+          ],
+          [
+            "Vague reporting",
+            "The board sees no value",
+            "Hours saved and how that time was used"
+          ],
+          [
+            "Treating AI as a one-off project",
+            "Gains fade after the first quarter",
+            "Review the library and procedures quarterly"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "90-day checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The team's task list is scored on the value-and-risk matrix.",
+          "Baseline data exists for the chosen tasks.",
+          "Interim rules, then an AI usage policy, are issued.",
+          "Members have had short training on prompts, checking and data protection.",
+          "Each task has a written procedure and an approver.",
+          "The time sheet is updated weekly.",
+          "The 90-day report has data, risks and next-step proposals."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Next: AI inside the HR system"
+      },
+      {
+        "type": "p",
+        "text": "After 90 days with standalone AI tools, many HR teams hit limits: data copied back and forth, weak permissions, no audit trail. The next step is usually AI working inside the HR system, on data that already has permissions and logs. HROnline's direction is AI agents that analyse and propose, while authorised people review and decide through approval workflows."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a small HR team need an AI roadmap?",
+        "a": "Yes, a lighter one. A team of 1–3 can pick 2–3 tasks, measure a baseline for a week and apply AI over 60 days."
+      },
+      {
+        "q": "What budget do we need to start?",
+        "a": "The first phase usually needs only business accounts for one AI tool plus training time. Costs depend on the vendor; start small and expand on measured results."
+      },
+      {
+        "q": "Which task should come first?",
+        "a": "Repetitive, time-consuming tasks that need no personal data and are easy to reread, such as notices, draft JDs and meeting summaries."
+      },
+      {
+        "q": "How do we measure AI adoption?",
+        "a": "Measure time before and after for each task, including checking time, with a quality rating and incident count. Also report how the saved time was used."
+      },
+      {
+        "q": "Should AI send content to staff automatically?",
+        "a": "Not in the early stages. Everything sent needs a person who rereads it and is accountable."
+      },
+      {
+        "q": "What comes after 90 days?",
+        "a": "Decide on the data: expand what worked, drop what did not, and consider AI integrated with the HR system to reduce data copying."
+      }
+    ]
+  }
+}

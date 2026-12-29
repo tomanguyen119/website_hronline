@@ -1,0 +1,846 @@
+{
+ "key": "disc",
+ "kind": "disc",
+ "order": 6,
+ "updated": "2026-12-27",
+ "vi": {
+  "slug": "disc",
+  "title": "Trắc nghiệm DISC – phong cách làm việc",
+  "summary": "24 tình huống công việc giúp bạn nhận ra phong cách hành vi nổi trội theo mô hình DISC của William Moulton Marston: Quyết đoán, Ảnh hưởng, Kiên định, Chuẩn mực.",
+  "pain": "Hiểu phong cách của mình và đồng nghiệp giúp giao việc, phản hồi và giải quyết xung đột dễ hơn. Đây là bài tự đánh giá để tự hiểu mình, không phải công cụ để tuyển chọn hay xếp loại nhân viên."
+ },
+ "en": {
+  "slug": "disc-work-style",
+  "title": "DISC work-style quiz",
+  "summary": "24 workplace situations that show your dominant behavioural style on William Moulton Marston’s DISC model: Dominance, Influence, Steadiness, Conscientiousness.",
+  "pain": "Knowing your own and your colleagues’ styles makes delegating, feedback and conflict easier. This is a self-assessment for self-understanding, not a tool for selecting or ranking employees."
+ },
+ "styles": {
+  "D": {
+   "vi": {
+    "slug": "d",
+    "name": "Quyết đoán (D)",
+    "short": "Hướng tới kết quả, thích thử thách và quyết định nhanh.",
+    "text": "Bạn tập trung vào mục tiêu, chủ động nhận trách nhiệm và thích tiến nhanh. Khi có vấn đề, bạn muốn ra quyết định và hành động ngay thay vì chờ đợi.",
+    "strengths": [
+     "Ra quyết định nhanh trong tình huống mơ hồ",
+     "Dám nhận thử thách và chịu trách nhiệm kết quả",
+     "Thúc đẩy tiến độ, gỡ vướng mắc"
+    ],
+    "watch": [
+     "Có thể bị xem là nóng vội hoặc áp đặt",
+     "Dễ bỏ qua cảm xúc và ý kiến của người khác",
+     "Thiếu kiên nhẫn với quy trình chi tiết"
+    ],
+    "work": [
+     "Nói thẳng vào kết quả và lựa chọn",
+     "Giao quyền và mục tiêu rõ, tránh quản lý vi mô",
+     "Đưa dữ liệu khi muốn thuyết phục họ đổi ý"
+    ]
+   },
+   "en": {
+    "slug": "d",
+    "name": "Dominance (D)",
+    "short": "Results-driven, enjoys challenges and decides quickly.",
+    "text": "You focus on goals, take charge and like to move fast. When a problem appears you want to decide and act rather than wait.",
+    "strengths": [
+     "Decides quickly when things are unclear",
+     "Takes on challenges and owns the results",
+     "Drives progress and removes blockers"
+    ],
+    "watch": [
+     "Can come across as hasty or pushy",
+     "May overlook other people’s feelings and views",
+     "Impatient with detailed processes"
+    ],
+    "work": [
+     "Get to the point: results and options",
+     "Give authority and clear goals, avoid micromanaging",
+     "Bring data if you want them to change their mind"
+    ]
+   }
+  },
+  "I": {
+   "vi": {
+    "slug": "i",
+    "name": "Ảnh hưởng (I)",
+    "short": "Nhiệt tình, giỏi kết nối và truyền cảm hứng.",
+    "text": "Bạn tạo năng lượng cho đội nhóm, thích trao đổi ý tưởng và thuyết phục người khác. Bạn làm việc tốt nhất khi được ghi nhận và cộng tác với nhiều người.",
+    "strengths": [
+     "Truyền cảm hứng và tạo không khí tích cực",
+     "Kết nối người và ý tưởng",
+     "Thuyết phục, trình bày lôi cuốn"
+    ],
+    "watch": [
+     "Có thể hứa nhiều hơn khả năng theo dõi",
+     "Dễ bỏ sót chi tiết và hạn chót",
+     "Ngại đưa ra phản hồi tiêu cực"
+    ],
+    "work": [
+     "Dành thời gian trao đổi, ghi nhận đóng góp",
+     "Chốt lại việc cần làm và hạn chót bằng văn bản",
+     "Cho cơ hội trình bày và làm việc nhóm"
+    ]
+   },
+   "en": {
+    "slug": "i",
+    "name": "Influence (I)",
+    "short": "Enthusiastic, a natural connector who inspires others.",
+    "text": "You bring energy to the team, enjoy sharing ideas and persuading people. You work best when recognised and collaborating with many others.",
+    "strengths": [
+     "Inspires and creates a positive mood",
+     "Connects people and ideas",
+     "Persuasive, engaging presenter"
+    ],
+    "watch": [
+     "May promise more than can be followed through",
+     "Can miss details and deadlines",
+     "Reluctant to give negative feedback"
+    ],
+    "work": [
+     "Make time to talk and recognise contributions",
+     "Confirm actions and deadlines in writing",
+     "Offer chances to present and work in teams"
+    ]
+   }
+  },
+  "S": {
+   "vi": {
+    "slug": "s",
+    "name": "Kiên định (S)",
+    "short": "Điềm tĩnh, đáng tin cậy và giỏi hỗ trợ đội nhóm.",
+    "text": "Bạn coi trọng sự ổn định, hợp tác và lòng tin. Bạn lắng nghe tốt, kiên nhẫn và là người đồng đội mà ai cũng muốn có khi công việc cần bền bỉ.",
+    "strengths": [
+     "Đáng tin cậy, làm việc bền bỉ và nhất quán",
+     "Lắng nghe, hỗ trợ đồng nghiệp",
+     "Giữ đội nhóm gắn kết khi có áp lực"
+    ],
+    "watch": [
+     "Ngại thay đổi đột ngột",
+     "Có thể né tránh xung đột cần giải quyết",
+     "Khó từ chối, dễ ôm việc"
+    ],
+    "work": [
+     "Báo trước về thay đổi và giải thích lý do",
+     "Hỏi ý kiến trực tiếp, cho thời gian suy nghĩ",
+     "Ghi nhận sự đóng góp thầm lặng"
+    ]
+   },
+   "en": {
+    "slug": "s",
+    "name": "Steadiness (S)",
+    "short": "Calm, dependable and a strong team supporter.",
+    "text": "You value stability, cooperation and trust. You listen well, are patient and are the teammate everyone wants when work needs persistence.",
+    "strengths": [
+     "Reliable, persistent and consistent",
+     "Listens and supports colleagues",
+     "Keeps the team together under pressure"
+    ],
+    "watch": [
+     "Uneasy with sudden change",
+     "May avoid conflict that needs resolving",
+     "Finds it hard to say no, takes on too much"
+    ],
+    "work": [
+     "Announce changes early and explain why",
+     "Ask for their view directly and give time to think",
+     "Recognise quiet contributions"
+    ]
+   }
+  },
+  "C": {
+   "vi": {
+    "slug": "c",
+    "name": "Chuẩn mực (C)",
+    "short": "Chính xác, logic và coi trọng chất lượng.",
+    "text": "Bạn muốn làm đúng ngay từ đầu: dựa trên dữ liệu, quy trình và tiêu chuẩn. Bạn phân tích kỹ trước khi quyết định và phát hiện rủi ro mà người khác bỏ qua.",
+    "strengths": [
+     "Chính xác, chú ý chi tiết",
+     "Phân tích và lập kế hoạch có hệ thống",
+     "Giữ chuẩn chất lượng và tuân thủ"
+    ],
+    "watch": [
+     "Có thể chậm quyết định vì muốn đủ dữ liệu",
+     "Dễ cầu toàn, khắt khe với bản thân và người khác",
+     "Ít chia sẻ cảm xúc, có thể bị xem là xa cách"
+    ],
+    "work": [
+     "Đưa thông tin, tiêu chí và thời hạn rõ ràng",
+     "Cho thời gian chuẩn bị trước cuộc họp",
+     "Phản hồi dựa trên dữ kiện cụ thể"
+    ]
+   },
+   "en": {
+    "slug": "c",
+    "name": "Conscientiousness (C)",
+    "short": "Accurate, logical and quality-focused.",
+    "text": "You want to get it right first time, based on data, process and standards. You analyse carefully before deciding and spot risks others miss.",
+    "strengths": [
+     "Accurate and detail-oriented",
+     "Systematic analysis and planning",
+     "Upholds quality and compliance"
+    ],
+    "watch": [
+     "May decide slowly while waiting for enough data",
+     "Perfectionist, demanding of self and others",
+     "Shares little emotion, may seem distant"
+    ],
+    "work": [
+     "Give clear information, criteria and deadlines",
+     "Allow preparation time before meetings",
+     "Base feedback on specific facts"
+    ]
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "disc-01",
+   "vi": "Khi nhận một dự án mới, bạn thường…",
+   "en": "When you get a new project, you usually…",
+   "options": [
+    {
+     "k": "D",
+     "vi": "đặt mục tiêu và bắt tay làm ngay",
+     "en": "set the goal and get started at once"
+    },
+    {
+     "k": "I",
+     "vi": "rủ mọi người cùng bàn ý tưởng",
+     "en": "get people together to brainstorm"
+    },
+    {
+     "k": "S",
+     "vi": "hỏi rõ vai trò của từng người để phối hợp",
+     "en": "clarify everyone’s role so the team works together"
+    },
+    {
+     "k": "C",
+     "vi": "đọc kỹ yêu cầu và lập kế hoạch chi tiết",
+     "en": "read the brief closely and plan in detail"
+    }
+   ]
+  },
+  {
+   "id": "disc-02",
+   "vi": "Trong cuộc họp, bạn thường là người…",
+   "en": "In meetings you are usually the one who…",
+   "options": [
+    {
+     "k": "I",
+     "vi": "khuấy động không khí và đưa ý tưởng mới",
+     "en": "livens things up with new ideas"
+    },
+    {
+     "k": "S",
+     "vi": "lắng nghe và giúp mọi người đồng thuận",
+     "en": "listens and helps people agree"
+    },
+    {
+     "k": "C",
+     "vi": "đặt câu hỏi về số liệu và rủi ro",
+     "en": "asks about the data and risks"
+    },
+    {
+     "k": "D",
+     "vi": "thúc đẩy đi đến quyết định",
+     "en": "pushes for a decision"
+    }
+   ]
+  },
+  {
+   "id": "disc-03",
+   "vi": "Khi kế hoạch bị thay đổi đột ngột, bạn…",
+   "en": "When plans change suddenly, you…",
+   "options": [
+    {
+     "k": "S",
+     "vi": "cần thời gian để thích nghi và hiểu lý do",
+     "en": "need time to adjust and understand why"
+    },
+    {
+     "k": "C",
+     "vi": "muốn biết tác động chi tiết trước khi làm tiếp",
+     "en": "want to know the detailed impact before continuing"
+    },
+    {
+     "k": "D",
+     "vi": "nhanh chóng chọn hướng mới và tiếp tục",
+     "en": "quickly pick a new direction and carry on"
+    },
+    {
+     "k": "I",
+     "vi": "xem đó là cơ hội thú vị",
+     "en": "see it as an exciting opportunity"
+    }
+   ]
+  },
+  {
+   "id": "disc-04",
+   "vi": "Điều khiến bạn hài lòng nhất trong công việc là…",
+   "en": "What satisfies you most at work is…",
+   "options": [
+    {
+     "k": "C",
+     "vi": "làm ra sản phẩm chính xác, chất lượng cao",
+     "en": "producing accurate, high-quality work"
+    },
+    {
+     "k": "D",
+     "vi": "đạt được kết quả vượt mục tiêu",
+     "en": "beating the target"
+    },
+    {
+     "k": "I",
+     "vi": "được ghi nhận và làm việc với người thú vị",
+     "en": "being recognised and working with interesting people"
+    },
+    {
+     "k": "S",
+     "vi": "một đội nhóm ổn định, hỗ trợ lẫn nhau",
+     "en": "a stable team that supports each other"
+    }
+   ]
+  },
+  {
+   "id": "disc-05",
+   "vi": "Khi có xung đột trong nhóm, bạn thường…",
+   "en": "When there is conflict in the team, you usually…",
+   "options": [
+    {
+     "k": "D",
+     "vi": "nói thẳng vấn đề để giải quyết dứt điểm",
+     "en": "name the problem directly to settle it"
+    },
+    {
+     "k": "I",
+     "vi": "dùng sự hài hước để làm dịu căng thẳng",
+     "en": "use humour to ease the tension"
+    },
+    {
+     "k": "S",
+     "vi": "tìm cách hòa giải để giữ quan hệ",
+     "en": "try to mediate and keep relationships intact"
+    },
+    {
+     "k": "C",
+     "vi": "phân tích dữ kiện để xem ai đúng",
+     "en": "analyse the facts to see who is right"
+    }
+   ]
+  },
+  {
+   "id": "disc-06",
+   "vi": "Khi phải ra một quyết định quan trọng, bạn dựa nhiều nhất vào…",
+   "en": "When making an important decision, you rely most on…",
+   "options": [
+    {
+     "k": "I",
+     "vi": "ý kiến của những người bạn tin",
+     "en": "the views of people you trust"
+    },
+    {
+     "k": "S",
+     "vi": "điều gì an toàn và tốt cho đội nhóm",
+     "en": "what is safe and good for the team"
+    },
+    {
+     "k": "C",
+     "vi": "dữ liệu và phân tích kỹ lưỡng",
+     "en": "data and careful analysis"
+    },
+    {
+     "k": "D",
+     "vi": "trực giác và mục tiêu cuối cùng",
+     "en": "instinct and the end goal"
+    }
+   ]
+  },
+  {
+   "id": "disc-07",
+   "vi": "Đồng nghiệp thường nhận xét bạn là người…",
+   "en": "Colleagues often describe you as…",
+   "options": [
+    {
+     "k": "S",
+     "vi": "kiên nhẫn, đáng tin",
+     "en": "patient and dependable"
+    },
+    {
+     "k": "C",
+     "vi": "cẩn thận, logic",
+     "en": "careful and logical"
+    },
+    {
+     "k": "D",
+     "vi": "quyết đoán, tự tin",
+     "en": "decisive and confident"
+    },
+    {
+     "k": "I",
+     "vi": "vui vẻ, dễ gần",
+     "en": "cheerful and approachable"
+    }
+   ]
+  },
+  {
+   "id": "disc-08",
+   "vi": "Khi được giao việc gấp, bạn…",
+   "en": "When given an urgent task, you…",
+   "options": [
+    {
+     "k": "C",
+     "vi": "kiểm tra lại yêu cầu để không làm sai",
+     "en": "double-check the requirements to avoid mistakes"
+    },
+    {
+     "k": "D",
+     "vi": "ưu tiên ngay và giao bớt việc khác",
+     "en": "prioritise it at once and delegate other work"
+    },
+    {
+     "k": "I",
+     "vi": "huy động người giúp một tay",
+     "en": "rally people to help"
+    },
+    {
+     "k": "S",
+     "vi": "làm đều đặn, cố gắng không ảnh hưởng người khác",
+     "en": "work steadily so others are not disrupted"
+    }
+   ]
+  },
+  {
+   "id": "disc-09",
+   "vi": "Bạn thích kiểu phản hồi nào nhất?",
+   "en": "Which kind of feedback do you prefer?",
+   "options": [
+    {
+     "k": "D",
+     "vi": "ngắn gọn, đi thẳng vào điểm cần cải thiện",
+     "en": "short and straight to what needs improving"
+    },
+    {
+     "k": "I",
+     "vi": "tích cực, có lời khen trước",
+     "en": "positive, with praise first"
+    },
+    {
+     "k": "S",
+     "vi": "nhẹ nhàng, riêng tư",
+     "en": "gentle and private"
+    },
+    {
+     "k": "C",
+     "vi": "cụ thể, có ví dụ và tiêu chí",
+     "en": "specific, with examples and criteria"
+    }
+   ]
+  },
+  {
+   "id": "disc-10",
+   "vi": "Môi trường làm việc lý tưởng của bạn là nơi…",
+   "en": "Your ideal workplace is one where…",
+   "options": [
+    {
+     "k": "I",
+     "vi": "năng động, nhiều giao lưu",
+     "en": "it is lively and social"
+    },
+    {
+     "k": "S",
+     "vi": "ổn định, mọi người hợp tác",
+     "en": "it is stable and cooperative"
+    },
+    {
+     "k": "C",
+     "vi": "quy trình rõ ràng, tiêu chuẩn cao",
+     "en": "processes are clear and standards are high"
+    },
+    {
+     "k": "D",
+     "vi": "có quyền tự quyết và thử thách lớn",
+     "en": "you have autonomy and big challenges"
+    }
+   ]
+  },
+  {
+   "id": "disc-11",
+   "vi": "Khi đào tạo người mới, bạn thường…",
+   "en": "When training a newcomer, you usually…",
+   "options": [
+    {
+     "k": "S",
+     "vi": "kèm cặp từng bước, sẵn sàng giải đáp",
+     "en": "coach step by step and answer questions"
+    },
+    {
+     "k": "C",
+     "vi": "chuẩn bị tài liệu hướng dẫn đầy đủ",
+     "en": "prepare complete written guidance"
+    },
+    {
+     "k": "D",
+     "vi": "giao việc thật ngay để họ học qua làm",
+     "en": "give real work at once so they learn by doing"
+    },
+    {
+     "k": "I",
+     "vi": "giới thiệu họ với mọi người và tạo hứng khởi",
+     "en": "introduce them around and get them excited"
+    }
+   ]
+  },
+  {
+   "id": "disc-12",
+   "vi": "Bạn cảm thấy khó chịu nhất khi…",
+   "en": "You feel most frustrated when…",
+   "options": [
+    {
+     "k": "C",
+     "vi": "công việc cẩu thả, sai sót",
+     "en": "work is sloppy and full of errors"
+    },
+    {
+     "k": "D",
+     "vi": "mọi việc chậm chạp, thiếu quyết định",
+     "en": "things are slow and nobody decides"
+    },
+    {
+     "k": "I",
+     "vi": "bị cô lập, ít tương tác",
+     "en": "you are isolated with little interaction"
+    },
+    {
+     "k": "S",
+     "vi": "có thay đổi liên tục không báo trước",
+     "en": "there are constant unannounced changes"
+    }
+   ]
+  },
+  {
+   "id": "disc-13",
+   "vi": "Khi thuyết trình, bạn tập trung vào…",
+   "en": "When presenting, you focus on…",
+   "options": [
+    {
+     "k": "D",
+     "vi": "kết luận và hành động cần làm",
+     "en": "the conclusion and the actions needed"
+    },
+    {
+     "k": "I",
+     "vi": "câu chuyện và cảm xúc người nghe",
+     "en": "the story and how the audience feels"
+    },
+    {
+     "k": "S",
+     "vi": "giải thích rõ để mọi người cùng hiểu",
+     "en": "explaining clearly so everyone follows"
+    },
+    {
+     "k": "C",
+     "vi": "số liệu, bằng chứng và logic",
+     "en": "data, evidence and logic"
+    }
+   ]
+  },
+  {
+   "id": "disc-14",
+   "vi": "Khi mục tiêu quý có nguy cơ không đạt, bạn…",
+   "en": "When the quarterly target is at risk, you…",
+   "options": [
+    {
+     "k": "I",
+     "vi": "tạo động lực cho cả nhóm cùng cố gắng",
+     "en": "motivate the whole team to push"
+    },
+    {
+     "k": "S",
+     "vi": "động viên từng người và giữ nhịp làm việc",
+     "en": "encourage each person and keep a steady pace"
+    },
+    {
+     "k": "C",
+     "vi": "tìm nguyên nhân gốc rễ từ dữ liệu",
+     "en": "look for the root cause in the data"
+    },
+    {
+     "k": "D",
+     "vi": "thay đổi cách làm ngay để bứt tốc",
+     "en": "change approach at once to speed up"
+    }
+   ]
+  },
+  {
+   "id": "disc-15",
+   "vi": "Khi làm việc nhóm, vai trò bạn hay nhận là…",
+   "en": "In team work, the role you often take is…",
+   "options": [
+    {
+     "k": "S",
+     "vi": "người hỗ trợ, giữ nhịp",
+     "en": "the supporter who keeps things on track"
+    },
+    {
+     "k": "C",
+     "vi": "người kiểm soát chất lượng",
+     "en": "the quality checker"
+    },
+    {
+     "k": "D",
+     "vi": "người dẫn dắt, phân công",
+     "en": "the leader who assigns tasks"
+    },
+    {
+     "k": "I",
+     "vi": "người kết nối, tạo tinh thần",
+     "en": "the connector who builds morale"
+    }
+   ]
+  },
+  {
+   "id": "disc-16",
+   "vi": "Bạn xử lý email và tin nhắn công việc thế nào?",
+   "en": "How do you handle work emails and messages?",
+   "options": [
+    {
+     "k": "C",
+     "vi": "đọc kỹ, trả lời đầy đủ và chính xác",
+     "en": "read carefully and reply fully and precisely"
+    },
+    {
+     "k": "D",
+     "vi": "trả lời ngắn, quyết nhanh",
+     "en": "reply briefly and decide quickly"
+    },
+    {
+     "k": "I",
+     "vi": "thích gọi điện hoặc gặp trực tiếp hơn",
+     "en": "prefer a call or a face-to-face chat"
+    },
+    {
+     "k": "S",
+     "vi": "trả lời chu đáo, lịch sự",
+     "en": "reply thoughtfully and politely"
+    }
+   ]
+  },
+  {
+   "id": "disc-17",
+   "vi": "Khi có ý tưởng mới được đề xuất, bạn thường…",
+   "en": "When a new idea is proposed, you usually…",
+   "options": [
+    {
+     "k": "D",
+     "vi": "hỏi nó giúp đạt kết quả gì",
+     "en": "ask what result it will deliver"
+    },
+    {
+     "k": "I",
+     "vi": "hào hứng và bổ sung thêm ý",
+     "en": "get excited and add more ideas"
+    },
+    {
+     "k": "S",
+     "vi": "cân nhắc ảnh hưởng đến mọi người",
+     "en": "consider how it affects people"
+    },
+    {
+     "k": "C",
+     "vi": "đánh giá tính khả thi và rủi ro",
+     "en": "assess feasibility and risks"
+    }
+   ]
+  },
+  {
+   "id": "disc-18",
+   "vi": "Điều bạn dễ bị phê bình nhất là…",
+   "en": "What you are most often criticised for is…",
+   "options": [
+    {
+     "k": "I",
+     "vi": "nói nhiều, thiếu chi tiết",
+     "en": "talking a lot and lacking detail"
+    },
+    {
+     "k": "S",
+     "vi": "ngại thay đổi, khó từ chối",
+     "en": "resisting change and not saying no"
+    },
+    {
+     "k": "C",
+     "vi": "cầu toàn, chậm quyết định",
+     "en": "perfectionism and slow decisions"
+    },
+    {
+     "k": "D",
+     "vi": "quá thẳng thắn, thiếu kiên nhẫn",
+     "en": "being too blunt and impatient"
+    }
+   ]
+  },
+  {
+   "id": "disc-19",
+   "vi": "Khi bắt đầu ở một công ty mới, bạn ưu tiên…",
+   "en": "When starting at a new company, you prioritise…",
+   "options": [
+    {
+     "k": "S",
+     "vi": "xây dựng lòng tin với nhóm của mình",
+     "en": "building trust with your own team"
+    },
+    {
+     "k": "C",
+     "vi": "nắm vững quy trình và quy định",
+     "en": "learning the processes and rules thoroughly"
+    },
+    {
+     "k": "D",
+     "vi": "hiểu mục tiêu và tạo kết quả sớm",
+     "en": "understanding the goals and delivering early results"
+    },
+    {
+     "k": "I",
+     "vi": "làm quen càng nhiều người càng tốt",
+     "en": "meeting as many people as possible"
+    }
+   ]
+  },
+  {
+   "id": "disc-20",
+   "vi": "Khi được giao quá nhiều việc, bạn…",
+   "en": "When overloaded with work, you…",
+   "options": [
+    {
+     "k": "C",
+     "vi": "lập danh sách ưu tiên và lịch chi tiết",
+     "en": "draw up a priority list and detailed schedule"
+    },
+    {
+     "k": "D",
+     "vi": "cắt bớt việc không quan trọng",
+     "en": "cut the unimportant work"
+    },
+    {
+     "k": "I",
+     "vi": "nhờ đồng nghiệp hỗ trợ",
+     "en": "ask colleagues for help"
+    },
+    {
+     "k": "S",
+     "vi": "cố gắng hoàn thành hết, ít khi kêu ca",
+     "en": "try to finish it all, rarely complaining"
+    }
+   ]
+  },
+  {
+   "id": "disc-21",
+   "vi": "Bạn đánh giá một người đồng nghiệp giỏi chủ yếu qua…",
+   "en": "You judge a good colleague mainly by…",
+   "options": [
+    {
+     "k": "D",
+     "vi": "kết quả họ mang lại",
+     "en": "the results they deliver"
+    },
+    {
+     "k": "I",
+     "vi": "năng lượng và tinh thần họ tạo ra",
+     "en": "the energy and spirit they bring"
+    },
+    {
+     "k": "S",
+     "vi": "sự tận tâm và đáng tin",
+     "en": "their commitment and reliability"
+    },
+    {
+     "k": "C",
+     "vi": "chất lượng và độ chính xác",
+     "en": "quality and accuracy"
+    }
+   ]
+  },
+  {
+   "id": "disc-22",
+   "vi": "Khi nhận một quy trình mới từ công ty, bạn…",
+   "en": "When the company introduces a new process, you…",
+   "options": [
+    {
+     "k": "I",
+     "vi": "quan tâm mọi người đón nhận ra sao",
+     "en": "care how people will take it"
+    },
+    {
+     "k": "S",
+     "vi": "cần hướng dẫn và thời gian làm quen",
+     "en": "need guidance and time to get used to it"
+    },
+    {
+     "k": "C",
+     "vi": "đọc kỹ từng bước và làm đúng",
+     "en": "read every step and follow it exactly"
+    },
+    {
+     "k": "D",
+     "vi": "muốn biết nó giúp nhanh hơn thế nào",
+     "en": "want to know how it makes things faster"
+    }
+   ]
+  },
+  {
+   "id": "disc-23",
+   "vi": "Khi đàm phán, bạn có xu hướng…",
+   "en": "When negotiating, you tend to…",
+   "options": [
+    {
+     "k": "S",
+     "vi": "tìm giải pháp hai bên cùng chấp nhận",
+     "en": "look for a solution both sides accept"
+    },
+    {
+     "k": "C",
+     "vi": "chuẩn bị số liệu và phương án dự phòng",
+     "en": "prepare figures and fallback options"
+    },
+    {
+     "k": "D",
+     "vi": "đặt mục tiêu cao và giữ vững lập trường",
+     "en": "aim high and hold your ground"
+    },
+    {
+     "k": "I",
+     "vi": "xây dựng thiện cảm để tìm điểm chung",
+     "en": "build rapport to find common ground"
+    }
+   ]
+  },
+  {
+   "id": "disc-24",
+   "vi": "Cuối một ngày làm việc tốt, bạn cảm thấy…",
+   "en": "At the end of a good day at work, you feel…",
+   "options": [
+    {
+     "k": "C",
+     "vi": "hài lòng vì công việc chính xác, không sai sót",
+     "en": "satisfied that the work was accurate and error-free"
+    },
+    {
+     "k": "D",
+     "vi": "đã hoàn thành nhiều việc quan trọng",
+     "en": "you got important things done"
+    },
+    {
+     "k": "I",
+     "vi": "vui vì đã gặp gỡ, trao đổi nhiều",
+     "en": "happy about the people you talked with"
+    },
+    {
+     "k": "S",
+     "vi": "yên tâm vì mọi việc diễn ra suôn sẻ",
+     "en": "at ease because everything went smoothly"
+    }
+   ]
+  }
+ ]
+}

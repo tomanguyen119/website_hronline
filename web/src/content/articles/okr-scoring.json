@@ -1,0 +1,814 @@
+{
+  "key": "okr-scoring",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "okrMap",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "okr-guide",
+    "okr-implementation-mistakes",
+    "okr-weekly-check-in-cfr",
+    "okr-and-compensation",
+    "okr-template"
+  ],
+  "vi": {
+    "slug": "cham-diem-okr",
+    "title": "Chấm điểm OKR thang 0–1 và cách đọc kết quả",
+    "description": "Cách chấm điểm OKR thang 0–1 cho từng loại Key Result, vì sao 0,6–0,7 là vùng hợp lý với mục tiêu tham vọng, ví dụ tính điểm và mẫu buổi tổng kết quý.",
+    "metaTitle": "Cách chấm điểm OKR thang 0–1 và đọc kết quả cuối quý",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuối quý OKR đầu tiên, trưởng phòng nhìn bảng điểm và thấy Key Result đạt 0,6. Câu hỏi đầu tiên là: thế là tốt hay xấu? Nhân viên quen với KPI thì coi 0,6 là trượt, ban giám đốc thì lo không biết có nên dùng con số này để xếp loại không. Chấm điểm OKR khác chấm điểm KPI ở cả cách tính lẫn cách đọc. Nếu đọc sai, nhóm sẽ dần đặt mục tiêu an toàn để luôn đạt 1,0, và OKR mất đi lý do tồn tại. Bài viết hướng dẫn quy tắc chấm điểm cho từng loại Key Result, cách hiểu vùng 0,6–0,7, ví dụ tính điểm cụ thể và mẫu buổi tổng kết quý."
+      },
+      {
+        "type": "h2",
+        "text": "Thang 0–1 và ý nghĩa từng vùng"
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn doanh nghiệp dùng OKR chấm mỗi Key Result trên thang từ 0 đến 1, làm tròn đến một chữ số thập phân. Điểm Objective là trung bình điểm các Key Result của nó."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điểm",
+          "Màu",
+          "Cách đọc"
+        ],
+        "rows": [
+          [
+            "0,0–0,3",
+            "Đỏ",
+            "Không tiến triển đáng kể; cần tìm hiểu nguyên nhân: mục tiêu sai, sáng kiến sai hay thiếu nguồn lực"
+          ],
+          [
+            "0,4–0,6",
+            "Vàng",
+            "Có tiến bộ nhưng chưa đến vùng mong đợi; xem lại cách làm"
+          ],
+          [
+            "0,6–0,7",
+            "Xanh",
+            "Vùng hợp lý với mục tiêu tham vọng: đã nỗ lực đúng hướng và đạt kết quả đáng kể"
+          ],
+          [
+            "0,8–1,0",
+            "Xanh đậm",
+            "Đạt hoặc gần đạt; nếu điều này lặp lại nhiều quý, có thể mục tiêu đang đặt thấp"
+          ]
+        ],
+        "caption": "Cách đọc điểm OKR với mục tiêu tham vọng"
+      },
+      {
+        "type": "p",
+        "text": "Vùng 0,6–0,7 là quy ước phổ biến trong cộng đồng dùng OKR cho các mục tiêu tham vọng (aspirational), không phải chuẩn bắt buộc. Lý do là Key Result tham vọng được đặt ở mức chỉ đạt khi mọi thứ thuận lợi; đạt khoảng hai phần ba quãng đường đã là kết quả tốt hơn so với việc đặt mục tiêu dễ và đạt trọn."
+      },
+      {
+        "type": "h3",
+        "text": "OKR cam kết và OKR tham vọng"
+      },
+      {
+        "type": "p",
+        "text": "Không phải OKR nào cũng đọc như vậy. Nhiều doanh nghiệp tách hai loại ngay khi viết:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại",
+          "Ví dụ",
+          "Kỳ vọng điểm",
+          "Nếu không đạt"
+        ],
+        "rows": [
+          [
+            "Cam kết (committed)",
+            "Ra mắt phiên bản hoá đơn điện tử trước ngày quy định",
+            "1,0",
+            "Cần giải thích và kế hoạch khắc phục"
+          ],
+          [
+            "Tham vọng (aspirational)",
+            "Tăng khách hàng mới từ 8 lên 15",
+            "Quanh 0,6–0,7",
+            "Rút bài học, không coi là thất bại"
+          ]
+        ],
+        "caption": "Hai loại OKR và kỳ vọng điểm"
+      },
+      {
+        "type": "p",
+        "text": "Ghi rõ loại OKR từ đầu quý để cuối quý không tranh luận cách đọc điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc chấm cho từng loại Key Result"
+      },
+      {
+        "type": "h3",
+        "text": "Key Result dạng tăng hoặc giảm"
+      },
+      {
+        "type": "p",
+        "text": "Điểm bằng tỷ lệ quãng đường đã đi so với tổng quãng đường từ giá trị xuất phát đến giá trị đích, giới hạn trong khoảng 0 đến 1."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Key Result",
+          "Xuất phát",
+          "Đích",
+          "Cuối quý",
+          "Cách tính",
+          "Điểm"
+        ],
+        "rows": [
+          [
+            "Khách hàng mới",
+            "8",
+            "15",
+            "13",
+            "(13 − 8) ÷ (15 − 8)",
+            "0,7"
+          ],
+          [
+            "Thời gian phản hồi đầu tiên (giờ)",
+            "6",
+            "2",
+            "3,5",
+            "(6 − 3,5) ÷ (6 − 2)",
+            "0,6"
+          ],
+          [
+            "Tỷ lệ giải quyết lần đầu",
+            "55%",
+            "70%",
+            "58%",
+            "(58 − 55) ÷ (70 − 55)",
+            "0,2"
+          ],
+          [
+            "Chi phí mỗi MQL (nghìn đồng)",
+            "900",
+            "650",
+            "640",
+            "Vượt đích, giới hạn ở 1",
+            "1,0"
+          ]
+        ],
+        "caption": "Ví dụ chấm Key Result dạng số (giả định)"
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý: chấm theo quãng đường từ xuất phát, không chấm theo tỷ lệ giá trị cuối trên giá trị đích. Với Key Result khách hàng mới, 13 trên 15 là 87%, nhưng điểm OKR là 0,7 vì chỉ đi được 5 trong 7 bước cải thiện."
+      },
+      {
+        "type": "h3",
+        "text": "Key Result dạng đạt mốc"
+      },
+      {
+        "type": "p",
+        "text": "Với Key Result kiểu \"ra mắt\" hay \"hoàn tất\", nếu chỉ chấm 0 hoặc 1 thì mất thông tin. Hãy định nghĩa mốc con ngay đầu quý."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mốc",
+          "Điều kiện",
+          "Điểm"
+        ],
+        "rows": [
+          [
+            "Chưa bắt đầu",
+            "Chưa có bản dựng nội bộ",
+            "0,0"
+          ],
+          [
+            "Bản nội bộ",
+            "Bản dựng chạy được trong nội bộ, đủ tính năng cốt lõi",
+            "0,3"
+          ],
+          [
+            "Thử nghiệm kín",
+            "Ít nhất 5 khách hàng dùng thử và có phản hồi",
+            "0,7"
+          ],
+          [
+            "Ra mắt",
+            "Mở cho toàn bộ nhóm khách hàng thử nghiệm đã chọn",
+            "1,0"
+          ]
+        ],
+        "caption": "Ví dụ chia mốc cho Key Result \"Ra mắt bản thử nghiệm cho khách hàng\""
+      },
+      {
+        "type": "h3",
+        "text": "Key Result dạng duy trì"
+      },
+      {
+        "type": "p",
+        "text": "Với Key Result kiểu \"giữ thời gian hệ thống sẵn sàng từ 99,5% trở lên\", chấm bằng tỷ lệ số tuần đạt ngưỡng. Nếu đạt 11 trên 13 tuần, điểm là 0,8. Key Result duy trì nên ít; nếu nhiều, có thể đây là KPI hơn là OKR."
+      },
+      {
+        "type": "h2",
+        "text": "Tính điểm Objective và tổng hợp"
+      },
+      {
+        "type": "p",
+        "text": "Điểm Objective là trung bình đơn giản các Key Result. Ví dụ Objective có ba Key Result 0,7 – 0,6 – 0,2 sẽ có điểm khoảng 0,5. Không nên cộng dồn điểm Objective thành một \"điểm OKR cá nhân\" duy nhất để xếp hạng, vì các Objective có độ khó và mức tham vọng khác nhau."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Điểm OKR không phải điểm hiệu suất",
+        "text": "Một nhân viên đạt 0,5 trên mục tiêu rất tham vọng có thể đóng góp nhiều hơn người đạt 1,0 trên mục tiêu dễ. Nếu dùng điểm OKR trực tiếp để xếp loại hay tính thưởng, nhóm sẽ có xu hướng đặt mục tiêu thấp. Dùng điểm OKR như một đầu vào để trao đổi trong kỳ đánh giá, không phải công thức."
+      },
+      {
+        "type": "h2",
+        "text": "Tự chấm và người duyệt"
+      },
+      {
+        "type": "p",
+        "text": "Chủ sở hữu tự chấm từng Key Result dựa trên số liệu cuối quý, ghi kèm một hai câu giải thích. Quản lý xem lại, đặc biệt với Key Result đạt mốc hoặc có nguồn dữ liệu chưa chắc chắn. Nếu hai bên chênh lệch, ghi cả hai điểm và lý do; việc thống nhất quan trọng hơn con số chính xác đến hai chữ số thập phân."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu buổi tổng kết quý (retrospective)"
+      },
+      {
+        "type": "p",
+        "text": "Điểm số chỉ có giá trị khi dẫn đến bài học cho quý sau. Buổi tổng kết 45–60 phút cho mỗi nhóm có thể theo trình tự dưới đây."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đọc điểm (10 phút)",
+            "text": "Mỗi chủ sở hữu đọc điểm Key Result, loại OKR và một câu giải thích. Không tranh luận ở bước này."
+          },
+          {
+            "title": "Điều gì đã hiệu quả (10 phút)",
+            "text": "Những sáng kiến nào tạo ra kết quả lớn nhất? Có nên tiếp tục hoặc mở rộng?"
+          },
+          {
+            "title": "Điều gì chưa hiệu quả (10 phút)",
+            "text": "Key Result điểm thấp vì đâu: mục tiêu đặt sai, đo sai, sáng kiến sai hay thiếu nguồn lực?"
+          },
+          {
+            "title": "Mục tiêu đặt có hợp lý không (10 phút)",
+            "text": "So sánh điểm tự tin đầu quý với kết quả; nếu Key Result nào cũng đạt 1,0, mức tham vọng có đủ không?"
+          },
+          {
+            "title": "Quyết định cho quý sau (10 phút)",
+            "text": "Key Result nào chuyển tiếp, cái nào bỏ, cái nào chuyển thành KPI theo dõi thường xuyên."
+          },
+          {
+            "title": "Ghi lại (5 phút)",
+            "text": "Ba bài học chính, ghi vào sheet hoặc hệ thống để quý sau đọc lại trước khi viết OKR mới."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mục",
+          "Nội dung cần ghi"
+        ],
+        "rows": [
+          [
+            "Điểm và loại",
+            "Ví dụ 0,6, tham vọng"
+          ],
+          [
+            "Nguyên nhân chính",
+            "Một hai câu, dựa trên dữ liệu check-in"
+          ],
+          [
+            "Sáng kiến hiệu quả",
+            "Việc đã tạo khác biệt"
+          ],
+          [
+            "Điều sẽ làm khác",
+            "Một thay đổi cụ thể"
+          ],
+          [
+            "Quyết định",
+            "Tiếp tục, bỏ, hay chuyển thành KPI"
+          ]
+        ],
+        "caption": "Mẫu ghi chép tổng kết cho mỗi Key Result"
+      },
+      {
+        "type": "h2",
+        "text": "Đọc kết quả ở cấp nhóm và công ty"
+      },
+      {
+        "type": "p",
+        "text": "Một điểm số riêng lẻ ít nói lên điều gì; phân bố điểm của cả nhóm hoặc cả công ty mới cho thấy hệ thống OKR đang vận hành thế nào. Sau mỗi quý, người điều phối nên xem bảng dưới đây cùng ban giám đốc."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dạng phân bố",
+          "Diễn giải thường gặp",
+          "Điều chỉnh cho quý sau"
+        ],
+        "rows": [
+          [
+            "Hầu hết Key Result đạt 0,9–1,0",
+            "Mục tiêu đặt an toàn, giống KPI",
+            "Khuyến khích mục tiêu tham vọng, không phạt điểm thấp"
+          ],
+          [
+            "Hầu hết dưới 0,3",
+            "Mục tiêu xa rời năng lực hoặc quá nhiều OKR",
+            "Giảm số Objective, kiểm tra lại mức xuất phát"
+          ],
+          [
+            "Phân tán đều từ 0,3 đến 0,8",
+            "Mức tham vọng hợp lý, có học hỏi",
+            "Giữ cách đặt mục tiêu, tập trung vào bài học"
+          ],
+          [
+            "Một phòng luôn cao, phòng khác luôn thấp",
+            "Cách viết hoặc cách chấm chưa thống nhất",
+            "Hiệu chỉnh hướng dẫn viết và chấm giữa các phòng"
+          ]
+        ],
+        "caption": "Các dạng phân bố điểm và cách diễn giải"
+      },
+      {
+        "type": "p",
+        "text": "Nếu điểm tự tin đầu quý và điểm cuối quý thường lệch xa nhau, nhóm cần luyện cách ước lượng rủi ro trong các buổi check-in hằng tuần."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi chấm điểm OKR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chấm theo giá trị cuối chia đích thay vì theo quãng đường cải thiện.",
+          "Không phân biệt OKR cam kết và tham vọng, đọc mọi điểm 0,6 là trượt.",
+          "Chỉ chấm 0 hoặc 1 cho Key Result đạt mốc.",
+          "Cộng điểm OKR thành một con số để xếp hạng nhân viên.",
+          "Sửa đích vào tuần cuối để điểm đẹp hơn.",
+          "Chấm điểm xong không tổ chức tổng kết, quý sau lặp lại sai lầm cũ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chấm điểm cuối quý"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi Key Result có giá trị cuối được xác nhận từ nguồn dữ liệu.",
+          "Loại OKR (cam kết hoặc tham vọng) đã ghi từ đầu quý.",
+          "Công thức chấm đúng với loại Key Result: tăng, giảm, đạt mốc, duy trì.",
+          "Chủ sở hữu tự chấm, quản lý xem lại, chênh lệch có lý do.",
+          "Buổi tổng kết được tổ chức và bài học được ghi lại.",
+          "Điểm OKR không được dùng như công thức tính thưởng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Chấm điểm OKR trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, mỗi chu kỳ OKR lưu Objective, Key Result và tiến độ theo thời gian, nên cuối quý nhóm có sẵn dữ liệu để chấm điểm và tổng kết. Dashboard tự thiết kế giúp so sánh kết quả giữa các nhóm và các quý mà không cần làm lại bảng tính."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Vì sao OKR đạt 0,7 lại được coi là tốt?",
+        "a": "Với mục tiêu tham vọng, đích được đặt ở mức chỉ đạt khi mọi thứ thuận lợi. Đi được khoảng hai phần ba quãng đường thường là kết quả đáng kể. Quy ước này không áp dụng cho OKR cam kết, vốn kỳ vọng đạt 1,0."
+      },
+      {
+        "q": "Có nên làm tròn điểm OKR không?",
+        "a": "Nên làm tròn đến một chữ số thập phân. Độ chính xác cao hơn không thêm thông tin hữu ích, còn dễ gây tranh luận không cần thiết."
+      },
+      {
+        "q": "Key Result vượt đích thì chấm trên 1 được không?",
+        "a": "Thông thường giới hạn ở 1,0. Nếu nhiều Key Result vượt đích, đó là tín hiệu nên đặt mục tiêu cao hơn ở quý sau, chứ không phải lý do để chấm vượt thang."
+      },
+      {
+        "q": "Ai là người chấm điểm OKR?",
+        "a": "Chủ sở hữu Key Result tự chấm dựa trên số liệu, quản lý xem lại và xác nhận. Với Key Result dạng đạt mốc hoặc nguồn dữ liệu chưa chắc chắn, nên có trao đổi ngắn để thống nhất."
+      },
+      {
+        "q": "Điểm OKR có nên đưa vào đánh giá cuối năm không?",
+        "a": "Có thể dùng như thông tin tham khảo, kèm bối cảnh về mức độ tham vọng. Không nên dùng điểm OKR như công thức tính thưởng, vì sẽ khuyến khích đặt mục tiêu dễ."
+      },
+      {
+        "q": "Nếu Key Result bị bỏ giữa quý thì chấm thế nào?",
+        "a": "Ghi rõ là đã bỏ, kèm lý do và thời điểm quyết định, và không tính vào trung bình của Objective. Việc bỏ có lý do là một phần của học hỏi, không phải thất bại."
+      }
+    ]
+  },
+  "en": {
+    "slug": "okr-scoring",
+    "title": "Scoring OKRs on a 0–1 scale and reading the results",
+    "description": "How to score OKRs on a 0–1 scale for each key result type, why 0.6–0.7 is a sensible zone for ambitious goals, worked examples and a quarterly retrospective.",
+    "metaTitle": "How to score OKRs on a 0–1 scale and read the results",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "At the end of the first OKR quarter, a department head sees a key result scored 0.6. The first question: is that good or bad? Staff used to KPIs read 0.6 as a miss, and leadership wonders whether to use the number for ratings. Scoring OKRs differs from scoring KPIs in both calculation and interpretation. Read it wrongly and teams gradually set safe goals so they always hit 1.0, and OKRs lose their purpose. This article covers scoring rules for each key result type, how to read the 0.6–0.7 zone, worked examples and a quarterly retrospective template."
+      },
+      {
+        "type": "h2",
+        "text": "The 0–1 scale and what each zone means"
+      },
+      {
+        "type": "p",
+        "text": "Most companies using OKRs score each key result from 0 to 1, rounded to one decimal place. An objective's score is the average of its key results."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Score",
+          "Colour",
+          "Reading"
+        ],
+        "rows": [
+          [
+            "0.0–0.3",
+            "Red",
+            "No significant progress; find out why: wrong goal, wrong initiatives or lack of resources"
+          ],
+          [
+            "0.4–0.6",
+            "Amber",
+            "Progress, but short of the expected zone; review the approach"
+          ],
+          [
+            "0.6–0.7",
+            "Green",
+            "A sensible zone for ambitious goals: right effort and significant results"
+          ],
+          [
+            "0.8–1.0",
+            "Dark green",
+            "Hit or nearly hit; if this repeats every quarter, goals may be set too low"
+          ]
+        ],
+        "caption": "Reading OKR scores for ambitious goals"
+      },
+      {
+        "type": "p",
+        "text": "The 0.6–0.7 zone is a common convention among OKR practitioners for aspirational goals, not a mandatory standard. Ambitious key results are set at a level reached only if everything goes well, so covering about two-thirds of the distance beats setting an easy goal and hitting it fully."
+      },
+      {
+        "type": "h3",
+        "text": "Committed and aspirational OKRs"
+      },
+      {
+        "type": "p",
+        "text": "Not every OKR is read this way. Many companies separate two types when writing them:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Type",
+          "Example",
+          "Expected score",
+          "If missed"
+        ],
+        "rows": [
+          [
+            "Committed",
+            "Release the e-invoice version before the required date",
+            "1.0",
+            "Explanation and recovery plan needed"
+          ],
+          [
+            "Aspirational",
+            "Grow new customers from 8 to 15",
+            "Around 0.6–0.7",
+            "Learn, do not treat as failure"
+          ]
+        ],
+        "caption": "Two OKR types and score expectations"
+      },
+      {
+        "type": "p",
+        "text": "Record the type at quarter start so nobody argues over interpretation at quarter end."
+      },
+      {
+        "type": "h2",
+        "text": "Scoring rules by key result type"
+      },
+      {
+        "type": "h3",
+        "text": "Increase or decrease key results"
+      },
+      {
+        "type": "p",
+        "text": "The score is the share of the distance covered from start value to target value, clamped between 0 and 1."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Key result",
+          "Start",
+          "Target",
+          "Quarter end",
+          "Calculation",
+          "Score"
+        ],
+        "rows": [
+          [
+            "New customers",
+            "8",
+            "15",
+            "13",
+            "(13 − 8) ÷ (15 − 8)",
+            "0.7"
+          ],
+          [
+            "First response time (hours)",
+            "6",
+            "2",
+            "3.5",
+            "(6 − 3.5) ÷ (6 − 2)",
+            "0.6"
+          ],
+          [
+            "First-contact resolution",
+            "55%",
+            "70%",
+            "58%",
+            "(58 − 55) ÷ (70 − 55)",
+            "0.2"
+          ],
+          [
+            "Cost per MQL (thousand VND)",
+            "900",
+            "650",
+            "640",
+            "Beat target, capped at 1",
+            "1.0"
+          ]
+        ],
+        "caption": "Scoring numeric key results (hypothetical)"
+      },
+      {
+        "type": "p",
+        "text": "Score by distance from the start, not by final value over target. For new customers, 13 of 15 is 87%, but the OKR score is 0.7 because only 5 of the 7 steps of improvement were covered."
+      },
+      {
+        "type": "h3",
+        "text": "Milestone key results"
+      },
+      {
+        "type": "p",
+        "text": "For \"launch\" or \"complete\" key results, scoring only 0 or 1 loses information. Define sub-milestones at quarter start."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Milestone",
+          "Condition",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Not started",
+            "No internal build",
+            "0.0"
+          ],
+          [
+            "Internal build",
+            "Build runs internally with core features",
+            "0.3"
+          ],
+          [
+            "Closed pilot",
+            "At least 5 customers trying it and giving feedback",
+            "0.7"
+          ],
+          [
+            "Launch",
+            "Open to the full chosen pilot group",
+            "1.0"
+          ]
+        ],
+        "caption": "Sub-milestones for \"Launch a customer pilot\""
+      },
+      {
+        "type": "h3",
+        "text": "Maintain key results"
+      },
+      {
+        "type": "p",
+        "text": "For \"keep system availability at 99.5% or more\", score by the share of weeks at or above the threshold. 11 of 13 weeks gives 0.8. Keep these few; if you have many, they are probably KPIs rather than OKRs."
+      },
+      {
+        "type": "h2",
+        "text": "Objective scores and roll-ups"
+      },
+      {
+        "type": "p",
+        "text": "An objective's score is the simple average of its key results: 0.7, 0.6 and 0.2 give about 0.5. Do not add objective scores into one \"personal OKR score\" for ranking, because objectives differ in difficulty and ambition."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "OKR scores are not performance scores",
+        "text": "An employee scoring 0.5 on a very ambitious goal may contribute more than one scoring 1.0 on an easy goal. If OKR scores feed ratings or bonuses directly, teams will set low goals. Use them as input for discussion in the review, not as a formula."
+      },
+      {
+        "type": "h2",
+        "text": "Self-scoring and review"
+      },
+      {
+        "type": "p",
+        "text": "The owner scores each key result from end-of-quarter data, with a sentence or two of explanation. The manager reviews, especially milestone key results or uncertain data sources. If the two differ, record both scores and reasons; agreement matters more than precision to two decimals."
+      },
+      {
+        "type": "h2",
+        "text": "A quarterly retrospective template"
+      },
+      {
+        "type": "p",
+        "text": "Scores matter only if they lead to lessons for next quarter. A 45–60 minute team retrospective can run as follows."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Read the scores (10 min)",
+            "text": "Each owner reads the key result score, OKR type and a one-line explanation. No debate yet."
+          },
+          {
+            "title": "What worked (10 min)",
+            "text": "Which initiatives produced the biggest results? Continue or scale them?"
+          },
+          {
+            "title": "What did not (10 min)",
+            "text": "Why did low scorers score low: wrong goal, wrong measure, wrong initiative or lack of resources?"
+          },
+          {
+            "title": "Were the goals right (10 min)",
+            "text": "Compare start-of-quarter confidence with results; if everything scored 1.0, was the ambition enough?"
+          },
+          {
+            "title": "Decide for next quarter (10 min)",
+            "text": "Which key results carry over, which are dropped, which become ongoing KPIs."
+          },
+          {
+            "title": "Record (5 min)",
+            "text": "Three main lessons, saved where the team will reread them before writing new OKRs."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "What to record"
+        ],
+        "rows": [
+          [
+            "Score and type",
+            "For example 0.6, aspirational"
+          ],
+          [
+            "Main cause",
+            "One or two sentences, based on check-in data"
+          ],
+          [
+            "Effective initiative",
+            "The work that made a difference"
+          ],
+          [
+            "Will do differently",
+            "One concrete change"
+          ],
+          [
+            "Decision",
+            "Continue, drop or convert to a KPI"
+          ]
+        ],
+        "caption": "Retrospective note for each key result"
+      },
+      {
+        "type": "h2",
+        "text": "Reading results at team and company level"
+      },
+      {
+        "type": "p",
+        "text": "A single score says little; the distribution across a team or the whole company shows how the OKR system is working. After each quarter, the coordinator should review this table with leadership."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Distribution",
+          "Common interpretation",
+          "Adjustment for next quarter"
+        ],
+        "rows": [
+          [
+            "Most key results at 0.9–1.0",
+            "Safe, KPI-like goals",
+            "Encourage ambition; do not penalise low scores"
+          ],
+          [
+            "Most below 0.3",
+            "Goals detached from capacity, or too many OKRs",
+            "Fewer objectives, recheck baselines"
+          ],
+          [
+            "Spread evenly from 0.3 to 0.8",
+            "Sensible ambition with learning",
+            "Keep the goal-setting approach, focus on lessons"
+          ],
+          [
+            "One department always high, another always low",
+            "Writing or scoring is inconsistent",
+            "Calibrate writing and scoring guidance across departments"
+          ]
+        ],
+        "caption": "Score distributions and what they suggest"
+      },
+      {
+        "type": "p",
+        "text": "If start-of-quarter confidence and final scores often diverge widely, the team needs practice estimating risk in weekly check-ins."
+      },
+      {
+        "type": "h2",
+        "text": "Common OKR scoring mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scoring final value over target instead of distance covered.",
+          "Not separating committed and aspirational OKRs, so every 0.6 reads as a miss.",
+          "Scoring milestone key results only 0 or 1.",
+          "Adding OKR scores into one number to rank employees.",
+          "Editing the target in the last week to improve the score.",
+          "Scoring without a retrospective, so next quarter repeats old mistakes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "End-of-quarter scoring checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every key result has a final value confirmed from its data source.",
+          "The OKR type (committed or aspirational) was recorded at quarter start.",
+          "The scoring formula matches the type: increase, decrease, milestone, maintain.",
+          "Owners self-score, managers review, gaps are explained.",
+          "A retrospective is held and lessons are recorded.",
+          "OKR scores are not used as a bonus formula."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Scoring OKRs in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, each OKR cycle stores objectives, key results and progress over time, so at quarter end the team already has the data for scoring and review. Self-designed dashboards compare results across teams and quarters without rebuilding spreadsheets."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is an OKR score of 0.7 considered good?",
+        "a": "For ambitious goals, the target is set at a level reached only if everything goes well. Covering about two-thirds of the distance is usually a significant result. This does not apply to committed OKRs, which are expected to reach 1.0."
+      },
+      {
+        "q": "Should OKR scores be rounded?",
+        "a": "Round to one decimal place. More precision adds no useful information and invites pointless debate."
+      },
+      {
+        "q": "Can a key result that beats its target score above 1?",
+        "a": "Usually it is capped at 1.0. If many key results beat their targets, set higher goals next quarter rather than scoring above the scale."
+      },
+      {
+        "q": "Who scores OKRs?",
+        "a": "The key result owner self-scores from the data and the manager reviews and confirms. For milestone key results or uncertain data, a short conversation helps agree the score."
+      },
+      {
+        "q": "Should OKR scores go into the year-end review?",
+        "a": "They can be used as reference information, with context about ambition. Do not use them as a bonus formula, since that encourages easy goals."
+      },
+      {
+        "q": "How do you score a key result dropped mid-quarter?",
+        "a": "Mark it as dropped with the reason and decision date, and leave it out of the objective's average. Dropping something for a reason is part of learning, not failure."
+      }
+    ]
+  }
+}

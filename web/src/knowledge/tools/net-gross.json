@@ -1,0 +1,82 @@
+{
+ "key": "net-gross",
+ "calc": "net-gross",
+ "order": 2,
+ "popular": true,
+ "laws": [
+  "pit-law-2025",
+  "social-insurance-law-2024"
+ ],
+ "templates": [
+  "offer-letter",
+  "payroll-sheet"
+ ],
+ "articles": [
+  "gross-to-net-salary",
+  "offer-letter-guide"
+ ],
+ "vi": {
+  "slug": "tinh-luong-net-sang-gross",
+  "title": "Tính lương Net sang Gross 2027",
+  "summary": "Đã chốt lương Net với ứng viên? Tính ngược ra Gross phải ghi trên hợp đồng, bảo hiểm và thuế doanh nghiệp phải khấu trừ.",
+  "pain": "Nhiều doanh nghiệp chốt offer theo Net rồi tự gánh phần thuế tăng thêm khi lương lên bậc hoặc khi luật đổi. Hợp đồng lại phải ghi lương Gross – nếu quy đổi sai, doanh nghiệp vừa đóng thiếu bảo hiểm vừa khấu trừ sai thuế.",
+  "how": [
+   "Công cụ tìm mức Gross nhỏ nhất (làm tròn đến đồng) sao cho sau khi trừ bảo hiểm và thuế TNCN còn đúng số Net mong muốn.",
+   "Bảo hiểm tính trên chính mức Gross tìm được, trừ khi bạn nhập lương đóng bảo hiểm cố định.",
+   "Áp dụng giảm trừ gia cảnh 15,5 triệu, 6,2 triệu/người phụ thuộc và biểu thuế 5 bậc."
+  ],
+  "example": "Net 26.215.000 đ, vùng I, không người phụ thuộc → Gross 30.000.000 đ.",
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 21",
+    "text": "Hợp đồng phải ghi mức lương, phụ cấp và các khoản bổ sung."
+   },
+   {
+    "ref": "Luật Thuế TNCN 2025 (109/2025/QH15)",
+    "text": "Biểu thuế và giảm trừ áp dụng khi quy đổi."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Có nên ghi lương Net trong hợp đồng?",
+    "a": "Không nên. Hợp đồng ghi tiền lương theo công việc (Gross). Nếu đã cam kết Net, ghi rõ cơ chế điều chỉnh khi thuế, bảo hiểm thay đổi trong phụ lục hoặc thư mời."
+   },
+   {
+    "q": "Vì sao Net tăng 1 triệu mà Gross tăng hơn 1 triệu?",
+    "a": "Vì phần tăng thêm chịu bảo hiểm 10,5% (đến mức trần) và thuế ở bậc cao hơn."
+   }
+  ]
+ },
+ "en": {
+  "slug": "net-to-gross-salary-calculator",
+  "title": "Net to gross salary calculator (Vietnam 2027)",
+  "summary": "Agreed a net salary with a candidate? Work back to the gross for the contract and the insurance and tax to withhold.",
+  "pain": "Many employers agree offers in net and then absorb the extra tax when pay rises or the law changes. The contract still has to state gross pay – convert it wrongly and you under-pay insurance and withhold the wrong tax.",
+  "how": [
+   "The calculator finds the smallest gross (to the đồng) that leaves the target net after insurance and PIT.",
+   "Insurance is computed on that gross unless you enter a fixed insurable salary.",
+   "It applies the 15.5 million personal deduction, 6.2 million per dependant and the 5-bracket table."
+  ],
+  "example": "Net VND 26,215,000, region I, no dependants → gross VND 30,000,000.",
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 21",
+    "text": "The contract must state the wage, allowances and other supplements."
+   },
+   {
+    "ref": "PIT Law 2025 (109/2025/QH15)",
+    "text": "Tax table and deductions used in the conversion."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should the contract state a net salary?",
+    "a": "No. The contract states the job wage (gross). If you promised a net amount, set out how it adjusts when tax or insurance changes in an annex or the offer letter."
+   },
+   {
+    "q": "Why does gross rise by more than 1 million when net rises by 1 million?",
+    "a": "The extra pay attracts 10.5% insurance (up to the ceiling) and tax at a higher bracket."
+   }
+  ]
+ }
+}

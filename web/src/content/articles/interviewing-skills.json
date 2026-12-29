@@ -1,0 +1,964 @@
+{
+  "key": "interviewing-skills",
+  "published": "2026-05-13",
+  "updated": "2026-12-27",
+  "cover": "candidates",
+  "modules": [
+    "recruitment"
+  ],
+  "related": [
+    "interview-scorecard",
+    "candidate-evaluation-criteria",
+    "competency-based-interview-questions",
+    "interview-rejection-letter",
+    "recruitment-process-guide",
+    "employer-branding"
+  ],
+  "vi": {
+    "slug": "ky-nang-phong-van-tuyen-dung",
+    "title": "Kỹ năng phỏng vấn tuyển dụng: hướng dẫn thực hành cho người phỏng vấn",
+    "description": "Phỏng vấn theo cảm tính dễ chọn sai người: 5 giai đoạn buổi phỏng vấn, hỏi sâu STAR, phiếu chấm điểm, câu hỏi không được hỏi, ghi chú, chấm độc lập.",
+    "metaTitle": "Kỹ năng phỏng vấn tuyển dụng: hướng dẫn cho người phỏng vấn",
+    "category": "recruitment",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một trưởng phòng kỹ thuật tuyển kỹ sư bảo trì sau hai buổi phỏng vấn 20 phút. Ứng viên nói chuyện tự tin, cùng trường đại học với trưởng phòng, và trả lời trơn tru câu “Điểm mạnh của bạn là gì?”. Sau hai tháng thử việc, kỹ sư này chưa tự xử lý được sự cố nào trên dây chuyền; hỏi lại thì anh nói kinh nghiệm “bảo trì hệ thống thủy lực” trong CV là do anh đứng xem đồng nghiệp làm. Công ty mất hai tháng lương, chi phí đăng tuyển, và dây chuyền phải gọi kỹ thuật viên bên ngoài ba lần. Trong khi đó, ứng viên bị loại vì “nói chuyện hơi rụt rè” đã nhận việc ở nhà máy đối thủ."
+      },
+      {
+        "type": "p",
+        "text": "Phỏng vấn là công cụ dự đoán hiệu quả công việc, nhưng chỉ khi nó được thiết kế để thu thập bằng chứng chứ không phải để tạo ấn tượng. Bài viết hướng dẫn người phỏng vấn, đặc biệt là quản lý trực tiếp không chuyên tuyển dụng, cách chuẩn bị, dẫn dắt năm giai đoạn, hỏi sâu theo STAR, chấm phiếu độc lập, tránh câu hỏi phân biệt đối xử và các thiên kiến thường gặp."
+      },
+      {
+        "type": "h2",
+        "text": "Phỏng vấn có cấu trúc khác phỏng vấn tự do thế nào?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Phỏng vấn tự do",
+          "Phỏng vấn có cấu trúc"
+        ],
+        "rows": [
+          [
+            "Câu hỏi",
+            "Mỗi người hỏi một kiểu, theo cảm hứng",
+            "Bộ câu hỏi chung cho mọi ứng viên cùng vị trí"
+          ],
+          [
+            "Tiêu chí",
+            "“Cảm thấy hợp”",
+            "4–6 tiêu chí từ mô tả công việc"
+          ],
+          [
+            "Chấm điểm",
+            "Kết luận chung sau buổi",
+            "Phiếu chấm từng tiêu chí, thang có mô tả"
+          ],
+          [
+            "So sánh ứng viên",
+            "Theo trí nhớ",
+            "Theo điểm và bằng chứng ghi chú"
+          ],
+          [
+            "Rủi ro",
+            "Thiên kiến, chọn người giống mình",
+            "Thấp hơn, dễ giải thích quyết định"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với vị trí bảo trì ở tình huống đầu bài, một câu hỏi hành vi như “Hãy kể lần gần nhất anh tự xử lý sự cố rò rỉ thủy lực, anh đã kiểm tra những gì theo thứ tự nào?” sẽ nhanh chóng phân biệt người đã làm với người đứng xem."
+      },
+      {
+        "type": "h2",
+        "text": "Năm giai đoạn của một buổi phỏng vấn"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "interview-flow",
+          "kind": "flow",
+          "title": "Năm giai đoạn của một buổi phỏng vấn có cấu trúc",
+          "caption": "Phần khai thác chiếm khoảng 60–70% thời lượng; người phỏng vấn nên nói ít hơn 30% tổng thời gian.",
+          "alt": "Sơ đồ năm giai đoạn của buổi phỏng vấn có cấu trúc: chuẩn bị, mở đầu, khai thác bằng câu hỏi hành vi, giới thiệu công việc và trả lời câu hỏi, kết thúc và chấm phiếu.",
+          "steps": [
+            {
+              "label": "Chuẩn bị",
+              "detail": "Đọc CV, chọn câu hỏi, phân vai"
+            },
+            {
+              "label": "Mở đầu",
+              "detail": "Tạo thoải mái, nêu cấu trúc"
+            },
+            {
+              "label": "Khai thác",
+              "detail": "Câu hỏi hành vi, hỏi sâu"
+            },
+            {
+              "label": "Giới thiệu, hỏi đáp",
+              "detail": "Công việc thật, trả lời ứng viên"
+            },
+            {
+              "label": "Kết thúc, chấm phiếu",
+              "detail": "Hẹn phản hồi, chấm độc lập"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chuẩn bị (trước buổi 30 phút)",
+            "text": "Đọc CV, đánh dấu khoảng trống và điểm cần kiểm chứng; chọn 6–8 câu hỏi theo tiêu chí; phân vai nếu phỏng vấn hội đồng."
+          },
+          {
+            "title": "Mở đầu (3–5 phút)",
+            "text": "Chào hỏi, giới thiệu người phỏng vấn, nêu cấu trúc và thời lượng, thông báo sẽ ghi chú."
+          },
+          {
+            "title": "Khai thác (60–70% thời lượng)",
+            "text": "Câu hỏi hành vi và tình huống theo tiêu chí, hỏi sâu theo STAR, kiểm chứng điểm trong CV."
+          },
+          {
+            "title": "Giới thiệu công việc và hỏi đáp (10 phút)",
+            "text": "Mô tả công việc thật, kể cả điểm khó: ca đêm, áp lực sự cố, chỉ tiêu. Trả lời câu hỏi của ứng viên."
+          },
+          {
+            "title": "Kết thúc và chấm phiếu",
+            "text": "Nêu bước tiếp theo và thời hạn phản hồi. Chấm phiếu ngay sau buổi, trước khi trao đổi với người khác."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Người phỏng vấn nên nói dưới 30% thời gian",
+        "text": "Nếu bạn nói nhiều hơn ứng viên, bạn đang bán công việc chứ không phải đánh giá. Ghi chú bằng chứng, không ghi cảm nhận: viết “tự thay phớt xy lanh, 3 lần, có quy trình kiểm tra áp suất” thay vì “có kinh nghiệm tốt”."
+      },
+      {
+        "type": "h2",
+        "text": "Hỏi sâu theo mô hình STAR"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "star",
+          "kind": "matrix",
+          "title": "Hỏi sâu theo mô hình STAR",
+          "caption": "Khi câu trả lời thiếu phần nào, dùng câu hỏi tiếp tương ứng; phần Hành động và Kết quả là nơi phân biệt ứng viên giỏi.",
+          "alt": "Bảng mô hình STAR gồm tình huống, nhiệm vụ, hành động, kết quả với điều cần nghe và câu hỏi tiếp tương ứng.",
+          "corner": "Phần",
+          "columns": [
+            "Cần nghe được",
+            "Câu hỏi tiếp"
+          ],
+          "rows": [
+            {
+              "label": "Tình huống",
+              "cells": [
+                "Bối cảnh, thời điểm cụ thể",
+                "Việc này xảy ra khi nào?"
+              ]
+            },
+            {
+              "label": "Nhiệm vụ",
+              "cells": [
+                "Vai trò, mục tiêu của bạn",
+                "Bạn chịu trách nhiệm gì?"
+              ]
+            },
+            {
+              "label": "Hành động",
+              "cells": [
+                "Việc chính ứng viên làm",
+                "Cụ thể bạn đã làm gì?"
+              ]
+            },
+            {
+              "label": "Kết quả",
+              "cells": [
+                "Con số, phản hồi, bài học",
+                "Kết quả đo được ra sao?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Câu hỏi hành vi dựa trên giả định rằng hành vi trong quá khứ là chỉ báo tốt cho hành vi tương lai. Câu hỏi mở đầu thường có dạng “Hãy kể về một lần bạn…”. Sau đó người phỏng vấn hỏi tiếp cho đến khi đủ bốn phần."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần",
+          "Câu trả lời yếu",
+          "Câu hỏi tiếp"
+        ],
+        "rows": [
+          [
+            "Tình huống",
+            "“Ở công ty cũ hay có sự cố”",
+            "“Lần cụ thể gần nhất là khi nào, máy nào?”"
+          ],
+          [
+            "Nhiệm vụ",
+            "“Cả đội xử lý”",
+            "“Phần việc của riêng anh là gì?”"
+          ],
+          [
+            "Hành động",
+            "“Bọn em kiểm tra và sửa”",
+            "“Anh làm bước đầu tiên là gì? Vì sao chọn cách đó?”"
+          ],
+          [
+            "Kết quả",
+            "“Máy chạy lại bình thường”",
+            "“Mất bao lâu? Sau đó có tái phát không? Anh rút ra gì?”"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dấu hiệu câu trả lời không có thật: dùng “chúng tôi” suốt, không nêu được chi tiết khi hỏi sâu lần hai, kết quả không có con số hay thời điểm."
+      },
+      {
+        "type": "h3",
+        "text": "Câu hỏi mẫu theo tiêu chí"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Câu hỏi hành vi",
+          "Câu hỏi tình huống"
+        ],
+        "rows": [
+          [
+            "Chuyên môn",
+            "Kể lần gần nhất bạn xử lý một lỗi bạn chưa từng gặp",
+            "Máy báo lỗi X lúc 2 giờ sáng, không có ai hỗ trợ, bạn làm gì?"
+          ],
+          [
+            "Trách nhiệm",
+            "Kể lần bạn nhận ra sai sót của chính mình sau khi đã bàn giao",
+            "Bạn phát hiện đồng nghiệp bỏ qua bước an toàn, bạn làm gì?"
+          ],
+          [
+            "Phối hợp",
+            "Kể lần bạn bất đồng với quản lý về cách làm",
+            "Hai bộ phận cùng cần bạn hỗ trợ gấp, bạn ưu tiên thế nào?"
+          ],
+          [
+            "Học hỏi",
+            "Kể kỹ năng gần nhất bạn tự học, học bằng cách nào",
+            "Công ty đưa vào máy mới bạn chưa biết, tháng đầu bạn làm gì?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phiếu chấm điểm và chấm độc lập"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Trọng số",
+          "1 – Không đạt",
+          "3 – Đạt",
+          "5 – Vượt"
+        ],
+        "rows": [
+          [
+            "Chuyên môn bảo trì",
+            "35%",
+            "Chỉ mô tả lý thuyết",
+            "Tự xử lý sự cố thường gặp, nêu được quy trình",
+            "Xử lý sự cố phức tạp, cải tiến phòng ngừa"
+          ],
+          [
+            "An toàn lao động",
+            "20%",
+            "Không nêu được quy trình an toàn",
+            "Nêu và tuân thủ quy trình khóa, treo thẻ",
+            "Chủ động phát hiện, đề xuất cải tiến an toàn"
+          ],
+          [
+            "Giải quyết vấn đề",
+            "20%",
+            "Đoán, thử ngẫu nhiên",
+            "Có trình tự kiểm tra logic",
+            "Tìm nguyên nhân gốc, ghi lại cho người sau"
+          ],
+          [
+            "Phối hợp, giao tiếp",
+            "15%",
+            "Đổ lỗi, mơ hồ",
+            "Trao đổi rõ với vận hành",
+            "Hướng dẫn được người khác"
+          ],
+          [
+            "Học hỏi",
+            "10%",
+            "Không có ví dụ",
+            "Có ví dụ tự học",
+            "Học nhanh, chia sẻ lại"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ điểm của ứng viên: chuyên môn 3, an toàn 4, giải quyết vấn đề 4, phối hợp 2, học hỏi 3. Điểm = 3×0,35 + 4×0,2 + 4×0,2 + 2×0,15 + 3×0,1 = 1,05 + 0,8 + 0,8 + 0,3 + 0,3 = 3,25 trên 5. Nếu quy định ngưỡng đạt 3,0 và không tiêu chí trọng yếu nào dưới 3, ứng viên đạt; điểm phối hợp 2 là nội dung cần kèm cặp trong thử việc."
+      },
+      {
+        "type": "p",
+        "text": "Mỗi thành viên hội đồng chấm độc lập trước khi họp. Khi điểm lệch từ 2 bậc trở lên ở một tiêu chí, hội đồng trao đổi bằng chứng ghi chú, không phải cảm nhận. Thư viện biểu mẫu HROnline có mẫu phiếu đánh giá phỏng vấn để điều chỉnh theo vị trí."
+      },
+      {
+        "type": "h2",
+        "text": "Những câu hỏi không nên và không được hỏi"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Không phân biệt đối xử trong tuyển dụng",
+        "text": "BLLĐ 2019 cấm phân biệt đối xử trong lao động vì giới tính, dân tộc, màu da, tôn giáo, tình trạng hôn nhân, mang thai, khuyết tật, nhiễm HIV và các lý do khác (Điều 3, Điều 8). Người lao động có nghĩa vụ cung cấp thông tin trung thực về những nội dung liên quan trực tiếp đến việc giao kết hợp đồng, và người sử dụng lao động chỉ nên hỏi những nội dung đó (Điều 16). Dữ liệu cá nhân của ứng viên phải được thu thập, lưu trữ đúng mục đích theo Luật 91/2025/QH15."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Không nên hỏi",
+          "Vì sao",
+          "Hỏi thay bằng"
+        ],
+        "rows": [
+          [
+            "“Em có dự định lấy chồng, sinh con sớm không?”",
+            "Liên quan tình trạng hôn nhân, mang thai",
+            "“Vị trí có ca đêm luân phiên 1 tuần/tháng, bạn sắp xếp được không?”"
+          ],
+          [
+            "“Em theo đạo gì?”",
+            "Tôn giáo",
+            "Không hỏi"
+          ],
+          [
+            "“Anh bao nhiêu tuổi rồi, có ngại làm với sếp trẻ không?”",
+            "Tuổi, định kiến",
+            "“Kể lần bạn làm việc với quản lý có phong cách khác bạn”"
+          ],
+          [
+            "“Bố mẹ làm nghề gì?”",
+            "Không liên quan công việc",
+            "Không hỏi"
+          ],
+          [
+            "“Có bệnh gì không?”",
+            "Thông tin sức khỏe nhạy cảm",
+            "Nêu yêu cầu sức khỏe của vị trí, khám sức khỏe theo quy định khi tuyển"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Thiên kiến thường gặp và cách giảm"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thiên kiến",
+          "Biểu hiện",
+          "Cách giảm"
+        ],
+        "rows": [
+          [
+            "Ấn tượng đầu tiên",
+            "Quyết định trong 5 phút đầu",
+            "Chấm theo tiêu chí sau buổi, không trong lúc hỏi"
+          ],
+          [
+            "Giống mình",
+            "Ưu ái người cùng trường, cùng quê",
+            "Bộ câu hỏi chung, phiếu chấm có mô tả"
+          ],
+          [
+            "Hiệu ứng hào quang",
+            "Một điểm mạnh che các điểm yếu",
+            "Chấm từng tiêu chí riêng"
+          ],
+          [
+            "Tương phản",
+            "Ứng viên trung bình trông giỏi sau ứng viên yếu",
+            "So với thang mô tả, không so với người trước"
+          ],
+          [
+            "Nói giỏi",
+            "Nhầm khả năng trình bày với năng lực",
+            "Hỏi sâu STAR, bài kiểm tra thực hành"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phỏng vấn hội đồng và phỏng vấn trực tuyến"
+      },
+      {
+        "type": "p",
+        "text": "Khi có nhiều người phỏng vấn, mỗi người cần biết mình chịu trách nhiệm gì để không hỏi trùng và không bỏ sót tiêu chí."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vai trò",
+          "Phụ trách",
+          "Ví dụ với vị trí kỹ sư bảo trì"
+        ],
+        "rows": [
+          [
+            "Quản lý trực tiếp",
+            "Chuyên môn, giải quyết vấn đề",
+            "Câu hỏi sự cố, bài thực hành"
+          ],
+          [
+            "HR",
+            "Động lực, phù hợp văn hóa, điều kiện làm việc",
+            "Ca đêm, lý do nghỉ việc cũ, mong muốn thu nhập"
+          ],
+          [
+            "Đồng nghiệp tương lai hoặc trưởng ca",
+            "Phối hợp, an toàn",
+            "Tình huống bàn giao ca, quy trình khóa, treo thẻ"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với phỏng vấn trực tuyến, kiểm tra đường truyền trước 10 phút, gửi đường dẫn và tên người phỏng vấn trước một ngày, tắt thông báo trên máy, và nói rõ có ghi âm hay không; chỉ ghi âm khi ứng viên đồng ý. Câu hỏi hành vi vẫn hiệu quả qua video, nhưng bài thực hành kỹ thuật nên tổ chức trực tiếp ở vòng sau."
+      },
+      {
+        "type": "h2",
+        "text": "Bài kiểm tra thực hành và kiểm tra tham chiếu"
+      },
+      {
+        "type": "p",
+        "text": "Với vị trí kỹ thuật, một bài thực hành 20–30 phút như đọc sơ đồ thủy lực, chẩn đoán lỗi trên mô hình, có giá trị dự đoán cao hơn nhiều câu hỏi. Với vị trí văn phòng, có thể là bài phân tích một bảng số liệu ngắn. Kiểm tra tham chiếu chỉ thực hiện khi ứng viên đồng ý, hỏi về hành vi cụ thể như “Anh ấy đã tự xử lý những loại sự cố nào?”."
+      },
+      {
+        "type": "h2",
+        "text": "Sau buổi phỏng vấn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chấm phiếu trong vòng 30 phút sau buổi.",
+          "Phản hồi ứng viên đúng hạn đã hẹn, kể cả khi từ chối; xem bài về thư từ chối ứng viên.",
+          "Lưu phiếu, ghi chú cùng hồ sơ tuyển dụng; xóa hoặc ẩn danh dữ liệu ứng viên không trúng tuyển sau thời hạn đã thông báo.",
+          "Sau 3–6 tháng, so sánh điểm phỏng vấn với kết quả thử việc để điều chỉnh câu hỏi, tiêu chí."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ tuyển dụng của HrOnline quản lý tin tuyển dụng, hồ sơ ứng viên theo từng vòng, lịch phỏng vấn, phiếu đánh giá theo tiêu chí để từng người phỏng vấn chấm riêng và tổng hợp điểm. Ứng viên trúng tuyển được chuyển thành hồ sơ nhân viên mà không nhập lại. Bộ câu hỏi, tiêu chí và thang chấm do doanh nghiệp xây dựng theo từng vị trí."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Một buổi phỏng vấn nên kéo dài bao lâu?",
+        "a": "Thường 45–60 phút cho vị trí chuyên viên, trong đó phần khai thác bằng câu hỏi hành vi chiếm 60–70% thời lượng. Vị trí quản lý có thể cần nhiều vòng."
+      },
+      {
+        "q": "Phỏng vấn STAR là gì?",
+        "a": "Là cách hỏi sâu câu hỏi hành vi để ứng viên nêu đủ Tình huống, Nhiệm vụ, Hành động và Kết quả của một trải nghiệm thật, giúp phân biệt kinh nghiệm thật với câu trả lời học thuộc."
+      },
+      {
+        "q": "Có được hỏi ứng viên nữ về kế hoạch kết hôn, sinh con không?",
+        "a": "Không nên. Đây là nội dung có nguy cơ phân biệt đối xử theo Điều 8 BLLĐ 2019. Hãy hỏi về khả năng đáp ứng yêu cầu công việc như ca làm, đi công tác."
+      },
+      {
+        "q": "Có cần nhiều người cùng phỏng vấn không?",
+        "a": "Với vị trí quan trọng nên có 2–3 người, mỗi người phụ trách một nhóm tiêu chí và chấm độc lập trước khi thảo luận."
+      },
+      {
+        "q": "Làm sao biết bộ câu hỏi phỏng vấn có hiệu quả?",
+        "a": "So sánh điểm phỏng vấn với kết quả thử việc và đánh giá sau 6 tháng; tiêu chí nào không phân biệt được người làm tốt và chưa tốt cần sửa."
+      }
+    ]
+  },
+  "en": {
+    "slug": "interviewing-skills",
+    "title": "Interviewing skills: a practical guide for interviewers",
+    "description": "Gut-feel interviews pick the wrong people. Five interview stages, STAR probing, scorecards, questions not to ask, evidence notes and independent scoring.",
+    "category": "recruitment",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A technical manager hires a maintenance engineer after two 20-minute interviews. The candidate is confident, went to the manager's university and answers \"What are your strengths?\" smoothly. Two months into probation, he has not fixed a single line breakdown on his own. When asked, he admits that the \"hydraulic systems maintenance\" on his CV was watching a colleague do it. The company has lost two months' pay and the advertising cost, and has called outside technicians three times. The candidate rejected for being \"a bit shy\" now works at a competitor's plant."
+      },
+      {
+        "type": "p",
+        "text": "Interviews predict performance only when they are designed to gather evidence, not impressions."
+      },
+      {
+        "type": "h2",
+        "text": "Structured vs unstructured"
+      },
+      {
+        "type": "table",
+        "head": [
+          "—",
+          "Unstructured",
+          "Structured"
+        ],
+        "rows": [
+          [
+            "Questions",
+            "Each interviewer improvises",
+            "One set for all candidates"
+          ],
+          [
+            "Criteria",
+            "\"Feels right\"",
+            "4–6 criteria from the job description"
+          ],
+          [
+            "Scoring",
+            "An overall impression",
+            "Per-criterion scale with descriptors"
+          ],
+          [
+            "Comparison",
+            "Memory",
+            "Scores and evidence notes"
+          ],
+          [
+            "Risk",
+            "Bias, hiring look-alikes",
+            "Lower, and decisions are explainable"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "\"Tell me about the last time you fixed a hydraulic leak yourself. What did you check, in what order?\" separates doers from watchers in minutes."
+      },
+      {
+        "type": "h2",
+        "text": "Five stages"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "interview-flow",
+          "kind": "flow",
+          "title": "Five stages of a structured interview",
+          "caption": "Probing takes about 60–70% of the time; the interviewer should speak for less than 30% of the interview.",
+          "alt": "Five stages of a structured interview: preparation, opening, probing with behavioural questions, presenting the job and answering questions, closing and scoring.",
+          "steps": [
+            {
+              "label": "Prepare",
+              "detail": "Read the CV, choose questions, assign roles"
+            },
+            {
+              "label": "Open",
+              "detail": "Put the candidate at ease, explain structure"
+            },
+            {
+              "label": "Probe",
+              "detail": "Behavioural questions, follow-ups"
+            },
+            {
+              "label": "Present the job, Q&A",
+              "detail": "Realistic preview, answer questions"
+            },
+            {
+              "label": "Close and score",
+              "detail": "Next steps, independent scoring"
+            }
+          ],
+          "highlight": 2
+        }
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Prepare (30 min before)",
+            "text": "Read the CV, mark gaps and claims to verify, and pick 6–8 questions by criterion. Assign roles on a panel."
+          },
+          {
+            "title": "Open (3–5 min)",
+            "text": "Introductions, the structure and timing, and say you will take notes."
+          },
+          {
+            "title": "Explore (60–70%)",
+            "text": "Behavioural and situational questions, STAR probing and CV verification."
+          },
+          {
+            "title": "Present the job, Q&A (10 min)",
+            "text": "The real job, including night shifts, breakdown pressure and targets."
+          },
+          {
+            "title": "Close and score",
+            "text": "Next steps and the reply date. Score immediately, before talking to anyone."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Talk less than 30% of the time",
+        "text": "If you talk more than the candidate, you are selling, not assessing. Note evidence, not feelings: write \"replaced cylinder seals himself, 3 times, used a pressure-test routine\", not \"good experience\"."
+      },
+      {
+        "type": "h2",
+        "text": "STAR probing"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "star",
+          "kind": "matrix",
+          "title": "Probing with the STAR model",
+          "caption": "When an answer misses a part, use the matching follow-up; Action and Result are where strong candidates stand out.",
+          "alt": "STAR model table: situation, task, action and result, with what to listen for and the matching follow-up question.",
+          "corner": "Part",
+          "columns": [
+            "Listen for",
+            "Follow-up"
+          ],
+          "rows": [
+            {
+              "label": "Situation",
+              "cells": [
+                "Specific context and time",
+                "When did this happen?"
+              ]
+            },
+            {
+              "label": "Task",
+              "cells": [
+                "Their role and goal",
+                "What were you responsible for?"
+              ]
+            },
+            {
+              "label": "Action",
+              "cells": [
+                "What the candidate did",
+                "What exactly did you do?"
+              ]
+            },
+            {
+              "label": "Result",
+              "cells": [
+                "Numbers, feedback, lessons",
+                "What was the measurable result?"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Part",
+          "Weak answer",
+          "Follow-up"
+        ],
+        "rows": [
+          [
+            "Situation",
+            "\"We often had breakdowns\"",
+            "\"When was the last one? Which machine?\""
+          ],
+          [
+            "Task",
+            "\"The team handled it\"",
+            "\"What was your part?\""
+          ],
+          [
+            "Action",
+            "\"We checked and fixed it\"",
+            "\"What did you do first? Why?\""
+          ],
+          [
+            "Result",
+            "\"It ran again\"",
+            "\"How long did it take? Did it recur? What did you learn?\""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Warning signs: \"we\" throughout, no detail on the second probe, and no numbers or dates."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Behavioural",
+          "Situational"
+        ],
+        "rows": [
+          [
+            "Technical",
+            "The last fault you had never seen",
+            "Error X at 2 am with no support: what do you do?"
+          ],
+          [
+            "Responsibility",
+            "A mistake of yours found after handover",
+            "A colleague skips a safety step: what do you do?"
+          ],
+          [
+            "Collaboration",
+            "A disagreement with your manager",
+            "Two teams need you urgently: how do you prioritise?"
+          ],
+          [
+            "Learning",
+            "The last skill you taught yourself",
+            "A new machine you don't know: your first month?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Scorecards and independent scoring"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Weight",
+          "1 – Below",
+          "3 – Meets",
+          "5 – Exceeds"
+        ],
+        "rows": [
+          [
+            "Maintenance skill",
+            "35%",
+            "Theory only",
+            "Fixes common faults, states the procedure",
+            "Complex faults, preventive improvements"
+          ],
+          [
+            "Safety",
+            "20%",
+            "Cannot state procedures",
+            "Follows lockout–tagout",
+            "Spots hazards, proposes fixes"
+          ],
+          [
+            "Problem solving",
+            "20%",
+            "Guesses",
+            "A logical check sequence",
+            "Root cause, documented"
+          ],
+          [
+            "Collaboration",
+            "15%",
+            "Blames, vague",
+            "Clear with operations",
+            "Coaches others"
+          ],
+          [
+            "Learning",
+            "10%",
+            "No example",
+            "A self-taught example",
+            "Learns fast, shares"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Example: 3, 4, 4, 2, 3 gives 1.05 + 0.8 + 0.8 + 0.3 + 0.3 = 3.25 out of 5. With a 3.0 pass mark and no critical criterion below 3, the candidate passes, and collaboration becomes a probation coaching point. Panel members score independently. Where scores differ by two or more points, discuss the evidence notes, not impressions. The HROnline template library has an interview evaluation form."
+      },
+      {
+        "type": "h2",
+        "text": "Questions not to ask"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "No discrimination in hiring",
+        "text": "The Labour Code bans discrimination on grounds including gender, ethnicity, religion, marital status, pregnancy, disability and HIV (Arts. 3, 8). Ask only about matters directly relevant to the contract (Art. 16). Handle candidate data under Law 91/2025/QH15."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Avoid",
+          "Why",
+          "Ask instead"
+        ],
+        "rows": [
+          [
+            "\"Planning to marry or have children soon?\"",
+            "Marital status, pregnancy",
+            "\"The role has one week of night shifts a month. Can you manage that?\""
+          ],
+          [
+            "\"What is your religion?\"",
+            "Religion",
+            "Do not ask"
+          ],
+          [
+            "\"How old are you? Fine with a young boss?\"",
+            "Age, stereotypes",
+            "\"Tell me about working with a manager whose style differs from yours\""
+          ],
+          [
+            "\"What do your parents do?\"",
+            "Irrelevant",
+            "Do not ask"
+          ],
+          [
+            "\"Any illnesses?\"",
+            "Sensitive health data",
+            "State the role's health requirements and use the pre-employment check"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common biases"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bias",
+          "Sign",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "First impression",
+            "Decided in 5 minutes",
+            "Score afterwards, by criterion"
+          ],
+          [
+            "Similarity",
+            "Favouring the same school or hometown",
+            "Common questions, descriptor scales"
+          ],
+          [
+            "Halo",
+            "One strength hides weaknesses",
+            "Score each criterion separately"
+          ],
+          [
+            "Contrast",
+            "An average candidate looks strong after a weak one",
+            "Compare to the scale, not the previous candidate"
+          ],
+          [
+            "Eloquence",
+            "Mistaking presentation for ability",
+            "STAR probing, work samples"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Panel and online interviews"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Covers",
+          "Maintenance example"
+        ],
+        "rows": [
+          [
+            "Line manager",
+            "Technical skill, problem solving",
+            "Breakdown questions, the practical"
+          ],
+          [
+            "HR",
+            "Motivation, fit, conditions",
+            "Night shifts, reasons for leaving, pay expectations"
+          ],
+          [
+            "Future peer or shift lead",
+            "Collaboration, safety",
+            "Shift handover, lockout–tagout"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Online, test the connection 10 minutes early and send the link and interviewers' names the day before. Record only with consent. Run technical practicals in person in a later round."
+      },
+      {
+        "type": "h2",
+        "text": "Work samples and references"
+      },
+      {
+        "type": "p",
+        "text": "A 20–30 minute practical, such as reading a hydraulic diagram or diagnosing a fault on a rig, predicts better than many questions. Check references only with consent, and ask about specific behaviour."
+      },
+      {
+        "type": "h2",
+        "text": "After the interview"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Score within 30 minutes.",
+          "Reply on the promised date, including rejections.",
+          "File the scorecards and delete or anonymise unsuccessful candidates' data after the notified period.",
+          "After 3–6 months, compare interview scores with probation results and refine the questions."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's recruitment module manages job postings, candidates by round, interview schedules and criterion-based scorecards, with each interviewer scoring separately and scores aggregated. Hires become employee records without re-keying. You define the questions, criteria and scales for each role."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long should an interview be?",
+        "a": "Usually 45–60 minutes for professional roles, with 60–70% spent on behavioural questions."
+      },
+      {
+        "q": "What is STAR?",
+        "a": "Probing a behavioural answer until it covers Situation, Task, Action and Result, which separates real experience from rehearsed answers."
+      },
+      {
+        "q": "Can we ask women about marriage or children?",
+        "a": "No. It risks discrimination under Article 8. Ask about job requirements such as shifts or travel."
+      },
+      {
+        "q": "Do we need several interviewers?",
+        "a": "For key roles, 2–3, each covering some criteria and scoring independently first."
+      },
+      {
+        "q": "How do we know our questions work?",
+        "a": "Compare interview scores with probation and six-month results, and revise criteria that do not separate strong from weak performers."
+      }
+    ]
+  }
+}

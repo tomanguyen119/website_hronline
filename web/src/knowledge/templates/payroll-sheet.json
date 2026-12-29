@@ -1,0 +1,316 @@
+{
+ "key": "payroll-sheet",
+ "group": "payroll",
+ "format": "xlsx",
+ "order": 50,
+ "laws": [
+  "pit-law-2025",
+  "social-insurance-law-2024",
+  "min-wage-2027",
+  "union-dues-61",
+  "trade-union-law-2024"
+ ],
+ "tools": [
+  "gross-net",
+  "insurance",
+  "pit",
+  "employer-cost"
+ ],
+ "articles": [
+  "monthly-payroll-closing-process",
+  "manual-payroll-mistakes",
+  "gross-to-net-salary"
+ ],
+ "vi": {
+  "slug": "mau-bang-luong-excel-2027",
+  "title": "Mẫu bảng lương Excel 2027 (BHXH, thuế TNCN 5 bậc)",
+  "summary": "Bảng lương tháng có công thức: lương theo ngày công, phụ cấp, tăng ca miễn thuế, BHXH 10,5% có trần, giảm trừ 15,5/6,2 triệu, thuế TNCN 5 bậc, đoàn phí 0,5%, thực lĩnh.",
+  "metaTitle": "Mẫu bảng lương Excel 2027 (BHXH, thuế TNCN)",
+  "metaDescription": "Bảng lương tháng có công thức: ngày công, phụ cấp, tăng ca miễn thuế, BHXH 10,5% có trần, giảm trừ 15,5/6,2 triệu, thuế TNCN 5 bậc, đoàn phí, thực lĩnh.",
+  "pain": "File lương tự làm thường mang theo công thức cũ: biểu 7 bậc, giảm trừ 11 triệu, đoàn phí 1%, không có trần BHXH. Mỗi lần luật đổi lại phải sửa tay hàng chục cột – và sai sót chỉ lộ ra khi quyết toán.",
+  "purpose": [
+   "Tính lương tháng minh bạch, kiểm tra được từng bước.",
+   "Áp đúng tỷ lệ và mức trần áp dụng năm 2027.",
+   "Làm căn cứ chi lương, kê khai BHXH và thuế TNCN quý."
+  ],
+  "legal": [
+   {
+    "ref": "Luật Thuế TNCN 2025; NQ 110/2025/UBTVQH15",
+    "text": "Biểu 5 bậc; giảm trừ 15,5 triệu và 6,2 triệu/người phụ thuộc."
+   },
+   {
+    "ref": "Luật BHXH 2024, Điều 31–34",
+    "text": "Tỷ lệ 10,5% người lao động; trần 20 lần mức tham chiếu."
+   },
+   {
+    "ref": "QĐ 61/QĐ-TLĐ",
+    "text": "Đoàn phí 0,5% với đoàn viên."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Lương đóng BH",
+    "note": "Mức lương + phụ cấp + khoản bổ sung thường xuyên; trong khoảng [tối thiểu vùng; 50.600.000]."
+   },
+   {
+    "name": "Thu nhập miễn thuế",
+    "note": "Tiền tăng ca, làm đêm (trong giới hạn luật định)."
+   },
+   {
+    "name": "Giảm trừ",
+    "note": "15.500.000 + 6.200.000 × số người phụ thuộc + bảo hiểm bắt buộc."
+   },
+   {
+    "name": "Thuế TNCN",
+    "note": "Công thức rút gọn 5 bậc."
+   },
+   {
+    "name": "Thực lĩnh",
+    "note": "Tổng thu nhập − BH − thuế − đoàn phí − khoản khấu trừ khác."
+   }
+  ],
+  "mistakes": [
+   "Dùng biểu 7 bậc hoặc giảm trừ 11 triệu cho năm 2026–2027.",
+   "Không áp trần BHXH với lương cao.",
+   "Đánh thuế cả tiền tăng ca.",
+   "Đoàn phí vẫn trừ 1%."
+  ],
+  "faq": [
+   {
+    "q": "Có thể dùng file này thay phần mềm?",
+    "a": "Phù hợp doanh nghiệp nhỏ để kiểm tra chéo. Khi có nhiều ca, nhiều loại phụ cấp, chi nhánh ở nhiều vùng, nên dùng phần mềm lương để giảm lỗi nhập tay."
+   },
+   {
+    "q": "Công thức thuế trong file là gì?",
+    "a": "=IF(TN<=10tr;5%*TN;IF(TN<=30tr;10%*TN-0,5tr;IF(TN<=60tr;20%*TN-3,5tr;IF(TN<=100tr;30%*TN-9,5tr;35%*TN-14,5tr))))."
+   }
+  ],
+  "sheet": {
+   "name": "Bảng lương T01-2027",
+   "cols": [
+    "Mã NV",
+    "Họ tên",
+    "Lương HĐ",
+    "Công thực tế",
+    "Lương theo công",
+    "Phụ cấp",
+    "Tăng ca (miễn thuế)",
+    "Tổng thu nhập",
+    "Lương đóng BH",
+    "BH NLĐ 10,5%",
+    "Số NPT",
+    "Giảm trừ",
+    "TN tính thuế",
+    "Thuế TNCN",
+    "Đoàn phí 0,5%",
+    "Thực lĩnh"
+   ],
+   "rows": [
+    [
+     "NV001",
+     "[Nhân viên A]",
+     30000000,
+     26,
+     30000000,
+     0,
+     0,
+     30000000,
+     30000000,
+     3150000,
+     0,
+     18650000,
+     11350000,
+     635000,
+     150000,
+     26065000
+    ],
+    [
+     "NV002",
+     "[Nhân viên B]",
+     60000000,
+     26,
+     60000000,
+     0,
+     0,
+     60000000,
+     60000000,
+     5407000,
+     1,
+     27107000,
+     32893000,
+     3078600,
+     0,
+     51514400
+    ],
+    [
+     "NV003",
+     "[Nhân viên C]",
+     12000000,
+     26,
+     12000000,
+     500000,
+     900000,
+     13400000,
+     12500000,
+     1312500,
+     0,
+     16812500,
+     0,
+     0,
+     62500,
+     12025000
+    ]
+   ],
+   "notes": [
+    "Ngày công chuẩn 26. NV002: BHXH, BHYT áp trần 50.600.000; BHTN tính trên 60.000.000 (trần vùng I 114.000.000). NV002 không là đoàn viên. Số liệu là ví dụ giả định, khớp công cụ tính Gross – Net của HROnline."
+   ]
+  }
+ },
+ "en": {
+  "slug": "payroll-sheet-template-2027",
+  "title": "Payroll sheet template 2027 (insurance, 5-bracket PIT)",
+  "summary": "A monthly payroll with formulas: pay by days worked, allowances, tax-exempt overtime, 10.5% insurance with ceilings, 15.5/6.2 million deductions, 5-bracket PIT, 0.5% union dues, net pay.",
+  "metaTitle": "Payroll sheet template 2027 – Download Excel",
+  "metaDescription": "Monthly payroll with formulas: days worked, allowances, tax-free overtime, 10.5% insurance with ceilings, 15.5/6.2m deductions, 5-bracket PIT and net pay.",
+  "pain": "Home-made payroll files carry old formulas: 7 brackets, 11 million deduction, 1% union dues, no insurance ceiling. Every legal change means editing dozens of columns by hand – and errors show only at finalisation.",
+  "purpose": [
+   "Compute monthly pay transparently, step by step.",
+   "Apply the 2027 rates and ceilings.",
+   "Support salary payment, insurance filings and quarterly PIT returns."
+  ],
+  "legal": [
+   {
+    "ref": "PIT Law 2025; Resolution 110/2025/UBTVQH15",
+    "text": "5 brackets; 15.5 million and 6.2 million per dependant."
+   },
+   {
+    "ref": "Social Insurance Law 2024, Art. 31–34",
+    "text": "10.5% employee rate; 20 × reference-level ceiling."
+   },
+   {
+    "ref": "Decision 61/QD-TLD",
+    "text": "0.5% union dues for members."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Insurable salary",
+    "note": "Wage + allowances + regular supplements; between the regional minimum and 50,600,000."
+   },
+   {
+    "name": "Exempt income",
+    "note": "Overtime and night pay (within the legal limits)."
+   },
+   {
+    "name": "Deductions",
+    "note": "15,500,000 + 6,200,000 × dependants + compulsory insurance."
+   },
+   {
+    "name": "PIT",
+    "note": "5-bracket shortcut formula."
+   },
+   {
+    "name": "Net pay",
+    "note": "Total income − insurance − tax − union dues − other deductions."
+   }
+  ],
+  "mistakes": [
+   "Using 7 brackets or the 11 million deduction for 2026–2027.",
+   "No insurance ceiling for high salaries.",
+   "Taxing overtime pay.",
+   "Still deducting 1% union dues."
+  ],
+  "faq": [
+   {
+    "q": "Can this file replace software?",
+    "a": "It suits small companies as a cross-check. With many shifts, allowance types and branches in several regions, payroll software cuts manual errors."
+   },
+   {
+    "q": "What is the tax formula in the file?",
+    "a": "=IF(TI<=10m,5%*TI,IF(TI<=30m,10%*TI-0.5m,IF(TI<=60m,20%*TI-3.5m,IF(TI<=100m,30%*TI-9.5m,35%*TI-14.5m))))."
+   }
+  ],
+  "sheet": {
+   "name": "Payroll Jan-2027",
+   "cols": [
+    "ID",
+    "Name",
+    "Contract wage",
+    "Days worked",
+    "Pay for days",
+    "Allowance",
+    "Overtime (exempt)",
+    "Total income",
+    "Insurable salary",
+    "Employee ins. 10.5%",
+    "Dependants",
+    "Deductions",
+    "Taxable income",
+    "PIT",
+    "Union dues 0.5%",
+    "Net pay"
+   ],
+   "rows": [
+    [
+     "NV001",
+     "[Employee A]",
+     30000000,
+     26,
+     30000000,
+     0,
+     0,
+     30000000,
+     30000000,
+     3150000,
+     0,
+     18650000,
+     11350000,
+     635000,
+     150000,
+     26065000
+    ],
+    [
+     "NV002",
+     "[Employee B]",
+     60000000,
+     26,
+     60000000,
+     0,
+     0,
+     60000000,
+     60000000,
+     5407000,
+     1,
+     27107000,
+     32893000,
+     3078600,
+     0,
+     51514400
+    ],
+    [
+     "NV003",
+     "[Employee C]",
+     12000000,
+     26,
+     12000000,
+     500000,
+     900000,
+     13400000,
+     12500000,
+     1312500,
+     0,
+     16812500,
+     0,
+     0,
+     62500,
+     12025000
+    ]
+   ],
+   "notes": [
+    "26 standard days. NV002: social/health insurance capped at 50,600,000; unemployment on 60,000,000 (region I ceiling 114,000,000). NV002 is not a union member. Sample data is fictitious and matches the HROnline gross-to-net calculator."
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

@@ -1,0 +1,1339 @@
+{
+  "key": "salary-structure-3p-guide",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "cover": "salaryAdjust",
+  "modules": [
+    "payroll",
+    "performance",
+    "core-hr"
+  ],
+  "related": [
+    "3p-salary-structure",
+    "3p-pay-implementation",
+    "salary-scale-design",
+    "pay-competitiveness-internal-equity",
+    "salary-survey"
+  ],
+  "vi": {
+    "slug": "cam-nang-thiet-ke-cau-truc-luong-3p",
+    "title": "Cẩm nang thiết kế cấu trúc lương 3P: từ đánh giá công việc đến dải lương",
+    "description": "Cẩm nang thiết kế lương 3P: phân tích và đánh giá công việc bằng điểm, phân ngạch, khảo sát thị trường, dải lương, bậc năng lực, thưởng hiệu suất và chuyển đổi, kèm ví dụ số.",
+    "metaTitle": "Thiết kế cấu trúc lương 3P: từ đánh giá công việc đến dải lương",
+    "metaDescription": "Cẩm nang thiết kế lương 3P: đánh giá công việc bằng điểm, phân ngạch, khảo sát thị trường, dải lương, bậc năng lực, thưởng hiệu suất, kèm ví dụ số.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 16,
+    "body": [
+      {
+        "type": "p",
+        "text": "“Sao em làm cùng việc mà lương thấp hơn bạn mới vào?” Câu hỏi này xuất hiện ở hầu hết doanh nghiệp đã phát triển qua vài năm mà không có cấu trúc lương. Lương mỗi người được quyết định tại thời điểm tuyển dụng, theo mức thị trường lúc đó và khả năng đàm phán của ứng viên. Sau vài năm, bảng lương trở thành một tập hợp các con số không ai giải thích được: người giỏi bị trả thấp hơn người mới, trưởng nhóm có lương thấp hơn thành viên, và mỗi đợt tăng lương là một cuộc thương lượng riêng lẻ."
+      },
+      {
+        "type": "p",
+        "text": "Phương pháp trả lương 3P (Position – vị trí, Person – năng lực cá nhân, Performance – kết quả) giúp trả lời câu hỏi “vì sao người này nhận mức lương này” một cách nhất quán. Cẩm nang này hướng dẫn thiết kế cấu trúc lương 3P cho doanh nghiệp vừa và nhỏ theo 8 bước, từ phân tích công việc, đánh giá công việc bằng phương pháp tính điểm, phân ngạch, khảo sát thị trường, xây dải lương, đến cách gắn năng lực và hiệu suất, kèm ví dụ bằng số ở mỗi bước và các lưu ý pháp lý theo Bộ luật Lao động 2019 (BLLĐ 2019)."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Trước khi bắt đầu",
+        "text": "Thiết kế lương 3P là dự án 2–4 tháng, cần ban giám đốc cam kết về nguyên tắc và ngân sách điều chỉnh. Nếu doanh nghiệp chưa có bản mô tả công việc cho phần lớn vị trí, hãy bắt đầu từ đó; mọi bước sau đều dựa vào thông tin công việc."
+      },
+      {
+        "type": "h2",
+        "text": "1. Ba chữ P là gì và trả cho điều gì"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thành phần",
+          "Trả cho",
+          "Công cụ xác định",
+          "Hình thức chi trả thường dùng"
+        ],
+        "rows": [
+          [
+            "P1 – Vị trí",
+            "Giá trị của công việc đối với doanh nghiệp",
+            "Đánh giá công việc, phân ngạch, dải lương",
+            "Lương cơ bản theo ngạch"
+          ],
+          [
+            "P2 – Năng lực",
+            "Mức độ người đảm nhận đáp ứng yêu cầu công việc",
+            "Khung năng lực, đánh giá năng lực",
+            "Bậc lương trong dải, phụ cấp năng lực"
+          ],
+          [
+            "P3 – Kết quả",
+            "Kết quả công việc trong kỳ",
+            "KPI, OKR, đánh giá hiệu suất",
+            "Thưởng hiệu suất, thưởng quý, năm"
+          ]
+        ],
+        "caption": "Ba thành phần của lương 3P"
+      },
+      {
+        "type": "p",
+        "text": "P1 và P2 tạo thành lương cố định hằng tháng; P3 là phần biến đổi theo kỳ. Tách bạch ba phần giúp doanh nghiệp trả lời được ba câu hỏi khác nhau: công việc này đáng giá bao nhiêu, người này giỏi đến đâu trong công việc đó, và kỳ này họ làm được gì."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Khung pháp lý cho thang bảng lương",
+        "text": "Người sử dụng lao động xây dựng thang lương, bảng lương và định mức lao động làm cơ sở tuyển dụng, thỏa thuận mức lương trong hợp đồng và trả lương; phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện (BLLĐ 2019 Điều 93). Không phải nộp thang bảng lương cho cơ quan nhà nước. Mức lương cho công việc giản đơn nhất trong điều kiện bình thường không được thấp hơn lương tối thiểu vùng, và phải bảo đảm trả lương bình đẳng, không phân biệt giới tính với người lao động làm công việc có giá trị như nhau (Điều 90)."
+      },
+      {
+        "type": "h2",
+        "text": "2. Bước 1: phân tích công việc và lập danh mục vị trí"
+      },
+      {
+        "type": "p",
+        "text": "Đầu vào của mọi cấu trúc lương là danh mục vị trí công việc, không phải danh sách nhân viên. Mỗi vị trí cần một bản mô tả công việc nêu mục đích, trách nhiệm chính, quyền hạn, yêu cầu trình độ, kinh nghiệm và điều kiện làm việc. Nhiều người có thể giữ cùng một vị trí; một người không nên giữ hai vị trí trong danh mục trừ khi thực sự kiêm nhiệm."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gộp các chức danh khác tên nhưng cùng nội dung công việc, ví dụ “nhân viên văn phòng” và “nhân viên hành chính”.",
+          "Tách các chức danh cùng tên nhưng khác mức trách nhiệm, ví dụ “kế toán” làm sổ sách và “kế toán” phụ trách báo cáo thuế cho cả công ty.",
+          "Ghi nhận vị trí theo tổ chức hiện tại và vị trí dự kiến cho kế hoạch 1–2 năm tới."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mẫu bản mô tả công việc (JD) trong thư viện Biểu mẫu nhân sự có thể dùng để chuẩn hóa thông tin này trước khi đánh giá."
+      },
+      {
+        "type": "h2",
+        "text": "3. Bước 2: đánh giá công việc bằng phương pháp tính điểm"
+      },
+      {
+        "type": "p",
+        "text": "Phương pháp tính điểm (point-factor) chấm mỗi vị trí theo một số yếu tố có trọng số. Kết quả là một con số giúp so sánh giá trị tương đối giữa các vị trí khác nhau, kể cả ở các phòng ban khác nhau."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Yếu tố",
+          "Trọng số",
+          "Mức 1",
+          "Mức 5"
+        ],
+        "rows": [
+          [
+            "Kiến thức, kỹ năng",
+            "35%",
+            "Phổ thông, đào tạo ngắn",
+            "Chuyên sâu, kinh nghiệm dài, hiếm trên thị trường"
+          ],
+          [
+            "Giải quyết vấn đề",
+            "25%",
+            "Làm theo hướng dẫn có sẵn",
+            "Giải quyết vấn đề mới, phức tạp, ảnh hưởng chiến lược"
+          ],
+          [
+            "Trách nhiệm, phạm vi ảnh hưởng",
+            "25%",
+            "Ảnh hưởng công việc của bản thân",
+            "Ảnh hưởng kết quả của toàn doanh nghiệp, quản lý nhiều người"
+          ],
+          [
+            "Điều kiện làm việc",
+            "15%",
+            "Văn phòng, ít áp lực",
+            "Độc hại, nguy hiểm, áp lực cao, đi lại nhiều"
+          ]
+        ],
+        "caption": "Ví dụ bộ yếu tố đánh giá công việc (5 mức cho mỗi yếu tố)"
+      },
+      {
+        "type": "p",
+        "text": "Điểm của vị trí = tổng của (mức × trọng số × 100). Với bộ yếu tố trên, điểm tối thiểu là 100 và tối đa là 500."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: chấm điểm ba vị trí"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vị trí",
+          "Kiến thức (35%)",
+          "Giải quyết vấn đề (25%)",
+          "Trách nhiệm (25%)",
+          "Điều kiện (15%)",
+          "Tổng điểm"
+        ],
+        "rows": [
+          [
+            "Nhân viên kho",
+            "2",
+            "2",
+            "2",
+            "3",
+            "215"
+          ],
+          [
+            "Kế toán viên",
+            "3",
+            "3",
+            "2",
+            "2",
+            "260"
+          ],
+          [
+            "Trưởng phòng kế toán",
+            "4",
+            "4",
+            "4",
+            "2",
+            "370"
+          ]
+        ],
+        "caption": "Kết quả chấm điểm ba vị trí"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ kế toán viên: 3 × 35 + 3 × 25 + 2 × 25 + 2 × 15 = 105 + 75 + 50 + 30 = 260 điểm. Việc chấm điểm nên do một hội đồng gồm HR và các trưởng bộ phận cùng thực hiện, có mô tả rõ từng mức, để tránh mỗi trưởng phòng chấm cao cho vị trí của mình."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Đánh giá công việc, không đánh giá con người",
+        "text": "Khi chấm điểm, hội đồng chỉ xem yêu cầu của vị trí, không xem người đang giữ vị trí giỏi hay kém. Năng lực của từng người được xử lý ở P2. Trộn hai việc này là nguyên nhân phổ biến làm cấu trúc lương mất tính khách quan."
+      },
+      {
+        "type": "h2",
+        "text": "4. Bước 3: phân ngạch"
+      },
+      {
+        "type": "p",
+        "text": "Ngạch lương gom các vị trí có điểm gần nhau vào cùng một nhóm trả lương. SME thường dùng 6–10 ngạch; quá ít ngạch làm mất khác biệt, quá nhiều ngạch khiến quản lý phức tạp."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Khoảng điểm",
+          "Ví dụ vị trí"
+        ],
+        "rows": [
+          [
+            "1",
+            "100–179",
+            "Tạp vụ, phụ kho"
+          ],
+          [
+            "2",
+            "180–229",
+            "Nhân viên kho, công nhân vận hành"
+          ],
+          [
+            "3",
+            "230–279",
+            "Kế toán viên, nhân viên kinh doanh"
+          ],
+          [
+            "4",
+            "280–329",
+            "Chuyên viên chính, trưởng nhóm"
+          ],
+          [
+            "5",
+            "330–389",
+            "Trưởng phòng"
+          ],
+          [
+            "6",
+            "390–500",
+            "Giám đốc khối"
+          ]
+        ],
+        "caption": "Ví dụ bảng phân ngạch theo điểm"
+      },
+      {
+        "type": "p",
+        "text": "Theo bảng trên, nhân viên kho (215 điểm) thuộc ngạch 2, kế toán viên (260 điểm) thuộc ngạch 3, trưởng phòng kế toán (370 điểm) thuộc ngạch 5."
+      },
+      {
+        "type": "h2",
+        "text": "5. Bước 4: khảo sát lương thị trường"
+      },
+      {
+        "type": "p",
+        "text": "Đánh giá công việc cho biết thứ tự giá trị nội bộ; khảo sát thị trường cho biết mức tiền. Doanh nghiệp có thể dùng báo cáo khảo sát lương của các đơn vị tư vấn, dữ liệu tuyển dụng thực tế, hoặc trao đổi trong hiệp hội ngành. Với mỗi ngạch, chọn 2–3 vị trí chuẩn có dữ liệu thị trường đáng tin để làm mốc."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chọn thị trường so sánh đúng: cùng ngành, cùng khu vực, cùng quy mô.",
+          "Dùng trung vị (P50) làm mốc thay vì trung bình, để giảm ảnh hưởng của số liệu cực đoan.",
+          "Quyết định chính sách định vị: trả ngang thị trường (P50), cao hơn cho vị trí khó tuyển (P60–P75), hay thấp hơn nhưng bù bằng phúc lợi.",
+          "Ghi rõ thời điểm số liệu; lương thị trường thay đổi hằng năm."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi số liệu khảo sát đã cũ, có thể “làm mới” bằng cách nhân với mức tăng lương thị trường dự kiến theo thời gian. Ví dụ dữ liệu thu thập cách đây 6 tháng cho vị trí chuẩn ngạch 3 là 13.600.000 đồng, mức tăng thị trường giả định 6% mỗi năm; mức dùng cho dải lương áp dụng sau 6 tháng nữa là 13.600.000 × (1 + 6% × 12 / 12) ≈ 14.400.000 đồng. Đây là phép ước tính đơn giản; với vị trí khan hiếm, nên kiểm tra thêm bằng dữ liệu tuyển dụng thực tế gần nhất."
+      },
+      {
+        "type": "h2",
+        "text": "6. Bước 5: xây dải lương cho từng ngạch"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi ngạch có một dải lương gồm mức tối thiểu, mức giữa và mức tối đa. Mức giữa thường bằng mức thị trường theo chính sách định vị. Độ rộng dải (range spread) = (mức tối đa − mức tối thiểu) / mức tối thiểu, thường 30–50% với nhân viên và 50–70% với quản lý."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: dải lương ngạch 3"
+      },
+      {
+        "type": "p",
+        "text": "Mức thị trường P50 của các vị trí chuẩn ngạch 3 là 14.000.000 đồng. Doanh nghiệp chọn mức tối thiểu = 83% mức giữa và mức tối đa = 117% mức giữa."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Mức tối thiểu",
+          "Mức giữa",
+          "Mức tối đa",
+          "Chênh lệch mức giữa với ngạch dưới"
+        ],
+        "rows": [
+          [
+            "1",
+            "5.810.000",
+            "7.000.000",
+            "8.190.000",
+            "–"
+          ],
+          [
+            "2",
+            "7.055.000",
+            "8.500.000",
+            "9.945.000",
+            "21%"
+          ],
+          [
+            "3",
+            "11.620.000",
+            "14.000.000",
+            "16.380.000",
+            "65%"
+          ],
+          [
+            "4",
+            "14.940.000",
+            "18.000.000",
+            "21.060.000",
+            "29%"
+          ],
+          [
+            "5",
+            "20.750.000",
+            "25.000.000",
+            "29.250.000",
+            "39%"
+          ],
+          [
+            "6",
+            "29.050.000",
+            "35.000.000",
+            "40.950.000",
+            "40%"
+          ]
+        ],
+        "caption": "Dải lương ví dụ cho 6 ngạch (đồng/tháng, giả định)"
+      },
+      {
+        "type": "p",
+        "text": "Độ rộng dải ngạch 3 = (16.380.000 − 11.620.000) / 11.620.000 ≈ 41%. Bảng cho thấy một điểm cần xử lý: chênh lệch mức giữa giữa ngạch 2 và ngạch 3 là 65%, lớn bất thường so với các ngạch khác. Nguyên nhân có thể do dữ liệu thị trường của nhân viên văn phòng và công nhân thuộc hai thị trường lao động khác nhau. Doanh nghiệp có thể thêm một ngạch trung gian hoặc tách thành hai cấu trúc lương cho khối văn phòng và khối sản xuất."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Kiểm tra lương tối thiểu vùng",
+        "text": "Mức tối thiểu của ngạch thấp nhất phải không thấp hơn lương tối thiểu vùng nơi người lao động làm việc. Từ 01/01/2027, mức tháng theo Nghị định 399/2026/NĐ-CP là 5.700.000 đồng (Vùng I), 5.080.000 đồng (Vùng II), 4.450.000 đồng (Vùng III), 4.040.000 đồng (Vùng IV). Mức 5.810.000 đồng của ngạch 1 trong ví dụ đáp ứng Vùng I, nhưng chỉ còn cách 110.000 đồng; khi lương tối thiểu tăng, ngạch 1 cần được điều chỉnh trước."
+      },
+      {
+        "type": "h2",
+        "text": "7. Bước 6: P2 – bậc năng lực trong dải"
+      },
+      {
+        "type": "p",
+        "text": "Trong mỗi dải, vị trí của một người phản ánh năng lực và kinh nghiệm của họ so với yêu cầu công việc. Cách đơn giản là chia dải thành các bậc đều nhau và gắn mỗi bậc với một mức năng lực."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bậc",
+          "Mức lương (đồng)",
+          "Mức năng lực"
+        ],
+        "rows": [
+          [
+            "1",
+            "11.620.000",
+            "Mới đảm nhận, cần hướng dẫn"
+          ],
+          [
+            "2",
+            "12.810.000",
+            "Đáp ứng phần lớn yêu cầu"
+          ],
+          [
+            "3",
+            "14.000.000",
+            "Đáp ứng đầy đủ yêu cầu, làm việc độc lập"
+          ],
+          [
+            "4",
+            "15.190.000",
+            "Vượt yêu cầu, hướng dẫn được người khác"
+          ],
+          [
+            "5",
+            "16.380.000",
+            "Chuyên gia của vị trí, cải tiến quy trình"
+          ]
+        ],
+        "caption": "Ví dụ 5 bậc trong ngạch 3"
+      },
+      {
+        "type": "p",
+        "text": "Khoảng cách mỗi bậc = (16.380.000 − 11.620.000) / 4 = 1.190.000 đồng. Pháp luật hiện hành không còn quy định khoảng cách tối thiểu giữa các bậc như quy định cũ trước năm 2021; doanh nghiệp tự xác định nhưng nên đảm bảo khoảng cách đủ ý nghĩa để tạo động lực. Thông tin này nên được đối chiếu với văn bản hướng dẫn hiện hành."
+      },
+      {
+        "type": "h3",
+        "text": "Tỷ số so sánh (compa-ratio)"
+      },
+      {
+        "type": "p",
+        "text": "Compa-ratio = lương hiện tại / mức giữa của dải. Ví dụ kế toán viên đang nhận 12.500.000 đồng thì compa-ratio = 12.500.000 / 14.000.000 = 0,89. Chỉ số dưới 0,9 với người đã đáp ứng đầy đủ yêu cầu là tín hiệu đang trả thấp hơn chính sách; trên 1,1 với người mới đạt yêu cầu cơ bản là tín hiệu trả cao hơn giá trị vị trí."
+      },
+      {
+        "type": "h2",
+        "text": "8. Bước 7: P3 – thưởng theo kết quả"
+      },
+      {
+        "type": "p",
+        "text": "P3 thường được trả bằng thưởng quý hoặc năm, tính theo tỷ lệ phần trăm lương cố định và hệ số kết quả. Thưởng là khoản người sử dụng lao động quyết định căn cứ kết quả sản xuất kinh doanh và mức độ hoàn thành công việc, quy chế thưởng phải được công bố công khai sau khi tham khảo ý kiến tổ chức đại diện người lao động (BLLĐ 2019 Điều 104)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Thưởng mục tiêu năm (số tháng lương)",
+          "Hệ số A",
+          "Hệ số B",
+          "Hệ số C"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "1,0",
+            "1,2",
+            "1,0",
+            "0,7"
+          ],
+          [
+            "3–4",
+            "1,5",
+            "1,3",
+            "1,0",
+            "0,6"
+          ],
+          [
+            "5–6",
+            "2,0",
+            "1,5",
+            "1,0",
+            "0,5"
+          ]
+        ],
+        "caption": "Ví dụ tỷ lệ thưởng mục tiêu theo ngạch và hệ số kết quả"
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: tổng thu nhập năm của kế toán viên"
+      },
+      {
+        "type": "p",
+        "text": "Kế toán viên ở ngạch 3, bậc 3, lương 14.000.000 đồng/tháng, xếp loại năm B. Lương cố định năm = 14.000.000 × 12 = 168.000.000 đồng. Thưởng P3 = 14.000.000 × 1,5 × 1,0 = 21.000.000 đồng. Tổng thu nhập tiền mặt năm = 189.000.000 đồng, trong đó phần biến đổi chiếm khoảng 11%. Nếu xếp loại A, thưởng = 14.000.000 × 1,5 × 1,3 = 27.300.000 đồng. Thưởng theo kết quả không cố định không tính vào tiền lương đóng BHXH nhưng là thu nhập chịu thuế TNCN."
+      },
+      {
+        "type": "h2",
+        "text": "9. Bước 8: chuyển đổi từ bảng lương hiện tại"
+      },
+      {
+        "type": "p",
+        "text": "Đây là bước nhạy cảm nhất. Sau khi có cấu trúc mới, HR đặt từng nhân viên vào ngạch theo vị trí và bậc theo năng lực, rồi so sánh với lương hiện tại."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Dấu hiệu",
+          "Cách xử lý thường dùng"
+        ],
+        "rows": [
+          [
+            "Dưới mức tối thiểu của dải",
+            "Lương hiện tại thấp hơn bậc 1",
+            "Điều chỉnh lên mức tối thiểu ngay hoặc theo lộ trình 6–12 tháng"
+          ],
+          [
+            "Trong dải",
+            "Lương nằm giữa mức tối thiểu và tối đa",
+            "Giữ nguyên, áp dụng chính sách tăng lương theo năng lực và kết quả"
+          ],
+          [
+            "Trên mức tối đa của dải",
+            "Lương cao hơn bậc 5",
+            "Không giảm lương; giữ nguyên, tăng chậm hơn hoặc chuyển phần vượt sang khoản cố định riêng có thời hạn"
+          ]
+        ],
+        "caption": "Ba nhóm sau khi đối chiếu và cách xử lý"
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: chi phí chuyển đổi"
+      },
+      {
+        "type": "p",
+        "text": "Trong 40 nhân viên ngạch 3, có 6 người dưới mức tối thiểu 11.620.000 đồng, chênh lệch trung bình 800.000 đồng/người/tháng. Chi phí điều chỉnh = 6 × 800.000 × 12 = 57.600.000 đồng/năm, cộng phần bảo hiểm doanh nghiệp đóng 21,5% trên phần tăng thêm (khoảng 12.384.000 đồng/năm) và kinh phí công đoàn 2%. Con số này cần được ban giám đốc phê duyệt trước khi công bố cấu trúc mới."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không giảm lương khi chuyển đổi",
+        "text": "Lương là nội dung của hợp đồng lao động; giảm lương cần sự thỏa thuận của người lao động (BLLĐ 2019 Điều 33). Mọi thay đổi mức lương phải được ghi bằng phụ lục hợp đồng và cập nhật mức đóng BHXH tương ứng."
+      },
+      {
+        "type": "h2",
+        "text": "10. Phụ cấp và các khoản bổ sung trong cấu trúc 3P"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp có hàng chục khoản phụ cấp tích lũy qua các năm: xăng xe, điện thoại, nhà ở, chuyên cần, trách nhiệm, thâm niên. Khi chuyển sang 3P, nên rà soát từng khoản theo ba câu hỏi: khoản này trả cho điều gì, có thuộc P1, P2 hay P3 không, và có cần giữ riêng không."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Bản chất",
+          "Gợi ý trong cấu trúc 3P",
+          "Lưu ý BHXH, thuế"
+        ],
+        "rows": [
+          [
+            "Phụ cấp trách nhiệm quản lý",
+            "Giá trị vị trí",
+            "Gộp vào P1 qua ngạch quản lý",
+            "Là căn cứ đóng BHXH khi ghi trong hợp đồng"
+          ],
+          [
+            "Phụ cấp độc hại, nguy hiểm",
+            "Điều kiện làm việc",
+            "Giữ riêng hoặc phản ánh qua yếu tố điều kiện làm việc",
+            "Là căn cứ đóng BHXH"
+          ],
+          [
+            "Phụ cấp thâm niên",
+            "Thời gian làm việc",
+            "Cân nhắc thay bằng nâng bậc theo năng lực",
+            "Là căn cứ đóng BHXH nếu cố định"
+          ],
+          [
+            "Phụ cấp chuyên cần",
+            "Hành vi đi làm đủ",
+            "Có thể giữ, nhưng điều kiện không được trái quy định cấm phạt tiền",
+            "Kiểm tra từng trường hợp"
+          ],
+          [
+            "Hỗ trợ xăng xe, điện thoại cố định",
+            "Chi phí công việc",
+            "Giữ riêng theo chính sách chi phí",
+            "Kiểm tra từng loại"
+          ]
+        ],
+        "caption": "Gợi ý xử lý các khoản phụ cấp phổ biến"
+      },
+      {
+        "type": "p",
+        "text": "Mọi khoản được thỏa thuận trong hợp đồng và trả thường xuyên cùng lương đều là căn cứ đóng BHXH theo Luật BHXH 2024 Điều 31. Gộp phụ cấp vào lương cơ bản không làm tăng mức đóng nếu khoản đó vốn đã được đóng; ngược lại, tách lương thành nhiều khoản hỗ trợ để giảm mức đóng là rủi ro bị truy thu."
+      },
+      {
+        "type": "h2",
+        "text": "11. Truyền thông và duy trì cấu trúc lương"
+      },
+      {
+        "type": "p",
+        "text": "Một cấu trúc lương tốt nhưng không được giải thích sẽ tạo ra nhiều nghi ngờ hơn bảng lương cũ. Doanh nghiệp không bắt buộc công khai mức lương của từng người, nhưng nên công khai nguyên tắc."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giải thích cho quản lý trước: ngạch là gì, bậc được xác định thế nào, nâng bậc dựa trên tiêu chí nào, thưởng tính ra sao.",
+          "Thông báo cho từng nhân viên ngạch, bậc và dải lương của họ, kèm lộ trình để lên bậc tiếp theo.",
+          "Công bố thang bảng lương tại nơi làm việc theo BLLĐ 2019 Điều 93; quy chế nâng lương và quy chế thưởng được công bố sau khi tham khảo ý kiến tổ chức đại diện.",
+          "Rà soát dải lương mỗi năm theo dữ liệu thị trường mới và lương tối thiểu vùng; điều chỉnh dải không đồng nghĩa với tăng lương tự động cho mọi người.",
+          "Đánh giá lại điểm vị trí khi nội dung công việc thay đổi đáng kể, ví dụ khi vị trí được giao thêm phạm vi quản lý.",
+          "Theo dõi các chỉ số: tỷ lệ nhân viên dưới mức tối thiểu hoặc trên mức tối đa của dải, compa-ratio bình quân theo ngạch, chênh lệch lương theo giới tính ở cùng ngạch."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chỉ số cuối cùng giúp doanh nghiệp kiểm tra nguyên tắc trả lương bình đẳng cho công việc có giá trị như nhau tại BLLĐ 2019 Điều 90. Nếu ở cùng ngạch và bậc mà có chênh lệch lớn theo giới tính, cần xem lại nguyên nhân."
+      },
+      {
+        "type": "h2",
+        "text": "12. Mười lỗi thường gặp khi thiết kế lương 3P"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Đánh giá công việc dựa trên người đang giữ vị trí, không dựa trên yêu cầu vị trí.",
+          "Mỗi trưởng phòng tự chấm điểm cho vị trí của mình, không có hội đồng.",
+          "Quá nhiều ngạch hoặc quá ít ngạch so với quy mô.",
+          "Dùng số liệu thị trường sai nhóm so sánh hoặc đã cũ.",
+          "Dải lương quá hẹp, nhân viên chạm trần sau 2–3 năm.",
+          "Bậc năng lực không có tiêu chí, nâng bậc theo thâm niên.",
+          "Thưởng P3 không gắn với hệ thống đánh giá kết quả rõ ràng.",
+          "Không kiểm tra mức thấp nhất so với lương tối thiểu vùng mới.",
+          "Không tham khảo ý kiến tổ chức đại diện và không công bố thang bảng lương trước khi thực hiện.",
+          "Giảm lương người đang vượt dải mà không có thỏa thuận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. Checklist dự án lương 3P"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có danh mục vị trí và JD cho phần lớn vị trí.",
+          "Bộ yếu tố đánh giá công việc, trọng số và mô tả mức đã được thống nhất.",
+          "Hội đồng đánh giá đã chấm điểm toàn bộ vị trí.",
+          "Bảng phân ngạch theo điểm đã được phê duyệt.",
+          "Dữ liệu thị trường cho các vị trí chuẩn, chính sách định vị đã chốt.",
+          "Dải lương, bậc năng lực và tiêu chí nâng bậc đã có.",
+          "Quy chế thưởng P3 gắn với hệ thống đánh giá kết quả.",
+          "Phân tích chi phí chuyển đổi và lộ trình đã được phê duyệt.",
+          "Đã tham khảo ý kiến tổ chức đại diện, công bố thang bảng lương, ký phụ lục cho người thay đổi lương."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mẫu thang bảng lương 2027 trong thư viện Biểu mẫu nhân sự giúp trình bày kết quả theo đúng cấu trúc ngạch và bậc."
+      },
+      {
+        "type": "h2",
+        "text": "14. Thực hiện trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Cấu trúc lương 3P cần dữ liệu từ nhiều nơi: vị trí, năng lực, kết quả và lương thực trả. Trên HrOnline, hồ sơ nhân sự và cơ cấu tổ chức lưu vị trí công việc của từng người; module KPI và đánh giá cung cấp kết quả năng lực và hiệu suất; module tính lương áp dụng các khoản lương và thưởng theo cấu hình của doanh nghiệp; quyết định điều chỉnh lương và phụ lục hợp đồng được lưu cùng hồ sơ; báo cáo hỗ trợ phân tích quỹ lương. Cách thiết lập cấu trúc cụ thể sẽ được trao đổi trong buổi demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đọc tiếp",
+        "text": "Các bài chuyên sâu: cấu trúc lương 3P, quy trình triển khai trả lương 3P, xây dựng thang bảng lương, cân bằng cạnh tranh thị trường và công bằng nội bộ, khảo sát lương. Thông tin mang tính tham khảo; các con số trong ví dụ là giả định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lương 3P là gì?",
+        "a": "Là phương pháp trả lương theo ba yếu tố: P1 vị trí (giá trị công việc), P2 năng lực cá nhân (mức độ đáp ứng yêu cầu), và P3 kết quả (hiệu suất trong kỳ). P1 và P2 tạo thành lương cố định, P3 là phần thưởng biến đổi."
+      },
+      {
+        "q": "Thang bảng lương có phải nộp cho cơ quan nhà nước không?",
+        "a": "Không. Theo BLLĐ 2019 Điều 93, doanh nghiệp tự xây dựng, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện."
+      },
+      {
+        "q": "Khoảng cách giữa các bậc lương tối thiểu là bao nhiêu?",
+        "a": "Quy định hiện hành không đặt khoảng cách tối thiểu bắt buộc như quy định cũ; doanh nghiệp tự xác định. Nên đảm bảo khoảng cách đủ để tạo động lực và kiểm tra lại văn bản hướng dẫn hiện hành."
+      },
+      {
+        "q": "Độ rộng dải lương bao nhiêu là hợp lý?",
+        "a": "Thường 30–50% với nhân viên và 50–70% với quản lý, tính bằng (mức tối đa − mức tối thiểu) / mức tối thiểu. Dải quá hẹp khiến nhân viên chạm trần sớm."
+      },
+      {
+        "q": "Nhân viên đang có lương cao hơn mức tối đa của dải thì xử lý thế nào?",
+        "a": "Không giảm lương khi chưa có thỏa thuận (BLLĐ 2019 Điều 33). Thường giữ nguyên, tăng chậm hơn, hoặc xem xét chuyển lên vị trí phù hợp hơn với năng lực."
+      },
+      {
+        "q": "Mức thấp nhất của thang lương phải bằng bao nhiêu?",
+        "a": "Không thấp hơn lương tối thiểu vùng. Từ 01/01/2027 theo Nghị định 399/2026/NĐ-CP: 5.700.000 đồng (Vùng I), 5.080.000 đồng (Vùng II), 4.450.000 đồng (Vùng III), 4.040.000 đồng (Vùng IV)."
+      },
+      {
+        "q": "Thưởng P3 có phải đóng BHXH không?",
+        "a": "Thưởng theo kết quả, không cố định và không được thỏa thuận như khoản bổ sung trả thường xuyên cùng lương thì không tính vào tiền lương đóng BHXH theo Luật BHXH 2024 Điều 31, nhưng là thu nhập chịu thuế TNCN."
+      }
+    ]
+  },
+  "en": {
+    "slug": "designing-a-3p-salary-structure-guide",
+    "title": "Designing a 3P salary structure: from job evaluation to pay bands",
+    "description": "A 3P pay design guide for Vietnam: job analysis, point-factor job evaluation, grading, market surveys, pay bands, competency steps, performance bonuses and migration.",
+    "metaDescription": "A 3P pay design guide for Vietnam: job analysis, point-factor evaluation, grading, market surveys, pay bands, competency steps and bonuses.",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "\"Why do I earn less than the new hire doing the same job?\" This question appears in almost every company that has grown for a few years without a pay structure. Each person's pay was set at hiring, by the market at the time and the candidate's negotiating skill. After a few years payroll becomes a set of numbers nobody can explain: strong performers earn less than newcomers, team leads earn less than members, and every raise is a separate negotiation."
+      },
+      {
+        "type": "p",
+        "text": "The 3P method (Position, Person, Performance) answers \"why does this person earn this amount\" consistently. This guide sets out an 8-step 3P design for SMEs: job analysis, point-factor job evaluation, grading, market surveys, pay bands, and linking competency and performance, with worked numbers at every step and legal notes under the Labour Code 2019."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Before you start",
+        "text": "A 3P design is a 2–4 month project that needs management commitment to principles and an adjustment budget. If most roles lack job descriptions, start there; every later step relies on job information."
+      },
+      {
+        "type": "h2",
+        "text": "1. The three Ps and what each pays for"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Component",
+          "Pays for",
+          "How it is set",
+          "Usual payment form"
+        ],
+        "rows": [
+          [
+            "P1 – Position",
+            "The value of the job to the company",
+            "Job evaluation, grading, pay bands",
+            "Base pay by grade"
+          ],
+          [
+            "P2 – Person",
+            "How well the holder meets the job's requirements",
+            "Competency framework and assessment",
+            "Step within the band, competency allowance"
+          ],
+          [
+            "P3 – Performance",
+            "Results in the period",
+            "KPIs, OKRs, performance review",
+            "Performance, quarterly or annual bonus"
+          ]
+        ],
+        "caption": "The three components of 3P pay"
+      },
+      {
+        "type": "p",
+        "text": "P1 and P2 make up fixed monthly pay; P3 is the variable part. Separating them answers three different questions: what is this job worth, how good is this person in it, and what did they deliver this period."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "The legal frame for wage scales",
+        "text": "Employers build wage scales, pay tables and labour norms as the basis for hiring, agreeing pay in contracts and paying wages; they must consult the grassroots employee representative (if any) and publish them at the workplace before use (Labour Code Article 93). Wage scales are not filed with any authority. Pay for the simplest job under normal conditions may not be below the regional minimum wage, and equal pay without gender discrimination is required for work of equal value (Article 90)."
+      },
+      {
+        "type": "h2",
+        "text": "2. Step 1: job analysis and the role catalogue"
+      },
+      {
+        "type": "p",
+        "text": "The input to any pay structure is a catalogue of roles, not a list of employees. Each role needs a job description covering purpose, key responsibilities, authority, required qualifications, experience and working conditions. Many people may hold one role; one person should not hold two roles in the catalogue unless genuinely doing both."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Merge titles with different names but the same content, e.g. \"office staff\" and \"administrative staff\".",
+          "Split titles with the same name but different responsibility, e.g. an \"accountant\" doing bookkeeping versus one owning company-wide tax reporting.",
+          "Record current roles and roles planned for the next 1–2 years."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Job description template in the HR templates library standardises this information before evaluation."
+      },
+      {
+        "type": "h2",
+        "text": "3. Step 2: point-factor job evaluation"
+      },
+      {
+        "type": "p",
+        "text": "The point-factor method scores each role on weighted factors. The result is a number that compares relative value across roles, even across departments."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Factor",
+          "Weight",
+          "Level 1",
+          "Level 5"
+        ],
+        "rows": [
+          [
+            "Knowledge and skills",
+            "35%",
+            "General, short training",
+            "Specialist, long experience, rare in the market"
+          ],
+          [
+            "Problem solving",
+            "25%",
+            "Follows existing instructions",
+            "Solves new, complex problems with strategic impact"
+          ],
+          [
+            "Responsibility and impact",
+            "25%",
+            "Affects own work",
+            "Affects company-wide results, manages many people"
+          ],
+          [
+            "Working conditions",
+            "15%",
+            "Office, low pressure",
+            "Hazardous, high pressure, frequent travel"
+          ]
+        ],
+        "caption": "Example evaluation factors (5 levels each)"
+      },
+      {
+        "type": "p",
+        "text": "Role points = sum of (level × weight × 100). With these factors the minimum is 100 and the maximum 500."
+      },
+      {
+        "type": "h3",
+        "text": "Example: scoring three roles"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "Knowledge (35%)",
+          "Problem solving (25%)",
+          "Responsibility (25%)",
+          "Conditions (15%)",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Warehouse staff",
+            "2",
+            "2",
+            "2",
+            "3",
+            "215"
+          ],
+          [
+            "Accountant",
+            "3",
+            "3",
+            "2",
+            "2",
+            "260"
+          ],
+          [
+            "Chief accountant",
+            "4",
+            "4",
+            "4",
+            "2",
+            "370"
+          ]
+        ],
+        "caption": "Scores for three roles"
+      },
+      {
+        "type": "p",
+        "text": "For the accountant: 3 × 35 + 3 × 25 + 2 × 25 + 2 × 15 = 105 + 75 + 50 + 30 = 260 points. Scoring should be done by a panel of HR and department heads with clear level descriptions, so no head scores their own roles high."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Evaluate the job, not the person",
+        "text": "The panel looks only at the role's requirements, not at whether the current holder is strong or weak. Individual competency is handled in P2. Mixing the two is a common reason pay structures lose objectivity."
+      },
+      {
+        "type": "h2",
+        "text": "4. Step 3: grading"
+      },
+      {
+        "type": "p",
+        "text": "Grades group roles with similar points into one pay group. SMEs usually use 6–10 grades; too few lose differentiation, too many become hard to manage."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Point range",
+          "Example roles"
+        ],
+        "rows": [
+          [
+            "1",
+            "100–179",
+            "Cleaner, warehouse helper"
+          ],
+          [
+            "2",
+            "180–229",
+            "Warehouse staff, machine operator"
+          ],
+          [
+            "3",
+            "230–279",
+            "Accountant, salesperson"
+          ],
+          [
+            "4",
+            "280–329",
+            "Senior specialist, team lead"
+          ],
+          [
+            "5",
+            "330–389",
+            "Department head"
+          ],
+          [
+            "6",
+            "390–500",
+            "Division director"
+          ]
+        ],
+        "caption": "Example grading table by points"
+      },
+      {
+        "type": "p",
+        "text": "Under this table warehouse staff (215) are grade 2, the accountant (260) grade 3 and the chief accountant (370) grade 5."
+      },
+      {
+        "type": "h2",
+        "text": "5. Step 4: market pay surveys"
+      },
+      {
+        "type": "p",
+        "text": "Job evaluation gives the internal order of value; market surveys give the money. Use consultancy salary surveys, actual hiring data or industry association exchanges. For each grade choose 2–3 benchmark roles with reliable market data."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pick the right comparison market: same industry, region and size.",
+          "Use the median (P50) rather than the mean to reduce the effect of outliers.",
+          "Decide the positioning policy: pay at market (P50), above it for hard-to-fill roles (P60–P75), or below it offset by benefits.",
+          "Record the data date; market pay changes every year."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Old survey data can be aged by the expected market increase over time. For example, data collected 6 months ago for a grade-3 benchmark shows VND 13,600,000, with an assumed market increase of 6% a year; for bands applied 6 months from now, use 13,600,000 × (1 + 6% × 12 / 12) ≈ 14,400,000. This is a simple estimate; for scarce roles, cross-check with the latest hiring data."
+      },
+      {
+        "type": "h2",
+        "text": "6. Step 5: pay bands for each grade"
+      },
+      {
+        "type": "p",
+        "text": "Each grade has a band with a minimum, midpoint and maximum. The midpoint usually equals the market rate under the positioning policy. Range spread = (maximum − minimum) / minimum, typically 30–50% for staff and 50–70% for managers."
+      },
+      {
+        "type": "h3",
+        "text": "Example: the grade 3 band"
+      },
+      {
+        "type": "p",
+        "text": "The P50 market rate for grade-3 benchmarks is VND 14,000,000. The company sets minimum = 83% of midpoint and maximum = 117% of midpoint."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Minimum",
+          "Midpoint",
+          "Maximum",
+          "Midpoint gap to grade below"
+        ],
+        "rows": [
+          [
+            "1",
+            "5,810,000",
+            "7,000,000",
+            "8,190,000",
+            "–"
+          ],
+          [
+            "2",
+            "7,055,000",
+            "8,500,000",
+            "9,945,000",
+            "21%"
+          ],
+          [
+            "3",
+            "11,620,000",
+            "14,000,000",
+            "16,380,000",
+            "65%"
+          ],
+          [
+            "4",
+            "14,940,000",
+            "18,000,000",
+            "21,060,000",
+            "29%"
+          ],
+          [
+            "5",
+            "20,750,000",
+            "25,000,000",
+            "29,250,000",
+            "39%"
+          ],
+          [
+            "6",
+            "29,050,000",
+            "35,000,000",
+            "40,950,000",
+            "40%"
+          ]
+        ],
+        "caption": "Example bands for 6 grades (VND per month, hypothetical)"
+      },
+      {
+        "type": "p",
+        "text": "Grade 3 spread = (16,380,000 − 11,620,000) / 11,620,000 ≈ 41%. The table shows an issue to address: the 65% midpoint gap between grades 2 and 3 is unusually large. Office and production roles may belong to different labour markets. The company could add an intermediate grade or run separate structures for office and production."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check the regional minimum wage",
+        "text": "The lowest grade's minimum must not be below the regional minimum wage where employees work. From 1 January 2027, Decree 399/2026/ND-CP sets VND 5,700,000 (Region I), 5,080,000 (Region II), 4,450,000 (Region III) and 4,040,000 (Region IV). Grade 1's 5,810,000 in the example meets Region I but by only 110,000; when the minimum rises, grade 1 must be adjusted first."
+      },
+      {
+        "type": "h2",
+        "text": "7. Step 6: P2 – competency steps within the band"
+      },
+      {
+        "type": "p",
+        "text": "Within each band a person's position reflects competency and experience against the job's requirements. A simple method divides the band into equal steps tied to competency levels."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Pay (VND)",
+          "Competency level"
+        ],
+        "rows": [
+          [
+            "1",
+            "11,620,000",
+            "New to the role, needs guidance"
+          ],
+          [
+            "2",
+            "12,810,000",
+            "Meets most requirements"
+          ],
+          [
+            "3",
+            "14,000,000",
+            "Fully meets requirements, works independently"
+          ],
+          [
+            "4",
+            "15,190,000",
+            "Exceeds requirements, guides others"
+          ],
+          [
+            "5",
+            "16,380,000",
+            "Role expert, improves processes"
+          ]
+        ],
+        "caption": "Example 5 steps in grade 3"
+      },
+      {
+        "type": "p",
+        "text": "Step size = (16,380,000 − 11,620,000) / 4 = 1,190,000. Current law no longer sets a minimum gap between steps as the rules before 2021 did; employers decide, but the gap should be meaningful enough to motivate. Check this against current guidance."
+      },
+      {
+        "type": "h3",
+        "text": "Compa-ratio"
+      },
+      {
+        "type": "p",
+        "text": "Compa-ratio = current pay / band midpoint. An accountant on 12,500,000 has a compa-ratio of 12,500,000 / 14,000,000 = 0.89. Below 0.9 for someone fully meeting requirements signals underpayment against policy; above 1.1 for someone just meeting basics signals pay above the role's value."
+      },
+      {
+        "type": "h2",
+        "text": "8. Step 7: P3 – performance bonuses"
+      },
+      {
+        "type": "p",
+        "text": "P3 is usually paid as a quarterly or annual bonus, as a percentage of fixed pay times a performance factor. Bonuses are decided by the employer based on business results and job performance; the bonus policy must be published after consulting the employee representative (Labour Code Article 104)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Annual target bonus (months of pay)",
+          "Factor A",
+          "Factor B",
+          "Factor C"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "1.0",
+            "1.2",
+            "1.0",
+            "0.7"
+          ],
+          [
+            "3–4",
+            "1.5",
+            "1.3",
+            "1.0",
+            "0.6"
+          ],
+          [
+            "5–6",
+            "2.0",
+            "1.5",
+            "1.0",
+            "0.5"
+          ]
+        ],
+        "caption": "Example target bonus by grade and performance factor"
+      },
+      {
+        "type": "h3",
+        "text": "Example: an accountant's annual cash"
+      },
+      {
+        "type": "p",
+        "text": "An accountant in grade 3, step 3, earns VND 14,000,000 a month and is rated B. Annual fixed pay = 14,000,000 × 12 = 168,000,000. P3 bonus = 14,000,000 × 1.5 × 1.0 = 21,000,000. Total annual cash = 189,000,000, about 11% variable. Rated A, the bonus would be 14,000,000 × 1.5 × 1.3 = 27,300,000. Non-fixed performance bonuses are not part of the insurable salary but are PIT-taxable."
+      },
+      {
+        "type": "h2",
+        "text": "9. Step 8: migrating from the current payroll"
+      },
+      {
+        "type": "p",
+        "text": "This is the most sensitive step. With the new structure, HR places each employee in a grade by role and a step by competency, then compares with current pay."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Sign",
+          "Usual handling"
+        ],
+        "rows": [
+          [
+            "Below band minimum",
+            "Current pay below step 1",
+            "Raise to the minimum now or over 6–12 months"
+          ],
+          [
+            "Within band",
+            "Pay between minimum and maximum",
+            "Keep; apply competency and performance raise policy"
+          ],
+          [
+            "Above band maximum",
+            "Pay above step 5",
+            "No pay cut; hold, raise more slowly, or move the excess into a separate time-limited fixed item"
+          ]
+        ],
+        "caption": "Three groups after mapping and how to handle them"
+      },
+      {
+        "type": "h3",
+        "text": "Example: migration cost"
+      },
+      {
+        "type": "p",
+        "text": "Of 40 grade-3 employees, 6 are below the 11,620,000 minimum by an average of 800,000 a month. Adjustment cost = 6 × 800,000 × 12 = 57,600,000 a year, plus 21.5% employer insurance on the increase (about 12,384,000 a year) and the 2% union fund. Management should approve this before the new structure is announced."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "No pay cuts in migration",
+        "text": "Pay is a term of the labour contract; reducing it requires the employee's agreement (Labour Code Article 33). Every pay change must be documented in a contract annex with the insured amount updated accordingly."
+      },
+      {
+        "type": "h2",
+        "text": "10. Allowances within a 3P structure"
+      },
+      {
+        "type": "p",
+        "text": "Many companies have accumulated dozens of allowances: fuel, phone, housing, attendance, responsibility, seniority. When moving to 3P, review each with three questions: what does it pay for, does it belong to P1, P2 or P3, and does it need to stay separate."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Nature",
+          "Suggestion under 3P",
+          "Insurance and tax note"
+        ],
+        "rows": [
+          [
+            "Management responsibility allowance",
+            "Role value",
+            "Fold into P1 via management grades",
+            "Insurable when in the contract"
+          ],
+          [
+            "Hazard allowance",
+            "Working conditions",
+            "Keep separate or reflect via the conditions factor",
+            "Insurable"
+          ],
+          [
+            "Seniority allowance",
+            "Length of service",
+            "Consider replacing with competency-based steps",
+            "Insurable if fixed"
+          ],
+          [
+            "Attendance allowance",
+            "Full attendance",
+            "May keep, but conditions must not breach the ban on fines",
+            "Check case by case"
+          ],
+          [
+            "Fixed fuel or phone support",
+            "Work expense",
+            "Keep separate under an expense policy",
+            "Check each type"
+          ]
+        ],
+        "caption": "Suggested treatment of common allowances"
+      },
+      {
+        "type": "p",
+        "text": "Every item agreed in the contract and paid regularly with salary is insurable under SI Law 2024 Article 31. Folding allowances into base pay does not raise contributions if they were already insured; splitting pay into many support items to cut contributions risks back-assessments."
+      },
+      {
+        "type": "h2",
+        "text": "11. Communicating and maintaining the structure"
+      },
+      {
+        "type": "p",
+        "text": "A good structure that is not explained creates more suspicion than the old payroll. Individual pay need not be disclosed, but principles should be."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Brief managers first: what grades are, how steps are set, the criteria for moving up, how bonuses are calculated.",
+          "Tell each employee their grade, step and band, with a path to the next step.",
+          "Publish the wage scale at the workplace under Labour Code Article 93; publish raise and bonus policies after consulting the employee representative.",
+          "Review bands yearly against new market data and the regional minimum wage; adjusting bands does not mean automatic raises for all.",
+          "Re-evaluate role points when job content changes significantly, e.g. when management scope is added.",
+          "Track indicators: share of employees below band minimum or above maximum, average compa-ratio by grade, gender pay gaps within the same grade."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The last indicator helps check the equal-pay principle for work of equal value under Labour Code Article 90. Large gender gaps within the same grade and step call for a review of causes."
+      },
+      {
+        "type": "h2",
+        "text": "12. Ten common 3P design mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Evaluating jobs based on the current holder rather than the role's requirements.",
+          "Each department head scoring their own roles without a panel.",
+          "Too many or too few grades for the company's size.",
+          "Market data from the wrong comparison group or out of date.",
+          "Bands so narrow that staff hit the ceiling in 2–3 years.",
+          "Competency steps without criteria, moving by seniority.",
+          "P3 bonuses not tied to a clear performance review system.",
+          "Not checking the lowest pay against the new regional minimum wage.",
+          "Not consulting the employee representative or publishing the scale before use.",
+          "Cutting the pay of those above band without agreement."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "13. 3P project checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A role catalogue and JDs for most roles.",
+          "Agreed evaluation factors, weights and level descriptions.",
+          "All roles scored by the panel.",
+          "An approved grading table by points.",
+          "Market data for benchmark roles and an agreed positioning policy.",
+          "Pay bands, competency steps and step criteria in place.",
+          "A P3 bonus policy tied to the performance review system.",
+          "Migration cost analysis and roadmap approved.",
+          "Employee representative consulted, wage scale published, annexes signed for changed pay."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Salary scale template 2027 in the HR templates library presents results by grade and step."
+      },
+      {
+        "type": "h2",
+        "text": "14. Doing it in HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "A 3P structure needs data from many places: roles, competencies, results and actual pay. In HrOnline, employee records and the organisation structure hold each person's role; the KPI and review module provides competency and performance results; the payroll module applies pay and bonus items as configured; pay-change decisions and contract annexes are stored with the record; reports support payroll analysis. Specific setup is discussed in a demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Read next",
+        "text": "In-depth articles: the 3P salary structure, implementing 3P pay, building a wage scale, balancing market competitiveness and internal equity, and salary surveys. This guide is for reference; figures in the examples are hypothetical."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is 3P pay?",
+        "a": "A pay method based on three factors: P1 position (job value), P2 person (how well requirements are met) and P3 performance (results in the period). P1 and P2 form fixed pay; P3 is the variable bonus."
+      },
+      {
+        "q": "Must the wage scale be filed with an authority?",
+        "a": "No. Under Labour Code Article 93, the employer builds it, consults the employee representative (if any) and publishes it at the workplace before use."
+      },
+      {
+        "q": "What is the minimum gap between pay steps?",
+        "a": "Current rules set no mandatory minimum gap as the old rules did; employers decide. Keep the gap meaningful and check current guidance."
+      },
+      {
+        "q": "What band width is reasonable?",
+        "a": "Usually 30–50% for staff and 50–70% for managers, calculated as (maximum − minimum) / minimum. Narrow bands make staff hit the ceiling early."
+      },
+      {
+        "q": "What about employees paid above their band maximum?",
+        "a": "Do not cut pay without agreement (Labour Code Article 33). Usually hold pay, raise more slowly, or consider a role better matched to their competency."
+      },
+      {
+        "q": "What must the lowest pay level be?",
+        "a": "Not below the regional minimum wage. From 1 January 2027 under Decree 399/2026/ND-CP: VND 5,700,000 (Region I), 5,080,000 (Region II), 4,450,000 (Region III), 4,040,000 (Region IV)."
+      },
+      {
+        "q": "Are P3 bonuses insurable?",
+        "a": "Non-fixed performance bonuses not agreed as regular supplements paid with salary are not part of the insurable salary under SI Law 2024 Article 31, but they are PIT-taxable."
+      }
+    ]
+  }
+}

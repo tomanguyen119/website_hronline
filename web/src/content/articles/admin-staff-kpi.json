@@ -1,0 +1,734 @@
+{
+  "key": "admin-staff-kpi",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiLibrary",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "hr-department-kpi",
+    "kpi-examples-by-department",
+    "how-to-write-smart-kpis",
+    "kpi-scoring-formula",
+    "kpi-for-managers"
+  ],
+  "vi": {
+    "slug": "kpi-nhan-vien-hanh-chinh-van-phong",
+    "title": "KPI nhân viên hành chính văn phòng: đo được việc không có doanh số",
+    "description": "Cách xây KPI cho nhân viên hành chính văn phòng: danh mục dịch vụ, cam kết thời gian, KPI đúng hạn, sai sót, chi phí, hài lòng và ví dụ chấm điểm một tháng.",
+    "metaTitle": "KPI nhân viên hành chính: đo việc không có doanh số",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Đến kỳ đánh giá, phiếu KPI của nhân viên hành chính chỉ có một dòng: “Hoàn thành công việc được giao: 100%”. Không ai sai, nhưng cũng không ai biết bộ phận hành chính đang làm tốt hay chưa. Khi có người phàn nàn văn phòng phẩm về chậm hay đặt vé công tác nhầm ngày, quản lý không có số liệu để biết đó là sự cố lẻ hay vấn đề thường xuyên. Công việc hành chính không có doanh số, nhưng vẫn đo được nếu coi đó là một dịch vụ nội bộ: mỗi yêu cầu có thời hạn, có chuẩn chất lượng, có chi phí và có người sử dụng đánh giá."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết hướng dẫn lập danh mục dịch vụ hành chính, đặt cam kết thời gian xử lý, bốn nhóm KPI dịch vụ, thẻ định nghĩa cho từng KPI, cách thu thập dữ liệu và một tháng chấm điểm mẫu. Mục tiêu là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Bước đầu tiên: lập danh mục dịch vụ"
+      },
+      {
+        "type": "p",
+        "text": "Liệt kê mọi loại yêu cầu mà bộ phận hành chính nhận, gom thành 6–10 nhóm. Với mỗi nhóm, đặt cam kết thời gian xử lý và chuẩn chất lượng. Đây là “hợp đồng” giữa bộ phận hành chính và các phòng khác, và là nền để đo KPI."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dịch vụ",
+          "Cam kết thời gian",
+          "Chuẩn chất lượng"
+        ],
+        "rows": [
+          [
+            "Văn phòng phẩm, vật tư tiêu hao",
+            "2 ngày làm việc",
+            "Đúng chủng loại và số lượng đã duyệt"
+          ],
+          [
+            "Đặt phòng họp, xe công ty",
+            "4 giờ làm việc",
+            "Đúng giờ, đúng địa điểm, phương tiện sẵn sàng"
+          ],
+          [
+            "Đặt vé, khách sạn công tác",
+            "1 ngày làm việc",
+            "Đúng lịch trình, trong định mức chi phí"
+          ],
+          [
+            "Công văn đến, đi",
+            "Trong ngày nhận",
+            "Vào sổ, chuyển đúng người, lưu bản chụp"
+          ],
+          [
+            "Sửa chữa nhỏ, thiết bị văn phòng",
+            "2 ngày làm việc",
+            "Hoạt động lại bình thường, không phát sinh lại trong 30 ngày"
+          ],
+          [
+            "Cấp phát, thu hồi tài sản cho nhân viên",
+            "Trước ngày nhận việc hoặc trong ngày nghỉ việc",
+            "Có biên bản giao nhận"
+          ],
+          [
+            "Quản lý hợp đồng dịch vụ vệ sinh, bảo vệ",
+            "Theo lịch nghiệm thu hằng tháng",
+            "Nghiệm thu theo tiêu chí trong hợp đồng"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn nhóm KPI dịch vụ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đúng hạn: tỷ lệ yêu cầu được xử lý trong cam kết thời gian. Đây thường là KPI có trọng số lớn nhất vì người dùng cảm nhận rõ nhất.",
+          "Chính xác: tỷ lệ yêu cầu phải làm lại hoặc có sai sót, ví dụ đặt sai ngày, giao thiếu vật tư, chuyển công văn nhầm người.",
+          "Chi phí: chi phí trên mỗi yêu cầu hoặc trên mỗi nhân viên cho các khoản như văn phòng phẩm, công tác phí so với định mức.",
+          "Hài lòng: điểm đánh giá của người dùng nội bộ sau khi yêu cầu được xử lý hoặc qua khảo sát ngắn hằng tháng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bốn nhóm này cân bằng lẫn nhau. Nếu chỉ đo đúng hạn, nhân viên có thể xử lý vội và tăng sai sót. Nếu chỉ đo chi phí, họ có thể chọn văn phòng phẩm rẻ nhưng kém chất lượng và làm người dùng không hài lòng. Nếu chỉ đo hài lòng, điểm số phụ thuộc vào cảm tính của vài người. Vì vậy bộ KPI của nhân viên hành chính nên có đủ bốn nhóm, mỗi nhóm ít nhất 15% trọng số, và trưởng bộ phận nên xem chúng cùng lúc thay vì từng chỉ số riêng lẻ."
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ định nghĩa cho các KPI chính"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Nguồn dữ liệu",
+          "Tần suất",
+          "Mục tiêu minh họa"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ yêu cầu đúng hạn",
+            "Số yêu cầu đóng trong cam kết ÷ tổng yêu cầu đóng trong kỳ",
+            "Sổ hoặc biểu mẫu yêu cầu có thời điểm nhận và đóng",
+            "Hằng tháng",
+            "Từ 95%"
+          ],
+          [
+            "Tỷ lệ sai sót",
+            "Số yêu cầu phải làm lại ÷ tổng yêu cầu",
+            "Sổ yêu cầu, cột làm lại",
+            "Hằng tháng",
+            "Không quá 2%"
+          ],
+          [
+            "Chi phí văn phòng phẩm mỗi nhân viên",
+            "Tổng chi văn phòng phẩm ÷ số nhân viên bình quân",
+            "Sổ chi phí, danh sách nhân sự",
+            "Hằng quý",
+            "Không quá 180.000 đồng/tháng"
+          ],
+          [
+            "Điểm hài lòng nội bộ",
+            "Điểm trung bình thang 5 của các phản hồi",
+            "Khảo sát sau xử lý hoặc khảo sát tháng",
+            "Hằng tháng",
+            "Từ 4,3 với ít nhất 30 phản hồi"
+          ],
+          [
+            "Tuân thủ định mức công tác phí",
+            "Số chuyến trong định mức ÷ tổng số chuyến",
+            "Hồ sơ đặt vé, khách sạn",
+            "Hằng quý",
+            "Từ 95%"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "Nếu chưa có hệ thống, một biểu mẫu yêu cầu nội bộ với các cột ngày giờ nhận, loại dịch vụ, người yêu cầu, ngày giờ đóng và có phải làm lại hay không là đủ để tính ba trong bốn nhóm KPI. Yêu cầu nhận qua điện thoại hoặc tin nhắn vẫn phải được ghi vào sổ.",
+        "title": "Không có dữ liệu thì bắt đầu từ sổ yêu cầu"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ chấm điểm một tháng"
+      },
+      {
+        "type": "p",
+        "text": "Tháng này bộ phận hành chính nhận 180 yêu cầu, đóng đúng hạn 166, có 4 yêu cầu phải làm lại. Chi phí văn phòng phẩm bình quân 172.000 đồng mỗi nhân viên, điểm hài lòng 4,4 từ 42 phản hồi. Chấm theo phương pháp ngưỡng, mục tiêu, mức vượt:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Ngưỡng / Mục tiêu / Vượt",
+          "Thực tế",
+          "Điểm",
+          "Trọng số → điểm có trọng số"
+        ],
+        "rows": [
+          [
+            "Đúng hạn",
+            "85% / 95% / 98%",
+            "92,2%",
+            "86%",
+            "35% → 30,1"
+          ],
+          [
+            "Sai sót",
+            "4% / 2% / 1%",
+            "2,2%",
+            "95%",
+            "20% → 19,0"
+          ],
+          [
+            "Chi phí mỗi nhân viên",
+            "210.000 / 180.000 / 160.000",
+            "172.000",
+            "108%",
+            "20% → 21,6"
+          ],
+          [
+            "Hài lòng",
+            "3,8 / 4,3 / 4,6",
+            "4,4",
+            "106,7%",
+            "25% → 26,7"
+          ],
+          [
+            "Tổng",
+            "",
+            "",
+            "",
+            "100% → 97,4%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Kết quả 97,4%: chi phí và mức hài lòng tốt, nhưng tỷ lệ đúng hạn dưới mục tiêu. Khi xem sổ yêu cầu theo loại dịch vụ, quản lý thấy phần lớn yêu cầu trễ là sửa chữa nhỏ, do phụ thuộc vào thợ bên ngoài. Hành động đúng không phải là thúc nhân viên, mà là đổi nhà cung cấp hoặc điều chỉnh cam kết cho dịch vụ này. Đó là giá trị thật của việc đo: biết vấn đề nằm ở đâu."
+      },
+      {
+        "type": "h2",
+        "text": "Bộ KPI mẫu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vị trí",
+          "KPI",
+          "Trọng số"
+        ],
+        "rows": [
+          [
+            "Nhân viên hành chính",
+            "Tỷ lệ yêu cầu đúng hạn",
+            "35%"
+          ],
+          [
+            "Nhân viên hành chính",
+            "Tỷ lệ sai sót",
+            "20%"
+          ],
+          [
+            "Nhân viên hành chính",
+            "Chi phí văn phòng phẩm mỗi nhân viên",
+            "20%"
+          ],
+          [
+            "Nhân viên hành chính",
+            "Điểm hài lòng nội bộ",
+            "25%"
+          ],
+          [
+            "Trưởng bộ phận hành chính",
+            "Tỷ lệ đúng hạn của toàn bộ phận",
+            "25%"
+          ],
+          [
+            "Trưởng bộ phận hành chính",
+            "Tổng chi phí hành chính so với ngân sách",
+            "25%"
+          ],
+          [
+            "Trưởng bộ phận hành chính",
+            "Nghiệm thu hợp đồng dịch vụ đạt tiêu chí",
+            "15%"
+          ],
+          [
+            "Trưởng bộ phận hành chính",
+            "Điểm hài lòng nội bộ",
+            "20%"
+          ],
+          [
+            "Trưởng bộ phận hành chính",
+            "Kiểm kê tài sản khớp sổ sách",
+            "15%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình triển khai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lập danh mục dịch vụ",
+            "text": "Trưởng bộ phận cùng nhân viên liệt kê các loại yêu cầu và gom nhóm."
+          },
+          {
+            "title": "Thống nhất cam kết với các phòng",
+            "text": "Gửi bảng cam kết thời gian và chuẩn chất lượng cho các trưởng phòng góp ý trước khi áp dụng."
+          },
+          {
+            "title": "Bắt đầu ghi sổ yêu cầu",
+            "text": "Mọi yêu cầu, kể cả qua điện thoại, đều được ghi với thời điểm nhận và đóng."
+          },
+          {
+            "title": "Chạy thử một tháng không tính điểm",
+            "text": "Dùng tháng đầu để lấy số liệu nền và chỉnh cam kết cho thực tế."
+          },
+          {
+            "title": "Đặt ngưỡng, mục tiêu, mức vượt",
+            "text": "Dựa trên số liệu nền và kỳ vọng của các phòng."
+          },
+          {
+            "title": "Áp dụng và rà soát hằng quý",
+            "text": "Xem KPI theo loại dịch vụ để tìm điểm nghẽn, điều chỉnh cam kết khi cần."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng KPI “hoàn thành công việc được giao” mà không có định nghĩa hoàn thành.",
+          "Đếm số lượng việc đã làm thay vì đo đúng hạn và chất lượng.",
+          "Đo hài lòng chỉ với vài phản hồi, một người không vui làm điểm dao động mạnh.",
+          "Giao KPI chi phí nhưng nhân viên không có quyền chọn nhà cung cấp hay định mức.",
+          "Không ghi các yêu cầu nhận qua điện thoại, nên số liệu đúng hạn đẹp hơn thực tế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có danh mục dịch vụ với cam kết thời gian và chuẩn chất lượng.",
+          "Các phòng đã góp ý và chấp nhận cam kết.",
+          "Mọi yêu cầu được ghi vào sổ với thời điểm nhận và đóng.",
+          "Mỗi KPI có công thức, nguồn dữ liệu và cỡ mẫu tối thiểu với khảo sát.",
+          "Đã chạy thử một tháng để lấy số liệu nền.",
+          "KPI được xem theo từng loại dịch vụ khi rà soát."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline cho phép khai báo tiêu chí và mẫu KPI cho các vị trí không có doanh số như hành chính, lập kế hoạch KPI theo kỳ và ghi kết quả vào phiếu KPI của từng người, để việc đánh giá dựa trên số liệu thay vì một dòng “hoàn thành công việc”."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI nhân viên hành chính gồm những gì?",
+        "a": "Thường gồm tỷ lệ yêu cầu xử lý đúng hạn, tỷ lệ sai sót, chi phí trên mỗi yêu cầu hoặc mỗi nhân viên và điểm hài lòng của người dùng nội bộ."
+      },
+      {
+        "q": "Không có phần mềm thì đo đúng hạn thế nào?",
+        "a": "Dùng một sổ hoặc biểu mẫu yêu cầu nội bộ ghi thời điểm nhận, loại dịch vụ, thời điểm đóng và có phải làm lại không. Mọi yêu cầu đều phải ghi."
+      },
+      {
+        "q": "Khảo sát hài lòng nội bộ cần bao nhiêu phản hồi?",
+        "a": "Nên đặt cỡ mẫu tối thiểu, ví dụ 30 phản hồi mỗi tháng. Dưới mức đó, gộp theo quý để điểm ổn định hơn."
+      },
+      {
+        "q": "Có nên giao KPI chi phí cho nhân viên hành chính?",
+        "a": "Chỉ khi nhân viên có quyền tác động như chọn nhà cung cấp hoặc kiểm soát cấp phát. Nếu không, KPI chi phí nên đặt cho trưởng bộ phận."
+      },
+      {
+        "q": "Cam kết thời gian xử lý đặt thế nào cho hợp lý?",
+        "a": "Chạy thử một tháng để lấy số liệu thực tế, sau đó đặt cam kết sao cho khoảng 90% yêu cầu đạt được trong điều kiện bình thường, và thống nhất với các phòng."
+      },
+      {
+        "q": "KPI hành chính có gắn với thưởng không?",
+        "a": "Có thể gắn với P3 như các vị trí khác, thường với tỷ trọng nhỏ 10–15% tổng thu nhập, và theo quý để số liệu ổn định."
+      }
+    ]
+  },
+  "en": {
+    "slug": "admin-staff-kpi",
+    "title": "Admin staff KPIs: measuring work that has no sales figure",
+    "description": "How to build KPIs for office admin staff: a service list, turnaround commitments, on-time, error, cost and satisfaction KPIs, and a sample month of scoring.",
+    "metaTitle": "Admin staff KPIs: measuring work without a sales target",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "At review time an admin officer's KPI slip has one line: “Complete assigned work: 100%”. Nobody is wrong, but nobody knows whether admin is performing well. When someone complains that supplies arrive late or a travel booking had the wrong date, the manager has no data to tell a one-off from a pattern. Admin work has no sales figure, yet it can be measured if treated as an internal service: every request has a deadline, a quality standard, a cost and a user who can rate it."
+      },
+      {
+        "type": "p",
+        "text": "This guide shows how to list admin services, set turnaround commitments, four groups of service KPIs, a definition for each KPI, how to collect data and a sample month of scoring. Targets are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Step one: list the services"
+      },
+      {
+        "type": "p",
+        "text": "List every type of request admin receives and group them into 6–10 services. For each, set a turnaround commitment and a quality standard. This is the “contract” between admin and other departments and the basis for KPIs."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Service",
+          "Turnaround commitment",
+          "Quality standard"
+        ],
+        "rows": [
+          [
+            "Stationery and consumables",
+            "2 working days",
+            "Correct items and quantities as approved"
+          ],
+          [
+            "Meeting rooms, company car",
+            "4 working hours",
+            "On time, right place, vehicle ready"
+          ],
+          [
+            "Travel tickets, hotels",
+            "1 working day",
+            "Matches itinerary, within cost policy"
+          ],
+          [
+            "Incoming and outgoing letters",
+            "Same day",
+            "Logged, routed correctly, copy filed"
+          ],
+          [
+            "Minor repairs, office equipment",
+            "2 working days",
+            "Working again, no repeat within 30 days"
+          ],
+          [
+            "Asset issue and return for staff",
+            "Before start date or on leaving day",
+            "Signed handover record"
+          ],
+          [
+            "Cleaning and security service contracts",
+            "Monthly acceptance schedule",
+            "Accepted against contract criteria"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Four groups of service KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Timeliness: share of requests handled within the commitment. Usually the heaviest weight, since users feel it most.",
+          "Accuracy: share of requests redone or with errors, such as wrong dates, short deliveries or misrouted letters.",
+          "Cost: cost per request or per employee for items like stationery and travel against policy.",
+          "Satisfaction: internal users' rating after a request is closed or in a short monthly survey."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The four groups balance each other. Measure only timeliness and staff may rush and make more errors. Measure only cost and they may buy cheap, poor supplies that annoy users. Measure only satisfaction and the score depends on a few people's moods. So an admin officer's set should include all four groups, each with at least 15% weight, and the head should read them together rather than one at a time."
+      },
+      {
+        "type": "h2",
+        "text": "Definitions for the main KPIs"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Data source",
+          "Frequency",
+          "Illustrative target"
+        ],
+        "rows": [
+          [
+            "On-time request rate",
+            "Requests closed within commitment ÷ requests closed",
+            "Request log with received and closed times",
+            "Monthly",
+            "95% or more"
+          ],
+          [
+            "Error rate",
+            "Requests redone ÷ total requests",
+            "Request log, redo column",
+            "Monthly",
+            "2% or less"
+          ],
+          [
+            "Stationery cost per employee",
+            "Total stationery spend ÷ average headcount",
+            "Expense ledger, staff list",
+            "Quarterly",
+            "VND 180,000/month or less"
+          ],
+          [
+            "Internal satisfaction",
+            "Average score on a 5-point scale",
+            "Post-request or monthly survey",
+            "Monthly",
+            "4.3 or more with at least 30 responses"
+          ],
+          [
+            "Travel policy compliance",
+            "Trips within policy ÷ total trips",
+            "Booking records",
+            "Quarterly",
+            "95% or more"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "Without a system, an internal request form with received time, service type, requester, closed time and a redo flag is enough for three of the four KPI groups. Requests by phone or chat still go into the log.",
+        "title": "No data? Start with a request log"
+      },
+      {
+        "type": "h2",
+        "text": "A sample month of scoring"
+      },
+      {
+        "type": "p",
+        "text": "This month admin received 180 requests, closed 166 on time and redid 4. Stationery averaged VND 172,000 per employee, and satisfaction was 4.4 from 42 responses. Scored with threshold, target and stretch:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Threshold / Target / Stretch",
+          "Actual",
+          "Score",
+          "Weight → weighted"
+        ],
+        "rows": [
+          [
+            "On time",
+            "85% / 95% / 98%",
+            "92.2%",
+            "86%",
+            "35% → 30.1"
+          ],
+          [
+            "Errors",
+            "4% / 2% / 1%",
+            "2.2%",
+            "95%",
+            "20% → 19.0"
+          ],
+          [
+            "Cost per employee",
+            "210,000 / 180,000 / 160,000",
+            "172,000",
+            "108%",
+            "20% → 21.6"
+          ],
+          [
+            "Satisfaction",
+            "3.8 / 4.3 / 4.6",
+            "4.4",
+            "106.7%",
+            "25% → 26.7"
+          ],
+          [
+            "Total",
+            "",
+            "",
+            "",
+            "100% → 97.4%"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "p",
+        "text": "The result is 97.4%: cost and satisfaction are good, but timeliness is below target. Breaking the log down by service shows most late requests were minor repairs that depend on an outside contractor. The right action is not to push the officer, but to change supplier or adjust the commitment for that service. That is the real value of measuring: knowing where the problem is."
+      },
+      {
+        "type": "h2",
+        "text": "Sample KPI sets"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Role",
+          "KPI",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Admin officer",
+            "On-time request rate",
+            "35%"
+          ],
+          [
+            "Admin officer",
+            "Error rate",
+            "20%"
+          ],
+          [
+            "Admin officer",
+            "Stationery cost per employee",
+            "20%"
+          ],
+          [
+            "Admin officer",
+            "Internal satisfaction",
+            "25%"
+          ],
+          [
+            "Head of admin",
+            "Unit on-time rate",
+            "25%"
+          ],
+          [
+            "Head of admin",
+            "Total admin cost versus budget",
+            "25%"
+          ],
+          [
+            "Head of admin",
+            "Service contracts passing acceptance",
+            "15%"
+          ],
+          [
+            "Head of admin",
+            "Internal satisfaction",
+            "20%"
+          ],
+          [
+            "Head of admin",
+            "Asset count matching records",
+            "15%"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Rollout steps"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List the services",
+            "text": "The head and staff list request types and group them."
+          },
+          {
+            "title": "Agree commitments with departments",
+            "text": "Send the turnaround and quality table to department heads for comment before use."
+          },
+          {
+            "title": "Start the request log",
+            "text": "Log every request, including phone ones, with received and closed times."
+          },
+          {
+            "title": "Run one unscored month",
+            "text": "Use the first month for baseline data and to make commitments realistic."
+          },
+          {
+            "title": "Set threshold, target and stretch",
+            "text": "Base them on the baseline and departments' expectations."
+          },
+          {
+            "title": "Apply and review quarterly",
+            "text": "Review KPIs by service to find bottlenecks and adjust commitments when needed."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Using “complete assigned work” with no definition of complete.",
+          "Counting tasks done instead of measuring timeliness and quality.",
+          "Measuring satisfaction from a handful of responses, so one unhappy user swings the score.",
+          "Assigning cost KPIs to staff who cannot choose suppliers or set policy.",
+          "Not logging phone requests, so on-time figures look better than reality."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A service list with turnaround commitments and quality standards.",
+          "Departments have commented on and accepted the commitments.",
+          "Every request is logged with received and closed times.",
+          "Each KPI has a formula, data source and minimum survey sample.",
+          "One trial month has produced baseline data.",
+          "KPIs are reviewed by service type."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline lets you define KPI criteria and templates for roles without sales targets such as admin, create period KPI plans and record results on each person's KPI slip, so reviews rest on data rather than one line saying “work completed”."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What KPIs suit admin staff?",
+        "a": "Usually on-time request rate, error rate, cost per request or per employee and internal user satisfaction."
+      },
+      {
+        "q": "How to measure timeliness without software?",
+        "a": "Use an internal request log or form recording received time, service type, closed time and a redo flag. Log every request."
+      },
+      {
+        "q": "How many responses does an internal survey need?",
+        "a": "Set a minimum, for example 30 a month. Below that, combine by quarter for a steadier score."
+      },
+      {
+        "q": "Should admin staff carry cost KPIs?",
+        "a": "Only if they can influence cost, such as choosing suppliers or controlling issue. Otherwise cost KPIs belong to the head of admin."
+      },
+      {
+        "q": "How should turnaround commitments be set?",
+        "a": "Run a trial month for real data, then set commitments that about 90% of requests meet under normal conditions, and agree them with departments."
+      },
+      {
+        "q": "Should admin KPIs drive bonus?",
+        "a": "They can feed P3 like other roles, usually at a small 10–15% of total pay and quarterly for stable data."
+      }
+    ]
+  }
+}

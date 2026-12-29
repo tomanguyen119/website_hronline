@@ -1,0 +1,773 @@
+{
+  "key": "salary-range-and-compa-ratio",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollReport",
+  "modules": [
+    "payroll",
+    "analytics"
+  ],
+  "related": [
+    "salary-scale-design",
+    "salary-survey",
+    "pay-competitiveness-internal-equity",
+    "salary-increase-strategy",
+    "job-evaluation-point-method"
+  ],
+  "vi": {
+    "slug": "dai-luong-min-mid-max-compa-ratio",
+    "title": "Dải lương min–mid–max và chỉ số compa-ratio",
+    "description": "Cách dựng dải lương min–mid–max, độ rộng và độ chồng lấn giữa các ngạch, công thức compa-ratio, range penetration và ma trận tăng lương có ví dụ số.",
+    "metaTitle": "Dải lương là gì: min–mid–max, compa-ratio và cách dùng",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Hai kế toán cùng vị trí, một người nhận 10,8 triệu đồng, người kia 15,2 triệu đồng. Ai đang được trả đúng, ai đang bị trả thấp? Đến kỳ tăng lương, công ty tăng đều 8% cho cả hai, và khoảng cách giữa họ lại rộng thêm. Không có dải lương, mọi quyết định về lương chỉ dựa vào mức hiện tại cộng thêm một tỷ lệ, nên sai lệch cũ bị kéo dài mãi. Dải lương min–mid–max và chỉ số compa-ratio cho bạn một khung tham chiếu: mức lương của mỗi người đang ở đâu so với mức thị trường của vị trí, và nên tăng bao nhiêu."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết giải thích cách dựng dải lương, độ rộng và độ chồng lấn giữa các ngạch, công thức compa-ratio và range penetration, và cách dùng chúng trong ma trận tăng lương. Mọi con số là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Dải lương là gì"
+      },
+      {
+        "type": "p",
+        "text": "Dải lương là khoảng từ mức tối thiểu (min) đến mức tối đa (max) mà doanh nghiệp sẵn sàng trả cho các vị trí trong một ngạch. Điểm giữa (mid) thường được đặt bằng mức lương thị trường mà doanh nghiệp muốn theo, ví dụ trung vị của khảo sát lương. Người mới vào ngạch hoặc đang học việc thường ở gần min; người làm thành thạo ở quanh mid; người có năng lực vượt trội, lâu năm ở gần max."
+      },
+      {
+        "type": "p",
+        "text": "Trong cấu trúc 3P, dải lương là khung của P1 và P2: ngạch xác định dải, còn bậc năng lực xác định người đó đứng ở đâu trong dải. Nếu doanh nghiệp dùng bậc cố định, có thể coi bậc 1 gần min, bậc giữa gần mid và bậc cao nhất gần max để vẫn tính được compa-ratio."
+      },
+      {
+        "type": "h2",
+        "text": "Độ rộng dải và cách tính min, max"
+      },
+      {
+        "type": "p",
+        "text": "Độ rộng dải (range spread) = (max − min) ÷ min. Khi đã biết điểm giữa và độ rộng mong muốn, tính min = mid × 2 ÷ (2 + độ rộng), rồi max = min × (1 + độ rộng). Ví dụ ngạch 3 có mid 13.000.000 đồng và độ rộng 50%: min = 13.000.000 × 2 ÷ 2,5 = 10.400.000; max = 10.400.000 × 1,5 = 15.600.000."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm ngạch",
+          "Độ rộng thường dùng",
+          "Lý do"
+        ],
+        "rows": [
+          [
+            "Lao động phổ thông, thực hiện",
+            "25–35%",
+            "Thành thạo nhanh, ít khác biệt năng lực"
+          ],
+          [
+            "Nghiệp vụ, kỹ thuật viên",
+            "35–45%",
+            "Cần vài năm để thành thạo"
+          ],
+          [
+            "Chuyên viên, trưởng nhóm",
+            "40–55%",
+            "Khác biệt năng lực và đóng góp lớn"
+          ],
+          [
+            "Quản lý, chuyên gia",
+            "50–70%",
+            "Phạm vi trách nhiệm và giá trị thị trường rộng"
+          ]
+        ],
+        "caption": "Khoảng tham khảo, cần điều chỉnh theo doanh nghiệp."
+      },
+      {
+        "type": "h2",
+        "text": "Chênh lệch điểm giữa và độ chồng lấn giữa các ngạch"
+      },
+      {
+        "type": "p",
+        "text": "Chênh lệch điểm giữa (midpoint progression) là mức tăng từ mid ngạch dưới lên mid ngạch trên, thường 15–30%. Độ chồng lấn cho biết phần dải của ngạch dưới nằm trong dải của ngạch trên: độ chồng lấn = (max ngạch dưới − min ngạch trên) ÷ (max ngạch dưới − min ngạch dưới)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Min",
+          "Mid",
+          "Max",
+          "Độ rộng"
+        ],
+        "rows": [
+          [
+            "3",
+            "10.400.000",
+            "13.000.000",
+            "15.600.000",
+            "50%"
+          ],
+          [
+            "4 (mid cao hơn 30%)",
+            "13.520.000",
+            "16.900.000",
+            "20.280.000",
+            "50%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng/tháng."
+      },
+      {
+        "type": "p",
+        "text": "Độ chồng lấn = (15.600.000 − 13.520.000) ÷ (15.600.000 − 10.400.000) = 40%. Chồng lấn 30–50% là phổ biến: người giỏi ở ngạch dưới có thể nhận gần bằng người mới ở ngạch trên, nhưng không vượt xa. Chồng lấn trên 60% làm việc thăng ngạch gần như không có ý nghĩa về thu nhập; dưới 10% khiến mỗi lần thăng ngạch là một bước nhảy lớn, khó quản lý ngân sách."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Thang lương, bảng lương do doanh nghiệp xây dựng, tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có) và công bố công khai trước khi thực hiện (Điều 93 Bộ luật Lao động 2019). Cách thể hiện dải min–max trong thang bảng lương công bố, thay vì các bậc cố định, cần đối chiếu Nghị định 145/2020/NĐ-CP. Mức min của ngạch thấp nhất không được thấp hơn lương tối thiểu vùng áp dụng.",
+        "title": "Dải lương và thang bảng lương công bố"
+      },
+      {
+        "type": "h2",
+        "text": "Compa-ratio và range penetration"
+      },
+      {
+        "type": "p",
+        "text": "Compa-ratio = lương hiện tại ÷ điểm giữa của ngạch. Range penetration = (lương hiện tại − min) ÷ (max − min). Compa-ratio cho biết mức lương so với thị trường; range penetration cho biết vị trí trong dải, hữu ích khi các ngạch có độ rộng khác nhau. Áp dụng cho bốn kế toán ở ngạch 3:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Lương hiện tại",
+          "Compa-ratio",
+          "Range penetration",
+          "Nhận xét"
+        ],
+        "rows": [
+          [
+            "A",
+            "10.800.000",
+            "0,83",
+            "8%",
+            "Thấp so với thị trường"
+          ],
+          [
+            "B",
+            "12.400.000",
+            "0,95",
+            "38%",
+            "Trong vùng thị trường"
+          ],
+          [
+            "C",
+            "13.000.000",
+            "1,00",
+            "50%",
+            "Đúng điểm giữa"
+          ],
+          [
+            "D",
+            "15.200.000",
+            "1,17",
+            "92%",
+            "Gần trần dải"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vùng compa-ratio",
+          "Ý nghĩa",
+          "Hành động thường dùng"
+        ],
+        "rows": [
+          [
+            "Dưới 0,90",
+            "Thấp hơn thị trường, thường là người mới hoặc bị bỏ sót",
+            "Ưu tiên tăng nếu kết quả tốt"
+          ],
+          [
+            "0,90–1,10",
+            "Trong vùng thị trường",
+            "Tăng theo kết quả"
+          ],
+          [
+            "Trên 1,10",
+            "Cao hơn thị trường, cần năng lực vượt trội",
+            "Tăng ít, cân nhắc thưởng một lần"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngoài từng người, hãy tính compa-ratio bình quân theo phòng ban, theo giới tính hoặc theo nhóm thâm niên. Nếu phòng A có compa-ratio bình quân 0,88 còn phòng B là 1,08 cho cùng ngạch, đó là dấu hiệu chênh lệch nội bộ cần giải thích."
+      },
+      {
+        "type": "h2",
+        "text": "Dùng trong quyết định tăng lương: ma trận tăng lương"
+      },
+      {
+        "type": "p",
+        "text": "Ma trận tăng lương kết hợp xếp loại hiệu suất với vùng compa-ratio. Người có kết quả tốt nhưng lương thấp so với thị trường được tăng nhiều hơn người có cùng kết quả nhưng lương đã cao. Ví dụ với ngân sách tăng lương 6% quỹ lương:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Xếp loại",
+          "CR dưới 0,90",
+          "CR 0,90–1,10",
+          "CR trên 1,10"
+        ],
+        "rows": [
+          [
+            "Xuất sắc",
+            "12%",
+            "9%",
+            "5%"
+          ],
+          [
+            "Tốt",
+            "9%",
+            "6%",
+            "3%"
+          ],
+          [
+            "Đạt",
+            "5%",
+            "3%",
+            "0–1%"
+          ],
+          [
+            "Chưa đạt",
+            "0%",
+            "0%",
+            "0%"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Xếp loại",
+          "Mức tăng",
+          "Lương mới",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "A",
+            "Tốt",
+            "9%",
+            "11.772.000",
+            "CR lên 0,91"
+          ],
+          [
+            "B",
+            "Xuất sắc",
+            "9%",
+            "13.516.000",
+            "CR lên 1,04"
+          ],
+          [
+            "C",
+            "Đạt",
+            "3%",
+            "13.390.000",
+            "CR lên 1,03"
+          ],
+          [
+            "D",
+            "Xuất sắc",
+            "5%",
+            "15.600.000 + thưởng một lần 4.320.000/năm",
+            "Chạm max; phần vượt trả một lần"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng/tháng."
+      },
+      {
+        "type": "p",
+        "text": "Mức tăng cố định của nhóm là 972.000 + 1.116.000 + 390.000 + 400.000 = 2.878.000 đồng/tháng, tức 5,6% trên tổng lương 51.400.000, nằm trong ngân sách 6%. Với D, 5% đưa lương lên 15.960.000, vượt max; doanh nghiệp giữ lương cố định ở 15.600.000 và trả phần chênh 360.000 × 12 tháng thành khoản thưởng một lần. Như vậy D vẫn được ghi nhận mà dải lương không bị phá."
+      },
+      {
+        "type": "h2",
+        "text": "Sáu bước dựng dải lương cho toàn bộ ngạch"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chọn chính sách định vị",
+            "text": "Quyết định trả ngang trung vị thị trường, cao hơn cho nhóm khan hiếm, hay thấp hơn và bù bằng phúc lợi. Chính sách này quyết định điểm giữa."
+          },
+          {
+            "title": "Lấy dữ liệu thị trường cho vị trí chuẩn",
+            "text": "Mỗi ngạch cần ít nhất hai vị trí chuẩn có dữ liệu đáng tin; ghi rõ nguồn, thời điểm và khu vực."
+          },
+          {
+            "title": "Đặt điểm giữa và làm mượt",
+            "text": "Đặt mid cho từng ngạch, kiểm tra chênh lệch điểm giữa giữa các ngạch liền kề nằm trong khoảng 15–30%."
+          },
+          {
+            "title": "Chọn độ rộng và tính min, max",
+            "text": "Dùng công thức ở trên; độ rộng tăng dần theo cấp ngạch."
+          },
+          {
+            "title": "Kiểm tra chồng lấn và lương tối thiểu",
+            "text": "Mỗi cặp ngạch có độ chồng lấn hợp lý; min ngạch thấp nhất không dưới lương tối thiểu vùng."
+          },
+          {
+            "title": "Đặt toàn bộ nhân viên vào dải",
+            "text": "Tính compa-ratio từng người, lập danh sách người dưới min và trên max, đưa vào kế hoạch điều chỉnh."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Danh sách người dưới min nên được xử lý trước kỳ tăng lương thông thường, bằng một khoản điều chỉnh riêng có ngân sách riêng. Nếu gộp vào ma trận tăng lương, ngân sách chung sẽ bị hút hết vào việc sửa sai lệch cũ và người đang làm tốt trong dải không còn phần."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tăng đều cùng một tỷ lệ cho mọi người, bỏ qua vị trí trong dải.",
+          "Đặt điểm giữa theo lương nội bộ bình quân thay vì dữ liệu thị trường.",
+          "Độ rộng dải quá hẹp, nhân viên chạm trần sau vài năm và mất động lực.",
+          "Không cập nhật dải khi thị trường thay đổi, khiến người mới tuyển vào có compa-ratio cao hơn người cũ.",
+          "Để lương vượt max nhiều năm mà không có kế hoạch."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi ngạch có min, mid, max và nguồn dữ liệu thị trường cho mid.",
+          "Độ rộng dải và độ chồng lấn đã được kiểm tra cho từng cặp ngạch.",
+          "Compa-ratio từng người và bình quân theo phòng ban đã được tính.",
+          "Ma trận tăng lương được duyệt cùng ngân sách trước kỳ xét.",
+          "Có quy tắc cho người vượt max: giữ lương cố định, thưởng một lần.",
+          "Dải lương được rà soát ít nhất mỗi năm một lần."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Theo dõi compa-ratio cho hàng trăm người bằng tay là việc tốn thời gian. Trên HROnline, bạn có thể tự thiết kế dashboard để xem phân bố lương theo ngạch và phòng ban, và dùng bảng lương, công thức cấu hình được để áp dụng mức lương mới sau kỳ xét."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Dải lương là gì?",
+        "a": "Là khoảng từ mức tối thiểu đến mức tối đa doanh nghiệp trả cho các vị trí trong một ngạch, với điểm giữa thường đặt theo mức thị trường mục tiêu."
+      },
+      {
+        "q": "Compa-ratio bao nhiêu là hợp lý?",
+        "a": "Phần lớn nhân viên thành thạo nên nằm trong 0,90–1,10. Dưới 0,90 hợp lý với người mới; trên 1,10 cần có lý do như năng lực vượt trội."
+      },
+      {
+        "q": "Range penetration khác compa-ratio thế nào?",
+        "a": "Compa-ratio so với điểm giữa; range penetration cho biết vị trí trong dải từ 0% (min) đến 100% (max), dễ so sánh giữa các ngạch có độ rộng khác nhau."
+      },
+      {
+        "q": "Nhân viên đã chạm max thì tăng lương thế nào?",
+        "a": "Giữ lương cố định ở max và dùng thưởng một lần, hoặc xem xét thăng ngạch nếu họ đã sẵn sàng cho vị trí lớn hơn."
+      },
+      {
+        "q": "Bao lâu cập nhật dải lương một lần?",
+        "a": "Thường mỗi năm một lần trước kỳ tăng lương, hoặc sớm hơn khi lương tối thiểu vùng hay thị trường của một nhóm vị trí thay đổi mạnh."
+      },
+      {
+        "q": "Có nên công khai dải lương cho nhân viên?",
+        "a": "Nhiều doanh nghiệp công khai dải lương của ngạch cho người trong ngạch đó và cho ứng viên, giữ kín mức lương từng người. Cách làm này giúp nhân viên hiểu dư địa tăng lương mà không làm lộ thông tin cá nhân."
+      }
+    ]
+  },
+  "en": {
+    "slug": "salary-range-and-compa-ratio",
+    "title": "Pay ranges (min–mid–max) and the compa-ratio explained",
+    "description": "How to build min–mid–max pay ranges, set spread and overlap between grades, and use compa-ratio, range penetration and a merit matrix, with worked numbers.",
+    "metaTitle": "Pay ranges and compa-ratio: formulas and raise decisions",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "Two accountants in the same role: one earns VND 10.8 million, the other 15.2 million. Who is paid right and who is underpaid? At raise time the company gives both 8%, and the gap widens again. Without pay ranges, every pay decision is current pay plus a percentage, so old distortions persist forever. A min–mid–max range and the compa-ratio give you a frame of reference: where each person's pay sits against the role's market level, and how much to raise it."
+      },
+      {
+        "type": "p",
+        "text": "This guide explains how to build a range, its spread and the overlap between grades, the compa-ratio and range penetration formulas, and how to use them in a merit matrix. All figures are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "What a pay range is"
+      },
+      {
+        "type": "p",
+        "text": "A pay range runs from the minimum (min) to the maximum (max) the company will pay for roles in a grade. The midpoint (mid) is usually set at the market level the company wants to match, such as the survey median. New or learning employees sit near min, fully competent people around mid and exceptional, long-serving people near max."
+      },
+      {
+        "type": "p",
+        "text": "In a 3P structure the range is the frame for P1 and P2: the grade sets the range and the competence step sets where the person stands in it. With fixed steps, treat step 1 as near min, the middle step as near mid and the top step as near max, so compa-ratio still works."
+      },
+      {
+        "type": "h2",
+        "text": "Range spread and how to calculate min and max"
+      },
+      {
+        "type": "p",
+        "text": "Range spread = (max − min) ÷ min. Given a midpoint and a target spread, min = mid × 2 ÷ (2 + spread) and max = min × (1 + spread). Example: grade 3 with a mid of VND 13,000,000 and a 50% spread: min = 13,000,000 × 2 ÷ 2.5 = 10,400,000; max = 10,400,000 × 1.5 = 15,600,000."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade group",
+          "Typical spread",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Operational",
+            "25–35%",
+            "Quick to master, small competence gaps"
+          ],
+          [
+            "Skilled, technician",
+            "35–45%",
+            "Takes a few years to master"
+          ],
+          [
+            "Professional, team lead",
+            "40–55%",
+            "Large differences in competence and contribution"
+          ],
+          [
+            "Manager, expert",
+            "50–70%",
+            "Wide scope and market value"
+          ]
+        ],
+        "caption": "Reference ranges; adjust to your business."
+      },
+      {
+        "type": "h2",
+        "text": "Midpoint progression and overlap between grades"
+      },
+      {
+        "type": "p",
+        "text": "Midpoint progression is the rise from one grade's mid to the next, usually 15–30%. Overlap shows how much of the lower grade's range lies inside the upper grade's: overlap = (lower max − upper min) ÷ (lower max − lower min)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Min",
+          "Mid",
+          "Max",
+          "Spread"
+        ],
+        "rows": [
+          [
+            "3",
+            "10,400,000",
+            "13,000,000",
+            "15,600,000",
+            "50%"
+          ],
+          [
+            "4 (mid 30% higher)",
+            "13,520,000",
+            "16,900,000",
+            "20,280,000",
+            "50%"
+          ]
+        ],
+        "caption": "Illustrative, VND/month."
+      },
+      {
+        "type": "p",
+        "text": "Overlap = (15,600,000 − 13,520,000) ÷ (15,600,000 − 10,400,000) = 40%. Overlap of 30–50% is common: a strong performer in the lower grade can earn close to a newcomer in the upper one, but not far above. Above 60%, promotion means little for pay; below 10%, every promotion is a big jump that is hard to budget."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "The employer builds the wage scale, consults the grassroots employee representative (if any) and publishes it before use (Article 93, 2019 Labour Code). How to present a min–max range rather than fixed steps in the published scale should be checked against Decree 145/2020/ND-CP. The lowest grade's min must not be below the applicable regional minimum wage.",
+        "title": "Ranges and the published wage scale"
+      },
+      {
+        "type": "h2",
+        "text": "Compa-ratio and range penetration"
+      },
+      {
+        "type": "p",
+        "text": "Compa-ratio = current pay ÷ grade midpoint. Range penetration = (current pay − min) ÷ (max − min). Compa-ratio shows pay against market; penetration shows position within the range, useful when grades have different spreads. Applied to four accountants in grade 3:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Current pay",
+          "Compa-ratio",
+          "Penetration",
+          "Comment"
+        ],
+        "rows": [
+          [
+            "A",
+            "10,800,000",
+            "0.83",
+            "8%",
+            "Low against market"
+          ],
+          [
+            "B",
+            "12,400,000",
+            "0.95",
+            "38%",
+            "Within market zone"
+          ],
+          [
+            "C",
+            "13,000,000",
+            "1.00",
+            "50%",
+            "At midpoint"
+          ],
+          [
+            "D",
+            "15,200,000",
+            "1.17",
+            "92%",
+            "Near range max"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Compa-ratio zone",
+          "Meaning",
+          "Typical action"
+        ],
+        "rows": [
+          [
+            "Below 0.90",
+            "Below market, often new or overlooked",
+            "Prioritise raises if results are good"
+          ],
+          [
+            "0.90–1.10",
+            "Within market",
+            "Raise on results"
+          ],
+          [
+            "Above 1.10",
+            "Above market, needs exceptional competence",
+            "Small raises, consider a lump sum"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Beyond individuals, compute average compa-ratio by department, gender or tenure band. If department A averages 0.88 and department B 1.08 for the same grade, that is an internal equity gap to explain."
+      },
+      {
+        "type": "h2",
+        "text": "Using it for raises: the merit matrix"
+      },
+      {
+        "type": "p",
+        "text": "A merit matrix combines the performance rating with the compa-ratio zone. Someone with good results but low pay gets more than someone with the same results whose pay is already high. Example with a 6% raise budget:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rating",
+          "CR below 0.90",
+          "CR 0.90–1.10",
+          "CR above 1.10"
+        ],
+        "rows": [
+          [
+            "Outstanding",
+            "12%",
+            "9%",
+            "5%"
+          ],
+          [
+            "Good",
+            "9%",
+            "6%",
+            "3%"
+          ],
+          [
+            "Meets",
+            "5%",
+            "3%",
+            "0–1%"
+          ],
+          [
+            "Below",
+            "0%",
+            "0%",
+            "0%"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Rating",
+          "Raise",
+          "New pay",
+          "Note"
+        ],
+        "rows": [
+          [
+            "A",
+            "Good",
+            "9%",
+            "11,772,000",
+            "CR to 0.91"
+          ],
+          [
+            "B",
+            "Outstanding",
+            "9%",
+            "13,516,000",
+            "CR to 1.04"
+          ],
+          [
+            "C",
+            "Meets",
+            "3%",
+            "13,390,000",
+            "CR to 1.03"
+          ],
+          [
+            "D",
+            "Outstanding",
+            "5%",
+            "15,600,000 + one-off 4,320,000/year",
+            "Hits max; excess paid as lump sum"
+          ]
+        ],
+        "caption": "Illustrative, VND/month."
+      },
+      {
+        "type": "p",
+        "text": "The team's permanent increase is 972,000 + 1,116,000 + 390,000 + 400,000 = VND 2,878,000/month, or 5.6% of the 51,400,000 total, within the 6% budget. For D, 5% would mean 15,960,000, above max; the company holds base pay at 15,600,000 and pays the 360,000 × 12 difference as a one-off. D is still rewarded and the range stays intact."
+      },
+      {
+        "type": "h2",
+        "text": "Six steps to build ranges for all grades"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Choose a market position",
+            "text": "Decide whether to pay at the market median, above it for scarce roles, or below it with richer benefits. This sets the midpoint."
+          },
+          {
+            "title": "Get market data for benchmark roles",
+            "text": "Each grade needs at least two benchmark roles with reliable data; record source, date and region."
+          },
+          {
+            "title": "Set and smooth midpoints",
+            "text": "Set a mid per grade and check that progression between adjacent grades is 15–30%."
+          },
+          {
+            "title": "Choose spreads and compute min and max",
+            "text": "Use the formula above; spreads widen with grade level."
+          },
+          {
+            "title": "Check overlap and minimum wage",
+            "text": "Each pair of grades has sensible overlap; the lowest min is not below the regional minimum wage."
+          },
+          {
+            "title": "Place every employee in a range",
+            "text": "Compute each compa-ratio and list people below min and above max for an adjustment plan."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "People below min should be handled before the normal raise cycle, with a separate adjustment and its own budget. If they go through the merit matrix, the general budget is absorbed by fixing old gaps and strong performers inside the range get nothing."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giving everyone the same percentage regardless of range position.",
+          "Setting midpoints from internal averages instead of market data.",
+          "Ranges too narrow, so people hit the ceiling in a few years.",
+          "Not updating ranges as the market moves, so new hires have higher compa-ratios than incumbents.",
+          "Letting pay sit above max for years with no plan."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each grade has min, mid, max and a market source for mid.",
+          "Spread and overlap are checked for every pair of grades.",
+          "Individual and departmental compa-ratios are calculated.",
+          "The merit matrix and budget are approved before the review.",
+          "A rule exists for pay above max: hold base, pay a lump sum.",
+          "Ranges are reviewed at least yearly."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tracking compa-ratios for hundreds of people by hand takes time. In HROnline you can design your own dashboards to see pay distribution by grade and department, and use configurable salary tables and formulas to apply new pay after the review."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a pay range?",
+        "a": "The span from the minimum to the maximum a company pays for roles in a grade, with the midpoint usually set at the target market level."
+      },
+      {
+        "q": "What compa-ratio is reasonable?",
+        "a": "Most fully competent staff should sit between 0.90 and 1.10. Below 0.90 suits newcomers; above 1.10 needs a reason such as exceptional competence."
+      },
+      {
+        "q": "How does penetration differ from compa-ratio?",
+        "a": "Compa-ratio compares with the midpoint; penetration shows position from 0% (min) to 100% (max), easier to compare across grades with different spreads."
+      },
+      {
+        "q": "How do you reward someone at max?",
+        "a": "Hold base pay at max and use a lump sum, or consider promotion if they are ready for a bigger role."
+      },
+      {
+        "q": "How often should ranges be updated?",
+        "a": "Usually yearly before the raise cycle, or sooner when the regional minimum wage or the market for a role group moves sharply."
+      },
+      {
+        "q": "Should ranges be shared with employees?",
+        "a": "Many companies share the grade range with people in that grade and with candidates, while keeping individual pay private. People see their room to grow without exposing personal data."
+      }
+    ]
+  }
+}

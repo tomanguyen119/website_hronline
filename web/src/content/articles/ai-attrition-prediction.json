@@ -1,0 +1,754 @@
+{
+  "key": "ai-attrition-prediction",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "hrDashboard",
+  "modules": [
+    "analytics",
+    "core-hr"
+  ],
+  "related": [
+    "employee-turnover-rate",
+    "hr-analytics-dashboard",
+    "responsible-ai-in-hr",
+    "ai-survey-comment-analysis"
+  ],
+  "vi": {
+    "slug": "ai-du-bao-nghi-viec",
+    "title": "Dự báo nhân viên nghỉ việc bằng dữ liệu và AI: làm được gì, cần dữ liệu nào",
+    "description": "Bảng đánh giá mức sẵn sàng dữ liệu, mô hình điểm rủi ro nghỉ việc đơn giản để bắt đầu khi chưa cần AI phức tạp, và giới hạn về dữ liệu cá nhân cần đặt ra.",
+    "metaTitle": "Dự báo nghỉ việc bằng dữ liệu và AI: cần gì để bắt đầu",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Sau quý thứ ba liên tiếp có tỷ lệ nghỉ việc cao, giám đốc hỏi HR: \"Có cách nào biết trước ai sắp nghỉ không? Nghe nói AI làm được.\" HR mở dữ liệu ra: ngày vào làm có ở file này, lương ở file khác, kết quả đánh giá chỉ có năm nay, lý do nghỉ việc ghi tay \"lý do cá nhân\" cho 80% trường hợp. Còn câu hỏi lớn hơn: nếu hệ thống gắn nhãn \"nguy cơ cao\" cho một nhân viên, quản lý sẽ đối xử với người đó thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Dự báo nghỉ việc là một trong những ứng dụng phân tích nhân sự được nhắc đến nhiều nhất. Nó có giá trị thật, nhưng phần lớn doanh nghiệp vừa và nhỏ chưa cần, và chưa có đủ dữ liệu cho, một mô hình AI phức tạp. Bài này giúp đánh giá dữ liệu đang có, đưa ra mô hình điểm rủi ro đơn giản để bắt đầu và các giới hạn cần đặt ra để việc phân tích không gây hại."
+      },
+      {
+        "type": "h2",
+        "text": "Dự báo nghỉ việc làm được gì và không làm được gì"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Làm được",
+          "Không làm được"
+        ],
+        "rows": [
+          [
+            "Chỉ ra nhóm có nguy cơ cao hơn: bộ phận, quản lý, thâm niên, mức lương so với thị trường",
+            "Biết chắc một người cụ thể sẽ nghỉ"
+          ],
+          [
+            "Nhận diện yếu tố liên quan đến nghỉ việc trong dữ liệu của chính doanh nghiệp",
+            "Giải thích nguyên nhân thật, nhất là lý do cá nhân"
+          ],
+          [
+            "Ưu tiên nơi cần can thiệp: trò chuyện giữ chân, rà soát lương, đổi quản lý",
+            "Thay thế cuộc trò chuyện giữa quản lý và nhân viên"
+          ],
+          [
+            "Đo hiệu quả của chương trình giữ chân theo thời gian",
+            "Hoạt động tốt với ít dữ liệu hoặc dữ liệu sai"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảng đánh giá mức sẵn sàng dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi nói đến AI, kiểm tra dữ liệu. Mỗi dòng chấm 0 (không có), 1 (có nhưng thiếu hoặc rời rạc), 2 (đầy đủ, nhất quán, có lịch sử ít nhất 2 năm)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Dữ liệu",
+          "Vì sao cần",
+          "Điểm 0–2"
+        ],
+        "rows": [
+          [
+            "Danh sách nghỉ việc có ngày nghỉ, bộ phận, chức danh",
+            "Là kết quả cần dự báo; thiếu thì không làm gì được",
+            "0 / 1 / 2"
+          ],
+          [
+            "Lý do nghỉ việc phân loại theo nhóm",
+            "Phân biệt nghỉ do lương, quản lý, cơ hội, cá nhân",
+            "0 / 1 / 2"
+          ],
+          [
+            "Ngày vào làm, lịch sử chức danh, điều chuyển",
+            "Thâm niên và thăng tiến là yếu tố thường gặp",
+            "0 / 1 / 2"
+          ],
+          [
+            "Lịch sử lương và điều chỉnh lương",
+            "Khoảng cách thời gian từ lần tăng lương cuối",
+            "0 / 1 / 2"
+          ],
+          [
+            "Quản lý trực tiếp theo thời gian",
+            "Nghỉ việc thường tập trung theo quản lý",
+            "0 / 1 / 2"
+          ],
+          [
+            "Kết quả đánh giá hiệu suất",
+            "Người giỏi và người yếu nghỉ vì lý do khác nhau",
+            "0 / 1 / 2"
+          ],
+          [
+            "Chấm công, nghỉ phép, làm thêm giờ",
+            "Tăng ca kéo dài, nghỉ ốm bất thường",
+            "0 / 1 / 2"
+          ],
+          [
+            "Kết quả khảo sát gắn kết theo nhóm",
+            "Chỉ báo sớm ở cấp nhóm",
+            "0 / 1 / 2"
+          ]
+        ],
+        "caption": "Tổng từ 12 trở lên: có thể thử mô hình thống kê. Từ 6 đến 11: bắt đầu bằng điểm rủi ro đơn giản. Dưới 6: ưu tiên làm sạch dữ liệu."
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn doanh nghiệp đạt 5–9 điểm ở lần chấm đầu. Đó không phải lý do để bỏ cuộc, mà là lý do bắt đầu bằng cách đơn giản và cải thiện dữ liệu song song."
+      },
+      {
+        "type": "h2",
+        "text": "Mô hình điểm rủi ro đơn giản để bắt đầu"
+      },
+      {
+        "type": "p",
+        "text": "Không cần AI để bắt đầu. Một bảng điểm dựa trên các yếu tố HR đã biết, áp dụng ở cấp nhóm, đủ để ưu tiên hành động. Trọng số dưới đây là giả định; điều chỉnh sau khi đối chiếu với dữ liệu nghỉ việc thật của doanh nghiệp."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Yếu tố",
+          "Cách tính điểm",
+          "Điểm tối đa"
+        ],
+        "rows": [
+          [
+            "Thâm niên trong nhóm rủi ro",
+            "Dưới 12 tháng: 2 điểm; 12–24 tháng: 1 điểm",
+            "2"
+          ],
+          [
+            "Thời gian từ lần điều chỉnh lương cuối",
+            "Trên 18 tháng: 2 điểm; 12–18 tháng: 1 điểm",
+            "2"
+          ],
+          [
+            "Lương so với mức giữa của dải lương",
+            "Dưới 90% mức giữa: 2 điểm",
+            "2"
+          ],
+          [
+            "Tỷ lệ nghỉ việc của nhóm dưới cùng quản lý trong 12 tháng",
+            "Cao hơn trung bình công ty: 2 điểm",
+            "2"
+          ],
+          [
+            "Làm thêm giờ kéo dài",
+            "Trên 30 giờ mỗi tháng trong 3 tháng liên tiếp: 1 điểm",
+            "1"
+          ],
+          [
+            "Không có buổi 1:1 hoặc đánh giá trong 6 tháng",
+            "1 điểm",
+            "1"
+          ]
+        ],
+        "caption": "Mô hình giả định, tổng tối đa 10 điểm. Dùng để xếp hạng nhóm, không để gắn nhãn cá nhân."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ đọc kết quả ở cấp nhóm"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Số người",
+          "Điểm trung bình",
+          "Tỷ lệ nghỉ 12 tháng qua",
+          "Hành động gợi ý"
+        ],
+        "rows": [
+          [
+            "Kinh doanh khu vực A",
+            "14",
+            "6,1",
+            "36%",
+            "Rà soát dải lương, gặp quản lý về họp 1:1"
+          ],
+          [
+            "Kho ca đêm",
+            "22",
+            "5,4",
+            "41%",
+            "Xem lại lịch ca và tăng ca, khảo sát nhanh"
+          ],
+          [
+            "Kế toán",
+            "6",
+            "2,0",
+            "0%",
+            "Theo dõi bình thường"
+          ],
+          [
+            "Kỹ thuật",
+            "18",
+            "4,2",
+            "17%",
+            "Kiểm tra thời gian điều chỉnh lương"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Điểm của mô hình đơn giản là ai cũng hiểu vì sao một nhóm có điểm cao, nên hành động đi kèm rõ ràng. Sau 6–12 tháng, so sánh điểm với người thật sự nghỉ để điều chỉnh trọng số. Khi dữ liệu đủ tốt, có thể chuyển sang mô hình thống kê hoặc học máy, nhưng vẫn giữ nguyên tắc giải thích được."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Kiểm tra mô hình bằng dữ liệu quá khứ",
+        "text": "Lấy danh sách nhân viên của 12 tháng trước, tính điểm theo dữ liệu thời điểm đó, rồi so với ai đã nghỉ trong 12 tháng sau. Nếu nhóm điểm cao không nghỉ nhiều hơn nhóm điểm thấp, mô hình chưa có giá trị và cần xem lại yếu tố."
+      },
+      {
+        "type": "h2",
+        "text": "Giới hạn về dữ liệu cá nhân và đạo đức"
+      },
+      {
+        "type": "p",
+        "text": "Phân tích nghỉ việc dùng dữ liệu cá nhân của nhân viên. Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực từ 01/01/2026 yêu cầu việc xử lý dữ liệu nhân viên có căn cứ hợp pháp và đúng mục đích."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Căn cứ xử lý và thông báo",
+        "text": "Trước khi phân tích dữ liệu nhân viên để dự báo nghỉ việc, cần xác định căn cứ xử lý, thông báo mục đích cho nhân viên và kiểm tra yêu cầu đánh giá tác động xử lý dữ liệu nếu thuộc diện phải lập. Các yêu cầu chi tiết theo văn bản hướng dẫn Luật 91/2025/QH15 cần được pháp chế xác nhận."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phân tích ở cấp nhóm từ 5 người trở lên; không hiển thị điểm rủi ro của từng cá nhân cho quản lý trực tiếp.",
+          "Không dùng điểm rủi ro để quyết định thăng chức, tăng lương, chấm dứt hợp đồng hay giao việc.",
+          "Không dùng dữ liệu sức khỏe, thai sản, tình trạng gia đình, tôn giáo, dữ liệu mạng xã hội cá nhân, email cá nhân làm yếu tố.",
+          "Không theo dõi hoạt động máy tính, tin nhắn cá nhân để \"đoán\" ý định nghỉ việc.",
+          "Giới hạn người xem kết quả: HR và ban giám đốc, có nhật ký truy cập.",
+          "Mỗi hành động giữ chân là cuộc trò chuyện tự nguyện, không phải biện pháp gây áp lực."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Gắn nhãn có thể tự gây ra nghỉ việc",
+        "text": "Nếu quản lý biết một nhân viên bị gắn \"nguy cơ cao\", họ có thể ngừng giao dự án quan trọng hoặc ngừng đầu tư cho người đó, và chính điều này khiến người đó nghỉ. Đó là lý do nên phân tích ở cấp nhóm và hành động bằng cải thiện điều kiện chung."
+      },
+      {
+        "type": "h2",
+        "text": "Từ dự báo đến hành động giữ chân"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chọn 2–3 nhóm có điểm cao nhất",
+            "text": "Không cố can thiệp mọi nơi cùng lúc."
+          },
+          {
+            "title": "Tìm nguyên nhân bằng trò chuyện",
+            "text": "HR gặp quản lý, tổ chức nhóm thảo luận ngắn hoặc khảo sát nhanh ẩn danh để hiểu lý do thật."
+          },
+          {
+            "title": "Chọn hành động cụ thể",
+            "text": "Rà soát lương theo dải, điều chỉnh lịch ca, đào tạo quản lý, làm rõ lộ trình thăng tiến."
+          },
+          {
+            "title": "Đo lại sau 6 tháng",
+            "text": "So sánh tỷ lệ nghỉ việc và điểm trung bình của nhóm trước và sau."
+          },
+          {
+            "title": "Cải thiện dữ liệu",
+            "text": "Chuẩn hóa lý do nghỉ việc, phỏng vấn nghỉ việc có cấu trúc, cập nhật lịch sử quản lý."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Mua công cụ AI trước khi có dữ liệu",
+            "Kết quả không đáng tin",
+            "Chấm mức sẵn sàng dữ liệu trước"
+          ],
+          [
+            "Hiển thị điểm cá nhân cho quản lý",
+            "Gắn nhãn, đối xử bất lợi",
+            "Phân tích cấp nhóm, giới hạn người xem"
+          ],
+          [
+            "Dùng dữ liệu nhạy cảm làm yếu tố",
+            "Rủi ro pháp lý và phân biệt đối xử",
+            "Loại dữ liệu sức khỏe, gia đình, tôn giáo"
+          ],
+          [
+            "Lý do nghỉ việc ghi \"cá nhân\"",
+            "Không học được gì từ dữ liệu",
+            "Phỏng vấn nghỉ việc có cấu trúc, phân loại lý do"
+          ],
+          [
+            "Dự báo mà không hành động",
+            "Tốn công, không giảm nghỉ việc",
+            "Mỗi nhóm điểm cao có kế hoạch hành động"
+          ],
+          [
+            "Không kiểm tra mô hình",
+            "Tin vào mô hình sai",
+            "Kiểm tra với dữ liệu quá khứ"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi bắt đầu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã chấm mức sẵn sàng dữ liệu và biết mình đang ở mức nào.",
+          "Đã xác định căn cứ xử lý và thông báo mục đích cho nhân viên.",
+          "Mô hình chỉ dùng yếu tố liên quan công việc, không dùng dữ liệu nhạy cảm.",
+          "Kết quả hiển thị cấp nhóm từ 5 người, người xem bị giới hạn.",
+          "Có quy định không dùng điểm rủi ro cho quyết định nhân sự cá nhân.",
+          "Mỗi nhóm điểm cao có kế hoạch hành động và lịch đo lại.",
+          "Mô hình được kiểm tra bằng dữ liệu quá khứ và điều chỉnh định kỳ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu gom về một nơi trước, AI sau"
+      },
+      {
+        "type": "p",
+        "text": "Phần khó nhất của dự báo nghỉ việc là gom dữ liệu: ngày vào làm, lịch sử lương, quản lý, chấm công, đánh giá. Khi những dữ liệu này đã nằm trong một hệ thống nhân sự như HROnline, HR có thể dựng báo cáo nghỉ việc theo nhóm bằng Dashboard tự thiết kế, có phân quyền người xem. Khi dùng AI để gợi ý, nguyên tắc là AI đề xuất, con người quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp nhỏ có nên làm dự báo nghỉ việc bằng AI không?",
+        "a": "Thường chưa cần. Với vài chục đến vài trăm nhân viên, mô hình điểm đơn giản ở cấp nhóm và cuộc trò chuyện thường xuyên giữa quản lý và nhân viên mang lại nhiều giá trị hơn."
+      },
+      {
+        "q": "Cần bao nhiêu dữ liệu để dùng mô hình học máy?",
+        "a": "Không có con số cố định, nhưng cần lịch sử ít nhất vài năm, đủ nhiều trường hợp nghỉ việc và dữ liệu nhất quán. Nếu số người nghỉ mỗi năm ít, mô hình phức tạp khó đáng tin."
+      },
+      {
+        "q": "Có được cho quản lý xem điểm rủi ro của từng nhân viên không?",
+        "a": "Không nên. Điểm cá nhân dễ dẫn đến gắn nhãn và đối xử bất lợi. Nên phân tích và hành động ở cấp nhóm."
+      },
+      {
+        "q": "Có cần xin đồng ý của nhân viên để phân tích dữ liệu không?",
+        "a": "Cần xác định căn cứ xử lý phù hợp và thông báo mục đích theo Luật Bảo vệ dữ liệu cá nhân 2025. Pháp chế nên xác nhận căn cứ cụ thể trước khi triển khai."
+      },
+      {
+        "q": "Yếu tố nào thường liên quan đến nghỉ việc nhất?",
+        "a": "Tùy doanh nghiệp. Thường gặp là thâm niên ngắn, lâu không điều chỉnh lương, lương thấp hơn dải, quản lý trực tiếp và khối lượng làm thêm giờ. Kiểm tra bằng dữ liệu của chính doanh nghiệp."
+      },
+      {
+        "q": "Dự báo nghỉ việc có thay được phỏng vấn giữ chân không?",
+        "a": "Không. Dự báo chỉ cho biết nên ưu tiên ở đâu. Hiểu lý do thật vẫn cần trò chuyện trực tiếp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-attrition-prediction",
+    "title": "Predicting staff attrition with data and AI: what works and what data you need",
+    "description": "A data readiness scorecard, a simple attrition risk score you can start with before complex AI, and the personal data limits to set when analysing employees.",
+    "metaTitle": "Predicting attrition with data and AI: what you need first",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "After the third quarter in a row of high turnover, the director asks HR: \"Can we tell in advance who is about to leave? I hear AI can.\" HR opens the data: start dates in one file, pay in another, reviews only for this year, and exit reasons written as \"personal reasons\" for 80% of leavers. A bigger question follows: if a system labels someone \"high risk\", how will their manager treat them?"
+      },
+      {
+        "type": "p",
+        "text": "Attrition prediction is one of the most discussed people analytics uses. It has real value, but most small and mid-size companies neither need nor have the data for a complex AI model. This article helps you assess your data, gives a simple risk score to start with and the limits that keep analysis from doing harm."
+      },
+      {
+        "type": "h2",
+        "text": "What attrition prediction can and cannot do"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Can",
+          "Cannot"
+        ],
+        "rows": [
+          [
+            "Show which groups carry higher risk: department, manager, tenure, pay against market",
+            "Know for certain that a specific person will leave"
+          ],
+          [
+            "Identify factors linked to leaving in your own data",
+            "Explain the real cause, especially personal reasons"
+          ],
+          [
+            "Prioritise where to act: retention conversations, pay review, management change",
+            "Replace the conversation between manager and employee"
+          ],
+          [
+            "Measure retention programmes over time",
+            "Work well with little or wrong data"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Data readiness scorecard"
+      },
+      {
+        "type": "p",
+        "text": "Before talking about AI, check the data. Score each line 0 (missing), 1 (present but incomplete or scattered) or 2 (complete, consistent, at least 2 years of history)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data",
+          "Why it matters",
+          "Score 0–2"
+        ],
+        "rows": [
+          [
+            "Leavers list with exit date, department, title",
+            "This is what you predict; without it nothing works",
+            "0 / 1 / 2"
+          ],
+          [
+            "Exit reasons classified into groups",
+            "Separates pay, manager, opportunity and personal reasons",
+            "0 / 1 / 2"
+          ],
+          [
+            "Start date, title history, transfers",
+            "Tenure and promotion are common factors",
+            "0 / 1 / 2"
+          ],
+          [
+            "Pay history and adjustments",
+            "Time since the last raise",
+            "0 / 1 / 2"
+          ],
+          [
+            "Line manager over time",
+            "Leaving often clusters by manager",
+            "0 / 1 / 2"
+          ],
+          [
+            "Performance review results",
+            "Strong and weak performers leave for different reasons",
+            "0 / 1 / 2"
+          ],
+          [
+            "Attendance, leave, overtime",
+            "Sustained overtime, unusual sick leave",
+            "0 / 1 / 2"
+          ],
+          [
+            "Engagement survey results by team",
+            "An early team-level signal",
+            "0 / 1 / 2"
+          ]
+        ],
+        "caption": "12 or more: you can try a statistical model. 6–11: start with a simple risk score. Under 6: clean the data first."
+      },
+      {
+        "type": "p",
+        "text": "Most companies score 5–9 the first time. That is not a reason to give up, but a reason to start simply and improve data in parallel."
+      },
+      {
+        "type": "h2",
+        "text": "A simple risk score to start with"
+      },
+      {
+        "type": "p",
+        "text": "You do not need AI to begin. A scorecard based on factors HR already knows, applied at team level, is enough to prioritise action. The weights below are hypothetical; adjust them after checking against your actual leavers."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Factor",
+          "Scoring",
+          "Max points"
+        ],
+        "rows": [
+          [
+            "Tenure in the risk window",
+            "Under 12 months: 2; 12–24 months: 1",
+            "2"
+          ],
+          [
+            "Time since last pay adjustment",
+            "Over 18 months: 2; 12–18 months: 1",
+            "2"
+          ],
+          [
+            "Pay against band midpoint",
+            "Below 90% of midpoint: 2",
+            "2"
+          ],
+          [
+            "Turnover under the same manager in 12 months",
+            "Above company average: 2",
+            "2"
+          ],
+          [
+            "Sustained overtime",
+            "Over 30 hours a month for 3 months in a row: 1",
+            "1"
+          ],
+          [
+            "No 1:1 or review in 6 months",
+            "1 point",
+            "1"
+          ]
+        ],
+        "caption": "Hypothetical model, maximum 10 points. Use it to rank teams, not to label individuals."
+      },
+      {
+        "type": "h3",
+        "text": "Reading results at team level"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Team",
+          "Headcount",
+          "Average score",
+          "12-month turnover",
+          "Suggested action"
+        ],
+        "rows": [
+          [
+            "Sales region A",
+            "14",
+            "6.1",
+            "36%",
+            "Review pay bands, meet the manager about 1:1s"
+          ],
+          [
+            "Night-shift warehouse",
+            "22",
+            "5.4",
+            "41%",
+            "Review rosters and overtime, run a pulse survey"
+          ],
+          [
+            "Accounting",
+            "6",
+            "2.0",
+            "0%",
+            "Normal monitoring"
+          ],
+          [
+            "Engineering",
+            "18",
+            "4.2",
+            "17%",
+            "Check time since pay adjustments"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "The strength of a simple model is that everyone understands why a team scores high, so the action is clear. After 6–12 months, compare scores with who actually left and adjust the weights. Once data is good enough you can move to a statistical or machine learning model, keeping the principle that it must be explainable."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Back-test the model",
+        "text": "Take the headcount from 12 months ago, score it with the data available then, and compare with who left over the following 12 months. If high-scoring teams did not lose more people than low-scoring ones, the model has no value yet and the factors need rethinking."
+      },
+      {
+        "type": "h2",
+        "text": "Personal data and ethical limits"
+      },
+      {
+        "type": "p",
+        "text": "Attrition analysis uses employees' personal data. The Personal Data Protection Law 2025 (91/2025/QH15), in force since 1 January 2026, requires a lawful basis and a defined purpose for processing employee data."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Lawful basis and notice",
+        "text": "Before analysing employee data to predict attrition, establish the lawful basis, tell employees the purpose and check whether a data processing impact assessment is required. The detailed requirements under the guidance to Law 91/2025/QH15 should be confirmed by legal counsel."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Analyse groups of five or more; do not show individual risk scores to line managers.",
+          "Never use risk scores for promotion, pay, termination or work allocation decisions.",
+          "Exclude health, maternity, family status, religion, personal social media and personal email as factors.",
+          "Do not monitor computer activity or personal messages to \"guess\" intent to leave.",
+          "Limit who sees results to HR and the board, with an access log.",
+          "Every retention action is a voluntary conversation, not a pressure tactic."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Labels can cause the attrition they predict",
+        "text": "If a manager knows someone is tagged \"high risk\", they may stop giving that person key projects or investing in them, and that is what makes them leave. That is why analysis should stay at team level and action should improve shared conditions."
+      },
+      {
+        "type": "h2",
+        "text": "From prediction to retention action"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Pick the 2–3 highest-scoring teams",
+            "text": "Do not try to intervene everywhere at once."
+          },
+          {
+            "title": "Find causes by talking",
+            "text": "HR meets the manager and runs a short group discussion or anonymous pulse survey to understand the real reasons."
+          },
+          {
+            "title": "Choose concrete actions",
+            "text": "Pay review against bands, roster changes, manager training, clearer career paths."
+          },
+          {
+            "title": "Measure again after 6 months",
+            "text": "Compare the team's turnover and average score before and after."
+          },
+          {
+            "title": "Improve the data",
+            "text": "Standardise exit reasons, run structured exit interviews, maintain manager history."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Buying an AI tool before having data",
+            "Unreliable results",
+            "Score data readiness first"
+          ],
+          [
+            "Showing individual scores to managers",
+            "Labelling and unfair treatment",
+            "Team-level analysis, limited viewers"
+          ],
+          [
+            "Sensitive data as factors",
+            "Legal and discrimination risk",
+            "Exclude health, family and religion"
+          ],
+          [
+            "Exit reasons recorded as \"personal\"",
+            "Nothing learned from the data",
+            "Structured exit interviews, classified reasons"
+          ],
+          [
+            "Predicting without acting",
+            "Effort with no fall in turnover",
+            "An action plan for each high-scoring team"
+          ],
+          [
+            "Never testing the model",
+            "Trusting a wrong model",
+            "Back-test with past data"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before you start"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Data readiness is scored and you know your level.",
+          "The lawful basis is set and employees are told the purpose.",
+          "The model uses only work-related factors, no sensitive data.",
+          "Results are shown for groups of five or more, to limited viewers.",
+          "A rule bans using risk scores for individual HR decisions.",
+          "Each high-scoring team has an action plan and a re-measurement date.",
+          "The model is back-tested and adjusted periodically."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Data in one place first, AI second"
+      },
+      {
+        "type": "p",
+        "text": "The hardest part of attrition prediction is gathering the data: start dates, pay history, managers, attendance, reviews. Once that data sits in one HR system such as HROnline, HR can build team-level turnover reports with the self-designed dashboard and control who sees them. Where AI is used to suggest actions, the principle is that AI proposes and people decide."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should a small company predict attrition with AI?",
+        "a": "Usually not yet. With tens to a few hundred employees, a simple team-level score and regular manager conversations deliver more value."
+      },
+      {
+        "q": "How much data does machine learning need?",
+        "a": "There is no fixed number, but you need several years of history, enough leavers and consistent data. If few people leave each year, complex models are hard to trust."
+      },
+      {
+        "q": "May managers see individual risk scores?",
+        "a": "They should not. Individual scores lead to labelling and unfair treatment. Analyse and act at team level."
+      },
+      {
+        "q": "Do we need employee consent to analyse the data?",
+        "a": "You need an appropriate lawful basis and must notify the purpose under the Personal Data Protection Law 2025. Legal counsel should confirm the basis before rollout."
+      },
+      {
+        "q": "Which factors are most linked to leaving?",
+        "a": "It varies. Common ones are short tenure, a long time since the last raise, pay below band, the line manager and heavy overtime. Test them on your own data."
+      },
+      {
+        "q": "Can prediction replace stay interviews?",
+        "a": "No. Prediction only shows where to focus. Understanding the real reasons still takes direct conversation."
+      }
+    ]
+  }
+}

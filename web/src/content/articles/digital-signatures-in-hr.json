@@ -1,0 +1,552 @@
+{
+  "key": "digital-signatures-in-hr",
+  "published": "2026-12-15",
+  "cover": "signDocument",
+  "modules": [
+    "esign",
+    "documents"
+  ],
+  "related": [
+    "electronic-labor-contract-decree-337",
+    "electronic-contract-benefits",
+    "electronic-payslips",
+    "hr-records-retention",
+    "digital-approval-workflows"
+  ],
+  "vi": {
+    "slug": "chu-ky-so-va-chu-ky-dien-tu-trong-hr",
+    "title": "Chữ ký số và chữ ký điện tử trong HR: khác nhau và cách dùng",
+    "description": "Chữ ký số và chữ ký điện tử khác nhau ra sao, giá trị pháp lý theo Luật Giao dịch điện tử 2023, nên dùng loại nào cho hợp đồng, quyết định, phiếu lương.",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chữ ký số và chữ ký điện tử trong HR đang được nhiều doanh nghiệp quan tâm khi muốn bỏ việc in ấn, chuyển phát và lưu trữ hàng nghìn bản hợp đồng, phụ lục, quyết định, biên bản và phiếu lương giấy mỗi năm. Tuy nhiên, hai khái niệm này thường bị dùng lẫn lộn: không phải mọi chữ ký điện tử đều là chữ ký số, và không phải loại chữ ký nào cũng phù hợp với mọi loại văn bản. Bài viết giải thích sự khác nhau theo Luật Giao dịch điện tử 2023, khung pháp lý về hợp đồng lao động điện tử từ năm 2026, cách chọn loại chữ ký cho từng chứng từ nhân sự và quy trình triển khai an toàn."
+      },
+      {
+        "type": "h2",
+        "text": "Chữ ký số và chữ ký điện tử khác nhau thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Luật Giao dịch điện tử 2023 (20/2023/QH15, hiệu lực từ 01/07/2024) định nghĩa chữ ký điện tử là chữ ký được tạo lập dưới dạng dữ liệu điện tử gắn liền hoặc kết hợp một cách lô-gíc với thông điệp dữ liệu để xác nhận chủ thể ký và khẳng định sự chấp thuận của chủ thể đó. Chữ ký số là một loại chữ ký điện tử đặc biệt, sử dụng thuật toán khoá không đối xứng, gắn với chứng thư chữ ký số do tổ chức cung cấp dịch vụ chứng thực cấp. Nói cách khác, mọi chữ ký số đều là chữ ký điện tử, nhưng điều ngược lại không đúng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "types",
+          "kind": "tree",
+          "title": "Các loại chữ ký điện tử theo Luật Giao dịch điện tử 2023",
+          "caption": "Phân loại theo phạm vi sử dụng; Nghị định 23/2025/NĐ-CP (hiệu lực 10/04/2025) quy định chi tiết về chữ ký điện tử và dịch vụ tin cậy.",
+          "alt": "Sơ đồ cây chữ ký điện tử gồm ba nhóm: chữ ký điện tử chuyên dùng do tổ chức tạo lập cho hoạt động riêng, chữ ký số công cộng do tổ chức cung cấp dịch vụ chứng thực công cộng cấp, chữ ký số chuyên dùng công vụ.",
+          "root": "Chữ ký điện tử",
+          "children": [
+            {
+              "label": "Chuyên dùng",
+              "children": [
+                "Tổ chức tự tạo lập",
+                "Dùng trong hoạt động riêng"
+              ]
+            },
+            {
+              "label": "Chữ ký số công cộng",
+              "children": [
+                "Chứng thư do CA cấp",
+                "USB Token, ký số từ xa"
+              ]
+            },
+            {
+              "label": "Chữ ký số chuyên dùng công vụ",
+              "children": [
+                "Cơ quan nhà nước"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "compare",
+          "kind": "compare",
+          "title": "Chữ ký điện tử thông thường và chữ ký số",
+          "caption": "So sánh mang tính thực tiễn; giá trị pháp lý cụ thể cần đối chiếu Luật Giao dịch điện tử và văn bản hướng dẫn.",
+          "alt": "So sánh chữ ký điện tử thông thường như ảnh chữ ký, OTP, xác nhận tài khoản: dễ triển khai, chi phí thấp, bằng chứng dựa trên nhật ký hệ thống; với chữ ký số: gắn chứng thư CA, phát hiện được chỉnh sửa sau ký, chi phí chứng thư, phù hợp văn bản quan trọng.",
+          "left": {
+            "title": "Chữ ký điện tử thông thường",
+            "items": [
+              "Ảnh chữ ký, OTP, xác nhận tài khoản",
+              "Triển khai nhanh, chi phí thấp",
+              "Bằng chứng dựa trên nhật ký hệ thống",
+              "Phù hợp xác nhận nội bộ"
+            ]
+          },
+          "right": {
+            "title": "Chữ ký số",
+            "items": [
+              "Gắn chứng thư số do CA cấp",
+              "Phát hiện chỉnh sửa sau khi ký",
+              "Có chi phí chứng thư, thiết bị",
+              "Phù hợp văn bản pháp lý quan trọng"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Giá trị pháp lý của chữ ký điện tử trong HR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Luật Giao dịch điện tử 2023 khẳng định chữ ký điện tử không bị phủ nhận giá trị pháp lý chỉ vì được thể hiện dưới dạng chữ ký điện tử. Mức độ bảo đảm và giá trị chứng minh phụ thuộc vào loại chữ ký và cách bảo đảm toàn vẹn của dữ liệu.",
+          "Chữ ký số và chữ ký điện tử chuyên dùng bảo đảm an toàn theo quy định có giá trị pháp lý tương đương chữ ký của cá nhân trên văn bản giấy.",
+          "Bộ luật Lao động 2019 cho phép giao kết hợp đồng lao động thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu, có giá trị như hợp đồng lao động bằng văn bản.",
+          "Nghị định 337/2025/NĐ-CP về hợp đồng lao động điện tử có hiệu lực từ 01/01/2026; nền tảng hợp đồng lao động điện tử do Bộ Nội vụ quản lý, đưa vào vận hành chậm nhất ngày 01/07/2026. Việc giao kết hợp đồng lao động điện tử hiện được khuyến khích, chưa bắt buộc. Các điều kiện kỹ thuật và phương thức giao kết đang được hướng dẫn và điều chỉnh, doanh nghiệp nên đối chiếu văn bản hiện hành."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nên dùng loại chữ ký nào cho từng chứng từ nhân sự?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "doc-matrix",
+          "kind": "matrix",
+          "title": "Gợi ý loại chữ ký theo chứng từ nhân sự",
+          "caption": "Gợi ý thực tiễn, không phải quy định bắt buộc; mức độ rủi ro tranh chấp quyết định mức độ bảo đảm cần có.",
+          "alt": "Bảng gợi ý loại chữ ký: hợp đồng lao động và phụ lục nên dùng chữ ký số hoặc theo Nghị định 337; quyết định nhân sự chữ ký số của người có thẩm quyền; biên bản bàn giao, xác nhận đọc nội quy dùng chữ ký điện tử có OTP; phiếu lương dùng xác nhận đã nhận.",
+          "corner": "Chứng từ",
+          "columns": [
+            "Mức rủi ro",
+            "Gợi ý chữ ký"
+          ],
+          "rows": [
+            {
+              "label": "Hợp đồng, phụ lục",
+              "cells": [
+                "Cao",
+                "Chữ ký số / theo NĐ 337"
+              ]
+            },
+            {
+              "label": "Quyết định nhân sự",
+              "cells": [
+                "Cao",
+                "Chữ ký số người có thẩm quyền"
+              ]
+            },
+            {
+              "label": "Biên bản bàn giao",
+              "cells": [
+                "Trung bình",
+                "Chữ ký điện tử có OTP"
+              ]
+            },
+            {
+              "label": "Xác nhận đã đọc",
+              "cells": [
+                "Thấp",
+                "Xác nhận tài khoản"
+              ]
+            },
+            {
+              "label": "Phiếu lương",
+              "cells": [
+                "Thấp",
+                "Xác nhận đã nhận"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc chung: văn bản càng có khả năng trở thành chứng cứ trong tranh chấp, như hợp đồng, quyết định chấm dứt, biên bản kỷ luật, càng nên dùng hình thức có mức bảo đảm cao. Các xác nhận nội bộ số lượng lớn, như đã đọc nội quy, đã nhận phiếu lương, có thể dùng chữ ký điện tử đơn giản nhưng phải có nhật ký ghi lại ai, lúc nào, từ thiết bị nào."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình ký điện tử chứng từ nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "flow",
+          "kind": "flow",
+          "title": "Một yêu cầu ký chứng từ nhân sự",
+          "caption": "Mỗi bước được ghi nhật ký; tài liệu đã ký được khoá và có thể xác minh lại.",
+          "alt": "Sơ đồ năm bước: tạo tài liệu từ mẫu, đặt người ký và thứ tự ký, gửi yêu cầu và nhắc hạn, người ký xác thực và ký, hoàn tất lưu kho và xác minh.",
+          "steps": [
+            {
+              "label": "Tạo tài liệu",
+              "detail": "Từ mẫu có biến, chuyển sang PDF"
+            },
+            {
+              "label": "Đặt người ký",
+              "detail": "Thứ tự, vai trò, vị trí ký"
+            },
+            {
+              "label": "Gửi, nhắc hạn",
+              "detail": "Thông báo, liên kết riêng"
+            },
+            {
+              "label": "Xác thực, ký",
+              "detail": "OTP, tài khoản hoặc chữ ký số"
+            },
+            {
+              "label": "Hoàn tất, lưu kho",
+              "detail": "Khoá tài liệu, xác minh lại"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Rủi ro cần kiểm soát khi ký điện tử chứng từ nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Ký điện tử không tự động an toàn hơn ký giấy. Giá trị của chữ ký điện tử khi tranh chấp phụ thuộc vào việc doanh nghiệp chứng minh được người ký là ai, họ đã đồng ý với nội dung nào và tài liệu không bị sửa sau khi ký. Các rủi ro chính cần kiểm soát gồm:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác thực người ký yếu: dùng chung tài khoản, gửi liên kết ký qua email không xác minh, khiến người lao động có thể phủ nhận đã ký.",
+          "Tài liệu bị chỉnh sửa sau khi ký mà không phát hiện được, vì hệ thống chỉ lưu tệp PDF bình thường.",
+          "Nhật ký không đầy đủ: thiếu thời điểm, địa chỉ IP, thiết bị, phương thức xác thực của từng lần ký.",
+          "Uỷ quyền ký không rõ ràng: người ký thay giám đốc không có văn bản uỷ quyền hợp lệ.",
+          "Lưu trữ phụ thuộc một nhà cung cấp: khi chấm dứt dịch vụ, doanh nghiệp không xuất được tài liệu và bằng chứng ký."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi lựa chọn giải pháp, hãy yêu cầu nhà cung cấp trình bày cách ghi nhật ký, cách khoá tài liệu sau ký, cách xác minh lại một tài liệu sau nhiều năm và cách xuất toàn bộ dữ liệu khi cần. Đây là những câu hỏi quan trọng hơn giao diện đẹp."
+      },
+      {
+        "type": "h2",
+        "text": "Lợi ích và chi phí: ví dụ minh hoạ"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ với số liệu giả định: doanh nghiệp 600 nhân viên mỗi năm ký khoảng 250 hợp đồng mới, 400 phụ lục điều chỉnh lương, 150 quyết định và 7.200 lượt xác nhận phiếu lương. Nếu mỗi chứng từ giấy tốn trung bình 20 phút công của HR cho in, trình ký, chuyển phát, scan và lưu, thì riêng hợp đồng, phụ lục và quyết định đã chiếm khoảng 267 giờ mỗi năm. Chuyển sang ký điện tử giúp giảm phần lớn thời gian này, rút ngắn thời gian hoàn tất hợp đồng từ vài ngày xuống trong ngày, và loại bỏ tình trạng thất lạc bản giấy ở chi nhánh."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist triển khai chữ ký điện tử trong HR"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Phân loại chứng từ theo mức độ rủi ro và chọn loại chữ ký tương ứng.",
+          "Rà soát nội quy, quy chế và mẫu hợp đồng để bổ sung điều khoản về giao dịch điện tử.",
+          "Lấy sự đồng ý của người lao động về việc sử dụng phương tiện điện tử, đặc biệt với người lao động hiện hữu.",
+          "Chuẩn bị chứng thư số cho người đại diện theo pháp luật hoặc người được uỷ quyền ký.",
+          "Thiết lập lưu trữ: tài liệu đã ký không chỉnh sửa được, có nhật ký, sao lưu và thời hạn lưu trữ phù hợp.",
+          "Theo dõi hướng dẫn mới về nền tảng hợp đồng lao động điện tử và điều chỉnh quy trình khi cần."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ký chứng từ nhân sự trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ Ký số – HROnline Sign hỗ trợ yêu cầu ký nhiều người theo thứ tự, song song hoặc theo điều kiện; nhắc, gia hạn, thay người ký; người ngoài công ty ký qua liên kết riêng; mẫu có phiên bản và biến; ký hàng loạt chạy nền. Chữ ký điện tử gồm ảnh, chữ, tài khoản, OTP email và con dấu; chữ ký số hiện thực hiện bằng cách tải lên tệp đã ký bằng USB Token hoặc phần mềm ký. Ký số từ xa qua nhà cung cấp chứng thư số đang ở mức một phần: đã có bộ kết nối nhưng chưa có nhà cung cấp CA nào được tích hợp chạy thực tế. HROnline chưa kết nối với nền tảng hợp đồng lao động điện tử của Bộ Nội vụ. Tài liệu đã ký được lưu vào kho, có nhật ký chỉ thêm nối chuỗi băm và xác minh lại bằng mã QR; bản hợp đồng đã ký cập nhật vào hồ sơ hợp đồng của nhân viên."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chữ ký điện tử có giá trị pháp lý không?",
+        "a": "Có. Luật Giao dịch điện tử 2023 khẳng định chữ ký điện tử không bị phủ nhận giá trị pháp lý chỉ vì ở dạng điện tử. Chữ ký số và chữ ký điện tử chuyên dùng bảo đảm an toàn có giá trị tương đương chữ ký tay; các loại khác có giá trị chứng minh tuỳ mức độ bảo đảm."
+      },
+      {
+        "q": "Hợp đồng lao động ký bằng chữ ký điện tử có hợp lệ không?",
+        "a": "Bộ luật Lao động 2019 cho phép giao kết hợp đồng lao động qua phương tiện điện tử. Từ 01/01/2026, Nghị định 337/2025/NĐ-CP quy định chi tiết về hợp đồng lao động điện tử; doanh nghiệp nên đối chiếu điều kiện và phương thức giao kết theo văn bản hiện hành."
+      },
+      {
+        "q": "Có bắt buộc dùng hợp đồng lao động điện tử từ năm 2026 không?",
+        "a": "Theo thông tin hiện có, hợp đồng lao động điện tử được khuyến khích, chưa bắt buộc. Doanh nghiệp vẫn có thể ký hợp đồng giấy."
+      },
+      {
+        "q": "Ảnh chụp chữ ký dán vào file PDF có phải chữ ký số không?",
+        "a": "Không. Đó là một dạng chữ ký điện tử đơn giản. Chữ ký số phải gắn với chứng thư số do tổ chức cung cấp dịch vụ chứng thực cấp và cho phép phát hiện chỉnh sửa sau khi ký."
+      },
+      {
+        "q": "Người lao động có cần mua chữ ký số không?",
+        "a": "Thông thường không bắt buộc với mọi chứng từ. Nhiều doanh nghiệp dùng chữ ký số cho người đại diện doanh nghiệp và chữ ký điện tử có xác thực OTP cho người lao động, tuỳ loại văn bản và quy định áp dụng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "digital-signatures-in-hr",
+    "title": "Digital and Electronic Signatures in HR: Differences and Uses",
+    "description": "How digital signatures differ from e-signatures, their legal standing under Vietnam's 2023 E-Transactions Law, and which to use for contracts and payslips.",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Digital and electronic signatures in HR are attracting attention as companies try to stop printing, couriering and storing thousands of paper contracts, annexes, decisions, records and payslips every year. The two terms are often confused: not every electronic signature is a digital signature, and not every signature type suits every document. This guide explains the difference under Vietnam's Law on E-Transactions 2023, the framework for electronic employment contracts from 2026, how to choose a signature type for each HR document and how to roll it out safely."
+      },
+      {
+        "type": "h2",
+        "text": "Digital signatures versus electronic signatures"
+      },
+      {
+        "type": "p",
+        "text": "The Law on E-Transactions 2023 (20/2023/QH15, effective 1 July 2024) defines an electronic signature as a signature created as electronic data attached to or logically associated with a data message to identify the signatory and confirm their approval. A digital signature is a special type of electronic signature using asymmetric-key cryptography and tied to a digital certificate issued by a certification service provider. In other words, every digital signature is an electronic signature, but not the other way round."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "types",
+          "kind": "tree",
+          "title": "Types of electronic signature under the 2023 law",
+          "caption": "Classified by scope of use; Decree 23/2025/ND-CP (effective 10 April 2025) details e-signatures and trust services.",
+          "alt": "Tree of electronic signatures in three groups: specialised e-signatures created by an organisation for its own activities, public digital signatures issued by public certification providers, and specialised official-duty digital signatures.",
+          "root": "Electronic signature",
+          "children": [
+            {
+              "label": "Specialised",
+              "children": [
+                "Created by the organisation",
+                "For its own activities"
+              ]
+            },
+            {
+              "label": "Public digital signature",
+              "children": [
+                "Certificate issued by a CA",
+                "USB token, remote signing"
+              ]
+            },
+            {
+              "label": "Official-duty digital",
+              "children": [
+                "State agencies"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "compare",
+          "kind": "compare",
+          "title": "Simple e-signatures and digital signatures",
+          "caption": "A practical comparison; specific legal standing should be checked against the E-Transactions Law and its guidance.",
+          "alt": "Comparison of simple e-signatures (signature image, OTP, account confirmation), quick and cheap with evidence from system logs, and digital signatures bound to a CA certificate that detect changes after signing.",
+          "left": {
+            "title": "Simple e-signature",
+            "items": [
+              "Signature image, OTP, account click",
+              "Quick to deploy, low cost",
+              "Evidence from system audit logs",
+              "Suits internal acknowledgements"
+            ]
+          },
+          "right": {
+            "title": "Digital signature",
+            "items": [
+              "Bound to a CA-issued certificate",
+              "Detects changes after signing",
+              "Certificate and device costs",
+              "Suits key legal documents"
+            ]
+          }
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Legal standing of e-signatures in HR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The 2023 law confirms that an electronic signature may not be denied legal effect solely because it is electronic. Its assurance level and evidential weight depend on the signature type and how data integrity is protected.",
+          "Digital signatures and secure specialised e-signatures meeting the law's requirements have the same legal value as a handwritten signature on paper.",
+          "The Labour Code 2019 allows employment contracts to be concluded electronically as data messages, with the same value as written contracts.",
+          "Decree 337/2025/ND-CP on electronic employment contracts took effect on 1 January 2026; the national e-contract platform, managed by the Ministry of Home Affairs, was due to operate by 1 July 2026. Electronic employment contracts are currently encouraged, not mandatory. Technical conditions and signing methods are still being guided and adjusted, so check the current regulation."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which signature for which HR document?"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "doc-matrix",
+          "kind": "matrix",
+          "title": "Suggested signature type by HR document",
+          "caption": "Practical guidance, not a legal requirement; dispute risk drives the assurance level you need.",
+          "alt": "Suggested signatures: contracts and annexes use digital signatures or Decree 337 methods; HR decisions the authorised signer's digital signature; handover records OTP e-signatures; read receipts and payslips account confirmation.",
+          "corner": "Document",
+          "columns": [
+            "Risk level",
+            "Suggested signature"
+          ],
+          "rows": [
+            {
+              "label": "Contracts, annexes",
+              "cells": [
+                "High",
+                "Digital / per Decree 337"
+              ]
+            },
+            {
+              "label": "HR decisions",
+              "cells": [
+                "High",
+                "Authorised digital signature"
+              ]
+            },
+            {
+              "label": "Handover records",
+              "cells": [
+                "Medium",
+                "E-signature with OTP"
+              ]
+            },
+            {
+              "label": "Read receipts",
+              "cells": [
+                "Low",
+                "Account confirmation"
+              ]
+            },
+            {
+              "label": "Payslips",
+              "cells": [
+                "Low",
+                "Receipt confirmation"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "The general principle: the more likely a document is to become evidence in a dispute, such as contracts, termination decisions or disciplinary records, the higher the assurance level it should have. High-volume internal acknowledgements, such as reading the work rules or receiving a payslip, can use simple e-signatures, provided the system logs who signed, when and from which device."
+      },
+      {
+        "type": "h2",
+        "text": "The e-signing process for HR documents"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "flow",
+          "kind": "flow",
+          "title": "One HR signing request",
+          "caption": "Every step is logged; signed documents are locked and can be re-verified.",
+          "alt": "Five-step diagram: create the document from a template, set signers and order, send and remind, signer authenticates and signs, complete, store and verify.",
+          "steps": [
+            {
+              "label": "Create document",
+              "detail": "Template with variables, to PDF"
+            },
+            {
+              "label": "Set signers",
+              "detail": "Order, roles, signature fields"
+            },
+            {
+              "label": "Send, remind",
+              "detail": "Notification, private link"
+            },
+            {
+              "label": "Authenticate, sign",
+              "detail": "OTP, account or digital signature"
+            },
+            {
+              "label": "Complete, store",
+              "detail": "Lock document, re-verify"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Risks to control when e-signing HR documents"
+      },
+      {
+        "type": "p",
+        "text": "E-signing is not automatically safer than paper. In a dispute, an e-signature's value depends on proving who signed, what they agreed to and that the document was not altered afterwards. The main risks to control are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Weak signer authentication: shared accounts or unverified email links let employees deny signing.",
+          "Undetectable changes after signing because the system stores an ordinary PDF.",
+          "Incomplete logs missing time, IP address, device and authentication method for each signature.",
+          "Unclear signing authority: someone signs for the director without a valid written authorisation.",
+          "Lock-in: when the service ends, the company cannot export documents and signing evidence."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When choosing a solution, ask the vendor to show how it logs events, locks documents after signing, re-verifies a document years later and exports all data. These questions matter more than a polished interface."
+      },
+      {
+        "type": "h2",
+        "text": "Benefits and costs: an illustration"
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example with hypothetical figures: a 600-employee company signs about 250 new contracts, 400 pay-adjustment annexes, 150 decisions and 7,200 payslip confirmations a year. If each paper document takes 20 minutes of HR time to print, route, courier, scan and file, contracts, annexes and decisions alone consume about 267 hours a year. E-signing removes most of that time, shortens contract completion from days to the same day and ends lost paper copies at branches."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for rolling out e-signatures in HR"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Classify documents by risk and choose the matching signature type.",
+          "Review work rules, policies and contract templates to add clauses on electronic transactions.",
+          "Obtain employees' agreement to electronic means, especially for existing staff.",
+          "Arrange digital certificates for the legal representative or authorised signatories.",
+          "Set up storage: signed documents cannot be edited, are logged, backed up and kept for the right period.",
+          "Follow new guidance on the e-contract platform and adjust your process as needed."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Signing HR documents in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "The HROnline Sign module supports multi-signer requests in sequence, in parallel or by condition; reminders, extensions and signer replacement; external signers via a private link; versioned templates with variables; and background bulk signing. Electronic signatures include image, typed name, account, email OTP and company seal; digital signatures are currently handled by uploading a file signed with a USB token or signing software. Remote signing through certificate providers is partial: a connector exists, but no CA has yet been integrated in production. HROnline is not connected to the Ministry of Home Affairs' electronic employment contract platform. Signed documents are stored in the repository with an append-only, hash-chained audit log and QR verification, and signed contracts update the employee's contract record."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are electronic signatures legally valid?",
+        "a": "Yes. The 2023 E-Transactions Law states that an e-signature may not be denied legal effect solely because it is electronic. Digital and secure specialised signatures equal handwritten ones; other types carry evidential weight according to their assurance level."
+      },
+      {
+        "q": "Are e-signed employment contracts valid?",
+        "a": "The Labour Code 2019 allows employment contracts to be concluded electronically. From 1 January 2026, Decree 337/2025/ND-CP details electronic employment contracts; check the conditions and signing methods in the current regulation."
+      },
+      {
+        "q": "Are electronic employment contracts mandatory from 2026?",
+        "a": "Based on current information they are encouraged, not mandatory. Companies may still sign paper contracts."
+      },
+      {
+        "q": "Is a signature image pasted into a PDF a digital signature?",
+        "a": "No. It is a simple electronic signature. A digital signature must be tied to a certificate issued by a certification provider and must reveal any change after signing."
+      },
+      {
+        "q": "Do employees need to buy digital certificates?",
+        "a": "Not usually for every document. Many companies use digital signatures for the company's representative and OTP-verified e-signatures for employees, depending on the document and applicable rules."
+      }
+    ]
+  }
+}

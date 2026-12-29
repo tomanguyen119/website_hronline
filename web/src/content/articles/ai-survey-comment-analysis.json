@@ -1,0 +1,782 @@
+{
+  "key": "ai-survey-comment-analysis",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "dynamicReport",
+  "modules": [
+    "analytics",
+    "comms"
+  ],
+  "related": [
+    "employee-satisfaction-survey",
+    "employee-engagement-models",
+    "hr-analytics-dashboard",
+    "ai-attrition-prediction"
+  ],
+  "vi": {
+    "slug": "ai-phan-tich-khao-sat-nhan-vien",
+    "title": "Dùng AI phân tích câu trả lời mở trong khảo sát nhân viên",
+    "description": "Quy trình dùng AI phân tích góp ý mở trong khảo sát nhân viên: ẩn danh trước khi xử lý, bảng mã hóa chủ đề, kiểm tra kết quả và mẫu kế hoạch hành động.",
+    "metaTitle": "Dùng AI phân tích câu trả lời mở trong khảo sát nhân viên",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Khảo sát gắn kết cuối năm có 420 nhân viên trả lời, kèm 650 góp ý mở. HR mất ba ngày đọc và dán từng góp ý vào các cột \"lương\", \"quản lý\", \"cơ sở vật chất\" trên Excel. Đến ngày thứ hai, người đọc đã mệt, cách xếp nhóm bắt đầu lệch. Báo cáo gửi ban giám đốc chỉ có ba gạch đầu dòng chung chung. Tệ hơn, để minh họa, báo cáo trích nguyên văn một góp ý của bộ phận chỉ có bốn người, và ai đọc cũng đoán được người viết."
+      },
+      {
+        "type": "p",
+        "text": "Câu trả lời mở là phần giá trị nhất của khảo sát, vì nó cho biết vì sao điểm số thấp. Nhưng đọc thủ công hàng trăm góp ý vừa chậm vừa thiếu nhất quán, và dễ làm lộ danh tính người trả lời. AI giúp gom chủ đề nhanh và đều tay hơn, với điều kiện dữ liệu được ẩn danh trước và kết quả được người kiểm tra. Bài này đưa ra quy trình từng bước, bảng mã hóa chủ đề và mẫu kế hoạch hành động."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao phân tích góp ý mở khó"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số lượng lớn: vài trăm đến vài nghìn góp ý mỗi đợt.",
+          "Một góp ý có thể chứa nhiều chủ đề: \"Lương ổn nhưng ca đêm quá dài và trưởng ca hay quát\".",
+          "Cách diễn đạt đa dạng, có tiếng lóng, viết tắt, lỗi chính tả.",
+          "Người đọc mệt dần, xếp nhóm không nhất quán.",
+          "Góp ý chứa tên người, chi tiết có thể nhận ra người viết hoặc người bị nhắc đến."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình 6 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Bước 1: Ẩn danh trước khi xử lý",
+            "text": "Xóa tên người, mã nhân viên, số điện thoại, chi tiết nhận dạng. Thay tên quản lý bị nhắc đến bằng vai trò (\"trưởng ca\"). Gộp bộ phận dưới 5 người vào nhóm lớn hơn."
+          },
+          {
+            "title": "Bước 2: Xây bảng mã chủ đề",
+            "text": "Từ 50–80 góp ý mẫu, yêu cầu AI đề xuất 8–12 chủ đề kèm định nghĩa. HR chỉnh lại cho khớp cách gọi trong công ty."
+          },
+          {
+            "title": "Bước 3: Gán chủ đề cho toàn bộ góp ý",
+            "text": "Yêu cầu AI gán mỗi góp ý 1–3 chủ đề theo bảng mã, kèm sắc thái tích cực, tiêu cực, trung tính. Không cho AI tự thêm chủ đề mới ở bước này."
+          },
+          {
+            "title": "Bước 4: Người kiểm tra mẫu",
+            "text": "HR đọc ngẫu nhiên khoảng 10% góp ý đã gán, đếm số gán sai. Nếu sai nhiều, sửa định nghĩa chủ đề và chạy lại."
+          },
+          {
+            "title": "Bước 5: Tổng hợp theo nhóm",
+            "text": "Đếm số lần xuất hiện theo chủ đề và bộ phận, chỉ hiển thị nhóm từ 5 người trả lời trở lên. Chọn trích dẫn minh họa đã được diễn đạt lại."
+          },
+          {
+            "title": "Bước 6: Kế hoạch hành động",
+            "text": "Chọn 3 chủ đề ưu tiên, giao người phụ trách, thông báo lại cho nhân viên những gì sẽ làm."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bảng mã hóa chủ đề mẫu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mã",
+          "Chủ đề",
+          "Định nghĩa",
+          "Ví dụ góp ý"
+        ],
+        "rows": [
+          [
+            "L",
+            "Lương, thưởng",
+            "Mức lương, cách tính, thời điểm trả, thưởng, minh bạch",
+            "Không hiểu cách tính thưởng doanh số"
+          ],
+          [
+            "Q",
+            "Quản lý trực tiếp",
+            "Cách giao việc, phản hồi, thái độ của quản lý",
+            "Trưởng ca hay quát trước mặt mọi người"
+          ],
+          [
+            "C",
+            "Ca làm việc, giờ làm",
+            "Lịch ca, tăng ca, nghỉ giữa ca",
+            "Ca đêm kéo dài, đổi ca báo muộn"
+          ],
+          [
+            "T",
+            "Thăng tiến, phát triển",
+            "Cơ hội đào tạo, lộ trình, thăng chức",
+            "Làm 3 năm không biết bao giờ được lên"
+          ],
+          [
+            "M",
+            "Môi trường, cơ sở vật chất",
+            "Nhà xưởng, văn phòng, căng tin, xe đưa đón",
+            "Căng tin hết món khi ca 2 nghỉ"
+          ],
+          [
+            "G",
+            "Giao tiếp nội bộ",
+            "Thông tin từ ban giám đốc, thông báo, minh bạch",
+            "Biết thông tin qua tin đồn trước khi có thông báo"
+          ],
+          [
+            "P",
+            "Phúc lợi",
+            "Bảo hiểm, nghỉ phép, khám sức khỏe, hoạt động",
+            "Muốn có khám sức khỏe định kỳ đầy đủ hơn"
+          ],
+          [
+            "K",
+            "Khối lượng công việc",
+            "Áp lực, thiếu người, công việc ngoài phạm vi",
+            "Thiếu người, một người làm việc của hai người"
+          ],
+          [
+            "A",
+            "An toàn",
+            "An toàn lao động, sức khỏe nghề nghiệp",
+            "Khu vực máy ép thiếu đèn"
+          ],
+          [
+            "X",
+            "Khác",
+            "Không thuộc các chủ đề trên",
+            "Góp ý chung về công ty"
+          ]
+        ],
+        "caption": "Mẫu tham khảo; chỉnh định nghĩa theo cách gọi trong công ty."
+      },
+      {
+        "type": "h2",
+        "text": "Prompt mẫu cho bước 3"
+      },
+      {
+        "type": "p",
+        "text": "\"Bạn là chuyên viên phân tích khảo sát nhân viên. Dưới đây là bảng mã chủ đề với định nghĩa và danh sách góp ý đã ẩn danh, mỗi dòng có mã góp ý. Với mỗi góp ý, gán 1–3 mã chủ đề từ bảng, chỉ dùng mã có trong bảng; nếu không phù hợp, gán X. Ghi sắc thái: tích cực, tiêu cực hoặc trung tính. Trả kết quả dạng bảng với các cột: mã góp ý, mã chủ đề, sắc thái, lý do ngắn. Không tóm tắt, không suy đoán người viết, không thêm chủ đề mới. [Bảng mã] [Danh sách góp ý đã ẩn danh].\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Giữ mã góp ý, không giữ tên",
+        "text": "Mỗi góp ý có một mã ngẫu nhiên (G001, G002...). Mã giúp đối chiếu kết quả AI với góp ý gốc khi kiểm tra, mà không cần biết ai viết. Bảng nối mã với người trả lời, nếu có, không đưa vào công cụ AI."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ kết quả tổng hợp"
+      },
+      {
+        "type": "p",
+        "text": "Giả định 650 góp ý sau khi gán chủ đề. Một góp ý có thể có nhiều chủ đề nên tổng số lần xuất hiện lớn hơn số góp ý."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chủ đề",
+          "Số lần nhắc",
+          "Tiêu cực",
+          "Bộ phận nhắc nhiều nhất",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Ca làm việc, giờ làm",
+            "182",
+            "81%",
+            "Sản xuất ca đêm",
+            "Tập trung vào đổi ca báo muộn"
+          ],
+          [
+            "Quản lý trực tiếp",
+            "140",
+            "64%",
+            "Kho, sản xuất",
+            "Liên quan cách phản hồi trước tập thể"
+          ],
+          [
+            "Lương, thưởng",
+            "131",
+            "58%",
+            "Kinh doanh",
+            "Chủ yếu về cách tính thưởng, ít về mức lương"
+          ],
+          [
+            "Thăng tiến, phát triển",
+            "96",
+            "70%",
+            "Văn phòng, kỹ thuật",
+            "Không thấy lộ trình"
+          ],
+          [
+            "Môi trường, cơ sở vật chất",
+            "88",
+            "45%",
+            "Sản xuất",
+            "Căng tin ca 2, xe đưa đón"
+          ],
+          [
+            "Giao tiếp nội bộ",
+            "61",
+            "72%",
+            "Toàn công ty",
+            "Thông tin đến muộn"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Bảng này dẫn đến kết luận cụ thể hơn \"nhân viên chưa hài lòng về lương\". Vấn đề lương ở bộ phận kinh doanh chủ yếu là cách tính thưởng chưa minh bạch, nên hành động là giải thích và công bố công thức, không phải tăng lương."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo vệ ẩn danh khi báo cáo"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Dữ liệu khảo sát là dữ liệu cá nhân",
+        "text": "Câu trả lời khảo sát gắn được với một người là dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15). Nếu đã cam kết ẩn danh với nhân viên, việc trích dẫn làm lộ danh tính là vi phạm cam kết và có thể vi phạm quy định về xử lý dữ liệu. Không đưa dữ liệu chưa ẩn danh vào công cụ AI không được doanh nghiệp duyệt."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Không báo cáo kết quả của nhóm dưới 5 người trả lời.",
+          "Trích dẫn minh họa phải được diễn đạt lại, bỏ chi tiết nhận dạng như ca, khu vực, sự việc cụ thể.",
+          "Góp ý nhắc đến hành vi nghiêm trọng của một người cụ thể, như quấy rối, gian lận, cần chuyển sang quy trình xử lý riêng, không đưa vào báo cáo chung.",
+          "Chỉ HR phụ trách khảo sát được xem dữ liệu gốc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu kế hoạch hành động sau khảo sát"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chủ đề ưu tiên",
+          "Vấn đề cụ thể",
+          "Hành động",
+          "Người phụ trách",
+          "Thời hạn",
+          "Cách đo"
+        ],
+        "rows": [
+          [
+            "Ca làm việc",
+            "Đổi ca báo muộn",
+            "Chốt lịch ca trước 7 ngày, thông báo qua ứng dụng",
+            "Quản lý sản xuất",
+            "1 tháng",
+            "Tỷ lệ đổi ca báo dưới 3 ngày"
+          ],
+          [
+            "Quản lý trực tiếp",
+            "Phản hồi trước tập thể",
+            "Đào tạo kỹ năng phản hồi cho trưởng ca",
+            "HR và giám đốc sản xuất",
+            "3 tháng",
+            "Câu hỏi về quản lý trong khảo sát nhanh"
+          ],
+          [
+            "Lương, thưởng",
+            "Không hiểu cách tính thưởng",
+            "Công bố công thức, ví dụ tính trên phiếu lương",
+            "Kế toán lương, trưởng phòng kinh doanh",
+            "1 tháng",
+            "Số câu hỏi về thưởng gửi HR"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Bước cuối cùng thường bị bỏ quên là thông báo lại cho nhân viên: \"Chúng tôi đã nghe những gì, sẽ làm gì, khi nào\". Không có bước này, tỷ lệ trả lời khảo sát năm sau thường giảm vì nhân viên thấy góp ý không dẫn đến đâu."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Dán góp ý chưa ẩn danh vào AI",
+            "Rủi ro dữ liệu, lộ danh tính",
+            "Ẩn danh ở bước 1"
+          ],
+          [
+            "Để AI tự tạo chủ đề cho toàn bộ dữ liệu",
+            "Chủ đề lộn xộn, khó so sánh qua các năm",
+            "Bảng mã cố định, HR duyệt"
+          ],
+          [
+            "Không kiểm tra mẫu",
+            "Gán sai mà không biết",
+            "Đọc lại 10% ngẫu nhiên"
+          ],
+          [
+            "Báo cáo nhóm quá nhỏ",
+            "Đoán được người viết",
+            "Ngưỡng tối thiểu 5 người"
+          ],
+          [
+            "Trích nguyên văn",
+            "Lộ danh tính",
+            "Diễn đạt lại, bỏ chi tiết"
+          ],
+          [
+            "Không thông báo lại cho nhân viên",
+            "Tỷ lệ trả lời giảm năm sau",
+            "Thông báo kế hoạch hành động"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho đợt phân tích"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dữ liệu đã ẩn danh, nhóm dưới 5 người đã gộp.",
+          "Bảng mã chủ đề có định nghĩa, được HR duyệt.",
+          "Công cụ AI được doanh nghiệp duyệt theo chính sách sử dụng AI.",
+          "Đã kiểm tra ngẫu nhiên khoảng 10% kết quả gán.",
+          "Báo cáo chỉ hiển thị nhóm từ 5 người và trích dẫn đã diễn đạt lại.",
+          "Góp ý về hành vi nghiêm trọng đã chuyển sang quy trình riêng.",
+          "Kế hoạch hành động có người phụ trách, thời hạn, cách đo.",
+          "Nhân viên được thông báo kết quả và kế hoạch."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khảo sát, báo cáo và theo dõi hành động"
+      },
+      {
+        "type": "p",
+        "text": "Khi khảo sát, kết quả và kế hoạch hành động nằm ở các file khác nhau, việc theo dõi qua các năm rất khó. Với HROnline, HR có thể gửi thông báo khảo sát qua kênh truyền thông nội bộ, tổng hợp số liệu theo bộ phận bằng Dashboard tự thiết kế với ngưỡng nhóm tối thiểu, và theo dõi các việc trong kế hoạch hành động như công việc có người phụ trách."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có được dùng ChatGPT để phân tích góp ý khảo sát không?",
+        "a": "Chỉ với dữ liệu đã ẩn danh và theo chính sách sử dụng AI của công ty. Tốt hơn là dùng công cụ được doanh nghiệp duyệt, có cam kết không dùng dữ liệu để huấn luyện."
+      },
+      {
+        "q": "AI phân loại góp ý có chính xác không?",
+        "a": "Thường đủ tốt nếu bảng mã rõ ràng, nhưng vẫn có sai. Luôn kiểm tra ngẫu nhiên khoảng 10% và sửa định nghĩa khi tỷ lệ sai cao."
+      },
+      {
+        "q": "Bao nhiêu chủ đề là vừa?",
+        "a": "Thường 8–12 chủ đề. Ít quá thì mất chi tiết, nhiều quá thì khó hành động và khó so sánh qua các năm."
+      },
+      {
+        "q": "Ngưỡng tối thiểu để báo cáo một nhóm là bao nhiêu?",
+        "a": "Thường từ 5 người trả lời trở lên. Nhóm nhỏ hơn nên gộp vào nhóm lớn hơn."
+      },
+      {
+        "q": "Làm gì khi góp ý tố cáo một người cụ thể?",
+        "a": "Không đưa vào báo cáo chung. Chuyển sang quy trình tiếp nhận khiếu nại hoặc điều tra nội bộ, bảo vệ người góp ý theo chính sách."
+      },
+      {
+        "q": "Có nên so sánh kết quả với năm trước không?",
+        "a": "Nên, nếu dùng cùng bảng mã chủ đề. Đây là lý do nên cố định bảng mã thay vì để AI tạo chủ đề mới mỗi năm."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-survey-comment-analysis",
+    "title": "Using AI to analyse open comments in employee surveys",
+    "description": "How to analyse open survey comments with AI: anonymise first, code themes with a fixed table, check the output and turn results into a post-survey action plan.",
+    "metaTitle": "Using AI to analyse open comments in employee surveys",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The year-end engagement survey has 420 responses and 650 open comments. HR spends three days reading and pasting each comment into \"pay\", \"manager\" and \"facilities\" columns in Excel. By day two the reader is tired and grouping starts to drift. The report to the board has three generic bullet points. Worse, to illustrate a point, it quotes verbatim a comment from a four-person team, and everyone can guess who wrote it."
+      },
+      {
+        "type": "p",
+        "text": "Open comments are the most valuable part of a survey because they explain why scores are low. But reading hundreds by hand is slow and inconsistent, and it easily exposes respondents. AI groups themes faster and more consistently, provided the data is anonymised first and a person checks the result. This article gives a step-by-step process, a theme coding table and an action plan template."
+      },
+      {
+        "type": "h2",
+        "text": "Why open comments are hard"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Volume: hundreds to thousands per round.",
+          "One comment can hold several themes: \"Pay is fine but night shifts are too long and the shift lead shouts.\"",
+          "Varied wording, slang, abbreviations and typos.",
+          "Readers tire and grouping becomes inconsistent.",
+          "Comments contain names and details that identify the writer or the person mentioned."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A 6-step process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Step 1: Anonymise first",
+            "text": "Remove names, employee IDs, phone numbers and identifying details. Replace named managers with roles (\"shift lead\"). Merge teams under 5 people into larger groups."
+          },
+          {
+            "title": "Step 2: Build a theme codebook",
+            "text": "From 50–80 sample comments, ask the AI to propose 8–12 themes with definitions. HR edits them to match how the company talks."
+          },
+          {
+            "title": "Step 3: Code all comments",
+            "text": "Ask the AI to assign each comment 1–3 themes from the codebook, plus positive, negative or neutral sentiment. Do not let it add new themes at this stage."
+          },
+          {
+            "title": "Step 4: Human spot check",
+            "text": "HR reads a random 10% of coded comments and counts errors. If there are many, refine the definitions and rerun."
+          },
+          {
+            "title": "Step 5: Aggregate by group",
+            "text": "Count mentions by theme and team, showing only groups with 5 or more respondents. Choose paraphrased illustrative quotes."
+          },
+          {
+            "title": "Step 6: Action plan",
+            "text": "Pick 3 priority themes, assign owners and tell staff what will happen."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sample theme codebook"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Code",
+          "Theme",
+          "Definition",
+          "Example comment"
+        ],
+        "rows": [
+          [
+            "L",
+            "Pay and bonus",
+            "Pay level, calculation, timing, bonuses, transparency",
+            "I don't understand how the sales bonus is calculated"
+          ],
+          [
+            "Q",
+            "Line manager",
+            "How work is assigned, feedback, manager behaviour",
+            "The shift lead shouts in front of everyone"
+          ],
+          [
+            "C",
+            "Shifts and hours",
+            "Rosters, overtime, breaks",
+            "Night shifts run long, shift changes announced late"
+          ],
+          [
+            "T",
+            "Growth and development",
+            "Training, career paths, promotion",
+            "Three years in and no idea when I'll move up"
+          ],
+          [
+            "M",
+            "Environment and facilities",
+            "Workshop, office, canteen, shuttle bus",
+            "The canteen has run out when shift 2 takes its break"
+          ],
+          [
+            "G",
+            "Internal communication",
+            "Information from leadership, notices, transparency",
+            "We hear rumours before any official notice"
+          ],
+          [
+            "P",
+            "Benefits",
+            "Insurance, leave, health checks, activities",
+            "I'd like a fuller annual health check"
+          ],
+          [
+            "K",
+            "Workload",
+            "Pressure, understaffing, out-of-scope work",
+            "Understaffed; one person doing two jobs"
+          ],
+          [
+            "A",
+            "Safety",
+            "Occupational safety and health",
+            "The press area needs more lighting"
+          ],
+          [
+            "X",
+            "Other",
+            "Not covered above",
+            "General comments about the company"
+          ]
+        ],
+        "caption": "Reference template; adjust definitions to the company's own language."
+      },
+      {
+        "type": "h2",
+        "text": "Sample prompt for step 3"
+      },
+      {
+        "type": "p",
+        "text": "\"You are an employee survey analyst. Below is a theme codebook with definitions and a list of anonymised comments, each with a comment ID. For each comment, assign 1–3 theme codes from the codebook only; if none fits, assign X. Record sentiment: positive, negative or neutral. Return a table with columns: comment ID, theme codes, sentiment, short reason. Do not summarise, do not guess who wrote it, do not add new themes. [Codebook] [Anonymised comments].\""
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Keep comment IDs, not names",
+        "text": "Give each comment a random ID (C001, C002...). IDs let you check AI output against the original without knowing who wrote it. Any table linking IDs to respondents never goes into the AI tool."
+      },
+      {
+        "type": "h2",
+        "text": "Example aggregate results"
+      },
+      {
+        "type": "p",
+        "text": "Assume 650 comments after coding. One comment can carry several themes, so total mentions exceed the number of comments."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Theme",
+          "Mentions",
+          "Negative",
+          "Team mentioning most",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Shifts and hours",
+            "182",
+            "81%",
+            "Night-shift production",
+            "Mostly late shift changes"
+          ],
+          [
+            "Line manager",
+            "140",
+            "64%",
+            "Warehouse, production",
+            "Feedback given in front of the group"
+          ],
+          [
+            "Pay and bonus",
+            "131",
+            "58%",
+            "Sales",
+            "Mostly bonus calculation, little on pay level"
+          ],
+          [
+            "Growth and development",
+            "96",
+            "70%",
+            "Office, engineering",
+            "No visible career path"
+          ],
+          [
+            "Environment and facilities",
+            "88",
+            "45%",
+            "Production",
+            "Shift 2 canteen, shuttle bus"
+          ],
+          [
+            "Internal communication",
+            "61",
+            "72%",
+            "Company-wide",
+            "Information arrives late"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "This leads to sharper conclusions than \"staff are unhappy with pay\". The sales team's pay issue is mostly an opaque bonus formula, so the action is to explain and publish the formula, not to raise pay."
+      },
+      {
+        "type": "h2",
+        "text": "Protecting anonymity in reports"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Survey responses are personal data",
+        "text": "Responses that can be linked to a person are personal data under the Personal Data Protection Law 2025 (91/2025/QH15). If anonymity was promised, a quote that reveals identity breaks that promise and may breach processing rules. Do not put non-anonymised data into AI tools the company has not approved."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Do not report results for groups with fewer than 5 respondents.",
+          "Paraphrase illustrative quotes and remove identifying details such as shift, area or specific incidents.",
+          "Comments alleging serious misconduct by a specific person, such as harassment or fraud, go to a separate process, not the general report.",
+          "Only the HR staff running the survey see raw data."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Post-survey action plan template"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Priority theme",
+          "Specific issue",
+          "Action",
+          "Owner",
+          "Deadline",
+          "Measure"
+        ],
+        "rows": [
+          [
+            "Shifts",
+            "Late shift changes",
+            "Fix rosters 7 days ahead, notify through the app",
+            "Production manager",
+            "1 month",
+            "Share of changes notified under 3 days ahead"
+          ],
+          [
+            "Line manager",
+            "Feedback in front of the group",
+            "Feedback skills training for shift leads",
+            "HR and production director",
+            "3 months",
+            "Manager questions in a pulse survey"
+          ],
+          [
+            "Pay and bonus",
+            "Bonus formula not understood",
+            "Publish the formula with a worked example on the payslip",
+            "Payroll and head of sales",
+            "1 month",
+            "Bonus questions sent to HR"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "The step most often skipped is telling staff: \"Here is what we heard, what we will do and when.\" Without it, next year's response rate usually falls because people see their comments led nowhere."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Pasting non-anonymised comments into AI",
+            "Data risk, exposed identities",
+            "Anonymise in step 1"
+          ],
+          [
+            "Letting AI invent themes for the whole dataset",
+            "Messy themes, no year-on-year comparison",
+            "A fixed codebook approved by HR"
+          ],
+          [
+            "No spot check",
+            "Errors go unnoticed",
+            "Reread a random 10%"
+          ],
+          [
+            "Reporting tiny groups",
+            "Writers can be identified",
+            "A minimum of 5 respondents"
+          ],
+          [
+            "Verbatim quotes",
+            "Identity exposed",
+            "Paraphrase and remove details"
+          ],
+          [
+            "Not reporting back to staff",
+            "Lower response next year",
+            "Share the action plan"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for an analysis round"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Data is anonymised and groups under 5 are merged.",
+          "The codebook has definitions and HR approval.",
+          "The AI tool is approved under the company's AI usage policy.",
+          "About 10% of coding was spot-checked.",
+          "Reports show only groups of 5+ and paraphrased quotes.",
+          "Serious misconduct comments went to a separate process.",
+          "The action plan has owners, deadlines and measures.",
+          "Staff were told the results and the plan."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Surveys, reports and tracking actions"
+      },
+      {
+        "type": "p",
+        "text": "When surveys, results and action plans sit in separate files, tracking across years is hard. With HROnline, HR can announce the survey through internal communications, aggregate results by department in the self-designed dashboard with a minimum group size, and track action plan items as tasks with owners."
+      }
+    ],
+    "faq": [
+      {
+        "q": "May we use ChatGPT to analyse survey comments?",
+        "a": "Only with anonymised data and in line with the company's AI usage policy. A company-approved tool that commits not to train on your data is better."
+      },
+      {
+        "q": "Is AI coding accurate?",
+        "a": "Usually good enough with a clear codebook, but it still makes errors. Always spot-check about 10% and refine definitions when the error rate is high."
+      },
+      {
+        "q": "How many themes are right?",
+        "a": "Usually 8–12. Too few loses detail; too many is hard to act on and to compare across years."
+      },
+      {
+        "q": "What is the minimum group size for reporting?",
+        "a": "Usually 5 or more respondents. Merge smaller groups into larger ones."
+      },
+      {
+        "q": "What if a comment accuses a specific person?",
+        "a": "Keep it out of the general report. Pass it to the complaints or internal investigation process and protect the commenter under policy."
+      },
+      {
+        "q": "Should results be compared with last year?",
+        "a": "Yes, if the same codebook is used. That is why the codebook should stay fixed rather than letting AI create new themes each year."
+      }
+    ]
+  }
+}

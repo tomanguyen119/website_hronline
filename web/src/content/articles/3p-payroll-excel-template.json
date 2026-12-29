@@ -1,0 +1,891 @@
+{
+  "key": "3p-payroll-excel-template",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollSheet",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "3p-pay-implementation",
+    "payroll-excel-template",
+    "salary-structure-3p-guide",
+    "performance-pay-p3-kpi",
+    "insurable-salary-components"
+  ],
+  "vi": {
+    "slug": "mau-bang-luong-3p-excel",
+    "title": "Mẫu bảng lương 3P trên Excel và công thức từng cột",
+    "description": "Mẫu bảng lương 3P trên Excel: bốn sheet, công thức tra P1, P2, tính P3 theo KPI, cột kiểm tra lỗi và ví dụ một tháng lương cho ba nhân viên.",
+    "metaTitle": "Mẫu bảng lương 3P Excel: cấu trúc sheet và công thức",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp đã thiết kế xong ngạch, bậc và KPI nhưng đến ngày tính lương vẫn mở một file Excel cũ, gõ tay từng con số. Lương ngạch nằm ở một sheet, bậc nằm trong đầu trưởng phòng, điểm KPI gửi qua tin nhắn. Chỉ cần một người đổi bậc giữa tháng hoặc một ô điểm KPI bị gõ nhầm, cả bảng lương phải dò lại. Một mẫu bảng lương 3P trên Excel tốt không cần phức tạp; nó cần tách dữ liệu đầu vào khỏi công thức, để mỗi con số chỉ được nhập một lần ở đúng một chỗ."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết mô tả cấu trúc bốn sheet, công thức từng cột cho P1, P2, P3, cột kiểm tra lỗi và một tháng lương mẫu cho ba nhân viên. Mọi mức lương là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc file: bốn sheet, mỗi sheet một việc"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sheet",
+          "Nội dung",
+          "Ai cập nhật",
+          "Tần suất"
+        ],
+        "rows": [
+          [
+            "ThamSo",
+            "Ngày công chuẩn, ngưỡng KPI tối thiểu, mức trần hệ số P3, trần lương đóng bảo hiểm",
+            "Trưởng nhân sự",
+            "Khi chính sách thay đổi"
+          ],
+          [
+            "NgachBac",
+            "Mã ngạch-bậc, lương P1, lương P2, mức P3 mục tiêu",
+            "Nhân sự, sau khi được duyệt",
+            "Khi điều chỉnh thang lương"
+          ],
+          [
+            "KPI",
+            "Mã nhân viên, kỳ, điểm KPI đã duyệt",
+            "Nhân sự nhận từ quản lý",
+            "Mỗi kỳ đánh giá"
+          ],
+          [
+            "BangLuong",
+            "Danh sách nhân viên, ngày công và toàn bộ công thức",
+            "Người lập lương",
+            "Mỗi tháng"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nguyên tắc: sheet BangLuong chỉ có ba loại cột được nhập tay là mã nhân viên, ngạch-bậc và ngày công thực tế. Mọi thứ khác là công thức tra cứu hoặc tính toán. Khóa các cột công thức bằng tính năng bảo vệ sheet để không ai ghi đè."
+      },
+      {
+        "type": "h2",
+        "text": "Sheet NgachBac: bảng tra lương theo ngạch và bậc"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi dòng là một tổ hợp ngạch-bậc với mã duy nhất, ví dụ N2-B3. Tách P1 và P2 thành hai cột thay vì một mức tổng giúp bạn trả lời được câu hỏi “phần nào của lương tôi là theo vị trí, phần nào theo năng lực”."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mã (A)",
+          "Ngạch (B)",
+          "Bậc (C)",
+          "P1 (D)",
+          "P2 (E)",
+          "P3 mục tiêu (F)"
+        ],
+        "rows": [
+          [
+            "N1-B1",
+            "1",
+            "1",
+            "6.000.000",
+            "0",
+            "800.000"
+          ],
+          [
+            "N1-B3",
+            "1",
+            "3",
+            "6.000.000",
+            "1.200.000",
+            "800.000"
+          ],
+          [
+            "N2-B2",
+            "2",
+            "2",
+            "8.000.000",
+            "800.000",
+            "1.500.000"
+          ],
+          [
+            "N3-B1",
+            "3",
+            "1",
+            "11.000.000",
+            "0",
+            "2.000.000"
+          ],
+          [
+            "N3-B2",
+            "3",
+            "2",
+            "11.000.000",
+            "1.100.000",
+            "2.000.000"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng/tháng. P2 tăng 10% P1 mỗi bậc từ bậc 2."
+      },
+      {
+        "type": "h2",
+        "text": "Sheet BangLuong: công thức từng cột"
+      },
+      {
+        "type": "p",
+        "text": "Bảng dưới giả định dữ liệu bắt đầu ở dòng 2, sheet ThamSo có ngày công chuẩn ở ô B1, ngưỡng KPI ở B2, trần hệ số P3 ở B3 và trần lương đóng bảo hiểm ở B4. Công thức viết theo dấu phẩy; nếu Excel của bạn dùng thiết lập vùng Việt Nam, hãy thay dấu phẩy bằng dấu chấm phẩy."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "Tên",
+          "Công thức hoặc cách nhập"
+        ],
+        "rows": [
+          [
+            "A",
+            "Mã nhân viên",
+            "Nhập tay"
+          ],
+          [
+            "B",
+            "Họ tên",
+            "=XLOOKUP(A2,NhanVien!A:A,NhanVien!B:B)"
+          ],
+          [
+            "C",
+            "Mã ngạch-bậc",
+            "Nhập tay từ quyết định xếp lương"
+          ],
+          [
+            "D",
+            "Ngày công thực tế",
+            "Nhập từ bảng chấm công"
+          ],
+          [
+            "E",
+            "Lương P1",
+            "=XLOOKUP(C2,NgachBac!A:A,NgachBac!D:D)"
+          ],
+          [
+            "F",
+            "Lương P2",
+            "=XLOOKUP(C2,NgachBac!A:A,NgachBac!E:E)"
+          ],
+          [
+            "G",
+            "P1+P2 theo ngày công",
+            "=ROUND((E2+F2)*D2/ThamSo!$B$1,0)"
+          ],
+          [
+            "H",
+            "P3 mục tiêu",
+            "=XLOOKUP(C2,NgachBac!A:A,NgachBac!F:F)"
+          ],
+          [
+            "I",
+            "Điểm KPI",
+            "=XLOOKUP(A2,KPI!A:A,KPI!C:C,0)"
+          ],
+          [
+            "J",
+            "Hệ số P3",
+            "=IF(I2< ThamSo!$B$2,0,MIN(I2,ThamSo!$B$3))"
+          ],
+          [
+            "K",
+            "P3 thực nhận",
+            "=ROUND(H2*J2,0)"
+          ],
+          [
+            "L",
+            "Phụ cấp",
+            "Tra từ sheet phụ cấp hoặc nhập theo quyết định"
+          ],
+          [
+            "M",
+            "Tổng thu nhập",
+            "=G2+K2+L2"
+          ],
+          [
+            "N",
+            "Lương đóng bảo hiểm",
+            "=E2+F2 (cộng phụ cấp thuộc diện đóng nếu có)"
+          ],
+          [
+            "O",
+            "Bảo hiểm người lao động",
+            "=ROUND(MIN(N2,ThamSo!$B$4)*10.5%,0)"
+          ],
+          [
+            "P",
+            "Kiểm tra",
+            "=IF(ISNA(MATCH(C2,NgachBac!A:A,0)),\"Sai mã\",IF(I2=0,\"Thiếu KPI\",\"\"))"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu Excel không có XLOOKUP (bản 2019 trở về trước), dùng INDEX kết hợp MATCH, ví dụ cột E: =INDEX(NgachBac!D:D,MATCH(C2,NgachBac!A:A,0)). Tránh VLOOKUP với số thứ tự cột cố định, vì chỉ cần chèn thêm một cột vào sheet NgachBac là toàn bộ bảng lương tra sai mà không báo lỗi."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "Tham số cuối của XLOOKUP trả về 0 thay vì lỗi #N/A. Kết hợp với cột Kiểm tra, người lập lương thấy ngay ai chưa có điểm thay vì phát hiện khi nhân viên khiếu nại.",
+        "title": "Vì sao cột I trả về 0 khi thiếu KPI"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ một tháng lương cho ba nhân viên"
+      },
+      {
+        "type": "p",
+        "text": "Tham số giả định: ngày công chuẩn 26, ngưỡng KPI 70%, trần hệ số P3 120%, phụ cấp 500.000 đồng cho mỗi người và giả định khoản này không thuộc diện đóng bảo hiểm. An đủ công, KPI 100%. Bình nghỉ không lương 2 ngày, KPI 115%. Chi đủ công nhưng KPI 65%, dưới ngưỡng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "An (N2-B2)",
+          "Bình (N3-B1)",
+          "Chi (N1-B3)"
+        ],
+        "rows": [
+          [
+            "Ngày công (D)",
+            "26",
+            "24",
+            "26"
+          ],
+          [
+            "P1 (E)",
+            "8.000.000",
+            "11.000.000",
+            "6.000.000"
+          ],
+          [
+            "P2 (F)",
+            "800.000",
+            "0",
+            "1.200.000"
+          ],
+          [
+            "P1+P2 theo công (G)",
+            "8.800.000",
+            "10.153.846",
+            "7.200.000"
+          ],
+          [
+            "P3 mục tiêu (H)",
+            "1.500.000",
+            "2.000.000",
+            "800.000"
+          ],
+          [
+            "Điểm KPI (I)",
+            "100%",
+            "115%",
+            "65%"
+          ],
+          [
+            "Hệ số P3 (J)",
+            "1,00",
+            "1,15",
+            "0"
+          ],
+          [
+            "P3 thực nhận (K)",
+            "1.500.000",
+            "2.300.000",
+            "0"
+          ],
+          [
+            "Phụ cấp (L)",
+            "500.000",
+            "500.000",
+            "500.000"
+          ],
+          [
+            "Tổng thu nhập (M)",
+            "10.800.000",
+            "12.953.846",
+            "7.700.000"
+          ],
+          [
+            "Lương đóng bảo hiểm (N)",
+            "8.800.000",
+            "11.000.000",
+            "7.200.000"
+          ],
+          [
+            "Bảo hiểm NLĐ 10,5% (O)",
+            "924.000",
+            "1.155.000",
+            "756.000"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng. Thuế TNCN tính ở cột tiếp theo theo biểu lũy tiến."
+      },
+      {
+        "type": "p",
+        "text": "Ba điểm cần để ý. Thứ nhất, Bình nghỉ 2 ngày nên P1+P2 giảm theo tỷ lệ, nhưng P3 không giảm theo ngày công vì nó trả cho kết quả, không trả cho thời gian; nếu chính sách của bạn muốn P3 cũng tính theo công, hãy ghi rõ trong quy chế. Thứ hai, Chi vẫn nhận đủ P1 và P2: KPI thấp không làm giảm lương cố định, chỉ làm mất phần P3. Thứ ba, tiền bảo hiểm tính trên mức lương trong hợp đồng chứ không trên lương theo ngày công."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "Luật BHXH 2024 (Điều 31) xác định tiền lương đóng BHXH gồm mức lương, phụ cấp lương và các khoản bổ sung khác được thỏa thuận trả thường xuyên. Khoản P3 biến đổi theo KPI thường được coi là thưởng, nhưng cách gọi tên và ghi trong hợp đồng có thể làm thay đổi kết luận; cần đối chiếu văn bản hướng dẫn hiện hành. Trần đóng BHXH, BHYT từ 01/7/2026 là 50.600.000 đồng (20 lần lương cơ sở 2.530.000 đồng) và nên được kiểm tra lại khi có quy định mới.",
+        "title": "Lương đóng bảo hiểm và khoản P3"
+      },
+      {
+        "type": "h2",
+        "text": "Cột kiểm tra và tổng đối chiếu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cột Kiểm tra báo “Sai mã” khi mã ngạch-bậc không có trong bảng tra và “Thiếu KPI” khi chưa có điểm.",
+          "Một ô tổng đối chiếu: tổng cột M phải bằng tổng G + K + L. Nếu lệch, có dòng bị ghi đè công thức.",
+          "Định dạng có điều kiện tô đỏ dòng có P1 thấp hơn lương tối thiểu vùng áp dụng, nhập ở sheet ThamSo.",
+          "So sánh tổng quỹ P3 với ngân sách thưởng của tháng; nếu vượt, cần quyết định trước khi chi.",
+          "Lưu mỗi tháng thành một file riêng, chỉ dán giá trị, để số liệu tháng cũ không thay đổi khi bảng tra được cập nhật."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chốt lương hằng tháng với mẫu này"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khóa tham số",
+            "text": "Kiểm tra sheet ThamSo: ngày công chuẩn của tháng, lương tối thiểu vùng, trần bảo hiểm."
+          },
+          {
+            "title": "Cập nhật xếp lương",
+            "text": "Đối chiếu các quyết định nâng bậc, đổi ngạch có hiệu lực trong tháng và sửa cột C."
+          },
+          {
+            "title": "Dán điểm KPI đã duyệt",
+            "text": "Chỉ dán điểm đã được quản lý phê duyệt vào sheet KPI; không nhận điểm nháp."
+          },
+          {
+            "title": "Nhập ngày công",
+            "text": "Lấy từ bảng chấm công đã chốt."
+          },
+          {
+            "title": "Xử lý cột Kiểm tra",
+            "text": "Mọi dòng có cảnh báo phải được giải quyết hoặc ghi chú lý do."
+          },
+          {
+            "title": "Duyệt và lưu bản giá trị",
+            "text": "Người duyệt khác người lập kiểm tra tổng đối chiếu, sau đó lưu bản chỉ có giá trị."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mở rộng mẫu khi P3 trả theo quý"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp trả P3 theo quý để điểm KPI ổn định hơn. Khi đó thêm sheet KPI_Quy với điểm đã duyệt của quý, và trong sheet BangLuong của tháng cuối quý, cột H nhân với 3 (P3 mục tiêu của ba tháng). Các tháng còn lại cột K bằng 0. Nếu muốn ứng trước một phần, ví dụ 50% P3 mục tiêu mỗi tháng và quyết toán phần chênh vào cuối quý, thêm cột “P3 đã ứng” và cột “P3 quyết toán” bằng P3 quý trừ tổng đã ứng; quy định rõ trường hợp kết quả quý thấp hơn số đã ứng thì xử lý thế nào, vì khấu trừ lương phải theo đúng quy định pháp luật và thỏa thuận."
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gộp P1 và P2 thành một cột, sau này không tách được khi cần giải thích hoặc điều chỉnh.",
+          "Nhập điểm KPI dạng 100 ở chỗ này và 100% ở chỗ khác, khiến hệ số P3 nhân lên gấp trăm lần.",
+          "Không đặt trần hệ số P3, một điểm KPI nhập nhầm 300% làm quỹ thưởng vượt ngân sách.",
+          "Sửa trực tiếp số trong cột công thức “cho kịp”, rồi quên trả lại công thức.",
+          "Dùng file chung nhiều tháng, đổi bảng tra làm thay đổi số tháng đã trả."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào nên rời Excel"
+      },
+      {
+        "type": "p",
+        "text": "Excel phù hợp khi doanh nghiệp dưới vài chục người và một người lập lương. Khi điểm KPI đến từ nhiều quản lý, bậc lương thay đổi thường xuyên và cần lưu lịch sử, rủi ro nhập sai tăng nhanh. Phân hệ tính lương của HROnline cho phép cấu hình bảng lương và công thức, phụ cấp, khoản cộng, khoản trừ; kết quả KPI được ghi nhận trên phiếu KPI, và nhân viên xem phiếu lương trên ứng dụng di động."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nên tính P3 theo ngày công hay không?",
+        "a": "Tùy chính sách. P3 trả cho kết quả nên nhiều doanh nghiệp không tính theo ngày công; nếu muốn tính theo công, ghi rõ trong quy chế lương và áp dụng nhất quán."
+      },
+      {
+        "q": "XLOOKUP và VLOOKUP khác nhau thế nào trong bảng lương?",
+        "a": "XLOOKUP tra theo cột trả về được chỉ định trực tiếp, không bị sai khi chèn cột. VLOOKUP dùng số thứ tự cột nên dễ tra nhầm sau khi sửa cấu trúc sheet."
+      },
+      {
+        "q": "Điểm KPI dưới ngưỡng có trừ vào lương P1, P2 không?",
+        "a": "Không nên. P1 và P2 là lương cố định theo hợp đồng; KPI thấp chỉ ảnh hưởng đến P3 theo quy chế đã công bố."
+      },
+      {
+        "q": "Trần hệ số P3 nên đặt bao nhiêu?",
+        "a": "Thường 120–150% mức mục tiêu, tùy ngân sách và mức độ ổn định của chỉ tiêu. Trần giúp quỹ thưởng không vượt kiểm soát khi chỉ tiêu đặt thấp."
+      },
+      {
+        "q": "Có cần lưu riêng từng tháng không?",
+        "a": "Nên lưu mỗi tháng một file chỉ chứa giá trị. Như vậy việc cập nhật bảng tra ngạch-bậc không làm thay đổi số liệu đã chi trả."
+      },
+      {
+        "q": "Cột phụ cấp nên tra từ đâu?",
+        "a": "Tạo sheet phụ cấp riêng với mã nhân viên, loại phụ cấp, mức và ghi chú có thuộc diện đóng bảo hiểm hay không. Cột L cộng các khoản theo mã nhân viên bằng SUMIFS."
+      }
+    ]
+  },
+  "en": {
+    "slug": "3p-payroll-excel-template",
+    "title": "3P payroll template in Excel with the formula for every column",
+    "description": "A 3P payroll template in Excel: four sheets, lookup formulas for P1 and P2, P3 from KPI scores, error checks and a worked month for three employees.",
+    "metaTitle": "3P payroll Excel template: sheet layout and formulas",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Many businesses have designed grades, steps and KPIs, yet on payroll day they still open an old Excel file and type every number by hand. Grade pay lives on one sheet, steps live in a manager's head and KPI scores arrive by chat message. One mid-month step change or one mistyped KPI score and the whole sheet must be rechecked. A good 3P payroll template in Excel does not need to be complex; it needs inputs separated from formulas so each number is entered once, in exactly one place."
+      },
+      {
+        "type": "p",
+        "text": "This guide describes a four-sheet layout, the formula for each P1, P2 and P3 column, error-check columns and a sample month for three employees. All pay amounts are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "File layout: four sheets, one job each"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sheet",
+          "Contents",
+          "Updated by",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "Params",
+            "Standard work days, KPI threshold, P3 cap, insurance salary cap",
+            "HR lead",
+            "When policy changes"
+          ],
+          [
+            "GradeStep",
+            "Grade-step code, P1 pay, P2 pay, P3 target",
+            "HR, after approval",
+            "When the scale changes"
+          ],
+          [
+            "KPI",
+            "Employee ID, period, approved KPI score",
+            "HR, from managers",
+            "Each review period"
+          ],
+          [
+            "Payroll",
+            "Employee list, days worked and all formulas",
+            "Payroll preparer",
+            "Monthly"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Rule: on the Payroll sheet only three kinds of column are typed by hand: employee ID, grade-step and days worked. Everything else is a lookup or a calculation. Lock formula columns with sheet protection so nobody overwrites them."
+      },
+      {
+        "type": "h2",
+        "text": "GradeStep sheet: the pay lookup table"
+      },
+      {
+        "type": "p",
+        "text": "Each row is one grade-step combination with a unique code such as N2-B3. Keeping P1 and P2 in separate columns, rather than one total, lets you answer “which part of my pay is for the role and which for my competence”."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Code (A)",
+          "Grade (B)",
+          "Step (C)",
+          "P1 (D)",
+          "P2 (E)",
+          "P3 target (F)"
+        ],
+        "rows": [
+          [
+            "N1-B1",
+            "1",
+            "1",
+            "6,000,000",
+            "0",
+            "800,000"
+          ],
+          [
+            "N1-B3",
+            "1",
+            "3",
+            "6,000,000",
+            "1,200,000",
+            "800,000"
+          ],
+          [
+            "N2-B2",
+            "2",
+            "2",
+            "8,000,000",
+            "800,000",
+            "1,500,000"
+          ],
+          [
+            "N3-B1",
+            "3",
+            "1",
+            "11,000,000",
+            "0",
+            "2,000,000"
+          ],
+          [
+            "N3-B2",
+            "3",
+            "2",
+            "11,000,000",
+            "1,100,000",
+            "2,000,000"
+          ]
+        ],
+        "caption": "Illustrative, VND/month. P2 adds 10% of P1 per step from step 2."
+      },
+      {
+        "type": "h2",
+        "text": "Payroll sheet: the formula for each column"
+      },
+      {
+        "type": "p",
+        "text": "The table assumes data starts on row 2 and the Params sheet holds standard days in B1, the KPI threshold in B2, the P3 cap in B3 and the insurance salary cap in B4. Formulas use commas; if your Excel uses Vietnamese regional settings, replace commas with semicolons."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "Name",
+          "Formula or input"
+        ],
+        "rows": [
+          [
+            "A",
+            "Employee ID",
+            "Typed"
+          ],
+          [
+            "B",
+            "Name",
+            "=XLOOKUP(A2,Staff!A:A,Staff!B:B)"
+          ],
+          [
+            "C",
+            "Grade-step code",
+            "Typed from the pay decision"
+          ],
+          [
+            "D",
+            "Days worked",
+            "From the timesheet"
+          ],
+          [
+            "E",
+            "P1 pay",
+            "=XLOOKUP(C2,GradeStep!A:A,GradeStep!D:D)"
+          ],
+          [
+            "F",
+            "P2 pay",
+            "=XLOOKUP(C2,GradeStep!A:A,GradeStep!E:E)"
+          ],
+          [
+            "G",
+            "P1+P2 pro rata",
+            "=ROUND((E2+F2)*D2/Params!$B$1,0)"
+          ],
+          [
+            "H",
+            "P3 target",
+            "=XLOOKUP(C2,GradeStep!A:A,GradeStep!F:F)"
+          ],
+          [
+            "I",
+            "KPI score",
+            "=XLOOKUP(A2,KPI!A:A,KPI!C:C,0)"
+          ],
+          [
+            "J",
+            "P3 factor",
+            "=IF(I2< Params!$B$2,0,MIN(I2,Params!$B$3))"
+          ],
+          [
+            "K",
+            "P3 paid",
+            "=ROUND(H2*J2,0)"
+          ],
+          [
+            "L",
+            "Allowances",
+            "From the allowance sheet or the decision"
+          ],
+          [
+            "M",
+            "Gross pay",
+            "=G2+K2+L2"
+          ],
+          [
+            "N",
+            "Insurance salary",
+            "=E2+F2 (plus insurable allowances, if any)"
+          ],
+          [
+            "O",
+            "Employee insurance",
+            "=ROUND(MIN(N2,Params!$B$4)*10.5%,0)"
+          ],
+          [
+            "P",
+            "Check",
+            "=IF(ISNA(MATCH(C2,GradeStep!A:A,0)),\"Bad code\",IF(I2=0,\"No KPI\",\"\"))"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If your Excel lacks XLOOKUP (2019 or earlier), use INDEX with MATCH, e.g. column E: =INDEX(GradeStep!D:D,MATCH(C2,GradeStep!A:A,0)). Avoid VLOOKUP with a fixed column number: inserting one column in GradeStep makes the whole payroll look up the wrong values without any error."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "XLOOKUP's last argument returns 0 instead of #N/A. Together with the Check column, the preparer sees at once who has no score instead of finding out from a complaint.",
+        "title": "Why column I returns 0 when KPI is missing"
+      },
+      {
+        "type": "h2",
+        "text": "A sample month for three employees"
+      },
+      {
+        "type": "p",
+        "text": "Assumed parameters: 26 standard days, 70% KPI threshold, 120% P3 cap, a VND 500,000 allowance each, assumed not insurable. An works full days with 100% KPI. Binh takes 2 unpaid days and scores 115%. Chi works full days but scores 65%, below the threshold."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "An (N2-B2)",
+          "Binh (N3-B1)",
+          "Chi (N1-B3)"
+        ],
+        "rows": [
+          [
+            "Days (D)",
+            "26",
+            "24",
+            "26"
+          ],
+          [
+            "P1 (E)",
+            "8,000,000",
+            "11,000,000",
+            "6,000,000"
+          ],
+          [
+            "P2 (F)",
+            "800,000",
+            "0",
+            "1,200,000"
+          ],
+          [
+            "P1+P2 pro rata (G)",
+            "8,800,000",
+            "10,153,846",
+            "7,200,000"
+          ],
+          [
+            "P3 target (H)",
+            "1,500,000",
+            "2,000,000",
+            "800,000"
+          ],
+          [
+            "KPI score (I)",
+            "100%",
+            "115%",
+            "65%"
+          ],
+          [
+            "P3 factor (J)",
+            "1.00",
+            "1.15",
+            "0"
+          ],
+          [
+            "P3 paid (K)",
+            "1,500,000",
+            "2,300,000",
+            "0"
+          ],
+          [
+            "Allowance (L)",
+            "500,000",
+            "500,000",
+            "500,000"
+          ],
+          [
+            "Gross (M)",
+            "10,800,000",
+            "12,953,846",
+            "7,700,000"
+          ],
+          [
+            "Insurance salary (N)",
+            "8,800,000",
+            "11,000,000",
+            "7,200,000"
+          ],
+          [
+            "Employee insurance 10.5% (O)",
+            "924,000",
+            "1,155,000",
+            "756,000"
+          ]
+        ],
+        "caption": "Illustrative, VND. PIT is calculated in the next column using the progressive table."
+      },
+      {
+        "type": "p",
+        "text": "Three points to note. First, Binh's 2 days off reduce P1+P2 pro rata, but P3 is not prorated because it pays for results, not time; if your policy prorates P3, say so in the pay regulation. Second, Chi still receives full P1 and P2: a low KPI does not cut fixed pay, it only removes P3. Third, insurance is calculated on the contract salary, not on days worked."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "The 2024 Social Insurance Law (Article 31) defines the contribution base as wage, wage allowances and other regular supplements agreed in the contract. A KPI-based P3 is usually treated as a bonus, but its name and contract wording can change that; check the current guidance. The social and health insurance cap from 1 July 2026 is VND 50,600,000 (20 × the VND 2,530,000 base salary) and should be rechecked when rules change.",
+        "title": "Insurance salary and P3"
+      },
+      {
+        "type": "h2",
+        "text": "Check columns and control totals"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The Check column flags “Bad code” when the grade-step code is not in the lookup and “No KPI” when a score is missing.",
+          "A control total: the sum of M must equal G + K + L. A difference means a formula was overwritten.",
+          "Conditional formatting highlights any row whose P1 is below the applicable regional minimum wage held on Params.",
+          "Compare total P3 with the month's bonus budget; if it exceeds the budget, decide before paying.",
+          "Save each month as a separate values-only file so past months do not change when the lookup is updated."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Monthly close with this template"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lock parameters",
+            "text": "Check Params: the month's standard days, regional minimum wage and insurance cap."
+          },
+          {
+            "title": "Update pay placements",
+            "text": "Apply step and grade changes effective this month in column C."
+          },
+          {
+            "title": "Paste approved KPI scores",
+            "text": "Paste only manager-approved scores into the KPI sheet; never drafts."
+          },
+          {
+            "title": "Enter days worked",
+            "text": "Take them from the closed timesheet."
+          },
+          {
+            "title": "Clear the Check column",
+            "text": "Every flagged row is fixed or annotated with a reason."
+          },
+          {
+            "title": "Approve and save values",
+            "text": "A reviewer other than the preparer checks the control total, then saves a values-only copy."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Extending the template for quarterly P3"
+      },
+      {
+        "type": "p",
+        "text": "Many businesses pay P3 quarterly so KPI scores are more stable. Add a KPI_Q sheet with the approved quarterly score; on the payroll of the last month of the quarter, multiply column H by 3. Other months show 0 in column K. To advance part of it, say 50% of the monthly target, add a “P3 advanced” column and a “P3 settlement” column equal to quarterly P3 minus advances; state in advance what happens if the quarterly result is below the advances, because wage deductions must follow the law and the agreement."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Merging P1 and P2 into one column, so they cannot be separated later.",
+          "Entering KPI as 100 in one place and 100% in another, multiplying P3 a hundredfold.",
+          "No P3 cap, so a mistyped 300% score blows the bonus budget.",
+          "Typing over a formula cell “just this once” and never restoring it.",
+          "Using one file for many months, so updating the lookup changes months already paid."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to move beyond Excel"
+      },
+      {
+        "type": "p",
+        "text": "Excel works for a few dozen people and one preparer. When KPI scores come from many managers, steps change often and history must be kept, the risk of input errors grows fast. HROnline payroll lets you configure salary tables and formulas, allowances, additions and deductions; KPI results are recorded on KPI slips, and employees see their payslips on mobile."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should P3 be prorated by days worked?",
+        "a": "It is a policy choice. Because P3 pays for results, many businesses do not prorate it; if you do, state it in the pay regulation and apply it consistently."
+      },
+      {
+        "q": "How do XLOOKUP and VLOOKUP differ here?",
+        "a": "XLOOKUP names the return column directly, so inserting columns does not break it. VLOOKUP uses a column number and silently returns wrong values after layout changes."
+      },
+      {
+        "q": "Does a KPI below threshold reduce P1 or P2?",
+        "a": "It should not. P1 and P2 are contractual fixed pay; a low KPI only affects P3 under the published regulation."
+      },
+      {
+        "q": "What cap should the P3 factor have?",
+        "a": "Typically 120–150% of target, depending on budget and how stable targets are. A cap keeps the bonus pool under control when targets were set too low."
+      },
+      {
+        "q": "Should each month be saved separately?",
+        "a": "Yes, save a values-only file per month so updating the grade-step lookup never changes figures already paid."
+      },
+      {
+        "q": "Where should the allowance column come from?",
+        "a": "Keep a separate allowance sheet with employee ID, type, amount and whether it is insurable. Column L sums by employee ID with SUMIFS."
+      }
+    ]
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "key": "vneid-and-citizen-id-in-hr",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "employeeProfile",
+  "modules": [
+    "core-hr",
+    "documents",
+    "insurance-tax"
+  ],
+  "related": [
+    "employee-file-checklist",
+    "personal-and-dependant-tax-codes",
+    "employee-personal-data-protection",
+    "first-social-insurance-registration"
+  ],
+  "vi": {
+    "slug": "vneid-cccd-trong-ho-so-nhan-su",
+    "title": "Dùng VNeID và CCCD gắn chip trong hồ sơ nhân sự: thu thập, xác thực và lưu trữ",
+    "description": "Thu thập, xác thực, lưu số định danh và thẻ căn cước gắn chip trong hồ sơ nhân sự: quy trình, bảng ánh xạ dữ liệu cho thuế, BHXH, lương và quy tắc lưu giữ.",
+    "metaTitle": "VNeID và CCCD gắn chip trong hồ sơ nhân sự: thu thập, lưu trữ",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Phòng nhân sự của một nhà máy 600 người vẫn giữ một tủ hồ sơ toàn bản photo căn cước, nhiều bản mờ không đọc được số. Khi cơ quan thuế chuyển sang dùng số định danh cá nhân làm mã số thuế, HR phải nhập lại hàng trăm số từ bản photo, và gần 40 tờ khai bị từ chối vì sai một chữ số hoặc lệch ngày sinh. Cùng tháng, một quản lý ca chụp ảnh căn cước của tổ mình gửi qua nhóm chat để “nộp HR cho nhanh”."
+      },
+      {
+        "type": "p",
+        "text": "Số định danh cá nhân 12 số giờ là khóa chung cho thuế, BHXH và nhiều thủ tục khác. Vì vậy, thu thập đúng một lần và bảo vệ cẩn thận quan trọng hơn trước. Bài này đưa ra quy trình thu thập và xác thực, bảng ánh xạ trường dữ liệu sang thuế, BHXH, bảng lương, và quy tắc lưu giữ phù hợp với Luật Bảo vệ dữ liệu cá nhân."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Phạm vi pháp lý cần đối chiếu",
+        "text": "Bảng dữ liệu đã xác minh của chúng tôi có Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực 01/01/2026 (độ tin cậy trung bình). Các quy định cụ thể của Luật Căn cước 2023 về khai thác thông tin, tính năng xác thực và chia sẻ thông tin qua ứng dụng VNeID cho doanh nghiệp, và mức độ tài khoản định danh điện tử cần thiết, không có trong bảng dữ liệu đó. Hãy kiểm tra văn bản và hướng dẫn hiện hành trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Số định danh dùng ở đâu trong nhân sự"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mục đích",
+          "Trường dữ liệu chính",
+          "Căn cứ hoặc thực tế áp dụng",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Mã số thuế cá nhân",
+            "Số định danh 12 số",
+            "Thông tư 86/2024/TT-BTC, từ 01/07/2025",
+            "Dùng thay mã số thuế 10 số"
+          ],
+          [
+            "Người phụ thuộc",
+            "Số định danh của người phụ thuộc",
+            "Thông tư 86/2024/TT-BTC",
+            "Trẻ em cũng có số định danh"
+          ],
+          [
+            "Hồ sơ BHXH, BHYT",
+            "Số định danh, họ tên, ngày sinh",
+            "Hồ sơ thu của cơ quan BHXH",
+            "Thông tin phải khớp cơ sở dữ liệu dân cư"
+          ],
+          [
+            "Hợp đồng lao động",
+            "Số định danh, ngày cấp, nơi cấp",
+            "BLLĐ 2019 Điều 21 về nội dung hợp đồng",
+            "Cần cập nhật khi đổi thẻ"
+          ],
+          [
+            "Chi lương",
+            "Họ tên đúng theo giấy tờ",
+            "Đối chiếu tên chủ tài khoản",
+            "Tránh lỗi tên không khớp"
+          ],
+          [
+            "Hồ sơ nhân sự",
+            "Bản sao hoặc bản điện tử thẻ căn cước",
+            "BLLĐ 2019 Điều 17",
+            "Không giữ bản gốc"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Hệ quả thực tế: chỉ cần một lỗi ở số định danh hoặc ngày sinh là lỗi lan sang thuế, bảo hiểm và hợp đồng cùng lúc."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình thu thập và xác thực"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Thông báo mục đích và lấy sự đồng ý",
+            "text": "Trong bộ hồ sơ nhận việc, nêu rõ mục đích thu thập (hợp đồng, thuế, BHXH, lương), thời hạn lưu và người được tiếp cận. Ghi nhận sự đồng ý hoặc căn cứ xử lý khác theo Luật 91/2025/QH15."
+          },
+          {
+            "title": "Thu thập trực tiếp từ người lao động",
+            "text": "Người lao động tự nhập thông tin vào biểu mẫu nhận việc hoặc chia sẻ qua kênh chính thức. Không thu qua tin nhắn, nhóm chat."
+          },
+          {
+            "title": "Đối chiếu với giấy tờ",
+            "text": "HR đối chiếu họ tên, ngày sinh, số định danh với thẻ căn cước gốc hoặc thông tin hiển thị trên ứng dụng định danh điện tử của người lao động, rồi trả lại ngay."
+          },
+          {
+            "title": "Nhập một lần, kiểm tra hai lần",
+            "text": "Một người nhập, một người kiểm tra lại số định danh và ngày sinh. Đây là hai trường gây lỗi nhiều nhất."
+          },
+          {
+            "title": "Đồng bộ sang các phân hệ",
+            "text": "Dùng cùng một bản ghi cho thuế, bảo hiểm, hợp đồng và chi lương, không nhập lại ở mỗi nơi."
+          },
+          {
+            "title": "Cập nhật khi có thay đổi",
+            "text": "Khi người lao động đổi thẻ, đổi tên hoặc chỉnh thông tin, cập nhật bản ghi chung và các hồ sơ liên quan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Kiểm tra số định danh trước khi nộp hồ sơ hàng loạt",
+        "text": "Trước kỳ đăng ký người phụ thuộc hoặc quyết toán thuế, xuất danh sách số định danh và ngày sinh gửi từng nhân viên tự xác nhận. Vài phút xác nhận giúp tránh hàng chục tờ khai bị trả về."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: rà soát dữ liệu định danh cho 600 người"
+      },
+      {
+        "type": "p",
+        "text": "Nhà máy trong tình huống đầu bài rà soát lại toàn bộ dữ liệu trước kỳ quyết toán thuế năm 2026."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại lỗi phát hiện",
+          "Số trường hợp",
+          "Cách xử lý"
+        ],
+        "rows": [
+          [
+            "Số định danh sai một chữ số",
+            "23",
+            "Người lao động xác nhận lại, sửa bản ghi chung"
+          ],
+          [
+            "Ngày sinh lệch so với cơ sở dữ liệu dân cư",
+            "11",
+            "Đối chiếu thẻ căn cước, sửa bản ghi"
+          ],
+          [
+            "Tên có dấu sai hoặc thiếu chữ đệm",
+            "6",
+            "Sửa theo giấy tờ"
+          ],
+          [
+            "Vẫn dùng mã số thuế 10 số cũ trong bảng lương",
+            "140",
+            "Chuyển sang số định danh trong hồ sơ thuế"
+          ],
+          [
+            "Ảnh căn cước lưu trên máy cá nhân của quản lý ca",
+            "3 thư mục",
+            "Thu hồi, xóa, nhắc lại quy định"
+          ],
+          [
+            "Bản photo căn cước không còn mục đích lưu",
+            "Toàn bộ tủ hồ sơ cũ",
+            "Lập biên bản tiêu hủy theo quy chế lưu trữ"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau rà soát, số tờ khai bị từ chối ở kỳ sau giảm về gần 0, và tủ photo được thay bằng bản điện tử có phân quyền."
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc lưu giữ và bảo vệ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quy tắc",
+          "Nội dung"
+        ],
+        "rows": [
+          [
+            "Không giữ bản gốc",
+            "BLLĐ 2019 Điều 17 cấm giữ bản chính giấy tờ tùy thân của người lao động"
+          ],
+          [
+            "Lưu tối thiểu",
+            "Chỉ lưu trường cần cho mục đích đã nêu; không lưu ảnh hai mặt thẻ nếu không cần"
+          ],
+          [
+            "Che khi hiển thị",
+            "Số định danh hiển thị dạng che một phần với người không cần biết đủ số"
+          ],
+          [
+            "Phân quyền",
+            "Chỉ HR, kế toán lương được xem đủ; quản lý trực tiếp không cần"
+          ],
+          [
+            "Nhật ký truy cập",
+            "Ghi lại ai xem, ai tải, khi nào"
+          ],
+          [
+            "Thời hạn lưu",
+            "Theo quy chế lưu trữ và yêu cầu thuế, BHXH; hết hạn thì xóa hoặc tiêu hủy có biên bản"
+          ],
+          [
+            "Khi nghỉ việc",
+            "Giữ phần cần cho nghĩa vụ thuế, BHXH còn lại; xóa bản sao không còn mục đích"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Ảnh căn cước trên nhóm chat là sự cố dữ liệu",
+        "text": "Ảnh thẻ căn cước gửi qua nhóm chat có thể được tải xuống, chuyển tiếp và không thu hồi được. Doanh nghiệp nên coi đây là sự cố dữ liệu cá nhân, xử lý theo quy trình nội bộ và hướng dẫn của Luật 91/2025/QH15."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giữ bản gốc thẻ căn cước của người lao động.",
+          "Thu ảnh căn cước qua tin nhắn, nhóm chat, email cá nhân.",
+          "Nhập số định danh nhiều lần ở bảng lương, hồ sơ thuế, hồ sơ BHXH, mỗi nơi một kiểu.",
+          "Không cập nhật khi người lao động đổi thẻ hoặc đổi tên.",
+          "Hiển thị đủ số định danh cho mọi người dùng hệ thống.",
+          "Tiếp tục dùng mã số thuế 10 số cũ sau khi đã chuyển sang số định danh.",
+          "Lưu bản photo vô thời hạn, không có quy chế tiêu hủy."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist dữ liệu định danh"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thông báo mục đích và ghi nhận sự đồng ý trong bộ hồ sơ nhận việc.",
+          "Một bản ghi định danh dùng chung cho thuế, BHXH, hợp đồng, chi lương.",
+          "Hai người nhập và kiểm tra số định danh, ngày sinh.",
+          "Không giữ bản gốc; bản sao lưu ở nơi có phân quyền.",
+          "Số định danh được che khi hiển thị.",
+          "Nhật ký truy cập và thời hạn lưu giữ được thiết lập.",
+          "Rà soát hằng năm trước kỳ quyết toán thuế."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi số định danh nằm trên một bản ghi nhân viên duy nhất, thuế, bảo hiểm và hợp đồng cùng dùng một giá trị đã được kiểm tra. Trên HROnline, số căn cước, số sổ BHXH và mã số thuế được che khi hiển thị, quyền xem theo vai trò, và tài liệu đính kèm có nhật ký xem, tải."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mã số thuế cá nhân có phải là số căn cước không?",
+        "a": "Từ 01/07/2025, theo Thông tư 86/2024/TT-BTC, số định danh cá nhân 12 số được dùng thay mã số thuế cho cá nhân và người phụ thuộc."
+      },
+      {
+        "q": "Doanh nghiệp có được giữ bản gốc căn cước của nhân viên không?",
+        "a": "Không. BLLĐ 2019 Điều 17 cấm người sử dụng lao động giữ bản chính giấy tờ tùy thân của người lao động. Chỉ lưu bản sao hoặc bản điện tử."
+      },
+      {
+        "q": "HR có thể xác thực thông tin qua VNeID không?",
+        "a": "HR có thể đối chiếu thông tin người lao động hiển thị trên ứng dụng định danh điện tử của họ. Các tính năng chia sẻ, xác thực dành cho doanh nghiệp cần đối chiếu Luật Căn cước 2023 và hướng dẫn hiện hành."
+      },
+      {
+        "q": "Có nên lưu ảnh hai mặt thẻ căn cước không?",
+        "a": "Chỉ khi có mục đích cụ thể cần đến. Theo nguyên tắc lưu tối thiểu của Luật 91/2025/QH15, nhiều trường hợp chỉ cần lưu các trường thông tin đã xác minh."
+      },
+      {
+        "q": "Thu ảnh căn cước qua nhóm chat có sao không?",
+        "a": "Có rủi ro lộ dữ liệu cá nhân không thu hồi được. Nên thu qua biểu mẫu hoặc kênh chính thức có phân quyền."
+      },
+      {
+        "q": "Khi nhân viên đổi thẻ căn cước thì HR cần làm gì?",
+        "a": "Cập nhật bản ghi định danh chung, phụ lục hoặc thông tin hợp đồng nếu cần, và kiểm tra hồ sơ thuế, BHXH dùng đúng thông tin mới."
+      }
+    ]
+  },
+  "en": {
+    "slug": "vneid-and-citizen-id-in-hr",
+    "title": "Using VNeID and chip ID cards in HR records: collect, verify and store",
+    "description": "Collect, verify and store ID numbers and chip ID cards in HR records: a workflow, a field map for tax, social insurance and payroll, and retention rules.",
+    "metaTitle": "VNeID and chip ID cards in HR records: collect, verify, store",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "The HR office of a 600-person factory still has a cabinet full of ID card photocopies, many too faded to read. When the tax authority switched to the personal ID number as the tax code, HR had to re-key hundreds of numbers from those copies, and nearly 40 filings were rejected for a wrong digit or a mismatched birth date. The same month, a shift supervisor photographed his team’s ID cards and posted them in a group chat “to get them to HR faster”."
+      },
+      {
+        "type": "p",
+        "text": "The 12-digit personal ID number is now the shared key for tax, social insurance and many other procedures. Capturing it correctly once and protecting it carefully matters more than ever. This article gives a collection and verification workflow, a table mapping the fields to tax, social insurance and payroll, and retention rules in line with the Personal Data Protection Law."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Legal scope to check",
+        "text": "Our verified fact table holds the 2025 Personal Data Protection Law (91/2025/QH15), in force from 1 January 2026 (medium confidence). The specific provisions of the 2023 Identity Law on accessing information, the verification and information-sharing features of the VNeID app for businesses, and the level of electronic ID account needed are not in that table. Check the current texts and guidance before applying them."
+      },
+      {
+        "type": "h2",
+        "text": "Where the ID number is used in HR"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Purpose",
+          "Key field",
+          "Basis or practice",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Personal tax code",
+            "12-digit ID number",
+            "Circular 86/2024/TT-BTC, from 1 July 2025",
+            "Replaces the 10-digit tax code"
+          ],
+          [
+            "Dependants",
+            "Dependant’s ID number",
+            "Circular 86/2024/TT-BTC",
+            "Children have ID numbers too"
+          ],
+          [
+            "Social and health insurance",
+            "ID number, name, date of birth",
+            "Social insurance collection files",
+            "Must match the national population database"
+          ],
+          [
+            "Labour contract",
+            "ID number, issue date and place",
+            "Labour Code 2019 Art. 21 on contract contents",
+            "Update when the card is renewed"
+          ],
+          [
+            "Payroll payment",
+            "Name exactly as on the ID",
+            "Matching the account holder name",
+            "Avoids name-mismatch rejections"
+          ],
+          [
+            "Employee file",
+            "Copy or electronic image of the ID card",
+            "Labour Code 2019 Art. 17",
+            "Never keep the original"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In practice, one error in the ID number or birth date spreads to tax, insurance and the contract at the same time."
+      },
+      {
+        "type": "h2",
+        "text": "Collection and verification workflow"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "State the purpose and obtain consent",
+            "text": "In the onboarding pack, state why the data is collected (contract, tax, insurance, payroll), how long it is kept and who can see it. Record consent or another lawful basis under Law 91/2025/QH15."
+          },
+          {
+            "title": "Collect directly from the employee",
+            "text": "The employee enters the data in the onboarding form or shares it through an official channel. Never collect it by message or group chat."
+          },
+          {
+            "title": "Check against the document",
+            "text": "HR compares name, birth date and ID number with the original card or with what the employee’s electronic ID app displays, then hands the card back at once."
+          },
+          {
+            "title": "Enter once, check twice",
+            "text": "One person enters, another rechecks the ID number and birth date, the two fields that cause most errors."
+          },
+          {
+            "title": "Sync to every module",
+            "text": "Use one record for tax, insurance, contracts and payroll payment instead of re-keying it in each place."
+          },
+          {
+            "title": "Update on change",
+            "text": "When an employee renews a card, changes name or corrects details, update the shared record and the related files."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Check ID numbers before bulk filings",
+        "text": "Before dependant registration or tax finalisation, send each employee their ID number and birth date to confirm. A few minutes of confirmation avoids dozens of rejected filings."
+      },
+      {
+        "type": "h2",
+        "text": "Example: an ID data review for 600 people"
+      },
+      {
+        "type": "p",
+        "text": "The factory in the opening case reviewed all its ID data before the 2026 tax finalisation."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Error found",
+          "Cases",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "ID number off by one digit",
+            "23",
+            "Employee reconfirms; shared record corrected"
+          ],
+          [
+            "Birth date differs from the population database",
+            "11",
+            "Checked against the ID card; record corrected"
+          ],
+          [
+            "Wrong diacritics or missing middle name",
+            "6",
+            "Corrected from the document"
+          ],
+          [
+            "Old 10-digit tax code still used in payroll",
+            "140",
+            "Switched to the ID number in the tax file"
+          ],
+          [
+            "ID photos stored on a shift supervisor’s own device",
+            "3 folders",
+            "Recovered, deleted, rules reissued"
+          ],
+          [
+            "Photocopies with no remaining purpose",
+            "The whole old cabinet",
+            "Destroyed with minutes under the records policy"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After the review, rejected filings in the next cycle fell to almost zero and the photocopy cabinet was replaced by access-controlled electronic copies."
+      },
+      {
+        "type": "h2",
+        "text": "Retention and protection rules"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rule",
+          "Content"
+        ],
+        "rows": [
+          [
+            "No originals",
+            "Labour Code 2019 Art. 17 forbids keeping employees’ original identity documents"
+          ],
+          [
+            "Keep the minimum",
+            "Store only the fields needed for the stated purposes; no two-sided card images unless needed"
+          ],
+          [
+            "Mask on screen",
+            "Show the ID number partly masked to anyone who does not need the full number"
+          ],
+          [
+            "Permissions",
+            "Only HR and payroll see the full number; line managers do not need it"
+          ],
+          [
+            "Access log",
+            "Record who viewed or downloaded what, and when"
+          ],
+          [
+            "Retention period",
+            "Per the records policy and tax and insurance needs; delete or destroy with minutes when it expires"
+          ],
+          [
+            "On exit",
+            "Keep what remaining tax and insurance duties require; delete copies with no further purpose"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "ID photos in a group chat are a data incident",
+        "text": "ID card photos in a group chat can be downloaded, forwarded and never recalled. Treat it as a personal data incident and handle it under your internal process and the guidance under Law 91/2025/QH15."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keeping employees’ original ID cards.",
+          "Collecting ID photos by message, group chat or personal email.",
+          "Keying the ID number separately in payroll, tax and insurance files, each in a different form.",
+          "Not updating records when an employee renews a card or changes name.",
+          "Showing the full ID number to every system user.",
+          "Still using the old 10-digit tax code after the switch to the ID number.",
+          "Keeping photocopies forever with no destruction rule."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "ID data checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Purpose stated and consent recorded in the onboarding pack.",
+          "One ID record shared by tax, insurance, contracts and payroll payment.",
+          "Two people enter and check the ID number and birth date.",
+          "No originals kept; copies stored with access control.",
+          "ID numbers masked on screen.",
+          "Access log and retention periods set.",
+          "An annual review before tax finalisation."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the ID number lives on a single employee record, tax, insurance and contracts all use one checked value. In HROnline ID, social insurance and tax numbers are masked on screen, viewing follows roles, and attached documents carry a view and download log."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the personal tax code the same as the ID number?",
+        "a": "From 1 July 2025, under Circular 86/2024/TT-BTC, the 12-digit personal ID number replaces the tax code for individuals and dependants."
+      },
+      {
+        "q": "May a company keep an employee’s original ID card?",
+        "a": "No. Art. 17 of the 2019 Labour Code forbids employers from keeping employees’ original identity documents. Keep only copies or electronic images."
+      },
+      {
+        "q": "Can HR verify details through VNeID?",
+        "a": "HR can compare the employee’s details with what their electronic ID app displays. Business sharing and verification features should be checked against the 2023 Identity Law and current guidance."
+      },
+      {
+        "q": "Should both sides of the ID card be stored?",
+        "a": "Only for a specific purpose that needs them. Under the minimisation principle of Law 91/2025/QH15, often the verified fields alone are enough."
+      },
+      {
+        "q": "Is collecting ID photos in a group chat a problem?",
+        "a": "Yes, it risks exposing personal data beyond recall. Collect through a form or an official, access-controlled channel."
+      },
+      {
+        "q": "What should HR do when an employee renews their ID card?",
+        "a": "Update the shared ID record and the contract details if needed, and check that tax and insurance files use the new information."
+      }
+    ]
+  }
+}

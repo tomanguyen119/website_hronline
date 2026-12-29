@@ -1,0 +1,857 @@
+{
+  "key": "performance-pay-p3-kpi",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiResults",
+  "modules": [
+    "payroll",
+    "performance"
+  ],
+  "related": [
+    "linking-performance-and-pay",
+    "kpi-guide",
+    "3p-pay-implementation",
+    "kpi-scoring-formula",
+    "3p-payroll-excel-template"
+  ],
+  "vi": {
+    "slug": "luong-hieu-qua-p3-theo-kpi",
+    "title": "Lương hiệu quả P3: cách tính theo điểm KPI",
+    "description": "Cách tính lương P3 theo KPI: theo mức mục tiêu hay theo quỹ, ngưỡng và trần chi trả, ví dụ ở KPI 70%, 100%, 120% và chọn trả theo tháng hay quý.",
+    "metaTitle": "Lương P3 là gì: cách tính lương hiệu quả theo điểm KPI",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuối quý, phòng nhân sự nhận bảng điểm KPI và phải trả lời ngay: người đạt 85% được bao nhiêu P3, người vượt 130% có được nhận gấp đôi không, và tổng cộng có vượt ngân sách thưởng không? Nếu quy chế chỉ ghi “P3 = lương × % hoàn thành KPI”, câu trả lời thường là: hầu như ai cũng nhận gần đủ, người giỏi không khác biệt mấy, còn quỹ thưởng thì không ai kiểm soát. P3 là phần lương hiệu quả, và một công thức tốt phải làm được hai việc cùng lúc: tạo khác biệt rõ giữa các mức kết quả và giữ tổng chi trong giới hạn."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết so sánh hai cách tính P3 (theo mức mục tiêu cá nhân và theo quỹ), cách đặt ngưỡng và trần, ví dụ tại các mức KPI 70%, 100% và 120%, và cách chọn chi trả theo tháng hay theo quý. Mọi con số là ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "P3 là gì và khác thưởng cuối năm thế nào"
+      },
+      {
+        "type": "p",
+        "text": "P3 là phần thu nhập biến đổi gắn trực tiếp với kết quả công việc của từng kỳ, đo bằng điểm KPI hoặc kết quả mục tiêu. Khác với thưởng Tết hay tháng lương thứ 13 vốn thường dựa vào kết quả chung của năm và quyết định của ban lãnh đạo, P3 có công thức công bố trước: nhân viên biết đạt bao nhiêu điểm thì nhận bao nhiêu. Mỗi ngạch thường có một mức P3 mục tiêu, tức số tiền nhận được khi đạt đúng 100% KPI, ví dụ 10–15% tổng thu nhập với nhân viên văn phòng và 25–40% với nhân viên kinh doanh."
+      },
+      {
+        "type": "h2",
+        "text": "Cách 1: theo mức mục tiêu cá nhân"
+      },
+      {
+        "type": "p",
+        "text": "Công thức: P3 thực nhận = P3 mục tiêu × hệ số chi trả. Hệ số chi trả không bằng điểm KPI mà được đọc từ một đường chi trả có ngưỡng, điểm mục tiêu và trần. Ví dụ đường chi trả dưới đây:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điểm KPI",
+          "Hệ số chi trả",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Dưới 70%",
+            "0%",
+            "Dưới ngưỡng, không có P3"
+          ],
+          [
+            "70%",
+            "50%",
+            "Ngưỡng tối thiểu"
+          ],
+          [
+            "85%",
+            "75%",
+            "Tăng tuyến tính từ ngưỡng đến mục tiêu"
+          ],
+          [
+            "100%",
+            "100%",
+            "Đạt mục tiêu"
+          ],
+          [
+            "110%",
+            "125%",
+            "Mỗi 1% vượt được thêm 2,5%"
+          ],
+          [
+            "120% trở lên",
+            "150%",
+            "Trần chi trả"
+          ]
+        ],
+        "caption": "Ví dụ minh họa đường chi trả."
+      },
+      {
+        "type": "p",
+        "text": "Trong Excel, nếu điểm KPI ở ô K2, hệ số chi trả là: =IF(K2<0.7,0,IF(K2<=1,0.5+(K2-0.7)*5/3,MIN(1.5,1+(K2-1)*2.5))). Với một nhân viên có P3 mục tiêu 2.000.000 đồng/tháng:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điểm KPI",
+          "Hệ số",
+          "P3 thực nhận",
+          "Nếu tính thẳng lương × % KPI"
+        ],
+        "rows": [
+          [
+            "65%",
+            "0%",
+            "0",
+            "1.300.000"
+          ],
+          [
+            "70%",
+            "50%",
+            "1.000.000",
+            "1.400.000"
+          ],
+          [
+            "100%",
+            "100%",
+            "2.000.000",
+            "2.000.000"
+          ],
+          [
+            "120%",
+            "150%",
+            "3.000.000",
+            "2.400.000"
+          ],
+          [
+            "140%",
+            "150%",
+            "3.000.000",
+            "2.800.000"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng/tháng."
+      },
+      {
+        "type": "p",
+        "text": "So với cách tính thẳng, đường chi trả trả ít hơn cho kết quả thấp và nhiều hơn cho kết quả vượt mục tiêu. Đó chính là thông điệp bạn muốn gửi. Trần 150% bảo vệ doanh nghiệp khỏi trường hợp chỉ tiêu đặt quá thấp hoặc nhập sai điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Cách 2: theo quỹ P3"
+      },
+      {
+        "type": "p",
+        "text": "Cách này phù hợp khi doanh nghiệp muốn tổng P3 gắn với kết quả chung. Bước một, xác định quỹ của kỳ: tổng P3 mục tiêu của bộ phận nhân với hệ số kết quả công ty hoặc bộ phận. Bước hai, mỗi người có điểm phân bổ bằng P3 mục tiêu nhân hệ số chi trả cá nhân. Bước ba, chia quỹ theo tỷ lệ điểm."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: một phòng năm người, công ty đạt 110% chỉ tiêu lợi nhuận quý nên quỹ bằng 24.000.000 × 1,1 = 26.400.000 đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "P3 mục tiêu quý",
+          "KPI",
+          "Hệ số",
+          "Điểm phân bổ",
+          "P3 nhận"
+        ],
+        "rows": [
+          [
+            "A",
+            "6.000.000",
+            "120%",
+            "150%",
+            "9.000.000",
+            "10.386.885"
+          ],
+          [
+            "B",
+            "6.000.000",
+            "100%",
+            "100%",
+            "6.000.000",
+            "6.924.590"
+          ],
+          [
+            "C",
+            "4.500.000",
+            "100%",
+            "100%",
+            "4.500.000",
+            "5.193.443"
+          ],
+          [
+            "D",
+            "4.500.000",
+            "85%",
+            "75%",
+            "3.375.000",
+            "3.895.082"
+          ],
+          [
+            "E",
+            "3.000.000",
+            "65%",
+            "0%",
+            "0",
+            "0"
+          ],
+          [
+            "Tổng",
+            "24.000.000",
+            "",
+            "",
+            "22.875.000",
+            "26.400.000"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng. P3 nhận = quỹ × điểm phân bổ cá nhân ÷ tổng điểm."
+      },
+      {
+        "type": "p",
+        "text": "Ưu điểm: tổng chi luôn bằng quỹ, không bao giờ vượt ngân sách. Nhược điểm: phần nhận của mỗi người phụ thuộc vào kết quả của người khác, nên khó dự đoán hơn. Ở ví dụ trên, vì E không đạt ngưỡng, bốn người còn lại nhận nhiều hơn mức tính theo cách 1. Một số doanh nghiệp không chia lại phần không dùng mà giữ lại quỹ để tránh việc nhân viên có lợi khi đồng nghiệp làm kém."
+      },
+      {
+        "type": "h2",
+        "text": "Chọn cách nào"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Theo mục tiêu cá nhân",
+          "Theo quỹ"
+        ],
+        "rows": [
+          [
+            "Dễ hiểu với nhân viên",
+            "Cao",
+            "Trung bình"
+          ],
+          [
+            "Kiểm soát ngân sách",
+            "Cần trần và mô phỏng",
+            "Tự động"
+          ],
+          [
+            "Gắn với kết quả công ty",
+            "Không, trừ khi thêm điều kiện",
+            "Có"
+          ],
+          [
+            "Phù hợp với",
+            "Kinh doanh, sản xuất, chỉ tiêu cá nhân rõ",
+            "Khối văn phòng, quản lý, kết quả phụ thuộc nhóm"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp kết hợp: dùng cách 1 nhưng thêm điều kiện cổng, ví dụ nếu công ty đạt dưới 80% chỉ tiêu lợi nhuận thì mọi P3 nhân thêm 0,5. Điều kiện này phải công bố trước kỳ, không áp dụng hồi tố."
+      },
+      {
+        "type": "h2",
+        "text": "Trả theo tháng hay theo quý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Theo tháng",
+          "Theo quý"
+        ],
+        "rows": [
+          [
+            "Phù hợp",
+            "Kinh doanh, sản xuất, dịch vụ có số liệu hằng tháng",
+            "Văn phòng, dự án, quản lý cấp trung"
+          ],
+          [
+            "Ưu điểm",
+            "Phản hồi nhanh, gắn chặt với hành vi",
+            "Điểm ổn định, ít bị ảnh hưởng mùa vụ"
+          ],
+          [
+            "Rủi ro",
+            "Tốn công đánh giá, dễ chạy theo ngắn hạn",
+            "Động lực giảm ở giữa quý"
+          ],
+          [
+            "Cách giảm rủi ro",
+            "Dùng ít chỉ tiêu, lấy dữ liệu tự động",
+            "Ứng trước một phần hằng tháng, quyết toán cuối quý"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "P3 thường được xây dựng như một khoản thưởng theo kết quả, nên cần được quy định trong quy chế lương, thưởng của doanh nghiệp và công bố công khai. Quy định của Bộ luật Lao động 2019 về thưởng và việc tham khảo ý kiến tổ chức đại diện người lao động khi ban hành quy chế thưởng cần được đối chiếu văn bản hiện hành. Khoản P3 là thu nhập từ tiền lương, tiền công chịu thuế TNCN; kiểm tra thời điểm xác định thu nhập theo hướng dẫn của Luật Thuế TNCN 2025.",
+        "title": "Căn cứ pháp lý của P3"
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình thiết kế P3"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đặt P3 mục tiêu theo ngạch",
+            "text": "Xác định tỷ lệ P3 trên tổng thu nhập cho từng nhóm vị trí."
+          },
+          {
+            "title": "Vẽ đường chi trả",
+            "text": "Chọn ngưỡng, điểm mục tiêu, độ dốc và trần; ghi bằng công thức."
+          },
+          {
+            "title": "Chọn cách 1, cách 2 hoặc kết hợp",
+            "text": "Quyết định có điều kiện cổng theo kết quả công ty hay không."
+          },
+          {
+            "title": "Mô phỏng với dữ liệu kỳ trước",
+            "text": "Áp dụng công thức lên điểm KPI thật của một hoặc hai kỳ để xem tổng chi và phân bố."
+          },
+          {
+            "title": "Chọn chu kỳ chi trả",
+            "text": "Tháng, quý hay kết hợp ứng trước và quyết toán."
+          },
+          {
+            "title": "Đưa vào quy chế và công bố",
+            "text": "Ghi rõ điều kiện nhận, cách xử lý người mới vào, nghỉ việc giữa kỳ, nghỉ thai sản."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các trường hợp đặc biệt cần ghi trong quy chế"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường hợp",
+          "Cách xử lý phổ biến",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Mới vào giữa kỳ",
+            "Tính theo tỷ lệ số ngày làm việc trong kỳ; dưới 30 ngày thì không tính",
+            "Nếu đang thử việc, ghi rõ có áp dụng P3 hay không"
+          ],
+          [
+            "Nghỉ việc trước ngày chi trả",
+            "Quy định rõ có trả phần P3 của kỳ đã làm hay không",
+            "Điều kiện bất lợi cho người lao động cần được đối chiếu pháp luật trước khi áp dụng"
+          ],
+          [
+            "Nghỉ thai sản, nghỉ ốm dài",
+            "Tính theo thời gian thực làm việc trong kỳ",
+            "Không dùng việc nghỉ theo chế độ làm lý do hạ điểm KPI"
+          ],
+          [
+            "Chuyển vị trí giữa kỳ",
+            "Tính riêng từng phần theo P3 mục tiêu và KPI của mỗi vị trí",
+            "Quản lý cũ và mới cùng xác nhận kết quả"
+          ],
+          [
+            "Điểm KPI đang khiếu nại",
+            "Tạm trả theo điểm đã duyệt, điều chỉnh ở kỳ sau nếu thay đổi",
+            "Đặt thời hạn giải quyết khiếu nại"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Giải thích P3 cho nhân viên"
+      },
+      {
+        "type": "p",
+        "text": "Một công thức đúng vẫn có thể thất bại nếu nhân viên không hiểu. Trước kỳ đầu tiên, mỗi người nên nhận một bảng tóm tắt gồm P3 mục tiêu của mình, đường chi trả và ba ví dụ tính sẵn. Trong buổi trao đổi mục tiêu đầu kỳ, quản lý chỉ cho nhân viên thấy họ cần đạt bao nhiêu để qua ngưỡng và bao nhiêu để chạm trần. Sau mỗi kỳ, phiếu lương tách riêng dòng P3, ghi điểm KPI và hệ số áp dụng, để nhân viên tự kiểm tra được con số mà không phải hỏi phòng nhân sự."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng thẳng phần trăm KPI làm hệ số, không có ngưỡng và trần.",
+          "Thay đổi đường chi trả sau khi kỳ đã bắt đầu.",
+          "P3 mục tiêu quá nhỏ so với tổng thu nhập, khiến khác biệt không đủ tạo động lực.",
+          "Không mô phỏng, đến khi chi mới biết vượt ngân sách.",
+          "Không quy định trường hợp nghỉ việc, chuyển vị trí giữa kỳ."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "P3 mục tiêu theo ngạch đã được duyệt.",
+          "Đường chi trả có ngưỡng, mục tiêu, trần và công thức viết sẵn.",
+          "Đã mô phỏng tổng chi với dữ liệu thật.",
+          "Quy chế ghi chu kỳ chi trả và các trường hợp đặc biệt.",
+          "Điểm KPI dùng để tính P3 là điểm đã được phê duyệt."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline quản lý kế hoạch KPI, phiếu KPI với tiêu chí và kết quả, còn phân hệ tính lương cho phép cấu hình công thức và các khoản cộng nên công thức P3 có thể được khai báo một lần thay vì tính tay mỗi kỳ."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lương P3 là gì?",
+        "a": "P3 là phần lương hiệu quả trong cấu trúc 3P, trả theo kết quả công việc từng kỳ, thường đo bằng điểm KPI, với công thức được công bố trước."
+      },
+      {
+        "q": "Có nên đặt ngưỡng tối thiểu cho P3?",
+        "a": "Nên. Ngưỡng 60–80% cho thấy kết quả quá thấp không được thưởng và giúp tập trung quỹ cho người đạt mục tiêu."
+      },
+      {
+        "q": "Trần chi trả bao nhiêu là hợp lý?",
+        "a": "Thường 120–200% P3 mục tiêu. Chỉ tiêu càng khó dự đoán thì trần càng nên thấp."
+      },
+      {
+        "q": "Người mới vào giữa kỳ tính P3 thế nào?",
+        "a": "Thường tính theo tỷ lệ thời gian làm việc trong kỳ, hoặc không tính nếu làm dưới một số ngày tối thiểu. Ghi rõ trong quy chế."
+      },
+      {
+        "q": "P3 có tính vào lương đóng bảo hiểm không?",
+        "a": "P3 biến đổi theo KPI thường được coi là thưởng, nhưng tên gọi và cách ghi trong hợp đồng có thể ảnh hưởng; cần đối chiếu Luật BHXH 2024 Điều 31 và hướng dẫn hiện hành."
+      },
+      {
+        "q": "Có thể trả P3 theo quý nhưng ứng trước hằng tháng không?",
+        "a": "Có. Ứng một phần P3 mục tiêu mỗi tháng và quyết toán cuối quý; cần quy định trước cách xử lý khi kết quả quý thấp hơn số đã ứng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "performance-pay-p3-kpi",
+    "title": "Performance pay (P3): how to calculate it from KPI scores",
+    "description": "How to calculate P3 from KPI: individual target or pool, thresholds and caps, examples at 70%, 100% and 120% KPI, and monthly versus quarterly payout.",
+    "metaTitle": "P3 performance pay: calculating it from KPI scores",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "At quarter end HR receives the KPI scores and must answer at once: what does someone at 85% get, does someone at 130% get double, and does the total exceed the bonus budget? If the policy only says “P3 = salary × KPI %”, the usual result is that almost everyone gets nearly full pay, top performers barely stand out and nobody controls the bonus pool. P3 is performance pay, and a good formula must do two things at once: separate results clearly and keep total spend within limits."
+      },
+      {
+        "type": "p",
+        "text": "This guide compares two ways to calculate P3 (individual target and pool), how to set thresholds and caps, examples at 70%, 100% and 120% KPI, and how to choose monthly or quarterly payout. All figures are illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "What P3 is and how it differs from a year-end bonus"
+      },
+      {
+        "type": "p",
+        "text": "P3 is variable pay tied directly to each period's results, measured by KPI scores or goal results. Unlike a Tet bonus or 13th-month pay, which usually depend on the year and leadership's decision, P3 has a formula published in advance: people know what score earns what amount. Each grade usually has a P3 target, the amount paid at exactly 100% KPI, for example 10–15% of total pay for office staff and 25–40% for sales."
+      },
+      {
+        "type": "h2",
+        "text": "Method 1: individual target"
+      },
+      {
+        "type": "p",
+        "text": "Formula: P3 paid = P3 target × payout factor. The payout factor is not the KPI score itself; it is read from a payout curve with a threshold, a target point and a cap. Example curve:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI score",
+          "Payout factor",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Below 70%",
+            "0%",
+            "Below threshold, no P3"
+          ],
+          [
+            "70%",
+            "50%",
+            "Threshold"
+          ],
+          [
+            "85%",
+            "75%",
+            "Linear from threshold to target"
+          ],
+          [
+            "100%",
+            "100%",
+            "Target"
+          ],
+          [
+            "110%",
+            "125%",
+            "Each 1% above adds 2.5%"
+          ],
+          [
+            "120% and above",
+            "150%",
+            "Cap"
+          ]
+        ],
+        "caption": "Illustrative payout curve."
+      },
+      {
+        "type": "p",
+        "text": "In Excel, with the KPI score in K2, the payout factor is: =IF(K2<0.7,0,IF(K2<=1,0.5+(K2-0.7)*5/3,MIN(1.5,1+(K2-1)*2.5))). For an employee with a P3 target of VND 2,000,000/month:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI score",
+          "Factor",
+          "P3 paid",
+          "If simply target × KPI %"
+        ],
+        "rows": [
+          [
+            "65%",
+            "0%",
+            "0",
+            "1,300,000"
+          ],
+          [
+            "70%",
+            "50%",
+            "1,000,000",
+            "1,400,000"
+          ],
+          [
+            "100%",
+            "100%",
+            "2,000,000",
+            "2,000,000"
+          ],
+          [
+            "120%",
+            "150%",
+            "3,000,000",
+            "2,400,000"
+          ],
+          [
+            "140%",
+            "150%",
+            "3,000,000",
+            "2,800,000"
+          ]
+        ],
+        "caption": "Illustrative, VND/month."
+      },
+      {
+        "type": "p",
+        "text": "Compared with the straight method, the curve pays less for weak results and more for exceeding target, which is the message you want to send. The 150% cap protects you when targets were set too low or a score is mistyped."
+      },
+      {
+        "type": "h2",
+        "text": "Method 2: bonus pool"
+      },
+      {
+        "type": "p",
+        "text": "This suits businesses that want total P3 tied to overall results. Step one: set the period's pool as the unit's total P3 target times a company or unit result factor. Step two: each person's allocation points are their P3 target times their payout factor. Step three: split the pool in proportion to points."
+      },
+      {
+        "type": "p",
+        "text": "Example: a five-person team; the company reached 110% of its quarterly profit target, so the pool is 24,000,000 × 1.1 = VND 26,400,000."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Quarterly P3 target",
+          "KPI",
+          "Factor",
+          "Points",
+          "P3 paid"
+        ],
+        "rows": [
+          [
+            "A",
+            "6,000,000",
+            "120%",
+            "150%",
+            "9,000,000",
+            "10,386,885"
+          ],
+          [
+            "B",
+            "6,000,000",
+            "100%",
+            "100%",
+            "6,000,000",
+            "6,924,590"
+          ],
+          [
+            "C",
+            "4,500,000",
+            "100%",
+            "100%",
+            "4,500,000",
+            "5,193,443"
+          ],
+          [
+            "D",
+            "4,500,000",
+            "85%",
+            "75%",
+            "3,375,000",
+            "3,895,082"
+          ],
+          [
+            "E",
+            "3,000,000",
+            "65%",
+            "0%",
+            "0",
+            "0"
+          ],
+          [
+            "Total",
+            "24,000,000",
+            "",
+            "",
+            "22,875,000",
+            "26,400,000"
+          ]
+        ],
+        "caption": "Illustrative, VND. P3 paid = pool × own points ÷ total points."
+      },
+      {
+        "type": "p",
+        "text": "Advantage: total spend always equals the pool. Drawback: each person's share depends on others' results, so it is less predictable. Above, because E missed the threshold, the other four receive more than under method 1. Some businesses do not redistribute unused amounts and keep them, so nobody benefits from a colleague's weak result."
+      },
+      {
+        "type": "h2",
+        "text": "Which method to choose"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Individual target",
+          "Pool"
+        ],
+        "rows": [
+          [
+            "Easy for staff to understand",
+            "High",
+            "Medium"
+          ],
+          [
+            "Budget control",
+            "Needs a cap and simulation",
+            "Built in"
+          ],
+          [
+            "Linked to company results",
+            "No, unless a gate is added",
+            "Yes"
+          ],
+          [
+            "Suited to",
+            "Sales, production, clear individual targets",
+            "Office, managers, team-dependent results"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Many combine them: use method 1 with a gate, for example if the company reaches under 80% of profit target, all P3 is multiplied by 0.5. Announce the gate before the period; never apply it retroactively."
+      },
+      {
+        "type": "h2",
+        "text": "Monthly or quarterly payout"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Monthly",
+          "Quarterly"
+        ],
+        "rows": [
+          [
+            "Fits",
+            "Sales, production, services with monthly data",
+            "Office, projects, middle managers"
+          ],
+          [
+            "Advantage",
+            "Fast feedback, close link to behaviour",
+            "Stable scores, less seasonal noise"
+          ],
+          [
+            "Risk",
+            "Heavy review workload, short-termism",
+            "Motivation dips mid-quarter"
+          ],
+          [
+            "Mitigation",
+            "Few indicators, automated data",
+            "Advance part monthly, settle at quarter end"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "text": "P3 is usually designed as a results-based bonus, so it belongs in the company's pay and bonus regulation and must be published. Check the current text of the 2019 Labour Code on bonuses and on consulting the employee representative when issuing a bonus regulation. P3 is employment income subject to PIT; check when it is recognised under the 2025 PIT Law guidance.",
+        "title": "Legal basis for P3"
+      },
+      {
+        "type": "h2",
+        "text": "Designing P3 step by step"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Set P3 targets by grade",
+            "text": "Decide the P3 share of total pay for each role group."
+          },
+          {
+            "title": "Draw the payout curve",
+            "text": "Choose threshold, target, slope and cap; write it as a formula."
+          },
+          {
+            "title": "Choose method 1, 2 or a mix",
+            "text": "Decide whether a company-results gate applies."
+          },
+          {
+            "title": "Simulate with past data",
+            "text": "Apply the formula to real KPI scores from one or two past periods to see total cost and spread."
+          },
+          {
+            "title": "Choose the payout cycle",
+            "text": "Monthly, quarterly or advance plus settlement."
+          },
+          {
+            "title": "Put it in the regulation and publish",
+            "text": "State eligibility and how joiners, leavers and maternity leave are handled."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Special cases to write into the regulation"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Case",
+          "Common treatment",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Joins mid-period",
+            "Prorate by days worked; none below 30 days",
+            "State whether probation staff are eligible"
+          ],
+          [
+            "Leaves before payout date",
+            "State clearly whether the earned share is paid",
+            "Conditions unfavourable to employees should be checked against the law first"
+          ],
+          [
+            "Maternity or long sick leave",
+            "Prorate by time actually worked",
+            "Never lower KPI scores because of statutory leave"
+          ],
+          [
+            "Role change mid-period",
+            "Calculate each part on that role's target and KPI",
+            "Old and new managers both confirm results"
+          ],
+          [
+            "KPI score under dispute",
+            "Pay on the approved score, adjust next period if it changes",
+            "Set a deadline for resolving disputes"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Explaining P3 to employees"
+      },
+      {
+        "type": "p",
+        "text": "A correct formula can still fail if people do not understand it. Before the first period, give each person a summary with their P3 target, the payout curve and three pre-calculated examples. In the goal-setting conversation, the manager shows what is needed to pass the threshold and to reach the cap. After each period, the payslip shows P3 on its own line with the KPI score and factor, so people can check the figure without asking HR."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Using the KPI percentage directly as the factor, without threshold or cap.",
+          "Changing the payout curve after the period has started.",
+          "A P3 target too small relative to total pay, so differences do not motivate.",
+          "No simulation, so overspend is discovered at payout.",
+          "No rules for leavers or role changes mid-period."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "P3 targets by grade are approved.",
+          "The payout curve has a threshold, target, cap and a written formula.",
+          "Total cost has been simulated with real data.",
+          "The regulation states the payout cycle and special cases.",
+          "Only approved KPI scores feed P3."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline manages KPI plans and KPI slips with criteria and results, and its payroll lets you configure formulas and additions so the P3 formula can be set up once instead of calculated by hand each period."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is P3 pay?",
+        "a": "P3 is the performance part of 3P pay, paid on each period's results, usually measured by KPI, with a formula published in advance."
+      },
+      {
+        "q": "Should P3 have a threshold?",
+        "a": "Yes. A 60–80% threshold signals that very weak results earn no bonus and concentrates the pool on people who reach target."
+      },
+      {
+        "q": "What cap is reasonable?",
+        "a": "Usually 120–200% of the P3 target. The less predictable the targets, the lower the cap should be."
+      },
+      {
+        "q": "How is P3 handled for mid-period joiners?",
+        "a": "Usually prorated by time worked in the period, or excluded below a minimum number of days. State it in the regulation."
+      },
+      {
+        "q": "Is P3 part of the insurance salary?",
+        "a": "A KPI-based P3 is usually treated as a bonus, but its name and contract wording matter; check Article 31 of the 2024 Social Insurance Law and current guidance."
+      },
+      {
+        "q": "Can P3 be quarterly with monthly advances?",
+        "a": "Yes. Advance part of the target monthly and settle at quarter end; set out in advance what happens if the quarter's result is below the advances."
+      }
+    ]
+  }
+}

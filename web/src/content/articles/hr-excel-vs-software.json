@@ -1,0 +1,1041 @@
+{
+  "key": "hr-excel-vs-software",
+  "published": "2026-11-09",
+  "updated": "2026-12-27",
+  "cover": "employees",
+  "modules": [
+    "core-hr"
+  ],
+  "related": [
+    "choosing-hr-software",
+    "hr-software-pricing",
+    "employee-records-software",
+    "popular-hr-software-types",
+    "hr-digital-transformation",
+    "payroll-software-guide"
+  ],
+  "vi": {
+    "slug": "phan-mem-quan-ly-nhan-su-excel",
+    "title": "Quản lý nhân sự bằng Excel hay phần mềm: khi nào nên chuyển đổi và cách chuyển",
+    "description": "Excel hay phần mềm nhân sự: ưu nhược điểm, 8 dấu hiệu nên chuyển, cách tổ chức Excel an toàn nếu chưa chuyển, quy trình chuyển dữ liệu 5 bước.",
+    "metaTitle": "Quản lý nhân sự bằng Excel hay phần mềm: khi nào nên chuyển",
+    "category": "digital",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chị kế toán kiêm nhân sự của một công ty thương mại 70 người giữ file “Luong_2026_final_v7.xlsx” với 14 sheet và hàng trăm công thức nối nhau. Tháng 7, khi mức trần đóng BHXH thay đổi, chị cập nhật ô tham số ở sheet Bảo hiểm nhưng quên một công thức được gõ cứng số cũ ở sheet Tổng hợp. Mười hai nhân viên lương cao bị tính sai bảo hiểm trong ba tháng liền. Tháng 10, chị nghỉ thai sản. Người thay thế mở file và mất một tuần chỉ để hiểu sheet nào lấy dữ liệu từ đâu; kỳ lương tháng 10 trả trễ năm ngày."
+      },
+      {
+        "type": "p",
+        "text": "Excel không có lỗi. Nó là công cụ linh hoạt và quen thuộc, phù hợp với nhiều doanh nghiệp nhỏ. Vấn đề xuất hiện khi số người, số quy tắc và số người cùng sửa file vượt quá khả năng kiểm soát của một bảng tính. Bài viết giúp xác định khi nào Excel vẫn đủ, khi nào nên chuyển, cách tổ chức Excel cho an toàn nếu chưa chuyển, cách ước tính thời gian đang dành cho Excel và quy trình chuyển dữ liệu năm bước."
+      },
+      {
+        "type": "h2",
+        "text": "Ưu và nhược điểm của quản lý nhân sự bằng Excel"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ưu điểm",
+          "Nhược điểm"
+        ],
+        "rows": [
+          [
+            "Có sẵn, không tốn chi phí bản quyền thêm",
+            "Dữ liệu nằm ở nhiều file, nhiều bản sao"
+          ],
+          [
+            "Linh hoạt, tự thiết kế công thức",
+            "Công thức dễ bị sửa, ghi đè, gõ cứng số"
+          ],
+          [
+            "Ai cũng biết dùng cơ bản",
+            "Phụ thuộc vào người tạo file"
+          ],
+          [
+            "Phù hợp khi ít người, ít quy tắc",
+            "Không có quy trình duyệt, lịch sử thay đổi hạn chế"
+          ],
+          [
+            "Xuất báo cáo nhanh với dữ liệu nhỏ",
+            "Phân quyền chỉ theo file, mật khẩu"
+          ],
+          [
+            "—",
+            "Nhân viên không tự xem được bảng công, phiếu lương"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "So sánh Excel và phần mềm quản lý nhân sự"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "excel-vs-hrm",
+          "kind": "matrix",
+          "title": "So sánh Excel và phần mềm quản lý nhân sự",
+          "caption": "So sánh theo đặc điểm chung; mức độ cụ thể phụ thuộc cách tổ chức file Excel và phần mềm được chọn.",
+          "alt": "Bảng so sánh Excel và phần mềm quản lý nhân sự theo nguồn dữ liệu, lịch sử thay đổi, phân quyền, phê duyệt, tự phục vụ và cập nhật quy định.",
+          "corner": "Tiêu chí",
+          "columns": [
+            "Excel",
+            "Phần mềm nhân sự"
+          ],
+          "rows": [
+            {
+              "label": "Nguồn dữ liệu",
+              "cells": [
+                "Nhiều file, nhiều bản",
+                "Một cơ sở dữ liệu"
+              ]
+            },
+            {
+              "label": "Lịch sử thay đổi",
+              "cells": [
+                "Hạn chế",
+                "Nhật ký theo người, thời điểm"
+              ]
+            },
+            {
+              "label": "Phân quyền",
+              "cells": [
+                "Theo file, mật khẩu",
+                "Theo vai trò, phạm vi"
+              ]
+            },
+            {
+              "label": "Phê duyệt đơn từ",
+              "cells": [
+                "Giấy, email",
+                "Trực tuyến, trên điện thoại"
+              ]
+            },
+            {
+              "label": "Tự phục vụ",
+              "cells": [
+                "Không có",
+                "Bảng công, phiếu lương"
+              ]
+            },
+            {
+              "label": "Cập nhật quy định",
+              "cells": [
+                "Sửa tay nhiều nơi",
+                "Cấu hình tập trung"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào Excel vẫn là lựa chọn hợp lý?"
+      },
+      {
+        "type": "p",
+        "text": "Không phải doanh nghiệp nào cũng cần chuyển ngay. Excel vẫn hợp lý khi:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điều kiện",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Dưới khoảng 20–30 người, một địa điểm",
+            "Văn phòng tư vấn, cửa hàng nhỏ"
+          ],
+          [
+            "Lương cố định, ít phụ cấp, ít làm thêm giờ",
+            "Nhân viên văn phòng giờ hành chính"
+          ],
+          [
+            "Một người phụ trách, có người dự phòng hiểu file",
+            "Kế toán và giám đốc cùng nắm"
+          ],
+          [
+            "Biến động nhân sự thấp",
+            "Vài người vào, nghỉ mỗi năm"
+          ],
+          [
+            "File đã được tổ chức theo nguyên tắc ở phần dưới",
+            "Có sheet tham số, khóa công thức, lưu bản chốt"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ngược lại, một công ty 30 người nhưng có ba ca, làm thêm giờ nhiều và lương khoán sản phẩm có thể cần phần mềm sớm hơn một công ty 80 người làm giờ hành chính."
+      },
+      {
+        "type": "h2",
+        "text": "Tám dấu hiệu doanh nghiệp nên chuyển sang phần mềm"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Trên khoảng 50 nhân viên, hoặc có từ hai chi nhánh, nhiều ca trở lên.",
+          "Chốt lương mất trên 3 ngày làm việc sau khi khóa công.",
+          "Mỗi kỳ lương có trên 3–5 phiếu điều chỉnh sau khi đã trả.",
+          "Đơn nghỉ, làm thêm giờ vẫn trên giấy, nhập tay vào bảng công.",
+          "Chỉ một người hiểu toàn bộ file lương.",
+          "Nhân viên thường xuyên hỏi HR về ngày phép còn lại, chi tiết phiếu lương.",
+          "Mỗi lần luật thay đổi tham số, phải sửa nhiều sheet, nhiều file.",
+          "Ban giám đốc cần báo cáo nhân sự nhưng mỗi lần phải ghép tay nhiều ngày."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu doanh nghiệp có từ ba dấu hiệu trở lên, chi phí và rủi ro của Excel thường đã vượt lợi ích của việc không thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: ước tính thời gian dành cho Excel mỗi tháng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Công việc",
+          "Giờ/tháng (công ty 70 người)"
+        ],
+        "rows": [
+          [
+            "Nhập dữ liệu chấm công từ máy, đối chiếu",
+            "6"
+          ],
+          [
+            "Nhập đơn nghỉ, làm thêm giờ từ giấy, email",
+            "5"
+          ],
+          [
+            "Cập nhật nhân viên mới, nghỉ việc, thay đổi lương",
+            "3"
+          ],
+          [
+            "Tính lương, kiểm tra công thức",
+            "6"
+          ],
+          [
+            "Sửa lỗi, trả lời thắc mắc của nhân viên",
+            "4"
+          ],
+          [
+            "Lập báo cáo BHXH, thuế, báo cáo cho ban giám đốc",
+            "6"
+          ],
+          [
+            "Tổng",
+            "30"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với chi phí giờ khoảng 110.000 đồng, 30 giờ tương đương 3,3 triệu đồng/tháng, gần 40 triệu đồng/năm, chưa kể rủi ro sai sót như ở tình huống đầu bài. Phần mềm không làm thời gian này bằng 0, nhưng phần nhập lại và đối chiếu thường giảm rõ rệt. Hãy ghi lại giờ thật trong một kỳ lương trước khi quyết định."
+      },
+      {
+        "type": "h3",
+        "text": "Tính thiệt hại của một lỗi công thức"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ ở tình huống đầu bài: 12 nhân viên lương cao bị tính BHXH trên mức trần cũ thay vì mức trần mới. Giả định chênh lệch lương đóng là 4 triệu đồng/người/tháng: phần doanh nghiệp đóng thiếu = 4.000.000 × 21,5% × 12 người × 3 tháng = 30.960.000 đồng; phần người lao động bị trừ thiếu = 4.000.000 × 10,5% × 12 × 3 = 15.120.000 đồng. Doanh nghiệp phải truy đóng cả hai phần, thu lại phần của người lao động trong các kỳ sau và giải thích cho 12 người. Một lỗi như vậy thường tốn nhiều thời gian xử lý hơn số tiền."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Tham số lương thay đổi định kỳ",
+        "text": "Mức trần tiền lương đóng BHXH bắt buộc bằng 20 lần mức lương cơ sở (Luật BHXH 2024); lương cơ sở 2,53 triệu đồng/tháng theo NĐ 161/2026, tức mức trần 50,6 triệu đồng/tháng từ 01/7/2026. Lương tối thiểu vùng I là 5,31 triệu đồng năm 2026 (NĐ 293/2025) và 5,7 triệu đồng từ 01/01/2027 (NĐ 399/2026). Giảm trừ gia cảnh 15,5 triệu đồng và 6,2 triệu đồng/người phụ thuộc (NQ 110/2025). Mỗi tham số trong Excel nên nằm ở một ô duy nhất."
+      },
+      {
+        "type": "h2",
+        "text": "Nếu chưa chuyển: tổ chức file Excel chuẩn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Một file dữ liệu nhân viên chính, các file khác chỉ tham chiếu, không sao chép.",
+          "Một sheet “Tham số” duy nhất: lương cơ sở, mức trần, lương tối thiểu vùng, giảm trừ, tỷ lệ đóng; không gõ số trực tiếp trong công thức.",
+          "Khóa các ô công thức, chỉ mở ô nhập liệu.",
+          "Mỗi kỳ lương lưu một bản đã chốt, chỉ đọc, đặt tên theo kỳ.",
+          "Một sheet “Nhật ký thay đổi” ghi ai sửa gì, khi nào, vì sao.",
+          "Tài liệu một trang mô tả luồng dữ liệu giữa các sheet, để người thay thế đọc được.",
+          "Lưu trên thư mục có phân quyền và sao lưu, không lưu trên máy cá nhân."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Mẫu cấu trúc sheet danh sách nhân viên"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cột",
+          "Ví dụ",
+          "Quy tắc"
+        ],
+        "rows": [
+          [
+            "Mã nhân viên",
+            "NV0001",
+            "Duy nhất, không tái sử dụng"
+          ],
+          [
+            "Họ tên",
+            "Nguyễn Văn A",
+            "Theo giấy tờ tùy thân"
+          ],
+          [
+            "Phòng ban",
+            "Kinh doanh",
+            "Chọn từ danh mục"
+          ],
+          [
+            "Chức danh",
+            "Nhân viên kinh doanh",
+            "Chọn từ danh mục"
+          ],
+          [
+            "Ngày vào làm, loại hợp đồng",
+            "01/03/2025; xác định thời hạn 24 tháng",
+            "Định dạng ngày thống nhất"
+          ],
+          [
+            "Mức lương đóng BHXH, người phụ thuộc",
+            "12.000.000; 1",
+            "Số, không ghi chữ"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu trong ví dụ là giả định. Dữ liệu thật như số định danh, số tài khoản, thông tin sức khỏe là dữ liệu cá nhân, phải được bảo vệ theo Luật 91/2025/QH15, không gửi file qua nhóm chat hay email cá nhân."
+      },
+      {
+        "type": "h2",
+        "text": "Những gì không nên chuyển và nên lưu lại"
+      },
+      {
+        "type": "p",
+        "text": "Không phải mọi dữ liệu trong file Excel cũ đều cần đưa vào hệ thống mới. Chuyển quá nhiều làm kéo dài thời gian làm sạch; chuyển quá ít làm mất căn cứ tra cứu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại dữ liệu",
+          "Gợi ý"
+        ],
+        "rows": [
+          [
+            "Nhân viên đang làm việc, hợp đồng hiện hành",
+            "Chuyển đầy đủ"
+          ],
+          [
+            "Lương hiện hành, người phụ thuộc, số dư phép",
+            "Chuyển đầy đủ, đối chiếu từng người"
+          ],
+          [
+            "Lịch sử lương các năm trước",
+            "Chuyển tóm tắt hoặc lưu file chỉ đọc"
+          ],
+          [
+            "Nhân viên đã nghỉ việc",
+            "Lưu file chỉ đọc theo thời hạn lưu trữ; chuyển nếu cần cho báo cáo"
+          ],
+          [
+            "Ghi chú cá nhân, cột tự tạo không rõ mục đích",
+            "Không chuyển; xóa nếu không còn mục đích xử lý"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Việc xóa dữ liệu không còn mục đích cũng là một yêu cầu của nguyên tắc bảo vệ dữ liệu cá nhân, chứ không chỉ là dọn dẹp."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chuyển dữ liệu từ Excel sang phần mềm"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "migration",
+          "kind": "flow",
+          "title": "Quy trình chuyển dữ liệu nhân sự từ Excel sang phần mềm",
+          "caption": "Nên chạy thử nhập dữ liệu và chạy song song ít nhất một kỳ lương trước khi dừng hẳn file Excel.",
+          "alt": "Sơ đồ 5 bước chuyển dữ liệu: kiểm kê file, làm sạch và chuẩn hóa, nhập thử và sửa lỗi, nhập chính thức, chạy song song và đối chiếu.",
+          "steps": [
+            {
+              "label": "Kiểm kê file",
+              "detail": "Liệt kê file, người giữ, phạm vi"
+            },
+            {
+              "label": "Làm sạch, chuẩn hóa",
+              "detail": "Bỏ trùng, thống nhất danh mục"
+            },
+            {
+              "label": "Nhập thử, sửa lỗi",
+              "detail": "Chạy thử, đọc báo lỗi"
+            },
+            {
+              "label": "Nhập chính thức",
+              "detail": "Theo thứ tự phụ thuộc"
+            },
+            {
+              "label": "Chạy song song",
+              "detail": "Đối chiếu một kỳ lương"
+            }
+          ]
+        }
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kiểm kê file",
+            "text": "Liệt kê mọi file đang dùng, người giữ, phạm vi dữ liệu, file nào là nguồn chính."
+          },
+          {
+            "title": "Làm sạch, chuẩn hóa",
+            "text": "Bỏ dòng trùng, thống nhất danh mục phòng ban, chức danh, định dạng ngày; bổ sung trường còn thiếu như ngày hết hạn hợp đồng."
+          },
+          {
+            "title": "Nhập thử, sửa lỗi",
+            "text": "Nhập 10–20 hồ sơ mẫu, đọc báo lỗi, chỉnh file mẫu."
+          },
+          {
+            "title": "Nhập chính thức theo thứ tự phụ thuộc",
+            "text": "Danh mục, tổ chức trước; rồi nhân viên, hợp đồng, lương; cuối cùng là số dư phép, lịch sử."
+          },
+          {
+            "title": "Chạy song song và đối chiếu",
+            "text": "Tính ít nhất một kỳ lương trên cả hai, so từng người; chênh lệch nào cũng phải giải thích được; sau đó đặt ngày dừng Excel."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Đối chiếu kỳ lương song song"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hạng mục so sánh",
+          "Ngưỡng chấp nhận"
+        ],
+        "rows": [
+          [
+            "Tổng quỹ lương",
+            "Khớp hoặc chênh có giải thích"
+          ],
+          [
+            "Từng người: thực nhận",
+            "Chênh 0 đồng, hoặc có lý do làm tròn"
+          ],
+          [
+            "BHXH, BHYT, BHTN từng người",
+            "Khớp"
+          ],
+          [
+            "Thuế TNCN từng người",
+            "Khớp"
+          ],
+          [
+            "Số dư phép năm",
+            "Khớp"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "30 ngày đầu sau khi chuyển"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời điểm",
+          "Việc cần làm"
+        ],
+        "rows": [
+          [
+            "Tuần 1",
+            "Mở ứng dụng di động cho nhân viên; hướng dẫn xem bảng công, gửi đơn nghỉ; người dùng nòng cốt hỗ trợ tại chỗ"
+          ],
+          [
+            "Tuần 2",
+            "Ngừng nhận đơn giấy; quản lý duyệt đơn trên hệ thống"
+          ],
+          [
+            "Tuần 3",
+            "Kiểm tra bảng công trước ngày chốt, xử lý các ca, quy tắc chưa đúng"
+          ],
+          [
+            "Tuần 4",
+            "Chạy kỳ lương đầu tiên chỉ trên hệ thống; phát hành phiếu lương điện tử; tổng hợp câu hỏi của nhân viên"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau kỳ lương đầu, so lại các chỉ số đã ghi ở bước ước tính thời gian: số giờ chốt lương, số phiếu điều chỉnh, số câu hỏi của nhân viên. Đây là bằng chứng để ban giám đốc thấy giá trị của việc chuyển đổi, và cũng là cách phát hiện quy tắc nào cần cấu hình lại."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp khi chuyển đổi"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhập nguyên file cũ chưa làm sạch, mang lỗi sang hệ thống mới.",
+          "Không chạy song song, phát hiện sai sau khi đã trả lương.",
+          "Chạy song song không có ngày dừng.",
+          "Chuyển trong tháng có nhiều biến động như tháng thưởng Tết, quyết toán thuế.",
+          "Không lưu file Excel cũ ở dạng chỉ đọc để tra cứu.",
+          "Không đào tạo người dùng nòng cốt ngoài phòng nhân sự."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Checklist sẵn sàng chuyển đổi"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã có danh sách file và người giữ.",
+          "Danh mục phòng ban, chức danh đã thống nhất.",
+          "Hồ sơ đủ các trường bắt buộc: mã, ngày vào làm, hợp đồng, lương, người phụ thuộc.",
+          "Đã chọn kỳ lương chạy song song và ngày dừng Excel.",
+          "Đã thông báo nhân viên về việc chuyển và cách xem bảng công, phiếu lương mới."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có công cụ nhập dữ liệu nhân viên từ file mẫu, phân hệ hồ sơ, hợp đồng, chấm công, đơn từ và tính lương dùng chung dữ liệu, với tham số lương, BHXH, thuế cấu hình tập trung. Nhân viên xem bảng công, phiếu lương, ngày phép trên ứng dụng di động. Doanh nghiệp có thể chạy song song một kỳ lương để đối chiếu trước khi dừng Excel. Về chi phí, vui lòng liên hệ báo giá."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp bao nhiêu người thì nên chuyển từ Excel sang phần mềm?",
+        "a": "Không có ngưỡng cứng. Thường từ khoảng 50 người, hoặc sớm hơn nếu có nhiều ca, nhiều chi nhánh, chốt lương lâu hoặc nhiều lỗi lương."
+      },
+      {
+        "q": "Có thể tiếp tục dùng Excel an toàn không?",
+        "a": "Có, nếu tổ chức tốt: một file dữ liệu chính, sheet tham số duy nhất, khóa công thức, lưu bản chốt mỗi kỳ, nhật ký thay đổi và sao lưu."
+      },
+      {
+        "q": "Chuyển dữ liệu từ Excel sang phần mềm mất bao lâu?",
+        "a": "Phụ thuộc chất lượng dữ liệu. Làm sạch thường mất nhiều thời gian nhất; với vài chục đến vài trăm người, thường vài tuần cộng một kỳ lương chạy song song."
+      },
+      {
+        "q": "Có cần chạy song song Excel và phần mềm không?",
+        "a": "Nên chạy ít nhất một kỳ lương, đối chiếu từng người, rồi đặt ngày dừng Excel cụ thể."
+      },
+      {
+        "q": "Gửi file lương qua email, nhóm chat có rủi ro gì?",
+        "a": "File chứa dữ liệu cá nhân như số tài khoản, lương, người phụ thuộc. Phải được bảo vệ theo Luật 91/2025/QH15; nên lưu trên thư mục có phân quyền thay vì gửi qua kênh cá nhân."
+      }
+    ]
+  },
+  "en": {
+    "slug": "hr-excel-vs-software",
+    "title": "Managing HR in Excel or software: when to switch and how to migrate",
+    "description": "Excel or HR software: pros and cons, eight signs it is time to switch, how to keep Excel safe if you stay, a five-step migration and mistakes to avoid.",
+    "metaTitle": "HR in Excel or software: when to switch and how to migrate",
+    "category": "digital",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The accountant-cum-HR officer at a 70-person trading company maintains \"Payroll_2026_final_v7.xlsx\", with 14 sheets and hundreds of linked formulas. In July the social insurance cap changes. She updates the parameter cell on the Insurance sheet but misses a formula on the Summary sheet with the old figure typed in. Twelve higher earners are miscalculated for three months. In October she goes on maternity leave. Her stand-in spends a week working out which sheet feeds which, and October pay goes out five days late."
+      },
+      {
+        "type": "p",
+        "text": "Excel is not the problem. It is flexible and familiar, and it suits many small firms. Trouble starts when headcount, rules and the number of editors outgrow what a spreadsheet can control."
+      },
+      {
+        "type": "h2",
+        "text": "Pros and cons of Excel"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pros",
+          "Cons"
+        ],
+        "rows": [
+          [
+            "Already there",
+            "Data in many files and copies"
+          ],
+          [
+            "Flexible formulas",
+            "Formulas overwritten or hard-coded"
+          ],
+          [
+            "Everyone knows the basics",
+            "Depends on the file's creator"
+          ],
+          [
+            "Fine for few people and rules",
+            "No approvals, little history"
+          ],
+          [
+            "Quick reports on small data",
+            "Permissions by file and password only"
+          ],
+          [
+            "—",
+            "No self-service for staff"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Excel vs HR software"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "excel-vs-hrm",
+          "kind": "matrix",
+          "title": "Excel versus HR software",
+          "caption": "A general comparison; the details depend on how the spreadsheets are organised and which software is chosen.",
+          "alt": "Table comparing Excel and HR software on data source, change history, permissions, approvals, self-service and legal updates.",
+          "corner": "Criterion",
+          "columns": [
+            "Excel",
+            "HR software"
+          ],
+          "rows": [
+            {
+              "label": "Data source",
+              "cells": [
+                "Many files and versions",
+                "One database"
+              ]
+            },
+            {
+              "label": "Change history",
+              "cells": [
+                "Limited",
+                "Log by user and time"
+              ]
+            },
+            {
+              "label": "Permissions",
+              "cells": [
+                "By file, password",
+                "By role and scope"
+              ]
+            },
+            {
+              "label": "Request approval",
+              "cells": [
+                "Paper, email",
+                "Online, on mobile"
+              ]
+            },
+            {
+              "label": "Self-service",
+              "cells": [
+                "None",
+                "Timesheets, payslips"
+              ]
+            },
+            {
+              "label": "Legal updates",
+              "cells": [
+                "Manual, many places",
+                "Central configuration"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h2",
+        "text": "When Excel is still reasonable"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Condition",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Under about 20–30 staff on one site",
+            "A consultancy or small shop"
+          ],
+          [
+            "Fixed pay, few allowances, little overtime",
+            "Office hours"
+          ],
+          [
+            "One owner plus a backup who knows the file",
+            "Accountant and director"
+          ],
+          [
+            "Low turnover",
+            "A few joiners and leavers a year"
+          ],
+          [
+            "A file organised as described below",
+            "Parameter sheet, locked formulas, closed copies"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A 30-person firm with three shifts, heavy overtime and piece rates may need software sooner than an 80-person office."
+      },
+      {
+        "type": "h2",
+        "text": "Eight signs it is time to switch"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "About 50+ staff, or two or more sites or shift patterns.",
+          "More than 3 working days to close payroll.",
+          "More than 3–5 corrections per payroll.",
+          "Paper leave and overtime forms keyed in by hand.",
+          "Only one person understands the payroll file.",
+          "Staff constantly ask HR about leave balances and payslips.",
+          "Every legal change means editing several sheets and files.",
+          "Leadership reports take days to stitch together."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Three or more signs usually mean Excel now costs more than it saves."
+      },
+      {
+        "type": "h2",
+        "text": "How much time Excel takes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "Hours a month (70 staff)"
+        ],
+        "rows": [
+          [
+            "Importing and checking clock data",
+            "6"
+          ],
+          [
+            "Keying leave and overtime from paper and email",
+            "5"
+          ],
+          [
+            "Joiners, leavers, pay changes",
+            "3"
+          ],
+          [
+            "Calculating and checking payroll",
+            "6"
+          ],
+          [
+            "Fixing errors, answering queries",
+            "4"
+          ],
+          [
+            "Insurance, tax and management reports",
+            "6"
+          ],
+          [
+            "Total",
+            "30"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "At about VND 110,000 an hour, that is 3.3m a month, or nearly 40m a year, before error risk. Log your real hours for one payroll."
+      },
+      {
+        "type": "p",
+        "text": "Now the cost of one formula error. Assume a VND 4m insurable pay shortfall for each of 12 people over 3 months. The employer share is 4m × 21.5% × 12 × 3 = VND 30.96m. The employee share is 4m × 10.5% × 12 × 3 = 15.12m. Both must be paid, and the employee share recovered and explained to all 12 people."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Payroll parameters change regularly",
+        "text": "The insurance cap is 20 times the base salary. With the base at VND 2.53m (Decree 161/2026), the cap is 50.6m from 1 July 2026. Region I minimum wage is 5.31m in 2026 and 5.7m from 1 January 2027. Family deductions are 15.5m and 6.2m. Each parameter belongs in exactly one cell."
+      },
+      {
+        "type": "h2",
+        "text": "If you stay on Excel"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "One master employee file, referenced, never copied.",
+          "One Parameters sheet, and no numbers typed into formulas.",
+          "Locked formula cells.",
+          "A read-only closed copy for each payroll.",
+          "A change-log sheet.",
+          "A one-page data-flow note.",
+          "Storage in a permissioned, backed-up folder."
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Column",
+          "Example",
+          "Rule"
+        ],
+        "rows": [
+          [
+            "Employee ID",
+            "NV0001",
+            "Unique, never reused"
+          ],
+          [
+            "Name",
+            "Nguyen Van A",
+            "As on ID"
+          ],
+          [
+            "Department",
+            "Sales",
+            "From the list"
+          ],
+          [
+            "Title",
+            "Sales executive",
+            "From the list"
+          ],
+          [
+            "Start date, contract",
+            "01/03/2025; fixed term, 24 months",
+            "Consistent date format"
+          ],
+          [
+            "Insurable pay, dependants",
+            "12,000,000; 1",
+            "Numbers only"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The sample data is fictitious. Real IDs, bank details and health data are personal data under Law 91/2025/QH15, so do not share the file in chats or personal email."
+      },
+      {
+        "type": "h2",
+        "text": "What not to migrate"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Data",
+          "Suggestion"
+        ],
+        "rows": [
+          [
+            "Current staff and contracts",
+            "Migrate fully"
+          ],
+          [
+            "Current pay, dependants, leave balances",
+            "Migrate and check person by person"
+          ],
+          [
+            "Past years' pay history",
+            "Summarise or keep read-only"
+          ],
+          [
+            "Leavers",
+            "Keep read-only for the retention period"
+          ],
+          [
+            "Personal notes, unexplained columns",
+            "Do not migrate; delete if no purpose remains"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A five-step migration"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "migration",
+          "kind": "flow",
+          "title": "Migrating HR data from Excel to software",
+          "caption": "Run a trial import and at least one parallel payroll cycle before retiring the spreadsheets.",
+          "alt": "Five-step migration flow: inventory files, clean and standardise, trial import and fix errors, final import, parallel run and reconciliation.",
+          "steps": [
+            {
+              "label": "Inventory files",
+              "detail": "Files, owners, scope"
+            },
+            {
+              "label": "Clean and standardise",
+              "detail": "Remove duplicates, align lists"
+            },
+            {
+              "label": "Trial import, fix errors",
+              "detail": "Dry run, read the error report"
+            },
+            {
+              "label": "Final import",
+              "detail": "In dependency order"
+            },
+            {
+              "label": "Parallel run",
+              "detail": "Reconcile one payroll cycle"
+            }
+          ]
+        }
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Inventory",
+            "text": "Every file, its owner and scope, and which one is the master."
+          },
+          {
+            "title": "Clean and standardise",
+            "text": "Remove duplicates, standardise lists and dates, add missing fields."
+          },
+          {
+            "title": "Test import",
+            "text": "Import 10–20 sample records and fix errors."
+          },
+          {
+            "title": "Import in dependency order",
+            "text": "Lists and structure first, then employees, contracts and pay, then leave balances and history."
+          },
+          {
+            "title": "Parallel run",
+            "text": "At least one payroll on both systems, compared person by person. Then set the Excel end date."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Compare",
+          "Accept"
+        ],
+        "rows": [
+          [
+            "Total payroll",
+            "Equal, or explained"
+          ],
+          [
+            "Net pay per person",
+            "Zero difference, or rounding"
+          ],
+          [
+            "Insurance per person",
+            "Equal"
+          ],
+          [
+            "PIT per person",
+            "Equal"
+          ],
+          [
+            "Leave balances",
+            "Equal"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The first 30 days"
+      },
+      {
+        "type": "table",
+        "head": [
+          "When",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Week 1",
+            "Open the mobile app and show staff timesheets and leave requests, with power users on site"
+          ],
+          [
+            "Week 2",
+            "Stop accepting paper; managers approve in the system"
+          ],
+          [
+            "Week 3",
+            "Check timesheets before cut-off and fix shift rules"
+          ],
+          [
+            "Week 4",
+            "First system-only payroll, e-payslips, collect questions"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Then compare close time, corrections and staff queries with your baseline. That is your evidence of value."
+      },
+      {
+        "type": "h2",
+        "text": "Migration mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Importing uncleaned files.",
+          "No parallel run.",
+          "A parallel run with no end date.",
+          "Switching in a busy month such as Tet bonuses or tax finalisation.",
+          "No read-only archive of the old files.",
+          "No power users outside HR."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline imports employee data from template files. Records, contracts, timekeeping, requests and payroll share that data, and pay, insurance and tax parameters are set centrally. Staff see timesheets, payslips and leave on the mobile app. You can run one payroll in parallel before stopping Excel. Contact us for a quote."
+      }
+    ],
+    "faq": [
+      {
+        "q": "At what size should we leave Excel?",
+        "a": "There is no hard line. Usually around 50 staff, or sooner with shifts, branches, slow payroll or frequent errors."
+      },
+      {
+        "q": "Can Excel be used safely?",
+        "a": "Yes: one master file, one parameter sheet, locked formulas, closed copies, a change log and backups."
+      },
+      {
+        "q": "How long does migration take?",
+        "a": "It depends on data quality. Clean-up takes longest; for tens to hundreds of staff, expect a few weeks plus one parallel payroll."
+      },
+      {
+        "q": "Do we need a parallel run?",
+        "a": "Yes, for at least one payroll, then a fixed end date."
+      },
+      {
+        "q": "What is the risk of emailing payroll files?",
+        "a": "They hold personal data protected under Law 91/2025/QH15. Use a permissioned folder."
+      }
+    ]
+  }
+}

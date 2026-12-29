@@ -1,0 +1,626 @@
+{
+  "key": "post-leave-recovery-benefit",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceBenefits",
+  "modules": [
+    "insurance-tax",
+    "requests"
+  ],
+  "related": [
+    "maternity-benefits-guide",
+    "social-insurance-sickness-benefit",
+    "sick-and-maternity-leave-timekeeping",
+    "maternity-benefit-claim-procedure"
+  ],
+  "vi": {
+    "slug": "duong-suc-phuc-hoi-suc-khoe",
+    "title": "Nghỉ dưỡng sức phục hồi sức khỏe sau ốm đau, thai sản: điều kiện và mức hưởng",
+    "description": "Ai được nghỉ dưỡng sức sau ốm đau, thai sản, số ngày theo từng trường hợp, mức hưởng 30% mức tham chiếu, ví dụ tính và quy trình quyết định với công đoàn.",
+    "metaTitle": "Nghỉ dưỡng sức sau ốm đau, thai sản: điều kiện, mức hưởng",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Chị Ngọc sinh mổ, đi làm lại sau sáu tháng nhưng vẫn mệt, thường xuyên phải xin về sớm. Ba tháng sau, khi đọc một bài báo, chị mới biết mình đã có thể được nghỉ dưỡng sức vài ngày có hưởng tiền từ quỹ BHXH. Lúc đó đã quá thời hạn. Phòng nhân sự không có danh sách theo dõi người đi làm lại sau thai sản hay sau ốm dài ngày, nên quyền lợi này gần như không ai dùng."
+      },
+      {
+        "type": "p",
+        "text": "Dưỡng sức phục hồi sức khỏe là chế độ nhỏ nhưng có ý nghĩa: vài ngày nghỉ có hưởng tiền đúng lúc người lao động cần nhất. Nó cũng là chế độ dễ bị bỏ quên nhất vì không có hồ sơ nào “tự sinh ra”. Bài này tóm tắt điều kiện, số ngày theo từng trường hợp, cách tính mức hưởng, quy trình quyết định cùng công đoàn và cách HR theo dõi để không bỏ sót ai."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các số liệu cần đối chiếu",
+        "text": "Bảng dữ liệu pháp lý đã xác minh của chúng tôi chưa có điều khoản cụ thể của Luật BHXH 2024 về dưỡng sức phục hồi sức khỏe. Số ngày tối đa theo từng trường hợp, thời hạn 30 ngày đầu đi làm lại và mức hưởng 30% mức tham chiếu trong bài theo cách hiểu phổ biến và các hướng dẫn đã áp dụng; hãy kiểm tra văn bản hiện hành trước khi quyết định cho từng người."
+      },
+      {
+        "type": "h2",
+        "text": "Ai được nghỉ dưỡng sức"
+      },
+      {
+        "type": "p",
+        "text": "Người lao động đã hưởng đủ thời gian chế độ ốm đau hoặc thai sản, trong khoảng thời gian đầu sau khi trở lại làm việc (thường được hiểu là 30 ngày đầu) mà sức khỏe chưa phục hồi, được nghỉ dưỡng sức phục hồi sức khỏe. Đây là quyền lợi của quỹ BHXH, không phải ngày nghỉ phép của doanh nghiệp."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường hợp",
+          "Số ngày tối đa",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Sau ốm đau do bệnh cần chữa trị dài ngày",
+            "10 ngày",
+            "Theo danh mục bệnh dài ngày"
+          ],
+          [
+            "Sau ốm đau phải phẫu thuật",
+            "7 ngày",
+            "Có giấy tờ y tế về phẫu thuật"
+          ],
+          [
+            "Sau ốm đau trường hợp khác",
+            "5 ngày",
+            "Ví dụ ốm thông thường đã nghỉ hưởng chế độ"
+          ],
+          [
+            "Sau thai sản, sinh một lần từ hai con trở lên",
+            "10 ngày",
+            "Áp dụng với lao động nữ"
+          ],
+          [
+            "Sau thai sản, sinh con phải phẫu thuật",
+            "7 ngày",
+            "Áp dụng với lao động nữ"
+          ],
+          [
+            "Sau thai sản, các trường hợp khác (sinh thường, sảy thai…)",
+            "5 ngày",
+            "Áp dụng với lao động nữ"
+          ]
+        ],
+        "caption": "Số ngày tối đa thường được áp dụng, cần đối chiếu văn bản hiện hành"
+      },
+      {
+        "type": "h2",
+        "text": "Mức hưởng"
+      },
+      {
+        "type": "p",
+        "text": "Mức hưởng một ngày bằng 30% mức tham chiếu. Theo Luật BHXH 2024, khi chưa có mức tham chiếu riêng thì mức tham chiếu bằng lương cơ sở, hiện là 2.530.000 đồng từ 01/7/2026 (Nghị định 161/2026/NĐ-CP). Như vậy một ngày dưỡng sức tương đương 30% × 2.530.000 = 759.000 đồng. Mức này không phụ thuộc tiền lương của người lao động."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường hợp",
+          "Số ngày",
+          "Tính",
+          "Mức hưởng (đồng)"
+        ],
+        "rows": [
+          [
+            "Sinh thường",
+            "5",
+            "5 × 759.000",
+            "3.795.000"
+          ],
+          [
+            "Sinh phẫu thuật",
+            "7",
+            "7 × 759.000",
+            "5.313.000"
+          ],
+          [
+            "Sinh đôi",
+            "10",
+            "10 × 759.000",
+            "7.590.000"
+          ],
+          [
+            "Ốm phải phẫu thuật",
+            "7",
+            "7 × 759.000",
+            "5.313.000"
+          ],
+          [
+            "Ốm thông thường",
+            "5",
+            "5 × 759.000",
+            "3.795.000"
+          ]
+        ],
+        "caption": "Ví dụ mức hưởng với mức tham chiếu 2.530.000 đồng"
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Lương cơ sở thay đổi thì mức hưởng thay đổi",
+        "text": "Mức 759.000 đồng/ngày áp dụng với lương cơ sở 2.530.000 đồng. Nếu Chính phủ ban hành mức tham chiếu riêng hoặc điều chỉnh lương cơ sở, hãy cập nhật lại tham số trước khi thông báo cho người lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Phân biệt dưỡng sức với các loại nghỉ khác"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại nghỉ",
+          "Ai chi trả",
+          "Căn cứ tính tiền",
+          "Ảnh hưởng đến phép năm"
+        ],
+        "rows": [
+          [
+            "Nghỉ dưỡng sức phục hồi sức khỏe",
+            "Quỹ BHXH",
+            "30% mức tham chiếu mỗi ngày",
+            "Không trừ vào phép năm"
+          ],
+          [
+            "Nghỉ ốm hưởng chế độ ốm đau",
+            "Quỹ BHXH",
+            "Theo tiền lương đóng BHXH và quy định chế độ ốm đau",
+            "Không trừ vào phép năm"
+          ],
+          [
+            "Nghỉ phép năm",
+            "Doanh nghiệp",
+            "Tiền lương theo hợp đồng",
+            "Trừ vào số ngày phép"
+          ],
+          [
+            "Nghỉ không lương",
+            "Không ai chi trả",
+            "Không có",
+            "Không trừ, nhưng có thể ảnh hưởng nghĩa vụ đóng BHXH của tháng"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bảng này hữu ích khi người lao động hỏi “nên xin nghỉ phép hay nghỉ dưỡng sức”. Nếu đủ điều kiện dưỡng sức, người lao động vừa được nghỉ có tiền vừa giữ nguyên quỹ phép năm, nên HR nên chủ động giới thiệu thay vì để họ dùng phép."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: chị Ngọc sau sinh phẫu thuật"
+      },
+      {
+        "type": "p",
+        "text": "Chị Ngọc sinh mổ, nghỉ thai sản đủ 6 tháng, đi làm lại ngày 05/01/2027. Trong tuần thứ hai, chị thường xuyên mệt và có ý kiến của bác sĩ nên nghỉ ngơi."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kiểm tra thời hạn",
+            "text": "Chị đang trong khoảng 30 ngày đầu kể từ ngày đi làm lại, tức trước ngày 04/02/2027."
+          },
+          {
+            "title": "Xác định trường hợp",
+            "text": "Thai sản, sinh con phải phẫu thuật: tối đa 7 ngày."
+          },
+          {
+            "title": "Quyết định số ngày",
+            "text": "Doanh nghiệp và ban chấp hành công đoàn cơ sở thống nhất 7 ngày, từ 15/01 đến 21/01/2027."
+          },
+          {
+            "title": "Tính mức hưởng",
+            "text": "7 × 759.000 = 5.313.000 đồng."
+          },
+          {
+            "title": "Lập hồ sơ",
+            "text": "Đưa chị vào danh sách đề nghị hưởng dưỡng sức của đợt nộp gần nhất; bảng công ghi ký hiệu dưỡng sức cho 7 ngày, không tính lương cho các ngày này."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu không có danh sách theo dõi, chị Ngọc chỉ biết đến quyền lợi này sau khi đã qua 30 ngày, giống như tình huống đầu bài."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình quyết định cùng công đoàn"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lập danh sách người đi làm lại",
+            "text": "Mỗi tuần, HR lọc những người vừa kết thúc nghỉ thai sản hoặc nghỉ ốm hưởng chế độ."
+          },
+          {
+            "title": "Hỏi thăm trong tuần đầu",
+            "text": "Quản lý trực tiếp hoặc HR hỏi tình trạng sức khỏe, giới thiệu quyền lợi dưỡng sức."
+          },
+          {
+            "title": "Tiếp nhận đề nghị",
+            "text": "Người lao động đề nghị nghỉ, kèm ý kiến y tế nếu có."
+          },
+          {
+            "title": "Quyết định số ngày",
+            "text": "Người sử dụng lao động và ban chấp hành công đoàn cơ sở quyết định; nơi chưa có công đoàn cơ sở thì người sử dụng lao động quyết định theo quy định."
+          },
+          {
+            "title": "Ghi nhận và nộp hồ sơ",
+            "text": "Ghi ký hiệu trên bảng công, lập danh sách đề nghị hưởng gửi cơ quan BHXH trong thời hạn."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Biến quyền lợi nhỏ thành trải nghiệm tốt",
+        "text": "Một tin nhắn ngắn từ HR trong tuần đầu đi làm lại, giới thiệu chế độ dưỡng sức, thường được người lao động nhớ lâu hơn nhiều khoản phúc lợi tốn kém. Nó cũng giúp người quay lại sau sinh cảm thấy được hỗ trợ đúng lúc."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Không có danh sách theo dõi người đi làm lại, để quá 30 ngày đầu.",
+          "Tính mức hưởng theo tiền lương của người lao động thay vì theo mức tham chiếu.",
+          "Vẫn trả lương cho ngày nghỉ dưỡng sức, sau đó phải điều chỉnh bảng lương.",
+          "HR tự quyết số ngày mà không có ý kiến của công đoàn cơ sở ở nơi có công đoàn.",
+          "Cho nghỉ quá số ngày tối đa của trường hợp.",
+          "Không lưu tài liệu về việc quyết định số ngày."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách hằng tuần những người vừa kết thúc nghỉ thai sản, nghỉ ốm hưởng chế độ.",
+          "Hạn 30 ngày đầu của từng người được ghi rõ.",
+          "Số ngày quyết định đúng trường hợp và có biên bản hoặc văn bản thống nhất với công đoàn.",
+          "Mức hưởng tính theo mức tham chiếu hiện hành.",
+          "Bảng công ghi ký hiệu dưỡng sức, không tính lương các ngày này.",
+          "Danh sách đề nghị nộp trong đợt gần nhất."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, khi đơn nghỉ thai sản hoặc nghỉ ốm hưởng chế độ kết thúc, HR có thể đặt nhắc việc theo dõi 30 ngày đầu và lập đơn nghỉ dưỡng sức qua quy trình duyệt. Bảng công ghi nhận ký hiệu và hồ sơ đề nghị được xuất dưới dạng tệp để nộp. Số ngày nghỉ vẫn do doanh nghiệp và công đoàn quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nghỉ dưỡng sức sau sinh được bao nhiêu ngày?",
+        "a": "Theo cách hiểu phổ biến: tối đa 10 ngày khi sinh từ hai con trở lên, 7 ngày khi sinh phẫu thuật, 5 ngày cho các trường hợp khác. Hãy đối chiếu Luật BHXH 2024 và văn bản hướng dẫn."
+      },
+      {
+        "q": "Dưỡng sức sau sinh được bao nhiêu tiền?",
+        "a": "Mỗi ngày bằng 30% mức tham chiếu. Với mức tham chiếu bằng lương cơ sở 2.530.000 đồng, một ngày là 759.000 đồng; 7 ngày sau sinh mổ là 5.313.000 đồng."
+      },
+      {
+        "q": "Ai quyết định số ngày nghỉ dưỡng sức?",
+        "a": "Người sử dụng lao động và ban chấp hành công đoàn cơ sở quyết định; nơi chưa có công đoàn cơ sở thì người sử dụng lao động quyết định."
+      },
+      {
+        "q": "Đi làm lại bao lâu thì không còn được dưỡng sức?",
+        "a": "Chế độ áp dụng trong khoảng thời gian đầu sau khi trở lại làm việc, thường được hiểu là 30 ngày đầu. Quá thời hạn này, người lao động không còn được hưởng cho lần ốm đau hoặc thai sản đó."
+      },
+      {
+        "q": "Hồ sơ dưỡng sức gồm những gì?",
+        "a": "Thường là danh sách đề nghị do doanh nghiệp lập, dựa trên văn bản quyết định số ngày nghỉ. Hãy kiểm tra hướng dẫn hồ sơ hiện hành của BHXH Việt Nam."
+      },
+      {
+        "q": "Ngày nghỉ dưỡng sức có được trả lương không?",
+        "a": "Doanh nghiệp không trả lương cho các ngày này; người lao động hưởng trợ cấp từ quỹ BHXH theo mức tham chiếu."
+      }
+    ]
+  },
+  "en": {
+    "slug": "post-leave-recovery-benefit",
+    "title": "Recovery leave after sickness or maternity: eligibility and benefit",
+    "description": "Who gets recovery leave after sickness or maternity in Vietnam, days per case, the 30% reference-level benefit, an example and the union decision workflow.",
+    "metaTitle": "Recovery leave after sickness or maternity in Vietnam: the rules",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngoc had a caesarean birth and returned after six months of leave, still exhausted and often asking to leave early. Three months later she read in the news that she could have taken a few days of recovery leave paid by the social insurance fund. By then it was too late. HR had no list of people returning from maternity or long sick leave, so almost nobody used the benefit."
+      },
+      {
+        "type": "p",
+        "text": "Recovery leave is a small benefit with real value: a few paid days off exactly when the employee needs them. It is also the easiest to forget, because no file “creates itself”. This article sums up eligibility, days per case, the benefit calculation, the decision process with the union and how HR can track returners so nobody is missed."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Figures to check",
+        "text": "Our verified legal fact table does not yet hold the specific provisions of the 2024 Social Insurance Law on recovery leave. The maximum days per case, the first-30-days window and the 30% reference-level rate in this article follow the common reading and earlier guidance; check the current text before deciding for an individual."
+      },
+      {
+        "type": "h2",
+        "text": "Who is entitled to recovery leave"
+      },
+      {
+        "type": "p",
+        "text": "Employees who have used their full sickness or maternity entitlement and whose health has not recovered in the first period after returning to work (usually read as the first 30 days) may take recovery leave. It is a social insurance benefit, not company annual leave."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Case",
+          "Maximum days",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "After sickness from a long-term illness",
+            "10",
+            "Per the long-term illness list"
+          ],
+          [
+            "After sickness requiring surgery",
+            "7",
+            "With medical proof of surgery"
+          ],
+          [
+            "After other sickness",
+            "5",
+            "For example ordinary illness with benefit leave"
+          ],
+          [
+            "After maternity, two or more children at once",
+            "10",
+            "For female employees"
+          ],
+          [
+            "After maternity, caesarean birth",
+            "7",
+            "For female employees"
+          ],
+          [
+            "After maternity, other cases (normal birth, miscarriage…)",
+            "5",
+            "For female employees"
+          ]
+        ],
+        "caption": "Maximum days commonly applied; check the current text"
+      },
+      {
+        "type": "h2",
+        "text": "The benefit"
+      },
+      {
+        "type": "p",
+        "text": "The daily benefit is 30% of the reference level. Under the 2024 Social Insurance Law, until a separate reference level is set it equals the base salary, now 2,530,000 VND from 1 July 2026 (Decree 161/2026/ND-CP). One day of recovery leave is therefore 30% × 2,530,000 = 759,000 VND, whatever the employee’s salary."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Case",
+          "Days",
+          "Calculation",
+          "Benefit (VND)"
+        ],
+        "rows": [
+          [
+            "Normal birth",
+            "5",
+            "5 × 759,000",
+            "3,795,000"
+          ],
+          [
+            "Caesarean birth",
+            "7",
+            "7 × 759,000",
+            "5,313,000"
+          ],
+          [
+            "Twins",
+            "10",
+            "10 × 759,000",
+            "7,590,000"
+          ],
+          [
+            "Sickness with surgery",
+            "7",
+            "7 × 759,000",
+            "5,313,000"
+          ],
+          [
+            "Ordinary sickness",
+            "5",
+            "5 × 759,000",
+            "3,795,000"
+          ]
+        ],
+        "caption": "Benefit examples at a reference level of 2,530,000 VND"
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "If the base salary changes, so does the benefit",
+        "text": "The 759,000 VND a day applies at a base salary of 2,530,000 VND. If the government sets a separate reference level or changes the base salary, update the parameter before telling employees."
+      },
+      {
+        "type": "h2",
+        "text": "Recovery leave versus other leave"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Type of leave",
+          "Who pays",
+          "Basis of payment",
+          "Effect on annual leave"
+        ],
+        "rows": [
+          [
+            "Recovery leave",
+            "Social insurance fund",
+            "30% of the reference level a day",
+            "Not deducted from annual leave"
+          ],
+          [
+            "Sick leave with sickness benefit",
+            "Social insurance fund",
+            "Insured salary under the sickness benefit rules",
+            "Not deducted from annual leave"
+          ],
+          [
+            "Annual leave",
+            "Employer",
+            "Contract salary",
+            "Deducted from the leave balance"
+          ],
+          [
+            "Unpaid leave",
+            "Nobody",
+            "None",
+            "Not deducted, but may affect that month’s contribution duty"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This table helps when an employee asks whether to take annual leave or recovery leave. If they qualify for recovery leave, they get paid time off and keep their annual leave balance, so HR should offer it rather than let them use annual leave."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: Ngoc after a caesarean"
+      },
+      {
+        "type": "p",
+        "text": "Ngoc had a caesarean, took the full 6 months of maternity leave and returned on 5 January 2027. In her second week back she is often tired, and her doctor advises rest."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Check the window",
+            "text": "She is within the first 30 days after returning, i.e. before 4 February 2027."
+          },
+          {
+            "title": "Identify the case",
+            "text": "Maternity, caesarean birth: up to 7 days."
+          },
+          {
+            "title": "Decide the days",
+            "text": "The employer and the grassroots union committee agree on 7 days, 15 to 21 January 2027."
+          },
+          {
+            "title": "Compute the benefit",
+            "text": "7 × 759,000 = 5,313,000 VND."
+          },
+          {
+            "title": "File the claim",
+            "text": "Add her to the next recovery leave claim list; mark the 7 days with the recovery code on the timesheet and pay no salary for them."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Without a tracking list, Ngoc would only learn about the benefit after the 30 days, as in the opening story."
+      },
+      {
+        "type": "h2",
+        "text": "Deciding with the union"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "List returners",
+            "text": "Each week HR lists people who have just finished maternity leave or benefit-paid sick leave."
+          },
+          {
+            "title": "Check in during the first week",
+            "text": "The line manager or HR asks how they are and explains recovery leave."
+          },
+          {
+            "title": "Receive the request",
+            "text": "The employee asks for leave, with medical advice if available."
+          },
+          {
+            "title": "Decide the days",
+            "text": "The employer and the grassroots union committee decide; where there is no grassroots union, the employer decides as provided."
+          },
+          {
+            "title": "Record and file",
+            "text": "Mark the timesheet and file the claim list with the social insurance office within the deadline."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Turn a small benefit into a good experience",
+        "text": "A short message from HR in the first week back, explaining recovery leave, is often remembered longer than many costly perks. It also tells a returning parent they are supported at the right moment."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "No tracking list of returners, so the first 30 days pass.",
+          "Calculating the benefit on the employee’s salary rather than the reference level.",
+          "Paying salary for recovery days and correcting payroll later.",
+          "HR deciding the days alone where a grassroots union exists.",
+          "Granting more than the maximum days for the case.",
+          "Keeping no record of how the days were decided."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A weekly list of people just back from maternity or benefit-paid sick leave.",
+          "Each person’s 30-day window recorded.",
+          "Days decided per case, with minutes or a written agreement with the union.",
+          "Benefit calculated on the current reference level.",
+          "Timesheet shows the recovery code; no salary for those days.",
+          "Claim list filed in the next batch."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, when a maternity or benefit-paid sick leave request ends, HR can set a reminder for the 30-day window and raise a recovery leave request through the approval workflow. The timesheet records the code and the claim file is exported for submission. The number of days remains a decision for the employer and the union."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many days of recovery leave after giving birth?",
+        "a": "On the common reading: up to 10 days for two or more children, 7 for a caesarean and 5 in other cases. Check the 2024 Social Insurance Law and its guidance."
+      },
+      {
+        "q": "How much is recovery leave after birth?",
+        "a": "30% of the reference level per day. With the reference level equal to the 2,530,000 VND base salary, that is 759,000 VND a day; 7 days after a caesarean is 5,313,000 VND."
+      },
+      {
+        "q": "Who decides the number of recovery days?",
+        "a": "The employer and the grassroots union committee; where there is no grassroots union, the employer decides."
+      },
+      {
+        "q": "How long after returning can recovery leave be taken?",
+        "a": "In the first period after returning, usually read as the first 30 days. After that the employee can no longer claim it for that sickness or maternity episode."
+      },
+      {
+        "q": "What does a recovery leave claim include?",
+        "a": "Usually a claim list prepared by the employer, based on the written decision on the number of days. Check Vietnam Social Security’s current file guidance."
+      },
+      {
+        "q": "Are recovery days paid by the employer?",
+        "a": "No salary is paid for these days; the employee receives the benefit from the social insurance fund at the reference level."
+      }
+    ]
+  }
+}

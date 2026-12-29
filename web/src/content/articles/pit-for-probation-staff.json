@@ -1,0 +1,598 @@
+{
+  "key": "pit-for-probation-staff",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "pitDeclaration",
+  "modules": [
+    "insurance-tax",
+    "payroll"
+  ],
+  "related": [
+    "probation-rules",
+    "ten-percent-withholding",
+    "pit-commitment-form-08",
+    "progressive-pit-rates"
+  ],
+  "vi": {
+    "slug": "thue-tncn-nhan-vien-thu-viec",
+    "title": "Thuế TNCN của nhân viên thử việc: khấu trừ 10% hay theo biểu lũy tiến",
+    "description": "Thử việc có bị trừ thuế TNCN không? Bảng quyết định theo hình thức hợp đồng, ngưỡng khấu trừ 10% mới, hai ví dụ tính số và lỗi hay gặp khi chốt lương.",
+    "metaTitle": "Thuế TNCN nhân viên thử việc: khấu trừ 10% hay lũy tiến?",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng 11, phòng nhân sự một công ty phần mềm tuyển 12 người. Sáu người ký hợp đồng thử việc riêng hai tháng, sáu người ký hợp đồng lao động một năm có điều khoản thử việc. Kế toán lương áp chung một cách cho cả 12 người: trừ 10% trên lương thử việc. Đến kỳ quyết toán, sáu người ký hợp đồng lao động thắc mắc vì sao họ bị trừ hơn một triệu đồng mỗi tháng trong khi đồng nghiệp cùng mức lương đã chính thức không bị trừ đồng nào. Ở doanh nghiệp khác thì ngược lại: không trừ gì vì “đang thử việc”, đến khi cơ quan thuế kiểm tra mới phát hiện các khoản chi trên ngưỡng chưa khấu trừ."
+      },
+      {
+        "type": "p",
+        "text": "Thuế của nhân viên thử việc không có một đáp án chung. Cách tính phụ thuộc vào hình thức ký kết, độ dài hợp đồng, mức chi mỗi lần và tình trạng cư trú. Bài này đưa ra bảng quyết định, hai ví dụ tính số với mức giảm trừ gia cảnh mới, và danh sách các điểm cần kiểm tra trước khi chốt lương tháng đầu tiên."
+      },
+      {
+        "type": "h2",
+        "text": "Ba câu hỏi quyết định cách tính thuế"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi tính, kế toán lương cần trả lời lần lượt ba câu hỏi. Thứ tự này quan trọng, vì câu trả lời ở bước trước loại bỏ các lựa chọn ở bước sau."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Cá nhân có cư trú tại Việt Nam không?",
+            "text": "Người không cư trú chịu thuế suất 20% trên thu nhập từ tiền lương phát sinh tại Việt Nam, không phân biệt thử việc hay chính thức (Luật Thuế TNCN 2025)."
+          },
+          {
+            "title": "Thử việc nằm trong hợp đồng lao động hay hợp đồng thử việc riêng?",
+            "text": "Điều 24 BLLĐ 2019 cho phép cả hai cách. Thử việc ghi ngay trong hợp đồng lao động từ 3 tháng trở lên thường được tính như thu nhập từ tiền lương theo biểu lũy tiến. Hợp đồng thử việc riêng thường được xử lý như hợp đồng dưới 3 tháng."
+          },
+          {
+            "title": "Mỗi lần chi trả có đạt ngưỡng khấu trừ không?",
+            "text": "Với khoản chi cho người không ký hợp đồng lao động hoặc ký dưới 3 tháng, doanh nghiệp khấu trừ 10% khi tổng mức chi mỗi lần từ ngưỡng quy định trở lên. Các nguồn hiện trích ngưỡng 5.000.000 đồng/lần theo Nghị định 253/2026/NĐ-CP (trước đây 2.000.000 đồng)."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu văn bản gốc",
+        "text": "Ngưỡng 5.000.000 đồng/lần và tiêu chí “hợp đồng dưới 3 tháng” trong khung Luật Thuế TNCN 2025 và Nghị định 253/2026/NĐ-CP mới được xác nhận qua nguồn thứ cấp. Doanh nghiệp cần kiểm tra lại văn bản hiện hành trước khi cài đặt tham số cho bảng lương."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng quyết định theo hình thức hợp đồng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tình huống",
+          "Cách khấu trừ",
+          "Có giảm trừ gia cảnh khi khấu trừ",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Thử việc ghi trong HĐLĐ từ 3 tháng trở lên, cá nhân cư trú",
+            "Biểu lũy tiến 5 bậc theo tháng",
+            "Có: 15,5 triệu bản thân, 6,2 triệu mỗi người phụ thuộc",
+            "Trừ bảo hiểm bắt buộc nếu có đóng"
+          ],
+          [
+            "Hợp đồng thử việc riêng, mỗi lần chi từ ngưỡng trở lên",
+            "Khấu trừ 10% trên tổng thu nhập trả",
+            "Không",
+            "Có thể làm cam kết 08/CK-TNCN nếu đủ điều kiện"
+          ],
+          [
+            "Hợp đồng thử việc riêng, mỗi lần chi dưới ngưỡng",
+            "Chưa khấu trừ",
+            "Không",
+            "Vẫn kê khai trong tờ khai và quyết toán của tổ chức"
+          ],
+          [
+            "HĐLĐ dưới 3 tháng có thử việc",
+            "Khấu trừ 10% nếu đạt ngưỡng",
+            "Không",
+            "Không thử việc với hợp đồng dưới 1 tháng (Điều 24)"
+          ],
+          [
+            "Cá nhân không cư trú",
+            "20% trên thu nhập",
+            "Không",
+            "Áp dụng cả thời gian thử việc"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ở dòng thứ hai, lương thử việc vẫn phải ít nhất bằng 85% mức lương của công việc (Điều 26 BLLĐ 2019). Khấu trừ thuế không làm thay đổi nghĩa vụ này: mức 85% tính trên lương trước thuế."
+      },
+      {
+        "type": "h3",
+        "text": "Bảo hiểm bắt buộc trong thời gian thử việc ảnh hưởng đến thuế"
+      },
+      {
+        "type": "p",
+        "text": "Theo Nghị định 158/2025/NĐ-CP hướng dẫn Luật BHXH 2024, người thử việc theo hợp đồng thử việc riêng không thuộc diện đóng BHXH bắt buộc. Khi thử việc nằm trong hợp đồng lao động từ 1 tháng trở lên, doanh nghiệp cần xem xét nghĩa vụ đóng từ đầu. Với cách tính lũy tiến, phần bảo hiểm người lao động đóng (10,5%) được trừ trước khi tính thuế, nên hai nhân viên cùng lương nhưng khác hình thức ký có thể có số thuế khác nhau."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 1: hợp đồng thử việc riêng hai tháng"
+      },
+      {
+        "type": "p",
+        "text": "Minh được tuyển vào vị trí kiểm thử phần mềm, lương chính thức dự kiến 14.000.000 đồng/tháng. Hai bên ký hợp đồng thử việc riêng 60 ngày, lương thử việc 85%, tức 11.900.000 đồng/tháng, trả một lần vào cuối tháng. Minh không đóng BHXH trong thời gian thử việc."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bước",
+          "Tháng thử việc 1",
+          "Tháng thử việc 2"
+        ],
+        "rows": [
+          [
+            "Thu nhập chi trả",
+            "11.900.000",
+            "11.900.000"
+          ],
+          [
+            "Đạt ngưỡng 5.000.000 đồng/lần?",
+            "Có",
+            "Có"
+          ],
+          [
+            "Thuế khấu trừ 10%",
+            "1.190.000",
+            "1.190.000"
+          ],
+          [
+            "Thực nhận",
+            "10.710.000",
+            "10.710.000"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau thử việc, Minh ký hợp đồng một năm, lương 14.000.000 đồng, đóng bảo hiểm 10,5% là 1.470.000 đồng. Thu nhập tính thuế = 14.000.000 − 1.470.000 − 15.500.000, nhỏ hơn 0, nên tháng chính thức không phát sinh thuế. 2.380.000 đồng đã khấu trừ trong hai tháng thử việc sẽ được xử lý khi quyết toán năm: nếu cả năm Minh không phải nộp thuế thì số này được bù trừ hoặc hoàn."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không chia nhỏ lần chi để né ngưỡng",
+        "text": "Trả lương thử việc 11.900.000 đồng thành ba lần, mỗi lần dưới 5.000.000 đồng, để không phải khấu trừ là cách làm dễ bị coi là lách quy định. Hãy trả theo kỳ lương thông thường và khấu trừ đúng."
+      },
+      {
+        "type": "h3",
+        "text": "Minh có nên làm cam kết 08/CK-TNCN không?"
+      },
+      {
+        "type": "p",
+        "text": "Cam kết 08 dành cho cá nhân chỉ có thu nhập thuộc diện khấu trừ 10% và ước tính tổng thu nhập chịu thuế cả năm sau giảm trừ gia cảnh chưa đến mức nộp thuế. Với người không có người phụ thuộc, ngưỡng năm 2026 là 186 triệu đồng. Minh sẽ có thêm thu nhập từ hợp đồng lao động ngay trong năm, nên không còn là người “chỉ có thu nhập thuộc diện khấu trừ 10%”. Nếu thử việc rơi vào cuối năm và hợp đồng chính thức bắt đầu năm sau, cần xem lại điều kiện theo từng năm tính thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ 2: thử việc trong hợp đồng lao động một năm"
+      },
+      {
+        "type": "p",
+        "text": "Lan được tuyển làm chuyên viên kế toán, lương chính thức 20.000.000 đồng/tháng, có một người phụ thuộc đã đăng ký. Hai bên ký hợp đồng lao động 12 tháng có điều khoản thử việc 60 ngày, lương thử việc 17.000.000 đồng. Doanh nghiệp đóng bảo hiểm từ tháng đầu trên mức lương thử việc."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Trừ bảo hiểm bắt buộc",
+            "text": "17.000.000 × 10,5% = 1.785.000 đồng."
+          },
+          {
+            "title": "Trừ giảm trừ gia cảnh",
+            "text": "15.500.000 cho bản thân + 6.200.000 cho một người phụ thuộc = 21.700.000 đồng."
+          },
+          {
+            "title": "Tính thu nhập tính thuế",
+            "text": "17.000.000 − 1.785.000 − 21.700.000 nhỏ hơn 0, nên thu nhập tính thuế bằng 0."
+          },
+          {
+            "title": "Kết quả",
+            "text": "Thuế TNCN tháng thử việc bằng 0. Nếu kế toán áp nhầm 10%, Lan bị trừ 1.700.000 đồng mỗi tháng."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau thử việc, lương 20.000.000 đồng: bảo hiểm 2.100.000, thu nhập tính thuế = 20.000.000 − 2.100.000 − 21.700.000, vẫn nhỏ hơn 0. Cả năm Lan không phải nộp thuế. Áp nhầm 10% trong hai tháng sẽ tạo ra 3.400.000 đồng phải hoàn, kèm theo một loạt câu hỏi gửi phòng nhân sự."
+      },
+      {
+        "type": "h3",
+        "text": "So sánh nhanh hai cách với cùng mức thu nhập"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách tính",
+          "Thuế mỗi tháng",
+          "Thực nhận trước các khoản khác",
+          "Ai hay áp dụng nhầm"
+        ],
+        "rows": [
+          [
+            "Biểu lũy tiến, có bảo hiểm",
+            "0",
+            "15.215.000",
+            "Doanh nghiệp coi mọi người thử việc là thời vụ"
+          ],
+          [
+            "Khấu trừ 10%, không bảo hiểm",
+            "1.700.000",
+            "15.300.000",
+            "Đúng khi ký hợp đồng thử việc riêng"
+          ],
+          [
+            "Không khấu trừ gì",
+            "0",
+            "17.000.000",
+            "Sai nếu là hợp đồng thử việc riêng và chi trên ngưỡng"
+          ]
+        ],
+        "caption": "Cùng thu nhập thử việc 17.000.000 đồng/tháng, một người phụ thuộc"
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Áp 10% cho mọi người đang thử việc, bất kể thử việc nằm trong hợp đồng lao động.",
+          "Không khấu trừ vì “đang thử việc” dù ký hợp đồng thử việc riêng và chi trên ngưỡng.",
+          "Nhận cam kết 08 từ người sẽ ký hợp đồng lao động trong cùng năm, hoặc có thu nhập ở nơi khác.",
+          "Quên đưa thu nhập thử việc và số thuế đã khấu trừ vào tờ khai quý và quyết toán năm.",
+          "Không cấp chứng từ khấu trừ cho người không đạt thử việc, khiến họ không có căn cứ tự quyết toán.",
+          "Cài ngưỡng khấu trừ cứng trong công thức Excel, không có ngày hiệu lực, nên khoản chi trước 01/7/2026 bị tính theo ngưỡng mới."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước kỳ lương đầu tiên của người thử việc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ghi rõ hình thức thử việc trong hồ sơ: điều khoản trong hợp đồng lao động hay hợp đồng thử việc riêng.",
+          "Xác định tình trạng cư trú và mã số thuế cá nhân (số định danh cá nhân).",
+          "Kiểm tra lương thử việc từ 85% mức lương công việc và không thấp hơn lương tối thiểu vùng.",
+          "Xác định nghĩa vụ đóng bảo hiểm trong thời gian thử việc.",
+          "Chọn cách khấu trừ theo bảng quyết định và ghi lý do vào bảng lương.",
+          "Nếu nhận cam kết 08, lưu bản gốc và kiểm tra điều kiện “chỉ có thu nhập khấu trừ 10%”.",
+          "Khi kết thúc thử việc, cập nhật cách tính thuế ngay từ kỳ lương kế tiếp và cấp chứng từ khấu trừ nếu nhân viên nghỉ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu bảng lương phân biệt được loại hợp đồng của từng người, việc chọn cách khấu trừ trở thành một quy tắc thay vì một lần nhớ. Phân hệ Bảo hiểm và Thuế TNCN trên HROnline gắn cách tính thuế với loại hợp đồng và ngưỡng khấu trừ có ngày hiệu lực, rồi xuất tờ khai và bảng kê dưới dạng tệp để kế toán nộp. Kế toán vẫn là người kiểm tra và quyết định trường hợp đặc biệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nhân viên thử việc có bị trừ thuế TNCN không?",
+        "a": "Tùy hình thức ký. Thử việc trong hợp đồng lao động từ 3 tháng trở lên tính theo biểu lũy tiến có giảm trừ gia cảnh. Hợp đồng thử việc riêng thường khấu trừ 10% nếu mỗi lần chi từ ngưỡng quy định trở lên."
+      },
+      {
+        "q": "Lương thử việc dưới 5 triệu có bị trừ thuế không?",
+        "a": "Với hợp đồng thử việc riêng, khoản chi dưới ngưỡng khấu trừ (các nguồn hiện trích 5.000.000 đồng/lần theo NĐ 253/2026) chưa phải khấu trừ, nhưng vẫn phải kê khai và tính vào thu nhập cả năm. Hãy đối chiếu văn bản gốc."
+      },
+      {
+        "q": "Người thử việc có được làm cam kết 08/CK-TNCN không?",
+        "a": "Chỉ khi cá nhân chỉ có thu nhập thuộc diện khấu trừ 10% và ước tính thu nhập chịu thuế cả năm sau giảm trừ chưa đến mức nộp thuế. Người sẽ ký hợp đồng lao động trong cùng năm thường không đáp ứng điều kiện này."
+      },
+      {
+        "q": "Thuế đã khấu trừ 10% lúc thử việc có được hoàn không?",
+        "a": "Số đã khấu trừ được tính vào quyết toán năm. Nếu cả năm số thuế phải nộp thấp hơn số đã khấu trừ, phần chênh được bù trừ hoặc hoàn theo quy định quản lý thuế."
+      },
+      {
+        "q": "Người không đạt thử việc cần nhận giấy tờ gì về thuế?",
+        "a": "Doanh nghiệp nên cấp chứng từ khấu trừ thuế ghi rõ thu nhập và số thuế đã khấu trừ để họ tự quyết toán hoặc ủy quyền cho nơi làm việc mới khi đủ điều kiện."
+      },
+      {
+        "q": "Người nước ngoài thử việc tính thuế thế nào?",
+        "a": "Nếu là cá nhân cư trú, áp dụng như người Việt Nam theo hình thức hợp đồng. Nếu không cư trú, thuế suất 20% trên thu nhập từ tiền lương phát sinh tại Việt Nam."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pit-for-probation-staff",
+    "title": "PIT for probationary staff: 10% withholding or progressive table",
+    "description": "Is probation pay taxed in Vietnam? A decision table by contract form, the new 10% withholding threshold, two worked examples and the usual payroll mistakes.",
+    "metaTitle": "PIT for probationary staff: 10% withholding or progressive?",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "In November a software company hires 12 people. Six sign a separate two-month probation contract; six sign a one-year labour contract with a probation clause. Payroll treats all twelve the same way and withholds 10% of probation pay. At year-end, the six on labour contracts ask why they lost over a million dong a month when permanent colleagues on the same salary paid nothing. Another company does the opposite and withholds nothing “because they are on probation”, until a tax audit finds payments above the threshold with no withholding."
+      },
+      {
+        "type": "p",
+        "text": "There is no single answer for probationers. The method depends on how the probation was signed, the contract length, the amount of each payment and residence status. This article gives a decision table, two worked examples using the new family deductions and a checklist to run before the first payroll close."
+      },
+      {
+        "type": "h2",
+        "text": "Three questions that decide the method"
+      },
+      {
+        "type": "p",
+        "text": "Answer them in order before calculating anything. Each answer rules out options in the next step."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Is the person tax resident in Vietnam?",
+            "text": "Non-residents pay a flat 20% on Vietnam-sourced employment income, whether on probation or not (2025 PIT Law)."
+          },
+          {
+            "title": "Is probation inside the labour contract or a separate probation contract?",
+            "text": "Labour Code Art. 24 allows both. Probation written into a labour contract of 3 months or more is usually taxed as salary on the progressive table. A separate probation contract is usually treated like a contract under 3 months."
+          },
+          {
+            "title": "Does each payment reach the withholding threshold?",
+            "text": "For people without a labour contract or with one under 3 months, the payer withholds 10% when a single payment reaches the threshold. Sources currently cite 5,000,000 VND per payment under Decree 253/2026/ND-CP (2,000,000 VND before)."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check the source text",
+        "text": "The 5,000,000 VND threshold and the “contract under 3 months” test under the 2025 PIT Law and Decree 253/2026/ND-CP have only been confirmed through secondary sources. Check the current text before you set payroll parameters."
+      },
+      {
+        "type": "h2",
+        "text": "Decision table by contract form"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Situation",
+          "Withholding method",
+          "Family deductions at withholding",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Probation inside a labour contract of 3 months or more, resident",
+            "Monthly 5-bracket progressive table",
+            "Yes: 15.5 million self, 6.2 million per dependant",
+            "Deduct compulsory insurance if contributed"
+          ],
+          [
+            "Separate probation contract, payment at or above threshold",
+            "10% of gross payment",
+            "No",
+            "Form 08/CK-TNCN commitment if eligible"
+          ],
+          [
+            "Separate probation contract, payment below threshold",
+            "No withholding yet",
+            "No",
+            "Still reported on the payer’s return and finalisation"
+          ],
+          [
+            "Labour contract under 3 months with probation",
+            "10% if threshold reached",
+            "No",
+            "No probation for contracts under 1 month (Art. 24)"
+          ],
+          [
+            "Non-resident",
+            "20%",
+            "No",
+            "Applies during probation too"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In the second row, probation pay must still be at least 85% of the job’s wage (Labour Code Art. 26). Withholding does not change that duty: the 85% applies to pre-tax pay."
+      },
+      {
+        "type": "h3",
+        "text": "Compulsory insurance during probation affects the tax"
+      },
+      {
+        "type": "p",
+        "text": "Under Decree 158/2025/ND-CP guiding the 2024 Social Insurance Law, people on a separate probation contract are not covered by compulsory social insurance. When probation sits inside a labour contract of 1 month or more, the employer should consider contributions from the start. On the progressive method the employee’s 10.5% share is deducted before tax, so two people on the same pay but different contract forms can owe different amounts."
+      },
+      {
+        "type": "h2",
+        "text": "Example 1: a separate two-month probation contract"
+      },
+      {
+        "type": "p",
+        "text": "Minh joins as a software tester. Expected salary is 14,000,000 VND a month. They sign a separate 60-day probation contract at 85%, i.e. 11,900,000 VND a month, paid once at month end. Minh pays no social insurance during probation."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Probation month 1",
+          "Probation month 2"
+        ],
+        "rows": [
+          [
+            "Payment",
+            "11,900,000",
+            "11,900,000"
+          ],
+          [
+            "At or above 5,000,000 VND?",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "10% withheld",
+            "1,190,000",
+            "1,190,000"
+          ],
+          [
+            "Net received",
+            "10,710,000",
+            "10,710,000"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After probation Minh signs a one-year contract at 14,000,000 VND and pays 10.5% insurance, 1,470,000 VND. Taxable income = 14,000,000 − 1,470,000 − 15,500,000, which is below zero, so the permanent months carry no tax. The 2,380,000 VND withheld during probation is settled at annual finalisation: if Minh owes no tax for the year, it is offset or refunded."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not split payments to dodge the threshold",
+        "text": "Paying the 11,900,000 VND in three instalments of under 5,000,000 VND each to avoid withholding is easily seen as circumvention. Pay on the normal cycle and withhold correctly."
+      },
+      {
+        "type": "h3",
+        "text": "Should Minh sign a 08/CK-TNCN commitment?"
+      },
+      {
+        "type": "p",
+        "text": "Form 08 is for individuals whose only income is of the 10%-withholding type and whose estimated taxable income for the year, after family deductions, stays below the taxable level. With no dependants the 2026 threshold is 186 million VND. Minh will also earn labour-contract income in the same year, so the “only 10%-type income” condition fails. If probation falls at the end of one year and the permanent contract starts the next, check the condition per tax year."
+      },
+      {
+        "type": "h2",
+        "text": "Example 2: probation inside a one-year labour contract"
+      },
+      {
+        "type": "p",
+        "text": "Lan joins as an accountant on 20,000,000 VND a month and has one registered dependant. They sign a 12-month labour contract with a 60-day probation clause at 17,000,000 VND. The company pays insurance from the first month on the probation wage."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Deduct compulsory insurance",
+            "text": "17,000,000 × 10.5% = 1,785,000 VND."
+          },
+          {
+            "title": "Deduct family allowances",
+            "text": "15,500,000 for herself + 6,200,000 for one dependant = 21,700,000 VND."
+          },
+          {
+            "title": "Compute taxable income",
+            "text": "17,000,000 − 1,785,000 − 21,700,000 is below zero, so taxable income is 0."
+          },
+          {
+            "title": "Result",
+            "text": "No PIT in the probation months. Withholding 10% by mistake would take 1,700,000 VND a month."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After probation, on 20,000,000 VND: insurance 2,100,000; taxable income = 20,000,000 − 2,100,000 − 21,700,000, still below zero. Lan owes no tax for the year. A mistaken 10% over two months creates a 3,400,000 VND refund and a stream of questions to HR."
+      },
+      {
+        "type": "h3",
+        "text": "The two methods side by side on the same pay"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Tax a month",
+          "Net before other items",
+          "Who gets it wrong"
+        ],
+        "rows": [
+          [
+            "Progressive, with insurance",
+            "0",
+            "15,215,000",
+            "Firms that treat every probationer as casual labour"
+          ],
+          [
+            "10% withholding, no insurance",
+            "1,700,000",
+            "15,300,000",
+            "Correct for a separate probation contract"
+          ],
+          [
+            "No withholding at all",
+            "0",
+            "17,000,000",
+            "Wrong for a separate probation contract paid above the threshold"
+          ]
+        ],
+        "caption": "Same probation pay of 17,000,000 VND a month, one dependant"
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Withholding 10% from every probationer, even when probation is inside a labour contract.",
+          "Withholding nothing “because it is probation” on a separate contract paid above the threshold.",
+          "Accepting form 08 from someone who will sign a labour contract in the same year or earns elsewhere.",
+          "Leaving probation income and tax withheld out of the quarterly return and annual finalisation.",
+          "Not issuing a withholding certificate to people who fail probation, leaving them nothing to self-file with.",
+          "Hard-coding the threshold in an Excel formula with no effective date, so payments before 1 July 2026 use the new threshold."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before a probationer’s first payroll"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Record the probation form: a clause in the labour contract or a separate probation contract.",
+          "Confirm residence status and personal tax code (the personal ID number).",
+          "Check probation pay is at least 85% of the job wage and not below the regional minimum wage.",
+          "Decide whether insurance is due during probation.",
+          "Choose the withholding method from the decision table and note the reason on the payroll.",
+          "If you accept form 08, keep the original and check the “only 10%-type income” condition.",
+          "When probation ends, switch the tax method from the next payroll and issue a withholding certificate to anyone who leaves."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When payroll knows each person’s contract type, choosing the method becomes a rule rather than a memory test. HROnline’s Insurance and PIT module ties the tax method to the contract type and to a withholding threshold with an effective date, then exports the return and schedules as files for the accountant to submit. The accountant still reviews and decides edge cases."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is probation pay subject to PIT?",
+        "a": "It depends on the contract form. Probation inside a labour contract of 3 months or more uses the progressive table with family deductions. A separate probation contract usually means 10% withholding when each payment reaches the threshold."
+      },
+      {
+        "q": "Is probation pay under 5 million taxed?",
+        "a": "On a separate probation contract, payments below the withholding threshold (sources cite 5,000,000 VND per payment under Decree 253/2026) are not withheld, but they are still reported and count toward annual income. Check the source text."
+      },
+      {
+        "q": "Can a probationer sign a 08/CK-TNCN commitment?",
+        "a": "Only if their sole income is of the 10%-withholding type and their estimated taxable income for the year after deductions stays below the taxable level. Someone who will sign a labour contract in the same year usually fails this test."
+      },
+      {
+        "q": "Is the 10% withheld during probation refundable?",
+        "a": "It counts toward annual finalisation. If the tax due for the year is lower than the amount withheld, the difference is offset or refunded under tax administration rules."
+      },
+      {
+        "q": "What tax documents should someone who fails probation receive?",
+        "a": "Issue a withholding certificate showing income and tax withheld so they can self-file, or authorise a new employer where eligible."
+      },
+      {
+        "q": "How is a foreign probationer taxed?",
+        "a": "A resident is treated like a Vietnamese employee according to the contract form. A non-resident pays 20% on Vietnam-sourced employment income."
+      }
+    ]
+  }
+}

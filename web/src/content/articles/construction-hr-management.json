@@ -1,0 +1,760 @@
+{
+  "key": "construction-hr-management",
+  "published": "2026-05-13",
+  "updated": "2026-12-27",
+  "cover": "employees",
+  "modules": [
+    "core-hr",
+    "attendance"
+  ],
+  "related": [
+    "hrm-construction-daily-workers",
+    "occupational-safety-duties",
+    "occupational-accident-insurance",
+    "gps-attendance",
+    "multi-branch-hr-management",
+    "overtime-limits-management"
+  ],
+  "vi": {
+    "slug": "quan-ly-nhan-su-nganh-xay-dung",
+    "title": "Quản lý nhân sự ngành xây dựng: khó khăn thực tế và cách chuẩn hóa",
+    "description": "Nhân sự xây dựng: điều động giữa công trình, chứng chỉ hết hạn, chấm công phân tán, tạm ứng, an toàn. Quy trình chuẩn hóa, chỉ số và căn cứ pháp lý.",
+    "metaTitle": "Quản lý nhân sự ngành xây dựng: khó khăn và cách chuẩn hóa",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Thứ hai đầu tháng, kế toán một công ty xây dựng 250 người nhận bảng công từ 7 công trình: ba bảng gửi qua Zalo dạng ảnh chụp, hai bảng viết tay, hai bảng Excel khác mẫu. Một kỹ sư được chỉ huy trưởng “gọi sang” công trình khác từ ngày 12 nhưng không có quyết định điều động, nên phụ cấp công trường vẫn tính ở nơi cũ và chi phí nhân công phân bổ sai dự án. Cùng tuần, đơn vị giám sát yêu cầu xuất trình thẻ an toàn của tổ thợ hàn, HR mới phát hiện ba người đã hết hạn chứng nhận huấn luyện từ hai tháng trước."
+      },
+      {
+        "type": "p",
+        "text": "Doanh nghiệp xây dựng không thiếu người làm nhân sự giỏi. Điều họ thiếu là một nguồn dữ liệu chung giữa văn phòng và công trường. Bài viết này đi qua những đặc thù của nhân sự ngành xây dựng, các điểm nghẽn hay gặp, cách chuẩn hóa bốn nhóm việc trọng yếu, ví dụ tính chi phí của việc điều động không giấy tờ, chỉ số nên theo dõi và các lưu ý pháp lý."
+      },
+      {
+        "type": "h2",
+        "text": "Đặc thù nhân sự của ngành xây dựng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm lao động",
+          "Đặc điểm",
+          "Điểm nghẽn quản lý"
+        ],
+        "rows": [
+          [
+            "Khối văn phòng",
+            "Ổn định, hợp đồng dài hạn, làm giờ hành chính",
+            "Ít, chủ yếu là kết nối số liệu với công trường"
+          ],
+          [
+            "Kỹ sư, chỉ huy công trường",
+            "Di chuyển giữa dự án, làm theo tiến độ, thường tăng ca",
+            "Điều động, phụ cấp, giờ làm thêm, chứng chỉ hành nghề"
+          ],
+          [
+            "Công nhân kỹ thuật cơ hữu",
+            "Thợ hàn, thợ điện, vận hành máy, cần chứng nhận an toàn",
+            "Hạn chứng chỉ, huấn luyện định kỳ, chấm công tại chỗ"
+          ],
+          [
+            "Lao động thời vụ, công nhật, tổ đội",
+            "Biến động theo giai đoạn thi công, nhiều người qua thầu phụ",
+            "Hợp đồng, BHXH, tạm ứng, xác định ai là người sử dụng lao động"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cùng một doanh nghiệp có thể vừa quản lý nhân viên văn phòng như mọi công ty khác, vừa quản lý hàng trăm người ở công trường cách xa hàng trăm cây số, thay đổi theo từng tuần. Vì vậy, một quy trình áp dụng chung thường không vừa với nhóm nào."
+      },
+      {
+        "type": "h2",
+        "text": "Những khó khăn thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hồ sơ rải rác: hợp đồng ở văn phòng, chứng chỉ ở chỉ huy trưởng, bảng công ở thủ kho. Không ai có bức tranh đầy đủ về một người.",
+          "Điều động bằng lời: người được chuyển công trình nhưng không có quyết định, nên phụ cấp, chi phí dự án và trách nhiệm an toàn đều lệch.",
+          "Chấm công phân tán: mỗi công trình một cách, cuối tháng mới gom về, sai sót phát hiện khi đã trả lương.",
+          "Tạm ứng không kiểm soát: công nhân ứng tiền mặt nhiều lần, cuối tháng không khớp với lương thực lĩnh.",
+          "Chứng chỉ hết hạn không ai biết: rủi ro khi giám sát, chủ đầu tư kiểm tra, và nguy cơ tai nạn với người chưa được huấn luyện lại.",
+          "Tăng ca theo tiến độ: giai đoạn nước rút làm thêm liên tục, vượt giới hạn giờ làm thêm mà không ai cộng.",
+          "Nghỉ việc theo mùa: sau Tết, nhiều công nhân không quay lại, công trường thiếu người đúng lúc cần tăng tốc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Giải pháp: chuẩn hóa quy trình trước, công cụ sau"
+      },
+      {
+        "type": "p",
+        "text": "Phần mềm chỉ phát huy khi quy trình đã rõ ai làm gì. Bốn nhóm việc dưới đây là xương sống của nhân sự xây dựng."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "construction-hr-tree",
+          "kind": "tree",
+          "title": "Bốn nhóm việc nhân sự cần chuẩn hóa ở doanh nghiệp xây dựng",
+          "caption": "Mỗi nhóm có chủ sở hữu rõ ràng ở văn phòng và đầu mối tại công trường, dữ liệu đi về một nơi.",
+          "alt": "Sơ đồ cây bốn nhóm việc nhân sự ngành xây dựng: hồ sơ và chứng chỉ, điều động và quá trình công tác, chấm công và tạm ứng, an toàn và đào tạo.",
+          "root": "Nhân sự xây dựng",
+          "children": [
+            {
+              "label": "Hồ sơ, chứng chỉ",
+              "children": [
+                "Hồ sơ một nơi duy nhất",
+                "Ngày hết hạn chứng chỉ",
+                "Nhắc trước khi hết hạn"
+              ]
+            },
+            {
+              "label": "Điều động",
+              "children": [
+                "Quyết định có ngày hiệu lực",
+                "Quá trình công tác tự ghi",
+                "Phụ cấp theo nơi làm"
+              ]
+            },
+            {
+              "label": "Chấm công, tạm ứng",
+              "children": [
+                "Chấm tại công trường",
+                "Xác nhận hằng ngày",
+                "Tạm ứng có phiếu"
+              ]
+            },
+            {
+              "label": "An toàn, đào tạo",
+              "children": [
+                "Huấn luyện trước khi làm",
+                "Lưu chứng nhận",
+                "Ghi nhận sự cố"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "1. Hồ sơ và chứng chỉ ở một nơi duy nhất"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi người có một hồ sơ gồm hợp đồng, bằng cấp, chứng chỉ hành nghề, chứng nhận huấn luyện an toàn và ngày hết hạn của từng loại. Chỉ huy trưởng không giữ bản gốc riêng mà tra cứu trên hồ sơ chung. Hệ thống nhắc trước 30 và 7 ngày khi một chứng nhận sắp hết hạn."
+      },
+      {
+        "type": "h3",
+        "text": "2. Điều động có quyết định và ngày hiệu lực"
+      },
+      {
+        "type": "p",
+        "text": "Không ai chuyển công trình mà không có quyết định điều động ghi rõ ngày bắt đầu, nơi làm việc mới, phụ cấp áp dụng. Quyết định tự động ghi vào quá trình công tác, làm căn cứ tính phụ cấp và phân bổ chi phí theo dự án."
+      },
+      {
+        "type": "h3",
+        "text": "3. Chấm công tại công trường, xác nhận hằng ngày"
+      },
+      {
+        "type": "p",
+        "text": "Công nhân chấm công tại điểm làm việc bằng thiết bị hoặc ứng dụng có định vị. Tổ trưởng hoặc chỉ huy công trường xác nhận công hằng ngày, không đợi cuối tháng. Tạm ứng được lập phiếu, có duyệt, và trừ tự động vào kỳ lương."
+      },
+      {
+        "type": "h3",
+        "text": "4. An toàn và đào tạo trước khi làm việc"
+      },
+      {
+        "type": "p",
+        "text": "Người mới vào công trường phải hoàn thành huấn luyện an toàn trước khi nhận việc. Chứng nhận được lưu vào hồ sơ. Sự cố, tai nạn được ghi nhận có ngày giờ, người liên quan, biện pháp xử lý, phục vụ báo cáo và chế độ bảo hiểm tai nạn lao động."
+      },
+      {
+        "type": "h3",
+        "text": "Quy trình điều động chuẩn"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chỉ huy hoặc giám đốc dự án đề xuất",
+            "text": "Nêu tên người, công trình đến, ngày bắt đầu, thời gian dự kiến, lý do."
+          },
+          {
+            "title": "Phòng nhân sự kiểm tra điều kiện",
+            "text": "Chứng chỉ còn hạn, huấn luyện an toàn phù hợp với hạng mục mới, nơi làm việc mới thuộc vùng lương nào."
+          },
+          {
+            "title": "Người có thẩm quyền ký quyết định",
+            "text": "Quyết định ghi phụ cấp công trường, phụ cấp đi lại, chỗ ở nếu có."
+          },
+          {
+            "title": "Cập nhật hồ sơ và chấm công",
+            "text": "Từ ngày hiệu lực, người lao động chấm công tại công trường mới, chi phí nhân công ghi vào dự án mới."
+          },
+          {
+            "title": "Kết thúc điều động",
+            "text": "Quyết định kết thúc hoặc điều động tiếp, tránh tình trạng “treo” ở dự án đã bàn giao."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: chi phí của việc điều động “miệng”"
+      },
+      {
+        "type": "p",
+        "text": "Giả định 20 kỹ sư và thợ được chuyển từ công trình A sang công trình B ngày 12, không có quyết định. Phụ cấp công trường ở B cao hơn A 1.200.000 đồng/tháng. Chi phí lương bình quân mỗi người 16.000.000 đồng/tháng, tháng có 26 ngày công."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Phụ cấp bị tính thiếu cho người lao động",
+            "1.200.000 × 15/26 × 20 người",
+            "13.846.000 đồng"
+          ],
+          [
+            "Chi phí nhân công ghi nhầm vào dự án A",
+            "16.000.000 × 15/26 × 20 người",
+            "184.615.000 đồng"
+          ],
+          [
+            "Thời gian HR, kế toán đối chiếu lại",
+            "Khoảng 2 người × 1 ngày",
+            "Khó đo nhưng có thật"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Người lao động bị thiếu gần 700.000 đồng mỗi người và sẽ khiếu nại. Dự án A bị đội chi phí gần 185 triệu, dự án B báo lãi ảo. Một quyết định điều động ghi ngày 12 tránh được cả ba vấn đề."
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp lý khi quản lý nhân sự công trường"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Loại hợp đồng",
+            "Không xác định thời hạn hoặc xác định thời hạn tối đa 36 tháng; sau hai lần ký xác định thời hạn phải ký không xác định thời hạn",
+            "BLLĐ 2019 Điều 20"
+          ],
+          [
+            "BHXH bắt buộc",
+            "Áp dụng với hợp đồng từ 1 tháng trở lên",
+            "Luật BHXH 2024 Điều 2"
+          ],
+          [
+            "Tỷ lệ đóng của doanh nghiệp",
+            "21,5%, trong đó quỹ tai nạn lao động, bệnh nghề nghiệp 0,5% (một số doanh nghiệp đủ điều kiện được áp dụng 0,3%)",
+            "Luật BHXH 2024; NĐ 58/2020 Điều 4"
+          ],
+          [
+            "Giờ làm thêm",
+            "Không quá 50% giờ làm bình thường trong ngày, 40 giờ/tháng, 200 giờ/năm (300 giờ với một số ngành, nghề theo danh mục)",
+            "BLLĐ 2019 Điều 107; NĐ 145/2020"
+          ],
+          [
+            "Tiền lương làm thêm",
+            "Ngày thường ít nhất 150%, ngày nghỉ hằng tuần 200%, ngày lễ 300%",
+            "BLLĐ 2019 Điều 98"
+          ],
+          [
+            "Lương tối thiểu theo nơi làm việc",
+            "Áp dụng mức của địa bàn nơi đơn vị hoạt động",
+            "NĐ 293/2025; từ 01/01/2027 NĐ 399/2026 Điều 4"
+          ],
+          [
+            "Kỳ hạn trả lương",
+            "Ít nhất mỗi tháng một lần; chậm quá 15 ngày phải trả thêm lãi",
+            "BLLĐ 2019 Điều 97"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Tổ đội qua thầu phụ không phải “vùng xám”",
+        "text": "Khi công nhân làm qua tổ đội hoặc thầu phụ, cần xác định rõ ai là người sử dụng lao động, ai ký hợp đồng, ai đóng BHXH. Nếu doanh nghiệp trực tiếp chấm công, trả lương, điều hành, rủi ro bị xác định là người sử dụng lao động là có thật."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Lương tối thiểu vùng 2027",
+        "text": "Từ 01/01/2027, Nghị định 399/2026/NĐ-CP thay Nghị định 293/2025 với mức vùng I 5.700.000 đồng/tháng. Công trình ở vùng nào thì áp dụng mức của vùng đó; kiểm tra lại khi điều động người từ vùng thấp sang vùng cao."
+      },
+      {
+        "type": "h2",
+        "text": "Chỉ số nhân sự nên theo dõi"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ số",
+          "Công thức",
+          "Ý nghĩa"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ chứng chỉ còn hạn",
+            "Số người có chứng nhận còn hạn ÷ Số người cần chứng nhận",
+            "Dưới 100% là rủi ro an toàn và pháp lý"
+          ],
+          [
+            "Chi phí nhân công theo dự án",
+            "Tổng lương, phụ cấp, BHXH phân bổ ÷ Giá trị sản lượng",
+            "So với dự toán để phát hiện vượt sớm"
+          ],
+          [
+            "Giờ làm thêm bình quân",
+            "Tổng giờ làm thêm ÷ Số người",
+            "Cảnh báo trước khi chạm 40 giờ/tháng"
+          ],
+          [
+            "Tỷ lệ quay lại sau Tết",
+            "Số công nhân trở lại ÷ Số công nhân trước Tết",
+            "Dự báo thiếu người đầu năm"
+          ],
+          [
+            "Tần suất sự cố",
+            "Số sự cố ÷ Tổng giờ làm × hệ số chuẩn hóa",
+            "So sánh giữa công trường"
+          ],
+          [
+            "Thời gian chốt công",
+            "Số ngày từ cuối tháng đến khi có bảng công đã xác nhận",
+            "Mục tiêu dưới 3 ngày"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist nhân sự khi mở một công trình mới"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách nhân sự dự kiến theo hạng mục và giai đoạn.",
+          "Quyết định điều động cho từng người từ văn phòng hoặc công trình khác.",
+          "Kiểm tra chứng chỉ, chứng nhận an toàn còn hạn.",
+          "Xác định vùng lương tối thiểu của địa bàn công trình.",
+          "Thiết lập điểm chấm công và người xác nhận công.",
+          "Phương án chỗ ở, đi lại, phụ cấp và tạm ứng.",
+          "Hợp đồng và BHXH cho lao động tuyển tại chỗ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi công trình kết thúc, làm ngược lại checklist này: quyết định kết thúc điều động, thu hồi thiết bị, bảo hộ lao động đã cấp, chốt tạm ứng, chấm dứt hoặc chuyển hợp đồng của lao động tuyển tại chỗ, và lưu toàn bộ bảng công đã xác nhận của dự án. Nhiều tranh chấp về tiền lương, trợ cấp thôi việc với công nhân phát sinh vài tháng sau khi công trình bàn giao, lúc chỉ huy trưởng đã chuyển sang dự án khác và không ai còn giữ sổ sách."
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có các phân hệ hồ sơ nhân sự, hợp đồng, chấm công, ca, đơn từ, tính lương, BHXH và đào tạo trên một dữ liệu chung. Doanh nghiệp xây dựng có thể quản lý người theo công trình, lưu chứng chỉ kèm ngày hết hạn, lập quyết định điều động qua quy trình duyệt, cho công nhân chấm công tại công trường bằng ứng dụng di động, và lấy báo cáo chi phí nhân sự theo đơn vị. Mỗi doanh nghiệp vẫn cần tự thiết lập danh mục công trình, phụ cấp và quy trình xác nhận công phù hợp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có cần quyết định điều động khi chuyển nhân viên giữa các công trình không?",
+        "a": "Pháp luật không quy định mẫu riêng, nhưng nên có văn bản ghi ngày hiệu lực, nơi làm việc và phụ cấp. Nếu nơi làm việc mới khác với hợp đồng, cần xem xét việc chuyển làm công việc khác hoặc ký phụ lục theo BLLĐ 2019."
+      },
+      {
+        "q": "Công nhân thời vụ ở công trường có phải đóng BHXH không?",
+        "a": "Theo Luật BHXH 2024 Điều 2, người làm việc theo hợp đồng từ 1 tháng trở lên thuộc đối tượng đóng BHXH bắt buộc, dù gọi là hợp đồng thời vụ hay khoán việc."
+      },
+      {
+        "q": "Công trình ở tỉnh khác thì áp dụng lương tối thiểu vùng nào?",
+        "a": "Áp dụng mức của địa bàn nơi đơn vị hoặc chi nhánh hoạt động, theo danh mục xã, phường trong phụ lục nghị định lương tối thiểu vùng."
+      },
+      {
+        "q": "Làm thế nào kiểm soát giờ làm thêm khi chạy tiến độ?",
+        "a": "Chấm công hằng ngày tại công trường, cộng dồn giờ làm thêm theo tháng và năm, cảnh báo khi gần 40 giờ/tháng hoặc 200 giờ/năm."
+      },
+      {
+        "q": "Ai chịu trách nhiệm huấn luyện an toàn cho công nhân của thầu phụ?",
+        "a": "Phụ thuộc hợp đồng giữa các bên và người sử dụng lao động trực tiếp. Doanh nghiệp tổng thầu vẫn nên yêu cầu và lưu bằng chứng huấn luyện trước khi cho vào công trường."
+      }
+    ]
+  },
+  "en": {
+    "slug": "construction-hr-management",
+    "title": "HR management in construction: real challenges and how to standardise",
+    "description": "Construction HR in Vietnam: site transfers, expiring certificates, scattered timekeeping, advances and safety, with a standard process and metrics.",
+    "metaTitle": "HR management in construction: challenges, standardisation",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 4,
+    "body": [
+      {
+        "type": "p",
+        "text": "On the first Monday of the month, the accountant of a 250-person contractor receives timesheets from seven sites. Three arrive as photos in chat, two are handwritten and two are spreadsheets in different formats. An engineer was \"called over\" to another site on the 12th with no transfer decision. His site allowance is still paid at the old rate and his cost is booked to the wrong project. The same week, the supervising consultant asks for the welding crew's safety cards. Three have been expired for two months."
+      },
+      {
+        "type": "p",
+        "text": "Construction firms do not lack capable HR people. What they lack is one shared source of data between the office and the sites."
+      },
+      {
+        "type": "h2",
+        "text": "What makes construction workforces different"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Profile",
+          "Management pain"
+        ],
+        "rows": [
+          [
+            "Office staff",
+            "Stable, long contracts, office hours",
+            "Linking data with sites"
+          ],
+          [
+            "Engineers, site managers",
+            "Move between projects, frequent overtime",
+            "Transfers, allowances, overtime, licences"
+          ],
+          [
+            "Core skilled workers",
+            "Welders, electricians, operators",
+            "Certificate expiry, refresher training"
+          ],
+          [
+            "Seasonal, daily and crew labour",
+            "Varies with project phase, often via subcontractors",
+            "Contracts, insurance, advances, who the employer is"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common pain points"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scattered records: contracts in the office, certificates with the site manager, timesheets with the storekeeper.",
+          "Verbal transfers that break allowances, project costs and safety accountability.",
+          "Timekeeping that differs by site and is only consolidated at month end.",
+          "Uncontrolled cash advances.",
+          "Expired certificates nobody tracks.",
+          "Deadline overtime that exceeds legal caps unnoticed.",
+          "Workers who do not return after Tet."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Standardise the process first, then the tools"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "construction-hr-tree",
+          "kind": "tree",
+          "title": "Four HR areas to standardise in construction",
+          "caption": "Each area has a clear owner at head office and a contact on site, with data flowing to one place.",
+          "alt": "Tree diagram of four construction HR areas: records and certificates, transfers and career history, attendance and advances, safety and training.",
+          "root": "Construction HR",
+          "children": [
+            {
+              "label": "Records, certificates",
+              "children": [
+                "One record per person",
+                "Certificate expiry dates",
+                "Reminders before expiry"
+              ]
+            },
+            {
+              "label": "Transfers",
+              "children": [
+                "Decision with effective date",
+                "Career history auto-logged",
+                "Allowance by location"
+              ]
+            },
+            {
+              "label": "Attendance, advances",
+              "children": [
+                "Clock in on site",
+                "Confirm daily",
+                "Advances via forms"
+              ]
+            },
+            {
+              "label": "Safety, training",
+              "children": [
+                "Train before work starts",
+                "Keep certificates",
+                "Record incidents"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "1. One record per person"
+      },
+      {
+        "type": "p",
+        "text": "Each record holds the contract, qualifications, licences, safety training and every expiry date. Alerts go out 30 and 7 days before a certificate expires."
+      },
+      {
+        "type": "h3",
+        "text": "2. Transfers by dated decision"
+      },
+      {
+        "type": "p",
+        "text": "No site change happens without a decision that states the start date, the new site and the allowances. The decision is written into the work history and drives allowances and project costing."
+      },
+      {
+        "type": "h3",
+        "text": "3. Timekeeping at the site, confirmed daily"
+      },
+      {
+        "type": "p",
+        "text": "Workers clock in on site with a device or a GPS-enabled app. A crew leader confirms attendance every day. Advances need an approved slip and are deducted in payroll."
+      },
+      {
+        "type": "h3",
+        "text": "4. Safety training before work starts"
+      },
+      {
+        "type": "p",
+        "text": "No one starts on site before induction. Certificates are stored and incidents are logged for reporting and accident-insurance claims."
+      },
+      {
+        "type": "h3",
+        "text": "A standard transfer flow"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Project manager requests",
+            "text": "Who, which site, start date, expected duration, reason."
+          },
+          {
+            "title": "HR checks eligibility",
+            "text": "Valid certificates, suitable safety training, and the new site's minimum-wage region."
+          },
+          {
+            "title": "An authorised person signs",
+            "text": "The decision states site, travel and accommodation allowances."
+          },
+          {
+            "title": "Records and timekeeping update",
+            "text": "The worker clocks in at the new site and costs go to the new project."
+          },
+          {
+            "title": "Transfer closes",
+            "text": "End or renew the transfer so that no one is left \"parked\" on a finished project."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: the cost of a verbal transfer"
+      },
+      {
+        "type": "p",
+        "text": "Assume 20 people move from site A to site B on the 12th without a decision. Site B's allowance is VND 1.2m a month higher. Average pay is VND 16m, and the month has 26 working days."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Allowance underpaid to staff",
+            "1.2m × 15/26 × 20",
+            "VND 13.85m"
+          ],
+          [
+            "Labour cost booked to project A",
+            "16m × 15/26 × 20",
+            "VND 184.6m"
+          ],
+          [
+            "HR and finance rework",
+            "about 2 people × 1 day",
+            "real but hard to measure"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Legal points for site HR"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Topic",
+          "Rule",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Contract type",
+            "Indefinite, or fixed term of up to 36 months; after two fixed terms the next must be indefinite",
+            "Labour Code 2019 Art. 20"
+          ],
+          [
+            "Compulsory insurance",
+            "Contracts of 1 month or more",
+            "Social Insurance Law 2024 Art. 2"
+          ],
+          [
+            "Employer contribution",
+            "21.5%, including 0.5% for occupational accident insurance (0.3% for eligible firms)",
+            "SI Law 2024; Decree 58/2020 Art. 4"
+          ],
+          [
+            "Overtime caps",
+            "≤ 50% of daily hours, 40 h/month, 200 h/year (300 h for listed sectors)",
+            "Labour Code Art. 107; Decree 145/2020"
+          ],
+          [
+            "Overtime pay",
+            "≥ 150% normal day, 200% rest day, 300% holiday",
+            "Art. 98"
+          ],
+          [
+            "Minimum wage by location",
+            "The rate of the area where the unit operates",
+            "Decree 293/2025; Decree 399/2026 Art. 4 from 01/01/2027"
+          ],
+          [
+            "Pay timing",
+            "At least monthly; interest if more than 15 days late",
+            "Art. 97"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Subcontracted crews are not a grey zone",
+        "text": "If your company directly clocks, pays and directs the workers, it may be treated as their employer, with insurance duties to match."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "2027 minimum wage",
+        "text": "From 1 January 2027, Decree 399/2026/ND-CP sets Region I at VND 5,700,000 a month. Re-check pay when moving staff from a lower region to a higher one."
+      },
+      {
+        "type": "h2",
+        "text": "Metrics to track"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Metric",
+          "Formula",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Certificates in date",
+            "Valid certificates ÷ people needing them",
+            "Anything under 100% is a risk"
+          ],
+          [
+            "Labour cost per project",
+            "Allocated pay, allowances and insurance ÷ output value",
+            "Catch overruns early"
+          ],
+          [
+            "Average overtime",
+            "Overtime hours ÷ headcount",
+            "Warn before 40 h/month"
+          ],
+          [
+            "Post-Tet return rate",
+            "Returning workers ÷ pre-Tet workers",
+            "Forecast shortages"
+          ],
+          [
+            "Incident rate",
+            "Incidents ÷ hours worked × normaliser",
+            "Compare sites"
+          ],
+          [
+            "Timesheet closing time",
+            "Days from month end to confirmed timesheet",
+            "Target under 3"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "New-site HR checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A planned headcount by work package and phase.",
+          "A transfer decision for each person.",
+          "Certificates and safety training checked.",
+          "The site's minimum-wage region confirmed.",
+          "Clock-in points and confirmers set up.",
+          "Housing, travel, allowance and advance rules agreed.",
+          "Contracts and insurance in place for local hires."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline brings records, contracts, timekeeping, shifts, requests, payroll, social insurance and training onto shared data. Construction firms can manage people by site and store certificates with expiry dates. Transfer decisions go through approval workflows, workers clock in on site via the mobile app, and reports show HR cost by unit. You still configure your own sites, allowances and confirmation rules."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do we need a decision to move staff between sites?",
+        "a": "The law sets no specific form, but a dated document with the site and allowances is strongly advised. If the workplace differs from the contract, review the Labour Code rules on reassignment or sign an annex."
+      },
+      {
+        "q": "Must seasonal site workers have social insurance?",
+        "a": "Under Social Insurance Law 2024 Article 2, contracts of one month or more are covered, whatever they are called."
+      },
+      {
+        "q": "Which minimum wage applies to a site in another province?",
+        "a": "The rate of the area where the unit operates, per the commune list in the decree's annex."
+      },
+      {
+        "q": "How do we control overtime during a deadline push?",
+        "a": "Clock in daily on site, accumulate overtime monthly and yearly, and alert near 40 h/month or 200 h/year."
+      },
+      {
+        "q": "Who trains a subcontractor's workers on safety?",
+        "a": "It depends on the contracts and on who directly employs the workers. The main contractor should still require and keep proof of training before site entry."
+      }
+    ]
+  }
+}

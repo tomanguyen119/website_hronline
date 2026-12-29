@@ -1,0 +1,242 @@
+{
+ "key": "probation-evaluation",
+ "group": "onboarding",
+ "format": "docx",
+ "order": 31,
+ "laws": [
+  "labour-code-2019"
+ ],
+ "tools": [],
+ "articles": [
+  "probation-evaluation-template",
+  "probation-rules"
+ ],
+ "vi": {
+  "slug": "mau-phieu-danh-gia-thu-viec",
+  "title": "Mẫu phiếu đánh giá kết quả thử việc",
+  "summary": "Đánh giá thử việc theo tiêu chí đã thỏa thuận, có tự đánh giá, nhận xét của quản lý và đề xuất ký hợp đồng – kèm thông báo kết quả theo Điều 27 BLLĐ.",
+  "pain": "Kết thúc thử việc bằng một câu \"không phù hợp\" mà không có đánh giá là nguồn tranh chấp phổ biến. Ngược lại, quên đánh giá khiến người chưa đạt tự động trở thành nhân viên chính thức.",
+  "purpose": [
+   "Đánh giá khách quan dựa trên mục tiêu thử việc.",
+   "Lưu bằng chứng cho quyết định đạt/không đạt.",
+   "Thông báo kết quả đúng thời điểm."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 27",
+    "text": "Khi kết thúc thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Mục tiêu thử việc",
+    "note": "Lấy từ checklist onboarding/JD."
+   },
+   {
+    "name": "Kết quả đạt được",
+    "note": "Số liệu, ví dụ cụ thể."
+   },
+   {
+    "name": "Tự đánh giá",
+    "note": "Người lao động tự nhận xét."
+   },
+   {
+    "name": "Đề xuất",
+    "note": "Ký hợp đồng (loại, thời hạn, mức lương) / không đạt."
+   }
+  ],
+  "mistakes": [
+   "Đánh giá sau khi thời gian thử việc đã hết.",
+   "Tiêu chí không được thông báo từ đầu.",
+   "Không lưu bản thông báo kết quả."
+  ],
+  "faq": [
+   {
+    "q": "Người không đạt thử việc có được trả lương những ngày đã làm không?",
+    "a": "Có. Người lao động được trả lương thử việc cho thời gian đã làm việc."
+   }
+  ],
+  "doc": {
+   "title": "PHIẾU ĐÁNH GIÁ KẾT QUẢ THỬ VIỆC",
+   "blocks": [
+    {
+     "h": "Thông tin",
+     "fields": [
+      "Họ và tên",
+      "Chức danh",
+      "Thời gian thử việc",
+      "Quản lý đánh giá"
+     ]
+    },
+    {
+     "h": "1. Đánh giá theo tiêu chí",
+     "table": {
+      "cols": [
+       "Tiêu chí",
+       "Mục tiêu",
+       "Kết quả",
+       "Điểm (1–5)"
+      ],
+      "rows": [
+       [
+        "Kết quả công việc",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ],
+       [
+        "Kỹ năng chuyên môn",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ],
+       [
+        "Tuân thủ nội quy",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ],
+       [
+        "Thái độ, phối hợp",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Tự đánh giá của người lao động",
+     "p": [
+      "[...]"
+     ]
+    },
+    {
+     "h": "3. Kết luận",
+     "p": [
+      "☐ Đạt – đề xuất ký hợp đồng [loại, thời hạn], lương [__]   ☐ Không đạt – lý do: [...]"
+     ],
+     "sign": [
+      "NGƯỜI LAO ĐỘNG",
+      "QUẢN LÝ TRỰC TIẾP"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "probation-review-form",
+  "title": "Probation review form",
+  "summary": "Assesses probation against the agreed criteria, with self-assessment, manager comments and a contract recommendation – plus the result notice required by Art. 27.",
+  "metaDescription": "Assess probation against agreed criteria with self-assessment, manager comments and a contract recommendation, plus the result notice under Art. 27.",
+  "pain": "Ending probation with a one-line “not suitable” and no review is a common source of disputes. Forgetting the review makes an under-performer a permanent employee automatically.",
+  "purpose": [
+   "Assess objectively against probation goals.",
+   "Keep evidence for a pass/fail decision.",
+   "Notify the result on time."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 27",
+    "text": "At the end of probation the employer must notify the employee of the result."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Probation goals",
+    "note": "From the onboarding checklist/JD."
+   },
+   {
+    "name": "Results",
+    "note": "Figures and concrete examples."
+   },
+   {
+    "name": "Self-assessment",
+    "note": "The employee’s own view."
+   },
+   {
+    "name": "Recommendation",
+    "note": "Contract (type, term, pay) / not passed."
+   }
+  ],
+  "mistakes": [
+   "Reviewing after probation has already ended.",
+   "Criteria not communicated at the start.",
+   "No copy of the result notice kept."
+  ],
+  "faq": [
+   {
+    "q": "Is a failed probationer paid for days worked?",
+    "a": "Yes, at the probation wage for the time worked."
+   }
+  ],
+  "doc": {
+   "title": "PROBATION REVIEW",
+   "blocks": [
+    {
+     "h": "Details",
+     "fields": [
+      "Full name",
+      "Job title",
+      "Probation period",
+      "Reviewer"
+     ]
+    },
+    {
+     "h": "1. Criteria",
+     "table": {
+      "cols": [
+       "Criterion",
+       "Goal",
+       "Result",
+       "Score (1–5)"
+      ],
+      "rows": [
+       [
+        "Work results",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ],
+       [
+        "Technical skills",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ],
+       [
+        "Compliance with rules",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ],
+       [
+        "Attitude, teamwork",
+        "[...]",
+        "[...]",
+        "[ ]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Employee self-assessment",
+     "p": [
+      "[...]"
+     ]
+    },
+    {
+     "h": "3. Conclusion",
+     "p": [
+      "☐ Passed – offer [type, term] contract at [__]   ☐ Not passed – reason: [...]"
+     ],
+     "sign": [
+      "EMPLOYEE",
+      "LINE MANAGER"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

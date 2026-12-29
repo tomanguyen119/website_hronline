@@ -1,0 +1,560 @@
+{
+  "key": "missed-punch-correction-process",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "attendanceCorrection",
+  "modules": [
+    "attendance",
+    "requests",
+    "workflow"
+  ],
+  "related": [
+    "monthly-timesheet-reconciliation",
+    "attendance-fraud-prevention",
+    "managing-lateness-and-early-leave",
+    "salary-deduction-rules",
+    "timesheet-codes"
+  ],
+  "vi": {
+    "slug": "quen-cham-cong-xu-ly",
+    "title": "Quên chấm công: quy trình giải trình, giới hạn số lần và cách xử lý đúng luật",
+    "description": "Quy trình xử lý quên chấm công: mẫu đơn giải trình, người xác nhận, thời hạn, giới hạn số lần, vì sao không được trừ công và cách giảm quên chấm công.",
+    "metaTitle": "Quên chấm công: quy trình giải trình và xử lý đúng luật",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày 26 hằng tháng, HR của một công ty 150 người nhận khoảng 80 email “em quên chấm công ngày…”. Có người gửi bổ sung cho 6 ngày cùng lúc. Có quản lý xác nhận mọi đơn mà không xem, có quản lý từ chối hết để “răn đe”. Quy chế cũ ghi “quên chấm công trừ nửa ngày công”, nên nhân viên làm đủ cả ngày vẫn bị trừ tiền. Kỳ đối soát kéo dài ba ngày, và bảng lương luôn chốt trễ."
+      },
+      {
+        "type": "p",
+        "text": "Quên chấm công là chuyện nhỏ của từng người nhưng là chuyện lớn của bộ phận nhân sự. Bài viết này đưa ra quy trình giải trình rõ ràng, giới hạn số lần hợp lý, giải thích vì sao không được trừ công thay cho kỷ luật, và cách giảm số lần quên ngay từ gốc."
+      },
+      {
+        "type": "h2",
+        "text": "Nguyên tắc pháp lý"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiền lương trả theo thời gian làm việc thực tế. Nếu nhân viên chứng minh được đã làm việc, ngày đó phải được trả lương, dù thiếu dữ liệu chấm công.",
+          "Điều 127 Bộ luật Lao động 2019 cấm phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động. Quy định “quên chấm công trừ nửa ngày công” với người đã làm đủ ngày là cắt lương trá hình.",
+          "Việc chấm công, thủ tục giải trình và hành vi vi phạm (ví dụ chấm công hộ) nên được quy định trong nội quy lao động theo Điều 118. Doanh nghiệp từ 10 người lao động phải có nội quy bằng văn bản và đăng ký với cơ quan lao động cấp tỉnh.",
+          "Vi phạm lặp lại có hệ thống (cố tình không chấm công, nhờ chấm hộ) được xử lý bằng hình thức kỷ luật theo Điều 124, đúng trình tự Điều 122."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu khi viết nội quy",
+        "text": "Bảng dữ kiện pháp lý của HROnline xác nhận các nội dung về nội quy (Điều 118–120), hình thức và trình tự kỷ luật (Điều 122, 124) và việc cấm phạt tiền (Điều 127). Việc quên chấm công có được coi là hành vi vi phạm kỷ luật hay không phụ thuộc cách nội quy định nghĩa; hãy tham vấn pháp chế khi đưa hành vi này vào nội quy."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình giải trình chuẩn"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Nhân viên gửi đơn giải trình",
+            "text": "Trong vòng 2 ngày làm việc kể từ ngày quên, ghi ngày, giờ vào hoặc ra thực tế, lý do và bằng chứng nếu có."
+          },
+          {
+            "title": "Hệ thống đối chiếu dữ liệu khác",
+            "text": "Đăng nhập máy tính, email, lịch họp, ghi nhận ra vào cổng, camera theo quy định nội bộ."
+          },
+          {
+            "title": "Quản lý trực tiếp xác nhận",
+            "text": "Trong 2 ngày làm việc; xác nhận dựa trên hiểu biết thực tế, không duyệt hàng loạt."
+          },
+          {
+            "title": "HR ghi nhận",
+            "text": "Cập nhật bảng công với mã riêng “bổ sung có xác nhận” để thống kê."
+          },
+          {
+            "title": "Đóng kỳ",
+            "text": "Sau ngày chốt công, đơn bổ sung chỉ được xử lý ở kỳ sau như điều chỉnh, kèm lý do."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Thời hạn 2 ngày quan trọng hơn giới hạn số lần",
+        "text": "Đơn gửi ngay sau khi quên dễ xác nhận vì quản lý còn nhớ. Đơn gửi dồn cuối tháng khó xác nhận, dễ bị duyệt cho có, và làm chậm đối soát. Đặt thời hạn ngắn giúp chất lượng dữ liệu tốt hơn nhiều so với chỉ giới hạn số lần."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu đơn giải trình quên chấm công"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Họ tên, mã nhân viên, bộ phận.",
+          "Ngày quên chấm công; loại: quên giờ vào, quên giờ ra, quên cả hai.",
+          "Giờ vào, giờ ra thực tế theo nhân viên khai.",
+          "Lý do: quên, thiết bị lỗi, đi công tác ngoài, họp tại khách hàng, lý do khác.",
+          "Bằng chứng kèm theo (không bắt buộc): lịch họp, email gửi đi, xác nhận của đồng nghiệp.",
+          "Xác nhận của quản lý trực tiếp: đồng ý, không đồng ý kèm lý do.",
+          "Ngày gửi, ngày xác nhận."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân quyền xác nhận"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quản lý trực tiếp xác nhận đơn của nhân viên trong nhóm; không tự xác nhận đơn của chính mình.",
+          "Đơn của quản lý do cấp trên trực tiếp xác nhận.",
+          "Nhân viên làm việc tại khách hàng hoặc công trường: người phụ trách dự án xác nhận, quản lý trực tiếp được thông báo.",
+          "HR không xác nhận thay quản lý, trừ khi quản lý vắng dài ngày và đã ủy quyền bằng văn bản.",
+          "Đơn bị từ chối phải có lý do; nhân viên được gửi lại một lần kèm bằng chứng bổ sung."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phân quyền rõ giúp tránh hai thái cực: duyệt hàng loạt cho xong và từ chối hàng loạt để răn đe. Cả hai đều làm dữ liệu chấm công mất giá trị."
+      },
+      {
+        "type": "h2",
+        "text": "Dữ liệu cần theo dõi hằng tháng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số đơn bổ sung theo bộ phận và theo người.",
+          "Tỷ lệ đơn gửi đúng hạn 2 ngày.",
+          "Tỷ lệ đơn bị từ chối và lý do.",
+          "Thời gian trung bình từ khi gửi đến khi được xác nhận.",
+          "Điểm chấm công hoặc thiết bị có nhiều lỗi nhất."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Giới hạn số lần: cách đặt hợp lý"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Số lần trong tháng",
+          "Xử lý",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "1–3 lần",
+            "Quản lý xác nhận như bình thường",
+            "Không ảnh hưởng gì nếu được xác nhận"
+          ],
+          [
+            "4–5 lần",
+            "Quản lý trao đổi riêng, tìm nguyên nhân",
+            "Thiết bị, ca làm, thói quen"
+          ],
+          [
+            "Trên 5 lần",
+            "HR cùng quản lý lập biên bản nhắc nhở",
+            "Có thể ảnh hưởng thưởng chuyên cần nếu quy chế ghi trước"
+          ],
+          [
+            "Có dấu hiệu khai sai giờ hoặc nhờ chấm hộ",
+            "Xử lý theo nội quy, trình tự kỷ luật",
+            "Không trừ lương thay cho kỷ luật"
+          ]
+        ],
+        "caption": "Mức xử lý theo số lần giải trình trong tháng (gợi ý, doanh nghiệp tự quy định)"
+      },
+      {
+        "type": "p",
+        "text": "Giới hạn số lần không phải để “cắt công” người vượt mức, mà để phát hiện người cần hỗ trợ hoặc có vấn đề hành vi. Nếu nhân viên thứ sáu trong tháng vẫn chứng minh được đã làm việc, ngày đó vẫn phải được trả lương."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: tác động của quy định trừ nửa công"
+      },
+      {
+        "type": "p",
+        "text": "Công ty 150 người, trung bình mỗi tháng có 80 lượt quên chấm công. Lương bình quân 12.000.000 đồng, ngày công chuẩn 26, nửa ngày công bằng 230.769 đồng. Theo quy định cũ, nếu toàn bộ 80 lượt đều bị trừ nửa công dù đã làm việc, số tiền trừ sai mỗi tháng là 80 × 230.769 = 18.461.520 đồng, khoảng 221.538.240 đồng mỗi năm. Đó là khoản người lao động có thể yêu cầu hoàn trả, chưa kể rủi ro bị xử phạt và ảnh hưởng uy tín."
+      },
+      {
+        "type": "p",
+        "text": "Sau khi chuyển sang quy trình giải trình trong 2 ngày và chấm công qua điện thoại có GPS kèm ảnh, số lượt quên thường giảm vì nhân viên có thêm cách chấm và được nhắc. Số tiền trừ sai về 0, còn HR dành thời gian cho các trường hợp thật sự bất thường."
+      },
+      {
+        "type": "h2",
+        "text": "Giảm quên chấm công từ gốc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Thêm kênh chấm công: điện thoại có GPS kèm ảnh cho người đi thị trường, làm việc tại khách hàng.",
+          "Nhắc tự động: thông báo khi đến giờ ca mà chưa có giờ vào, hoặc hết ca chưa có giờ ra.",
+          "Đặt điểm chấm công ở lối đi chính, không ở góc khuất.",
+          "Xếp ca rõ ràng: nhân viên biết ca của mình để hệ thống so khớp giờ.",
+          "Báo cáo hằng tuần cho quản lý: danh sách thiếu giờ vào ra trong tuần để xử lý sớm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Trừ nửa công hoặc cả công khi quên",
+            "Cắt lương trá hình, vi phạm Điều 127",
+            "Quy trình giải trình, trả lương theo thực tế"
+          ],
+          [
+            "Không có thời hạn gửi đơn",
+            "Đơn dồn cuối tháng, khó xác nhận",
+            "Thời hạn 2 ngày làm việc"
+          ],
+          [
+            "Quản lý duyệt hàng loạt",
+            "Dữ liệu không đáng tin, che giấu gian lận",
+            "Xác nhận từng đơn, đối chiếu dữ liệu khác"
+          ],
+          [
+            "Không phân biệt quên và gian lận",
+            "Xử lý sai mức",
+            "Mã riêng, quy trình kỷ luật cho gian lận"
+          ],
+          [
+            "Chỉ có một kênh chấm công",
+            "Người làm ngoài văn phòng luôn thiếu",
+            "Thêm kênh chấm qua điện thoại"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist quy trình quên chấm công"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nội quy quy định thủ tục giải trình và hành vi vi phạm.",
+          "Không còn quy định trừ công khi quên chấm công.",
+          "Thời hạn gửi đơn và thời hạn xác nhận rõ ràng.",
+          "Mẫu đơn có giờ thực tế, lý do, bằng chứng.",
+          "Bảng công có mã riêng cho ngày bổ sung có xác nhận.",
+          "Giới hạn số lần dùng để hỗ trợ và phát hiện bất thường.",
+          "Có ít nhất hai kênh chấm công và nhắc tự động."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, nhân viên gửi đơn bổ sung chấm công trên ứng dụng di động, đơn đi theo quy trình duyệt đã cấu hình, và bảng công ghi nhận mã riêng cho ngày được bổ sung; chấm công GPS kèm ảnh giúp giảm số lần quên với người làm ngoài văn phòng, còn quản lý vẫn là người xác nhận từng đơn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quên chấm công có bị trừ lương không?",
+        "a": "Nếu nhân viên chứng minh được đã làm việc và được xác nhận, ngày đó phải được trả lương. Trừ công thay cho kỷ luật là cắt lương bị cấm tại Điều 127."
+      },
+      {
+        "q": "Một tháng được quên chấm công tối đa bao nhiêu lần?",
+        "a": "Luật không quy định. Doanh nghiệp tự đặt giới hạn trong nội quy để phát hiện bất thường, nhưng vượt giới hạn không làm mất tiền lương của ngày đã làm."
+      },
+      {
+        "q": "Quên chấm công có bị kỷ luật không?",
+        "a": "Chỉ khi nội quy quy định đây là hành vi vi phạm và thực hiện đúng trình tự kỷ luật. Quên một vài lần thường chỉ nên nhắc nhở."
+      },
+      {
+        "q": "Nhờ đồng nghiệp chấm công hộ xử lý thế nào?",
+        "a": "Đây là hành vi gian lận nên được quy định trong nội quy và xử lý theo trình tự kỷ luật tại Điều 122, với hình thức tại Điều 124."
+      },
+      {
+        "q": "Quên chấm công có ảnh hưởng thưởng chuyên cần không?",
+        "a": "Có thể, nếu quy chế thưởng ghi rõ điều kiện từ trước. Chuyên cần là khoản thưởng có điều kiện, khác với tiền lương."
+      },
+      {
+        "q": "Đơn giải trình gửi sau ngày chốt công thì sao?",
+        "a": "Xử lý như điều chỉnh ở kỳ lương sau, kèm lý do; không nên từ chối nếu nhân viên chứng minh được đã làm việc."
+      }
+    ]
+  },
+  "en": {
+    "slug": "missed-punch-correction-process",
+    "title": "Missed clock-ins in Vietnam: a correction process that is fair and lawful",
+    "description": "A process for missed clock-ins: the correction form, who confirms, deadlines, monthly limits, why deductions are unlawful and how to cut missed punches.",
+    "metaTitle": "Missed clock-ins: a fair and lawful correction process",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "On the 26th of every month, HR at a 150-person company receives about 80 emails saying \"I forgot to clock in on…\". Some people submit six days at once. Some managers approve everything without looking; others reject everything \"to send a message\". The old policy says \"missed clock-in deducts half a day\", so employees who worked a full day still lose pay. Reconciliation takes three days and payroll always closes late."
+      },
+      {
+        "type": "p",
+        "text": "A missed clock-in is a small thing for one person but a big one for HR. This article sets out a clear correction process and sensible limits, explains why you cannot deduct pay in place of discipline, and shows how to reduce missed punches at the source."
+      },
+      {
+        "type": "h2",
+        "text": "The legal principles"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Wages are paid for time actually worked. If an employee can show they worked, the day must be paid, even without clock data.",
+          "Article 127 of the 2019 Labour Code prohibits fines and pay cuts in place of discipline. Deducting half a day from someone who worked the full day is a disguised pay cut.",
+          "Timekeeping, the correction procedure and breaches such as buddy punching should be set out in the work rules under Article 118. Employers with 10 or more employees must have written work rules registered with the provincial labour authority.",
+          "Repeated, systematic breaches (deliberately not clocking, buddy punching) are handled with disciplinary forms under Article 124 through the Article 122 procedure."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check when drafting the work rules",
+        "text": "HROnline's legal fact table confirms the work-rules provisions (Articles 118–120), disciplinary forms and procedure (Articles 122 and 124) and the ban on fines (Article 127). Whether a missed clock-in counts as a disciplinary breach depends on how the work rules define it; take legal advice before adding it."
+      },
+      {
+        "type": "h2",
+        "text": "The standard correction process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "The employee submits a correction",
+            "text": "Within two working days of the missed punch, with the date, actual time in or out, reason and any evidence."
+          },
+          {
+            "title": "The system cross-checks other data",
+            "text": "Computer log-ins, emails, meeting calendars, gate records and cameras where internal rules allow."
+          },
+          {
+            "title": "The line manager confirms",
+            "text": "Within two working days, based on actual knowledge, never in bulk."
+          },
+          {
+            "title": "HR records it",
+            "text": "Update the timesheet with a separate \"confirmed correction\" code for reporting."
+          },
+          {
+            "title": "Period close",
+            "text": "After the timesheet cut-off, corrections are handled in the next period as adjustments, with a reason."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "A two-day deadline matters more than a monthly limit",
+        "text": "A correction submitted right away is easy to confirm because the manager remembers. Corrections batched at month end are hard to verify, get rubber-stamped and slow reconciliation. A short deadline improves data quality far more than a cap on numbers."
+      },
+      {
+        "type": "h2",
+        "text": "Missed clock-in correction form"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Name, employee ID, department.",
+          "Date; type: missed in, missed out, or both.",
+          "Actual time in and out as stated by the employee.",
+          "Reason: forgot, device fault, off-site work, client meeting, other.",
+          "Evidence (optional): meeting calendar, sent emails, a colleague's confirmation.",
+          "Line manager's decision: confirmed, or not confirmed with a reason.",
+          "Submission date and confirmation date."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Who confirms"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Line managers confirm their team's requests; never their own.",
+          "A manager's request is confirmed by their own manager.",
+          "For staff at client or project sites, the project lead confirms and the line manager is informed.",
+          "HR does not confirm on a manager's behalf unless the manager is away long-term and has delegated in writing.",
+          "A rejected request needs a reason; the employee may resubmit once with more evidence."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Clear roles avoid both extremes: approving everything to get it done and rejecting everything as a deterrent. Either one makes attendance data worthless."
+      },
+      {
+        "type": "h2",
+        "text": "What to track each month"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Corrections by department and by person.",
+          "The share submitted within the two-day deadline.",
+          "The rejection rate and reasons.",
+          "Average time from submission to confirmation.",
+          "Clock points or devices with the most faults."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Setting sensible limits"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Corrections in the month",
+          "Handling",
+          "Note"
+        ],
+        "rows": [
+          [
+            "1–3",
+            "Manager confirms as normal",
+            "No effect if confirmed"
+          ],
+          [
+            "4–5",
+            "Manager talks to the employee to find the cause",
+            "Device, shift, habit"
+          ],
+          [
+            "More than 5",
+            "HR and the manager record a reminder",
+            "May affect the attendance bonus if the policy says so in advance"
+          ],
+          [
+            "Signs of false times or buddy punching",
+            "Handle under the work rules and disciplinary procedure",
+            "Never cut pay in place of discipline"
+          ]
+        ],
+        "caption": "Handling by number of corrections in a month (suggested; set your own)"
+      },
+      {
+        "type": "p",
+        "text": "Limits are not there to \"cut days\" from people who exceed them but to spot who needs help or has a behaviour issue. If the sixth correction of the month still shows the employee worked, that day must still be paid."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: the cost of a half-day deduction rule"
+      },
+      {
+        "type": "p",
+        "text": "A 150-person company averages 80 missed punches a month. Average pay is VND 12,000,000 with 26 standard days, so half a day is VND 230,769. Under the old rule, if all 80 were deducted half a day despite the work being done, wrongful deductions would be 80 × 230,769 = VND 18,461,520 a month, about VND 221,538,240 a year. Employees could claim that back, on top of penalty risk and reputational harm."
+      },
+      {
+        "type": "p",
+        "text": "After moving to a two-day correction process and phone clock-in with GPS plus photo, missed punches typically fall because staff have another way to clock and are reminded. Wrongful deductions drop to zero, and HR spends its time on genuinely unusual cases."
+      },
+      {
+        "type": "h2",
+        "text": "Reducing missed punches at the source"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Add a channel: phone clock-in with GPS plus photo for field staff and people working at client sites.",
+          "Automatic reminders: notify when a shift starts with no clock-in, or ends with no clock-out.",
+          "Put clock points on main routes, not in corners.",
+          "Clear rosters: staff know their shift so the system can match times.",
+          "Weekly reports to managers: a list of missing punches that week, to fix early."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Deducting half or a full day for a missed punch",
+            "Disguised pay cut; breach of Article 127",
+            "A correction process; pay for actual work"
+          ],
+          [
+            "No submission deadline",
+            "Requests pile up at month end",
+            "A two-working-day deadline"
+          ],
+          [
+            "Managers approving in bulk",
+            "Unreliable data; hides fraud",
+            "Confirm each request; cross-check"
+          ],
+          [
+            "Treating forgetting and fraud alike",
+            "Wrong response",
+            "Separate codes; discipline for fraud"
+          ],
+          [
+            "Only one clock-in channel",
+            "Off-site staff always missing punches",
+            "Add phone clock-in"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Missed clock-in checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Work rules cover the correction procedure and breaches.",
+          "No rule deducts days for missed punches.",
+          "Clear deadlines for submission and confirmation.",
+          "The form captures actual times, reason and evidence.",
+          "The timesheet has a code for confirmed corrections.",
+          "Limits are used to support and to spot anomalies.",
+          "At least two clock-in channels and automatic reminders."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, employees submit clock-in corrections in the mobile app, requests follow the configured approval workflow, and the timesheet records a separate code for corrected days; GPS-plus-photo clock-in helps field staff miss fewer punches, while managers still confirm each request."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is pay deducted for a missed clock-in?",
+        "a": "If the employee shows they worked and it is confirmed, the day must be paid. Deducting days in place of discipline is a pay cut prohibited by Article 127."
+      },
+      {
+        "q": "How many missed clock-ins are allowed a month?",
+        "a": "The law sets no limit. Companies set one in the work rules to spot anomalies, but exceeding it does not cancel pay for days worked."
+      },
+      {
+        "q": "Can a missed clock-in lead to discipline?",
+        "a": "Only if the work rules define it as a breach and the disciplinary procedure is followed. A few missed punches usually warrant only a reminder."
+      },
+      {
+        "q": "How is buddy punching handled?",
+        "a": "It is fraud and should be defined in the work rules and handled under the Article 122 procedure with a form from Article 124."
+      },
+      {
+        "q": "Can missed punches affect the attendance bonus?",
+        "a": "They can, if the bonus policy says so in advance. The attendance bonus is a conditional bonus, separate from wages."
+      },
+      {
+        "q": "What about corrections after the timesheet cut-off?",
+        "a": "Handle them as adjustments in the next payroll with a reason; do not reject them if the employee can show they worked."
+      }
+    ]
+  }
+}

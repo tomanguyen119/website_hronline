@@ -1,0 +1,632 @@
+{
+  "key": "standard-working-days-payroll",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "attendanceAudit",
+  "modules": [
+    "payroll",
+    "attendance"
+  ],
+  "related": [
+    "monthly-payroll-closing-process",
+    "pay-regulation",
+    "monthly-timesheet-reconciliation",
+    "timesheet-codes"
+  ],
+  "vi": {
+    "slug": "ngay-cong-chuan-tinh-luong",
+    "title": "Ngày công chuẩn tính lương: 22, 24, 26 công hay theo lịch tháng",
+    "description": "So sánh 3 cách chọn ngày công chuẩn: cố định 26, cố định 22, theo lịch thực tế; ví dụ tháng 2 và 3/2027, ảnh hưởng lương giờ làm thêm và điều khoản mẫu.",
+    "metaTitle": "Ngày công chuẩn tính lương: 22, 24, 26 công hay theo tháng",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng Hai, chị Lan nghỉ không lương 2 ngày và bị trừ 1.000.000 đồng. Tháng Ba, đồng nghiệp của chị cũng nghỉ 2 ngày nhưng chỉ bị trừ 888.889 đồng. Cùng mức lương 12 triệu đồng, cùng số ngày nghỉ, nhưng khác tháng nên khác tiền. Nhân viên hỏi HR “công thức là gì?”, HR trả lời “chia theo số ngày làm việc của tháng”, và nhân viên tiếp tục thắc mắc vì sao làm đủ tháng Hai được trả 12 triệu cho 24 ngày còn làm đủ tháng Ba cũng chỉ 12 triệu cho 27 ngày."
+      },
+      {
+        "type": "p",
+        "text": "Ngày công chuẩn là mẫu số của mọi phép tính lương theo thời gian: trừ ngày nghỉ không lương, tính lương ngày, lương giờ làm thêm. Luật không quy định doanh nghiệp phải chọn con số nào, nhưng lựa chọn đó phải được ghi rõ trong quy chế lương và áp dụng nhất quán. Bài viết này so sánh ba phương pháp phổ biến bằng ví dụ thật của tháng 2 và tháng 3 năm 2027, và đưa ra điều khoản mẫu."
+      },
+      {
+        "type": "h2",
+        "text": "Luật quy định gì"
+      },
+      {
+        "type": "p",
+        "text": "Điều 105 Bộ luật Lao động 2019 quy định thời giờ làm việc bình thường không quá 8 giờ một ngày và 48 giờ một tuần; nếu làm theo tuần thì không quá 10 giờ một ngày. Luật không quy định “ngày công chuẩn” của tháng. Doanh nghiệp tự xác định trong quy chế lương hoặc hợp đồng, miễn là tổng tiền lương không thấp hơn mức tối thiểu vùng và cách tính không làm người lao động thiệt hơn so với thỏa thuận."
+      },
+      {
+        "type": "p",
+        "text": "Vì vậy, câu hỏi không phải là “con số nào đúng luật”, mà là “con số nào minh bạch, nhất quán và dễ giải thích”."
+      },
+      {
+        "type": "h2",
+        "text": "Ba phương pháp phổ biến"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phương pháp",
+          "Cách làm",
+          "Ưu điểm",
+          "Nhược điểm"
+        ],
+        "rows": [
+          [
+            "Cố định theo lịch làm việc (ví dụ 26 với tuần 6 ngày, 22 với tuần 5 ngày)",
+            "Mọi tháng dùng cùng một mẫu số",
+            "Lương ngày, lương giờ ổn định; dễ giải thích",
+            "Phải quy định cách xử lý tháng có nhiều hơn hoặc ít hơn số ngày cố định"
+          ],
+          [
+            "Theo lịch thực tế của tháng",
+            "Mẫu số bằng số ngày làm việc thực tế của tháng đó",
+            "Phản ánh đúng lịch, “đi đủ là đủ lương”",
+            "Lương ngày, lương giờ làm thêm thay đổi theo tháng"
+          ],
+          [
+            "Cố định 24 hoặc số khác",
+            "Một con số trung bình doanh nghiệp tự chọn",
+            "Đơn giản",
+            "Khó giải thích nếu khác xa lịch làm việc thực tế"
+          ]
+        ],
+        "caption": "So sánh ba cách xác định ngày công chuẩn"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: tháng 2 và tháng 3 năm 2027"
+      },
+      {
+        "type": "p",
+        "text": "Lương 12.000.000 đồng/tháng. Tháng 2/2027 có 28 ngày: 24 ngày từ thứ Hai đến thứ Bảy, 20 ngày từ thứ Hai đến thứ Sáu. Tháng 3/2027 có 31 ngày: 27 ngày từ thứ Hai đến thứ Bảy, 23 ngày từ thứ Hai đến thứ Sáu. Ngày nghỉ Tết trong tháng 2 là ngày nghỉ hưởng lương nên vẫn được tính vào công hưởng lương."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phương pháp",
+          "Tháng 2/2027",
+          "Tháng 3/2027",
+          "Chênh lệch giữa hai tháng"
+        ],
+        "rows": [
+          [
+            "Cố định 26 (tuần 6 ngày)",
+            "12.000.000 ÷ 26 × 2 = 923.077",
+            "923.077",
+            "0"
+          ],
+          [
+            "Lịch thực tế, tuần 6 ngày",
+            "12.000.000 ÷ 24 × 2 = 1.000.000",
+            "12.000.000 ÷ 27 × 2 = 888.889",
+            "111.111"
+          ],
+          [
+            "Cố định 22 (tuần 5 ngày)",
+            "12.000.000 ÷ 22 × 2 = 1.090.909",
+            "1.090.909",
+            "0"
+          ],
+          [
+            "Lịch thực tế, tuần 5 ngày",
+            "12.000.000 ÷ 20 × 2 = 1.200.000",
+            "12.000.000 ÷ 23 × 2 = 1.043.478",
+            "156.522"
+          ]
+        ],
+        "caption": "Tiền trừ cho 2 ngày nghỉ không lương theo từng phương pháp (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Phương pháp cố định cho số tiền trừ giống nhau mọi tháng. Phương pháp theo lịch thực tế làm cùng một ngày nghỉ có giá khác nhau, và đây chính là nguồn khiếu nại của tình huống đầu bài."
+      },
+      {
+        "type": "h3",
+        "text": "Cái bẫy của mẫu số cố định"
+      },
+      {
+        "type": "p",
+        "text": "Nếu dùng mẫu số 26 nhưng tính lương bằng công thức “lương × ngày làm thực tế ÷ 26”, tháng 2 có 24 ngày làm việc sẽ khiến người đi làm đủ chỉ nhận 12.000.000 × 24 ÷ 26 = 11.076.923 đồng, thấp hơn lương thỏa thuận dù không nghỉ ngày nào. Ngược lại, tháng 3 có 27 ngày, người đi làm đủ sẽ nhận 12.461.538 đồng. Cách xử lý phổ biến: với mẫu số cố định, tính lương theo công thức “lương tháng trừ số ngày nghỉ không lương × lương ngày”, tức người đi làm đủ lịch luôn nhận đủ 12.000.000 đồng."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Ghi rõ công thức, không chỉ ghi con số",
+        "text": "Quy chế chỉ ghi “ngày công chuẩn 26” là chưa đủ. Phải ghi lương được tính theo cách cộng (lương ngày × ngày làm) hay cách trừ (lương tháng − ngày nghỉ không lương × lương ngày), vì hai cách cho kết quả khác nhau trong tháng có số ngày làm việc khác 26."
+      },
+      {
+        "type": "h2",
+        "text": "Ảnh hưởng đến lương giờ làm thêm"
+      },
+      {
+        "type": "p",
+        "text": "Lương giờ để tính làm thêm thường bằng lương tháng chia ngày công chuẩn chia 8 giờ. Theo Điều 98, làm thêm ngày thường được trả ít nhất 150%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mẫu số",
+          "Lương giờ",
+          "1 giờ làm thêm ngày thường"
+        ],
+        "rows": [
+          [
+            "Cố định 26",
+            "57.692",
+            "86.538"
+          ],
+          [
+            "Lịch thực tế tháng 2 (24 ngày)",
+            "62.500",
+            "93.750"
+          ],
+          [
+            "Lịch thực tế tháng 3 (27 ngày)",
+            "55.556",
+            "83.333"
+          ]
+        ],
+        "caption": "Tiền làm thêm 1 giờ ngày thường (150%) với lương 12.000.000 đồng"
+      },
+      {
+        "type": "p",
+        "text": "Với phương pháp theo lịch thực tế, một giờ làm thêm tháng 2 đáng giá hơn tháng 3 khoảng 10.000 đồng. Doanh nghiệp có thể chấp nhận điều này, nhưng cần giải thích trước cho người lao động. Lưu ý, từ kỳ tính thuế 2026, tiền lương làm thêm giờ được miễn toàn bộ thuế TNCN theo Luật Thuế TNCN 2025, nên cách tính lương giờ còn ảnh hưởng đến phần thu nhập miễn thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Nên chọn phương pháp nào"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Doanh nghiệp văn phòng làm 5 ngày, lịch cố định: cố định 22 kèm công thức trừ, hoặc theo lịch thực tế nếu muốn “đi đủ là đủ”.",
+          "Doanh nghiệp sản xuất làm 6 ngày: cố định 26 kèm công thức trừ là lựa chọn phổ biến và dễ giải thích.",
+          "Doanh nghiệp làm theo ca, ngày nghỉ luân phiên: tính theo số ca chuẩn của từng người trong tháng theo lịch ca đã duyệt.",
+          "Doanh nghiệp có nhiều chi nhánh: dùng một quy tắc chung cho mọi chi nhánh có cùng chế độ làm việc để bảng lương hợp nhất được."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Điều khoản mẫu cho quy chế lương"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ngày công chuẩn của tháng đối với người lao động làm việc 6 ngày mỗi tuần là 26 ngày; làm việc 5 ngày mỗi tuần là 22 ngày.",
+          "Tiền lương ngày bằng tiền lương tháng theo hợp đồng chia cho ngày công chuẩn.",
+          "Người lao động làm việc đủ số ngày theo lịch làm việc của tháng được hưởng đủ tiền lương tháng, không phụ thuộc số ngày làm việc thực tế của tháng nhiều hay ít hơn ngày công chuẩn.",
+          "Ngày nghỉ không hưởng lương được khấu trừ theo công thức: số ngày nghỉ không hưởng lương nhân tiền lương ngày.",
+          "Ngày nghỉ lễ, Tết, nghỉ phép năm, nghỉ việc riêng có hưởng lương được tính là ngày hưởng lương.",
+          "Tiền lương giờ để tính làm thêm bằng tiền lương ngày chia 8.",
+          "Người lao động vào làm hoặc nghỉ việc giữa tháng được tính theo số ngày làm việc thực tế nhân tiền lương ngày."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình áp dụng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chọn phương pháp",
+            "text": "HR và kế toán so sánh tác động bằng dữ liệu 12 tháng gần nhất."
+          },
+          {
+            "title": "Ghi vào quy chế lương",
+            "text": "Ghi rõ con số và công thức cộng hay trừ, cách xử lý người vào, nghỉ giữa tháng."
+          },
+          {
+            "title": "Tham khảo ý kiến và công bố",
+            "text": "Theo thủ tục ban hành quy chế lương; phổ biến cho người lao động."
+          },
+          {
+            "title": "Cấu hình bảng lương",
+            "text": "Đặt mẫu số, công thức và mã chấm công tương ứng."
+          },
+          {
+            "title": "Kiểm tra tháng đầu",
+            "text": "Đối chiếu bảng lương với ba trường hợp mẫu: đi làm đủ, nghỉ không lương, vào giữa tháng."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hệ quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Mỗi tháng tự chọn mẫu số khác nhau",
+            "Nhân viên khiếu nại vì không nhất quán",
+            "Ghi phương pháp vào quy chế"
+          ],
+          [
+            "Mẫu số cố định nhưng dùng công thức cộng",
+            "Người đi làm đủ bị trả thiếu trong tháng ít ngày",
+            "Dùng công thức trừ cho người đi làm đủ"
+          ],
+          [
+            "Không tính ngày lễ, phép vào công hưởng lương",
+            "Trả thiếu lương",
+            "Mã chấm công riêng cho ngày nghỉ hưởng lương"
+          ],
+          [
+            "Chi nhánh dùng quy tắc khác nhau",
+            "Không hợp nhất được bảng lương",
+            "Một quy tắc cho cùng chế độ làm việc"
+          ],
+          [
+            "Không giải thích lương giờ làm thêm thay đổi",
+            "Nhân viên nghi ngờ bị tính sai",
+            "Thông báo cách tính trên phiếu lương"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist ngày công chuẩn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quy chế lương ghi rõ ngày công chuẩn theo từng chế độ làm việc.",
+          "Ghi rõ công thức cộng hay trừ.",
+          "Quy định riêng cho người vào làm, nghỉ việc giữa tháng.",
+          "Ngày nghỉ hưởng lương có mã chấm công riêng.",
+          "Lương giờ làm thêm tính theo cùng mẫu số.",
+          "Phiếu lương hiển thị số ngày công và cách tính.",
+          "Kiểm tra tổng lương không thấp hơn mức tối thiểu vùng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, ngày công chuẩn và công thức tính lương được cấu hình theo từng nhóm chế độ làm việc trong phân hệ tính lương, lấy dữ liệu trực tiếp từ bảng chấm công, nên mỗi nhân viên được tính theo cùng một quy tắc và phiếu lương hiển thị rõ số công."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Luật có quy định ngày công chuẩn là 26 không?",
+        "a": "Không. Bộ luật Lao động 2019 chỉ giới hạn thời giờ làm việc tại Điều 105. Ngày công chuẩn do doanh nghiệp quy định trong quy chế lương."
+      },
+      {
+        "q": "Tháng có 27 ngày làm việc thì có được trả thêm lương không?",
+        "a": "Phụ thuộc quy chế. Nếu quy chế ghi “đi làm đủ lịch được hưởng đủ lương tháng”, người lao động nhận đủ lương tháng, không thêm, không bớt."
+      },
+      {
+        "q": "Ngày nghỉ Tết có được tính là ngày công không?",
+        "a": "Ngày nghỉ lễ, Tết là ngày nghỉ hưởng nguyên lương theo Điều 112, nên được tính vào công hưởng lương."
+      },
+      {
+        "q": "Có được đổi phương pháp tính giữa năm không?",
+        "a": "Được nếu sửa quy chế lương theo đúng thủ tục và thông báo trước cho người lao động; không nên đổi giữa kỳ lương."
+      },
+      {
+        "q": "Người vào làm giữa tháng tính thế nào?",
+        "a": "Thường tính theo số ngày làm việc thực tế nhân lương ngày. Quy chế nên ghi rõ để tránh tranh cãi."
+      },
+      {
+        "q": "Nhân viên part-time có dùng ngày công chuẩn không?",
+        "a": "Thường không; part-time nên trả theo giờ hoặc theo ca thực tế, và đơn giá giờ không thấp hơn lương tối thiểu giờ của vùng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "standard-working-days-payroll",
+    "title": "Standard working days for payroll in Vietnam: 22, 24, 26 or the calendar month",
+    "description": "Three ways to set standard working days (fixed 26, fixed 22, actual calendar), worked on February vs March 2027, the effect on overtime and a model clause.",
+    "metaTitle": "Standard working days for payroll: 22, 26 or calendar",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In February, Lan takes two days of unpaid leave and loses VND 1,000,000. In March, a colleague on the same VND 12 million also takes two days off but loses only VND 888,889. Same pay, same number of days, different months, different money. Employees ask HR for the formula, HR says \"we divide by the working days in the month\", and employees then ask why a full February pays 12 million for 24 days while a full March pays the same 12 million for 27."
+      },
+      {
+        "type": "p",
+        "text": "Standard working days are the denominator of every time-based pay calculation: unpaid leave deductions, daily pay, hourly overtime rates. The law does not say which number to use, but the choice must be written into the pay regulation and applied consistently. This article compares three common methods using the real calendars of February and March 2027 and offers a model clause."
+      },
+      {
+        "type": "h2",
+        "text": "What the law says"
+      },
+      {
+        "type": "p",
+        "text": "Article 105 of the 2019 Labour Code caps normal working time at 8 hours a day and 48 hours a week, or 10 hours a day under a weekly regime. It does not define \"standard working days\" per month. Employers set this in their pay regulation or contracts, provided total pay is not below the regional minimum and the method does not leave employees worse off than agreed."
+      },
+      {
+        "type": "p",
+        "text": "So the question is not \"which number is legal\" but \"which number is transparent, consistent and easy to explain\"."
+      },
+      {
+        "type": "h2",
+        "text": "Three common methods"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "How it works",
+          "Strength",
+          "Weakness"
+        ],
+        "rows": [
+          [
+            "Fixed by working pattern (e.g. 26 for a 6-day week, 22 for a 5-day week)",
+            "The same denominator every month",
+            "Stable daily and hourly rates; easy to explain",
+            "Need a rule for months with more or fewer days"
+          ],
+          [
+            "Actual calendar of the month",
+            "Denominator = actual working days that month",
+            "Mirrors the calendar; full attendance means full pay",
+            "Daily and overtime rates change month to month"
+          ],
+          [
+            "Fixed 24 or another figure",
+            "An average the company picks",
+            "Simple",
+            "Hard to explain if far from the real pattern"
+          ]
+        ],
+        "caption": "Three ways to set standard working days"
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: February and March 2027"
+      },
+      {
+        "type": "p",
+        "text": "Pay is VND 12,000,000 a month. February 2027 has 28 days: 24 Monday-to-Saturday days, 20 Monday-to-Friday days. March 2027 has 31 days: 27 Monday-to-Saturday days, 23 Monday-to-Friday days. The Tet holidays in February are paid days, so they still count as paid days."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "February 2027",
+          "March 2027",
+          "Difference between months"
+        ],
+        "rows": [
+          [
+            "Fixed 26 (6-day week)",
+            "12,000,000 ÷ 26 × 2 = 923,077",
+            "923,077",
+            "0"
+          ],
+          [
+            "Actual calendar, 6-day week",
+            "12,000,000 ÷ 24 × 2 = 1,000,000",
+            "12,000,000 ÷ 27 × 2 = 888,889",
+            "111,111"
+          ],
+          [
+            "Fixed 22 (5-day week)",
+            "12,000,000 ÷ 22 × 2 = 1,090,909",
+            "1,090,909",
+            "0"
+          ],
+          [
+            "Actual calendar, 5-day week",
+            "12,000,000 ÷ 20 × 2 = 1,200,000",
+            "12,000,000 ÷ 23 × 2 = 1,043,478",
+            "156,522"
+          ]
+        ],
+        "caption": "Deduction for 2 days of unpaid leave under each method (VND)"
+      },
+      {
+        "type": "p",
+        "text": "Fixed methods give the same deduction every month. The calendar method gives the same day off a different price depending on the month, which is exactly what caused the complaint in the opening story."
+      },
+      {
+        "type": "h3",
+        "text": "The fixed-denominator trap"
+      },
+      {
+        "type": "p",
+        "text": "If you use 26 but calculate pay as \"monthly pay × days worked ÷ 26\", a February with 24 working days pays a full-attendance employee only 12,000,000 × 24 ÷ 26 = VND 11,076,923, less than the agreed wage without a single day off. A March with 27 days pays VND 12,461,538. The usual fix: with a fixed denominator, calculate pay as \"monthly pay minus unpaid days × daily rate\", so anyone who works the full schedule always gets the full VND 12,000,000."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "State the formula, not just the number",
+        "text": "A pay regulation that only says \"26 standard days\" is incomplete. It must say whether pay is built up (daily rate × days worked) or deducted down (monthly pay − unpaid days × daily rate), because the two give different results in months that do not have exactly 26 working days."
+      },
+      {
+        "type": "h2",
+        "text": "Effect on hourly overtime rates"
+      },
+      {
+        "type": "p",
+        "text": "The hourly rate for overtime is usually monthly pay ÷ standard days ÷ 8 hours. Under Article 98, overtime on a normal day is paid at least 150%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Denominator",
+          "Hourly rate",
+          "One overtime hour"
+        ],
+        "rows": [
+          [
+            "Fixed 26",
+            "57,692",
+            "86,538"
+          ],
+          [
+            "Calendar, February (24 days)",
+            "62,500",
+            "93,750"
+          ],
+          [
+            "Calendar, March (27 days)",
+            "55,556",
+            "83,333"
+          ]
+        ],
+        "caption": "One hour of normal-day overtime (150%) on VND 12,000,000"
+      },
+      {
+        "type": "p",
+        "text": "Under the calendar method, an overtime hour in February is worth about VND 10,000 more than in March. That can be acceptable, but explain it to employees in advance. Since tax year 2026, overtime pay is fully exempt from personal income tax under the 2025 PIT Law, so the hourly rate also drives how much income is exempt."
+      },
+      {
+        "type": "h2",
+        "text": "Which method to choose"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Offices on a fixed 5-day week: fixed 22 with the deduction formula, or the calendar method if you want \"full attendance means full pay\".",
+          "Manufacturers on a 6-day week: fixed 26 with the deduction formula is common and easy to explain.",
+          "Shift-based businesses with rotating rest days: base it on each person's standard shifts in the month per the approved roster.",
+          "Multi-branch companies: one rule for all branches with the same working pattern, so payroll can be consolidated."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Model clause for the pay regulation"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Standard working days per month are 26 for employees on a 6-day week and 22 for employees on a 5-day week.",
+          "The daily rate equals the contract monthly wage divided by standard working days.",
+          "Employees who work all scheduled days in the month receive the full monthly wage, whether the month has more or fewer working days than the standard.",
+          "Unpaid days are deducted as: number of unpaid days × daily rate.",
+          "Public holidays, Tet, annual leave and paid personal leave count as paid days.",
+          "The hourly rate for overtime is the daily rate divided by 8.",
+          "Employees who join or leave mid-month are paid actual working days × daily rate."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Applying the method"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Choose the method",
+            "text": "HR and accounting compare the impact using the last 12 months' data."
+          },
+          {
+            "title": "Write it into the pay regulation",
+            "text": "State the number, whether the formula builds up or deducts, and the mid-month joiner and leaver rule."
+          },
+          {
+            "title": "Consult and publish",
+            "text": "Follow the procedure for issuing the pay regulation and communicate it to employees."
+          },
+          {
+            "title": "Configure payroll",
+            "text": "Set the denominator, the formula and matching timesheet codes."
+          },
+          {
+            "title": "Check the first month",
+            "text": "Test payroll against three sample cases: full attendance, unpaid leave and a mid-month joiner."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "A different denominator each month",
+            "Complaints about inconsistency",
+            "Put the method in the pay regulation"
+          ],
+          [
+            "Fixed denominator with the build-up formula",
+            "Full-attendance staff underpaid in short months",
+            "Use the deduction formula for full attendance"
+          ],
+          [
+            "Holidays and leave not counted as paid days",
+            "Underpayment",
+            "Separate timesheet codes for paid absences"
+          ],
+          [
+            "Branches using different rules",
+            "Payroll cannot be consolidated",
+            "One rule per working pattern"
+          ],
+          [
+            "Changing overtime rates not explained",
+            "Staff suspect errors",
+            "Show the calculation on the payslip"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Standard working days checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The pay regulation states standard days for each working pattern.",
+          "It states whether the formula builds up or deducts.",
+          "A rule for mid-month joiners and leavers.",
+          "Paid absences have their own timesheet codes.",
+          "Overtime hourly rates use the same denominator.",
+          "Payslips show days and the calculation.",
+          "Total pay checked against the regional minimum."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, standard working days and the pay formula are configured per working-pattern group in the payroll module, drawing directly on timesheet data, so every employee is calculated by the same rule and the payslip shows the day count clearly."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does the law say standard working days are 26?",
+        "a": "No. The Labour Code 2019 only limits working time in Article 105. Standard days are set by the employer in the pay regulation."
+      },
+      {
+        "q": "Is extra pay due in a month with 27 working days?",
+        "a": "It depends on the regulation. If it says full attendance earns the full monthly wage, the employee gets exactly the monthly wage."
+      },
+      {
+        "q": "Do Tet holidays count as working days?",
+        "a": "Public holidays and Tet are paid days under Article 112, so they count as paid days."
+      },
+      {
+        "q": "Can the method change mid-year?",
+        "a": "Yes, by amending the pay regulation through the proper procedure and notifying employees in advance; avoid changing it within a pay period."
+      },
+      {
+        "q": "How are mid-month joiners paid?",
+        "a": "Usually actual working days × daily rate. State it in the regulation to avoid disputes."
+      },
+      {
+        "q": "Do part-time staff use standard days?",
+        "a": "Usually not; pay part-timers by actual hours or shifts, at an hourly rate not below the regional hourly minimum."
+      }
+    ]
+  }
+}

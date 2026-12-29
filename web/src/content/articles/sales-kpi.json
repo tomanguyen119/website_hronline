@@ -1,0 +1,1089 @@
+{
+  "key": "sales-kpi",
+  "published": "2026-07-24",
+  "updated": "2026-12-27",
+  "cover": "kpiLibrary",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "sales-commission-policy",
+    "sales-team-process-kpi",
+    "field-sales-staff-management",
+    "kpi-management-process",
+    "linking-performance-and-pay",
+    "customer-service-kpi"
+  ],
+  "vi": {
+    "slug": "xay-dung-kpi-cho-nhan-vien-kinh-doanh",
+    "title": "Xây dựng KPI cho nhân viên kinh doanh: mẫu thẻ, công thức và ví dụ tính thưởng",
+    "description": "KPI nhân viên kinh doanh không chỉ là doanh số: thẻ KPI 5 chỉ số, công thức có trần sàn, phân bổ chỉ tiêu theo địa bàn, chống “làm đẹp số”, tính thưởng.",
+    "metaTitle": "KPI nhân viên kinh doanh: mẫu thẻ, công thức, ví dụ thưởng",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Tháng 12, nhân viên kinh doanh giỏi nhất của một công ty phân phối vật liệu xây dựng đạt 140% doanh số và nhận khoản thưởng lớn nhất phòng. Tháng 1, kế toán báo cáo: một nửa doanh số đó là đơn hàng chiết khấu 15% cho các đại lý quen, lãi gộp gần như bằng không, và 600 triệu đồng công nợ quá hạn 60 ngày. Tháng 2, ba đơn hàng lớn bị trả lại. Trong khi đó, một nhân viên khác ở địa bàn mới đạt 70% chỉ tiêu nhưng mở được 6 đại lý mới, không nhận đồng thưởng nào và đang cân nhắc nghỉ việc."
+      },
+      {
+        "type": "p",
+        "text": "KPI chỉ có doanh số luôn trả thưởng cho hành vi sai và bỏ qua hành vi đúng. Bài viết hướng dẫn xây dựng bộ KPI cân bằng cho nhân viên kinh doanh: chọn chỉ số kết quả và hoạt động, thiết kế thẻ KPI có trọng số, trần, sàn, phân bổ chỉ tiêu theo địa bàn, cách tính thưởng, KPI cho từng mô hình bán hàng, cách chống “làm đẹp số” và các lưu ý về quy chế, BHXH, thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Hai nhóm KPI cho nhân viên kinh doanh"
+      },
+      {
+        "type": "h3",
+        "text": "KPI kết quả: đo những gì đã đạt được"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Doanh thu thuần, sau chiết khấu và hàng trả lại.",
+          "Lãi gộp hoặc tỷ lệ lãi gộp, để không bán bằng mọi giá.",
+          "Số khách hàng mới có đơn hàng đầu tiên.",
+          "Tỷ lệ thu hồi công nợ đúng hạn: doanh số chưa thu được tiền chưa phải là kết quả.",
+          "Doanh số từ khách hàng cũ hoặc tỷ lệ giữ chân khách hàng."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "KPI hoạt động: đo hành động dẫn đến kết quả"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Số cuộc gặp, lượt viếng thăm khách hàng.",
+          "Số cơ hội mới, số báo giá gửi đi.",
+          "Tỷ lệ chuyển đổi từ cơ hội sang đơn hàng.",
+          "Tỷ lệ cập nhật thông tin khách hàng đầy đủ trên hệ thống."
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Đối tượng",
+          "KPI kết quả",
+          "KPI hoạt động"
+        ],
+        "rows": [
+          [
+            "Nhân viên mới (dưới 6 tháng)",
+            "50–60%",
+            "40–50%"
+          ],
+          [
+            "Nhân viên vững, thị trường ổn định",
+            "80–90%",
+            "10–20%"
+          ],
+          [
+            "Mở thị trường mới",
+            "60% (nặng về khách hàng mới)",
+            "40%"
+          ],
+          [
+            "Quản lý kinh doanh",
+            "90% (của cả nhóm)",
+            "10% (huấn luyện, kỷ luật báo cáo)"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu thẻ KPI nhân viên kinh doanh B2B"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sales-card",
+          "kind": "matrix",
+          "title": "Mẫu thẻ KPI nhân viên kinh doanh B2B (tháng)",
+          "caption": "Tổng trọng số 100%. Doanh thu và lãi gộp áp trần 120%; dưới 50% chỉ tiêu tính 0 điểm. Chỉ tiêu minh họa, điều chỉnh theo thị trường.",
+          "alt": "Mẫu thẻ KPI nhân viên kinh doanh B2B gồm doanh thu thuần, lãi gộp, khách hàng mới, thu hồi công nợ đúng hạn và số cuộc gặp khách hàng, với trọng số, chỉ tiêu và công thức.",
+          "corner": "KPI",
+          "columns": [
+            "Trọng số",
+            "Chỉ tiêu tháng",
+            "Công thức"
+          ],
+          "rows": [
+            {
+              "label": "Doanh thu thuần",
+              "cells": [
+                "35%",
+                "800 triệu đồng",
+                "Thực tế / chỉ tiêu"
+              ]
+            },
+            {
+              "label": "Lãi gộp",
+              "cells": [
+                "20%",
+                "160 triệu đồng",
+                "Thực tế / chỉ tiêu"
+              ]
+            },
+            {
+              "label": "Khách hàng mới",
+              "cells": [
+                "15%",
+                "4 khách",
+                "Thực tế / chỉ tiêu"
+              ]
+            },
+            {
+              "label": "Thu hồi nợ đúng hạn",
+              "cells": [
+                "20%",
+                "90%",
+                "Thực tế / chỉ tiêu"
+              ]
+            },
+            {
+              "label": "Cuộc gặp khách hàng",
+              "cells": [
+                "10%",
+                "30 cuộc",
+                "Thực tế / chỉ tiêu"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Trọng số",
+          "Chỉ tiêu tháng",
+          "Công thức",
+          "Trần, sàn"
+        ],
+        "rows": [
+          [
+            "Doanh thu thuần",
+            "35%",
+            "800 triệu đồng",
+            "Thực tế ÷ Chỉ tiêu",
+            "Trần 130%, dưới 60% tính 0"
+          ],
+          [
+            "Lãi gộp",
+            "20%",
+            "160 triệu đồng",
+            "Thực tế ÷ Chỉ tiêu",
+            "Trần 130%, dưới 60% tính 0"
+          ],
+          [
+            "Khách hàng mới",
+            "15%",
+            "4 khách",
+            "Thực tế ÷ Chỉ tiêu",
+            "Trần 150%"
+          ],
+          [
+            "Thu hồi nợ đúng hạn",
+            "20%",
+            "90%",
+            "Tỷ lệ thực tế ÷ 90%",
+            "Trần 110%"
+          ],
+          [
+            "Cuộc gặp khách hàng",
+            "10%",
+            "30 cuộc",
+            "Thực tế ÷ Chỉ tiêu",
+            "Trần 110%"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính điểm và thưởng"
+      },
+      {
+        "type": "p",
+        "text": "Trong tháng, nhân viên đạt: doanh thu thuần 880 triệu (110%), lãi gộp 152 triệu (95%), 3 khách hàng mới (75%), thu hồi nợ đúng hạn 81% (81 ÷ 90 = 90%), 33 cuộc gặp (110%)."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sales-result",
+          "kind": "bars",
+          "title": "Mức đạt từng KPI trong tháng",
+          "caption": "Giả định theo mẫu thẻ KPI ở trên; điểm KPI tổng hợp 97,75%. Doanh thu vượt nhưng lãi gộp và khách hàng mới chưa đạt.",
+          "alt": "Biểu đồ cột ví dụ giả định mức đạt KPI: doanh thu 110%, lãi gộp 95%, khách hàng mới 75%, thu hồi nợ 90%, cuộc gặp 110%.",
+          "note": "Ví dụ giả định",
+          "unit": "% đạt",
+          "items": [
+            {
+              "label": "Doanh thu thuần",
+              "value": 110
+            },
+            {
+              "label": "Lãi gộp",
+              "value": 95
+            },
+            {
+              "label": "Khách hàng mới",
+              "value": 75,
+              "tone": "muted"
+            },
+            {
+              "label": "Thu hồi nợ",
+              "value": 90
+            },
+            {
+              "label": "Cuộc gặp",
+              "value": 110
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Điểm KPI = 110 × 0,35 + 95 × 0,20 + 75 × 0,15 + 90 × 0,20 + 110 × 0,10 = 38,5 + 19 + 11,25 + 18 + 11 = 97,75%."
+      },
+      {
+        "type": "p",
+        "text": "Chính sách thưởng giả định: điểm dưới 80% không có thưởng; từ 80% trở lên, thưởng = Thưởng mục tiêu × Điểm KPI, tối đa 120%. Với thưởng mục tiêu 5 triệu đồng/tháng: 5.000.000 × 97,75% ≈ 4.890.000 đồng."
+      },
+      {
+        "type": "p",
+        "text": "Nhận xét: doanh thu vượt nhưng lãi gộp không đạt, cho thấy nhân viên có thể đang dùng nhiều chiết khấu. Nếu chỉ đo doanh thu, nhân viên được 110% và tín hiệu này bị bỏ qua hoàn toàn."
+      },
+      {
+        "type": "h3",
+        "text": "Áp dụng cho tình huống đầu bài"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên đạt 140% doanh thu nhưng lãi gộp chỉ 40% chỉ tiêu (dưới sàn 60%, tính 0), thu hồi nợ đúng hạn 55% (55 ÷ 90 ≈ 61%), khách hàng mới 2 (50%), cuộc gặp 100%. Điểm = 130 × 0,35 + 0 × 0,20 + 50 × 0,15 + 61 × 0,20 + 100 × 0,10 = 45,5 + 0 + 7,5 + 12,2 + 10 = 75,2%. Dưới 80%, không có thưởng tháng. Nhân viên ở địa bàn mới: doanh thu 70%, lãi gộp 80%, 6 khách hàng mới (150%), thu hồi nợ 100% (90 ÷ 90), cuộc gặp 110%. Điểm = 70 × 0,35 + 80 × 0,2 + 150 × 0,15 + 100 × 0,2 + 110 × 0,1 = 24,5 + 16 + 22,5 + 20 + 11 = 94%, có thưởng. Thẻ KPI cân bằng đảo ngược kết quả của KPI chỉ có doanh số."
+      },
+      {
+        "type": "h2",
+        "text": "Phân bổ chỉ tiêu theo địa bàn và năng lực"
+      },
+      {
+        "type": "p",
+        "text": "Giao chỉ tiêu bằng nhau cho mọi người là cách nhanh nhất để làm nản người ở địa bàn khó. Công thức gợi ý:"
+      },
+      {
+        "type": "p",
+        "text": "Chỉ tiêu cá nhân = Chỉ tiêu nhóm × (Trọng số lịch sử × Tỷ trọng doanh số 4 quý trước + Trọng số tiềm năng × Tỷ trọng tiềm năng địa bàn)."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ nhóm 4 người nhận chỉ tiêu quý 3,6 tỷ đồng, trọng số lịch sử 60%, tiềm năng 40%:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Tỷ trọng doanh số 4 quý trước",
+          "Tỷ trọng tiềm năng địa bàn",
+          "Tỷ trọng phân bổ",
+          "Chỉ tiêu quý"
+        ],
+        "rows": [
+          [
+            "A (trung tâm, 3 năm)",
+            "36%",
+            "30%",
+            "33,6%",
+            "1,21 tỷ"
+          ],
+          [
+            "B",
+            "28%",
+            "25%",
+            "26,8%",
+            "0,96 tỷ"
+          ],
+          [
+            "C",
+            "24%",
+            "20%",
+            "22,4%",
+            "0,81 tỷ"
+          ],
+          [
+            "D (mới, địa bàn mới)",
+            "12%",
+            "25%",
+            "17,2%",
+            "0,62 tỷ"
+          ],
+          [
+            "Tổng",
+            "100%",
+            "100%",
+            "100%",
+            "3,6 tỷ"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên D có chỉ tiêu doanh thu thấp hơn nhưng trọng số khách hàng mới cao hơn trên thẻ KPI."
+      },
+      {
+        "type": "h2",
+        "text": "KPI theo mô hình bán hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mô hình",
+          "KPI đặc thù"
+        ],
+        "rows": [
+          [
+            "Bán lẻ tại cửa hàng",
+            "Doanh số ca, giá trị đơn trung bình, số sản phẩm trên hóa đơn, tỷ lệ chuyển đổi khách vào cửa hàng"
+          ],
+          [
+            "Bán hàng thị trường, phân phối",
+            "Độ phủ điểm bán, số điểm bán có đơn, tần suất viếng thăm theo tuyến, doanh số nhóm hàng trọng tâm"
+          ],
+          [
+            "B2B, dự án",
+            "Giá trị cơ hội trong phễu, tỷ lệ thắng, thời gian chốt, lãi gộp, thu hồi nợ"
+          ],
+          [
+            "Telesales",
+            "Số cuộc gọi có kết nối, tỷ lệ chuyển đổi, giá trị đơn, tỷ lệ hủy đơn"
+          ],
+          [
+            "Bán hàng trực tuyến",
+            "Tỷ lệ phản hồi tin nhắn trong 5 phút, tỷ lệ chốt, đánh giá của khách"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Theo dõi trong tháng: không đợi đến ngày chốt"
+      },
+      {
+        "type": "p",
+        "text": "KPI kinh doanh chỉ có tác dụng điều chỉnh hành vi nếu được xem trong tháng, không chỉ khi chốt thưởng. Nhịp theo dõi gợi ý:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhịp",
+          "Nội dung",
+          "Người thực hiện"
+        ],
+        "rows": [
+          [
+            "Hằng ngày",
+            "Cập nhật cuộc gặp, cơ hội, báo giá trên hệ thống",
+            "Nhân viên"
+          ],
+          [
+            "Hằng tuần",
+            "Họp 30 phút: phễu cơ hội, đơn sắp chốt, công nợ sắp đến hạn, khó khăn cần hỗ trợ",
+            "Trưởng nhóm"
+          ],
+          [
+            "Giữa tháng",
+            "Dự báo mức đạt cuối tháng theo từng KPI, kế hoạch bù chỗ thiếu",
+            "Trưởng nhóm, nhân viên"
+          ],
+          [
+            "Cuối tháng",
+            "Chốt số liệu với kế toán: doanh thu thuần, lãi gộp, thu hồi nợ, hàng trả lại",
+            "Kế toán, HR"
+          ],
+          [
+            "Cuối quý",
+            "Rà soát chỉ tiêu, trọng số; điều chỉnh nếu thị trường thay đổi lớn",
+            "Giám đốc kinh doanh"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: giữa tháng nhân viên mới đạt 40% doanh thu, nhưng phễu cơ hội có 900 triệu với tỷ lệ chốt lịch sử 30%, dự báo thêm 270 triệu, tổng khoảng 590 triệu, tức 74% chỉ tiêu. Trưởng nhóm biết sớm hai tuần để cùng nhân viên ưu tiên các cơ hội lớn hoặc hỗ trợ đàm phán, thay vì ngạc nhiên vào ngày chốt."
+      },
+      {
+        "type": "h3",
+        "text": "Nguồn dữ liệu phải thống nhất trước"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi KPI ghi rõ nguồn: doanh thu thuần và lãi gộp lấy từ phần mềm kế toán sau khi trừ hàng trả lại; công nợ lấy theo ngày đến hạn trên hóa đơn; khách hàng mới tính khi có đơn hàng đầu tiên đã giao. Tranh cãi về thưởng thường không đến từ công thức mà đến từ việc hai phòng dùng hai con số khác nhau."
+      },
+      {
+        "type": "h2",
+        "text": "Chống “làm đẹp số”"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hành vi",
+          "Dấu hiệu",
+          "Cách chặn trên thẻ KPI, quy chế"
+        ],
+        "rows": [
+          [
+            "Dồn đơn sang tháng sau khi tháng này đã chắc đạt",
+            "Doanh số đầu tháng bất thường",
+            "Chỉ tiêu quý bên cạnh chỉ tiêu tháng"
+          ],
+          [
+            "Bán chiết khấu sâu",
+            "Doanh thu cao, lãi gộp thấp",
+            "KPI lãi gộp có sàn"
+          ],
+          [
+            "Ghi nhận đơn chưa giao, chưa thu tiền",
+            "Hàng trả lại, công nợ tăng",
+            "Tính doanh thu thuần, KPI thu hồi nợ, trừ đơn trả lại ở kỳ phát sinh"
+          ],
+          [
+            "Khai khống cuộc gặp",
+            "Cuộc gặp nhiều, cơ hội ít",
+            "Cuộc gặp có xác nhận vị trí hoặc biên bản, giảm trọng số KPI hoạt động"
+          ],
+          [
+            "Giành khách hàng của đồng nghiệp",
+            "Tranh chấp nội bộ",
+            "Quy tắc sở hữu khách hàng trên hệ thống"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý pháp lý về quy chế, BHXH và thuế"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Vấn đề",
+          "Lưu ý",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Quy chế thưởng KPI",
+            "Doanh nghiệp quyết định, công bố công khai tại nơi làm việc sau khi tham khảo tổ chức đại diện người lao động",
+            "BLLĐ 2019 Điều 104"
+          ],
+          [
+            "Kỳ hạn trả lương",
+            "Ít nhất mỗi tháng một lần; thưởng, hoa hồng trả theo quy chế đã công bố",
+            "BLLĐ 2019 Điều 97"
+          ],
+          [
+            "Lương đóng BHXH",
+            "Gồm mức lương, phụ cấp lương và các khoản bổ sung khác thỏa thuận trả thường xuyên, ổn định",
+            "Luật BHXH 2024 Điều 31; NĐ 158/2025"
+          ],
+          [
+            "Thuế TNCN",
+            "Thưởng KPI, hoa hồng là thu nhập từ tiền lương, tiền công; tính theo biểu lũy tiến 5 bậc sau giảm trừ 15,5 triệu và 6,2 triệu/người phụ thuộc",
+            "Luật 109/2025/QH15; NQ 110/2025/UBTVQH15"
+          ],
+          [
+            "Không đạt KPI",
+            "Không được phạt tiền, cắt lương thay kỷ luật",
+            "BLLĐ 2019 Điều 127"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Hoa hồng có thuộc lương đóng BHXH không?",
+        "text": "Khoản bổ sung có mức cụ thể, trả thường xuyên, ổn định theo hợp đồng thuộc tiền lương đóng BHXH; khoản thưởng, hoa hồng biến động theo kết quả thường được xử lý khác. Cách xác định chi tiết phụ thuộc NĐ 158/2025 và cách ghi trong hợp đồng; hãy đối chiếu trước khi thiết kế cơ cấu lương cố định – biến đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giao chỉ tiêu bằng nhau bất kể địa bàn, kinh nghiệm.",
+          "Chỉ đo doanh số, không đo lãi gộp, công nợ.",
+          "Thay đổi chỉ tiêu giữa tháng khi nhân viên sắp đạt.",
+          "Quá nhiều KPI hoạt động, nhân viên “làm cho đủ số”.",
+          "Không có trần, một chỉ số vượt trội che hết các chỉ số khác.",
+          "Công thức thưởng chỉ nằm trong đầu trưởng phòng, không có văn bản."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Checklist trước khi áp dụng"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi nhân viên có chỉ tiêu phù hợp địa bàn, danh mục khách hàng.",
+          "Có ít nhất một KPI về chất lượng doanh thu (lãi gộp hoặc công nợ).",
+          "Công thức, trần, sàn, nguồn dữ liệu ghi rõ trên thẻ KPI.",
+          "Quy chế thưởng đã ban hành, công bố bằng văn bản.",
+          "Có báo cáo tuần để quản lý theo dõi KPI hoạt động và can thiệp sớm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ KPI/đánh giá của HrOnline cho phép lập bộ KPI theo chức danh với trọng số, chỉ tiêu, công thức, trần và sàn, theo kỳ tháng, quý, năm, và phân bổ mục tiêu từ công ty xuống nhóm, cá nhân. Sau khi duyệt, kết quả có thể dùng làm đầu vào cho khoản thưởng hiệu suất trong phân hệ tính lương, cùng với BHXH và thuế TNCN. Nhân viên thị trường chấm công, báo cáo viếng thăm trên ứng dụng di động. Thư viện biểu mẫu có Mẫu bảng KPI cá nhân để tham khảo."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Nhân viên kinh doanh nên có bao nhiêu KPI?",
+        "a": "Thường 4–6 KPI, gồm KPI kết quả như doanh thu, lãi gộp, công nợ và KPI hoạt động như cuộc gặp, cơ hội mới. Tỷ trọng tùy kinh nghiệm và thị trường."
+      },
+      {
+        "q": "Có nên đặt trần cho mức đạt KPI không?",
+        "a": "Nên. Trần, ví dụ 130%, giúp một chỉ số vượt trội không che lấp chỉ số yếu và hạn chế dồn đơn bất thường."
+      },
+      {
+        "q": "Nhân viên không đạt KPI có bị trừ lương không?",
+        "a": "Không được phạt tiền, cắt lương thay việc xử lý kỷ luật theo Điều 127 BLLĐ 2019. Không đạt KPI chỉ ảnh hưởng phần thưởng theo quy chế đã công bố."
+      },
+      {
+        "q": "Thưởng KPI có phải chịu thuế TNCN không?",
+        "a": "Có. Thưởng KPI và hoa hồng là thu nhập từ tiền lương, tiền công, tính cùng thu nhập tháng chi trả theo biểu lũy tiến 5 bậc."
+      },
+      {
+        "q": "Nên đánh giá KPI kinh doanh theo tháng hay quý?",
+        "a": "KPI hoạt động theo tuần, tháng để can thiệp sớm; KPI kết quả có thể chấm tháng nhưng nên có thêm chỉ tiêu quý để hạn chế dồn đơn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "sales-kpi",
+    "title": "Building KPIs for salespeople: card template, formulas and bonus examples",
+    "description": "Sales KPIs are more than revenue: a five-metric card, formulas with caps and floors, territory-based quotas, anti-gaming rules and worked bonuses.",
+    "metaTitle": "Sales KPIs: scorecard template, formulas and bonus examples",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In December, the top salesperson at a building-materials distributor hits 140% of revenue and earns the biggest bonus in the department. In January, finance reports that half of it came from 15% discounts to familiar dealers, with near-zero margin and VND 600m overdue by 60 days. In February, three large orders come back. Meanwhile a rep in a new territory reached 70% of quota but opened six new dealers. He earns nothing and is thinking of leaving."
+      },
+      {
+        "type": "p",
+        "text": "Revenue-only KPIs reward the wrong behaviour and ignore the right one."
+      },
+      {
+        "type": "h2",
+        "text": "Two KPI groups"
+      },
+      {
+        "type": "p",
+        "text": "Outcome KPIs:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Net revenue.",
+          "Gross margin.",
+          "New customers.",
+          "On-time collection.",
+          "Repeat revenue."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Activity KPIs:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Visits.",
+          "New opportunities and quotes.",
+          "Conversion rate.",
+          "CRM completeness."
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "Profile",
+          "Outcome",
+          "Activity"
+        ],
+        "rows": [
+          [
+            "New hire (under 6 months)",
+            "50–60%",
+            "40–50%"
+          ],
+          [
+            "Established, stable market",
+            "80–90%",
+            "10–20%"
+          ],
+          [
+            "New market",
+            "60% (weighted to new customers)",
+            "40%"
+          ],
+          [
+            "Sales manager",
+            "90% (team)",
+            "10% (coaching, reporting discipline)"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A B2B card"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sales-card",
+          "kind": "matrix",
+          "title": "B2B sales KPI card template (monthly)",
+          "caption": "Weights total 100%. Revenue and margin are capped at 120%; below 50% of target scores zero. Targets are illustrative and should reflect the market.",
+          "alt": "B2B sales KPI card template with net sales, gross profit, new customers, on-time collections and customer meetings, showing weight, monthly target and formula.",
+          "corner": "KPI",
+          "columns": [
+            "Weight",
+            "Monthly target",
+            "Formula"
+          ],
+          "rows": [
+            {
+              "label": "Net sales",
+              "cells": [
+                "35%",
+                "VND 800 million",
+                "Actual / target"
+              ]
+            },
+            {
+              "label": "Gross profit",
+              "cells": [
+                "20%",
+                "VND 160 million",
+                "Actual / target"
+              ]
+            },
+            {
+              "label": "New customers",
+              "cells": [
+                "15%",
+                "4 customers",
+                "Actual / target"
+              ]
+            },
+            {
+              "label": "On-time collections",
+              "cells": [
+                "20%",
+                "90%",
+                "Actual / target"
+              ]
+            },
+            {
+              "label": "Customer meetings",
+              "cells": [
+                "10%",
+                "30 meetings",
+                "Actual / target"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Weight",
+          "Monthly target",
+          "Formula",
+          "Caps"
+        ],
+        "rows": [
+          [
+            "Net revenue",
+            "35%",
+            "VND 800m",
+            "Actual ÷ target",
+            "Cap 130%, 0 below 60%"
+          ],
+          [
+            "Gross margin",
+            "20%",
+            "VND 160m",
+            "Actual ÷ target",
+            "Cap 130%, 0 below 60%"
+          ],
+          [
+            "New customers",
+            "15%",
+            "4",
+            "Actual ÷ target",
+            "Cap 150%"
+          ],
+          [
+            "On-time collection",
+            "20%",
+            "90%",
+            "Actual rate ÷ 90%",
+            "Cap 110%"
+          ],
+          [
+            "Visits",
+            "10%",
+            "30",
+            "Actual ÷ target",
+            "Cap 110%"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Scoring and bonus"
+      },
+      {
+        "type": "p",
+        "text": "The rep's month: revenue 880m (110%), margin 152m (95%), 3 new customers (75%), 81% collected on time (90%), 33 visits (110%)."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "sales-result",
+          "kind": "bars",
+          "title": "Monthly attainment per KPI",
+          "caption": "Assumption based on the card above; overall KPI score 97.75%. Revenue beat target while margin and new customers fell short.",
+          "alt": "Hypothetical bar chart of KPI attainment: net sales 110%, gross profit 95%, new customers 75%, collections 90%, meetings 110%.",
+          "note": "Hypothetical example",
+          "unit": "% attainment",
+          "items": [
+            {
+              "label": "Net sales",
+              "value": 110
+            },
+            {
+              "label": "Gross profit",
+              "value": 95
+            },
+            {
+              "label": "New customers",
+              "value": 75,
+              "tone": "muted"
+            },
+            {
+              "label": "Collections",
+              "value": 90
+            },
+            {
+              "label": "Meetings",
+              "value": 110
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Score = 110×0.35 + 95×0.20 + 75×0.15 + 90×0.20 + 110×0.10 = 97.75%. The policy pays nothing below 80% and target bonus × score above it, capped at 120%. A VND 5m target gives about VND 4.89m. Revenue beat target while margin did not, which points to heavy discounting."
+      },
+      {
+        "type": "p",
+        "text": "Now the opening case. The star rep had 140% revenue, capped at 130. Margin was 40%, below the floor, so it scores 0. Collection was 55%, which is 61% of the 90% target. He had 2 new customers (50%) and 100% of visits. The score is 45.5 + 0 + 7.5 + 12.2 + 10 = 75.2%, so no bonus. The new-territory rep had 70% revenue, 80% margin, 6 new customers (150%), 100% collection and 110% visits. His score is 24.5 + 16 + 22.5 + 20 + 11 = 94%, so he earns a bonus. The balanced card reverses the revenue-only result."
+      },
+      {
+        "type": "h2",
+        "text": "Allocating quotas by territory"
+      },
+      {
+        "type": "p",
+        "text": "Individual quota = team quota × (history weight × share of the last four quarters' sales + potential weight × share of territory potential)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rep",
+          "Sales share",
+          "Potential share",
+          "Allocation",
+          "Quarterly quota"
+        ],
+        "rows": [
+          [
+            "A (centre, 3 years)",
+            "36%",
+            "30%",
+            "33.6%",
+            "1.21bn"
+          ],
+          [
+            "B",
+            "28%",
+            "25%",
+            "26.8%",
+            "0.96bn"
+          ],
+          [
+            "C",
+            "24%",
+            "20%",
+            "22.4%",
+            "0.81bn"
+          ],
+          [
+            "D (new hire, new area)",
+            "12%",
+            "25%",
+            "17.2%",
+            "0.62bn"
+          ],
+          [
+            "Total",
+            "100%",
+            "100%",
+            "100%",
+            "3.6bn"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These shares use 60% history and 40% potential on a VND 3.6bn team quota. D's card gives more weight to new customers."
+      },
+      {
+        "type": "h2",
+        "text": "KPIs by sales model"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Model",
+          "Specific KPIs"
+        ],
+        "rows": [
+          [
+            "In-store retail",
+            "Sales per shift, average basket, items per receipt, walk-in conversion"
+          ],
+          [
+            "Field distribution",
+            "Outlet coverage, active outlets, route visit frequency, focus-category sales"
+          ],
+          [
+            "B2B, projects",
+            "Pipeline value, win rate, cycle time, margin, collection"
+          ],
+          [
+            "Telesales",
+            "Connected calls, conversion, order value, cancellation rate"
+          ],
+          [
+            "Online",
+            "Reply within 5 minutes, close rate, customer rating"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tracking during the month"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rhythm",
+          "Content",
+          "Who"
+        ],
+        "rows": [
+          [
+            "Daily",
+            "Visits, opportunities and quotes in the system",
+            "Rep"
+          ],
+          [
+            "Weekly",
+            "A 30-minute pipeline, closing and collection review",
+            "Team lead"
+          ],
+          [
+            "Mid-month",
+            "Forecast each KPI and plan to close gaps",
+            "Lead and rep"
+          ],
+          [
+            "Month end",
+            "Close figures with finance: net revenue, margin, collections, returns",
+            "Finance, HR"
+          ],
+          [
+            "Quarter end",
+            "Review targets and weights",
+            "Sales director"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Example: at mid-month a rep is at 40% of revenue. With a VND 900m pipeline and a 30% historical close rate, the forecast adds 270m, about 590m or 74% of quota. That is two weeks' warning instead of a surprise."
+      },
+      {
+        "type": "p",
+        "text": "Agree the data sources first. Net revenue and margin come from accounting after returns, debt goes by invoice due date, and a new customer counts at the first delivered order. Bonus disputes usually come from two departments using different numbers, not from the formula."
+      },
+      {
+        "type": "h2",
+        "text": "Stopping number-gaming"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Behaviour",
+          "Sign",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Pushing orders into next month",
+            "Odd early-month spikes",
+            "Quarterly targets alongside monthly ones"
+          ],
+          [
+            "Deep discounting",
+            "High revenue, low margin",
+            "A margin KPI with a floor"
+          ],
+          [
+            "Booking undelivered or unpaid orders",
+            "Returns, rising debt",
+            "Net revenue, a collection KPI, returns deducted in the month they occur"
+          ],
+          [
+            "Fake visits",
+            "Many visits, few opportunities",
+            "Location-confirmed visits and lower activity weights"
+          ],
+          [
+            "Poaching colleagues' accounts",
+            "Internal disputes",
+            "Account-ownership rules in the system"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rules, insurance and tax"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Issue",
+          "Note",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "KPI bonus rules",
+            "Employer decides; publish after consultation",
+            "Labour Code 2019 Art. 104"
+          ],
+          [
+            "Pay timing",
+            "At least monthly; bonuses and commissions per published rules",
+            "Art. 97"
+          ],
+          [
+            "Insurable pay",
+            "Wages, wage allowances and other regular, stable supplements in the contract",
+            "SI Law 2024 Art. 31; Decree 158/2025"
+          ],
+          [
+            "PIT",
+            "KPI bonuses and commissions are employment income: 5 brackets after the 15.5m and 6.2m deductions",
+            "Law 109/2025/QH15; Resolution 110/2025"
+          ],
+          [
+            "Missed KPI",
+            "No fines or pay cuts as punishment",
+            "Labour Code Art. 127"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Are commissions insurable?",
+        "text": "Fixed, regular supplements in the contract are insurable. Variable, results-based bonuses and commissions are usually treated differently. The detail depends on Decree 158/2025 and your contract wording, so check before you design a fixed–variable split."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Equal quotas regardless of territory.",
+          "Revenue only.",
+          "Changing targets mid-month.",
+          "Too many activity KPIs.",
+          "No caps.",
+          "A bonus formula that lives only in the manager's head."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Checklist before launch"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Quotas fit each territory and portfolio.",
+          "At least one revenue-quality KPI.",
+          "Formulas, caps, floors and data sources are on the card.",
+          "Bonus rules are issued in writing.",
+          "Weekly reports let managers intervene early."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's KPI and performance module builds title-based KPI sets with weights, targets, formulas, caps and floors. It runs monthly, quarterly or yearly and cascades goals from company to team to individual. Approved results can feed performance bonuses in payroll, together with insurance and PIT. Field reps clock in and log visits on the mobile app, and the template library has an individual KPI form."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many KPIs should a salesperson have?",
+        "a": "Usually 4–6, mixing outcomes (revenue, margin, collection) and activities (visits, opportunities)."
+      },
+      {
+        "q": "Should KPI achievement be capped?",
+        "a": "Yes. A cap such as 130% stops one strong metric masking weak ones and discourages order-shifting."
+      },
+      {
+        "q": "Can pay be cut for missing KPIs?",
+        "a": "No fines or cuts in place of discipline (Art. 127). Missing KPIs affects only the bonus under published rules."
+      },
+      {
+        "q": "Are KPI bonuses taxable?",
+        "a": "Yes, as employment income, combined with that month's pay under the five-bracket table."
+      },
+      {
+        "q": "Monthly or quarterly sales KPIs?",
+        "a": "Activities weekly or monthly to intervene early. Outcomes can be monthly, with a quarterly target to curb order-shifting."
+      }
+    ]
+  }
+}

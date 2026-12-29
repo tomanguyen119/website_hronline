@@ -1,0 +1,245 @@
+{
+ "key": "kpi-form",
+ "group": "performance",
+ "format": "xlsx",
+ "order": 60,
+ "laws": [
+  "labour-code-2019"
+ ],
+ "tools": [],
+ "articles": [
+  "kpi-guide",
+  "okr-guide",
+  "linking-performance-and-pay"
+ ],
+ "vi": {
+  "slug": "mau-bieu-mau-kpi-ca-nhan",
+  "title": "Mẫu bảng KPI cá nhân (Excel)",
+  "summary": "Bảng KPI có trọng số, chỉ tiêu, nguồn dữ liệu, kết quả và điểm quy đổi – dùng cho đánh giá tháng/quý và liên kết thưởng.",
+  "pain": "KPI viết chung chung (\"nâng cao chất lượng\"), không có nguồn số liệu, trọng số cộng không ra 100% – cuối kỳ quản lý chấm theo cảm tính và nhân viên không phục.",
+  "purpose": [
+   "Chuyển mục tiêu bộ phận thành chỉ tiêu cá nhân đo được.",
+   "Chấm điểm minh bạch theo công thức.",
+   "Làm căn cứ thưởng và xếp loại."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 36 khoản 1 điểm a",
+    "text": "Tiêu chí đánh giá mức độ hoàn thành công việc do doanh nghiệp ban hành, có tham khảo ý kiến tổ chức đại diện người lao động."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Chỉ tiêu",
+    "note": "Cụ thể, đo được, có hạn."
+   },
+   {
+    "name": "Trọng số",
+    "note": "Tổng 100%; 3–7 chỉ tiêu."
+   },
+   {
+    "name": "Nguồn dữ liệu",
+    "note": "Hệ thống, báo cáo nào."
+   },
+   {
+    "name": "Điểm",
+    "note": "Kết quả/chỉ tiêu, có trần (ví dụ 120%)."
+   }
+  ],
+  "mistakes": [
+   "Quá nhiều chỉ tiêu, trọng số nhỏ lẻ.",
+   "KPI không có nguồn dữ liệu.",
+   "Dùng KPI để chấm dứt hợp đồng khi quy chế đánh giá chưa được ban hành."
+  ],
+  "faq": [
+   {
+    "q": "KPI có dùng làm căn cứ chấm dứt hợp đồng được không?",
+    "a": "Chỉ khi doanh nghiệp đã ban hành quy chế đánh giá mức độ hoàn thành công việc theo Điều 36 BLLĐ và áp dụng đúng."
+   }
+  ],
+  "sheet": {
+   "name": "KPI Q1-2027",
+   "cols": [
+    "Mục tiêu",
+    "Chỉ tiêu",
+    "Đơn vị",
+    "Trọng số",
+    "Kế hoạch",
+    "Thực hiện",
+    "Tỷ lệ (trần 120%)",
+    "Điểm"
+   ],
+   "rows": [
+    [
+     "Doanh số",
+     "Doanh thu mới",
+     "triệu đ",
+     "40%",
+     1000,
+     900,
+     "90%",
+     "36"
+    ],
+    [
+     "Khách hàng",
+     "Tỷ lệ gia hạn",
+     "%",
+     "30%",
+     90,
+     95,
+     "106%",
+     "31,7"
+    ],
+    [
+     "Vận hành",
+     "Báo giá trong 24h",
+     "%",
+     "20%",
+     95,
+     97,
+     "102%",
+     "20,4"
+    ],
+    [
+     "Phát triển",
+     "Hoàn thành khóa học",
+     "khóa",
+     "10%",
+     1,
+     1,
+     "100%",
+     "10"
+    ],
+    [
+     "Tổng",
+     "",
+     "",
+     "100%",
+     "",
+     "",
+     "",
+     "98,1"
+    ]
+   ],
+   "notes": [
+    "Điểm = trọng số × tỷ lệ hoàn thành. Ví dụ giả định."
+   ]
+  }
+ },
+ "en": {
+  "slug": "individual-kpi-template",
+  "title": "Individual KPI template (Excel)",
+  "summary": "A KPI sheet with weights, targets, data sources, results and scores – for monthly/quarterly reviews and bonus links.",
+  "pain": "KPIs written vaguely (“improve quality”), with no data source and weights not adding up to 100% – at the end managers score by gut feel and staff do not accept it.",
+  "purpose": [
+   "Turn team goals into measurable individual targets.",
+   "Score transparently by formula.",
+   "Support bonuses and ratings."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 36(1)(a)",
+    "text": "Job-performance criteria are issued by the employer after consulting the employee representative."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Target",
+    "note": "Specific, measurable, time-bound."
+   },
+   {
+    "name": "Weight",
+    "note": "Total 100%; 3–7 targets."
+   },
+   {
+    "name": "Data source",
+    "note": "Which system or report."
+   },
+   {
+    "name": "Score",
+    "note": "Result/target, capped (e.g. 120%)."
+   }
+  ],
+  "mistakes": [
+   "Too many targets with tiny weights.",
+   "KPIs without a data source.",
+   "Using KPIs to terminate before the performance criteria are issued."
+  ],
+  "faq": [
+   {
+    "q": "Can KPIs support termination?",
+    "a": "Only if the employer has issued performance criteria under Art. 36 and applied them properly."
+   }
+  ],
+  "sheet": {
+   "name": "KPI Q1-2027",
+   "cols": [
+    "Goal",
+    "Target",
+    "Unit",
+    "Weight",
+    "Plan",
+    "Actual",
+    "Rate (cap 120%)",
+    "Score"
+   ],
+   "rows": [
+    [
+     "Sales",
+     "New revenue",
+     "VND m",
+     "40%",
+     1000,
+     900,
+     "90%",
+     "36"
+    ],
+    [
+     "Customers",
+     "Renewal rate",
+     "%",
+     "30%",
+     90,
+     95,
+     "106%",
+     "31.7"
+    ],
+    [
+     "Operations",
+     "Quotes within 24h",
+     "%",
+     "20%",
+     95,
+     97,
+     "102%",
+     "20.4"
+    ],
+    [
+     "Growth",
+     "Courses completed",
+     "course",
+     "10%",
+     1,
+     1,
+     "100%",
+     "10"
+    ],
+    [
+     "Total",
+     "",
+     "",
+     "100%",
+     "",
+     "",
+     "",
+     "98.1"
+    ]
+   ],
+   "notes": [
+    "Score = weight × achievement rate. Fictitious example."
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

@@ -1,0 +1,545 @@
+{
+  "key": "keep-or-withdraw-social-insurance",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceRecords",
+  "modules": [
+    "insurance-tax"
+  ],
+  "related": [
+    "one-time-social-insurance-calculation",
+    "pension-eligibility",
+    "closing-social-insurance-books",
+    "unemployment-insurance"
+  ],
+  "vi": {
+    "slug": "bao-luu-hay-rut-bhxh-mot-lan",
+    "title": "Nên bảo lưu hay rút BHXH một lần: so sánh quyền lợi bằng con số",
+    "description": "So sánh rút BHXH một lần và bảo lưu hưởng lương hưu bằng con số cho 3 hồ sơ theo tuổi, số năm đóng, kèm điểm hòa vốn và cách HR tư vấn trung thực.",
+    "metaTitle": "Nên bảo lưu hay rút BHXH một lần? So sánh bằng con số",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nữ công nhân 35 tuổi, đóng BHXH được 8 năm, nghỉ việc để về quê chăm con. Cô hỏi HR: “Rút một lần được khoảng 128 triệu, em nên rút không?”. Với nhiều người, một khoản tiền lớn ngay lúc này rõ ràng hấp dẫn hơn một khoản lương hưu ở tận 25 năm sau. Nhưng chỉ cần đóng thêm 7 năm, cô đã đủ điều kiện hưởng lương hưu hằng tháng suốt đời và có thẻ bảo hiểm y tế khi về già. HR muốn đưa ra một so sánh trung thực, không tư vấn thay, nhưng không có công cụ nào để làm việc đó."
+      },
+      {
+        "type": "p",
+        "text": "Bài này đặt hai lựa chọn cạnh nhau bằng con số cho ba hồ sơ điển hình, tính điểm hòa vốn, liệt kê những quyền lợi khó quy ra tiền và gợi ý cách HR trình bày để người lao động tự quyết định."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các tỷ lệ cần đối chiếu",
+        "text": "Điều kiện 15 năm đóng tối thiểu để hưởng lương hưu (Luật BHXH 2024 Điều 64) đã được xác nhận. Tỷ lệ hưởng lương hưu (45% hoặc 40% cho số năm tối thiểu và mức cộng thêm mỗi năm), công thức BHXH một lần tại Điều 70 và điều kiện rút một lần không có trong bảng dữ liệu đã xác minh của chúng tôi. Các ví dụ dùng cách hiểu phổ biến và số liệu giả định; hãy kiểm tra văn bản hiện hành trước khi dùng con số cho một người cụ thể."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo lưu và rút một lần khác nhau ở đâu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Bảo lưu thời gian đóng",
+          "Rút BHXH một lần"
+        ],
+        "rows": [
+          [
+            "Tiền nhận",
+            "Lương hưu hằng tháng khi đủ tuổi và đủ 15 năm đóng",
+            "Một khoản ngay khi đủ điều kiện"
+          ],
+          [
+            "Thời gian đóng",
+            "Được cộng nối khi đi làm lại hoặc đóng tự nguyện",
+            "Bị xóa phần đã hưởng, nếu đi làm lại tính từ đầu"
+          ],
+          [
+            "Bảo hiểm y tế",
+            "Người hưởng lương hưu được cấp thẻ BHYT do quỹ BHXH đóng",
+            "Không có quyền lợi này từ khoản đã rút"
+          ],
+          [
+            "Rủi ro lạm phát",
+            "Lương hưu được điều chỉnh theo các đợt điều chỉnh của Chính phủ",
+            "Khoản tiền mất giá nếu không được đầu tư"
+          ],
+          [
+            "Ai được chọn",
+            "Mọi người",
+            "Chỉ người đáp ứng điều kiện Điều 70; người bắt đầu tham gia từ 01/7/2025 bị hạn chế"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cách so sánh bằng con số"
+      },
+      {
+        "type": "p",
+        "text": "Không có phép so sánh nào hoàn hảo vì hai khoản tiền xảy ra ở hai thời điểm khác nhau. Một cách đơn giản và trung thực là tính điểm hòa vốn: cần nhận lương hưu bao nhiêu tháng thì tổng lương hưu bằng khoản rút một lần hôm nay. Nếu điểm hòa vốn ngắn so với thời gian dự kiến hưởng lương hưu, bảo lưu thường có lợi hơn về tài chính, chưa kể giá trị thẻ BHYT."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tính khoản rút một lần",
+            "text": "Theo cách hiểu phổ biến: 1,5 tháng bình quân tiền lương cho mỗi năm đóng trước 2014, 2 tháng cho mỗi năm từ 2014."
+          },
+          {
+            "title": "Xác định số năm còn thiếu",
+            "text": "Số năm cần đóng thêm để đủ 15 năm, bằng đi làm lại hoặc đóng tự nguyện."
+          },
+          {
+            "title": "Tính lương hưu dự kiến",
+            "text": "Tỷ lệ hưởng nhân mức bình quân tiền lương. Theo cách hiểu phổ biến: nữ 45% cho 15 năm; nam 40% cho 15 năm, 45% cho 20 năm; mỗi năm thêm cộng 2% (nam từ 15 đến dưới 20 năm cộng 1%), tối đa 75%."
+          },
+          {
+            "title": "Tính điểm hòa vốn",
+            "text": "Khoản rút một lần chia cho lương hưu tháng."
+          },
+          {
+            "title": "Ghi các yếu tố không quy ra tiền",
+            "text": "Thẻ BHYT, sự ổn định của thu nhập hằng tháng khi về già, các chế độ tử tuất cho thân nhân."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "So sánh ba hồ sơ"
+      },
+      {
+        "type": "p",
+        "text": "Số liệu giả định, mức bình quân tiền lương đã điều chỉnh, chưa tính các đợt điều chỉnh lương hưu trong tương lai."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chỉ tiêu",
+          "Hồ sơ A",
+          "Hồ sơ B",
+          "Hồ sơ C"
+        ],
+        "rows": [
+          [
+            "Người lao động",
+            "Nữ, 35 tuổi",
+            "Nam, 45 tuổi",
+            "Nam, 52 tuổi"
+          ],
+          [
+            "Số năm đã đóng",
+            "8 năm, đều từ 2014",
+            "12 năm, đều từ 2014",
+            "18 năm: 6 năm trước 2014, 12 năm từ 2014"
+          ],
+          [
+            "Bình quân tiền lương",
+            "8.000.000",
+            "10.000.000",
+            "12.000.000"
+          ],
+          [
+            "Rút một lần hôm nay",
+            "16 tháng × 8 triệu = 128.000.000",
+            "24 tháng × 10 triệu = 240.000.000",
+            "33 tháng × 12 triệu = 396.000.000"
+          ],
+          [
+            "Cần đóng thêm",
+            "7 năm",
+            "3 năm",
+            "0 năm"
+          ],
+          [
+            "Lương hưu dự kiến",
+            "45% × 9 triệu = 4.050.000",
+            "40% × 10,5 triệu = 4.200.000",
+            "43% × 12 triệu = 5.160.000"
+          ],
+          [
+            "Điểm hòa vốn",
+            "Khoảng 32 tháng",
+            "Khoảng 57 tháng",
+            "Khoảng 77 tháng"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ở hồ sơ A và B, mức bình quân được giả định tăng nhẹ vì đóng thêm vài năm ở mức lương cao hơn. Ở hồ sơ C, người lao động đã có 18 năm, không cần đóng thêm; tỷ lệ 43% là 40% cho 15 năm cộng 1% cho mỗi năm thứ 16, 17, 18."
+      },
+      {
+        "type": "h3",
+        "text": "Đọc kết quả"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hồ sơ A: chỉ cần khoảng 2 năm 8 tháng nhận lương hưu là bằng khoản rút hôm nay. Nếu hưởng 20 năm, tổng lương hưu danh nghĩa khoảng 972 triệu đồng. Đây là trường hợp rút một lần thiệt nhiều nhất.",
+          "Hồ sơ B: hòa vốn sau gần 5 năm hưởng. Thời gian đóng thêm ngắn, nên bảo lưu và đóng tự nguyện 3 năm là phương án đáng cân nhắc.",
+          "Hồ sơ C: đã đủ 15 năm, chỉ cần chờ đến tuổi nghỉ hưu. Hòa vốn sau khoảng 6,4 năm. Rút một lần lúc này đồng nghĩa với bỏ một quyền lợi đã chắc chắn."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Khi nào rút một lần có thể hợp lý",
+        "text": "Người ra nước ngoài định cư, người mắc bệnh hiểm nghèo cần tiền điều trị, hoặc người có kế hoạch rõ ràng không thể tiếp tục đóng thêm và cần vốn ngay. Ngay cả khi đó, nên tính điểm hòa vốn và nói rõ quyền lợi bị mất trước khi quyết định."
+      },
+      {
+        "type": "h2",
+        "text": "Bảo lưu xong thì làm gì tiếp"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kiểm tra quá trình đóng",
+            "text": "Tra cứu trên VssID để chắc chắn thời gian đóng đã được ghi nhận đầy đủ, không có tháng bị thiếu."
+          },
+          {
+            "title": "Giữ thông tin sổ BHXH",
+            "text": "Mã số BHXH được dùng lại khi đi làm ở nơi mới; thời gian đóng được cộng nối."
+          },
+          {
+            "title": "Cân nhắc BHXH tự nguyện",
+            "text": "Nếu không đi làm công ăn lương, có thể đóng tự nguyện để đủ 15 năm."
+          },
+          {
+            "title": "Tách quyết định về bảo hiểm thất nghiệp",
+            "text": "Trợ cấp thất nghiệp là quyền lợi riêng theo Luật Việc làm 2025, không ảnh hưởng đến việc bảo lưu BHXH."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những sai lầm thường gặp khi tư vấn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ nói “luật mới không cho rút” mà không giải thích quyền lợi khi bảo lưu.",
+          "Khuyên rút hoặc khuyên giữ thay vì đưa con số để người lao động tự quyết.",
+          "So sánh khoản rút hôm nay với một tháng lương hưu, thay vì dùng điểm hòa vốn.",
+          "Bỏ qua giá trị thẻ BHYT của người hưởng lương hưu.",
+          "Quên rằng đi làm lại sau khi rút một lần sẽ tính thời gian đóng từ đầu.",
+          "Không kiểm tra người lao động có thuộc nhóm tham gia từ 01/7/2025, nhóm bị hạn chế rút."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho HR khi người nghỉ việc hỏi về rút BHXH"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác định ngày bắt đầu tham gia và tổng số năm đóng.",
+          "Tính khoản rút một lần ước tính theo mức bình quân, nói rõ là ước tính.",
+          "Tính số năm còn thiếu để đủ 15 năm và lương hưu dự kiến.",
+          "Tính điểm hòa vốn và ghi các quyền lợi không quy ra tiền.",
+          "Đưa bảng so sánh bằng văn bản, để người lao động tự quyết định.",
+          "Hướng dẫn tra cứu VssID và cách đóng tự nguyện nếu chọn bảo lưu."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline lưu quá trình đóng và tiền lương đóng theo tháng trên hồ sơ bảo hiểm của từng người, giúp HR xuất nhanh số liệu cần cho bảng so sánh khi có người nghỉ việc. Quyết định bảo lưu hay rút thuộc về người lao động; kết quả hưởng do cơ quan BHXH giải quyết."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bảo lưu BHXH là gì?",
+        "a": "Là việc không nhận BHXH một lần mà giữ lại thời gian đã đóng. Khi đi làm lại hoặc đóng tự nguyện, thời gian mới được cộng nối để tính lương hưu và các chế độ khác."
+      },
+      {
+        "q": "Rút BHXH một lần mất những quyền lợi gì?",
+        "a": "Thời gian đóng đã hưởng không còn được tính lương hưu, người lao động không có thẻ BHYT gắn với lương hưu và thân nhân mất căn cứ hưởng một số chế độ tử tuất từ thời gian đó."
+      },
+      {
+        "q": "Bảo lưu BHXH được bao lâu?",
+        "a": "Thời gian đóng được ghi nhận và không mất đi theo thời gian. Người lao động có thể quay lại đóng bất cứ khi nào đi làm có đóng bắt buộc hoặc đóng tự nguyện."
+      },
+      {
+        "q": "Đóng 15 năm thì lương hưu được bao nhiêu?",
+        "a": "Theo cách hiểu phổ biến của Luật BHXH 2024, nữ hưởng 45% và nam hưởng 40% mức bình quân tiền lương cho 15 năm đóng. Hãy đối chiếu văn bản hiện hành cho trường hợp cụ thể."
+      },
+      {
+        "q": "Người bắt đầu đóng từ 01/7/2025 có được chọn rút một lần không?",
+        "a": "Không theo trường hợp nghỉ việc sau 12 tháng. Nhóm này chỉ được hưởng một lần trong các trường hợp đặc biệt như ra nước ngoài định cư hoặc mắc một số bệnh hiểm nghèo."
+      },
+      {
+        "q": "HR có nên khuyên người lao động bảo lưu không?",
+        "a": "HR nên đưa thông tin và con số so sánh trung thực, nói rõ quyền lợi được và mất của từng phương án, rồi để người lao động tự quyết định."
+      }
+    ]
+  },
+  "en": {
+    "slug": "keep-or-withdraw-social-insurance",
+    "title": "Keep contributions or withdraw social insurance at once: a numbers comparison",
+    "description": "One-time social insurance payout versus keeping the record for a pension: three profiles by age and years paid, break-even points and honest HR advice.",
+    "metaTitle": "Keep or withdraw social insurance at once? A numbers comparison",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "A 35-year-old factory worker with 8 years of contributions is leaving to look after her child. She asks HR: “I could withdraw about 128 million at once. Should I?” For many people a large sum now looks far better than a pension 25 years away. Yet with 7 more years of contributions she would qualify for a monthly pension for life and a health insurance card in old age. HR wants to give an honest comparison without deciding for her, but has no tool to do it."
+      },
+      {
+        "type": "p",
+        "text": "This article puts the two options side by side for three typical profiles, works out the break-even point, lists the benefits that are hard to put a price on and suggests how HR can present them so the employee decides."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Rates to check",
+        "text": "The 15-year minimum for a pension (2024 Social Insurance Law Art. 64) is confirmed. The pension rates (45% or 40% for the minimum years and the increment per extra year), the one-time formula in Art. 70 and the withdrawal conditions are not in our verified fact table. The examples use the common reading and hypothetical figures; check the current text before quoting figures for a specific person."
+      },
+      {
+        "type": "h2",
+        "text": "How keeping and withdrawing differ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Keep the record",
+          "Withdraw at once"
+        ],
+        "rows": [
+          [
+            "Money received",
+            "A monthly pension at retirement age with 15 years paid",
+            "A lump sum once eligible"
+          ],
+          [
+            "Contribution time",
+            "Added to when working again or contributing voluntarily",
+            "The paid-out years are erased; a new job starts from zero"
+          ],
+          [
+            "Health insurance",
+            "Pensioners receive a health card funded by the social insurance fund",
+            "No such benefit from the amount withdrawn"
+          ],
+          [
+            "Inflation risk",
+            "Pensions follow the government’s periodic adjustments",
+            "The lump sum loses value unless invested"
+          ],
+          [
+            "Who can choose",
+            "Everyone",
+            "Only those meeting Art. 70; restricted for people who started from 1 July 2025"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to compare with numbers"
+      },
+      {
+        "type": "p",
+        "text": "No comparison is perfect, because the two amounts arrive at different times. A simple and honest method is the break-even point: how many months of pension equal the lump sum available today. If the break-even point is short compared with the expected years on a pension, keeping the record usually pays more, before even counting the health card."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Compute the lump sum",
+            "text": "On the common reading: 1.5 months of average salary per year before 2014, 2 months per year from 2014."
+          },
+          {
+            "title": "Find the missing years",
+            "text": "Years still needed to reach 15, by working again or contributing voluntarily."
+          },
+          {
+            "title": "Estimate the pension",
+            "text": "Rate times average salary. On the common reading: women 45% for 15 years; men 40% for 15 years and 45% for 20; each extra year adds 2% (1% for men between 15 and 20 years), up to 75%."
+          },
+          {
+            "title": "Compute the break-even point",
+            "text": "Lump sum divided by the monthly pension."
+          },
+          {
+            "title": "Note what cannot be priced",
+            "text": "The health card, a steady monthly income in old age, survivor benefits for the family."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Three profiles compared"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical figures, adjusted average salaries, before any future pension adjustments."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Profile A",
+          "Profile B",
+          "Profile C"
+        ],
+        "rows": [
+          [
+            "Employee",
+            "Woman, 35",
+            "Man, 45",
+            "Man, 52"
+          ],
+          [
+            "Years paid",
+            "8, all from 2014",
+            "12, all from 2014",
+            "18: 6 before 2014, 12 from 2014"
+          ],
+          [
+            "Average salary",
+            "8,000,000",
+            "10,000,000",
+            "12,000,000"
+          ],
+          [
+            "Lump sum today",
+            "16 months × 8 million = 128,000,000",
+            "24 months × 10 million = 240,000,000",
+            "33 months × 12 million = 396,000,000"
+          ],
+          [
+            "Years still needed",
+            "7",
+            "3",
+            "0"
+          ],
+          [
+            "Expected pension",
+            "45% × 9 million = 4,050,000",
+            "40% × 10.5 million = 4,200,000",
+            "43% × 12 million = 5,160,000"
+          ],
+          [
+            "Break-even",
+            "About 32 months",
+            "About 57 months",
+            "About 77 months"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For A and B the average is assumed to rise slightly with a few more years on higher pay. C already has 18 years and needs nothing more; 43% is 40% for 15 years plus 1% for each of years 16, 17 and 18."
+      },
+      {
+        "type": "h3",
+        "text": "Reading the results"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Profile A: about 2 years and 8 months of pension equals today’s lump sum. Over 20 years on a pension, the nominal total is about 972 million VND. This is where withdrawing costs the most.",
+          "Profile B: break-even after almost 5 years on a pension. The extra time needed is short, so keeping the record and contributing voluntarily for 3 years deserves serious thought.",
+          "Profile C: already past 15 years and only waiting for retirement age. Break-even after about 6.4 years. Withdrawing now gives up a benefit that is already secured."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "When withdrawing can make sense",
+        "text": "Emigrating to settle abroad, a serious illness that needs money for treatment, or a clear plan in which further contributions are impossible and capital is needed now. Even then, compute the break-even point and spell out what is lost before deciding."
+      },
+      {
+        "type": "h2",
+        "text": "What to do after keeping the record"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Check the record",
+            "text": "Look it up in VssID to make sure all contribution time is recorded with no missing months."
+          },
+          {
+            "title": "Keep the social insurance details",
+            "text": "The social insurance number is reused at the next employer and time is added on."
+          },
+          {
+            "title": "Consider voluntary contributions",
+            "text": "Without a salaried job, voluntary contributions can bring the total to 15 years."
+          },
+          {
+            "title": "Keep unemployment insurance separate",
+            "text": "Unemployment benefit is a separate right under the 2025 Employment Law and does not affect keeping the record."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes when advising staff"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Saying only “the new law does not allow withdrawal” without explaining what keeping the record brings.",
+          "Telling people to withdraw or keep instead of giving figures so they decide.",
+          "Comparing today’s lump sum with one month of pension rather than the break-even point.",
+          "Ignoring the value of a pensioner’s health card.",
+          "Forgetting that a new job after withdrawing starts the contribution record from zero.",
+          "Not checking whether the person started from 1 July 2025, the group with restricted withdrawal."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HR checklist when a leaver asks about withdrawing"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Confirm the start date and total years paid.",
+          "Estimate the lump sum on the average salary and say it is an estimate.",
+          "Work out the years needed to reach 15 and the expected pension.",
+          "Compute the break-even point and note the benefits that cannot be priced.",
+          "Give the comparison in writing and let the employee decide.",
+          "Show how to check VssID and how to contribute voluntarily if they keep the record."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "HROnline keeps contribution history and insured salary month by month on each person’s insurance record, so HR can pull the figures for the comparison quickly when someone leaves. The choice belongs to the employee; benefits are settled by the social insurance office."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does keeping the social insurance record mean?",
+        "a": "Not taking the one-time payment and keeping the time already paid. When the person works again or contributes voluntarily, new time is added for the pension and other benefits."
+      },
+      {
+        "q": "What do you lose by withdrawing at once?",
+        "a": "The years paid out no longer count toward a pension, there is no pension-linked health card, and the family loses that time as a basis for some survivor benefits."
+      },
+      {
+        "q": "How long can the record be kept?",
+        "a": "Recorded contribution time does not expire. The person can resume whenever they take a job with compulsory cover or contribute voluntarily."
+      },
+      {
+        "q": "What pension does 15 years of contributions give?",
+        "a": "On the common reading of the 2024 law, women receive 45% and men 40% of the average salary for 15 years. Check the current text for a specific case."
+      },
+      {
+        "q": "Can people who started contributing from 1 July 2025 withdraw at once?",
+        "a": "Not on the “12 months after leaving” ground. They qualify only in special cases such as emigrating or certain serious illnesses."
+      },
+      {
+        "q": "Should HR advise employees to keep the record?",
+        "a": "HR should give honest information and figures, explain what each option gains and loses, and let the employee decide."
+      }
+    ]
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "key": "ai-interview-tools",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "interviews",
+  "modules": [
+    "recruitment",
+    "ai"
+  ],
+  "related": [
+    "ai-cv-screening",
+    "interviewing-skills",
+    "responsible-ai-in-hr",
+    "ai-job-description-writing"
+  ],
+  "vi": {
+    "slug": "ai-phong-van-tuyen-dung",
+    "title": "AI trong phỏng vấn tuyển dụng: phỏng vấn video, ghi chú tự động và giới hạn",
+    "description": "Phân loại ứng dụng AI trong phỏng vấn: dùng khi có đồng ý, cần người duyệt, nên tránh, kèm mẫu thông báo xin đồng ý của ứng viên và checklist chọn nhà cung cấp.",
+    "metaTitle": "AI trong phỏng vấn tuyển dụng: dùng được gì, giới hạn ở đâu",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một nhà cung cấp giới thiệu công cụ \"phỏng vấn AI\": ứng viên tự quay video trả lời năm câu hỏi, hệ thống chấm điểm \"mức độ tự tin\", \"khả năng giao tiếp\" và xếp hạng ứng viên. Giám đốc rất hứng thú vì vị trí bán hàng nhận 300 hồ sơ mỗi đợt. HR thì băn khoăn: hệ thống chấm \"tự tin\" dựa vào đâu, ứng viên có biết video của mình được phân tích không, và nếu một ứng viên giỏi bị loại vì nói giọng địa phương thì ai chịu trách nhiệm?"
+      },
+      {
+        "type": "p",
+        "text": "Những câu hỏi đó đúng chỗ. AI có thể giúp nhiều trong phỏng vấn, nhưng không phải mọi ứng dụng đều có rủi ro như nhau. Ghi biên bản tự động khác hẳn với chấm điểm cảm xúc từ khuôn mặt. Bài này phân loại các ứng dụng AI trong phỏng vấn theo ba mức, đưa ra mẫu thông báo xin đồng ý của ứng viên và checklist khi chọn nhà cung cấp."
+      },
+      {
+        "type": "h2",
+        "text": "Các ứng dụng AI phổ biến trong phỏng vấn"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ứng dụng",
+          "AI làm gì",
+          "Dữ liệu sử dụng"
+        ],
+        "rows": [
+          [
+            "Lên lịch phỏng vấn",
+            "Tìm khung giờ trống, gửi lời mời, nhắc lịch",
+            "Lịch của người phỏng vấn, email ứng viên"
+          ],
+          [
+            "Gợi ý câu hỏi",
+            "Đề xuất câu hỏi theo năng lực và JD",
+            "JD, khung năng lực"
+          ],
+          [
+            "Ghi âm và chép lời",
+            "Chuyển lời nói thành văn bản",
+            "Âm thanh buổi phỏng vấn"
+          ],
+          [
+            "Tóm tắt biên bản",
+            "Tóm tắt câu trả lời theo năng lực",
+            "Bản chép lời"
+          ],
+          [
+            "Phỏng vấn video một chiều",
+            "Ứng viên tự quay câu trả lời theo câu hỏi có sẵn",
+            "Video, âm thanh"
+          ],
+          [
+            "Chấm điểm câu trả lời",
+            "Đánh giá nội dung câu trả lời theo tiêu chí",
+            "Bản chép lời"
+          ],
+          [
+            "Phân tích khuôn mặt, giọng nói, cảm xúc",
+            "Suy luận tính cách, mức tự tin từ biểu cảm, ngữ điệu",
+            "Video khuôn mặt, giọng nói"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phân loại theo mức rủi ro"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mức",
+          "Ứng dụng",
+          "Điều kiện sử dụng"
+        ],
+        "rows": [
+          [
+            "Dùng được khi có thông báo và đồng ý",
+            "Lên lịch; gợi ý câu hỏi; ghi âm, chép lời; tóm tắt biên bản",
+            "Thông báo trước cho ứng viên, xin đồng ý ghi âm, người phỏng vấn kiểm tra tóm tắt trước khi lưu"
+          ],
+          [
+            "Dùng được nhưng người phải duyệt",
+            "Phỏng vấn video một chiều; chấm điểm nội dung câu trả lời",
+            "Có lựa chọn thay thế cho ứng viên, tiêu chí công khai, người xem lại mọi trường hợp bị loại, kiểm tra thiên lệch định kỳ"
+          ],
+          [
+            "Nên tránh",
+            "Phân tích khuôn mặt, giọng nói, cảm xúc để suy luận tính cách hay năng lực; tự động loại ứng viên không có người xem",
+            "Cơ sở khoa học yếu, dễ thiên lệch theo giới tính, vùng miền, khuyết tật; dữ liệu nhạy cảm"
+          ]
+        ],
+        "caption": "Phân loại thực hành của HROnline dựa trên nguyên tắc AI có trách nhiệm; không phải danh mục pháp lý."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Khung pháp lý về AI và dữ liệu cá nhân",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực từ 01/01/2026, áp dụng cho dữ liệu ứng viên, bao gồm hình ảnh, giọng nói. Dữ liệu sinh trắc học và dữ liệu dùng để suy luận đặc điểm cá nhân có thể thuộc nhóm dữ liệu nhạy cảm với yêu cầu chặt hơn. Việt Nam cũng đang hoàn thiện quy định riêng về trí tuệ nhân tạo; tên, số hiệu và nội dung văn bản chưa có trong bảng dữ kiện đã kiểm chứng của chúng tôi. Cần kiểm tra văn bản hiện hành trước khi triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao phân tích cảm xúc nên tránh"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Biểu cảm và ngữ điệu khác nhau theo văn hóa, vùng miền, tính cách; người hướng nội hay người nói giọng địa phương dễ bị chấm thấp mà không liên quan năng lực.",
+          "Ánh sáng, chất lượng camera, kết nối mạng ảnh hưởng đến kết quả, gây bất lợi cho ứng viên ở vùng xa hoặc dùng điện thoại cũ.",
+          "Người khuyết tật về vận động, ngôn ngữ có thể bị đánh giá sai hệ thống.",
+          "Nhà cung cấp thường không công bố cách tính, nên doanh nghiệp không giải thích được cho ứng viên vì sao họ bị loại.",
+          "Dữ liệu khuôn mặt, giọng nói là dữ liệu cá nhân với yêu cầu bảo vệ chặt; lợi ích không tương xứng rủi ro."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dùng ghi chú tự động đúng cách"
+      },
+      {
+        "type": "p",
+        "text": "Ghi âm và tóm tắt tự động là ứng dụng có lợi ích rõ nhất: người phỏng vấn tập trung lắng nghe thay vì cắm cúi ghi chép, và hội đồng có biên bản đầy đủ để so sánh. Quy trình gợi ý:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Thông báo trong thư mời",
+            "text": "Ghi rõ buổi phỏng vấn sẽ được ghi âm và chép lời để làm biên bản, ai được xem, lưu bao lâu."
+          },
+          {
+            "title": "Xin đồng ý đầu buổi",
+            "text": "Người phỏng vấn hỏi lại trước khi bật ghi âm. Nếu ứng viên không đồng ý, ghi chú tay và không ảnh hưởng kết quả."
+          },
+          {
+            "title": "Kiểm tra tóm tắt",
+            "text": "Người phỏng vấn đọc bản tóm tắt AI tạo, sửa chỗ sai, bổ sung nhận xét của mình trước khi lưu vào hồ sơ."
+          },
+          {
+            "title": "Chấm điểm do người",
+            "text": "Điểm theo phiếu chấm vẫn do người phỏng vấn cho, dựa trên bằng chứng trong biên bản."
+          },
+          {
+            "title": "Xóa đúng hạn",
+            "text": "Xóa bản ghi âm sau thời hạn đã thông báo; giữ biên bản văn bản theo chính sách lưu hồ sơ tuyển dụng."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu thông báo xin đồng ý của ứng viên"
+      },
+      {
+        "type": "p",
+        "text": "Mẫu dưới đây dùng trong thư mời phỏng vấn. Điều chỉnh theo công cụ và chính sách thực tế của doanh nghiệp."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mục",
+          "Nội dung mẫu"
+        ],
+        "rows": [
+          [
+            "Mục đích",
+            "Buổi phỏng vấn sẽ được ghi âm và chuyển thành văn bản bằng công cụ hỗ trợ, để hội đồng có biên bản chính xác. Quyết định tuyển dụng do người phỏng vấn đưa ra, không do công cụ tự động."
+          ],
+          [
+            "Dữ liệu xử lý",
+            "Giọng nói và nội dung trả lời trong buổi phỏng vấn. Chúng tôi không phân tích khuôn mặt, cảm xúc hay giọng nói để đánh giá tính cách."
+          ],
+          [
+            "Người được truy cập",
+            "Hội đồng phỏng vấn và bộ phận nhân sự phụ trách vị trí."
+          ],
+          [
+            "Thời gian lưu",
+            "Bản ghi âm được xóa sau [số] ngày kể từ khi kết thúc đợt tuyển; biên bản văn bản lưu theo chính sách hồ sơ tuyển dụng."
+          ],
+          [
+            "Quyền của ứng viên",
+            "Ứng viên có thể từ chối ghi âm mà không ảnh hưởng đến đánh giá; có thể yêu cầu xem, sửa hoặc xóa dữ liệu theo quy định."
+          ],
+          [
+            "Liên hệ",
+            "Bộ phận nhân sự, qua kênh liên hệ ghi trong thư mời."
+          ]
+        ],
+        "caption": "Mẫu tham khảo; nên có ý kiến pháp chế khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist chọn nhà cung cấp công cụ AI phỏng vấn"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Nhà cung cấp mô tả rõ công cụ làm gì và không làm gì, có tài liệu về cách chấm điểm nếu có chấm điểm.",
+          "Có thể tắt các tính năng phân tích khuôn mặt, cảm xúc, giọng nói.",
+          "Dữ liệu lưu ở đâu, có chuyển ra nước ngoài không, có dùng để huấn luyện mô hình không.",
+          "Có cơ chế xóa dữ liệu theo yêu cầu và theo thời hạn.",
+          "Có phân quyền truy cập và nhật ký truy cập.",
+          "Đã kiểm tra thiên lệch theo giới tính, độ tuổi, vùng miền; có báo cáo kết quả.",
+          "Hợp đồng có điều khoản bảo vệ dữ liệu cá nhân và trách nhiệm khi xảy ra sự cố."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: áp dụng cho đợt tuyển 300 hồ sơ bán hàng"
+      },
+      {
+        "type": "p",
+        "text": "Quay lại tình huống đầu bài. Thay vì dùng công cụ chấm \"tự tin\", HR thiết kế lại: vòng sàng lọc qua điện thoại 10 phút với bốn câu hỏi cố định, được ghi âm có đồng ý và chép lời tự động; người phỏng vấn chấm theo phiếu 1–5 dựa trên bản chép lời; ứng viên đạt vào roleplay trực tiếp. Giả định mỗi cuộc gọi tiết kiệm 5 phút ghi chép, với 300 ứng viên là khoảng 25 giờ làm việc của HR. Không có ứng viên nào bị loại bởi máy, và mọi quyết định đều có biên bản. Số liệu là giả định để minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Ghi âm không thông báo",
+            "Mất niềm tin, rủi ro dữ liệu cá nhân",
+            "Thông báo trong thư mời, hỏi lại đầu buổi"
+          ],
+          [
+            "Để AI tự loại ứng viên",
+            "Không giải thích được quyết định",
+            "Người xem lại mọi trường hợp bị loại"
+          ],
+          [
+            "Dùng chấm điểm cảm xúc",
+            "Thiên lệch, cơ sở khoa học yếu",
+            "Tắt tính năng hoặc không dùng công cụ đó"
+          ],
+          [
+            "Lưu video vô thời hạn",
+            "Tăng rủi ro rò rỉ",
+            "Thời hạn xóa rõ ràng"
+          ],
+          [
+            "Không có lựa chọn thay thế",
+            "Bất lợi cho ứng viên thiếu thiết bị",
+            "Cho phép phỏng vấn trực tiếp hoặc qua điện thoại"
+          ],
+          [
+            "Lưu tóm tắt AI không kiểm tra",
+            "Biên bản sai lệch",
+            "Người phỏng vấn đọc và sửa trước khi lưu"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist trước khi triển khai"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã xác định ứng dụng thuộc mức nào trong bảng phân loại.",
+          "Thông báo và xin đồng ý đã đưa vào thư mời và kịch bản đầu buổi.",
+          "Có lựa chọn thay thế cho ứng viên không đồng ý hoặc thiếu thiết bị.",
+          "Người phỏng vấn chấm điểm, AI chỉ hỗ trợ biên bản.",
+          "Thời hạn xóa bản ghi đã cấu hình.",
+          "Hợp đồng với nhà cung cấp có điều khoản dữ liệu cá nhân.",
+          "Chính sách sử dụng AI của công ty đã cập nhật cho tuyển dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Giữ quyết định ở con người"
+      },
+      {
+        "type": "p",
+        "text": "Dù dùng công cụ nào, biên bản và điểm của từng vòng nên lưu cùng hồ sơ ứng viên để hội đồng so sánh và giải thích được quyết định. Trên HROnline, phân hệ tuyển dụng lưu lịch phỏng vấn, đánh giá từng vòng và kết quả. Nguyên tắc thiết kế của các tính năng AI là đề xuất để người duyệt, không tự động loại ứng viên."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Có được ghi âm buổi phỏng vấn không?",
+        "a": "Được nếu thông báo trước và có sự đồng ý của ứng viên, nêu rõ mục đích, người được xem và thời gian lưu, phù hợp Luật Bảo vệ dữ liệu cá nhân 2025."
+      },
+      {
+        "q": "AI có được tự động loại ứng viên không?",
+        "a": "Không nên. Mọi trường hợp bị loại nên có người xem lại và có lý do dựa trên tiêu chí công việc."
+      },
+      {
+        "q": "Phỏng vấn video một chiều có công bằng không?",
+        "a": "Có thể chấp nhận nếu câu hỏi giống nhau cho mọi người, tiêu chí công khai, người chấm nội dung, và có lựa chọn thay thế cho ứng viên thiếu thiết bị."
+      },
+      {
+        "q": "Vì sao không nên dùng phân tích cảm xúc?",
+        "a": "Cơ sở khoa học yếu, dễ thiên lệch theo văn hóa, vùng miền, khuyết tật, và xử lý dữ liệu khuôn mặt, giọng nói có rủi ro cao về dữ liệu cá nhân."
+      },
+      {
+        "q": "Nên lưu bản ghi phỏng vấn bao lâu?",
+        "a": "Chỉ trong thời gian cần cho đợt tuyển và giải quyết thắc mắc, theo thời hạn đã thông báo cho ứng viên. Biên bản văn bản lưu theo chính sách hồ sơ tuyển dụng."
+      },
+      {
+        "q": "Ứng viên từ chối ghi âm thì sao?",
+        "a": "Người phỏng vấn ghi chú tay. Việc từ chối không được ảnh hưởng đến kết quả đánh giá."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-interview-tools",
+    "title": "AI in interviews: video interviews, automatic notes and the limits",
+    "description": "AI uses in interviews sorted into allowed with consent, needs human review and avoid, plus a candidate consent notice and a vendor selection checklist.",
+    "metaTitle": "AI in job interviews: what to use and where the limits are",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A vendor pitches an \"AI interview\" tool: candidates record video answers to five questions and the system scores \"confidence\" and \"communication\" and ranks them. The director is keen because sales roles draw 300 applications a round. HR has questions: what is \"confidence\" scored on, do candidates know their video is analysed, and who is responsible if a strong candidate is rejected for a regional accent?"
+      },
+      {
+        "type": "p",
+        "text": "Those are the right questions. AI can help a lot in interviews, but not every use carries the same risk. Automatic note-taking is very different from scoring emotions from a face. This article sorts AI interview uses into three levels, gives a candidate consent notice and a vendor checklist."
+      },
+      {
+        "type": "h2",
+        "text": "Common AI uses in interviews"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Use",
+          "What the AI does",
+          "Data used"
+        ],
+        "rows": [
+          [
+            "Scheduling",
+            "Finds free slots, sends invitations and reminders",
+            "Interviewers' calendars, candidate email"
+          ],
+          [
+            "Question suggestions",
+            "Proposes questions by competency and JD",
+            "JD, competency framework"
+          ],
+          [
+            "Recording and transcription",
+            "Turns speech into text",
+            "Interview audio"
+          ],
+          [
+            "Note summaries",
+            "Summarises answers by competency",
+            "Transcript"
+          ],
+          [
+            "One-way video interviews",
+            "Candidates record answers to set questions",
+            "Video, audio"
+          ],
+          [
+            "Answer scoring",
+            "Scores the content of answers against criteria",
+            "Transcript"
+          ],
+          [
+            "Face, voice and emotion analysis",
+            "Infers personality or confidence from expressions and tone",
+            "Facial video, voice"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sorting by risk"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "Uses",
+          "Conditions"
+        ],
+        "rows": [
+          [
+            "Allowed with notice and consent",
+            "Scheduling; question suggestions; recording and transcription; summaries",
+            "Tell candidates in advance, ask consent to record, interviewers check summaries before saving"
+          ],
+          [
+            "Allowed with human review",
+            "One-way video; content scoring of answers",
+            "An alternative for candidates, published criteria, a person reviews every rejection, regular bias checks"
+          ],
+          [
+            "Avoid",
+            "Face, voice or emotion analysis to infer personality or ability; automatic rejection with no human review",
+            "Weak science, prone to bias by gender, region or disability; sensitive data"
+          ]
+        ],
+        "caption": "HROnline's practical classification based on responsible AI principles; not a legal list."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "The legal frame for AI and personal data",
+        "text": "The Personal Data Protection Law 2025 (91/2025/QH15) has applied since 1 January 2026 and covers candidate data, including images and voice. Biometric data and data used to infer personal characteristics may fall into sensitive categories with stricter requirements. Vietnam is also finalising specific rules on artificial intelligence; their name, number and content are not in our verified fact table. Check the current texts before deploying."
+      },
+      {
+        "type": "h2",
+        "text": "Why to avoid emotion analysis"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Expressions and tone vary by culture, region and personality; introverts and people with regional accents can score low for reasons unrelated to ability.",
+          "Lighting, camera quality and connection affect results, disadvantaging candidates in remote areas or on older phones.",
+          "People with motor or speech disabilities can be misjudged systematically.",
+          "Vendors rarely disclose the method, so the company cannot explain to candidates why they were rejected.",
+          "Face and voice data need strong protection; the benefit does not justify the risk."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Using automatic notes properly"
+      },
+      {
+        "type": "p",
+        "text": "Recording and automatic summaries have the clearest benefit: interviewers listen instead of scribbling, and the panel has a full record to compare. A suggested process:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Say it in the invitation",
+            "text": "State that the interview will be recorded and transcribed for the record, who can see it and how long it is kept."
+          },
+          {
+            "title": "Ask again at the start",
+            "text": "The interviewer confirms before recording. If the candidate declines, take handwritten notes; it must not affect the result."
+          },
+          {
+            "title": "Check the summary",
+            "text": "The interviewer reads the AI summary, fixes errors and adds their own comments before saving it to the file."
+          },
+          {
+            "title": "People score",
+            "text": "Scores on the scorecard are still given by the interviewer, based on evidence in the record."
+          },
+          {
+            "title": "Delete on time",
+            "text": "Delete recordings after the notified period; keep written notes under the recruitment records policy."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Candidate consent notice template"
+      },
+      {
+        "type": "p",
+        "text": "Use this in the interview invitation and adapt it to your tools and policy."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Section",
+          "Sample wording"
+        ],
+        "rows": [
+          [
+            "Purpose",
+            "The interview will be recorded and transcribed with a support tool so the panel has an accurate record. Hiring decisions are made by the interviewers, not automatically by the tool."
+          ],
+          [
+            "Data processed",
+            "Your voice and the content of your answers. We do not analyse your face, emotions or voice to assess personality."
+          ],
+          [
+            "Who has access",
+            "The interview panel and the HR team responsible for the role."
+          ],
+          [
+            "Retention",
+            "Recordings are deleted [number] days after the hiring round closes; written notes are kept under our recruitment records policy."
+          ],
+          [
+            "Your rights",
+            "You may decline recording without affecting your assessment, and may ask to see, correct or delete your data as the law provides."
+          ],
+          [
+            "Contact",
+            "The HR team, via the contact channel in the invitation."
+          ]
+        ],
+        "caption": "Reference template; seek legal review before use."
+      },
+      {
+        "type": "h2",
+        "text": "Vendor checklist for AI interview tools"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The vendor explains clearly what the tool does and does not do, with documentation on any scoring method.",
+          "Face, emotion and voice analysis features can be switched off.",
+          "Where data is stored, whether it leaves Vietnam, and whether it trains models.",
+          "Data can be deleted on request and on schedule.",
+          "Access permissions and access logs exist.",
+          "Bias testing by gender, age and region has been done and reported.",
+          "The contract covers personal data protection and incident responsibility."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Example: a 300-candidate sales round"
+      },
+      {
+        "type": "p",
+        "text": "Back to the opening case. Instead of a \"confidence\" scorer, HR redesigns the process: a 10-minute phone screen with four fixed questions, recorded with consent and transcribed automatically; the interviewer scores 1–5 on the scorecard from the transcript; candidates who pass go to a live roleplay. Assuming each call saves 5 minutes of note-taking, 300 candidates save about 25 hours of HR time. No candidate is rejected by a machine, and every decision has a record. The figures are hypothetical."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Recording without notice",
+            "Lost trust, personal data risk",
+            "Notice in the invitation, confirm at the start"
+          ],
+          [
+            "Letting AI reject candidates",
+            "Decisions cannot be explained",
+            "A person reviews every rejection"
+          ],
+          [
+            "Using emotion scoring",
+            "Bias, weak science",
+            "Turn the feature off or do not use the tool"
+          ],
+          [
+            "Keeping video indefinitely",
+            "Higher leak risk",
+            "A clear deletion schedule"
+          ],
+          [
+            "No alternative",
+            "Disadvantages candidates without devices",
+            "Offer in-person or phone interviews"
+          ],
+          [
+            "Saving AI summaries unchecked",
+            "Inaccurate records",
+            "The interviewer reads and corrects before saving"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before rollout"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each use is placed in a level of the classification.",
+          "Notice and consent are in the invitation and the opening script.",
+          "An alternative exists for candidates who decline or lack devices.",
+          "Interviewers score; AI only supports the record.",
+          "Recording deletion periods are configured.",
+          "The vendor contract has personal data clauses.",
+          "The company's AI usage policy is updated for recruitment."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Keeping decisions with people"
+      },
+      {
+        "type": "p",
+        "text": "Whatever tool you use, each round's notes and scores belong on the candidate record so the panel can compare and explain decisions. In HROnline the recruitment module stores interview schedules, round evaluations and outcomes. The design principle for AI features is to propose for a person to approve, never to reject candidates automatically."
+      }
+    ],
+    "faq": [
+      {
+        "q": "May we record interviews?",
+        "a": "Yes, with advance notice and the candidate's consent, stating the purpose, who can see it and how long it is kept, consistent with the Personal Data Protection Law 2025."
+      },
+      {
+        "q": "May AI reject candidates automatically?",
+        "a": "It should not. Every rejection should be reviewed by a person and based on job criteria."
+      },
+      {
+        "q": "Are one-way video interviews fair?",
+        "a": "They can be acceptable if questions are the same for all, criteria are published, a person scores the content and candidates without devices have an alternative."
+      },
+      {
+        "q": "Why avoid emotion analysis?",
+        "a": "The science is weak, it is prone to bias by culture, region and disability, and processing face and voice data carries high personal data risk."
+      },
+      {
+        "q": "How long should recordings be kept?",
+        "a": "Only as long as needed for the round and any queries, within the period notified to candidates. Written notes follow the recruitment records policy."
+      },
+      {
+        "q": "What if a candidate declines recording?",
+        "a": "The interviewer takes handwritten notes. Declining must not affect the assessment."
+      }
+    ]
+  }
+}

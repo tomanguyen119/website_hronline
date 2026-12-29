@@ -1,0 +1,735 @@
+{
+  "key": "warehouse-logistics-kpi",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiIndicators",
+  "modules": [
+    "performance",
+    "payroll",
+    "shifts"
+  ],
+  "related": [
+    "kpi-examples-by-department",
+    "manufacturing-kpi",
+    "hrm-logistics",
+    "purchasing-staff-kpi"
+  ],
+  "vi": {
+    "slug": "kpi-nhan-vien-kho-van",
+    "title": "KPI cho nhân viên kho và logistics: chỉ số, công thức và bảng mẫu",
+    "description": "KPI cho thủ kho, nhân viên soạn hàng và điều phối giao hàng: công thức, trọng số, nguồn dữ liệu, ví dụ tính thưởng tháng và các lỗi khi áp KPI ở kho.",
+    "metaTitle": "KPI nhân viên kho và logistics: chỉ số, công thức, bảng mẫu",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trưởng kho của một công ty phân phối chỉ có một con số để đánh giá nhân viên: tiền hàng thiếu khi kiểm kê. Tháng nào không thiếu thì cả kho “đạt”, tháng nào thiếu thì cả kho bị trừ thưởng như nhau. Người soạn hàng nhanh và chính xác nhận cùng mức thưởng với người hay soạn nhầm. Sau một năm, hai tổ trưởng giỏi chuyển sang một kho đối thủ có cách tính thưởng theo năng suất và độ chính xác."
+      },
+      {
+        "type": "p",
+        "text": "Công việc kho có nhiều dữ liệu hơn phần lớn bộ phận khác: mỗi lần nhập, soạn, xuất đều được ghi nhận trên hệ thống quản lý kho hoặc phiếu. Vấn đề là chọn đúng chỉ số cho từng vai trò và gắn với thưởng một cách công bằng. Bài này đưa ra thẻ KPI cho ba vai trò phổ biến, một ví dụ tính thưởng tháng và các lỗi cần tránh."
+      },
+      {
+        "type": "h2",
+        "text": "Ba nhóm chỉ số cốt lõi của kho"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Câu hỏi",
+          "Chỉ số tiêu biểu"
+        ],
+        "rows": [
+          [
+            "Chính xác",
+            "Hàng có đúng không?",
+            "Độ chính xác tồn kho, tỷ lệ soạn đúng, tỷ lệ giao đúng"
+          ],
+          [
+            "Tốc độ",
+            "Hàng có nhanh không?",
+            "Đơn xuất trong ngày, thời gian nhập kho, năng suất soạn mỗi giờ"
+          ],
+          [
+            "An toàn và chi phí",
+            "Có an toàn và tiết kiệm không?",
+            "Số sự cố an toàn, hàng hư hỏng, chi phí vận chuyển mỗi đơn"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Một bộ KPI tốt cho kho luôn có cả chính xác và tốc độ. Chỉ đo tốc độ thì sai sót tăng; chỉ đo chính xác thì năng suất giảm."
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI thủ kho"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Mục tiêu ví dụ",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Độ chính xác tồn kho",
+            "Số mã hàng khớp khi kiểm đếm ÷ số mã hàng được kiểm đếm",
+            "Từ 99,5%",
+            "35%",
+            "Biên bản kiểm đếm, hệ thống kho"
+          ],
+          [
+            "Giá trị chênh lệch kiểm kê",
+            "Giá trị hàng thiếu, thừa ÷ giá trị tồn kho bình quân",
+            "Tối đa 0,1%",
+            "20%",
+            "Báo cáo kiểm kê"
+          ],
+          [
+            "Nhập kho đúng hạn",
+            "Phiếu nhập hoàn tất trong 4 giờ kể từ khi xe đến ÷ tổng phiếu nhập",
+            "Từ 95%",
+            "20%",
+            "Hệ thống kho"
+          ],
+          [
+            "Hàng hư hỏng do bảo quản",
+            "Giá trị hàng hư do bảo quản ÷ giá trị xuất",
+            "Tối đa 0,05%",
+            "15%",
+            "Biên bản hàng hư"
+          ],
+          [
+            "Tuân thủ 5S và an toàn",
+            "Điểm kiểm tra định kỳ",
+            "Từ 90/100",
+            "10%",
+            "Phiếu kiểm tra"
+          ]
+        ],
+        "caption": "Chu kỳ: tháng"
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI nhân viên soạn hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Mục tiêu ví dụ",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Tỷ lệ soạn đúng",
+            "Dòng hàng soạn đúng ÷ tổng dòng hàng soạn",
+            "Từ 99,8%",
+            "40%",
+            "Kiểm tra tại khu đóng gói, phản hồi khách"
+          ],
+          [
+            "Năng suất soạn",
+            "Dòng hàng soạn mỗi giờ làm việc",
+            "Theo chuẩn của từng khu",
+            "30%",
+            "Hệ thống kho, bảng công"
+          ],
+          [
+            "Đơn hoàn thành đúng mốc giờ",
+            "Đơn soạn xong trước giờ chốt xe ÷ tổng đơn được giao",
+            "Từ 97%",
+            "20%",
+            "Hệ thống kho"
+          ],
+          [
+            "An toàn",
+            "Không có sự cố an toàn do lỗi cá nhân",
+            "0 sự cố",
+            "10%",
+            "Nhật ký an toàn"
+          ]
+        ],
+        "caption": "Chu kỳ: tháng"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chuẩn năng suất phải theo khu và loại hàng",
+        "text": "Soạn 60 dòng mỗi giờ ở khu hàng nhỏ khác hẳn 20 dòng mỗi giờ ở khu hàng cồng kềnh. Đặt chuẩn riêng cho từng khu và xoay ca giữa các khu để so sánh công bằng."
+      },
+      {
+        "type": "h2",
+        "text": "Thẻ KPI điều phối giao hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Công thức",
+          "Mục tiêu ví dụ",
+          "Trọng số",
+          "Nguồn dữ liệu"
+        ],
+        "rows": [
+          [
+            "Giao đúng hạn",
+            "Đơn giao trong khung giờ cam kết ÷ tổng đơn giao",
+            "Từ 95%",
+            "35%",
+            "Hệ thống giao hàng"
+          ],
+          [
+            "Giao đúng, đủ",
+            "Đơn không bị khiếu nại sai, thiếu ÷ tổng đơn",
+            "Từ 99,5%",
+            "25%",
+            "Khiếu nại khách hàng"
+          ],
+          [
+            "Hệ số sử dụng xe",
+            "Tải trọng hoặc thể tích sử dụng bình quân ÷ sức chứa",
+            "Từ 80%",
+            "20%",
+            "Lịch điều xe"
+          ],
+          [
+            "Chi phí vận chuyển mỗi đơn",
+            "Tổng chi phí vận chuyển ÷ số đơn",
+            "Theo ngân sách tuyến",
+            "20%",
+            "Báo cáo chi phí"
+          ]
+        ],
+        "caption": "Chu kỳ: tháng"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính thưởng tháng theo KPI cho nhân viên soạn hàng"
+      },
+      {
+        "type": "p",
+        "text": "Quy chế ví dụ: thưởng KPI tối đa 2.000.000 đồng/tháng. Điểm KPI dưới 80 không có thưởng; từ 80 đến 120 thì thưởng = mức tối đa × điểm ÷ 100, tối đa 120%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Soạn đúng (40%)",
+          "Năng suất (30%)",
+          "Đúng giờ (20%)",
+          "An toàn (10%)",
+          "Điểm KPI → thưởng"
+        ],
+        "rows": [
+          [
+            "Hòa",
+            "100% → 40,0",
+            "110% → 33,0",
+            "100% → 20,0",
+            "100% → 10,0",
+            "103,0 → 2.060.000"
+          ],
+          [
+            "Minh",
+            "95% → 38,0",
+            "120% → 36,0",
+            "95% → 19,0",
+            "100% → 10,0",
+            "103,0 → 2.060.000"
+          ],
+          [
+            "Tuấn",
+            "85% → 34,0",
+            "90% → 27,0",
+            "90% → 18,0",
+            "0% → 0",
+            "79,0 → 0"
+          ]
+        ],
+        "caption": "Điểm mỗi KPI = thực tế so với mục tiêu, giới hạn 0–120%"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đọc kết quả của Hòa và Minh",
+            "text": "Cùng 103 điểm nhưng khác hồ sơ: Hòa ổn định ở chính xác, Minh nhanh nhưng soạn sai nhiều hơn. Trao đổi riêng với Minh về độ chính xác dù cùng mức thưởng."
+          },
+          {
+            "title": "Trường hợp của Tuấn",
+            "text": "Một sự cố an toàn làm mất toàn bộ 10 điểm, kéo tổng xuống dưới 80. Quy chế cần nói rõ điều này từ đầu để không bị coi là phạt."
+          },
+          {
+            "title": "Kiểm tra quy chế",
+            "text": "Thưởng KPI là khoản thưởng theo quy chế, không phải khấu trừ lương. Mức lương theo hợp đồng không bị giảm khi không đạt KPI."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không trừ lương vì hàng thiếu khi không có căn cứ",
+        "text": "Tự ý trừ lương để bù hàng thiếu có thể vi phạm quy định về khấu trừ tiền lương và bồi thường thiệt hại của Bộ luật Lao động. Hàng thiếu cần được xử lý theo quy trình bồi thường, kỷ luật có biên bản, không gộp vào KPI."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình áp dụng trong 3 tháng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tháng 1: đo không gắn thưởng",
+            "text": "Chạy bộ KPI với dữ liệu thật, công bố cho từng người, chưa tính thưởng. Mục tiêu là kiểm tra dữ liệu có đủ và đúng không."
+          },
+          {
+            "title": "Tháng 1: hiệu chỉnh chuẩn",
+            "text": "Dựa trên số liệu tháng đầu, điều chỉnh chuẩn năng suất của từng khu và mục tiêu chính xác cho hợp lý."
+          },
+          {
+            "title": "Tháng 2: lấy ý kiến",
+            "text": "Trao đổi với tổ trưởng và đại diện người lao động về công thức, trọng số, ngưỡng thưởng; ghi nhận góp ý."
+          },
+          {
+            "title": "Tháng 2: ban hành quy chế",
+            "text": "Ban hành quy chế thưởng KPI bằng văn bản, công bố tại kho, nêu rõ ngày áp dụng."
+          },
+          {
+            "title": "Tháng 3: áp dụng chính thức",
+            "text": "Tính thưởng theo quy chế, công bố điểm cá nhân trước ngày chốt lương để người lao động kiểm tra và phản hồi."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chỉ đo hàng thiếu khi kiểm kê, chia đều trách nhiệm cho cả kho.",
+          "Đo năng suất không phân biệt khu và loại hàng.",
+          "Thưởng theo tốc độ mà không có chỉ số chính xác.",
+          "Dữ liệu ghi tay, không đối chiếu được với hệ thống kho.",
+          "Trừ lương thay vì xử lý hàng thiếu theo quy trình.",
+          "Không công bố quy chế thưởng KPI trước khi áp dụng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist áp KPI cho kho"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi vai trò có 4–5 KPI, gồm cả chính xác và tốc độ.",
+          "Công thức, mục tiêu, trọng số và nguồn dữ liệu được ghi rõ.",
+          "Chuẩn năng suất riêng theo khu và loại hàng.",
+          "Quy chế thưởng có ngưỡng tối thiểu, mức trần, cách tính.",
+          "Dữ liệu lấy từ hệ thống kho và bảng công, có người kiểm tra.",
+          "Kết quả công bố hằng tháng cho từng người.",
+          "Quy trình riêng cho hàng thiếu, hư hỏng, không gộp vào thưởng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi năng suất soạn hàng tính theo giờ làm việc thực tế, dữ liệu ca và công là một phần của KPI. Trên HROnline, điểm KPI tháng được tính theo công thức trong thư viện KPI, giờ làm việc lấy từ bảng công theo ca, và khoản thưởng KPI đã duyệt chuyển sang bảng lương của tháng chi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI cho thủ kho gồm những gì?",
+        "a": "Độ chính xác tồn kho, giá trị chênh lệch kiểm kê, nhập kho đúng hạn, hàng hư hỏng do bảo quản và tuân thủ 5S, an toàn."
+      },
+      {
+        "q": "Độ chính xác tồn kho tính thế nào?",
+        "a": "Số mã hàng khớp giữa hệ thống và thực tế khi kiểm đếm chia cho số mã hàng được kiểm đếm. Nhiều kho đặt mục tiêu từ 99,5% trở lên."
+      },
+      {
+        "q": "KPI cho nhân viên soạn hàng là gì?",
+        "a": "Tỷ lệ soạn đúng, năng suất soạn mỗi giờ theo chuẩn từng khu, tỷ lệ đơn hoàn thành đúng mốc giờ và an toàn."
+      },
+      {
+        "q": "KPI giao hàng đúng hạn tính thế nào?",
+        "a": "Số đơn giao trong khung giờ cam kết chia cho tổng đơn giao trong kỳ, lấy từ hệ thống giao hàng."
+      },
+      {
+        "q": "Có được trừ lương nhân viên kho khi thiếu hàng không?",
+        "a": "Không nên tự ý trừ. Hàng thiếu cần xử lý theo quy trình bồi thường thiệt hại và kỷ luật có biên bản theo Bộ luật Lao động."
+      },
+      {
+        "q": "Nên tính thưởng KPI kho theo tháng hay quý?",
+        "a": "Theo tháng phù hợp với kho vì dữ liệu nhiều và nhân viên cần thấy kết quả nhanh; có thể bổ sung thưởng quý cho độ chính xác tồn kho."
+      }
+    ]
+  },
+  "en": {
+    "slug": "warehouse-logistics-kpi",
+    "title": "KPIs for warehouse and logistics staff: metrics, formulas and template",
+    "description": "KPI cards for storekeepers, pickers and dispatchers with formulas, weights and data sources, a worked monthly KPI bonus and the mistakes to avoid.",
+    "metaTitle": "Warehouse and logistics staff KPIs: metrics and formulas",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The warehouse manager at a distributor had one number to judge his people by: the value of stock missing at count. In a month with no shortage the whole warehouse “passed”; in a month with a shortage everyone lost the same bonus. A fast, accurate picker earned the same as one who often picked the wrong item. After a year two strong team leaders moved to a rival warehouse that paid on productivity and accuracy."
+      },
+      {
+        "type": "p",
+        "text": "Warehouse work has more data than most functions: every receipt, pick and dispatch is recorded in the warehouse system or on paper. The challenge is choosing the right metrics for each role and linking them fairly to pay. This article gives KPI cards for three common roles, a worked monthly bonus and the mistakes to avoid."
+      },
+      {
+        "type": "h2",
+        "text": "Three core metric groups"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Question",
+          "Typical metrics"
+        ],
+        "rows": [
+          [
+            "Accuracy",
+            "Is the stock right?",
+            "Inventory accuracy, pick accuracy, delivery accuracy"
+          ],
+          [
+            "Speed",
+            "Is it fast?",
+            "Same-day dispatch, receiving time, picks per hour"
+          ],
+          [
+            "Safety and cost",
+            "Is it safe and economical?",
+            "Safety incidents, damaged goods, transport cost per order"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A good warehouse KPI set always includes both accuracy and speed. Measure only speed and errors rise; measure only accuracy and productivity falls."
+      },
+      {
+        "type": "h2",
+        "text": "Storekeeper KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Example target",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "Inventory accuracy",
+            "SKUs matching at count ÷ SKUs counted",
+            "99.5% or more",
+            "35%",
+            "Count records, warehouse system"
+          ],
+          [
+            "Count variance value",
+            "Value of shortages and surpluses ÷ average inventory value",
+            "At most 0.1%",
+            "20%",
+            "Stocktake report"
+          ],
+          [
+            "Receiving on time",
+            "Receipts completed within 4 hours of truck arrival ÷ all receipts",
+            "95% or more",
+            "20%",
+            "Warehouse system"
+          ],
+          [
+            "Storage damage",
+            "Value damaged in storage ÷ value dispatched",
+            "At most 0.05%",
+            "15%",
+            "Damage records"
+          ],
+          [
+            "5S and safety compliance",
+            "Periodic audit score",
+            "90/100 or more",
+            "10%",
+            "Audit checklist"
+          ]
+        ],
+        "caption": "Cycle: monthly"
+      },
+      {
+        "type": "h2",
+        "text": "Picker KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Example target",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "Pick accuracy",
+            "Lines picked correctly ÷ lines picked",
+            "99.8% or more",
+            "40%",
+            "Packing checks, customer feedback"
+          ],
+          [
+            "Pick productivity",
+            "Lines picked per working hour",
+            "Standard for each zone",
+            "30%",
+            "Warehouse system, timesheet"
+          ],
+          [
+            "Orders ready on time",
+            "Orders picked before truck cut-off ÷ orders assigned",
+            "97% or more",
+            "20%",
+            "Warehouse system"
+          ],
+          [
+            "Safety",
+            "No safety incident through personal fault",
+            "0 incidents",
+            "10%",
+            "Safety log"
+          ]
+        ],
+        "caption": "Cycle: monthly"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Productivity standards must fit the zone and goods",
+        "text": "60 lines an hour in a small-items zone is nothing like 20 lines an hour in a bulky-goods zone. Set standards per zone and rotate shifts across zones to compare fairly."
+      },
+      {
+        "type": "h2",
+        "text": "Dispatcher KPI card"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Formula",
+          "Example target",
+          "Weight",
+          "Data source"
+        ],
+        "rows": [
+          [
+            "On-time delivery",
+            "Orders delivered within the committed window ÷ orders delivered",
+            "95% or more",
+            "35%",
+            "Delivery system"
+          ],
+          [
+            "Delivered complete and correct",
+            "Orders without wrong or short complaints ÷ all orders",
+            "99.5% or more",
+            "25%",
+            "Customer complaints"
+          ],
+          [
+            "Vehicle utilisation",
+            "Average load or volume used ÷ capacity",
+            "80% or more",
+            "20%",
+            "Fleet schedule"
+          ],
+          [
+            "Transport cost per order",
+            "Total transport cost ÷ orders",
+            "Per route budget",
+            "20%",
+            "Cost report"
+          ]
+        ],
+        "caption": "Cycle: monthly"
+      },
+      {
+        "type": "h2",
+        "text": "Worked monthly KPI bonus for pickers"
+      },
+      {
+        "type": "p",
+        "text": "Example policy: maximum KPI bonus 2,000,000 VND a month. Below 80 points there is no bonus; from 80 to 120 the bonus = maximum × score ÷ 100, capped at 120%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Accuracy (40%)",
+          "Productivity (30%)",
+          "On time (20%)",
+          "Safety (10%)",
+          "KPI score → bonus"
+        ],
+        "rows": [
+          [
+            "Hoa",
+            "100% → 40.0",
+            "110% → 33.0",
+            "100% → 20.0",
+            "100% → 10.0",
+            "103.0 → 2,060,000"
+          ],
+          [
+            "Minh",
+            "95% → 38.0",
+            "120% → 36.0",
+            "95% → 19.0",
+            "100% → 10.0",
+            "103.0 → 2,060,000"
+          ],
+          [
+            "Tuan",
+            "85% → 34.0",
+            "90% → 27.0",
+            "90% → 18.0",
+            "0% → 0",
+            "79.0 → 0"
+          ]
+        ],
+        "caption": "Each KPI score = actual against target, capped at 0–120%"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Read Hoa’s and Minh’s results",
+            "text": "Same 103 points, different profiles: Hoa is steady on accuracy, Minh is fast but makes more picking errors. Talk to Minh about accuracy even though the bonus is the same."
+          },
+          {
+            "title": "Tuan’s case",
+            "text": "One safety incident removes all 10 points and drops the total below 80. The policy must say this up front so it is not seen as a penalty."
+          },
+          {
+            "title": "Check the policy",
+            "text": "The KPI bonus is a bonus under policy, not a deduction from pay. Contract salary is not reduced when KPIs are missed."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not deduct pay for shortages without a basis",
+        "text": "Deducting pay on your own to cover missing stock may breach the Labour Code’s rules on wage deductions and compensation for damage. Shortages go through a documented compensation or disciplinary process, not through the KPI."
+      },
+      {
+        "type": "h2",
+        "text": "A 3-month rollout"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Month 1: measure without pay",
+            "text": "Run the KPI set on real data and share results with each person, with no bonus yet. The aim is to check the data is complete and correct."
+          },
+          {
+            "title": "Month 1: calibrate standards",
+            "text": "Use the first month’s data to adjust each zone’s productivity standard and the accuracy targets."
+          },
+          {
+            "title": "Month 2: consult",
+            "text": "Discuss formulas, weights and bonus thresholds with team leaders and employee representatives, and record the feedback."
+          },
+          {
+            "title": "Month 2: issue the policy",
+            "text": "Issue the KPI bonus policy in writing, post it in the warehouse and state the start date."
+          },
+          {
+            "title": "Month 3: go live",
+            "text": "Pay bonuses under the policy and publish individual scores before the payroll cut-off so people can check and respond."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Measuring only stock shortages at count and spreading the blame across the warehouse.",
+          "Measuring productivity without distinguishing zones and goods.",
+          "Paying for speed with no accuracy metric.",
+          "Hand-written data that cannot be checked against the warehouse system.",
+          "Deducting pay instead of handling shortages through the proper process.",
+          "Applying a KPI bonus scheme before publishing it."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for warehouse KPIs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "4–5 KPIs per role, covering accuracy and speed.",
+          "Formula, target, weight and data source stated.",
+          "Productivity standards per zone and type of goods.",
+          "A bonus policy with a minimum threshold, a cap and a method.",
+          "Data from the warehouse system and timesheets, with a checker.",
+          "Monthly results published to each person.",
+          "A separate process for shortages and damage, outside the bonus."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When pick productivity is measured per actual working hour, shift and attendance data are part of the KPI. In HROnline monthly KPI scores follow the formulas in the KPI library, working hours come from the shift timesheet, and the approved KPI bonus moves to the payroll of the month it is paid."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What KPIs suit a storekeeper?",
+        "a": "Inventory accuracy, count variance value, receiving on time, storage damage, and 5S and safety compliance."
+      },
+      {
+        "q": "How is inventory accuracy calculated?",
+        "a": "SKUs matching between system and physical count, divided by SKUs counted. Many warehouses target 99.5% or more."
+      },
+      {
+        "q": "What KPIs suit pickers?",
+        "a": "Pick accuracy, picks per hour against each zone’s standard, orders ready before cut-off and safety."
+      },
+      {
+        "q": "How is on-time delivery measured?",
+        "a": "Orders delivered within the committed window divided by all orders delivered in the period, from the delivery system."
+      },
+      {
+        "q": "Can pay be deducted for stock shortages?",
+        "a": "Not on the employer’s own initiative. Shortages should go through the Labour Code’s documented compensation and disciplinary process."
+      },
+      {
+        "q": "Monthly or quarterly warehouse KPI bonuses?",
+        "a": "Monthly suits warehouses, with plenty of data and staff who need quick feedback; a quarterly bonus for inventory accuracy can be added."
+      }
+    ]
+  }
+}

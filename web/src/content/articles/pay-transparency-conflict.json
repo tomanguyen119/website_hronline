@@ -1,0 +1,649 @@
+{
+  "key": "pay-transparency-conflict",
+  "published": "2026-06-15",
+  "updated": "2026-12-27",
+  "cover": "payrollAudit",
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "pay-and-bonus-problems",
+    "salary-scale-design",
+    "pay-regulation",
+    "pay-competitiveness-internal-equity",
+    "electronic-payslips",
+    "3p-salary-structure"
+  ],
+  "vi": {
+    "slug": "giai-quyet-mau-thuan-noi-bo-nho-su-minh-bach-trong-luong-thuong",
+    "title": "Giải quyết mâu thuẫn nội bộ nhờ minh bạch lương thưởng đúng mức",
+    "description": "Lương thưởng thiếu minh bạch gây so bì, nghỉ việc. Cách minh bạch đúng mức: dải lương, quy chế thưởng, phiếu lương rõ, kịch bản xử lý khi lộ lương.",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một buổi sáng, trưởng phòng kinh doanh nhận tin nhắn từ hai nhân viên cùng vào làm năm 2024, cùng chức danh, cùng doanh số gần bằng nhau. Họ vừa so phiếu lương với nhau trong lúc ăn trưa và phát hiện chênh nhau 3 triệu đồng mỗi tháng. Người lương thấp hỏi “em thiếu ở đâu?”, người lương cao bị cả nhóm xa lánh vì “được ưu ái”. Trưởng phòng không trả lời được, vì mức lương lúc tuyển do giám đốc chốt theo kỳ vọng của từng ứng viên. Hai tháng sau, người lương thấp nghỉ việc và mang theo hai khách hàng lớn."
+      },
+      {
+        "type": "p",
+        "text": "Chuyện này không hiếm. Mâu thuẫn thường không nằm ở con số chênh lệch, mà ở việc không ai giải thích được vì sao có chênh lệch. Bài viết này giúp HR và chủ doanh nghiệp xác định nên minh bạch đến mức nào, xây dựng nền tảng để giải thích được mọi khoản lương thưởng, và xử lý khi mâu thuẫn đã bùng ra."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao lương thưởng thiếu minh bạch gây mâu thuẫn?"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên luôn so sánh, dù công ty có cấm hay không. Khi không có thông tin chính thức, họ lấp khoảng trống bằng tin đồn, và tin đồn thường tệ hơn sự thật. Ba cơ chế gây mâu thuẫn phổ biến:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "So bì ngang: hai người cùng vị trí chênh lương mà không có lý do rõ ràng, người thấp hơn cảm thấy bị đối xử bất công.",
+          "Nghi ngờ dọc: nhân viên tin rằng quản lý chia thưởng theo cảm tình, nên mất động lực và giảm hợp tác với đồng nghiệp “được ưu ái”.",
+          "Phiếu lương khó hiểu: nhân viên không biết vì sao tháng này nhận ít hơn, gọi lên HR hàng loạt, HR mất ngày đầu tháng để giải thích từng trường hợp."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Dấu hiệu sớm mà HR nên theo dõi: số câu hỏi về phiếu lương tăng sau mỗi kỳ trả lương, nhân viên giỏi nghỉ việc với lý do “thu nhập”, các nhóm chat nội bộ bàn tán về thưởng sau mỗi đợt chi, quản lý trực tiếp né tránh khi được hỏi về lương."
+      },
+      {
+        "type": "h2",
+        "text": "Pháp luật yêu cầu công khai những gì?"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật Lao động 2019 không yêu cầu công khai lương của từng người, nhưng yêu cầu công khai nguyên tắc và thông tin cá nhân hóa ở một số điểm. Đây là “mức sàn” minh bạch mà doanh nghiệp nào cũng phải đạt."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Yêu cầu",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Thang lương, bảng lương, định mức lao động",
+            "Xây dựng, tham khảo ý kiến tổ chức đại diện người lao động, công bố công khai tại nơi làm việc trước khi thực hiện",
+            "BLLĐ 2019 Điều 93"
+          ],
+          [
+            "Quy chế thưởng",
+            "Người sử dụng lao động quyết định, công bố công khai tại nơi làm việc sau khi tham khảo ý kiến tổ chức đại diện người lao động",
+            "BLLĐ 2019 Điều 104"
+          ],
+          [
+            "Bảng kê trả lương",
+            "Mỗi lần trả lương phải thông báo bảng kê ghi rõ tiền lương, làm thêm giờ, làm đêm, nội dung và số tiền khấu trừ",
+            "BLLĐ 2019 Điều 95 khoản 3"
+          ],
+          [
+            "Trả lương bình đẳng",
+            "Bảo đảm trả lương bình đẳng, không phân biệt giới tính với người làm công việc có giá trị như nhau",
+            "BLLĐ 2019 Điều 90 khoản 3"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Mức sàn pháp lý",
+        "text": "Nếu doanh nghiệp chưa công bố thang bảng lương và quy chế thưởng tại nơi làm việc, việc đầu tiên không phải là bàn “có nên công khai lương” mà là làm đúng Điều 93 và Điều 104. Đây cũng là căn cứ để giải thích khi nhân viên thắc mắc."
+      },
+      {
+        "type": "h2",
+        "text": "Bốn mức độ minh bạch lương thưởng"
+      },
+      {
+        "type": "p",
+        "text": "Minh bạch không có nghĩa là dán bảng lương từng người lên tường. Có bốn tầng, doanh nghiệp chọn đi đến tầng nào tùy văn hóa và quy mô."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "transparency-levels",
+          "kind": "stack",
+          "title": "Bốn mức độ minh bạch lương thưởng",
+          "caption": "Phần lớn doanh nghiệp Việt Nam nên đạt đủ ba tầng dưới trước khi cân nhắc công khai mức lương cụ thể.",
+          "alt": "Sơ đồ bốn tầng minh bạch lương thưởng từ thấp đến cao: minh bạch cá nhân qua phiếu lương, minh bạch quy trình, minh bạch dải lương, minh bạch mức lương cụ thể.",
+          "layers": [
+            {
+              "label": "Mức lương cụ thể",
+              "detail": "Công khai lương từng vị trí hoặc từng người"
+            },
+            {
+              "label": "Dải lương",
+              "detail": "Mỗi ngạch có khung tối thiểu – tối đa"
+            },
+            {
+              "label": "Quy trình",
+              "detail": "Nguyên tắc tăng lương, quy chế thưởng"
+            },
+            {
+              "label": "Cá nhân",
+              "detail": "Phiếu lương chi tiết, giải thích được"
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mức độ",
+          "Nhân viên biết gì",
+          "Phù hợp khi"
+        ],
+        "rows": [
+          [
+            "1. Cá nhân",
+            "Phiếu lương chi tiết của mình, giải thích được từng dòng",
+            "Bắt buộc với mọi doanh nghiệp"
+          ],
+          [
+            "2. Quy trình",
+            "Nguyên tắc tăng lương, công thức thưởng, lịch xét duyệt",
+            "Doanh nghiệp từ 30 người trở lên"
+          ],
+          [
+            "3. Dải lương",
+            "Khung tối thiểu – tối đa của ngạch mình và ngạch kế tiếp",
+            "Đã có thang bảng lương, định giá công việc rõ"
+          ],
+          [
+            "4. Mức cụ thể",
+            "Lương của từng vị trí hoặc từng người",
+            "Văn hóa rất cởi mở, cơ cấu lương đã chuẩn"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn doanh nghiệp vừa và nhỏ tại Việt Nam nên đạt chắc mức 1 và 2, rồi tiến dần đến mức 3. Nhảy thẳng lên mức 4 khi cấu trúc lương còn lộn xộn sẽ làm lộ ra hàng loạt chênh lệch không giải thích được, tức là tự tạo ra mâu thuẫn."
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình minh bạch lương thưởng trong 6 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kiểm toán lương hiện tại",
+            "text": "Xuất danh sách lương theo chức danh, cấp bậc, thâm niên, kết quả đánh giá. Đánh dấu các cặp cùng vị trí chênh trên 15% mà không có lý do ghi nhận."
+          },
+          {
+            "title": "Định giá công việc và xếp ngạch",
+            "text": "Xếp vị trí vào các ngạch dựa trên trách nhiệm, độ phức tạp, tác động. Đây là nền để nói “vì sao vị trí A lương cao hơn B”."
+          },
+          {
+            "title": "Xây dải lương cho từng ngạch",
+            "text": "Mỗi ngạch có mức tối thiểu, điểm giữa, tối đa, tham chiếu dữ liệu thị trường. Người nằm ngoài dải cần kế hoạch điều chỉnh."
+          },
+          {
+            "title": "Viết lại quy chế lương thưởng",
+            "text": "Ghi rõ thành phần lương, điều kiện phụ cấp, công thức thưởng, lịch xét tăng lương. Tham khảo ý kiến tổ chức đại diện người lao động và công bố theo Điều 93, 104."
+          },
+          {
+            "title": "Đào tạo quản lý trực tiếp",
+            "text": "Quản lý là người bị hỏi đầu tiên. Họ cần kịch bản trả lời và biết điều gì được nói, điều gì cần chuyển HR."
+          },
+          {
+            "title": "Chuẩn hóa phiếu lương và kênh hỏi đáp",
+            "text": "Phiếu lương điện tử hiển thị từng khoản, có kênh gửi thắc mắc với thời hạn phản hồi cụ thể."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Công thức kiểm tra chênh lệch không giải thích được"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ chênh = (Lương người cao − Lương người thấp) ÷ Lương người thấp × 100%."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: hai nhân viên kinh doanh cùng ngạch, lương 15 triệu và 18 triệu. Tỷ lệ chênh = 3 ÷ 15 = 20%. Nếu dải lương của ngạch là 13–19 triệu, cả hai nằm trong dải. Câu hỏi tiếp theo: chênh 20% có được giải thích bằng thâm niên, kết quả đánh giá hay chứng chỉ không? Nếu người 18 triệu có đánh giá “Tốt” hai năm liền và người 15 triệu có đánh giá “Đạt”, chênh lệch có căn cứ. Nếu cả hai cùng mức đánh giá và cùng ngày vào, đây là chênh lệch cần lộ trình điều chỉnh."
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý mâu thuẫn khi đã xảy ra"
+      },
+      {
+        "type": "p",
+        "text": "Khi nhân viên đã biết lương của nhau và phản ứng, phản xạ đầu tiên của nhiều quản lý là truy tìm “ai làm lộ”. Cách này chỉ làm mâu thuẫn tệ hơn. Hãy đi theo kịch bản sau:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Gặp riêng người thắc mắc trong vòng 48 giờ, lắng nghe, không phủ nhận và không hứa hẹn ngay.",
+          "Kiểm tra dữ liệu: vị trí trong dải, đánh giá, thâm niên, chứng chỉ, mức lương lúc tuyển.",
+          "Nếu chênh lệch có căn cứ, giải thích bằng tiêu chí, không so sánh đích danh người kia.",
+          "Nếu chênh lệch không có căn cứ, thừa nhận và đưa ra lộ trình điều chỉnh có thời hạn, ví dụ trong kỳ xét lương gần nhất.",
+          "Ghi nhận kết quả buổi trao đổi và theo dõi lại sau một tháng.",
+          "Rà soát toàn bộ nhóm vị trí tương tự, vì hiếm khi chỉ có một trường hợp."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Điều không nên làm",
+        "text": "Không kỷ luật nhân viên vì chia sẻ lương của chính mình khi nội quy không quy định rõ, không phạt tiền hay trừ lương thay cho kỷ luật (BLLĐ 2019 Điều 127 cấm hình thức này). Nếu cần giữ bí mật thông tin lương của người khác, hãy quy định trong nội quy lao động và phân quyền truy cập dữ liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: minh bạch quy chế thưởng quý"
+      },
+      {
+        "type": "p",
+        "text": "Một công ty phân phối 120 người từng chia thưởng quý theo đề xuất của trưởng bộ phận. Mỗi quý đều có khiếu nại. Công ty chuyển sang công thức công khai:"
+      },
+      {
+        "type": "p",
+        "text": "Thưởng cá nhân = Quỹ thưởng bộ phận × (Hệ số vị trí × Điểm đánh giá) ÷ Tổng (Hệ số vị trí × Điểm đánh giá) của cả bộ phận."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ bộ phận có quỹ thưởng 60 triệu, ba nhân viên:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Hệ số vị trí",
+          "Điểm đánh giá",
+          "Tích số",
+          "Thưởng"
+        ],
+        "rows": [
+          [
+            "A",
+            "1,2",
+            "90",
+            "108",
+            "60 × 108 ÷ 264 = 24,5 triệu"
+          ],
+          [
+            "B",
+            "1,0",
+            "85",
+            "85",
+            "60 × 85 ÷ 264 = 19,3 triệu"
+          ],
+          [
+            "C",
+            "1,0",
+            "71",
+            "71",
+            "60 × 71 ÷ 264 = 16,1 triệu"
+          ],
+          [
+            "Tổng",
+            "—",
+            "—",
+            "264",
+            "60 triệu"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên không cần biết thưởng của người khác. Họ biết quỹ, biết công thức, biết hệ số và điểm của mình, nên tự kiểm tra được. Sau hai quý, khiếu nại chủ yếu chuyển sang tranh luận về điểm đánh giá, và đó là cuộc trao đổi hữu ích hơn nhiều."
+      },
+      {
+        "type": "h2",
+        "text": "Những sai lầm cần tránh"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công khai lương khi cấu trúc chưa sẵn sàng: làm lộ chênh lệch mà không có câu trả lời.",
+          "Chỉ minh bạch với nhân viên mới: người cũ phát hiện người mới lương cao hơn, gọi là “nén lương”, cần có kế hoạch điều chỉnh song song.",
+          "Quy chế viết chung chung kiểu “thưởng theo hiệu quả công việc”: không ai kiểm tra được.",
+          "Để quản lý trực tiếp tự trả lời không có kịch bản: mỗi người nói một kiểu.",
+          "Phiếu lương gộp nhiều khoản thành “thu nhập khác”: tạo nghi ngờ ngay cả khi tính đúng.",
+          "Chỉ đánh giá lại lương khi có người dọa nghỉ: dạy nhân viên rằng muốn tăng lương thì phải dọa nghỉ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Một nguyên tắc dễ nhớ: trước khi công bố bất kỳ thông tin lương nào, HR hãy tự hỏi “nếu nhân viên hỏi vì sao, mình có câu trả lời bằng tiêu chí không?”. Nếu câu trả lời là chưa, hãy hoàn thiện tiêu chí trước, công bố sau."
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline có phân hệ tính lương với thành phần lương, phụ cấp, thưởng cấu hình theo quy chế, và phiếu lương điện tử hiển thị từng khoản cho nhân viên qua ứng dụng di động. Phân quyền theo vai trò giúp quản lý chỉ xem dữ liệu cần thiết. Kết quả đánh giá từ phân hệ KPI có thể dùng làm đầu vào cho công thức thưởng, còn báo cáo lương theo chức danh giúp HR phát hiện chênh lệch. Việc xây dải lương và viết quy chế vẫn là quyết định của doanh nghiệp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Công ty có bắt buộc công khai lương của từng nhân viên không?",
+        "a": "Không. BLLĐ 2019 yêu cầu công bố thang bảng lương (Điều 93), quy chế thưởng (Điều 104) và gửi bảng kê trả lương cho từng người (Điều 95), không yêu cầu công khai lương cá nhân."
+      },
+      {
+        "q": "Có được cấm nhân viên chia sẻ lương với nhau không?",
+        "a": "Doanh nghiệp có thể quy định bảo mật thông tin trong nội quy và hợp đồng, nhưng không được phạt tiền hay trừ lương. Thực tế lệnh cấm khó kiểm soát; giải thích được chênh lệch hiệu quả hơn."
+      },
+      {
+        "q": "Nhân viên mới lương cao hơn người cũ thì xử lý thế nào?",
+        "a": "Đối chiếu dải lương. Nếu người cũ dưới điểm giữa dải dù đánh giá tốt, đưa vào kế hoạch điều chỉnh ở kỳ xét lương gần nhất và giải thích lộ trình cho họ."
+      },
+      {
+        "q": "Bao lâu nên rà soát chênh lệch lương một lần?",
+        "a": "Ít nhất mỗi năm một lần trước kỳ xét tăng lương, và mỗi khi tuyển người mới với mức lương vượt điểm giữa dải."
+      },
+      {
+        "q": "Minh bạch lương có làm tăng chi phí không?",
+        "a": "Có thể tăng ngắn hạn khi điều chỉnh các trường hợp bị trả thấp, nhưng thường giảm chi phí do nghỉ việc và thời gian xử lý khiếu nại."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pay-transparency-conflict",
+    "title": "Resolving internal conflict through the right level of pay transparency",
+    "description": "Opaque pay causes resentment and exits. How to be transparent at the right level: pay bands, bonus rules, clear payslips and a script for pay leaks.",
+    "metaTitle": "Pay transparency: resolving internal conflict over salaries",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 4,
+    "body": [
+      {
+        "type": "p",
+        "text": "Two salespeople joined in 2024 with the same title and almost the same sales. Over lunch they compare payslips and find a VND 3 million monthly gap. The lower-paid one asks \"what am I missing?\" The higher-paid one is frozen out by the team as \"the favourite\". The manager has no answer, because the director set each starting salary based on what the candidate asked for. Two months later the lower-paid rep resigns and takes two key accounts."
+      },
+      {
+        "type": "p",
+        "text": "The conflict is rarely about the gap itself. It is about nobody being able to explain the gap. This guide helps HR and owners decide how transparent to be, build a structure that can explain every pay item, and handle conflict once it erupts."
+      },
+      {
+        "type": "h2",
+        "text": "Why opaque pay creates conflict"
+      },
+      {
+        "type": "p",
+        "text": "Employees compare pay whether you allow it or not. Without official information, rumour fills the gap."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Peer comparison: same role, different pay, no stated reason.",
+          "Suspicion of favouritism: staff believe bonuses follow the manager's feelings.",
+          "Unreadable payslips: HR spends the first days of every month explaining deductions."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Early warning signs include a spike in payslip questions after payday, good performers leaving \"for income\", group-chat gossip after each bonus round, and managers dodging pay questions."
+      },
+      {
+        "type": "h2",
+        "text": "What Vietnamese law already requires"
+      },
+      {
+        "type": "p",
+        "text": "The Labour Code does not require individual salaries to be published. It does set a minimum level of transparency."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Requirement",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Wage scales and labour norms",
+            "Build them, consult the employee representative, publish at the workplace before use",
+            "Labour Code 2019 Art. 93"
+          ],
+          [
+            "Bonus rules",
+            "Employer decides; publish at the workplace after consultation",
+            "Art. 104"
+          ],
+          [
+            "Pay statement",
+            "With every payment: wage, overtime, night work, deductions",
+            "Art. 95(3)"
+          ],
+          [
+            "Equal pay",
+            "Equal pay for work of equal value, no gender discrimination",
+            "Art. 90(3)"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Legal floor first",
+        "text": "If your wage scale and bonus rules are not yet published at the workplace, the first job is compliance with Articles 93 and 104, not a debate about publishing salaries."
+      },
+      {
+        "type": "h2",
+        "text": "Four levels of transparency"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "transparency-levels",
+          "kind": "stack",
+          "title": "Four levels of pay transparency",
+          "caption": "Most Vietnamese companies should master the lower three levels before considering publishing actual salaries.",
+          "alt": "Four-level diagram of pay transparency from bottom to top: individual payslip transparency, process transparency, pay band transparency and actual salary transparency.",
+          "layers": [
+            {
+              "label": "Actual salaries",
+              "detail": "Pay published by role or person"
+            },
+            {
+              "label": "Pay bands",
+              "detail": "Each grade has a minimum–maximum range"
+            },
+            {
+              "label": "Process",
+              "detail": "Raise principles, bonus policy"
+            },
+            {
+              "label": "Individual",
+              "detail": "Detailed, explainable payslips"
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "Employees know",
+          "Suits"
+        ],
+        "rows": [
+          [
+            "1. Individual",
+            "Their own detailed, explainable payslip",
+            "Every company"
+          ],
+          [
+            "2. Process",
+            "Raise principles, bonus formula, review calendar",
+            "30+ staff"
+          ],
+          [
+            "3. Pay bands",
+            "Min–max for their grade and the next",
+            "A clear grading structure"
+          ],
+          [
+            "4. Specific pay",
+            "Pay by role or by person",
+            "Very open cultures with clean structures"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most Vietnamese SMEs should secure levels 1 and 2 and then move towards level 3. Jumping to level 4 with a messy structure exposes gaps you cannot explain."
+      },
+      {
+        "type": "h2",
+        "text": "Six-step roadmap"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Audit current pay",
+            "text": "List pay by title, grade, tenure and rating. Flag same-role pairs more than 15% apart with no recorded reason."
+          },
+          {
+            "title": "Evaluate and grade jobs",
+            "text": "Grade roles by responsibility, complexity and impact."
+          },
+          {
+            "title": "Build a band per grade",
+            "text": "Set a minimum, midpoint and maximum against market data. Plan for anyone outside their band."
+          },
+          {
+            "title": "Rewrite pay and bonus rules",
+            "text": "Define components, allowance conditions, bonus formulas and the review calendar. Consult and publish them."
+          },
+          {
+            "title": "Train line managers",
+            "text": "Give managers a script, and tell them what to pass on to HR."
+          },
+          {
+            "title": "Standardise payslips and Q&A",
+            "text": "Show every line item and set a response deadline for queries."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Gap ratio = (higher pay − lower pay) ÷ lower pay. For example, 18m vs 15m gives 20%. Both may sit inside a 13–19m band. The gap is justified if the higher earner has two years of \"Good\" ratings against \"Meets\". If ratings and start dates are identical, plan a correction."
+      },
+      {
+        "type": "h2",
+        "text": "Handling conflict that has already started"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Meet the person within 48 hours, listen, and do not deny or promise.",
+          "Check the data: band position, ratings, tenure, certificates, starting salary.",
+          "If the gap is justified, explain it using criteria, never by naming the colleague.",
+          "If it is not, acknowledge it and commit to a dated correction.",
+          "Record the conversation and follow up in a month.",
+          "Review the whole role family, because cases are rarely isolated."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "What not to do",
+        "text": "Do not hunt for \"the leaker\". Do not fine staff or cut their pay as a punishment, because Labour Code Article 127 forbids it. If other people's salary data must stay confidential, say so in the work rules and restrict access."
+      },
+      {
+        "type": "h2",
+        "text": "Example: a transparent quarterly bonus"
+      },
+      {
+        "type": "p",
+        "text": "A 120-person distributor replaced manager discretion with this formula: individual bonus = department pool × (role factor × score) ÷ the sum of (role factor × score) across the department."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Role factor",
+          "Score",
+          "Product",
+          "Bonus (pool 60m)"
+        ],
+        "rows": [
+          [
+            "A",
+            "1.2",
+            "90",
+            "108",
+            "24.5m"
+          ],
+          [
+            "B",
+            "1.0",
+            "85",
+            "85",
+            "19.3m"
+          ],
+          [
+            "C",
+            "1.0",
+            "71",
+            "71",
+            "16.1m"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Each person can check their own figure without seeing anyone else's. Complaints moved to discussions about scores, which is a far more useful conversation."
+      },
+      {
+        "type": "h2",
+        "text": "Mistakes to avoid"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Publishing pay before the structure is ready.",
+          "Paying new hires above long-serving staff without a correction plan for the resulting pay compression.",
+          "Vague rules such as \"bonus based on performance\".",
+          "Line managers answering without a script.",
+          "Lumping items into \"other income\" on payslips.",
+          "Reviewing pay only when someone threatens to quit, which teaches staff that threats are the way to get a raise."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A simple test before you publish any pay information: if an employee asks why, can you answer with criteria? If not, fix the criteria first and publish later."
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's payroll module configures pay components, allowances and bonuses to match your rules. Electronic payslips show every line item on the mobile app. Role-based permissions limit who sees what, KPI results can feed bonus formulas, and pay reports by title help HR spot gaps. Designing the bands and writing the rules remain your decisions."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Must a company publish each employee's salary?",
+        "a": "No. The Labour Code requires the wage scale (Art. 93), bonus rules (Art. 104) and an individual pay statement (Art. 95), not individual salaries."
+      },
+      {
+        "q": "Can we forbid staff from sharing their pay?",
+        "a": "You can set confidentiality rules in work rules and contracts, but you cannot fine staff or cut their pay. Explaining gaps works better than bans."
+      },
+      {
+        "q": "A new hire earns more than a long-serving colleague. What now?",
+        "a": "Check the band. If the long-serving employee is below midpoint despite good ratings, schedule a correction at the next review and explain the plan."
+      },
+      {
+        "q": "How often should pay gaps be reviewed?",
+        "a": "At least yearly before the raise cycle, and whenever someone is hired above the band midpoint."
+      },
+      {
+        "q": "Does transparency raise costs?",
+        "a": "Correcting underpaid cases may cost more in the short term, but turnover and complaint handling usually cost less afterwards."
+      }
+    ]
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "key": "employee-handbook",
+  "published": "2026-12-13",
+  "cover": "announcements",
+  "modules": [
+    "documents",
+    "comms"
+  ],
+  "related": [
+    "work-rules-registration",
+    "new-hire-orientation-training",
+    "labor-discipline-procedure",
+    "internal-communications-process",
+    "employee-asset-management"
+  ],
+  "vi": {
+    "slug": "xay-dung-so-tay-nhan-vien",
+    "title": "Xây dựng sổ tay nhân viên: cấu trúc, nội dung và cách triển khai",
+    "description": "Hướng dẫn xây dựng sổ tay nhân viên: khác gì nội quy lao động, cấu trúc 10 chương gợi ý, cách viết dễ đọc, quy trình ban hành, cập nhật và xác nhận đã đọc.",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Xây dựng sổ tay nhân viên là cách doanh nghiệp gom toàn bộ thông tin người lao động cần biết – văn hoá, quy định, chế độ, quy trình, kênh hỗ trợ – vào một tài liệu thống nhất, dễ tra cứu. Một cuốn sổ tay tốt giúp nhân viên mới hội nhập nhanh, giảm câu hỏi lặp lại gửi đến phòng nhân sự và tạo cách hiểu chung về những gì được kỳ vọng. Ngược lại, sổ tay viết sơ sài, mâu thuẫn với nội quy lao động hoặc không được cập nhật có thể tạo ra rủi ro pháp lý. Bài viết hướng dẫn phân biệt sổ tay với nội quy, cấu trúc gợi ý, cách viết và quy trình triển khai."
+      },
+      {
+        "type": "h2",
+        "text": "Sổ tay nhân viên khác gì nội quy lao động?"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều doanh nghiệp dùng lẫn lộn hai khái niệm này. Nội quy lao động là văn bản pháp lý bắt buộc theo Bộ luật Lao động 2019, còn sổ tay nhân viên là tài liệu truyền thông nội bộ do doanh nghiệp tự quyết định có hay không."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "handbook-vs-rules",
+          "kind": "compare",
+          "title": "Sổ tay nhân viên và nội quy lao động",
+          "caption": "Sổ tay có thể tóm lược và dẫn chiếu nội quy, nhưng không được mâu thuẫn hay thay thế nội quy đã đăng ký.",
+          "alt": "So sánh sổ tay nhân viên: không bắt buộc, phạm vi rộng, văn phong thân thiện, không cần đăng ký; với nội quy lao động: bắt buộc bằng văn bản từ 10 người lao động, phải đăng ký, là căn cứ xử lý kỷ luật.",
+          "left": {
+            "title": "Sổ tay nhân viên",
+            "items": [
+              "Không bắt buộc theo luật",
+              "Văn hoá, chế độ, quy trình, hỗ trợ",
+              "Văn phong thân thiện, dễ đọc",
+              "Không phải đăng ký",
+              "Cập nhật linh hoạt"
+            ]
+          },
+          "right": {
+            "title": "Nội quy lao động",
+            "items": [
+              "Bắt buộc bằng văn bản từ 10 người",
+              "Nội dung chủ yếu theo Điều 118",
+              "Đăng ký tại cơ quan lao động",
+              "Căn cứ để xử lý kỷ luật",
+              "Sửa đổi phải đăng ký lại"
+            ]
+          }
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Theo Điều 118 Bộ luật Lao động 2019 (45/2019/QH14), người sử dụng lao động phải ban hành nội quy lao động; nếu sử dụng từ 10 người lao động trở lên thì nội quy phải bằng văn bản.",
+          "Theo Điều 119, doanh nghiệp sử dụng từ 10 người lao động trở lên phải đăng ký nội quy lao động tại cơ quan chuyên môn về lao động cấp tỉnh nơi đăng ký kinh doanh, nộp hồ sơ trong 10 ngày kể từ ngày ban hành.",
+          "Xử lý kỷ luật lao động chỉ được áp dụng với hành vi vi phạm có quy định trong nội quy lao động, hợp đồng lao động hoặc pháp luật lao động. Vì vậy quy định kỷ luật chỉ nằm trong sổ tay mà không có trong nội quy sẽ không đủ căn cứ.",
+          "Doanh nghiệp nên đối chiếu văn bản hiện hành về hồ sơ và thời hạn đăng ký, đặc biệt sau khi sắp xếp lại đơn vị hành chính cấp tỉnh."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc 10 chương gợi ý khi xây dựng sổ tay nhân viên"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "structure",
+          "kind": "tree",
+          "title": "Cấu trúc sổ tay nhân viên gợi ý",
+          "caption": "Chọn và sắp xếp lại theo quy mô, ngành nghề; mỗi chương nên ngắn và có mục lục để tra cứu.",
+          "alt": "Sơ đồ cây năm nhóm nội dung sổ tay nhân viên: về công ty, làm việc hằng ngày, lương và phúc lợi, phát triển, quy tắc và hỗ trợ, mỗi nhóm gồm các chương con.",
+          "root": "Sổ tay nhân viên",
+          "children": [
+            {
+              "label": "Về công ty",
+              "children": [
+                "Lời chào",
+                "Sứ mệnh, giá trị",
+                "Sơ đồ tổ chức"
+              ]
+            },
+            {
+              "label": "Làm việc hằng ngày",
+              "children": [
+                "Giờ làm, chấm công",
+                "Nghỉ phép, đơn từ",
+                "Công cụ, tài sản"
+              ]
+            },
+            {
+              "label": "Lương và phúc lợi",
+              "children": [
+                "Kỳ lương, phiếu lương",
+                "Bảo hiểm, phúc lợi"
+              ]
+            },
+            {
+              "label": "Phát triển",
+              "children": [
+                "Đánh giá hiệu suất",
+                "Đào tạo, lộ trình"
+              ]
+            },
+            {
+              "label": "Quy tắc, hỗ trợ",
+              "children": [
+                "Ứng xử, bảo mật",
+                "Tóm tắt nội quy",
+                "Kênh hỗ trợ"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Lời chào của ban lãnh đạo và câu chuyện doanh nghiệp: ngắn gọn, chân thật, không quá một trang.",
+          "Sứ mệnh, tầm nhìn, giá trị cốt lõi, kèm ví dụ hành vi cụ thể cho từng giá trị.",
+          "Cơ cấu tổ chức và cách liên hệ các phòng ban.",
+          "Thời giờ làm việc, cách chấm công, đi muộn về sớm, làm thêm giờ, làm việc từ xa nếu có.",
+          "Nghỉ phép năm, nghỉ lễ, nghỉ việc riêng, nghỉ ốm, thai sản và cách tạo đơn.",
+          "Tiền lương, kỳ trả lương, cách xem phiếu lương và phản ánh khi có sai sót; bảo hiểm và phúc lợi.",
+          "Đánh giá hiệu suất, đào tạo, lộ trình thăng tiến, chính sách ghi nhận khen thưởng.",
+          "Quy tắc ứng xử, chống quấy rối, xung đột lợi ích, bảo mật thông tin và bảo vệ dữ liệu cá nhân.",
+          "Tóm tắt nội quy lao động và dẫn chiếu bản nội quy đầy đủ đã đăng ký.",
+          "Kênh hỗ trợ, hỏi đáp thường gặp và quy trình khi nghỉ việc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cách viết sổ tay nhân viên dễ đọc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Viết cho nhân viên, không phải cho luật sư: câu ngắn, dùng ngôi thứ hai như bạn, chúng tôi.",
+          "Mỗi chủ đề trả lời ba câu hỏi: quy định là gì, tôi cần làm gì, hỏi ai khi cần.",
+          "Dùng ví dụ, bảng tóm tắt và sơ đồ quy trình thay vì đoạn văn dài.",
+          "Không chép nguyên văn điều luật; tóm lược và dẫn chiếu nguồn để người cần có thể tra cứu.",
+          "Thống nhất thuật ngữ với nội quy, quy chế lương thưởng và hợp đồng lao động.",
+          "Tránh cam kết cứng về phúc lợi có thể thay đổi; ghi rõ áp dụng theo chính sách hiện hành tại thời điểm.",
+          "Có phiên bản tiếng Anh nếu doanh nghiệp có người lao động nước ngoài; nêu rõ bản nào có giá trị ưu tiên khi có khác biệt."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Sổ tay cho doanh nghiệp nhiều chi nhánh và lao động tuyến đầu"
+      },
+      {
+        "type": "p",
+        "text": "Với chuỗi cửa hàng, nhà máy hoặc doanh nghiệp có nhiều chi nhánh, nên tách sổ tay thành phần chung cho toàn công ty và phụ lục riêng theo đơn vị, ví dụ giờ mở cửa, quy định ca kíp, đồng phục, an toàn đặc thù. Lao động tuyến đầu thường không ngồi máy tính, vì vậy sổ tay cần đọc được trên điện thoại, mỗi mục ngắn, nhiều hình ảnh và có thể tìm nhanh theo từ khoá. Một số doanh nghiệp làm thêm bản tóm tắt một trang dán tại khu vực nghỉ giải lao cho những quy định quan trọng nhất."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình xây dựng và ban hành sổ tay nhân viên"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "process",
+          "kind": "flow",
+          "title": "Quy trình xây dựng sổ tay nhân viên",
+          "caption": "Thời gian thường 6–10 tuần với doanh nghiệp vừa; bước rà soát pháp lý không nên bỏ qua.",
+          "alt": "Sơ đồ sáu bước: thu thập chính sách hiện có, lập dàn ý và phân công viết, viết và thiết kế, rà soát pháp lý và lấy ý kiến, ban hành và truyền thông, xác nhận đã đọc và cập nhật định kỳ.",
+          "steps": [
+            {
+              "label": "Thu thập chính sách",
+              "detail": "Nội quy, quy chế, quy trình hiện có"
+            },
+            {
+              "label": "Dàn ý, phân công",
+              "detail": "Mỗi chương một người phụ trách"
+            },
+            {
+              "label": "Viết, thiết kế",
+              "detail": "Ngôn ngữ đơn giản, có hình minh hoạ"
+            },
+            {
+              "label": "Rà soát, lấy ý kiến",
+              "detail": "Pháp chế, quản lý, đại diện NLĐ"
+            },
+            {
+              "label": "Ban hành",
+              "detail": "Truyền thông, đưa vào hội nhập"
+            },
+            {
+              "label": "Xác nhận, cập nhật",
+              "detail": "Ký đã đọc; rà soát hằng năm"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ minh hoạ: một chuỗi nhà hàng 400 nhân viên trước đây mỗi cửa hàng tự in một tập quy định khác nhau. Sau khi xây dựng sổ tay chung dạng điện tử, chia chương ngắn kèm ảnh minh hoạ quy trình vệ sinh, an toàn và phục vụ, doanh nghiệp gắn sổ tay vào khoá hội nhập và yêu cầu nhân viên xác nhận đã đọc. Câu hỏi lặp lại về cách xin nghỉ phép và xem phiếu lương gửi đến phòng nhân sự giảm rõ rệt trong quý đầu tiên."
+      },
+      {
+        "type": "h2",
+        "text": "Xác nhận đã đọc và cập nhật sổ tay"
+      },
+      {
+        "type": "p",
+        "text": "Sổ tay chỉ có tác dụng khi nhân viên thực sự đọc. Hãy yêu cầu xác nhận đã đọc với nhân viên mới trong tuần đầu và với toàn bộ nhân viên mỗi khi có thay đổi quan trọng. Lưu lại thời điểm xác nhận theo từng phiên bản. Định kỳ mỗi năm, hoặc ngay khi pháp luật thay đổi như các quy định về bảo hiểm xã hội, thuế thu nhập cá nhân, dữ liệu cá nhân trong năm 2025–2026, HR rà soát và phát hành phiên bản mới, ghi rõ những điểm thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Lỗi thường gặp khi xây dựng sổ tay nhân viên"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sao chép sổ tay của doanh nghiệp khác, không phản ánh thực tế văn hoá và chế độ của mình.",
+          "Đưa hình thức kỷ luật mới vào sổ tay mà không sửa và đăng ký lại nội quy lao động.",
+          "Viết quá dài, quá nhiều thuật ngữ pháp lý, không ai đọc hết.",
+          "Không có ngày hiệu lực và số phiên bản, khiến nhân viên không biết bản nào đang áp dụng.",
+          "Chỉ in giấy một lần, không cập nhật khi chính sách thay đổi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Phát hành sổ tay nhân viên trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, sổ tay nhân viên và nội quy lao động được lưu trong kho Tài liệu & văn bản với thư mục phân quyền, quản lý phiên bản và tìm kiếm toàn văn. Phân hệ Truyền thông nội bộ cho phép gửi thông báo phát hành sổ tay có phạm vi người nhận, bắt buộc xác nhận đã đọc, nhắc tối đa 3 lần và theo dõi tỷ lệ xác nhận theo phòng ban. Sổ tay có thể đưa vào khoá hội nhập trong phân hệ Đào tạo để nhân viên mới học và làm bài kiểm tra ngắn. Khi doanh nghiệp kết nối nhà cung cấp AI bằng khoá riêng, nhân viên có thể hỏi đáp trong những tài liệu mình được xem, kèm trích dẫn nguồn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Doanh nghiệp có bắt buộc phải có sổ tay nhân viên không?",
+        "a": "Không. Pháp luật bắt buộc nội quy lao động (bằng văn bản và đăng ký nếu sử dụng từ 10 người lao động trở lên), còn sổ tay nhân viên là tài liệu nội bộ tự nguyện."
+      },
+      {
+        "q": "Có thể dùng sổ tay nhân viên thay cho nội quy lao động không?",
+        "a": "Không nên. Nội quy lao động có nội dung bắt buộc theo Điều 118 và phải đăng ký; sổ tay có thể tóm lược nội quy nhưng không thay thế được văn bản đã đăng ký."
+      },
+      {
+        "q": "Sổ tay nhân viên nên dài bao nhiêu trang?",
+        "a": "Không có quy định. Với doanh nghiệp vừa, khoảng 20–40 trang chia chương ngắn, có mục lục và hỏi đáp là dễ sử dụng. Nội dung chi tiết nên dẫn chiếu sang các quy chế riêng."
+      },
+      {
+        "q": "Bao lâu nên cập nhật sổ tay nhân viên?",
+        "a": "Ít nhất mỗi năm một lần và ngay khi có thay đổi chính sách hoặc quy định pháp luật quan trọng, kèm số phiên bản và ngày hiệu lực."
+      },
+      {
+        "q": "Có cần nhân viên ký xác nhận đã đọc sổ tay không?",
+        "a": "Nên có. Xác nhận đã đọc theo từng phiên bản giúp chứng minh nhân viên đã được thông báo về chính sách và quy định."
+      }
+    ]
+  },
+  "en": {
+    "slug": "employee-handbook",
+    "title": "How to Build an Employee Handbook: Structure and Rollout",
+    "description": "How to build an employee handbook: how it differs from statutory work rules in Vietnam, a 10-chapter structure, writing tips, rollout and read receipts.",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "An employee handbook brings together everything employees need to know, including culture, policies, benefits, processes and where to get help, in one consistent, searchable document. A good handbook speeds up onboarding, cuts repetitive questions to HR and creates a shared understanding of expectations. A thin handbook that contradicts the statutory work rules or is never updated, however, can create legal risk. This guide explains how a handbook differs from work rules in Vietnam, a suggested structure, writing tips and the rollout process."
+      },
+      {
+        "type": "h2",
+        "text": "Employee handbook versus work rules"
+      },
+      {
+        "type": "p",
+        "text": "Many companies confuse the two. Work rules (nội quy lao động) are a mandatory legal document under the Labour Code 2019, while the employee handbook is an internal communication tool that the company chooses to have."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "handbook-vs-rules",
+          "kind": "compare",
+          "title": "Employee handbook and work rules",
+          "caption": "The handbook may summarise and reference the work rules, but must never contradict or replace the registered rules.",
+          "alt": "Comparison of an employee handbook, optional, broad in scope, friendly in tone and not registered, with work rules, mandatory in writing for employers of 10 or more, with Article 118 contents, registered and the basis for discipline.",
+          "left": {
+            "title": "Employee handbook",
+            "items": [
+              "Not required by law",
+              "Culture, benefits, processes, help",
+              "Friendly, readable tone",
+              "No registration needed",
+              "Flexible updates"
+            ]
+          },
+          "right": {
+            "title": "Work rules",
+            "items": [
+              "Written rules required from 10 staff",
+              "Core contents under Article 118",
+              "Registered with labour authority",
+              "Basis for disciplinary action",
+              "Changes must be re-registered"
+            ]
+          }
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Under Article 118 of the Labour Code 2019 (45/2019/QH14), employers must issue work rules; employers of 10 or more employees must have them in writing.",
+          "Under Article 119, employers of 10 or more employees must register the work rules with the provincial labour authority where the business is registered, filing within 10 days of issuance.",
+          "Disciplinary action may only be taken for violations set out in the work rules, the employment contract or labour law. Disciplinary rules that appear only in the handbook are not a sufficient basis.",
+          "Check the current regulation on registration files and deadlines, particularly after the reorganisation of provincial administrative units."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A suggested 10-chapter handbook structure"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "structure",
+          "kind": "tree",
+          "title": "Suggested employee handbook structure",
+          "caption": "Select and reorder by size and industry; keep chapters short with a table of contents.",
+          "alt": "Tree of five handbook content groups: about the company, everyday work, pay and benefits, development, conduct and support, each with sub-chapters.",
+          "root": "Employee handbook",
+          "children": [
+            {
+              "label": "About us",
+              "children": [
+                "Welcome",
+                "Mission, values",
+                "Organisation chart"
+              ]
+            },
+            {
+              "label": "Everyday work",
+              "children": [
+                "Hours, timekeeping",
+                "Leave, requests",
+                "Tools, assets"
+              ]
+            },
+            {
+              "label": "Pay and benefits",
+              "children": [
+                "Pay dates, payslips",
+                "Insurance, benefits"
+              ]
+            },
+            {
+              "label": "Growth",
+              "children": [
+                "Performance reviews",
+                "Training, careers"
+              ]
+            },
+            {
+              "label": "Conduct, support",
+              "children": [
+                "Conduct, security",
+                "Work rules summary",
+                "Help channels"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "ol",
+        "items": [
+          "A welcome from leadership and the company story: short, genuine, no more than a page.",
+          "Mission, vision and core values, with concrete behavioural examples for each value.",
+          "Organisation structure and how to reach each department.",
+          "Working hours, timekeeping, lateness, overtime and remote work where applicable.",
+          "Annual leave, public holidays, personal leave, sick leave, maternity and how to submit requests.",
+          "Pay, pay dates, how to view payslips and report errors; insurance and benefits.",
+          "Performance reviews, training, career paths and recognition.",
+          "Code of conduct, anti-harassment, conflicts of interest, information security and personal data protection.",
+          "A summary of the work rules with a reference to the full registered version.",
+          "Help channels, FAQs and the leaving process."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Writing a readable handbook"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Write for employees, not lawyers: short sentences, second person, we and you.",
+          "For each topic answer three questions: what is the rule, what do I need to do, who do I ask.",
+          "Use examples, summary tables and process diagrams instead of long paragraphs.",
+          "Do not copy legal text verbatim; summarise and cite sources for those who need them.",
+          "Keep terminology consistent with the work rules, pay policy and employment contracts.",
+          "Avoid hard promises on benefits that may change; state that current policy applies.",
+          "Provide an English version if you employ foreign staff, and state which version prevails in case of differences."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Handbooks for multi-site companies and frontline staff"
+      },
+      {
+        "type": "p",
+        "text": "For retail chains, factories or multi-branch companies, split the handbook into a company-wide core and site-specific annexes covering opening hours, shift rules, uniforms and local safety requirements. Frontline staff rarely sit at computers, so the handbook must work on a phone, with short sections, plenty of images and keyword search. Some companies also post a one-page summary of the most important rules in break areas."
+      },
+      {
+        "type": "h2",
+        "text": "Building and launching the handbook"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "process",
+          "kind": "flow",
+          "title": "Employee handbook development process",
+          "caption": "Typically six to ten weeks for a mid-sized company; do not skip the legal review.",
+          "alt": "Six-step diagram: gather existing policies, outline and assign authors, write and design, legal review and consultation, launch and communicate, read receipts and regular updates.",
+          "steps": [
+            {
+              "label": "Gather policies",
+              "detail": "Work rules, policies, processes"
+            },
+            {
+              "label": "Outline, assign",
+              "detail": "One owner per chapter"
+            },
+            {
+              "label": "Write, design",
+              "detail": "Plain language with visuals"
+            },
+            {
+              "label": "Review, consult",
+              "detail": "Legal, managers, employee reps"
+            },
+            {
+              "label": "Launch",
+              "detail": "Communicate, add to onboarding"
+            },
+            {
+              "label": "Confirm, update",
+              "detail": "Read receipts; annual review"
+            }
+          ],
+          "highlight": 3
+        }
+      },
+      {
+        "type": "p",
+        "text": "Illustrative example: a 400-employee restaurant chain used to have each outlet print its own set of rules. After creating a single digital handbook with short chapters and illustrated hygiene, safety and service procedures, the company built it into orientation and asked staff to confirm they had read it. Repeat questions to HR about requesting leave and viewing payslips fell noticeably in the first quarter."
+      },
+      {
+        "type": "h2",
+        "text": "Read receipts and keeping it current"
+      },
+      {
+        "type": "p",
+        "text": "A handbook only works if people read it. Ask new hires to confirm reading in their first week, and all staff whenever important changes are made. Record confirmations by version. Every year, or immediately after legal changes such as the 2025–2026 updates on social insurance, personal income tax and personal data, HR should review and publish a new version with a clear list of changes."
+      },
+      {
+        "type": "h2",
+        "text": "Common handbook mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying another company's handbook that does not reflect your culture or benefits.",
+          "Adding new disciplinary measures to the handbook without amending and re-registering the work rules.",
+          "Writing too much legal jargon, so nobody reads it to the end.",
+          "No effective date or version number, so staff do not know which version applies.",
+          "Printing once and never updating as policies change."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Publishing the handbook in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, the handbook and work rules are stored in the Documents repository with folder permissions, version control and full-text search. The Internal Communications module can announce a new handbook to a defined audience, require read confirmation, send up to three reminders and track confirmation rates by department. The handbook can also be added to the orientation course in the Training module so new hires study it and take a short quiz. When the company connects its own AI provider key, employees can ask questions about documents they are allowed to see, with source citations."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is an employee handbook mandatory?",
+        "a": "No. The law requires work rules (in writing and registered for employers of 10 or more), while a handbook is a voluntary internal document."
+      },
+      {
+        "q": "Can the handbook replace the work rules?",
+        "a": "No. Work rules have mandatory contents under Article 118 and must be registered; the handbook can summarise them but cannot replace the registered document."
+      },
+      {
+        "q": "How long should a handbook be?",
+        "a": "There is no rule. For a mid-sized company, 20–40 pages in short chapters with a table of contents and FAQs works well; details can be referenced in separate policies."
+      },
+      {
+        "q": "How often should the handbook be updated?",
+        "a": "At least once a year and whenever important policy or legal changes occur, with a version number and effective date."
+      },
+      {
+        "q": "Should employees acknowledge reading the handbook?",
+        "a": "Yes. Version-specific read confirmations help show that employees were informed of policies and rules."
+      }
+    ]
+  }
+}

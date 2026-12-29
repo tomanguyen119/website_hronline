@@ -1,0 +1,740 @@
+{
+  "key": "ai-excel-formulas-for-hr",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payrollSheet",
+  "modules": [
+    "analytics",
+    "payroll"
+  ],
+  "related": [
+    "timesheet-excel-template",
+    "gross-to-net-salary",
+    "hr-excel-vs-software",
+    "chatgpt-prompts-for-hr"
+  ],
+  "vi": {
+    "slug": "ai-va-excel-cho-nhan-su",
+    "title": "Công thức Excel cho nhân sự và cách dùng AI viết công thức nhanh",
+    "description": "15 công thức Excel cho HR: thâm niên, phép năm, ngày công chuẩn, BHXH có trần, thuế TNCN 5 bậc, cảnh báo hợp đồng, kèm prompt AI để viết và kiểm thử.",
+    "metaTitle": "Công thức Excel cho nhân sự và dùng AI viết công thức",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuối tháng, HR mở file chấm công 180 người và bảng lương có 40 cột. Công thức thâm niên được ai đó viết từ ba năm trước, chỉ đúng với người vào làm sau năm 2020. Cột thuế TNCN vẫn dùng biểu 7 bậc cũ vì chưa ai sửa. Không có lỗi nào hiện lên màu đỏ, nên sai sót chỉ lộ ra khi nhân viên thắc mắc phiếu lương."
+      },
+      {
+        "type": "p",
+        "text": "Excel vẫn là công cụ hằng ngày của nhiều phòng nhân sự, và lỗi nguy hiểm nhất là lỗi im lặng: công thức chạy, ra số, nhưng sai. Bài này đưa ra 15 công thức hay dùng nhất cho HR, cập nhật theo quy định 2026, và cách dùng AI để viết công thức mới kèm bộ dữ liệu kiểm thử, thay vì tin ngay kết quả."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Dấu phân cách trong công thức",
+        "text": "Các công thức dưới đây dùng dấu phẩy. Nếu Excel của bạn cài đặt vùng Việt Nam, có thể cần đổi dấu phẩy thành dấu chấm phẩy. Tên ô như A2, B2 là ví dụ; thay bằng ô thật trong file của bạn."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 1: Ngày tháng, thâm niên, hợp đồng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Mục đích",
+          "Công thức",
+          "Giải thích"
+        ],
+        "rows": [
+          [
+            "1",
+            "Thâm niên tính bằng năm",
+            "=DATEDIF(B2,TODAY(),\"y\")",
+            "B2 là ngày vào làm; trả về số năm tròn"
+          ],
+          [
+            "2",
+            "Thâm niên dạng \"x năm y tháng\"",
+            "=DATEDIF(B2,TODAY(),\"y\")&\" năm \"&DATEDIF(B2,TODAY(),\"ym\")&\" tháng\"",
+            "Dùng cho báo cáo, hồ sơ"
+          ],
+          [
+            "3",
+            "Tuổi hiện tại",
+            "=DATEDIF(C2,TODAY(),\"y\")",
+            "C2 là ngày sinh"
+          ],
+          [
+            "4",
+            "Ngày kết thúc thử việc",
+            "=B2+D2-1",
+            "D2 là số ngày thử việc đã thỏa thuận, tối đa theo BLLĐ 2019 Điều 25"
+          ],
+          [
+            "5",
+            "Số ngày còn lại đến hết hạn hợp đồng",
+            "=E2-TODAY()",
+            "E2 là ngày hết hạn; kết hợp định dạng có điều kiện để tô màu khi dưới 30"
+          ],
+          [
+            "6",
+            "Cảnh báo hợp đồng sắp hết hạn",
+            "=IF(E2=\"\",\"Không xác định thời hạn\",IF(E2-TODAY()<=30,\"Sắp hết hạn\",\"\"))",
+            "Hợp đồng không xác định thời hạn để trống E2"
+          ]
+        ],
+        "caption": "Ví dụ công thức; kiểm tra lại với dữ liệu thật trước khi dùng."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 2: Phép năm và ngày công"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Mục đích",
+          "Công thức",
+          "Giải thích"
+        ],
+        "rows": [
+          [
+            "7",
+            "Số ngày phép năm theo thâm niên",
+            "=F2+INT(DATEDIF(B2,DATE(YEAR(TODAY()),12,31),\"y\")/5)",
+            "F2 là số ngày phép cơ bản theo điều kiện làm việc (12, 14 hoặc 16); cộng 1 ngày cho mỗi 5 năm làm việc"
+          ],
+          [
+            "8",
+            "Phép năm của người làm chưa đủ 12 tháng",
+            "=ROUND(G2/12*H2,0)",
+            "G2 là số ngày phép cả năm, H2 là số tháng làm việc trong năm; làm tròn theo cách được hướng dẫn"
+          ],
+          [
+            "9",
+            "Ngày công chuẩn tháng, nghỉ thứ Bảy và Chủ nhật",
+            "=NETWORKDAYS.INTL(I2,EOMONTH(I2,0),\"0000011\",Holidays)",
+            "I2 là ngày đầu tháng, Holidays là vùng danh sách ngày lễ"
+          ],
+          [
+            "10",
+            "Ngày công chuẩn tháng, chỉ nghỉ Chủ nhật",
+            "=NETWORKDAYS.INTL(I2,EOMONTH(I2,0),\"0000001\",Holidays)",
+            "Đổi chuỗi bảy ký tự theo lịch nghỉ thật của doanh nghiệp"
+          ]
+        ],
+        "caption": "Ví dụ công thức."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Căn cứ cho công thức phép năm",
+        "text": "Phép năm 12, 14 hoặc 16 ngày theo điều kiện làm việc (BLLĐ 2019 Điều 113 khoản 1); thêm 1 ngày cho mỗi 5 năm làm việc (Điều 114); người làm chưa đủ 12 tháng tính theo tỷ lệ số tháng làm việc (Điều 113 khoản 2, NĐ 145/2020 Điều 66). Cách làm tròn và cách tính tháng làm việc cần đối chiếu văn bản hướng dẫn hiện hành."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 3: Bảo hiểm và thuế TNCN"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Mục đích",
+          "Công thức",
+          "Giải thích"
+        ],
+        "rows": [
+          [
+            "11",
+            "BHXH, BHYT phần người lao động có mức trần",
+            "=MIN(J2,50600000)*9.5%",
+            "J2 là tiền lương đóng BHXH; 8% BHXH và 1,5% BHYT; trần 20 lần lương cơ sở từ 01/7/2026"
+          ],
+          [
+            "12",
+            "BHTN phần người lao động có mức trần",
+            "=MIN(J2,20*K2)*1%",
+            "K2 là lương tối thiểu vùng tháng của nơi làm việc"
+          ],
+          [
+            "13",
+            "Thu nhập tính thuế tháng",
+            "=MAX(0,L2-M2-15500000-6200000*N2)",
+            "L2 thu nhập chịu thuế, M2 bảo hiểm bắt buộc phần người lao động, N2 số người phụ thuộc"
+          ],
+          [
+            "14",
+            "Thuế TNCN theo biểu 5 bậc",
+            "=IF(O2<=10000000,O2*5%,IF(O2<=30000000,O2*10%-500000,IF(O2<=60000000,O2*20%-3500000,IF(O2<=100000000,O2*30%-9500000,O2*35%-14500000))))",
+            "O2 là thu nhập tính thuế từ công thức 13"
+          ],
+          [
+            "15",
+            "Tra cứu lương theo mã nhân viên",
+            "=XLOOKUP(P2,Luong[MaNV],Luong[LuongCoBan],\"Không tìm thấy\")",
+            "Thay cho VLOOKUP; không bị lệch khi chèn thêm cột"
+          ]
+        ],
+        "caption": "Mức áp dụng từ 01/7/2026: giảm trừ theo NQ 110/2025/UBTVQH15, biểu thuế theo Luật Thuế TNCN 2025, trần BHXH theo Luật BHXH 2024 và NĐ 161/2026."
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý công thức 13: thu nhập chịu thuế L2 đã loại các khoản được miễn, trong đó từ kỳ tính thuế 2026 tiền lương làm thêm giờ trong giới hạn luật định được miễn toàn bộ (phần làm thêm vượt giới hạn không được miễn). Nếu L2 vẫn gồm tiền làm thêm giờ, kết quả thuế sẽ cao hơn thực tế."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ kiểm tra công thức 11–14"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên có tiền lương đóng BHXH 60.000.000 đồng, thu nhập chịu thuế 60.000.000 đồng, 2 người phụ thuộc, làm việc ở vùng I năm 2027 (lương tối thiểu 5.700.000 đồng)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bước",
+          "Tính",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Công thức 11",
+            "MIN(60.000.000; 50.600.000) × 9,5%",
+            "4.807.000 đồng"
+          ],
+          [
+            "Công thức 12",
+            "MIN(60.000.000; 114.000.000) × 1%",
+            "600.000 đồng"
+          ],
+          [
+            "Bảo hiểm phần người lao động",
+            "4.807.000 + 600.000",
+            "5.407.000 đồng"
+          ],
+          [
+            "Công thức 13",
+            "60.000.000 − 5.407.000 − 15.500.000 − 12.400.000",
+            "26.693.000 đồng"
+          ],
+          [
+            "Công thức 14",
+            "26.693.000 × 10% − 500.000",
+            "2.169.300 đồng"
+          ]
+        ],
+        "caption": "Ví dụ giả định, dùng mức trần BHXH 50.600.000 đồng và lương tối thiểu vùng I từ 01/01/2027 theo NĐ 399/2026/NĐ-CP."
+      },
+      {
+        "type": "h2",
+        "text": "Dùng AI viết công thức mới"
+      },
+      {
+        "type": "p",
+        "text": "AI viết công thức Excel nhanh và giải thích dễ hiểu, nhưng có thể sai ở trường hợp biên: ngày cuối tháng, năm nhuận, ô trống, số âm. Cách an toàn là luôn yêu cầu AI tạo kèm dữ liệu kiểm thử."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Mô tả cột, không dán dữ liệu",
+            "text": "Viết \"cột B là ngày vào làm dạng ngày, cột E là ngày hết hạn hợp đồng, có thể trống\". Không dán tên, lương thật."
+          },
+          {
+            "title": "Nói rõ quy tắc nghiệp vụ",
+            "text": "Ví dụ \"cộng 1 ngày phép cho mỗi 5 năm làm việc tròn tính đến 31/12\". AI không biết quy định nội bộ của bạn."
+          },
+          {
+            "title": "Yêu cầu dữ liệu kiểm thử",
+            "text": "\"Tạo 8 dòng dữ liệu giả gồm các trường hợp biên và kết quả mong đợi.\""
+          },
+          {
+            "title": "Chạy kiểm thử trong Excel",
+            "text": "Dán dữ liệu giả, so kết quả công thức với kết quả mong đợi. Chỉ dùng khi mọi dòng khớp."
+          },
+          {
+            "title": "Ghi chú công thức",
+            "text": "Ghi nguồn quy định, ngày cập nhật vào một sheet \"Ghi chú\" để người sau biết sửa ở đâu khi luật thay đổi."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Prompt mẫu: \"Viết công thức Excel tính số ngày phép năm. Cột B là ngày vào làm. Cột F là số ngày phép cơ bản 12, 14 hoặc 16. Quy tắc: cộng 1 ngày cho mỗi 5 năm làm việc tròn tính đến 31/12 năm hiện tại. Nếu B trống, trả về rỗng. Dùng dấu phẩy. Giải thích từng phần. Sau đó tạo 8 dòng dữ liệu giả gồm: vào làm đúng ngày tròn 5 năm, vào làm 31/12, vào làm trong năm hiện tại, ô trống, và kết quả mong đợi cho từng dòng.\""
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không để AI tự đưa ra mức luật",
+        "text": "Khi nhờ AI viết công thức thuế, bảo hiểm, đừng hỏi \"mức giảm trừ là bao nhiêu\". AI có thể trả lời mức cũ. Hãy đưa mức hiện hành vào prompt và đặt các mức này ở ô tham số riêng để dễ cập nhật."
+      },
+      {
+        "type": "h2",
+        "text": "Đặt tham số ở một nơi"
+      },
+      {
+        "type": "p",
+        "text": "Thay vì viết 15500000 trong công thức, đặt các mức vào sheet \"Tham số\": giảm trừ bản thân, giảm trừ người phụ thuộc, trần BHXH, tỷ lệ đóng, lương tối thiểu từng vùng. Công thức tham chiếu đến ô tham số. Khi quy định thay đổi, chỉ sửa một chỗ. Đây là cách đơn giản nhất để tránh tình trạng cột thuế vẫn dùng biểu cũ."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Mức luật viết cứng trong công thức",
+            "Quên cập nhật khi luật đổi",
+            "Sheet tham số riêng"
+          ],
+          [
+            "Dùng VLOOKUP với số cột cố định",
+            "Sai khi chèn cột",
+            "Dùng XLOOKUP hoặc INDEX MATCH"
+          ],
+          [
+            "Không xử lý ô trống",
+            "Kết quả lỗi hoặc số sai",
+            "Thêm điều kiện IF ô trống"
+          ],
+          [
+            "Dùng công thức AI viết mà không kiểm thử",
+            "Lỗi im lặng ở trường hợp biên",
+            "Dữ liệu kiểm thử có kết quả mong đợi"
+          ],
+          [
+            "Dán dữ liệu thật vào AI",
+            "Rủi ro dữ liệu cá nhân",
+            "Chỉ mô tả cột, dùng dữ liệu giả"
+          ],
+          [
+            "Không áp trần BHXH",
+            "Trích bảo hiểm quá mức",
+            "Dùng MIN với mức trần"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho file nhân sự"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Có sheet tham số với mức luật hiện hành và ngày cập nhật.",
+          "Công thức thuế dùng biểu 5 bậc và giảm trừ 15,5 triệu, 6,2 triệu.",
+          "Công thức bảo hiểm áp mức trần BHXH và BHTN.",
+          "Thu nhập chịu thuế đã loại tiền lương làm thêm giờ theo quy định 2026.",
+          "Mọi công thức mới đã chạy qua dữ liệu kiểm thử.",
+          "Có sheet ghi chú nguồn quy định cho từng công thức.",
+          "File được khóa vùng công thức để tránh sửa nhầm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào nên rời Excel"
+      },
+      {
+        "type": "p",
+        "text": "Công thức tốt giúp Excel chạy ổn, nhưng khi số nhân viên tăng, nhiều chi nhánh, nhiều người cùng sửa một file, rủi ro tăng nhanh hơn khả năng kiểm soát. Trên HROnline, tham số lương, bảo hiểm, thuế được cấu hình một lần trong phân hệ tính lương, chấm công nối thẳng vào bảng lương, và dữ liệu xuất ra Excel khi cần phân tích thêm. Tờ khai bảo hiểm và thuế được xuất thành file để nộp theo quy trình của doanh nghiệp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Công thức tính thâm niên nào đúng nhất?",
+        "a": "DATEDIF với tham số \"y\" cho số năm tròn và \"ym\" cho số tháng lẻ là cách phổ biến. Cần thống nhất mốc tính, ví dụ đến ngày hiện tại hay đến 31/12."
+      },
+      {
+        "q": "Công thức thuế TNCN 2026 khác gì công thức cũ?",
+        "a": "Biểu thuế còn 5 bậc với mức 5%, 10%, 20%, 30%, 35% và giảm trừ bản thân 15,5 triệu, người phụ thuộc 6,2 triệu mỗi tháng. Công thức rút gọn cũng thay đổi theo."
+      },
+      {
+        "q": "Có nên dùng AI viết công thức tính lương không?",
+        "a": "Có thể dùng để viết nháp và giải thích, nhưng phải đưa mức luật hiện hành vào prompt và kiểm thử với dữ liệu giả trước khi dùng."
+      },
+      {
+        "q": "Vì sao nên dùng XLOOKUP thay VLOOKUP?",
+        "a": "XLOOKUP không phụ thuộc số thứ tự cột, nên không sai khi chèn hoặc xóa cột, và có tham số trả về giá trị khi không tìm thấy."
+      },
+      {
+        "q": "Công thức ngày công chuẩn có tính ngày lễ không?",
+        "a": "NETWORKDAYS.INTL trừ được ngày lễ nếu bạn cung cấp vùng danh sách ngày lễ. Cập nhật danh sách này mỗi năm theo lịch nghỉ chính thức."
+      },
+      {
+        "q": "Làm sao tính tuổi nghỉ hưu bằng Excel?",
+        "a": "Tuổi nghỉ hưu tăng theo lộ trình đến 62 với nam năm 2028 và 60 với nữ năm 2035 (BLLĐ 2019 Điều 169, NĐ 135/2020). Cách đáng tin nhất là lập bảng tra theo năm, tháng sinh từ phụ lục nghị định và dùng XLOOKUP."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-excel-formulas-for-hr",
+    "title": "Excel formulas for HR and using AI to write them faster",
+    "description": "15 Excel formulas for HR: tenure, leave, workdays, capped insurance, the 5-bracket PIT table and contract alerts, plus AI prompts to write and test them.",
+    "metaTitle": "Excel formulas for HR and using AI to write them faster",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "At month end HR opens a 180-person timesheet and a 40-column payroll. The tenure formula was written by someone three years ago and only works for people hired after 2020. The PIT column still uses the old 7-bracket table because nobody updated it. Nothing turns red, so errors surface only when employees question their payslips."
+      },
+      {
+        "type": "p",
+        "text": "Excel is still a daily tool for many HR teams, and the most dangerous errors are silent ones: the formula runs and returns a number, but it is wrong. This article gives the 15 formulas HR uses most, updated for 2026 rules, and shows how to use AI to write new ones with test data rather than trusting the first answer."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Separators in formulas",
+        "text": "The formulas below use commas. If Excel is set to a Vietnamese locale you may need semicolons. Cell references such as A2 and B2 are examples; replace them with your own."
+      },
+      {
+        "type": "h2",
+        "text": "Group 1: Dates, tenure, contracts"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Purpose",
+          "Formula",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "1",
+            "Tenure in years",
+            "=DATEDIF(B2,TODAY(),\"y\")",
+            "B2 is the start date; returns whole years"
+          ],
+          [
+            "2",
+            "Tenure as \"x years y months\"",
+            "=DATEDIF(B2,TODAY(),\"y\")&\" years \"&DATEDIF(B2,TODAY(),\"ym\")&\" months\"",
+            "For reports and records"
+          ],
+          [
+            "3",
+            "Current age",
+            "=DATEDIF(C2,TODAY(),\"y\")",
+            "C2 is the date of birth"
+          ],
+          [
+            "4",
+            "Probation end date",
+            "=B2+D2-1",
+            "D2 is the agreed probation days, capped by Labour Code 2019 Article 25"
+          ],
+          [
+            "5",
+            "Days to contract expiry",
+            "=E2-TODAY()",
+            "E2 is the expiry date; add conditional formatting below 30"
+          ],
+          [
+            "6",
+            "Contract expiry warning",
+            "=IF(E2=\"\",\"Indefinite\",IF(E2-TODAY()<=30,\"Expiring soon\",\"\"))",
+            "Leave E2 blank for indefinite contracts"
+          ]
+        ],
+        "caption": "Example formulas; test with real data before use."
+      },
+      {
+        "type": "h2",
+        "text": "Group 2: Annual leave and workdays"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Purpose",
+          "Formula",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "7",
+            "Annual leave with seniority",
+            "=F2+INT(DATEDIF(B2,DATE(YEAR(TODAY()),12,31),\"y\")/5)",
+            "F2 is the base entitlement for the working conditions (12, 14 or 16); add 1 day per 5 years of service"
+          ],
+          [
+            "8",
+            "Leave for less than 12 months",
+            "=ROUND(G2/12*H2,0)",
+            "G2 is the annual entitlement, H2 the months worked this year; round as the guidance requires"
+          ],
+          [
+            "9",
+            "Standard workdays, Saturday and Sunday off",
+            "=NETWORKDAYS.INTL(I2,EOMONTH(I2,0),\"0000011\",Holidays)",
+            "I2 is the first of the month; Holidays is the list of public holidays"
+          ],
+          [
+            "10",
+            "Standard workdays, Sunday off only",
+            "=NETWORKDAYS.INTL(I2,EOMONTH(I2,0),\"0000001\",Holidays)",
+            "Change the seven-character string to the real rest days"
+          ]
+        ],
+        "caption": "Example formulas."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Basis for the leave formulas",
+        "text": "Annual leave is 12, 14 or 16 days depending on working conditions (Labour Code 2019, Article 113.1), plus 1 day per 5 years of service (Article 114); people with under 12 months get a pro-rata share (Article 113.2, Decree 145/2020 Article 66). Check the current guidance on rounding and on what counts as a month worked."
+      },
+      {
+        "type": "h2",
+        "text": "Group 3: Insurance and PIT"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Purpose",
+          "Formula",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "11",
+            "Employee social and health insurance with ceiling",
+            "=MIN(J2,50600000)*9.5%",
+            "J2 is the insurable salary; 8% social plus 1.5% health; ceiling of 20 × base salary from 1 July 2026"
+          ],
+          [
+            "12",
+            "Employee unemployment insurance with ceiling",
+            "=MIN(J2,20*K2)*1%",
+            "K2 is the monthly regional minimum wage of the workplace"
+          ],
+          [
+            "13",
+            "Monthly assessable income",
+            "=MAX(0,L2-M2-15500000-6200000*N2)",
+            "L2 taxable income, M2 employee compulsory insurance, N2 number of dependants"
+          ],
+          [
+            "14",
+            "PIT on the 5-bracket table",
+            "=IF(O2<=10000000,O2*5%,IF(O2<=30000000,O2*10%-500000,IF(O2<=60000000,O2*20%-3500000,IF(O2<=100000000,O2*30%-9500000,O2*35%-14500000))))",
+            "O2 is assessable income from formula 13"
+          ],
+          [
+            "15",
+            "Look up pay by employee ID",
+            "=XLOOKUP(P2,Pay[EmpID],Pay[BaseSalary],\"Not found\")",
+            "Replaces VLOOKUP; does not break when columns are inserted"
+          ]
+        ],
+        "caption": "Rates from 1 July 2026: deductions under Resolution 110/2025/UBTVQH15, the PIT Law 2025 table, the social insurance ceiling under the Social Insurance Law 2024 and Decree 161/2026."
+      },
+      {
+        "type": "p",
+        "text": "On formula 13: taxable income L2 must already exclude exempt items, and from tax year 2026 overtime pay within the legal limits is fully exempt (pay for overtime beyond the limits is not). If L2 still includes overtime, the tax will be overstated."
+      },
+      {
+        "type": "h3",
+        "text": "Testing formulas 11–14"
+      },
+      {
+        "type": "p",
+        "text": "An employee has an insurable salary of VND 60,000,000, taxable income of VND 60,000,000, 2 dependants and works in region I in 2027 (minimum wage VND 5,700,000)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Step",
+          "Working",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Formula 11",
+            "MIN(60,000,000; 50,600,000) × 9.5%",
+            "VND 4,807,000"
+          ],
+          [
+            "Formula 12",
+            "MIN(60,000,000; 114,000,000) × 1%",
+            "VND 600,000"
+          ],
+          [
+            "Employee insurance",
+            "4,807,000 + 600,000",
+            "VND 5,407,000"
+          ],
+          [
+            "Formula 13",
+            "60,000,000 − 5,407,000 − 15,500,000 − 12,400,000",
+            "VND 26,693,000"
+          ],
+          [
+            "Formula 14",
+            "26,693,000 × 10% − 500,000",
+            "VND 2,169,300"
+          ]
+        ],
+        "caption": "Hypothetical example using the VND 50,600,000 social insurance ceiling and the region I minimum wage from 1 January 2027 under Decree 399/2026/ND-CP."
+      },
+      {
+        "type": "h2",
+        "text": "Using AI to write new formulas"
+      },
+      {
+        "type": "p",
+        "text": "AI writes Excel formulas quickly and explains them well, but it can fail on edge cases: month ends, leap years, blank cells, negatives. The safe approach is to always ask for test data too."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Describe columns, do not paste data",
+            "text": "Write \"column B is the start date as a date, column E is the contract expiry, which may be blank\". Do not paste real names or pay."
+          },
+          {
+            "title": "State the business rule",
+            "text": "For example \"add 1 leave day per 5 full years of service up to 31 December\". The AI does not know your internal rules."
+          },
+          {
+            "title": "Ask for test data",
+            "text": "\"Create 8 rows of dummy data covering edge cases, with the expected result for each.\""
+          },
+          {
+            "title": "Run the test in Excel",
+            "text": "Paste the dummy data and compare the formula's output with the expected results. Use it only when every row matches."
+          },
+          {
+            "title": "Document the formula",
+            "text": "Record the legal source and update date on a \"Notes\" sheet so the next person knows what to change when the law does."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sample prompt: \"Write an Excel formula for annual leave days. Column B is the start date. Column F is the base entitlement of 12, 14 or 16. Rule: add 1 day per 5 full years of service up to 31 December of the current year. If B is blank, return blank. Use commas. Explain each part. Then create 8 rows of dummy data including: exactly 5 years on the date, a 31 December start, a start in the current year, a blank cell, and the expected result for each row.\""
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Do not let the AI supply legal rates",
+        "text": "When asking AI for tax or insurance formulas, do not ask \"what is the deduction?\". It may give an old figure. Put current rates in the prompt and keep them in separate parameter cells that are easy to update."
+      },
+      {
+        "type": "h2",
+        "text": "Keep parameters in one place"
+      },
+      {
+        "type": "p",
+        "text": "Instead of typing 15500000 into a formula, put rates on a \"Parameters\" sheet: personal deduction, dependant deduction, social insurance ceiling, contribution rates, regional minimum wages. Formulas reference those cells, so when the rules change you edit one place. This is the simplest way to avoid a PIT column still using the old table."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Hard-coded legal rates",
+            "Forgotten when the law changes",
+            "A separate parameters sheet"
+          ],
+          [
+            "VLOOKUP with a fixed column number",
+            "Wrong after inserting columns",
+            "Use XLOOKUP or INDEX MATCH"
+          ],
+          [
+            "Blank cells not handled",
+            "Errors or wrong numbers",
+            "Add an IF for blanks"
+          ],
+          [
+            "Using AI formulas untested",
+            "Silent edge-case errors",
+            "Test data with expected results"
+          ],
+          [
+            "Pasting real data into AI",
+            "Personal data risk",
+            "Describe columns; use dummy data"
+          ],
+          [
+            "No social insurance ceiling",
+            "Over-deducting insurance",
+            "Use MIN with the ceiling"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for HR workbooks"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A parameters sheet with current rates and an update date.",
+          "PIT uses the 5-bracket table and the VND 15.5m and 6.2m deductions.",
+          "Insurance formulas apply the social and unemployment insurance ceilings.",
+          "Taxable income excludes overtime pay under the 2026 rules.",
+          "Every new formula has passed a test data run.",
+          "A notes sheet records the legal source of each formula.",
+          "Formula ranges are locked against accidental edits."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to move beyond Excel"
+      },
+      {
+        "type": "p",
+        "text": "Good formulas keep Excel working, but as headcount, branches and the number of editors grow, risk grows faster than control. In HROnline, pay, insurance and tax parameters are configured once in the payroll module, attendance feeds the payroll directly and data can be exported to Excel for further analysis. Insurance and tax declarations are exported as files for filing through the company's own process."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the most reliable tenure formula?",
+        "a": "DATEDIF with \"y\" for whole years and \"ym\" for remaining months is the common approach. Agree the reference date, such as today or 31 December."
+      },
+      {
+        "q": "How does the 2026 PIT formula differ from the old one?",
+        "a": "The table now has 5 brackets at 5%, 10%, 20%, 30% and 35%, with a personal deduction of VND 15.5 million and VND 6.2 million per dependant a month. The quick formula changes accordingly."
+      },
+      {
+        "q": "Should we use AI to write payroll formulas?",
+        "a": "For drafting and explanation, yes, but put current legal rates in the prompt and test with dummy data before use."
+      },
+      {
+        "q": "Why use XLOOKUP instead of VLOOKUP?",
+        "a": "XLOOKUP does not depend on a column number, so it does not break when columns are inserted or deleted, and it can return a value when nothing is found."
+      },
+      {
+        "q": "Does the standard workday formula handle holidays?",
+        "a": "NETWORKDAYS.INTL subtracts holidays if you supply a holiday list. Update the list each year from the official schedule."
+      },
+      {
+        "q": "How do we calculate retirement age in Excel?",
+        "a": "Retirement age rises on a roadmap to 62 for men by 2028 and 60 for women by 2035 (Labour Code 2019 Article 169, Decree 135/2020). The most reliable method is a lookup table by birth year and month from the decree's appendix, used with XLOOKUP."
+      }
+    ]
+  }
+}

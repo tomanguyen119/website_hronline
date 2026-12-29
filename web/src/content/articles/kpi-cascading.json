@@ -1,0 +1,742 @@
+{
+  "key": "kpi-cascading",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiIndicators",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "balanced-scorecard-hr",
+    "kpi-management-process",
+    "kpi-vs-okr",
+    "how-to-write-smart-kpis",
+    "kpi-for-managers"
+  ],
+  "vi": {
+    "slug": "phan-bo-kpi-tu-cong-ty-xuong-ca-nhan",
+    "title": "Phân bổ KPI từ công ty xuống phòng ban và cá nhân",
+    "description": "Cách phân bổ KPI từ công ty xuống phòng ban và cá nhân: chia nhỏ con số hay theo đóng góp, bản đồ phân bổ, KPI chung giữa các phòng và ví dụ ba cấp.",
+    "metaTitle": "Phân bổ KPI từ công ty xuống phòng ban và cá nhân",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Đầu năm, ban giám đốc chốt mục tiêu doanh thu 150 tỷ đồng và gửi xuống các phòng. Phòng kinh doanh chia chỉ tiêu cho từng người, điều đó hợp lý. Nhưng phòng nhân sự, kế toán và kho cũng nhận nguyên KPI “doanh thu công ty” với trọng số 30%, trong khi họ gần như không tác động được vào con số này. Ở một công ty khác thì ngược lại: mỗi phòng tự đặt KPI riêng, cuối năm phòng nào cũng đạt nhưng công ty vẫn trượt mục tiêu. Phân bổ KPI là cầu nối giữa chiến lược và công việc hằng ngày, và cả hai cách trên đều làm đứt cầu nối đó."
+      },
+      {
+        "type": "p",
+        "text": "Bài viết giải thích hai cách phân bổ (chia nhỏ con số và phân bổ theo đóng góp), cách xử lý KPI chung giữa các phòng, bản đồ phân bổ và một ví dụ ba cấp từ công ty xuống cá nhân. Ví dụ là giả định."
+      },
+      {
+        "type": "h2",
+        "text": "Hai cách phân bổ KPI"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Chia nhỏ con số",
+          "Phân bổ theo đóng góp"
+        ],
+        "rows": [
+          [
+            "Cách làm",
+            "Chia KPI cấp trên thành các phần cộng lại bằng tổng",
+            "Hỏi: bộ phận này làm gì để KPI cấp trên đạt được?"
+          ],
+          [
+            "Phù hợp với",
+            "Chỉ số cộng được: doanh thu, sản lượng, số khách hàng",
+            "Chỉ số không cộng được: biên lợi nhuận, tỷ lệ nghỉ việc, mức hài lòng"
+          ],
+          [
+            "Ví dụ",
+            "Doanh thu 150 tỷ chia cho ba khu vực",
+            "Biên lợi nhuận gộp → mua hàng giảm giá vốn, sản xuất giảm hao hụt"
+          ],
+          [
+            "Rủi ro",
+            "Áp cho bộ phận không kiểm soát được con số",
+            "Chọn chỉ số đóng góp quá xa kết quả cuối"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn doanh nghiệp cần cả hai: chia nhỏ cho các chỉ số cộng được trong chuỗi kinh doanh, và phân bổ theo đóng góp cho các phòng hỗ trợ. Quy tắc đơn giản: chỉ giao cho một bộ phận KPI mà bộ phận đó có công cụ để thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Bản đồ phân bổ: ma trận KPI công ty và phòng ban"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi viết KPI cho từng phòng, lập một ma trận: hàng là KPI công ty, cột là các phòng. Mỗi ô ghi C nếu phòng đó chủ trì, Đ nếu đóng góp, để trống nếu không liên quan. Mỗi KPI công ty phải có đúng một phòng chủ trì."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI công ty",
+          "Kinh doanh",
+          "Sản xuất",
+          "Mua hàng",
+          "Kho vận",
+          "Nhân sự"
+        ],
+        "rows": [
+          [
+            "Doanh thu thuần 150 tỷ đồng",
+            "C",
+            "",
+            "",
+            "Đ",
+            ""
+          ],
+          [
+            "Biên lợi nhuận gộp từ 28%",
+            "Đ",
+            "C",
+            "Đ",
+            "",
+            ""
+          ],
+          [
+            "Giao hàng đúng hạn từ 95%",
+            "Đ",
+            "Đ",
+            "Đ",
+            "C",
+            ""
+          ],
+          [
+            "Tỷ lệ nghỉ việc tự nguyện không quá 15%",
+            "Đ",
+            "Đ",
+            "",
+            "",
+            "C"
+          ]
+        ],
+        "caption": "C: chủ trì, Đ: đóng góp. Ví dụ minh họa."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ ba cấp: công ty nội thất khoảng 200 người"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ giả định một công ty sản xuất và bán đồ gỗ nội thất. Bảng dưới đi theo bốn KPI công ty, xuống phòng ban và một vị trí cá nhân điển hình."
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI công ty",
+          "Phòng",
+          "KPI phòng",
+          "Vị trí",
+          "KPI cá nhân",
+          "Cách phân bổ"
+        ],
+        "rows": [
+          [
+            "Doanh thu 150 tỷ",
+            "Kinh doanh",
+            "Doanh thu 158 tỷ (đệm 5%)",
+            "Nhân viên kinh doanh dự án",
+            "Doanh thu 9 tỷ/năm, chia theo quý",
+            "Chia nhỏ"
+          ],
+          [
+            "Doanh thu 150 tỷ",
+            "Kho vận",
+            "Tỷ lệ đơn lắp đặt đúng lịch từ 95%",
+            "Trưởng đội lắp đặt",
+            "Số đơn phải lắp lại không quá 2%",
+            "Đóng góp"
+          ],
+          [
+            "Biên gộp 28%",
+            "Sản xuất",
+            "Hao hụt gỗ không quá 6%",
+            "Tổ trưởng xẻ",
+            "Tỷ lệ sử dụng gỗ từ 82%",
+            "Đóng góp"
+          ],
+          [
+            "Biên gộp 28%",
+            "Mua hàng",
+            "Giá mua bình quân gỗ không vượt kế hoạch",
+            "Nhân viên mua hàng",
+            "Số nhà cung cấp đạt đánh giá từ 3",
+            "Đóng góp"
+          ],
+          [
+            "Giao đúng hạn 95%",
+            "Sản xuất",
+            "Đơn hoàn thành đúng kế hoạch từ 93%",
+            "Quản đốc",
+            "Thời gian dừng máy ngoài kế hoạch không quá 3%",
+            "Đóng góp"
+          ],
+          [
+            "Nghỉ việc không quá 15%",
+            "Nhân sự",
+            "Nghỉ việc trong 90 ngày đầu không quá 10%",
+            "Chuyên viên tuyển dụng",
+            "Tỷ lệ ứng viên nhận việc qua thử việc từ 85%",
+            "Đóng góp"
+          ]
+        ],
+        "caption": "Ví dụ minh họa."
+      },
+      {
+        "type": "p",
+        "text": "Để ý hai điểm. Thứ nhất, chỉ tiêu doanh thu của phòng kinh doanh là 158 tỷ, cao hơn mục tiêu công ty 5%, vì trong thực tế luôn có người không đạt; tổng chỉ tiêu cá nhân của phòng cũng nên cộng lại bằng hoặc cao hơn 158 tỷ. Thứ hai, phòng nhân sự không nhận KPI doanh thu mà nhận KPI về nghỉ việc sớm, thứ họ thực sự tác động được qua tuyển dụng và hội nhập."
+      },
+      {
+        "type": "h2",
+        "text": "Chia chỉ tiêu cộng được cho từng người"
+      },
+      {
+        "type": "p",
+        "text": "Chia đều chỉ tiêu cho mọi nhân viên kinh doanh là cách nhanh nhưng hiếm khi công bằng, vì mỗi người phụ trách địa bàn và tập khách hàng khác nhau. Cách thường dùng là kết hợp kết quả năm trước với tiềm năng của địa bàn, rồi điều chỉnh cho người mới. Ví dụ một nhóm bốn người nhận chỉ tiêu nhóm 36 tỷ đồng:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Doanh thu năm trước",
+          "Đánh giá tiềm năng địa bàn",
+          "Chỉ tiêu năm nay",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "An",
+            "10,5 tỷ",
+            "Ổn định",
+            "11,0 tỷ",
+            "Tăng khoảng 5%"
+          ],
+          [
+            "Bình",
+            "8,0 tỷ",
+            "Tăng trưởng mạnh",
+            "10,0 tỷ",
+            "Địa bàn có hai dự án lớn mới"
+          ],
+          [
+            "Cường",
+            "9,0 tỷ",
+            "Giảm nhẹ",
+            "8,6 tỷ",
+            "Một khách hàng lớn chuyển nhà cung cấp"
+          ],
+          [
+            "Dung (mới)",
+            "–",
+            "Trung bình",
+            "6,4 tỷ",
+            "Áp dụng 70% chỉ tiêu chuẩn trong năm đầu"
+          ],
+          [
+            "Tổng",
+            "27,5 tỷ",
+            "",
+            "36,0 tỷ",
+            "Bằng chỉ tiêu nhóm"
+          ]
+        ],
+        "caption": "Ví dụ minh họa, đồng."
+      },
+      {
+        "type": "p",
+        "text": "Lý do điều chỉnh của từng người được ghi lại và trao đổi trực tiếp. Khi nhân viên hiểu vì sao chỉ tiêu của mình khác đồng nghiệp, họ ít cho rằng việc phân bổ là thiên vị. Nếu giữa năm địa bàn thay đổi lớn, ví dụ mất một khách hàng chiến lược vì lý do khách quan, quy chế nên cho phép điều chỉnh chỉ tiêu theo một quy trình được duyệt."
+      },
+      {
+        "type": "h2",
+        "text": "KPI chung giữa các phòng"
+      },
+      {
+        "type": "p",
+        "text": "Một số kết quả chỉ đạt được khi nhiều phòng cùng làm, ví dụ giao hàng đúng hạn phụ thuộc vào kinh doanh nhận đơn đúng, mua hàng đủ vật tư, sản xuất đúng kế hoạch và kho giao đúng lịch. Có ba cách xử lý."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Giao cùng một KPI chung cho các phòng liên quan với trọng số 10–20%, để mọi người có lợi ích chung.",
+          "Tách KPI chung thành các KPI thành phần theo từng khâu, ví dụ “vật tư sẵn sàng đúng ngày” cho mua hàng.",
+          "Kết hợp: một KPI chung trọng số nhỏ và một KPI thành phần trọng số lớn hơn cho mỗi phòng. Đây thường là cách cân bằng nhất."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "Sau khi có KPI các phòng, đặt chúng cạnh nhau và hỏi: KPI của phòng này có khuyến khích hành vi làm hỏng KPI của phòng khác không? Ví dụ kinh doanh muốn tồn kho nhiều để giao nhanh, kho vận có KPI giảm số ngày tồn kho. Khi đó cần một KPI chung hoặc một quy tắc ưu tiên rõ.",
+        "title": "Kiểm tra xung đột ngang"
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình phân bổ bảy bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chốt KPI công ty",
+            "text": "Ban giám đốc thống nhất 5–8 KPI cấp công ty với mục tiêu năm."
+          },
+          {
+            "title": "Lập bản đồ phân bổ",
+            "text": "Ma trận KPI công ty theo phòng ban, mỗi KPI có một phòng chủ trì."
+          },
+          {
+            "title": "Chọn cách phân bổ cho từng ô",
+            "text": "Chia nhỏ với chỉ số cộng được; đóng góp với chỉ số còn lại."
+          },
+          {
+            "title": "Thiết kế KPI chung",
+            "text": "Xác định kết quả cần nhiều phòng và cách chia trách nhiệm."
+          },
+          {
+            "title": "Phân bổ xuống cá nhân",
+            "text": "Trưởng phòng và từng nhân viên thống nhất 3–7 KPI cá nhân."
+          },
+          {
+            "title": "Kiểm tra dọc và ngang",
+            "text": "Tổng chỉ tiêu cộng được có đủ không; KPI các phòng có xung đột không."
+          },
+          {
+            "title": "Phê duyệt và công bố",
+            "text": "Công bố bản đồ phân bổ để mọi người thấy công việc của mình nối với mục tiêu công ty thế nào."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sao chép nguyên KPI công ty cho mọi phòng, kể cả phòng không tác động được.",
+          "Tổng chỉ tiêu cá nhân thấp hơn chỉ tiêu phòng, khiến mọi người đạt mà phòng vẫn trượt.",
+          "Không có phòng chủ trì cho một KPI công ty, nên không ai chịu trách nhiệm.",
+          "Phân bổ quá nhiều tầng, cá nhân nhận KPI đã bị pha loãng đến mức không còn liên quan.",
+          "Không công bố bản đồ, nhân viên không thấy công việc của mình gắn với mục tiêu chung."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi KPI công ty có đúng một phòng chủ trì.",
+          "Chỉ số cộng được có tổng chỉ tiêu cấp dưới bằng hoặc cao hơn cấp trên.",
+          "Phòng hỗ trợ nhận KPI đóng góp, không nhận KPI mà họ không kiểm soát.",
+          "KPI chung có cách chia trách nhiệm rõ ràng.",
+          "Đã kiểm tra xung đột ngang giữa các phòng.",
+          "Bản đồ phân bổ đã được công bố."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Để bản đồ phân bổ không chỉ nằm trên một slide, HROnline cho phép lập kế hoạch KPI theo kỳ, giao phiếu KPI với tiêu chí cho từng người và tự thiết kế dashboard để xem kết quả theo phòng ban so với mục tiêu công ty."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phân bổ KPI là gì?",
+        "a": "Là việc chuyển KPI cấp công ty thành KPI của phòng ban và cá nhân, sao cho kết quả của từng người góp phần trực tiếp vào mục tiêu chung."
+      },
+      {
+        "q": "Khi nào chia nhỏ con số, khi nào phân bổ theo đóng góp?",
+        "a": "Chia nhỏ với chỉ số cộng được như doanh thu, sản lượng. Phân bổ theo đóng góp với chỉ số không cộng được như biên lợi nhuận, tỷ lệ nghỉ việc, hoặc với các phòng hỗ trợ."
+      },
+      {
+        "q": "Phòng nhân sự, kế toán có nên nhận KPI doanh thu?",
+        "a": "Không nên với trọng số lớn. Có thể dùng KPI chung trọng số nhỏ để tạo lợi ích chung, còn phần chính là KPI về đóng góp mà họ tác động được."
+      },
+      {
+        "q": "Có nên đặt chỉ tiêu cấp dưới cao hơn cấp trên?",
+        "a": "Với chỉ số cộng được, nên có mức đệm khoảng 5–10% vì luôn có người không đạt."
+      },
+      {
+        "q": "Phân bổ KPI xuống bao nhiêu cấp?",
+        "a": "Thường ba cấp: công ty, phòng ban, cá nhân. Doanh nghiệp lớn có thể thêm cấp nhóm, nhưng mỗi cấp thêm đều làm KPI xa kết quả cuối hơn."
+      },
+      {
+        "q": "Làm gì khi KPI của hai phòng xung đột?",
+        "a": "Đặt một KPI chung cho cả hai phòng hoặc ghi quy tắc ưu tiên trong bản đồ phân bổ, ví dụ giao đúng hạn được ưu tiên hơn giảm tồn kho trong mùa cao điểm."
+      }
+    ]
+  },
+  "en": {
+    "slug": "kpi-cascading",
+    "title": "KPI cascading from company to departments and individuals",
+    "description": "How to cascade KPIs from company to departments and individuals: splitting versus contribution, the cascade map, shared KPIs and a three-level example.",
+    "metaTitle": "KPI cascading: from company goals to individual KPIs",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "At the start of the year leadership sets a VND 150 billion revenue target and sends it down. Sales splits it among salespeople, which makes sense. But HR, accounting and the warehouse also receive “company revenue” at 30% weight, though they barely influence it. In another company the opposite happens: each department sets its own KPIs, every department hits them, and the company still misses its target. KPI cascading is the bridge between strategy and daily work, and both approaches break it."
+      },
+      {
+        "type": "p",
+        "text": "This guide explains two cascade methods (splitting the number and contribution cascading), how to handle shared KPIs, the cascade map and a three-level example from company to individual. The example is hypothetical."
+      },
+      {
+        "type": "h2",
+        "text": "Two ways to cascade KPIs"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Splitting the number",
+          "Contribution cascade"
+        ],
+        "rows": [
+          [
+            "How",
+            "Split the parent KPI into parts that add up",
+            "Ask: what does this unit do so the parent KPI is met?"
+          ],
+          [
+            "Suits",
+            "Additive metrics: revenue, output, customer count",
+            "Non-additive metrics: margin, turnover, satisfaction"
+          ],
+          [
+            "Example",
+            "VND 150bn split across three regions",
+            "Gross margin → purchasing cuts cost, production cuts waste"
+          ],
+          [
+            "Risk",
+            "Imposed on units that cannot control the number",
+            "Contribution metrics too far from the end result"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most businesses need both: splitting for additive metrics along the commercial chain, and contribution for support functions. Simple rule: only give a unit a KPI it has the levers to change."
+      },
+      {
+        "type": "h2",
+        "text": "The cascade map: company KPIs by department"
+      },
+      {
+        "type": "p",
+        "text": "Before writing department KPIs, build a matrix: rows are company KPIs, columns are departments. Mark C where a department leads, D where it contributes, blank where unrelated. Each company KPI must have exactly one lead."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Company KPI",
+          "Sales",
+          "Production",
+          "Purchasing",
+          "Logistics",
+          "HR"
+        ],
+        "rows": [
+          [
+            "Net revenue VND 150bn",
+            "C",
+            "",
+            "",
+            "D",
+            ""
+          ],
+          [
+            "Gross margin 28% or more",
+            "D",
+            "C",
+            "D",
+            "",
+            ""
+          ],
+          [
+            "On-time delivery 95% or more",
+            "D",
+            "D",
+            "D",
+            "C",
+            ""
+          ],
+          [
+            "Voluntary turnover 15% or less",
+            "D",
+            "D",
+            "",
+            "",
+            "C"
+          ]
+        ],
+        "caption": "C: lead, D: contributes. Illustrative."
+      },
+      {
+        "type": "h2",
+        "text": "Three-level example: a 200-person furniture company"
+      },
+      {
+        "type": "p",
+        "text": "Hypothetical furniture maker and retailer. The table follows four company KPIs down to departments and one typical individual role."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Company KPI",
+          "Unit",
+          "Unit KPI",
+          "Role",
+          "Individual KPI",
+          "Method"
+        ],
+        "rows": [
+          [
+            "Revenue 150bn",
+            "Sales",
+            "Revenue 158bn (5% buffer)",
+            "Project salesperson",
+            "Revenue 9bn/year, by quarter",
+            "Split"
+          ],
+          [
+            "Revenue 150bn",
+            "Logistics",
+            "Installations on schedule 95%+",
+            "Installation lead",
+            "Re-installations 2% or less",
+            "Contribution"
+          ],
+          [
+            "Margin 28%",
+            "Production",
+            "Timber waste 6% or less",
+            "Sawing team lead",
+            "Timber yield 82%+",
+            "Contribution"
+          ],
+          [
+            "Margin 28%",
+            "Purchasing",
+            "Average timber price within plan",
+            "Buyer",
+            "3+ suppliers passing evaluation",
+            "Contribution"
+          ],
+          [
+            "On-time 95%",
+            "Production",
+            "Orders finished to plan 93%+",
+            "Workshop manager",
+            "Unplanned downtime 3% or less",
+            "Contribution"
+          ],
+          [
+            "Turnover 15% or less",
+            "HR",
+            "Leavers within 90 days 10% or less",
+            "Recruiter",
+            "Hires passing probation 85%+",
+            "Contribution"
+          ]
+        ],
+        "caption": "Illustrative."
+      },
+      {
+        "type": "p",
+        "text": "Note two points. First, sales' revenue target is 158bn, 5% above the company's, because some people always miss; individual targets in sales should also add up to at least 158bn. Second, HR gets no revenue KPI but one on early turnover, which it truly affects through hiring and onboarding."
+      },
+      {
+        "type": "h2",
+        "text": "Splitting additive targets among individuals"
+      },
+      {
+        "type": "p",
+        "text": "Splitting targets equally is fast but rarely fair, since each salesperson covers a different territory and customer base. A common method combines last year's result with territory potential, then adjusts for newcomers. Example: a four-person team with a VND 36 billion team target:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Salesperson",
+          "Last year",
+          "Territory potential",
+          "This year's target",
+          "Note"
+        ],
+        "rows": [
+          [
+            "An",
+            "10.5bn",
+            "Stable",
+            "11.0bn",
+            "About 5% growth"
+          ],
+          [
+            "Binh",
+            "8.0bn",
+            "Strong growth",
+            "10.0bn",
+            "Two new large projects in territory"
+          ],
+          [
+            "Cuong",
+            "9.0bn",
+            "Slight decline",
+            "8.6bn",
+            "A key customer switched supplier"
+          ],
+          [
+            "Dung (new)",
+            "–",
+            "Average",
+            "6.4bn",
+            "70% of a standard target in year one"
+          ],
+          [
+            "Total",
+            "27.5bn",
+            "",
+            "36.0bn",
+            "Equals team target"
+          ]
+        ],
+        "caption": "Illustrative, VND."
+      },
+      {
+        "type": "p",
+        "text": "Record and discuss the reason behind each adjustment. When people understand why their target differs from a colleague's, they are less likely to see favouritism. If a territory changes sharply mid-year, such as losing a strategic customer for external reasons, the regulation should allow an approved target revision."
+      },
+      {
+        "type": "h2",
+        "text": "Shared KPIs across departments"
+      },
+      {
+        "type": "p",
+        "text": "Some results need several departments, such as on-time delivery, which depends on sales taking orders correctly, purchasing supplying materials, production keeping schedule and logistics delivering on time. There are three ways to handle this."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Give the same shared KPI to all involved units at 10–20% weight, creating common interest.",
+          "Split the shared KPI into stage KPIs, such as “materials ready on date” for purchasing.",
+          "Combine: a small-weight shared KPI plus a larger-weight stage KPI for each unit. This is usually the most balanced."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "text": "With department KPIs drafted, put them side by side and ask: does one unit's KPI encourage behaviour that hurts another's? Sales wants more stock to deliver fast while logistics must cut inventory days. You then need a shared KPI or a clear priority rule.",
+        "title": "Check for horizontal conflicts"
+      },
+      {
+        "type": "h2",
+        "text": "A seven-step cascade process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Agree company KPIs",
+            "text": "Leadership agrees 5–8 company KPIs with annual targets."
+          },
+          {
+            "title": "Build the cascade map",
+            "text": "A matrix of company KPIs by department, each with one lead."
+          },
+          {
+            "title": "Choose a method per cell",
+            "text": "Split additive metrics; use contribution for the rest."
+          },
+          {
+            "title": "Design shared KPIs",
+            "text": "Identify results needing several units and how responsibility is divided."
+          },
+          {
+            "title": "Cascade to individuals",
+            "text": "Heads and each employee agree 3–7 individual KPIs."
+          },
+          {
+            "title": "Check vertically and horizontally",
+            "text": "Do additive targets add up; do department KPIs conflict?"
+          },
+          {
+            "title": "Approve and publish",
+            "text": "Publish the map so everyone sees how their work links to company goals."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Copying company KPIs to every unit, including those that cannot affect them.",
+          "Individual targets adding up to less than the unit's, so everyone hits target and the unit misses.",
+          "No lead for a company KPI, so nobody owns it.",
+          "Too many layers, so individual KPIs are diluted beyond relevance.",
+          "Not publishing the map, so people cannot see how their work links to company goals."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Each company KPI has exactly one lead unit.",
+          "Additive targets add up to at least the parent target.",
+          "Support units get contribution KPIs, not ones they cannot control.",
+          "Shared KPIs have clear responsibility splits.",
+          "Horizontal conflicts have been checked.",
+          "The cascade map is published."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "So the cascade map lives beyond one slide, HROnline lets you create period KPI plans, assign KPI slips with criteria to each person and design your own dashboards to compare department results with company targets."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is KPI cascading?",
+        "a": "Turning company KPIs into department and individual KPIs so each person's results contribute directly to company goals."
+      },
+      {
+        "q": "When to split and when to use contribution?",
+        "a": "Split additive metrics like revenue and output. Use contribution for non-additive metrics like margin or turnover, and for support functions."
+      },
+      {
+        "q": "Should HR and accounting carry revenue KPIs?",
+        "a": "Not with a large weight. A small shared KPI can build common interest, but most weight should be on contributions they control."
+      },
+      {
+        "q": "Should lower-level targets exceed the parent target?",
+        "a": "For additive metrics, a 5–10% buffer is common because some people always miss."
+      },
+      {
+        "q": "How many levels should cascading go?",
+        "a": "Usually three: company, department, individual. Larger firms may add a team level, but each extra level moves KPIs further from the end result."
+      },
+      {
+        "q": "What if two units' KPIs conflict?",
+        "a": "Add a shared KPI for both or write a priority rule into the map, such as on-time delivery taking precedence over inventory reduction in peak season."
+      }
+    ]
+  }
+}

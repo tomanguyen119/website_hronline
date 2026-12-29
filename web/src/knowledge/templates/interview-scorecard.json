@@ -1,0 +1,256 @@
+{
+ "key": "interview-scorecard",
+ "group": "recruitment",
+ "format": "xlsx",
+ "order": 13,
+ "laws": [],
+ "tools": [],
+ "articles": [
+  "interview-scorecard",
+  "competency-based-interview-questions",
+  "interviewing-skills"
+ ],
+ "vi": {
+  "slug": "phieu-danh-gia-phong-van",
+  "title": "Phiếu đánh giá phỏng vấn (scorecard)",
+  "summary": "Chấm điểm ứng viên theo năng lực đã định trước, có trọng số và bằng chứng hành vi – giúp hội đồng so sánh công bằng.",
+  "pain": "Quyết định tuyển dựa vào \"cảm giác\" của người phỏng vấn dẫn tới tuyển sai và khó giải thích khi ứng viên hỏi lý do. Mỗi người phỏng vấn hỏi một kiểu, không so sánh được.",
+  "purpose": [
+   "Chuẩn hóa tiêu chí trước buổi phỏng vấn.",
+   "Ghi bằng chứng hành vi cho từng điểm số.",
+   "Tổng hợp điểm của nhiều người phỏng vấn để ra quyết định."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 8",
+    "text": "Không phân biệt đối xử trong tuyển dụng – tiêu chí phải liên quan công việc."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Tiêu chí",
+    "note": "Lấy từ JD và khung năng lực; 4–6 tiêu chí."
+   },
+   {
+    "name": "Trọng số",
+    "note": "Tổng 100%; tiêu chí bắt buộc nên có ngưỡng tối thiểu."
+   },
+   {
+    "name": "Điểm 1–5",
+    "note": "Định nghĩa rõ từng mức (1 = không đạt, 3 = đạt, 5 = vượt)."
+   },
+   {
+    "name": "Bằng chứng",
+    "note": "Câu trả lời/ví dụ cụ thể của ứng viên."
+   },
+   {
+    "name": "Đề xuất",
+    "note": "Tuyển / cân nhắc / không tuyển."
+   }
+  ],
+  "mistakes": [
+   "Chấm điểm sau khi đã thảo luận với người khác (bị ảnh hưởng).",
+   "Không ghi bằng chứng, chỉ ghi \"tốt\", \"ổn\".",
+   "Tiêu chí không liên quan công việc (ngoại hình, quê quán)."
+  ],
+  "faq": [
+   {
+    "q": "Có nên cho ứng viên xem điểm?",
+    "a": "Không bắt buộc. Nên phản hồi tóm tắt điểm mạnh/cần cải thiện nếu ứng viên yêu cầu, không chia sẻ bảng điểm nội bộ."
+   }
+  ],
+  "sheet": {
+   "name": "Scorecard",
+   "cols": [
+    "Tiêu chí",
+    "Trọng số",
+    "Người PV 1",
+    "Người PV 2",
+    "Điểm TB",
+    "Điểm quy đổi",
+    "Bằng chứng chính"
+   ],
+   "rows": [
+    [
+     "Chuyên môn",
+     "30%",
+     4,
+     3,
+     3.5,
+     1.05,
+     "[Ví dụ dự án ứng viên kể]"
+    ],
+    [
+     "Giải quyết vấn đề",
+     "25%",
+     4,
+     4,
+     4,
+     1.0,
+     "[...]"
+    ],
+    [
+     "Giao tiếp",
+     "15%",
+     3,
+     4,
+     3.5,
+     0.53,
+     "[...]"
+    ],
+    [
+     "Phù hợp văn hóa",
+     "15%",
+     4,
+     4,
+     4,
+     0.6,
+     "[...]"
+    ],
+    [
+     "Động lực",
+     "15%",
+     5,
+     4,
+     4.5,
+     0.68,
+     "[...]"
+    ],
+    [
+     "Tổng",
+     "100%",
+     "",
+     "",
+     "",
+     3.86,
+     "Đề xuất: Tuyển"
+    ]
+   ],
+   "notes": [
+    "Thang 1–5: 1 không đạt · 2 dưới kỳ vọng · 3 đạt · 4 tốt · 5 vượt trội. Điểm quy đổi = điểm TB × trọng số."
+   ]
+  }
+ },
+ "en": {
+  "slug": "interview-scorecard-template",
+  "title": "Interview scorecard",
+  "summary": "Scores candidates against predefined competencies with weights and behavioural evidence – so the panel can compare fairly.",
+  "pain": "Hiring on the interviewer’s “gut feel” leads to bad hires and no explanation when a candidate asks why. Each interviewer asks different things, so nothing is comparable.",
+  "purpose": [
+   "Fix the criteria before the interview.",
+   "Record behavioural evidence for each score.",
+   "Combine several interviewers’ scores into a decision."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 8",
+    "text": "No discrimination in hiring – criteria must be job-related."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Criteria",
+    "note": "From the JD and competency framework; 4–6 items."
+   },
+   {
+    "name": "Weight",
+    "note": "Totals 100%; must-haves should have a minimum."
+   },
+   {
+    "name": "Score 1–5",
+    "note": "Define each level (1 = not met, 3 = met, 5 = exceeds)."
+   },
+   {
+    "name": "Evidence",
+    "note": "The candidate’s actual answer or example."
+   },
+   {
+    "name": "Recommendation",
+    "note": "Hire / consider / reject."
+   }
+  ],
+  "mistakes": [
+   "Scoring after discussing with others (anchoring).",
+   "No evidence, just “good” or “ok”.",
+   "Criteria unrelated to the job (looks, hometown)."
+  ],
+  "faq": [
+   {
+    "q": "Should candidates see their scores?",
+    "a": "Not required. Give a short summary of strengths and gaps on request; do not share the internal sheet."
+   }
+  ],
+  "sheet": {
+   "name": "Scorecard",
+   "cols": [
+    "Criterion",
+    "Weight",
+    "Interviewer 1",
+    "Interviewer 2",
+    "Average",
+    "Weighted",
+    "Key evidence"
+   ],
+   "rows": [
+    [
+     "Technical skill",
+     "30%",
+     4,
+     3,
+     3.5,
+     1.05,
+     "[Project the candidate described]"
+    ],
+    [
+     "Problem solving",
+     "25%",
+     4,
+     4,
+     4,
+     1.0,
+     "[...]"
+    ],
+    [
+     "Communication",
+     "15%",
+     3,
+     4,
+     3.5,
+     0.53,
+     "[...]"
+    ],
+    [
+     "Culture fit",
+     "15%",
+     4,
+     4,
+     4,
+     0.6,
+     "[...]"
+    ],
+    [
+     "Motivation",
+     "15%",
+     5,
+     4,
+     4.5,
+     0.68,
+     "[...]"
+    ],
+    [
+     "Total",
+     "100%",
+     "",
+     "",
+     "",
+     3.86,
+     "Recommendation: Hire"
+    ]
+   ],
+   "notes": [
+    "Scale 1–5: 1 not met · 2 below · 3 met · 4 strong · 5 exceptional. Weighted = average × weight."
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

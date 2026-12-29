@@ -1,0 +1,265 @@
+{
+ "key": "timesheet",
+ "group": "time",
+ "format": "xlsx",
+ "order": 40,
+ "laws": [
+  "labour-code-2019",
+  "decree-145-2020"
+ ],
+ "tools": [
+  "overtime",
+  "annual-leave"
+ ],
+ "articles": [
+  "timesheet-excel-template",
+  "monthly-timesheet-reconciliation",
+  "attendance-methods"
+ ],
+ "vi": {
+  "slug": "mau-bang-cham-cong",
+  "title": "Mẫu bảng chấm công tháng (Excel)",
+  "summary": "Bảng công theo ngày với ký hiệu công, phép, ốm, thai sản, tăng ca, ca đêm; tổng hợp công hưởng lương và giờ tăng ca để chuyển sang bảng lương.",
+  "pain": "Đối soát công cuối tháng là lúc HR mất nhiều thời gian nhất: ký hiệu mỗi bộ phận một kiểu, tăng ca ghi tay, ngày nghỉ ốm lẫn với nghỉ không lương – và sai một ô là sai lương.",
+  "purpose": [
+   "Ghi nhận thời gian làm việc thực tế làm căn cứ trả lương.",
+   "Tách giờ tăng ca theo loại ngày để tính đúng 150/200/300%.",
+   "Lưu bằng chứng thời gian làm việc khi có tranh chấp."
+  ],
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 105–107",
+    "text": "Thời giờ làm việc bình thường và làm thêm giờ."
+   },
+   {
+    "ref": "NĐ 145/2020, Điều 55–57",
+    "text": "Tính tiền lương làm thêm giờ, làm đêm."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Ký hiệu công",
+    "note": "X: đi làm · P: phép năm · Ô: ốm · TS: thai sản · L: lễ · KL: không lương."
+   },
+   {
+    "name": "Tăng ca",
+    "note": "Tách: ngày thường / ngày nghỉ / ngày lễ / ban đêm."
+   },
+   {
+    "name": "Công hưởng lương",
+    "note": "Ngày làm + phép + lễ + nghỉ việc riêng có lương."
+   },
+   {
+    "name": "Xác nhận",
+    "note": "Quản lý duyệt, người lao động xác nhận."
+   }
+  ],
+  "mistakes": [
+   "Gộp giờ tăng ca các loại ngày vào một cột.",
+   "Không khóa ô công thức, bị sửa nhầm.",
+   "Không có xác nhận của người lao động khi bảng công là căn cứ trừ lương."
+  ],
+  "faq": [
+   {
+    "q": "Ngày công chuẩn tính thế nào?",
+    "a": "Doanh nghiệp quy định trong quy chế lương (ví dụ 26 ngày cố định hoặc số ngày làm việc thực tế của tháng). Quan trọng là áp dụng nhất quán."
+   }
+  ],
+  "sheet": {
+   "name": "Chấm công T01-2027",
+   "cols": [
+    "Mã NV",
+    "Họ tên",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "…",
+    "31",
+    "Công",
+    "Phép",
+    "TC ngày thường (giờ)",
+    "TC ngày nghỉ (giờ)",
+    "TC lễ (giờ)"
+   ],
+   "rows": [
+    [
+     "NV001",
+     "[Nhân viên A]",
+     "L",
+     "X",
+     "X",
+     "X",
+     "X",
+     "…",
+     "X",
+     22,
+     1,
+     6,
+     8,
+     0
+    ],
+    [
+     "NV002",
+     "[Nhân viên B]",
+     "L",
+     "X",
+     "P",
+     "X",
+     "X",
+     "…",
+     "X",
+     21,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     "NV003",
+     "[Nhân viên C]",
+     "L",
+     "Ô",
+     "Ô",
+     "X",
+     "X",
+     "…",
+     "X",
+     20,
+     0,
+     10,
+     4,
+     0
+    ]
+   ],
+   "notes": [
+    "Ký hiệu: X đi làm · P phép năm · Ô ốm (BHXH chi trả) · TS thai sản · L lễ · KL không lương. Dữ liệu là ví dụ giả định."
+   ]
+  }
+ },
+ "en": {
+  "slug": "monthly-timesheet-template",
+  "title": "Monthly timesheet template (Excel)",
+  "summary": "A daily timesheet with codes for work, leave, sickness, maternity, overtime and night shifts; totals paid days and overtime hours for payroll.",
+  "pain": "Month-end timesheet reconciliation is where HR loses most time: each team uses its own codes, overtime is handwritten, sick leave is mixed with unpaid leave – and one wrong cell means a wrong payslip.",
+  "purpose": [
+   "Record actual working time as the basis for pay.",
+   "Split overtime by day type to apply 150/200/300% correctly.",
+   "Keep evidence of working time for disputes."
+  ],
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 105–107",
+    "text": "Normal working hours and overtime."
+   },
+   {
+    "ref": "Decree 145/2020, Art. 55–57",
+    "text": "Overtime and night pay."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Codes",
+    "note": "X: worked · P: annual leave · O: sick · TS: maternity · L: holiday · KL: unpaid."
+   },
+   {
+    "name": "Overtime",
+    "note": "Split: normal day / rest day / holiday / night."
+   },
+   {
+    "name": "Paid days",
+    "note": "Worked + leave + holidays + paid personal leave."
+   },
+   {
+    "name": "Sign-off",
+    "note": "Manager approves, employee confirms."
+   }
+  ],
+  "mistakes": [
+   "One column for all overtime types.",
+   "Formula cells not locked and overwritten.",
+   "No employee confirmation when the timesheet drives deductions."
+  ],
+  "faq": [
+   {
+    "q": "How are standard working days set?",
+    "a": "In the pay regulation (e.g. a fixed 26 days or the actual working days of the month). Apply it consistently."
+   }
+  ],
+  "sheet": {
+   "name": "Timesheet Jan-2027",
+   "cols": [
+    "ID",
+    "Name",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "…",
+    "31",
+    "Days",
+    "Leave",
+    "OT normal (h)",
+    "OT rest day (h)",
+    "OT holiday (h)"
+   ],
+   "rows": [
+    [
+     "NV001",
+     "[Employee A]",
+     "L",
+     "X",
+     "X",
+     "X",
+     "X",
+     "…",
+     "X",
+     22,
+     1,
+     6,
+     8,
+     0
+    ],
+    [
+     "NV002",
+     "[Employee B]",
+     "L",
+     "X",
+     "P",
+     "X",
+     "X",
+     "…",
+     "X",
+     21,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     "NV003",
+     "[Employee C]",
+     "L",
+     "O",
+     "O",
+     "X",
+     "X",
+     "…",
+     "X",
+     20,
+     0,
+     10,
+     4,
+     0
+    ]
+   ],
+   "notes": [
+    "Codes: X worked · P annual leave · O sick (paid by social insurance) · TS maternity · L holiday · KL unpaid. Sample data is fictitious."
+   ]
+  }
+ },
+ "popular": true,
+ "updated": "2026-12-27"
+}

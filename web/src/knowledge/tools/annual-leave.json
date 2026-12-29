@@ -1,0 +1,89 @@
+{
+ "key": "annual-leave",
+ "calc": "annual-leave",
+ "order": 9,
+ "laws": [
+  "labour-code-2019",
+  "decree-145-2020"
+ ],
+ "templates": [
+  "leave-request",
+  "timesheet"
+ ],
+ "articles": [
+  "annual-leave-rules-2026",
+  "unused-annual-leave-pay"
+ ],
+ "vi": {
+  "slug": "tinh-ngay-phep-nam",
+  "title": "Tính số ngày phép năm",
+  "summary": "12, 14 hoặc 16 ngày theo điều kiện công việc, cộng 1 ngày cho mỗi 5 năm thâm niên, tính theo tỷ lệ khi làm chưa đủ năm.",
+  "pain": "Phép năm là khoản nhân viên so sánh với nhau nhiều nhất. Sai một ngày phép thâm niên hay cách làm tròn khi vào giữa năm là đủ tạo khiếu nại – và khi nghỉ việc, ngày phép chưa nghỉ phải trả bằng tiền.",
+  "how": [
+   "Phép cơ bản: 12 ngày (bình thường), 14 ngày (nặng nhọc, độc hại; người chưa thành niên; người khuyết tật), 16 ngày (đặc biệt nặng nhọc, độc hại).",
+   "Cứ đủ 5 năm làm việc cho một người sử dụng lao động được cộng thêm 1 ngày.",
+   "Làm chưa đủ 12 tháng: số ngày = (phép cả năm ÷ 12) × số tháng làm việc; phần lẻ từ 0,5 làm tròn lên."
+  ],
+  "example": "Thâm niên 6 năm, công việc bình thường, làm đủ năm → 12 + 1 = 13 ngày.",
+  "legal": [
+   {
+    "ref": "BLLĐ 2019, Điều 113",
+    "text": "Số ngày nghỉ hằng năm và thanh toán ngày chưa nghỉ."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 114",
+    "text": "Ngày nghỉ tăng thêm theo thâm niên."
+   },
+   {
+    "ref": "NĐ 145/2020, Điều 65–66",
+    "text": "Thời gian được tính là thời gian làm việc để tính phép và cách tính khi làm chưa đủ năm."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Thời gian thử việc có được tính phép không?",
+    "a": "Có, nếu tiếp tục làm việc sau thử việc thì thời gian thử việc được tính là thời gian làm việc để tính phép năm."
+   },
+   {
+    "q": "Phép năm chưa nghỉ hết có bị mất không?",
+    "a": "Doanh nghiệp có thể quy định việc chuyển phép sang năm sau trong nội quy/quy chế. Khi thôi việc hoặc mất việc, ngày phép chưa nghỉ phải được thanh toán bằng tiền."
+   }
+  ]
+ },
+ "en": {
+  "slug": "annual-leave-calculator",
+  "title": "Annual leave entitlement calculator (Vietnam)",
+  "summary": "12, 14 or 16 days depending on working conditions, plus 1 day per 5 years of service, prorated for a partial year.",
+  "pain": "Annual leave is what employees compare most. One missing seniority day or the wrong rounding for a mid-year joiner triggers complaints – and untaken days must be paid out on exit.",
+  "how": [
+   "Base: 12 days (normal), 14 days (heavy/hazardous work, minors, people with disabilities), 16 days (especially heavy/hazardous).",
+   "Every 5 full years with the same employer adds 1 day.",
+   "Partial year: days = (full-year entitlement ÷ 12) × months worked; decimals of 0.5 or more round up."
+  ],
+  "example": "6 years of service, normal work, full year → 12 + 1 = 13 days.",
+  "legal": [
+   {
+    "ref": "Labour Code 2019, Art. 113",
+    "text": "Annual leave and payment for untaken days."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 114",
+    "text": "Seniority leave."
+   },
+   {
+    "ref": "Decree 145/2020, Art. 65–66",
+    "text": "Periods counted as service and partial-year calculation."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does probation count toward annual leave?",
+    "a": "Yes – if the employee stays on after probation, the probation period counts as service."
+   },
+   {
+    "q": "Is untaken leave lost?",
+    "a": "Carry-over can be set in the work rules or a policy. On exit, untaken days must be paid in cash."
+   }
+  ]
+ }
+}

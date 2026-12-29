@@ -1,0 +1,694 @@
+{
+  "key": "final-pay-settlement",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "payslip",
+  "modules": [
+    "payroll",
+    "insurance-tax",
+    "core-hr"
+  ],
+  "related": [
+    "unused-annual-leave-pay",
+    "severance-and-job-loss-allowance",
+    "closing-social-insurance-books",
+    "work-handover-minutes-template",
+    "resignation-letter-template"
+  ],
+  "vi": {
+    "slug": "cach-tinh-luong-thang-cuoi-khi-nghi-viec",
+    "title": "Cách tính lương tháng cuối và các khoản thanh toán khi nhân viên nghỉ việc",
+    "description": "Bảng tính thanh toán khi nghỉ việc: lương ngày làm, tiền phép chưa nghỉ, trợ cấp thôi việc, thưởng, khấu trừ, thuế TNCN và hạn 14 ngày làm việc theo Điều 48.",
+    "metaTitle": "Cách tính lương tháng cuối và các khoản khi nghỉ việc",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Nhân viên nghỉ việc ngày 22/12. Đầu tháng Một, bạn ấy nhắn hỏi “bao giờ em nhận tiền?”. HR trả lời “đợi kế toán chốt lương”, kế toán trả lời “đợi HR gửi số phép”, quản lý trực tiếp quên xác nhận khoản thưởng quý, còn trợ cấp thôi việc thì không ai chắc người này có được hưởng hay không. Đến khi tiền về, nhân viên phát hiện thiếu tiền phép và gửi đơn khiếu nại. Hạn 14 ngày làm việc đã qua từ lâu."
+      },
+      {
+        "type": "p",
+        "text": "Thanh toán khi nghỉ việc chậm hoặc sai thường không phải vì công thức khó, mà vì mỗi khoản được tính ở một nơi và không ai giữ bảng tổng. Bài viết này gom mọi khoản vào một bảng tính, kèm ví dụ đầy đủ số liệu, thời hạn và checklist ký duyệt."
+      },
+      {
+        "type": "h2",
+        "text": "Các khoản cần thanh toán và căn cứ"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Căn cứ",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Tiền lương những ngày đã làm trong tháng cuối",
+            "Hợp đồng, quy chế lương",
+            "Theo ngày công chuẩn và công thức trong quy chế"
+          ],
+          [
+            "Tiền làm thêm giờ, phụ cấp phát sinh",
+            "BLLĐ 2019 Điều 98",
+            "Theo bảng chấm công đã duyệt"
+          ],
+          [
+            "Tiền phép năm chưa nghỉ",
+            "BLLĐ 2019 Điều 113 khoản 3",
+            "Gồm cả phép thâm niên theo Điều 114"
+          ],
+          [
+            "Trợ cấp thôi việc",
+            "BLLĐ 2019 Điều 46",
+            "Nửa tháng lương mỗi năm làm việc, trừ thời gian đã đóng BHTN"
+          ],
+          [
+            "Trợ cấp mất việc làm (nếu cho thôi việc do cơ cấu, kinh tế)",
+            "BLLĐ 2019 Điều 47",
+            "1 tháng lương mỗi năm, tối thiểu 2 tháng"
+          ],
+          [
+            "Thưởng đã cam kết",
+            "Quy chế thưởng, hợp đồng",
+            "Theo điều kiện trong quy chế"
+          ],
+          [
+            "Khấu trừ: BHXH, BHYT, BHTN, thuế TNCN",
+            "Luật BHXH 2024; Luật Thuế TNCN 2025",
+            "Tháng cuối theo quy định đóng"
+          ],
+          [
+            "Khấu trừ: tạm ứng, bồi thường đã thỏa thuận",
+            "BLLĐ 2019 Điều 102",
+            "Có chứng từ, trong giới hạn"
+          ],
+          [
+            "Thời hạn",
+            "BLLĐ 2019 Điều 48",
+            "14 ngày làm việc, tối đa 30 ngày trong một số trường hợp"
+          ]
+        ],
+        "caption": "Các khoản trong bảng thanh toán nghỉ việc"
+      },
+      {
+        "type": "p",
+        "text": "Tiền lương làm căn cứ trợ cấp thôi việc là tiền lương bình quân 6 tháng liền kề trước khi nghỉ việc (Điều 46). Trợ cấp chỉ áp dụng khi người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên và nghỉ việc theo các căn cứ luật cho phép."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Các điểm cần đối chiếu",
+        "text": "Bảng dữ kiện pháp lý của HROnline đã xác nhận Điều 46, 47, 48, 113 khoản 3 và Điều 114. Các điểm sau chưa có hoặc có độ tin cậy thấp: (1) cách làm tròn thời gian làm việc để tính trợ cấp thôi việc theo Nghị định 145/2020/NĐ-CP; (2) tiền phép năm chưa nghỉ có thuộc khoản miễn thuế theo Luật Thuế TNCN 2025 hay không (độ tin cậy thấp, cần kiểm tra Nghị định 253/2026/NĐ-CP); (3) trợ cấp thôi việc theo luật có chịu thuế TNCN hay không theo luật mới; (4) việc đóng BHXH tháng nghỉ việc khi người lao động không làm việc từ 14 ngày làm việc trở lên trong tháng."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: bảng thanh toán đầy đủ"
+      },
+      {
+        "type": "p",
+        "text": "Anh Khánh làm việc từ 01/7/2008 theo hợp đồng không xác định thời hạn, nghỉ việc đúng luật với ngày làm việc cuối 22/12/2026. Công ty tham gia BHTN cho anh từ 01/01/2009. Lương 20.000.000 đồng/tháng, bình quân 6 tháng cuối 20.000.000 đồng, toàn bộ là tiền lương đóng BHXH. Công ty làm 6 ngày mỗi tuần, ngày công chuẩn 26. Quyền lợi phép năm 15 ngày (12 ngày cộng 3 ngày thâm niên), đã nghỉ 10 ngày. Thưởng quý 4 đã cam kết theo quy chế: 4.000.000 đồng. Còn tạm ứng 2.000.000 đồng có giấy đề nghị tạm ứng. Không có người phụ thuộc."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Lương 19 ngày làm việc từ 01 đến 22/12",
+            "20.000.000 ÷ 26 × 19",
+            "14.615.385"
+          ],
+          [
+            "Tiền phép chưa nghỉ 5 ngày",
+            "20.000.000 ÷ 26 × 5",
+            "3.846.154"
+          ],
+          [
+            "Thưởng quý 4",
+            "Theo quy chế",
+            "4.000.000"
+          ],
+          [
+            "Trợ cấp thôi việc",
+            "Thời gian chưa đóng BHTN 01/7/2008–31/12/2008 = 6 tháng, tính ½ năm (cần đối chiếu cách làm tròn); 20.000.000 × ½ × ½",
+            "5.000.000"
+          ],
+          [
+            "Trừ BHXH, BHYT, BHTN 10,5% (giả định tháng 12 vẫn đóng)",
+            "20.000.000 × 10,5%",
+            "− 2.100.000"
+          ],
+          [
+            "Trừ thuế TNCN tạm tính",
+            "Thu nhập tính thuế = 14.615.385 + 3.846.154 + 4.000.000 − 2.100.000 − 15.500.000 = 4.861.539; bậc 1 5%",
+            "− 243.077"
+          ],
+          [
+            "Trừ tạm ứng",
+            "Theo giấy tạm ứng đã ký",
+            "− 2.000.000"
+          ],
+          [
+            "Thực nhận",
+            "",
+            "23.118.462"
+          ]
+        ],
+        "caption": "Bảng thanh toán nghỉ việc của anh Khánh (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Trong ví dụ, trợ cấp thôi việc được để ngoài thu nhập chịu thuế theo cách xử lý trước đây; nếu tiền phép chưa nghỉ được xác nhận là khoản miễn thuế theo luật mới, thu nhập tính thuế chỉ còn 1.015.385 đồng và thuế tạm tính là 50.769 đồng. Đây là lý do cần kiểm tra văn bản hướng dẫn trước khi chốt."
+      },
+      {
+        "type": "h3",
+        "text": "Hạn thanh toán"
+      },
+      {
+        "type": "p",
+        "text": "Hợp đồng chấm dứt từ 23/12/2026. Hạn 14 ngày làm việc tính theo lịch làm việc của doanh nghiệp, không tính Chủ nhật và ngày lễ 01/01/2027, nên rơi vào khoảng 09/01/2027 với lịch 6 ngày mỗi tuần. HR nên đặt lịch chi ngay từ ngày nhận đơn, không đợi kỳ lương tháng."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Không cần đợi kỳ lương tháng",
+        "text": "Nhiều doanh nghiệp gộp thanh toán nghỉ việc vào kỳ lương ngày 10 tháng sau, dẫn đến vượt hạn 14 ngày làm việc. Hãy có một kỳ chi riêng cho người nghỉ việc hoặc đặt lịch chi theo từng trường hợp."
+      },
+      {
+        "type": "h2",
+        "text": "Khác biệt theo căn cứ chấm dứt"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Căn cứ",
+          "Trợ cấp",
+          "Khoản khác cần lưu ý"
+        ],
+        "rows": [
+          [
+            "Nghỉ việc đúng luật, hết hạn hợp đồng, thỏa thuận",
+            "Trợ cấp thôi việc nếu đủ điều kiện",
+            "Khoản hỗ trợ theo thỏa thuận (nếu có)"
+          ],
+          [
+            "Cho thôi việc do thay đổi cơ cấu, lý do kinh tế",
+            "Trợ cấp mất việc làm, tối thiểu 2 tháng lương",
+            "Phương án sử dụng lao động, thông báo trước"
+          ],
+          [
+            "Người lao động nghỉ trái luật",
+            "Không có trợ cấp thôi việc",
+            "Khoản bồi thường xử lý riêng theo Điều 40"
+          ],
+          [
+            "Sa thải",
+            "Không có trợ cấp thôi việc",
+            "Vẫn thanh toán lương ngày đã làm, tiền phép chưa nghỉ"
+          ]
+        ],
+        "caption": "Các khoản thay đổi theo căn cứ chấm dứt"
+      },
+      {
+        "type": "p",
+        "text": "Dù căn cứ nào, tiền lương những ngày đã làm và tiền phép chưa nghỉ vẫn phải thanh toán. Đây là hai khoản không phụ thuộc lý do nghỉ việc."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình chốt thanh toán"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ngày nhận đơn hoặc quyết định",
+            "text": "HR mở bảng thanh toán, ghi ngày làm việc cuối, căn cứ chấm dứt và hạn chi."
+          },
+          {
+            "title": "Chốt chấm công đến ngày cuối",
+            "text": "Quản lý xác nhận công, làm thêm giờ, đơn từ còn treo."
+          },
+          {
+            "title": "Chốt số dư phép",
+            "text": "Tính quyền lợi phép năm và thâm niên đến ngày nghỉ, trừ số đã nghỉ."
+          },
+          {
+            "title": "Xác định trợ cấp",
+            "text": "Kiểm tra căn cứ chấm dứt, thời gian làm việc, thời gian đã đóng BHTN, lương bình quân 6 tháng."
+          },
+          {
+            "title": "Thu thập khoản thưởng và khấu trừ",
+            "text": "Quản lý xác nhận thưởng đã cam kết; kế toán xác nhận tạm ứng, bồi thường có chứng từ."
+          },
+          {
+            "title": "Tính bảo hiểm và thuế",
+            "text": "Theo quy định đóng tháng cuối và biểu thuế lũy tiến 5 bậc."
+          },
+          {
+            "title": "Duyệt và chi",
+            "text": "Người có thẩm quyền ký; chi trong hạn; gửi phiếu thanh toán chi tiết cho người lao động."
+          },
+          {
+            "title": "Báo giảm BHXH và chốt sổ",
+            "text": "Báo giảm theo ngày chấm dứt, trả sổ hoặc xác nhận thời gian đóng."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Đợi kỳ lương tháng sau mới chi",
+            "Vượt hạn 14 ngày làm việc",
+            "Lịch chi riêng cho người nghỉ việc"
+          ],
+          [
+            "Quên phép thâm niên",
+            "Trả thiếu tiền phép",
+            "Tính theo Điều 114"
+          ],
+          [
+            "Tính trợ cấp thôi việc cả thời gian đã đóng BHTN",
+            "Trả thừa",
+            "Trừ thời gian đã đóng BHTN"
+          ],
+          [
+            "Quên trợ cấp với người làm từ trước khi có BHTN",
+            "Trả thiếu, khiếu nại",
+            "Kiểm tra lịch sử tham gia BHTN"
+          ],
+          [
+            "Khấu trừ khoản không có chứng từ",
+            "Khiếu nại, vi phạm giới hạn khấu trừ",
+            "Chỉ trừ khoản có thỏa thuận, chứng từ"
+          ],
+          [
+            "Không gửi bảng chi tiết",
+            "Người lao động không kiểm tra được",
+            "Gửi phiếu thanh toán từng khoản"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist ký duyệt thanh toán nghỉ việc"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Căn cứ chấm dứt và ngày chấm dứt đã xác định.",
+          "Chấm công đến ngày cuối đã được quản lý xác nhận.",
+          "Số dư phép năm, phép thâm niên đã chốt.",
+          "Trợ cấp thôi việc hoặc mất việc làm đã tính hoặc xác nhận không áp dụng.",
+          "Thưởng đã cam kết có xác nhận của quản lý.",
+          "Khoản khấu trừ có chứng từ và trong giới hạn.",
+          "Bảo hiểm, thuế tháng cuối đã tính theo quy định hiện hành.",
+          "Ngày chi trong 14 ngày làm việc.",
+          "Đã báo giảm BHXH và lên lịch trả sổ hoặc xác nhận."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, khi nhân viên có quyết định nghỉ việc, phân hệ tính lương lấy dữ liệu chấm công đến ngày cuối và số dư phép từ đơn từ để lập bảng thanh toán riêng, còn dữ liệu báo giảm BHXH và thuế được xuất ra tệp để kế toán, bộ phận bảo hiểm kê khai; người có thẩm quyền vẫn duyệt từng khoản."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bao lâu sau khi nghỉ việc phải thanh toán đủ?",
+        "a": "Trong 14 ngày làm việc kể từ ngày chấm dứt hợp đồng theo Điều 48; có thể kéo dài nhưng không quá 30 ngày trong một số trường hợp luật quy định."
+      },
+      {
+        "q": "Nghỉ việc có được trả tiền phép năm chưa nghỉ không?",
+        "a": "Có. Điều 113 khoản 3 yêu cầu thanh toán tiền lương cho những ngày phép chưa nghỉ khi nghỉ việc."
+      },
+      {
+        "q": "Ai được hưởng trợ cấp thôi việc?",
+        "a": "Người đã làm việc thường xuyên từ đủ 12 tháng trở lên, chấm dứt theo các căn cứ luật cho phép; mức nửa tháng lương mỗi năm làm việc, trừ thời gian đã đóng BHTN."
+      },
+      {
+        "q": "Tháng nghỉ việc có phải đóng BHXH không?",
+        "a": "Phụ thuộc số ngày không làm việc và không hưởng lương trong tháng. Cần đối chiếu Luật BHXH 2024 và Nghị định 158/2025 về ngưỡng 14 ngày làm việc."
+      },
+      {
+        "q": "Có được giữ lương tháng cuối để trừ tạm ứng không?",
+        "a": "Được khấu trừ khoản tạm ứng có chứng từ, nhưng không được giữ toàn bộ lương và vẫn phải thanh toán trong hạn."
+      },
+      {
+        "q": "Thuế TNCN tháng cuối tính thế nào?",
+        "a": "Doanh nghiệp tạm khấu trừ theo biểu lũy tiến 5 bậc sau giảm trừ gia cảnh 15,5 triệu đồng. Người lao động có thể tự quyết toán cuối năm nếu có nhiều nguồn thu nhập."
+      }
+    ]
+  },
+  "en": {
+    "slug": "final-pay-settlement",
+    "title": "Final pay settlement in Vietnam: calculating everything owed to a leaver",
+    "description": "A worked settlement sheet: wages to the last day, untaken leave, severance, bonus, deductions and PIT, plus the 14-working-day deadline under Article 48.",
+    "metaTitle": "Final pay settlement in Vietnam: what a leaver is owed",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "An employee's last day is 22 December. In early January they message: \"When will I be paid?\" HR says \"when accounting closes payroll\", accounting says \"when HR sends the leave balance\", the line manager forgets to confirm the quarterly bonus, and nobody is sure whether severance is due. When the money arrives, the employee finds the leave pay missing and files a complaint. The 14-working-day deadline passed long ago."
+      },
+      {
+        "type": "p",
+        "text": "Final settlements are late or wrong not because the formulas are hard but because each item is calculated somewhere different and nobody owns the full sheet. This article puts every item on one sheet with a fully worked example, the deadline and a sign-off checklist."
+      },
+      {
+        "type": "h2",
+        "text": "What must be paid and on what basis"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Basis",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Wages for days worked in the final month",
+            "Contract, pay regulation",
+            "Per standard days and the formula in the regulation"
+          ],
+          [
+            "Overtime and allowances earned",
+            "LC 2019 Art. 98",
+            "Per the approved timesheet"
+          ],
+          [
+            "Untaken annual leave",
+            "LC 2019 Art. 113(3)",
+            "Including seniority leave under Art. 114"
+          ],
+          [
+            "Severance",
+            "LC 2019 Art. 46",
+            "Half a month's wage per year, excluding periods covered by unemployment insurance"
+          ],
+          [
+            "Job-loss allowance (redundancy)",
+            "LC 2019 Art. 47",
+            "One month per year, minimum two"
+          ],
+          [
+            "Committed bonuses",
+            "Bonus policy, contract",
+            "Per the policy's conditions"
+          ],
+          [
+            "Deductions: social, health, unemployment insurance; PIT",
+            "SI Law 2024; PIT Law 2025",
+            "Final month per the contribution rules"
+          ],
+          [
+            "Deductions: advances, agreed compensation",
+            "LC 2019 Art. 102",
+            "Documented and within limits"
+          ],
+          [
+            "Deadline",
+            "LC 2019 Art. 48",
+            "14 working days, up to 30 in specific cases"
+          ]
+        ],
+        "caption": "Items on the final settlement sheet"
+      },
+      {
+        "type": "p",
+        "text": "The wage used for severance is the average of the six months before leaving (Article 46). Severance applies only to employees who have worked regularly for at least 12 months and leave on a ground the law allows."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Points to check",
+        "text": "HROnline's legal fact table confirms Articles 46, 47, 48, 113(3) and 114. These points are missing or low-confidence: (1) how service is rounded for severance under Decree 145/2020/ND-CP; (2) whether pay for untaken leave is tax-exempt under the 2025 PIT Law (low confidence; check Decree 253/2026/ND-CP); (3) whether statutory severance is taxable under the new law; (4) whether insurance is due for the leaving month if the employee does not work for 14 working days or more in it."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a complete settlement sheet"
+      },
+      {
+        "type": "p",
+        "text": "Khanh joined on 1 July 2008 on an indefinite contract and resigns lawfully, with a last working day of 22 December 2026. The company enrolled him in unemployment insurance from 1 January 2009. His wage is VND 20,000,000, the six-month average is the same, and all of it is insurable. The company works a six-day week with 26 standard days. His leave entitlement is 15 days (12 plus 3 for seniority) and he has taken 10. A committed Q4 bonus of VND 4,000,000 is due under the bonus policy. He has an outstanding documented advance of VND 2,000,000 and no dependants."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Wages for 19 working days, 1–22 December",
+            "20,000,000 ÷ 26 × 19",
+            "14,615,385"
+          ],
+          [
+            "5 days of untaken leave",
+            "20,000,000 ÷ 26 × 5",
+            "3,846,154"
+          ],
+          [
+            "Q4 bonus",
+            "Per policy",
+            "4,000,000"
+          ],
+          [
+            "Severance",
+            "Uncovered period 1 Jul–31 Dec 2008 = 6 months, counted as ½ year (check rounding); 20,000,000 × ½ × ½",
+            "5,000,000"
+          ],
+          [
+            "Less insurance 10.5% (assuming December contributions apply)",
+            "20,000,000 × 10.5%",
+            "− 2,100,000"
+          ],
+          [
+            "Less PIT withheld",
+            "Taxable income = 14,615,385 + 3,846,154 + 4,000,000 − 2,100,000 − 15,500,000 = 4,861,539; first bracket 5%",
+            "− 243,077"
+          ],
+          [
+            "Less advance",
+            "Per signed advance request",
+            "− 2,000,000"
+          ],
+          [
+            "Net payment",
+            "",
+            "23,118,462"
+          ]
+        ],
+        "caption": "Khanh's final settlement (VND)"
+      },
+      {
+        "type": "p",
+        "text": "The example keeps severance outside taxable income as under the previous treatment. If leave pay is confirmed as exempt under the new law, taxable income falls to VND 1,015,385 and the tax withheld to VND 50,769. That is why the guidance must be checked before closing."
+      },
+      {
+        "type": "h3",
+        "text": "The payment deadline"
+      },
+      {
+        "type": "p",
+        "text": "The contract ends on 23 December 2026. Fourteen working days, counted on the company's working calendar and excluding Sundays and the 1 January 2027 holiday, take you to about 9 January 2027 on a six-day week. Schedule the payment as soon as the resignation arrives rather than waiting for the monthly payroll."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Don't wait for the monthly payroll",
+        "text": "Many companies fold final pay into the payroll on the 10th of the following month and miss the 14-working-day deadline. Run a separate payment for leavers or schedule each case individually."
+      },
+      {
+        "type": "h2",
+        "text": "How the ground for leaving changes the sheet"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ground",
+          "Allowance",
+          "Other points"
+        ],
+        "rows": [
+          [
+            "Lawful resignation, contract expiry, agreement",
+            "Severance if eligible",
+            "Any agreed support payment"
+          ],
+          [
+            "Redundancy for restructuring or economic reasons",
+            "Job-loss allowance, at least two months' pay",
+            "Labour-use plan, prior notice"
+          ],
+          [
+            "Unlawful resignation",
+            "No severance",
+            "Compensation handled separately under Article 40"
+          ],
+          [
+            "Dismissal",
+            "No severance",
+            "Wages for days worked and untaken leave are still paid"
+          ]
+        ],
+        "caption": "Items that change with the termination ground"
+      },
+      {
+        "type": "p",
+        "text": "Whatever the ground, wages for days worked and pay for untaken leave must be paid. These two items never depend on why the employee left."
+      },
+      {
+        "type": "h2",
+        "text": "Closing the settlement"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "When the letter or decision arrives",
+            "text": "HR opens a settlement sheet with the last day, the termination ground and the payment deadline."
+          },
+          {
+            "title": "Close attendance to the last day",
+            "text": "The manager confirms days, overtime and any pending requests."
+          },
+          {
+            "title": "Close the leave balance",
+            "text": "Entitlement including seniority to the leaving date, minus leave taken."
+          },
+          {
+            "title": "Determine allowances",
+            "text": "Check the ground, service length, unemployment insurance periods and the six-month average wage."
+          },
+          {
+            "title": "Collect bonuses and deductions",
+            "text": "The manager confirms committed bonuses; accounting confirms documented advances or compensation."
+          },
+          {
+            "title": "Calculate insurance and tax",
+            "text": "Per the final-month contribution rules and the five-bracket table."
+          },
+          {
+            "title": "Approve and pay",
+            "text": "The authorised person signs; pay on time; send an itemised statement to the employee."
+          },
+          {
+            "title": "Report the insurance decrease and close the book",
+            "text": "Report from the termination date and return the book or confirm contribution periods."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Waiting for next month's payroll",
+            "Misses the 14-working-day deadline",
+            "A separate leaver payment run"
+          ],
+          [
+            "Forgetting seniority leave",
+            "Leave pay underpaid",
+            "Apply Article 114"
+          ],
+          [
+            "Severance for periods covered by unemployment insurance",
+            "Overpayment",
+            "Exclude covered periods"
+          ],
+          [
+            "No severance for service before unemployment insurance began",
+            "Underpayment and complaints",
+            "Check the insurance history"
+          ],
+          [
+            "Undocumented deductions",
+            "Complaints; breach of deduction limits",
+            "Deduct only agreed, documented items"
+          ],
+          [
+            "No itemised statement",
+            "Employee cannot check",
+            "Send an itemised settlement"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Final settlement sign-off checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Termination ground and date confirmed.",
+          "Attendance to the last day confirmed by the manager.",
+          "Annual and seniority leave balance closed.",
+          "Severance or job-loss allowance calculated, or confirmed as not applicable.",
+          "Committed bonuses confirmed by the manager.",
+          "Deductions documented and within limits.",
+          "Final-month insurance and tax per current rules.",
+          "Payment date within 14 working days.",
+          "Insurance decrease reported and book return scheduled."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, once a leaving decision exists the payroll module pulls attendance to the last day and the leave balance from requests to build a separate settlement, while insurance decrease and tax data are exported as files for accounting and the insurance officer to file; the authorised person still approves each item."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How soon must final pay be made?",
+        "a": "Within 14 working days of termination under Article 48, extendable to no more than 30 days in specific cases."
+      },
+      {
+        "q": "Is untaken annual leave paid out?",
+        "a": "Yes. Article 113(3) requires payment for untaken leave days on termination."
+      },
+      {
+        "q": "Who is entitled to severance?",
+        "a": "Employees who have worked regularly for at least 12 months and leave on a ground the law allows: half a month's wage per year, excluding unemployment-insured periods."
+      },
+      {
+        "q": "Is insurance due for the leaving month?",
+        "a": "It depends on the days not worked and unpaid in the month. Check the 2024 Social Insurance Law and Decree 158/2025 on the 14-working-day threshold."
+      },
+      {
+        "q": "Can the final wage be held to recover an advance?",
+        "a": "A documented advance may be deducted, but the whole wage may not be held, and payment must still be on time."
+      },
+      {
+        "q": "How is PIT calculated in the final month?",
+        "a": "The employer withholds under the five-bracket progressive table after the VND 15.5 million personal deduction. Employees with several income sources may self-finalise at year end."
+      }
+    ]
+  }
+}

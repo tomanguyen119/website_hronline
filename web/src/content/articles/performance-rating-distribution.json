@@ -1,0 +1,685 @@
+{
+  "key": "performance-rating-distribution",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiResults",
+  "modules": [
+    "performance",
+    "payroll",
+    "analytics"
+  ],
+  "related": [
+    "nine-box-talent-matrix",
+    "linking-performance-and-pay",
+    "year-end-kpi-evaluation",
+    "performance-improvement-plan"
+  ],
+  "vi": {
+    "slug": "xep-loai-nhan-vien-abcd",
+    "title": "Xếp loại nhân viên A, B, C, D: phân phối chuẩn, hạn ngạch và hiệu chỉnh",
+    "description": "Xếp loại nhân viên A, B, C, D công bằng: hạn ngạch theo quy mô nhóm, xử lý nhóm nhỏ, chương trình họp hiệu chỉnh và hệ số thưởng theo xếp loại cân ngân sách.",
+    "metaTitle": "Xếp loại nhân viên A, B, C, D: phân phối, hạn ngạch, hiệu chỉnh",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Năm ngoái, 82% nhân viên của một công ty 300 người được xếp loại B (“Tốt”), 15% loại A, chỉ 3% loại C, không ai loại D. Thưởng gắn với xếp loại nên gần như ai cũng nhận mức giống nhau, và những người thật sự nổi bật cảm thấy nỗ lực của mình không được ghi nhận. Năm nay, ban giám đốc yêu cầu áp hạn ngạch cứng 10% A, 20% B, 60% C, 10% D cho mọi nhóm. Một nhóm 4 người làm rất tốt phải có một người loại D, và trưởng nhóm phải chọn ai “chịu” suất đó."
+      },
+      {
+        "type": "p",
+        "text": "Cả hai cực đều có vấn đề: không có phân phối thì xếp loại mất ý nghĩa; hạn ngạch cứng thì bất công với nhóm nhỏ và nhóm làm tốt. Bài này đưa ra bảng hạn ngạch theo quy mô nhóm, cách xử lý nhóm nhỏ, chương trình họp hiệu chỉnh, và bảng hệ số thưởng theo xếp loại giữ cân ngân sách."
+      },
+      {
+        "type": "h2",
+        "text": "Định nghĩa xếp loại trước, hạn ngạch sau"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Xếp loại",
+          "Tên gọi",
+          "Mô tả",
+          "Tỷ lệ hướng dẫn"
+        ],
+        "rows": [
+          [
+            "A",
+            "Xuất sắc",
+            "Vượt rõ rệt hầu hết mục tiêu, có đóng góp nổi bật ngoài phạm vi",
+            "Khoảng 10%"
+          ],
+          [
+            "B",
+            "Tốt",
+            "Đạt toàn bộ và vượt một số mục tiêu quan trọng",
+            "Khoảng 25%"
+          ],
+          [
+            "C",
+            "Đạt",
+            "Đạt các mục tiêu chính, đáp ứng yêu cầu vị trí",
+            "Khoảng 55%"
+          ],
+          [
+            "D",
+            "Chưa đạt",
+            "Không đạt một hoặc nhiều mục tiêu chính",
+            "Khoảng 10%"
+          ]
+        ],
+        "caption": "Ví dụ thang bốn mức"
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ là hướng dẫn cho cấp phòng ban hoặc toàn công ty, không phải hạn ngạch cứng cho mỗi nhóm. Định nghĩa phải gắn với tiêu chí đo được trong quy chế đánh giá, để mỗi xếp loại có bằng chứng."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Gọi mức C là “Đạt”, không phải “Trung bình”",
+        "text": "Khi mức giữa được gọi là “trung bình”, người được xếp C cảm thấy bị đánh giá thấp, và quản lý né xếp C. Gọi là “Đạt” hoặc “Đáp ứng yêu cầu” giúp phân phối tự nhiên hơn."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng hạn ngạch theo quy mô nhóm"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quy mô nhóm",
+          "A",
+          "B",
+          "C",
+          "D",
+          "Cách áp dụng"
+        ],
+        "rows": [
+          [
+            "Dưới 8 người",
+            "–",
+            "–",
+            "–",
+            "–",
+            "Không áp hạn ngạch; gộp vào cấp phòng ban để hiệu chỉnh"
+          ],
+          [
+            "10 người",
+            "1",
+            "2–3",
+            "5–6",
+            "0–1",
+            "Cho phép lệch một suất giữa các mức liền kề"
+          ],
+          [
+            "20 người",
+            "2",
+            "5",
+            "11",
+            "2",
+            "Cho phép lệch một suất"
+          ],
+          [
+            "50 người",
+            "5",
+            "12–13",
+            "27–28",
+            "5",
+            "Cho phép lệch 2 suất"
+          ],
+          [
+            "100 người",
+            "10",
+            "25",
+            "55",
+            "10",
+            "Cho phép lệch 3 điểm phần trăm mỗi mức"
+          ]
+        ],
+        "caption": "Tỷ lệ hướng dẫn 10% A, 25% B, 55% C, 10% D"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tính số suất",
+            "text": "Nhân quy mô nhóm với tỷ lệ hướng dẫn. Ví dụ 20 người: A 2, B 5, C 11, D 2."
+          },
+          {
+            "title": "Làm tròn có biên độ",
+            "text": "Với số lẻ, cho phép khoảng giữa hai số nguyên gần nhất, ví dụ B 12,5 thành 12–13."
+          },
+          {
+            "title": "Gộp nhóm nhỏ",
+            "text": "Nhóm dưới 8 người được gộp với các nhóm khác cùng phòng ban, áp tỷ lệ ở cấp phòng ban."
+          },
+          {
+            "title": "Cho phép ngoại lệ có giải trình",
+            "text": "Nhóm có kết quả vượt mục tiêu chung rõ rệt có thể có nhiều suất A, B hơn nếu có dữ liệu chứng minh tại họp hiệu chỉnh."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ gộp nhóm nhỏ ở cấp phòng ban"
+      },
+      {
+        "type": "p",
+        "text": "Phòng kỹ thuật 42 người gồm 6 nhóm: hai nhóm 4 người, hai nhóm 6 người và hai nhóm 11 người. Nếu áp hạn ngạch riêng, mỗi nhóm 4 người phải có 0,4 suất A và 0,4 suất D, không thể làm tròn công bằng. Khi gộp ở cấp phòng, hướng dẫn là khoảng 4 suất A, 10–11 suất B, 23 suất C và 4 suất D cho cả 42 người. Tại họp hiệu chỉnh, nhóm 4 người đã vượt chỉ tiêu dự án 20% có thể đề xuất 2 người loại A với bằng chứng, trong khi một nhóm 11 người không đạt mục tiêu chung có thể không có suất A nào. Tổng phòng vẫn sát hướng dẫn, nhưng từng nhóm được đánh giá theo kết quả thật."
+      },
+      {
+        "type": "h2",
+        "text": "Chương trình họp hiệu chỉnh"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời lượng",
+          "Nội dung",
+          "Người dẫn"
+        ],
+        "rows": [
+          [
+            "10 phút",
+            "Nhắc định nghĩa xếp loại, tỷ lệ hướng dẫn, quy tắc ngoại lệ",
+            "HR"
+          ],
+          [
+            "20 phút",
+            "Xem phân phối dự kiến của từng nhóm so với hướng dẫn",
+            "HR"
+          ],
+          [
+            "40 phút",
+            "Thảo luận các đề xuất A: bằng chứng, so sánh giữa nhóm",
+            "Trưởng phòng"
+          ],
+          [
+            "40 phút",
+            "Thảo luận các đề xuất D: bằng chứng, hỗ trợ đã có, kế hoạch tiếp theo",
+            "Trưởng phòng, HR"
+          ],
+          [
+            "20 phút",
+            "Các trường hợp ở ranh giới B/C",
+            "Các quản lý"
+          ],
+          [
+            "10 phút",
+            "Chốt phân phối, ghi lại thay đổi và lý do",
+            "HR"
+          ]
+        ],
+        "caption": "Họp 2–3 giờ cho một phòng ban 40–60 người"
+      },
+      {
+        "type": "p",
+        "text": "Quy tắc của buổi họp: mỗi đề xuất A hoặc D phải có ít nhất hai bằng chứng cụ thể; quản lý chỉ trình bày người của mình nhưng mọi người đều được hỏi; HR ghi lại mọi thay đổi so với đề xuất ban đầu và lý do."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng hệ số thưởng theo xếp loại"
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ: phòng 20 người, thưởng mục tiêu bằng 1 tháng lương mỗi người, lương bình quân 15.000.000 đồng, ngân sách 300.000.000 đồng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Xếp loại",
+          "Số người",
+          "Hệ số",
+          "Thưởng mỗi người (lương 15 triệu)",
+          "Tổng"
+        ],
+        "rows": [
+          [
+            "A",
+            "2",
+            "1,5",
+            "22.500.000",
+            "45.000.000"
+          ],
+          [
+            "B",
+            "5",
+            "1,2",
+            "18.000.000",
+            "90.000.000"
+          ],
+          [
+            "C",
+            "11",
+            "1,0",
+            "15.000.000",
+            "165.000.000"
+          ],
+          [
+            "D",
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Cộng",
+            "20",
+            "–",
+            "–",
+            "300.000.000"
+          ]
+        ],
+        "caption": "Đơn vị đồng; hệ số chọn để tổng bằng ngân sách khi phân phối đúng hướng dẫn"
+      },
+      {
+        "type": "p",
+        "text": "Kiểm tra cân ngân sách: 10% × 1,5 + 25% × 1,2 + 55% × 1,0 + 10% × 0 = 1,0. Nếu phân phối thực tế lệch, ví dụ 4 người loại A, tổng thưởng tăng 15.000.000 đồng; doanh nghiệp quyết định trước sẽ điều chỉnh hệ số hay dùng quỹ dự phòng."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Xếp loại D không tự động là căn cứ chấm dứt hợp đồng",
+        "text": "Xếp loại D trong một kỳ chỉ là kết quả đánh giá. Đơn phương chấm dứt vì không hoàn thành công việc phải theo căn cứ tại BLLĐ 2019 Điều 36 khoản 1 và tiêu chí trong quy chế đánh giá; với người loại D, bước tiếp theo phù hợp thường là kế hoạch cải thiện hiệu suất."
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Áp hạn ngạch cứng cho từng nhóm nhỏ.",
+          "Không có định nghĩa xếp loại gắn với tiêu chí đo được.",
+          "Xếp loại trước, tìm bằng chứng sau.",
+          "Họp hiệu chỉnh chỉ để cắt suất A, không thảo luận bằng chứng.",
+          "Hệ số thưởng không được kiểm tra cân ngân sách.",
+          "Không giải thích xếp loại cho nhân viên sau hiệu chỉnh.",
+          "Dùng xếp loại D như quyết định cho nghỉ việc."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist kỳ xếp loại"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Định nghĩa bốn mức gắn với tiêu chí trong quy chế.",
+          "Tỷ lệ hướng dẫn và quy tắc ngoại lệ công bố trước kỳ.",
+          "Bảng số suất theo quy mô, gộp nhóm dưới 8 người.",
+          "Bằng chứng cho mọi đề xuất A và D.",
+          "Họp hiệu chỉnh có biên bản thay đổi.",
+          "Bảng hệ số thưởng đã kiểm tra cân ngân sách.",
+          "Kế hoạch trao đổi kết quả với từng nhân viên.",
+          "Kế hoạch cải thiện cho người loại D."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Họp hiệu chỉnh đi nhanh hơn khi mọi người cùng nhìn một bảng phân phối và bằng chứng của từng đề xuất. Trên HROnline, kết quả đánh giá được tổng hợp thành phân phối theo nhóm và phòng ban trên Dashboard tự thiết kế, thay đổi sau hiệu chỉnh được ghi lại, và hệ số thưởng theo xếp loại chuyển sang bảng lương sau khi được duyệt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Xếp loại A, B, C, D là gì?",
+        "a": "Là thang bốn mức đánh giá hiệu suất, thường gồm A xuất sắc, B tốt, C đạt và D chưa đạt, mỗi mức gắn với tiêu chí trong quy chế đánh giá."
+      },
+      {
+        "q": "Tỷ lệ xếp loại A, B, C, D bao nhiêu là hợp lý?",
+        "a": "Nhiều doanh nghiệp dùng hướng dẫn khoảng 10% A, 25% B, 55% C và 10% D ở cấp phòng ban hoặc công ty, có biên độ và quy tắc ngoại lệ."
+      },
+      {
+        "q": "Có nên áp hạn ngạch cứng cho mọi nhóm không?",
+        "a": "Không nên với nhóm nhỏ. Nhóm dưới khoảng 8 người nên được gộp ở cấp phòng ban để hiệu chỉnh."
+      },
+      {
+        "q": "Họp hiệu chỉnh đánh giá là gì?",
+        "a": "Là buổi các quản lý cùng xem xét đề xuất xếp loại, so sánh bằng chứng giữa các nhóm và thống nhất phân phối cuối cùng."
+      },
+      {
+        "q": "Hệ số thưởng theo xếp loại tính thế nào?",
+        "a": "Chọn hệ số sao cho tổng tỷ lệ nhân hệ số bằng 1, ví dụ A 1,5, B 1,2, C 1,0, D 0 với phân phối 10/25/55/10, để tổng thưởng bằng ngân sách."
+      },
+      {
+        "q": "Nhân viên xếp loại D có bị cho nghỉ không?",
+        "a": "Không tự động. Chấm dứt vì không hoàn thành công việc phải đúng căn cứ BLLĐ 2019 Điều 36 khoản 1 và quy chế; bước tiếp theo thường là kế hoạch cải thiện hiệu suất."
+      }
+    ]
+  },
+  "en": {
+    "slug": "performance-rating-distribution",
+    "title": "Rating employees A to D: distribution, quotas and calibration",
+    "description": "How to rate employees A to D fairly: quotas by team size, handling small teams, a calibration meeting agenda and a budget-neutral rating-to-bonus table.",
+    "metaTitle": "Rating employees A to D: distribution, quotas, calibration",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "Last year 82% of a 300-person company’s staff were rated B (“Good”), 15% A, only 3% C and nobody D. Bonuses followed ratings, so almost everyone received the same amount, and the real standouts felt their effort went unrecognised. This year management imposes a hard quota of 10% A, 20% B, 60% C and 10% D on every team. A strong four-person team must have one D, and the team lead has to choose who “takes” it."
+      },
+      {
+        "type": "p",
+        "text": "Both extremes fail: without a distribution, ratings lose meaning; with hard quotas, small and high-performing teams are treated unfairly. This article gives a quota table by team size, how to handle small teams, a calibration meeting agenda and a budget-neutral rating-to-bonus table."
+      },
+      {
+        "type": "h2",
+        "text": "Define the ratings first, quotas second"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rating",
+          "Label",
+          "Description",
+          "Guideline share"
+        ],
+        "rows": [
+          [
+            "A",
+            "Outstanding",
+            "Clearly exceeds most goals, with notable contributions beyond scope",
+            "About 10%"
+          ],
+          [
+            "B",
+            "Strong",
+            "Meets all and exceeds some key goals",
+            "About 25%"
+          ],
+          [
+            "C",
+            "Meets",
+            "Meets the main goals and the role’s requirements",
+            "About 55%"
+          ],
+          [
+            "D",
+            "Below",
+            "Misses one or more main goals",
+            "About 10%"
+          ]
+        ],
+        "caption": "Example four-point scale"
+      },
+      {
+        "type": "p",
+        "text": "The shares are guidelines at department or company level, not hard quotas for each team. Definitions must tie to measurable criteria in the review regulation so every rating has evidence."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Call C “Meets”, not “Average”",
+        "text": "When the middle rating is called “average”, people rated C feel marked down and managers avoid it. “Meets” or “Meets requirements” lets the distribution settle naturally."
+      },
+      {
+        "type": "h2",
+        "text": "Quota table by team size"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Team size",
+          "A",
+          "B",
+          "C",
+          "D",
+          "How to apply"
+        ],
+        "rows": [
+          [
+            "Under 8",
+            "–",
+            "–",
+            "–",
+            "–",
+            "No quota; pool at department level for calibration"
+          ],
+          [
+            "10",
+            "1",
+            "2–3",
+            "5–6",
+            "0–1",
+            "One slot of leeway between adjacent ratings"
+          ],
+          [
+            "20",
+            "2",
+            "5",
+            "11",
+            "2",
+            "One slot of leeway"
+          ],
+          [
+            "50",
+            "5",
+            "12–13",
+            "27–28",
+            "5",
+            "Two slots of leeway"
+          ],
+          [
+            "100",
+            "10",
+            "25",
+            "55",
+            "10",
+            "Three percentage points of leeway per rating"
+          ]
+        ],
+        "caption": "Guideline: 10% A, 25% B, 55% C, 10% D"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Compute the slots",
+            "text": "Multiply team size by the guideline share. For 20 people: A 2, B 5, C 11, D 2."
+          },
+          {
+            "title": "Round with a range",
+            "text": "For fractions, allow the range between the nearest whole numbers, so B 12.5 becomes 12–13."
+          },
+          {
+            "title": "Pool small teams",
+            "text": "Teams under 8 are pooled with others in the department and the shares apply at department level."
+          },
+          {
+            "title": "Allow justified exceptions",
+            "text": "A team that clearly beat shared targets may have more A and B slots if the data shows it at calibration."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Example: pooling small teams at department level"
+      },
+      {
+        "type": "p",
+        "text": "An engineering department of 42 people has 6 teams: two of 4, two of 6 and two of 11. With team-level quotas, each 4-person team would need 0.4 of an A and 0.4 of a D, which cannot be rounded fairly. Pooled at department level, the guideline is about 4 A, 10–11 B, 23 C and 4 D across all 42. At calibration, a 4-person team that beat its project target by 20% can propose 2 A ratings with evidence, while an 11-person team that missed its shared goal may have no A at all. The department total stays close to the guideline, yet each team is judged on real results."
+      },
+      {
+        "type": "h2",
+        "text": "Calibration meeting agenda"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Time",
+          "Content",
+          "Lead"
+        ],
+        "rows": [
+          [
+            "10 minutes",
+            "Restate rating definitions, guideline shares and exception rules",
+            "HR"
+          ],
+          [
+            "20 minutes",
+            "Review each team’s proposed distribution against the guideline",
+            "HR"
+          ],
+          [
+            "40 minutes",
+            "Discuss proposed A ratings: evidence, cross-team comparison",
+            "Department head"
+          ],
+          [
+            "40 minutes",
+            "Discuss proposed D ratings: evidence, support given, next steps",
+            "Department head, HR"
+          ],
+          [
+            "20 minutes",
+            "Borderline B/C cases",
+            "Managers"
+          ],
+          [
+            "10 minutes",
+            "Confirm the distribution and record changes and reasons",
+            "HR"
+          ]
+        ],
+        "caption": "2–3 hours for a 40–60 person department"
+      },
+      {
+        "type": "p",
+        "text": "Meeting rules: every proposed A or D needs at least two concrete pieces of evidence; managers present only their own people but anyone may ask questions; HR records every change from the original proposal and why."
+      },
+      {
+        "type": "h2",
+        "text": "Rating-to-bonus multiplier table"
+      },
+      {
+        "type": "p",
+        "text": "Example: a 20-person department, target bonus of 1 month’s salary each, average salary 15,000,000 VND, budget 300,000,000 VND."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rating",
+          "Headcount",
+          "Multiplier",
+          "Bonus each (15m salary)",
+          "Total"
+        ],
+        "rows": [
+          [
+            "A",
+            "2",
+            "1.5",
+            "22,500,000",
+            "45,000,000"
+          ],
+          [
+            "B",
+            "5",
+            "1.2",
+            "18,000,000",
+            "90,000,000"
+          ],
+          [
+            "C",
+            "11",
+            "1.0",
+            "15,000,000",
+            "165,000,000"
+          ],
+          [
+            "D",
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Total",
+            "20",
+            "–",
+            "–",
+            "300,000,000"
+          ]
+        ],
+        "caption": "VND; multipliers chosen so the total equals budget when the guideline holds"
+      },
+      {
+        "type": "p",
+        "text": "Budget check: 10% × 1.5 + 25% × 1.2 + 55% × 1.0 + 10% × 0 = 1.0. If the actual distribution differs, say 4 people at A, the total rises by 15,000,000 VND; decide in advance whether to scale multipliers or draw on a contingency fund."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "A D rating is not automatically a ground for termination",
+        "text": "A D in one cycle is only a review result. Unilateral termination for poor performance must follow the grounds in Art. 36(1) of the 2019 Labour Code and the criteria in the assessment regulation; for someone rated D the usual next step is a performance improvement plan."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hard quotas for every small team.",
+          "No rating definitions tied to measurable criteria.",
+          "Rating first and looking for evidence afterwards.",
+          "Calibration used only to cut A slots, with no discussion of evidence.",
+          "Bonus multipliers never checked against budget.",
+          "Not explaining ratings to employees after calibration.",
+          "Treating a D rating as a dismissal decision."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rating cycle checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Four rating definitions tied to criteria in the regulation.",
+          "Guideline shares and exception rules published before the cycle.",
+          "A slot table by team size, pooling teams under 8.",
+          "Evidence for every proposed A and D.",
+          "Calibration minutes recording changes.",
+          "A bonus multiplier table checked against budget.",
+          "A plan to discuss results with each employee.",
+          "Improvement plans for people rated D."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Calibration moves faster when everyone looks at one distribution table and the evidence for each proposal. In HROnline review results roll up into distributions by team and department on the self-designed Dashboard, post-calibration changes are recorded, and rating-based bonus multipliers move to payroll once approved."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is A to D rating?",
+        "a": "A four-point performance scale, usually A outstanding, B strong, C meets and D below, each tied to criteria in the review regulation."
+      },
+      {
+        "q": "What distribution is reasonable?",
+        "a": "Many companies use a guideline of about 10% A, 25% B, 55% C and 10% D at department or company level, with leeway and exception rules."
+      },
+      {
+        "q": "Should hard quotas apply to every team?",
+        "a": "Not to small teams. Teams under about 8 people should be pooled at department level for calibration."
+      },
+      {
+        "q": "What is a calibration meeting?",
+        "a": "A session where managers review proposed ratings together, compare evidence across teams and agree the final distribution."
+      },
+      {
+        "q": "How are rating-based bonus multipliers set?",
+        "a": "Choose multipliers so that the sum of share × multiplier equals 1, for example A 1.5, B 1.2, C 1.0, D 0 with a 10/25/55/10 distribution, so total bonus equals budget."
+      },
+      {
+        "q": "Will someone rated D be let go?",
+        "a": "Not automatically. Termination for poor performance must follow Art. 36(1) of the 2019 Labour Code and the regulation; the usual next step is a performance improvement plan."
+      }
+    ]
+  }
+}

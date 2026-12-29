@@ -1,0 +1,1176 @@
+{
+  "key": "shift-attendance-design-guide",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "cover": "roster",
+  "modules": [
+    "shifts",
+    "attendance",
+    "requests"
+  ],
+  "related": [
+    "employee-shift-scheduling",
+    "overtime-limits-management",
+    "night-shift-pay-calculation",
+    "hrm-manufacturing-shifts",
+    "hrm-retail-part-time"
+  ],
+  "vi": {
+    "slug": "cam-nang-thiet-ke-ca-lam-viec-va-cham-cong-nha-may-ban-le",
+    "title": "Cẩm nang thiết kế ca làm việc và chấm công cho nhà máy, chuỗi bán lẻ",
+    "description": "Cẩm nang thiết kế ca và chấm công: giới hạn giờ làm, nghỉ giữa ca, ca đêm, mô hình 3 ca 4 kíp, ca gãy bán lẻ, tăng ca, quy tắc chấm công và chống gian lận, kèm ví dụ.",
+    "metaTitle": "Thiết kế ca làm việc và chấm công cho nhà máy, chuỗi bán lẻ",
+    "metaDescription": "Cẩm nang thiết kế ca và chấm công: giới hạn giờ làm, nghỉ giữa ca, ca đêm, 3 ca 4 kíp, ca gãy bán lẻ, tăng ca và chống gian lận chấm công, kèm ví dụ.",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 16,
+    "body": [
+      {
+        "type": "p",
+        "text": "Quản lý nhà máy cần dây chuyền chạy liên tục 24 giờ. Quản lý chuỗi cửa hàng cần đủ người vào khung 18–21 giờ khi khách đông nhất. Người lao động cần lịch làm việc ổn định, đủ thời gian nghỉ, và được trả đúng cho ca đêm, ca lễ. Còn HR đứng giữa, cuối tháng phải gom dữ liệu từ máy chấm công, bảng phân ca viết tay và tin nhắn đổi ca để tính công. Khi thiết kế ca không tính đến luật và cách chấm công, mỗi kỳ lương lại là một lần sửa lỗi: nhân viên làm quá giờ mà không có đơn tăng ca, ca gối ngày bị tính sai, người đổi ca không được ghi nhận."
+      },
+      {
+        "type": "p",
+        "text": "Cẩm nang này giúp HR và quản lý vận hành thiết kế hệ thống ca và chấm công từ đầu: bắt đầu từ khung pháp lý về thời giờ làm việc, sau đó đến các mô hình ca phổ biến cho nhà máy và bán lẻ, cách tính số người cần, quy tắc chấm công, xử lý ngoại lệ và chống gian lận. Mỗi phần có căn cứ theo Bộ luật Lao động 2019 (BLLĐ 2019), Nghị định 145/2020/NĐ-CP và ví dụ bằng số. Số liệu cập nhật đến tháng 12/2026."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Thiết kế ca là thiết kế chi phí",
+        "text": "Mỗi quyết định về ca, như có ca đêm hay không, ca dài bao nhiêu, có ca gối đầu không, đều kéo theo chi phí phụ cấp, tăng ca và số người cần tuyển. Hãy tính chi phí trước khi chốt mô hình."
+      },
+      {
+        "type": "h2",
+        "text": "1. Khung pháp lý về thời giờ làm việc và nghỉ ngơi"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nội dung",
+          "Quy định",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Giờ làm việc bình thường",
+            "Không quá 8 giờ/ngày và 48 giờ/tuần; nếu quy định theo tuần thì không quá 10 giờ/ngày",
+            "BLLĐ 2019 Điều 105"
+          ],
+          [
+            "Giờ làm việc ban đêm",
+            "Từ 22 giờ đến 6 giờ sáng hôm sau",
+            "Điều 106"
+          ],
+          [
+            "Nghỉ giữa giờ",
+            "Ít nhất 30 phút liên tục khi làm từ 6 giờ/ngày; ít nhất 45 phút nếu làm ban đêm",
+            "Điều 109"
+          ],
+          [
+            "Nghỉ chuyển ca",
+            "Ít nhất 12 giờ trước khi chuyển sang ca khác",
+            "Điều 110"
+          ],
+          [
+            "Nghỉ hằng tuần",
+            "Ít nhất 24 giờ liên tục mỗi tuần; nếu không thể nghỉ hằng tuần thì bình quân ít nhất 4 ngày/tháng",
+            "Điều 111"
+          ],
+          [
+            "Làm thêm giờ",
+            "Không quá 50% giờ bình thường/ngày (tối đa 12 giờ/ngày nếu theo tuần), 40 giờ/tháng, 200 giờ/năm (300 giờ/năm với ngành được phép)",
+            "Điều 107; NĐ 145/2020 Điều 59–62"
+          ],
+          [
+            "Nghỉ lễ, Tết",
+            "11 ngày hưởng nguyên lương; lễ trùng ngày nghỉ hằng tuần thì được nghỉ bù",
+            "Điều 112"
+          ]
+        ],
+        "caption": "Các giới hạn cần đưa vào thiết kế ca"
+      },
+      {
+        "type": "p",
+        "text": "Theo Điều 109, người lao động làm việc theo ca liên tục từ 6 giờ trở lên thì thời gian nghỉ giữa giờ được tính vào giờ làm việc. Đây là chi tiết quan trọng khi thiết kế ca 8 tiếng cho dây chuyền: một ca 6:00–14:00 có 30 phút nghỉ giữa ca vẫn được tính đủ 8 giờ làm việc."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Lao động nữ và các nhóm được bảo vệ",
+        "text": "BLLĐ 2019 Điều 137 không cho phép sử dụng lao động nữ mang thai từ tháng thứ 7 (hoặc tháng thứ 6 khi làm việc ở vùng sâu, vùng xa, biên giới, hải đảo) và lao động nuôi con dưới 12 tháng tuổi làm việc ban đêm, làm thêm giờ, đi công tác xa, trừ khi người lao động đồng ý trong một số trường hợp theo luật. Người chưa thành niên có giới hạn giờ làm việc riêng. Bảng phân ca cần có cơ chế đánh dấu các trường hợp này."
+      },
+      {
+        "type": "h2",
+        "text": "2. Mô hình ca cho nhà máy"
+      },
+      {
+        "type": "h3",
+        "text": "2.1. Một ca hoặc hai ca"
+      },
+      {
+        "type": "p",
+        "text": "Nhà máy chạy 8–16 giờ mỗi ngày thường dùng một ca hành chính hoặc hai ca 6:00–14:00 và 14:00–22:00. Hai ca này không có giờ làm việc ban đêm, nên không phát sinh phụ cấp làm đêm, nhưng cần đảm bảo thời gian nghỉ chuyển ca ít nhất 12 giờ khi người lao động đổi từ ca chiều sang ca sáng."
+      },
+      {
+        "type": "h3",
+        "text": "2.2. Ba ca liên tục và mô hình bốn kíp"
+      },
+      {
+        "type": "p",
+        "text": "Dây chuyền chạy 24/7 cần 168 giờ vận hành mỗi tuần cho mỗi vị trí. Nếu mỗi người làm tối đa 48 giờ bình thường/tuần, cần ít nhất 168 / 48 = 3,5 người cho mỗi vị trí; vì không thể chia nửa người, mô hình phổ biến là bốn kíp luân phiên ba ca."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kíp",
+          "Ngày 1–2",
+          "Ngày 3–4",
+          "Ngày 5–6",
+          "Ngày 7–8"
+        ],
+        "rows": [
+          [
+            "A",
+            "Ca sáng 6:00–14:00",
+            "Ca chiều 14:00–22:00",
+            "Ca đêm 22:00–6:00",
+            "Nghỉ"
+          ],
+          [
+            "B",
+            "Nghỉ",
+            "Ca sáng",
+            "Ca chiều",
+            "Ca đêm"
+          ],
+          [
+            "C",
+            "Ca đêm",
+            "Nghỉ",
+            "Ca sáng",
+            "Ca chiều"
+          ],
+          [
+            "D",
+            "Ca chiều",
+            "Ca đêm",
+            "Nghỉ",
+            "Ca sáng"
+          ]
+        ],
+        "caption": "Ví dụ chu kỳ 8 ngày của mô hình 3 ca 4 kíp"
+      },
+      {
+        "type": "p",
+        "text": "Trong chu kỳ 8 ngày, mỗi kíp làm 6 ca × 8 giờ = 48 giờ, tức bình quân 42 giờ/tuần, dưới giới hạn 48 giờ. Mỗi kíp có 2 ngày nghỉ liên tục sau ca đêm, đáp ứng yêu cầu nghỉ hằng tuần và nghỉ chuyển ca. Lưu ý chu kỳ này không trùng với tuần lịch, nên quy chế cần ghi rõ cách xác định ngày nghỉ hằng tuần và cách tính khi ngày lễ rơi vào ca của kíp."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: chi phí phụ cấp ca đêm"
+      },
+      {
+        "type": "p",
+        "text": "Công nhân có lương 6.000.000 đồng/tháng, ngày công chuẩn 26, 8 giờ/ngày. Đơn giá giờ = 6.000.000 / 26 / 8 = 28.846 đồng. Phụ cấp làm việc ban đêm ít nhất 30% (BLLĐ 2019 Điều 98 khoản 2): mỗi ca đêm 8 giờ được thêm 8 × 28.846 × 30% = 69.231 đồng. Với mô hình 4 kíp, mỗi người làm khoảng 7–8 ca đêm mỗi tháng, tức phụ cấp đêm khoảng 485.000–554.000 đồng/người/tháng. Với 200 công nhân, chi phí phụ cấp đêm khoảng 97–111 triệu đồng/tháng. Đây là con số cần đưa vào ngân sách trước khi quyết định chạy ca đêm."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Ca 12 tiếng",
+        "text": "Một số nhà máy dùng mô hình 2 ca 12 giờ. Theo BLLĐ 2019 Điều 105, giờ làm việc bình thường không quá 10 giờ/ngày khi quy định theo tuần, nên 2 giờ còn lại là làm thêm giờ, phải có sự đồng ý của người lao động, được trả theo hệ số làm thêm và tính vào giới hạn 40 giờ/tháng. Ca 12 giờ làm 26 ngày/tháng sẽ vượt giới hạn tăng ca; mô hình này chỉ khả thi khi số ngày làm việc trong tháng thấp hơn đáng kể."
+      },
+      {
+        "type": "h2",
+        "text": "3. Mô hình ca cho chuỗi bán lẻ và dịch vụ"
+      },
+      {
+        "type": "p",
+        "text": "Bán lẻ có đặc điểm ngược với nhà máy: lượng khách thay đổi mạnh theo giờ và theo ngày trong tuần. Thiết kế ca bắt đầu từ dữ liệu lưu lượng khách hoặc doanh thu theo giờ, không phải từ ca hành chính."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ca",
+          "Giờ",
+          "Số giờ làm việc",
+          "Mục đích"
+        ],
+        "rows": [
+          [
+            "Ca sáng",
+            "8:30–16:30 (nghỉ 30 phút)",
+            "8",
+            "Mở cửa, nhận hàng, trưng bày"
+          ],
+          [
+            "Ca chiều",
+            "14:00–22:00 (nghỉ 30 phút)",
+            "8",
+            "Phục vụ giờ cao điểm, đóng cửa"
+          ],
+          [
+            "Ca bán thời gian cao điểm",
+            "17:00–21:00",
+            "4",
+            "Tăng người giờ đông khách"
+          ],
+          [
+            "Ca cuối tuần",
+            "9:00–17:00 thứ Bảy, Chủ nhật",
+            "8",
+            "Bù lưu lượng cuối tuần"
+          ]
+        ],
+        "caption": "Ví dụ ca cho cửa hàng mở cửa 9:00–22:00"
+      },
+      {
+        "type": "p",
+        "text": "Khoảng 14:00–16:30 là thời gian gối đầu, dùng để bàn giao ca, kiểm tiền, đào tạo ngắn. Ca bán thời gian 4 giờ giúp tăng người vào giờ cao điểm mà không làm tăng chi phí cả ngày. Người làm không trọn thời gian được hưởng lương, quyền và nghĩa vụ như người làm trọn thời gian theo tỷ lệ thời gian làm việc (BLLĐ 2019 Điều 32), và nếu tiền lương tháng đạt mức tối thiểu theo quy định thì thuộc diện đóng BHXH bắt buộc theo Luật BHXH 2024 Điều 2."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: tính số người cần theo giờ"
+      },
+      {
+        "type": "p",
+        "text": "Một cửa hàng cần 3 người trong 9:00–17:00, 5 người trong 17:00–21:00 và 3 người trong 21:00–22:00, 7 ngày/tuần. Tổng nhu cầu = (8 × 3 + 4 × 5 + 1 × 3) × 7 = 47 × 7 = 329 giờ/tuần. Nếu mỗi nhân viên toàn thời gian làm 48 giờ/tuần và mỗi nhân viên bán thời gian làm 24 giờ/tuần, một phương án là 5 nhân viên toàn thời gian (240 giờ) cộng 4 nhân viên bán thời gian (96 giờ), tổng 336 giờ, dư 7 giờ cho nghỉ phép và đào tạo. Con số dư này thường được tăng lên 8–12% trong thực tế để bù nghỉ phép năm và nghỉ ốm."
+      },
+      {
+        "type": "h3",
+        "text": "Ca gãy và ca linh hoạt"
+      },
+      {
+        "type": "p",
+        "text": "Ca gãy là ca được chia thành hai đoạn trong ngày, ví dụ 10:00–14:00 và 17:00–21:00, phổ biến ở nhà hàng và cửa hàng có hai đỉnh khách. Mô hình này tiết kiệm nhân sự giờ thấp điểm nhưng kéo dài thời gian người lao động phải gắn với nơi làm việc. Khi áp dụng, quy chế nên ghi rõ khoảng nghỉ giữa hai đoạn không tính là giờ làm việc, tổng giờ làm bình thường trong ngày vẫn không quá 8 giờ, và có sự đồng ý của người lao động ngay khi giao kết hợp đồng. Ca linh hoạt, cho phép nhân viên chọn giờ bắt đầu trong một khung nhất định, phù hợp với bộ phận văn phòng của chuỗi bán lẻ hoặc nhà máy, giúp giảm đi muộn mà vẫn đảm bảo đủ giờ."
+      },
+      {
+        "type": "h2",
+        "text": "4. Quy tắc chấm công: từ dữ liệu thô đến ngày công"
+      },
+      {
+        "type": "p",
+        "text": "Máy chấm công chỉ ghi nhận thời điểm vào và ra; ngày công là kết quả áp dụng quy tắc lên dữ liệu đó. Quy tắc phải được viết thành văn bản trong nội quy hoặc quy chế, công bố cho người lao động."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quy tắc",
+          "Ví dụ quy định",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Khung giờ hợp lệ cho mỗi ca",
+            "Ca sáng ghi nhận vào từ 5:30, ra đến 14:30",
+            "Tránh lấy nhầm dữ liệu sang ca khác"
+          ],
+          [
+            "Đi muộn, về sớm",
+            "Quá 5 phút ghi nhận đi muộn; xử lý theo nội quy",
+            "Không trừ tiền như hình thức phạt"
+          ],
+          [
+            "Quên chấm công",
+            "Làm đơn giải trình có quản lý xác nhận trong 2 ngày làm việc",
+            "Giới hạn số lần mỗi tháng"
+          ],
+          [
+            "Ca gối ngày",
+            "Ca đêm 22:00–6:00 ghi công cho ngày bắt đầu ca",
+            "Thống nhất để không tính hai lần"
+          ],
+          [
+            "Làm thêm giờ",
+            "Chỉ tính khi có đơn tăng ca được duyệt trước",
+            "Giờ ở lại không có đơn không tự động là tăng ca"
+          ],
+          [
+            "Đổi ca",
+            "Hai nhân viên cùng vị trí đổi ca phải được quản lý duyệt",
+            "Kiểm tra nghỉ chuyển ca 12 giờ sau khi đổi"
+          ],
+          [
+            "Làm ngày lễ",
+            "Ghi nhận riêng để áp hệ số 300%",
+            "Kiểm tra nghỉ bù khi lễ trùng ngày nghỉ hằng tuần"
+          ]
+        ],
+        "caption": "Các quy tắc chấm công cần quy định rõ"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ca gối ngày là nguồn sai số phổ biến nhất",
+        "text": "Với ca 22:00–6:00, dữ liệu vào nằm ở ngày D và dữ liệu ra ở ngày D+1. Nếu hệ thống chấm công tính theo ngày lịch, một ca bị tách thành hai nửa và thường bị tính thiếu hoặc thừa. Hãy quy định rõ ca đêm thuộc ngày nào và kiểm tra lại ở tháng đầu áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "5. Tăng ca: kiểm soát từ khi lập lịch"
+      },
+      {
+        "type": "p",
+        "text": "Tăng ca nên được kiểm soát ngay từ khâu lập lịch, không phải khi tính lương. Ba điều kiện cần kiểm tra: có sự đồng ý của người lao động, không vượt giới hạn ngày, tháng, năm, và có đơn được duyệt. Doanh nghiệp áp dụng chế độ 300 giờ/năm phải thông báo cho cơ quan quản lý lao động theo Nghị định 145/2020 Điều 62."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thời điểm",
+          "Ban ngày",
+          "Ban đêm"
+        ],
+        "rows": [
+          [
+            "Ngày thường",
+            "150%",
+            "200% (210% nếu đã làm thêm ban ngày trước đó)"
+          ],
+          [
+            "Ngày nghỉ hằng tuần",
+            "200%",
+            "270%"
+          ],
+          [
+            "Ngày lễ, Tết, ngày nghỉ có hưởng lương",
+            "300% (chưa kể lương ngày lễ)",
+            "390%"
+          ]
+        ],
+        "caption": "Hệ số tiền làm thêm giờ áp dụng khi tính công"
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ: kiểm tra lũy kế tăng ca"
+      },
+      {
+        "type": "p",
+        "text": "Công nhân R thuộc ngành dệt may, doanh nghiệp đã thông báo áp dụng chế độ 300 giờ/năm. Đến cuối tháng 9, R đã làm thêm 245 giờ. Tháng 10 kế hoạch sản xuất cần thêm 45 giờ. Kiểm tra: giới hạn tháng là 40 giờ, nên tháng 10 chỉ được bố trí tối đa 40 giờ; lũy kế sẽ là 285 giờ, còn 15 giờ cho cả tháng 11 và 12. Nếu đơn hàng cuối năm cần nhiều hơn, doanh nghiệp phải tăng người hoặc điều chỉnh kế hoạch, không thể tăng ca thêm. Từ kỳ tính thuế 2026, tiền làm thêm giờ được miễn thuế TNCN theo Luật 109/2025/QH15; phần làm thêm vượt giới hạn luật cần đối chiếu Nghị định 253/2026, đây là thêm một lý do để không vượt giới hạn."
+      },
+      {
+        "type": "h2",
+        "text": "6. Ngày lễ, Tết và công bố lịch ca"
+      },
+      {
+        "type": "h3",
+        "text": "Bố trí ca vào ngày lễ, Tết"
+      },
+      {
+        "type": "p",
+        "text": "Bộ luật quy định 11 ngày nghỉ lễ, Tết hưởng nguyên lương: Tết Dương lịch 1 ngày, Tết Âm lịch 5 ngày, ngày Chiến thắng 30/4 1 ngày, Quốc tế Lao động 1/5 1 ngày, Quốc khánh 2 ngày (2/9 và một ngày liền kề), Giỗ Tổ Hùng Vương 10/3 âm lịch 1 ngày (BLLĐ 2019 Điều 112). Nhà máy chạy liên tục và cửa hàng mở cửa dịp Tết đều phải bố trí người làm vào những ngày này. Người làm việc vào ngày lễ được trả ít nhất 300% cho giờ làm, chưa kể tiền lương ngày lễ mà họ vẫn được hưởng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Thành tiền (đồng)"
+        ],
+        "rows": [
+          [
+            "Tiền lương ngày lễ được hưởng",
+            "8 × 28.846 × 100%",
+            "230.769"
+          ],
+          [
+            "Tiền làm việc vào ngày lễ, ban ngày",
+            "8 × 28.846 × 300%",
+            "692.308"
+          ],
+          [
+            "Tổng cho ngày làm việc",
+            "–",
+            "923.077"
+          ],
+          [
+            "Nếu ca đêm trong ngày lễ",
+            "8 × 28.846 × 390%, cộng lương ngày lễ",
+            "1.130.769"
+          ]
+        ],
+        "caption": "Ví dụ tiền lương một ngày làm việc mùng 2 Tết (đơn giá giờ 28.846 đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Vì chi phí cao, nhiều nhà máy lên kế hoạch bảo trì dây chuyền vào dịp Tết để giảm số người phải làm. Với cửa hàng, cách thường dùng là luân phiên công bằng: người làm Tết năm nay được ưu tiên nghỉ dịp lễ tiếp theo, và lịch được công bố sớm để nhân viên chủ động kế hoạch gia đình."
+      },
+      {
+        "type": "h3",
+        "text": "Công bố lịch ca"
+      },
+      {
+        "type": "p",
+        "text": "BLLĐ 2019 Điều 105 cho phép người sử dụng lao động quy định thời giờ làm việc theo ngày hoặc theo tuần nhưng phải thông báo cho người lao động biết. Trong thực tế, lịch ca nên được công bố ít nhất một tuần trước với ca luân phiên, và quy định rõ cách thay đổi lịch đột xuất. Lịch ổn định là một trong những yếu tố giữ chân lao động phổ thông hiệu quả nhất, đặc biệt ở bán lẻ, nơi tỷ lệ nghỉ việc thường cao."
+      },
+      {
+        "type": "h2",
+        "text": "7. Chọn phương thức chấm công"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phương thức",
+          "Phù hợp",
+          "Ưu điểm",
+          "Lưu ý"
+        ],
+        "rows": [
+          [
+            "Máy vân tay",
+            "Nhà máy, văn phòng cố định",
+            "Chi phí thấp, quen thuộc",
+            "Lỗi đọc với tay bị mòn, ướt; xếp hàng giờ cao điểm"
+          ],
+          [
+            "Nhận diện khuôn mặt",
+            "Nhà máy, cửa hàng",
+            "Không tiếp xúc, nhanh",
+            "Dữ liệu sinh trắc học cần bảo vệ chặt"
+          ],
+          [
+            "Ứng dụng di động có định vị",
+            "Nhân viên thị trường, nhiều điểm bán",
+            "Không cần thiết bị tại chỗ",
+            "Cần quy định giả mạo vị trí; chính sách thiết bị cá nhân"
+          ],
+          [
+            "Thẻ từ",
+            "Nhà máy lớn, khu vực kiểm soát ra vào",
+            "Kết hợp kiểm soát an ninh",
+            "Dễ chấm hộ nếu không có kiểm tra"
+          ],
+          [
+            "Bảng công thủ công",
+            "Doanh nghiệp rất nhỏ, công trình",
+            "Không cần đầu tư",
+            "Dễ sai, khó kiểm tra"
+          ]
+        ],
+        "caption": "So sánh phương thức chấm công"
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Dữ liệu sinh trắc học và vị trí",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (Luật 91/2025/QH15) có hiệu lực từ 01/01/2026. Dữ liệu khuôn mặt, vân tay và vị trí là loại dữ liệu cần mức bảo vệ cao; doanh nghiệp cần có cơ sở pháp lý, thông báo mục đích, giới hạn người truy cập và thời gian lưu trữ. Việc phân loại cụ thể và nghĩa vụ đi kèm nên được kiểm tra với văn bản hướng dẫn của luật."
+      },
+      {
+        "type": "h2",
+        "text": "8. Chống gian lận chấm công"
+      },
+      {
+        "type": "p",
+        "text": "Gian lận thường gặp gồm chấm công hộ, giả mạo vị trí, chấm công rồi rời nơi làm việc, và khai tăng ca không có thật. Các biện pháp hiệu quả thường kết hợp ba lớp:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Công nghệ: phương thức gắn với cá nhân (khuôn mặt, vân tay), giới hạn vùng định vị, ảnh chụp khi chấm công trên di động.",
+          "Quy trình: tăng ca phải có đơn duyệt trước; quản lý xác nhận bảng công hằng tuần; đối chiếu dữ liệu chấm công với dữ liệu sản xuất hoặc doanh thu.",
+          "Nội quy: hành vi gian lận chấm công được mô tả cụ thể kèm hình thức kỷ luật tương ứng, vì doanh nghiệp chỉ được xử lý hành vi đã quy định (BLLĐ 2019 Điều 127)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Không xử lý gian lận bằng cách phạt tiền hoặc trừ lương; đó là hành vi bị cấm. Thay vào đó, ngày công được tính theo thời gian làm việc thực tế đã xác minh, còn hành vi vi phạm được xử lý bằng hình thức kỷ luật hợp pháp."
+      },
+      {
+        "type": "h2",
+        "text": "9. Quy trình chốt công hằng tháng"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khóa lịch ca",
+            "text": "Chốt lịch ca thực tế của tháng sau khi đã cập nhật đổi ca được duyệt."
+          },
+          {
+            "title": "Ghép dữ liệu",
+            "text": "Ghép dữ liệu chấm công với lịch ca theo khung giờ hợp lệ, xử lý ca gối ngày."
+          },
+          {
+            "title": "Xử lý ngoại lệ",
+            "text": "Đi muộn, về sớm, quên chấm công, vắng mặt; đối chiếu với đơn nghỉ phép, đơn giải trình."
+          },
+          {
+            "title": "Tính giờ đặc biệt",
+            "text": "Giờ làm đêm, tăng ca theo từng loại, giờ làm ngày lễ."
+          },
+          {
+            "title": "Kiểm tra giới hạn",
+            "text": "Lũy kế tăng ca theo tháng và năm; người thuộc diện không được làm đêm, làm thêm."
+          },
+          {
+            "title": "Quản lý xác nhận",
+            "text": "Trưởng bộ phận xác nhận bảng công; nhân viên được xem và phản hồi trong thời hạn quy định."
+          },
+          {
+            "title": "Chuyển sang tính lương",
+            "text": "Khóa bảng công và chuyển dữ liệu ngày công, giờ đặc biệt cho bảng lương."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mẫu bảng chấm công tháng (Excel) và Mẫu phiếu đề nghị làm thêm giờ trong thư viện Biểu mẫu nhân sự có thể dùng cho doanh nghiệp chưa có hệ thống. Công cụ Tính tiền làm thêm giờ giúp kiểm tra nhanh từng trường hợp."
+      },
+      {
+        "type": "h2",
+        "text": "10. Mười lỗi thiết kế ca và chấm công thường gặp"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Ca 12 giờ làm đủ tháng, vượt giới hạn tăng ca 40 giờ/tháng.",
+          "Không tính nghỉ giữa ca vào giờ làm việc với ca liên tục từ 6 giờ.",
+          "Đổi ca không kiểm tra nghỉ chuyển ca ít nhất 12 giờ.",
+          "Không có ngày nghỉ hằng tuần rõ ràng trong mô hình luân phiên.",
+          "Ca đêm bị tính sai do tách theo ngày lịch.",
+          "Tính giờ ở lại muộn thành tăng ca mà không có đơn được duyệt, hoặc ngược lại không trả tiền cho tăng ca thực tế đã được yêu cầu.",
+          "Không theo dõi lũy kế tăng ca năm, đến quý 4 mới phát hiện vượt giới hạn.",
+          "Bố trí lao động nữ mang thai từ tháng thứ 7 hoặc nuôi con dưới 12 tháng làm ca đêm.",
+          "Phạt tiền khi đi muộn, quên chấm công.",
+          "Thu thập dữ liệu khuôn mặt, vị trí mà không thông báo mục đích và giới hạn truy cập."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "11. Checklist thiết kế ca và chấm công"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Xác định nhu cầu vận hành theo giờ và theo ngày trong tuần.",
+          "Chọn mô hình ca, kiểm tra giờ bình thường, nghỉ giữa ca, nghỉ chuyển ca, nghỉ hằng tuần.",
+          "Tính số người cần và chi phí phụ cấp đêm, tăng ca, ngày lễ.",
+          "Viết quy tắc chấm công: khung giờ, ca gối ngày, đi muộn, quên chấm công, đổi ca, tăng ca.",
+          "Đưa quy tắc vào nội quy hoặc quy chế, phổ biến cho người lao động.",
+          "Chọn phương thức chấm công, đánh giá yêu cầu bảo vệ dữ liệu cá nhân.",
+          "Thiết lập theo dõi lũy kế tăng ca và các nhóm được bảo vệ.",
+          "Chạy thử một tháng, so sánh kết quả với cách tính cũ, điều chỉnh trước khi áp dụng chính thức."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "12. Thực hiện trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Thiết kế ca chỉ phát huy tác dụng khi lịch ca, dữ liệu chấm công và đơn từ nằm cùng một nơi. Trên HrOnline, module ca làm việc cho phép thiết lập ca và xếp lịch; module chấm công ghi nhận dữ liệu từ nhiều phương thức và đối chiếu với lịch ca; đơn từ như nghỉ phép, tăng ca, giải trình chấm công, đổi ca đi qua quy trình duyệt; nhân viên chấm công, xem lịch và gửi đơn trên mobile app; dữ liệu công sau khi chốt là đầu vào cho tính lương. Cách thiết lập phù hợp với từng nhà máy, cửa hàng sẽ được trao đổi trong buổi demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Đọc tiếp",
+        "text": "Các bài chuyên sâu: cách xếp ca làm việc, quản lý tăng ca theo giới hạn luật, cách tính lương ca đêm, phần mềm nhân sự cho ngành sản xuất và cho chuỗi bán lẻ. Thông tin mang tính tham khảo; hãy đối chiếu văn bản gốc khi áp dụng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Một ca làm việc tối đa bao nhiêu giờ?",
+        "a": "Giờ làm việc bình thường không quá 8 giờ/ngày; nếu doanh nghiệp quy định theo tuần thì không quá 10 giờ/ngày và 48 giờ/tuần (BLLĐ 2019 Điều 105). Giờ vượt mức này là làm thêm giờ, phải có sự đồng ý và tuân thủ giới hạn."
+      },
+      {
+        "q": "Nghỉ giữa ca bao nhiêu phút là đúng luật?",
+        "a": "Ít nhất 30 phút liên tục khi làm việc từ 6 giờ/ngày, ít nhất 45 phút liên tục nếu làm việc ban đêm; với ca liên tục từ 6 giờ trở lên, thời gian nghỉ giữa giờ được tính vào giờ làm việc (BLLĐ 2019 Điều 109)."
+      },
+      {
+        "q": "Ca đêm được phụ cấp bao nhiêu?",
+        "a": "Làm việc vào ban đêm (22 giờ đến 6 giờ) được trả thêm ít nhất 30% tiền lương của công việc làm ban ngày (BLLĐ 2019 Điều 98 khoản 2). Nếu làm thêm giờ vào ban đêm, áp dụng thêm các hệ số làm thêm theo Nghị định 145/2020 Điều 57."
+      },
+      {
+        "q": "Đổi ca cần lưu ý gì?",
+        "a": "Người lao động làm theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác (BLLĐ 2019 Điều 110). Mỗi lần đổi ca cần được duyệt và kiểm tra khoảng nghỉ này."
+      },
+      {
+        "q": "Giới hạn tăng ca mỗi tháng là bao nhiêu?",
+        "a": "Không quá 40 giờ/tháng, không quá 200 giờ/năm; tối đa 300 giờ/năm với một số ngành như dệt may, da giày, điện tử, chế biến nông lâm thủy sản và phải thông báo cho cơ quan quản lý lao động (BLLĐ 2019 Điều 107; Nghị định 145/2020)."
+      },
+      {
+        "q": "Có được trừ tiền khi nhân viên quên chấm công không?",
+        "a": "Không được phạt tiền thay cho kỷ luật (BLLĐ 2019 Điều 127). Doanh nghiệp nên có quy trình giải trình có xác nhận của quản lý và xử lý vi phạm lặp lại theo nội quy."
+      },
+      {
+        "q": "Ngày lễ trùng ngày nghỉ hằng tuần thì xử lý thế nào?",
+        "a": "Theo BLLĐ 2019 Điều 112, nếu ngày nghỉ lễ, Tết trùng vào ngày nghỉ hằng tuần thì người lao động được nghỉ bù vào ngày làm việc kế tiếp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "vietnam-shift-and-attendance-design-guide-factories-retail",
+    "title": "Designing shifts and attendance for factories and retail in Vietnam",
+    "description": "A shift and attendance design guide for Vietnam: hour limits, breaks, night work, 3-shift 4-crew rotation, retail split shifts, overtime, timekeeping rules and fraud control.",
+    "metaTitle": "Shift and attendance design for factories and retail",
+    "metaDescription": "Shift and attendance design for Vietnam: hour limits, breaks, night work, 3-shift 4-crew rotation, retail split shifts, overtime and fraud control.",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 11,
+    "body": [
+      {
+        "type": "p",
+        "text": "The plant manager needs the line running 24 hours. The store chain manager needs enough people between 6 and 9 p.m. when customers peak. Employees need stable schedules, enough rest and correct pay for night and holiday shifts. HR sits in the middle and, at month end, gathers data from time clocks, handwritten rosters and shift-swap messages to calculate attendance. When shift design ignores the law and timekeeping, every payroll becomes a bug fix: overtime without requests, cross-midnight shifts counted wrongly, swaps not recorded."
+      },
+      {
+        "type": "p",
+        "text": "This guide helps HR and operations design shifts and timekeeping from scratch: first the legal frame for working time, then common shift models for factories and retail, headcount calculation, timekeeping rules, exceptions and fraud control. Each part cites the Labour Code 2019 and Decree 145/2020/ND-CP and includes worked numbers. Figures are current to December 2026."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Shift design is cost design",
+        "text": "Every choice, whether to run nights, how long shifts are, whether shifts overlap, drives allowance, overtime and hiring costs. Cost it before choosing a model."
+      },
+      {
+        "type": "h2",
+        "text": "1. The legal frame for working and rest time"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Topic",
+          "Rule",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Normal hours",
+            "At most 8 per day and 48 per week; with a weekly regime, at most 10 per day",
+            "Labour Code Article 105"
+          ],
+          [
+            "Night work",
+            "22:00 to 06:00 the next morning",
+            "Article 106"
+          ],
+          [
+            "Breaks",
+            "At least 30 consecutive minutes when working 6 hours a day or more; at least 45 minutes for night work",
+            "Article 109"
+          ],
+          [
+            "Rest between shifts",
+            "At least 12 hours before moving to another shift",
+            "Article 110"
+          ],
+          [
+            "Weekly rest",
+            "At least 24 consecutive hours a week; if not possible weekly, an average of at least 4 days a month",
+            "Article 111"
+          ],
+          [
+            "Overtime",
+            "At most 50% of normal daily hours (12 hours a day total with a weekly regime), 40 hours a month, 200 hours a year (300 for permitted sectors)",
+            "Article 107; Decree 145/2020 Articles 59–62"
+          ],
+          [
+            "Public holidays",
+            "11 paid days; a holiday on a weekly rest day gives a substitute day off",
+            "Article 112"
+          ]
+        ],
+        "caption": "Limits to build into shift design"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 109, for continuous shifts of 6 hours or more the break counts as working time. This matters for 8-hour line shifts: a 06:00–14:00 shift with a 30-minute break still counts as 8 working hours."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Women and protected groups",
+        "text": "Labour Code Article 137 prohibits assigning night work, overtime or long business trips to women pregnant from the 7th month (or the 6th month in remote, border or island areas) and to employees raising a child under 12 months, except where the employee agrees in certain cases set by law. Minors have their own hour limits. Rosters need a way to flag these cases."
+      },
+      {
+        "type": "h2",
+        "text": "2. Shift models for factories"
+      },
+      {
+        "type": "h3",
+        "text": "2.1. One or two shifts"
+      },
+      {
+        "type": "p",
+        "text": "Plants running 8–16 hours a day usually use one day shift or two shifts, 06:00–14:00 and 14:00–22:00. Neither includes night hours, so no night premium arises, but the 12-hour rest between shifts must hold when someone moves from the afternoon to the morning shift."
+      },
+      {
+        "type": "h3",
+        "text": "2.2. Three continuous shifts and the four-crew model"
+      },
+      {
+        "type": "p",
+        "text": "A 24/7 line needs 168 operating hours a week per position. If each person works at most 48 normal hours a week, each position needs at least 168 / 48 = 3.5 people; since half a person is impossible, the common model is four crews rotating three shifts."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Crew",
+          "Days 1–2",
+          "Days 3–4",
+          "Days 5–6",
+          "Days 7–8"
+        ],
+        "rows": [
+          [
+            "A",
+            "Morning 06:00–14:00",
+            "Afternoon 14:00–22:00",
+            "Night 22:00–06:00",
+            "Off"
+          ],
+          [
+            "B",
+            "Off",
+            "Morning",
+            "Afternoon",
+            "Night"
+          ],
+          [
+            "C",
+            "Night",
+            "Off",
+            "Morning",
+            "Afternoon"
+          ],
+          [
+            "D",
+            "Afternoon",
+            "Night",
+            "Off",
+            "Morning"
+          ]
+        ],
+        "caption": "Example 8-day cycle for 3 shifts, 4 crews"
+      },
+      {
+        "type": "p",
+        "text": "In each 8-day cycle every crew works 6 shifts × 8 hours = 48 hours, an average of 42 hours a week, below the 48-hour limit. Each crew has 2 consecutive days off after nights, meeting weekly rest and rest-between-shift rules. The cycle does not match the calendar week, so the policy must state how weekly rest days are defined and how holidays falling on a crew's shift are handled."
+      },
+      {
+        "type": "h3",
+        "text": "Example: the cost of night premiums"
+      },
+      {
+        "type": "p",
+        "text": "A worker earns VND 6,000,000 a month, 26 standard days, 8 hours a day. Hourly rate = 6,000,000 / 26 / 8 = 28,846. Night work earns at least 30% more (Labour Code Article 98(2)): each 8-hour night shift adds 8 × 28,846 × 30% = 69,231. In the 4-crew model each person works about 7–8 night shifts a month, so the night premium is about 485,000–554,000 per person per month. For 200 workers, that is about 97–111 million a month, a figure to budget before deciding to run nights."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "12-hour shifts",
+        "text": "Some plants run two 12-hour shifts. Under Labour Code Article 105 normal hours may not exceed 10 a day with a weekly regime, so the remaining 2 hours are overtime: employee consent, overtime rates and the 40-hour monthly cap apply. Twelve-hour shifts on 26 days a month exceed the overtime cap; the model only works with far fewer working days a month."
+      },
+      {
+        "type": "h2",
+        "text": "3. Shift models for retail and services"
+      },
+      {
+        "type": "p",
+        "text": "Retail is the opposite of a factory: traffic varies sharply by hour and weekday. Shift design starts from footfall or sales by hour, not office hours."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Shift",
+          "Hours",
+          "Working hours",
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "Morning",
+            "08:30–16:30 (30-minute break)",
+            "8",
+            "Opening, receiving goods, merchandising"
+          ],
+          [
+            "Afternoon",
+            "14:00–22:00 (30-minute break)",
+            "8",
+            "Peak service, closing"
+          ],
+          [
+            "Part-time peak",
+            "17:00–21:00",
+            "4",
+            "Extra staff at peak"
+          ],
+          [
+            "Weekend",
+            "09:00–17:00 Saturday, Sunday",
+            "8",
+            "Weekend traffic"
+          ]
+        ],
+        "caption": "Example shifts for a store open 09:00–22:00"
+      },
+      {
+        "type": "p",
+        "text": "14:00–16:30 is the overlap for shift handover, cash counts and short training. A 4-hour part-time shift adds staff at peak without adding cost all day. Part-time workers receive pay, rights and duties as full-time workers in proportion to time worked (Labour Code Article 32), and if monthly pay reaches the prescribed minimum they are covered by compulsory social insurance under SI Law 2024 Article 2."
+      },
+      {
+        "type": "h3",
+        "text": "Example: headcount from hourly demand"
+      },
+      {
+        "type": "p",
+        "text": "A store needs 3 people from 09:00–17:00, 5 from 17:00–21:00 and 3 from 21:00–22:00, 7 days a week. Demand = (8 × 3 + 4 × 5 + 1 × 3) × 7 = 47 × 7 = 329 hours a week. If full-timers work 48 hours and part-timers 24 hours a week, one option is 5 full-timers (240 hours) plus 4 part-timers (96 hours), 336 hours in total, with 7 hours spare for leave and training. In practice the buffer is usually raised to 8–12% to cover annual and sick leave."
+      },
+      {
+        "type": "h3",
+        "text": "Split and flexible shifts"
+      },
+      {
+        "type": "p",
+        "text": "A split shift has two parts in a day, e.g. 10:00–14:00 and 17:00–21:00, common in restaurants and stores with two peaks. It saves staff in quiet hours but ties employees to the workplace for longer. If used, the policy should state that the gap is not working time, total normal hours stay within 8 a day, and the employee agreed at contract signing. Flexible shifts, where employees choose a start time within a window, suit office teams in retail chains or plants and reduce lateness while keeping full hours."
+      },
+      {
+        "type": "h2",
+        "text": "4. Timekeeping rules: from raw data to working days"
+      },
+      {
+        "type": "p",
+        "text": "Time clocks only record in and out times; working days result from applying rules to that data. Rules must be written in the work rules or a policy and published to employees."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Rule",
+          "Example",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Valid window per shift",
+            "Morning shift accepts clock-in from 05:30 and clock-out until 14:30",
+            "Avoids assigning data to the wrong shift"
+          ],
+          [
+            "Late arrival, early leave",
+            "Over 5 minutes is recorded as late; handled under the work rules",
+            "No money deductions as penalties"
+          ],
+          [
+            "Missed clock-in",
+            "Explanation with manager confirmation within 2 working days",
+            "Limit per month"
+          ],
+          [
+            "Cross-midnight shift",
+            "A 22:00–06:00 shift is credited to the start date",
+            "Agree it so nothing is counted twice"
+          ],
+          [
+            "Overtime",
+            "Counted only with a pre-approved request",
+            "Staying late without a request is not automatically overtime"
+          ],
+          [
+            "Shift swaps",
+            "Swaps between staff in the same role need manager approval",
+            "Check the 12-hour rest after the swap"
+          ],
+          [
+            "Holiday work",
+            "Recorded separately for the 300% rate",
+            "Check substitute days when a holiday falls on a rest day"
+          ]
+        ],
+        "caption": "Timekeeping rules to define"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Cross-midnight shifts are the most common error",
+        "text": "For a 22:00–06:00 shift, clock-in is on day D and clock-out on D+1. If the system works by calendar day, the shift is split in two and usually under- or over-counted. Define which day a night shift belongs to and check it in the first month."
+      },
+      {
+        "type": "h2",
+        "text": "5. Overtime: control it when scheduling"
+      },
+      {
+        "type": "p",
+        "text": "Control overtime when building the schedule, not when running payroll. Check three conditions: employee consent, daily, monthly and yearly limits, and an approved request. Employers using the 300-hour regime must notify the labour authority under Decree 145/2020 Article 62."
+      },
+      {
+        "type": "table",
+        "head": [
+          "When",
+          "Daytime",
+          "Night"
+        ],
+        "rows": [
+          [
+            "Normal day",
+            "150%",
+            "200% (210% after daytime overtime)"
+          ],
+          [
+            "Weekly rest day",
+            "200%",
+            "270%"
+          ],
+          [
+            "Public holiday or paid leave day",
+            "300% (excluding holiday pay)",
+            "390%"
+          ]
+        ],
+        "caption": "Overtime multipliers for timekeeping"
+      },
+      {
+        "type": "h3",
+        "text": "Example: checking cumulative overtime"
+      },
+      {
+        "type": "p",
+        "text": "Worker R is in garments, and the employer has notified the 300-hour regime. By the end of September R has 245 overtime hours. October's plan needs 45 more. Check: the monthly cap is 40, so October allows at most 40; the total becomes 285, leaving 15 hours for November and December combined. If year-end orders need more, the employer must add staff or change the plan; more overtime is not an option. From tax year 2026 overtime pay is PIT-exempt under Law 109/2025/QH15; overtime beyond legal limits should be checked against Decree 253/2026, one more reason not to exceed them."
+      },
+      {
+        "type": "h2",
+        "text": "6. Public holidays, Tet and publishing rosters"
+      },
+      {
+        "type": "h3",
+        "text": "Scheduling on public holidays and Tet"
+      },
+      {
+        "type": "p",
+        "text": "The Code provides 11 paid holidays: New Year 1 day, Lunar New Year 5 days, 30 April 1 day, 1 May 1 day, National Day 2 days (2 September and an adjacent day), Hung Kings' Commemoration on 10/3 lunar 1 day (Labour Code Article 112). Continuous plants and stores open over Tet must staff these days. Holiday hours are paid at least 300%, on top of the holiday pay employees receive anyway."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount (VND)"
+        ],
+        "rows": [
+          [
+            "Holiday pay received",
+            "8 × 28,846 × 100%",
+            "230,769"
+          ],
+          [
+            "Pay for working the holiday, daytime",
+            "8 × 28,846 × 300%",
+            "692,308"
+          ],
+          [
+            "Total for the day",
+            "–",
+            "923,077"
+          ],
+          [
+            "If a night shift on the holiday",
+            "8 × 28,846 × 390%, plus holiday pay",
+            "1,130,769"
+          ]
+        ],
+        "caption": "Example pay for working the second day of Tet (hourly rate VND 28,846)"
+      },
+      {
+        "type": "p",
+        "text": "Because of the cost, many plants schedule line maintenance over Tet to reduce staffing. Stores often rotate fairly: those working Tet this year get priority off at the next holiday, and the roster is published early so employees can plan family time."
+      },
+      {
+        "type": "h3",
+        "text": "Publishing the roster"
+      },
+      {
+        "type": "p",
+        "text": "Labour Code Article 105 lets employers set working time by day or week but requires informing employees. In practice, publish rotating rosters at least a week ahead and define how urgent changes are made. Stable schedules are one of the most effective ways to retain entry-level staff, especially in retail where turnover tends to be high."
+      },
+      {
+        "type": "h2",
+        "text": "7. Choosing a timekeeping method"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Suits",
+          "Advantage",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Fingerprint reader",
+            "Plants, fixed offices",
+            "Low cost, familiar",
+            "Read errors with worn or wet fingers; queues at peak"
+          ],
+          [
+            "Face recognition",
+            "Plants, stores",
+            "Contactless, fast",
+            "Biometric data needs strong protection"
+          ],
+          [
+            "Mobile app with location",
+            "Field staff, many sales points",
+            "No on-site device",
+            "Rules on location spoofing; personal-device policy"
+          ],
+          [
+            "Card reader",
+            "Large plants, access-controlled areas",
+            "Combines security control",
+            "Buddy punching without checks"
+          ],
+          [
+            "Manual sheets",
+            "Very small firms, construction sites",
+            "No investment",
+            "Error-prone, hard to verify"
+          ]
+        ],
+        "caption": "Timekeeping methods compared"
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Biometric and location data",
+        "text": "The Personal Data Protection Law 2025 (Law 91/2025/QH15) took effect on 1 January 2026. Face, fingerprint and location data need a high level of protection; employers need a legal basis, a purpose notice, limited access and retention periods. Check the precise classification and related duties against the law's implementing guidance."
+      },
+      {
+        "type": "h2",
+        "text": "8. Preventing timekeeping fraud"
+      },
+      {
+        "type": "p",
+        "text": "Common fraud includes buddy punching, location spoofing, clocking in then leaving, and claiming overtime that did not happen. Effective measures combine three layers:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Technology: person-bound methods (face, fingerprint), geofences, a photo when clocking in on mobile.",
+          "Process: overtime only with pre-approved requests; weekly manager sign-off; matching attendance with production or sales data.",
+          "Work rules: timekeeping fraud described specifically with corresponding disciplinary forms, since employers may only discipline conduct set out in the rules (Labour Code Article 127)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Do not respond to fraud with fines or pay deductions; that is prohibited. Credit working time by verified actual work, and handle the misconduct with lawful disciplinary forms."
+      },
+      {
+        "type": "h2",
+        "text": "9. The monthly attendance closing process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Lock the roster",
+            "text": "Fix the month's actual roster after approved swaps are applied."
+          },
+          {
+            "title": "Match the data",
+            "text": "Match clock data with the roster by valid windows; handle cross-midnight shifts."
+          },
+          {
+            "title": "Handle exceptions",
+            "text": "Lateness, early leave, missed clock-ins, absences; match with leave requests and explanations."
+          },
+          {
+            "title": "Calculate special hours",
+            "text": "Night hours, overtime by type, holiday hours."
+          },
+          {
+            "title": "Check limits",
+            "text": "Cumulative monthly and yearly overtime; people barred from night work or overtime."
+          },
+          {
+            "title": "Manager sign-off",
+            "text": "Department heads confirm the timesheet; employees view and respond within the set period."
+          },
+          {
+            "title": "Hand over to payroll",
+            "text": "Lock the timesheet and pass working days and special hours to payroll."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The Monthly timesheet template (Excel) and the Overtime request form in the HR templates library work for companies without a system. The Overtime pay calculator checks individual cases quickly."
+      },
+      {
+        "type": "h2",
+        "text": "10. Ten common shift and timekeeping mistakes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Twelve-hour shifts every working day, exceeding the 40-hour monthly overtime cap.",
+          "Not counting breaks as working time on continuous shifts of 6 hours or more.",
+          "Shift swaps without checking the 12-hour rest.",
+          "No clear weekly rest day in rotating models.",
+          "Night shifts miscounted because they are split by calendar day.",
+          "Treating staying late as overtime without an approved request, or not paying overtime that was actually requested.",
+          "Not tracking annual overtime and discovering the breach in Q4.",
+          "Assigning night shifts to women pregnant from the 7th month or raising a child under 12 months.",
+          "Fining lateness or missed clock-ins.",
+          "Collecting face or location data without a purpose notice and access limits."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "11. Shift and timekeeping design checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Define operating demand by hour and weekday.",
+          "Choose a shift model; check normal hours, breaks, rest between shifts, weekly rest.",
+          "Calculate headcount and the cost of night, overtime and holiday premiums.",
+          "Write timekeeping rules: windows, cross-midnight shifts, lateness, missed clock-ins, swaps, overtime.",
+          "Put the rules in the work rules or a policy and brief employees.",
+          "Choose timekeeping methods and assess personal data protection needs.",
+          "Set up tracking of cumulative overtime and protected groups.",
+          "Pilot for a month, compare results with the old method, adjust before going live."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "12. Doing it in HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Shift design only works when rosters, attendance data and requests live in one place. In HrOnline, the shifts module sets up shifts and builds rosters; the attendance module records data from several methods and matches it to the roster; requests such as leave, overtime, attendance corrections and swaps go through approval workflows; employees clock in, view rosters and submit requests in the mobile app; the closed timesheet feeds payroll. Setup for each plant or store is discussed in a demo."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Read next",
+        "text": "In-depth articles: scheduling employee shifts, managing overtime within legal limits, calculating night-shift pay, HR software for manufacturing and for retail chains. This guide is for reference; check the original texts when applying it."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the maximum length of a shift?",
+        "a": "Normal hours are at most 8 a day; with a weekly regime, at most 10 a day and 48 a week (Labour Code Article 105). Hours beyond that are overtime and require consent and compliance with the caps."
+      },
+      {
+        "q": "How long must breaks be?",
+        "a": "At least 30 consecutive minutes when working 6 hours a day or more, at least 45 minutes for night work; on continuous shifts of 6 hours or more, the break counts as working time (Labour Code Article 109)."
+      },
+      {
+        "q": "What is the night premium?",
+        "a": "Night work (22:00 to 06:00) earns at least 30% more than daytime pay (Labour Code Article 98(2)). Night overtime adds the overtime multipliers under Decree 145/2020 Article 57."
+      },
+      {
+        "q": "What should be checked when swapping shifts?",
+        "a": "Shift workers must have at least 12 hours' rest before moving to another shift (Labour Code Article 110). Every swap should be approved and checked for this rest."
+      },
+      {
+        "q": "What is the monthly overtime cap?",
+        "a": "At most 40 hours a month and 200 a year; up to 300 a year in sectors such as garments, footwear, electronics and agri-seafood processing, with notification to the labour authority (Labour Code Article 107; Decree 145/2020)."
+      },
+      {
+        "q": "Can pay be deducted for a missed clock-in?",
+        "a": "Fines in place of discipline are prohibited (Labour Code Article 127). Use an explanation procedure confirmed by the manager and handle repeated violations under the work rules."
+      },
+      {
+        "q": "What if a public holiday falls on a weekly rest day?",
+        "a": "Under Labour Code Article 112, employees get a substitute day off on the next working day."
+      }
+    ]
+  }
+}

@@ -1,0 +1,812 @@
+{
+  "key": "ai-literacy-for-hr",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "aiCenter",
+  "modules": [
+    "training",
+    "ai"
+  ],
+  "related": [
+    "hr-digital-skills",
+    "technology-reshaping-hr",
+    "ai-automation-hr",
+    "chatgpt-prompts-for-hr"
+  ],
+  "vi": {
+    "slug": "ky-nang-ai-cho-hr",
+    "title": "Kỹ năng AI cho người làm nhân sự: lộ trình học 8 tuần",
+    "description": "Lộ trình 8 tuần học kỹ năng AI cho HR: mỗi tuần một chủ đề, thực hành trên công việc nhân sự thật, cách đo thời gian tiết kiệm và bảng tự đánh giá năng lực.",
+    "metaTitle": "Kỹ năng AI cho người làm nhân sự: lộ trình học 8 tuần",
+    "category": "ai",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trong buổi họp phòng, một chuyên viên C&B hỏi nhỏ: \"Chị ơi, AI có thay mình không?\". Cả phòng cười, nhưng ai cũng có chung nỗi lo. Ai cũng thấy bài đăng về công cụ AI mới mỗi ngày, đã thử vài lần, kết quả lúc hay lúc dở, rồi quay lại cách làm cũ vì không biết bắt đầu từ đâu và không có thời gian học bài bản."
+      },
+      {
+        "type": "p",
+        "text": "Nỗi lo bị thay thế thường đến từ việc không biết mình cần học gì. Người làm nhân sự không cần trở thành kỹ sư AI. Họ cần biết dùng AI cho công việc của chính mình, biết khi nào không nên tin AI, và biết bảo vệ dữ liệu nhân viên. Bài này đưa ra lộ trình tám tuần, mỗi tuần khoảng 2–3 giờ, với bài thực hành trên công việc HR thật và bảng tự đánh giá trước và sau."
+      },
+      {
+        "type": "h2",
+        "text": "AI có thay thế người làm nhân sự không"
+      },
+      {
+        "type": "p",
+        "text": "AI thay đổi công việc của HR, nhưng theo cách thay thế từng nhiệm vụ chứ không thay cả vai trò. Những việc soạn thảo, tổng hợp, tra cứu lặp lại sẽ nhanh hơn nhiều. Những việc cần phán đoán, đối thoại, chịu trách nhiệm pháp lý và xây dựng niềm tin thì vẫn cần con người, thậm chí quan trọng hơn khi phần việc giấy tờ giảm đi."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Loại nhiệm vụ",
+          "Ví dụ",
+          "AI ảnh hưởng thế nào"
+        ],
+        "rows": [
+          [
+            "Soạn thảo",
+            "JD, thông báo, email, chính sách nháp",
+            "Nhanh hơn rõ rệt; người duyệt vẫn cần"
+          ],
+          [
+            "Tổng hợp và phân tích",
+            "Góp ý khảo sát, báo cáo tháng, so sánh dữ liệu",
+            "Nhanh hơn; cần kiểm tra và ẩn danh"
+          ],
+          [
+            "Tra cứu quy định",
+            "Hỏi đáp chính sách nội bộ, quy định lao động",
+            "Hỗ trợ được nhưng dễ sai; luôn đối chiếu nguồn"
+          ],
+          [
+            "Tính toán",
+            "Công thức lương, thuế, bảo hiểm",
+            "AI giúp viết công thức; hệ thống tính lương chịu trách nhiệm tính"
+          ],
+          [
+            "Phán đoán về con người",
+            "Tuyển ai, đánh giá, kỷ luật, giữ chân",
+            "Không giao cho AI"
+          ],
+          [
+            "Quan hệ và đối thoại",
+            "Giải quyết khiếu nại, đàm phán, tư vấn nhân viên",
+            "Con người làm chính"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Lộ trình 8 tuần"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi tuần gồm khoảng 1 giờ học khái niệm và 1–2 giờ thực hành trên việc thật. Cuối tuần ghi lại kết quả và thời gian tiết kiệm được."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tuần",
+          "Chủ đề",
+          "Thực hành trên công việc HR",
+          "Đầu ra"
+        ],
+        "rows": [
+          [
+            "1",
+            "AI tạo sinh hoạt động thế nào, giới hạn và rủi ro",
+            "Hỏi cùng một câu về quy định lao động trên hai công cụ, so với văn bản gốc",
+            "Danh sách 5 lỗi AI hay mắc"
+          ],
+          [
+            "2",
+            "Cấu trúc prompt 5 phần",
+            "Viết lại 3 email, thông báo bạn soạn tuần trước bằng prompt có cấu trúc",
+            "3 prompt mẫu cho thư viện chung"
+          ],
+          [
+            "3",
+            "Bảo vệ dữ liệu cá nhân khi dùng AI",
+            "Phân loại 10 tài liệu HR theo bảng dữ liệu được và không được dán",
+            "Bảng phân loại dữ liệu của phòng"
+          ],
+          [
+            "4",
+            "AI trong tuyển dụng",
+            "Viết một JD theo quy trình 4 bước, chạy checklist thiên lệch",
+            "1 JD đã duyệt, 8 câu hỏi phỏng vấn"
+          ],
+          [
+            "5",
+            "AI cho đào tạo và truyền thông",
+            "Chuyển một quy trình nội bộ thành bài học 5 phút và 3 câu hỏi",
+            "1 bài học đã duyệt"
+          ],
+          [
+            "6",
+            "AI và Excel, phân tích dữ liệu",
+            "Viết 2 công thức mới bằng AI, kiểm thử với dữ liệu giả",
+            "2 công thức có dữ liệu kiểm thử"
+          ],
+          [
+            "7",
+            "Phân tích văn bản và khảo sát",
+            "Mã hóa chủ đề cho 50 góp ý đã ẩn danh, kiểm tra 10%",
+            "Bảng mã chủ đề"
+          ],
+          [
+            "8",
+            "Đo hiệu quả và quy trình làm việc mới",
+            "Tổng hợp thời gian tiết kiệm, chọn 3 việc đưa vào quy trình phòng",
+            "Đề xuất 3 thay đổi quy trình"
+          ]
+        ],
+        "caption": "Lộ trình tham khảo; điều chỉnh bài thực hành theo vai trò (tuyển dụng, C&B, đào tạo, HRBP)."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Học trên việc thật, không trên ví dụ mẫu",
+        "text": "Bài thực hành phải là việc bạn đang làm trong tuần đó. Học trên ví dụ mẫu thì dễ, nhưng không cho biết AI có thật sự giúp công việc của bạn hay không."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng tự đánh giá năng lực AI"
+      },
+      {
+        "type": "p",
+        "text": "Tự đánh giá trước tuần 1 và sau tuần 8. Thang 1–4: 1 chưa biết, 2 biết nhưng chưa dùng, 3 dùng được với hướng dẫn, 4 dùng thành thạo và hướng dẫn được người khác."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Năng lực",
+          "Mô tả mức 4",
+          "Trước",
+          "Sau"
+        ],
+        "rows": [
+          [
+            "Hiểu giới hạn của AI",
+            "Giải thích được vì sao AI có thể sai, bịa, thiên lệch và cách phát hiện",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Viết prompt",
+            "Viết prompt có vai trò, bối cảnh, ràng buộc, định dạng; lặp lại để cải thiện",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Bảo vệ dữ liệu",
+            "Phân loại dữ liệu đúng, ẩn danh trước khi dùng, biết công cụ nào được duyệt",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Kiểm tra kết quả",
+            "Có thói quen kiểm tra sự thật, cam kết, thiên lệch trước khi dùng",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Ứng dụng vào nghiệp vụ",
+            "Dùng AI cho ít nhất 3 việc định kỳ trong nghiệp vụ của mình",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Đo hiệu quả",
+            "Đo được thời gian tiết kiệm và chất lượng so với cách cũ",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Đánh giá công cụ",
+            "Đặt đúng câu hỏi khi nhà cung cấp giới thiệu tính năng AI",
+            "1–4",
+            "1–4"
+          ]
+        ],
+        "caption": "Ghi điểm thật vào cột Trước và Sau."
+      },
+      {
+        "type": "h2",
+        "text": "Đo thời gian tiết kiệm"
+      },
+      {
+        "type": "p",
+        "text": "Ghi lại mỗi lần dùng AI cho một việc: tên việc, thời gian ước tính nếu làm theo cách cũ, thời gian thực tế gồm cả kiểm tra, chất lượng so với cách cũ. Ví dụ sau là số liệu giả định của một chuyên viên trong tuần 8."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Việc",
+          "Cách cũ (phút)",
+          "Có AI, gồm kiểm tra (phút)",
+          "Chất lượng"
+        ],
+        "rows": [
+          [
+            "Soạn 4 thông báo nội bộ",
+            "120",
+            "50",
+            "Tương đương"
+          ],
+          [
+            "Viết JD và tin tuyển dụng",
+            "90",
+            "40",
+            "Tốt hơn, ít yêu cầu thừa"
+          ],
+          [
+            "Tổng hợp 80 góp ý khảo sát nhanh",
+            "180",
+            "70",
+            "Tương đương, nhất quán hơn"
+          ],
+          [
+            "Viết công thức Excel mới",
+            "60",
+            "25",
+            "Tương đương sau kiểm thử"
+          ],
+          [
+            "Tra cứu quy định trả lời nhân viên",
+            "30",
+            "35",
+            "Cần đối chiếu nguồn, không nhanh hơn"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Dòng cuối quan trọng: không phải việc nào AI cũng giúp. Tra cứu quy định thường không nhanh hơn vì phải đối chiếu văn bản gốc. Biết điều này cũng là một kỹ năng."
+      },
+      {
+        "type": "h2",
+        "text": "Những điều người làm nhân sự cần nắm về rủi ro"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Dữ liệu nhân viên và AI",
+        "text": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có hiệu lực từ 01/01/2026. Mọi việc dùng AI trên dữ liệu nhân viên, ứng viên phải có căn cứ xử lý và đúng mục đích. Việt Nam đang hoàn thiện quy định riêng về trí tuệ nhân tạo; HR nên theo dõi văn bản chính thức thay vì dựa vào thông tin chia sẻ trên mạng."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "AI có thể trích dẫn văn bản đã hết hiệu lực, ví dụ mức giảm trừ gia cảnh cũ hay biểu thuế 7 bậc.",
+          "AI có thể thiên lệch theo dữ liệu huấn luyện, nhất là trong tuyển dụng và đánh giá.",
+          "Quyết định về con người phải do người có thẩm quyền đưa ra, có lý do giải thích được.",
+          "Người gửi nội dung chịu trách nhiệm như khi tự viết."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Triển khai cho cả phòng nhân sự"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Cử một người điều phối",
+            "text": "Một thành viên theo dõi lộ trình, tổ chức buổi chia sẻ 30 phút mỗi tuần."
+          },
+          {
+            "title": "Thư viện prompt chung",
+            "text": "Mỗi tuần thêm prompt hiệu quả nhất vào thư viện, ghi người tạo và ngày."
+          },
+          {
+            "title": "Buổi chia sẻ cuối tuần",
+            "text": "Mỗi người kể một việc AI giúp và một việc AI làm sai."
+          },
+          {
+            "title": "Tổng kết tuần 8",
+            "text": "Gộp số liệu thời gian tiết kiệm, chọn 3 thay đổi quy trình đề xuất lên trưởng phòng."
+          },
+          {
+            "title": "Cập nhật chính sách sử dụng AI",
+            "text": "Đưa những gì học được vào chính sách chung của công ty."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Học công cụ thay vì học kỹ năng",
+            "Lạc hậu khi công cụ đổi",
+            "Học cấu trúc prompt, kiểm tra, bảo vệ dữ liệu"
+          ],
+          [
+            "Thực hành trên ví dụ mẫu",
+            "Không biết AI có giúp việc thật không",
+            "Thực hành trên việc của tuần"
+          ],
+          [
+            "Không đo thời gian",
+            "Không thuyết phục được cấp trên",
+            "Ghi lại trước và sau"
+          ],
+          [
+            "Tin AI về quy định",
+            "Trả lời sai cho nhân viên",
+            "Luôn đối chiếu văn bản gốc"
+          ],
+          [
+            "Học một mình",
+            "Bỏ dở, không lan tỏa",
+            "Học theo nhóm, chia sẻ hằng tuần"
+          ],
+          [
+            "Dán dữ liệu thật để thử",
+            "Rủi ro dữ liệu cá nhân",
+            "Dùng dữ liệu giả hoặc đã ẩn danh"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist sau 8 tuần"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã tự đánh giá trước và sau, thấy rõ năng lực tiến bộ ở đâu.",
+          "Có ít nhất 3 việc định kỳ dùng AI với quy trình kiểm tra rõ ràng.",
+          "Đóng góp ít nhất 5 prompt vào thư viện chung của phòng.",
+          "Có bảng phân loại dữ liệu và dùng đúng công cụ được duyệt.",
+          "Có số liệu thời gian tiết kiệm của bản thân.",
+          "Biết đặt câu hỏi khi đánh giá tính năng AI của nhà cung cấp."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Kỹ năng AI và phần mềm nhân sự"
+      },
+      {
+        "type": "p",
+        "text": "Khi AI được đưa vào phần mềm nhân sự, HR là người cấu hình, giám sát và duyệt các đề xuất. Định hướng của HROnline là các tác tử AI đề xuất và người có thẩm quyền quyết định. Những kỹ năng trong lộ trình này, như kiểm tra kết quả, bảo vệ dữ liệu, đặt câu hỏi đúng, chính là năng lực cần có để dùng các công cụ đó an toàn."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Người làm nhân sự có cần học lập trình để dùng AI không?",
+        "a": "Không. Phần lớn công việc chỉ cần viết prompt tốt, kiểm tra kết quả và bảo vệ dữ liệu. Biết Excel ở mức khá là đủ cho phần phân tích."
+      },
+      {
+        "q": "Nên học công cụ AI nào?",
+        "a": "Học kỹ năng trước, công cụ sau. Dùng công cụ được công ty duyệt. Kỹ năng viết prompt và kiểm tra áp dụng được cho hầu hết công cụ."
+      },
+      {
+        "q": "Mỗi tuần cần bao nhiêu thời gian?",
+        "a": "Khoảng 2–3 giờ: 1 giờ học khái niệm và 1–2 giờ thực hành trên việc thật."
+      },
+      {
+        "q": "Làm sao chứng minh với cấp trên rằng học AI có ích?",
+        "a": "Ghi lại thời gian trước và sau cho từng việc, kèm đánh giá chất lượng. Sau 8 tuần, tổng hợp thành một trang gửi trưởng phòng."
+      },
+      {
+        "q": "AI có giúp được việc tính lương không?",
+        "a": "AI giúp viết và giải thích công thức. Việc tính lương chính thức nên do hệ thống tính lương với tham số đã cấu hình và người kiểm tra thực hiện."
+      },
+      {
+        "q": "Nếu công ty chưa có chính sách AI thì sao?",
+        "a": "Đề xuất xây dựng chính sách trước khi dùng AI với dữ liệu nội bộ. Trong lúc chờ, chỉ dùng AI với nội dung công khai hoặc dữ liệu giả."
+      }
+    ]
+  },
+  "en": {
+    "slug": "ai-literacy-for-hr",
+    "title": "AI skills for HR professionals: an 8-week learning path",
+    "description": "An 8-week AI learning path for HR: one topic a week, practice on real HR work, a way to measure time saved and a self-assessment grid for AI capability.",
+    "metaTitle": "AI skills for HR professionals: an 8-week learning path",
+    "category": "ai",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In a team meeting a compensation and benefits specialist asks quietly: \"Will AI replace us?\" Everyone laughs, but everyone shares the worry. They see posts about new AI tools daily, have tried a few, got mixed results, and gone back to the old way because they do not know where to start or have time to learn properly."
+      },
+      {
+        "type": "p",
+        "text": "The fear of replacement usually comes from not knowing what to learn. HR people do not need to become AI engineers. They need to use AI for their own work, know when not to trust it and protect employee data. This article gives an eight-week path of about 2–3 hours a week, with practice on real HR tasks and a before-and-after self-assessment."
+      },
+      {
+        "type": "h2",
+        "text": "Will AI replace HR?"
+      },
+      {
+        "type": "p",
+        "text": "AI changes HR work by replacing tasks, not the whole role. Repetitive drafting, summarising and lookup become much faster. Work that needs judgement, dialogue, legal accountability and trust still needs people, and matters more as paperwork shrinks."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task type",
+          "Examples",
+          "How AI affects it"
+        ],
+        "rows": [
+          [
+            "Drafting",
+            "JDs, notices, emails, draft policies",
+            "Much faster; a reviewer is still needed"
+          ],
+          [
+            "Summarising and analysis",
+            "Survey comments, monthly reports, data comparisons",
+            "Faster; needs checking and anonymisation"
+          ],
+          [
+            "Looking up rules",
+            "Internal policy Q&A, labour rules",
+            "Helpful but error-prone; always check sources"
+          ],
+          [
+            "Calculation",
+            "Pay, tax and insurance formulas",
+            "AI helps write formulas; the payroll system does the calculation"
+          ],
+          [
+            "Judgements about people",
+            "Who to hire, reviews, discipline, retention",
+            "Not for AI"
+          ],
+          [
+            "Relationships and dialogue",
+            "Complaints, negotiation, employee counselling",
+            "People lead"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The 8-week path"
+      },
+      {
+        "type": "p",
+        "text": "Each week has about 1 hour of concepts and 1–2 hours of practice on real work. At week's end, record results and time saved."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Week",
+          "Topic",
+          "Practice on HR work",
+          "Output"
+        ],
+        "rows": [
+          [
+            "1",
+            "How generative AI works, its limits and risks",
+            "Ask the same labour-law question in two tools and compare with the source text",
+            "A list of 5 common AI errors"
+          ],
+          [
+            "2",
+            "The 5-part prompt",
+            "Rewrite 3 emails or notices you wrote last week with structured prompts",
+            "3 prompts for the shared library"
+          ],
+          [
+            "3",
+            "Protecting personal data with AI",
+            "Classify 10 HR documents as allowed or not allowed to paste",
+            "The team's data classification table"
+          ],
+          [
+            "4",
+            "AI in recruitment",
+            "Write a JD with the 4-step process and run the bias checklist",
+            "1 approved JD, 8 interview questions"
+          ],
+          [
+            "5",
+            "AI for training and communications",
+            "Turn an internal procedure into a 5-minute lesson with 3 questions",
+            "1 approved lesson"
+          ],
+          [
+            "6",
+            "AI and Excel, data analysis",
+            "Write 2 new formulas with AI and test them on dummy data",
+            "2 formulas with test data"
+          ],
+          [
+            "7",
+            "Text and survey analysis",
+            "Code themes for 50 anonymised comments and spot-check 10%",
+            "A theme codebook"
+          ],
+          [
+            "8",
+            "Measuring impact and new ways of working",
+            "Total time saved and pick 3 tasks to build into team processes",
+            "3 proposed process changes"
+          ]
+        ],
+        "caption": "Reference path; adapt practice to the role (recruitment, C&B, L&D, HRBP)."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Practise on real work, not samples",
+        "text": "Practice must be work you are doing that week. Samples are easy but do not show whether AI actually helps your job."
+      },
+      {
+        "type": "h2",
+        "text": "AI capability self-assessment"
+      },
+      {
+        "type": "p",
+        "text": "Score yourself before week 1 and after week 8. Scale 1–4: 1 unaware, 2 aware but not using, 3 can use with guidance, 4 fluent and can coach others."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Capability",
+          "Level 4 description",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          [
+            "Understanding AI limits",
+            "Can explain why AI errs, invents and is biased, and how to spot it",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Prompting",
+            "Writes prompts with role, context, constraints and format; iterates to improve",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Data protection",
+            "Classifies data correctly, anonymises first, knows the approved tools",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Checking output",
+            "Habitually checks facts, commitments and bias before use",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Applying to HR work",
+            "Uses AI for at least 3 recurring tasks in their own area",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Measuring impact",
+            "Can measure time saved and quality against the old way",
+            "1–4",
+            "1–4"
+          ],
+          [
+            "Evaluating tools",
+            "Asks the right questions when vendors pitch AI features",
+            "1–4",
+            "1–4"
+          ]
+        ],
+        "caption": "Enter real scores in the Before and After columns."
+      },
+      {
+        "type": "h2",
+        "text": "Measuring time saved"
+      },
+      {
+        "type": "p",
+        "text": "Log each use of AI: the task, the estimated time the old way, the actual time including checks, and quality against the old way. The example shows one specialist's hypothetical week 8."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Task",
+          "Old way (minutes)",
+          "With AI, incl. checks (minutes)",
+          "Quality"
+        ],
+        "rows": [
+          [
+            "Drafting 4 internal notices",
+            "120",
+            "50",
+            "Same"
+          ],
+          [
+            "Writing a JD and job ad",
+            "90",
+            "40",
+            "Better, fewer unnecessary requirements"
+          ],
+          [
+            "Summarising 80 pulse survey comments",
+            "180",
+            "70",
+            "Same, more consistent"
+          ],
+          [
+            "Writing a new Excel formula",
+            "60",
+            "25",
+            "Same after testing"
+          ],
+          [
+            "Looking up a rule to answer an employee",
+            "30",
+            "35",
+            "Needs source checking; not faster"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "The last row matters: AI does not help with every task. Rule lookups are often no faster because the source must be checked. Knowing that is a skill too."
+      },
+      {
+        "type": "h2",
+        "text": "Risks HR people need to understand"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Employee data and AI",
+        "text": "The Personal Data Protection Law 2025 (91/2025/QH15) has applied since 1 January 2026. Any AI use on employee or candidate data needs a lawful basis and a defined purpose. Vietnam is finalising specific rules on artificial intelligence; HR should follow the official texts rather than information shared online."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "AI may cite repealed texts, such as old family deductions or the 7-bracket tax table.",
+          "AI can be biased by its training data, especially in hiring and reviews.",
+          "Decisions about people must be made by authorised people, with reasons that can be explained.",
+          "Whoever sends the content is responsible as if they wrote it."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Rolling it out across the HR team"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Name a coordinator",
+            "text": "One team member tracks the path and runs a 30-minute weekly share."
+          },
+          {
+            "title": "A shared prompt library",
+            "text": "Add the best prompt each week, noting author and date."
+          },
+          {
+            "title": "Weekly sharing",
+            "text": "Each person shares one task AI helped with and one it got wrong."
+          },
+          {
+            "title": "Week 8 review",
+            "text": "Combine time-saved data and choose 3 process changes to propose to the HR head."
+          },
+          {
+            "title": "Update the AI policy",
+            "text": "Feed what you learned into the company's AI usage policy."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Learning tools instead of skills",
+            "Outdated when tools change",
+            "Learn prompting, checking and data protection"
+          ],
+          [
+            "Practising on samples",
+            "No idea whether AI helps real work",
+            "Practise on the week's tasks"
+          ],
+          [
+            "Not measuring time",
+            "Cannot convince managers",
+            "Record before and after"
+          ],
+          [
+            "Trusting AI on rules",
+            "Wrong answers to employees",
+            "Always check the source text"
+          ],
+          [
+            "Learning alone",
+            "Dropped halfway, nothing spreads",
+            "Learn as a team with weekly sharing"
+          ],
+          [
+            "Pasting real data to test",
+            "Personal data risk",
+            "Use dummy or anonymised data"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist after 8 weeks"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Before-and-after self-assessments show where capability improved.",
+          "At least 3 recurring tasks use AI with a clear review step.",
+          "At least 5 prompts contributed to the team library.",
+          "A data classification table is in use with approved tools.",
+          "Personal time-saved data is recorded.",
+          "You know which questions to ask when evaluating vendor AI features."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "AI skills and HR software"
+      },
+      {
+        "type": "p",
+        "text": "As AI is built into HR software, HR configures, supervises and approves its proposals. HROnline's direction is AI agents that propose while authorised people decide. The skills in this path, checking output, protecting data and asking the right questions, are exactly what is needed to use such tools safely."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do HR people need to learn programming to use AI?",
+        "a": "No. Most work needs good prompts, output checking and data protection. Solid Excel skills are enough for analysis."
+      },
+      {
+        "q": "Which AI tool should we learn?",
+        "a": "Skills first, tools second, using whatever the company has approved. Prompting and checking skills transfer to most tools."
+      },
+      {
+        "q": "How much time per week?",
+        "a": "About 2–3 hours: 1 hour of concepts and 1–2 hours of practice on real work."
+      },
+      {
+        "q": "How do we show managers that AI learning pays off?",
+        "a": "Log time before and after for each task with a quality rating. After 8 weeks, summarise it on one page for the HR head."
+      },
+      {
+        "q": "Can AI do payroll?",
+        "a": "AI helps write and explain formulas. Official payroll should be run by the payroll system with configured parameters and a human check."
+      },
+      {
+        "q": "What if the company has no AI policy yet?",
+        "a": "Propose one before using AI on internal data. Meanwhile, use AI only with public content or dummy data."
+      }
+    ]
+  }
+}

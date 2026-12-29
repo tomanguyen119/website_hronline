@@ -1,0 +1,287 @@
+{
+ "key": "job-application-form",
+ "group": "recruitment",
+ "format": "docx",
+ "order": 12,
+ "laws": [
+  "data-protection-law-2025",
+  "labour-code-2019"
+ ],
+ "tools": [],
+ "articles": [
+  "employee-personal-data-protection",
+  "candidate-evaluation-criteria"
+ ],
+ "vi": {
+  "slug": "mau-don-ung-tuyen",
+  "title": "Mẫu phiếu thông tin ứng viên (đơn ứng tuyển)",
+  "summary": "Thu thập thông tin ứng viên thống nhất, kèm điều khoản đồng ý xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025.",
+  "metaTitle": "Mẫu phiếu thông tin ứng viên – Tải file Word",
+  "pain": "CV mỗi người một kiểu, thiếu thông tin cần để so sánh; còn HR thì lưu CV vô thời hạn mà không có sự đồng ý của ứng viên – rủi ro pháp lý mới từ năm 2026.",
+  "purpose": [
+   "Thu thập đủ và đồng nhất thông tin để sàng lọc.",
+   "Ghi nhận sự đồng ý xử lý dữ liệu và thời hạn lưu hồ sơ.",
+   "Ứng viên cam kết thông tin khai là đúng sự thật."
+  ],
+  "legal": [
+   {
+    "ref": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15)",
+    "text": "Xử lý dữ liệu cá nhân cần căn cứ hợp pháp; chủ thể có quyền được biết, đồng ý, yêu cầu xóa."
+   },
+   {
+    "ref": "BLLĐ 2019, Điều 16",
+    "text": "Người lao động phải cung cấp thông tin trung thực về họ tên, ngày sinh, trình độ, sức khỏe… liên quan việc giao kết hợp đồng."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Thông tin cá nhân",
+    "note": "Chỉ thu thông tin cần cho tuyển dụng; không hỏi tôn giáo, tình trạng hôn nhân nếu không cần."
+   },
+   {
+    "name": "Quá trình làm việc",
+    "note": "Thời gian, đơn vị, chức danh, lý do nghỉ."
+   },
+   {
+    "name": "Mức lương mong muốn",
+    "note": "Ghi rõ Gross/Net."
+   },
+   {
+    "name": "Người tham chiếu",
+    "note": "Cần sự đồng ý của ứng viên trước khi liên hệ."
+   },
+   {
+    "name": "Đồng ý xử lý dữ liệu",
+    "note": "Mục đích, thời hạn lưu (ví dụ 12 tháng), quyền yêu cầu xóa."
+   }
+  ],
+  "mistakes": [
+   "Thu thập CCCD, ảnh, thông tin gia đình ngay từ vòng ứng tuyển.",
+   "Không có điều khoản đồng ý xử lý dữ liệu và thời hạn lưu.",
+   "Liên hệ người tham chiếu khi ứng viên chưa đồng ý."
+  ],
+  "faq": [
+   {
+    "q": "Hồ sơ ứng viên không trúng tuyển lưu bao lâu?",
+    "a": "Doanh nghiệp tự quy định thời hạn hợp lý và thông báo cho ứng viên (thường 6–24 tháng), sau đó xóa hoặc ẩn danh."
+   },
+   {
+    "q": "Có được yêu cầu giấy khám sức khỏe khi ứng tuyển?",
+    "a": "Nên yêu cầu ở bước nhận việc, không phải khi nộp hồ sơ."
+   }
+  ],
+  "doc": {
+   "title": "PHIẾU THÔNG TIN ỨNG VIÊN",
+   "blocks": [
+    {
+     "h": "Vị trí ứng tuyển",
+     "fields": [
+      "Chức danh",
+      "Nguồn biết thông tin tuyển dụng"
+     ]
+    },
+    {
+     "h": "1. Thông tin cá nhân",
+     "fields": [
+      "Họ và tên",
+      "Ngày sinh",
+      "Điện thoại",
+      "Email",
+      "Địa chỉ liên hệ"
+     ]
+    },
+    {
+     "h": "2. Học vấn",
+     "table": {
+      "cols": [
+       "Thời gian",
+       "Trường/Tổ chức",
+       "Chuyên ngành",
+       "Bằng cấp"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Kinh nghiệm",
+     "table": {
+      "cols": [
+       "Thời gian",
+       "Công ty",
+       "Chức danh",
+       "Lý do nghỉ"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Mong muốn",
+     "fields": [
+      "Mức lương mong muốn (Gross/Net)",
+      "Ngày có thể nhận việc"
+     ]
+    },
+    {
+     "h": "5. Đồng ý xử lý dữ liệu cá nhân",
+     "p": [
+      "☐ Tôi đồng ý để [Tên công ty] xử lý dữ liệu cá nhân trong phiếu này cho mục đích tuyển dụng, lưu trữ trong [12] tháng. Tôi có quyền yêu cầu xem, sửa, xóa dữ liệu bất cứ lúc nào.",
+      "Tôi cam đoan các thông tin trên là đúng sự thật."
+     ],
+     "sign": [
+      "ỨNG VIÊN"
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "slug": "job-application-form",
+  "title": "Job application form",
+  "summary": "Collects candidate information consistently, with a personal-data consent clause under the 2025 Personal Data Protection Law.",
+  "pain": "Every CV looks different and lacks what you need to compare; and HR keeps CVs forever without the candidate’s consent – a new legal risk since 2026.",
+  "purpose": [
+   "Collect complete, comparable data for screening.",
+   "Record consent to data processing and the retention period.",
+   "Have the candidate confirm the information is true."
+  ],
+  "legal": [
+   {
+    "ref": "Personal Data Protection Law 2025 (91/2025/QH15)",
+    "text": "Processing needs a lawful basis; data subjects may be informed, consent and request deletion."
+   },
+   {
+    "ref": "Labour Code 2019, Art. 16",
+    "text": "The employee must give truthful information on name, date of birth, qualifications, health etc. relevant to the contract."
+   }
+  ],
+  "fields": [
+   {
+    "name": "Personal details",
+    "note": "Only what hiring needs; do not ask about religion or marital status unless necessary."
+   },
+   {
+    "name": "Work history",
+    "note": "Dates, employer, title, reason for leaving."
+   },
+   {
+    "name": "Expected salary",
+    "note": "State gross or net."
+   },
+   {
+    "name": "Referees",
+    "note": "Contact only with the candidate’s consent."
+   },
+   {
+    "name": "Data consent",
+    "note": "Purpose, retention (e.g. 12 months), right to deletion."
+   }
+  ],
+  "mistakes": [
+   "Collecting ID cards, photos and family details at application stage.",
+   "No consent clause or retention period.",
+   "Contacting referees without consent."
+  ],
+  "faq": [
+   {
+    "q": "How long may we keep unsuccessful candidates’ files?",
+    "a": "Set and disclose a reasonable period (often 6–24 months), then delete or anonymise."
+   },
+   {
+    "q": "Can we ask for a health certificate at application?",
+    "a": "Better at onboarding, not at application."
+   }
+  ],
+  "doc": {
+   "title": "CANDIDATE INFORMATION FORM",
+   "blocks": [
+    {
+     "h": "Position",
+     "fields": [
+      "Job title",
+      "Where you saw the vacancy"
+     ]
+    },
+    {
+     "h": "1. Personal details",
+     "fields": [
+      "Full name",
+      "Date of birth",
+      "Phone",
+      "Email",
+      "Contact address"
+     ]
+    },
+    {
+     "h": "2. Education",
+     "table": {
+      "cols": [
+       "Period",
+       "School/Institution",
+       "Major",
+       "Degree"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Experience",
+     "table": {
+      "cols": [
+       "Period",
+       "Company",
+       "Title",
+       "Reason for leaving"
+      ],
+      "rows": [
+       [
+        "[...]",
+        "[...]",
+        "[...]",
+        "[...]"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Expectations",
+     "fields": [
+      "Expected salary (gross/net)",
+      "Available from"
+     ]
+    },
+    {
+     "h": "5. Personal-data consent",
+     "p": [
+      "☐ I agree that [Company] may process the personal data in this form for recruitment and keep it for [12] months. I may ask to see, correct or delete it at any time.",
+      "I confirm the information above is true."
+     ],
+     "sign": [
+      "CANDIDATE"
+     ]
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-27"
+}

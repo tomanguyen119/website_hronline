@@ -1,0 +1,549 @@
+{
+  "key": "social-insurance-part-time-workers",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "insuranceRecords",
+  "modules": [
+    "insurance-tax",
+    "shifts",
+    "payroll"
+  ],
+  "related": [
+    "social-insurance-law-2024",
+    "insurable-salary-components",
+    "hrm-retail-part-time",
+    "social-insurance-14-day-absence-rule"
+  ],
+  "vi": {
+    "slug": "bhxh-cho-lao-dong-part-time",
+    "title": "Đóng BHXH cho lao động part-time và hợp đồng ngắn hạn theo Luật BHXH 2024",
+    "description": "Lao động part-time, hợp đồng 1 tháng, cộng tác viên có phải đóng BHXH theo Luật BHXH 2024 không. Cây quyết định, quy tắc nhiều nơi làm việc và ví dụ tính số.",
+    "metaTitle": "Lao động part-time có phải đóng BHXH? Quy tắc theo luật 2024",
+    "category": "social-insurance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Một chuỗi trà sữa 12 cửa hàng có hơn 150 nhân viên part-time, phần lớn là sinh viên làm ca 4–6 tiếng. Trước tháng 7/2025, quản lý vùng quen nghĩ: “Part-time thì không đóng bảo hiểm.” Sau khi Luật BHXH 2024 có hiệu lực, một số bạn làm gần đủ tháng hỏi vì sao bạn bè ở chuỗi khác được đóng còn mình thì không. Kế toán không biết bắt đầu rà soát từ đâu, và câu trả lời “part-time thì không đóng” không còn đúng trong mọi trường hợp."
+      },
+      {
+        "type": "p",
+        "text": "Luật BHXH 2024 mở rộng diện đóng bắt buộc, trong đó có người làm việc không trọn thời gian. Với ngành bán lẻ, F&B, dịch vụ, nơi lao động part-time chiếm tỷ lệ lớn, đây là thay đổi ảnh hưởng trực tiếp đến chi phí và hồ sơ. Bài này đưa ra cây quyết định theo loại hợp đồng và mức thu nhập, quy tắc khi một người làm nhiều nơi, ví dụ tính số và checklist rà soát."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Ngưỡng và quy tắc nhiều nơi làm việc cần đối chiếu",
+        "text": "Bảng dữ liệu đã xác minh của chúng tôi ghi nhận Luật BHXH 2024 Điều 2 mở rộng diện đóng cho hợp đồng từ 1 tháng và người làm việc không trọn thời gian có tiền lương từ mức thấp nhất làm căn cứ đóng (độ tin cậy trung bình). Mức thấp nhất cụ thể, cách xác định khi làm nhiều nơi và hướng dẫn tại Nghị định 158/2025/NĐ-CP cần kiểm tra văn bản gốc trước khi áp dụng."
+      },
+      {
+        "type": "h2",
+        "text": "Ai thuộc diện đóng BHXH bắt buộc từ 01/7/2025"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Thuộc diện đóng bắt buộc?",
+          "Căn cứ"
+        ],
+        "rows": [
+          [
+            "Hợp đồng lao động không xác định thời hạn hoặc từ 1 tháng trở lên, làm trọn thời gian",
+            "Có",
+            "Luật BHXH 2024 Điều 2"
+          ],
+          [
+            "Hợp đồng lao động từ 1 tháng, làm không trọn thời gian, tiền lương tháng từ mức thấp nhất làm căn cứ đóng",
+            "Có",
+            "Luật BHXH 2024 Điều 2"
+          ],
+          [
+            "Làm không trọn thời gian, tiền lương tháng thấp hơn mức thấp nhất",
+            "Không thuộc diện bắt buộc; có thể tham gia tự nguyện",
+            "Luật BHXH 2024 Điều 2"
+          ],
+          [
+            "Hợp đồng dưới 1 tháng",
+            "Theo quy định riêng; cần đối chiếu",
+            "Luật BHXH 2024"
+          ],
+          [
+            "Hợp đồng thử việc riêng",
+            "Không",
+            "NĐ 158/2025/NĐ-CP"
+          ],
+          [
+            "Cộng tác viên theo hợp đồng dịch vụ, không có quan hệ lao động",
+            "Thường không, nếu đúng bản chất dịch vụ",
+            "BLLĐ 2019 Điều 13 về dấu hiệu quan hệ lao động"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điểm cuối rất quan trọng: tên hợp đồng không quyết định. Nếu “cộng tác viên” làm theo ca, chịu sự quản lý, điều hành và được trả lương theo giờ như nhân viên, cơ quan chức năng có thể xác định đó là quan hệ lao động và hợp đồng thuộc diện đóng."
+      },
+      {
+        "type": "h2",
+        "text": "Cây quyết định cho từng nhân viên part-time"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Có quan hệ lao động không?",
+            "text": "Người đó làm theo phân công, chịu quản lý, được trả lương theo thời gian hoặc sản phẩm? Nếu có, coi là hợp đồng lao động dù tên gọi khác."
+          },
+          {
+            "title": "Thời hạn hợp đồng bao lâu?",
+            "text": "Từ 1 tháng trở lên thì sang bước tiếp. Dưới 1 tháng thì kiểm tra quy định riêng."
+          },
+          {
+            "title": "Tiền lương tháng là bao nhiêu?",
+            "text": "So với mức thấp nhất làm căn cứ đóng BHXH bắt buộc. Theo cách hiểu phổ biến, mức sàn với người lao động là lương tối thiểu vùng nơi làm việc."
+          },
+          {
+            "title": "Đạt ngưỡng",
+            "text": "Đóng bắt buộc trên tiền lương theo hợp đồng, tỷ lệ 21,5% doanh nghiệp và 10,5% người lao động như lao động trọn thời gian."
+          },
+          {
+            "title": "Không đạt ngưỡng",
+            "text": "Không thuộc diện bắt buộc tại doanh nghiệp. Ghi nhận lý do trong hồ sơ, rà soát lại khi tiền lương thay đổi."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ tính số tại một cửa hàng ở Vùng I"
+      },
+      {
+        "type": "p",
+        "text": "Năm 2027, lương tối thiểu Vùng I là 5.700.000 đồng/tháng, 27.400 đồng/giờ (Nghị định 399/2026/NĐ-CP). Ba nhân viên cùng ký hợp đồng lao động 6 tháng, làm không trọn thời gian."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Lịch làm",
+          "Đơn giá giờ",
+          "Tiền lương tháng theo hợp đồng",
+          "Thuộc diện bắt buộc?"
+        ],
+        "rows": [
+          [
+            "Hạnh",
+            "4 giờ/ngày, 26 ngày",
+            "28.000",
+            "2.912.000",
+            "Không (dưới mức thấp nhất)"
+          ],
+          [
+            "Khôi",
+            "6 giờ/ngày, 26 ngày",
+            "40.000",
+            "6.240.000",
+            "Có"
+          ],
+          [
+            "Linh",
+            "5 giờ/ngày, 22 ngày",
+            "50.000",
+            "5.500.000",
+            "Không, nhưng sát ngưỡng"
+          ]
+        ],
+        "caption": "Mức lương theo giờ không thấp hơn lương tối thiểu giờ Vùng I"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khôi đóng bảo hiểm",
+            "text": "Doanh nghiệp 21,5% × 6.240.000 = 1.341.600 đồng; người lao động 10,5% × 6.240.000 = 655.200 đồng mỗi tháng."
+          },
+          {
+            "title": "Linh cần theo dõi",
+            "text": "Chỉ cần tăng đơn giá giờ lên 52.000 đồng hoặc thêm ca, tiền lương tháng vượt 5.700.000 đồng và thuộc diện đóng từ tháng đó."
+          },
+          {
+            "title": "Hạnh không thuộc diện bắt buộc",
+            "text": "Ghi nhận lý do; Hạnh có thể tự tham gia BHXH tự nguyện nếu muốn."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ trên giả định tiền lương ghi trong hợp đồng là cố định theo tháng. Nếu hợp đồng chỉ ghi đơn giá giờ và số giờ thay đổi theo tháng, cách xác định tiền lương làm căn cứ đóng cần đối chiếu hướng dẫn hiện hành; đây là điểm nhiều doanh nghiệp bán lẻ nên hỏi cơ quan BHXH quản lý."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ghi rõ số giờ và tiền lương tháng trong hợp đồng",
+        "text": "Hợp đồng part-time chỉ ghi “lương 30.000 đồng/giờ, làm theo lịch” khiến việc xác định nghĩa vụ đóng mỗi tháng không ổn định. Ghi số giờ cam kết tối thiểu và tiền lương tháng tương ứng giúp cả hai bên biết trước nghĩa vụ."
+      },
+      {
+        "type": "h2",
+        "text": "Khi một người làm nhiều nơi"
+      },
+      {
+        "type": "p",
+        "text": "Sinh viên, nhân viên part-time thường làm hai hoặc ba nơi. Theo các hướng dẫn đã áp dụng trước đây, người có nhiều hợp đồng thuộc diện đóng thì đóng BHXH, BHTN ở hợp đồng giao kết đầu tiên và BHYT ở hợp đồng có tiền lương cao nhất, chỉ đóng BHTNLĐ–BNN theo từng hợp đồng. Luật BHXH 2024 và Nghị định 158/2025 có thể đã thay đổi cách áp dụng này, đặc biệt với người làm không trọn thời gian."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Câu hỏi",
+          "Cách xử lý gợi ý cho HR"
+        ],
+        "rows": [
+          [
+            "Nhân viên đã đóng ở nơi khác?",
+            "Hỏi bằng văn bản khi tuyển, lưu thông tin nơi đang đóng"
+          ],
+          [
+            "Nơi nào đóng BHYT?",
+            "Xác định theo hướng dẫn hiện hành, tránh đóng trùng"
+          ],
+          [
+            "Tổng thu nhập nhiều nơi vượt ngưỡng nhưng từng nơi dưới ngưỡng?",
+            "Không cộng gộp khi xác định nghĩa vụ của từng doanh nghiệp, trừ khi hướng dẫn quy định khác"
+          ],
+          [
+            "Đóng trùng ở hai nơi?",
+            "Phối hợp với cơ quan BHXH để xử lý, không tự ý dừng đóng"
+          ]
+        ],
+        "caption": "Cần đối chiếu Luật BHXH 2024 và Nghị định 158/2025 trước khi áp dụng"
+      },
+      {
+        "type": "h2",
+        "text": "Những lỗi thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Coi mọi lao động part-time là không thuộc diện đóng.",
+          "Gọi nhân viên theo ca là “cộng tác viên” để tránh đóng bảo hiểm.",
+          "Không theo dõi khi tiền lương tháng của người part-time vượt ngưỡng.",
+          "Trả lương giờ thấp hơn lương tối thiểu giờ của vùng.",
+          "Không hỏi về hợp đồng ở nơi khác, dẫn đến đóng trùng hoặc bỏ sót.",
+          "Dùng một mức sàn cho mọi cửa hàng dù cửa hàng ở các vùng lương khác nhau."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist rà soát lao động part-time"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách toàn bộ người làm theo ca, kể cả người đang gọi là cộng tác viên.",
+          "Loại hợp đồng và thời hạn của từng người.",
+          "Tiền lương tháng theo hợp đồng so với lương tối thiểu vùng nơi cửa hàng hoạt động.",
+          "Đơn giá giờ không thấp hơn lương tối thiểu giờ của vùng.",
+          "Thông tin nơi làm việc khác và nơi đang đóng BHXH, BHYT.",
+          "Cảnh báo khi tiền lương tháng chạm ngưỡng.",
+          "Hồ sơ báo tăng cho người mới thuộc diện đóng."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với chuỗi có hàng trăm người làm theo ca, rà soát thủ công mỗi tháng gần như không làm nổi. Trên HROnline, ca làm việc và chấm công của từng người được tổng hợp thành tiền lương tháng, HR lọc người chạm ngưỡng đóng theo vùng của từng cửa hàng và xuất danh sách báo tăng dưới dạng tệp để nộp. Quyết định áp dụng cho từng trường hợp vẫn do HR và kế toán xác nhận."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lao động part-time có phải đóng BHXH không?",
+        "a": "Theo Luật BHXH 2024, người làm việc không trọn thời gian theo hợp đồng lao động có tiền lương tháng từ mức thấp nhất làm căn cứ đóng thì thuộc diện đóng bắt buộc. Dưới mức đó thì không bắt buộc. Hãy đối chiếu Nghị định 158/2025."
+      },
+      {
+        "q": "Hợp đồng 1 tháng có phải đóng BHXH không?",
+        "a": "Có. Luật BHXH 2024 Điều 2 đưa người làm việc theo hợp đồng lao động từ 1 tháng trở lên vào diện đóng bắt buộc."
+      },
+      {
+        "q": "Cộng tác viên có phải đóng BHXH không?",
+        "a": "Nếu đúng là hợp đồng dịch vụ, không có quan hệ lao động thì thường không. Nếu thực chất làm theo ca, chịu quản lý và trả lương như nhân viên, có thể bị xác định là hợp đồng lao động."
+      },
+      {
+        "q": "Làm part-time ở hai nơi thì đóng BHXH ở đâu?",
+        "a": "Theo hướng dẫn đã áp dụng, BHXH, BHTN đóng ở hợp đồng đầu tiên và BHYT ở hợp đồng lương cao nhất. Luật mới có thể thay đổi cách áp dụng, nên cần đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Lương part-time đóng BHXH tính thế nào?",
+        "a": "Đóng trên tiền lương tháng theo hợp đồng với tỷ lệ 21,5% doanh nghiệp và 10,5% người lao động, không thấp hơn mức sàn theo quy định."
+      },
+      {
+        "q": "Part-time không thuộc diện bắt buộc có tham gia được không?",
+        "a": "Có thể tham gia BHXH tự nguyện theo quy định, do người lao động tự đóng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "social-insurance-part-time-workers",
+    "title": "Social insurance for part-time and short-contract workers under the 2024 law",
+    "description": "Do part-timers, 1-month contracts and freelancers pay social insurance under Vietnam’s 2024 law? A decision tree, the multi-employer rule and a worked example.",
+    "metaTitle": "Do part-time workers pay social insurance under the 2024 law?",
+    "category": "social-insurance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "A bubble-tea chain with 12 stores employs over 150 part-timers, mostly students on 4- to 6-hour shifts. Before July 2025 the area manager simply assumed “part-timers don’t get insurance.” Once the 2024 Social Insurance Law took effect, some staff working almost full months asked why friends at another chain were covered and they were not. Accounting did not know where to start, and “part-timers are exempt” was no longer true in every case."
+      },
+      {
+        "type": "p",
+        "text": "The 2024 law widened compulsory cover, including people working part-time. In retail, food and beverage and services, where part-timers are a large share of staff, this directly affects cost and paperwork. This article gives a decision tree by contract type and pay, the rule when someone works for several employers, a worked example and a review checklist."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Threshold and multi-employer rule to check",
+        "text": "Our verified fact table records that Art. 2 of the 2024 law extends compulsory cover to contracts of 1 month or more and to part-time workers whose pay reaches the lowest contribution base (medium confidence). The exact lowest base, the treatment of multiple employers and the guidance in Decree 158/2025/ND-CP should be checked against the source before applying them."
+      },
+      {
+        "type": "h2",
+        "text": "Who is within compulsory cover from 1 July 2025"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Compulsory cover?",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Indefinite contract, or 1 month or more, full-time",
+            "Yes",
+            "Social Insurance Law 2024 Art. 2"
+          ],
+          [
+            "Contract of 1 month or more, part-time, monthly pay at or above the lowest contribution base",
+            "Yes",
+            "Social Insurance Law 2024 Art. 2"
+          ],
+          [
+            "Part-time with monthly pay below the lowest base",
+            "Not compulsory; voluntary cover possible",
+            "Social Insurance Law 2024 Art. 2"
+          ],
+          [
+            "Contract under 1 month",
+            "Separate rules; check",
+            "Social Insurance Law 2024"
+          ],
+          [
+            "Separate probation contract",
+            "No",
+            "Decree 158/2025/ND-CP"
+          ],
+          [
+            "Freelancer on a genuine service contract, no employment relationship",
+            "Usually not, if it really is a service",
+            "Labour Code 2019 Art. 13 on signs of an employment relationship"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The last row matters: the contract’s name does not decide it. If a “freelancer” works shifts, is managed and directed, and is paid by the hour like staff, the authorities may find an employment relationship and the contract falls within cover."
+      },
+      {
+        "type": "h2",
+        "text": "Decision tree for each part-timer"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Is there an employment relationship?",
+            "text": "Does the person work as assigned, under management, paid by time or output? If so, treat it as a labour contract whatever it is called."
+          },
+          {
+            "title": "How long is the contract?",
+            "text": "One month or more, go on. Under one month, check the separate rules."
+          },
+          {
+            "title": "What is the monthly pay?",
+            "text": "Compare it with the lowest compulsory contribution base. On the common reading, the floor for employees is the regional minimum wage where they work."
+          },
+          {
+            "title": "At or above the threshold",
+            "text": "Compulsory contributions on the contract salary at 21.5% employer and 10.5% employee, as for full-time staff."
+          },
+          {
+            "title": "Below the threshold",
+            "text": "Not compulsory at this employer. Record the reason on file and review whenever pay changes."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Worked example at a Region I store"
+      },
+      {
+        "type": "p",
+        "text": "In 2027 the Region I minimum wage is 5,700,000 VND a month and 27,400 VND an hour (Decree 399/2026/ND-CP). Three people sign 6-month labour contracts and work part-time."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Schedule",
+          "Hourly rate",
+          "Monthly contract pay",
+          "Compulsory cover?"
+        ],
+        "rows": [
+          [
+            "Hanh",
+            "4 hours/day, 26 days",
+            "28,000",
+            "2,912,000",
+            "No (below the lowest base)"
+          ],
+          [
+            "Khoi",
+            "6 hours/day, 26 days",
+            "40,000",
+            "6,240,000",
+            "Yes"
+          ],
+          [
+            "Linh",
+            "5 hours/day, 22 days",
+            "50,000",
+            "5,500,000",
+            "No, but close to the threshold"
+          ]
+        ],
+        "caption": "Hourly rates are not below the Region I hourly minimum"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Khoi contributes",
+            "text": "Employer 21.5% × 6,240,000 = 1,341,600 VND; employee 10.5% × 6,240,000 = 655,200 VND a month."
+          },
+          {
+            "title": "Linh needs watching",
+            "text": "A rate of 52,000 VND an hour or one more shift takes monthly pay above 5,700,000 VND, and cover starts that month."
+          },
+          {
+            "title": "Hanh is not compulsorily covered",
+            "text": "Record why; Hanh can join voluntary social insurance if she wishes."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The example assumes the contract states a fixed monthly salary. If the contract only states an hourly rate and hours vary month to month, how the contribution base is set should be checked against current guidance; retailers should raise this with their social insurance office."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Write hours and monthly pay into the contract",
+        "text": "A part-time contract that says only “30,000 VND an hour, as rostered” makes the monthly contribution duty unstable. Stating minimum committed hours and the matching monthly pay lets both sides know the duty in advance."
+      },
+      {
+        "type": "h2",
+        "text": "When someone works for several employers"
+      },
+      {
+        "type": "p",
+        "text": "Students and part-timers often hold two or three jobs. Under earlier guidance, someone with several covered contracts paid social and unemployment insurance under the first contract signed, health insurance under the highest-paid one, and occupational accident insurance under each. The 2024 law and Decree 158/2025 may have changed this, especially for part-time workers."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Question",
+          "Suggested HR handling"
+        ],
+        "rows": [
+          [
+            "Is the employee already insured elsewhere?",
+            "Ask in writing at hiring and record where they contribute"
+          ],
+          [
+            "Where is health insurance paid?",
+            "Follow current guidance to avoid double payment"
+          ],
+          [
+            "Combined pay above the threshold, each job below?",
+            "Do not add jobs together for each employer’s duty unless the guidance says so"
+          ],
+          [
+            "Paying twice in two places?",
+            "Resolve it with the social insurance office; do not stop paying on your own"
+          ]
+        ],
+        "caption": "Check the 2024 law and Decree 158/2025 before applying"
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Treating every part-timer as outside cover.",
+          "Calling shift staff “freelancers” to avoid insurance.",
+          "Not tracking when a part-timer’s monthly pay crosses the threshold.",
+          "Paying an hourly rate below the regional hourly minimum.",
+          "Not asking about other contracts, causing double payment or gaps.",
+          "Using one floor for every store although stores sit in different wage regions."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Part-time review checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A list of everyone working shifts, including those labelled freelancers.",
+          "Each person’s contract type and length.",
+          "Monthly contract pay compared with the minimum wage of the store’s region.",
+          "Hourly rates not below the regional hourly minimum.",
+          "Details of other jobs and where social and health insurance are paid.",
+          "An alert when monthly pay reaches the threshold.",
+          "Enrolment files for people newly within cover."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a chain with hundreds of shift workers, a monthly manual review is barely possible. In HROnline each person’s shifts and attendance roll up into monthly pay, HR filters people reaching the threshold by each store’s region and exports the enrolment list as a file for submission. HR and accounting still confirm each case."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do part-time workers pay social insurance?",
+        "a": "Under the 2024 law, part-time workers on a labour contract whose monthly pay reaches the lowest contribution base are within compulsory cover. Below that it is not compulsory. Check Decree 158/2025."
+      },
+      {
+        "q": "Is a 1-month contract covered?",
+        "a": "Yes. Art. 2 of the 2024 law brings labour contracts of 1 month or more within compulsory cover."
+      },
+      {
+        "q": "Do freelancers pay social insurance?",
+        "a": "Not on a genuine service contract without an employment relationship. If in substance they work shifts under management and are paid like staff, it may be treated as a labour contract."
+      },
+      {
+        "q": "Where does someone with two part-time jobs contribute?",
+        "a": "Under earlier guidance, social and unemployment insurance under the first contract and health insurance under the highest-paid one. The new law may change this, so check the current text."
+      },
+      {
+        "q": "How are part-timers’ contributions calculated?",
+        "a": "On the monthly contract salary at 21.5% employer and 10.5% employee, not below the statutory floor."
+      },
+      {
+        "q": "Can part-timers outside compulsory cover still join?",
+        "a": "Yes, through voluntary social insurance, paid by the worker."
+      }
+    ]
+  }
+}

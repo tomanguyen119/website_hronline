@@ -1,0 +1,665 @@
+{
+  "key": "appointment-decision-template",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "decisions",
+  "modules": [
+    "workflow",
+    "core-hr",
+    "documents"
+  ],
+  "related": [
+    "hr-manager-role",
+    "succession-planning",
+    "employment-contract-template",
+    "labor-contract-annex-templates"
+  ],
+  "vi": {
+    "slug": "mau-quyet-dinh-bo-nhiem",
+    "title": "Mẫu quyết định bổ nhiệm và quy trình bổ nhiệm quản lý trong doanh nghiệp",
+    "description": "Mẫu quyết định bổ nhiệm có nhiệm kỳ, lương, phụ cấp; quy trình bổ nhiệm 6 bước, thẩm quyền ký theo Luật Doanh nghiệp 2020 và khi nào cần kèm phụ lục hợp đồng.",
+    "metaTitle": "Mẫu quyết định bổ nhiệm và quy trình bổ nhiệm quản lý",
+    "category": "hr",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Công ty thông báo trong buổi họp toàn thể: “Từ tuần sau, anh Hải làm trưởng phòng kinh doanh.” Mọi người vỗ tay, nhưng không có quyết định bằng văn bản, không ghi nhiệm kỳ, không nói phụ cấp trách nhiệm bao nhiêu. Một năm sau, công ty tái cấu trúc và muốn đưa anh Hải về vị trí chuyên viên. Anh Hải cho rằng mình đã được “bổ nhiệm chính thức” nên không thể bị hạ chức, còn khoản phụ cấp trưởng phòng mà anh nhận hằng tháng chưa từng được ghi vào hợp đồng. Hai bên không có văn bản nào để đối chiếu."
+      },
+      {
+        "type": "p",
+        "text": "Bổ nhiệm là quyết định quản trị quan trọng, gắn với quyền hạn, trách nhiệm và tiền lương. Bài viết này đưa ra mẫu quyết định bổ nhiệm đủ nội dung, quy trình 6 bước và hướng dẫn khi nào cần ký kèm phụ lục hợp đồng lao động."
+      },
+      {
+        "type": "h2",
+        "text": "Thẩm quyền bổ nhiệm"
+      },
+      {
+        "type": "p",
+        "text": "Thẩm quyền phụ thuộc loại hình doanh nghiệp và điều lệ công ty theo Luật Doanh nghiệp 2020. Bảng dưới là khung thường gặp; doanh nghiệp cần kiểm tra điều lệ và quy chế phân quyền của mình."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Chức danh",
+          "Công ty TNHH hai thành viên trở lên",
+          "Công ty cổ phần",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Giám đốc, Tổng giám đốc",
+            "Hội đồng thành viên",
+            "Hội đồng quản trị",
+            "Theo Luật Doanh nghiệp 2020 và điều lệ"
+          ],
+          [
+            "Phó giám đốc, Kế toán trưởng",
+            "Theo điều lệ, thường Hội đồng thành viên hoặc Giám đốc",
+            "Theo điều lệ, thường Hội đồng quản trị hoặc Giám đốc",
+            "Điều lệ quy định cụ thể"
+          ],
+          [
+            "Trưởng phòng, trưởng bộ phận",
+            "Giám đốc",
+            "Giám đốc hoặc Tổng giám đốc",
+            "Trừ khi điều lệ quy định khác"
+          ],
+          [
+            "Trưởng nhóm, tổ trưởng",
+            "Giám đốc hoặc người được ủy quyền",
+            "Giám đốc hoặc người được ủy quyền",
+            "Theo quy chế phân quyền nội bộ"
+          ]
+        ],
+        "caption": "Thẩm quyền bổ nhiệm thường gặp"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu Luật Doanh nghiệp 2020 và điều lệ",
+        "text": "Thẩm quyền bổ nhiệm các chức danh quản lý được quy định trong Luật Doanh nghiệp 2020 theo từng loại hình và trong điều lệ công ty. Bảng dữ kiện pháp lý của HROnline chưa có các điều khoản này, nên bài viết không dẫn số điều cụ thể. Trước khi ban hành, hãy kiểm tra điều lệ hiện hành và văn bản ủy quyền của người ký. Việc sửa đổi hợp đồng lao động khi thay đổi chức danh, tiền lương theo Điều 22 và Điều 33 Bộ luật Lao động 2019 cũng cần đối chiếu nguyên văn."
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình bổ nhiệm 6 bước"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Xác định nhu cầu và tiêu chuẩn chức danh",
+            "text": "Bản mô tả công việc của vị trí quản lý, tiêu chuẩn năng lực, kết quả cần đạt trong nhiệm kỳ đầu."
+          },
+          {
+            "title": "Đề cử hoặc ứng tuyển nội bộ",
+            "text": "Quản lý cấp trên đề cử, hoặc mở ứng tuyển nội bộ; ưu tiên ứng viên trong danh sách kế thừa nếu có."
+          },
+          {
+            "title": "Đánh giá ứng viên",
+            "text": "Kết quả công việc 12 tháng gần nhất, đánh giá năng lực quản lý, phỏng vấn với ban giám đốc; ghi nhận bằng phiếu đánh giá."
+          },
+          {
+            "title": "Thống nhất điều kiện",
+            "text": "Trao đổi với ứng viên về quyền hạn, nhiệm kỳ, mục tiêu, mức lương và phụ cấp mới; ứng viên đồng ý bằng văn bản hoặc email xác nhận."
+          },
+          {
+            "title": "Ban hành quyết định và phụ lục",
+            "text": "Người có thẩm quyền ký quyết định bổ nhiệm; HR và nhân viên ký phụ lục hợp đồng nếu thay đổi chức danh, tiền lương."
+          },
+          {
+            "title": "Công bố và bàn giao",
+            "text": "Thông báo nội bộ, cập nhật sơ đồ tổ chức, quyền duyệt trên hệ thống; lập kế hoạch 90 ngày cho người mới nhận chức."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với vị trí quản lý cấp trung, nên có giai đoạn làm quen 90 ngày: người mới nhận chức gặp riêng từng thành viên trong nhóm, thống nhất mục tiêu quý đầu với cấp trên và nhận bàn giao đầy đủ từ người tiền nhiệm. Đánh giá sau 90 ngày không phải thủ tục hình thức mà là cơ hội điều chỉnh sớm."
+      },
+      {
+        "type": "h2",
+        "text": "Mẫu quyết định bổ nhiệm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tên doanh nghiệp, số quyết định, địa điểm, ngày ban hành.",
+          "Tên quyết định: Quyết định về việc bổ nhiệm chức danh.",
+          "Căn cứ: Luật Doanh nghiệp 2020; điều lệ công ty; quy chế phân quyền; hợp đồng lao động số của người được bổ nhiệm; biên bản họp hoặc tờ trình đề xuất bổ nhiệm ngày.",
+          "Điều 1: Bổ nhiệm Ông/Bà, hiện là chức danh hiện tại, giữ chức vụ chức danh mới thuộc bộ phận, kể từ ngày.",
+          "Điều 2: Nhiệm kỳ: thời hạn (ví dụ 2 năm, từ ngày đến ngày); có đánh giá giữa nhiệm kỳ sau 12 tháng.",
+          "Điều 3: Quyền hạn và trách nhiệm theo bản mô tả công việc đính kèm; báo cáo trực tiếp cho chức danh cấp trên.",
+          "Điều 4: Tiền lương và phụ cấp: mức lương theo chức danh mới, phụ cấp trách nhiệm (ghi số tiền), áp dụng từ kỳ lương; được cụ thể hóa bằng phụ lục hợp đồng lao động.",
+          "Điều 5: Khi hết nhiệm kỳ hoặc bị miễn nhiệm, việc bố trí công việc và tiền lương thực hiện theo quy chế của công ty và thỏa thuận trong hợp đồng lao động.",
+          "Điều 6: Hiệu lực và các bộ phận thi hành.",
+          "Chữ ký người có thẩm quyền; nơi nhận."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Ghi sẵn điều khoản “sau nhiệm kỳ”",
+        "text": "Điều 5 là điều khoản hay bị bỏ nhất nhưng quan trọng nhất khi có tái cấu trúc. Ghi rõ từ đầu rằng phụ cấp trách nhiệm gắn với chức danh và chấm dứt khi thôi giữ chức giúp tránh tranh chấp như trường hợp của anh Hải."
+      },
+      {
+        "type": "h2",
+        "text": "Khi nào cần kèm phụ lục hợp đồng"
+      },
+      {
+        "type": "p",
+        "text": "Quyết định bổ nhiệm là văn bản quản trị nội bộ. Nhưng chức danh và tiền lương là nội dung của hợp đồng lao động, nên khi bổ nhiệm làm thay đổi các nội dung đó, hai bên cần ký phụ lục hợp đồng (Điều 22, 33 Bộ luật Lao động 2019)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tình huống",
+          "Quyết định bổ nhiệm",
+          "Phụ lục hợp đồng"
+        ],
+        "rows": [
+          [
+            "Chức danh mới, lương và phụ cấp mới",
+            "Cần",
+            "Cần"
+          ],
+          [
+            "Chức danh mới, lương giữ nguyên",
+            "Cần",
+            "Nên ký để cập nhật chức danh, công việc"
+          ],
+          [
+            "Kiêm nhiệm thêm chức danh, có phụ cấp kiêm nhiệm",
+            "Cần",
+            "Cần nếu phụ cấp ghi vào hợp đồng"
+          ],
+          [
+            "Quyền trưởng phòng tạm thời dưới 60 ngày làm việc",
+            "Quyết định giao quyền",
+            "Thường không cần; xem quy định điều chuyển tạm thời"
+          ],
+          [
+            "Bổ nhiệm lại khi hết nhiệm kỳ, điều kiện không đổi",
+            "Cần",
+            "Không cần nếu điều kiện không đổi"
+          ]
+        ],
+        "caption": "Quyết định bổ nhiệm và phụ lục hợp đồng"
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: bổ nhiệm trưởng nhóm và cập nhật lương"
+      },
+      {
+        "type": "p",
+        "text": "Chị Thu là chuyên viên kế toán, lương 14.000.000 đồng, không có phụ cấp. Từ 01/01/2027, chị được bổ nhiệm làm trưởng nhóm kế toán tổng hợp, nhiệm kỳ 2 năm, lương mới 16.000.000 đồng và phụ cấp trách nhiệm 2.000.000 đồng/tháng."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hạng mục",
+          "Trước",
+          "Sau"
+        ],
+        "rows": [
+          [
+            "Chức danh",
+            "Chuyên viên kế toán",
+            "Trưởng nhóm kế toán tổng hợp"
+          ],
+          [
+            "Lương theo chức danh",
+            "14.000.000",
+            "16.000.000"
+          ],
+          [
+            "Phụ cấp trách nhiệm",
+            "0",
+            "2.000.000"
+          ],
+          [
+            "Tiền lương đóng BHXH (lương và phụ cấp thỏa thuận trong hợp đồng)",
+            "14.000.000",
+            "18.000.000"
+          ],
+          [
+            "Người lao động đóng 10,5%",
+            "1.470.000",
+            "1.890.000"
+          ],
+          [
+            "Doanh nghiệp đóng 21,5%",
+            "3.010.000",
+            "3.870.000"
+          ],
+          [
+            "Văn bản",
+            "Hợp đồng lao động",
+            "Quyết định bổ nhiệm và phụ lục số 02"
+          ]
+        ],
+        "caption": "Thay đổi của chị Thu khi được bổ nhiệm"
+      },
+      {
+        "type": "p",
+        "text": "Phụ cấp trách nhiệm là phụ cấp lương thỏa thuận trong hợp đồng nên thuộc tiền lương đóng BHXH (Luật BHXH 2024 Điều 31). HR cần lập hồ sơ điều chỉnh mức đóng từ tháng 01/2027 cùng lúc với phụ lục."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Rủi ro",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Bổ nhiệm bằng lời hoặc email",
+            "Không xác định được nhiệm kỳ, quyền hạn",
+            "Quyết định bằng văn bản"
+          ],
+          [
+            "Người ký không đúng thẩm quyền",
+            "Quyết định có thể không có giá trị",
+            "Kiểm tra điều lệ, ủy quyền"
+          ],
+          [
+            "Không ký phụ lục khi đổi lương",
+            "Thiếu căn cứ điều chỉnh BHXH, tranh chấp",
+            "Ký phụ lục cùng ngày hiệu lực"
+          ],
+          [
+            "Không ghi điều khoản sau nhiệm kỳ",
+            "Tranh chấp khi miễn nhiệm, tái cấu trúc",
+            "Ghi rõ phụ cấp gắn với chức danh"
+          ],
+          [
+            "Quên cập nhật quyền duyệt trên hệ thống",
+            "Đơn từ vẫn đến người cũ",
+            "Gắn bước cập nhật vào quy trình"
+          ],
+          [
+            "Không có mục tiêu nhiệm kỳ",
+            "Khó đánh giá, khó miễn nhiệm khách quan",
+            "Ghi mục tiêu trong mô tả công việc"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist bổ nhiệm"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã xác định người có thẩm quyền ký theo điều lệ.",
+          "Có tờ trình hoặc biên bản đề xuất và phiếu đánh giá ứng viên.",
+          "Quyết định ghi chức danh, ngày hiệu lực, nhiệm kỳ, quyền hạn.",
+          "Lương, phụ cấp mới được thể hiện trong phụ lục hợp đồng.",
+          "Có điều khoản xử lý khi hết nhiệm kỳ hoặc miễn nhiệm.",
+          "Đã điều chỉnh mức đóng BHXH nếu tiền lương đóng thay đổi.",
+          "Đã cập nhật sơ đồ tổ chức, quyền duyệt, thông báo nội bộ.",
+          "Có kế hoạch 90 ngày cho người mới nhận chức."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với HROnline, tờ trình bổ nhiệm có thể đi qua quy trình duyệt nhiều cấp, quyết định và phụ lục được lập từ mẫu trong hồ sơ nhân viên, còn sơ đồ tổ chức và quyền duyệt đơn từ cập nhật theo chức danh mới từ ngày hiệu lực."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quyết định bổ nhiệm có phải là hợp đồng lao động không?",
+        "a": "Không. Quyết định bổ nhiệm là văn bản quản trị nội bộ. Nếu chức danh, tiền lương thay đổi, hai bên cần ký phụ lục hợp đồng lao động."
+      },
+      {
+        "q": "Bổ nhiệm có bắt buộc ghi nhiệm kỳ không?",
+        "a": "Luật không bắt buộc với chức danh quản lý thông thường trong doanh nghiệp tư nhân, nhưng ghi nhiệm kỳ giúp đánh giá định kỳ và xử lý minh bạch khi không bổ nhiệm lại."
+      },
+      {
+        "q": "Miễn nhiệm có được giảm lương không?",
+        "a": "Phụ cấp gắn với chức danh có thể chấm dứt khi thôi giữ chức nếu đã được thỏa thuận rõ. Thay đổi mức lương trong hợp đồng cần sự thỏa thuận của hai bên."
+      },
+      {
+        "q": "Ai ký quyết định bổ nhiệm trưởng phòng?",
+        "a": "Thường là Giám đốc hoặc Tổng giám đốc, trừ khi điều lệ hoặc quy chế phân quyền quy định khác."
+      },
+      {
+        "q": "Có cần thông báo bổ nhiệm cho cơ quan nhà nước không?",
+        "a": "Với trưởng phòng, trưởng nhóm thường không. Với người đại diện theo pháp luật hoặc một số chức danh đặc thù, cần kiểm tra quy định đăng ký doanh nghiệp và chuyên ngành."
+      },
+      {
+        "q": "Bổ nhiệm quyền trưởng phòng có cần phụ lục không?",
+        "a": "Thường không nếu chỉ tạm thời và không thay đổi lương trong hợp đồng; nên có quyết định giao quyền với thời hạn rõ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "appointment-decision-template",
+    "title": "Appointment decision template and a manager appointment process",
+    "description": "An appointment decision template with term, pay and allowance fields, a 6-step appointment process, signing authority and when a contract annex is also needed.",
+    "metaTitle": "Appointment decision template and manager appointment process",
+    "category": "hr",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "At an all-hands meeting the company announces: \"From next week, Hai will head the sales department.\" Everyone applauds, but there is no written decision, no term and no word on the responsibility allowance. A year later, during a restructuring, the company wants to move Hai back to a specialist role. Hai argues that he was \"formally appointed\" and cannot be demoted, while the head-of-department allowance he has been paid every month was never written into his contract. Neither side has a document to check."
+      },
+      {
+        "type": "p",
+        "text": "An appointment is a significant management decision tied to authority, responsibility and pay. This article provides a complete appointment decision template, a six-step process and guidance on when a labour contract annex must also be signed."
+      },
+      {
+        "type": "h2",
+        "text": "Who has authority to appoint"
+      },
+      {
+        "type": "p",
+        "text": "Authority depends on the company type and its charter under the 2020 Law on Enterprises. The table shows the usual pattern; check your own charter and delegation rules."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Position",
+          "Multi-member limited company",
+          "Joint-stock company",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Director, General Director",
+            "Members' Council",
+            "Board of Directors",
+            "Per the Law on Enterprises 2020 and the charter"
+          ],
+          [
+            "Deputy Director, Chief Accountant",
+            "Per the charter, often the Members' Council or Director",
+            "Per the charter, often the Board or Director",
+            "Charter specifies"
+          ],
+          [
+            "Head of department",
+            "Director",
+            "Director or General Director",
+            "Unless the charter says otherwise"
+          ],
+          [
+            "Team lead, supervisor",
+            "Director or a delegate",
+            "Director or a delegate",
+            "Internal delegation rules"
+          ]
+        ],
+        "caption": "Typical appointment authority"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check the Law on Enterprises and your charter",
+        "text": "Appointment authority for management positions is set by the 2020 Law on Enterprises for each company type and by the company charter. HROnline's legal fact table does not yet cover these provisions, so this article cites no article numbers. Before issuing a decision, check the current charter and the signatory's authorisation. Amending the labour contract when title or pay changes, under Articles 22 and 33 of the Labour Code 2019, should also be checked against the text."
+      },
+      {
+        "type": "h2",
+        "text": "A six-step appointment process"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Define the need and the role standard",
+            "text": "A job description for the management role, competency requirements and the results expected in the first term."
+          },
+          {
+            "title": "Nominate or open an internal application",
+            "text": "A senior manager nominates, or an internal posting is opened; prefer candidates on the succession list if there is one."
+          },
+          {
+            "title": "Assess candidates",
+            "text": "Results over the last 12 months, a management competency assessment and an interview with management, recorded on an evaluation form."
+          },
+          {
+            "title": "Agree the terms",
+            "text": "Discuss authority, term, targets, new pay and allowances with the candidate; the candidate accepts in writing or by confirming email."
+          },
+          {
+            "title": "Issue the decision and the annex",
+            "text": "The authorised person signs the appointment decision; HR and the employee sign a contract annex if title or pay changes."
+          },
+          {
+            "title": "Announce and hand over",
+            "text": "Announce internally, update the org chart and approval rights in the system, and set a 90-day plan for the new manager."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For middle-management roles, plan a 90-day settling-in period: the new manager meets each team member one to one, agrees first-quarter targets with their own manager and receives a full handover from the predecessor. The 90-day review is not a formality but a chance to adjust early."
+      },
+      {
+        "type": "h2",
+        "text": "Appointment decision template"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Company name, decision number, place and date.",
+          "Title: Decision on appointment to the position of [title].",
+          "Basis: the Law on Enterprises 2020; the company charter; delegation rules; the appointee's labour contract no. [ ]; the proposal or meeting minutes dated [ ].",
+          "Article 1: Appoint [name], currently [current title], as [new title] of [department] from [date].",
+          "Article 2: Term: [for example 2 years, from and to], with a mid-term review after 12 months.",
+          "Article 3: Authority and responsibilities per the attached job description; reports to [senior title].",
+          "Article 4: Pay and allowances: the wage for the new title and a responsibility allowance of [amount], applying from the [month] payroll, set out in a labour contract annex.",
+          "Article 5: At the end of the term or on removal, work assignment and pay follow company policy and the labour contract.",
+          "Article 6: Effect and the departments responsible for implementation.",
+          "Signature of the authorised person; distribution list."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Write the \"after the term\" clause up front",
+        "text": "Article 5 is the clause most often left out and the one that matters most in a restructuring. Stating from the start that the responsibility allowance belongs to the position and ends when the person leaves it avoids disputes like Hai's."
+      },
+      {
+        "type": "h2",
+        "text": "When a contract annex is also needed"
+      },
+      {
+        "type": "p",
+        "text": "An appointment decision is an internal management document. But title and pay are terms of the labour contract, so when an appointment changes them, both parties need to sign an annex (Labour Code 2019, Articles 22 and 33)."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Situation",
+          "Appointment decision",
+          "Contract annex"
+        ],
+        "rows": [
+          [
+            "New title, new pay and allowance",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "New title, same pay",
+            "Yes",
+            "Advisable, to update title and duties"
+          ],
+          [
+            "Additional concurrent role with an allowance",
+            "Yes",
+            "Yes, if the allowance is in the contract"
+          ],
+          [
+            "Acting head for under 60 working days",
+            "Decision assigning acting authority",
+            "Usually not; see the temporary reassignment rules"
+          ],
+          [
+            "Reappointment at term end, same terms",
+            "Yes",
+            "Not needed if nothing changes"
+          ]
+        ],
+        "caption": "Appointment decision and contract annex"
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: appointing a team lead and updating pay"
+      },
+      {
+        "type": "p",
+        "text": "Thu is an accounting specialist on VND 14,000,000 with no allowances. From 1 January 2027 she is appointed lead of the general accounting team for a two-year term, with a new wage of VND 16,000,000 and a VND 2,000,000 monthly responsibility allowance."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          [
+            "Title",
+            "Accounting specialist",
+            "General accounting team lead"
+          ],
+          [
+            "Wage for the title",
+            "14,000,000",
+            "16,000,000"
+          ],
+          [
+            "Responsibility allowance",
+            "0",
+            "2,000,000"
+          ],
+          [
+            "Insurable salary (wage and allowance agreed in the contract)",
+            "14,000,000",
+            "18,000,000"
+          ],
+          [
+            "Employee share 10.5%",
+            "1,470,000",
+            "1,890,000"
+          ],
+          [
+            "Employer share 21.5%",
+            "3,010,000",
+            "3,870,000"
+          ],
+          [
+            "Documents",
+            "Labour contract",
+            "Appointment decision and annex no. 02"
+          ]
+        ],
+        "caption": "Changes for Thu on appointment"
+      },
+      {
+        "type": "p",
+        "text": "The responsibility allowance is a wage allowance agreed in the contract, so it is insurable (Social Insurance Law 2024, Article 31). HR should file the contribution adjustment from January 2027 at the same time as the annex."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Risk",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Appointment by word of mouth or email",
+            "Term and authority unclear",
+            "A written decision"
+          ],
+          [
+            "Signatory without authority",
+            "Decision may be invalid",
+            "Check the charter and delegations"
+          ],
+          [
+            "No annex when pay changes",
+            "No basis for the insurance adjustment; disputes",
+            "Sign the annex with the same effective date"
+          ],
+          [
+            "No \"after the term\" clause",
+            "Disputes on removal or restructuring",
+            "State that the allowance belongs to the position"
+          ],
+          [
+            "Approval rights not updated in the system",
+            "Requests still go to the previous manager",
+            "Make it a step in the process"
+          ],
+          [
+            "No term targets",
+            "Hard to assess or remove objectively",
+            "Put targets in the job description"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Appointment checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Authorised signatory identified under the charter.",
+          "A proposal or minutes and a candidate evaluation form on file.",
+          "Decision states title, effective date, term and authority.",
+          "New pay and allowances set out in a contract annex.",
+          "A clause covering the end of term or removal.",
+          "Insurance contributions adjusted if insurable salary changes.",
+          "Org chart, approval rights and internal announcement updated.",
+          "A 90-day plan for the new manager."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, an appointment proposal can go through a multi-level approval workflow, the decision and annex are generated from templates in the employee record, and the org chart and request approval rights follow the new title from the effective date."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is an appointment decision a labour contract?",
+        "a": "No. It is an internal management document. If title or pay changes, the parties also sign a labour contract annex."
+      },
+      {
+        "q": "Must an appointment have a term?",
+        "a": "The law does not require one for ordinary management roles in private companies, but a term supports regular review and a transparent outcome if the person is not reappointed."
+      },
+      {
+        "q": "Can pay be reduced on removal?",
+        "a": "An allowance tied to the position can end when the person leaves it, if that was clearly agreed. Changing the contract wage requires both parties' agreement."
+      },
+      {
+        "q": "Who signs the appointment of a head of department?",
+        "a": "Usually the Director or General Director, unless the charter or delegation rules say otherwise."
+      },
+      {
+        "q": "Must an appointment be notified to the authorities?",
+        "a": "Usually not for department heads or team leads. For the legal representative or certain regulated positions, check business registration and sector rules."
+      },
+      {
+        "q": "Does an acting appointment need an annex?",
+        "a": "Usually not if it is temporary and the contract wage does not change; issue a decision assigning acting authority with a clear period."
+      }
+    ]
+  }
+}

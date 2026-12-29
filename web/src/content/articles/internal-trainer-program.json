@@ -1,0 +1,696 @@
+{
+  "key": "internal-trainer-program",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "courses",
+  "modules": [
+    "training",
+    "payroll"
+  ],
+  "related": [
+    "training-policy-template",
+    "building-internal-elearning",
+    "employee-recognition-program",
+    "training-budget-planning"
+  ],
+  "vi": {
+    "slug": "giang-vien-noi-bo",
+    "title": "Xây dựng đội ngũ giảng viên nội bộ: chọn người, đào tạo và thù lao",
+    "description": "Cách xây dựng đội ngũ giảng viên nội bộ: tiêu chí chọn người, kế hoạch đào tạo giảng viên, bảng thù lao theo giờ và cách tính thuế TNCN cho khoản thù lao này.",
+    "metaTitle": "Giảng viên nội bộ: tiêu chí chọn, đào tạo và thù lao",
+    "category": "training",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Trưởng phòng kỹ thuật là người hiểu sản phẩm nhất công ty, nên HR nhờ anh đứng lớp cho 30 nhân viên kinh doanh mới. Anh chuẩn bị trong một buổi tối, mang 80 slide toàn bảng thông số, nói liên tục hai tiếng. Phiếu đánh giá cuối buổi rất thấp. Anh thấy mình mất thời gian mà không được ghi nhận, và từ chối khi HR nhờ dạy lớp tiếp theo."
+      },
+      {
+        "type": "p",
+        "text": "Giảng viên nội bộ là nguồn đào tạo có giá trị nhất của doanh nghiệp: họ hiểu sản phẩm, quy trình và văn hóa hơn bất kỳ đơn vị thuê ngoài nào. Nhưng chuyên gia giỏi chưa chắc là người dạy giỏi, và nếu không được chuẩn bị, ghi nhận, họ sẽ không dạy lần thứ hai. Bài này hướng dẫn cách chọn người, chương trình đào tạo giảng viên và một bảng thù lao kèm cách xử lý thuế."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao cần chương trình giảng viên nội bộ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Kiến thức sản phẩm, quy trình riêng và kinh nghiệm xử lý tình huống thực tế chỉ người trong công ty có.",
+          "Chi phí mỗi giờ đào tạo thấp hơn thuê ngoài, đặc biệt khi đào tạo lặp lại cho nhiều lớp.",
+          "Giữ lại kiến thức khi người giỏi chuyển vị trí hoặc nghỉ việc.",
+          "Tạo con đường phát triển cho chuyên gia không muốn làm quản lý."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tiêu chí chọn giảng viên nội bộ"
+      },
+      {
+        "type": "p",
+        "text": "Đừng chỉ chọn người giỏi chuyên môn nhất. Dùng bảng chấm điểm để chọn công bằng và có cơ sở."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Trọng số",
+          "Cách đánh giá"
+        ],
+        "rows": [
+          [
+            "Chuyên môn về chủ đề",
+            "30%",
+            "Kết quả công việc, thâm niên ở vị trí, xác nhận của quản lý"
+          ],
+          [
+            "Khả năng truyền đạt",
+            "25%",
+            "Bài giảng thử 15 phút trước hội đồng nhỏ"
+          ],
+          [
+            "Thái độ sẵn sàng chia sẻ",
+            "15%",
+            "Lịch sử kèm cặp, phản hồi của đồng nghiệp"
+          ],
+          [
+            "Tuân thủ quy trình chuẩn",
+            "15%",
+            "Không dạy cách làm riêng trái quy trình"
+          ],
+          [
+            "Thời gian có thể dành",
+            "15%",
+            "Quản lý trực tiếp đồng ý giảm việc khi đứng lớp"
+          ]
+        ],
+        "caption": "Ngưỡng gợi ý: tổng từ 70% và bài giảng thử đạt yêu cầu."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Bài giảng thử 15 phút",
+        "text": "Yêu cầu ứng viên dạy thử một chủ đề nhỏ trong 15 phút cho 3–4 người. Bài thử cho thấy rõ hơn mọi phiếu tự đánh giá: người đó có biết bắt đầu từ vấn đề của người học không, có kiểm tra người học hiểu bài không."
+      },
+      {
+        "type": "h2",
+        "text": "Kế hoạch đào tạo giảng viên (train-the-trainer)"
+      },
+      {
+        "type": "p",
+        "text": "Chương trình gọn trong khoảng 12–16 giờ, chia nhiều buổi, đủ để biến một chuyên gia thành người dạy được."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Buổi 1: Người lớn học như thế nào",
+            "text": "Học từ vấn đề thật, cần áp dụng ngay, chú ý giảm sau 15–20 phút. Hệ quả cho thiết kế bài giảng."
+          },
+          {
+            "title": "Buổi 2: Thiết kế bài giảng",
+            "text": "Viết mục tiêu theo hành động, chia nội dung \"phải biết\" và \"nên biết\", xây hoạt động thực hành."
+          },
+          {
+            "title": "Buổi 3: Kỹ năng đứng lớp",
+            "text": "Mở đầu, đặt câu hỏi, xử lý câu hỏi khó, quản lý thời gian, dạy trực tuyến."
+          },
+          {
+            "title": "Buổi 4: Đánh giá người học",
+            "text": "Câu hỏi tình huống, bài thực hành, phiếu đánh giá sau khóa học."
+          },
+          {
+            "title": "Buổi 5: Dạy thực tế có quan sát",
+            "text": "Giảng viên mới dạy một buổi thật, giảng viên có kinh nghiệm quan sát và góp ý theo phiếu."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sau chương trình, giảng viên được cấp xác nhận nội bộ. Mỗi năm có một buổi chia sẻ giữa các giảng viên để cập nhật phương pháp và trao đổi tài liệu."
+      },
+      {
+        "type": "h2",
+        "text": "Bảng thù lao giảng viên nội bộ"
+      },
+      {
+        "type": "p",
+        "text": "Không có quy định bắt buộc về mức thù lao giảng viên nội bộ. Doanh nghiệp tự quyết định và ghi trong quy chế đào tạo. Ví dụ dưới đây dùng số giả định."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hạng mục",
+          "Cách tính",
+          "Mức ví dụ"
+        ],
+        "rows": [
+          [
+            "Thù lao đứng lớp",
+            "Theo giờ dạy, phân theo cấp giảng viên",
+            "Cấp 1: 200.000 đồng/giờ · Cấp 2: 300.000 đồng/giờ · Cấp 3: 400.000 đồng/giờ"
+          ],
+          [
+            "Soạn bài giảng mới",
+            "Theo bài, sau khi được duyệt",
+            "1.000.000–3.000.000 đồng mỗi bài tùy độ dài"
+          ],
+          [
+            "Cập nhật bài giảng cũ",
+            "Theo bài",
+            "30–50% mức soạn mới"
+          ],
+          [
+            "Dạy ngoài giờ làm việc",
+            "Nếu bố trí ngoài giờ",
+            "Áp dụng thêm chế độ làm thêm giờ nếu thuộc diện làm thêm"
+          ],
+          [
+            "Thưởng chất lượng",
+            "Điểm đánh giá trung bình của học viên từ 4/5",
+            "10–20% thù lao đứng lớp của đợt"
+          ]
+        ],
+        "caption": "Ví dụ giả định; doanh nghiệp tự xác định mức trong quy chế."
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính thù lao trong một quý"
+      },
+      {
+        "type": "p",
+        "text": "Chị Mai là giảng viên cấp 2, trong quý dạy 3 lớp sản phẩm, mỗi lớp 4 giờ trong giờ làm việc, và soạn một bài giảng mới được duyệt với mức 2.000.000 đồng. Điểm đánh giá trung bình 4,3, được thưởng 15%."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản",
+          "Cách tính",
+          "Số tiền"
+        ],
+        "rows": [
+          [
+            "Thù lao đứng lớp",
+            "12 giờ × 300.000 đồng",
+            "3.600.000 đồng"
+          ],
+          [
+            "Soạn bài giảng mới",
+            "1 bài",
+            "2.000.000 đồng"
+          ],
+          [
+            "Thưởng chất lượng",
+            "15% × 3.600.000 đồng",
+            "540.000 đồng"
+          ],
+          [
+            "Tổng thù lao quý",
+            "Cộng ba khoản",
+            "6.140.000 đồng"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "h2",
+        "text": "Thuế TNCN và BHXH với thù lao giảng viên nội bộ"
+      },
+      {
+        "type": "p",
+        "text": "Giảng viên nội bộ là người lao động của doanh nghiệp, nên thù lao đứng lớp, soạn bài là thu nhập từ tiền lương, tiền công. Khoản này được cộng vào thu nhập chịu thuế của tháng chi trả và tính thuế theo biểu lũy tiến cùng với lương, không áp dụng mức khấu trừ 10% dành cho cá nhân không ký hợp đồng lao động."
+      },
+      {
+        "type": "p",
+        "text": "Tiếp ví dụ trên: giả sử tháng chi trả, thu nhập tính thuế của chị Mai trước khi cộng thù lao là 25.000.000 đồng, tức đang ở bậc 10% (10–30 triệu). Cộng thêm 6.140.000 đồng thì thu nhập tính thuế là 31.140.000 đồng, sang bậc 20%. Thuế theo công thức rút gọn: trước khi cộng là 10% × 25.000.000 − 500.000 = 2.000.000 đồng; sau khi cộng là 20% × 31.140.000 − 3.500.000 = 2.728.000 đồng. Phần thuế tăng thêm do thù lao là 728.000 đồng."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Căn cứ biểu thuế",
+        "text": "Biểu thuế lũy tiến 5 bậc và công thức rút gọn theo Luật Thuế TNCN 2025 (109/2025/QH15), áp dụng từ kỳ tính thuế 2026. Với BHXH, tiền lương đóng gồm mức lương, phụ cấp và khoản bổ sung trả thường xuyên, ổn định theo thỏa thuận (Luật BHXH 2024 Điều 31); thù lao theo giờ dạy không cố định thường cần xem cách ghi trong quy chế để xác định."
+      },
+      {
+        "type": "p",
+        "text": "Lưu ý khi giảng viên là người ngoài công ty, như chuyên gia của đối tác, thì không còn là thu nhập từ tiền lương của người lao động, cách khấu trừ khác và cần kế toán xác định riêng."
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý chất lượng giảng viên"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phiếu đánh giá của học viên sau mỗi lớp, có câu hỏi về mức độ áp dụng được.",
+          "Quan sát lớp học mỗi năm một lần cho từng giảng viên.",
+          "Theo dõi kết quả của học viên: điểm kiểm tra, chỉ số công việc sau 1–3 tháng.",
+          "Phân cấp giảng viên theo số giờ dạy, điểm đánh giá và số bài giảng đã soạn; xét lên cấp hằng năm.",
+          "Giảng viên có điểm thấp hai lớp liên tiếp được hỗ trợ lại trước khi tiếp tục dạy."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bắt đầu với nhóm nhỏ"
+      },
+      {
+        "type": "p",
+        "text": "Không cần xây đội ngũ 20 giảng viên ngay. Bắt đầu với 4–6 người cho các chủ đề lặp lại nhiều nhất: hội nhập nhân viên mới, sản phẩm, quy trình bán hàng, an toàn tại xưởng. Sau sáu tháng, đánh giá theo ba câu hỏi: số giờ đào tạo nội bộ đã thay được bao nhiêu giờ thuê ngoài, điểm đánh giá trung bình của học viên, và giảng viên có muốn tiếp tục không. Kết quả này là cơ sở để mở rộng hoặc điều chỉnh chính sách thù lao trước khi tuyển thêm giảng viên."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Chọn người giỏi nhất mà không dạy thử",
+            "Lớp học nhàm, người học không hiểu",
+            "Bài giảng thử 15 phút"
+          ],
+          [
+            "Không đào tạo giảng viên",
+            "Bài giảng thành buổi đọc slide",
+            "Chương trình train-the-trainer 12–16 giờ"
+          ],
+          [
+            "Không giảm việc cho giảng viên",
+            "Soạn bài vội, từ chối dạy lần sau",
+            "Quản lý đồng ý giảm việc khi đứng lớp"
+          ],
+          [
+            "Thù lao không có quy chế",
+            "Chi không thống nhất, khó hạch toán",
+            "Ban hành quy chế thù lao"
+          ],
+          [
+            "Tính thù lao như khấu trừ 10%",
+            "Sai cách khấu trừ thuế",
+            "Cộng vào thu nhập từ tiền lương của tháng"
+          ],
+          [
+            "Không có phân cấp, không có lộ trình",
+            "Giảng viên không thấy động lực lâu dài",
+            "Phân cấp và xét lên cấp hằng năm"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist xây dựng đội ngũ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách chủ đề cần giảng viên nội bộ đã xác định từ kế hoạch đào tạo.",
+          "Tiêu chí chọn và bài giảng thử đã áp dụng cho ứng viên.",
+          "Chương trình đào tạo giảng viên đã hoàn thành, có xác nhận nội bộ.",
+          "Quy chế thù lao, phân cấp và thưởng đã ban hành.",
+          "Kế toán đã xác nhận cách tính thuế và chứng từ chi trả.",
+          "Phiếu đánh giá sau lớp và lịch quan sát lớp học đã thiết lập.",
+          "Ghi nhận giảng viên trong đánh giá năng lực hoặc chương trình khen thưởng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý giảng viên và thù lao"
+      },
+      {
+        "type": "p",
+        "text": "Khi lớp học, điểm danh và thù lao nằm ở ba file khác nhau, việc tính thù lao cuối tháng dễ sai. Trên HROnline, phân hệ đào tạo ghi nhận lớp học, giảng viên và đánh giá của học viên; khoản thù lao có thể đưa vào kỳ tính lương như một khoản thu nhập, để thuế TNCN được tính cùng lương của tháng."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Thù lao giảng viên nội bộ có phải chịu thuế TNCN không?",
+        "a": "Có. Đây là thu nhập từ tiền lương, tiền công của người lao động, cộng vào thu nhập chịu thuế của tháng chi trả và tính theo biểu lũy tiến."
+      },
+      {
+        "q": "Có được khấu trừ 10% thù lao giảng viên nội bộ không?",
+        "a": "Không nên. Mức khấu trừ 10% áp dụng cho một số khoản chi cho cá nhân không ký hợp đồng lao động hoặc ký hợp đồng ngắn hạn, theo quy định hiện hành. Giảng viên nội bộ có hợp đồng lao động thì tính cùng lương."
+      },
+      {
+        "q": "Nên trả thù lao theo giờ hay theo lớp?",
+        "a": "Theo giờ dễ áp dụng thống nhất. Có thể thêm khoản soạn bài theo bài và thưởng chất lượng để khuyến khích đầu tư nội dung."
+      },
+      {
+        "q": "Giảng viên dạy ngoài giờ thì sao?",
+        "a": "Nếu doanh nghiệp yêu cầu dạy ngoài giờ làm việc bình thường, cần xem đó có là làm thêm giờ hay không và áp dụng chế độ tương ứng, ngoài thù lao giảng dạy."
+      },
+      {
+        "q": "Bao nhiêu giảng viên nội bộ là đủ?",
+        "a": "Tùy số chủ đề trong kế hoạch đào tạo. Mỗi chủ đề quan trọng nên có ít nhất hai giảng viên để không phụ thuộc một người."
+      },
+      {
+        "q": "Ghi nhận giảng viên ngoài tiền như thế nào?",
+        "a": "Đưa vai trò giảng viên vào tiêu chí đánh giá năng lực và thăng tiến, giới thiệu trên bản tin nội bộ, ưu tiên các khóa phát triển chuyên sâu."
+      }
+    ]
+  },
+  "en": {
+    "slug": "internal-trainer-program",
+    "title": "Building an internal trainer team: selection, training and pay",
+    "description": "How to build an internal trainer team: selection criteria, a train-the-trainer plan, an hourly fee table and how PIT applies to internal trainer fees.",
+    "metaTitle": "Internal trainer programme: selection, training and pay",
+    "category": "training",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The head of engineering knows the product better than anyone, so HR asks him to teach 30 new sales staff. He prepares in one evening, brings 80 slides of specification tables and talks for two hours straight. The evaluation forms are poor. He feels he wasted his time without recognition and declines when HR asks him to run the next class."
+      },
+      {
+        "type": "p",
+        "text": "Internal trainers are a company's most valuable training resource: they know the product, processes and culture better than any outside provider. But a great expert is not automatically a great teacher, and without preparation and recognition they will not teach a second time. This article covers selection, a train-the-trainer programme and a fee table with the tax treatment."
+      },
+      {
+        "type": "h2",
+        "text": "Why an internal trainer programme"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Product knowledge, in-house processes and real problem-solving experience exist only inside the company.",
+          "The cost per training hour is lower than outsourcing, especially for repeated classes.",
+          "Knowledge stays when experts move roles or leave.",
+          "It offers a growth path for experts who do not want to manage."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Selection criteria"
+      },
+      {
+        "type": "p",
+        "text": "Do not simply pick the strongest expert. Use a scorecard so selection is fair and defensible."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Weight",
+          "How to assess"
+        ],
+        "rows": [
+          [
+            "Subject expertise",
+            "30%",
+            "Job results, time in role, manager confirmation"
+          ],
+          [
+            "Ability to explain",
+            "25%",
+            "A 15-minute trial lesson before a small panel"
+          ],
+          [
+            "Willingness to share",
+            "15%",
+            "Coaching history, peer feedback"
+          ],
+          [
+            "Follows standard procedure",
+            "15%",
+            "Does not teach personal methods that break the process"
+          ],
+          [
+            "Available time",
+            "15%",
+            "Line manager agrees to reduce workload when teaching"
+          ]
+        ],
+        "caption": "Suggested threshold: 70% overall and a passing trial lesson."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "The 15-minute trial lesson",
+        "text": "Ask each candidate to teach a small topic for 15 minutes to 3–4 people. It shows more than any self-assessment: do they start from the learner's problem, and do they check understanding?"
+      },
+      {
+        "type": "h2",
+        "text": "The train-the-trainer plan"
+      },
+      {
+        "type": "p",
+        "text": "A compact programme of about 12–16 hours over several sessions is enough to turn an expert into a capable teacher."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Session 1: How adults learn",
+            "text": "They learn from real problems, need to apply at once, and lose focus after 15–20 minutes. What that means for lesson design."
+          },
+          {
+            "title": "Session 2: Designing a lesson",
+            "text": "Writing goals as actions, separating \"must know\" from \"nice to know\", building practice activities."
+          },
+          {
+            "title": "Session 3: Classroom skills",
+            "text": "Openings, questioning, handling hard questions, managing time, teaching online."
+          },
+          {
+            "title": "Session 4: Assessing learners",
+            "text": "Scenario questions, practical tasks, post-course evaluation forms."
+          },
+          {
+            "title": "Session 5: Observed live teaching",
+            "text": "The new trainer runs a real session while an experienced trainer observes and gives structured feedback."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Graduates receive internal certification. Once a year, trainers meet to share methods and materials."
+      },
+      {
+        "type": "h2",
+        "text": "Internal trainer fee table"
+      },
+      {
+        "type": "p",
+        "text": "No law sets internal trainer fees; the company decides and writes them into the training policy. The figures below are hypothetical."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Basis",
+          "Example rate"
+        ],
+        "rows": [
+          [
+            "Teaching fee",
+            "Per teaching hour, by trainer level",
+            "Level 1: VND 200,000/hour · Level 2: VND 300,000/hour · Level 3: VND 400,000/hour"
+          ],
+          [
+            "New lesson design",
+            "Per lesson, once approved",
+            "VND 1–3 million per lesson depending on length"
+          ],
+          [
+            "Updating an existing lesson",
+            "Per lesson",
+            "30–50% of the new-lesson rate"
+          ],
+          [
+            "Teaching outside working hours",
+            "If scheduled outside hours",
+            "Overtime rules also apply if it counts as overtime"
+          ],
+          [
+            "Quality bonus",
+            "Average learner rating of 4/5 or above",
+            "10–20% of that round's teaching fee"
+          ]
+        ],
+        "caption": "Hypothetical example; the company sets its own rates in policy."
+      },
+      {
+        "type": "h3",
+        "text": "Worked example: one quarter's fees"
+      },
+      {
+        "type": "p",
+        "text": "Mai is a level 2 trainer. This quarter she teaches 3 product classes of 4 hours each during working hours and designs one new lesson approved at VND 2,000,000. Her average rating is 4.3, earning a 15% bonus."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Item",
+          "Calculation",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Teaching fee",
+            "12 hours × VND 300,000",
+            "VND 3,600,000"
+          ],
+          [
+            "New lesson",
+            "1 lesson",
+            "VND 2,000,000"
+          ],
+          [
+            "Quality bonus",
+            "15% × VND 3,600,000",
+            "VND 540,000"
+          ],
+          [
+            "Quarterly total",
+            "Sum of the three items",
+            "VND 6,140,000"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "h2",
+        "text": "PIT and social insurance on internal trainer fees"
+      },
+      {
+        "type": "p",
+        "text": "Internal trainers are employees, so teaching and design fees are employment income. They are added to taxable income in the month paid and taxed on the progressive table together with salary; the 10% withholding for people without a labour contract does not apply."
+      },
+      {
+        "type": "p",
+        "text": "Continuing the example: suppose Mai's assessable income in the month of payment is VND 25,000,000 before the fees, in the 10% bracket (VND 10–30 million). Adding VND 6,140,000 brings it to VND 31,140,000, in the 20% bracket. Using the quick formula, tax before is 10% × 25,000,000 − 500,000 = VND 2,000,000; after, 20% × 31,140,000 − 3,500,000 = VND 2,728,000. The extra tax from the fees is VND 728,000."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Basis for the tax table",
+        "text": "The 5-bracket progressive table and quick formula follow the PIT Law 2025 (109/2025/QH15), applying from tax year 2026. For social insurance, the salary base covers the wage, allowances and other supplements agreed to be paid regularly and stably (Social Insurance Law 2024, Article 31); variable per-hour teaching fees need checking against your policy wording."
+      },
+      {
+        "type": "p",
+        "text": "If the trainer is an outsider, such as a partner's expert, the payment is not an employee's employment income; withholding works differently and accounting should decide it separately."
+      },
+      {
+        "type": "h2",
+        "text": "Managing trainer quality"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A learner evaluation after every class, including how applicable the content was.",
+          "One observed class per trainer each year.",
+          "Tracking learner outcomes: test scores and job metrics 1–3 months later.",
+          "Trainer levels based on hours taught, ratings and lessons designed, reviewed yearly.",
+          "Trainers with low ratings in two consecutive classes get support before teaching again."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Start small"
+      },
+      {
+        "type": "p",
+        "text": "You do not need 20 trainers at once. Start with 4–6 people for the most repeated topics: onboarding, product, the sales process and shop-floor safety. After six months, review three questions: how many outsourced hours internal training replaced, the average learner rating, and whether trainers want to continue. The answers are the basis to expand the team or adjust the fee policy before recruiting more trainers."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Choosing the top expert with no trial",
+            "Dull classes, learners lost",
+            "A 15-minute trial lesson"
+          ],
+          [
+            "No trainer training",
+            "Sessions become slide readings",
+            "A 12–16 hour train-the-trainer programme"
+          ],
+          [
+            "No workload relief",
+            "Rushed preparation, refusal next time",
+            "Manager agrees to reduce workload"
+          ],
+          [
+            "Fees without a policy",
+            "Inconsistent payments, hard to book",
+            "Issue a fee policy"
+          ],
+          [
+            "Withholding 10% on fees",
+            "Wrong tax treatment",
+            "Add to employment income for the month"
+          ],
+          [
+            "No levels or path",
+            "No long-term motivation",
+            "Trainer levels reviewed yearly"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist for building the team"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Topics needing internal trainers are identified from the training plan.",
+          "Selection criteria and trial lessons are applied to candidates.",
+          "The train-the-trainer programme is complete with internal certification.",
+          "The fee, level and bonus policy is issued.",
+          "Accounting has confirmed tax treatment and payment documents.",
+          "Post-class evaluations and observation schedules are in place.",
+          "Trainers are recognised in competency reviews or reward programmes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Managing trainers and fees"
+      },
+      {
+        "type": "p",
+        "text": "When classes, attendance and fees live in three separate files, month-end fee calculations go wrong. In HROnline the training module records classes, trainers and learner evaluations, and fees can go into the payroll run as an income item so PIT is calculated with the month's salary."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are internal trainer fees subject to PIT?",
+        "a": "Yes. They are employment income, added to taxable income in the month paid and taxed on the progressive table."
+      },
+      {
+        "q": "Can we withhold 10% on internal trainer fees instead?",
+        "a": "That is not appropriate. The 10% withholding applies to certain payments to individuals without a labour contract or on short contracts, as the current rules define. Employees on labour contracts are taxed with their salary."
+      },
+      {
+        "q": "Pay per hour or per class?",
+        "a": "Per hour is easiest to apply consistently. Add a per-lesson design fee and a quality bonus to encourage investment in content."
+      },
+      {
+        "q": "What if trainers teach outside working hours?",
+        "a": "If the company requires teaching outside normal hours, check whether it counts as overtime and apply the rules accordingly, on top of the teaching fee."
+      },
+      {
+        "q": "How many internal trainers do we need?",
+        "a": "It depends on the topics in the training plan. Each important topic should have at least two trainers so it does not depend on one person."
+      },
+      {
+        "q": "How can trainers be recognised beyond pay?",
+        "a": "Include the trainer role in competency and promotion criteria, feature trainers in internal news and give priority access to advanced development."
+      }
+    ]
+  }
+}

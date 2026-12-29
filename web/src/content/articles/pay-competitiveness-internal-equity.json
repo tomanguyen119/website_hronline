@@ -1,0 +1,874 @@
+{
+  "key": "pay-competitiveness-internal-equity",
+  "published": "2026-05-11",
+  "updated": "2026-12-27",
+  "cover": "payrollReport",
+  "modules": [
+    "payroll"
+  ],
+  "related": [
+    "salary-scale-design",
+    "salary-survey",
+    "salary-increase-strategy",
+    "3p-salary-structure",
+    "pay-transparency-conflict",
+    "regional-minimum-wage-guide"
+  ],
+  "vi": {
+    "slug": "can-bang-giua-tinh-canh-tranh-thi-truong-va-cau-truc-luong-noi-bo",
+    "title": "Cân bằng tính cạnh tranh thị trường và công bằng lương nội bộ: 5 bước",
+    "description": "Trả cao để tuyển được người nhưng không làm vỡ công bằng nội bộ: định giá công việc, dải lương, compa-ratio, ma trận tăng lương và cách xử lý nén lương.",
+    "metaTitle": "Cạnh tranh thị trường và công bằng lương nội bộ: 5 bước",
+    "category": "payroll",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Công ty phần mềm 80 người cần tuyển một kỹ sư backend có 5 năm kinh nghiệm. Ứng viên phù hợp nhất đòi 35 triệu đồng. Trong khi đó, hai kỹ sư cùng cấp đã gắn bó 3 năm đang nhận 26 và 27 triệu. Giám đốc đứng trước hai lựa chọn đều tệ: không tuyển được người, hoặc tuyển được và chờ hai người cũ phát hiện chênh lệch rồi nộp đơn nghỉ. Trưởng phòng nhân sự biết rằng chuyện này sẽ lặp lại ở mỗi đợt tuyển, vì công ty chưa bao giờ có một cấu trúc lương để trả lời câu hỏi “vị trí này đáng giá bao nhiêu”."
+      },
+      {
+        "type": "p",
+        "text": "Đây là bài toán kinh điển giữa tính cạnh tranh bên ngoài và công bằng bên trong. Không có công thức nào làm biến mất xung đột, nhưng có một quy trình giúp doanh nghiệp ra quyết định có căn cứ, giải thích được và kiểm soát được chi phí. Bài viết đi qua năm bước, kèm công thức và ví dụ bằng số."
+      },
+      {
+        "type": "h2",
+        "text": "Cạnh tranh bên ngoài và công bằng bên trong là gì?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khái niệm",
+          "Câu hỏi trả lời",
+          "Nếu bỏ qua"
+        ],
+        "rows": [
+          [
+            "Cạnh tranh bên ngoài",
+            "Mức lương của ta so với thị trường cho cùng vị trí ra sao?",
+            "Không tuyển được, người giỏi bị “câu” đi"
+          ],
+          [
+            "Công bằng bên trong",
+            "Vị trí có giá trị lớn hơn có được trả cao hơn không? Người cùng vị trí, cùng kết quả có được trả tương đương không?",
+            "So bì, mất động lực, mâu thuẫn nhóm"
+          ],
+          [
+            "Công bằng cá nhân",
+            "Người làm tốt hơn có được tăng nhanh hơn không?",
+            "Người giỏi thấy không đáng nỗ lực"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ba lớp này phải được xử lý theo thứ tự: trật tự nội bộ trước, đối chiếu thị trường sau, cá nhân hóa cuối cùng. Nếu đi ngược, mỗi lần tuyển dụng lại tạo ra một ngoại lệ mới."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Khung pháp lý tối thiểu",
+        "text": "Doanh nghiệp tự xây dựng thang lương, bảng lương, tham khảo ý kiến tổ chức đại diện người lao động và công bố công khai tại nơi làm việc trước khi thực hiện, không phải gửi cơ quan nhà nước (BLLĐ 2019 Điều 93; NĐ 145/2020). Mức thấp nhất không dưới lương tối thiểu vùng (năm 2026 theo NĐ 293/2025, từ 01/01/2027 theo NĐ 399/2026). Quy định cũ “lao động qua đào tạo cao hơn 7%” đã bãi bỏ từ NĐ 38/2022. Doanh nghiệp cũng phải trả lương bình đẳng, không phân biệt giới tính cho công việc có giá trị như nhau (Điều 90 khoản 3)."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Định giá công việc để có trật tự nội bộ"
+      },
+      {
+        "type": "p",
+        "text": "Định giá công việc là xác định giá trị tương đối của từng vị trí, độc lập với người đang ngồi ở đó. Với doanh nghiệp vừa và nhỏ, phương pháp chấm điểm theo yếu tố là dễ áp dụng và dễ giải thích nhất."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Yếu tố",
+          "Trọng số",
+          "Mức 1",
+          "Mức 3",
+          "Mức 5"
+        ],
+        "rows": [
+          [
+            "Kiến thức, kỹ năng",
+            "30%",
+            "Phổ thông, đào tạo ngắn",
+            "Chuyên môn sâu một lĩnh vực",
+            "Chuyên gia, dẫn dắt chuyên môn"
+          ],
+          [
+            "Mức độ phức tạp",
+            "25%",
+            "Việc lặp lại theo hướng dẫn",
+            "Giải quyết vấn đề có tiền lệ",
+            "Xử lý vấn đề mới, không có tiền lệ"
+          ],
+          [
+            "Trách nhiệm, tác động",
+            "25%",
+            "Ảnh hưởng công việc cá nhân",
+            "Ảnh hưởng một bộ phận",
+            "Ảnh hưởng toàn công ty, doanh thu lớn"
+          ],
+          [
+            "Quản lý con người",
+            "10%",
+            "Không quản lý",
+            "Trưởng nhóm 3–8 người",
+            "Quản lý nhiều cấp"
+          ],
+          [
+            "Điều kiện làm việc",
+            "10%",
+            "Văn phòng",
+            "Di chuyển thường xuyên",
+            "Nặng nhọc, độc hại, áp lực cao"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điểm vị trí = Σ (Mức × Trọng số) × 100. Ví dụ kỹ sư backend: kiến thức 4, phức tạp 4, trách nhiệm 3, quản lý 1, điều kiện 1. Điểm = (4×0,3 + 4×0,25 + 3×0,25 + 1×0,1 + 1×0,1) × 100 = 315 điểm. Các vị trí có điểm gần nhau được xếp vào cùng một ngạch, ví dụ ngạch 5 gồm vị trí 300–349 điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Đối chiếu dữ liệu thị trường"
+      },
+      {
+        "type": "p",
+        "text": "Dữ liệu thị trường có thể lấy từ báo cáo khảo sát lương của các công ty tư vấn, khảo sát do hiệp hội ngành thực hiện, tin tuyển dụng công khai và dữ liệu ứng viên trong quá trình tuyển. Mỗi nguồn có sai lệch, nên dùng ít nhất hai nguồn và ghi rõ thời điểm."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "So sánh theo nội dung công việc, không theo tên chức danh. “Chuyên viên” ở công ty này có thể là “trưởng nhóm” ở công ty khác.",
+          "Chọn thị trường tham chiếu: cùng ngành, cùng quy mô, cùng địa bàn tuyển dụng.",
+          "Dùng trung vị (P50) làm mốc, ghi thêm P25 và P75.",
+          "Quyết định chính sách định vị: trả ngang P50, cao hơn ở vị trí khan hiếm, hoặc thấp hơn nhưng bù bằng phúc lợi, cơ hội phát triển."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Bước 3: Thiết kế dải lương cho từng ngạch"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi ngạch có điểm giữa (midpoint), mức tối thiểu và tối đa. Điểm giữa thường bằng mức thị trường theo chính sách định vị. Độ rộng dải (range spread) cho vị trí chuyên viên thường khoảng 40–60%, cho quản lý cấp cao rộng hơn."
+      },
+      {
+        "type": "p",
+        "text": "Công thức với độ rộng dải S: Tối thiểu = Điểm giữa ÷ (1 + S/2); Tối đa = Tối thiểu × (1 + S)."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ ngạch 5, điểm giữa 30 triệu, độ rộng 50%: Tối thiểu = 30 ÷ 1,25 = 24 triệu; Tối đa = 24 × 1,5 = 36 triệu."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngạch",
+          "Điểm vị trí",
+          "Tối thiểu",
+          "Điểm giữa",
+          "Tối đa"
+        ],
+        "rows": [
+          [
+            "4",
+            "250–299",
+            "19,2 triệu",
+            "24 triệu",
+            "28,8 triệu"
+          ],
+          [
+            "5",
+            "300–349",
+            "24 triệu",
+            "30 triệu",
+            "36 triệu"
+          ],
+          [
+            "6",
+            "350–399",
+            "30,4 triệu",
+            "38 triệu",
+            "45,6 triệu"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khoảng chồng lấn giữa các ngạch liền kề cho phép người giỏi ở ngạch thấp được trả bằng người mới ở ngạch cao, nhưng không nên quá 50% để giữ ý nghĩa thăng tiến."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 4: Đo vị trí từng người bằng compa-ratio"
+      },
+      {
+        "type": "p",
+        "text": "Compa-ratio = Lương hiện tại ÷ Điểm giữa của ngạch."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Compa-ratio",
+          "Ý nghĩa",
+          "Hành động gợi ý"
+        ],
+        "rows": [
+          [
+            "Dưới 0,9",
+            "Thấp hơn thị trường, rủi ro nghỉ việc nếu làm tốt",
+            "Ưu tiên điều chỉnh"
+          ],
+          [
+            "0,9 – 1,1",
+            "Quanh mức thị trường",
+            "Tăng theo hiệu suất"
+          ],
+          [
+            "Trên 1,1",
+            "Cao, gần trần dải",
+            "Tăng chậm, thưởng một lần thay vì tăng lương cơ bản"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Quay lại tình huống đầu bài. Hai kỹ sư cũ lương 26 và 27 triệu có compa-ratio 0,87 và 0,90 so với điểm giữa 30 triệu. Ứng viên đòi 35 triệu, compa-ratio 1,17. Bức tranh đã rõ: vấn đề không chỉ là ứng viên đòi cao, mà hai người cũ đang bị trả thấp so với chính chính sách của công ty."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 5: Ma trận tăng lương theo hiệu suất và vị trí trong dải"
+      },
+      {
+        "type": "p",
+        "text": "Ma trận tăng lương kết hợp kết quả đánh giá với compa-ratio. Người làm tốt nhưng đang thấp trong dải được tăng nhiều hơn; người đã ở gần trần được tăng ít hơn dù làm tốt."
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "merit-matrix",
+          "kind": "matrix",
+          "title": "Ví dụ ma trận tăng lương theo hiệu suất và vị trí trong dải",
+          "caption": "Ví dụ giả định với ngân sách tăng lương bình quân khoảng 7%; tỷ lệ thực tế tùy ngân sách và thị trường.",
+          "alt": "Bảng ma trận tăng lương ví dụ giả định: hàng là kết quả đánh giá xuất sắc, tốt, đạt; cột là compa-ratio dưới 0,9, từ 0,9 đến 1,1 và trên 1,1; tỷ lệ tăng giảm dần khi compa-ratio tăng.",
+          "corner": "Đánh giá / Compa-ratio",
+          "columns": [
+            "Dưới 0,9",
+            "0,9 – 1,1",
+            "Trên 1,1"
+          ],
+          "rows": [
+            {
+              "label": "Xuất sắc",
+              "cells": [
+                "12%",
+                "9%",
+                "6%"
+              ]
+            },
+            {
+              "label": "Tốt",
+              "cells": [
+                "9%",
+                "7%",
+                "4%"
+              ]
+            },
+            {
+              "label": "Đạt",
+              "cells": [
+                "6%",
+                "4%",
+                "0–2%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "h3",
+        "text": "Kiểm tra ngân sách tăng lương"
+      },
+      {
+        "type": "p",
+        "text": "Ngân sách = Σ (Lương hiện tại × Tỷ lệ tăng theo ô ma trận). Ví dụ một phòng 10 người, tổng quỹ lương 280 triệu/tháng:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Số người",
+          "Tổng lương hiện tại",
+          "Tỷ lệ",
+          "Tăng thêm/tháng"
+        ],
+        "rows": [
+          [
+            "Tốt, dưới 0,9",
+            "2",
+            "53 triệu",
+            "9%",
+            "4,77 triệu"
+          ],
+          [
+            "Tốt, 0,9–1,1",
+            "4",
+            "120 triệu",
+            "7%",
+            "8,40 triệu"
+          ],
+          [
+            "Đạt, 0,9–1,1",
+            "3",
+            "78 triệu",
+            "4%",
+            "3,12 triệu"
+          ],
+          [
+            "Đạt, trên 1,1",
+            "1",
+            "29 triệu",
+            "1%",
+            "0,29 triệu"
+          ],
+          [
+            "Tổng",
+            "10",
+            "280 triệu",
+            "5,9%",
+            "16,58 triệu"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nếu ngân sách công ty duyệt là 5%, tức 14 triệu, HR điều chỉnh đồng loạt các ô theo hệ số 14 ÷ 16,58 ≈ 0,84 thay vì cắt tùy tiện từng người. Đừng quên chi phí thực tăng thêm còn gồm 21,5% BHXH, BHYT, BHTN phía doanh nghiệp trên phần lương thuộc diện đóng, và 2% kinh phí công đoàn."
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý khi buộc phải trả cao để tuyển người"
+      },
+      {
+        "type": "p",
+        "text": "Với ứng viên 35 triệu ở ngạch 5, doanh nghiệp có bốn lựa chọn có căn cứ:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Kiểm tra lại ngạch: nếu ứng viên thực sự đảm nhận phạm vi lớn hơn (dẫn dắt kỹ thuật, kiến trúc hệ thống), vị trí có thể thuộc ngạch 6, nơi 35 triệu nằm dưới điểm giữa.",
+          "Phụ cấp kỹ năng khan hiếm có thời hạn: lương cơ bản trong dải, cộng phụ cấp thị trường xem xét lại mỗi năm. Khi thị trường hạ nhiệt, phụ cấp giảm mà không phải giảm lương.",
+          "Thưởng ký hợp đồng một lần thay vì đẩy lương cơ bản lên trần dải.",
+          "Điều chỉnh đồng thời người cũ: đưa hai kỹ sư hiện tại lên tối thiểu compa-ratio 0,95 (28,5 triệu). Chi phí thêm khoảng 4 triệu/tháng, thấp hơn nhiều so với chi phí tuyển thay một người."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Không ghi nhận ngoại lệ là gieo mâu thuẫn",
+        "text": "Mỗi mức lương ngoài dải phải có văn bản ghi lý do, người duyệt và thời điểm xem xét lại. Nếu không, sau hai năm cấu trúc lương sẽ trở lại tình trạng không ai giải thích được."
+      },
+      {
+        "type": "h3",
+        "text": "Người đang ở trên trần hoặc dưới sàn dải"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trên trần (thường gọi “vòng đỏ”): giữ nguyên lương, không tăng lương cơ bản, chỉ thưởng một lần cho đến khi dải được nâng lên hoặc người đó lên ngạch.",
+          "Dưới sàn (“vòng xanh”): điều chỉnh lên mức tối thiểu trong 6–12 tháng, ưu tiên người có kết quả đạt trở lên."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Truyền thông về cấu trúc lương"
+      },
+      {
+        "type": "p",
+        "text": "Cấu trúc lương chỉ tạo công bằng khi nhân viên hiểu nguyên tắc của nó. Nên công bố: các ngạch và nguyên tắc xếp ngạch, dải lương của ngạch mình và ngạch kế tiếp, ma trận tăng lương và lịch xét duyệt. Quản lý trực tiếp cần được đào tạo để trả lời câu hỏi “làm sao để tôi lên ngạch”, vì đó là câu hỏi đầu tiên nhân viên sẽ hỏi."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách tránh"
+        ],
+        "rows": [
+          [
+            "Xếp ngạch theo người thay vì theo vị trí",
+            "Ngạch bị “kéo” theo người đang ngồi",
+            "Định giá công việc trước khi xem lương"
+          ],
+          [
+            "Dùng một nguồn dữ liệu thị trường",
+            "Lệch, dễ bị phản bác",
+            "Ít nhất hai nguồn, ghi rõ năm"
+          ],
+          [
+            "Chỉ tăng cho người dọa nghỉ",
+            "Dạy nhân viên rằng dọa nghỉ hiệu quả",
+            "Xét theo ma trận, đúng lịch"
+          ],
+          [
+            "Dải quá hẹp",
+            "Người giỏi chạm trần nhanh",
+            "Độ rộng 40–60% cho chuyên viên"
+          ],
+          [
+            "Bỏ qua chi phí bảo hiểm khi tính ngân sách",
+            "Vượt ngân sách thực",
+            "Cộng 21,5% BHXH, BHYT, BHTN và 2% kinh phí công đoàn"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline lưu chức danh, ngạch, bậc và lịch sử lương trong hồ sơ nhân sự; phân hệ tính lương dùng mức lương, phụ cấp theo hiệu lực của từng quyết định. Kết quả đánh giá từ phân hệ KPI/đánh giá và báo cáo lương theo ngạch giúp HR lập danh sách đề xuất tăng lương, sau đó chuyển qua quy trình duyệt. Việc định giá công việc và chọn dữ liệu thị trường vẫn do doanh nghiệp quyết định."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Compa-ratio bao nhiêu là hợp lý?",
+        "a": "Thường trong khoảng 0,9–1,1 cho người đã làm vững vị trí. Người mới vào ngạch có thể dưới 0,9, chuyên gia lâu năm có thể trên 1,1."
+      },
+      {
+        "q": "Có phải đăng ký thang bảng lương với cơ quan lao động không?",
+        "a": "Không. Theo BLLĐ 2019 Điều 93, doanh nghiệp xây dựng, tham khảo ý kiến tổ chức đại diện người lao động và công bố công khai tại nơi làm việc trước khi thực hiện."
+      },
+      {
+        "q": "Nhân viên mới lương cao hơn nhân viên cũ có vi phạm luật không?",
+        "a": "Không, nếu chênh lệch dựa trên năng lực, kinh nghiệm hoặc phạm vi công việc. Rủi ro là về động lực và nghỉ việc, cần ma trận điều chỉnh cho người cũ."
+      },
+      {
+        "q": "Độ rộng dải lương nên là bao nhiêu?",
+        "a": "Khoảng 40–60% với vị trí chuyên viên, có thể 60–80% với quản lý cấp cao, tùy độ dài thăng tiến trong ngạch."
+      },
+      {
+        "q": "Khi tính ngân sách tăng lương cần cộng những chi phí nào?",
+        "a": "Phần tăng lương cộng 21,5% BHXH, BHYT, BHTN phía doanh nghiệp trên phần thuộc diện đóng (trong mức trần) và 2% kinh phí công đoàn."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pay-competitiveness-internal-equity",
+    "title": "Balancing market competitiveness and internal pay equity, step by step",
+    "description": "Pay enough to hire without breaking internal equity: job evaluation, pay bands, compa-ratio, a merit matrix and how to handle pay compression.",
+    "metaTitle": "Market competitiveness vs internal pay equity, step by step",
+    "category": "payroll",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "An 80-person software company needs a backend engineer with five years' experience. The best candidate asks for VND 35 million. Two engineers at the same level, with three years' service, earn 26 and 27 million. The director faces two bad options: lose the hire, or make the hire and wait for the incumbents to discover the gap and resign. HR knows this will happen in every hiring round, because the company has never had a structure that answers the question \"what is this role worth?\""
+      },
+      {
+        "type": "p",
+        "text": "No formula makes the tension disappear. A clear process does let you decide with evidence, explain the decision and control cost."
+      },
+      {
+        "type": "h2",
+        "text": "External competitiveness vs internal equity"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Concept",
+          "Question",
+          "If ignored"
+        ],
+        "rows": [
+          [
+            "External competitiveness",
+            "How does our pay compare with the market for the same job?",
+            "You cannot hire, and good people are poached"
+          ],
+          [
+            "Internal equity",
+            "Are bigger jobs paid more, and same job, same results paid alike?",
+            "Resentment and conflict"
+          ],
+          [
+            "Individual equity",
+            "Do better performers progress faster?",
+            "Effort feels pointless"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Handle them in order: internal order first, the market second, the individual last."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Legal minimum",
+        "text": "Employers build their own wage scales, consult the employee representative and publish them before use. Nothing is filed with the authorities (Labour Code 2019 Art. 93; Decree 145/2020). The lowest step cannot fall below the regional minimum wage (Decree 293/2025 for 2026, Decree 399/2026 from 1 January 2027). The old \"+7% for trained workers\" rule was abolished by Decree 38/2022. Equal pay for work of equal value is required by Article 90(3)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Evaluate jobs"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Factor",
+          "Weight",
+          "Level 1",
+          "Level 3",
+          "Level 5"
+        ],
+        "rows": [
+          [
+            "Knowledge, skills",
+            "30%",
+            "General, short training",
+            "Deep in one field",
+            "Expert, sets direction"
+          ],
+          [
+            "Complexity",
+            "25%",
+            "Routine, guided",
+            "Solves problems with precedent",
+            "Novel problems"
+          ],
+          [
+            "Responsibility, impact",
+            "25%",
+            "Own work",
+            "A department",
+            "Company-wide"
+          ],
+          [
+            "People management",
+            "10%",
+            "None",
+            "Team of 3–8",
+            "Several layers"
+          ],
+          [
+            "Working conditions",
+            "10%",
+            "Office",
+            "Frequent travel",
+            "Heavy, hazardous, high pressure"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Job points = the sum of each level × its weight, × 100. The backend engineer scores (4×0.3 + 4×0.25 + 3×0.25 + 1×0.1 + 1×0.1) × 100 = 315, which falls in grade 5 (300–349)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Check the market"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Compare job content, not titles.",
+          "Choose your reference market: same industry, size and hiring location.",
+          "Use the median (P50) as the anchor and record P25 and P75.",
+          "Set your positioning policy: at P50, above it for scarce skills, or below it offset by benefits and growth."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Use at least two sources and date them."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Design bands"
+      },
+      {
+        "type": "p",
+        "text": "With range spread S: minimum = midpoint ÷ (1 + S/2), and maximum = minimum × (1 + S). For grade 5, with a midpoint of 30m and a 50% spread, the minimum is 24m and the maximum is 36m."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grade",
+          "Points",
+          "Min",
+          "Midpoint",
+          "Max"
+        ],
+        "rows": [
+          [
+            "4",
+            "250–299",
+            "19.2m",
+            "24m",
+            "28.8m"
+          ],
+          [
+            "5",
+            "300–349",
+            "24m",
+            "30m",
+            "36m"
+          ],
+          [
+            "6",
+            "350–399",
+            "30.4m",
+            "38m",
+            "45.6m"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep the overlap between adjacent grades under about 50%."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Position people with compa-ratio"
+      },
+      {
+        "type": "p",
+        "text": "Compa-ratio = current pay ÷ grade midpoint."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Compa-ratio",
+          "Meaning",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Under 0.9",
+            "Below market, a flight risk if they perform",
+            "Correct first"
+          ],
+          [
+            "0.9–1.1",
+            "Around market",
+            "Raise by performance"
+          ],
+          [
+            "Over 1.1",
+            "Near the top of the band",
+            "Slow raises, use one-off bonuses"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The incumbents sit at 0.87 and 0.90. The candidate would sit at 1.17. The real problem is that the incumbents are underpaid against the company's own policy."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: A merit matrix"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "merit-matrix",
+          "kind": "matrix",
+          "title": "Example merit matrix by rating and band position",
+          "caption": "Hypothetical example with an average increase budget of about 7%; actual rates depend on budget and market.",
+          "alt": "Hypothetical merit matrix: rows are outstanding, good and meets ratings; columns are compa-ratio below 0.9, 0.9 to 1.1 and above 1.1; increases fall as compa-ratio rises.",
+          "corner": "Rating / Compa-ratio",
+          "columns": [
+            "Below 0.9",
+            "0.9 – 1.1",
+            "Above 1.1"
+          ],
+          "rows": [
+            {
+              "label": "Outstanding",
+              "cells": [
+                "12%",
+                "9%",
+                "6%"
+              ]
+            },
+            {
+              "label": "Good",
+              "cells": [
+                "9%",
+                "7%",
+                "4%"
+              ]
+            },
+            {
+              "label": "Meets",
+              "cells": [
+                "6%",
+                "4%",
+                "0–2%"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Budget = the sum of each current salary × its matrix rate."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "People",
+          "Current pay",
+          "Rate",
+          "Added per month"
+        ],
+        "rows": [
+          [
+            "Good, under 0.9",
+            "2",
+            "53m",
+            "9%",
+            "4.77m"
+          ],
+          [
+            "Good, 0.9–1.1",
+            "4",
+            "120m",
+            "7%",
+            "8.40m"
+          ],
+          [
+            "Meets, 0.9–1.1",
+            "3",
+            "78m",
+            "4%",
+            "3.12m"
+          ],
+          [
+            "Meets, over 1.1",
+            "1",
+            "29m",
+            "1%",
+            "0.29m"
+          ],
+          [
+            "Total",
+            "10",
+            "280m",
+            "5.9%",
+            "16.58m"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If the approved budget is 5% (14m), scale every cell by 14 ÷ 16.58 ≈ 0.84 rather than cutting individuals at random. Add the employer's 21.5% insurance on insurable pay and the 2% union fund."
+      },
+      {
+        "type": "h2",
+        "text": "When you must pay above the band to hire"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Re-check the grade. If the role really includes technical leadership, it may be grade 6, where 35m sits below the midpoint.",
+          "Pay a time-limited scarce-skill allowance on top of an in-band base, reviewed yearly.",
+          "Pay a one-off sign-on bonus instead of pushing base pay to the top of the band.",
+          "Correct the incumbents at the same time. Lifting both to a compa-ratio of 0.95 (28.5m) costs about 4m a month, far less than replacing one of them."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Undocumented exceptions breed conflict",
+        "text": "Every out-of-band salary needs a written reason, an approver and a review date."
+      },
+      {
+        "type": "p",
+        "text": "Red-circle employees, paid above the band maximum, keep their pay and receive one-off bonuses until the band moves or they are promoted. Green-circle employees, paid below the minimum, are brought up to it within 6–12 months."
+      },
+      {
+        "type": "h2",
+        "text": "Communicating the structure"
+      },
+      {
+        "type": "p",
+        "text": "Publish the grades and how jobs are graded, the employee's own band and the next one up, the merit matrix and the review calendar. Train managers to answer \"how do I move up a grade?\""
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Effect",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Grading the person, not the job",
+            "Grades drift",
+            "Evaluate jobs before you look at pay"
+          ],
+          [
+            "One market source",
+            "Easy to challenge",
+            "Two or more dated sources"
+          ],
+          [
+            "Raising only those who threaten to leave",
+            "Rewards threats",
+            "Use the matrix on schedule"
+          ],
+          [
+            "Bands too narrow",
+            "Strong performers hit the ceiling fast",
+            "40–60% spread for specialists"
+          ],
+          [
+            "Ignoring insurance cost",
+            "Real budget overrun",
+            "Add 21.5% insurance and the 2% union fund"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline keeps titles, grades, steps and salary history in employee records, and payroll applies pay and allowances by each decision's effective date. Review results and pay-by-grade reports help HR draft raise proposals, which then go through approval workflows. Job evaluation and market data choices remain yours."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a healthy compa-ratio?",
+        "a": "Usually 0.9–1.1 for people established in their role. New entrants may be below 0.9 and long-tenured experts above 1.1."
+      },
+      {
+        "q": "Must wage scales be registered with the labour authority?",
+        "a": "No. Under Article 93, you build them, consult the employee representative and publish them before use."
+      },
+      {
+        "q": "Is paying a new hire more than an incumbent illegal?",
+        "a": "Not if it is based on skill, experience or scope. The risk is to motivation and retention, so plan a correction for incumbents."
+      },
+      {
+        "q": "How wide should a band be?",
+        "a": "About 40–60% for specialists and 60–80% for senior managers."
+      },
+      {
+        "q": "What should a raise budget include?",
+        "a": "The raise plus the employer's 21.5% insurance on the insurable part (up to the ceiling) and the 2% union fund."
+      }
+    ]
+  }
+}

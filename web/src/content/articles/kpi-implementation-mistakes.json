@@ -1,0 +1,718 @@
+{
+  "key": "kpi-implementation-mistakes",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "kpiScorecard",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "kpi-guide",
+    "okr-implementation-mistakes",
+    "setting-kpi-targets",
+    "how-to-write-smart-kpis",
+    "kpi-scoring-formula"
+  ],
+  "vi": {
+    "slug": "sai-lam-khi-trien-khai-kpi",
+    "title": "12 sai lầm khi triển khai KPI và cách sửa",
+    "description": "12 sai lầm thường gặp khi triển khai KPI, mỗi lỗi kèm dấu hiệu nhận biết, nguyên nhân và cách sửa; cách chống \"làm đẹp số\" và hiệu ứng nâng chỉ tiêu.",
+    "metaTitle": "12 sai lầm khi áp dụng KPI: dấu hiệu, nguyên nhân, cách sửa",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Năm đầu áp dụng KPI, nhiều doanh nghiệp gặp cùng một kịch bản: quý một hào hứng, quý hai bắt đầu có phòng ban phàn nàn chỉ tiêu bất công, quý ba nhân viên tìm cách đẩy số vào cuối kỳ, đến quý bốn thì phiếu KPI chỉ còn là thủ tục để tính thưởng. Vấn đề hiếm khi nằm ở khái niệm KPI. Nó nằm ở cách chọn chỉ số, đặt mục tiêu, đo lường và dùng kết quả. Bài viết tổng hợp 12 sai lầm hay gặp, mỗi lỗi có dấu hiệu nhận biết, nguyên nhân gốc và cách sửa cụ thể, kèm phần riêng về hai hiện tượng khó nhất: làm đẹp số (gaming) và hiệu ứng nâng chỉ tiêu (target ratchet)."
+      },
+      {
+        "type": "h2",
+        "text": "Tổng hợp 12 sai lầm trong một bảng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Sai lầm",
+          "Dấu hiệu",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "1",
+            "KPI không xuất phát từ mục tiêu công ty",
+            "Phòng ban đạt KPI nhưng công ty không đạt kế hoạch",
+            "Phân bổ từ mục tiêu năm xuống phòng ban và cá nhân"
+          ],
+          [
+            "2",
+            "Quá nhiều KPI trên một phiếu",
+            "Phiếu 12–15 chỉ số, chỉ số nhỏ nhất có trọng số 3%",
+            "Giới hạn 4–7 KPI, trọng số tối thiểu 10%"
+          ],
+          [
+            "3",
+            "Nhầm đầu việc với kết quả",
+            "KPI là \"tổ chức 4 buổi đào tạo\"",
+            "Đo kết quả: tỷ lệ đạt bài kiểm tra sau đào tạo"
+          ],
+          [
+            "4",
+            "Không có công thức và nguồn dữ liệu",
+            "Cuối kỳ tranh cãi cách tính",
+            "Mỗi KPI có công thức, nguồn, người cung cấp số liệu"
+          ],
+          [
+            "5",
+            "Chỉ tiêu cảm tính",
+            "Cùng vị trí, chỉ tiêu chênh 40% không giải thích được",
+            "Đặt mục tiêu từ dữ liệu lịch sử, năng lực và chuẩn tham chiếu"
+          ],
+          [
+            "6",
+            "Chỉ một mức mục tiêu",
+            "Hoặc 0 hoặc 100%, nhân viên bỏ cuộc giữa kỳ",
+            "Dùng ba mức: ngưỡng, mục tiêu, vượt"
+          ],
+          [
+            "7",
+            "Chỉ đo kết quả, bỏ chất lượng",
+            "Doanh số tăng, công nợ xấu tăng theo",
+            "Ghép chỉ số đối trọng: doanh số đi kèm tỷ lệ thu hồi"
+          ],
+          [
+            "8",
+            "Không theo dõi giữa kỳ",
+            "Cuối năm mới biết trượt mục tiêu",
+            "Review hằng tháng, có dashboard và hành động"
+          ],
+          [
+            "9",
+            "KPI cá nhân cho việc tập thể",
+            "Đồng nghiệp không hỗ trợ nhau",
+            "Thêm KPI nhóm, trọng số 20–40%"
+          ],
+          [
+            "10",
+            "Gắn 100% thưởng vào KPI ngay năm đầu",
+            "Khiếu nại dồn dập, chỉ tiêu bị mặc cả",
+            "Chạy thử một chu kỳ, gắn thưởng dần"
+          ],
+          [
+            "11",
+            "Không cập nhật khi bối cảnh đổi",
+            "Chỉ tiêu không còn khả thi vẫn giữ nguyên",
+            "Quy tắc điều chỉnh giữa kỳ rõ ràng, có phê duyệt"
+          ],
+          [
+            "12",
+            "Không đào tạo quản lý",
+            "Mỗi quản lý chấm một kiểu",
+            "Hướng dẫn chấm, hiệu chỉnh kết quả giữa các phòng"
+          ]
+        ],
+        "caption": "12 sai lầm khi triển khai KPI"
+      },
+      {
+        "type": "p",
+        "text": "Bảng trên giúp rà nhanh. Phần dưới đi sâu vào nguyên nhân và cách sửa của từng nhóm lỗi."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 1: Sai từ khâu thiết kế chỉ số"
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 1 – KPI không nối với mục tiêu công ty"
+      },
+      {
+        "type": "p",
+        "text": "Nguyên nhân thường là các phòng ban tự đề xuất KPI theo những gì dễ đo, không có buổi phân bổ từ kế hoạch năm. Kết quả là phòng marketing đạt chỉ tiêu lượt truy cập trong khi doanh số không tăng. Cách sửa: bắt đầu từ 3–5 mục tiêu cấp công ty, với mỗi mục tiêu hỏi \"phòng nào đóng góp trực tiếp và đo bằng gì\", sau đó mới xuống cá nhân. Mỗi KPI cá nhân nên truy được ngược lên một mục tiêu cấp trên."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 2 – Quá nhiều KPI"
+      },
+      {
+        "type": "p",
+        "text": "Khi một phiếu có mười mấy chỉ số, trọng số bị chia nhỏ đến mức không chỉ số nào thực sự quan trọng. Nhân viên sẽ tập trung vào chỉ số dễ đạt. Cách sửa: giữ 4–7 KPI, mỗi KPI ít nhất 10% trọng số. Những việc cần làm nhưng không đủ quan trọng để vào KPI có thể theo dõi trong mô tả công việc hoặc danh sách nhiệm vụ."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 3 – Nhầm đầu việc với kết quả"
+      },
+      {
+        "type": "p",
+        "text": "\"Gửi 200 email chào hàng\" là hoạt động, không phải kết quả. Chỉ số hoạt động có chỗ đứng khi nhân viên mới hoặc khi kết quả cuối có độ trễ dài, nhưng không nên chiếm phần lớn phiếu. Phép thử nhanh: nếu hoàn thành chỉ số mà khách hàng hoặc công ty không thấy khác biệt, đó là đầu việc."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 4 – Thiếu công thức và nguồn dữ liệu"
+      },
+      {
+        "type": "p",
+        "text": "Chỉ số \"mức độ hài lòng của khách hàng\" không có công thức sẽ thành điểm cảm tính. Mỗi KPI cần năm thông tin: định nghĩa, công thức, đơn vị, nguồn dữ liệu, người cung cấp số liệu và kỳ đo. Nếu chưa có nguồn dữ liệu tin cậy, hãy hoãn KPI đó đến khi có, thay vì để quản lý tự cho điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 2: Sai ở khâu đặt mục tiêu"
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 5 và 6 – Chỉ tiêu cảm tính, chỉ có một mức"
+      },
+      {
+        "type": "p",
+        "text": "Mục tiêu đặt theo cảm giác (\"năm nay tăng 30% cho chắc\") vừa dễ bị phản đối vừa dễ bị mặc cả. Kết hợp ba nguồn: dữ liệu lịch sử của chính vị trí đó, năng lực thực tế (nhân lực, ngân sách, công cụ), và chuẩn tham chiếu từ đơn vị tương đương. Sau đó dùng ba mức thay vì một: ngưỡng (mức tối thiểu chấp nhận được), mục tiêu (mức kỳ vọng) và vượt (mức thách thức). Thang ba mức giữ động lực cho người đang ở 80% và thưởng xứng đáng cho người vượt."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mức",
+          "Doanh số quý",
+          "Điểm KPI quy đổi"
+        ],
+        "rows": [
+          [
+            "Dưới ngưỡng",
+            "Dưới 1,6 tỷ đồng",
+            "0"
+          ],
+          [
+            "Ngưỡng",
+            "1,6 tỷ đồng",
+            "60"
+          ],
+          [
+            "Mục tiêu",
+            "2,0 tỷ đồng",
+            "100"
+          ],
+          [
+            "Vượt",
+            "Từ 2,4 tỷ đồng",
+            "120 (mức trần)"
+          ]
+        ],
+        "caption": "Ví dụ ba mức chỉ tiêu cho KPI doanh số quý (giả định)"
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 3: Sai ở khâu đo và theo dõi"
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 7 – Không có chỉ số đối trọng"
+      },
+      {
+        "type": "p",
+        "text": "Khi chỉ đo tốc độ, chất lượng sẽ giảm; khi chỉ đo doanh số, công nợ khó đòi sẽ tăng. Mỗi KPI có nguy cơ bị tối ưu một chiều nên đi kèm một chỉ số đối trọng: số ticket đóng đi kèm tỷ lệ ticket bị mở lại, sản lượng đi kèm tỷ lệ lỗi, doanh số đi kèm tỷ lệ thu tiền đúng hạn."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 8 – Không theo dõi giữa kỳ"
+      },
+      {
+        "type": "p",
+        "text": "KPI chỉ mở ra vào cuối năm thì không còn là công cụ quản lý, mà là công cụ phán xét. Hãy đặt nhịp review hằng tháng cho cấp phòng ban và hằng quý cho cá nhân, dùng dashboard với quy tắc xanh, vàng, đỏ để biết sớm ai cần hỗ trợ."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 9 – KPI cá nhân cho việc mang tính tập thể"
+      },
+      {
+        "type": "p",
+        "text": "Ở những công việc phụ thuộc lẫn nhau như dự án, dây chuyền hoặc chăm sóc khách hàng nhiều tầng, KPI thuần cá nhân khiến mọi người tránh giúp đồng nghiệp. Thêm một KPI nhóm chiếm 20–40% trọng số để giữ tinh thần hợp tác."
+      },
+      {
+        "type": "h2",
+        "text": "Nhóm 4: Sai ở khâu dùng kết quả"
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 10 – Gắn toàn bộ thưởng ngay năm đầu"
+      },
+      {
+        "type": "p",
+        "text": "Khi tiền gắn chặt vào hệ thống chưa được kiểm chứng, mọi lỗi thiết kế sẽ biến thành tranh chấp. Lộ trình an toàn: chu kỳ đầu chạy thử không gắn thưởng, chu kỳ hai gắn một phần, chu kỳ ba mới áp dụng đầy đủ sau khi đã hiệu chỉnh chỉ số và mục tiêu."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 11 – Không có quy tắc điều chỉnh"
+      },
+      {
+        "type": "p",
+        "text": "Thị trường đổi, phòng ban thiếu người, sản phẩm chậm ra mắt. Giữ nguyên chỉ tiêu không còn khả thi làm hệ thống mất uy tín; nhưng cho sửa tuỳ tiện thì KPI vô nghĩa. Cần quy định trước: điều kiện được điều chỉnh, ai đề xuất, ai phê duyệt, hạn chót trong kỳ."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 12 – Không đào tạo người chấm"
+      },
+      {
+        "type": "p",
+        "text": "Cùng một kết quả, quản lý dễ tính cho 95 điểm, quản lý khó tính cho 75. Hãy có tài liệu hướng dẫn chấm, buổi hiệu chỉnh (calibration) giữa các trưởng phòng trước khi chốt, và yêu cầu ghi bằng chứng cho mọi điểm tự đánh giá hoặc điểm quản lý lệch nhau lớn."
+      },
+      {
+        "type": "h2",
+        "text": "Làm đẹp số và hiệu ứng nâng chỉ tiêu"
+      },
+      {
+        "type": "p",
+        "text": "Hai hiện tượng này đáng được bàn riêng vì chúng xuất hiện ngay cả khi KPI được thiết kế cẩn thận."
+      },
+      {
+        "type": "p",
+        "text": "Làm đẹp số (gaming) là khi nhân viên tối ưu con số thay vì kết quả thực: dồn hoá đơn vào ngày cuối tháng, chia nhỏ ticket để tăng số ticket đã đóng, hoãn ghi nhận lỗi sang kỳ sau. Dấu hiệu nhận biết là số liệu có hình răng cưa theo kỳ, hoặc chỉ số chính tốt lên trong khi chỉ số liên quan xấu đi."
+      },
+      {
+        "type": "p",
+        "text": "Hiệu ứng nâng chỉ tiêu (target ratchet) là khi người vượt chỉ tiêu năm nay bị giao chỉ tiêu cao hơn hẳn năm sau. Người lao động học được rằng vượt quá nhiều là bất lợi, nên chủ động giữ kết quả ngay trên mục tiêu, giữ lại phần dư cho năm sau. Doanh nghiệp vì vậy không bao giờ thấy được năng lực thật."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Hiện tượng",
+          "Biện pháp",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Dồn số cuối kỳ",
+            "Đo theo trung bình nhiều tháng hoặc thêm KPI về độ đều",
+            "Phù hợp với doanh số, sản lượng"
+          ],
+          [
+            "Chia nhỏ hoặc chọn việc dễ",
+            "Ghép chỉ số đối trọng về chất lượng, kiểm tra mẫu",
+            "Chọn ngẫu nhiên một số hồ sơ để rà"
+          ],
+          [
+            "Hoãn ghi nhận",
+            "Đối chiếu với dữ liệu hệ thống nguồn, khoá số sau ngày chốt",
+            "Phân quyền sửa số liệu"
+          ],
+          [
+            "Nâng chỉ tiêu quá mức",
+            "Đặt chỉ tiêu năm sau từ năng lực và thị trường, không chỉ từ kết quả năm nay",
+            "Có thể giới hạn mức tăng tối đa"
+          ],
+          [
+            "Giấu năng lực",
+            "Thưởng có mức vượt và không trần quá thấp",
+            "Công bố trước quy tắc đặt chỉ tiêu năm sau"
+          ]
+        ],
+        "caption": "Cách giảm làm đẹp số và hiệu ứng nâng chỉ tiêu"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "KPI không phải căn cứ tự động để cho nghỉ việc",
+        "text": "Kết quả KPI thấp chỉ là một dữ liệu. Nếu doanh nghiệp tính đến chấm dứt hợp đồng, căn cứ phải nằm trong các trường hợp của Bộ luật Lao động 2019 Điều 36 khoản 1, kèm tiêu chí hoàn thành công việc đã ban hành theo quy định. Hãy đối chiếu văn bản hiện hành và tham vấn pháp lý trước khi quyết định."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist rà soát hệ thống KPI"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mỗi KPI cá nhân truy ngược được đến một mục tiêu cấp trên.",
+          "Mỗi phiếu có 4–7 KPI, mỗi KPI có trọng số ít nhất 10%.",
+          "Mỗi KPI có định nghĩa, công thức, nguồn dữ liệu và người cung cấp số liệu.",
+          "Mục tiêu có ba mức, có căn cứ từ dữ liệu lịch sử và năng lực.",
+          "Chỉ số dễ bị tối ưu một chiều có chỉ số đối trọng.",
+          "Có nhịp review giữa kỳ và quy tắc điều chỉnh chỉ tiêu bằng văn bản.",
+          "Quản lý được hướng dẫn chấm và tham gia buổi hiệu chỉnh.",
+          "Lộ trình gắn thưởng được công bố trước."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý KPI có kiểm soát trên HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều lỗi trong bài bắt nguồn từ việc KPI nằm rải rác trong file. Trên HROnline, doanh nghiệp lập kế hoạch KPI, giao phiếu KPI theo mẫu, quản lý tiêu chí và kết quả tập trung, tổ chức kỳ đánh giá định kỳ với nhiều người đánh giá, và tự thiết kế dashboard để theo dõi giữa kỳ. Cách làm này giúp công thức, mục tiêu và lịch sử chỉnh sửa được lưu lại thay vì phụ thuộc vào từng người."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Một phiếu KPI nên có bao nhiêu chỉ số?",
+        "a": "Thông thường 4–7 chỉ số là vừa đủ để bao quát công việc chính mà vẫn tập trung. Nếu một chỉ số có trọng số dưới 10%, hãy cân nhắc bỏ hoặc gộp với chỉ số khác."
+      },
+      {
+        "q": "Làm sao biết nhân viên đang làm đẹp số?",
+        "a": "Xem hình dạng dữ liệu theo thời gian, chẳng hạn số liệu dồn vào ngày cuối kỳ, và so sánh chỉ số chính với chỉ số liên quan. Nếu số ticket đóng tăng nhưng tỷ lệ ticket mở lại cũng tăng, đó là dấu hiệu cần kiểm tra."
+      },
+      {
+        "q": "Có nên tăng chỉ tiêu cho người vượt KPI năm trước?",
+        "a": "Có thể, nhưng nên dựa trên năng lực và bối cảnh thị trường, không chỉ dựa vào kết quả năm trước. Công bố trước quy tắc đặt chỉ tiêu và giới hạn mức tăng giúp nhân viên không ngại vượt."
+      },
+      {
+        "q": "Khi nào được phép điều chỉnh chỉ tiêu giữa kỳ?",
+        "a": "Khi có thay đổi lớn ngoài tầm kiểm soát của người thực hiện như tái cơ cấu, thay đổi sản phẩm hoặc nhân sự thiếu kéo dài. Điều kiện, người đề xuất, người duyệt và hạn chót nên được ghi trong quy chế KPI từ đầu năm."
+      },
+      {
+        "q": "Năm đầu áp dụng KPI có nên gắn với thưởng?",
+        "a": "Nên chạy thử ít nhất một chu kỳ không gắn hoặc gắn một phần nhỏ thưởng để hiệu chỉnh chỉ số, mục tiêu và cách chấm. Gắn toàn bộ ngay từ đầu dễ biến lỗi thiết kế thành khiếu nại."
+      },
+      {
+        "q": "KPI nhóm và KPI cá nhân nên chia tỷ lệ thế nào?",
+        "a": "Với công việc độc lập như bán hàng cá nhân, KPI nhóm có thể chỉ 10–20%. Với công việc phụ thuộc lẫn nhau như dự án hay vận hành dây chuyền, KPI nhóm nên chiếm 30–40% để khuyến khích hợp tác."
+      }
+    ]
+  },
+  "en": {
+    "slug": "kpi-implementation-mistakes",
+    "title": "12 KPI implementation mistakes and how to fix them",
+    "description": "Twelve common KPI implementation mistakes, each with its symptom, cause and fix, plus how to stop metric gaming and the target ratchet effect.",
+    "metaTitle": "12 KPI implementation mistakes: symptoms, causes and fixes",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "In the first year of KPIs, many companies follow the same script: excitement in Q1, complaints about unfair targets in Q2, staff pushing numbers into the last week of the period in Q3, and by Q4 the KPI slip is just paperwork for the bonus. The problem is rarely the KPI concept. It lies in how metrics are chosen, targets set, results measured and used. This article lists 12 common mistakes, each with a symptom, root cause and concrete fix, and a separate section on the two hardest problems: metric gaming and the target ratchet."
+      },
+      {
+        "type": "h2",
+        "text": "The 12 mistakes in one table"
+      },
+      {
+        "type": "table",
+        "head": [
+          "#",
+          "Mistake",
+          "Symptom",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "1",
+            "KPIs not derived from company goals",
+            "Departments hit KPIs, the company misses plan",
+            "Cascade from annual goals to departments and people"
+          ],
+          [
+            "2",
+            "Too many KPIs per slip",
+            "12–15 metrics, the smallest weighted 3%",
+            "Limit to 4–7 KPIs, minimum weight 10%"
+          ],
+          [
+            "3",
+            "Activities mistaken for results",
+            "KPI reads \"run 4 training sessions\"",
+            "Measure the result: post-training test pass rate"
+          ],
+          [
+            "4",
+            "No formula or data source",
+            "Arguments over calculation at period end",
+            "Each KPI has a formula, source and data provider"
+          ],
+          [
+            "5",
+            "Targets set by gut feel",
+            "Same role, targets 40% apart without reason",
+            "Base targets on history, capacity and benchmarks"
+          ],
+          [
+            "6",
+            "Only one target level",
+            "All or nothing; people give up mid-period",
+            "Use three levels: threshold, target, stretch"
+          ],
+          [
+            "7",
+            "Output only, no quality",
+            "Sales up, bad debt up too",
+            "Pair with a counter-metric such as collection rate"
+          ],
+          [
+            "8",
+            "No mid-period tracking",
+            "Misses discovered at year end",
+            "Monthly review with a dashboard and actions"
+          ],
+          [
+            "9",
+            "Individual KPIs for team work",
+            "Colleagues stop helping each other",
+            "Add a team KPI weighted 20–40%"
+          ],
+          [
+            "10",
+            "100% of bonus tied to KPIs in year one",
+            "Flood of complaints, targets negotiated",
+            "Run a trial cycle, link pay gradually"
+          ],
+          [
+            "11",
+            "No rule for changing targets",
+            "Infeasible targets kept unchanged",
+            "Written mid-period revision rules with approval"
+          ],
+          [
+            "12",
+            "Managers not trained",
+            "Every manager scores differently",
+            "Scoring guide and cross-department calibration"
+          ]
+        ],
+        "caption": "12 KPI implementation mistakes"
+      },
+      {
+        "type": "p",
+        "text": "The table is for a quick scan. The sections below cover causes and fixes by group."
+      },
+      {
+        "type": "h2",
+        "text": "Group 1: Design mistakes"
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 1 – KPIs not linked to company goals"
+      },
+      {
+        "type": "p",
+        "text": "Usually departments propose whatever is easy to measure, with no cascading session from the annual plan. Marketing hits its web-traffic target while sales stay flat. Fix: start from three to five company goals, ask for each \"which department contributes directly, measured how\", then go down to individuals. Every individual KPI should trace back to a goal above it."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 2 – Too many KPIs"
+      },
+      {
+        "type": "p",
+        "text": "With a dozen metrics, weights get so thin that none really matters, and people focus on the easy ones. Keep 4–7 KPIs with at least 10% weight each. Necessary but minor tasks belong in the job description or a task list."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 3 – Activities mistaken for results"
+      },
+      {
+        "type": "p",
+        "text": "\"Send 200 sales emails\" is an activity. Activity metrics have a place for new hires or when the final result lags far behind, but should not dominate the slip. Quick test: if completing it makes no visible difference to customers or the company, it is a task."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 4 – No formula or data source"
+      },
+      {
+        "type": "p",
+        "text": "\"Customer satisfaction\" without a formula becomes a gut score. Each KPI needs a definition, formula, unit, data source, data provider and measurement period. If no reliable source exists yet, postpone that KPI rather than letting the manager make up a score."
+      },
+      {
+        "type": "h2",
+        "text": "Group 2: Target-setting mistakes"
+      },
+      {
+        "type": "h3",
+        "text": "Mistakes 5 and 6 – Gut-feel targets with a single level"
+      },
+      {
+        "type": "p",
+        "text": "Targets set by feel (\"30% growth to be safe\") invite both resistance and haggling. Combine three inputs: the role's own history, real capacity (people, budget, tools) and benchmarks from comparable units. Then use three levels instead of one: a threshold (minimum acceptable), a target (expected) and a stretch. A three-level scale keeps the person at 80% motivated and rewards those who exceed."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Level",
+          "Quarterly sales",
+          "KPI points"
+        ],
+        "rows": [
+          [
+            "Below threshold",
+            "Under VND 1.6 billion",
+            "0"
+          ],
+          [
+            "Threshold",
+            "VND 1.6 billion",
+            "60"
+          ],
+          [
+            "Target",
+            "VND 2.0 billion",
+            "100"
+          ],
+          [
+            "Stretch",
+            "VND 2.4 billion or more",
+            "120 (cap)"
+          ]
+        ],
+        "caption": "Example three-level targets for a quarterly sales KPI (hypothetical)"
+      },
+      {
+        "type": "h2",
+        "text": "Group 3: Measurement and tracking mistakes"
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 7 – No counter-metric"
+      },
+      {
+        "type": "p",
+        "text": "Measure speed alone and quality falls; measure sales alone and bad debt rises. Pair any KPI at risk of one-sided optimisation with a counter-metric: tickets closed with reopen rate, output with defect rate, sales with on-time collection."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 8 – No mid-period tracking"
+      },
+      {
+        "type": "p",
+        "text": "A KPI opened only at year end is a verdict, not a management tool. Set monthly reviews for departments and quarterly ones for individuals, with a red–amber–green dashboard to spot who needs help early."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 9 – Individual KPIs for interdependent work"
+      },
+      {
+        "type": "p",
+        "text": "In projects, production lines or multi-tier customer service, purely individual KPIs discourage helping colleagues. Add a team KPI weighted 20–40%."
+      },
+      {
+        "type": "h2",
+        "text": "Group 4: Mistakes in using results"
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 10 – All of the bonus tied in from year one"
+      },
+      {
+        "type": "p",
+        "text": "Tying money to an untested system turns every design flaw into a dispute. A safer path: the first cycle is a trial without pay impact, the second links part of the bonus, the third applies fully after metrics and targets are calibrated."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 11 – No revision rule"
+      },
+      {
+        "type": "p",
+        "text": "Markets change, teams lose people, launches slip. Keeping infeasible targets damages credibility; letting anyone edit them makes KPIs meaningless. Define in advance the conditions, who proposes, who approves and the deadline within the period."
+      },
+      {
+        "type": "h3",
+        "text": "Mistake 12 – Untrained reviewers"
+      },
+      {
+        "type": "p",
+        "text": "For the same result, a lenient manager gives 95 and a strict one 75. Provide a scoring guide, hold a calibration session among department heads before closing, and require evidence for any self-score or manager score with a large gap."
+      },
+      {
+        "type": "h2",
+        "text": "Metric gaming and the target ratchet"
+      },
+      {
+        "type": "p",
+        "text": "These two deserve their own section because they appear even in well-designed systems."
+      },
+      {
+        "type": "p",
+        "text": "Gaming means optimising the number instead of the result: pushing invoices into the last day, splitting tickets to inflate tickets closed, deferring defect records to next period. Signs are a saw-tooth pattern by period, or a headline metric improving while a related one worsens."
+      },
+      {
+        "type": "p",
+        "text": "The ratchet effect is when people who beat this year's target receive a much higher one next year. Employees learn that beating it by a lot is a disadvantage, so they land just above target and hold the surplus back. The company never sees true capacity."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Problem",
+          "Countermeasure",
+          "Note"
+        ],
+        "rows": [
+          [
+            "End-of-period bunching",
+            "Use multi-month averages or add an evenness KPI",
+            "Suits sales and output"
+          ],
+          [
+            "Splitting or cherry-picking",
+            "Pair with quality counter-metrics, sample audits",
+            "Randomly review some records"
+          ],
+          [
+            "Deferred recording",
+            "Reconcile with source systems, lock figures after cut-off",
+            "Restrict edit rights"
+          ],
+          [
+            "Excessive target rises",
+            "Base next year's target on capacity and market, not only this year's result",
+            "Consider a maximum increase"
+          ],
+          [
+            "Hidden capacity",
+            "Reward stretch with a cap that is not too low",
+            "Publish next year's target rules in advance"
+          ]
+        ],
+        "caption": "Reducing gaming and the ratchet effect"
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "KPIs are not an automatic ground for dismissal",
+        "text": "A low KPI result is one data point. If termination is being considered, the ground must fall within the cases in Labour Code 2019 Article 36(1), with work-completion criteria issued as required. Check the current text and take legal advice before deciding."
+      },
+      {
+        "type": "h2",
+        "text": "KPI system review checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every individual KPI traces to a higher-level goal.",
+          "Each slip has 4–7 KPIs, each weighted at least 10%.",
+          "Each KPI has a definition, formula, data source and data provider.",
+          "Targets have three levels based on history and capacity.",
+          "Metrics prone to one-sided optimisation have counter-metrics.",
+          "Mid-period reviews and written target-revision rules exist.",
+          "Managers have a scoring guide and attend calibration.",
+          "The path to linking pay is announced in advance."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Controlled KPI management in HROnline"
+      },
+      {
+        "type": "p",
+        "text": "Many of these mistakes stem from KPIs scattered across files. In HROnline, a business sets up KPI plans, issues KPI slips from templates, manages criteria and results centrally, runs periodic reviews with several reviewers, and designs its own dashboards for mid-period tracking. Formulas, targets and change history are kept in the system instead of depending on individuals."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many KPIs should a slip have?",
+        "a": "Usually 4–7, enough to cover the main work while staying focused. If a metric's weight is below 10%, consider dropping it or merging it with another."
+      },
+      {
+        "q": "How can I tell if employees are gaming the numbers?",
+        "a": "Look at the shape of the data over time, such as figures bunching on the last day, and compare the headline metric with related ones. If tickets closed rise along with the reopen rate, investigate."
+      },
+      {
+        "q": "Should targets rise for people who beat last year's KPI?",
+        "a": "They can, but base the rise on capacity and market conditions, not only last year's result. Publishing target rules in advance and capping increases keeps people willing to exceed."
+      },
+      {
+        "q": "When may targets be revised mid-period?",
+        "a": "When major changes outside the person's control occur, such as restructuring, product changes or prolonged understaffing. Conditions, proposer, approver and deadline should be written in the KPI policy at the start of the year."
+      },
+      {
+        "q": "Should KPIs be linked to bonuses in the first year?",
+        "a": "Run at least one cycle with no or only a small pay link to calibrate metrics, targets and scoring. Linking everything from day one turns design flaws into complaints."
+      },
+      {
+        "q": "How should team and individual KPIs be weighted?",
+        "a": "For independent work such as individual selling, a team KPI of 10–20% may be enough. For interdependent work such as projects or production lines, 30–40% encourages cooperation."
+      }
+    ]
+  }
+}

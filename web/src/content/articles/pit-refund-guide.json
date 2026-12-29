@@ -1,0 +1,602 @@
+{
+  "key": "pit-refund-guide",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "pitFinalization",
+  "modules": [
+    "insurance-tax"
+  ],
+  "related": [
+    "pit-finalization",
+    "pit-employee-guide",
+    "family-deductions-dependants",
+    "pit-multiple-income-sources",
+    "pit-2026-transition-finalisation"
+  ],
+  "vi": {
+    "slug": "hoan-thue-tncn",
+    "title": "Hoàn thuế TNCN 2026: điều kiện, hồ sơ và cách làm trên eTax Mobile",
+    "description": "Ai được hoàn thuế TNCN năm 2026, hoàn qua doanh nghiệp hay tự làm trên eTax Mobile, hồ sơ cần chuẩn bị, ví dụ tính số và bảng lý do hồ sơ hoàn hay bị trả lại.",
+    "metaTitle": "Hoàn thuế TNCN 2026: điều kiện, hồ sơ, cách làm trên eTax Mobile",
+    "category": "pit",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 9,
+    "body": [
+      {
+        "type": "p",
+        "text": "Mỗi năm, sau kỳ lương tháng 1, phòng nhân sự lại nhận cùng một câu hỏi: “Năm ngoái em bị trừ thuế nhiều, làm sao lấy lại?”. Người thì đã nghỉ việc giữa năm, người có hai nơi làm, người mới đăng ký người phụ thuộc. HR thường trả lời chung chung “em tự quyết toán trên mạng nhé”, rồi nhân viên nộp hồ sơ, bị trả lại vì sai số tài khoản hoặc vì công ty cũ chưa quyết toán, và quay lại hỏi tiếp."
+      },
+      {
+        "type": "p",
+        "text": "Năm 2026 càng có nhiều người được hoàn: mức giảm trừ gia cảnh tăng lên 15.500.000 đồng/tháng, biểu thuế còn 5 bậc, tiền làm thêm giờ được miễn thuế toàn bộ, trong khi một phần thuế đầu năm có thể đã khấu trừ theo cách cũ. Bài này giúp HR có một hướng dẫn rõ ràng để gửi nhân viên: ai được hoàn, hoàn qua doanh nghiệp hay tự làm, cần giấy tờ gì, các bước trên ứng dụng và những lý do hồ sơ hay bị trả lại."
+      },
+      {
+        "type": "h2",
+        "text": "Ai được hoàn thuế TNCN"
+      },
+      {
+        "type": "p",
+        "text": "Hoàn thuế phát sinh khi số thuế đã khấu trừ hoặc đã nộp trong năm lớn hơn số thuế phải nộp khi quyết toán. Các trường hợp thường gặp:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường hợp",
+          "Vì sao bị khấu trừ thừa",
+          "Ví dụ"
+        ],
+        "rows": [
+          [
+            "Nghỉ việc hoặc không có thu nhập một số tháng",
+            "Mỗi tháng có lương bị khấu trừ, nhưng quyết toán được giảm trừ đủ cả năm",
+            "Nghỉ ba tháng giữa năm để chuyển việc"
+          ],
+          [
+            "Bị khấu trừ 10% trên thu nhập vãng lai",
+            "Mức 10% cao hơn thuế thực tế của người thu nhập thấp",
+            "Cộng tác viên, người làm thêm cuối tuần"
+          ],
+          [
+            "Có khoản thu nhập một lần lớn",
+            "Tháng nhận khoản lớn rơi vào bậc cao",
+            "Thưởng, khoản hỗ trợ khi nghỉ việc"
+          ],
+          [
+            "Đăng ký người phụ thuộc muộn",
+            "Các tháng trước chưa được trừ người phụ thuộc",
+            "Sinh con giữa năm, đăng ký vào quý 4"
+          ],
+          [
+            "Tiền làm thêm giờ bị tính thuế",
+            "Luật mới miễn toàn bộ từ kỳ tính thuế 2026",
+            "File lương cũ vẫn tính thuế phần làm thêm"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu văn bản",
+        "text": "Thời hạn giải quyết hoàn thuế, mẫu tờ khai quyết toán và mẫu đề nghị hoàn áp dụng cho năm 2026 không có trong bảng dữ liệu pháp lý của chúng tôi. Hãy kiểm tra Luật Quản lý thuế hiện hành và Thông tư 89/2026/TT-BTC trước khi thông báo thời gian cụ thể cho nhân viên."
+      },
+      {
+        "type": "h2",
+        "text": "Hai con đường hoàn thuế"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tiêu chí",
+          "Ủy quyền doanh nghiệp quyết toán",
+          "Tự quyết toán với cơ quan thuế"
+        ],
+        "rows": [
+          [
+            "Ai phù hợp",
+            "Chỉ có lương tại một nơi (và thu nhập vãng lai nhỏ đã khấu trừ nếu đủ điều kiện)",
+            "Có lương từ hai nơi, đã nghỉ việc, có thu nhập vãng lai lớn"
+          ],
+          [
+            "Giấy tờ",
+            "Mẫu 08/UQ-QTT-TNCN",
+            "Tờ khai quyết toán, chứng từ khấu trừ của từng nơi"
+          ],
+          [
+            "Hạn",
+            "Doanh nghiệp quyết toán chậm nhất 31/3/2027",
+            "Cá nhân tự quyết toán chậm nhất 30/4/2027"
+          ],
+          [
+            "Tiền hoàn về đâu",
+            "Doanh nghiệp bù trừ hoặc trả lại cho người lao động theo kết quả quyết toán",
+            "Tài khoản ngân hàng của cá nhân đã khai"
+          ],
+          [
+            "Rủi ro hay gặp",
+            "Ủy quyền khi không đủ điều kiện",
+            "Số liệu không khớp với dữ liệu nơi chi trả"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Với người ủy quyền, HR chỉ cần thu mẫu 08/UQ đúng hạn và giải thích cách công ty trả lại phần thừa. Phần còn lại của bài dành cho người tự làm."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: chuyển việc giữa năm và được hoàn gần 3 triệu đồng"
+      },
+      {
+        "type": "p",
+        "text": "Chị Mai làm ở công ty A từ tháng 1 đến tháng 6/2026, nghỉ ba tháng, rồi làm ở công ty B từ tháng 10 đến tháng 12, lương 30.000.000 đồng/tháng ở cả hai nơi, không có người phụ thuộc. Để đơn giản, giả định cả hai công ty khấu trừ theo biểu và giảm trừ mới."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Thuế khấu trừ mỗi tháng",
+            "text": "Bảo hiểm 10,5% là 3.150.000 đồng; thu nhập tính thuế 30.000.000 − 3.150.000 − 15.500.000 = 11.350.000 đồng; thuế 10% × 11.350.000 − 500.000 = 635.000 đồng."
+          },
+          {
+            "title": "Tổng đã khấu trừ",
+            "text": "9 tháng × 635.000 = 5.715.000 đồng."
+          },
+          {
+            "title": "Thu nhập tính thuế cả năm",
+            "text": "270.000.000 − 28.350.000 bảo hiểm − 186.000.000 giảm trừ cả năm = 55.650.000 đồng."
+          },
+          {
+            "title": "Thuế phải nộp cả năm",
+            "text": "Thuộc bậc 1 của biểu năm (đến 120 triệu): 5% × 55.650.000 = 2.782.500 đồng."
+          },
+          {
+            "title": "Số được hoàn",
+            "text": "5.715.000 − 2.782.500 = 2.932.500 đồng."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chị Mai có lương từ hai nơi trong năm nên phải tự quyết toán. Nếu sáu tháng đầu năm công ty A khấu trừ theo quy định cũ, số đã khấu trừ sẽ khác; cách xử lý được trình bày trong bài về quyết toán năm 2026 giai đoạn chuyển tiếp."
+      },
+      {
+        "type": "h2",
+        "text": "Hồ sơ cần chuẩn bị trước khi bấm nộp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Chứng từ khấu trừ thuế TNCN của từng nơi chi trả trong năm, bản điện tử hoặc bản giấy.",
+          "Danh sách thu nhập từ mọi nơi, kể cả khoản dưới ngưỡng khấu trừ không có chứng từ.",
+          "Thông tin người phụ thuộc đã đăng ký, mã số hoặc số định danh của từng người.",
+          "Số tài khoản ngân hàng đứng tên chính người nộp thuế.",
+          "Tài khoản đăng nhập dịch vụ thuế điện tử đã kích hoạt; số định danh cá nhân được dùng làm mã số thuế."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Các bước trên eTax Mobile"
+      },
+      {
+        "type": "p",
+        "text": "Tên menu trên ứng dụng có thể thay đổi theo phiên bản; các bước dưới đây mô tả luồng chính để HR hướng dẫn nhân viên."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Đăng nhập",
+            "text": "Đăng nhập ứng dụng eTax Mobile của ngành thuế bằng mã số thuế cá nhân hoặc tài khoản định danh điện tử, theo cách ứng dụng hỗ trợ."
+          },
+          {
+            "title": "Chọn chức năng quyết toán thuế TNCN",
+            "text": "Chọn kỳ tính thuế 2026 và trường hợp tự quyết toán. Ứng dụng có thể hiển thị dữ liệu gợi ý từ tờ khai của các nơi chi trả."
+          },
+          {
+            "title": "Đối chiếu dữ liệu gợi ý",
+            "text": "So từng dòng thu nhập và số thuế đã khấu trừ với chứng từ trong tay. Bổ sung khoản thu nhập còn thiếu, sửa khoản sai."
+          },
+          {
+            "title": "Kiểm tra giảm trừ",
+            "text": "Xác nhận giảm trừ bản thân và số người phụ thuộc, số tháng được trừ của từng người."
+          },
+          {
+            "title": "Chọn hình thức xử lý số nộp thừa",
+            "text": "Chọn hoàn trả và nhập tài khoản ngân hàng đứng tên mình, hoặc bù trừ vào kỳ sau."
+          },
+          {
+            "title": "Nộp và lưu biên nhận",
+            "text": "Ký nộp, lưu thông báo tiếp nhận. Theo dõi trạng thái hồ sơ và thông báo của cơ quan thuế trên ứng dụng hoặc email đã đăng ký."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Nộp sớm thay vì sát hạn",
+        "text": "Dữ liệu gợi ý chỉ đầy đủ khi các nơi chi trả đã nộp tờ khai quý 4 và quyết toán. Nhưng nộp quá sát 30/4 dễ gặp nghẽn hệ thống. Khoảng đầu tháng 4 là thời điểm cân bằng cho người có thu nhập từ nhiều nơi."
+      },
+      {
+        "type": "h2",
+        "text": "Những lý do hồ sơ hoàn thường bị trả lại"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lý do",
+          "Dấu hiệu",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Tài khoản ngân hàng không đứng tên người nộp thuế",
+            "Thông báo không khớp tên chủ tài khoản",
+            "Khai lại bằng tài khoản chính chủ"
+          ],
+          [
+            "Nơi chi trả chưa kê khai hoặc khai sai",
+            "Thu nhập hoặc thuế đã khấu trừ trên dữ liệu gợi ý thấp hơn chứng từ",
+            "Đề nghị nơi chi trả khai bổ sung, đính kèm chứng từ"
+          ],
+          [
+            "Vừa ủy quyền vừa tự quyết toán",
+            "Trùng hồ sơ quyết toán cùng kỳ",
+            "Rút một hồ sơ, hỏi cơ quan thuế cách xử lý"
+          ],
+          [
+            "Người phụ thuộc chưa đăng ký hợp lệ",
+            "Không được tính giảm trừ người phụ thuộc",
+            "Đăng ký người phụ thuộc rồi quyết toán lại"
+          ],
+          [
+            "Bỏ sót thu nhập",
+            "Cơ quan thuế phát hiện khoản chưa khai",
+            "Khai bổ sung; số hoàn có thể giảm"
+          ],
+          [
+            "Còn nợ thuế khác",
+            "Số hoàn bị bù trừ",
+            "Tra cứu nghĩa vụ thuế trước khi nộp"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist cho HR"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gửi cho nhân viên một trang hướng dẫn: ai ủy quyền, ai tự làm, hạn 31/3 và 30/4.",
+          "Cấp chứng từ khấu trừ điện tử cho người nghỉ việc và người tự quyết toán.",
+          "Đảm bảo công ty đã nộp tờ khai quý 4 đúng hạn để dữ liệu gợi ý của nhân viên đầy đủ.",
+          "Với người ủy quyền: thông báo số được hoàn và kỳ lương trả lại phần thừa.",
+          "Ghi nhận câu hỏi thường gặp để cập nhật hướng dẫn năm sau."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Khi chứng từ khấu trừ được phát hành từ cùng dữ liệu với bảng lương và tờ khai, số trên chứng từ của nhân viên khớp với dữ liệu cơ quan thuế nhận được, và hồ sơ hoàn ít bị trả lại hơn. Phân hệ Bảo hiểm và Thuế TNCN trên HROnline lưu chứng từ, bản ủy quyền và lịch sử khấu trừ của từng người; tờ khai và dữ liệu quyết toán được xuất dưới dạng tệp để kế toán nộp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ai được hoàn thuế TNCN năm 2026?",
+        "a": "Người có số thuế đã khấu trừ hoặc đã nộp trong năm lớn hơn số thuế phải nộp khi quyết toán, ví dụ người nghỉ việc một số tháng, bị khấu trừ 10% trên thu nhập vãng lai, nhận khoản thu nhập một lần lớn hoặc đăng ký người phụ thuộc muộn."
+      },
+      {
+        "q": "Hạn quyết toán để được hoàn thuế năm 2026 là khi nào?",
+        "a": "Doanh nghiệp quyết toán thay chậm nhất 31/3/2027. Cá nhân tự quyết toán chậm nhất 30/4/2027, lùi sang ngày làm việc tiếp theo nếu trùng ngày nghỉ."
+      },
+      {
+        "q": "Ủy quyền cho công ty thì tiền hoàn trả thế nào?",
+        "a": "Doanh nghiệp quyết toán thay, xác định số nộp thừa của từng người và bù trừ hoặc trả lại theo kết quả quyết toán. Người lao động không cần tự nộp hồ sơ hoàn."
+      },
+      {
+        "q": "Bao lâu thì nhận được tiền hoàn thuế?",
+        "a": "Thời hạn giải quyết theo Luật Quản lý thuế và phụ thuộc hồ sơ có thuộc diện kiểm tra trước hay không. Hãy theo dõi thông báo trên ứng dụng và đối chiếu văn bản hiện hành."
+      },
+      {
+        "q": "Có được nhận tiền hoàn vào tài khoản của người thân không?",
+        "a": "Không nên. Tài khoản không đứng tên người nộp thuế là một trong những lý do hồ sơ bị trả lại."
+      },
+      {
+        "q": "Dữ liệu gợi ý trên eTax Mobile thiếu thu nhập thì làm gì?",
+        "a": "Bổ sung khoản còn thiếu theo chứng từ khấu trừ và đề nghị nơi chi trả kiểm tra lại tờ khai. Không nộp theo dữ liệu gợi ý nếu biết là chưa đủ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "pit-refund-guide",
+    "title": "PIT refunds 2026: conditions, documents and the eTax Mobile steps",
+    "description": "Who gets a PIT refund for 2026, refund through the employer or by self-filing on eTax Mobile, the documents, a worked example and why refund files are rejected.",
+    "metaTitle": "PIT refunds in Vietnam 2026: who qualifies, eTax Mobile steps",
+    "category": "pit",
+    "author": "HROnline Team",
+    "readingMinutes": 6,
+    "body": [
+      {
+        "type": "p",
+        "text": "Every year after January payroll HR hears the same question: “Too much tax was taken last year, how do I get it back?” Some people left mid-year, some had two jobs, some just registered a dependant. HR often replies vaguely, “file it yourself online”. The employee files, gets rejected for a wrong bank account or because the old employer has not filed, and comes back with more questions."
+      },
+      {
+        "type": "p",
+        "text": "More people will be due refunds for 2026. The personal deduction rose to 15,500,000 VND a month, the table now has 5 brackets and overtime pay is fully exempt, while part of the early-year tax may have been withheld the old way. This article gives HR a clear guide to share: who qualifies, refund through the employer or self-filing, the documents, the app steps and the usual reasons files are returned."
+      },
+      {
+        "type": "h2",
+        "text": "Who is due a PIT refund"
+      },
+      {
+        "type": "p",
+        "text": "A refund arises when tax withheld or paid in the year exceeds the tax due on finalisation. Common cases:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Case",
+          "Why too much was withheld",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Left work or had no income for some months",
+            "Each paid month was withheld, but finalisation applies the full-year deduction",
+            "Three months off between jobs"
+          ],
+          [
+            "10% withheld on casual income",
+            "10% exceeds the real tax of a low earner",
+            "Freelancers, weekend side jobs"
+          ],
+          [
+            "A large one-off payment",
+            "The month of the payment lands in a high bracket",
+            "Bonus, exit support"
+          ],
+          [
+            "Dependant registered late",
+            "Earlier months had no dependant deduction",
+            "Child born mid-year, registered in Q4"
+          ],
+          [
+            "Overtime pay taxed",
+            "The new law exempts it fully from tax year 2026",
+            "Old payroll files still tax overtime"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check the source text",
+        "text": "The processing time for refunds and the finalisation and refund forms for 2026 are not in our legal fact table. Check the current Tax Administration Law and Circular 89/2026/TT-BTC before giving employees a specific timeframe."
+      },
+      {
+        "type": "h2",
+        "text": "Two routes to a refund"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Criterion",
+          "Authorise the employer to finalise",
+          "Self-file with the tax authority"
+        ],
+        "rows": [
+          [
+            "Suits",
+            "Salary from one employer only (plus small casual income already withheld, where eligible)",
+            "Salary from two employers, left work, large casual income"
+          ],
+          [
+            "Documents",
+            "Form 08/UQ-QTT-TNCN",
+            "Finalisation return, withholding certificates from every payer"
+          ],
+          [
+            "Deadline",
+            "Employer files by 31 March 2027",
+            "Individual files by 30 April 2027"
+          ],
+          [
+            "Where the money goes",
+            "The employer offsets or repays the employee per the finalisation result",
+            "The individual’s declared bank account"
+          ],
+          [
+            "Common risk",
+            "Authorising when not eligible",
+            "Figures that do not match payer data"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For staff who authorise, HR just collects form 08/UQ on time and explains how the company repays the excess. The rest of this article is for self-filers."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: a mid-year job change and a refund of almost 3 million"
+      },
+      {
+        "type": "p",
+        "text": "Mai worked at company A from January to June 2026, took three months off, then joined company B from October to December, earning 30,000,000 VND a month at both and with no dependants. For simplicity, assume both employers withheld under the new table and deductions."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Tax withheld each month",
+            "text": "Insurance at 10.5% is 3,150,000 VND; taxable income 30,000,000 − 3,150,000 − 15,500,000 = 11,350,000 VND; tax 10% × 11,350,000 − 500,000 = 635,000 VND."
+          },
+          {
+            "title": "Total withheld",
+            "text": "9 months × 635,000 = 5,715,000 VND."
+          },
+          {
+            "title": "Annual taxable income",
+            "text": "270,000,000 − 28,350,000 insurance − 186,000,000 full-year deduction = 55,650,000 VND."
+          },
+          {
+            "title": "Tax due for the year",
+            "text": "Bracket 1 of the annual table (up to 120 million): 5% × 55,650,000 = 2,782,500 VND."
+          },
+          {
+            "title": "Refund",
+            "text": "5,715,000 − 2,782,500 = 2,932,500 VND."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mai had salary from two employers in the year, so she must self-file. If company A withheld the first half under the old rules, the amount withheld will differ; that case is covered in our article on finalising 2026 across the transition."
+      },
+      {
+        "type": "h2",
+        "text": "Documents to prepare before you submit"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A PIT withholding certificate from every payer in the year, electronic or paper.",
+          "A list of income from every source, including payments below the withholding threshold that came without a certificate.",
+          "Registered dependants and each one’s tax code or personal ID number.",
+          "A bank account in the taxpayer’s own name.",
+          "An activated e-tax login; the personal ID number serves as the tax code."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Steps on eTax Mobile"
+      },
+      {
+        "type": "p",
+        "text": "Menu names in the app may change between versions; the steps below describe the main flow HR can walk staff through."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Sign in",
+            "text": "Sign in to the tax authority’s eTax Mobile app with your personal tax code or electronic ID account, as the app supports."
+          },
+          {
+            "title": "Open PIT finalisation",
+            "text": "Choose tax year 2026 and the self-filing case. The app may show suggested data from payers’ returns."
+          },
+          {
+            "title": "Check the suggested data",
+            "text": "Compare each income line and the tax withheld with the certificates you hold. Add missing income and correct wrong lines."
+          },
+          {
+            "title": "Check deductions",
+            "text": "Confirm the personal deduction, the number of dependants and the months each is deducted."
+          },
+          {
+            "title": "Choose what happens to the overpayment",
+            "text": "Pick a refund and enter a bank account in your own name, or offset it against a later period."
+          },
+          {
+            "title": "Submit and keep the receipt",
+            "text": "Sign and submit, save the acknowledgement and follow the file status and tax office notices in the app or by registered email."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "File early, not at the last minute",
+        "text": "Suggested data is complete only once payers have filed Q4 returns and finalisation. Filing right before 30 April risks system congestion. Early April is a good balance for people with several payers."
+      },
+      {
+        "type": "h2",
+        "text": "Why refund files are returned"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Reason",
+          "Sign",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Bank account not in the taxpayer’s name",
+            "Name mismatch notice",
+            "Resubmit with an account in your own name"
+          ],
+          [
+            "Payer did not file or filed wrongly",
+            "Suggested income or tax is lower than the certificate",
+            "Ask the payer to file a correction; attach the certificate"
+          ],
+          [
+            "Authorised and self-filed",
+            "Two finalisation files for the same year",
+            "Withdraw one and ask the tax office how to proceed"
+          ],
+          [
+            "Dependant not validly registered",
+            "Dependant deduction not allowed",
+            "Register the dependant, then refile"
+          ],
+          [
+            "Income left out",
+            "The tax office finds undeclared income",
+            "File a supplement; the refund may shrink"
+          ],
+          [
+            "Other tax debts",
+            "The refund is offset",
+            "Check your tax obligations before filing"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "HR checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Send staff a one-page guide: who authorises, who self-files, the 31 March and 30 April deadlines.",
+          "Issue electronic withholding certificates to leavers and self-filers.",
+          "Make sure the company filed its Q4 return on time so staff see complete suggested data.",
+          "For staff who authorised: tell them the refund amount and the payroll in which the excess is repaid.",
+          "Log frequent questions to update next year’s guide."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When withholding certificates come from the same data as payroll and the returns, the figures on an employee’s certificate match what the tax office received, and fewer refund files are returned. HROnline’s Insurance and PIT module keeps each person’s certificates, authorisations and withholding history; returns and finalisation data are exported as files for the accountant to submit."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is due a PIT refund for 2026?",
+        "a": "Anyone whose tax withheld or paid during the year exceeds the tax due on finalisation, for example people with months without income, casual income withheld at 10%, a large one-off payment or a late-registered dependant."
+      },
+      {
+        "q": "What is the finalisation deadline to claim a 2026 refund?",
+        "a": "Employers finalising for staff file by 31 March 2027. Individuals self-file by 30 April 2027, moving to the next working day if it is a holiday."
+      },
+      {
+        "q": "If I authorise my employer, how is the refund paid?",
+        "a": "The employer finalises, works out each person’s overpayment and offsets or repays it according to the result. The employee does not file a separate refund request."
+      },
+      {
+        "q": "How long does a refund take?",
+        "a": "The timeframe follows the Tax Administration Law and depends on whether the file is checked before refund. Follow the notices in the app and check the current text."
+      },
+      {
+        "q": "Can the refund go to a relative’s bank account?",
+        "a": "It should not. An account not in the taxpayer’s name is one of the common reasons files are returned."
+      },
+      {
+        "q": "The suggested data on eTax Mobile is missing income. What should I do?",
+        "a": "Add the missing income from your withholding certificates and ask the payer to check its return. Do not submit suggested data you know is incomplete."
+      }
+    ]
+  }
+}

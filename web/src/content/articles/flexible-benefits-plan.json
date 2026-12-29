@@ -1,0 +1,798 @@
+{
+  "key": "flexible-benefits-plan",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "rewardStore",
+  "modules": [
+    "rewards",
+    "payroll"
+  ],
+  "related": [
+    "employee-benefits",
+    "managing-gen-z",
+    "pit-on-bonuses-and-benefits",
+    "employee-experience-guide"
+  ],
+  "vi": {
+    "slug": "phuc-loi-linh-hoat",
+    "title": "Phúc lợi linh hoạt (flexible benefits): thiết kế ngân sách điểm và lựa chọn",
+    "description": "Cách thiết kế phúc lợi linh hoạt theo điểm: tính ngân sách, xây danh mục, ví dụ 3 nhân viên và các điểm cần kiểm tra về thuế TNCN cho từng lựa chọn.",
+    "metaTitle": "Phúc lợi linh hoạt: thiết kế ngân sách điểm và lựa chọn",
+    "category": "future",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 7,
+    "body": [
+      {
+        "type": "p",
+        "text": "Công ty chi gần 2 tỷ đồng mỗi năm cho phúc lợi: gói bảo hiểm sức khỏe giống nhau, du lịch hè, quà Tết. Khảo sát cho thấy nhân viên 24 tuổi không mấy quan tâm bảo hiểm sức khỏe gói cao, muốn học tiếng Anh; nhân viên 38 tuổi có hai con muốn bảo hiểm cho người thân; một nửa số người ngại đi du lịch tập thể vào cuối tuần. Cùng một khoản tiền, nhưng giá trị cảm nhận rất khác nhau."
+      },
+      {
+        "type": "p",
+        "text": "Phúc lợi linh hoạt (flexible benefits) giải quyết việc này: doanh nghiệp giữ một phần phúc lợi cốt lõi cho tất cả, phần còn lại quy thành điểm để nhân viên tự chọn trong danh mục. Bài này hướng dẫn tính ngân sách điểm, xây danh mục, ví dụ ba nhân viên khác nhau và bảng các điểm cần kiểm tra về thuế TNCN cho từng lựa chọn, vì đây là phần dễ sai nhất."
+      },
+      {
+        "type": "h2",
+        "text": "Cấu trúc của chương trình phúc lợi linh hoạt"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Phần",
+          "Nội dung",
+          "Ai quyết định"
+        ],
+        "rows": [
+          [
+            "Phúc lợi bắt buộc",
+            "BHXH, BHYT, BHTN, nghỉ phép, chế độ theo luật",
+            "Theo quy định, không thuộc chương trình điểm"
+          ],
+          [
+            "Phúc lợi cốt lõi",
+            "Khoản doanh nghiệp muốn mọi người đều có, ví dụ bảo hiểm sức khỏe cơ bản, khám sức khỏe định kỳ",
+            "Doanh nghiệp"
+          ],
+          [
+            "Phần linh hoạt",
+            "Ngân sách điểm để nhân viên chọn trong danh mục",
+            "Nhân viên chọn, doanh nghiệp quy định danh mục và quy tắc"
+          ]
+        ],
+        "caption": "Cấu trúc tham khảo."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 1: Tính ngân sách điểm"
+      },
+      {
+        "type": "p",
+        "text": "Bắt đầu từ ngân sách phúc lợi hiện có, không phải từ con số mới. Ví dụ doanh nghiệp 200 nhân viên chi 1.920.000.000 đồng mỗi năm cho phúc lợi tự nguyện."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Khoản hiện tại",
+          "Chi phí năm",
+          "Xử lý trong chương trình mới"
+        ],
+        "rows": [
+          [
+            "Bảo hiểm sức khỏe gói chung",
+            "800.000.000 đồng",
+            "Giữ gói cơ bản làm phúc lợi cốt lõi (480.000.000), phần còn lại chuyển vào điểm"
+          ],
+          [
+            "Khám sức khỏe định kỳ",
+            "160.000.000 đồng",
+            "Giữ làm phúc lợi cốt lõi"
+          ],
+          [
+            "Du lịch hè tập thể",
+            "600.000.000 đồng",
+            "Chuyển vào điểm"
+          ],
+          [
+            "Quà Tết, sinh nhật",
+            "360.000.000 đồng",
+            "Giữ 120.000.000 cho quà chung, phần còn lại chuyển vào điểm"
+          ],
+          [
+            "Tổng",
+            "1.920.000.000 đồng",
+            "Cốt lõi 760.000.000; linh hoạt 1.160.000.000"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Ngân sách linh hoạt 1.160.000.000 đồng chia cho 200 người là 5.800.000 đồng mỗi người mỗi năm. Quy đổi 1 điểm = 1.000 đồng, mỗi người có 5.800 điểm. Có thể cộng thêm điểm theo thâm niên hoặc cấp bậc nếu chính sách muốn khác biệt, nhưng nên giữ quy tắc đơn giản ở năm đầu."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Không cắt phúc lợi khi chuyển đổi",
+        "text": "Nếu năm đầu nhân viên cảm thấy mình nhận ít hơn, chương trình sẽ mất uy tín. Giữ tổng ngân sách ít nhất bằng năm trước và truyền thông rõ phần nào là cốt lõi, phần nào chuyển thành điểm."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 2: Xây danh mục lựa chọn"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhóm",
+          "Lựa chọn mẫu",
+          "Điểm gợi ý",
+          "Phù hợp với"
+        ],
+        "rows": [
+          [
+            "Sức khỏe",
+            "Nâng cấp gói bảo hiểm sức khỏe; bảo hiểm cho người thân",
+            "2.000–4.000",
+            "Nhân viên có gia đình"
+          ],
+          [
+            "Học tập",
+            "Khóa ngoại ngữ, chứng chỉ chuyên môn, sách",
+            "1.500–5.000",
+            "Nhân viên trẻ, người muốn chuyển vai trò"
+          ],
+          [
+            "Thể chất và tinh thần",
+            "Phòng tập, yoga, tư vấn tâm lý",
+            "1.000–3.000",
+            "Mọi nhóm"
+          ],
+          [
+            "Gia đình",
+            "Hỗ trợ học phí mầm non, đồ dùng cho con",
+            "2.000–4.000",
+            "Nhân viên có con nhỏ"
+          ],
+          [
+            "Nghỉ ngơi",
+            "Du lịch tự chọn, voucher nghỉ dưỡng",
+            "2.000–5.800",
+            "Mọi nhóm"
+          ],
+          [
+            "Đi lại và công nghệ",
+            "Hỗ trợ đi lại, thiết bị làm việc tại nhà",
+            "1.000–3.000",
+            "Nhân viên làm việc kết hợp"
+          ]
+        ],
+        "caption": "Danh mục tham khảo; điểm thực tế tùy giá nhà cung cấp."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 3: Ví dụ ba nhân viên"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nhân viên",
+          "Hoàn cảnh",
+          "Lựa chọn",
+          "Điểm dùng"
+        ],
+        "rows": [
+          [
+            "An, 24 tuổi, chuyên viên kinh doanh",
+            "Độc thân, muốn thăng tiến",
+            "Khóa tiếng Anh 3.000; phòng tập 1.800; sách 1.000",
+            "5.800"
+          ],
+          [
+            "Bình, 38 tuổi, kế toán trưởng",
+            "Hai con nhỏ",
+            "Bảo hiểm sức khỏe cho 2 con 3.600; hỗ trợ học phí mầm non 2.200",
+            "5.800"
+          ],
+          [
+            "Chi, 45 tuổi, quản lý kho",
+            "Quan tâm sức khỏe, nghỉ ngơi",
+            "Nâng cấp bảo hiểm sức khỏe 2.000; voucher nghỉ dưỡng gia đình 3.800",
+            "5.800"
+          ]
+        ],
+        "caption": "Ví dụ giả định."
+      },
+      {
+        "type": "p",
+        "text": "Cùng 5.800.000 đồng, ba người chọn ba cách khác nhau. Giá trị cảm nhận tăng mà tổng chi không đổi."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 4: Kiểm tra thuế TNCN cho từng lựa chọn"
+      },
+      {
+        "type": "p",
+        "text": "Đây là phần dễ sai nhất. Nguyên tắc chung: các khoản lợi ích bằng tiền hoặc không bằng tiền mà người lao động nhận được thường là thu nhập chịu thuế từ tiền lương, tiền công, trừ những khoản luật và văn bản hướng dẫn quy định không tính hoặc được miễn. Khi chuyển phúc lợi chung sang lựa chọn cá nhân, cách xác định thu nhập có thể thay đổi."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Lựa chọn",
+          "Điểm cần kiểm tra",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Bảo hiểm sức khỏe, bảo hiểm cho người thân",
+            "Loại sản phẩm bảo hiểm, có tích lũy phí hay không, mua cho ai",
+            "Cách xử lý khác nhau theo loại bảo hiểm"
+          ],
+          [
+            "Khóa học, chứng chỉ",
+            "Đào tạo phục vụ công việc hay nhu cầu cá nhân",
+            "Cần chứng từ, mục đích đào tạo rõ"
+          ],
+          [
+            "Phòng tập, tư vấn tâm lý",
+            "Có được coi là lợi ích cá nhân chịu thuế không",
+            "Kiểm tra theo văn bản hướng dẫn"
+          ],
+          [
+            "Hỗ trợ học phí cho con",
+            "Có điều kiện, mức giới hạn nào không",
+            "Kiểm tra theo văn bản hướng dẫn"
+          ],
+          [
+            "Du lịch, nghỉ dưỡng",
+            "Du lịch tập thể và voucher cá nhân có thể xử lý khác nhau",
+            "Voucher cá nhân thường dễ bị coi là thu nhập"
+          ],
+          [
+            "Hỗ trợ đi lại, thiết bị",
+            "Khoản khoán hay thanh toán theo thực tế, có phục vụ công việc không",
+            "Cần quy chế và chứng từ"
+          ]
+        ],
+        "caption": "Danh sách các câu hỏi cần kế toán thuế hoặc tư vấn thuế trả lời; không phải kết luận về tính thuế."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Phải kiểm tra theo văn bản hiện hành",
+        "text": "Luật Thuế TNCN 2025 (109/2025/QH15) và NĐ 253/2026/NĐ-CP thay đổi một số khoản miễn, không tính thuế. Bảng dữ kiện pháp lý của chúng tôi chưa có chi tiết về cách xử lý thuế của từng loại phúc lợi. Trước khi triển khai, kế toán thuế hoặc tư vấn thuế cần xác nhận từng lựa chọn, đồng thời xem xét điều kiện để khoản chi được tính vào chi phí được trừ khi tính thuế TNDN."
+      },
+      {
+        "type": "h2",
+        "text": "Bước 5: Vận hành và truyền thông"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Ban hành quy chế",
+            "text": "Ghi rõ ngân sách điểm, danh mục, quy tắc chọn, thời hạn dùng điểm, điểm không dùng có được chuyển năm sau không, cách xử lý khi nghỉ việc."
+          },
+          {
+            "title": "Mở kỳ chọn",
+            "text": "Mỗi năm một hoặc hai kỳ chọn. Gợi ý theo hoàn cảnh để nhân viên dễ quyết định."
+          },
+          {
+            "title": "Ghi nhận và chứng từ",
+            "text": "Mỗi lựa chọn có chứng từ, hóa đơn phù hợp để kế toán hạch toán và xử lý thuế."
+          },
+          {
+            "title": "Đưa vào bảng lương nếu chịu thuế",
+            "text": "Khoản chịu thuế được đưa vào thu nhập chịu thuế của kỳ lương tương ứng."
+          },
+          {
+            "title": "Đo hiệu quả",
+            "text": "Tỷ lệ sử dụng điểm, lựa chọn phổ biến, điểm hài lòng phúc lợi, so với năm trước."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Truyền thông để nhân viên chọn đúng"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều chương trình thất bại không vì thiết kế mà vì nhân viên không hiểu. Nếu chỉ gửi một bảng danh mục, phần lớn sẽ chọn theo thói quen hoặc để điểm hết hạn. Nên chuẩn bị ba thứ: một trang giải thích ngắn về phần cốt lõi và phần điểm; vài gợi ý theo hoàn cảnh, như người mới đi làm, người có con nhỏ, người sắp nghỉ hưu; và một đầu mối giải đáp trong kỳ chọn."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tuần trước kỳ chọn: gửi thông báo, buổi giới thiệu 30 phút cho từng khối.",
+          "Trong kỳ chọn: nhắc nhở giữa kỳ, danh sách câu hỏi thường gặp.",
+          "Sau kỳ chọn: thống kê lựa chọn phổ biến, nhắc người chưa dùng điểm."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tỷ lệ sử dụng điểm thấp ở năm đầu thường là dấu hiệu danh mục chưa đúng nhu cầu hoặc truyền thông chưa đủ, không nhất thiết là nhân viên không quan tâm."
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Giảm tổng ngân sách khi chuyển đổi",
+            "Nhân viên coi là cắt phúc lợi",
+            "Giữ ít nhất bằng năm trước"
+          ],
+          [
+            "Danh mục quá dài",
+            "Khó chọn, chi phí quản lý cao",
+            "10–15 lựa chọn ở năm đầu"
+          ],
+          [
+            "Không kiểm tra thuế từng lựa chọn",
+            "Truy thu thuế, phạt",
+            "Kế toán thuế xác nhận trước"
+          ],
+          [
+            "Không quy định điểm khi nghỉ việc",
+            "Tranh chấp",
+            "Ghi rõ trong quy chế"
+          ],
+          [
+            "Không có chứng từ",
+            "Không hạch toán được chi phí",
+            "Quy trình chứng từ cho từng lựa chọn"
+          ],
+          [
+            "Không hỏi nhân viên trước",
+            "Danh mục không đúng nhu cầu",
+            "Khảo sát nhu cầu trước khi thiết kế"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist thiết kế phúc lợi linh hoạt"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Đã khảo sát nhu cầu phúc lợi của nhân viên.",
+          "Đã tách phúc lợi bắt buộc, cốt lõi và linh hoạt.",
+          "Ngân sách điểm không thấp hơn năm trước.",
+          "Danh mục 10–15 lựa chọn, có giá và nhà cung cấp.",
+          "Kế toán thuế đã xác nhận cách xử lý thuế từng lựa chọn.",
+          "Quy chế đã ban hành, có quy định khi nghỉ việc.",
+          "Có cách đo tỷ lệ sử dụng và mức hài lòng."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quản lý điểm và lựa chọn trên hệ thống"
+      },
+      {
+        "type": "p",
+        "text": "Chương trình điểm khó vận hành bằng Excel khi có hàng trăm người chọn khác nhau. Trên HROnline, phân hệ khen thưởng và phúc lợi giúp quản lý điểm và danh mục, nhân viên xem số điểm còn lại trên điện thoại, và khoản chịu thuế được đưa vào bảng lương theo cấu hình của doanh nghiệp."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phúc lợi linh hoạt là gì?",
+        "a": "Là chương trình trong đó doanh nghiệp cấp cho mỗi nhân viên một ngân sách, thường quy thành điểm, để tự chọn phúc lợi trong danh mục, bên cạnh phúc lợi bắt buộc và cốt lõi."
+      },
+      {
+        "q": "Phúc lợi linh hoạt có tốn thêm chi phí không?",
+        "a": "Không nhất thiết. Có thể chuyển một phần ngân sách phúc lợi hiện có thành điểm. Chi phí quản lý tăng nhẹ do danh mục và chứng từ."
+      },
+      {
+        "q": "Phúc lợi linh hoạt có bị tính thuế TNCN không?",
+        "a": "Tùy từng lựa chọn. Nhiều khoản lợi ích là thu nhập chịu thuế, một số khoản có thể được miễn hoặc không tính theo điều kiện. Cần kế toán thuế xác nhận theo Luật Thuế TNCN 2025 và văn bản hướng dẫn."
+      },
+      {
+        "q": "Điểm không dùng hết thì sao?",
+        "a": "Doanh nghiệp quy định trong quy chế: hết hạn cuối năm, chuyển một phần sang năm sau, hoặc quy đổi theo điều kiện. Quy tắc cần rõ trước khi mở kỳ chọn."
+      },
+      {
+        "q": "Doanh nghiệp nhỏ có làm được không?",
+        "a": "Có, với danh mục gọn 5–8 lựa chọn và một kỳ chọn mỗi năm. Bắt đầu nhỏ và mở rộng theo phản hồi."
+      },
+      {
+        "q": "Phúc lợi linh hoạt có phù hợp với Gen Z không?",
+        "a": "Nhân viên trẻ thường đánh giá cao quyền lựa chọn, đặc biệt các lựa chọn học tập và sức khỏe tinh thần. Tuy vậy nên khảo sát nhu cầu thực tế thay vì giả định theo thế hệ."
+      }
+    ]
+  },
+  "en": {
+    "slug": "flexible-benefits-plan",
+    "title": "Flexible benefits: designing a points budget and choices",
+    "description": "How to design points-based flexible benefits: sizing the budget, building the menu, a three-employee example and the PIT questions to check for each option.",
+    "metaTitle": "Flexible benefits: designing a points budget and choices",
+    "category": "future",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "The company spends nearly VND 2 billion a year on benefits: the same health plan for all, a summer trip and Tet gifts. A survey shows a 24-year-old cares little for a top-tier health plan and wants English classes; a 38-year-old with two children wants cover for her family; half the staff would rather skip a weekend group trip. Same money, very different perceived value."
+      },
+      {
+        "type": "p",
+        "text": "Flexible benefits solve this: the company keeps some core benefits for everyone and turns the rest into points that employees spend from a menu. This article covers sizing the points budget, building the menu, a three-employee example and a table of PIT questions to check for each option, because tax is where mistakes happen most."
+      },
+      {
+        "type": "h2",
+        "text": "How a flexible benefits programme is structured"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Layer",
+          "Content",
+          "Who decides"
+        ],
+        "rows": [
+          [
+            "Statutory benefits",
+            "Social, health and unemployment insurance, leave, legal entitlements",
+            "Set by law, outside the points scheme"
+          ],
+          [
+            "Core benefits",
+            "What the company wants everyone to have, such as basic health cover and annual check-ups",
+            "The company"
+          ],
+          [
+            "Flexible layer",
+            "A points budget spent from a menu",
+            "Employees choose; the company sets the menu and rules"
+          ]
+        ],
+        "caption": "Reference structure."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: Size the points budget"
+      },
+      {
+        "type": "p",
+        "text": "Start from the existing benefits budget, not a new number. Say a 200-person company spends VND 1,920,000,000 a year on voluntary benefits."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Current item",
+          "Annual cost",
+          "Treatment in the new scheme"
+        ],
+        "rows": [
+          [
+            "Group health plan",
+            "VND 800,000,000",
+            "Keep a basic plan as core (480,000,000); move the rest to points"
+          ],
+          [
+            "Annual check-ups",
+            "VND 160,000,000",
+            "Keep as core"
+          ],
+          [
+            "Summer group trip",
+            "VND 600,000,000",
+            "Move to points"
+          ],
+          [
+            "Tet and birthday gifts",
+            "VND 360,000,000",
+            "Keep 120,000,000 for shared gifts; move the rest to points"
+          ],
+          [
+            "Total",
+            "VND 1,920,000,000",
+            "Core 760,000,000; flexible 1,160,000,000"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "VND 1,160,000,000 over 200 people is VND 5,800,000 per person per year. At 1 point = VND 1,000, everyone has 5,800 points. You can add points for tenure or grade, but keep the rules simple in year one."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Do not cut benefits during the switch",
+        "text": "If staff feel they receive less in year one, the scheme loses credibility. Keep the total budget at least at last year's level and explain clearly what is core and what became points."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: Build the menu"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Group",
+          "Sample options",
+          "Suggested points",
+          "Suits"
+        ],
+        "rows": [
+          [
+            "Health",
+            "Health plan upgrade; cover for family members",
+            "2,000–4,000",
+            "Employees with families"
+          ],
+          [
+            "Learning",
+            "Language courses, professional certificates, books",
+            "1,500–5,000",
+            "Younger staff, people changing roles"
+          ],
+          [
+            "Physical and mental wellbeing",
+            "Gym, yoga, counselling",
+            "1,000–3,000",
+            "Everyone"
+          ],
+          [
+            "Family",
+            "Preschool fee support, children's supplies",
+            "2,000–4,000",
+            "Parents of young children"
+          ],
+          [
+            "Rest",
+            "Self-chosen travel, holiday vouchers",
+            "2,000–5,800",
+            "Everyone"
+          ],
+          [
+            "Commuting and tech",
+            "Travel support, home-working equipment",
+            "1,000–3,000",
+            "Hybrid workers"
+          ]
+        ],
+        "caption": "Reference menu; actual points depend on supplier prices."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: Three employees"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Employee",
+          "Situation",
+          "Choices",
+          "Points used"
+        ],
+        "rows": [
+          [
+            "An, 24, sales executive",
+            "Single, wants to progress",
+            "English course 3,000; gym 1,800; books 1,000",
+            "5,800"
+          ],
+          [
+            "Binh, 38, chief accountant",
+            "Two young children",
+            "Health cover for 2 children 3,600; preschool fee support 2,200",
+            "5,800"
+          ],
+          [
+            "Chi, 45, warehouse manager",
+            "Focused on health and rest",
+            "Health plan upgrade 2,000; family holiday voucher 3,800",
+            "5,800"
+          ]
+        ],
+        "caption": "Hypothetical example."
+      },
+      {
+        "type": "p",
+        "text": "With the same VND 5,800,000, three people choose three different mixes. Perceived value rises while total spend is unchanged."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: Check PIT for each option"
+      },
+      {
+        "type": "p",
+        "text": "This is the most error-prone part. The general principle: cash and in-kind benefits employees receive are usually taxable employment income, except items the law and its guidance exclude or exempt. Turning a shared benefit into an individual choice can change how the income is determined."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Option",
+          "Questions to check",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Health insurance, family cover",
+            "Product type, whether premiums accumulate, who is covered",
+            "Treatment differs by insurance type"
+          ],
+          [
+            "Courses, certificates",
+            "Work-related training or personal interest?",
+            "Needs documents and a clear training purpose"
+          ],
+          [
+            "Gym, counselling",
+            "Is it a taxable personal benefit?",
+            "Check the guidance"
+          ],
+          [
+            "Children's fee support",
+            "Any conditions or limits?",
+            "Check the guidance"
+          ],
+          [
+            "Travel, holidays",
+            "Group trips and individual vouchers may be treated differently",
+            "Individual vouchers are more likely to count as income"
+          ],
+          [
+            "Commuting, equipment",
+            "Fixed allowance or actual reimbursement; is it for work?",
+            "Needs a policy and documents"
+          ]
+        ],
+        "caption": "Questions for tax accounting or a tax adviser to answer; not conclusions on taxation."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check against current rules",
+        "text": "The PIT Law 2025 (109/2025/QH15) and Decree 253/2026/ND-CP changed some exempt and excluded items. Our legal fact table does not yet hold the tax treatment of individual benefit types. Before launch, tax accounting or an adviser should confirm each option and also review the conditions for the cost to be deductible for corporate income tax."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: Run and communicate it"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Issue a policy",
+            "text": "Set out the points budget, menu, selection rules, expiry, whether unused points roll over and what happens on leaving."
+          },
+          {
+            "title": "Open a selection window",
+            "text": "One or two windows a year. Suggest options by life situation to make choices easier."
+          },
+          {
+            "title": "Record and document",
+            "text": "Each choice needs appropriate documents and invoices so accounting can book it and handle tax."
+          },
+          {
+            "title": "Put taxable items through payroll",
+            "text": "Taxable items go into taxable income for the relevant pay period."
+          },
+          {
+            "title": "Measure",
+            "text": "Points usage, popular options and benefit satisfaction compared with last year."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Communicating so staff choose well"
+      },
+      {
+        "type": "p",
+        "text": "Many schemes fail not on design but because staff do not understand them. Send only a menu and most will choose by habit or let points expire. Prepare three things: a one-page explanation of the core and points layers; suggestions by life situation, such as new graduates, parents of young children and people nearing retirement; and a contact for questions during the window."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The week before: an announcement and a 30-minute briefing per division.",
+          "During the window: a mid-point reminder and an FAQ list.",
+          "Afterwards: statistics on popular choices and reminders to those who have not used points."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Low usage in year one usually signals a menu that misses needs or weak communication, not necessarily lack of interest."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Cutting the total during the switch",
+            "Seen as a benefit cut",
+            "Keep at least last year's level"
+          ],
+          [
+            "Too long a menu",
+            "Hard to choose, high admin cost",
+            "10–15 options in year one"
+          ],
+          [
+            "Not checking tax per option",
+            "Back taxes and penalties",
+            "Tax accounting confirms first"
+          ],
+          [
+            "No rule for points on leaving",
+            "Disputes",
+            "Put it in the policy"
+          ],
+          [
+            "No documents",
+            "Costs cannot be booked",
+            "A document process for each option"
+          ],
+          [
+            "Not asking staff first",
+            "A menu that misses needs",
+            "Survey needs before designing"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Flexible benefits design checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Employee benefit needs have been surveyed.",
+          "Statutory, core and flexible layers are separated.",
+          "The points budget is no lower than last year.",
+          "A menu of 10–15 options with prices and suppliers.",
+          "Tax accounting has confirmed the treatment of each option.",
+          "The policy is issued, including rules on leaving.",
+          "Usage and satisfaction can be measured."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Managing points and choices in a system"
+      },
+      {
+        "type": "p",
+        "text": "Points schemes are hard to run in Excel with hundreds of different choices. In HROnline, the rewards module manages points and the menu, employees see their remaining points on their phones, and taxable items flow into payroll as the company configures."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are flexible benefits?",
+        "a": "A scheme where the company gives each employee a budget, usually as points, to choose benefits from a menu, alongside statutory and core benefits."
+      },
+      {
+        "q": "Do flexible benefits cost more?",
+        "a": "Not necessarily. Part of the existing benefits budget can be turned into points. Admin costs rise slightly for the menu and documents."
+      },
+      {
+        "q": "Are flexible benefits subject to PIT?",
+        "a": "It depends on the option. Many benefits are taxable income; some may be exempt or excluded under conditions. Tax accounting should confirm under the PIT Law 2025 and its guidance."
+      },
+      {
+        "q": "What happens to unused points?",
+        "a": "The policy decides: expire at year end, partly roll over, or convert under conditions. Set the rule before opening the window."
+      },
+      {
+        "q": "Can a small company do it?",
+        "a": "Yes, with a lean menu of 5–8 options and one window a year. Start small and expand on feedback."
+      },
+      {
+        "q": "Do flexible benefits suit Gen Z?",
+        "a": "Younger staff often value choice, especially learning and mental wellbeing options. Still, survey actual needs rather than assume by generation."
+      }
+    ]
+  }
+}

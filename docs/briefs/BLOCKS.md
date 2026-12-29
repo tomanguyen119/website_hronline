@@ -1,0 +1,2 @@
+# Article body blocks (v3) – renderer: web/src/pages/Insights.tsx, validator: web/scripts/validate-articles.mjs
+Table `{"type":"table","head":["Cột 1","Cột 2"],"rows":[["a","b"]],"caption":"(optional)"}` (2–6 columns, 1–30 rows, every row = head length) · Callout `{"type":"callout","tone":"tip|warning|law","title":"(optional, ≤90 chars)","text":"..."}` · Steps `{"type":"steps","items":[{"title":"≤90 chars","text":"..."}]}` (2–12 items). Plain text only (no HTML/URLs); use the same block order in vi and en.

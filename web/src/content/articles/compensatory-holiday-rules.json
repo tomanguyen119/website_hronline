@@ -1,0 +1,652 @@
+{
+  "key": "compensatory-holiday-rules",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "cover": "holidays",
+  "modules": [
+    "calendar",
+    "shifts",
+    "attendance"
+  ],
+  "related": [
+    "public-holidays-paid-leave",
+    "working-hours-and-rest-rules",
+    "overtime-pay-calculation",
+    "tet-holiday-notice-template",
+    "timesheet-codes"
+  ],
+  "vi": {
+    "slug": "nghi-bu-ngay-le-trung-cuoi-tuan",
+    "title": "Nghỉ bù khi ngày lễ trùng cuối tuần: quy định và lịch dự kiến năm 2027",
+    "description": "Ngày lễ trùng ngày nghỉ hằng tuần thì nghỉ bù thế nào; rà lịch lễ năm 2027 cho tuần 5 và 6 ngày, cách chấm công và trả lương khi làm vào ngày nghỉ bù.",
+    "metaTitle": "Nghỉ bù ngày lễ trùng cuối tuần: quy định, lịch 2027",
+    "category": "attendance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 8,
+    "body": [
+      {
+        "type": "p",
+        "text": "Năm 2027, ngày Quốc tế Lao động 01/5 rơi vào thứ Bảy. Công ty A làm từ thứ Hai đến thứ Sáu cho nhân viên nghỉ bù thứ Hai 03/5. Công ty B làm từ thứ Hai đến thứ Bảy cho rằng thứ Bảy là ngày làm việc nên chỉ cần cho nghỉ ngày 01/5, không có nghỉ bù. Cả hai đều đúng, nhưng nhân viên của hai công ty đọc chung một bài báo “được nghỉ bù thứ Hai” và nhóm chat của công ty B bùng nổ câu hỏi. Đến Tết Nguyên đán, câu chuyện phức tạp hơn vì 5 ngày nghỉ Tết trải qua cả thứ Bảy và Chủ nhật."
+      },
+      {
+        "type": "p",
+        "text": "Nghỉ bù không phải là “ngày nghỉ thêm” mà là hệ quả của việc ngày lễ trùng với ngày nghỉ hằng tuần của chính doanh nghiệp. Vì vậy câu trả lời phụ thuộc vào lịch làm việc của từng nơi. Bài viết này giải thích quy tắc, rà lịch các ngày lễ năm 2027, và hướng dẫn chấm công, trả lương khi phải làm vào ngày nghỉ bù."
+      },
+      {
+        "type": "h2",
+        "text": "Quy tắc cơ bản"
+      },
+      {
+        "type": "p",
+        "text": "Điều 112 Bộ luật Lao động 2019 quy định người lao động được nghỉ làm việc, hưởng nguyên lương trong 11 ngày lễ, Tết mỗi năm: Tết Dương lịch 1 ngày, Tết Âm lịch 5 ngày, Ngày Chiến thắng 30/4 1 ngày, Quốc tế Lao động 01/5 1 ngày, Quốc khánh 2 ngày (02/9 và một ngày liền kề trước hoặc sau), Giỗ Tổ Hùng Vương 10/3 âm lịch 1 ngày. Quy định về ngày nghỉ hằng tuần nằm ở Điều 111: nếu ngày nghỉ hằng tuần trùng với ngày nghỉ lễ, Tết thì người lao động được nghỉ bù ngày nghỉ hằng tuần vào ngày làm việc kế tiếp."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Cần đối chiếu văn bản gốc",
+        "text": "Bảng dữ kiện pháp lý của HROnline xác nhận danh sách 11 ngày lễ theo Điều 112. Quy tắc nghỉ bù tại Điều 111 khoản 3, lịch nghỉ Tết Nguyên đán và Quốc khánh năm 2027 do cơ quan có thẩm quyền công bố, và cách xác định tiền lương khi làm vào ngày nghỉ bù (tính như ngày nghỉ hằng tuần hay ngày lễ) chưa có trong bảng dữ kiện. Ngày Giỗ Tổ năm 2027 được quy đổi theo lịch âm cũng cần đối chiếu với lịch chính thức. Hãy kiểm tra trước khi công bố lịch nghỉ."
+      },
+      {
+        "type": "p",
+        "text": "Điểm mấu chốt: nghỉ bù chỉ phát sinh khi ngày lễ trùng với ngày nghỉ hằng tuần của doanh nghiệp. Với doanh nghiệp làm 5 ngày, ngày nghỉ hằng tuần là thứ Bảy và Chủ nhật; với doanh nghiệp làm 6 ngày, thường chỉ là Chủ nhật; với doanh nghiệp theo ca, là ngày nghỉ theo lịch ca của từng người."
+      },
+      {
+        "type": "h2",
+        "text": "Rà lịch các ngày lễ năm 2027"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ngày lễ",
+          "Ngày dương lịch",
+          "Thứ",
+          "Tuần 5 ngày (nghỉ thứ Bảy, Chủ nhật)",
+          "Tuần 6 ngày (nghỉ Chủ nhật)"
+        ],
+        "rows": [
+          [
+            "Tết Dương lịch",
+            "01/01/2027",
+            "Thứ Sáu",
+            "Không phát sinh nghỉ bù",
+            "Không phát sinh nghỉ bù"
+          ],
+          [
+            "Tết Nguyên đán (mùng 1 là 06/02)",
+            "5 ngày theo lịch công bố",
+            "Gồm thứ Bảy 06/02, Chủ nhật 07/02",
+            "Có thể phát sinh tối đa 2 ngày nghỉ bù",
+            "Có thể phát sinh 1 ngày nghỉ bù"
+          ],
+          [
+            "Giỗ Tổ Hùng Vương (10/3 âm lịch)",
+            "Dự kiến 16/4/2027",
+            "Thứ Sáu",
+            "Không phát sinh",
+            "Không phát sinh"
+          ],
+          [
+            "Ngày Chiến thắng",
+            "30/4/2027",
+            "Thứ Sáu",
+            "Không phát sinh",
+            "Không phát sinh"
+          ],
+          [
+            "Quốc tế Lao động",
+            "01/5/2027",
+            "Thứ Bảy",
+            "Nghỉ bù thứ Hai 03/5",
+            "Không phát sinh (thứ Bảy là ngày làm việc, nghỉ lễ ngày 01/5)"
+          ],
+          [
+            "Quốc khánh",
+            "02/9/2027 và một ngày liền kề",
+            "Thứ Năm, cộng thứ Tư 01/9 hoặc thứ Sáu 03/9",
+            "Không phát sinh",
+            "Không phát sinh"
+          ]
+        ],
+        "caption": "Ngày lễ năm 2027 và khả năng nghỉ bù (lịch Tết, Quốc khánh chính thức cần đối chiếu)"
+      },
+      {
+        "type": "p",
+        "text": "Với Tết Nguyên đán 2027, ngày cuối năm âm lịch là 29 tháng Chạp, rơi vào thứ Sáu 05/02/2027. Nếu lịch nghỉ Tết được công bố từ 29 tháng Chạp đến mùng 4 (thứ Sáu 05/02 đến thứ Ba 09/02), doanh nghiệp làm 5 ngày có thứ Bảy 06/02 và Chủ nhật 07/02 trùng ngày lễ, nên phát sinh 2 ngày nghỉ bù là thứ Tư 10/02 và thứ Năm 11/02. Doanh nghiệp làm 6 ngày có Chủ nhật 07/02 trùng, phát sinh 1 ngày nghỉ bù là thứ Tư 10/02. Đây là kịch bản minh họa; lịch chính thức có thể khác."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Chờ lịch chính thức, nhưng chuẩn bị trước",
+        "text": "Lập sẵn hai hoặc ba kịch bản lịch nghỉ Tết cho cả chế độ 5 ngày và 6 ngày. Khi lịch chính thức được công bố, HR chỉ cần chọn kịch bản, thông báo cho nhân viên và cập nhật lịch làm việc, thay vì bắt đầu tính lại từ đầu."
+      },
+      {
+        "type": "h2",
+        "text": "Ví dụ: làm việc vào ngày nghỉ bù"
+      },
+      {
+        "type": "p",
+        "text": "Chị Thảo làm tại công ty 5 ngày mỗi tuần, lương 12.000.000 đồng, ngày công chuẩn 22, lương giờ = 12.000.000 ÷ 22 ÷ 8 = 68.182 đồng. Công ty cần chị làm 8 giờ vào thứ Hai 03/5/2027, là ngày nghỉ bù cho 01/5."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách xác định",
+          "Tỷ lệ tối thiểu",
+          "Tiền mỗi giờ",
+          "8 giờ"
+        ],
+        "rows": [
+          [
+            "Tính như ngày nghỉ hằng tuần",
+            "200%",
+            "136.364",
+            "1.090.909"
+          ],
+          [
+            "Tính như ngày nghỉ lễ",
+            "300%",
+            "204.545",
+            "1.636.364"
+          ]
+        ],
+        "caption": "Tiền làm việc 8 giờ vào ngày nghỉ bù theo hai cách xác định (đồng)"
+      },
+      {
+        "type": "p",
+        "text": "Chênh lệch 545.455 đồng cho mỗi người. Vì quy định chưa được xác nhận trong bảng dữ kiện, nhiều doanh nghiệp chọn phương án có lợi hơn cho người lao động hoặc tham vấn pháp chế trước. Dù chọn cách nào, quy chế cần ghi rõ để áp dụng thống nhất, và việc làm vào ngày nghỉ bù phải được tính vào giới hạn làm thêm giờ, có sự đồng ý của người lao động."
+      },
+      {
+        "type": "p",
+        "text": "Từ kỳ tính thuế 2026, tiền lương làm thêm giờ được miễn toàn bộ thuế TNCN, nên toàn bộ khoản 1.090.909 hoặc 1.636.364 đồng của chị Thảo không chịu thuế, trừ phần vượt giới hạn làm thêm luật định (độ tin cậy trung bình)."
+      },
+      {
+        "type": "h2",
+        "text": "Chấm công ngày lễ và ngày nghỉ bù"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Tình huống",
+          "Mã gợi ý",
+          "Tính lương"
+        ],
+        "rows": [
+          [
+            "Nghỉ ngày lễ, Tết",
+            "L",
+            "Hưởng nguyên lương"
+          ],
+          [
+            "Nghỉ bù do ngày lễ trùng ngày nghỉ hằng tuần",
+            "NB",
+            "Hưởng nguyên lương"
+          ],
+          [
+            "Làm việc vào ngày lễ",
+            "LL",
+            "Lương ngày lễ cộng tiền làm thêm ít nhất 300%"
+          ],
+          [
+            "Làm việc vào ngày nghỉ bù",
+            "LNB",
+            "Theo quy chế, sau khi đối chiếu quy định"
+          ],
+          [
+            "Làm việc vào ngày nghỉ hằng tuần",
+            "LT",
+            "Ít nhất 200%"
+          ]
+        ],
+        "caption": "Mã chấm công gợi ý"
+      },
+      {
+        "type": "h2",
+        "text": "Lưu ý với một số nhóm lao động"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Người lao động nước ngoài làm việc tại Việt Nam được nghỉ thêm 1 ngày Tết cổ truyền dân tộc và 1 ngày Quốc khánh của nước họ theo Điều 112; cần đối chiếu nguyên văn.",
+          "Nhân viên thử việc, part-time có ngày làm việc trùng ngày lễ cũng được nghỉ hưởng lương theo hợp đồng.",
+          "Nhân viên đang nghỉ thai sản, nghỉ ốm hưởng chế độ BHXH không phát sinh nghỉ bù vì không ở trong lịch làm việc.",
+          "Người đang nghỉ không lương dài ngày trùng ngày lễ cần được quy định rõ trong quy chế để tránh tranh cãi về việc có trả lương ngày lễ hay không."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Quy trình công bố lịch nghỉ lễ"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Theo dõi thông báo chính thức",
+            "text": "Ghi nhận lịch nghỉ Tết, Quốc khánh khi được công bố."
+          },
+          {
+            "title": "Đối chiếu lịch làm việc",
+            "text": "Xác định ngày lễ trùng ngày nghỉ hằng tuần theo từng chế độ 5 ngày, 6 ngày, theo ca."
+          },
+          {
+            "title": "Xác định ngày nghỉ bù",
+            "text": "Ngày làm việc kế tiếp theo Điều 111; với nhân viên ca, theo lịch ca từng người."
+          },
+          {
+            "title": "Lập kế hoạch trực",
+            "text": "Với bộ phận phải làm, lấy sự đồng ý làm thêm, xếp ca và tính trước chi phí."
+          },
+          {
+            "title": "Thông báo",
+            "text": "Gửi lịch nghỉ cho từng nhóm chế độ làm việc, kèm ví dụ để tránh hiểu nhầm với tin tức chung."
+          },
+          {
+            "title": "Cập nhật hệ thống",
+            "text": "Lịch công ty, mã chấm công, cấu hình tính lương."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Sai lầm",
+          "Hậu quả",
+          "Cách khắc phục"
+        ],
+        "rows": [
+          [
+            "Dùng lịch nghỉ trên báo cho mọi chế độ làm việc",
+            "Nghỉ thừa hoặc thiếu ngày",
+            "Tính theo ngày nghỉ hằng tuần của doanh nghiệp"
+          ],
+          [
+            "Quên nhân viên theo ca có ngày nghỉ luân phiên",
+            "Thiếu nghỉ bù cho người có ngày nghỉ trùng lễ",
+            "Tính theo lịch ca từng người"
+          ],
+          [
+            "Trả 100% khi làm vào ngày nghỉ bù",
+            "Trả thiếu",
+            "Quy định tỷ lệ trong quy chế"
+          ],
+          [
+            "Không lấy đồng ý khi yêu cầu làm ngày nghỉ bù",
+            "Vi phạm quy định làm thêm giờ",
+            "Văn bản đồng ý làm thêm"
+          ],
+          [
+            "Thông báo quá sát ngày",
+            "Nhân viên không kịp sắp xếp",
+            "Thông báo ngay khi có lịch chính thức"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Checklist nghỉ lễ và nghỉ bù"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Danh sách 11 ngày lễ năm 2027 với thứ trong tuần.",
+          "Ngày nghỉ hằng tuần của từng chế độ làm việc.",
+          "Ngày nghỉ bù đã xác định cho từng nhóm.",
+          "Lịch Tết chính thức đã đối chiếu trước khi công bố.",
+          "Tỷ lệ lương khi làm vào ngày nghỉ bù ghi trong quy chế.",
+          "Đồng ý làm thêm của người phải trực.",
+          "Mã chấm công riêng cho nghỉ lễ, nghỉ bù, làm ngày lễ."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trên HROnline, lịch công ty và ngày nghỉ bù được khai báo trong phân hệ lịch, áp dụng theo từng chế độ làm việc và lịch ca, nên bảng công tự đánh mã ngày lễ, ngày nghỉ bù và phân hệ tính lương lấy đúng tỷ lệ đã cấu hình; HR vẫn duyệt lịch trước khi công bố."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ngày lễ trùng thứ Bảy có được nghỉ bù không?",
+        "a": "Chỉ khi thứ Bảy là ngày nghỉ hằng tuần của doanh nghiệp. Doanh nghiệp làm 6 ngày (nghỉ Chủ nhật) không phát sinh nghỉ bù khi ngày lễ rơi vào thứ Bảy."
+      },
+      {
+        "q": "01/5/2027 rơi vào thứ mấy?",
+        "a": "Thứ Bảy. Doanh nghiệp làm 5 ngày cho nghỉ bù thứ Hai 03/5/2027; doanh nghiệp làm 6 ngày nghỉ đúng ngày 01/5."
+      },
+      {
+        "q": "Tết Nguyên đán 2027 được nghỉ mấy ngày?",
+        "a": "Theo Điều 112 là 5 ngày Tết Âm lịch. Lịch cụ thể và số ngày nghỉ liên tục (gồm cả ngày nghỉ hằng tuần và nghỉ bù) cần theo lịch chính thức được công bố."
+      },
+      {
+        "q": "Làm việc vào ngày nghỉ bù được trả bao nhiêu?",
+        "a": "Ít nhất bằng tỷ lệ làm việc ngày nghỉ hằng tuần là 200%; một số doanh nghiệp áp dụng 300% như ngày lễ. Cần đối chiếu văn bản và ghi rõ trong quy chế."
+      },
+      {
+        "q": "Nhân viên làm theo ca thì nghỉ bù thế nào?",
+        "a": "Nếu ngày nghỉ theo lịch ca của người đó trùng ngày lễ, người đó được nghỉ bù vào ngày làm việc kế tiếp theo lịch ca."
+      },
+      {
+        "q": "Có thể đổi ngày nghỉ bù sang ngày khác không?",
+        "a": "Doanh nghiệp có thể thỏa thuận với người lao động về việc hoán đổi ngày làm việc, nhưng cần đảm bảo đủ số ngày nghỉ theo luật. Nên tham vấn pháp chế trước khi áp dụng."
+      }
+    ]
+  },
+  "en": {
+    "slug": "compensatory-holiday-rules",
+    "title": "Compensatory days off when a holiday falls on a weekend in Vietnam: 2027 guide",
+    "description": "What happens when a holiday falls on a weekly rest day, a 2027 check for five- and six-day weeks, and how to record and pay work on a compensatory day.",
+    "metaTitle": "Compensatory holidays in Vietnam: weekend rules for 2027",
+    "category": "attendance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "In 2027, International Labour Day on 1 May falls on a Saturday. Company A, on a Monday-to-Friday week, gives staff Monday 3 May off in lieu. Company B, on a Monday-to-Saturday week, says Saturday is a working day, so staff simply take 1 May off and there is no compensatory day. Both are right, but staff at both companies read the same news article about \"a day off on Monday\" and Company B's group chat explodes with questions. At Lunar New Year it gets harder, because the five Tet days span a Saturday and a Sunday."
+      },
+      {
+        "type": "p",
+        "text": "A compensatory day is not \"an extra day off\" but the result of a holiday coinciding with the company's own weekly rest day. So the answer depends on each workplace's schedule. This article explains the rule, checks the 2027 holidays, and covers recording and paying work on a compensatory day."
+      },
+      {
+        "type": "h2",
+        "text": "The basic rule"
+      },
+      {
+        "type": "p",
+        "text": "Article 112 of the 2019 Labour Code gives employees 11 paid public holidays a year: New Year's Day 1, Lunar New Year 5, Reunification Day on 30 April 1, Labour Day on 1 May 1, National Day 2 (2 September plus one adjacent day before or after) and the Hung Kings' anniversary on the 10th of the third lunar month 1. Weekly rest is in Article 111: where the weekly rest day coincides with a public holiday or Tet, the employee takes the rest day on the next working day."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Check against the current text",
+        "text": "HROnline's legal fact table confirms the 11 holidays under Article 112. The compensatory rule in Article 111(3), the official 2027 Tet and National Day schedules, and the pay rate for work on a compensatory day (as a weekly rest day or a holiday) are not in the table. The 2027 date of the Hung Kings' anniversary, converted from the lunar calendar, should also be checked against the official calendar. Verify before announcing the schedule."
+      },
+      {
+        "type": "p",
+        "text": "The key point: a compensatory day only arises when a holiday falls on the company's weekly rest day. On a five-day week, rest days are Saturday and Sunday; on a six-day week, usually Sunday only; on rotating shifts, the rest days in each person's roster."
+      },
+      {
+        "type": "h2",
+        "text": "Checking the 2027 holidays"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Holiday",
+          "Date",
+          "Day",
+          "Five-day week (Sat and Sun off)",
+          "Six-day week (Sun off)"
+        ],
+        "rows": [
+          [
+            "New Year's Day",
+            "1 Jan 2027",
+            "Friday",
+            "None",
+            "None"
+          ],
+          [
+            "Lunar New Year (day 1 is 6 Feb)",
+            "5 days per the announced schedule",
+            "Includes Sat 6 Feb and Sun 7 Feb",
+            "Up to 2 compensatory days possible",
+            "1 compensatory day possible"
+          ],
+          [
+            "Hung Kings' anniversary (10th of 3rd lunar month)",
+            "Expected 16 Apr 2027",
+            "Friday",
+            "None",
+            "None"
+          ],
+          [
+            "Reunification Day",
+            "30 Apr 2027",
+            "Friday",
+            "None",
+            "None"
+          ],
+          [
+            "Labour Day",
+            "1 May 2027",
+            "Saturday",
+            "Monday 3 May off in lieu",
+            "None (Saturday is a working day; 1 May is the holiday)"
+          ],
+          [
+            "National Day",
+            "2 Sep 2027 plus one adjacent day",
+            "Thursday, plus Wed 1 Sep or Fri 3 Sep",
+            "None",
+            "None"
+          ]
+        ],
+        "caption": "2027 holidays and possible compensatory days (official Tet and National Day schedules to be confirmed)"
+      },
+      {
+        "type": "p",
+        "text": "For Lunar New Year 2027, the last day of the lunar year is the 29th of the twelfth month, Friday 5 February 2027. If the official Tet break runs from the 29th to the 4th day of the new year (Friday 5 to Tuesday 9 February), a five-day-week company has Saturday 6 and Sunday 7 February falling on holidays, giving two compensatory days on Wednesday 10 and Thursday 11 February. A six-day-week company has Sunday 7 February falling on a holiday, giving one compensatory day on Wednesday 10 February. This is an illustration; the official schedule may differ."
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Wait for the official schedule, but prepare now",
+        "text": "Draft two or three Tet scenarios for both five- and six-day weeks. When the official schedule is announced, HR just picks the scenario, tells staff and updates the calendar instead of starting from scratch."
+      },
+      {
+        "type": "h2",
+        "text": "Worked example: working on a compensatory day"
+      },
+      {
+        "type": "p",
+        "text": "Thao works at a five-day-week company on VND 12,000,000, with 22 standard days, so her hourly rate is 12,000,000 ÷ 22 ÷ 8 = VND 68,182. The company needs her for 8 hours on Monday 3 May 2027, the compensatory day for 1 May."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Interpretation",
+          "Minimum rate",
+          "Per hour",
+          "8 hours"
+        ],
+        "rows": [
+          [
+            "Treated as a weekly rest day",
+            "200%",
+            "136,364",
+            "1,090,909"
+          ],
+          [
+            "Treated as a public holiday",
+            "300%",
+            "204,545",
+            "1,636,364"
+          ]
+        ],
+        "caption": "Pay for 8 hours on a compensatory day under two interpretations (VND)"
+      },
+      {
+        "type": "p",
+        "text": "The difference is VND 545,455 per person. Because the rule is not confirmed in the fact table, many companies choose the option more favourable to employees or take legal advice first. Whichever you choose, write it into the policy so it is applied consistently; work on a compensatory day also counts toward overtime limits and needs the employee's consent."
+      },
+      {
+        "type": "p",
+        "text": "From tax year 2026, overtime pay is fully PIT-exempt, so all of Thao's VND 1,090,909 or 1,636,364 is tax-free, except any part beyond the legal overtime limits (medium confidence)."
+      },
+      {
+        "type": "h2",
+        "text": "Recording holidays and compensatory days"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Situation",
+          "Suggested code",
+          "Pay"
+        ],
+        "rows": [
+          [
+            "Holiday or Tet off",
+            "L",
+            "Full pay"
+          ],
+          [
+            "Compensatory day off for a holiday on a rest day",
+            "NB",
+            "Full pay"
+          ],
+          [
+            "Work on a holiday",
+            "LL",
+            "Holiday pay plus at least 300%"
+          ],
+          [
+            "Work on a compensatory day",
+            "LNB",
+            "Per policy, after checking the rules"
+          ],
+          [
+            "Work on a weekly rest day",
+            "LT",
+            "At least 200%"
+          ]
+        ],
+        "caption": "Suggested timesheet codes"
+      },
+      {
+        "type": "h2",
+        "text": "Notes for particular groups"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Foreign employees working in Vietnam get one extra day for their own traditional new year and one for their national day under Article 112; check the text.",
+          "Probationers and part-timers whose working day falls on a holiday also get it as paid leave per their contract.",
+          "Employees on maternity or sickness leave paid by social insurance do not get compensatory days because they are not on the working schedule.",
+          "For people on long unpaid leave spanning a holiday, the policy should state whether holiday pay applies, to avoid disputes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Announcing the holiday schedule"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Track official announcements",
+            "text": "Record the Tet and National Day schedules when published."
+          },
+          {
+            "title": "Compare with working patterns",
+            "text": "Identify holidays that fall on rest days for five-day, six-day and shift patterns."
+          },
+          {
+            "title": "Set compensatory days",
+            "text": "The next working day under Article 111; for shift staff, per each person's roster."
+          },
+          {
+            "title": "Plan cover",
+            "text": "For teams that must work, obtain overtime consent, roster shifts and budget the cost."
+          },
+          {
+            "title": "Announce",
+            "text": "Send the schedule to each working-pattern group with an example, to avoid confusion with general news."
+          },
+          {
+            "title": "Update systems",
+            "text": "Company calendar, timesheet codes and payroll configuration."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mistake",
+          "Consequence",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Using the news schedule for every pattern",
+            "Too many or too few days off",
+            "Calculate from the company's own rest days"
+          ],
+          [
+            "Forgetting shift staff with rotating rest days",
+            "Missed compensatory days",
+            "Use each person's roster"
+          ],
+          [
+            "Paying 100% for work on a compensatory day",
+            "Underpayment",
+            "Set the rate in policy"
+          ],
+          [
+            "No consent for work on a compensatory day",
+            "Breaches overtime rules",
+            "Written overtime consent"
+          ],
+          [
+            "Announcing too late",
+            "Staff cannot plan",
+            "Announce as soon as the official schedule is out"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Holiday and compensatory day checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The 11 holidays for 2027 with days of the week.",
+          "Weekly rest days for each working pattern.",
+          "Compensatory days set for each group.",
+          "The official Tet schedule checked before announcing.",
+          "The pay rate for work on compensatory days in the policy.",
+          "Overtime consent from people on duty.",
+          "Separate timesheet codes for holidays, compensatory days and holiday work."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In HROnline, the company calendar and compensatory days are set up in the calendar module and applied by working pattern and roster, so the timesheet codes holidays and compensatory days automatically and payroll applies the configured rate; HR still approves the calendar before it is published."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is there a compensatory day if a holiday falls on Saturday?",
+        "a": "Only if Saturday is the company's weekly rest day. A six-day-week company (Sunday off) has no compensatory day for a Saturday holiday."
+      },
+      {
+        "q": "What day is 1 May 2027?",
+        "a": "A Saturday. Five-day-week companies give Monday 3 May off in lieu; six-day-week companies take 1 May itself off."
+      },
+      {
+        "q": "How many days off for Tet 2027?",
+        "a": "Article 112 gives five Lunar New Year days. The exact schedule and the length of the continuous break (including rest days and compensatory days) follow the official announcement."
+      },
+      {
+        "q": "What is the pay for working on a compensatory day?",
+        "a": "At least the weekly rest day rate of 200%; some companies apply 300% as for a holiday. Check the rules and state it in policy."
+      },
+      {
+        "q": "How do compensatory days work for shift staff?",
+        "a": "If a person's rostered rest day falls on a holiday, they take the next working day in their roster off."
+      },
+      {
+        "q": "Can a compensatory day be moved to another date?",
+        "a": "Companies can agree with employees to swap working days, provided the legal number of rest days is respected. Take legal advice before doing so."
+      }
+    ]
+  }
+}

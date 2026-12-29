@@ -1,0 +1,988 @@
+{
+  "key": "year-end-kpi-evaluation",
+  "published": "2026-07-15",
+  "updated": "2026-12-27",
+  "cover": "kpiScorecard",
+  "modules": [
+    "performance"
+  ],
+  "related": [
+    "year-end-performance-review",
+    "kpi-management-process",
+    "sales-kpi",
+    "kpi-guide",
+    "linking-performance-and-pay",
+    "kpi-examples-by-department"
+  ],
+  "vi": {
+    "slug": "lam-sao-de-danh-gia-kpi-cuoi-nam-cho-nhan-vien-chinh-xac-nhat",
+    "title": "Đánh giá KPI cuối năm cho nhân viên thế nào để chính xác và ít khiếu nại?",
+    "description": "Chấm KPI cuối năm đúng công thức: 5 cách tính điểm, trần sàn, chốt dữ liệu, chuyển vị trí giữa năm, đổi chỉ tiêu, nghỉ dài ngày, xử lý khiếu nại.",
+    "metaTitle": "Đánh giá KPI cuối năm chính xác, ít khiếu nại: cách làm",
+    "category": "performance",
+    "author": "Đội ngũ HROnline",
+    "readingMinutes": 10,
+    "body": [
+      {
+        "type": "p",
+        "text": "Ngày 5 tháng 1, trưởng phòng chăm sóc khách hàng của một công ty bán lẻ điện máy nhận đơn khiếu nại của một nhân viên. Trong năm, nhân viên này làm 4 tháng ở phòng kinh doanh, rồi chuyển sang chăm sóc khách hàng. Phòng kinh doanh chấm anh 96 điểm cho 4 tháng. Phòng chăm sóc khách hàng chấm 97 điểm, nhưng HR lại lấy điểm của phòng kinh doanh làm điểm năm vì “phiếu của phòng kinh doanh nộp trước”. Cùng lúc đó, chỉ tiêu “thời gian xử lý khiếu nại” của cả phòng bị HR tính theo công thức tuyến tính, khiến người xử lý nhanh nhất lại có điểm thấp nhất. Ba tuần sau Tết, phòng nhân sự vẫn đang chấm lại."
+      },
+      {
+        "type": "p",
+        "text": "Phần lớn khiếu nại về KPI cuối năm không đến từ thái độ của quản lý, mà đến từ công thức tính sai, dữ liệu không thống nhất và những trường hợp đặc biệt không có quy tắc. Bài viết tập trung vào phần “kỹ thuật” của đánh giá KPI cuối năm: chọn đúng cách tính điểm cho từng loại KPI, đặt trần và sàn, chốt dữ liệu, tổng hợp điểm năm khi có thay đổi giữa năm, quy đổi điểm sang xếp loại và cách xử lý khiếu nại. Quy trình tổng thể của kỳ đánh giá hiệu suất cuối năm, từ lịch 8 tuần đến buổi hiệu chỉnh, xem bài về cách đánh giá hiệu suất nhân viên cuối năm."
+      },
+      {
+        "type": "h2",
+        "text": "Năm cách tính điểm KPI thường dùng"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scoring-methods",
+          "kind": "matrix",
+          "title": "Các cách tính điểm KPI thường dùng",
+          "caption": "Cách tính phải được ghi trong thẻ KPI từ đầu năm; đổi cách tính khi đã có kết quả là nguyên nhân phổ biến của khiếu nại.",
+          "alt": "Bảng năm cách tính điểm KPI: tỷ lệ tuyến tính, đảo ngược, theo ngưỡng bậc thang, đạt hoặc không đạt, theo mốc, kèm ví dụ áp dụng và lưu ý.",
+          "corner": "Cách tính",
+          "columns": [
+            "Công thức",
+            "Ví dụ KPI",
+            "Lưu ý"
+          ],
+          "rows": [
+            {
+              "label": "Tuyến tính",
+              "cells": [
+                "Thực tế / chỉ tiêu",
+                "Doanh số, sản lượng",
+                "Đặt trần, sàn"
+              ]
+            },
+            {
+              "label": "Đảo ngược",
+              "cells": [
+                "Chỉ tiêu / thực tế",
+                "Chi phí, tỷ lệ lỗi",
+                "Trần khi gần 0"
+              ]
+            },
+            {
+              "label": "Bậc thang",
+              "cells": [
+                "Theo khoảng ngưỡng",
+                "Mức hài lòng",
+                "Ngưỡng rõ ràng"
+              ]
+            },
+            {
+              "label": "Đạt / không đạt",
+              "cells": [
+                "100% hoặc 0%",
+                "Tuân thủ an toàn",
+                "Định nghĩa đạt"
+              ]
+            },
+            {
+              "label": "Theo mốc",
+              "cells": [
+                "% mốc hoàn thành",
+                "Dự án, triển khai",
+                "Bằng chứng mốc"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Cách tính",
+          "Công thức",
+          "Ví dụ KPI",
+          "Ví dụ số"
+        ],
+        "rows": [
+          [
+            "Tuyến tính (càng cao càng tốt)",
+            "Thực tế ÷ Chỉ tiêu × 100",
+            "Doanh số, sản lượng",
+            "Đạt 1,1 tỷ trên chỉ tiêu 1 tỷ: 110"
+          ],
+          [
+            "Đảo ngược (càng thấp càng tốt)",
+            "Chỉ tiêu ÷ Thực tế × 100",
+            "Thời gian xử lý, tỷ lệ lỗi, chi phí",
+            "Chỉ tiêu 24 giờ, thực tế 20 giờ: 120"
+          ],
+          [
+            "Bậc thang",
+            "Điểm theo khoảng đạt được",
+            "Tỷ lệ hài lòng của khách",
+            "Từ 90%: 100; 80–dưới 90%: 70; dưới 80%: 0"
+          ],
+          [
+            "Đạt hoặc không đạt",
+            "100 hoặc 0",
+            "Không để xảy ra sự cố an toàn, nộp báo cáo thuế đúng hạn",
+            "Không sự cố: 100"
+          ],
+          [
+            "Theo mốc",
+            "Số mốc hoàn thành ÷ Tổng mốc × 100",
+            "Dự án, triển khai hệ thống",
+            "4/5 mốc đúng hạn: 80"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Trong tình huống đầu bài, “thời gian xử lý khiếu nại” là KPI đảo ngược. Tính tuyến tính, người xử lý trung bình 30 giờ với chỉ tiêu 24 giờ được 125 điểm, người xử lý 18 giờ chỉ được 75. Tính đúng theo cách đảo ngược, hai người lần lượt được 80 và 133, rồi áp trần."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Ghi cách tính vào thẻ KPI từ đầu năm",
+        "text": "Đổi cách tính khi đã có kết quả là nguyên nhân phổ biến của khiếu nại, kể cả khi cách mới đúng hơn. Nếu phát hiện sai, sửa theo quy trình đã công bố và giải thích cho toàn bộ nhân viên bị ảnh hưởng, không sửa riêng cho người khiếu nại."
+      },
+      {
+        "type": "h2",
+        "text": "Trần, sàn và trọng số"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Thiết lập",
+          "Ý nghĩa",
+          "Gợi ý"
+        ],
+        "rows": [
+          [
+            "Trần",
+            "Điểm tối đa cho một KPI",
+            "120–150%, tùy mức độ kiểm soát của nhân viên"
+          ],
+          [
+            "Sàn",
+            "Dưới ngưỡng này điểm bằng 0",
+            "50–70% với KPI kết quả chính"
+          ],
+          [
+            "Trọng số",
+            "Tỷ trọng mỗi KPI trong điểm tổng",
+            "Tổng 100%, mỗi KPI từ 10% đến 40%"
+          ],
+          [
+            "Điều kiện cứng",
+            "KPI không đạt thì điểm tổng bị giới hạn",
+            "Ví dụ có sự cố an toàn nghiêm trọng, điểm tổng tối đa 70"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Ví dụ tính điểm năm cho nhân viên chăm sóc khách hàng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Cách tính",
+          "Trọng số",
+          "Chỉ tiêu",
+          "Thực tế",
+          "Điểm (trần 120)"
+        ],
+        "rows": [
+          [
+            "Thời gian xử lý khiếu nại",
+            "Đảo ngược",
+            "30%",
+            "24 giờ",
+            "20 giờ",
+            "120"
+          ],
+          [
+            "Tỷ lệ hài lòng",
+            "Bậc thang",
+            "30%",
+            "Từ 90%",
+            "92%",
+            "100"
+          ],
+          [
+            "Tỷ lệ giải quyết lần đầu",
+            "Tuyến tính",
+            "25%",
+            "80%",
+            "76%",
+            "95"
+          ],
+          [
+            "Không vi phạm bảo mật dữ liệu",
+            "Đạt hoặc không",
+            "15%",
+            "0 vi phạm",
+            "0",
+            "100"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Điểm năm = 120 × 0,3 + 100 × 0,3 + 95 × 0,25 + 100 × 0,15 = 36 + 30 + 23,75 + 15 = 104,75."
+      },
+      {
+        "type": "h2",
+        "text": "Chốt dữ liệu trước khi chấm"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Chốt kỳ dữ liệu",
+            "text": "Thông báo ngày chốt: thường là ngày cuối kỳ, hoặc cuối tháng 11 nếu cần chi thưởng trước Tết, miễn là quy chế ghi rõ."
+          },
+          {
+            "title": "Xác định nguồn dữ liệu cho từng KPI",
+            "text": "Doanh số từ kế toán, thời gian xử lý từ hệ thống chăm sóc khách hàng, ngày công từ chấm công. Một KPI chỉ có một nguồn."
+          },
+          {
+            "title": "Cho nhân viên đối chiếu",
+            "text": "Gửi bảng số liệu thô cho nhân viên xem trước 3–5 ngày làm việc; chỉnh sai sót có bằng chứng."
+          },
+          {
+            "title": "Khóa số liệu",
+            "text": "Sau khi khóa, chỉ thay đổi qua quy trình khiếu nại."
+          },
+          {
+            "title": "Chấm điểm và tổng hợp",
+            "text": "Áp công thức, trần, sàn đã ghi trên thẻ KPI."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bước cho nhân viên đối chiếu số liệu thô thường giảm đáng kể khiếu nại sau khi công bố, vì phần lớn tranh chấp là về con số đầu vào, không phải về công thức."
+      },
+      {
+        "type": "h2",
+        "text": "Tổng hợp điểm năm khi có thay đổi giữa năm"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "split-period",
+          "kind": "bars",
+          "title": "Điểm KPI theo giai đoạn và điểm năm",
+          "caption": "Giả định: 4 tháng ở phòng kinh doanh đạt 96 điểm, 8 tháng ở chăm sóc khách hàng đạt 97 điểm; điểm năm tính theo tỷ lệ thời gian.",
+          "alt": "Biểu đồ cột ví dụ giả định: điểm KPI giai đoạn kinh doanh 96, giai đoạn chăm sóc khách hàng 97, điểm năm 96,67.",
+          "note": "Ví dụ giả định",
+          "unit": "điểm (%)",
+          "items": [
+            {
+              "label": "Giai đoạn 1 – 4 tháng",
+              "value": 96,
+              "tone": "muted"
+            },
+            {
+              "label": "Giai đoạn 2 – 8 tháng",
+              "value": 97,
+              "tone": "muted"
+            },
+            {
+              "label": "Điểm năm",
+              "value": 96.67,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Khi nhân viên chuyển vị trí, điểm năm tính theo tỷ lệ thời gian ở từng vị trí, mỗi giai đoạn dùng thẻ KPI của vị trí đó và do quản lý của giai đoạn đó chấm."
+      },
+      {
+        "type": "p",
+        "text": "Ví dụ tình huống đầu bài: Điểm năm = 96 × 4/12 + 97 × 8/12 = 32 + 64,67 = 96,67."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Trường hợp",
+          "Cách xử lý gợi ý"
+        ],
+        "rows": [
+          [
+            "Chuyển vị trí, phòng ban",
+            "Chấm theo từng giai đoạn, gộp theo tỷ lệ thời gian"
+          ],
+          [
+            "Vào làm giữa năm",
+            "Chấm theo thời gian làm việc thực tế; dưới 3 tháng có thể không xếp loại"
+          ],
+          [
+            "Chỉ tiêu được điều chỉnh giữa năm",
+            "Chấm giai đoạn trước theo chỉ tiêu cũ, giai đoạn sau theo chỉ tiêu mới, gộp theo thời gian; chỉ điều chỉnh theo quy trình đã công bố"
+          ],
+          [
+            "Nghỉ thai sản, ốm dài ngày",
+            "Chấm theo thời gian làm việc thực tế, quy đổi chỉ tiêu theo tỷ lệ; không xếp loại thấp vì thời gian nghỉ"
+          ],
+          [
+            "Thay đổi quản lý",
+            "Quản lý cũ chấm giai đoạn của mình trước khi bàn giao"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Quy đổi chỉ tiêu theo thời gian làm việc"
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên kinh doanh có chỉ tiêu năm 12 tỷ đồng, nghỉ thai sản 6 tháng (BLLĐ 2019 Điều 139). Chỉ tiêu quy đổi = 12 × 6/12 = 6 tỷ cho 6 tháng làm việc. Doanh số thực tế 5,7 tỷ, đạt 95%. Nếu giữ chỉ tiêu 12 tỷ, nhân viên chỉ đạt 47,5% và có thể bị xếp loại thấp, dẫn tới mất thưởng vì lý do nghỉ thai sản."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "Không được bất lợi vì thai sản, không phạt tiền vì không đạt KPI",
+        "text": "BLLĐ 2019 cấm phân biệt đối xử (Điều 8) và bảo vệ lao động nữ mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi (Điều 137). Không được dùng hình thức phạt tiền, cắt lương thay cho xử lý kỷ luật (Điều 127); kết quả KPI chỉ ảnh hưởng phần thưởng, tăng lương theo quy chế. Quy chế thưởng do người sử dụng lao động quyết định và công bố sau khi tham khảo ý kiến tổ chức đại diện người lao động (Điều 104)."
+      },
+      {
+        "type": "h2",
+        "text": "Quy đổi điểm sang xếp loại và thưởng"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Điểm KPI năm",
+          "Xếp loại",
+          "Hệ số thưởng ví dụ"
+        ],
+        "rows": [
+          [
+            "Từ 110",
+            "Xuất sắc",
+            "1,5"
+          ],
+          [
+            "100 – dưới 110",
+            "Tốt",
+            "1,2"
+          ],
+          [
+            "85 – dưới 100",
+            "Đạt",
+            "1,0"
+          ],
+          [
+            "70 – dưới 85",
+            "Cần cải thiện",
+            "0,5"
+          ],
+          [
+            "Dưới 70",
+            "Không đạt",
+            "0"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nhân viên có 96,67 điểm xếp loại Đạt, hệ số 1,0; nhân viên chăm sóc khách hàng có 104,75 điểm xếp loại Tốt, hệ số 1,2. Nếu quy chế quy định thưởng = Lương tháng × Hệ số, với lương 12 triệu, thưởng lần lượt 12 triệu và 14,4 triệu đồng. Khoản thưởng này là thu nhập chịu thuế TNCN từ tiền lương, tiền công, cộng vào thu nhập tháng chi trả và tính theo biểu lũy tiến 5 bậc sau giảm trừ gia cảnh 15,5 triệu đồng/tháng."
+      },
+      {
+        "type": "p",
+        "text": "Khi điểm KPI kết hợp với điểm năng lực, hành vi để ra xếp loại cuối, hãy ghi rõ tỷ trọng, ví dụ KPI 60%, năng lực 30%, tuân thủ 10%, và quy đổi điểm KPI về cùng thang trước khi cộng."
+      },
+      {
+        "type": "h2",
+        "text": "Kiểm tra chất lượng thẻ KPI trước kỳ chấm"
+      },
+      {
+        "type": "p",
+        "text": "Trước khi mở kỳ chấm, HR nên chạy một vòng rà soát nhanh trên toàn bộ thẻ KPI. Những lỗi dưới đây phát hiện sớm thì chỉ mất vài giờ sửa; phát hiện sau khi công bố thì mất vài tuần chấm lại."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Câu hỏi rà soát",
+          "Dấu hiệu lỗi",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "KPI có chiều “càng thấp càng tốt” đã dùng cách tính đảo ngược chưa?",
+            "Người làm tốt điểm thấp",
+            "Đổi sang đảo ngược theo quy trình, thông báo cho cả nhóm"
+          ],
+          [
+            "Tổng trọng số có bằng 100% không?",
+            "95% hoặc 110%",
+            "Sửa trước khi chấm"
+          ],
+          [
+            "Mỗi KPI có nguồn dữ liệu duy nhất chưa?",
+            "Hai phòng báo hai con số",
+            "Chỉ định nguồn chính thức"
+          ],
+          [
+            "Chỉ tiêu có còn phù hợp sau các thay đổi lớn trong năm?",
+            "Cả phòng đạt trên 150% hoặc dưới 50%",
+            "Xem lại theo quy trình điều chỉnh đã công bố"
+          ],
+          [
+            "Có KPI nào nhân viên gần như không kiểm soát được không?",
+            "Điểm biến động theo yếu tố ngoài",
+            "Giảm trọng số hoặc đặt trần thấp"
+          ],
+          [
+            "Các trường hợp đặc biệt đã được đánh dấu chưa?",
+            "Người chuyển vị trí, nghỉ dài ngày không có ghi chú",
+            "Lập danh sách, áp quy tắc tương ứng"
+          ]
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Phân bố điểm để phát hiện bất thường"
+      },
+      {
+        "type": "p",
+        "text": "Sau khi chấm, xem phân bố điểm theo phòng. Nếu một phòng có 80% nhân viên trên 110 điểm trong khi các phòng khác trung bình 95–100, có thể chỉ tiêu đặt quá thấp hoặc dữ liệu có vấn đề. Đây là đầu vào cho buổi hiệu chỉnh, không phải lý do để hạ điểm hàng loạt mà không có căn cứ."
+      },
+      {
+        "type": "h2",
+        "text": "Xử lý khiếu nại về KPI"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Nhân viên gửi khiếu nại bằng văn bản trong thời hạn quy định, ví dụ 5 ngày làm việc sau khi công bố, nêu KPI, số liệu hoặc công thức bị cho là sai.",
+          "HR kiểm tra số liệu thô, công thức trên thẻ KPI, trả lời trong 10 ngày làm việc.",
+          "Nếu có sai sót, sửa và áp dụng cho mọi nhân viên bị ảnh hưởng bởi cùng sai sót.",
+          "Nếu không đồng ý, chuyển cấp trên của quản lý hoặc hội đồng đánh giá xem xét lần cuối.",
+          "Ghi nhận nguyên nhân khiếu nại để sửa thẻ KPI năm sau."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Sai lầm thường gặp"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dùng công thức tuyến tính cho KPI càng thấp càng tốt.",
+          "Không có trần, một KPI vượt quá mức che lấp KPI yếu.",
+          "Lấy điểm của một giai đoạn làm điểm năm cho người chuyển vị trí.",
+          "Giữ nguyên chỉ tiêu cả năm cho người nghỉ thai sản, nghỉ dài ngày.",
+          "Đổi trọng số, cách tính khi đã biết kết quả.",
+          "Không cho nhân viên đối chiếu số liệu trước khi chấm."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Làm việc này trên HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "Phân hệ KPI/đánh giá của HrOnline cho phép khai báo cách tính cho từng KPI (tuyến tính, đảo ngược, bậc thang, đạt hoặc không, theo mốc), trần, sàn, trọng số, và kỳ đánh giá tháng, quý, năm. Quy trình duyệt nhiều cấp giúp quản lý từng giai đoạn chấm phần của mình, dữ liệu ngày công lấy từ chấm công. Kết quả sau duyệt có thể làm đầu vào cho khoản thưởng trong phân hệ tính lương. Thư viện biểu mẫu có Mẫu bảng KPI cá nhân."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPI càng thấp càng tốt thì tính điểm thế nào?",
+        "a": "Dùng cách tính đảo ngược: Chỉ tiêu ÷ Thực tế × 100, kèm trần. Ví dụ chỉ tiêu 24 giờ, thực tế 20 giờ được 120 điểm."
+      },
+      {
+        "q": "Nhân viên chuyển phòng giữa năm thì điểm KPI năm tính sao?",
+        "a": "Chấm từng giai đoạn theo thẻ KPI của vị trí tương ứng, rồi gộp theo tỷ lệ thời gian. Ví dụ 96 điểm trong 4 tháng và 97 điểm trong 8 tháng cho điểm năm 96,67."
+      },
+      {
+        "q": "Nhân viên nghỉ thai sản có bị tính đủ chỉ tiêu năm không?",
+        "a": "Không nên. Quy đổi chỉ tiêu theo thời gian làm việc thực tế; xếp loại thấp vì thời gian nghỉ thai sản có rủi ro vi phạm Điều 8 và Điều 137 BLLĐ 2019."
+      },
+      {
+        "q": "Có được trừ lương nếu nhân viên không đạt KPI không?",
+        "a": "Không được phạt tiền, cắt lương thay việc xử lý kỷ luật theo Điều 127 BLLĐ 2019. Không đạt KPI chỉ ảnh hưởng phần thưởng, tăng lương theo quy chế đã công bố."
+      },
+      {
+        "q": "Có nên đặt trần cho điểm KPI không?",
+        "a": "Nên, thường 120–150%. Trần giúp một KPI vượt trội không che lấp KPI yếu và hạn chế việc đặt chỉ tiêu quá thấp."
+      }
+    ]
+  },
+  "en": {
+    "slug": "year-end-kpi-evaluation",
+    "title": "How to evaluate year-end KPIs accurately, with fewer disputes",
+    "description": "Score year-end KPIs right: five scoring methods, caps and floors, data cut-off, mid-year moves, target changes, long leave and a dispute process.",
+    "category": "performance",
+    "author": "HROnline Team",
+    "readingMinutes": 5,
+    "body": [
+      {
+        "type": "p",
+        "text": "On 5 January, the customer service manager at an electronics retailer receives a complaint. The employee spent 4 months in sales, then moved to customer service. Sales scored him 96 for those 4 months and customer service scored him 97, but HR used the sales score as his annual score \"because that form came in first\". Meanwhile the team's \"complaint resolution time\" KPI was scored linearly, so the fastest handler got the lowest score. Three weeks after Tet, HR is still re-scoring."
+      },
+      {
+        "type": "p",
+        "text": "Most year-end KPI disputes come from wrong formulas, inconsistent data and special cases without rules. They rarely come from managers' attitudes. This article covers the technical side. For the overall review cycle, see the year-end performance review article."
+      },
+      {
+        "type": "h2",
+        "text": "Five scoring methods"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "scoring-methods",
+          "kind": "matrix",
+          "title": "Common KPI scoring methods",
+          "caption": "Record the method on the KPI card at the start of the year; changing it after results are known is a frequent cause of appeals.",
+          "alt": "Five KPI scoring methods – linear, inverse, step thresholds, pass/fail and milestones – with examples and caveats.",
+          "corner": "Method",
+          "columns": [
+            "Formula",
+            "Example KPI",
+            "Caveat"
+          ],
+          "rows": [
+            {
+              "label": "Linear",
+              "cells": [
+                "Actual / target",
+                "Revenue, output",
+                "Set cap and floor"
+              ]
+            },
+            {
+              "label": "Inverse",
+              "cells": [
+                "Target / actual",
+                "Cost, error rate",
+                "Cap near zero"
+              ]
+            },
+            {
+              "label": "Step thresholds",
+              "cells": [
+                "Score by band",
+                "Satisfaction",
+                "Clear thresholds"
+              ]
+            },
+            {
+              "label": "Pass / fail",
+              "cells": [
+                "100% or 0%",
+                "Safety compliance",
+                "Define “pass”"
+              ]
+            },
+            {
+              "label": "Milestones",
+              "cells": [
+                "% milestones done",
+                "Projects, rollouts",
+                "Evidence per milestone"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "table",
+        "head": [
+          "Method",
+          "Formula",
+          "KPI",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Linear (higher is better)",
+            "Actual ÷ target × 100",
+            "Sales, output",
+            "1.1bn against 1bn: 110"
+          ],
+          [
+            "Inverse (lower is better)",
+            "Target ÷ actual × 100",
+            "Resolution time, defect rate, cost",
+            "Target 24 h, actual 20 h: 120"
+          ],
+          [
+            "Step",
+            "Points by band",
+            "Customer satisfaction",
+            "90%+: 100; 80–89%: 70; below 80%: 0"
+          ],
+          [
+            "Pass/fail",
+            "100 or 0",
+            "No safety incidents, tax filings on time",
+            "None: 100"
+          ],
+          [
+            "Milestone",
+            "Milestones done ÷ total × 100",
+            "Projects, rollouts",
+            "4 of 5: 80"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In the opening case, linear scoring gave a 30-hour handler 125 and an 18-hour handler 75. Inverse scoring gives 80 and 133, before the cap."
+      },
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Write the method on the card at the start of the year",
+        "text": "Changing it after results are known breeds disputes, even when the new method is better. Fix errors through the published process and apply the fix to everyone affected."
+      },
+      {
+        "type": "h2",
+        "text": "Caps, floors and weights"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Setting",
+          "Meaning",
+          "Suggestion"
+        ],
+        "rows": [
+          [
+            "Cap",
+            "Maximum per KPI",
+            "120–150%"
+          ],
+          [
+            "Floor",
+            "Below this, the score is 0",
+            "50–70% for main outcomes"
+          ],
+          [
+            "Weight",
+            "Share of the total",
+            "Totals 100%, each KPI 10–40%"
+          ],
+          [
+            "Gate",
+            "A failed KPI caps the total",
+            "For example, a serious safety incident caps the total at 70"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          "KPI",
+          "Method",
+          "Weight",
+          "Target",
+          "Actual",
+          "Capped at 120"
+        ],
+        "rows": [
+          [
+            "Resolution time",
+            "Inverse",
+            "30%",
+            "24 h",
+            "20 h",
+            "120"
+          ],
+          [
+            "Satisfaction",
+            "Step",
+            "30%",
+            "90%+",
+            "92%",
+            "100"
+          ],
+          [
+            "First-contact resolution",
+            "Linear",
+            "25%",
+            "80%",
+            "76%",
+            "95"
+          ],
+          [
+            "No data breaches",
+            "Pass/fail",
+            "15%",
+            "0",
+            "0",
+            "100"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The annual score is 36 + 30 + 23.75 + 15 = 104.75."
+      },
+      {
+        "type": "h2",
+        "text": "Close the data before scoring"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Set the cut-off",
+            "text": "Usually period end, or end of November if bonuses are paid before Tet, as the rules state."
+          },
+          {
+            "title": "One source per KPI",
+            "text": "Sales from finance, resolution time from the service system, attendance from timekeeping."
+          },
+          {
+            "title": "Let employees check",
+            "text": "Share the raw data 3–5 working days ahead and correct evidenced errors."
+          },
+          {
+            "title": "Lock the data",
+            "text": "After that, changes go only through the dispute process."
+          },
+          {
+            "title": "Score",
+            "text": "Apply the card's formulas, caps and floors."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Most disputes are about input numbers, not formulas, so the employee check removes many of them."
+      },
+      {
+        "type": "h2",
+        "text": "Mid-year changes"
+      },
+      {
+        "type": "figure",
+        "figure": {
+          "id": "split-period",
+          "kind": "bars",
+          "title": "KPI scores by period and for the year",
+          "caption": "Assumption: 4 months in sales scoring 96, 8 months in customer service scoring 97; the annual score is weighted by time.",
+          "alt": "Hypothetical bar chart: sales period score 96, customer service period score 97, annual score 96.67.",
+          "note": "Hypothetical example",
+          "unit": "score (%)",
+          "items": [
+            {
+              "label": "Period 1 – 4 months",
+              "value": 96,
+              "tone": "muted"
+            },
+            {
+              "label": "Period 2 – 8 months",
+              "value": 97,
+              "tone": "muted"
+            },
+            {
+              "label": "Annual score",
+              "value": 96.67,
+              "tone": "accent"
+            }
+          ]
+        }
+      },
+      {
+        "type": "p",
+        "text": "Score each period on that role's card, by that period's manager, and weight by time: 96 × 4/12 + 97 × 8/12 = 96.67."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Case",
+          "Suggested handling"
+        ],
+        "rows": [
+          [
+            "Role or department change",
+            "Score each period and weight by time"
+          ],
+          [
+            "Mid-year joiner",
+            "Score the time worked; under 3 months, possibly no rating"
+          ],
+          [
+            "Target revised mid-year",
+            "Old target before, new target after, weighted by time, via the published process"
+          ],
+          [
+            "Maternity or long sick leave",
+            "Pro-rate targets to the time worked, never rate lower for the leave"
+          ],
+          [
+            "Manager change",
+            "The outgoing manager scores their period before handover"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pro-rating example: a 12bn annual target with 6 months of maternity leave (Labour Code Art. 139) becomes 6bn. Actual sales of 5.7bn is 95%. Unadjusted, it would be 47.5%, and that penalises maternity."
+      },
+      {
+        "type": "callout",
+        "tone": "law",
+        "title": "No penalty for maternity, no fines for missed KPIs",
+        "text": "Discrimination is prohibited (Art. 8), and pregnant women, those on maternity leave and those caring for a child under 12 months are protected (Art. 137). Fines or pay cuts in place of discipline are banned (Art. 127). Bonus rules are set and published after consultation (Art. 104)."
+      },
+      {
+        "type": "h2",
+        "text": "Scores to ratings and bonuses"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Annual KPI score",
+          "Rating",
+          "Example multiplier"
+        ],
+        "rows": [
+          [
+            "110+",
+            "Excellent",
+            "1.5"
+          ],
+          [
+            "100–109.99",
+            "Good",
+            "1.2"
+          ],
+          [
+            "85–99.99",
+            "Meets",
+            "1.0"
+          ],
+          [
+            "70–84.99",
+            "Needs improvement",
+            "0.5"
+          ],
+          [
+            "Under 70",
+            "Unsatisfactory",
+            "0"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "On a VND 12m salary, scores of 96.67 and 104.75 give bonuses of VND 12m and 14.4m. Both are taxable employment income under the five-bracket table, after the 15.5m personal deduction. When combining KPI with competency scores, state the weights (for example 60/30/10) and normalise the scales first."
+      },
+      {
+        "type": "h2",
+        "text": "Card quality check before scoring"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Check",
+          "Error sign",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "Lower-is-better KPIs scored inversely?",
+            "Strong performers score low",
+            "Switch via the process and tell the team"
+          ],
+          [
+            "Weights total 100%?",
+            "95% or 110%",
+            "Fix before scoring"
+          ],
+          [
+            "One data source per KPI?",
+            "Two departments, two numbers",
+            "Name the official source"
+          ],
+          [
+            "Targets still realistic?",
+            "A whole team above 150% or below 50%",
+            "Review via the published process"
+          ],
+          [
+            "KPIs outside the employee's control?",
+            "Scores swing with external factors",
+            "Lower the weight or the cap"
+          ],
+          [
+            "Special cases flagged?",
+            "Movers and long leave unmarked",
+            "List them and apply the rules"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After scoring, look at the spread by department. If one team has 80% above 110 while the others average 95–100, the targets or the data may be wrong. Take that into calibration, and do not cut scores across the board without evidence."
+      },
+      {
+        "type": "h2",
+        "text": "Handling disputes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "A written dispute within the set period, such as 5 working days, naming the KPI, the data or the formula.",
+          "HR checks the raw data and the card and replies within 10 working days.",
+          "Errors are fixed for everyone affected.",
+          "A final review by the manager's superior or a panel.",
+          "Log the causes and fix next year's cards."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Linear scoring for lower-is-better KPIs.",
+          "No caps.",
+          "Using one period's score for someone who moved.",
+          "Full-year targets for people on maternity or long leave.",
+          "Changing weights after results are known.",
+          "No employee data check."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Doing this on HrOnline"
+      },
+      {
+        "type": "p",
+        "text": "HrOnline's KPI and performance module lets you set each KPI's method (linear, inverse, step, pass/fail or milestone), caps, floors, weights and monthly, quarterly or annual cycles. Multi-level approval lets each period's manager score their part, and attendance comes from timekeeping. Approved results can feed payroll bonuses."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do we score lower-is-better KPIs?",
+        "a": "Inversely: target ÷ actual × 100, with a cap. A 24-hour target met in 20 hours scores 120."
+      },
+      {
+        "q": "How is a mid-year mover scored?",
+        "a": "Each period on its own card, weighted by time: 96 for 4 months and 97 for 8 gives 96.67."
+      },
+      {
+        "q": "Do people on maternity leave carry the full-year target?",
+        "a": "No. Pro-rate it. A low rating caused by maternity leave risks breaching Articles 8 and 137."
+      },
+      {
+        "q": "Can pay be cut for missing KPIs?",
+        "a": "No fines or cuts in place of discipline (Art. 127). Only the bonus is affected."
+      },
+      {
+        "q": "Should KPI scores be capped?",
+        "a": "Yes, usually at 120–150%."
+      }
+    ]
+  }
+}
