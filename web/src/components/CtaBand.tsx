@@ -1,4 +1,4 @@
-import { Mail, Phone } from 'lucide-react';
+import { Check, Mail, Phone } from 'lucide-react';
 import { useLocale } from '../i18n/context';
 import { site, telHref } from '../config/site';
 import { track } from '../lib/analytics';
@@ -22,6 +22,9 @@ export function CtaBand({ title, text }: { title?: string; text?: string }) {
             <Eyebrow light>{c.ui.ctaBand.eyebrow}</Eyebrow>
             <h2 id="cta-band-title" className="text-h2 font-bold"><AccentTail text={title ?? c.ui.ctaBand.title} words={2} light /></h2>
             <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/85">{text ?? c.ui.ctaBand.text}</p>
+            <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[14.5px] font-medium text-white/90">
+              {c.ui.ctaBand.points.map(p => <li key={p} className="flex items-center gap-2"><span className="flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-accent-300/25 text-accent-300"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
+            </ul>
             <div className="mt-6 flex flex-wrap gap-3 sm:mt-7">
               <LinkButton to={path('consultation')} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
               <LinkButton to={path('demo')} variant="white" size="lg" event="click_demo">{c.ui.cta.demo}</LinkButton>

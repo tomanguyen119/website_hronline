@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { CheckCircle2, Lock, Mail, MapPin, Phone, PhoneCall } from 'lucide-react';
+import { CheckCircle2, ChevronDown, Clock4, Lock, Mail, MapPin, Phone, PhoneCall, ShieldCheck } from 'lucide-react';
 import { solutionKeys, type PageDef, type SolutionKey } from '../i18n/routes';
 import { moduleGroups } from '../content/moduleGroups';
 import { cloudPlanKeys, deploymentOfPackage, normalisePackage, onpremPlanKeys, packageValue } from '../content/pricing-keys';
@@ -28,6 +28,23 @@ const moduleValue = (k: SolutionKey) => k.toUpperCase().replace(/-/g, '_');
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const maxLen: Partial<Record<keyof Values, number>> = { fullName: 120, companyName: 200, jobTitle: 120, email: 200, requirements: 2000 };
 
+/** Page-local labels (both languages) for the compact layout; shared form copy stays in content/{vi,en}/pages.ts. */
+const LL = {
+  vi: {
+    more: 'Thêm chi tiết để buổi trao đổi sát nhu cầu hơn', optional: 'không bắt buộc', less: 'Ẩn phần chi tiết',
+    all: (n: number) => `Xem tất cả ${n} phân hệ`, fewer: 'Chỉ hiện phân hệ phổ biến', pickHint: 'Chọn một hoặc nhiều phân hệ.',
+    reassure: ['Mất khoảng 1 phút', 'Không ràng buộc', 'Thông tin được bảo mật'],
+  },
+  en: {
+    more: 'Add details so the conversation fits your needs', optional: 'optional', less: 'Hide details',
+    all: (n: number) => `Show all ${n} modules`, fewer: 'Show popular modules only', pickHint: 'Pick one or more modules.',
+    reassure: ['Takes about a minute', 'No commitment', 'Your details stay private'],
+  },
+};
+/** Modules most leads ask about, shown first; the full grouped list opens on request. */
+const popular: SolutionKey[] = ['core-hr', 'attendance', 'shifts', 'payroll', 'insurance-tax', 'recruitment'];
+const optionalKeys = ['jobTitle', 'branches', 'contactTime', 'preferredDate', 'requirements'] as const;
+
 export function validate(v: Values, e: ReturnType<typeof useLocale>['c']['pages']['form']['errors'], quote = false) {
   const err: Partial<Record<keyof Values, string>> = {};
   for (const k of ['fullName', 'companyName', 'phone', 'email', 'industry', 'companySize'] as const) if (!v[k].trim()) err[k] = e.required;
@@ -50,6 +67,9 @@ export function LeadForm({ page }: { page: PageDef }) {
   const t = kind === 'quote' ? c.pricing.quote : f[kind];
   const aside = quote ? c.pricing.quote.aside : f.aside;
   const [fromPricing, setFromPricing] = useState(quote);
+  const ll = LL[locale === 'en' ? 'en' : 'vi'];
+  const [allModules, setAllModules] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
   /** Campaign from ?campaign=… (site.campaigns), sent with the lead so sales and the CRM can tell campaign leads apart. */
   const [campaign, setCampaign] = useState<string | undefined>(undefined);
   const moduleOptions: [string, string][] = solutionKeys.map(k => [moduleValue(k), c.solutions[k].name]);
@@ -99,6 +119,7 @@ export function LeadForm({ page }: { page: PageDef }) {
     setFormError(null);
     const err = validate(v, f.errors, quote);
     setErrors(err);
+    if (optionalKeys.some(k => err[k]) || (!quote && err.deployment)) setMoreOpen(true);
     if (Object.values(err).some(Boolean)) {
       setFormError(f.errors.summary);
       requestAnimationFrame(() => summaryRef.current?.focus());
@@ -125,6 +146,7 @@ export function LeadForm({ page }: { page: PageDef }) {
       const mapped: Partial<Record<keyof Values, string>> = {};
       for (const k of Object.keys(r.fields)) if (k in empty) mapped[k as keyof Values] = k === 'email' ? f.errors.email : k === 'phone' ? f.errors.phone : f.errors.required;
       setErrors(mapped);
+      if (optionalKeys.some(k => mapped[k]) || (!quote && mapped.deployment)) setMoreOpen(true);
       setFormError(f.errors.summary);
     } else setFormError(r.kind === 'rateLimited' ? f.errors.rateLimited : r.kind === 'network' ? f.errors.network : f.errors.server);
     requestAnimationFrame(() => summaryRef.current?.focus());
@@ -158,19 +180,131 @@ export function LeadForm({ page }: { page: PageDef }) {
     </div>
   );
 
+  const moduleBox = (k: SolutionKey) => {
+    const val = moduleValue(k); const label = c.solutions[k].name; const on = v.modules.includes(val);
+    return (
+      <label key={val} className={`flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-[14px] leading-snug transition max-sm:text-[13.5px] max-sm:px-2.5 focus-within:ring-4 focus-within:ring-brand-500/20 ${on ? 'border-brand-600 bg-brand-50 font-semibold text-brand-800 shadow-sm' : 'border-slate-300 text-ink hover:border-brand-300 hover:bg-brand-50/50'}`}>
+        <input type="checkbox" name="modules" value={val} checked={on} onChange={() => toggleModule(val)} className="h-4 w-4 shrink-0 accent-brand-600" />{label}
+      </label>
+    );
+  };
+  // Collapsed: popular modules plus any other module already selected (e.g. preselected from a feature page), never twice.
+  const visibleKeys = [...popular, ...solutionKeys.filter(k => !popular.includes(k) && v.modules.includes(moduleValue(k)))];
+  const darkCard = 'relative overflow-hidden bg-brand-gradient-dark text-white';
+
   return (
     <section className="relative overflow-hidden bg-brand-gradient-soft pb-20 pt-8 sm:pt-10">
       <BrandGlow className="opacity-60" />
       <Container className="relative">
         <Breadcrumbs trail={trailFor(page, locale)} label={c.ui.breadcrumbHome} />
-        <div className="grid items-start gap-8 lg:grid-cols-[1fr_1.55fr] lg:gap-10">
-          <div className="relative overflow-hidden rounded-3xl bg-brand-gradient-dark p-7 pb-24 text-white shadow-float sm:p-9 sm:pb-28 lg:sticky lg:top-24">
-            <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-20 sm:h-24" />
-            <div className="relative">
+        <div className="grid items-start gap-y-6 lg:grid-cols-[1fr_1.55fr] lg:grid-rows-[auto_1fr] lg:gap-x-10 lg:gap-y-0">
+          {/* Intro: above the form on phones, top of the left column on desktop. */}
+          <div className={`${darkCard} rounded-3xl p-7 shadow-float sm:p-9 lg:col-start-1 lg:row-start-1 lg:rounded-b-none lg:pb-2`}>
             <p className="mb-3 flex items-center gap-2.5 font-display text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-200"><span aria-hidden="true" className="h-1 w-6 rounded-full bg-accent-300" />{t.eyebrow}</p>
             <h1 className="font-display text-[30px] font-extrabold leading-[1.15] tracking-tight text-white sm:text-[40px]"><AccentTail text={t.title} words={2} light /></h1>
             <p className="mt-5 text-[17px] leading-relaxed text-white/85">{t.lead}</p>
-            <h2 className="mt-9 font-display text-lg font-bold text-white">{f.asideTitle}</h2>
+          </div>
+
+          <form noValidate onSubmit={onSubmit} className="relative overflow-hidden rounded-2xl bg-white p-6 pt-8 shadow-float ring-1 ring-brand-100 sm:p-9 sm:pt-10 lg:col-start-2 lg:row-span-2 lg:row-start-1" aria-labelledby="form-title" data-testid="lead-form">
+            <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-brand-gradient-vivid" />
+            <h2 id="form-title" className="sr-only">{t.title}</h2>
+            <div ref={summaryRef} tabIndex={-1} role="alert" aria-live="assertive" className="outline-none">
+              {formError && <p className="mb-5 rounded-lg bg-red-50 px-4 py-3 text-[14.5px] font-medium text-red-800 ring-1 ring-red-200">{formError}</p>}
+            </div>
+            {campaign === site.campaigns.dataMigration.key && (
+              <div className="mb-5 rounded-xl border border-brand-100 bg-tint p-4" data-testid="lead-campaign">
+                <p className="text-[14px] font-semibold text-brand-800">{c.pages.home.migration.formTag}</p>
+                <p className="mt-1 text-[13.5px] leading-relaxed text-ink-muted">{c.pages.home.migration.formNote}</p>
+              </div>
+            )}
+            <p className="mb-5 text-[13px] text-ink-soft"><span className="text-red-600">*</span> {fld.requiredHint}</p>
+            <div className="grid gap-5 sm:grid-cols-2">
+              {text('fullName', true, 'text', 'name')}
+              {text('phone', true, 'tel', 'tel')}
+              {text('email', true, 'email', 'email')}
+              {text('companyName', true, 'text', 'organization')}
+              {select('industry', true)}
+              {select('companySize', true)}
+              {quote && select('deployment', true)}
+              {quote && select('package', true)}
+            </div>
+
+            <fieldset className="mt-7" aria-describedby={errors.modules ? 'err-modules' : undefined}>
+              <legend className="text-[14px] font-semibold text-ink">{fld.modules}<span className="text-red-600" aria-hidden="true"> *</span></legend>
+              <p className="mt-1 text-[13px] text-ink-soft">{allModules ? f.groupedHint : ll.pickHint}</p>
+              {allModules ? (
+                <div id="lead-modules" className="mt-3 space-y-4">
+                  {moduleGroups.map(g => (
+                    <div key={g.id} role="group" aria-labelledby={`mg-${g.id}`}>
+                      <p id={`mg-${g.id}`} className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-accent-800">{c.ui.groups[g.id].title}</p>
+                      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">{g.keys.map(moduleBox)}</div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div id="lead-modules" className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">{visibleKeys.map(moduleBox)}</div>
+              )}
+              <button type="button" aria-expanded={allModules} aria-controls="lead-modules" onClick={() => setAllModules(o => !o)}
+                className="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-1 text-[14px] font-semibold text-brand-700 hover:text-brand-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600">
+                {allModules ? ll.fewer : ll.all(solutionKeys.length)}<ChevronDown className={`h-4 w-4 transition-transform ${allModules ? 'rotate-180' : ''}`} aria-hidden="true" />
+              </button>
+              <Err k="modules" />
+            </fieldset>
+
+            <div className="mt-6 rounded-2xl border border-line bg-canvas/60">
+              <button type="button" aria-expanded={moreOpen} aria-controls="lead-more" onClick={() => setMoreOpen(o => !o)}
+                className="flex min-h-[56px] w-full items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 sm:px-5">
+                <span className="text-[14.5px] font-semibold text-ink">{moreOpen ? ll.less : ll.more} <span className="font-normal text-ink-soft">({ll.optional})</span></span>
+                <ChevronDown className={`h-5 w-5 shrink-0 text-brand-700 transition-transform ${moreOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
+              </button>
+              {moreOpen && (
+                <div id="lead-more" className="grid gap-5 border-t border-line px-4 pb-5 pt-4 sm:grid-cols-2 sm:px-5">
+                  {text('jobTitle', false, 'text', 'organization-title')}
+                  {select('branches')}
+                  {!quote && select('deployment')}
+                  {select('contactTime')}
+                  {kind === 'demo' && (
+                    <div>
+                      <Label k="preferredDate" text={fld.preferredDate} />
+                      <input id="f-preferredDate" name="preferredDate" type="date" value={v.preferredDate} min={new Date(Date.now() + 864e5).toISOString().slice(0, 10)} onChange={e => set('preferredDate', e.target.value)} className={input('preferredDate')} />
+                    </div>
+                  )}
+                  <div className="sm:col-span-2">
+                    <Label k="requirements" text={quote ? fld.quoteRequirements : fld.requirements} />
+                    <textarea id="f-requirements" name="requirements" rows={3} maxLength={2000} value={v.requirements} placeholder={fld.requirementsPlaceholder} onChange={e => set('requirements', e.target.value)} className={input('requirements')} {...aria('requirements')} />
+                    <Err k="requirements" />
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Honeypot: hidden from people and assistive tech; bots that fill it are rejected server-side. */}
+            <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
+              <label htmlFor="f-website">{fld.honeypot}</label>
+              <input id="f-website" name="website" type="text" tabIndex={-1} autoComplete="off" value={v.website} onChange={e => set('website', e.target.value)} />
+            </div>
+
+            <div className="mt-6">
+              <label className="flex cursor-pointer gap-3 text-[14px] leading-relaxed text-ink">
+                <input id="f-consent" type="checkbox" name="consent" checked={v.consent} onChange={e => set('consent', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-brand-600" {...aria('consent')} />
+                <span>{fld.consent} <Link to={path('privacy')} className="font-semibold text-brand-700 underline hover:text-brand-800" target="_blank">{fld.consentLink}</Link>.<span className="text-red-600" aria-hidden="true"> *</span></span>
+              </label>
+              <Err k="consent" />
+            </div>
+
+            <button type="submit" disabled={status === 'sending'} className="btn-gradient mt-7 inline-flex h-[54px] w-full items-center justify-center rounded-xl px-6 font-display text-[15.5px] font-bold text-white shadow-glow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/40 focus-visible:ring-offset-2 disabled:opacity-70">
+              {status === 'sending' ? f.sending : t.submit}
+            </button>
+            <ul className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] text-ink-muted">
+              {ll.reassure.map((r, i) => { const I = [Clock4, CheckCircle2, ShieldCheck][i] ?? CheckCircle2; return <li key={r} className="flex items-center gap-1.5"><I className="h-4 w-4 text-accent-600" aria-hidden="true" />{r}</li>; })}
+            </ul>
+          </form>
+
+          {/* Details: below the form on phones, under the intro on desktop. */}
+          <div className={`${darkCard} rounded-3xl p-7 pb-24 shadow-float sm:p-9 sm:pb-28 lg:col-start-1 lg:row-start-2 lg:rounded-t-none lg:pt-4`}>
+            <BrandWaves tone="dark" className="absolute inset-x-0 bottom-0 h-20 sm:h-24" />
+            <div className="relative">
+            <h2 className="font-display text-lg font-bold text-white">{f.asideTitle}</h2>
             <ul className="mt-4 space-y-3">{aside.map(a => <li key={a} className="flex gap-2.5 text-[15px] text-white/90"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-300" aria-hidden="true" />{a}</li>)}</ul>
             <h2 className="mt-9 font-display text-lg font-bold text-white">{f.nextTitle}</h2>
             <ol className="mt-4 space-y-3">{f.next.map((a, i) => <li key={a} className="flex gap-3 text-[15px] leading-relaxed text-white/90"><span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/15 text-[12.5px] font-bold text-accent-200 ring-1 ring-white/25" aria-hidden="true">{i + 1}</span>{a}</li>)}</ol>
@@ -197,84 +331,6 @@ export function LeadForm({ page }: { page: PageDef }) {
             )}
             </div>
           </div>
-
-          <form noValidate onSubmit={onSubmit} className="relative overflow-hidden rounded-2xl bg-white p-6 pt-8 shadow-float ring-1 ring-brand-100 sm:p-9 sm:pt-10" aria-labelledby="form-title" data-testid="lead-form">
-            <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-brand-gradient-vivid" />
-            <h2 id="form-title" className="sr-only">{t.title}</h2>
-            <div ref={summaryRef} tabIndex={-1} role="alert" aria-live="assertive" className="outline-none">
-              {formError && <p className="mb-5 rounded-lg bg-red-50 px-4 py-3 text-[14.5px] font-medium text-red-800 ring-1 ring-red-200">{formError}</p>}
-            </div>
-            {campaign === site.campaigns.dataMigration.key && (
-              <div className="mb-5 rounded-xl border border-brand-100 bg-tint p-4" data-testid="lead-campaign">
-                <p className="text-[14px] font-semibold text-brand-800">{c.pages.home.migration.formTag}</p>
-                <p className="mt-1 text-[13.5px] leading-relaxed text-ink-muted">{c.pages.home.migration.formNote}</p>
-              </div>
-            )}
-            <p className="mb-5 text-[13px] text-ink-soft"><span className="text-red-600">*</span> {fld.requiredHint}</p>
-            <div className="grid gap-5 sm:grid-cols-2">
-              {text('fullName', true, 'text', 'name')}
-              {text('companyName', true, 'text', 'organization')}
-              {text('jobTitle', false, 'text', 'organization-title')}
-              {text('phone', true, 'tel', 'tel')}
-              <div className="sm:col-span-2">{text('email', true, 'email', 'email')}</div>
-              {select('industry', true)}
-              {select('companySize', true)}
-              {select('branches')}
-              {select('deployment', quote)}
-              {quote && select('package', true)}
-              {select('contactTime')}
-              {kind === 'demo' && (
-                <div>
-                  <Label k="preferredDate" text={fld.preferredDate} />
-                  <input id="f-preferredDate" name="preferredDate" type="date" value={v.preferredDate} min={new Date(Date.now() + 864e5).toISOString().slice(0, 10)} onChange={e => set('preferredDate', e.target.value)} className={input('preferredDate')} />
-                </div>
-              )}
-            </div>
-
-            <fieldset className="mt-6" aria-describedby={errors.modules ? 'err-modules' : undefined}>
-              <legend className="text-[14px] font-semibold text-ink">{fld.modules}<span className="text-red-600" aria-hidden="true"> *</span></legend>
-              <p className="mt-1 text-[13px] text-ink-soft">{f.groupedHint}</p>
-              <div className="mt-3 space-y-4">
-                {moduleGroups.map(g => (
-                  <div key={g.id} role="group" aria-labelledby={`mg-${g.id}`}>
-                    <p id={`mg-${g.id}`} className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-accent-800">{c.ui.groups[g.id].title}</p>
-                    <div className="grid grid-cols-1 gap-2 min-[400px]:grid-cols-2 sm:grid-cols-3">
-                      {g.keys.map(k => { const val = moduleValue(k); const label = c.solutions[k].name; return (
-                        <label key={val} className={`flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-[14px] leading-snug transition focus-within:ring-4 focus-within:ring-brand-500/20 ${v.modules.includes(val) ? 'border-brand-600 bg-brand-50 font-semibold text-brand-800 shadow-sm' : 'border-slate-300 text-ink hover:border-brand-300 hover:bg-brand-50/50'}`}>
-                          <input type="checkbox" name="modules" value={val} checked={v.modules.includes(val)} onChange={() => toggleModule(val)} className="h-4 w-4 shrink-0 accent-brand-600" />{label}
-                        </label>
-                      ); })}
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <Err k="modules" />
-            </fieldset>
-
-            <div className="mt-6">
-              <Label k="requirements" text={quote ? fld.quoteRequirements : fld.requirements} />
-              <textarea id="f-requirements" name="requirements" rows={4} maxLength={2000} value={v.requirements} placeholder={fld.requirementsPlaceholder} onChange={e => set('requirements', e.target.value)} className={input('requirements')} {...aria('requirements')} />
-              <Err k="requirements" />
-            </div>
-
-            {/* Honeypot: hidden from people and assistive tech; bots that fill it are rejected server-side. */}
-            <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
-              <label htmlFor="f-website">{fld.honeypot}</label>
-              <input id="f-website" name="website" type="text" tabIndex={-1} autoComplete="off" value={v.website} onChange={e => set('website', e.target.value)} />
-            </div>
-
-            <div className="mt-6">
-              <label className="flex cursor-pointer gap-3 text-[14px] leading-relaxed text-ink">
-                <input id="f-consent" type="checkbox" name="consent" checked={v.consent} onChange={e => set('consent', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-brand-600" {...aria('consent')} />
-                <span>{fld.consent} <Link to={path('privacy')} className="font-semibold text-brand-700 underline hover:text-brand-800" target="_blank">{fld.consentLink}</Link>.<span className="text-red-600" aria-hidden="true"> *</span></span>
-              </label>
-              <Err k="consent" />
-            </div>
-
-            <button type="submit" disabled={status === 'sending'} className="btn-gradient mt-7 inline-flex h-[54px] w-full items-center justify-center rounded-xl px-6 font-display text-[15.5px] font-bold text-white shadow-glow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/40 focus-visible:ring-offset-2 disabled:opacity-70">
-              {status === 'sending' ? f.sending : t.submit}
-            </button>
-          </form>
         </div>
       </Container>
     </section>

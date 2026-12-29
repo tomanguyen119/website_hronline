@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  AlertTriangle, ArrowRight, ArrowUpRight, BarChart3, BedDouble, BookOpen, Building, Building2, Bus, Check, Code2, Factory, Gavel, Globe2, GraduationCap, Handshake,
+  ArrowRight, ArrowUpRight, BarChart3, BedDouble, BookOpen, Building, Building2, Bus, Check, Code2, Factory, Gavel, Globe2, GraduationCap, Handshake,
   Headset, Info, Landmark, Network, Pill, Shirt, ShieldCheck, Sprout, Stethoscope, Store, UtensilsCrossed, Warehouse,
   HardHat, Scale, type LucideIcon,
 } from 'lucide-react';
@@ -17,7 +17,8 @@ import { BandHead, NumberedList, bandTitle } from '../components/product/bands';
 import { IndustryGlyph } from '../components/industry/IndustryScene';
 import { ShotDuo } from '../components/shots/RealShot';
 import { industryShots } from '../components/shots/heroShots';
-import { AgentsBand, KnowledgeResources, ModuleGrid, MonthFlow, QuickFacts } from '../components/industry/bands';
+import { AgentsBand, ModuleGrid, MonthFlow, QuickFacts } from '../components/industry/bands';
+import { IndustryCta, PainProof } from '../components/industry/PainProof';
 import { MigrationCard } from '../components/MigrationCard';
 import { MoreButton, Swipe, swipeItem, swipeList, tightPy, useMore } from '../components/industry/mobile';
 import type { IndustryGroup, IndustryProcess } from '../content/types';
@@ -45,7 +46,7 @@ const L = {
       ['Chu trình HR hằng tháng', 'Việc gì làm vào ngày nào để chốt công, chốt lương đúng hạn.'],
       ['Chỉ số cần theo dõi', 'Những con số ban điều hành nên hỏi HR mỗi tháng.'],
     ],
-    profile: 'Đặc điểm lực lượng lao động', pains: 'Nỗi đau thường gặp', painsLead: 'Tình huống cụ thể HR của ngành này gặp, và cách xử lý bằng các phân hệ HROnline.',
+    profile: 'Đặc điểm lực lượng lao động', pains: 'Nỗi đau thường gặp và cách HROnline xử lý', painsLead: 'Tình huống HR của ngành gặp mỗi tháng, kèm màn hình thật xử lý tình huống đó.',
     situation: 'Tình huống', handled: 'Xử lý trên HROnline',
     legal: 'Điểm pháp lý cần nắm', legalLead: 'Các quy định ảnh hưởng trực tiếp đến nghiệp vụ nhân sự của ngành. Tham chiếu tại thời điểm 12/2026.',
     legalNote: 'Thông tin pháp lý mang tính tham khảo, cần đối chiếu văn bản gốc và văn bản sửa đổi mới nhất trước khi áp dụng.',
@@ -73,7 +74,7 @@ const L = {
       ['Monthly HR cycle', 'What happens on which day to close time and payroll on schedule.'],
       ['Metrics to track', 'The numbers management should ask HR for every month.'],
     ],
-    profile: 'Workforce profile', pains: 'Common pain points', painsLead: 'Concrete situations HR teams in this industry face, and how HROnline modules handle them.',
+    profile: 'Workforce profile', pains: 'Common pain points, and how HROnline handles them', painsLead: 'Situations HR teams in this industry face every month, with the real screen that handles each one.',
     situation: 'Situation', handled: 'On HROnline',
     legal: 'Legal points to know', legalLead: 'Rules that directly shape HR work in this industry. Referenced as of 12/2026.',
     legalNote: 'Legal information is for reference only; check the original text and the latest amendments before applying it.',
@@ -223,44 +224,9 @@ export function Industry({ page }: { page: PageDef }) {
 
       <Section labelledBy="h-pains" size="lg" id="pains" className={tightPy}>
         <BandHead id="h-pains" eyebrow={s.name} title={l.pains} lead={l.painsLead} />
-        <Swipe label={l.pains} count={s.pains.length} className="mt-12 max-sm:mt-8 lg:mt-16">
-        <ol className={`space-y-5 ${swipeList}`}>
-          {s.pains.map((p, i) => (
-            <li key={p.title} className={`relative grid overflow-hidden rounded-3xl border border-line bg-white shadow-card max-sm:content-start lg:grid-cols-2 ${swipeItem}`}>
-              <div className="p-6 sm:p-8 lg:pr-12">
-                <p className="flex items-center gap-3 text-eyebrow font-semibold uppercase text-rose-700">
-                  <span className="text-[26px] font-bold leading-none tracking-[-0.03em] text-ink tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="inline-flex items-center gap-1.5"><AlertTriangle className="h-4 w-4" aria-hidden="true" />{l.problem}</span>
-                </p>
-                <h3 className="mt-4 text-[20px] font-semibold leading-snug tracking-[-0.015em] text-ink">{p.title}</h3>
-                <p className="mt-2.5 text-[15.5px] leading-[1.65] text-ink-muted">{p.text}</p>
-              </div>
-              <div className="relative border-t border-line bg-mint p-6 sm:p-8 lg:border-l lg:border-t-0 lg:pl-12">
-                <span className="absolute -left-4 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-accent-600 text-white ring-4 ring-white lg:flex" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>
-                <p className="flex items-center gap-2 text-eyebrow font-semibold uppercase text-accent-800"><Check className="h-4 w-4" aria-hidden="true" />{l.handled}</p>
-                <p className="mt-3 text-[15.5px] leading-[1.65] text-ink">{p.answer}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-        </Swipe>
+        <PainProof k={key} pains={s.pains} />
       </Section>
-
-      <Section tone="tint" labelledBy="h-legal" size="lg" id="legal" className={tightPy}>
-        <BandHead id="h-legal" eyebrow={s.name} title={l.legal} lead={l.legalLead} />
-        <Swipe label={l.legal} count={s.legal.length} className="mt-12 max-sm:mt-8 lg:mt-16">
-        <ul className={`grid gap-4 md:grid-cols-2 ${swipeList}`}>
-          {s.legal.map(g => (
-            <li key={g.topic} className={`flex flex-col rounded-3xl border border-line bg-white p-6 sm:p-7 ${swipeItem}`}>
-              <h3 className="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><Scale className="h-[18px] w-[18px]" aria-hidden="true" /></span><span className="pt-1.5">{g.topic}</span></h3>
-              <p className="mt-4 flex-1 text-[15.5px] leading-[1.65] text-ink-muted">{g.rule}</p>
-              <p className="mt-5 flex items-start gap-1.5 border-t border-line pt-4 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
-            </li>
-          ))}
-        </ul>
-        </Swipe>
-        <p className="mt-6 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{l.legalNote}</p>
-      </Section>
+      <IndustryCta k={key} variant="a" placement={`industry-${key}-pains`} />
 
       <MonthFlow k={key} name={s.name} title={l.workflow} lead={l.workflowLead2} flowLabel={l.flow} cycleLabel={l.cycle} workflow={s.workflow} />
 
@@ -287,7 +253,25 @@ export function Industry({ page }: { page: PageDef }) {
 
       <AgentsBand k={key} name={s.name} title={l.agents} lead={l.agentsLead} />
 
-      <Section tone="tint" labelledBy="h-metrics" size="lg" id="metrics" className={tightPy}>
+      <IndustryCta k={key} variant="b" placement={`industry-${key}-mid`} />
+
+      <Section tone="tint" labelledBy="h-legal" size="lg" id="legal" className={tightPy}>
+        <BandHead id="h-legal" eyebrow={s.name} title={l.legal} lead={l.legalLead} />
+        <Swipe label={l.legal} count={s.legal.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+        <ul className={`grid gap-4 md:grid-cols-2 ${swipeList}`}>
+          {s.legal.map(g => (
+            <li key={g.topic} className={`flex flex-col rounded-3xl border border-line bg-white p-6 sm:p-7 ${swipeItem}`}>
+              <h3 className="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700"><Scale className="h-[18px] w-[18px]" aria-hidden="true" /></span><span className="pt-1.5">{g.topic}</span></h3>
+              <p className="mt-4 flex-1 text-[15.5px] leading-[1.65] text-ink-muted">{g.rule}</p>
+              <p className="mt-5 flex items-start gap-1.5 border-t border-line pt-4 text-[13.5px] font-semibold leading-snug text-brand-800"><Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />{g.cite}</p>
+            </li>
+          ))}
+        </ul>
+        </Swipe>
+        <p className="mt-6 flex max-w-[80ch] items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{l.legalNote}</p>
+      </Section>
+
+      <Section labelledBy="h-metrics" size="lg" id="metrics" className={tightPy}>
         <BandHead id="h-metrics" eyebrow={s.name} title={l.metrics} lead={l.metricsLead} />
         <Swipe label={l.metrics} count={s.metrics.length} className="mt-12 max-sm:mt-8 lg:mt-16">
         <ul className={`grid gap-px overflow-hidden rounded-3xl bg-line ring-1 ring-line sm:grid-cols-2 lg:grid-cols-3 max-sm:overflow-visible max-sm:rounded-none max-sm:bg-transparent max-sm:ring-0 ${swipeList}`}>
@@ -303,34 +287,31 @@ export function Industry({ page }: { page: PageDef }) {
       </Section>
 
       {stories.length > 0 && (
-        <Section labelledBy="h-stories" size="lg" id="stories" className={tightPy}>
+        <Section tone="tint" labelledBy="h-stories" size="lg" id="stories" className={tightPy}>
           <BandHead id="h-stories" eyebrow={s.name} title={l.stories} />
           <Swipe label={l.stories} count={Math.min(3, stories.length)} className="mt-12 max-sm:mt-8"><ul className={`grid gap-5 md:grid-cols-3 ${swipeList}`}>{stories.slice(0, 3).map(k => <li key={k} className={swipeItem}><StoryCard k={k} /></li>)}</ul></Swipe>
         </Section>
       )}
 
-      <Section tone={stories.length ? 'tint' : 'white'} labelledBy="h-related" size="lg" id="related" className={tightPy}>
-        <BandHead id="h-related" eyebrow={l.hub} title={l.related} lead={l.relatedLead} />
-        <ul id={more.id} className="mt-12 grid gap-x-10 border-t border-line max-sm:mt-8 sm:grid-cols-2 lg:grid-cols-3">
-          {related.map((r, i) => (
-            <li key={r.id} className={more.hide(i)}><Link to={path(r.id)} className="group flex h-full items-start gap-3 border-b border-line py-5">
-              <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
-              <span className="flex-1 text-[15.5px] font-semibold leading-snug text-ink group-hover:text-brand-700">{r.label}</span>
-              <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
-            </Link></li>
-          ))}
-          <li><Link to={path('category:hr')} className="group flex h-full items-start gap-3 border-b border-line py-5 text-[15.5px] font-semibold text-brand-700">
-            <BookOpen className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="flex-1">{l.hub}</span><ArrowRight className="mt-0.5 h-4 w-4" aria-hidden="true" />
-          </Link></li>
-        </ul>
-        <MoreButton m={more} />
-        <KnowledgeResources label={l.resources} />
-      </Section>
-
       <Section tone={stories.length ? 'white' : 'tint'} labelledBy="h-faq" size="lg" id="faq" className={tightPy}>
         <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <div><Eyebrow>{s.name}</Eyebrow><h2 id="h-faq" className={`${bandTitle} text-ink`}>{l.faq}</h2>
-            <p className="mt-10 flex max-w-md items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p></div>
+            <p className="mt-6 flex max-w-md items-start gap-2 text-[13.5px] leading-relaxed text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />{c.ui.industry.note}</p>
+            <h3 id="h-related" className="mt-12 text-eyebrow font-semibold uppercase text-accent-700">{l.related}</h3>
+            <ul id={more.id} className="mt-3 border-t border-line" aria-labelledby="h-related">
+              {related.map((r, i) => (
+                <li key={r.id} className={more.hide(i)}><Link to={path(r.id)} className="group flex items-start gap-3 border-b border-line py-4">
+                  <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
+                  <span className="flex-1 text-[15px] font-semibold leading-snug text-ink group-hover:text-brand-700">{r.label}</span>
+                  <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
+                </Link></li>
+              ))}
+              <li><Link to={path('category:hr')} className="flex items-start gap-3 border-b border-line py-4 text-[15px] font-semibold text-brand-700">
+                <BookOpen className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="flex-1">{l.hub}</span><ArrowRight className="mt-0.5 h-4 w-4" aria-hidden="true" />
+              </Link></li>
+            </ul>
+            <MoreButton m={more} />
+          </div>
           <FaqList faq={s.faq} />
         </div>
       </Section>

@@ -326,7 +326,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     metaTitle: 'KPI, OKR, periodic review and talent software | HROnline',
     short: 'KPI plans and scorecards, periodic reviews with several raters, OKRs with progress; talent profiles, a 9-box grid, succession plans by position and development plans for the talent pool.',
     metaDescription: 'KPI plans and scorecards, periodic reviews with several raters, OKRs with progress, talent profiles, 9-box grid, succession and development plans.',
-    heroLead: 'KPIs have plans, scorecards, criteria, templates and results; periodic reviews have several raters; OKRs run in cycles with objectives and progress. The talent area keeps talent profiles, a 9-box grid, approved nominations, succession plans by position, internal interviews and confidential notes with their own permissions. For people in the talent pool, HR sees the competency gap against the job requirements, builds a development plan and enrols them in courses.',
+    heroLead: 'KPIs and OKRs run in cycles, with several raters on one template. Results flow into talent profiles, the 9-box grid and succession plans; HR sees each person’s competency gap and builds a development plan.',
     process: [
       { title: 'Set goals', text: 'KPI plans from templates and criteria; OKR cycles with objectives.' },
       { title: 'Track', text: 'KPI scorecards and OKR progress are updated during the period.' },
@@ -503,7 +503,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
 
   tasks: {
     short: 'Tasks with assignee, manager and followers, subtasks, checklists, comments, extension requests and reminders; list, Kanban, calendar and Gantt with dependencies and milestones.',
-    heroLead: 'Each task has an assignee, a manager, followers, subtasks and a checklist; people discuss in comments and request extensions on the task. View as a list, Kanban, calendar or Gantt with dependencies and milestones; the system warns when linked task dates overlap and lets you undo. A per-employee work report shows each person’s tasks and work volume.',
+    heroLead: 'Each task has an assignee, followers, subtasks and a checklist; people discuss and request extensions on the task. View as a list, Kanban, calendar or Gantt with dependencies; reports show each person’s workload.',
     process: [
       { title: 'Assign', text: 'Assignee, manager, followers, due date.' },
       { title: 'Break down', text: 'Subtasks and checklists.' },
@@ -607,7 +607,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     short: 'Company meetings and events, a task calendar and meeting room and vehicle booking, on the web and phone; Google Calendar link needs setup.',
     metaDescription: 'Meetings and events on HROnline: a shared company calendar, tasks by due date, meeting room and vehicle booking with weekly views per room and vehicle.',
     heroTitle: 'One calendar for meetings, events and tasks',
-    heroLead: 'Company meetings and events sit on one shared calendar, on the web and phone. When creating an event you pick a meeting room or vehicle; rooms and vehicles are set up in the catalogue first, and each room and vehicle has its own weekly view. Tasks with due dates show in the calendar view; companies can link Google Calendar once it is set up.',
+    heroLead: 'Company meetings and events on one shared calendar, on the web and phone. Pick a meeting room or vehicle when you create an event; each room and vehicle has its own weekly view. Google Calendar can be linked once set up.',
     pains: [
       { title: 'Meeting booked, key people away', text: 'With no shared calendar, meetings land on days key staff have already taken off.' },
       { title: 'Events announced in group chats', text: 'Event details get lost in messages; on the day people ask again for the time and place.' },

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Phone } from 'lucide-react';
+import { ArrowRight, Check, ClipboardList, Phone } from 'lucide-react';
 import { articleKeys, featuredArticleKeys, solutionKeys } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { site, telHref } from '../config/site';
@@ -11,13 +11,21 @@ import { LEAD_CODE_KEY, LEAD_TYPE_KEY } from './LeadForm';
 import { AccentTail } from '../components/brand/Highlight';
 import { BrandGlow, BrandSwoosh, BrandWaves } from '../components/brand/Wave';
 
+/** Page-local copy: what to prepare so the first call or demo is useful (both languages). */
+const P = {
+  vi: { title: 'Chuẩn bị trước để buổi trao đổi hiệu quả hơn', items: ['Quy chế lương, thưởng, phụ cấp đang áp dụng', 'Một bảng công và bảng lương mẫu của tháng gần nhất', 'Danh sách chi nhánh, ca làm việc và cách chấm công hiện tại', 'Hệ thống hoặc file Excel đang dùng (để ước lượng chuyển đổi dữ liệu miễn phí)'], pricing: 'Xem bảng giá' },
+  en: { title: 'Prepare these to make the conversation more useful', items: ['Your current pay, bonus and allowance rules', 'A sample timesheet and payroll from last month', 'Your sites, shift patterns and how time is recorded today', 'The system or spreadsheets you use now (to scope the free data migration)'], pricing: 'See pricing' },
+};
+
 export function Thanks() {
   const { c, locale, path } = useLocale();
   const t = c.pages.thanks;
   const e = editorial(locale);
   const [code, setCode] = useState<string | null>(null);
   const [quote, setQuote] = useState(false);
-  useEffect(() => { try { setCode(sessionStorage.getItem(LEAD_CODE_KEY)); setQuote(sessionStorage.getItem(LEAD_TYPE_KEY) === 'QUOTE'); } catch { /* ignore */ } }, []);
+  const [demo, setDemo] = useState(false);
+  const prep = P[locale === 'en' ? 'en' : 'vi'];
+  useEffect(() => { try { setCode(sessionStorage.getItem(LEAD_CODE_KEY)); const ty = sessionStorage.getItem(LEAD_TYPE_KEY); setQuote(ty === 'QUOTE'); setDemo(ty === 'DEMO'); } catch { /* ignore */ } }, []);
   const reads = [...featuredArticleKeys, ...articleKeys].filter((k, i, a) => c.articles[k] && a.indexOf(k) === i).slice(0, 3);
   const { phone } = site.contact;
   return (
@@ -50,8 +58,15 @@ export function Thanks() {
               </ol>
             </div>
 
+            <div className="mt-8 rounded-2xl border border-accent-200/70 bg-mint p-5 text-left sm:p-6">
+              <h2 className="flex items-center gap-2 font-display text-[16px] font-bold text-ink"><ClipboardList className="h-5 w-5 text-accent-700" aria-hidden="true" />{prep.title}</h2>
+              <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">{prep.items.map(x => <li key={x} className="flex gap-2 text-[14.5px] leading-snug text-ink"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-700" aria-hidden="true" />{x}</li>)}</ul>
+            </div>
+
             <div className="mt-10 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
-              <LinkButton to={path('demo')} variant="primary" size="lg" event="click_demo" arrow className="btn-gradient rounded-xl font-display shadow-glow">{t.demoCta}</LinkButton>
+              {demo
+                ? <LinkButton to={path('pricing')} variant="primary" size="lg" arrow className="btn-gradient rounded-xl font-display shadow-glow">{prep.pricing}</LinkButton>
+                : <LinkButton to={path('demo')} variant="primary" size="lg" event="click_demo" arrow className="btn-gradient rounded-xl font-display shadow-glow">{t.demoCta}</LinkButton>}
               <a href={telHref(phone)} className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-brand-300 bg-white px-6 font-display text-[15px] font-semibold text-brand-700 transition hover:border-brand-600 hover:bg-brand-50"><Phone className="h-4 w-4" aria-hidden="true" />{e.hotline} {phone}</a>
             </div>
           </div>

@@ -326,7 +326,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     metaTitle: 'Phần mềm KPI, OKR, đánh giá định kỳ và nhân tài | HROnline',
     short: 'Kế hoạch và phiếu KPI, đánh giá định kỳ nhiều người chấm, OKR có tiến độ; hồ sơ nhân tài, ma trận 9 ô, kế hoạch kế nhiệm theo vị trí, kế hoạch phát triển cho nhóm nhân tài.',
     metaDescription: 'Kế hoạch KPI, phiếu KPI; đánh giá định kỳ nhiều người chấm; OKR có tiến độ; hồ sơ nhân tài, ma trận 9 ô, kế hoạch kế nhiệm theo vị trí, kế hoạch phát triển.',
-    heroLead: 'KPI có kế hoạch, phiếu, tiêu chí, mẫu và kết quả; đánh giá định kỳ có nhiều người chấm; OKR theo chu kỳ với mục tiêu và tiến độ. Phần nhân tài giữ hồ sơ nhân tài, ma trận 9 ô (9-box), đề cử có duyệt, kế hoạch kế nhiệm theo vị trí, phỏng vấn nội bộ và ghi chú mật có quyền riêng. Với người trong nhóm nhân tài, nhân sự xem khoảng cách năng lực so với yêu cầu vị trí, lập kế hoạch phát triển và ghi danh khoá học.',
+    heroLead: 'KPI và OKR theo chu kỳ, nhiều người chấm trên cùng một mẫu. Kết quả đi tiếp sang hồ sơ nhân tài, ma trận 9 ô và kế hoạch kế nhiệm; nhân sự thấy khoảng cách năng lực của từng người và lập kế hoạch phát triển.',
     process: [
       { title: 'Đặt mục tiêu', text: 'Kế hoạch KPI theo mẫu và tiêu chí; OKR theo chu kỳ với mục tiêu.' },
       { title: 'Theo dõi', text: 'Phiếu KPI và tiến độ OKR được cập nhật trong kỳ.' },
@@ -503,7 +503,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
 
   tasks: {
     short: 'Giao việc có người thực hiện, người quản lý, người theo dõi, việc con, checklist, bình luận, xin gia hạn, nhắc việc; danh sách, Kanban, lịch, Gantt có phụ thuộc và mốc.',
-    heroLead: 'Mỗi việc có người thực hiện, người quản lý, người theo dõi, việc con và checklist; trao đổi bằng bình luận, xin gia hạn ngay trên việc. Xem theo danh sách, Kanban, lịch hoặc Gantt có việc phụ thuộc và mốc; hệ thống cảnh báo khi ngày của các việc liên kết bị chồng và cho phép hoàn tác. Báo cáo công việc theo nhân viên cho thấy số việc và khối lượng việc của từng người.',
+    heroLead: 'Mỗi việc có người thực hiện, người theo dõi, việc con và checklist; trao đổi và xin gia hạn ngay trên việc. Xem theo danh sách, Kanban, lịch hoặc Gantt có việc phụ thuộc; báo cáo cho thấy khối lượng việc của từng người.',
     process: [
       { title: 'Giao việc', text: 'Người thực hiện, người quản lý, người theo dõi, hạn hoàn thành.' },
       { title: 'Chia nhỏ', text: 'Việc con và checklist.' },
@@ -607,7 +607,7 @@ export const solutionDetail: Record<SolutionKey, SolutionDetail> = {
     short: 'Lịch họp và sự kiện của công ty, lịch công việc, đặt phòng họp và xe, dùng trên web và điện thoại; liên kết Google Calendar cần cấu hình.',
     metaDescription: 'Lịch họp và sự kiện trên HROnline: lịch chung của công ty, lịch công việc, đặt phòng họp và xe, lịch tuần theo phòng, theo xe; dùng trên web và điện thoại.',
     heroTitle: 'Một lịch cho họp, sự kiện và công việc',
-    heroLead: 'Cuộc họp và sự kiện của công ty nằm trên một lịch chung, xem được trên web và điện thoại. Khi tạo lịch, người tạo chọn phòng họp hoặc xe; phòng và xe được khai báo trước trong danh mục, và mỗi phòng, mỗi xe có lịch tuần riêng. Công việc có hạn hiện trong chế độ xem lịch; doanh nghiệp có thể liên kết Google Calendar khi cấu hình.',
+    heroLead: 'Cuộc họp và sự kiện của công ty trên một lịch chung, xem trên web và điện thoại. Khi tạo lịch, chọn luôn phòng họp hoặc xe; mỗi phòng, mỗi xe có lịch tuần riêng. Có thể liên kết Google Calendar khi cấu hình.',
     pains: [
       { title: 'Đặt họp rồi mới biết người vắng', text: 'Không có lịch chung, cuộc họp được xếp vào ngày nhân sự chủ chốt đã xin nghỉ.' },
       { title: 'Sự kiện báo qua nhóm chat', text: 'Thông tin sự kiện trôi trong tin nhắn; đến ngày mới hỏi lại giờ và địa điểm.' },

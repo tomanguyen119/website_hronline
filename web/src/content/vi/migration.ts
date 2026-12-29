@@ -11,7 +11,7 @@ export const migration = {
   eyebrow: 'Chương trình hỗ trợ',
   title: 'Hỗ trợ chuyển đổi dữ liệu miễn phí từ hệ thống quản lý nhân sự khác sang HROnline',
   lead: 'Đổi phần mềm nhân sự thường bị lùi lại vì một nỗi lo: dữ liệu nhiều năm đang nằm trong hệ thống cũ, chuyển sang liệu có sót, có sai. Đội triển khai HROnline cùng bạn khảo sát, ghép cột, làm sạch và đối chiếu từng bước – chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát được miễn phí.',
-  heroCta: 'Đăng ký khảo sát dữ liệu',
+  heroCta: 'Liên hệ tư vấn',
   heroSecondary: 'Xem quy trình 5 bước',
   asideTitle: 'Điểm chính của chương trình',
   aside: ['Miễn phí chi phí chuyển đổi trong phạm vi thống nhất khi khảo sát', 'Hệ thống cũ vẫn chạy đến khi bạn xác nhận', 'Dữ liệu vẫn thuộc về doanh nghiệp'],

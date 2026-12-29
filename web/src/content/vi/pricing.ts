@@ -22,6 +22,9 @@ export const pricing = {
   recommended: 'Đề xuất',
   headcountLabel: 'Quy mô gợi ý',
   headcountNote: 'Quy mô chỉ mang tính gợi ý, không phải giới hạn của gói.',
+  assurance: ['Hỗ trợ chuyển đổi dữ liệu miễn phí', 'Demo theo đúng nghiệp vụ của doanh nghiệp', 'Báo giá tách rõ bản quyền và dịch vụ', 'Không ràng buộc khi gửi yêu cầu'],
+  compareShow: 'Xem bảng so sánh chi tiết', compareHint: 'Từng phân hệ và dịch vụ theo gói',
+  ctaBand: { title: 'Chưa chắc gói nào phù hợp?', text: 'Cho chuyên viên HROnline biết số nhân viên, số chi nhánh và quy chế lương hiện tại. Bạn nhận đề xuất gói, hình thức triển khai và báo giá theo đúng phạm vi.' },
   included: {
     eyebrow: 'Có trong mọi gói', title: 'Bắt đầu từ nhân sự cốt lõi, mở thêm phân hệ khi cần',
     items: ['Hồ sơ nhân sự, hợp đồng', 'Onboarding – offboarding', 'Chấm công, ca làm việc', 'Đơn từ duyệt trên app', 'Lịch biểu', 'Ứng dụng di động'],
@@ -45,7 +48,7 @@ export const pricing = {
         { text: 'Báo cáo nhân sự cơ bản' },
         { text: 'Hướng dẫn thiết lập ban đầu', note: 'service' },
       ],
-      cta: 'Nhận báo giá gói Khởi đầu',
+      cta: 'Liên hệ tư vấn',
     },
     standard: {
       name: 'Tiêu chuẩn', tagline: 'Chấm công – tính lương liên thông, Workplace và văn bản', headcount: 'Gợi ý: 50 – 500 nhân viên',
@@ -60,7 +63,7 @@ export const pricing = {
         { text: 'Báo cáo nhân sự – tiền lương' },
         { text: 'Cấu hình bảng lương theo quy chế', note: 'service' },
       ],
-      cta: 'Nhận báo giá gói Tiêu chuẩn', recommended: true,
+      cta: 'Liên hệ tư vấn', recommended: true,
     },
     professional: {
       name: 'Chuyên nghiệp', tagline: 'Thêm tuyển dụng, đào tạo, KPI – OKR, nhân tài và ký điện tử', headcount: 'Gợi ý: 200 – 2.000 nhân viên',
@@ -76,7 +79,7 @@ export const pricing = {
         { text: 'Báo cáo tổng hợp theo phòng ban, chi nhánh' },
         { text: 'Đào tạo người dùng theo phòng ban', note: 'service' },
       ],
-      cta: 'Nhận báo giá gói Chuyên nghiệp',
+      cta: 'Liên hệ tư vấn',
     },
     enterprise: {
       name: 'Doanh nghiệp', tagline: 'Toàn bộ phân hệ, no-code và người phụ trách triển khai', headcount: 'Gợi ý: từ 1.000 nhân viên hoặc nhiều pháp nhân',
@@ -89,7 +92,7 @@ export const pricing = {
         { text: 'Chuyển dữ liệu từ hệ thống cũ', note: 'service' },
         { text: 'Mức hỗ trợ cam kết theo hợp đồng', note: 'service' },
       ],
-      cta: 'Trao đổi gói Doanh nghiệp',
+      cta: 'Liên hệ tư vấn',
     },
   } as Record<CloudPlanKey, PlanContent>,
   onprem: {
@@ -107,7 +110,7 @@ export const pricing = {
         { text: 'Đào tạo nhóm nhân sự và quản trị hệ thống', note: 'service' },
         { text: 'Bảo trì và cập nhật theo phương án bản quyền', note: 'service' },
       ],
-      cta: 'Nhận báo giá On Premise Tiêu chuẩn',
+      cta: 'Liên hệ tư vấn',
     },
     professional: {
       name: 'Chuyên nghiệp', tagline: 'Đưa toàn bộ nghiệp vụ nhân sự vào hệ thống nội bộ', headcount: 'Gợi ý: 500 – 3.000 nhân viên',
@@ -122,7 +125,7 @@ export const pricing = {
         { text: 'Tùy chỉnh mẫu biểu, báo cáo, trường dữ liệu', note: 'service' },
         { text: 'Tích hợp máy chấm công và email nội bộ', note: 'service' },
       ],
-      cta: 'Nhận báo giá On Premise Chuyên nghiệp', recommended: true,
+      cta: 'Liên hệ tư vấn', recommended: true,
     },
     enterprise: {
       name: 'Doanh nghiệp', tagline: 'Toàn bộ phân hệ, hạ tầng nhiều máy chủ', headcount: 'Gợi ý: từ 2.000 nhân viên hoặc nhiều pháp nhân',
@@ -134,7 +137,7 @@ export const pricing = {
         { text: 'Tích hợp với hệ thống nội bộ theo phạm vi', note: 'service' },
         { text: 'Chuyên viên phụ trách triển khai riêng', note: 'service' },
       ],
-      cta: 'Nhận báo giá On Premise Doanh nghiệp',
+      cta: 'Liên hệ tư vấn',
     },
     custom: {
       name: 'Tuỳ chỉnh', tagline: 'Thiết kế theo yêu cầu riêng', headcount: 'Theo yêu cầu',
@@ -145,7 +148,7 @@ export const pricing = {
         { text: 'Chuyển dữ liệu, chạy song song và đối chiếu', note: 'service' },
         { text: 'Cam kết hỗ trợ và bảo trì theo hợp đồng', note: 'service' },
       ],
-      cta: 'Trao đổi yêu cầu Tuỳ chỉnh',
+      cta: 'Liên hệ tư vấn',
     },
   } as Record<OnPremPlanKey, PlanContent>,
   licence: {

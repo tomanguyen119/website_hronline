@@ -6,7 +6,7 @@ export const migration: MigrationContent = {
   eyebrow: 'Support programme',
   title: 'Free data migration from your current HR system to HROnline',
   lead: 'Changing HR software is often put off for one reason: years of data sit in the old system, and nobody wants to lose or break it on the way. The HROnline implementation team reviews, maps, cleans and checks your data with you step by step – and the migration fee within the scope agreed at the data review is waived.',
-  heroCta: 'Book a data review',
+  heroCta: 'Talk to an advisor',
   heroSecondary: 'See the 5 steps',
   asideTitle: 'The programme at a glance',
   aside: ['No migration fee within the scope agreed at the data review', 'Your old system keeps running until you confirm', 'Your data stays yours'],

@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
-import { Check, Cloud, Info, KeyRound, Minus, Server, Users, Wrench } from 'lucide-react';
+import { Check, ChevronDown, Cloud, Info, KeyRound, Minus, Server, ShieldCheck, Users, Wrench } from 'lucide-react';
 import type { PageDef } from '../i18n/routes';
 import { useLocale } from '../i18n/context';
 import { trailFor } from '../seo/head';
@@ -46,7 +46,7 @@ function PlanCard({ plan, model, k }: { plan: PlanContent; model: DeploymentMode
         })}
       </ul>
       <LinkButton to={`${path('quote')}?package=${packageValue(model, k)}`} variant={rec ? 'primary' : 'outline'} event="click_quote"
-        className="mt-6 !h-auto min-h-[44px] w-full py-2.5 text-center leading-snug">{plan.cta}</LinkButton>
+        className="mt-6 !h-auto min-h-[44px] w-full py-2.5 text-center leading-snug">{plan.cta}<span className="sr-only"> – {plan.name}</span></LinkButton>
     </article>
   );
 }
@@ -77,9 +77,12 @@ function CompareTable({ model }: { model: DeploymentModel }) {
   const plans = (model === 'cloud' ? p.cloud : p.onprem) as Record<string, PlanContent>;
   const id = `h-compare-${model}`;
   return (
-    <div className="mt-16">
-      <h3 id={id} className="text-h3 font-bold text-ink sm:text-[24px]">{p.compareTitle[model]}</h3>
-      <div className="mt-6">
+    <details className="group mt-12 rounded-2xl border border-line bg-white shadow-card [&_summary::-webkit-details-marker]:hidden">
+      <summary className="flex min-h-[64px] cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 sm:px-6">
+        <span className="min-w-0"><h3 id={id} className="text-[18px] font-bold text-ink sm:text-[20px]">{p.compareTitle[model]}</h3><span className="mt-0.5 block text-[13.5px] text-ink-muted">{p.compareHint}</span></span>
+        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-tint px-3.5 py-2 text-[13.5px] font-semibold text-brand-700"><span className="hidden sm:inline">{p.compareShow}</span><ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" /></span>
+      </summary>
+      <div className="border-t border-line p-3 sm:p-5">
         <ScrollTable labelledBy={id} hint={p.compareScroll} minW="min-w-[680px]">
           <thead>
             <tr className="bg-tint">
@@ -105,9 +108,9 @@ function CompareTable({ model }: { model: DeploymentModel }) {
             ))}
           </tbody>
         </ScrollTable>
+        <p className="mt-4 flex items-start gap-2 text-[13.5px] text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{p.compareNote}</p>
       </div>
-      <p className="mt-4 flex items-start gap-2 text-[13.5px] text-ink-muted"><Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{p.compareNote}</p>
-    </div>
+    </details>
   );
 }
 
@@ -194,8 +197,8 @@ export function Pricing({ page }: { page: PageDef }) {
     <>
       <PageHero trail={trailFor(page, locale)} eyebrow={p.eyebrow} title={p.title} lead={p.lead} aside={<IncludedCard />}>
         <div className="mt-8 flex flex-wrap gap-3">
-          <LinkButton to={path('quote')} event="click_quote" arrow>{c.ui.cta.quote}</LinkButton>
-          <LinkButton to={path('consultation')} variant="outline" event="click_consultation">{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={path('quote')} event="click_quote" size="lg" arrow>{c.ui.cta.consult}</LinkButton>
+          <LinkButton to={path('demo')} variant="outline" size="lg" event="click_demo">{c.ui.cta.demo}</LinkButton>
         </div>
       </PageHero>
 
@@ -225,23 +228,42 @@ export function Pricing({ page }: { page: PageDef }) {
               {planKeysOf(m).map(k => <li key={k}><PlanCard plan={((m === 'cloud' ? p.cloud : p.onprem) as Record<string, PlanContent>)[k]} model={m} k={k} /></li>)}
             </ul>
             <p className="mt-5 flex items-start justify-center gap-2 text-center text-[13.5px] text-ink-muted"><Users className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />{p.headcountNote}</p>
+            <ul className="mx-auto mt-8 grid max-w-5xl gap-3 rounded-2xl border border-brand-100 bg-white/70 p-4 sm:grid-cols-2 lg:grid-cols-4">
+              {p.assurance.map(a => <li key={a} className="flex items-center gap-2.5 text-[14px] font-medium text-ink"><ShieldCheck className="h-[18px] w-[18px] shrink-0 text-accent-600" aria-hidden="true" />{a}</li>)}
+            </ul>
             {m === 'onprem' && <LicenceBox />}
             <CompareTable model={m} />
           </div>
         ))}
       </Section>
 
-      <Section labelledBy="h-addons">
-        <SectionHead title={p.addonsTitle} lead={p.addonsLead} id="h-addons" />
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {p.addons.map(x => (
-            <li key={x.title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
-              <p className="flex items-center gap-2"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-50 text-accent-700" aria-hidden="true"><Wrench className="h-4 w-4" /></span><span className="text-[12px] font-semibold uppercase tracking-wide text-accent-800">{p.serviceTag}</span></p>
-              <h3 className="mt-4 text-h4 font-semibold text-ink">{x.title}</h3>
-              <p className="mt-2 text-[14.5px] leading-relaxed text-ink-muted">{x.text}</p>
-            </li>
-          ))}
-        </ul>
+      <Section labelledBy="h-how">
+        <SectionHead title={p.howTitle} lead={p.howLead} id="h-how" />
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.5fr]">
+          <div className="rounded-2xl border border-line bg-canvas p-6 sm:p-7">
+            <h3 className="text-h4 font-semibold text-ink">{p.howInputsTitle}</h3>
+            <CheckList items={p.howInputs} className="mt-4" />
+          </div>
+          <ol className="grid gap-4 sm:grid-cols-2">
+            {p.howSteps.map((s, i) => (
+              <li key={s.title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-600 text-[14px] font-bold text-white" aria-hidden="true">{i + 1}</span>
+                <h3 className="mt-4 text-h4 font-semibold text-ink">{s.title}</h3>
+                <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{s.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div className="mt-12 flex flex-col gap-6 rounded-3xl bg-navy p-7 text-white sm:p-10 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl">
+            <p className="text-[24px] font-semibold leading-snug tracking-[-0.02em] sm:text-[28px]">{p.ctaBand.title}</p>
+            <p className="mt-3 text-[16px] leading-relaxed text-white/80">{p.ctaBand.text}</p>
+          </div>
+          <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+            <LinkButton to={path('quote')} event="click_quote" size="lg" variant="light" arrow>{c.ui.cta.consult}</LinkButton>
+            <LinkButton to={path('demo')} event="click_demo" size="lg" variant="white">{c.ui.cta.demo}</LinkButton>
+          </div>
+        </div>
       </Section>
 
       <Section tone="tint" labelledBy="h-vs">
@@ -265,24 +287,17 @@ export function Pricing({ page }: { page: PageDef }) {
         </ScrollTable>
       </Section>
 
-      <Section labelledBy="h-how">
-        <SectionHead title={p.howTitle} lead={p.howLead} id="h-how" />
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.5fr]">
-          <div className="rounded-2xl border border-line bg-canvas p-6 sm:p-7">
-            <h3 className="text-h4 font-semibold text-ink">{p.howInputsTitle}</h3>
-            <CheckList items={p.howInputs} className="mt-4" />
-          </div>
-          <ol className="grid gap-4 sm:grid-cols-2">
-            {p.howSteps.map((s, i) => (
-              <li key={s.title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-600 text-[14px] font-bold text-white" aria-hidden="true">{i + 1}</span>
-                <h3 className="mt-4 text-h4 font-semibold text-ink">{s.title}</h3>
-                <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{s.text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-        <div className="mt-10"><LinkButton to={path('quote')} event="click_quote" arrow>{c.ui.cta.quote}</LinkButton></div>
+      <Section labelledBy="h-addons">
+        <SectionHead title={p.addonsTitle} lead={p.addonsLead} id="h-addons" />
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {p.addons.map(x => (
+            <li key={x.title} className="rounded-2xl border border-line bg-white p-6 shadow-card">
+              <p className="flex items-center gap-2"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-50 text-accent-700" aria-hidden="true"><Wrench className="h-4 w-4" /></span><span className="text-[12px] font-semibold uppercase tracking-wide text-accent-800">{p.serviceTag}</span></p>
+              <h3 className="mt-4 text-h4 font-semibold text-ink">{x.title}</h3>
+              <p className="mt-2 text-[14.5px] leading-relaxed text-ink-muted">{x.text}</p>
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <MigrationCard placement="pricing" />

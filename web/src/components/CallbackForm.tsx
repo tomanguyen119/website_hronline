@@ -7,8 +7,14 @@ import { submitLead } from '../lib/api';
 import { readAttribution } from '../lib/attribution';
 import { track } from '../lib/analytics';
 
-/** Short "call me back" form (name + phone + consent). Stores a CALLBACK lead; no e-mail is sent to the visitor. */
-export function CallbackForm({ placement, tone = 'dark' }: { placement: string; tone?: 'dark' | 'light' }) {
+/**
+ * Short "call me back" form (name + phone + consent). Stores a CALLBACK lead; no e-mail is sent to the visitor.
+ * `title` replaces the default heading (null = no visible heading; then `label` names the form for assistive tech);
+ * `bare` drops the card frame when the form sits inside a card of its own.
+ */
+export function CallbackForm({ placement, tone = 'dark', title, label, bare = false }: {
+  placement: string; tone?: 'dark' | 'light'; title?: string | null; label?: string; bare?: boolean;
+}) {
   const { c, locale, path } = useLocale();
   const t = c.ui.callback;
   const e = c.pages.form.errors;
@@ -43,7 +49,8 @@ export function CallbackForm({ placement, tone = 'dark' }: { placement: string; 
   }
 
   const dark = tone === 'dark';
-  const box = dark ? 'bg-navy-900/40 ring-1 ring-white/20 shadow-float backdrop-blur-sm' : 'bg-white ring-1 ring-brand-100 shadow-card';
+  const box = bare ? '!p-0' : dark ? 'bg-navy-900/40 ring-1 ring-white/20 shadow-float backdrop-blur-sm' : 'bg-white ring-1 ring-brand-100 shadow-card';
+  const heading = title === undefined ? t.title : title;
   const txt = dark ? 'text-white' : 'text-ink';
   const sub = dark ? 'text-white/85' : 'text-ink-muted';
   const input = (bad?: string) => `h-11 w-full rounded-xl border bg-white px-3.5 text-[15px] text-ink outline-none transition placeholder:text-slate-500 focus:border-brand focus:ring-4 focus:ring-brand/20 ${bad ? 'border-red-500' : 'border-slate-300'}`;
@@ -58,9 +65,9 @@ export function CallbackForm({ placement, tone = 'dark' }: { placement: string; 
     );
   }
   return (
-    <form noValidate onSubmit={onSubmit} className={`rounded-2xl p-5 ${box}`} aria-labelledby={`${uid}-t`} data-testid={`callback-${placement}`}>
-      <p id={`${uid}-t`} className={`flex items-center gap-2.5 font-display text-[15.5px] font-semibold ${txt}`}><span className={`flex h-8 w-8 items-center justify-center rounded-lg ${dark ? 'bg-white/15 text-accent-200' : 'bg-brand-gradient-vivid text-white'}`}><PhoneCall className="h-4 w-4" aria-hidden="true" /></span>{t.title}</p>
-      <div className="mt-4 grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
+    <form noValidate onSubmit={onSubmit} className={`relative rounded-2xl p-5 ${box}`} {...(heading ? { 'aria-labelledby': `${uid}-t` } : { 'aria-label': label ?? t.title })} data-testid={`callback-${placement}`}>
+      {heading && <p id={`${uid}-t`} className={`flex items-center gap-2.5 font-display text-[15.5px] font-semibold ${txt}`}><span className={`flex h-8 w-8 items-center justify-center rounded-lg ${dark ? 'bg-white/15 text-accent-200' : 'bg-brand-gradient-vivid text-white'}`}><PhoneCall className="h-4 w-4" aria-hidden="true" /></span>{heading}</p>}
+      <div className={`${heading ? 'mt-4' : ''} grid gap-3 sm:grid-cols-[1fr_1fr_auto]`}>
         <div>
           <label htmlFor={`${uid}-n`} className="sr-only">{t.name}</label>
           <input id={`${uid}-n`} name="fullName" autoComplete="name" maxLength={120} placeholder={t.name} value={name} onChange={ev => setName(ev.target.value)}

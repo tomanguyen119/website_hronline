@@ -15,7 +15,7 @@ import { useCopy } from '../components/product/copy';
 import { Kicker, ProductHero } from '../components/product/Hero';
 import { ChipNav, type NavItem } from '../components/product/InPageNav';
 import { BandHead, bandTitle } from '../components/product/bands';
-import { BeforeAfter, ConnectionsDiagram, FeatureTabs, MobileBand, RelatedReads, WorkflowSteps } from '../components/product/moduleBands';
+import { BeforeAfter, ConnectionsDiagram, FeatureTabs, MidCta, MobileBand, RelatedReads, WorkflowSteps } from '../components/product/moduleBands';
 import { ModuleHeroScene } from '../components/product/scenes/moduleHero';
 import { moduleStory } from '../components/product/moduleStory';
 import { ScreenshotGallery } from '../components/gallery/ScreenshotGallery';
@@ -41,15 +41,15 @@ function RoleShot({ k }: { k: SolutionKey }) {
 function ExtendedModules() {
   const t = useCopy();
   return (
-    <Section labelledBy="h-ext" size="lg">
-      <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+    <Section labelledBy="h-ext" className="pt-0 sm:pt-0">
+      <div className="grid gap-6 rounded-3xl border border-line bg-canvas p-6 sm:p-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-12">
         <div>
           <Eyebrow>{t.extEyebrow}</Eyebrow>
-          <h2 id="h-ext" className="mt-3 text-[26px] font-semibold tracking-[-0.02em] text-ink sm:text-[30px]">{t.extTitle}</h2>
-          <p className="mt-4 max-w-md text-[15.5px] leading-relaxed text-ink-muted">{t.extText}</p>
+          <h2 id="h-ext" className="mt-2 text-[22px] font-semibold tracking-[-0.02em] text-ink sm:text-[24px]">{t.extTitle}</h2>
+          <p className="mt-2 max-w-md text-[15px] leading-relaxed text-ink-muted">{t.extText}</p>
         </div>
-        <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
-          {t.ext.map(x => <li key={x} className="bg-white p-5 text-[16px] font-semibold text-ink sm:p-6">{x}</li>)}
+        <ul className="flex flex-wrap gap-2.5 lg:justify-end">
+          {t.ext.map(x => <li key={x} className="rounded-full border border-brand-100 bg-white px-4 py-2 text-[15px] font-semibold text-ink">{x}</li>)}
         </ul>
       </div>
     </Section>
@@ -125,7 +125,7 @@ export function Product({ page }: { page: PageDef }) {
         aside={<ShotDuo spec={productHeroShots} priority dark />}>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <LinkButton to={path('demo')} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
-          <LinkButton to={path('features')} variant="white" size="lg">{c.ui.nav.allFeatures}</LinkButton>
+          <LinkButton to={path('consultation')} event="click_consultation" variant="white" size="lg">{c.ui.cta.consult}</LinkButton>
         </div>
       </ProductHero>
 
@@ -168,6 +168,7 @@ export function Product({ page }: { page: PageDef }) {
             </div>
           ))}
         </div>
+        <MidCta name="HROnline" className="mt-16 max-sm:mt-10" />
       </Section>
 
       <ExtendedModules />
@@ -301,8 +302,8 @@ export function FeaturesHub({ page }: { page: PageDef }) {
 }
 
 
-/** A module page, e.g. /tinh-nang-cham-cong.html (v3.1): hero scene → before / with HROnline → 4-step workflow → screenshots
- *  (when available) → tabbed feature groups → module connections → AI agents → mobile → reading → FAQ → migration, CTA. */
+/** A module page, e.g. /tinh-nang-cham-cong.html (v4): hero → before / with HROnline → curated screenshots + mid-page CTA
+ *  (when available; otherwise the CTA follows the workflow) → 4-step workflow → tabbed feature groups → module connections → AI agents → mobile → reading → FAQ → migration, CTA. */
 export function Solution({ page }: { page: PageDef }) {
   const { c, locale, path } = useLocale();
   const t = useCopy();
@@ -316,8 +317,8 @@ export function Solution({ page }: { page: PageDef }) {
   const hasShots = shotsFor(s.key).length > 0;
   const nav: NavItem[] = [
     pains.length ? { id: 'compare', label: m.nav.compare } : null,
-    s.process?.length ? { id: 'process', label: m.nav.process } : null,
     hasShots ? { id: 'shots', label: m.nav.shots } : null,
+    s.process?.length ? { id: 'process', label: m.nav.process } : null,
     s.groups?.length ? { id: 'features', label: m.nav.features } : null,
     s.connections?.length ? { id: 'connections', label: m.nav.connections } : null,
     agents.length ? { id: 'agents', label: m.nav.agents } : null,
@@ -342,14 +343,15 @@ export function Solution({ page }: { page: PageDef }) {
 
       {pains.length ? <BeforeAfter pains={pains} fixes={story?.fixes ?? []} /> : null}
 
+      {hasShots ? <ScreenshotGallery k={s.key} tone="tint"><MidCta name={s.name} mod={mod} className="mt-14 max-sm:mt-10" /></ScreenshotGallery> : null}
+
       {s.process?.length ? (
-        <Section tone="tint" labelledBy="h-process" size="lg" id="process" className={`scroll-mt-[124px] ${tightPy}`}>
+        <Section tone={hasShots ? 'white' : 'tint'} labelledBy="h-process" size="lg" id="process" className={`scroll-mt-[124px] ${tightPy}`}>
           <BandHead id="h-process" eyebrow={t.processEyebrow} title={s.flowTitle} lead={t.processLead} />
-          <WorkflowSteps steps={s.process} labels={t.stages} label={s.flowTitle} />
+          <WorkflowSteps steps={s.process} labels={t.stages} label={s.flowTitle} onWhite={hasShots} />
+          {!hasShots && <MidCta name={s.name} mod={mod} className="mt-14 max-sm:mt-10" />}
         </Section>
       ) : null}
-
-      <ScreenshotGallery k={s.key} />
 
       {s.groups?.length ? (
         <Section tone={hasShots ? 'tint' : 'white'} labelledBy="h-features" size="lg" id="features" className={`scroll-mt-[124px] ${tightPy}`}>

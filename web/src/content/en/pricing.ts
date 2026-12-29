@@ -20,6 +20,9 @@ export const pricing: PricingContent = {
   recommended: 'Recommended',
   headcountLabel: 'Guide size',
   headcountNote: 'Sizes are a guide only, not a plan limit.',
+  assurance: ['Free data migration support', 'A demo built around your own HR processes', 'Quotes separate licence and services', 'No commitment when you ask'],
+  compareShow: 'See the detailed comparison', compareHint: 'Every module and service by plan',
+  ctaBand: { title: 'Not sure which plan fits?', text: 'Tell an HROnline advisor your headcount, number of sites and current pay rules. You get a recommended plan, deployment option and a quote for exactly that scope.' },
   included: {
     eyebrow: 'In every plan', title: 'Start with core HR, add modules when you need them',
     items: ['Employee records, contracts', 'Onboarding and offboarding', 'Attendance and shifts', 'Requests approved in the app', 'Calendar', 'Mobile app'],
@@ -43,7 +46,7 @@ export const pricing: PricingContent = {
         { text: 'Basic HR reports' },
         { text: 'Guided initial set-up', note: 'service' },
       ],
-      cta: 'Get a Starter quote',
+      cta: 'Talk to an advisor',
     },
     standard: {
       name: 'Standard', tagline: 'Attendance and payroll in one flow, plus Workplace and documents', headcount: 'Guide: 50–500 employees',
@@ -58,7 +61,7 @@ export const pricing: PricingContent = {
         { text: 'HR and payroll reports' },
         { text: 'Payroll set-up to your pay policy', note: 'service' },
       ],
-      cta: 'Get a Standard quote', recommended: true,
+      cta: 'Talk to an advisor', recommended: true,
     },
     professional: {
       name: 'Professional', tagline: 'Add recruitment, training, KPIs – OKRs, talent and e-signature', headcount: 'Guide: 200–2,000 employees',
@@ -74,7 +77,7 @@ export const pricing: PricingContent = {
         { text: 'Consolidated reports by department and branch' },
         { text: 'User training by department', note: 'service' },
       ],
-      cta: 'Get a Professional quote',
+      cta: 'Talk to an advisor',
     },
     enterprise: {
       name: 'Enterprise', tagline: 'Every module, no-code and a dedicated implementation lead', headcount: 'Guide: 1,000+ employees or several legal entities',
@@ -87,7 +90,7 @@ export const pricing: PricingContent = {
         { text: 'Data migration from your old system', note: 'service' },
         { text: 'Support level committed in the contract', note: 'service' },
       ],
-      cta: 'Discuss Enterprise',
+      cta: 'Talk to an advisor',
     },
   },
   onprem: {
@@ -105,7 +108,7 @@ export const pricing: PricingContent = {
         { text: 'Training for the HR team and system administrators', note: 'service' },
         { text: 'Maintenance and updates under the chosen licence', note: 'service' },
       ],
-      cta: 'Get an On Premise Standard quote',
+      cta: 'Talk to an advisor',
     },
     professional: {
       name: 'Professional', tagline: 'All HR operations on your own system', headcount: 'Guide: 500–3,000 employees',
@@ -120,7 +123,7 @@ export const pricing: PricingContent = {
         { text: 'Customised forms, reports and data fields', note: 'service' },
         { text: 'Time-clock and internal email integration', note: 'service' },
       ],
-      cta: 'Get an On Premise Professional quote', recommended: true,
+      cta: 'Talk to an advisor', recommended: true,
     },
     enterprise: {
       name: 'Enterprise', tagline: 'Every module, multi-server infrastructure', headcount: 'Guide: 2,000+ employees or several legal entities',
@@ -132,7 +135,7 @@ export const pricing: PricingContent = {
         { text: 'Integration with internal systems within scope', note: 'service' },
         { text: 'Dedicated implementation specialist', note: 'service' },
       ],
-      cta: 'Get an On Premise Enterprise quote',
+      cta: 'Talk to an advisor',
     },
     custom: {
       name: 'Custom', tagline: 'Designed around your requirements', headcount: 'On request',
@@ -143,7 +146,7 @@ export const pricing: PricingContent = {
         { text: 'Data migration, parallel run and reconciliation', note: 'service' },
         { text: 'Support and maintenance committed in the contract', note: 'service' },
       ],
-      cta: 'Discuss a Custom scope',
+      cta: 'Talk to an advisor',
     },
   },
   licence: {

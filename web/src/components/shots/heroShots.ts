@@ -6,7 +6,8 @@ import type { DuoSpec } from './RealShot';
  * Chosen for information-rich overview, dashboard and detail screens rather than long plain tables.
  * Modules without real screens (rewards, work-reports, teams) and AI keep their illustrated scenes: never add AI here.
  */
-export const homeHeroShots: DuoSpec = { desktop: 'core-hr/reports/01-tong-quan', mobile: 'attendance/gps-checkin/01-cham-cong' };
+/** Home: payroll overview zoomed past the report menu (KPI tiles + monthly bar chart stay legible), GPS check-in phone. */
+export const homeHeroShots: DuoSpec = { desktop: 'payroll/reports/01-tong-quan', mobile: 'attendance/gps-checkin/01-cham-cong', zoom: { x: 0.2, y: 0.045, w: 0.8, h: 0.74 } };
 
 /** /san-pham hero. */
 export const productHeroShots: DuoSpec = { desktop: 'payroll/reports/01-tong-quan', mobile: 'mobile/home/01-trang-chu' };
@@ -40,10 +41,10 @@ export const mobileModuleShots = ['attendance/gps-checkin/01-cham-cong', 'mobile
 export const industryShots: Record<IndustryKey, DuoSpec> = {
   fdi: { desktop: 'core-hr/org-chart/01-so-do-phong-ban', mobile: 'payroll/payslip/02-chi-tiet' },
   manufacturing: { desktop: 'shifts/schedule/01-xep-lich-tuan', mobile: 'payroll/piece-rate/01-luong-san-pham' },
-  garment: { desktop: 'payroll/piece-rate/01-luong-san-pham', mobile: 'mobile/attendance/01-bang-cong' },
+  garment: { desktop: 'attendance/summary/01-bang-tong-hop', mobile: 'payroll/piece-rate/01-luong-san-pham' },
   construction: { desktop: 'attendance/summary/01-bang-tong-hop', mobile: 'attendance/gps-checkin/01-cham-cong' },
-  agriculture: { desktop: 'payroll/piece-rate/01-luong-san-pham', mobile: 'attendance/gps-checkin/01-cham-cong' },
-  pharma: { desktop: 'requests/business-trip/01-danh-sach', mobile: 'attendance/gps-checkin/01-cham-cong' },
+  agriculture: { desktop: 'attendance/reports/01-tong-quan', mobile: 'attendance/gps-checkin/01-cham-cong' },
+  pharma: { desktop: 'attendance/reports/01-tong-quan', mobile: 'attendance/gps-checkin/01-cham-cong' },
   logistics: { desktop: 'shifts/schedule/01-xep-lich-tuan', mobile: 'attendance/gps-checkin/01-cham-cong' },
   transport: { desktop: 'attendance/reports/01-tong-quan', mobile: 'mobile/attendance/01-bang-cong' },
   retail: { desktop: 'shifts/schedule/01-xep-lich-tuan', mobile: 'attendance/gps-checkin/01-cham-cong' },
@@ -60,3 +61,11 @@ export const industryShots: Record<IndustryKey, DuoSpec> = {
   education: { desktop: 'calendar/calendar/01-lich-bieu', mobile: 'mobile/schedule/01-lich-lam-viec' },
   soe: { desktop: 'payroll/reports/01-tong-quan', mobile: 'core-hr/salary-adjustment/01-danh-sach' },
 };
+
+/* Hero shots are shown ~600px wide: zoom past the app chrome so the content stays legible.
+   Report screens also skip their left report menu. Specs that set their own zoom keep it. */
+const REPORT_ZOOM = { x: 0.2, y: 0.045, w: 0.8, h: 0.74 };
+const APP_ZOOM = { x: 0.035, y: 0.045, w: 0.8, h: 0.8 };
+for (const spec of [productHeroShots, ...Object.values(heroShots), ...Object.values(industryShots)]) {
+  if (spec && !spec.zoom) spec.zoom = spec.desktop.includes('/reports/') ? REPORT_ZOOM : APP_ZOOM;
+}

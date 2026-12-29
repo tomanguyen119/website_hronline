@@ -47,6 +47,7 @@ export const ui = {
     eyebrow: 'Bắt đầu với HROnline',
     title: 'Sẵn sàng đưa quản trị nhân sự lên một nền tảng thống nhất?',
     text: 'Chuyên viên HROnline khảo sát quy trình hiện tại, đề xuất phạm vi triển khai On Cloud hoặc On Premise và demo trên kịch bản gần với doanh nghiệp của bạn.',
+    points: ['Hỗ trợ chuyển đổi dữ liệu miễn phí', 'On Cloud hoặc On Premise', 'Gọi lại trong giờ làm việc gần nhất'],
   },
   status: { live: 'Có sẵn', setup: 'Cần cấu hình', soon: 'Sắp ra mắt' },
   statusLegend: 'Trạng thái chức năng được đối chiếu với hệ thống HROnline tại thời điểm xuất bản. “Cần cấu hình” = có trong sản phẩm nhưng cần hợp đồng, khoá, thiết bị hoặc cấu hình phía doanh nghiệp; “Sắp ra mắt” = đang phát triển.',

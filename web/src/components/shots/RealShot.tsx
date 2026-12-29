@@ -12,7 +12,12 @@ import { shotsManifest, type ShotEntry } from '../../content/shots-manifest';
  */
 export type ShotKey = string;
 type Device = 'desktop' | 'mobile';
-export interface DuoSpec { desktop: ShotKey; mobile?: ShotKey }
+/**
+ * Optional zoom into part of a shot, as fractions of the full image: x/y = top-left corner, w/h = size of the region.
+ * The region fills the frame width; use it to cut away menus and blank areas so the interesting part stays legible.
+ */
+export interface Zoom { x: number; y: number; w: number; h: number }
+export interface DuoSpec { desktop: ShotKey; mobile?: ShotKey; /** zoom into the desktop shot (md+ duo only) */ zoom?: Zoom }
 
 const BASE = '/images/shots/';
 const byPath = new Map<string, ShotEntry>();
@@ -47,20 +52,27 @@ const useT = () => {
 const shadowLight = 'shadow-[0_0_0_1px_rgba(11,37,69,.07),0_1px_2px_rgba(11,37,69,.06),0_12px_24px_-12px_rgba(11,37,69,.18),0_40px_80px_-36px_rgba(11,37,69,.34)]';
 const shadowDark = 'shadow-[0_0_0_1px_rgba(255,255,255,.10),0_1px_2px_rgba(3,14,32,.30),0_16px_32px_-14px_rgba(3,14,32,.55),0_48px_96px_-40px_rgba(3,14,32,.75)]';
 
-function Img({ src, w, h, alt, priority, crop, position = 'top', className = '' }: {
-  src: string; w: number; h: number; alt: string; priority?: boolean; crop?: string; position?: string; className?: string;
+function Img({ src, w, h, alt, priority, crop, position = 'top', zoom, className = '' }: {
+  src: string; w: number; h: number; alt: string; priority?: boolean; crop?: string; position?: string; zoom?: Zoom; className?: string;
 }) {
+  const common = { src, width: w, height: h, alt, decoding: 'async' as const, loading: (priority ? 'eager' : 'lazy') as 'eager' | 'lazy', ...(priority ? { fetchpriority: 'high' } : {}) };
+  if (zoom) {
+    // The frame keeps the region's aspect ratio; the image is scaled up and shifted so only the region shows.
+    const ratio = (zoom.w * w) / (zoom.h * h);
+    return (
+      <div className={`relative w-full overflow-hidden bg-white ${className}`} style={{ aspectRatio: String(ratio) }}>
+        <img {...common} className="absolute block h-auto max-w-none"
+          style={{ width: `${100 / zoom.w}%`, left: `${(-zoom.x / zoom.w) * 100}%`, top: `${(-zoom.y / zoom.h) * 100}%` }} />
+      </div>
+    );
+  }
   const style: CSSProperties | undefined = crop ? { aspectRatio: crop, objectPosition: position } : undefined;
-  return (
-    <img src={src} width={w} height={h} alt={alt} decoding="async" loading={priority ? 'eager' : 'lazy'}
-      {...(priority ? { fetchpriority: 'high' } : {})} style={style}
-      className={`block h-auto w-full bg-white ${crop ? 'object-cover' : ''} ${className}`} />
-  );
+  return <img {...common} style={style} className={`block h-auto w-full bg-white ${crop ? 'object-cover' : ''} ${className}`} />;
 }
 
 /** Thin browser window: light chrome bar with three quiet dots, rounded 15px, hairline ring, layered shadow. */
-export function BrowserShot({ shot, priority = false, crop, position, dark = false, decorative = false, className = '' }: {
-  shot: ShotKey; priority?: boolean; crop?: string; position?: string; dark?: boolean; decorative?: boolean; className?: string;
+export function BrowserShot({ shot, priority = false, crop, position, zoom, dark = false, decorative = false, className = '' }: {
+  shot: ShotKey; priority?: boolean; crop?: string; position?: string; zoom?: Zoom; dark?: boolean; decorative?: boolean; className?: string;
 }) {
   const { title } = useT();
   const s = findShot(shot, 'desktop');
@@ -72,7 +84,7 @@ export function BrowserShot({ shot, priority = false, crop, position, dark = fal
         <span className="h-[7px] w-[7px] rounded-full bg-[#E5E9EF] ring-1 ring-inset ring-black/5" />
         <span className="h-[7px] w-[7px] rounded-full bg-[#E5E9EF] ring-1 ring-inset ring-black/5" />
       </div>
-      <Img src={s.src} w={s.w} h={s.h} alt={decorative ? '' : title(s.entry)} priority={priority} crop={crop} position={position} />
+      <Img src={s.src} w={s.w} h={s.h} alt={decorative ? '' : title(s.entry)} priority={priority} crop={crop} position={position} zoom={zoom} />
     </div>
   );
 }
@@ -143,7 +155,7 @@ export function ShotDuo({ spec, priority = false, dark = false, note = true, chi
       <div className="relative isolate mx-auto hidden w-full max-w-[680px] md:block" role="img" aria-label={label}>
         <Halo dark={dark} />
         <div className={`relative ${m ? 'pb-[9%] pr-[7%]' : ''}`}>
-          <BrowserShot shot={spec.desktop} priority={priority} dark={dark} decorative />
+          <BrowserShot shot={spec.desktop} priority={priority} dark={dark} zoom={spec.zoom} decorative />
           {m && <PhoneShot shot={spec.mobile!} priority={priority} dark={dark} decorative className="absolute bottom-0 right-0 w-[24%] min-w-[124px]" />}
         </div>
         {chips}
@@ -177,15 +189,15 @@ export function PhoneRow({ shots, dark = false, note = true, priority = false, p
 }
 
 /** One framed shot (desktop or phone) with the note, e.g. for a hero aside that only needs a single screen. */
-export function SingleShot({ shot, device = 'desktop', priority = false, dark = false, crop, className = '' }: {
-  shot: ShotKey; device?: Device; priority?: boolean; dark?: boolean; crop?: string; className?: string;
+export function SingleShot({ shot, device = 'desktop', priority = false, dark = false, crop, zoom, className = '' }: {
+  shot: ShotKey; device?: Device; priority?: boolean; dark?: boolean; crop?: string; zoom?: Zoom; className?: string;
 }) {
   return (
     <figure className={className}>
       <div className="relative isolate mx-auto w-full max-w-[680px]">
         <Halo dark={dark} />
         {device === 'desktop'
-          ? <BrowserShot shot={shot} priority={priority} dark={dark} crop={crop} />
+          ? <BrowserShot shot={shot} priority={priority} dark={dark} crop={crop} zoom={zoom} />
           : <PhoneShot shot={shot} priority={priority} dark={dark} crop={crop} className="mx-auto w-[min(64vw,250px)]" />}
       </div>
       <figcaption><ShotNote dark={dark} map={hasMap(shot)} className="mt-6" /></figcaption>

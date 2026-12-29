@@ -1,5 +1,8 @@
-import { Check, MapPin } from 'lucide-react';
+import { Check, MapPin, PhoneCall, Sparkles } from 'lucide-react';
 import { useLocale } from '../../i18n/context';
+import { site, telHref } from '../../config/site';
+import { track } from '../../lib/analytics';
+import { CallbackForm } from '../CallbackForm';
 import { Container, LinkButton } from '../ui';
 import { AccentTail } from '../brand/Highlight';
 import { ShotDuo } from '../shots/RealShot';
@@ -35,24 +38,26 @@ export function HomeHero() {
   return (
     <section aria-labelledby="h-hero" className="relative -mt-[69px] overflow-hidden bg-navy pt-[69px] text-white">
       <HeroBackdrop />
-      <Container className="relative grid items-center gap-12 pb-24 pt-10 sm:pb-28 sm:pt-14 lg:grid-cols-[minmax(0,1.06fr)_minmax(0,1fr)] lg:gap-8 lg:pb-28 lg:pt-14 xl:gap-12">
+      <Container className="relative grid items-center gap-12 pb-32 pt-10 sm:pb-36 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.06fr)] lg:gap-8 lg:pb-40 lg:pt-12 xl:gap-12">
         <div className="max-w-[620px]">
-          <p className="inline-flex rounded-full bg-white/10 px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-inset ring-white/25">{h.eyebrow}</p>
-          <h1 id="h-hero" className="mt-7 text-[clamp(2.1rem,1.3rem+2.9vw,3.45rem)] font-bold leading-[1.08] tracking-[-0.035em] text-white">
+          <p className="inline-flex items-center gap-2 rounded-full bg-white/10 py-1.5 pl-2 pr-3.5 text-[12.5px] font-medium ring-1 ring-inset ring-white/25">
+            <span className="flex h-5 w-5 items-center justify-center rounded-full bg-accent-300/25 text-accent-200" aria-hidden="true"><Sparkles className="h-3 w-3" /></span>{h.eyebrow}
+          </p>
+          <h1 id="h-hero" className="mt-6 text-[clamp(2.1rem,1.3rem+2.9vw,3.4rem)] font-bold leading-[1.08] tracking-[-0.035em] text-white">
             <AccentTail text={h.title} accent={h.accent} light />
           </h1>
-          <p className="mt-6 max-w-[560px] text-[17px] leading-relaxed text-white/85 sm:text-[18.5px]">{h.lead}</p>
-          <div className="mt-9 flex flex-wrap items-center gap-3 max-[359px]:[&>a]:w-full">
+          <p className="mt-6 max-w-[540px] text-[17px] leading-relaxed text-white/85 sm:text-[18px]">{h.lead}</p>
+          <div className="mt-8 flex flex-wrap items-center gap-3 max-[359px]:[&>a]:w-full">
             <LinkButton to={path('consultation')} variant="light" size="lg" event="click_consultation" arrow>{c.ui.cta.consult}</LinkButton>
             <LinkButton to={path('demo')} variant="white" size="lg" event="click_demo" className="!border-white/60">{c.ui.cta.demo}</LinkButton>
           </div>
-          <ul className="mt-9 grid gap-2.5 text-[14px] text-white/85 sm:text-[14.5px]">
-            {h.points.map(p => <li key={p} className="flex items-start gap-2.5"><span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-accent-300/25 text-accent-300"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
+          <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2.5 text-[14px] text-white/85 sm:text-[14.5px]">
+            {h.points.map(p => <li key={p} className="flex items-center gap-2"><span className="flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-accent-300/25 text-accent-300"><Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" /></span>{p}</li>)}
           </ul>
         </div>
-        <div className="min-w-0 lg:-mr-6 xl:-mr-12">
+        <div className="min-w-0 lg:-mr-6 xl:-mr-14">
           <ShotDuo spec={homeHeroShots} priority dark chips={
-            <p aria-hidden="true" className="absolute -left-4 bottom-[3%] hidden items-center gap-2 rounded-full bg-white/95 py-1.5 pl-1.5 pr-3.5 text-[12.5px] font-semibold text-ink shadow-[0_10px_30px_-10px_rgba(3,14,32,.6)] ring-1 ring-black/5 lg:inline-flex xl:-left-8">
+            <p aria-hidden="true" className="absolute -left-4 bottom-[4%] hidden items-center gap-2 rounded-full bg-white/95 py-1.5 pl-1.5 pr-3.5 text-[12.5px] font-semibold text-ink shadow-[0_10px_30px_-10px_rgba(3,14,32,.6)] ring-1 ring-black/5 lg:inline-flex xl:-left-8">
               <span className="flex h-6 w-6 items-center justify-center rounded-full bg-mint text-accent-700"><MapPin className="h-3.5 w-3.5" /></span>{h.chip}
             </p>} />
         </div>
@@ -62,5 +67,29 @@ export function HomeHero() {
         <path d="M0 48C240 16 480 8 720 30s480 48 720 10v40H0Z" fill="#fff" />
       </svg>
     </section>
+  );
+}
+
+/** Call-back card that overlaps the bottom of the hero: the shortest path to "Liên hệ tư vấn" (name + phone). */
+export function HeroCallback() {
+  const { c } = useLocale();
+  const h = c.pages.home.callback;
+  const phone = site.contact.phone;
+  return (
+    <div className="relative z-10 -mt-24 sm:-mt-28 lg:-mt-32">
+      <Container>
+        <div className="mx-auto grid max-w-[1080px] items-center gap-5 rounded-3xl bg-white p-5 shadow-[0_0_0_1px_rgba(11,37,69,.06),0_24px_60px_-24px_rgba(11,37,69,.45)] sm:p-7 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-8 lg:p-8">
+          <div className="flex gap-4">
+            <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-gradient-vivid text-white sm:flex" aria-hidden="true"><PhoneCall className="h-5 w-5" /></span>
+            <div>
+              <h2 id="h-callback" className="text-[19px] font-bold leading-snug tracking-[-0.02em] text-ink sm:text-[21px]">{h.title}</h2>
+              <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-muted">{h.text}</p>
+              {phone && <p className="mt-2 text-[14px] text-ink-muted">{h.or} <a href={telHref(phone)} onClick={() => track('click_phone', { placement: 'home_callback' })} className="-my-3 inline-flex min-h-[44px] items-center font-semibold text-brand-700 hover:underline">{phone}</a></p>}
+            </div>
+          </div>
+          <CallbackForm placement="home_hero" tone="light" title={null} label={h.title} bare />
+        </div>
+      </Container>
+    </div>
   );
 }

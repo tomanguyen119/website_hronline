@@ -47,6 +47,7 @@ export const ui: UiStrings = {
     eyebrow: 'Get started with HROnline',
     title: 'Ready to run HR on one unified platform?',
     text: 'An HROnline consultant reviews your current processes, proposes an On Cloud or On Premise scope and demos a scenario close to your business.',
+    points: ['Free data migration support', 'On Cloud or On Premise', 'Call-back within the next working hours'],
   },
   status: { live: 'Available', setup: 'Needs setup', soon: 'Coming soon' },
   statusLegend: 'Feature status is checked against the HROnline system at publication. “Needs setup” = in the product but needs a contract, key, device or setting on the customer side; “Coming soon” = in development.',

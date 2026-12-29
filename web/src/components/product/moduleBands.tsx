@@ -29,27 +29,27 @@ export function BeforeAfter({ pains, fixes, id = 'compare' }: { pains: { title: 
   return (
     <Section labelledBy={`h-${id}`} size="lg" id={id} className={`scroll-mt-[124px] ${tightPy}`}>
       <BandHead id={`h-${id}`} eyebrow={t.compareEyebrow} title={t.compareTitle} lead={t.compareLead} />
-      <Swipe label={t.compareTitle} count={pains.length} className="mt-12 max-sm:mt-8 lg:mt-16">
+      <Swipe label={t.compareTitle} count={Math.min(pains.length, 3)} className="mt-10 max-sm:mt-8 lg:mt-12">
       <div className="overflow-hidden rounded-3xl border border-line max-sm:overflow-visible max-sm:rounded-none max-sm:border-0">
         <div className="hidden grid-cols-2 border-b border-line text-eyebrow font-semibold uppercase lg:grid" aria-hidden="true">
           <p className="flex items-center gap-2 bg-canvas px-8 py-4 text-ink-muted"><X className="h-4 w-4 text-rose-600" />{t.before}</p>
           <p className="flex items-center gap-2 bg-mint px-8 py-4 text-accent-800"><Check className="h-4 w-4" strokeWidth={3} />{t.after}</p>
         </div>
         <ol className={swipeList}>
-          {pains.map((p, i) => (
+          {pains.slice(0, 3).map((p, i) => (
             <li key={p.title} className={`grid border-b border-line last:border-0 max-sm:content-start max-sm:overflow-hidden max-sm:rounded-3xl max-sm:border lg:grid-cols-2 ${swipeItem}`}>
-              <div className="relative bg-white p-6 sm:p-8">
+              <div className="relative bg-white p-6 sm:px-8 sm:py-6">
                 <p className="mb-3 flex items-center gap-2 text-eyebrow font-semibold uppercase text-ink-muted lg:hidden"><X className="h-4 w-4 text-rose-600" aria-hidden="true" />{t.before}</p>
                 <div className="flex gap-4">
-                  <span className="text-[28px] font-bold leading-none tracking-[-0.04em] text-ink-soft tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-                  <div><h3 className="text-[19px] font-semibold leading-snug tracking-[-0.015em] text-ink">{p.title}</h3><p className="mt-2 text-[15.5px] leading-relaxed text-ink-muted">{p.text}</p></div>
+                  <span className="text-[22px] font-bold leading-none tracking-[-0.04em] text-ink-soft tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                  <div><h3 className="text-[18px] font-semibold leading-snug tracking-[-0.015em] text-ink">{p.title}</h3><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{p.text}</p></div>
                 </div>
                 <span className="absolute -right-4 top-1/2 z-10 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-accent-200 bg-white text-accent-700 shadow-card lg:flex" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>
               </div>
               {fixes[i] && (
-                <div className="border-t border-line bg-mint/60 p-6 sm:p-8 lg:border-l lg:border-t-0">
+                <div className="flex flex-col justify-center border-t border-line bg-mint/60 p-6 sm:px-8 sm:py-6 lg:border-l lg:border-t-0">
                   <p className="mb-3 flex items-center gap-2 text-eyebrow font-semibold uppercase text-accent-800 lg:hidden"><Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" />{t.after}</p>
-                  <p className="flex gap-3 text-[16px] leading-relaxed text-ink"><span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-700 text-white" aria-hidden="true"><Check className="h-3.5 w-3.5" strokeWidth={3} /></span><span>{fixes[i]}</span></p>
+                  <p className="flex gap-3 text-[15.5px] font-medium leading-relaxed text-ink"><span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-700 text-white" aria-hidden="true"><Check className="h-3.5 w-3.5" strokeWidth={3} /></span><span>{fixes[i]}</span></p>
                 </div>
               )}
             </li>
@@ -61,9 +61,31 @@ export function BeforeAfter({ pains, fixes, id = 'compare' }: { pains: { title: 
   );
 }
 
+/* ── Mid-page CTA (module pages) ──────────────────────────────────────────── */
+export function MidCta({ name, mod, className = '' }: { name: string; mod?: string; className?: string }) {
+  const { c, path } = useLocale();
+  const t = useCopy().m;
+  return (
+    <aside aria-label={c.ui.cta.demo} className={`relative isolate overflow-hidden rounded-3xl bg-navy px-6 py-8 text-white sm:px-10 sm:py-10 ${className}`}>
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(20,187,166,.35),transparent)]" />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 left-1/3 -z-10 h-72 w-72 rounded-full bg-[radial-gradient(closest-side,rgba(90,162,221,.3),transparent)]" />
+      <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+        <div className="max-w-2xl">
+          <p className="text-[21px] font-semibold leading-snug tracking-[-0.02em] sm:text-[24px]">{t.midTitle(name)}</p>
+          <p className="mt-2 text-[15.5px] leading-relaxed text-white/75">{t.midText}</p>
+        </div>
+        <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+          <LinkButton to={`${path('demo')}${mod ? `?module=${mod}` : ''}`} event="click_demo" variant="light" size="lg" arrow>{c.ui.cta.demo}</LinkButton>
+          <LinkButton to={`${path('consultation')}${mod ? `?module=${mod}` : ''}`} event="click_consultation" variant="white" size="lg">{c.ui.cta.consult}</LinkButton>
+        </div>
+      </div>
+    </aside>
+  );
+}
+
 /* ── Workflow: four stages on a track ─────────────────────────────────────── */
 const stageIcons = [FileInput, Cog, ShieldCheck, BarChart3];
-export function WorkflowSteps({ steps, labels, label }: { steps: { title: string; text: string }[]; labels: string[]; label: string }) {
+export function WorkflowSteps({ steps, labels, label, onWhite = false }: { steps: { title: string; text: string }[]; labels: string[]; label: string; onWhite?: boolean }) {
   return (
     <Swipe label={label} count={steps.length} className="mt-12 max-sm:mt-8 lg:mt-16">
     <ol className={`relative grid gap-6 md:grid-cols-2 lg:grid-cols-4 lg:gap-5 ${swipeList}`}>
@@ -73,8 +95,8 @@ export function WorkflowSteps({ steps, labels, label }: { steps: { title: string
         const gate = i === 2;
         return (
           <li key={s.title} className={`relative flex flex-col items-start lg:items-center lg:text-center ${swipeItem}`}>
-            <span className={`relative z-10 flex h-14 w-14 items-center justify-center rounded-2xl ring-8 ring-tint ${gate ? 'bg-brand-700 text-white' : 'bg-white text-brand-700 shadow-card'}`} aria-hidden="true"><I className="h-6 w-6" /></span>
-            <div className={`mt-5 w-full flex-1 rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : 'border-line bg-white'}`}>
+            <span className={`relative z-10 flex h-14 w-14 items-center justify-center rounded-2xl ring-8 ${onWhite ? 'ring-white' : 'ring-tint'} ${gate ? 'bg-brand-700 text-white' : 'bg-white text-brand-700 shadow-card'}`} aria-hidden="true"><I className="h-6 w-6" /></span>
+            <div className={`mt-5 w-full flex-1 rounded-3xl border p-6 ${gate ? 'border-brand-700 bg-brand-700 text-white' : onWhite ? 'border-line bg-canvas' : 'border-line bg-white'}`}>
               <p className={`text-eyebrow font-semibold uppercase ${gate ? 'text-white' : 'text-accent-700'}`}><span className="tabular-nums">{String(i + 1).padStart(2, '0')}</span> · {labels[i]}</p>
               <h3 className={`mt-3 text-[19px] font-semibold leading-snug tracking-[-0.015em] ${gate ? 'text-white' : 'text-ink'}`}><span className="sr-only">{labels[i]}: </span>{s.title}</h3>
               <p className={`mt-2.5 text-[15px] leading-relaxed ${gate ? 'text-white/85' : 'text-ink-muted'}`}>{s.text}</p>
