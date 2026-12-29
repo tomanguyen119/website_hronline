@@ -193,11 +193,11 @@ export function StartSteps() {
               <LinkButton to={path('demo')} size="lg" variant="outline" event="click_demo">{c.ui.cta.demo}</LinkButton>
             </div>
           </div>
-          <ol className="relative grid gap-4">
+          <ol className="relative grid gap-3">
             {h.steps.map((s, i) => {
-              const migration = i === 1;
+              const migration = i === 2;
               return (
-                <li key={s.title} className={`relative flex gap-5 rounded-2xl bg-white p-5 shadow-card sm:p-6 ${migration ? 'ring-2 ring-accent-500/60' : 'ring-1 ring-brand-100'}`}>
+                <li key={s.title} className={`relative flex gap-4 rounded-2xl bg-white p-4 shadow-card sm:gap-5 sm:p-5 ${migration ? 'ring-2 ring-accent-500/60' : 'ring-1 ring-brand-100'}`}>
                   <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[15px] font-bold tabular-nums ${migration ? 'bg-accent-700 text-white' : 'bg-brand-100 text-brand-700'}`} aria-hidden="true">{i + 1}</span>
                   <div className="min-w-0">
                     <h3 className="text-[18px] font-semibold leading-snug tracking-[-0.015em] text-ink">{s.title}</h3>

@@ -78,9 +78,11 @@ export const pages: PagesContent = {
       title: 'Switch systems without taking a gamble.',
       lead: 'Small steps, and you see the result of each one before moving on – usually starting with attendance and payroll.',
       steps: [
-        { title: 'Review and a demo of your processes', text: 'A consultant learns how you work today and demos a scenario close to your business.' },
-        { title: 'Free data migration', text: 'Records, contracts, leave balances, pay and insurance settings are moved and checked step by step; your old system keeps running until you confirm.' },
-        { title: 'Run On Cloud or On Premise', text: 'Subscribe yearly on HROnline infrastructure, or install on your own servers so data stays entirely inside your network.' },
+        { title: 'Talk', text: 'A consultant listens to how you run attendance, payroll and approvals today, and where it gets stuck.' },
+        { title: 'Try it', text: 'A demo built on a scenario close to your business – shifts, pay rules, approval flows.' },
+        { title: 'Set up and migrate data for free', text: 'Shifts, pay formulas and permissions are configured; records, contracts and leave balances are moved and checked step by step.' },
+        { title: 'Run in parallel', text: 'Run one attendance–payroll cycle alongside your current way and compare line by line until it matches. Your old system keeps running until you confirm.' },
+        { title: 'Go live', text: 'Open it to the whole company – subscribe On Cloud or install On Premise on your own servers.' },
       ],
     },
     spotlight: {

@@ -81,9 +81,11 @@ export const pages = {
       title: 'Đổi hệ thống không cần liều.',
       lead: 'Đi từng bước nhỏ, bước nào cũng nhìn thấy kết quả trước khi đi tiếp – thường bắt đầu với chấm công và tính lương.',
       steps: [
-        { title: 'Khảo sát và demo theo nghiệp vụ', text: 'Chuyên viên tìm hiểu quy trình hiện tại và demo trên kịch bản gần với doanh nghiệp của bạn.' },
-        { title: 'Chuyển đổi dữ liệu miễn phí', text: 'Hồ sơ, hợp đồng, số dư phép, thiết lập lương và bảo hiểm được chuyển và đối chiếu từng bước; hệ thống cũ vẫn chạy đến khi bạn xác nhận.' },
-        { title: 'Vận hành On Cloud hoặc On Premise', text: 'Thuê theo năm trên hạ tầng HROnline, hoặc cài trên máy chủ của doanh nghiệp để dữ liệu nằm hoàn toàn trong hạ tầng nội bộ.' },
+        { title: 'Trò chuyện', text: 'Chuyên viên nghe công ty đang chấm công, tính lương, duyệt đơn thế nào và chỗ nào đang vướng.' },
+        { title: 'Xem thử', text: 'Demo trên kịch bản gần với doanh nghiệp của bạn – ca, quy chế lương, quy trình duyệt.' },
+        { title: 'Thiết lập và chuyển dữ liệu miễn phí', text: 'Cấu hình ca, công thức lương, phân quyền; hồ sơ, hợp đồng, số dư phép được chuyển và đối chiếu từng bước.' },
+        { title: 'Chạy song song', text: 'Chạy một kỳ công – lương song song với cách cũ, so từng dòng đến khi khớp. Hệ thống cũ vẫn chạy đến khi bạn xác nhận.' },
+        { title: 'Dùng thật', text: 'Mở cho toàn công ty – thuê On Cloud hoặc cài On Premise trên máy chủ của doanh nghiệp.' },
       ] as Item[],
     },
     spotlight: {
